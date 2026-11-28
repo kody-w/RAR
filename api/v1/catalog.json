@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-11-27T19:51:07Z",
+  "generated": "2026-11-28T20:39:37Z",
   "count": 229,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -11987,6 +11987,25 @@
       "shelf": "pack",
       "_seed": 3821656694871568665,
       "_incantation": "GROWL STAMP CONDOR SWARM WILD STILL RUNE"
+    },
+    {
+      "name": "two-worlds",
+      "display_name": "Two Worlds",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.0",
+      "status": "current",
+      "path": "stacks/two-worlds",
+      "purpose": "Keeps a person's worlds apart inside one Brainstem (personal, a side business, a day job). Every thing is placed in one world; before anything is moved, sent or published the Brainstem asks may_go and gets yes, no or ask-the-person from the person's own map, never from a guess. A crossing happens on",
+      "files": {
+        "two_worlds_agent.py": {
+          "sha256": "a365b6b3c8a5416e98f485f9cb24eb5ea1a11a686c77145e6ce43f2605319758",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "shelf": "pack",
+      "_seed": 4389297860680622080,
+      "_incantation": "FORGE CHISEL PANTHER LORE STRUT FRAGMENT RUNE"
     },
     {
       "name": "vibe-coding-loop",
