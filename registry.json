@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-11-28T20:39:37Z",
+  "generated_at": "2026-11-29T15:49:10Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -14934,22 +14934,22 @@
     {
       "name": "brainstem-skill",
       "display_name": "Brainstem skill (any AI)",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/brainstem-skill",
       "purpose": "One SKILL.md that makes any AI RAPP compatible. On first read the AI writes one small loop file, which fetches the chant agent from this catalog, fingerprint-checked, and writes a standing note into the AI's own always-on instructions, so the page is never needed again. Each turn the AI loads its ra",
       "files": {
         "SKILL.md": {
-          "sha256": "27f0223a1e72b2175c974f67d2b0f0db59ca2e7b49d7dfcd3b5fe72bf1f72aee",
+          "sha256": "ca19e918a2d1766fc731c898e87a205f8b35f731fcc1cea8e54bb90168c14882",
           "verified": true
         },
         "kernel.py": {
-          "sha256": "d468d64ad29eacb130b8ba57b6efb935b64f0e71d96117083ec7d0277007bf10",
+          "sha256": "5f0bde38db74f9d2513082d6b9683f2125edf9d4eaccfb00a560a6c91237c6d5",
           "verified": true
         },
         "README.md": {
-          "sha256": "3ba7b0e1d1a7e3e0c9da8fb2889bd963998f614ece9207e269cb720fe56bc063",
+          "sha256": "3f002f0d8dc97e54edb941131aa59af3d0529b1c42f78ca6bc9f8a677fc3b4c3",
           "verified": true
         }
       },
@@ -16046,7 +16046,7 @@
           "verified": true
         },
         "walkthroughs/brainstem-skill.json": {
-          "sha256": "fc6eca9a00731e1786e2caab35435897f0bb8261fb93c93fbbaa48d8b18de923",
+          "sha256": "ab5d799467869281a6fb3fa4bb030f1829f184c82b1acdbce37700cdbd584dd9",
           "verified": true
         }
       },
