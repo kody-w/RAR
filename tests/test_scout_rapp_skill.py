@@ -981,3 +981,24 @@ def test_install_agent_prefers_the_counted_release_asset_and_pins_the_sha(tmp_pa
     # 5. an unknown name is a clean error, nothing written
     missing = json.loads(agent.perform(operation="install_agent", agent="@nobody/nothing_agent", registry_url=str(registry_path)))
     assert missing["code"] == "agent-not-in-registry"
+
+
+def test_a_new_skill_never_moves_a_published_one():
+    """A bundle address is published; growing the catalog must not renumber it."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "_scout_exports", ROOT / "scripts" / "build_scout_exports.py")
+    exports = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(exports)
+
+    def place(names, previous):
+        placed = exports._place_in_bundles(
+            "native", [({"skill_name": name}, 10) for name in names], previous)
+        return {r["skill_name"]: f"native-{i:02d}" for i, group in placed.items() for r in group}
+
+    first = [f"skill-{i:03d}" for i in range(20, 60)]
+    before = place(first, {})
+    grown = place(first + [f"skill-{i:03d}" for i in range(0, 20)] + ["zz-last"], before)
+    assert {name: grown[name] for name in first} == before
+    assert max(list(grown.values()).count(b) for b in set(grown.values())) <= exports.MAX_BUNDLE_SKILLS
+    assert place(first, {}) == before          # and a first build is still deterministic
