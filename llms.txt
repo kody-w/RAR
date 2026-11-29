@@ -27,6 +27,12 @@
 - Descriptor: https://kody-w.github.io/RAR/manifest.json (rapp-static-api/1.1).
 - Protocol: https://kody-w.github.io/rapp-1/llms.txt
 
+## Other repos (not copied here; each keeps its own rules, so read its own page for AIs first)
+- RAPP store (rapplications; one home per bundle): clone from https://github.com/kody-w/RAPP_Store
+- Sense store (senses): clone from https://github.com/kody-w/RAPP_Sense_Store
+- RAPP foundation (the organism model, the three stores, the lexicon; parts are marked historical): clone from https://github.com/kody-w/RAPP
+- Grail layers (installer, add and undo, the layer supervisor): clone from https://github.com/kody-w/grail-layers
+
 ## Build notes (only if you maintain RAR)
 - Build everything offline: `python3 build_registry.py` (inputs: agent manifests, stack packs, marketplace metadata); `--registry-only` is the low-level registry build.
 - `_version` holds sha256, a 12-character sha8 and the immutable `versions/<name>/<sha8><ext>` path.
