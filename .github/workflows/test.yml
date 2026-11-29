@@ -169,6 +169,8 @@ jobs:
             python scripts/build_static_api.py
             python scripts/build_front_page.py
           fi
+      - name: Changelog is current (docs/CHANGELOG.md, generated from merged proposals)
+        run: python scripts/build_changelog.py --check
       - name: Full test suite
         # Scout source commits are only final after the trusted main-branch
         # migration commit. The dedicated build job validates the current
