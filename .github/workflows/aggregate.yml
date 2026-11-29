@@ -52,7 +52,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install validation dependencies
-        run: python -m pip install --disable-pip-version-check pytest pyyaml
+        run: python -m pip install --disable-pip-version-check pytest pyyaml requests  # requests: layer files (providers) import it, as in approve-agent.yml
 
       - name: Apply pinned maintainer migrations
         id: legacy
@@ -141,6 +141,10 @@ jobs:
           steps.containers.outputs.changed == 'true' ||
           steps.legacy.outputs.changed == 'true'
         run: |
+          python build_registry.py
+          # Freshly generated channel agents carry no ticket yet; the stamp changes each
+          # file's fingerprint, so the registry is built again after it.
+          python tools/stamp_ticket.py
           python build_registry.py
           python scripts/check_url_stability.py --update
           python scripts/build_pokedex_api.py
