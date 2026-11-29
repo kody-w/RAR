@@ -3,6 +3,7 @@
   "name": "starter-hobby",
   "display_name": "Hobby starter",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "For tinkering: the grail with every model, Night Watch, AI group chat rooms, a neighborhood to plant, and digital twins you can hatch.",
   "install": {
     "type": "packs",

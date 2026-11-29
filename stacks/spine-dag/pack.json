@@ -3,6 +3,7 @@
   "name": "spine-dag",
   "display_name": "SpineDAG",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Universal Directed-Acyclic-Graph analyser. Point it at any folder, code project, Excel workbook, JSON/YAML config, or block of prose; it builds the dependency graph, finds hubs, leaves, orphans, cycles, and the critical path, scores Spine Health 0-100, and returns Markdown with a Mermaid diagram, ASCII tree, and a <spine-dag-json> envelope a UI can render.",
   "kind_label": "rapplication",
   "install": {

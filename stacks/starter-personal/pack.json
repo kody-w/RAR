@@ -3,6 +3,7 @@
   "name": "starter-personal",
   "display_name": "Personal starter",
   "version": "1.2.1",
+  "maturity": "staging",
   "purpose": "For your own life: everything new on the grail, a Brainstem that looks after its computer, private topics that stay home, money watch, paperwork and moving day.",
   "install": {
     "type": "packs",

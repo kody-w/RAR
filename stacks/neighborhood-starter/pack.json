@@ -3,6 +3,7 @@
   "name": "neighborhood-starter",
   "display_name": "Neighborhood Starter Stack",
   "version": "1.1.0",
+  "maturity": "staging",
   "created_at": "2026-05-10T22:00:00Z",
   "purpose": "The canonical starter pack for planting a new RAPP neighborhood. Two files: factory_agent.py (drops into your local brainstem; the meta-agent that plants neighborhoods) + neighborhood-starter.egg (the template content, parameterized for the user's choices). Supports four modes: local-only on-device, GitHub-private, GitHub-public, or fresh portable .egg.",
   "files": {

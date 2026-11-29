@@ -3,6 +3,7 @@
   "name": "coe-starter-kit",
   "display_name": "CoE Starter Kit",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Bill Whalen's Agent Team (BWAT) starter kit as one rapplication. Run it and it bootstraps an outcome-first delivery team into your brainstem \u2014 Outcome Framer, Intake, Outcome Validator, PM, and Bill's twin \u2014 each pulled over HTTPS and sha256-pinned. Self-contained, stdlib-only.",
   "kind_label": "rapplication",
   "install": {

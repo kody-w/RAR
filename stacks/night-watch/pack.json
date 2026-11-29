@@ -3,6 +3,7 @@
   "name": "night-watch",
   "display_name": "Night Watch",
   "version": "1.1.1",
+  "maturity": "staging",
   "purpose": "Your Brainstem looks after its own computer (disk, its services, nightly drills) and your premium-model use against a monthly limit you set (Spend Guard; a warning, nothing is blocked). It tells you once, in one sentence, only when something needs you.",
   "install": {
     "type": "agent_pack",

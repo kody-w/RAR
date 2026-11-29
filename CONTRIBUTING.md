@@ -295,6 +295,8 @@ recorded in public so the next person learns from it:
 A stack that has sat in staging for 30 days with no pull is reviewed and takes one of the two exits. The build refuses
 a stack that leaves staging without a reason. Both records are published in `registry.json` under `stack_packs[]`.
 
+On 2026-11-29 the 41 stacks that had never been challenged were put through the four questions: 40 marked staging, 1 retired and kept. None was marked production, because none had a counted pull.
+
 **How pulls are counted.** Each release carries every staging stack as one zip asset,
 `rar-stack-<name>.zip` (agent assets are `rar_<publisher>_<slug>.py`, so the names cannot collide). Pull one with
 `https://github.com/kody-w/RAR/releases/latest/download/rar-stack-<name>.zip`. The daily harvest records the pulls

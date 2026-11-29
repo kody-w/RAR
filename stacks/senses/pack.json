@@ -3,6 +3,7 @@
   "name": "senses",
   "display_name": "Senses",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Extra ways to say every reply (headline, tl;dr, explain simply, emoji, haiku, spark). Each one adds its own field beside the answer; keep only the ones you want.",
   "install": {
     "type": "agent_pack",

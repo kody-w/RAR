@@ -3,6 +3,7 @@
   "name": "rooms",
   "display_name": "Rooms (test)",
   "version": "0.3.0",
+  "maturity": "staging",
   "purpose": "Test distro: group chat of AI seats on one Brainstem, each with its own personality and private memory; turn budgets, pick-up-where-it-stopped and hand-back to the owner.",
   "kernel": {
     "sha256": "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4",

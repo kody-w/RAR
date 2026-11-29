@@ -3,6 +3,7 @@
   "name": "rapp-voice",
   "display_name": "RAPP Voice",
   "version": "1.1.1",
+  "maturity": "staging",
   "purpose": "Native macOS dictation with local whisper.cpp recognition, a weighted dictionary, app-aware cleanup, and safe insertion or manual-copy fallback. Optional cloud polish is off until explicitly consented.",
   "kind_label": "rapplication",
   "install": {

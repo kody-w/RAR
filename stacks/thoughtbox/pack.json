@@ -3,6 +3,7 @@
   "name": "thoughtbox",
   "display_name": "Thoughtbox",
   "version": "1.0.1",
+  "maturity": "staging",
   "purpose": "Local-first reflection journal \u2014 append, list, search, tag, export, import. Durable local storage by default, optional workspace-backed state, portable JSON blob you control.",
   "kind_label": "rapplication",
   "install": {
