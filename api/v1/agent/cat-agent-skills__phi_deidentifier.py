@@ -24,7 +24,7 @@ this agent is callable on its own terms and links home for the source.
   Source library : CAT Agent Skills (microsoft)
   Upstream entry : https://microsoft.github.io/cat-agent-skills/#phi-deidentifier
   Upstream author: Rafael Lopez Alcaraz
-  Upstream version: 1.1.0
+  Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
 
 Regenerated automatically by scripts/generate_aggregated_agents.py whenever the
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/phi_deidentifier',
-    "version": '3.1.0',
+    "version": '3.0.2',
     "display_name": 'PHI De-identifier',
     "description": 'Redact the 18 HIPAA Safe Harbor identifiers from clinical text (or produce a Limited Data Set) with consistent pseudonym tokens and an audit manifest of what was removed.',
     "author": 'Rafael Lopez Alcaraz',
@@ -52,10 +52,10 @@ __manifest__ = {
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'phi-deidentifier',
         "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#phi-deidentifier',
-        "upstream_version": '1.1.0',
+        "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '3f01dadc878ece3e',
+        "content_digest": '4c6bd1961fad5f45',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch
