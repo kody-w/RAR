@@ -62,6 +62,10 @@ class AliasTest(unittest.TestCase):
         self.assertIn("- #73 mirrors RAR packs pattern (2026-05-02)\n", out)
         self.assertNotIn("Old_Shelf", out)
 
+    def test_publisher_handles_are_generic(self):
+        out = changelog.render([("2026-05-02", 72, "Add @someone/thing + @other-one/x, mail a@b.example")])
+        self.assertIn("Add @publisher/thing + @publisher/x, mail a@b.example", out)
+
     def test_aliases_read_from_file(self):
         with tempfile.TemporaryDirectory() as d:
             p = os.path.join(d, "aliases.json")

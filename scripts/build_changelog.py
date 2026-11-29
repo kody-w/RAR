@@ -4,7 +4,9 @@
 Reads every commit reachable from a ref (default: HEAD) with git log, keeps merge
 commits titled "Merge pull request #N" and squash merges titled "Title (#N)", and
 writes one line per proposal, grouped by month (UTC), newest first. A retiring name from aliases.json in an old title is
-written as what it is now an alias of, so the file never spreads a retiring name. Bot commits
+written as what it is now an alias of, so the file never spreads a retiring name, and
+a publisher handle (@name) is written as @publisher: the registry, not this page, says
+who published what. Bot commits
 carry no proposal number and are left out. The output depends only on the git history, so the same
 history always gives the same bytes.
 
@@ -33,6 +35,7 @@ HEADER = (
 )
 PR = re.compile(r"^Merge pull request #(\d+) from \S+")
 SQUASH = re.compile(r"^(.*\S)\s+\(#(\d+)\)$")
+HANDLE = re.compile(r"(?<![\w.-])@[A-Za-z0-9][A-Za-z0-9-]{1,38}")
 SEP = "\x1f"
 END = "\x1e"
 
@@ -98,10 +101,10 @@ def load_aliases(path="aliases.json"):
 
 
 def point(title, aliases):
-    """Replace each retiring name with what it is an alias of (longest name first)."""
+    """Replace each retiring name with what it is an alias of, and each handle with @publisher."""
     for name in sorted(aliases, key=len, reverse=True):
         title = title.replace(name, aliases[name])
-    return title
+    return HANDLE.sub("@publisher", title)
 
 
 def render(rows, aliases=None):
