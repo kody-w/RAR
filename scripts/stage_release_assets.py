@@ -35,11 +35,71 @@ import argparse
 import json
 import shutil
 import sys
+import zipfile
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 REGISTRY_FILE = REPO_ROOT / "registry.json"
 DEFAULT_OUT = REPO_ROOT / "dist" / "release-assets"
+STACKS_DIR = REPO_ROOT / "stacks"
+
+# Staging stacks ship too, one zip each, so a pull of a staging stack is
+# something GitHub counts (soft graduation: two pulls from the staging release
+# graduates it; see CONTRIBUTING.md "Leaving Staging"). Agent assets are
+# ``rar_<publisher>_<slug>.py`` (underscore, .py); stack assets are
+# ``rar-stack-<name>.zip`` (hyphen, .zip), so the two can never collide.
+STACK_ASSET_PREFIX = "rar-stack-"
+# Fixed timestamp: the same stack bytes always zip to the same asset bytes.
+_ZIP_EPOCH = (1980, 1, 1, 0, 0, 0)
+
+
+def stack_asset_name(stack: str) -> str:
+    return f"{STACK_ASSET_PREFIX}{stack}.zip"
+
+
+def staging_stacks(stacks_dir: Path = STACKS_DIR) -> list[str]:
+    """Names of stacks whose pack.json says maturity 'staging' and not retired."""
+    names: list[str] = []
+    for pack_path in sorted(stacks_dir.glob("*/pack.json")):
+        try:
+            pack = json.loads(pack_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if pack.get("maturity") == "staging" and pack.get("status") != "retired":
+            names.append(pack_path.parent.name)
+    return names
+
+
+def zip_stack(stack_dir: Path, dest: Path) -> int:
+    """Write a deterministic zip of every file in the stack folder."""
+    files = sorted(
+        f for f in stack_dir.rglob("*")
+        if f.is_file() and "__pycache__" not in f.parts and f.suffix != ".pyc"
+    )
+    with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as zf:
+        for f in files:
+            info = zipfile.ZipInfo(
+                f"{stack_dir.name}/{f.relative_to(stack_dir).as_posix()}", _ZIP_EPOCH)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            zf.writestr(info, f.read_bytes())
+    return len(files)
+
+
+def stage_stacks(out_dir: Path, seen: dict[str, str],
+                 stacks_dir: Path = STACKS_DIR) -> dict[str, str] | None:
+    """Zip each staging stack into out_dir. Returns {stack: asset}, or None on a collision."""
+    staged: dict[str, str] = {}
+    for stack in staging_stacks(stacks_dir):
+        asset = stack_asset_name(stack)
+        if asset in seen:
+            print(f"[stage-assets] FATAL: asset name collision {asset!r} — "
+                  f"'{seen[asset]}' and stack '{stack}' both map to it.", file=sys.stderr)
+            return None
+        seen[asset] = f"stack:{stack}"
+        zip_stack(stacks_dir / stack, out_dir / asset)
+        staged[stack] = asset
+    return staged
 
 
 def load_agents() -> list[dict]:
@@ -114,14 +174,20 @@ def stage(out_dir: Path) -> int:
     # The manifest lets fetch_download_counts.py map an asset back to an
     # agent without re-deriving the naming rule, and lets a client resolve
     # a download URL from the release alone.
+    agent_assets = {seen[a]: a for a in sorted(seen)}
+    stacks = stage_stacks(out_dir, seen)
+    if stacks is None:
+        return 1
     manifest = {
         "schema": "rar-release-assets/1.0",
-        "assets": {seen[a]: a for a in sorted(seen)},
+        "assets": agent_assets,
+        "stacks": stacks,
     }
     (out_dir / "release-assets.json").write_text(
         json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 
-    print(f"[stage-assets] staged {staged} agent asset(s) into {out_dir} "
+    print(f"[stage-assets] staged {staged} agent asset(s) and {len(stacks)} "
+          f"staging stack asset(s) into {out_dir} "
           f"({skipped_stub} private stub(s) skipped).")
     return 0
 

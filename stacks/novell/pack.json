@@ -3,6 +3,7 @@
   "name": "novell",
   "display_name": "Novell",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Adversarial pre-review. Twelve skeptic lenses roast your artifact and hand back the specific evidence that kills each objection. Run it as a pipeline gate so a draft fails in CI before a human ever reads it.",
   "kind_label": "rapplication",
   "install": {

@@ -3,6 +3,7 @@
   "name": "starter-business",
   "display_name": "Business starter",
   "version": "1.1.0",
+  "maturity": "staging",
   "purpose": "For a small business: the grail with every model, Night Watch, Private Mode for client matters, a Microsoft 365 agent team, Claude workflows and a regression judge for your agents.",
   "install": {
     "type": "packs",

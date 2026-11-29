@@ -97,7 +97,19 @@ def asset_to_agent() -> dict[str, str]:
     return mapping
 
 
-def build_snapshot(releases: list[dict], mapping: dict[str, str]) -> dict:
+STACK_ASSET_PREFIX = "rar-stack-"  # same rule as stage_release_assets.py
+
+
+def asset_to_stack() -> dict[str, str]:
+    """Map release-asset filename -> stack name, for every stack (staging or
+    not), so a stack that graduated keeps the pulls it earned in staging."""
+    stacks_dir = REPO_ROOT / "stacks"
+    return {f"{STACK_ASSET_PREFIX}{p.parent.name}.zip": p.parent.name
+            for p in sorted(stacks_dir.glob("*/pack.json"))}
+
+
+def build_snapshot(releases: list[dict], mapping: dict[str, str],
+                   stack_mapping: dict[str, str] | None = None) -> dict:
     """Sum download_count per asset across every release it appears in."""
     per_asset: dict[str, int] = {}
     for rel in releases:
@@ -108,9 +120,15 @@ def build_snapshot(releases: list[dict], mapping: dict[str, str]) -> dict:
             per_asset[fname] = per_asset.get(fname, 0) + int(
                 asset.get("download_count") or 0)
 
+    stack_mapping = stack_mapping or {}
     agents: dict[str, dict] = {}
+    stacks: dict[str, dict] = {}
     unmapped = 0
     for fname, count in per_asset.items():
+        stack = stack_mapping.get(fname)
+        if stack:
+            stacks[stack] = {"downloads": count, "asset": fname}
+            continue
         name = mapping.get(fname)
         if not name:
             # An asset from an older release whose agent has since been
@@ -126,8 +144,14 @@ def build_snapshot(releases: list[dict], mapping: dict[str, str]) -> dict:
         "note": ("A floor, not a total: raw.githubusercontent.com fetches are "
                  "not counted. Report as 'release downloads', never 'installs'."),
         "agents": {n: agents[n] for n in sorted(agents)},
+        # Staging stacks, one zip asset each, summed across releases the same
+        # way. A stack appears here only once a release has carried its asset,
+        # so "absent" means "not counted yet", never "zero pulls".
+        "stacks": {n: stacks[n] for n in sorted(stacks)},
         "totals": {
-            "downloads": sum(v["downloads"] for v in agents.values()) + unmapped,
+            "downloads": (sum(v["downloads"] for v in agents.values())
+                          + sum(v["downloads"] for v in stacks.values()) + unmapped),
+            "stack_downloads": sum(v["downloads"] for v in stacks.values()),
             "attributed_downloads": sum(v["downloads"] for v in agents.values()),
             "unattributed_downloads": unmapped,
             "assets_published": len(per_asset),
@@ -182,7 +206,7 @@ def main() -> int:
              "Cut a release with assets first (see release.yml).")
         return 0
 
-    snapshot = build_snapshot(releases, asset_to_agent())
+    snapshot = build_snapshot(releases, asset_to_agent(), asset_to_stack())
     if persist(snapshot):
         t = snapshot["totals"]
         print(f"[downloads] {t['attributed_downloads']} attributed download(s) "

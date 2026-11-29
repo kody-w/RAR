@@ -3,6 +3,7 @@
   "name": "json-doctor",
   "display_name": "JSON Doctor",
   "version": "1.0.1",
+  "maturity": "staging",
   "purpose": "Inspect, validate, schema/shape diff or query JSON and JSONL. Diff compares inferred top-level field names, types and coverage, not values or nested structure; validation locates syntax errors.",
   "kind_label": "rapplication",
   "install": {

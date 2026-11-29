@@ -3,6 +3,7 @@
   "name": "claude-workflows",
   "display_name": "Claude Workflows",
   "version": "1.2.0",
+  "maturity": "staging",
   "purpose": "Run Claude Managed Agents with dynamic multi-agent workflows from Brainstem chat: start a job from a template with a hard spending cap, watch its phases, collect its output files. WorkflowBuilder assembles new workflow templates from parts in chat; other AI ecosystems plug in as drop-in targets.",
   "install": {
     "type": "agent_pack",

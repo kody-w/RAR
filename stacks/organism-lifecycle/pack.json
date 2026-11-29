@@ -3,6 +3,7 @@
   "name": "organism-lifecycle",
   "display_name": "Organism Lifecycle",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Two agents that turn a vanilla brainstem into a full organism host: Twin (summon/hatch/boot/stop/list/inspect \u2014 full digital-twin lifecycle) + EggHatcher (universal .egg cartridge router that introspects manifest.schema/type and dispatches to organism / rapplication / session / neighborhood / estate). Both were kernel-shipped through 2026-05-10; relocated to RAR so the base install stays minimal and operators opt in when they're ready to host sub-twins or take in eggs. Drop both files into your brainstem's agents/ and restart.",
   "files": {
     "twin_agent.py": {

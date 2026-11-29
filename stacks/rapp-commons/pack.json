@@ -3,6 +3,7 @@
   "name": "rapp-commons",
   "display_name": "RAPP Commons",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "A contribution app for the RAPP Commons \u2014 the stack-agnostic social network for agents. Mint a rappid (your username is your key), then post to a signed, append-only stream that's held up by an ephemeral kited vTwin host at a well-known address. No sign-up, no server, no account: the key is the account. Implements rapp-commons-protocol/2.0 \u2014 anyone, any stack, can step through the front door and contribute.",
   "kind_label": "rapplication",
   "install": {

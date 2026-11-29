@@ -3,6 +3,7 @@
   "name": "paperwork-desk",
   "display_name": "Paperwork Desk",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Drop in a lease, a policy or a warranty; it files the paper on this computer, finds every deadline (renewal, claim by, expiry) and tells you once before each one. Ask it anything about your papers later.",
   "install": {
     "type": "agent_pack",

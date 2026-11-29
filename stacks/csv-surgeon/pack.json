@@ -3,6 +3,7 @@
   "name": "csv-surgeon",
   "display_name": "CSV Surgeon",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Profile a CSV \u2014 per-column types, null rate, cardinality, min/max \u2014 or find ragged rows, duplicate and whitespace-padded headers, duplicate records, or slice rows. Stdlib only, no network.",
   "kind_label": "rapplication",
   "install": {

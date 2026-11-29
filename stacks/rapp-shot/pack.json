@@ -3,6 +3,7 @@
   "name": "rapp-shot",
   "display_name": "RAPP Shot",
   "version": "1.3.1",
+  "maturity": "staging",
   "purpose": "Native macOS screenshot capture, editable annotations and crop, local Vision OCR, and opaque credential redaction with review before copying or exporting. Detection is per line and can miss secrets; inspect the final preview. Optional Python adapters integrate an already-installed app or legacy CLI.",
   "kind_label": "rapplication",
   "install": {

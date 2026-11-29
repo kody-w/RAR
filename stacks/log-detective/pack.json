@@ -3,6 +3,7 @@
   "name": "log-detective",
   "display_name": "Log Detective",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Summarise a log file, cluster near-identical errors into signatures by shape rather than text, build a timeline so a spike has a timestamp, or grep with context. Reads plain text and JSON-lines. Never uploads anything.",
   "kind_label": "rapplication",
   "install": {

@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-11-29T17:45:11Z",
+  "generated_at": "2026-11-29T18:26:16Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -25659,6 +25659,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 3321709878707232768,
       "_incantation": "FORGE CHISEL PANTHER BEREFT SHRIEK COMMAND BLADE"
@@ -25694,6 +25695,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 5816856406170533888,
       "_incantation": "FORGE FORGE PANTHER VALE GNU FLARE SMELT"
@@ -25745,6 +25747,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 15167808110090788864,
       "_incantation": "FORGE CHISEL PANTHER COBALT SCYTHE HYMN ETCH"
@@ -25880,6 +25883,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 7100592804908253184,
       "_incantation": "FORGE FUSE PANTHER BEREFT MARCH CREED TEMPER"
@@ -25903,6 +25907,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 11402832094720696320,
       "_incantation": "FORGE CHISEL PANTHER STALLION HERALD HEIRLOOM BRAND"
@@ -25926,6 +25931,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 17329503791988350976,
       "_incantation": "FORGE CHISEL PANTHER SANCTIFY THROW STOKE BIND"
@@ -25989,6 +25995,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 17440304482002819656,
       "_incantation": "PLUME DOMINION LUSTER DINT JADE OMEN BIND"
@@ -26044,6 +26051,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "kernel": {
         "sha256": "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4",
         "file": "brainstem.py",
@@ -26100,6 +26108,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 13901077956484145152,
       "_incantation": "FORGE CHISEL PANTHER ENVOY SOAK BURST STAMP"
@@ -26123,6 +26132,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 17889783379558146048,
       "_incantation": "FORGE CHISEL PANTHER BULWARK WISE PACK BIND"
@@ -26146,6 +26156,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 10267934643709812736,
       "_incantation": "FORGE CHISEL PANTHER DIRGE PALADIN MATRIX CHISEL"
@@ -26169,6 +26180,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 18300474856845615104,
       "_incantation": "FORGE CHISEL PANTHER HALBERD GORGE AWAKEN BIND"
@@ -26192,6 +26204,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 18165375178786217984,
       "_incantation": "FORGE CHISEL PANTHER JOIST DEN SQUIRE BIND"
@@ -26215,6 +26228,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 14569915131677908992,
       "_incantation": "FORGE CHISEL PANTHER STANCE ARRAY SOAK STAMP"
@@ -26242,6 +26256,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 1870861920299393024,
       "_incantation": "FORGE CHISEL PANTHER SHARD SLED BLISS ANVIL"
@@ -26265,6 +26280,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 6633108683007991808,
       "_incantation": "FORGE CHISEL PANTHER KEEP ION CONSUL SMELT"
@@ -26288,6 +26304,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 14313598458479517696,
       "_incantation": "FORGE CHISEL PANTHER TURRET SEAR POISE STAMP"
@@ -26311,6 +26328,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 1651304922999693312,
       "_incantation": "FORGE CHISEL PANTHER BLOOM REMAIN FEINT ANVIL"
@@ -26334,6 +26352,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 14843056862517018624,
       "_incantation": "FORGE FUSE PANTHER GROOM CLANG ARISE STAMP"
@@ -26361,6 +26380,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 1139286654574403584,
       "_incantation": "FORGE CHISEL PANTHER STRIKE HEIRLOOM ORCHID FORGE"
@@ -26384,6 +26404,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 8835783867647401984,
       "_incantation": "FORGE CHISEL PANTHER FRIDGE PREFECT LOST WELD"
@@ -26407,6 +26428,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 3615053568043655168,
       "_incantation": "FORGE CHISEL PANTHER SINGE MOTE SHADE RUNE"
@@ -26416,7 +26438,7 @@
       "display_name": "Project Tracker",
       "version": "1.0.0",
       "schema": "rapp-rar-stack/1.2",
-      "status": "current",
+      "status": "retired",
       "path": "stacks/project-tracker",
       "purpose": "A local-first tracker for a portfolio of AI-agent projects and their MVP statements. The web UI is a 1:1 clone of the aibast-agents-library project-tracker tool; the bundled ProjectTracker agent manages the same portfolio headlessly over /chat. Both speak the tool's native projectTrackerData JSON, s",
       "files": {
@@ -26430,6 +26452,11 @@
         }
       },
       "_verified": true,
+      "retired": {
+        "since": "2026-11-29",
+        "reason": "Its agent file is byte for byte the catalog agent @kody-w/project_tracker_agent; install that instead. Kept for its history.",
+        "replacement": "@kody-w/project_tracker_agent"
+      },
       "shelf": "app",
       "_seed": 12954676483971883008,
       "_incantation": "FORGE CHISEL PANTHER DISMISS VENOM WHIRL CAST"
@@ -26453,6 +26480,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 744629879340802048,
       "_incantation": "FORGE CHISEL PANTHER BROADSWORD PANTHER CHAIN FORGE"
@@ -26476,6 +26504,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 11341501868699295744,
       "_incantation": "FORGE CHISEL PANTHER ERADICATE BARK CONJURE BRAND"
@@ -26499,6 +26528,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 15136910703773884416,
       "_incantation": "FORGE CHISEL PANTHER GORGE BELLOW SAGE ETCH"
@@ -26522,6 +26552,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 13136106163231793152,
       "_incantation": "FORGE CHISEL PANTHER BARROW FORT HEX CAST"
@@ -26545,6 +26576,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 4966212221660045312,
       "_incantation": "FORGE CHISEL PANTHER PROWESS PROCLAIM ELDER SHARD"
@@ -26568,6 +26600,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 6391394812716654592,
       "_incantation": "FORGE CHISEL PANTHER WOVEN RHYME DROIT SMELT"
@@ -26599,6 +26632,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "kernel": {
         "sha256": "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4",
         "file": "brainstem.py",
@@ -26647,6 +26681,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 2225479605945368576,
       "_incantation": "FORGE FORGE PANTHER ENIGMA BLISS BROADSWORD ANVIL"
@@ -26670,6 +26705,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 8980610023134601216,
       "_incantation": "FORGE CHISEL PANTHER RAPID ION CENTURION WELD"
@@ -26689,6 +26725,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "starter",
       "_seed": 6642089966430060544,
       "_incantation": "FORGE FORGE PANTHER MUSK LION MONARCH SMELT"
@@ -26708,6 +26745,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "starter",
       "_seed": 1164997647363211264,
       "_incantation": "FORGE FORGE PANTHER DAGGER INFERNO MOLD ANVIL"
@@ -26727,6 +26765,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "starter",
       "_seed": 13471067076349132800,
       "_incantation": "FORGE FORGE PANTHER SHAMAN CRIMSON ARRAY CAST"
@@ -26754,6 +26793,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 2288792079516062146,
       "_incantation": "KNOLL CLUTCH RAY ABYSS RAVAGE SAFFRON ANVIL"
@@ -26777,6 +26817,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 5906658335469346816,
       "_incantation": "FORGE CHISEL PANTHER CASCADE RIFT CHARM SMELT"
@@ -26800,6 +26841,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 9669355720365047808,
       "_incantation": "FORGE FORGE PANTHER PORTENT BASALT AIM CHISEL"
@@ -26823,6 +26865,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 192799570479030272,
       "_incantation": "FORGE CHISEL PANTHER DAGGER ORBIT WARP FORGE"
@@ -26946,6 +26989,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "app",
       "_seed": 2308479191810580480,
       "_incantation": "FORGE CHISEL PANTHER LARCH COSMIC BLADE BLADE"
@@ -26993,6 +27037,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 12441458485151932416,
       "_incantation": "FORGE CHISEL PANTHER GROOM RAPID TEMPLAR MOLD"

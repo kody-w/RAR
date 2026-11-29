@@ -3,6 +3,7 @@
   "name": "toaster",
   "display_name": "Toaster",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Carry a capability between agent.py, SKILL.md, openclaw and openrappter without losing fidelity. Toast a raw skill so it gains a typed contract and becomes measurable, then soak it to prove it does not drift across conversion routes.",
   "kind_label": "rapplication",
   "install": {

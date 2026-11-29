@@ -3,6 +3,7 @@
   "name": "ticket-page",
   "display_name": "Ticket Page",
   "version": "1.0.1",
+  "maturity": "staging",
   "purpose": "Explain the Brainstem at GET /api/ticket: how to chat, agent files present, and how to add one. Runtime loading is explicitly unknown, not inferred from files.",
   "install": {
     "type": "agent_pack",
