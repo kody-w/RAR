@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-11-29T18:26:16Z",
+  "generated_at": "2026-11-29T19:07:31Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -25827,6 +25827,30 @@
       "shelf": "pack",
       "_seed": 704495441362295112,
       "_incantation": "JUST SEAL RAY TRANSCEND FROZEN WEDGE FORGE"
+    },
+    {
+      "name": "browser",
+      "display_name": "Browser",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/browser",
+      "purpose": "Staging (proven on one Mac). Use your own signed-in browser by page labels: open, search, read, outline, click, type, back, new tabs. Refuses pay/delete/allow/sign-in buttons and never types passwords; writes a plain-words receipt of every step. Needs the rapp-copilot-in-chrome browser link.",
+      "files": {
+        "browser_agent.py": {
+          "sha256": "474930b219e4649634a466b33108b7d837ef762cac3a5dee7a282a3c9ce090b2",
+          "verified": true
+        },
+        "README.md": {
+          "sha256": "a7672a7b28c372eb15ee3080d7d147bbc254cc68e31a49948829b592f9619451",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 5792311110455533568,
+      "_incantation": "FORGE CHISEL PANTHER DIRE PATCH PRONG SMELT"
     },
     {
       "name": "chat-cartridge",
