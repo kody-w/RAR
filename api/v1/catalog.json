@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-11-29T19:07:31Z",
+  "generated": "2026-11-29T19:56:41Z",
   "count": 379,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -18755,6 +18755,54 @@
       "shelf": "app",
       "_seed": 6391394812716654592,
       "_incantation": "FORGE CHISEL PANTHER WOVEN RHYME DROIT SMELT"
+    },
+    {
+      "name": "rapp-workspace-starter",
+      "display_name": "RAPP Workspace Starter",
+      "version": "1.0.0",
+      "schema": "rapp-rar-stack/1.0",
+      "status": "current",
+      "path": "stacks/rapp-workspace-starter",
+      "purpose": "Drop-in pack for a chief-of-staff style private workspace, conformant to rapp-workspace/1.1: CLAUDE.md/HOME.md/PERSONA.md/where-everything-lives.md, standard sections (strategy/portfolio/projects/reference/people/meetings/connect/role), and the rapp-projects frame authority. WorkspaceFactory pulls +",
+      "files": {
+        "workspace_factory_agent.py": {
+          "sha256": "aa2b45c922d27a7ce1007313d5093ca60e5caf056600267c574b8033479de2e7",
+          "verified": true
+        },
+        "workspace_neuron_agent.py": {
+          "sha256": "44605ba583e68fac5f3131a474ae1332f55adbd79723e78f62825e98b390d5be",
+          "verified": true
+        },
+        "neurons/@rapp/rapp_workspace_anatomy.neuron.json": {
+          "sha256": "3006d13235fcb10ed4069068a063fb3f701632a6706363102dcc2955be92989e",
+          "verified": true
+        },
+        "neurons/@rapp/rapp_workspace_identity.neuron.json": {
+          "sha256": "8fcb671a49e27eae28cdab1179b0b26ea03e355784bf21a584c83e6d84bbea41",
+          "verified": true
+        },
+        "neurons/@rapp/rapp_workspace_privacy.neuron.json": {
+          "sha256": "a738b10135398acbccc0153076c637706dde4d0079ed52af9ef5a289ed98357c",
+          "verified": true
+        },
+        "neurons/@rapp/rapp1_egg_contract.neuron.json": {
+          "sha256": "65985ab11faf85ab4f994049c9e383158d378f305966ddf754fd2fb8c1679437",
+          "verified": true
+        },
+        "neurons/@rapp/rapp_projects_frame_authority.neuron.json": {
+          "sha256": "e48ff43fe7404cbf4d12e5bc79b89947299e5ce1ab58ca134a970e940c58671f",
+          "verified": true
+        },
+        "rapp-workspace-starter.egg": {
+          "sha256": "de1db484cc2ec8b9658cb48bdb3ae5d158152e9e9c7947fe89be0ddd2c96490c",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 6252963159158571008,
+      "_incantation": "FORGE FUSE PANTHER EXTINGUISH KEEPER GUILE SMELT"
     },
     {
       "name": "rooms",
