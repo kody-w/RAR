@@ -111,10 +111,6 @@ jobs:
         id: containers
         run: |
           python scripts/generate_aggregated_agents.py
-          # The generator writes each agent without its ticket; the committed copies carry one.
-          # Stamp here, before anything compares or fingerprints them, so an unchanged agent
-          # stays byte-identical and the receipts below are minted on the final bytes.
-          python tools/stamp_ticket.py
           if [ -n "$(git status --porcelain -- \
               agents/@cat-agent-skills agents/@cowork-cookbook)" ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"

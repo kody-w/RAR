@@ -722,6 +722,28 @@ __manifest__ = {{
     return header + "\n\n" + body
 
 
+# Every committed agent carries the RAPP ticket (tools/stamp_ticket.py). The generator
+# owns these files, so it reads them without the ticket and writes them with it: a
+# regenerated agent is then byte-identical to the committed one, and nothing downstream
+# (receipts, the registry, the drift gate) ever sees an unstamped copy.
+sys.path.insert(0, str(REPO_ROOT))
+from tools.stamp_ticket import stamp_source, strip_ticket  # noqa: E402
+
+
+def _ticket_identity(dest: Path) -> dict:
+    rel = dest.resolve().relative_to(REPO_ROOT.resolve()).as_posix()
+    return {"name": f"{dest.parent.name}/{dest.name[:-len('_agent.py')]}", "_file": rel}
+
+
+def read_generated(dest: Path) -> str:
+    raw = dest.read_bytes()
+    return strip_ticket(raw, _ticket_identity(dest)).decode("utf-8")
+
+
+def write_generated(dest: Path, body: str) -> None:
+    dest.write_bytes(stamp_source(body.encode("utf-8"), _ticket_identity(dest)))
+
+
 def load() -> tuple[dict, list[dict]] | None:
     if not AGG_FILE.exists():
         print("[gen-agents] state/aggregated.json missing; run crawl_sources.py first.",
@@ -762,7 +784,7 @@ def main() -> int:
         ns, slug = item["ref"].split("/", 1)
         dest = AGENTS_DIR / ns / f"{slug}_agent.py"
         existing = (
-            dest.read_text(encoding="utf-8")
+            read_generated(dest)
             if dest.exists()
             else None
         )
@@ -794,7 +816,7 @@ def main() -> int:
             drifted.append(item["ref"])
             continue
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(body, encoding="utf-8")
+        write_generated(dest, body)
         written += 1
 
     if not args.limit:
@@ -808,7 +830,7 @@ def main() -> int:
         for dest in sorted(AGENTS_DIR.glob("@*/*_agent.py")):
             if dest in expected_paths:
                 continue
-            existing = dest.read_text(encoding="utf-8")
+            existing = read_generated(dest)
             manifest = generated_manifest(existing)
             manifest_source = (
                 manifest.get("source")
@@ -850,7 +872,7 @@ def main() -> int:
             if args.check:
                 drifted.append(identity)
                 continue
-            dest.write_text(body, encoding="utf-8")
+            write_generated(dest, body)
             written += 1
 
     if args.check:
