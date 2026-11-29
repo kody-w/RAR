@@ -7,7 +7,7 @@
 1. One agent: https://kody-w.github.io/RAR/a/{publisher}/{name}/agent.md (publisher has the @, e.g. @bill/neuron_agent). Plain text: dependencies, required env vars, three load steps. A browser link https://kody-w.github.io/RAR/#agent/@pub/name rewrites to this (no JavaScript needed).
 2. Everything else: https://kody-w.github.io/RAR/registry.json. Parse it; it is large. Fields:
    - agents[]: name, description, tags, category, quality_tier, requires_env, dependencies, _sha256, _version.path.
-   - stack_packs[]: name, purpose, shelf, status (current or retired), files (name -> sha256, verified), retired (since, reason, replacement).
+   - stack_packs[]: name, purpose, shelf, status (current or retired), files (name -> sha256, verified), retired (since, reason, replacement), maturity (staging or production), graduated (since, reason). A stack leaves staging only with a recorded reason: graduated, or retired and kept.
    - lifecycle.tombstones[]: agent and status for deleted agents. superseded.rules[]: publishers withheld from lookups, with reason.
    - stats.total_agents, generated_at: live count and build time.
 

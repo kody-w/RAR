@@ -3,7 +3,11 @@
   "name": "brainstem-skill",
   "display_name": "Brainstem skill (any AI)",
   "version": "0.7.0",
-  "maturity": "staging",
+  "maturity": "production",
+  "graduated": {
+    "since": "2026-11-29",
+    "reason": "In real use: a newcomer's first session drove version 0.7.0, and it runs on more than one AI host. Graduated on that evidence because pulls of stack files are not counted yet."
+  },
   "purpose": "One SKILL.md that makes any AI RAPP compatible. On first read the AI writes one small loop file, which fetches the chant agent from this catalog, fingerprint-checked, and writes a standing note into the AI's own always-on instructions, so the page is never needed again. Each turn the AI loads its rapp/agents/ folder fresh, brings agents by chant, and can answer in a Brainstem's chat shape. Deleting rapp/agents/ turns it all off.",
   "files": {
     "SKILL.md": {
@@ -18,8 +22,8 @@
     },
     "README.md": {
       "purpose": "What it is, the off switch, and what has been seen so far.",
-      "size": 2184,
-      "sha256": "3f002f0d8dc97e54edb941131aa59af3d0529b1c42f78ca6bc9f8a677fc3b4c3"
+      "size": 2174,
+      "sha256": "2aedb1aeb628f49f27545a738d9d642643673a7cf10fb9cbc13de3e470809017"
     }
   },
   "capabilities": [
