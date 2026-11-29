@@ -1,7 +1,7 @@
 {
   "schema": "rar-audience-map/1.0",
   "description": "Compact audience verdict per agent, for clients that already have the registry and only need to filter it. b=business, c=consumer, x=both. Absent means both.",
-  "generated": "2026-10-24T06:22:07Z",
+  "generated": "2026-11-27T05:15:41Z",
   "legend": {
     "b": "business",
     "c": "consumer",
@@ -10,9 +10,9 @@
   "counts": {
     "business_only": 27,
     "consumer_only": 3,
-    "both": 193,
-    "in_business_mode": 220,
-    "in_consumer_mode": 196
+    "both": 199,
+    "in_business_mode": 226,
+    "in_consumer_mode": 202
   },
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/map.json",
   "map": {
@@ -161,6 +161,7 @@
     "@kody-w/factory": "x",
     "@kody-w/first_hour_agent": "x",
     "@kody-w/flight_recorder": "x",
+    "@kody-w/fragments_agent": "x",
     "@kody-w/full_rapp_leviathan": "x",
     "@kody-w/git_warehouse_agent": "x",
     "@kody-w/github_agent_library_agent": "x",
@@ -168,6 +169,7 @@
     "@kody-w/hologram_dogg": "x",
     "@kody-w/host_compat_agent": "x",
     "@kody-w/install_rappter_distro_agent": "x",
+    "@kody-w/journal_recall_agent": "x",
     "@kody-w/kody2day_agent": "x",
     "@kody-w/kody2day_studio_agent": "x",
     "@kody-w/launch_to_public_agent": "x",
@@ -177,6 +179,7 @@
     "@kody-w/microsoft_deck_studio_agent": "x",
     "@kody-w/neuron_swarm": "x",
     "@kody-w/parallel_dimensions_agent": "x",
+    "@kody-w/pdf_reader_agent": "x",
     "@kody-w/perpetual_loop_factory": "x",
     "@kody-w/plant_seed_agent": "x",
     "@kody-w/play_youtube_video_agent": "x",
@@ -197,9 +200,11 @@
     "@kody-w/rar_installer_troubleshooter_agent": "x",
     "@kody-w/rar_remote_agent": "x",
     "@kody-w/recon_deck_agent": "x",
+    "@kody-w/replay_agent": "x",
     "@kody-w/second_life_agent": "c",
     "@kody-w/self_compact_agent": "x",
     "@kody-w/skill_toaster_agent": "x",
+    "@kody-w/source_capture_agent": "x",
     "@kody-w/thread_tracker_agent": "x",
     "@kody-w/transcript2prototype": "b",
     "@kody-w/twin_egg_hatcher": "x",
@@ -227,6 +232,7 @@
     "@rapp/rapp_publish_agent": "x",
     "@rapp/rapplication_agent": "x",
     "@rapp/rar_steward": "x",
+    "@rapp/start_brainstem_agent": "x",
     "@rapp/store_navigator_agent": "x",
     "@rapp/swarm_factory_agent": "x",
     "@rapp/twin_agent": "x",
@@ -821,6 +827,10 @@
       "b": 1.5,
       "c": 0.0
     },
+    "@kody-w/fragments_agent": {
+      "b": 0.0,
+      "c": 0.0
+    },
     "@kody-w/full_rapp_leviathan": {
       "b": 1.5,
       "c": 0.0
@@ -846,6 +856,10 @@
       "c": 0.0
     },
     "@kody-w/install_rappter_distro_agent": {
+      "b": 0.0,
+      "c": 0.0
+    },
+    "@kody-w/journal_recall_agent": {
       "b": 0.0,
       "c": 0.0
     },
@@ -882,6 +896,10 @@
       "c": 0.0
     },
     "@kody-w/parallel_dimensions_agent": {
+      "b": 1.5,
+      "c": 1.5
+    },
+    "@kody-w/pdf_reader_agent": {
       "b": 1.5,
       "c": 1.5
     },
@@ -965,6 +983,10 @@
       "b": 0.0,
       "c": 0.0
     },
+    "@kody-w/replay_agent": {
+      "b": 0.0,
+      "c": 0.0
+    },
     "@kody-w/second_life_agent": {
       "b": 0.0,
       "c": 4.8
@@ -976,6 +998,10 @@
     "@kody-w/skill_toaster_agent": {
       "b": 0.0,
       "c": 0.0
+    },
+    "@kody-w/source_capture_agent": {
+      "b": 1.5,
+      "c": 1.5
     },
     "@kody-w/thread_tracker_agent": {
       "b": 1.5,
@@ -1083,6 +1109,10 @@
     },
     "@rapp/rar_steward": {
       "b": 0.0,
+      "c": 0.0
+    },
+    "@rapp/start_brainstem_agent": {
+      "b": 1.5,
       "c": 0.0
     },
     "@rapp/store_navigator_agent": {

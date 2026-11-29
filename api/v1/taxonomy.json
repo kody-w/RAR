@@ -1,10 +1,10 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-10-24T06:22:07Z",
+  "generated": "2026-11-27T05:15:41Z",
   "categories": [
     {
       "name": "productivity",
-      "count": 47
+      "count": 49
     },
     {
       "name": "general",
@@ -12,11 +12,11 @@
     },
     {
       "name": "core",
-      "count": 35
+      "count": 36
     },
     {
       "name": "devtools",
-      "count": 27
+      "count": 28
     },
     {
       "name": "integrations",
@@ -43,6 +43,10 @@
       "count": 5
     },
     {
+      "name": "memory",
+      "count": 2
+    },
+    {
       "name": "b2b_sales",
       "count": 1
     },
@@ -62,11 +66,11 @@
     },
     {
       "name": "@kody-w",
-      "count": 72
+      "count": 77
     },
     {
       "name": "@rapp",
-      "count": 23
+      "count": 24
     },
     {
       "name": "@discreetRappers",
@@ -104,7 +108,7 @@
     },
     {
       "name": "community",
-      "count": 70
+      "count": 76
     },
     {
       "name": "official",
@@ -137,12 +141,12 @@
       "count": 15
     },
     {
-      "name": "rapplication",
+      "name": "documents",
       "count": 13
     },
     {
-      "name": "documents",
-      "count": 12
+      "name": "rapplication",
+      "count": 13
     },
     {
       "name": "teams",
@@ -197,6 +201,10 @@
       "count": 8
     },
     {
+      "name": "memory",
+      "count": 7
+    },
+    {
       "name": "copilot-studio",
       "count": 7
     },
@@ -247,10 +255,6 @@
     {
       "name": "drift",
       "count": 6
-    },
-    {
-      "name": "memory",
-      "count": 5
     },
     {
       "name": "core",
@@ -349,6 +353,10 @@
       "count": 4
     },
     {
+      "name": "pdf",
+      "count": 4
+    },
+    {
       "name": "meetings",
       "count": 4
     },
@@ -417,6 +425,10 @@
       "count": 4
     },
     {
+      "name": "brainstem",
+      "count": 4
+    },
+    {
       "name": "estate",
       "count": 4
     },
@@ -438,10 +450,6 @@
     },
     {
       "name": "accessibility",
-      "count": 3
-    },
-    {
-      "name": "pdf",
       "count": 3
     },
     {
@@ -541,6 +549,10 @@
       "count": 3
     },
     {
+      "name": "onboarding",
+      "count": 3
+    },
+    {
       "name": "publishing",
       "count": 3
     },
@@ -561,7 +573,7 @@
       "count": 3
     },
     {
-      "name": "brainstem",
+      "name": "context",
       "count": 3
     },
     {
@@ -570,6 +582,10 @@
     },
     {
       "name": "protocol",
+      "count": 3
+    },
+    {
+      "name": "install",
       "count": 3
     },
     {
@@ -586,6 +602,10 @@
     },
     {
       "name": "organism",
+      "count": 3
+    },
+    {
+      "name": "offline",
       "count": 3
     },
     {
@@ -829,10 +849,6 @@
       "count": 2
     },
     {
-      "name": "onboarding",
-      "count": 2
-    },
-    {
       "name": "wiki",
       "count": 2
     },
@@ -873,7 +889,7 @@
       "count": 2
     },
     {
-      "name": "context",
+      "name": "recall",
       "count": 2
     },
     {
@@ -917,10 +933,6 @@
       "count": 2
     },
     {
-      "name": "install",
-      "count": 2
-    },
-    {
       "name": "rar",
       "count": 2
     },
@@ -937,6 +949,10 @@
       "count": 2
     },
     {
+      "name": "search",
+      "count": 2
+    },
+    {
       "name": "youtube",
       "count": 2
     },
@@ -950,10 +966,6 @@
     },
     {
       "name": "append-only",
-      "count": 2
-    },
-    {
-      "name": "offline",
       "count": 2
     },
     {
@@ -1310,14 +1322,6 @@
     },
     {
       "name": "adaptive_card",
-      "count": 1
-    },
-    {
-      "name": "conversion",
-      "count": 1
-    },
-    {
-      "name": "office",
       "count": 1
     }
   ]

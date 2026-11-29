@@ -1,42 +1,42 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-10-23T10:12:02Z",
+ "generated_at": "2026-11-29T14:22:52Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
   "url": "https://github.com/kody-w/RAR",
   "site": "https://kody-w.github.io/RAR/",
-  "stars": 5,
+  "stars": 4,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 14,
-  "size_kb": 122273,
+  "open_issues": 39,
+  "size_kb": 129270,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-10-23T08:59:30Z",
+  "pushed_at": "2026-11-29T04:56:39Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
-  "homepage": null
+  "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 13048,
-  "clones": 12597,
-  "cdn_hits": 451,
-  "release_downloads": 0,
-  "agent_file_downloads": 15,
-  "clones_excluding_ci_estimate": 8363,
-  "ci_clone_estimate": 4234,
-  "page_views": 259,
-  "clone_uniques_14d": 310,
-  "view_uniques_14d": 9,
-  "clone_uniques_daily_sum": 2167,
-  "view_uniques_daily_sum": 114,
-  "days_tracked": 73,
+  "downloads": 19788,
+  "clones": 19162,
+  "cdn_hits": 577,
+  "release_downloads": 49,
+  "agent_file_downloads": 32,
+  "clones_excluding_ci_estimate": 13002,
+  "ci_clone_estimate": 6160,
+  "page_views": 353,
+  "clone_uniques_14d": 314,
+  "view_uniques_14d": 11,
+  "clone_uniques_daily_sum": 3486,
+  "view_uniques_daily_sum": 162,
+  "days_tracked": 110,
   "tracking_since": "2026-07-14",
-  "agents": 220,
+  "agents": 229,
   "swarms": 2,
   "publishers": 10,
-  "categories": 13,
-  "total_lines": 137944,
-  "total_kb": 6394.6,
+  "categories": 14,
+  "total_lines": 142862,
+  "total_kb": 6780.2,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,160 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-07-09",
-   "clones": 0,
-   "clone_uniques": 0,
-   "views": 0,
-   "cdn": 65
-  },
-  {
-   "date": "2026-07-14",
-   "clones": 180,
-   "clone_uniques": 45,
-   "views": 0,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-15",
-   "clones": 387,
-   "clone_uniques": 84,
-   "views": 2,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-16",
-   "clones": 152,
-   "clone_uniques": 31,
-   "views": 1,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-17",
-   "clones": 177,
-   "clone_uniques": 34,
-   "views": 1,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-18",
-   "clones": 302,
-   "clone_uniques": 71,
-   "views": 0,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-19",
-   "clones": 196,
-   "clone_uniques": 45,
-   "views": 1,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-20",
-   "clones": 154,
-   "clone_uniques": 37,
-   "views": 0,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-21",
-   "clones": 167,
-   "clone_uniques": 30,
-   "views": 1,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-22",
-   "clones": 208,
-   "clone_uniques": 49,
-   "views": 6,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-23",
-   "clones": 196,
-   "clone_uniques": 38,
-   "views": 10,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-24",
-   "clones": 156,
-   "clone_uniques": 29,
-   "views": 7,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-25",
-   "clones": 138,
-   "clone_uniques": 21,
-   "views": 13,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-26",
-   "clones": 202,
-   "clone_uniques": 41,
-   "views": 7,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-27",
-   "clones": 128,
-   "clone_uniques": 26,
-   "views": 26,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-01",
-   "clones": 0,
-   "clone_uniques": 0,
-   "views": 0,
-   "cdn": 7
-  },
-  {
-   "date": "2026-08-25",
-   "clones": 113,
-   "clone_uniques": 5,
-   "views": 4,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-26",
-   "clones": 215,
-   "clone_uniques": 21,
-   "views": 2,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-27",
-   "clones": 62,
-   "clone_uniques": 14,
-   "views": 8,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-28",
-   "clones": 258,
-   "clone_uniques": 24,
-   "views": 0,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-29",
-   "clones": 116,
-   "clone_uniques": 19,
-   "views": 5,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-30",
-   "clones": 86,
-   "clone_uniques": 17,
-   "views": 1,
-   "cdn": 0
-  },
   {
    "date": "2026-08-31",
    "clones": 196,
@@ -572,67 +418,326 @@
    "clone_uniques": 18,
    "views": 1,
    "cdn": 0
+  },
+  {
+   "date": "2026-10-23",
+   "clones": 115,
+   "clone_uniques": 34,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-10-24",
+   "clones": 337,
+   "clone_uniques": 83,
+   "views": 2,
+   "cdn": 0
+  },
+  {
+   "date": "2026-10-25",
+   "clones": 136,
+   "clone_uniques": 49,
+   "views": 2,
+   "cdn": 0
+  },
+  {
+   "date": "2026-10-26",
+   "clones": 76,
+   "clone_uniques": 22,
+   "views": 7,
+   "cdn": 0
+  },
+  {
+   "date": "2026-10-27",
+   "clones": 90,
+   "clone_uniques": 16,
+   "views": 4,
+   "cdn": 4
+  },
+  {
+   "date": "2026-10-28",
+   "clones": 61,
+   "clone_uniques": 12,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-10-29",
+   "clones": 202,
+   "clone_uniques": 25,
+   "views": 3,
+   "cdn": 0
+  },
+  {
+   "date": "2026-10-30",
+   "clones": 92,
+   "clone_uniques": 26,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-10-31",
+   "clones": 78,
+   "clone_uniques": 17,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-01",
+   "clones": 147,
+   "clone_uniques": 35,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-02",
+   "clones": 119,
+   "clone_uniques": 26,
+   "views": 6,
+   "cdn": 105
+  },
+  {
+   "date": "2026-11-03",
+   "clones": 368,
+   "clone_uniques": 34,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-04",
+   "clones": 601,
+   "clone_uniques": 48,
+   "views": 7,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-05",
+   "clones": 337,
+   "clone_uniques": 77,
+   "views": 3,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-06",
+   "clones": 217,
+   "clone_uniques": 36,
+   "views": 3,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-07",
+   "clones": 110,
+   "clone_uniques": 33,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-08",
+   "clones": 170,
+   "clone_uniques": 55,
+   "views": 2,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-09",
+   "clones": 155,
+   "clone_uniques": 28,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-10",
+   "clones": 349,
+   "clone_uniques": 32,
+   "views": 9,
+   "cdn": 4
+  },
+  {
+   "date": "2026-11-11",
+   "clones": 482,
+   "clone_uniques": 55,
+   "views": 0,
+   "cdn": 13
+  },
+  {
+   "date": "2026-11-12",
+   "clones": 376,
+   "clone_uniques": 103,
+   "views": 2,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-13",
+   "clones": 125,
+   "clone_uniques": 46,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-14",
+   "clones": 95,
+   "clone_uniques": 26,
+   "views": 14,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-15",
+   "clones": 61,
+   "clone_uniques": 13,
+   "views": 3,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-16",
+   "clones": 75,
+   "clone_uniques": 25,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-17",
+   "clones": 79,
+   "clone_uniques": 36,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-18",
+   "clones": 56,
+   "clone_uniques": 13,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-19",
+   "clones": 85,
+   "clone_uniques": 18,
+   "views": 4,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-20",
+   "clones": 81,
+   "clone_uniques": 22,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-21",
+   "clones": 90,
+   "clone_uniques": 28,
+   "views": 2,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-22",
+   "clones": 100,
+   "clone_uniques": 36,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-23",
+   "clones": 89,
+   "clone_uniques": 31,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-24",
+   "clones": 62,
+   "clone_uniques": 17,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-25",
+   "clones": 69,
+   "clone_uniques": 29,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-26",
+   "clones": 144,
+   "clone_uniques": 24,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-27",
+   "clones": 524,
+   "clone_uniques": 40,
+   "views": 4,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-28",
+   "clones": 212,
+   "clone_uniques": 69,
+   "views": 8,
+   "cdn": 0
   }
  ],
  "traffic": {
   "paths": [
    {
-    "path": "/kody-w/RAR/blob/main/sources.json",
-    "title": "/blob/main/sources.json",
-    "count": 3,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/main/skill.md",
-    "title": "/blob/main/skill.md",
-    "count": 2,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/main/skills.html",
-    "title": "/blob/main/skills.html",
-    "count": 2,
-    "uniques": 1
-   },
-   {
     "path": "/kody-w/RAR",
     "title": "Overview",
+    "count": 10,
+    "uniques": 5
+   },
+   {
+    "path": "/kody-w/RAR/stargazers",
+    "title": "/stargazers",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/blob/main/stacks/two-worlds/two_worlds_agent.py",
+    "title": "/blob/main/stacks/two-worlds/two_worlds_agent.py",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/tree/main/stacks/two-worlds",
+    "title": "/tree/main/stacks/two-worlds",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/blob/de1691d21ef2219911ad59ec1966361f7af17235/CONSTITUTION.md",
+    "title": "/blob/de1691d21ef2219911ad59ec1966361f7af17235/CONSTITUTION.md",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/main/stats.html",
-    "title": "/blob/main/stats.html",
+    "path": "/kody-w/RAR/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
+    "title": "/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/compare/learn-new-template-source",
-    "title": "/compare/learn-new-template-source",
+    "path": "/kody-w/RAR/discussions/384",
+    "title": "/discussions/384",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/discussions",
-    "title": "/discussions",
+    "path": "/kody-w/RAR/discussions/451",
+    "title": "/discussions/451",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/discussions/1316",
-    "title": "/discussions/1316",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/discussions/1340",
-    "title": "/discussions/1340",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/discussions/1561",
-    "title": "/discussions/1561",
+    "path": "/kody-w/RAR/issues/942",
+    "title": "/issues/942",
     "count": 1,
     "uniques": 1
    }
@@ -641,30 +746,36 @@
    {
     "referrer": "github.com",
     "count": 5,
-    "uniques": 5
+    "uniques": 4
    },
    {
-    "referrer": "Bing",
+    "referrer": "teams.public.onecdn.static.microsoft",
     "count": 2,
     "uniques": 1
    }
   ],
-  "clones_14d": 2341,
-  "views_14d": 17,
+  "clones_14d": 1727,
+  "views_14d": 26,
   "live": true,
-  "as_of": "2026-10-23T10:12:02Z"
+  "as_of": "2026-11-29T14:22:52Z"
  },
  "cdn": {
-  "total_hits": 451,
-  "bandwidth": 6360652,
-  "rank": 795330,
-  "agent_hits": 15,
+  "total_hits": 577,
+  "bandwidth": 7196782,
+  "rank": 840245,
+  "agent_hits": 32,
   "files": [
    {
     "file": "/registry.json",
     "hits": 51,
     "agent": null,
     "kind": "registry"
+   },
+   {
+    "file": "/agents/@cat-agent-skills/browser_uat_analyst_agent.py",
+    "hits": 17,
+    "agent": "@cat-agent-skills/browser_uat_analyst",
+    "kind": "agent"
    },
    {
     "file": "/agents/@rapp/learn_new_agent.py",
@@ -893,19 +1004,1131 @@
     "hits": 3,
     "agent": null,
     "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_conduct_a_compliance_risk_assessment_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
    }
   ]
  },
  "releases": {
-  "total_downloads": 0,
-  "count": 1,
+  "total_downloads": 49,
+  "count": 2,
   "releases": [
+   {
+    "tag": "v2.0.0",
+    "name": "Autumn 2026 (v2.0.0)",
+    "published_at": "2026-10-24T04:44:17Z",
+    "downloads": 49,
+    "assets": [
+     {
+      "name": "rar_bill_neuron_agent.py",
+      "downloads": 0,
+      "size": 28386
+     },
+     {
+      "name": "rar_borg_borg_agent.py",
+      "downloads": 0,
+      "size": 40703
+     },
+     {
+      "name": "rar_cat_agent_skills_accessibility_pass_agent.py",
+      "downloads": 0,
+      "size": 12811
+     },
+     {
+      "name": "rar_cat_agent_skills_acroform_writer_agent.py",
+      "downloads": 0,
+      "size": 12461
+     },
+     {
+      "name": "rar_cat_agent_skills_action_items_todo_agent.py",
+      "downloads": 0,
+      "size": 12666
+     },
+     {
+      "name": "rar_cat_agent_skills_agent_evaluation_designer_agent.py",
+      "downloads": 0,
+      "size": 13005
+     },
+     {
+      "name": "rar_cat_agent_skills_agent_harness_explorer_agent.py",
+      "downloads": 0,
+      "size": 12806
+     },
+     {
+      "name": "rar_cat_agent_skills_agent_performance_triage_agent.py",
+      "downloads": 0,
+      "size": 12542
+     },
+     {
+      "name": "rar_cat_agent_skills_agent_red_team_agent.py",
+      "downloads": 0,
+      "size": 12828
+     },
+     {
+      "name": "rar_cat_agent_skills_ai_demo_assistant_agent.py",
+      "downloads": 0,
+      "size": 12739
+     },
+     {
+      "name": "rar_cat_agent_skills_ai_first_process_redesign_agent.py",
+      "downloads": 0,
+      "size": 11901
+     },
+     {
+      "name": "rar_cat_agent_skills_ai_usecase_assessment_agent.py",
+      "downloads": 0,
+      "size": 13067
+     },
+     {
+      "name": "rar_cat_agent_skills_anonymised_case_study_writer_agent.py",
+      "downloads": 0,
+      "size": 12609
+     },
+     {
+      "name": "rar_cat_agent_skills_awaiting_reply_agent.py",
+      "downloads": 0,
+      "size": 12863
+     },
+     {
+      "name": "rar_cat_agent_skills_b2b_outreach_suite_agent.py",
+      "downloads": 0,
+      "size": 12831
+     },
+     {
+      "name": "rar_cat_agent_skills_blog_content_auditor_agent.py",
+      "downloads": 0,
+      "size": 12503
+     },
+     {
+      "name": "rar_cat_agent_skills_blog_post_structure_pass_agent.py",
+      "downloads": 0,
+      "size": 12538
+     },
+     {
+      "name": "rar_cat_agent_skills_booth_loop_video_agent.py",
+      "downloads": 0,
+      "size": 12668
+     },
+     {
+      "name": "rar_cat_agent_skills_brand_template_enforcer_agent.py",
+      "downloads": 0,
+      "size": 12641
+     },
+     {
+      "name": "rar_cat_agent_skills_brand_voice_pass_agent.py",
+      "downloads": 0,
+      "size": 12453
+     },
+     {
+      "name": "rar_cat_agent_skills_breathing_room_agent.py",
+      "downloads": 0,
+      "size": 12529
+     },
+     {
+      "name": "rar_cat_agent_skills_browser_uat_analyst_agent.py",
+      "downloads": 0,
+      "size": 13105
+     },
+     {
+      "name": "rar_cat_agent_skills_business_os_agent.py",
+      "downloads": 0,
+      "size": 13327
+     },
+     {
+      "name": "rar_cat_agent_skills_call_for_speakers_digest_agent.py",
+      "downloads": 0,
+      "size": 13272
+     },
+     {
+      "name": "rar_cat_agent_skills_campaign_deck_builder_agent.py",
+      "downloads": 0,
+      "size": 12555
+     },
+     {
+      "name": "rar_cat_agent_skills_chart_builder_agent.py",
+      "downloads": 0,
+      "size": 12439
+     },
+     {
+      "name": "rar_cat_agent_skills_classic_text_adventure_agent.py",
+      "downloads": 0,
+      "size": 11944
+     },
+     {
+      "name": "rar_cat_agent_skills_clipchamp_video_agent.py",
+      "downloads": 0,
+      "size": 12774
+     },
+     {
+      "name": "rar_cat_agent_skills_clt_hr_assistant_agent.py",
+      "downloads": 0,
+      "size": 12494
+     },
+     {
+      "name": "rar_cat_agent_skills_commenting_content_agent.py",
+      "downloads": 0,
+      "size": 12326
+     },
+     {
+      "name": "rar_cat_agent_skills_competitive_battlecard_builder_agent.py",
+      "downloads": 0,
+      "size": 13128
+     },
+     {
+      "name": "rar_cat_agent_skills_conditional_chat_reminder_agent.py",
+      "downloads": 0,
+      "size": 12701
+     },
+     {
+      "name": "rar_cat_agent_skills_conference_session_abstract_pack_agent.py",
+      "downloads": 0,
+      "size": 12606
+     },
+     {
+      "name": "rar_cat_agent_skills_content_quality_auditor_agent.py",
+      "downloads": 0,
+      "size": 12847
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_agents_news_scout_agent.py",
+      "downloads": 0,
+      "size": 12854
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_agent_advisor_agent.py",
+      "downloads": 0,
+      "size": 12950
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_agent_test_agent.py",
+      "downloads": 0,
+      "size": 12831
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_harness_picker_agent.py",
+      "downloads": 0,
+      "size": 12806
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_knowledge_readiness_agent.py",
+      "downloads": 0,
+      "size": 13300
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_test_planner_agent.py",
+      "downloads": 0,
+      "size": 12297
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_topic_blueprint_agent.py",
+      "downloads": 0,
+      "size": 13009
+     },
+     {
+      "name": "rar_cat_agent_skills_cowork_use_case_one_pager_agent.py",
+      "downloads": 0,
+      "size": 12581
+     },
+     {
+      "name": "rar_cat_agent_skills_doc_format_converter_agent.py",
+      "downloads": 0,
+      "size": 12616
+     },
+     {
+      "name": "rar_cat_agent_skills_enterprise_agent_design_authority_agent.py",
+      "downloads": 0,
+      "size": 12999
+     },
+     {
+      "name": "rar_cat_agent_skills_eu_greenwashing_analysis_agent.py",
+      "downloads": 0,
+      "size": 13133
+     },
+     {
+      "name": "rar_cat_agent_skills_exam_prep_learning_plan_builder_agent.py",
+      "downloads": 0,
+      "size": 12866
+     },
+     {
+      "name": "rar_cat_agent_skills_explainer_video_agent.py",
+      "downloads": 0,
+      "size": 12437
+     },
+     {
+      "name": "rar_cat_agent_skills_gantt_chart_generator_agent.py",
+      "downloads": 0,
+      "size": 12767
+     },
+     {
+      "name": "rar_cat_agent_skills_generating_podcast_script_agent.py",
+      "downloads": 0,
+      "size": 12717
+     },
+     {
+      "name": "rar_cat_agent_skills_global_greenwashing_claim_auditor_agent.py",
+      "downloads": 0,
+      "size": 13013
+     },
+     {
+      "name": "rar_cat_agent_skills_grab_my_files_agent.py",
+      "downloads": 0,
+      "size": 12634
+     },
+     {
+      "name": "rar_cat_agent_skills_holiday_recap_agent.py",
+      "downloads": 0,
+      "size": 12598
+     },
+     {
+      "name": "rar_cat_agent_skills_idea_refiner_agent.py",
+      "downloads": 0,
+      "size": 12791
+     },
+     {
+      "name": "rar_cat_agent_skills_institutional_knowledge_agent.py",
+      "downloads": 0,
+      "size": 12935
+     },
+     {
+      "name": "rar_cat_agent_skills_iterative_file_editing_agent.py",
+      "downloads": 0,
+      "size": 13045
+     },
+     {
+      "name": "rar_cat_agent_skills_knowledge_corpus_curator_agent.py",
+      "downloads": 0,
+      "size": 12959
+     },
+     {
+      "name": "rar_cat_agent_skills_knowledge_source_router_agent.py",
+      "downloads": 0,
+      "size": 12045
+     },
+     {
+      "name": "rar_cat_agent_skills_lab_column_mapper_agent.py",
+      "downloads": 0,
+      "size": 13240
+     },
+     {
+      "name": "rar_cat_agent_skills_linkedin_content_system_agent.py",
+      "downloads": 0,
+      "size": 12539
+     },
+     {
+      "name": "rar_cat_agent_skills_linkedin_content_writer_agent.py",
+      "downloads": 0,
+      "size": 12543
+     },
+     {
+      "name": "rar_cat_agent_skills_lookup_dataverse_table_agent.py",
+      "downloads": 0,
+      "size": 12722
+     },
+     {
+      "name": "rar_cat_agent_skills_mct_excellence_iq_agent.py",
+      "downloads": 0,
+      "size": 13121
+     },
+     {
+      "name": "rar_cat_agent_skills_meeting_analyzer_agent.py",
+      "downloads": 0,
+      "size": 13054
+     },
+     {
+      "name": "rar_cat_agent_skills_microsoft_ai_platform_advisor_agent.py",
+      "downloads": 0,
+      "size": 13059
+     },
+     {
+      "name": "rar_cat_agent_skills_monte_carlo_analysis_agent.py",
+      "downloads": 0,
+      "size": 12722
+     },
+     {
+      "name": "rar_cat_agent_skills_own_voice_builder_agent.py",
+      "downloads": 0,
+      "size": 12696
+     },
+     {
+      "name": "rar_cat_agent_skills_pattern_radar_agent.py",
+      "downloads": 0,
+      "size": 12645
+     },
+     {
+      "name": "rar_cat_agent_skills_pattern_radar_automation_agent.py",
+      "downloads": 0,
+      "size": 12859
+     },
+     {
+      "name": "rar_cat_agent_skills_pdf_table_data_conversion_agent.py",
+      "downloads": 0,
+      "size": 12800
+     },
+     {
+      "name": "rar_cat_agent_skills_persona_reaction_panel_agent.py",
+      "downloads": 0,
+      "size": 13011
+     },
+     {
+      "name": "rar_cat_agent_skills_phi_deidentifier_agent.py",
+      "downloads": 0,
+      "size": 12903
+     },
+     {
+      "name": "rar_cat_agent_skills_pov_line_generator_agent.py",
+      "downloads": 0,
+      "size": 12494
+     },
+     {
+      "name": "rar_cat_agent_skills_powerpoint_deck_designer_agent.py",
+      "downloads": 0,
+      "size": 12972
+     },
+     {
+      "name": "rar_cat_agent_skills_power_automate_desktop_assessment_agent.py",
+      "downloads": 0,
+      "size": 12935
+     },
+     {
+      "name": "rar_cat_agent_skills_power_automate_documentation_agent.py",
+      "downloads": 0,
+      "size": 13194
+     },
+     {
+      "name": "rar_cat_agent_skills_power_bi_model_review_agent.py",
+      "downloads": 0,
+      "size": 12960
+     },
+     {
+      "name": "rar_cat_agent_skills_presentation_talk_track_builder_agent.py",
+      "downloads": 0,
+      "size": 13010
+     },
+     {
+      "name": "rar_cat_agent_skills_process_sop_architect_agent.py",
+      "downloads": 0,
+      "size": 12586
+     },
+     {
+      "name": "rar_cat_agent_skills_redlining_content_agent.py",
+      "downloads": 0,
+      "size": 12382
+     },
+     {
+      "name": "rar_cat_agent_skills_regulation_monitor_agent.py",
+      "downloads": 0,
+      "size": 13322
+     },
+     {
+      "name": "rar_cat_agent_skills_rich_html_presentation_agent.py",
+      "downloads": 0,
+      "size": 12623
+     },
+     {
+      "name": "rar_cat_agent_skills_route_map_visualizer_agent.py",
+      "downloads": 0,
+      "size": 12585
+     },
+     {
+      "name": "rar_cat_agent_skills_scrollytelling_data_agent.py",
+      "downloads": 0,
+      "size": 12332
+     },
+     {
+      "name": "rar_cat_agent_skills_sharepoint_list_formatter_agent.py",
+      "downloads": 0,
+      "size": 12638
+     },
+     {
+      "name": "rar_cat_agent_skills_sharepoint_list_insight_report_generator_agent.py",
+      "downloads": 0,
+      "size": 13231
+     },
+     {
+      "name": "rar_cat_agent_skills_skill_authoring_coach_agent.py",
+      "downloads": 0,
+      "size": 12589
+     },
+     {
+      "name": "rar_cat_agent_skills_spend_more_time_with_friends_and_family_agent.py",
+      "downloads": 0,
+      "size": 13031
+     },
+     {
+      "name": "rar_cat_agent_skills_stoic_negotiator_agent.py",
+      "downloads": 0,
+      "size": 12971
+     },
+     {
+      "name": "rar_cat_agent_skills_style_analyzer_agent.py",
+      "downloads": 0,
+      "size": 12709
+     },
+     {
+      "name": "rar_cat_agent_skills_tool_tracer_agent.py",
+      "downloads": 0,
+      "size": 12558
+     },
+     {
+      "name": "rar_cat_agent_skills_travel_cost_estimator_agent.py",
+      "downloads": 0,
+      "size": 13043
+     },
+     {
+      "name": "rar_cat_agent_skills_vacation_urgent_forwarder_agent.py",
+      "downloads": 0,
+      "size": 12799
+     },
+     {
+      "name": "rar_cat_agent_skills_vendor_contract_risk_review_agent.py",
+      "downloads": 0,
+      "size": 13059
+     },
+     {
+      "name": "rar_cat_agent_skills_wcag_power_platform_agent.py",
+      "downloads": 0,
+      "size": 12896
+     },
+     {
+      "name": "rar_cat_agent_skills_what_to_use_when_agent.py",
+      "downloads": 0,
+      "size": 12657
+     },
+     {
+      "name": "rar_cat_agent_skills_whiteboard_to_infographic_agent.py",
+      "downloads": 0,
+      "size": 12693
+     },
+     {
+      "name": "rar_cat_agent_skills_wikipedia_human_style_writing_agent.py",
+      "downloads": 0,
+      "size": 12648
+     },
+     {
+      "name": "rar_cat_agent_skills_work_brief_agent.py",
+      "downloads": 0,
+      "size": 12430
+     },
+     {
+      "name": "rar_cat_agent_skills_work_iq_signalboard_agent.py",
+      "downloads": 0,
+      "size": 12647
+     },
+     {
+      "name": "rar_discreetrappers_agent_generator_agent.py",
+      "downloads": 0,
+      "size": 49126
+     },
+     {
+      "name": "rar_discreetrappers_agent_transpiler_agent.py",
+      "downloads": 0,
+      "size": 40092
+     },
+     {
+      "name": "rar_discreetrappers_architecture_diagram_agent.py",
+      "downloads": 0,
+      "size": 39283
+     },
+     {
+      "name": "rar_discreetrappers_copilot_studio_transpiler_agent.py",
+      "downloads": 0,
+      "size": 90630
+     },
+     {
+      "name": "rar_discreetrappers_demo_script_generator_agent.py",
+      "downloads": 0,
+      "size": 59793
+     },
+     {
+      "name": "rar_discreetrappers_dynamics_crud_agent.py",
+      "downloads": 0,
+      "size": 21686
+     },
+     {
+      "name": "rar_discreetrappers_email_drafting_agent.py",
+      "downloads": 0,
+      "size": 6151
+     },
+     {
+      "name": "rar_discreetrappers_powerpoint_generator_agent.py",
+      "downloads": 0,
+      "size": 62736
+     },
+     {
+      "name": "rar_discreetrappers_project_tracker_agent.py",
+      "downloads": 0,
+      "size": 40094
+     },
+     {
+      "name": "rar_discreetrappers_rapp_pipeline_agent.py",
+      "downloads": 0,
+      "size": 124478
+     },
+     {
+      "name": "rar_discreetrappers_sales_assistant_agent.py",
+      "downloads": 0,
+      "size": 27422
+     },
+     {
+      "name": "rar_discreetrappers_scripted_demo_agent.py",
+      "downloads": 0,
+      "size": 55524
+     },
+     {
+      "name": "rar_discreetrappers_sharepoint_contract_analysis_agent.py",
+      "downloads": 0,
+      "size": 122778
+     },
+     {
+      "name": "rar_howardh_cardsmith_agent.py",
+      "downloads": 0,
+      "size": 32911
+     },
+     {
+      "name": "rar_howardh_chief_of_staff_agent.py",
+      "downloads": 0,
+      "size": 33257
+     },
+     {
+      "name": "rar_howardh_markdown_to_slides_agent.py",
+      "downloads": 0,
+      "size": 8071
+     },
+     {
+      "name": "rar_howardh_prompt_to_video_agent.py",
+      "downloads": 0,
+      "size": 26881
+     },
+     {
+      "name": "rar_howardh_recon_agent.py",
+      "downloads": 0,
+      "size": 33005
+     },
+     {
+      "name": "rar_howardh_training_quest_agent.py",
+      "downloads": 0,
+      "size": 46650
+     },
+     {
+      "name": "rar_howardh_tuftelove_agent.py",
+      "downloads": 0,
+      "size": 29008
+     },
+     {
+      "name": "rar_howardh_vaultmind_agent.py",
+      "downloads": 0,
+      "size": 149640
+     },
+     {
+      "name": "rar_kody_w_agent_team_agent.py",
+      "downloads": 0,
+      "size": 16160
+     },
+     {
+      "name": "rar_kody_w_agent_workbench_agent.py",
+      "downloads": 0,
+      "size": 29865
+     },
+     {
+      "name": "rar_kody_w_arena_compete_agent.py",
+      "downloads": 0,
+      "size": 13653
+     },
+     {
+      "name": "rar_kody_w_art_generator_agent.py",
+      "downloads": 0,
+      "size": 11474
+     },
+     {
+      "name": "rar_kody_w_bakeoff_factory_agent.py",
+      "downloads": 0,
+      "size": 37067
+     },
+     {
+      "name": "rar_kody_w_bond_rhythm_agent.py",
+      "downloads": 0,
+      "size": 15474
+     },
+     {
+      "name": "rar_kody_w_buzzsaw_agent.py",
+      "downloads": 0,
+      "size": 15776
+     },
+     {
+      "name": "rar_kody_w_chain_composer_agent.py",
+      "downloads": 0,
+      "size": 17302
+     },
+     {
+      "name": "rar_kody_w_commons_life_agent.py",
+      "downloads": 0,
+      "size": 21567
+     },
+     {
+      "name": "rar_kody_w_commons_show_agent.py",
+      "downloads": 0,
+      "size": 20798
+     },
+     {
+      "name": "rar_kody_w_connected_solution_agent.py",
+      "downloads": 0,
+      "size": 130850
+     },
+     {
+      "name": "rar_kody_w_context_memory_agent.py",
+      "downloads": 0,
+      "size": 8628
+     },
+     {
+      "name": "rar_kody_w_copilot_studio_deploy_agent.py",
+      "downloads": 1,
+      "size": 453476
+     },
+     {
+      "name": "rar_kody_w_copilot_studio_forge_agent.py",
+      "downloads": 0,
+      "size": 224172
+     },
+     {
+      "name": "rar_kody_w_copilot_studio_parity_deploy_agent.py",
+      "downloads": 1,
+      "size": 268833
+     },
+     {
+      "name": "rar_kody_w_copilot_studio_probe_agent.py",
+      "downloads": 0,
+      "size": 7210
+     },
+     {
+      "name": "rar_kody_w_deal_desk_agent.py",
+      "downloads": 0,
+      "size": 10315
+     },
+     {
+      "name": "rar_kody_w_double_jump_agent.py",
+      "downloads": 0,
+      "size": 12754
+     },
+     {
+      "name": "rar_kody_w_education_shorts_agent.py",
+      "downloads": 0,
+      "size": 15293
+     },
+     {
+      "name": "rar_kody_w_estate_factory_agent.py",
+      "downloads": 0,
+      "size": 38215
+     },
+     {
+      "name": "rar_kody_w_ez_sharpen_agent.py",
+      "downloads": 0,
+      "size": 26427
+     },
+     {
+      "name": "rar_kody_w_factory_agent.py",
+      "downloads": 0,
+      "size": 18585
+     },
+     {
+      "name": "rar_kody_w_first_hour_agent.py",
+      "downloads": 0,
+      "size": 4022
+     },
+     {
+      "name": "rar_kody_w_flight_recorder_agent.py",
+      "downloads": 0,
+      "size": 23195
+     },
+     {
+      "name": "rar_kody_w_full_rapp_leviathan_agent.py",
+      "downloads": 0,
+      "size": 49706
+     },
+     {
+      "name": "rar_kody_w_github_agent_library_agent.py",
+      "downloads": 0,
+      "size": 44740
+     },
+     {
+      "name": "rar_kody_w_git_warehouse_agent.py",
+      "downloads": 0,
+      "size": 12266
+     },
+     {
+      "name": "rar_kody_w_hello_world_agent.py",
+      "downloads": 8,
+      "size": 1267
+     },
+     {
+      "name": "rar_kody_w_hologram_dogg_agent.py",
+      "downloads": 0,
+      "size": 8430
+     },
+     {
+      "name": "rar_kody_w_host_compat_agent.py",
+      "downloads": 0,
+      "size": 82627
+     },
+     {
+      "name": "rar_kody_w_install_rappter_distro_agent.py",
+      "downloads": 0,
+      "size": 37272
+     },
+     {
+      "name": "rar_kody_w_kody2day_agent.py",
+      "downloads": 0,
+      "size": 14844
+     },
+     {
+      "name": "rar_kody_w_kody2day_studio_agent.py",
+      "downloads": 0,
+      "size": 17414
+     },
+     {
+      "name": "rar_kody_w_launch_to_public_agent.py",
+      "downloads": 0,
+      "size": 35298
+     },
+     {
+      "name": "rar_kody_w_manage_memory_agent.py",
+      "downloads": 0,
+      "size": 11051
+     },
+     {
+      "name": "rar_kody_w_matrix_arena_agent.py",
+      "downloads": 0,
+      "size": 14373
+     },
+     {
+      "name": "rar_kody_w_microsoft_deck_studio_agent.py",
+      "downloads": 0,
+      "size": 38991
+     },
+     {
+      "name": "rar_kody_w_neuron_swarm_agent.py",
+      "downloads": 0,
+      "size": 19203
+     },
+     {
+      "name": "rar_kody_w_parallel_dimensions_agent.py",
+      "downloads": 0,
+      "size": 9662
+     },
+     {
+      "name": "rar_kody_w_perpetual_loop_factory_agent.py",
+      "downloads": 0,
+      "size": 55617
+     },
+     {
+      "name": "rar_kody_w_plant_seed_agent.py",
+      "downloads": 0,
+      "size": 27105
+     },
+     {
+      "name": "rar_kody_w_play_youtube_video_agent.py",
+      "downloads": 0,
+      "size": 5114
+     },
+     {
+      "name": "rar_kody_w_power_apps_code_app_agent.py",
+      "downloads": 0,
+      "size": 40559
+     },
+     {
+      "name": "rar_kody_w_predictive_asset_maintenance_intelligence_agent.py",
+      "downloads": 0,
+      "size": 55313
+     },
+     {
+      "name": "rar_kody_w_project_tracker_agent.py",
+      "downloads": 0,
+      "size": 27588
+     },
+     {
+      "name": "rar_kody_w_prompt_extractor_agent.py",
+      "downloads": 0,
+      "size": 28300
+     },
+     {
+      "name": "rar_kody_w_prototype_lock_factory_agent.py",
+      "downloads": 0,
+      "size": 17419
+     },
+     {
+      "name": "rar_kody_w_rappterbook_agent.py",
+      "downloads": 0,
+      "size": 6460
+     },
+     {
+      "name": "rar_kody_w_rappterpedia_agent.py",
+      "downloads": 0,
+      "size": 24798
+     },
+     {
+      "name": "rar_kody_w_rappter_engine_agent.py",
+      "downloads": 0,
+      "size": 17866
+     },
+     {
+      "name": "rar_kody_w_rapp_leviathan_factory_agent.py",
+      "downloads": 0,
+      "size": 2366
+     },
+     {
+      "name": "rar_kody_w_rapp_projects_agent.py",
+      "downloads": 0,
+      "size": 152085
+     },
+     {
+      "name": "rar_kody_w_rapp_sdk_builder_agent.py",
+      "downloads": 0,
+      "size": 19719
+     },
+     {
+      "name": "rar_kody_w_rapp_sentinel_agent.py",
+      "downloads": 0,
+      "size": 21865
+     },
+     {
+      "name": "rar_kody_w_rapp_skill_bridge_agent.py",
+      "downloads": 0,
+      "size": 59185
+     },
+     {
+      "name": "rar_kody_w_rapp_x_notary_canary_agent.py",
+      "downloads": 0,
+      "size": 1345
+     },
+     {
+      "name": "rar_kody_w_rar_installer_troubleshooter_agent.py",
+      "downloads": 0,
+      "size": 107959
+     },
+     {
+      "name": "rar_kody_w_rar_remote_agent.py",
+      "downloads": 0,
+      "size": 61098
+     },
+     {
+      "name": "rar_kody_w_recon_deck_agent.py",
+      "downloads": 0,
+      "size": 7080
+     },
+     {
+      "name": "rar_kody_w_second_life_agent.py",
+      "downloads": 0,
+      "size": 5722
+     },
+     {
+      "name": "rar_kody_w_self_compact_agent.py",
+      "downloads": 0,
+      "size": 13485
+     },
+     {
+      "name": "rar_kody_w_skill_toaster_agent.py",
+      "downloads": 0,
+      "size": 44925
+     },
+     {
+      "name": "rar_kody_w_thread_tracker_agent.py",
+      "downloads": 0,
+      "size": 9231
+     },
+     {
+      "name": "rar_kody_w_transcript2prototype_agent.py",
+      "downloads": 0,
+      "size": 397197
+     },
+     {
+      "name": "rar_kody_w_twin_egg_hatcher_agent.py",
+      "downloads": 0,
+      "size": 33006
+     },
+     {
+      "name": "rar_kody_w_twin_me_agent.py",
+      "downloads": 0,
+      "size": 33909
+     },
+     {
+      "name": "rar_kody_w_vibe_coding_loop_agent.py",
+      "downloads": 0,
+      "size": 15038
+     },
+     {
+      "name": "rar_kody_w_windows_vm_install_lab_agent.py",
+      "downloads": 0,
+      "size": 50633
+     },
+     {
+      "name": "rar_kody_w_workiq_agent.py",
+      "downloads": 0,
+      "size": 21094
+     },
+     {
+      "name": "rar_kody_w_wp_publish_agent.py",
+      "downloads": 0,
+      "size": 12040
+     },
+     {
+      "name": "rar_rapp_basic_agent.py",
+      "downloads": 19,
+      "size": 1345
+     },
+     {
+      "name": "rar_rapp_commons_post_agent.py",
+      "downloads": 0,
+      "size": 10127
+     },
+     {
+      "name": "rar_rapp_drift_agent.py",
+      "downloads": 0,
+      "size": 37190
+     },
+     {
+      "name": "rar_rapp_drift_watcher_agent.py",
+      "downloads": 0,
+      "size": 20651
+     },
+     {
+      "name": "rar_rapp_egg_hatcher_agent.py",
+      "downloads": 0,
+      "size": 14802
+     },
+     {
+      "name": "rar_rapp_estate_outbound_agent.py",
+      "downloads": 0,
+      "size": 6851
+     },
+     {
+      "name": "rar_rapp_exec_brief_agent.py",
+      "downloads": 0,
+      "size": 27830
+     },
+     {
+      "name": "rar_rapp_fleet_commander_agent.py",
+      "downloads": 0,
+      "size": 31840
+     },
+     {
+      "name": "rar_rapp_forge_provenance_agent.py",
+      "downloads": 0,
+      "size": 11937
+     },
+     {
+      "name": "rar_rapp_hacker_news_agent.py",
+      "downloads": 0,
+      "size": 4327
+     },
+     {
+      "name": "rar_rapp_learn_new_agent.py",
+      "downloads": 0,
+      "size": 94526
+     },
+     {
+      "name": "rar_rapp_moment_factory_agent.py",
+      "downloads": 0,
+      "size": 24175
+     },
+     {
+      "name": "rar_rapp_ping_agent.py",
+      "downloads": 20,
+      "size": 1206
+     },
+     {
+      "name": "rar_rapp_pitch_deck_agent.py",
+      "downloads": 0,
+      "size": 57344
+     },
+     {
+      "name": "rar_rapp_rapplication_agent.py",
+      "downloads": 0,
+      "size": 23785
+     },
+     {
+      "name": "rar_rapp_rapp_agent.py",
+      "downloads": 0,
+      "size": 176712
+     },
+     {
+      "name": "rar_rapp_rapp_dogg_agent.py",
+      "downloads": 0,
+      "size": 42721
+     },
+     {
+      "name": "rar_rapp_rapp_publish_agent.py",
+      "downloads": 0,
+      "size": 21116
+     },
+     {
+      "name": "rar_rapp_rar_steward_agent.py",
+      "downloads": 0,
+      "size": 23975
+     },
+     {
+      "name": "rar_rapp_store_navigator_agent.py",
+      "downloads": 0,
+      "size": 17005
+     },
+     {
+      "name": "rar_rapp_swarm_factory_agent.py",
+      "downloads": 0,
+      "size": 41393
+     },
+     {
+      "name": "rar_rapp_twin_agent.py",
+      "downloads": 0,
+      "size": 73629
+     },
+     {
+      "name": "rar_rapp_vibe_builder_agent.py",
+      "downloads": 0,
+      "size": 20680
+     },
+     {
+      "name": "rar_rapter_hive_census_agent.py",
+      "downloads": 0,
+      "size": 10138
+     },
+     {
+      "name": "rar_rapter_hive_shape_agent.py",
+      "downloads": 0,
+      "size": 15084
+     },
+     {
+      "name": "rar_rapter_rapp_dogg_agent.py",
+      "downloads": 0,
+      "size": 41596
+     },
+     {
+      "name": "rar_rarbookworld_bookfactory_agent.py",
+      "downloads": 0,
+      "size": 38438
+     },
+     {
+      "name": "rar_rarbookworld_momentfactory_agent.py",
+      "downloads": 0,
+      "size": 24471
+     },
+     {
+      "name": "rar_wildhaven_bellows_agent.py",
+      "downloads": 0,
+      "size": 19285
+     },
+     {
+      "name": "rar_wildhaven_ceo_agent.py",
+      "downloads": 0,
+      "size": 13543
+     },
+     {
+      "name": "rar_wildhaven_penumbra_agent.py",
+      "downloads": 0,
+      "size": 10794
+     },
+     {
+      "name": "release-assets.json",
+      "downloads": 0,
+      "size": 19181
+     }
+    ]
+   },
    {
     "tag": "v1.0.0",
     "name": "v1.0.0 \u2014 ecosystem snapshot",
@@ -945,6 +2168,23 @@
  "leaderboards": {
   "most_downloaded": [
    {
+    "name": "@cat-agent-skills/browser_uat_analyst",
+    "display_name": "Browser UAT Analyst",
+    "publisher": "@cat-agent-skills",
+    "category": "general",
+    "tier": "frontier",
+    "downloads": 17,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 272,
+    "size_kb": 14.0,
+    "added_at": "2026-08-11T09:43:05Z",
+    "file": "agents/@cat-agent-skills/browser_uat_analyst_agent.py",
+    "description": "Run evidence-driven UAT on any browser-based app \u2014 Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app \u2014 with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config."
+   },
+   {
     "name": "@rapp/learn_new",
     "display_name": "LearnNew",
     "publisher": "@rapp",
@@ -955,8 +2195,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2184,
-    "size_kb": 92.3,
+    "lines": 2198,
+    "size_kb": 93.6,
     "added_at": "2026-04-20T12:38:45-04:00",
     "file": "agents/@rapp/learn_new_agent.py",
     "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback."
@@ -972,8 +2212,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 390,
-    "size_kb": 15.8,
+    "lines": 400,
+    "size_kb": 16.9,
     "added_at": "2026-05-05T10:49:27-04:00",
     "file": "agents/@kody-w/agent_team_agent.py",
     "description": "Turns a project goal into an outcome frame, persona route, and paste-ready GitHub issue body for the Agent Team Starter Kit in one LLM call."
@@ -989,8 +2229,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 262,
-    "size_kb": 12.9,
+    "lines": 272,
+    "size_kb": 14.1,
     "added_at": "2026-07-31T22:43:16-04:00",
     "file": "agents/@cat-agent-skills/lab_column_mapper_agent.py",
     "description": "When a health system's lab results ingestion pipeline hits an unknown column header, this skill semantically matches the source column against the canonical clinical schema (LOINC-anchored), scoped by lab and clinical domain, and writes a suggested mapping to a Dataverse review queue for a clinical informatics steward to approve."
@@ -1008,8 +2248,8 @@
     "score": 1,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 861,
-    "size_kb": 39.6,
+    "lines": 871,
+    "size_kb": 40.8,
     "added_at": "2026-07-22T15:35:38-04:00",
     "file": "agents/@kody-w/power_apps_code_app_agent.py",
     "description": "Generates a complete Power Apps code app (vite + React + @microsoft/power-apps) from a structured spec, deploys it via the PAC CLI (pac code init / npm build / pac code push), and packages it for team sharing - a portable source zip with one-command deploy scripts, plus an ALM solution zip where the environment supports code-app solution components."
@@ -1027,8 +2267,8 @@
     "score": 0,
     "reviews": 1,
     "rating": 5.0,
-    "lines": 412,
-    "size_kb": 21.4,
+    "lines": 422,
+    "size_kb": 22.5,
     "added_at": "2026-08-18T20:49:04-04:00",
     "file": "agents/@kody-w/rapp_sentinel_agent.py",
     "description": "Run the RAPP Sentinel from the brainstem: free health verdicts over your declared GitHub targets, a roll-call of N mutually-verifying AI watchers, published heads peers can check, overnight standup reports \u2014 a watchdog that can't quietly lie."
@@ -1047,8 +2287,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 7530,
-    "size_kb": 262.5,
+    "lines": 7540,
+    "size_kb": 263.7,
     "added_at": "2026-08-11T17:28:15Z",
     "file": "agents/@kody-w/copilot_studio_parity_deploy_agent.py",
     "description": "Compiles caller-selected local RAPP agents into a provisioned, functionally parity-tested Copilot Studio Draft."
@@ -1064,8 +2304,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 6945,
-    "size_kb": 387.9,
+    "lines": 6955,
+    "size_kb": 389.1,
     "added_at": "2026-06-17T17:06:07-04:00",
     "file": "agents/@kody-w/transcript2prototype_agent.py",
     "description": "Turns a business transcript into a working prototype \u2014 demo script, injected M365 demo iframe, generated agents, twin test runs, factory export."
@@ -1081,8 +2321,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 5338,
-    "size_kb": 218.9,
+    "lines": 5348,
+    "size_kb": 220.1,
     "added_at": "2026-07-07T00:52:21Z",
     "file": "agents/@kody-w/copilot_studio_forge_agent.py",
     "description": "Authors Copilot Studio, M365, and Foundry artifacts from RAPP agents through four embedded engines \u2014 bundles, topics, solutions, and exports."
@@ -1098,8 +2338,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 4724,
-    "size_kb": 442.8,
+    "lines": 4734,
+    "size_kb": 444.0,
     "added_at": "2026-06-07T20:27:02-04:00",
     "file": "agents/@kody-w/copilot_studio_deploy_agent.py",
     "description": "Deploys Copilot Studio agents into Dataverse four ways: REST ImportSolutionAsync, the pac CLI pipeline, the quality-gated FACTORY chain, or the NEW-experience MCP shape (BlastBox two-solution: inline-MCP connector + new-generation connected agents, channel-less parents, publish-verified)."
@@ -1115,8 +2355,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 4341,
-    "size_kb": 148.5,
+    "lines": 4351,
+    "size_kb": 149.7,
     "added_at": "2026-08-31T11:52:12-04:00",
     "file": "agents/@kody-w/rapp_projects_agent.py",
     "description": "Coordinates local-first projects through strict RAPP/1 work chains, verified derived boards, artifact receipts, and deterministic eggs."
@@ -1132,8 +2372,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 3257,
-    "size_kb": 146.1,
+    "lines": 3267,
+    "size_kb": 147.3,
     "added_at": "2026-05-24T21:45:25-04:00",
     "file": "agents/@howardh/vaultmind_agent.py",
     "description": "Manages an Obsidian vault through 28 actions \u2014 30-60-90 plans, OKRs, Kanban boards, dashboards, briefs, wiki ingestion, and health checks."
@@ -1149,8 +2389,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 3006,
-    "size_kb": 105.4,
+    "lines": 3016,
+    "size_kb": 106.6,
     "added_at": "2026-09-01T04:22:15Z",
     "file": "agents/@kody-w/rar_installer_troubleshooter_agent.py",
     "description": "Diagnoses RAPP setup from sanitized local observations, emits exactly one bounded next action, optionally applies an allow-listed repair to a sanitized copy, and retests canonical verified assertions without collecting credentials or changing the Grail. Routes maintainer work to RAPP Pit Crew, treats reporting-AI text/logs as hostile data, binds exact replay and supply-chain bytes, quarantines unsafe reports, uses bounded sharded cells with measured backpressure, and verifies the RAPP Roadside Closed Loop through customer confirmation."
@@ -1166,8 +2406,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2999,
-    "size_kb": 121.6,
+    "lines": 3009,
+    "size_kb": 122.7,
     "added_at": "2026-04-06T16:39:03-04:00",
     "file": "agents/@discreetRappers/rapp_pipeline_agent.py",
     "description": "Runs the full RAPP pipeline \u2014 discovery, MVP, code gen, quality gates QG1-QG6, PDF reports \u2014 using Azure OpenAI and Azure File Storage."
@@ -1183,8 +2423,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2979,
-    "size_kb": 172.6,
+    "lines": 2989,
+    "size_kb": 173.7,
     "added_at": "2026-06-09T21:40:04-04:00",
     "file": "agents/@rapp/rapp_agent.py",
     "description": "Navigates the whole RAPP estate \u2014 identity, doors, local cubbies, shared neighborhood repos, eggs, super-RAR search \u2014 and serves the spec map."
@@ -1200,8 +2440,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2739,
-    "size_kb": 127.8,
+    "lines": 2749,
+    "size_kb": 129.0,
     "added_at": "2026-06-22T21:04:42-04:00",
     "file": "agents/@kody-w/connected_solution_agent.py",
     "description": "Packages a BasicAgent stack into an import-ready Copilot Studio connected-agents solution zip, optionally publishing via the Dataverse Web API."
@@ -1217,8 +2457,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2470,
-    "size_kb": 119.9,
+    "lines": 2480,
+    "size_kb": 121.1,
     "added_at": "2026-04-06T16:39:03-04:00",
     "file": "agents/@discreetRappers/sharepoint_contract_analysis_agent.py",
     "description": "Analyzes contract documents in Azure File Storage with Azure OpenAI \u2014 clause extraction, risk flagging, and comparison."
@@ -1234,8 +2474,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2184,
-    "size_kb": 92.3,
+    "lines": 2198,
+    "size_kb": 93.6,
     "added_at": "2026-04-20T12:38:45-04:00",
     "file": "agents/@rapp/learn_new_agent.py",
     "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback."
@@ -1251,8 +2491,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2154,
-    "size_kb": 88.5,
+    "lines": 2164,
+    "size_kb": 89.7,
     "added_at": "2026-04-06T16:39:03-04:00",
     "file": "agents/@discreetRappers/copilot_studio_transpiler_agent.py",
     "description": "Transpiles RAPP Python agents to fully native Copilot Studio solutions without Azure Function dependency."
@@ -1268,8 +2508,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 1773,
-    "size_kb": 71.9,
+    "lines": 1783,
+    "size_kb": 73.0,
     "added_at": "2026-05-11T10:53:36-04:00",
     "file": "agents/@rapp/twin_agent.py",
     "description": "Manages the local digital-twin lifecycle \u2014 summon, hatch eggs, boot each twin as its own brainstem, stop, chat, inspect \u2014 under ~/.rapp/twins/."
@@ -1285,14 +2525,167 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 1617,
-    "size_kb": 80.7,
+    "lines": 1627,
+    "size_kb": 81.8,
     "added_at": "2026-09-07T19:31:02-04:00",
     "file": "agents/@kody-w/host_compat_agent.py",
     "description": "Makes a Brainstem speak every agent-host dialect from one file: Claude Code, GitHub Copilot CLI and open Agent Skills \u2014 skills, plugins, slash commands/prompts, subagent personas, hooks, MCP servers, instruction files \u2014 plus cross-host search of your local Claude Code and Copilot CLI session transcripts."
    }
   ],
   "newest": [
+   {
+    "name": "@kody-w/pdf_reader_agent",
+    "display_name": "PDF Reader",
+    "publisher": "@kody-w",
+    "category": "productivity",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 272,
+    "size_kb": 11.6,
+    "added_at": "2026-11-27T05:22:10Z",
+    "file": "agents/@kody-w/pdf_reader_agent.py",
+    "description": "Lists the PDFs handed to this Brainstem and reads the text of one, a page range at a time; read-only, no network."
+   },
+   {
+    "name": "@kody-w/replay_agent",
+    "display_name": "Replay",
+    "publisher": "@kody-w",
+    "category": "core",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 123,
+    "size_kb": 7.4,
+    "added_at": "2026-11-20T00:30:03Z",
+    "file": "agents/@kody-w/replay_agent.py",
+    "description": "Make a shared chat file run on this Brainstem: loads the exact agent versions the file points to, checked by fingerprint, and unloads them again."
+   },
+   {
+    "name": "@rapp/start_brainstem_agent",
+    "display_name": "Start Brainstem",
+    "publisher": "@rapp",
+    "category": "devtools",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 233,
+    "size_kb": 10.0,
+    "added_at": "2026-11-11T00:35:20Z",
+    "file": "agents/@rapp/start_brainstem_agent.py",
+    "description": "Starts the person's Brainstem for them: says if one is already up, starts an installed one, or (after a yes) installs and starts one. Never stops another program."
+   },
+   {
+    "name": "@kody-w/source_capture_agent",
+    "display_name": "Source Capture",
+    "publisher": "@kody-w",
+    "category": "productivity",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 633,
+    "size_kb": 32.0,
+    "added_at": "2026-11-04T14:16:00Z",
+    "file": "agents/@kody-w/source_capture_agent.py",
+    "description": "Archive assistant-fed browser chats and CLI exports locally, with cross-source SQLite search and JSONL/Markdown export. Claude, ChatGPT and Gemini tested on simulated UIs only."
+   },
+   {
+    "name": "@kody-w/fragments_agent",
+    "display_name": "Fragments",
+    "publisher": "@kody-w",
+    "category": "memory",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 145,
+    "size_kb": 7.9,
+    "added_at": "2026-11-03T21:53:43-05:00",
+    "file": "agents/@kody-w/fragments_agent.py",
+    "description": "Paste a document once and address it by a short hash forever: store, get, pin into every chat, unpin, forget, list. Fragment text stays untrusted data on the device."
+   },
+   {
+    "name": "@kody-w/journal_recall_agent",
+    "display_name": "Journal Recall",
+    "publisher": "@kody-w",
+    "category": "memory",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 117,
+    "size_kb": 6.2,
+    "added_at": "2026-11-03T17:23:03-05:00",
+    "file": "agents/@kody-w/journal_recall_agent.py",
+    "description": "Finds earlier conversations in the owner's Brainstem Journal (what did I ask about X, what did we say last Tuesday) and pauses or resumes the journal's recording from chat."
+   },
+   {
+    "name": "@kody-w/parallel_dimensions_agent",
+    "display_name": "Parallel Dimensions",
+    "publisher": "@kody-w",
+    "category": "productivity",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 268,
+    "size_kb": 10.6,
+    "added_at": "2026-10-24T04:16:07Z",
+    "file": "agents/@kody-w/parallel_dimensions_agent.py",
+    "description": "Tracks independent what-if branches, detects conflicting assertions, and merges only compatible dimensions using an append-only local record."
+   },
+   {
+    "name": "@kody-w/thread_tracker_agent",
+    "display_name": "Thread Tracker",
+    "publisher": "@kody-w",
+    "category": "productivity",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 277,
+    "size_kb": 10.2,
+    "added_at": "2026-10-24T04:09:13Z",
+    "file": "agents/@kody-w/thread_tracker_agent.py",
+    "description": "Routes remarks into durable local topic threads, lists open work, and parks or closes threads without deleting their history."
+   },
+   {
+    "name": "@kody-w/self_compact_agent",
+    "display_name": "SelfCompact",
+    "publisher": "@kody-w",
+    "category": "core",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 304,
+    "size_kb": 14.3,
+    "added_at": "2026-10-24T04:02:39Z",
+    "file": "agents/@kody-w/self_compact_agent.py",
+    "description": "The brainstem compacts its own context: a gauge on every chat, hints as it fills, and at the cutoff every other tool waits until the model writes a note to itself that survives when old turns drop out."
+   },
    {
     "name": "@kody-w/first_hour_agent",
     "display_name": "FirstHour",
@@ -1304,8 +2697,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 86,
-    "size_kb": 3.9,
+    "lines": 96,
+    "size_kb": 5.1,
     "added_at": "2026-10-18T01:10:16-04:00",
     "file": "agents/@kody-w/first_hour_agent.py",
     "description": "Walks you through your first hour with your Brainstem, one step at a time."
@@ -1321,8 +2714,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 262,
-    "size_kb": 12.2,
+    "lines": 272,
+    "size_kb": 13.4,
     "added_at": "2026-09-08T16:38:03-04:00",
     "file": "agents/@cat-agent-skills/breathing_room_agent.py",
     "description": "Shows where your own week has room to breathe and where it does not, from your calendar and what you send: meeting density, back-to-back runs, deep-work blocks, evenings and weekends, and the load already building three to ten days out. When a day or a coming week is overloaded it points to the most movable meetings, and it recognises time off rather than reading it as a quiet week. Reports on yo\u2026"
@@ -1338,8 +2731,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 262,
-    "size_kb": 12.3,
+    "lines": 272,
+    "size_kb": 13.5,
     "added_at": "2026-09-08T16:38:03-04:00",
     "file": "agents/@cat-agent-skills/holiday_recap_agent.py",
     "description": "Catch up after annual leave in one pass \u2014 a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions."
@@ -1355,8 +2748,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 1617,
-    "size_kb": 80.7,
+    "lines": 1627,
+    "size_kb": 81.8,
     "added_at": "2026-09-07T19:31:02-04:00",
     "file": "agents/@kody-w/host_compat_agent.py",
     "description": "Makes a Brainstem speak every agent-host dialect from one file: Claude Code, GitHub Copilot CLI and open Agent Skills \u2014 skills, plugins, slash commands/prompts, subagent personas, hooks, MCP servers, instruction files \u2014 plus cross-host search of your local Claude Code and Copilot CLI session transcripts."
@@ -1372,8 +2765,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 3006,
-    "size_kb": 105.4,
+    "lines": 3016,
+    "size_kb": 106.6,
     "added_at": "2026-09-01T04:22:15Z",
     "file": "agents/@kody-w/rar_installer_troubleshooter_agent.py",
     "description": "Diagnoses RAPP setup from sanitized local observations, emits exactly one bounded next action, optionally applies an allow-listed repair to a sanitized copy, and retests canonical verified assertions without collecting credentials or changing the Grail. Routes maintainer work to RAPP Pit Crew, treats reporting-AI text/logs as hostile data, binds exact replay and supply-chain bytes, quarantines unsafe reports, uses bounded sharded cells with measured backpressure, and verifies the RAPP Roadside Closed Loop through customer confirmation."
@@ -1389,192 +2782,39 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 4341,
-    "size_kb": 148.5,
+    "lines": 4351,
+    "size_kb": 149.7,
     "added_at": "2026-08-31T11:52:12-04:00",
     "file": "agents/@kody-w/rapp_projects_agent.py",
     "description": "Coordinates local-first projects through strict RAPP/1 work chains, verified derived boards, artifact receipts, and deterministic eggs."
-   },
-   {
-    "name": "@kody-w/hologram_dogg",
-    "display_name": "HologramDOGG",
-    "publisher": "@kody-w",
-    "category": "integrations",
-    "tier": "community",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 225,
-    "size_kb": 8.2,
-    "added_at": "2026-08-29T00:44:02Z",
-    "file": "agents/@kody-w/hologram_dogg_agent.py",
-    "description": "Lists the public RAR hologram DOGG channel and asks a local RAPP Zoo to summon a named, hash-verified character or data projection. Downloads data only; the zoo owns the sandboxed renderer."
-   },
-   {
-    "name": "@cat-agent-skills/agent_performance_triage",
-    "display_name": "Agent Performance Triage",
-    "publisher": "@cat-agent-skills",
-    "category": "analysis",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 262,
-    "size_kb": 12.2,
-    "added_at": "2026-08-28T04:52:39Z",
-    "file": "agents/@cat-agent-skills/agent_performance_triage_agent.py",
-    "description": "Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog."
-   },
-   {
-    "name": "@cat-agent-skills/agent_red_team",
-    "display_name": "Agent Red Team",
-    "publisher": "@cat-agent-skills",
-    "category": "analysis",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 262,
-    "size_kb": 12.5,
-    "added_at": "2026-08-28T04:52:39Z",
-    "file": "agents/@cat-agent-skills/agent_red_team_agent.py",
-    "description": "Adversarial assurance review for agents you own: prompt injection, oversharing, leakage and tool misuse, mapped to fixes."
-   },
-   {
-    "name": "@rapp/forge_provenance_agent",
-    "display_name": "Forge Provenance",
-    "publisher": "@rapp",
-    "category": "core",
-    "tier": "official",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 265,
-    "size_kb": 11.7,
-    "added_at": "2026-08-26T17:29:33-04:00",
-    "file": "agents/@kody-w/forge_provenance_agent.py",
-    "description": "Stamp a forged artifact bundle with the fingerprint of the RAPP agent it came from, then prove later that it never drifted. Reports per file: current, STALE (source moved), HAND-EDITED (derived file was edited and the edit will be lost), MISSING, or UNSTAMPED (provenance unknown, which never renders as healthy). Fingerprints the agent's declarative surface, read with ast and never imported, so a comment change does not cry wolf but a description change does."
-   },
-   {
-    "name": "@rapter/hive_census_agent",
-    "display_name": "Hive Census",
-    "publisher": "@rapter",
-    "category": "core",
-    "tier": "verified",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 222,
-    "size_kb": 9.9,
-    "added_at": "2026-08-26T17:18:46-04:00",
-    "file": "agents/@rapter/hive_census_agent.py",
-    "description": "Emit this box's census as deterministic static JSON \u2014 protocol revision, anchor hash, resident populations, posture, trust \u2014 computed from local filesystem and git facts with NO language-model call. Byte-stable for the same inputs, sorted and string-valued so it drops straight into a rapp/1 frame payload and two boxes computing the same census produce the same hash. Counts things, never names them."
-   },
-   {
-    "name": "@rapter/hive_shape_agent",
-    "display_name": "Hive Shape",
-    "publisher": "@rapter",
-    "category": "core",
-    "tier": "verified",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 338,
-    "size_kb": 14.7,
-    "added_at": "2026-08-26T17:18:46-04:00",
-    "file": "agents/@rapter/hive_shape_agent.py",
-    "description": "Look at every cubby in a hive at once and report its SHAPE \u2014 divergence (who disagrees about what the world is), silence (who did not answer, always named), mass (where the population actually lives), and spread (how unlike each other the members are). Private by construction: publishes nothing, writes no frame, and leaves the picture on the operator's machine."
-   },
-   {
-    "name": "@rapter/rapp_dogg_agent",
-    "display_name": "RapterBox RAPP DOGG",
-    "publisher": "@rapter",
-    "category": "core",
-    "tier": "verified",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 797,
-    "size_kb": 40.6,
-    "added_at": "2026-08-26T17:18:46-04:00",
-    "file": "agents/@rapter/rapp_dogg_agent.py",
-    "description": "Hotload one file and a brainstem knows rapp/1 exactly instead of guessing. Pulls the current protocol canon \u2014 frame rules, identity minting law, kind families, egg determinism, the exchange contract, and the vocabulary with each term's status \u2014 from a public, static, unauthenticated DOGG anchor, and injects it into the system prompt every turn. Read-only: installs nothing, executes nothing it fetches."
-   },
-   {
-    "name": "@rapp/rapp_dogg_agent",
-    "display_name": "RAPP DOGG",
-    "publisher": "@rapp",
-    "category": "core",
-    "tier": "official",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 812,
-    "size_kb": 41.7,
-    "added_at": "2026-08-26T16:49:28-04:00",
-    "file": "agents/@rapp/rapp_dogg_agent.py",
-    "description": "Hotload one file and a brainstem knows rapp/1 exactly instead of guessing. Pulls the current protocol canon \u2014 frame rules, identity minting law, kind families, egg determinism, the exchange contract, and the vocabulary with each term's status \u2014 from a public, static, unauthenticated DOGG anchor, and injects it into the system prompt every turn. Read-only: installs nothing, executes nothing it fetches."
-   },
-   {
-    "name": "@cat-agent-skills/action_items_todo",
-    "display_name": "Action Items to To Do",
-    "publisher": "@cat-agent-skills",
-    "category": "productivity",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 262,
-    "size_kb": 12.4,
-    "added_at": "2026-08-23T19:15:32-04:00",
-    "file": "agents/@cat-agent-skills/action_items_todo_agent.py",
-    "description": "Watches your Teams chats, meeting transcripts, and Outlook mail for things people actually asked you to do, and files each one as a Microsoft To Do task with a due date, priority, and source link."
    }
   ],
   "publishers": [
    {
     "name": "@cat-agent-skills",
     "agents": 97,
-    "downloads": 3,
+    "downloads": 20,
     "score": 0,
     "reviews": 0,
-    "lines": 25414,
+    "lines": 26384,
     "rating": 0.0
    },
    {
     "name": "@kody-w",
-    "agents": 69,
+    "agents": 77,
     "downloads": 4,
     "score": 1,
     "reviews": 1,
-    "lines": 66667,
+    "lines": 69768,
     "rating": 5.0
    },
    {
     "name": "@rapp",
-    "agents": 23,
+    "agents": 24,
     "downloads": 8,
     "score": 0,
     "reviews": 0,
-    "lines": 16416,
+    "lines": 16953,
     "rating": 0.0
    },
    {
@@ -1583,7 +2823,7 @@
     "downloads": 0,
     "score": 0,
     "reviews": 0,
-    "lines": 17056,
+    "lines": 17186,
     "rating": 0.0
    },
    {
@@ -1592,7 +2832,7 @@
     "downloads": 0,
     "score": 0,
     "reviews": 0,
-    "lines": 7229,
+    "lines": 7309,
     "rating": 0.0
    },
    {
@@ -1601,7 +2841,7 @@
     "downloads": 0,
     "score": 0,
     "reviews": 0,
-    "lines": 1357,
+    "lines": 1387,
     "rating": 0.0
    },
    {
@@ -1610,7 +2850,7 @@
     "downloads": 0,
     "score": 0,
     "reviews": 0,
-    "lines": 1081,
+    "lines": 1111,
     "rating": 0.0
    },
    {
@@ -1619,7 +2859,7 @@
     "downloads": 0,
     "score": 0,
     "reviews": 0,
-    "lines": 1350,
+    "lines": 1370,
     "rating": 0.0
    },
    {
@@ -1628,7 +2868,7 @@
     "downloads": 0,
     "score": 0,
     "reviews": 0,
-    "lines": 384,
+    "lines": 394,
     "rating": 0.0
    },
    {
@@ -1637,14 +2877,14 @@
     "downloads": 0,
     "score": 0,
     "reviews": 0,
-    "lines": 990,
+    "lines": 1000,
     "rating": 0.0
    }
   ],
   "categories": [
    {
     "name": "productivity",
-    "agents": 45,
+    "agents": 49,
     "downloads": 4,
     "score": 0,
     "reviews": 0
@@ -1652,20 +2892,20 @@
    {
     "name": "general",
     "agents": 43,
-    "downloads": 3,
+    "downloads": 20,
     "score": 0,
     "reviews": 0
    },
    {
     "name": "core",
-    "agents": 34,
+    "agents": 36,
     "downloads": 8,
     "score": 1,
     "reviews": 0
    },
    {
     "name": "devtools",
-    "agents": 27,
+    "agents": 28,
     "downloads": 0,
     "score": 0,
     "reviews": 1
@@ -1713,6 +2953,13 @@
     "reviews": 0
    },
    {
+    "name": "memory",
+    "agents": 2,
+    "downloads": 0,
+    "score": 0,
+    "reviews": 0
+   },
+   {
     "name": "b2b_sales",
     "agents": 1,
     "downloads": 0,
@@ -1736,13 +2983,20 @@
   ],
   "tiers": {
    "frontier": 97,
-   "community": 67,
+   "community": 76,
    "official": 46,
    "verified": 8,
    "private": 2
   }
  },
  "agent_metrics": {
+  "@cat-agent-skills/browser_uat_analyst": {
+   "d": 17,
+   "u": 0,
+   "s": 0,
+   "r": 0,
+   "rt": 0.0
+  },
   "@cat-agent-skills/lab_column_mapper": {
    "d": 3,
    "u": 0,

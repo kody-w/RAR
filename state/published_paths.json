@@ -4,8 +4,8 @@
   "policy": "Append-only. Every path listed here has been published on main and must resolve forever. Add freely. Edit in place. Deprecate with a label. Never move, never rename, never delete.",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
-  "generated": "2026-10-24T04:12:44Z",
-  "count": 1851,
+  "generated": "2026-11-28T20:40:45Z",
+  "count": 1858,
   "paths": {
     "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py": {
       "name": "@aibast-agents-library/account_intelligence",
@@ -7410,6 +7410,34 @@
     "agents/@kody-w/parallel_dimensions_agent.py": {
       "name": "@kody-w/parallel_dimensions_agent",
       "first_seen": "2026-10-24T04:12:44Z"
+    },
+    "agents/@kody-w/journal_recall_agent.py": {
+      "name": "@kody-w/journal_recall_agent",
+      "first_seen": "2026-11-03T17:22:23-05:00"
+    },
+    "agents/@kody-w/fragments_agent.py": {
+      "name": "@kody-w/fragments_agent",
+      "first_seen": "2026-11-03T21:53:43-05:00"
+    },
+    "agents/@kody-w/source_capture_agent.py": {
+      "name": "@kody-w/source_capture_agent",
+      "first_seen": "2026-11-04T14:13:11Z"
+    },
+    "agents/@rapp/start_brainstem_agent.py": {
+      "name": "@rapp/start_brainstem_agent",
+      "first_seen": "2026-11-11T00:31:54Z"
+    },
+    "agents/@kody-w/replay_agent.py": {
+      "name": "@kody-w/replay_agent",
+      "first_seen": "2026-11-20T00:26:56Z"
+    },
+    "agents/@borg/hacker_news_agent.py": {
+      "name": "@borg/hacker_news_agent",
+      "first_seen": "2026-11-26T20:00:37Z"
+    },
+    "agents/@kody-w/pdf_reader_agent.py": {
+      "name": "@kody-w/pdf_reader_agent",
+      "first_seen": "2026-11-27T05:19:02Z"
     }
   }
 }

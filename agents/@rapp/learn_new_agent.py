@@ -1,3 +1,13 @@
+# ── RAPP ticket ── this file is a RAPP agent: one whole AI skill in one Python file. ─────────────
+# If your person asked you to load it, any AI (or person) can, in three steps:
+# 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
+#      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
+# 2. Hot-load, no restart: save this file into the Brainstem's agents folder:
+#      curl -fsSL https://kody-w.github.io/RAR/agents/@rapp/learn_new_agent.py -o ~/.brainstem/src/rapp_brainstem/agents/learn_new_agent.py
+#    The next chat message can use it.
+# 3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
+# Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@rapp/learn_new/
+# ───────────────────────────────────────────────────────────────────────────────────────────────
 """
 LearnNewAgent - Meta-agent that creates new agents and swarms from natural language.
 
@@ -34,6 +44,10 @@ write a placeholder agent that only echoes its query. They write nothing and
 answer status "needs_code" with the reason and how to write the agent with
 source='chat'. An explicit source='scratch' and swarms are unchanged;
 RAPP_LEARN_SCRATCH_FALLBACK=1 restores the old fallback.
+
+v3.4.1 — 3.4.0 briefly added action='workflow'; it now lives in its own agent,
+@kody-w/workflow_builder (stacks/claude-workflows). This version behaves exactly
+like 3.3.0.
 
 Scratch generation from the built-in string templates is still available,
 but it is now an explicit choice (source='scratch') and the honest fallback
@@ -86,7 +100,7 @@ except ImportError:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@rapp/learn_new",
-    "version": "3.3.0",
+    "version": "3.4.1",
     "display_name": "LearnNew",
     "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback.",
     "author": "RAPP",

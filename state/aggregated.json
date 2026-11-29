@@ -15,8 +15,8 @@
       "license_url": "",
       "license_verified": false,
       "license_note": "The GitHub repository is behind organization SAML enforcement, so the LICENSE file cannot be read programmatically. The Pages site and skills.json are publicly served. Index-only: metadata and links, never content.",
-      "item_count": 109,
-      "source_downloads": 1258
+      "item_count": 152,
+      "source_downloads": 1589
     },
     {
       "id": "aibast-agents-library",
@@ -31,7 +31,7 @@
       "license_url": "",
       "license_verified": true,
       "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream.",
-      "item_count": 86,
+      "item_count": 95,
       "source_downloads": 0
     }
   ],
@@ -470,6 +470,39 @@
       "upstream_sha256": "f263fce15e46a25788db493139e6928c41815e8d8187f53335e71e705365b57d"
     },
     {
+      "ref": "@aibast-library/campaign_delivery_optimizer",
+      "source_id": "aibast-agents-library",
+      "source_slug": "campaign-delivery-optimizer",
+      "name": "Campaign Delivery Optimizer Agent",
+      "description": "Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti\u2026",
+      "kind": "agent",
+      "tags": [
+        "media",
+        "advertising",
+        "ad-sales",
+        "ad-operations",
+        "campaign-delivery"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/campaign_delivery_optimizer_stack/campaign_delivery_optimizer_agent.py",
+      "source_signal": {
+        "quality_tier": "verified",
+        "synthetic_data": true
+      },
+      "category": "telecom_media_gaming",
+      "stack": "campaign_delivery_optimizer",
+      "vertical": "telecom_media_gaming",
+      "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/campaign_delivery_optimizer_stack/campaign_delivery_optimizer_agent.py",
+      "upstream_sha256": "817dea94625d6a15dda95fc418d3041f058c3ae12de0d406af7fa50878956c67"
+    },
+    {
       "ref": "@aibast-library/care_gap_closure",
       "source_id": "aibast-agents-library",
       "source_slug": "care-gap-closure",
@@ -670,6 +703,39 @@
       "upstream_sha256": "8848b9a389d6a017a30b98dbd62a2713e6086b41e6a25b7b2b91e77ff0420556"
     },
     {
+      "ref": "@aibast-library/content_launch_clearance",
+      "source_id": "aibast-agents-library",
+      "source_slug": "content-launch-clearance",
+      "name": "Content Launch Clearance Agent",
+      "description": "Help programming, distribution and rights teams confirm where, when and on which platform a title can launch from a synthetic rights snapshot: the launch clearance by territory and platform with the exact contract clause cited, the distribution window and any holdback that blocks an earlier date, and whether the request is ready for rights-team approval. The agent never schedules or publishes a t\u2026",
+      "kind": "agent",
+      "tags": [
+        "media",
+        "streaming",
+        "rights-and-clearances",
+        "content-distribution",
+        "launch-planning"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/content_launch_clearance_stack/content_launch_clearance_agent.py",
+      "source_signal": {
+        "quality_tier": "verified",
+        "synthetic_data": true
+      },
+      "category": "telecom_media_gaming",
+      "stack": "content_launch_clearance",
+      "vertical": "telecom_media_gaming",
+      "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/content_launch_clearance_stack/content_launch_clearance_agent.py",
+      "upstream_sha256": "04793d0bb0e7c6e8f6244bacfd81ae972391e34db6dba5d060ae027da1f36f37"
+    },
+    {
       "ref": "@aibast-library/contract_risk_review",
       "source_id": "aibast-agents-library",
       "source_slug": "contract-risk-review",
@@ -701,6 +767,36 @@
       "vertical": "professional_services",
       "upstream_path": "agents/@aibast-agents-library/professional_services_stacks/contract_risk_review_stack/contract_risk_review_agent.py",
       "upstream_sha256": "31642fc92a4f7050b2a0050389d57d6ced4863aaf6e4a086a4e09979d832d9db"
+    },
+    {
+      "ref": "@aibast-library/copilot_studio_deploy",
+      "source_id": "aibast-agents-library",
+      "source_slug": "copilot-studio-deploy",
+      "name": "Deploy to Copilot Studio",
+      "description": "Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.",
+      "kind": "agent",
+      "tags": [
+        "copilot-studio",
+        "deploy",
+        "power-platform"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "0.1.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/templates/copilot_studio_deploy_agent.py",
+      "source_signal": {
+        "quality_tier": "pilot"
+      },
+      "category": "general",
+      "stack": "",
+      "vertical": "",
+      "upstream_path": "agents/@aibast-agents-library/templates/copilot_studio_deploy_agent.py",
+      "upstream_sha256": "fe3046c1372ee78812bddd29fba26d159c798916960ca9ab68d855e598eb4095"
     },
     {
       "ref": "@aibast-library/cross_selling",
@@ -1111,7 +1207,7 @@
       "source_id": "aibast-agents-library",
       "source_slug": "field-permit-to-work",
       "name": "Field Permit to Work Agent",
-      "description": "Keep every field permit safe and on time: draft the risk assessment, check the isolation plan against the live switching state, track sign-offs and crew briefings, and verify close-out, so no crew starts work on an unconfirmed isolation.",
+      "description": "Keep every field permit safe and on time: check the work request before a permit is raised, draft the risk assessment, check the isolation plan against the live switching state, record the control room's isolation confirmation with a crew notification draft, track sign-offs, crew briefings and permit acceptance, verify close-out, and show each permit's audit trail, so no crew starts work on an un\u2026",
       "kind": "agent",
       "tags": [
         "energy",
@@ -1126,7 +1222,7 @@
       ],
       "author": "AIBAST",
       "author_github": null,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "created_at": null,
       "has_bundle": false,
       "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/field_permit_to_work_stack/field_permit_to_work_agent.py",
@@ -1138,7 +1234,7 @@
       "stack": "field_permit_to_work",
       "vertical": "energy",
       "upstream_path": "agents/@aibast-agents-library/energy_stacks/field_permit_to_work_stack/field_permit_to_work_agent.py",
-      "upstream_sha256": "cb35fe88b717817093e5208d0487701d5e7ac28d6c1839682886e05a1a596ab8"
+      "upstream_sha256": "e4c93d7c9fe4aa97e7b1fdc112ef92fe3e722f6024ac20f18cd6a9a6e2ab6f7e"
     },
     {
       "ref": "@aibast-library/field_service_dispatch",
@@ -1206,6 +1302,39 @@
       "vertical": "financial_services",
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/financial_advisor_copilot_stack/financial_advisor_copilot_agent.py",
       "upstream_sha256": "79bee42d7de48881912c677a0bb842299343c9cfa0af19ba63f8d7727ff06e13"
+    },
+    {
+      "ref": "@aibast-library/first_time_fix",
+      "source_id": "aibast-agents-library",
+      "source_slug": "first-time-fix",
+      "name": "First-Time Fix Agent",
+      "description": "Help contact center and field service agents resolve a customer's connection issue on the first call from a synthetic broadband snapshot: the service status with the guided connection fix, local network work that could be affecting the service, previous visit outcomes with technician notes, and the recommended technician with the job preparation when a visit is needed. The agent never books, chan\u2026",
+      "kind": "agent",
+      "tags": [
+        "telecommunications",
+        "broadband",
+        "contact-center",
+        "field-service",
+        "first-call-resolution"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/first_time_fix_stack/first_time_fix_agent.py",
+      "source_signal": {
+        "quality_tier": "verified",
+        "synthetic_data": true
+      },
+      "category": "telecom_media_gaming",
+      "stack": "first_time_fix",
+      "vertical": "telecom_media_gaming",
+      "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/first_time_fix_stack/first_time_fix_agent.py",
+      "upstream_sha256": "35c333da8a89eb74aaaebedee0d92840329b02cb0b7e6d31cd29832f26ee86c4"
     },
     {
       "ref": "@aibast-library/fraud_detection_alert",
@@ -1308,6 +1437,40 @@
       "vertical": "financial_services",
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/regulatory_compliance_fs_stack/regulatory_compliance_fs_agent.py",
       "upstream_sha256": "a1e75237f8f18d8e80d508c43d8bd46f9a0fc11046eace6db2274bae3622263a"
+    },
+    {
+      "ref": "@aibast-library/grid_asset_maintenance",
+      "source_id": "aibast-agents-library",
+      "source_slug": "grid-asset-maintenance",
+      "name": "Predictive Asset Maintenance Intelligence Agent",
+      "description": "Rank a distribution company's grid assets (power transformers, switchgear, underground cables and overhead lines) by failure probability over 30, 90 and 180 days from a synthetic condition-monitoring snapshot, draft the preventive work order with asset history, materials, long-lead parts and crew pre-assignment, check a completed job's field record before the asset register and fixed asset regist\u2026",
+      "kind": "agent",
+      "tags": [
+        "energy",
+        "utilities",
+        "grid-assets",
+        "predictive-maintenance",
+        "asset-management",
+        "reliability"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/grid_asset_maintenance_stack/grid_asset_maintenance_agent.py",
+      "source_signal": {
+        "quality_tier": "verified",
+        "synthetic_data": true
+      },
+      "category": "energy",
+      "stack": "grid_asset_maintenance",
+      "vertical": "energy",
+      "upstream_path": "agents/@aibast-agents-library/energy_stacks/grid_asset_maintenance_stack/grid_asset_maintenance_agent.py",
+      "upstream_sha256": "02a7878dcf6124bbb90ef51592ee5c60851e2c043e2984e7e55fa8fea8c54cfd"
     },
     {
       "ref": "@aibast-library/grid_outage_response",
@@ -1476,6 +1639,39 @@
       "vertical": "software_digital_products",
       "upstream_path": "agents/@aibast-agents-library/software_dp_stacks/license_renewal_expansion_stack/license_renewal_expansion_agent.py",
       "upstream_sha256": "fd97d48a5ec515d3308e1d0358aa822a3559a12609832fd072992666c59c80d6"
+    },
+    {
+      "ref": "@aibast-library/live_event_launch_planner",
+      "source_id": "aibast-agents-library",
+      "source_slug": "live-event-launch-planner",
+      "name": "Live Event Launch Planner Agent",
+      "description": "Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ\u2026",
+      "kind": "agent",
+      "tags": [
+        "gaming",
+        "live-operations",
+        "community",
+        "event-launch",
+        "readiness"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/live_event_launch_planner_stack/live_event_launch_planner_agent.py",
+      "source_signal": {
+        "quality_tier": "verified",
+        "synthetic_data": true
+      },
+      "category": "telecom_media_gaming",
+      "stack": "live_event_launch_planner",
+      "vertical": "telecom_media_gaming",
+      "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/live_event_launch_planner_stack/live_event_launch_planner_agent.py",
+      "upstream_sha256": "9503f99b9605e77a3b07af943712d434c67b085b0e48d858c2ff7b5424c2a50b"
     },
     {
       "ref": "@aibast-library/loan_origination_assistant",
@@ -1783,7 +1979,7 @@
       "source_id": "aibast-agents-library",
       "source_slug": "payments-operations",
       "name": "Payments Operations Agent",
-      "description": "Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, and answering status questions with evidence, while every release decision stays with an authorized analyst.",
+      "description": "Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while\u2026",
       "kind": "agent",
       "tags": [
         "payments",
@@ -1797,7 +1993,7 @@
       ],
       "author": "AIBAST",
       "author_github": null,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "created_at": null,
       "has_bundle": false,
       "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/payments_operations_stack/payments_operations_agent.py",
@@ -1809,7 +2005,7 @@
       "stack": "payments_operations",
       "vertical": "financial_services",
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/payments_operations_stack/payments_operations_agent.py",
-      "upstream_sha256": "7ea4116d83dcf96604ec23a0d3f02d08ff59e1b5a1a1a308cb0b34f4cc919a8d"
+      "upstream_sha256": "639a553f7d695ff2763155e176853187a3e98aba03dd025465837f99fe44b217"
     },
     {
       "ref": "@aibast-library/permit_license_management",
@@ -2046,6 +2242,41 @@
       "upstream_sha256": "8af304158ace05343a37275edc58fe2bcf5cd03f4f5d3dcf12939ad5d623e61a"
     },
     {
+      "ref": "@aibast-library/procurement_supplier_collaboration",
+      "source_id": "aibast-agents-library",
+      "source_slug": "procurement-supplier-collaboration",
+      "name": "Procurement and Supplier Collaboration Agent",
+      "description": "Run a utility's source-to-pay cycle for network materials from a synthetic snapshot: requisitions from the maintenance plan, capital projects and stock replenishment with the recommended route (framework direct award, mini-competition or open tender) and eligible supplier shortlist, answers to supplier questions from the published RFQ pack, weighted bid scoring with a ranked recommendation, purch\u2026",
+      "kind": "agent",
+      "tags": [
+        "procurement",
+        "sourcing",
+        "supplier-collaboration",
+        "bid-evaluation",
+        "three-way-match",
+        "energy",
+        "utilities"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/procurement_supplier_collaboration_stack/procurement_supplier_collaboration_agent.py",
+      "source_signal": {
+        "quality_tier": "verified",
+        "synthetic_data": true
+      },
+      "category": "energy",
+      "stack": "procurement_supplier_collaboration",
+      "vertical": "energy",
+      "upstream_path": "agents/@aibast-agents-library/energy_stacks/procurement_supplier_collaboration_stack/procurement_supplier_collaboration_agent.py",
+      "upstream_sha256": "4c87b37ed142c86aa8350f49c3947987f327b82ed07692e0e5f4952a893d2524"
+    },
+    {
       "ref": "@aibast-library/procurement_support",
       "source_id": "aibast-agents-library",
       "source_slug": "procurement-support",
@@ -2212,6 +2443,36 @@
       "vertical": "slg_government",
       "upstream_path": "agents/@aibast-agents-library/slg_government_stacks/public_correspondence_response_stack/public_correspondence_response_agent.py",
       "upstream_sha256": "45564b5071ed5c0d1577e8a82d49b969f2d96a23615d505bbbaa29d4c2b7d09e"
+    },
+    {
+      "ref": "@aibast-library/recorded_demo",
+      "source_id": "aibast-agents-library",
+      "source_slug": "recorded-demo",
+      "name": "Recorded demo",
+      "description": "Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in.",
+      "kind": "agent",
+      "tags": [
+        "demo",
+        "recorded",
+        "walkthrough"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "0.1.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/templates/recorded_demo_agent.py",
+      "source_signal": {
+        "quality_tier": "pilot"
+      },
+      "category": "general",
+      "stack": "",
+      "vertical": "",
+      "upstream_path": "agents/@aibast-agents-library/templates/recorded_demo_agent.py",
+      "upstream_sha256": "cfdbf1caf9df7cdaec99c1701c6d37d0e94fbb25f3474772cf151079f368ea69"
     },
     {
       "ref": "@aibast-library/reporting_package_validation",
@@ -2645,6 +2906,39 @@
       "upstream_sha256": "6f7e8aac2c1b221a240c9bd9c65301f3207f382c038fcd1de21eb709935ffbdd"
     },
     {
+      "ref": "@aibast-library/tiered_huddle_board",
+      "source_id": "aibast-agents-library",
+      "source_slug": "tiered-huddle-board",
+      "name": "Tiered Huddle Board Agent",
+      "description": "Run a hospital's daily tiered huddles from one live board built on a synthetic snapshot: every lane from Tier 1 through the Executive tier with each issue's clock against its tier's target, what is past target and what is waiting on the person asking, an escalation draft that restarts the clock at the next tier's target with the reason the next tier reads first and the people to page by name, the\u2026",
+      "kind": "agent",
+      "tags": [
+        "healthcare",
+        "tiered-huddles",
+        "nursing-operations",
+        "escalation",
+        "hospital-operations"
+      ],
+      "platforms": [
+        "rapp-brainstem"
+      ],
+      "author": "AIBAST",
+      "author_github": null,
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": false,
+      "url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/healthcare_stacks/tiered_huddle_board_stack/tiered_huddle_board_agent.py",
+      "source_signal": {
+        "quality_tier": "verified",
+        "synthetic_data": true
+      },
+      "category": "healthcare",
+      "stack": "tiered_huddle_board",
+      "vertical": "healthcare",
+      "upstream_path": "agents/@aibast-agents-library/healthcare_stacks/tiered_huddle_board_stack/tiered_huddle_board_agent.py",
+      "upstream_sha256": "f1d3530dce1bbe426732848af126e76cc4eddbe565d8103d2ddb8197acd97288"
+    },
+    {
       "ref": "@aibast-library/time_entry_billing",
       "source_id": "aibast-agents-library",
       "source_slug": "time-entry-billing",
@@ -2908,7 +3202,7 @@
       "stack": "",
       "vertical": "",
       "upstream_path": "agents/@aibast-agents-library/templates/workshop_agent.py",
-      "upstream_sha256": "65d36b7fc79a3908b6eeb04a34bc4725038ab6cb8f4ad8addeeccc04d57d9f01"
+      "upstream_sha256": "b852fc7239c8255775afd3ed7986e7d87a01ad11dfc70edcdcec833f22adc134"
     },
     {
       "ref": "@cat-agent-skills/accessibility_pass",
@@ -2935,6 +3229,31 @@
       "created_at": "2026-07-26T00:00:00.000Z",
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#accessibility-pass",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/accounting_for_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "accounting-for-cowork",
+      "name": "Accounting",
+      "description": "Reconcile accounts, prepare journal entries, analyze variances, and report.",
+      "kind": "plugin",
+      "tags": [
+        "accounting",
+        "reconciliation",
+        "financial-reporting"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.2",
+      "created_at": "2026-10-31T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#accounting-for-cowork",
       "source_signal": {
         "downloads": 0
       }
@@ -3050,8 +3369,8 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#agent-harness-explorer",
       "source_signal": {
-        "downloads": 142,
-        "rating": 5,
+        "downloads": 198,
+        "rating": 6,
         "featured": true
       }
     },
@@ -3082,6 +3401,33 @@
       "created_at": null,
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#agent-performance-triage",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/agent_rai_impact_assessment",
+      "source_id": "cat-agent-skills",
+      "source_slug": "agent-rai-impact-assessment",
+      "name": "Agent RAI Impact Assessment",
+      "description": "Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.",
+      "kind": "skill",
+      "tags": [
+        "responsible-ai",
+        "agents",
+        "architecture",
+        "risk-assessment",
+        "governance"
+      ],
+      "platforms": [
+        "Copilot Studio"
+      ],
+      "author": "Arindam Choudhury",
+      "author_github": "ari20089",
+      "version": "1.0.0",
+      "created_at": "2026-10-15T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#agent-rai-impact-assessment",
       "source_signal": {
         "downloads": 0
       }
@@ -3199,7 +3545,7 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#ai-usecase-assessment",
       "source_signal": {
-        "downloads": 133,
+        "downloads": 157,
         "rating": 3
       }
     },
@@ -3406,7 +3752,7 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#brand-template-enforcer",
       "source_signal": {
-        "downloads": 98,
+        "downloads": 113,
         "rating": 4
       }
     },
@@ -3583,6 +3929,32 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/capital_markets_for_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "capital-markets-for-cowork",
+      "name": "Capital Markets",
+      "description": "Analyst work for banking, research and private equity.",
+      "kind": "plugin",
+      "tags": [
+        "financial-services",
+        "capital-markets",
+        "investment-research",
+        "due-diligence"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.7",
+      "created_at": "2026-10-31T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#capital-markets-for-cowork",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/chart_builder",
       "source_id": "cat-agent-skills",
       "source_slug": "chart-builder",
@@ -3607,7 +3979,7 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#chart-builder",
       "source_signal": {
-        "downloads": 255,
+        "downloads": 321,
         "rating": 5,
         "featured": true
       }
@@ -3636,6 +4008,34 @@
       "source_signal": {
         "downloads": 0,
         "rating": 1
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/clinical_documentation_companion",
+      "source_id": "cat-agent-skills",
+      "source_slug": "clinical-documentation-companion",
+      "name": "Clinical Docs Companion",
+      "description": "The documents that follow a signed visit note: draft the referral letter, after-visit summary and clinician handoff, build the coding rationale for codes already on the claim and check quality measures, each cited to a line of the note.",
+      "kind": "plugin",
+      "tags": [
+        "healthcare",
+        "clinical-documentation",
+        "referral",
+        "after-visit-summary",
+        "quality-measures",
+        "coding"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.3",
+      "created_at": "2026-10-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#clinical-documentation-companion",
+      "source_signal": {
+        "downloads": 0
       }
     },
     {
@@ -3930,6 +4330,39 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
+      "source_id": "cat-agent-skills",
+      "source_slug": "copilot-studio-agent-inventory-audit",
+      "name": "Copilot Studio Agent Inventory Audit",
+      "description": "Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.",
+      "kind": "skill",
+      "tags": [
+        "copilot-studio",
+        "governance",
+        "security",
+        "agent",
+        "power-platform",
+        "admin",
+        "audit",
+        "python",
+        "scripts"
+      ],
+      "platforms": [
+        "Copilot Studio",
+        "Cowork",
+        "Scout"
+      ],
+      "author": "Arindam Choudhury",
+      "author_github": "ari20089",
+      "version": "1.0.0",
+      "created_at": "2026-10-16T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-inventory-audit",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/copilot_studio_agent_test",
       "source_id": "cat-agent-skills",
       "source_slug": "copilot-studio-agent-test",
@@ -4102,6 +4535,36 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/cowork_consumption_advisor",
+      "source_id": "cat-agent-skills",
+      "source_slug": "cowork-consumption-advisor",
+      "name": "Cowork & Work IQ Consumption Advisor",
+      "description": "Turn Microsoft 365 Cost Management exports into an interactive Cowork and Work IQ consumption report, with service breakdowns, spending-limit analysis, forecasts, and evidence-backed recommendations.",
+      "kind": "skill",
+      "tags": [
+        "cowork",
+        "work-iq",
+        "copilot-credits",
+        "consumption",
+        "cost-management",
+        "finops",
+        "dashboard",
+        "analysis"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Bojan Buhac",
+      "author_github": "bojanbuhac",
+      "version": "1.0.0",
+      "created_at": "2026-09-14T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#cowork-consumption-advisor",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/cowork_plugin_engineer",
       "source_id": "cat-agent-skills",
       "source_slug": "cowork-plugin-engineer",
@@ -4188,6 +4651,118 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/customer_service_order_support",
+      "source_id": "cat-agent-skills",
+      "source_slug": "customer-service-order-support",
+      "name": "Customer Service & Order Support",
+      "description": "A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone.",
+      "kind": "plugin",
+      "tags": [
+        "retailer",
+        "customer-service",
+        "contact-centre",
+        "wismo",
+        "intent",
+        "escalation"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.4",
+      "created_at": "2026-09-05T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#customer-service-order-support",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/deliverable_review_quality_gate",
+      "source_id": "cat-agent-skills",
+      "source_slug": "deliverable-review-quality-gate",
+      "name": "Deliverable Quality Gate",
+      "description": "A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.",
+      "kind": "plugin",
+      "tags": [
+        "professional-services",
+        "quality-review",
+        "deliverable",
+        "qrm",
+        "evidence",
+        "release-gate"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.9",
+      "created_at": "2026-11-06T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#deliverable-review-quality-gate",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/denials_appeals_response",
+      "source_id": "cat-agent-skills",
+      "source_slug": "denials-appeals-response",
+      "name": "Denials & Appeals Response",
+      "description": "A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.",
+      "kind": "plugin",
+      "tags": [
+        "healthcare",
+        "denials",
+        "appeals",
+        "revenue-cycle",
+        "payer",
+        "claims"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.3",
+      "created_at": "2026-10-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#denials-appeals-response",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/discharge_care_transition",
+      "source_id": "cat-agent-skills",
+      "source_slug": "discharge-care-transition",
+      "name": "Discharge Transition Packet",
+      "description": "The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
+      "kind": "plugin",
+      "tags": [
+        "healthcare",
+        "discharge",
+        "care-transition",
+        "medication-reconciliation",
+        "patient-instructions",
+        "follow-up"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.3",
+      "created_at": "2026-10-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#discharge-care-transition",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/doc_format_converter",
       "source_id": "cat-agent-skills",
       "source_slug": "doc-format-converter",
@@ -4212,9 +4787,118 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#doc-format-converter",
       "source_signal": {
-        "downloads": 177,
+        "downloads": 211,
         "rating": 5,
         "featured": true
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/education_for_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "education-for-cowork",
+      "name": "Education",
+      "description": "Helps education teams with teaching, governance, and institution workflows.",
+      "kind": "plugin",
+      "tags": [
+        "education",
+        "teaching",
+        "governance"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.0",
+      "created_at": "2026-10-31T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#education-for-cowork",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/engagement_closeout_knowledge_harvest",
+      "source_id": "cat-agent-skills",
+      "source_slug": "engagement-closeout-knowledge-harvest",
+      "name": "Closeout Knowledge Harvest",
+      "description": "Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice review.",
+      "kind": "plugin",
+      "tags": [
+        "professional-services",
+        "closeout",
+        "knowledge-management",
+        "lessons-learned",
+        "reuse",
+        "confidentiality"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.5",
+      "created_at": "2026-11-06T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#engagement-closeout-knowledge-harvest",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
+      "source_id": "cat-agent-skills",
+      "source_slug": "engagement-mobilization-onboarding-pack",
+      "name": "Engagement Mobilization Pack",
+      "description": "A cited onboarding pack for a new engagement joiner: digest the SOW scope, separate confirmed from proposed staff, match only released prior knowledge, apply the ethical-wall register and draft least-privilege access requests and a first-week plan.",
+      "kind": "plugin",
+      "tags": [
+        "professional-services",
+        "onboarding",
+        "mobilization",
+        "ethical-walls",
+        "access",
+        "knowledge-reuse"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.7",
+      "created_at": "2026-11-06T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#engagement-mobilization-onboarding-pack",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/engagement_staffing_bench_match",
+      "source_id": "cat-agent-skills",
+      "source_slug": "engagement-staffing-bench-match",
+      "name": "Staffing & Bench Match",
+      "description": "A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.",
+      "kind": "plugin",
+      "tags": [
+        "professional-services",
+        "staffing",
+        "resource-management",
+        "bench",
+        "independence",
+        "conflicts"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.1.14",
+      "created_at": "2026-11-06T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#engagement-staffing-bench-match",
+      "source_signal": {
+        "downloads": 0
       }
     },
     {
@@ -4329,6 +5013,146 @@
       "source_signal": {
         "downloads": 0,
         "rating": 1
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/finance_for_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "finance-for-cowork",
+      "name": "Finance",
+      "description": "Finance close, review prep, audits, and three-statement, DCF and LBO models.",
+      "kind": "plugin",
+      "tags": [
+        "finance",
+        "financial-modeling",
+        "reporting"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.7",
+      "created_at": "2026-10-31T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#finance-for-cowork",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/financial_statement_spreading",
+      "source_id": "cat-agent-skills",
+      "source_slug": "financial-statement-spreading",
+      "name": "Financial Statement Spreading & Analysis",
+      "description": "Spread and analyse published annual or interim financial statements (PDF, OCR text, XLSX or CSV) for any entity type, including banks and insurers: map the three statements into a standard spread, run accounting tie-outs, compute auditable ratios and trends, and deliver a formula-driven Excel workbook and HTML report with source page citations.",
+      "kind": "skill",
+      "tags": [
+        "finance",
+        "financial-statements",
+        "spreading",
+        "credit-analysis",
+        "annual-report",
+        "ratios",
+        "excel",
+        "xlsx",
+        "analysis",
+        "python"
+      ],
+      "platforms": [
+        "Cowork",
+        "Copilot Studio"
+      ],
+      "author": "sgshaji",
+      "author_github": "sgshaji",
+      "version": "1.0.0",
+      "created_at": "2026-10-24T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#financial-statement-spreading",
+      "source_signal": {
+        "downloads": 0,
+        "rating": 1
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/fsi_asset_management",
+      "source_id": "cat-agent-skills",
+      "source_slug": "fsi-asset-management",
+      "name": "Asset Management",
+      "description": "RFP and DDQ drafting, investment commentary, research briefs, peer product comparisons, client review prep, and consultant database refreshes for institutional asset managers.",
+      "kind": "plugin",
+      "tags": [
+        "financial-services",
+        "asset-management",
+        "rfp",
+        "ddq",
+        "investment-commentary"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.1",
+      "created_at": "2026-10-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#fsi-asset-management",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/fsi_commercial_banking",
+      "source_id": "cat-agent-skills",
+      "source_slug": "fsi-commercial-banking",
+      "name": "Commercial Banking",
+      "description": "Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
+      "kind": "plugin",
+      "tags": [
+        "financial-services",
+        "commercial-banking",
+        "credit",
+        "covenants",
+        "spreading"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.1",
+      "created_at": "2026-10-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#fsi-commercial-banking",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/fsi_risk_and_compliance",
+      "source_id": "cat-agent-skills",
+      "source_slug": "fsi-risk-and-compliance",
+      "name": "Risk and Compliance",
+      "description": "Cited working papers for compliance, risk, and audit teams: regulatory change triage, policy gap tables, exam request trackers, enforcement read-across, vendor SOC 2 reviews, and KYC research records.",
+      "kind": "plugin",
+      "tags": [
+        "financial-services",
+        "compliance",
+        "regulatory-change",
+        "kyc",
+        "vendor-risk"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.29",
+      "created_at": "2026-10-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#fsi-risk-and-compliance",
+      "source_signal": {
+        "downloads": 0
       }
     },
     {
@@ -4718,6 +5542,31 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/legal_for_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "legal-for-cowork",
+      "name": "Legal",
+      "description": "Understand, organize, review, and prepare legal documents.",
+      "kind": "plugin",
+      "tags": [
+        "legal",
+        "contracts",
+        "document-review"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.10",
+      "created_at": "2026-10-31T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#legal-for-cowork",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/linkedin_content_system",
       "source_id": "cat-agent-skills",
       "source_slug": "linkedin-content-system",
@@ -4769,7 +5618,7 @@
       "has_bundle": false,
       "url": "https://microsoft.github.io/cat-agent-skills/#linkedin-content-writer",
       "source_signal": {
-        "downloads": 60,
+        "downloads": 72,
         "rating": 2
       }
     },
@@ -4799,6 +5648,36 @@
       "source_signal": {
         "downloads": 0,
         "rating": 1
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/maintenance_triage",
+      "source_id": "cat-agent-skills",
+      "source_slug": "maintenance-triage",
+      "name": "Maintenance Triage",
+      "description": "Move a fault forward: read the fault note, alarm codes and asset history, rank the likely failure modes against OEM manuals and past work orders, prioritise by asset criticality and downtime cost, and draft the work-order update with a recommended action.",
+      "kind": "plugin",
+      "tags": [
+        "maintenance",
+        "triage",
+        "cmms",
+        "reliability",
+        "failure-mode",
+        "work-order"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.3.1",
+      "created_at": "2026-08-01T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#maintenance-triage",
+      "source_signal": {
+        "downloads": 0,
+        "rating": 1,
+        "featured": true
       }
     },
     {
@@ -4868,6 +5747,34 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/meeting_moments_library_builder_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "meeting-moments-library-builder-cowork",
+      "name": "Meeting Moments Library Builder for Cowork",
+      "description": "Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
+      "kind": "skill",
+      "tags": [
+        "meetings",
+        "transcripts",
+        "knowledge",
+        "library",
+        "deep-links",
+        "productivity"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Sandra Boucenna",
+      "author_github": "SandraBcna",
+      "version": "1.2.0",
+      "created_at": "2026-09-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#meeting-moments-library-builder-cowork",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/microsoft_ai_platform_advisor",
       "source_id": "cat-agent-skills",
       "source_slug": "microsoft-ai-platform-advisor",
@@ -4901,6 +5808,35 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/missed_meeting_recovery",
+      "source_id": "cat-agent-skills",
+      "source_slug": "missed-meeting-recovery",
+      "name": "Missed-Meeting Recovery",
+      "description": "When you miss or decline a calendar meeting, pulls the transcript, meeting chat, or event details and produces a recap with the decisions made and the action items assigned to you, then sends it to you by email and Teams chat.",
+      "kind": "automation",
+      "tags": [
+        "automation",
+        "meetings",
+        "calendar",
+        "transcripts",
+        "action-items",
+        "email",
+        "teams"
+      ],
+      "platforms": [
+        "Scout"
+      ],
+      "author": "Payal Awasthi",
+      "author_github": "awasthipayal07-tech",
+      "version": "1.1.0",
+      "created_at": "2026-10-24T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#missed-meeting-recovery",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/monte_carlo_analysis",
       "source_id": "cat-agent-skills",
       "source_slug": "monte-carlo-analysis",
@@ -4926,6 +5862,35 @@
       "created_at": "2026-07-31T00:00:00.000Z",
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#monte-carlo-analysis",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/nudge_for_response",
+      "source_id": "cat-agent-skills",
+      "source_slug": "nudge-for-response",
+      "name": "Nudge for Response",
+      "description": "Every weekday at 9:00 AM, finds sent emails with an ask that has gone unanswered for 3+ business days, saves brief polite nudge replies as drafts for manual review, and posts a Teams summary. Never sends mail.",
+      "kind": "automation",
+      "tags": [
+        "automation",
+        "email",
+        "follow-up",
+        "drafts",
+        "teams",
+        "workiq",
+        "productivity"
+      ],
+      "platforms": [
+        "Scout"
+      ],
+      "author": "Payal Awasthi",
+      "author_github": "awasthipayal07-tech",
+      "version": "1.1.0",
+      "created_at": "2026-10-24T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#nudge-for-response",
       "source_signal": {
         "downloads": 0
       }
@@ -5222,6 +6187,36 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/power_platform_solution_compare",
+      "source_id": "cat-agent-skills",
+      "source_slug": "power-platform-solution-compare",
+      "name": "Power Platform Solution Compare",
+      "description": "Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.",
+      "kind": "skill",
+      "tags": [
+        "power-platform",
+        "dataverse",
+        "alm",
+        "solutions",
+        "change-review",
+        "python",
+        "scripts"
+      ],
+      "platforms": [
+        "Cowork",
+        "Scout"
+      ],
+      "author": "Arindam Choudhury",
+      "author_github": "ari20089",
+      "version": "1.0.0",
+      "created_at": "2026-10-16T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#power-platform-solution-compare",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/powerpoint_deck_designer",
       "source_id": "cat-agent-skills",
       "source_slug": "powerpoint-deck-designer",
@@ -5244,7 +6239,7 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#powerpoint-deck-designer",
       "source_signal": {
-        "downloads": 101
+        "downloads": 142
       }
     },
     {
@@ -5278,6 +6273,34 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/prior_auth_assist",
+      "source_id": "cat-agent-skills",
+      "source_slug": "prior-auth-assist",
+      "name": "Prior Authorization Packet",
+      "description": "A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.",
+      "kind": "plugin",
+      "tags": [
+        "healthcare",
+        "prior-authorization",
+        "payer",
+        "utilization-management",
+        "medical-necessity",
+        "revenue-cycle"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.3",
+      "created_at": "2026-10-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#prior-auth-assist",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/process_sop_architect",
       "source_id": "cat-agent-skills",
       "source_slug": "process-sop-architect",
@@ -5300,6 +6323,91 @@
       "created_at": "2026-07-24T00:00:00.000Z",
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#process-sop-architect",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/product_content_catalog_enrichment",
+      "source_id": "cat-agent-skills",
+      "source_slug": "product-content-catalog-enrichment",
+      "name": "Product Content & Catalog Enrichment",
+      "description": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
+      "kind": "plugin",
+      "tags": [
+        "retailer",
+        "merchandising",
+        "pim",
+        "gdsn",
+        "gtin",
+        "catalog"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.5",
+      "created_at": "2026-09-05T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#product-content-catalog-enrichment",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/project_planning_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "project-planning-cowork",
+      "name": "Project Planning",
+      "description": "Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.",
+      "kind": "plugin",
+      "tags": [
+        "project-planning",
+        "project-management",
+        "gantt",
+        "risk",
+        "productivity"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Andrew Hess",
+      "author_github": "AndrewHessMSFT",
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#project-planning-cowork",
+      "source_signal": {
+        "downloads": 0,
+        "rating": 2
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/prompt_to_set_agenda",
+      "source_id": "cat-agent-skills",
+      "source_slug": "prompt-to-set-agenda",
+      "name": "Prompt to Set Agenda",
+      "description": "Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.",
+      "kind": "automation",
+      "tags": [
+        "automation",
+        "meetings",
+        "agenda",
+        "calendar",
+        "outlook",
+        "teams",
+        "productivity"
+      ],
+      "platforms": [
+        "Scout"
+      ],
+      "author": "Payal Awasthi",
+      "author_github": "awasthipayal07-tech",
+      "version": "1.0.0",
+      "created_at": "2026-10-24T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda",
       "source_signal": {
         "downloads": 0
       }
@@ -5328,7 +6436,37 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#qr-code-builder",
       "source_signal": {
-        "downloads": 0
+        "downloads": 0,
+        "rating": 1
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/quality_inspection",
+      "source_id": "cat-agent-skills",
+      "source_slug": "quality-inspection",
+      "name": "Quality Inspection & Nonconformance",
+      "description": "Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
+      "kind": "plugin",
+      "tags": [
+        "quality",
+        "inspection",
+        "ncr",
+        "nonconformance",
+        "tolerance",
+        "mrb"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "3.1.1",
+      "created_at": "2026-08-01T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#quality-inspection",
+      "source_signal": {
+        "downloads": 0,
+        "featured": true
       }
     },
     {
@@ -5353,9 +6491,37 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#redlining-content",
       "source_signal": {
-        "downloads": 81,
+        "downloads": 109,
         "rating": 3,
         "featured": true
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/reg_submission_authoring",
+      "source_id": "cat-agent-skills",
+      "source_slug": "reg-submission-authoring",
+      "name": "Reg Submission Authoring",
+      "description": "A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.",
+      "kind": "plugin",
+      "tags": [
+        "healthcare",
+        "life-sciences",
+        "regulatory",
+        "clinical-study-report",
+        "510k",
+        "medical-writing"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.3",
+      "created_at": "2026-10-28T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#reg-submission-authoring",
+      "source_signal": {
+        "downloads": 0
       }
     },
     {
@@ -5388,6 +6554,64 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/reschedule_declined_1_1",
+      "source_id": "cat-agent-skills",
+      "source_slug": "reschedule-declined-1-1",
+      "name": "Reschedule Declined 1:1",
+      "description": "When a one-on-one meeting is declined \u2014 by you or by the other person \u2014 finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
+      "kind": "automation",
+      "tags": [
+        "automation",
+        "meetings",
+        "calendar",
+        "scheduling",
+        "one-on-one",
+        "outlook",
+        "teams",
+        "email"
+      ],
+      "platforms": [
+        "Scout"
+      ],
+      "author": "Payal Awasthi",
+      "author_github": "awasthipayal07-tech",
+      "version": "1.1.0",
+      "created_at": "2026-10-24T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#reschedule-declined-1-1",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/returns_refund_case",
+      "source_id": "cat-agent-skills",
+      "source_slug": "returns-refund-case",
+      "name": "Returns & Refund Case",
+      "description": "Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
+      "kind": "plugin",
+      "tags": [
+        "retailer",
+        "returns",
+        "refund",
+        "reverse-commerce",
+        "eligibility",
+        "fraud-signals"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.4",
+      "created_at": "2026-09-05T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#returns-refund-case",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/rich_html_presentation",
       "source_id": "cat-agent-skills",
       "source_slug": "rich-html-presentation",
@@ -5412,8 +6636,8 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#rich-html-presentation",
       "source_signal": {
-        "downloads": 110,
-        "rating": 3
+        "downloads": 142,
+        "rating": 4
       }
     },
     {
@@ -5480,6 +6704,91 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/safety_incident_assist",
+      "source_id": "cat-agent-skills",
+      "source_slug": "safety-incident-assist",
+      "name": "Safety Incident Assist",
+      "description": "Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
+      "kind": "plugin",
+      "tags": [
+        "safety",
+        "ehs",
+        "incident",
+        "manufacturing",
+        "drafting"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "2.0.0-rc.7",
+      "created_at": "2026-11-10T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#safety-incident-assist",
+      "source_signal": {
+        "downloads": 0,
+        "rating": 1
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/sales_for_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "sales-for-cowork",
+      "name": "Sales",
+      "description": "Delegate sales work and turn customer context into action with Copilot Cowork.",
+      "kind": "plugin",
+      "tags": [
+        "sales",
+        "pipeline",
+        "customer-engagement",
+        "presentations"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.3",
+      "created_at": "2026-10-31T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#sales-for-cowork",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/sap_power_platform_integration_architect",
+      "source_id": "cat-agent-skills",
+      "source_slug": "sap-power-platform-integration-architect",
+      "name": "SAP\u2013Power Platform Integration Architect",
+      "description": "Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform \u2014 connector, gateway, API layer, single sign-on \u2014 with a shareable HTML architecture report.",
+      "kind": "skill",
+      "tags": [
+        "sap",
+        "power-platform",
+        "copilot-studio",
+        "joule",
+        "integration",
+        "architecture",
+        "advisor",
+        "extensibility",
+        "single-sign-on"
+      ],
+      "platforms": [
+        "Copilot Studio"
+      ],
+      "author": "C\u00e9sar Calvo Cobo",
+      "author_github": "CesarCalvoCobo",
+      "version": "0.3.1",
+      "created_at": "2026-10-21T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/scrollytelling_data",
       "source_id": "cat-agent-skills",
       "source_slug": "scrollytelling-data",
@@ -5529,6 +6838,31 @@
       "created_at": null,
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/service_for_cowork",
+      "source_id": "cat-agent-skills",
+      "source_slug": "service-for-cowork",
+      "name": "Service",
+      "description": "Investigate, respond, and resolve customer needs faster.",
+      "kind": "plugin",
+      "tags": [
+        "customer-service",
+        "case-management",
+        "knowledge"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.1",
+      "created_at": "2026-10-31T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#service-for-cowork",
       "source_signal": {
         "downloads": 0
       }
@@ -5641,7 +6975,7 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#skill-authoring-coach",
       "source_signal": {
-        "downloads": 101
+        "downloads": 124
       }
     },
     {
@@ -5706,6 +7040,63 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/store_associate_assist",
+      "source_id": "cat-agent-skills",
+      "source_slug": "store-associate-assist",
+      "name": "Store Associate Assist",
+      "description": "The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
+      "kind": "plugin",
+      "tags": [
+        "retailer",
+        "store-operations",
+        "associate",
+        "policy",
+        "promotion",
+        "product-compare"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.9",
+      "created_at": "2026-09-05T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#store-associate-assist",
+      "source_signal": {
+        "downloads": 0,
+        "featured": true
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/store_task_promotion_execution",
+      "source_id": "cat-agent-skills",
+      "source_slug": "store-task-promotion-execution",
+      "name": "Store Task & Promotion Execution",
+      "description": "Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief.",
+      "kind": "plugin",
+      "tags": [
+        "retailer",
+        "store-operations",
+        "promotion",
+        "campaign",
+        "execution",
+        "readiness"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.5",
+      "created_at": "2026-09-05T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#store-task-promotion-execution",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/study_flashcards",
       "source_id": "cat-agent-skills",
       "source_slug": "study-flashcards",
@@ -5763,6 +7154,34 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/supplier_disruption",
+      "source_id": "cat-agent-skills",
+      "source_slug": "supplier-disruption",
+      "name": "Supplier Disruption Assist",
+      "description": "Get ahead of a supply problem: take a late PO, shipment delay or supplier notice, map the shortage through BOM where-used to the affected products, lines, open orders and at-risk dates, recommend expedite / substitute / reschedule, and draft both the supplier follow-up and the internal escalation brief.",
+      "kind": "plugin",
+      "tags": [
+        "supply-chain",
+        "procurement",
+        "shortage",
+        "po",
+        "erp",
+        "mrp"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.4.3",
+      "created_at": "2026-08-01T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#supplier-disruption",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/template_based_document_generation",
       "source_id": "cat-agent-skills",
       "source_slug": "template-based-document-generation",
@@ -5786,6 +7205,34 @@
       "created_at": "2026-09-30T00:00:00.000Z",
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#template-based-document-generation",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/time_expense_narrative_compliance",
+      "source_id": "cat-agent-skills",
+      "source_slug": "time-expense-narrative-compliance",
+      "name": "Time & Expense Narrative Check",
+      "description": "Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only.",
+      "kind": "plugin",
+      "tags": [
+        "professional-services",
+        "time-entry",
+        "billing",
+        "pre-bill",
+        "billing-guidelines",
+        "wip"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "1.0.13",
+      "created_at": "2026-11-06T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#time-expense-narrative-compliance",
       "source_signal": {
         "downloads": 0
       }
@@ -6079,11 +7526,68 @@
       "source_signal": {
         "downloads": 0
       }
+    },
+    {
+      "ref": "@cat-agent-skills/work_iq_sphere",
+      "source_id": "cat-agent-skills",
+      "source_slug": "work-iq-sphere",
+      "name": "Work IQ Sphere",
+      "description": "Turn your Microsoft 365 work into an interactive 3D Work IQ sphere, a customer-safe view, and a matching PowerPoint slide.",
+      "kind": "skill",
+      "tags": [
+        "productivity",
+        "work-iq",
+        "microsoft-365",
+        "data-visualization",
+        "powerpoint"
+      ],
+      "platforms": [
+        "Cowork",
+        "Copilot Studio",
+        "Scout"
+      ],
+      "author": "raemone",
+      "author_github": "raemone",
+      "version": "2.0.0",
+      "created_at": null,
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#work-iq-sphere",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/work_order_assist",
+      "source_id": "cat-agent-skills",
+      "source_slug": "work-order-assist",
+      "name": "Work Order Assistant",
+      "description": "Everything a technician or planner needs for a work order in one place: asset context, the relevant SOPs and OEM manuals, the most similar past jobs ranked, a parts-readiness check against the storeroom and supersession table, and clean drafted notes with the next best action.",
+      "kind": "plugin",
+      "tags": [
+        "maintenance",
+        "work-order",
+        "cmms",
+        "sop",
+        "parts",
+        "storeroom"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Microsoft",
+      "author_github": "microsoft",
+      "version": "4.0.1",
+      "created_at": "2026-08-01T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#work-order-assist",
+      "source_signal": {
+        "downloads": 0
+      }
     }
   ],
   "totals": {
     "sources": 2,
-    "items": 195,
-    "source_downloads": 1258
+    "items": 247,
+    "source_downloads": 1589
   }
 }
