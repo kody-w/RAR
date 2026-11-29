@@ -1,0 +1,40 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.create",
+ "agent": "@aibast-library/clinical_notes_summarizer",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "105732c05ae67e258e8c3550543c471cbb729f3345ebbb0fa2686fb0d0b8a03f"
+ },
+ "canonical_path": "agents/@aibast-library/clinical_notes_summarizer_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T17:11:47.944887+00:00",
+ "id": "rar_1d2ffcbb429c6ff76e29fa1250f1e0594216f0cf8a9b39745fc8720b161e4cf5",
+ "issuer": "github:kody-w/RAR",
+ "previous": null,
+ "quality_tier": "frontier",
+ "request_id": "req_1d2ffcbb429c6ff76e29fa12",
+ "revision_id": "1d2ffcbb429c6ff76e29fa1250f1e0594216f0cf8a9b39745fc8720b161e4cf5",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.2.0"
+}

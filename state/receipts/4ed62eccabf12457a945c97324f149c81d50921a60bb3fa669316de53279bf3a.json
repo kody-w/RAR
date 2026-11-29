@@ -1,0 +1,40 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.create",
+ "agent": "@aibast-library/personalized_marketing",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "67b317ba448465845fae96c91a244c37f3c1937bf5f8622526317720b179f20d"
+ },
+ "canonical_path": "agents/@aibast-library/personalized_marketing_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T17:11:47.944887+00:00",
+ "id": "rar_4ed62eccabf12457a945c97324f149c81d50921a60bb3fa669316de53279bf3a",
+ "issuer": "github:kody-w/RAR",
+ "previous": null,
+ "quality_tier": "frontier",
+ "request_id": "req_4ed62eccabf12457a945c973",
+ "revision_id": "4ed62eccabf12457a945c97324f149c81d50921a60bb3fa669316de53279bf3a",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.0"
+}

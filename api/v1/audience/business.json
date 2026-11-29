@@ -2,10 +2,4370 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-11-29T16:42:59Z",
-  "count": 281,
+  "generated": "2026-11-29T17:11:00Z",
+  "count": 375,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__account_intelligence",
+      "name": "@aibast-library/account_intelligence",
+      "display_name": "Account Intelligence Agent",
+      "description": "Automate account research and strategy planning to help sellers prepare faster, win more, and elevate deal quality.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "account_intelligence",
+        "stakeholder_mapping",
+        "competitive_intel"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/account_intelligence_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/account_intelligence_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/account_intelligence_agent.py",
+        "sha256": "c955403b6e7db4244ea087941f0c18fce3926fc637c144206d35479f932c373d",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/account_intelligence_agent.py",
+        "version": {
+          "sha256": "c955403b6e7db4244ea087941f0c18fce3926fc637c144206d35479f932c373d",
+          "sha8": "c955403b6e7d",
+          "path": "versions/@aibast-library/account_intelligence/c955403b6e7d.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__account_intelligence_orchestrator",
+      "name": "@aibast-library/account_intelligence_orchestrator",
+      "display_name": "Account Intelligence Orchestrator",
+      "description": "Coordinates multi-agent pipelines for 360-degree account intelligence briefings.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "orchestration",
+        "pipeline",
+        "account_intelligence"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/account_intelligence_orchestrator_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/account_intelligence_orchestrator_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/account_intelligence_orchestrator_agent.py",
+        "sha256": "6ecdbb2adb65206e83059ed1e21b6cf1a815d40d0d5cb0c736d2cc18b67e4370",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/account_intelligence_orchestrator_agent.py",
+        "version": {
+          "sha256": "6ecdbb2adb65206e83059ed1e21b6cf1a815d40d0d5cb0c736d2cc18b67e4370",
+          "sha8": "6ecdbb2adb65",
+          "path": "versions/@aibast-library/account_intelligence_orchestrator/6ecdbb2adb65.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.1,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__account_messaging",
+      "name": "@aibast-library/account_messaging",
+      "display_name": "Account Messaging",
+      "description": "Generates personalized outreach, follow-ups, and campaign sequences for enterprise accounts.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "messaging",
+        "outreach",
+        "email_sequences"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/account_messaging_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/account_messaging_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/account_messaging_agent.py",
+        "sha256": "bd2491aea4b0bf402104cc2c7b6fa0e0192c0065e6759f206523c4966d4a4f17",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/account_messaging_agent.py",
+        "version": {
+          "sha256": "bd2491aea4b0bf402104cc2c7b6fa0e0192c0065e6759f206523c4966d4a4f17",
+          "sha8": "bd2491aea4b0",
+          "path": "versions/@aibast-library/account_messaging/bd2491aea4b0.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__account_risk_assessment",
+      "name": "@aibast-library/account_risk_assessment",
+      "display_name": "Account Risk Assessment",
+      "description": "Assesses deal risk, churn probability, and financial health with mitigation recommendations.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "risk_assessment",
+        "churn_prediction",
+        "deal_risk"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/account_risk_assessment_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/account_risk_assessment_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/account_risk_assessment_agent.py",
+        "sha256": "09bebf1436e78bf990ace173cdb52c52d88a17504e69965881490d9989f76ed4",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/account_risk_assessment_agent.py",
+        "version": {
+          "sha256": "09bebf1436e78bf990ace173cdb52c52d88a17504e69965881490d9989f76ed4",
+          "sha8": "09bebf1436e7",
+          "path": "versions/@aibast-library/account_risk_assessment/09bebf1436e7.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__action_prioritization",
+      "name": "@aibast-library/action_prioritization",
+      "display_name": "Action Prioritization",
+      "description": "Prioritizes sales actions, generates daily plans, and optimizes resource allocation across deals.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "action_prioritization",
+        "planning",
+        "resource_allocation"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/action_prioritization_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/action_prioritization_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/action_prioritization_agent.py",
+        "sha256": "03fafd53319641344c96ecbe0221fd0c6528eab7750f15f89e27c39ba724bf3b",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/action_prioritization_agent.py",
+        "version": {
+          "sha256": "03fafd53319641344c96ecbe0221fd0c6528eab7750f15f89e27c39ba724bf3b",
+          "sha8": "03fafd533196",
+          "path": "versions/@aibast-library/action_prioritization/03fafd533196.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__activity_gap",
+      "name": "@aibast-library/activity_gap",
+      "display_name": "Activity Gap Analyzer",
+      "description": "Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "activity_gap",
+        "deal_progression",
+        "pipeline"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/activity_gap_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/activity_gap_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/activity_gap_agent.py",
+        "sha256": "4cd19126dcff50f1202d446882d983898373ad41c2c95283108872aefc330f91",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/activity_gap_agent.py",
+        "version": {
+          "sha256": "4cd19126dcff50f1202d446882d983898373ad41c2c95283108872aefc330f91",
+          "sha8": "4cd19126dcff",
+          "path": "versions/@aibast-library/activity_gap/4cd19126dcff.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__ai_customer_assistant",
+      "name": "@aibast-library/ai_customer_assistant",
+      "display_name": "Customer Escalations Agent",
+      "description": "Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "customer_service",
+        "support",
+        "knowledge_base",
+        "escalation",
+        "satisfaction"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/ai_customer_assistant_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/ai_customer_assistant_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/ai_customer_assistant_agent.py",
+        "sha256": "20044a481c2d0aa5a644d574a23bb01666a54f4cf547b947f5253710ab585d67",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/ai_customer_assistant_agent.py",
+        "version": {
+          "sha256": "20044a481c2d0aa5a644d574a23bb01666a54f4cf547b947f5253710ab585d67",
+          "sha8": "20044a481c2d",
+          "path": "versions/@aibast-library/ai_customer_assistant/20044a481c2d.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__ask_hr",
+      "name": "@aibast-library/ask_hr",
+      "display_name": "Ask HR Agent",
+      "description": "Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "hr",
+        "human_resources",
+        "benefits",
+        "time_off",
+        "employee_self_service"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/ask_hr_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/ask_hr_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/ask_hr_agent.py",
+        "sha256": "50cbf58c92cfb74156df9cac3ea91281173ea2d0c1ed7084b9d6d86e8bb04403",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/ask_hr_agent.py",
+        "version": {
+          "sha256": "50cbf58c92cfb74156df9cac3ea91281173ea2d0c1ed7084b9d6d86e8bb04403",
+          "sha8": "50cbf58c92cf",
+          "path": "versions/@aibast-library/ask_hr/50cbf58c92cf.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__asset_maintenance_forecast",
+      "name": "@aibast-library/asset_maintenance_forecast",
+      "display_name": "Asset Maintenance Forecast Agent",
+      "description": "Analyze a synthetic wind-farm telemetry snapshot for turbine risk, failure forecasting, maintenance budgets, and a draft bundled maintenance plan. Use for reliability and maintenance-planning questions only. The agent never creates work orders, schedules crews, or directs field work; a qualified asset owner must approve any action through future authenticated tools.",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "maintenance",
+        "asset_health",
+        "energy",
+        "predictive",
+        "work_orders",
+        "budget",
+        "wind"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/asset_maintenance_forecast_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/asset_maintenance_forecast_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/asset_maintenance_forecast_agent.py",
+        "sha256": "f1130f4f61d282a6e36cebe0d27cbb6fbe8d1f01f86fdf9e86f82aed42dab355",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/asset_maintenance_forecast_agent.py",
+        "version": {
+          "sha256": "f1130f4f61d282a6e36cebe0d27cbb6fbe8d1f01f86fdf9e86f82aed42dab355",
+          "sha8": "f1130f4f61d2",
+          "path": "versions/@aibast-library/asset_maintenance_forecast/f1130f4f61d2.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__benefits_enrollment_assistant",
+      "name": "@aibast-library/benefits_enrollment_assistant",
+      "display_name": "Benefits Enrollment Agent",
+      "description": "Guide employees through open enrollment and life-event benefit changes by explaining the enrollment window and change rules, comparing plan costs for their coverage tier, checking whether their providers are in network, tracking required documents, and preparing a draft election, while eligibility decisions and submissions stay with the employee and benefits staff.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "hr",
+        "benefits",
+        "open_enrollment",
+        "life_events",
+        "human_resources"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/benefits_enrollment_assistant_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/benefits_enrollment_assistant_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/benefits_enrollment_assistant_agent.py",
+        "sha256": "445d87ca6be59cdfd91fd901b53638a08ea7dd50046331cf4b438b9f769d85e8",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/benefits_enrollment_assistant_agent.py",
+        "version": {
+          "sha256": "445d87ca6be59cdfd91fd901b53638a08ea7dd50046331cf4b438b9f769d85e8",
+          "sha8": "445d87ca6be5",
+          "path": "versions/@aibast-library/benefits_enrollment_assistant/445d87ca6be5.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__briefing_pack_builder",
+      "name": "@aibast-library/briefing_pack_builder",
+      "display_name": "Briefing Pack Builder Agent",
+      "description": "Turn a government team's source documents into cited, template-ready briefs in minutes, with conflicting figures flagged and missing content named, so specialists verify instead of rebuild.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "government",
+        "state_and_local",
+        "briefing",
+        "budget_hearing",
+        "document_drafting"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/briefing_pack_builder_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/briefing_pack_builder_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/briefing_pack_builder_agent.py",
+        "sha256": "4b5a0b1747a9c0e5a094edb3f6a31017a5085f293faac0ed87c23c622aad6617",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/briefing_pack_builder_agent.py",
+        "version": {
+          "sha256": "4b5a0b1747a9c0e5a094edb3f6a31017a5085f293faac0ed87c23c622aad6617",
+          "sha8": "4b5a0b1747a9",
+          "path": "versions/@aibast-library/briefing_pack_builder/4b5a0b1747a9.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__build_materials_compliance",
+      "name": "@aibast-library/build_materials_compliance",
+      "display_name": "Build Materials Compliance Agent",
+      "description": "Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "manufacturing",
+        "construction",
+        "materials",
+        "compliance",
+        "procurement",
+        "bill_of_materials"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/build_materials_compliance_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/build_materials_compliance_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/build_materials_compliance_agent.py",
+        "sha256": "4de09c39fca3786dc1f18da1588c5fefeeb4db96b978c1ef1b7e7d4cfb6ec915",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/build_materials_compliance_agent.py",
+        "version": {
+          "sha256": "4de09c39fca3786dc1f18da1588c5fefeeb4db96b978c1ef1b7e7d4cfb6ec915",
+          "sha8": "4de09c39fca3",
+          "path": "versions/@aibast-library/build_materials_compliance/4de09c39fca3.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.6,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__building_permit_processing",
+      "name": "@aibast-library/building_permit_processing",
+      "display_name": "Building Permit Processing Agent",
+      "description": "Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "permits",
+        "building",
+        "zoning",
+        "inspection",
+        "local_government",
+        "fees"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/building_permit_processing_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/building_permit_processing_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/building_permit_processing_agent.py",
+        "sha256": "0d8442f7a2046f7ea846917b9f058e25e1acaf0da3cfd8c4694491fca8a89686",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/building_permit_processing_agent.py",
+        "version": {
+          "sha256": "0d8442f7a2046f7ea846917b9f058e25e1acaf0da3cfd8c4694491fca8a89686",
+          "sha8": "0d8442f7a204",
+          "path": "versions/@aibast-library/building_permit_processing/0d8442f7a204.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__campaign_delivery_optimizer",
+      "name": "@aibast-library/campaign_delivery_optimizer",
+      "display_name": "Campaign Delivery Optimizer Agent",
+      "description": "Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "media",
+        "advertising",
+        "ad_sales",
+        "ad_operations",
+        "campaign_delivery"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/campaign_delivery_optimizer_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/campaign_delivery_optimizer_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/campaign_delivery_optimizer_agent.py",
+        "sha256": "ab8b364d4c3f667699b10559d4ac18f666987ede8946991b8ddf2ffb980146ab",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/campaign_delivery_optimizer_agent.py",
+        "version": {
+          "sha256": "ab8b364d4c3f667699b10559d4ac18f666987ede8946991b8ddf2ffb980146ab",
+          "sha8": "ab8b364d4c3f",
+          "path": "versions/@aibast-library/campaign_delivery_optimizer/ab8b364d4c3f.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__care_gap_closure",
+      "name": "@aibast-library/care_gap_closure",
+      "display_name": "Care Gap Closure Agent",
+      "description": "Prioritizes synthetic Medicare Advantage care gaps before the HEDIS deadline: panel status, top gaps by revenue and reachability, diabetes risk tiers and barriers, a barrier-specific outreach strategy, campaign projection, and monitoring alerts, plus source-evidence views (gap_analysis, cohort_review, outreach_draft, quality_dashboard). Human clinical and quality review is required; it never dete…",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "care_gaps",
+        "quality_measures",
+        "outreach_draft",
+        "healthcare",
+        "human_review"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/care_gap_closure_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/care_gap_closure_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/care_gap_closure_agent.py",
+        "sha256": "d42368077529d810412b4d87844a0f057456266e74dc79ebd4819ee03cff591f",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/care_gap_closure_agent.py",
+        "version": {
+          "sha256": "d42368077529d810412b4d87844a0f057456266e74dc79ebd4819ee03cff591f",
+          "sha8": "d42368077529",
+          "path": "versions/@aibast-library/care_gap_closure/d42368077529.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.6,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__cart_abandonment_recovery",
+      "name": "@aibast-library/cart_abandonment_recovery",
+      "display_name": "Cart Abandonment Recovery Agent",
+      "description": "Draft privacy-safe abandoned-cart analysis, recovery concepts, incentive scenarios, and aggregate conversion reporting for human review.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "productivity",
+      "tags": [
+        "cart_abandonment",
+        "recovery",
+        "ecommerce",
+        "conversion",
+        "email",
+        "b2c"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/cart_abandonment_recovery_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/cart_abandonment_recovery_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/cart_abandonment_recovery_agent.py",
+        "sha256": "b6b8ae620918b76b579ba7163f501c3f1eacefaa6c1cca925953623674f31b0d",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/cart_abandonment_recovery_agent.py",
+        "version": {
+          "sha256": "b6b8ae620918b76b579ba7163f501c3f1eacefaa6c1cca925953623674f31b0d",
+          "sha8": "b6b8ae620918",
+          "path": "versions/@aibast-library/cart_abandonment_recovery/b6b8ae620918.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__claims_processing",
+      "name": "@aibast-library/claims_processing",
+      "display_name": "Claims Processing Agent",
+      "description": "Automate claims processing workflows to deliver faster, consistent, and more compliant claim outcomes.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "claims",
+        "insurance",
+        "adjudication",
+        "fraud",
+        "settlement",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/claims_processing_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/claims_processing_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/claims_processing_agent.py",
+        "sha256": "5dc490df07719ed502f8772bb8b48b4baabacf7b3935747fd673dae48da19efe",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/claims_processing_agent.py",
+        "version": {
+          "sha256": "5dc490df07719ed502f8772bb8b48b4baabacf7b3935747fd673dae48da19efe",
+          "sha8": "5dc490df0771",
+          "path": "versions/@aibast-library/claims_processing/5dc490df0771.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__client_health_score",
+      "name": "@aibast-library/client_health_score",
+      "display_name": "Client Health Score Agent",
+      "description": "Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.",
+      "version": "3.1.1",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "client_health",
+        "nps",
+        "retention",
+        "professional_services",
+        "churn"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/client_health_score_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/client_health_score_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/client_health_score_agent.py",
+        "sha256": "055214fc57f397a7300883cf31153e1cd8782ab4b6c0e2e5da2980e1609a913c",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/client_health_score_agent.py",
+        "version": {
+          "sha256": "055214fc57f397a7300883cf31153e1cd8782ab4b6c0e2e5da2980e1609a913c",
+          "sha8": "055214fc57f3",
+          "path": "versions/@aibast-library/client_health_score/055214fc57f3.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.1,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__clinical_notes_summarizer",
+      "name": "@aibast-library/clinical_notes_summarizer",
+      "display_name": "Clinical Notes Summarizer Agent",
+      "description": "Handles synthetic clinical-note review: summarize encounters, list source-recorded medications, extract source-coded problem lists without confirming diagnoses, and summarize referral context; for pre-op clearance it assembles a patient snapshot, cardiopulmonary findings, a perioperative medication review, protocol-matched anesthesia considerations, ASA risk factors, re-evaluation criteria and a…",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "clinical_notes",
+        "source_summary",
+        "medication_inventory",
+        "healthcare",
+        "clinician_review"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/clinical_notes_summarizer_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/clinical_notes_summarizer_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/clinical_notes_summarizer_agent.py",
+        "sha256": "105732c05ae67e258e8c3550543c471cbb729f3345ebbb0fa2686fb0d0b8a03f",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/clinical_notes_summarizer_agent.py",
+        "version": {
+          "sha256": "105732c05ae67e258e8c3550543c471cbb729f3345ebbb0fa2686fb0d0b8a03f",
+          "sha8": "105732c05ae6",
+          "path": "versions/@aibast-library/clinical_notes_summarizer/105732c05ae6.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__competitive_intelligence",
+      "name": "@aibast-library/competitive_intelligence",
+      "display_name": "Competitive Intelligence",
+      "description": "Analyzes competitive landscapes, win/loss patterns, and generates battlecards for enterprise deals.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "competitive_intelligence",
+        "battlecards",
+        "win_loss"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/competitive_intelligence_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/competitive_intelligence_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/competitive_intelligence_agent.py",
+        "sha256": "a6848a4151ab3d83233cc0141189729dff2c2f0822386c17ce70d18e0dacb0ab",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/competitive_intelligence_agent.py",
+        "version": {
+          "sha256": "a6848a4151ab3d83233cc0141189729dff2c2f0822386c17ce70d18e0dacb0ab",
+          "sha8": "a6848a4151ab",
+          "path": "versions/@aibast-library/competitive_intelligence/a6848a4151ab.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__content_launch_clearance",
+      "name": "@aibast-library/content_launch_clearance",
+      "display_name": "Content Launch Clearance Agent",
+      "description": "Help programming, distribution and rights teams confirm where, when and on which platform a title can launch from a synthetic rights snapshot: the launch clearance by territory and platform with the exact contract clause cited, the distribution window and any holdback that blocks an earlier date, and whether the request is ready for rights-team approval. The agent never schedules or publishes a t…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "media",
+        "streaming",
+        "rights_and_clearances",
+        "content_distribution",
+        "launch_planning"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/content_launch_clearance_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/content_launch_clearance_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/content_launch_clearance_agent.py",
+        "sha256": "1a5bfeb1cd0d35f87a9967e5ef82260935479e041686127547417c0b9b1d917d",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/content_launch_clearance_agent.py",
+        "version": {
+          "sha256": "1a5bfeb1cd0d35f87a9967e5ef82260935479e041686127547417c0b9b1d917d",
+          "sha8": "1a5bfeb1cd0d",
+          "path": "versions/@aibast-library/content_launch_clearance/1a5bfeb1cd0d.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__contract_risk_review",
+      "name": "@aibast-library/contract_risk_review",
+      "display_name": "Contract Risk Review Agent",
+      "description": "Automate contract review processes to enable faster, lower-risk, and more successful negotiations.",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "contract",
+        "risk",
+        "legal",
+        "compliance",
+        "professional_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/contract_risk_review_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/contract_risk_review_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/contract_risk_review_agent.py",
+        "sha256": "5acb3eefbf84a597fe43c89c0d4bc51b56ffed83b27dbcc527151d43a00faf3a",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/contract_risk_review_agent.py",
+        "version": {
+          "sha256": "5acb3eefbf84a597fe43c89c0d4bc51b56ffed83b27dbcc527151d43a00faf3a",
+          "sha8": "5acb3eefbf84",
+          "path": "versions/@aibast-library/contract_risk_review/5acb3eefbf84.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.1,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__copilot_studio_deploy",
+      "name": "@aibast-library/copilot_studio_deploy",
+      "display_name": "Deploy to Copilot Studio",
+      "description": "Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.",
+      "version": "2.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "copilot_studio",
+        "deploy",
+        "power_platform"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/copilot_studio_deploy_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/copilot_studio_deploy_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/copilot_studio_deploy_agent.py",
+        "sha256": "1fbbd9cacd71b99aa1cf5aed1816bf954d9f9e38cf5dccf4c5a30cb39b9faa39",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/copilot_studio_deploy_agent.py",
+        "version": {
+          "sha256": "1fbbd9cacd71b99aa1cf5aed1816bf954d9f9e38cf5dccf4c5a30cb39b9faa39",
+          "sha8": "1fbbd9cacd71",
+          "path": "versions/@aibast-library/copilot_studio_deploy/1fbbd9cacd71.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__cross_selling",
+      "name": "@aibast-library/cross_selling",
+      "display_name": "Cross Selling Opportunities Agent",
+      "description": "Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "cross_sell",
+        "upsell",
+        "revenue",
+        "product_affinity",
+        "recommendations"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/cross_selling_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/cross_selling_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/cross_selling_agent.py",
+        "sha256": "722ef3f7570d44d1881dd6e4d53039144af06201953c3978c4f9b23dfc2debde",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/cross_selling_agent.py",
+        "version": {
+          "sha256": "722ef3f7570d44d1881dd6e4d53039144af06201953c3978c4f9b23dfc2debde",
+          "sha8": "722ef3f7570d",
+          "path": "versions/@aibast-library/cross_selling/722ef3f7570d.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__customer_loyalty_rewards",
+      "name": "@aibast-library/customer_loyalty_rewards",
+      "display_name": "Customer Loyalty and Rewards Agent",
+      "description": "Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "loyalty",
+        "rewards",
+        "points",
+        "retention",
+        "churn",
+        "win_back",
+        "tier",
+        "b2c"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/customer_loyalty_rewards_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/customer_loyalty_rewards_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/customer_loyalty_rewards_agent.py",
+        "sha256": "283d7e14c54ac926e1b84f396f32b64bb6be150d74ee5303c4de9371521981bd",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/customer_loyalty_rewards_agent.py",
+        "version": {
+          "sha256": "283d7e14c54ac926e1b84f396f32b64bb6be150d74ee5303c4de9371521981bd",
+          "sha8": "283d7e14c54a",
+          "path": "versions/@aibast-library/customer_loyalty_rewards/283d7e14c54a.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__customer_sentiment_churn",
+      "name": "@aibast-library/customer_sentiment_churn",
+      "display_name": "Customer Sentiment and Churn Prediction Agent",
+      "description": "Deliver AI-powered sentiment intelligence that detects churn risk early and enables proactive retention strategies.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "sentiment",
+        "churn",
+        "retention",
+        "nps",
+        "analytics",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/customer_sentiment_churn_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/customer_sentiment_churn_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/customer_sentiment_churn_agent.py",
+        "sha256": "4c9a853db97311e7245621b083f3de884a306a7b6d31ca2d20d64addacb27008",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/customer_sentiment_churn_agent.py",
+        "version": {
+          "sha256": "4c9a853db97311e7245621b083f3de884a306a7b6d31ca2d20d64addacb27008",
+          "sha8": "4c9a853db973",
+          "path": "versions/@aibast-library/customer_sentiment_churn/4c9a853db973.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__deal_competitor_intel",
+      "name": "@aibast-library/deal_competitor_intel",
+      "display_name": "Deal Competitor Intelligence",
+      "description": "Competitive snapshots, threat scoring, counter-strategies, and win/loss pattern analysis per deal.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "competitive_intelligence",
+        "deal_progression",
+        "strategy"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/deal_competitor_intel_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_competitor_intel_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/deal_competitor_intel_agent.py",
+        "sha256": "7f05c2326d3ef6dc63e504c868d949ad8d41266014c7b4a52945fd8329590904",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/deal_competitor_intel_agent.py",
+        "version": {
+          "sha256": "7f05c2326d3ef6dc63e504c868d949ad8d41266014c7b4a52945fd8329590904",
+          "sha8": "7f05c2326d3e",
+          "path": "versions/@aibast-library/deal_competitor_intel/7f05c2326d3e.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__deal_health_score",
+      "name": "@aibast-library/deal_health_score",
+      "display_name": "Deal Health Score",
+      "description": "Calculates deal health scores, trend analysis, benchmark comparison, and health alerts.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "deal_health",
+        "scoring",
+        "pipeline"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/deal_health_score_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_health_score_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/deal_health_score_agent.py",
+        "sha256": "0647c1d23be8f0583dac2cfb06d4184b52a6f990f23da104e0d5f739169807cf",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/deal_health_score_agent.py",
+        "version": {
+          "sha256": "0647c1d23be8f0583dac2cfb06d4184b52a6f990f23da104e0d5f739169807cf",
+          "sha8": "0647c1d23be8",
+          "path": "versions/@aibast-library/deal_health_score/0647c1d23be8.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__deal_progression",
+      "name": "@aibast-library/deal_progression",
+      "display_name": "Deal Progression Agent",
+      "description": "Automate sales pipeline management to keep deals moving, increase forecast confidence, and improve team productivity.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "deal_progression",
+        "pipeline",
+        "forecasting"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/deal_progression_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_progression_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/deal_progression_agent.py",
+        "sha256": "77ffd6e9bb5faba5901d0760262734b7970c1f5be045496f3b0063f98a68b75c",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/deal_progression_agent.py",
+        "version": {
+          "sha256": "77ffd6e9bb5faba5901d0760262734b7970c1f5be045496f3b0063f98a68b75c",
+          "sha8": "77ffd6e9bb5f",
+          "path": "versions/@aibast-library/deal_progression/77ffd6e9bb5f.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__deal_risk_assessment",
+      "name": "@aibast-library/deal_risk_assessment",
+      "display_name": "Deal Risk Assessment",
+      "description": "Multi-factor risk scoring, risk matrices, mitigation planning, and risk trend tracking for pipeline deals.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "risk_assessment",
+        "deal_progression",
+        "pipeline"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/deal_risk_assessment_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_risk_assessment_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/deal_risk_assessment_agent.py",
+        "sha256": "b0222cc952033bee9bffb14dd609442ce0475b95cc2c452902e21dd7552c6b6a",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/deal_risk_assessment_agent.py",
+        "version": {
+          "sha256": "b0222cc952033bee9bffb14dd609442ce0475b95cc2c452902e21dd7552c6b6a",
+          "sha8": "b0222cc95203",
+          "path": "versions/@aibast-library/deal_risk_assessment/b0222cc95203.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__deal_stakeholder_engagement",
+      "name": "@aibast-library/deal_stakeholder_engagement",
+      "display_name": "Stakeholder Engagement",
+      "description": "Engagement scoring, relationship mapping, engagement planning, and sentiment analysis for deal stakeholders.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "stakeholder_engagement",
+        "deal_progression",
+        "relationships"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/deal_stakeholder_engagement_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_stakeholder_engagement_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/deal_stakeholder_engagement_agent.py",
+        "sha256": "5def8fadfac5c4e1cafa50cc434b5b65eb79af9f7b4e42c5a98a9744b5ab7885",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/deal_stakeholder_engagement_agent.py",
+        "version": {
+          "sha256": "5def8fadfac5c4e1cafa50cc434b5b65eb79af9f7b4e42c5a98a9744b5ab7885",
+          "sha8": "5def8fadfac5",
+          "path": "versions/@aibast-library/deal_stakeholder_engagement/5def8fadfac5.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__deal_tracking",
+      "name": "@aibast-library/deal_tracking",
+      "display_name": "Deal Tracking",
+      "description": "Tracks pipeline, deal movement, stage velocity, and forecast accuracy for enterprise sales.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "deal_tracking",
+        "pipeline",
+        "forecasting"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/deal_tracking_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_tracking_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/deal_tracking_agent.py",
+        "sha256": "611ea305e02428024a7df722afe0f9bf543c34b680b8d6cdc136c4ecb97ca147",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/deal_tracking_agent.py",
+        "version": {
+          "sha256": "611ea305e02428024a7df722afe0f9bf543c34b680b8d6cdc136c4ecb97ca147",
+          "sha8": "611ea305e024",
+          "path": "versions/@aibast-library/deal_tracking/611ea305e024.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__emission_tracking",
+      "name": "@aibast-library/emission_tracking",
+      "display_name": "Emissions Tracking Agent",
+      "description": "Analyze a synthetic facility emissions inventory for scope dashboards, threshold screening, reduction scenarios, and carbon-offset due diligence. Use for sustainability and emissions-planning questions. The agent never verifies an emissions claim, declares legal compliance, purchases credits, or files disclosures; qualified reviewers must approve source-backed conclusions through future authentic…",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "emissions",
+        "carbon",
+        "compliance",
+        "ghg",
+        "sustainability",
+        "energy"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/emission_tracking_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/emission_tracking_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/emission_tracking_agent.py",
+        "sha256": "e13765942ae7f11ce6ec1ceb4bec37d6790cb629f2d9b0522757c0d77e43458e",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/emission_tracking_agent.py",
+        "version": {
+          "sha256": "e13765942ae7f11ce6ec1ceb4bec37d6790cb629f2d9b0522757c0d77e43458e",
+          "sha8": "e13765942ae7",
+          "path": "versions/@aibast-library/emission_tracking/e13765942ae7.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.6,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__energy_regulatory_reporting",
+      "name": "@aibast-library/energy_regulatory_reporting",
+      "display_name": "Regulatory Reporting Agent",
+      "description": "Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "regulatory",
+        "reporting",
+        "epa",
+        "ferc",
+        "audit",
+        "compliance",
+        "energy"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/energy_regulatory_reporting_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/energy_regulatory_reporting_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/energy_regulatory_reporting_agent.py",
+        "sha256": "799c192ea31156c2b3a63c401e791e63b012005781b54ebaeadbc249c6abe2fa",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/energy_regulatory_reporting_agent.py",
+        "version": {
+          "sha256": "799c192ea31156c2b3a63c401e791e63b012005781b54ebaeadbc249c6abe2fa",
+          "sha8": "799c192ea311",
+          "path": "versions/@aibast-library/energy_regulatory_reporting/799c192ea311.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__engineering_standards_advisor",
+      "name": "@aibast-library/engineering_standards_advisor",
+      "display_name": "Engineering Standards Agent",
+      "description": "Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "energy",
+        "utilities",
+        "engineering_standards",
+        "distribution_design",
+        "knowledge_management",
+        "field_operations"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/engineering_standards_advisor_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/engineering_standards_advisor_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/engineering_standards_advisor_agent.py",
+        "sha256": "168ad6aa8e94fcfd6eddce8b31ac3efdce9366aaa64f4a7890b3bc61b88c3a55",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/engineering_standards_advisor_agent.py",
+        "version": {
+          "sha256": "168ad6aa8e94fcfd6eddce8b31ac3efdce9366aaa64f4a7890b3bc61b88c3a55",
+          "sha8": "168ad6aa8e94",
+          "path": "versions/@aibast-library/engineering_standards_advisor/168ad6aa8e94.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.6,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__field_permit_to_work",
+      "name": "@aibast-library/field_permit_to_work",
+      "display_name": "Field Permit to Work Agent",
+      "description": "Keep every field permit safe and on time: check the work request before a permit is raised, draft the risk assessment, check the isolation plan against the live switching state, record the control room's isolation confirmation with a crew notification draft, track sign-offs, crew briefings and permit acceptance, verify close-out, and show each permit's audit trail, so no crew starts work on an un…",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "energy",
+        "utilities",
+        "permit_to_work",
+        "field_safety",
+        "isolation",
+        "work_management"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/field_permit_to_work_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/field_permit_to_work_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/field_permit_to_work_agent.py",
+        "sha256": "bfaf830675ac771133441d3937c71a74eff0ddb3aea2b6754c66d520eb84f76f",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/field_permit_to_work_agent.py",
+        "version": {
+          "sha256": "bfaf830675ac771133441d3937c71a74eff0ddb3aea2b6754c66d520eb84f76f",
+          "sha8": "bfaf830675ac",
+          "path": "versions/@aibast-library/field_permit_to_work/bfaf830675ac.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__field_service_dispatch",
+      "name": "@aibast-library/field_service_dispatch",
+      "display_name": "Field Service Dispatch Agent",
+      "description": "Provide read-only field-service decision support from a synthetic metro-utility snapshot: tomorrow's job dashboard, schedule optimization with travel savings, skill-matched crew routes, an emergency outage response draft, live outage status with customer impact, the post-incident review, and prevention work orders with the monthly operations report. The agent never dispatches or reroutes a crew,…",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "field_service",
+        "dispatch",
+        "routing",
+        "technicians",
+        "emergency",
+        "energy"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/field_service_dispatch_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/field_service_dispatch_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/field_service_dispatch_agent.py",
+        "sha256": "1feab4b29e5847490c557846095bb0ac107ee64c3058cd089090992a0c81b1cd",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/field_service_dispatch_agent.py",
+        "version": {
+          "sha256": "1feab4b29e5847490c557846095bb0ac107ee64c3058cd089090992a0c81b1cd",
+          "sha8": "1feab4b29e58",
+          "path": "versions/@aibast-library/field_service_dispatch/1feab4b29e58.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__financial_advisor_copilot",
+      "name": "@aibast-library/financial_advisor_copilot",
+      "display_name": "Financial Advisor Agent",
+      "description": "Automate branch banking and advisory workflows to streamline customer interactions, strengthen compliance, and improve financial guidance.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "advisor",
+        "portfolio",
+        "investment",
+        "compliance",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/financial_advisor_copilot_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/financial_advisor_copilot_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/financial_advisor_copilot_agent.py",
+        "sha256": "de45f86869c8355e5c9b29414a14d6c4bae8b9755c740126849ed0381d4f1745",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/financial_advisor_copilot_agent.py",
+        "version": {
+          "sha256": "de45f86869c8355e5c9b29414a14d6c4bae8b9755c740126849ed0381d4f1745",
+          "sha8": "de45f86869c8",
+          "path": "versions/@aibast-library/financial_advisor_copilot/de45f86869c8.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__first_time_fix",
+      "name": "@aibast-library/first_time_fix",
+      "display_name": "First-Time Fix Agent",
+      "description": "Help contact center and field service agents resolve a customer's connection issue on the first call from a synthetic broadband snapshot: the service status with the guided connection fix, local network work that could be affecting the service, previous visit outcomes with technician notes, and the recommended technician with the job preparation when a visit is needed. The agent never books, chan…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "telecommunications",
+        "broadband",
+        "contact_center",
+        "field_service",
+        "first_call_resolution"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/first_time_fix_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/first_time_fix_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/first_time_fix_agent.py",
+        "sha256": "4a0cff1f5cc2e790a0a6309bfafd6110c654d8ba4710d2cc9b5c34a51e37bf6e",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/first_time_fix_agent.py",
+        "version": {
+          "sha256": "4a0cff1f5cc2e790a0a6309bfafd6110c654d8ba4710d2cc9b5c34a51e37bf6e",
+          "sha8": "4a0cff1f5cc2",
+          "path": "versions/@aibast-library/first_time_fix/4a0cff1f5cc2.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__fraud_detection_alert",
+      "name": "@aibast-library/fraud_detection_alert",
+      "display_name": "Fraud Detection and Alert Agent",
+      "description": "Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "fraud",
+        "detection",
+        "alerts",
+        "transactions",
+        "investigation",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/fraud_detection_alert_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/fraud_detection_alert_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/fraud_detection_alert_agent.py",
+        "sha256": "4bd0f42a9ec37606c684b3a3bfe8dfc8e68a58b72329fca93152517f9f259880",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/fraud_detection_alert_agent.py",
+        "version": {
+          "sha256": "4bd0f42a9ec37606c684b3a3bfe8dfc8e68a58b72329fca93152517f9f259880",
+          "sha8": "4bd0f42a9ec3",
+          "path": "versions/@aibast-library/fraud_detection_alert/4bd0f42a9ec3.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__fs_customer_onboarding",
+      "name": "@aibast-library/fs_customer_onboarding",
+      "display_name": "Customer Onboarding Agent",
+      "description": "Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "kyc",
+        "onboarding",
+        "account_setup",
+        "compliance",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/fs_customer_onboarding_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/fs_customer_onboarding_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/fs_customer_onboarding_agent.py",
+        "sha256": "53130186aafcb078937f3d6f7f922ee9db7c42628e7fdb74e523a6adc2df9d19",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/fs_customer_onboarding_agent.py",
+        "version": {
+          "sha256": "53130186aafcb078937f3d6f7f922ee9db7c42628e7fdb74e523a6adc2df9d19",
+          "sha8": "53130186aafc",
+          "path": "versions/@aibast-library/fs_customer_onboarding/53130186aafc.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__fs_regulatory_compliance",
+      "name": "@aibast-library/fs_regulatory_compliance",
+      "display_name": "Regulatory Compliance Agent",
+      "description": "Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.",
+      "version": "4.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "compliance",
+        "mifid_ii",
+        "trade_surveillance",
+        "best_execution",
+        "transaction_reporting",
+        "certifications",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/fs_regulatory_compliance_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/fs_regulatory_compliance_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/fs_regulatory_compliance_agent.py",
+        "sha256": "3de566807fe08395af2bec7b311fa5c809e2050ab8c126e93af10eca0ac1447a",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/fs_regulatory_compliance_agent.py",
+        "version": {
+          "sha256": "3de566807fe08395af2bec7b311fa5c809e2050ab8c126e93af10eca0ac1447a",
+          "sha8": "3de566807fe0",
+          "path": "versions/@aibast-library/fs_regulatory_compliance/3de566807fe0.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__grid_asset_maintenance",
+      "name": "@aibast-library/grid_asset_maintenance",
+      "display_name": "Predictive Asset Maintenance Intelligence Agent",
+      "description": "Rank a distribution company's grid assets (power transformers, switchgear, underground cables and overhead lines) by failure probability over 30, 90 and 180 days from a synthetic condition-monitoring snapshot, draft the preventive work order with asset history, materials, long-lead parts and crew pre-assignment, check a completed job's field record before the asset register and fixed asset regist…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "energy",
+        "utilities",
+        "grid_assets",
+        "predictive_maintenance",
+        "asset_management",
+        "reliability"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/grid_asset_maintenance_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/grid_asset_maintenance_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/grid_asset_maintenance_agent.py",
+        "sha256": "67d369b36afa7136fcf0212fecbc5583a97c5a2ef19c5e1b8e781b7c4e255a93",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/grid_asset_maintenance_agent.py",
+        "version": {
+          "sha256": "67d369b36afa7136fcf0212fecbc5583a97c5a2ef19c5e1b8e781b7c4e255a93",
+          "sha8": "67d369b36afa",
+          "path": "versions/@aibast-library/grid_asset_maintenance/67d369b36afa.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__grid_outage_response",
+      "name": "@aibast-library/grid_outage_response",
+      "display_name": "Grid Outage Response Agent",
+      "description": "Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "energy",
+        "utilities",
+        "outage",
+        "saidi",
+        "saifi",
+        "field_service",
+        "reliability"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/grid_outage_response_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/grid_outage_response_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/grid_outage_response_agent.py",
+        "sha256": "a51b3fd526875daa1138a2e5e288bb75a09dfbbf54c795acbc16cbe3b34fd70e",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/grid_outage_response_agent.py",
+        "version": {
+          "sha256": "a51b3fd526875daa1138a2e5e288bb75a09dfbbf54c795acbc16cbe3b34fd70e",
+          "sha8": "a51b3fd52687",
+          "path": "versions/@aibast-library/grid_outage_response/a51b3fd52687.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__industry_agent_generator",
+      "name": "@aibast-library/industry_agent_generator",
+      "display_name": "Industry Agent Generator",
+      "description": "Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "meta",
+        "generator",
+        "scaffolding",
+        "constitution",
+        "agent_authoring"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/industry_agent_generator_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/industry_agent_generator_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/industry_agent_generator_agent.py",
+        "sha256": "42c39fbcfe30ee75bb2d22b38aebcd038f0b11ea9b6a336e8a3ab80e1a7660e3",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/industry_agent_generator_agent.py",
+        "version": {
+          "sha256": "42c39fbcfe30ee75bb2d22b38aebcd038f0b11ea9b6a336e8a3ab80e1a7660e3",
+          "sha8": "42c39fbcfe30",
+          "path": "versions/@aibast-library/industry_agent_generator/42c39fbcfe30.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__inventory_rebalancing",
+      "name": "@aibast-library/inventory_rebalancing",
+      "display_name": "Inventory Rebalancing Agent",
+      "description": "Analyze a fixed synthetic inventory snapshot and recommend review-ready rebalancing options. Never claim that inventory was moved, reordered, returned, or liquidated.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "inventory",
+        "warehouse",
+        "supply_chain",
+        "rebalancing",
+        "manufacturing"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/inventory_rebalancing_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/inventory_rebalancing_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/inventory_rebalancing_agent.py",
+        "sha256": "35e04309a6cafb3e964c6e0b3cc71368ee9a3bdd2204c82eff7ef0b7fd46c8f2",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/inventory_rebalancing_agent.py",
+        "version": {
+          "sha256": "35e04309a6cafb3e964c6e0b3cc71368ee9a3bdd2204c82eff7ef0b7fd46c8f2",
+          "sha8": "35e04309a6ca",
+          "path": "versions/@aibast-library/inventory_rebalancing/35e04309a6ca.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__inventory_visibility",
+      "name": "@aibast-library/inventory_visibility",
+      "display_name": "Inventory Visibility Agent",
+      "description": "Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "inventory",
+        "stock_management",
+        "replenishment",
+        "omni_channel",
+        "retail"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/inventory_visibility_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/inventory_visibility_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/inventory_visibility_agent.py",
+        "sha256": "6947a99b6f2194b1cf5a5f8481d9337a478f8f5343ddcdeca058fb91ef5c6a4c",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/inventory_visibility_agent.py",
+        "version": {
+          "sha256": "6947a99b6f2194b1cf5a5f8481d9337a478f8f5343ddcdeca058fb91ef5c6a4c",
+          "sha8": "6947a99b6f21",
+          "path": "versions/@aibast-library/inventory_visibility/6947a99b6f21.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__license_renewal_expansion",
+      "name": "@aibast-library/license_renewal_expansion",
+      "display_name": "License Renewal and Expansion Agent",
+      "description": "Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "license",
+        "renewal",
+        "expansion",
+        "churn",
+        "revenue",
+        "saas"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/license_renewal_expansion_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/license_renewal_expansion_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/license_renewal_expansion_agent.py",
+        "sha256": "86e73d6d7c46ed3b2a16c356013cbb49af56b8a0b249c6774378916f4e407449",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/license_renewal_expansion_agent.py",
+        "version": {
+          "sha256": "86e73d6d7c46ed3b2a16c356013cbb49af56b8a0b249c6774378916f4e407449",
+          "sha8": "86e73d6d7c46",
+          "path": "versions/@aibast-library/license_renewal_expansion/86e73d6d7c46.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.1,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__loan_origination_assistant",
+      "name": "@aibast-library/loan_origination_assistant",
+      "display_name": "Loan Origination Assistant",
+      "description": "Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "loan",
+        "origination",
+        "credit",
+        "underwriting",
+        "mortgage",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/loan_origination_assistant_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/loan_origination_assistant_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/loan_origination_assistant_agent.py",
+        "sha256": "d3bed3e15a3d5c838b29f98ffa19ad141720006ef871501a4dc245509a306468",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/loan_origination_assistant_agent.py",
+        "version": {
+          "sha256": "d3bed3e15a3d5c838b29f98ffa19ad141720006ef871501a4dc245509a306468",
+          "sha8": "d3bed3e15a3d",
+          "path": "versions/@aibast-library/loan_origination_assistant/d3bed3e15a3d.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__ma_target_sourcing",
+      "name": "@aibast-library/ma_target_sourcing",
+      "display_name": "M&A Target Sourcing Agent",
+      "description": "Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "m_and_a",
+        "corporate_development",
+        "deal_sourcing",
+        "target_screening",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/ma_target_sourcing_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/ma_target_sourcing_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/ma_target_sourcing_agent.py",
+        "sha256": "394fbca06a2bed77be5c265c12f0ed68cb3df949f0ba86d0569b8f2106c97087",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/ma_target_sourcing_agent.py",
+        "version": {
+          "sha256": "394fbca06a2bed77be5c265c12f0ed68cb3df949f0ba86d0569b8f2106c97087",
+          "sha8": "394fbca06a2b",
+          "path": "versions/@aibast-library/ma_target_sourcing/394fbca06a2b.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__maintenance_scheduling",
+      "name": "@aibast-library/maintenance_scheduling",
+      "display_name": "Maintenance Scheduling Agent",
+      "description": "Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "maintenance",
+        "predictive",
+        "scheduling",
+        "manufacturing",
+        "iot"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/maintenance_scheduling_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/maintenance_scheduling_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/maintenance_scheduling_agent.py",
+        "sha256": "5d693b0dab3cfddc984425a48d6863040d4ff90d3d242125009bb8d09caa84ef",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/maintenance_scheduling_agent.py",
+        "version": {
+          "sha256": "5d693b0dab3cfddc984425a48d6863040d4ff90d3d242125009bb8d09caa84ef",
+          "sha8": "5d693b0dab3c",
+          "path": "versions/@aibast-library/maintenance_scheduling/5d693b0dab3c.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__meeting_prep",
+      "name": "@aibast-library/meeting_prep",
+      "display_name": "Meeting Prep",
+      "description": "Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "meeting_prep",
+        "briefing",
+        "objection_handling"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/meeting_prep_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/meeting_prep_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/meeting_prep_agent.py",
+        "sha256": "32f2165ba513061fdbf573b10cabf03091fc043961fe340700e343badd3aea68",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/meeting_prep_agent.py",
+        "version": {
+          "sha256": "32f2165ba513061fdbf573b10cabf03091fc043961fe340700e343badd3aea68",
+          "sha8": "32f2165ba513",
+          "path": "versions/@aibast-library/meeting_prep/32f2165ba513.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__next_best_action",
+      "name": "@aibast-library/next_best_action",
+      "display_name": "Next Best Action",
+      "description": "Recommends prioritized actions, sequences tasks, forecasts impact, and optimizes rep assignments.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "next_best_action",
+        "deal_progression",
+        "recommendations"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/next_best_action_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/next_best_action_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/next_best_action_agent.py",
+        "sha256": "28f4c6dc1a23242454a702bcc8b2af389085c155dd7841495ae95deb84c7cf35",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/next_best_action_agent.py",
+        "version": {
+          "sha256": "28f4c6dc1a23242454a702bcc8b2af389085c155dd7841495ae95deb84c7cf35",
+          "sha8": "28f4c6dc1a23",
+          "path": "versions/@aibast-library/next_best_action/28f4c6dc1a23.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__omnichannel_engagement",
+      "name": "@aibast-library/omnichannel_engagement",
+      "display_name": "Omnichannel Engagement Agent",
+      "description": "Unify one customer's interactions across channels so service and sales teams pick up where the customer left off: journey, unresolved questions, best channel and timing, proactive engagement drafts, and handoff context; plus aggregate channel analytics.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "omnichannel",
+        "engagement",
+        "journey",
+        "attribution",
+        "campaign",
+        "b2c"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/omnichannel_engagement_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/omnichannel_engagement_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/omnichannel_engagement_agent.py",
+        "sha256": "12145e42b58d21f5ac8f5727d098cf096694fca2b72cd2b72de5e4c050529ffd",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/omnichannel_engagement_agent.py",
+        "version": {
+          "sha256": "12145e42b58d21f5ac8f5727d098cf096694fca2b72cd2b72de5e4c050529ffd",
+          "sha8": "12145e42b58d",
+          "path": "versions/@aibast-library/omnichannel_engagement/12145e42b58d.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__order_entry_validation",
+      "name": "@aibast-library/order_entry_validation",
+      "display_name": "Order Entry Validation Agent",
+      "description": "Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "manufacturing",
+        "order_entry",
+        "purchase_order",
+        "quote_validation",
+        "sales_operations",
+        "erp"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/order_entry_validation_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/order_entry_validation_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/order_entry_validation_agent.py",
+        "sha256": "ea1b42679ef4da90ef45a0b0e9760b168fdeafa919a718b81f804fe4b5c7bcd6",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/order_entry_validation_agent.py",
+        "version": {
+          "sha256": "ea1b42679ef4da90ef45a0b0e9760b168fdeafa919a718b81f804fe4b5c7bcd6",
+          "sha8": "ea1b42679ef4",
+          "path": "versions/@aibast-library/order_entry_validation/ea1b42679ef4.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__order_status_communication",
+      "name": "@aibast-library/order_status_communication",
+      "display_name": "Order Status Communications Agent",
+      "description": "Analyze a fixed synthetic order snapshot and prepare review-ready status, delay, recovery, and customer-message drafts. Never send a customer update or change an order, shipment, or production schedule.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "orders",
+        "communication",
+        "shipment",
+        "customer_service",
+        "manufacturing"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/order_status_communication_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/order_status_communication_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/order_status_communication_agent.py",
+        "sha256": "75babeb58e390d516efaa0eb9fb583edf77cb07e3c9a3d08d21a1e89c47ef767",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/order_status_communication_agent.py",
+        "version": {
+          "sha256": "75babeb58e390d516efaa0eb9fb583edf77cb07e3c9a3d08d21a1e89c47ef767",
+          "sha8": "75babeb58e39",
+          "path": "versions/@aibast-library/order_status_communication/75babeb58e39.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.1,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__patient_intake",
+      "name": "@aibast-library/patient_intake",
+      "display_name": "Patient Intake and Scheduling Agent",
+      "description": "Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records.",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "intake",
+        "scheduling",
+        "coverage_evidence",
+        "reminders",
+        "healthcare",
+        "human_review"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/patient_intake_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/patient_intake_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/patient_intake_agent.py",
+        "sha256": "3d70154a36cf9bbf7fa3dca0faf7828baff66dce778bd29b258f7a22939d9cd8",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/patient_intake_agent.py",
+        "version": {
+          "sha256": "3d70154a36cf9bbf7fa3dca0faf7828baff66dce778bd29b258f7a22939d9cd8",
+          "sha8": "3d70154a36cf",
+          "path": "versions/@aibast-library/patient_intake/3d70154a36cf.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.6,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__payments_operations",
+      "name": "@aibast-library/payments_operations",
+      "display_name": "Payments Operations Agent",
+      "description": "Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while…",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "payments",
+        "operations",
+        "exceptions",
+        "reconciliation",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/payments_operations_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/payments_operations_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/payments_operations_agent.py",
+        "sha256": "b868bf894b8c14ee44b67525fb2e9fe2904a446d9020f253b3ac700136ab8d7f",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/payments_operations_agent.py",
+        "version": {
+          "sha256": "b868bf894b8c14ee44b67525fb2e9fe2904a446d9020f253b3ac700136ab8d7f",
+          "sha8": "b868bf894b8c",
+          "path": "versions/@aibast-library/payments_operations/b868bf894b8c.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__permit_license_management",
+      "name": "@aibast-library/permit_license_management",
+      "display_name": "Permit Management Agent",
+      "description": "Review a synthetic renewables permit portfolio: status, permits expiring soon, renewal calendar, the emergency renewal package, compliance gaps, and application status. Use for permit and license tracking or audit-readiness questions. The agent never submits, renews, amends, or represents approval of a permit, and never sends notices; authorized staff must review and use future authenticated fili…",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "permits",
+        "licenses",
+        "compliance",
+        "regulatory",
+        "energy",
+        "renewals"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/permit_license_management_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/permit_license_management_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/permit_license_management_agent.py",
+        "sha256": "ebd029e9bb53144719df01f62ec15f7b431125872f38b21ad228e96a05042e7d",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/permit_license_management_agent.py",
+        "version": {
+          "sha256": "ebd029e9bb53144719df01f62ec15f7b431125872f38b21ad228e96a05042e7d",
+          "sha8": "ebd029e9bb53",
+          "path": "versions/@aibast-library/permit_license_management/ebd029e9bb53.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__personalized_marketing",
+      "name": "@aibast-library/personalized_marketing",
+      "display_name": "Personalized Marketing Agent",
+      "description": "Draft privacy-safe customer segment insights, multi-wave campaign plans, personalized content with A/B variants, automation workflows, revenue projections, and executive briefs for human review.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "marketing",
+        "personalization",
+        "segmentation",
+        "campaigns",
+        "retail"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/personalized_marketing_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/personalized_marketing_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/personalized_marketing_agent.py",
+        "sha256": "67b317ba448465845fae96c91a244c37f3c1937bf5f8622526317720b179f20d",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/personalized_marketing_agent.py",
+        "version": {
+          "sha256": "67b317ba448465845fae96c91a244c37f3c1937bf5f8622526317720b179f20d",
+          "sha8": "67b317ba4484",
+          "path": "versions/@aibast-library/personalized_marketing/67b317ba4484.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__personalized_shopping_assistant",
+      "name": "@aibast-library/personalized_shopping_assistant",
+      "display_name": "Personalized Shopping Agent",
+      "description": "Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "shopping",
+        "personalization",
+        "recommendations",
+        "style",
+        "inventory",
+        "b2c"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/personalized_shopping_assistant_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/personalized_shopping_assistant_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/personalized_shopping_assistant_agent.py",
+        "sha256": "506bddac2afdcea0d4f179e33323351b60f6803f94501e92f97515c8411a2e6e",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/personalized_shopping_assistant_agent.py",
+        "version": {
+          "sha256": "506bddac2afdcea0d4f179e33323351b60f6803f94501e92f97515c8411a2e6e",
+          "sha8": "506bddac2afd",
+          "path": "versions/@aibast-library/personalized_shopping_assistant/506bddac2afd.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__pipeline_velocity",
+      "name": "@aibast-library/pipeline_velocity",
+      "display_name": "Pipeline Velocity",
+      "description": "Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "pipeline_velocity",
+        "deal_progression",
+        "analytics"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/pipeline_velocity_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/pipeline_velocity_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/pipeline_velocity_agent.py",
+        "sha256": "a7769219dbeafadbaf2aebe683e16551eb2fb563b3974d592911889952b71f7e",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/pipeline_velocity_agent.py",
+        "version": {
+          "sha256": "a7769219dbeafadbaf2aebe683e16551eb2fb563b3974d592911889952b71f7e",
+          "sha8": "a7769219dbea",
+          "path": "versions/@aibast-library/pipeline_velocity/a7769219dbea.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__portfolio_rebalancing",
+      "name": "@aibast-library/portfolio_rebalancing",
+      "display_name": "Portfolio Rebalancing Agent",
+      "description": "Provide intelligent, automated portfolio rebalancing that streamlines manual reviews and improves wealth management outcomes.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "portfolio",
+        "rebalancing",
+        "allocation",
+        "tax",
+        "trading",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/portfolio_rebalancing_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/portfolio_rebalancing_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/portfolio_rebalancing_agent.py",
+        "sha256": "525f0cd469c731cf1741ee3f5c846597a16a9a3a7de5ef7349874a4bb914f5e3",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/portfolio_rebalancing_agent.py",
+        "version": {
+          "sha256": "525f0cd469c731cf1741ee3f5c846597a16a9a3a7de5ef7349874a4bb914f5e3",
+          "sha8": "525f0cd469c7",
+          "path": "versions/@aibast-library/portfolio_rebalancing/525f0cd469c7.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__prior_authorization",
+      "name": "@aibast-library/prior_authorization",
+      "display_name": "Prior Authorization Agent",
+      "description": "Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "prior_auth",
+        "evidence_packet",
+        "payer_criteria",
+        "healthcare",
+        "human_review"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/prior_authorization_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/prior_authorization_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/prior_authorization_agent.py",
+        "sha256": "1c52bf6355210c692602f1a4eb913f418eb7999db23d7b4525ae2579cf5d749c",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/prior_authorization_agent.py",
+        "version": {
+          "sha256": "1c52bf6355210c692602f1a4eb913f418eb7999db23d7b4525ae2579cf5d749c",
+          "sha8": "1c52bf635521",
+          "path": "versions/@aibast-library/prior_authorization/1c52bf635521.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.6,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__procurement_agent",
+      "name": "@aibast-library/procurement_agent",
+      "display_name": "Procurement Agent",
+      "description": "Automate purchase order management and vendor selection to enable faster and more cost-effective purchasing.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "procurement",
+        "purchasing",
+        "vendor",
+        "approval",
+        "spend_analysis"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/procurement_agent_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/procurement_agent_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/procurement_agent_agent.py",
+        "sha256": "89cd1e5730af4ae44e94d4d37983954b6c70ce8375eeafe201a811fa88fc6206",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/procurement_agent_agent.py",
+        "version": {
+          "sha256": "89cd1e5730af4ae44e94d4d37983954b6c70ce8375eeafe201a811fa88fc6206",
+          "sha8": "89cd1e5730af",
+          "path": "versions/@aibast-library/procurement_agent/89cd1e5730af.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__procurement_supplier_collaboration",
+      "name": "@aibast-library/procurement_supplier_collaboration",
+      "display_name": "Procurement and Supplier Collaboration Agent",
+      "description": "Run a utility's source-to-pay cycle for network materials from a synthetic snapshot: requisitions from the maintenance plan, capital projects and stock replenishment with the recommended route (framework direct award, mini-competition or open tender) and eligible supplier shortlist, answers to supplier questions from the published RFQ pack, weighted bid scoring with a ranked recommendation, purch…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "procurement",
+        "sourcing",
+        "supplier_collaboration",
+        "bid_evaluation",
+        "three_way_match",
+        "energy",
+        "utilities"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/procurement_supplier_collaboration_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/procurement_supplier_collaboration_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/procurement_supplier_collaboration_agent.py",
+        "sha256": "4b16129225f94cc6a657e0663c5a50e24e62ea79793e4d0f7d526b8758462e18",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/procurement_supplier_collaboration_agent.py",
+        "version": {
+          "sha256": "4b16129225f94cc6a657e0663c5a50e24e62ea79793e4d0f7d526b8758462e18",
+          "sha8": "4b16129225f9",
+          "path": "versions/@aibast-library/procurement_supplier_collaboration/4b16129225f9.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__procurement_support",
+      "name": "@aibast-library/procurement_support",
+      "display_name": "Discount Finder Agent",
+      "description": "Identify and optimize savings opportunities across vendors, contracts, and purchasing cycles to reduce costs and increase procurement efficiency.",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "procurement",
+        "discounts",
+        "contracts",
+        "licenses",
+        "purchase_orders"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/procurement_support_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/procurement_support_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/procurement_support_agent.py",
+        "sha256": "c0a15062752261a5e6f6e3ed148ff841c7c4b11e1cf0c384e251836c6c183ca6",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/procurement_support_agent.py",
+        "version": {
+          "sha256": "c0a15062752261a5e6f6e3ed148ff841c7c4b11e1cf0c384e251836c6c183ca6",
+          "sha8": "c0a150627522",
+          "path": "versions/@aibast-library/procurement_support/c0a150627522.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__product_feedback_synthesizer",
+      "name": "@aibast-library/product_feedback_synthesizer",
+      "display_name": "Product Feedback Synthesizer Agent",
+      "description": "Turn fragmented feedback into actionable insights that accelerate product improvements, prevent churn, and optimize engineering priorities.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "feedback",
+        "product",
+        "feature_requests",
+        "sentiment",
+        "roadmap",
+        "nps"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/product_feedback_synthesizer_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/product_feedback_synthesizer_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/product_feedback_synthesizer_agent.py",
+        "sha256": "f7740184c76b16ec79b61cd4b031eceaa708418449a2a1db06a0aea83bda04ef",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/product_feedback_synthesizer_agent.py",
+        "version": {
+          "sha256": "f7740184c76b16ec79b61cd4b031eceaa708418449a2a1db06a0aea83bda04ef",
+          "sha8": "f7740184c76b",
+          "path": "versions/@aibast-library/product_feedback_synthesizer/f7740184c76b.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.1,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__production_line_optimization",
+      "name": "@aibast-library/production_line_optimization",
+      "display_name": "Product Line Optimization Agent",
+      "description": "Provide intelligent production capacity analysis and optimization planning to boost throughput and efficiency while maintaining quality.",
+      "version": "3.2.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "production",
+        "oee",
+        "bottleneck",
+        "throughput",
+        "manufacturing"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/production_line_optimization_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/production_line_optimization_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/production_line_optimization_agent.py",
+        "sha256": "d3071847fb9018b8afd3539759e65348c3b69dd3fe4b8859eb90df980507de9d",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/production_line_optimization_agent.py",
+        "version": {
+          "sha256": "d3071847fb9018b8afd3539759e65348c3b69dd3fe4b8859eb90df980507de9d",
+          "sha8": "d3071847fb90",
+          "path": "versions/@aibast-library/production_line_optimization/d3071847fb90.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__proposal_generation",
+      "name": "@aibast-library/proposal_generation",
+      "display_name": "Proposal Generation Agent",
+      "description": "Automate proposal creation to accelerate deal cycles, improve win rates, and deliver consistent, high-quality responses.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "proposal",
+        "rfp",
+        "pricing",
+        "competitive_positioning"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/proposal_generation_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/proposal_generation_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/proposal_generation_agent.py",
+        "sha256": "952a38ca2ea68dacfe92927f633976d90d752012c9837814099b3b40e64a3bbe",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/proposal_generation_agent.py",
+        "version": {
+          "sha256": "952a38ca2ea68dacfe92927f633976d90d752012c9837814099b3b40e64a3bbe",
+          "sha8": "952a38ca2ea6",
+          "path": "versions/@aibast-library/proposal_generation/952a38ca2ea6.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__public_correspondence_response",
+      "name": "@aibast-library/public_correspondence_response",
+      "display_name": "Public Correspondence Agent",
+      "description": "Answer every part of every resident enquiry from approved precedent: triage the correspondence queue, break multi-part letters into separate questions, cite approved past responses, route unanswered points to the owning team, and prepare a reviewable draft reply.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "government",
+        "correspondence",
+        "constituent_services",
+        "public_works",
+        "drafting",
+        "knowledge_reuse"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/public_correspondence_response_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/public_correspondence_response_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/public_correspondence_response_agent.py",
+        "sha256": "dd58cc1d3f5bf8afdb7e9f8af79ea539b35ce9a47477a1ce6d4f920d342323a0",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/public_correspondence_response_agent.py",
+        "version": {
+          "sha256": "dd58cc1d3f5bf8afdb7e9f8af79ea539b35ce9a47477a1ce6d4f920d342323a0",
+          "sha8": "dd58cc1d3f5b",
+          "path": "versions/@aibast-library/public_correspondence_response/dd58cc1d3f5b.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__recorded_demo",
+      "name": "@aibast-library/recorded_demo",
+      "display_name": "Recorded demo",
+      "description": "Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in.",
+      "version": "2.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "demo",
+        "recorded",
+        "walkthrough"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/recorded_demo_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/recorded_demo_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/recorded_demo_agent.py",
+        "sha256": "9136da18cf038f82532ba455e3cfb467d31ab4620c1cee9a5d723caa0acb105d",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/recorded_demo_agent.py",
+        "version": {
+          "sha256": "9136da18cf038f82532ba455e3cfb467d31ab4620c1cee9a5d723caa0acb105d",
+          "sha8": "9136da18cf03",
+          "path": "versions/@aibast-library/recorded_demo/9136da18cf03.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__reporting_package_validation",
+      "name": "@aibast-library/reporting_package_validation",
+      "display_name": "Reporting Package Validation Agent",
+      "description": "Validate a month-end reporting package before anyone builds the executive pack: file intake with source lineage, integrity checks that separate missing data from a reported zero, division variance against budget with explanation thresholds, driver bridge reconciliation, an owner-routed exception queue, and a draft executive summary. The agent is read-only; it never posts a journal, edits a submis…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "finance",
+        "fp_and_a",
+        "month_end_close",
+        "variance_analysis",
+        "reporting_validation"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/reporting_package_validation_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/reporting_package_validation_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/reporting_package_validation_agent.py",
+        "sha256": "a44deb6554e1a47d2e16cfd68bce5469435b60873a1fb7e857c477f1272f9b28",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/reporting_package_validation_agent.py",
+        "version": {
+          "sha256": "a44deb6554e1a47d2e16cfd68bce5469435b60873a1fb7e857c477f1272f9b28",
+          "sha8": "a44deb6554e1",
+          "path": "versions/@aibast-library/reporting_package_validation/a44deb6554e1.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__resource_utilization",
+      "name": "@aibast-library/resource_utilization",
+      "display_name": "Resource Utilization Agent",
+      "description": "Provide intelligent resource analysis and recommendations to maximize billable utilization and reduce costs.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "utilization",
+        "staffing",
+        "capacity",
+        "bench",
+        "professional_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/resource_utilization_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/resource_utilization_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/resource_utilization_agent.py",
+        "sha256": "8c63b8f0c99102ca425666d25738122e767ba59098598e666dc7225ba0b9e055",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/resource_utilization_agent.py",
+        "version": {
+          "sha256": "8c63b8f0c99102ca425666d25738122e767ba59098598e666dc7225ba0b9e055",
+          "sha8": "8c63b8f0c991",
+          "path": "versions/@aibast-library/resource_utilization/8c63b8f0c991.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__returns_complaints_resolution",
+      "name": "@aibast-library/returns_complaints_resolution",
+      "display_name": "Returns and Complaints Resolution Agent",
+      "description": "Draft privacy-safe return reviews, complaint classifications, resolution options, and aggregate trend analysis for authorized human decision-makers.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "returns",
+        "complaints",
+        "customer_service",
+        "resolution",
+        "retail"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/returns_complaints_resolution_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/returns_complaints_resolution_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/returns_complaints_resolution_agent.py",
+        "sha256": "f103ae7874bd7a35563ac72fb6db062facccd5ed0f626f92d7a594fc2c3074b1",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/returns_complaints_resolution_agent.py",
+        "version": {
+          "sha256": "f103ae7874bd7a35563ac72fb6db062facccd5ed0f626f92d7a594fc2c3074b1",
+          "sha8": "f103ae7874bd",
+          "path": "versions/@aibast-library/returns_complaints_resolution/f103ae7874bd.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.1,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__revenue_forecast",
+      "name": "@aibast-library/revenue_forecast",
+      "display_name": "Revenue Forecast",
+      "description": "Quarterly forecasting, scenario analysis, commit vs best-case modeling, and forecast accuracy tracking.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "revenue_forecast",
+        "deal_progression",
+        "analytics"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/revenue_forecast_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/revenue_forecast_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/revenue_forecast_agent.py",
+        "sha256": "606a5da8eb12a946ebf212bccb555d9b1f5c1fdc75c3a596ff6dcf2224e04896",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/revenue_forecast_agent.py",
+        "version": {
+          "sha256": "606a5da8eb12a946ebf212bccb555d9b1f5c1fdc75c3a596ff6dcf2224e04896",
+          "sha8": "606a5da8eb12",
+          "path": "versions/@aibast-library/revenue_forecast/606a5da8eb12.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__sales_qualification",
+      "name": "@aibast-library/sales_qualification",
+      "display_name": "Sales Qualification Agent",
+      "description": "Automate lead scoring and qualification to accelerate pipeline generation, improve conversion rates, and drive proactive sales.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "lead_qualification",
+        "bant",
+        "icp_scoring",
+        "lead_routing"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/sales_qualification_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/sales_qualification_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/sales_qualification_agent.py",
+        "sha256": "fdcf810419a92390362b7b78faa890c89266864c03cc01ec0b984f77cbeab8ed",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/sales_qualification_agent.py",
+        "version": {
+          "sha256": "fdcf810419a92390362b7b78faa890c89266864c03cc01ec0b984f77cbeab8ed",
+          "sha8": "fdcf810419a9",
+          "path": "versions/@aibast-library/sales_qualification/fdcf810419a9.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__solution_design_review",
+      "name": "@aibast-library/solution_design_review",
+      "display_name": "Solution Design Review Agent",
+      "description": "Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "architecture",
+        "solution_design",
+        "design_review",
+        "non_functional_requirements",
+        "professional_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/solution_design_review_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/solution_design_review_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/solution_design_review_agent.py",
+        "sha256": "3e0c2b01dd3f95a2700d5d9982042004a5f220a5745643761986751e26b37573",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/solution_design_review_agent.py",
+        "version": {
+          "sha256": "3e0c2b01dd3f95a2700d5d9982042004a5f220a5745643761986751e26b37573",
+          "sha8": "3e0c2b01dd3f",
+          "path": "versions/@aibast-library/solution_design_review/3e0c2b01dd3f.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.6,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__staffing_territory_planning",
+      "name": "@aibast-library/staffing_territory_planning",
+      "display_name": "Staffing Territory Planning Agent",
+      "description": "Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "professional_services",
+        "staffing",
+        "territory_planning",
+        "market_sizing",
+        "sales_planning"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/staffing_territory_planning_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/staffing_territory_planning_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/staffing_territory_planning_agent.py",
+        "sha256": "d03cd9f8007706116bf6b04235c3fa1be4d7744c2f2779925332415502c34e78",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/staffing_territory_planning_agent.py",
+        "version": {
+          "sha256": "d03cd9f8007706116bf6b04235c3fa1be4d7744c2f2779925332415502c34e78",
+          "sha8": "d03cd9f80077",
+          "path": "versions/@aibast-library/staffing_territory_planning/d03cd9f80077.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__stakeholder_intelligence",
+      "name": "@aibast-library/stakeholder_intelligence",
+      "display_name": "Stakeholder Intelligence",
+      "description": "Maps org charts, analyzes buying committees, and scores relationship strength for enterprise accounts.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "stakeholder_mapping",
+        "org_chart",
+        "buying_committee"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/stakeholder_intelligence_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/stakeholder_intelligence_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/stakeholder_intelligence_agent.py",
+        "sha256": "89cab2787ed9c92c24e977cd1dd97178928a8cee83e2379b2c2475fd13b65f3c",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/stakeholder_intelligence_agent.py",
+        "version": {
+          "sha256": "89cab2787ed9c92c24e977cd1dd97178928a8cee83e2379b2c2475fd13b65f3c",
+          "sha8": "89cab2787ed9",
+          "path": "versions/@aibast-library/stakeholder_intelligence/89cab2787ed9.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.4,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__stalled_deal_detection",
+      "name": "@aibast-library/stalled_deal_detection",
+      "display_name": "Stalled Deal Detection",
+      "description": "Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "stalled_deals",
+        "deal_progression",
+        "pipeline"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/stalled_deal_detection_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/stalled_deal_detection_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/stalled_deal_detection_agent.py",
+        "sha256": "af45e1e00705c3dc7da480d9dd22217bc05468c4137f6637c28afe866b56d92b",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/stalled_deal_detection_agent.py",
+        "version": {
+          "sha256": "af45e1e00705c3dc7da480d9dd22217bc05468c4137f6637c28afe866b56d92b",
+          "sha8": "af45e1e00705",
+          "path": "versions/@aibast-library/stalled_deal_detection/af45e1e00705.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__store_associate_copilot",
+      "name": "@aibast-library/store_associate_copilot",
+      "display_name": "Retail Store Associate Copilot",
+      "description": "Provide synthetic product intelligence, customer-assistance drafts, task planning, and aggregate coaching insights for associate review.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "store_operations",
+        "associate",
+        "copilot",
+        "product_lookup",
+        "retail"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/store_associate_copilot_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/store_associate_copilot_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/store_associate_copilot_agent.py",
+        "sha256": "4958cc6efeeb9516031422f44fc269c58ab6003386c697c7aac4600037249cfa",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/store_associate_copilot_agent.py",
+        "version": {
+          "sha256": "4958cc6efeeb9516031422f44fc269c58ab6003386c697c7aac4600037249cfa",
+          "sha8": "4958cc6efeeb",
+          "path": "versions/@aibast-library/store_associate_copilot/4958cc6efeeb.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__supplier_claim_engagement",
+      "name": "@aibast-library/supplier_claim_engagement",
+      "display_name": "Supplier Claim Engagement Agent",
+      "description": "Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "retail",
+        "supplier",
+        "claims",
+        "returns",
+        "service_levels",
+        "retail_cpg"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/supplier_claim_engagement_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/supplier_claim_engagement_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/supplier_claim_engagement_agent.py",
+        "sha256": "93bca25dcd8f0f7a2f79ba30cea2d1234b2753f3b1d4cfad7fe633b8c357be4b",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/supplier_claim_engagement_agent.py",
+        "version": {
+          "sha256": "93bca25dcd8f0f7a2f79ba30cea2d1234b2753f3b1d4cfad7fe633b8c357be4b",
+          "sha8": "93bca25dcd8f",
+          "path": "versions/@aibast-library/supplier_claim_engagement/93bca25dcd8f.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__supplier_risk_monitoring",
+      "name": "@aibast-library/supplier_risk_monitoring",
+      "display_name": "Supply Risk Monitoring Agent",
+      "description": "Analyze a fixed synthetic supplier-risk snapshot and recommend review-ready mitigation options. Never contact suppliers, change sourcing, place orders, or approve procurement action.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "supplier",
+        "risk",
+        "procurement",
+        "supply_chain",
+        "manufacturing"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/supplier_risk_monitoring_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/supplier_risk_monitoring_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/supplier_risk_monitoring_agent.py",
+        "sha256": "516ab85b61fd849637fe919c15bbbf2bd081df982707efb472be1dcbdd56febc",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/supplier_risk_monitoring_agent.py",
+        "version": {
+          "sha256": "516ab85b61fd849637fe919c15bbbf2bd081df982707efb472be1dcbdd56febc",
+          "sha8": "516ab85b61fd",
+          "path": "versions/@aibast-library/supplier_risk_monitoring/516ab85b61fd.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__supply_chain_disruption_alert",
+      "name": "@aibast-library/supply_chain_disruption_alert",
+      "display_name": "Supply Chain Disruption Alert Agent",
+      "description": "Analyze a synthetic supply-chain snapshot for disruptions, route risk, mitigation scenarios, and alternative-supplier due diligence. Use for planning and continuity questions. The agent never changes a purchase order, activates a supplier, reroutes a shipment, or moves inventory; procurement and operations owners must approve actions through future authenticated tools.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "supply_chain",
+        "disruption",
+        "risk_management",
+        "logistics",
+        "retail"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/supply_chain_disruption_alert_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/supply_chain_disruption_alert_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/supply_chain_disruption_alert_agent.py",
+        "sha256": "f54c6dce05ecb7158ca4d8d4eeeadd248a1969ea01f948169253923ce3ad2bea",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/supply_chain_disruption_alert_agent.py",
+        "version": {
+          "sha256": "f54c6dce05ecb7158ca4d8d4eeeadd248a1969ea01f948169253923ce3ad2bea",
+          "sha8": "f54c6dce05ec",
+          "path": "versions/@aibast-library/supply_chain_disruption_alert/f54c6dce05ec.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.5,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__tiered_huddle_board",
+      "name": "@aibast-library/tiered_huddle_board",
+      "display_name": "Tiered Huddle Board Agent",
+      "description": "Run a hospital's daily tiered huddles from one live board built on a synthetic snapshot: every lane from Tier 1 through the Executive tier with each issue's clock against its tier's target, what is past target and what is waiting on the person asking, an escalation draft that restarts the clock at the next tier's target with the reason the next tier reads first and the people to page by name, the…",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "healthcare",
+        "tiered_huddles",
+        "nursing_operations",
+        "escalation",
+        "hospital_operations"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/tiered_huddle_board_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/tiered_huddle_board_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/tiered_huddle_board_agent.py",
+        "sha256": "b44f8c034ead81bf0274d775fdfdb96375110ecb077a2dbc2cf4ef7627a0037a",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/tiered_huddle_board_agent.py",
+        "version": {
+          "sha256": "b44f8c034ead81bf0274d775fdfdb96375110ecb077a2dbc2cf4ef7627a0037a",
+          "sha8": "b44f8c034ead",
+          "path": "versions/@aibast-library/tiered_huddle_board/b44f8c034ead.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__time_entry_billing",
+      "name": "@aibast-library/time_entry_billing",
+      "display_name": "Time and Entry Billing Agent",
+      "description": "Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "billing",
+        "time_entry",
+        "invoicing",
+        "audit",
+        "professional_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/time_entry_billing_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/time_entry_billing_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/time_entry_billing_agent.py",
+        "sha256": "e001d049f4598ac017fbc099ade83dae7e3ad4505196e1d3615855c0522cfa33",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/time_entry_billing_agent.py",
+        "version": {
+          "sha256": "e001d049f4598ac017fbc099ade83dae7e3ad4505196e1d3615855c0522cfa33",
+          "sha8": "e001d049f459",
+          "path": "versions/@aibast-library/time_entry_billing/e001d049f459.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.1,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__underwriting_support",
+      "name": "@aibast-library/underwriting_support",
+      "display_name": "Underwriting Support Agent",
+      "description": "Automate commercial underwriting analysis to accelerate evaluations, improve pricing accuracy, and maintain full compliance.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "underwriting",
+        "insurance",
+        "risk",
+        "pricing",
+        "guidelines",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/underwriting_support_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/underwriting_support_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/underwriting_support_agent.py",
+        "sha256": "a9bfda2e9b660ef4a97ebcbc2be38db931e58ace50afb341482bd1d2f00e7b1f",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/underwriting_support_agent.py",
+        "version": {
+          "sha256": "a9bfda2e9b660ef4a97ebcbc2be38db931e58ace50afb341482bd1d2f00e7b1f",
+          "sha8": "a9bfda2e9b66",
+          "path": "versions/@aibast-library/underwriting_support/a9bfda2e9b66.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__utility_billing_assistance",
+      "name": "@aibast-library/utility_billing_assistance",
+      "display_name": "Utility Billing and Assistance Agent",
+      "description": "Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools.",
+      "version": "3.1.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "utility",
+        "billing",
+        "water",
+        "payment",
+        "assistance",
+        "municipal"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/utility_billing_assistance_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/utility_billing_assistance_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/utility_billing_assistance_agent.py",
+        "sha256": "13cd1695411260e2b01d8d95472ea273111895eaf753f3547e6b159314d49820",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/utility_billing_assistance_agent.py",
+        "version": {
+          "sha256": "13cd1695411260e2b01d8d95472ea273111895eaf753f3547e6b159314d49820",
+          "sha8": "13cd16954112",
+          "path": "versions/@aibast-library/utility_billing_assistance/13cd16954112.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__warranty_registration",
+      "name": "@aibast-library/warranty_registration",
+      "display_name": "Warranty and Registration Agent",
+      "description": "Give equipment dealers one place to check warranty coverage, pre-check claims, validate serials and prepare product registrations, so covered repairs move faster and no unit misses its registration window.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "manufacturing",
+        "warranty",
+        "product_registration",
+        "dealer_service",
+        "aftermarket"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/warranty_registration_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/warranty_registration_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/warranty_registration_agent.py",
+        "sha256": "69862ebeb7541ba96c111153f2d6704d5e06d2055583bff20a5d2c7469ef3097",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/warranty_registration_agent.py",
+        "version": {
+          "sha256": "69862ebeb7541ba96c111153f2d6704d5e06d2055583bff20a5d2c7469ef3097",
+          "sha8": "69862ebeb754",
+          "path": "versions/@aibast-library/warranty_registration/69862ebeb754.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__wealth_insights_generator",
+      "name": "@aibast-library/wealth_insights_generator",
+      "display_name": "Wealth Insights Generator Agent",
+      "description": "Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "analysis",
+      "tags": [
+        "wealth",
+        "insights",
+        "market",
+        "performance",
+        "analytics",
+        "financial_services"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/wealth_insights_generator_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/wealth_insights_generator_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/wealth_insights_generator_agent.py",
+        "sha256": "f9254d3006e3e57542d79e353dedb7820041e04f5a4d8323ea97b24836f1dac8",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/wealth_insights_generator_agent.py",
+        "version": {
+          "sha256": "f9254d3006e3e57542d79e353dedb7820041e04f5a4d8323ea97b24836f1dac8",
+          "sha8": "f9254d3006e3",
+          "path": "versions/@aibast-library/wealth_insights_generator/f9254d3006e3.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 14.0,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__win_loss_analysis",
+      "name": "@aibast-library/win_loss_analysis",
+      "display_name": "Win Loss Analysis Agent",
+      "description": "Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "win_loss",
+        "competitive_intel",
+        "revenue_recovery"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/win_loss_analysis_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/win_loss_analysis_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/win_loss_analysis_agent.py",
+        "sha256": "f17a235923544aeac87587da854652e9a3cbdc3004079e12f2b3809db530e65a",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/win_loss_analysis_agent.py",
+        "version": {
+          "sha256": "f17a235923544aeac87587da854652e9a3cbdc3004079e12f2b3809db530e65a",
+          "sha8": "f17a23592354",
+          "path": "versions/@aibast-library/win_loss_analysis/f17a23592354.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.3,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__win_probability",
+      "name": "@aibast-library/win_probability",
+      "display_name": "Win Probability",
+      "description": "Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "b2b",
+        "sales",
+        "win_probability",
+        "deal_progression",
+        "forecasting"
+      ],
+      "quality_tier": "frontier",
+      "audience": "business",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/win_probability_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/win_probability_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/win_probability_agent.py",
+        "sha256": "bbef26689263e085164193917bb0c6c193392716b22a43e7f7c8531cde0087ab",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/win_probability_agent.py",
+        "version": {
+          "sha256": "bbef26689263e085164193917bb0c6c193392716b22a43e7f7c8531cde0087ab",
+          "sha8": "bbef26689263",
+          "path": "versions/@aibast-library/win_probability/bbef26689263.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.2,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "aibast-library__workshop",
+      "name": "@aibast-library/workshop",
+      "display_name": "AIBAST Workshop Engine",
+      "description": "Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence.",
+      "version": "3.0.0",
+      "publisher": "@aibast-library",
+      "author": "AIBAST",
+      "category": "general",
+      "tags": [
+        "workshop",
+        "personless_harness",
+        "brainstem",
+        "copilot_studio",
+        "generic"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@aibast-library/workshop_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/workshop_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@aibast-library/workshop_agent.py",
+        "sha256": "15b4728a6b729dbd5fe1dedcb4736729f638d7218b6323983d606663b0ee1126",
+        "pages": "https://kody-w.github.io/RAR/agents/@aibast-library/workshop_agent.py",
+        "version": {
+          "sha256": "15b4728a6b729dbd5fe1dedcb4736729f638d7218b6323983d606663b0ee1126",
+          "sha8": "15b4728a6b72",
+          "path": "versions/@aibast-library/workshop/15b4728a6b72.py"
+        }
+      },
+      "stats": {
+        "lines": 274,
+        "size_kb": 13.7,
+        "added_at": null
+      }
+    },
     {
       "artifact_type": "agent",
       "protocol_conformance": {
