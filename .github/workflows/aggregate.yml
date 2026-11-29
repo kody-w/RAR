@@ -52,7 +52,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install validation dependencies
-        run: python -m pip install --disable-pip-version-check pytest pyyaml
+        run: python -m pip install --disable-pip-version-check pytest pyyaml requests
 
       - name: Apply pinned maintainer migrations
         id: legacy
