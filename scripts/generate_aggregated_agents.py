@@ -731,8 +731,10 @@ from tools.stamp_ticket import stamp_source, strip_ticket  # noqa: E402
 
 
 def _ticket_identity(dest: Path) -> dict:
-    rel = dest.resolve().relative_to(REPO_ROOT.resolve()).as_posix()
-    return {"name": f"{dest.parent.name}/{dest.name[:-len('_agent.py')]}", "_file": rel}
+    # The ticket depends only on the agent's own namespace and file name, never on where
+    # the agents folder sits (tests point AGENTS_DIR at a temporary one).
+    return {"name": f"{dest.parent.name}/{dest.name[:-len('_agent.py')]}",
+            "_file": f"agents/{dest.parent.name}/{dest.name}"}
 
 
 def read_generated(dest: Path) -> str:
