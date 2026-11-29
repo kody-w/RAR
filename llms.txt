@@ -28,8 +28,6 @@
 - Protocol: https://kody-w.github.io/rapp-1/llms.txt
 
 ## Other repos (not copied here; each keeps its own rules, so read its own page for AIs first)
-- RAPP store (rapplications; one home per bundle): clone from https://github.com/kody-w/RAPP_Store
-- Sense store (senses): clone from https://github.com/kody-w/RAPP_Sense_Store
 - RAPP foundation (the organism model, the three stores, the lexicon; parts are marked historical): clone from https://github.com/kody-w/RAPP
 - Grail layers (installer, add and undo, the layer supervisor): clone from https://github.com/kody-w/grail-layers
 
