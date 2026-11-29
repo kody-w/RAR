@@ -920,6 +920,18 @@ def _validated_tombstones(
 SUPERSEDED_FILE = Path("state/superseded.json")
 
 
+def _duplicate_display_names(agents) -> list:
+    """(display_name, first agent, later agent) for every user-facing name used by two agents."""
+    seen, found = {}, []
+    for a in agents:
+        dn = a.get("display_name", "")
+        if dn in seen:
+            found.append((dn, seen[dn], a["name"]))
+        else:
+            seen[dn] = a["name"]
+    return found
+
+
 def _load_superseded() -> dict:
     """Withhold-from-lookup rules. Missing file = no rules; a malformed file is an error, never silently empty."""
     if not SUPERSEDED_FILE.exists():
@@ -1361,14 +1373,7 @@ def build_registry():
             seen_seeds[seed] = s["name"]
 
     # Detect duplicate display_names (different manifest names, same user-facing name)
-    seen_display = {}
-    duplicates = []
-    for a in agents:
-        dn = a.get("display_name", "")
-        if dn in seen_display:
-            duplicates.append((dn, seen_display[dn], a["name"]))
-        else:
-            seen_display[dn] = a["name"]
+    duplicates = _duplicate_display_names(agents)
 
     # ─── Build stacks index (backward compat) ──────────────���─────────
     stacks = {}
@@ -1428,6 +1433,8 @@ def build_registry():
             return n in names or any(n.startswith(pb + "/") for pb in pubs)
         withheld_names = {a["name"] for a in agents if _withheld(a)}
         agents = [a for a in agents if a["name"] not in withheld_names]
+        # A withheld copy is in no lookup, so it cannot be a double of the live channel entry that replaced it.
+        duplicates = _duplicate_display_names(agents)
         def _names(members):
             return [str(m if isinstance(m, str) else (m or {}).get("name", "")) for m in (members or [])]
         # swarms: drop any that reference a withheld agent (a swarm with a dark member is not runnable)
