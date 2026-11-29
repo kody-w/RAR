@@ -551,6 +551,22 @@ def validate_stack_pack_status(packs: dict[str, dict]) -> None:
         status = pack.get("status", "current")
         if status not in ("current", "retired"):
             raise ValueError(f"{name}: unsupported pack status {status!r}")
+        # Leaving staging is recorded, either way. A pack that graduates says since when and why;
+        # one that never will is retired with its reason kept (below). Nothing leaves silently.
+        maturity = pack.get("maturity")
+        if maturity not in (None, "staging", "production"):
+            raise ValueError(f"{name}: unsupported pack maturity {maturity!r}")
+        graduated = pack.get("graduated")
+        if graduated is not None:
+            if maturity != "production":
+                raise ValueError(f"{name}: graduated metadata requires maturity 'production'")
+            since = graduated.get("since") if isinstance(graduated, dict) else None
+            if not isinstance(since, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", since):
+                raise ValueError(f"{name}: graduated.since must be a YYYY-MM-DD date")
+            if not isinstance(graduated.get("reason"), str) or not graduated["reason"].strip():
+                raise ValueError(f"{name}: graduated.reason must be non-empty text")
+        elif maturity == "production":
+            raise ValueError(f"{name}: maturity 'production' requires graduated metadata (since, reason)")
         if status != "retired":
             if "retired" in pack:
                 raise ValueError(f"{name}: retired metadata requires status 'retired'")
@@ -637,6 +653,10 @@ def build_stack_packs(taken_seeds: set, root: Path = Path("stacks")) -> list[dic
         }
         if "retired" in pack:
             entry["retired"] = pack["retired"]
+        if pack.get("maturity"):
+            entry["maturity"] = pack["maturity"]
+        if "graduated" in pack:
+            entry["graduated"] = pack["graduated"]
         if isinstance(pack.get("kernel"), dict):
             entry["kernel"] = pack["kernel"]
         # The shelf a person browses: starters fill the cart, apps came from the RAPP Store, packs are the rest.

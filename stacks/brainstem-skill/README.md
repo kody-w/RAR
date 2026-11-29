@@ -1,4 +1,4 @@
-# Brainstem skill (staging)
+# Brainstem skill
 
 One page that makes any AI RAPP compatible. Hand an AI `SKILL.md`; it asks for one yes and then:
 

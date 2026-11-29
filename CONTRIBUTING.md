@@ -281,6 +281,21 @@ The following patterns are **rejected** automatically:
 - `__import__()`
 - Hardcoded secrets (API key patterns)
 
+## Leaving Staging
+
+A new stack starts with `"maturity": "staging"` in its `pack.json`. It leaves staging one of two ways, and both are
+recorded in public so the next person learns from it:
+
+- **It graduates.** Set `"maturity": "production"` and add `"graduated": {"since": "YYYY-MM-DD", "reason": "..."}`.
+  The intended trigger is use, not opinion: two pulls from the staging release. Until stack pulls are counted, the
+  reason names the evidence of real use instead.
+- **It is retired.** Set `"status": "retired"` and add `"retired": {"since", "reason", "replacement"}`. The stack
+  stays in the catalog with its files and its reason, so the same idea is not rebuilt and the same mistake is not
+  made twice. A retired stack never becomes production.
+
+A stack that has sat in staging for 30 days with no pull is reviewed and takes one of the two exits. The build refuses
+a stack that leaves staging without a reason. Both records are published in `registry.json` under `stack_packs[]`.
+
 ## Quality Tiers
 
 | Tier | Meaning | Card Stage |
