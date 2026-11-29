@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/returns_refund_case",
+  "agent_file": "returns_refund_case_agent.py",
+  "agent_sha256": "fee378020df3aa13d05a6870b795aecdd90557a888f7749bf02e12c213bceb95",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ReturnsRefundCase",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
+    "display_name": "Returns & Refund Case",
+    "name": "@cat-agent-skills/returns_refund_case",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "66bd1bf99f787c08",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "returns-refund-case",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#returns-refund-case",
+      "upstream_version": "1.0.4"
+    },
+    "tags": [
+      "retailer",
+      "returns",
+      "refund",
+      "reverse_commerce",
+      "eligibility",
+      "fraud_signals"
+    ],
+    "version": "3.0.4"
+  },
+  "runtime_name": "ReturnsRefundCase",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.4"
+}

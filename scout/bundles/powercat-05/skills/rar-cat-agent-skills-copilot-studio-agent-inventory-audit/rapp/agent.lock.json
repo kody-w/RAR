@@ -1,0 +1,78 @@
+{
+  "agent": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
+  "agent_file": "copilot_studio_agent_inventory_audit_agent.py",
+  "agent_sha256": "2722f70e506a8be9cc660b5333b1ff513093c94417a9c42b2e32ea2fb1c415ff",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CopilotStudioAgentInventoryAudit",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Arindam Choudhury",
+    "category": "devtools",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.",
+    "display_name": "Copilot Studio Agent Inventory Audit",
+    "name": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
+    "platforms": [
+      "Copilot Studio",
+      "Cowork",
+      "Scout"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "fa498264ee61defa",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "copilot-studio-agent-inventory-audit",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-inventory-audit",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "copilot_studio",
+      "governance",
+      "security",
+      "agent",
+      "power_platform",
+      "admin",
+      "audit",
+      "python"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "CopilotStudioAgentInventoryAudit",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

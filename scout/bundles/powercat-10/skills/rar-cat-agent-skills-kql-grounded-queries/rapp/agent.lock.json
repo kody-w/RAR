@@ -1,0 +1,77 @@
+{
+  "agent": "@cat-agent-skills/kql_grounded_queries",
+  "agent_file": "kql_grounded_queries_agent.py",
+  "agent_sha256": "80953402d9764c860c4865c2476d08cc6f8eb14f6ad58ec7f6638a644664d822",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "KqlGroundedQueries",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Shashank Raina",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Writes KQL for Sentinel, Log Analytics and Defender XDR without inventing table or column names — checks every identifier against its real source, Microsoft documentation or your own tenant's schema, and stops instead of guessing.",
+    "display_name": "KQL Grounded Queries",
+    "name": "@cat-agent-skills/kql_grounded_queries",
+    "platforms": [
+      "Cowork",
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "8dfcd7f038be8608",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "kql-grounded-queries",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#kql-grounded-queries",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "kql",
+      "sentinel",
+      "defender_xdr",
+      "log_analytics",
+      "security",
+      "threat_hunting",
+      "detection_engineering",
+      "grounding"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "KqlGroundedQueries",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

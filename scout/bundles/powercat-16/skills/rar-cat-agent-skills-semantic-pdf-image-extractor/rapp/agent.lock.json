@@ -1,0 +1,73 @@
+{
+  "agent": "@cat-agent-skills/semantic_pdf_image_extractor",
+  "agent_file": "semantic_pdf_image_extractor_agent.py",
+  "agent_sha256": "3f973579b7bafacbdde97a663687ba40253fde9de78c4ab312cd4ef5f6832644",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "SemanticPdfImageExtractor",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Bas",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.",
+    "display_name": "Semantic PDF Image Extractor",
+    "name": "@cat-agent-skills/semantic_pdf_image_extractor",
+    "platforms": [
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "43d5f038aff424d2",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "semantic-pdf-image-extractor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "pdf",
+      "images",
+      "document_processing",
+      "computer_vision",
+      "knowledge_retrieval"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "SemanticPdfImageExtractor",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The input to convert — path, URL or payload.",
+        "type": "string"
+      },
+      "target_format": {
+        "description": "Optional. The desired output format.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

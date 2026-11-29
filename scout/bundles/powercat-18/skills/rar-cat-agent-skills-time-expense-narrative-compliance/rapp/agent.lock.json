@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/time_expense_narrative_compliance",
+  "agent_file": "time_expense_narrative_compliance_agent.py",
+  "agent_sha256": "2fcfdd99d6c67c1207ab2bb5cc2679a20d6c617de57d1df463ebd2f18a1f920e",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "TimeExpenseNarrativeCompliance",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only.",
+    "display_name": "Time & Expense Narrative Check",
+    "name": "@cat-agent-skills/time_expense_narrative_compliance",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "25b9699d3f17b1cf",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "time-expense-narrative-compliance",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#time-expense-narrative-compliance",
+      "upstream_version": "1.0.13"
+    },
+    "tags": [
+      "professional_services",
+      "time_entry",
+      "billing",
+      "pre_bill",
+      "billing_guidelines",
+      "wip"
+    ],
+    "version": "3.0.13"
+  },
+  "runtime_name": "TimeExpenseNarrativeCompliance",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.13"
+}

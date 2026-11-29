@@ -1,0 +1,76 @@
+{
+  "agent": "@cat-agent-skills/cowork_plugin_engineer",
+  "agent_file": "cowork_plugin_engineer_agent.py",
+  "agent_sha256": "373c8520f35831c16ddd52b1c9ab7d127314a108a159699f259b63d400535519",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CoworkPluginEngineer",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Srinivas Varukala",
+    "category": "integrations",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Create, import, validate, authenticate, package, evaluate, and troubleshoot Microsoft Copilot Cowork plugins with repeatable engineering guardrails.",
+    "display_name": "Copilot Cowork Plugin Engineer",
+    "name": "@cat-agent-skills/cowork_plugin_engineer",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "6c0e2fdb3b133562",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "cowork-plugin-engineer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#cowork-plugin-engineer",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "cowork",
+      "plugins",
+      "skills",
+      "mcp",
+      "oauth",
+      "validation",
+      "evaluations",
+      "developer_tools"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "CoworkPluginEngineer",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

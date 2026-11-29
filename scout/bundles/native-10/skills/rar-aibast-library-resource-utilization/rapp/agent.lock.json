@@ -1,0 +1,75 @@
+{
+  "agent": "@aibast-library/resource_utilization",
+  "agent_file": "resource_utilization_agent.py",
+  "agent_sha256": "8c63b8f0c99102ca425666d25738122e767ba59098598e666dc7225ba0b9e055",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ResourceUtilization",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Provide intelligent resource analysis and recommendations to maximize billable utilization and reduce costs.",
+    "display_name": "Resource Utilization Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/professional_services_stacks/resource_utilization_stack/resource_utilization_agent.py"
+    },
+    "name": "@aibast-library/resource_utilization",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "59f194d67c5839df",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "resource-utilization",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/professional_services_stacks/resource_utilization_stack/resource_utilization_agent.py",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "utilization",
+      "staffing",
+      "capacity",
+      "bench",
+      "professional_services"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "ResourceUtilization",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

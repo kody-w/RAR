@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/product_content_catalog_enrichment",
+  "agent_file": "product_content_catalog_enrichment_agent.py",
+  "agent_sha256": "0dd13446eaca883e995514efbb40460fcf680f38bd096b6c102c3a595bdf8ac7",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ProductContentCatalogEnrichment",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
+    "display_name": "Product Content & Catalog Enrichment",
+    "name": "@cat-agent-skills/product_content_catalog_enrichment",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "02afb1f1fc2c37cd",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "product-content-catalog-enrichment",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#product-content-catalog-enrichment",
+      "upstream_version": "1.0.5"
+    },
+    "tags": [
+      "retailer",
+      "merchandising",
+      "pim",
+      "gdsn",
+      "gtin",
+      "catalog"
+    ],
+    "version": "3.0.5"
+  },
+  "runtime_name": "ProductContentCatalogEnrichment",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.5"
+}

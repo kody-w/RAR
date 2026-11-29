@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/engineering_standards_advisor",
+  "agent_file": "engineering_standards_advisor_agent.py",
+  "agent_sha256": "168ad6aa8e94fcfd6eddce8b31ac3efdce9366aaa64f4a7890b3bc61b88c3a55",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "EngineeringStandardsAdvisor",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.",
+    "display_name": "Engineering Standards Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/energy_stacks/engineering_standards_advisor_stack/engineering_standards_advisor_agent.py"
+    },
+    "name": "@aibast-library/engineering_standards_advisor",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "8d68eee5e213a614",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "engineering-standards-advisor",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/engineering_standards_advisor_stack/engineering_standards_advisor_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "energy",
+      "utilities",
+      "engineering_standards",
+      "distribution_design",
+      "knowledge_management",
+      "field_operations"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "EngineeringStandardsAdvisor",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

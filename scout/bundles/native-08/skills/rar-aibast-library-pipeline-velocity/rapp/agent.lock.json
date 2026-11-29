@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/pipeline_velocity",
+  "agent_file": "pipeline_velocity_agent.py",
+  "agent_sha256": "a7769219dbeafadbaf2aebe683e16551eb2fb563b3974d592911889952b71f7e",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PipelineVelocity",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline.",
+    "display_name": "Pipeline Velocity",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/pipeline_velocity_agent.py"
+    },
+    "name": "@aibast-library/pipeline_velocity",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "255a66012d7dded6",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "pipeline-velocity",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/pipeline_velocity_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "b2b",
+      "sales",
+      "pipeline_velocity",
+      "deal_progression",
+      "analytics"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "PipelineVelocity",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The process to automate.",
+        "type": "string"
+      },
+      "trigger": {
+        "description": "Optional. What starts it — schedule, event or manual.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

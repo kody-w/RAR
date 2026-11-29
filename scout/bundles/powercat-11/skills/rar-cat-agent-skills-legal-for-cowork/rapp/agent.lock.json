@@ -1,0 +1,71 @@
+{
+  "agent": "@cat-agent-skills/legal_for_cowork",
+  "agent_file": "legal_for_cowork_agent.py",
+  "agent_sha256": "8e782bba6f4b099eca5534ed8cc20560614ed10a4c3f146ab2b14a0cb3a13767",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "LegalForCowork",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Understand, organize, review, and prepare legal documents.",
+    "display_name": "Legal",
+    "name": "@cat-agent-skills/legal_for_cowork",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "8bece2b9246b4487",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "legal-for-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#legal-for-cowork",
+      "upstream_version": "1.0.10"
+    },
+    "tags": [
+      "legal",
+      "contracts",
+      "document_review"
+    ],
+    "version": "3.0.10"
+  },
+  "runtime_name": "LegalForCowork",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.10"
+}

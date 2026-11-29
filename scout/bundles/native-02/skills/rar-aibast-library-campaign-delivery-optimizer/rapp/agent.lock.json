@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/campaign_delivery_optimizer",
+  "agent_file": "campaign_delivery_optimizer_agent.py",
+  "agent_sha256": "ab8b364d4c3f667699b10559d4ac18f666987ede8946991b8ddf2ffb980146ab",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CampaignDeliveryOptimizer",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti…",
+    "display_name": "Campaign Delivery Optimizer Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/campaign_delivery_optimizer_stack/campaign_delivery_optimizer_agent.py"
+    },
+    "name": "@aibast-library/campaign_delivery_optimizer",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "3a73a0001dbc53ca",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "campaign-delivery-optimizer",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/campaign_delivery_optimizer_stack/campaign_delivery_optimizer_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "media",
+      "advertising",
+      "ad_sales",
+      "ad_operations",
+      "campaign_delivery"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "CampaignDeliveryOptimizer",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

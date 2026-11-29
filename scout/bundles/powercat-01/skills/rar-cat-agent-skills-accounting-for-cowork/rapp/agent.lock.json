@@ -1,0 +1,71 @@
+{
+  "agent": "@cat-agent-skills/accounting_for_cowork",
+  "agent_file": "accounting_for_cowork_agent.py",
+  "agent_sha256": "535b8450c43da5aa0b26204ef6d579a9708131582fad6479f4742eeadaaeaa52",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "AccountingForCowork",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Reconcile accounts, prepare journal entries, analyze variances, and report.",
+    "display_name": "Accounting",
+    "name": "@cat-agent-skills/accounting_for_cowork",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "f942a83713a9a366",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "accounting-for-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#accounting-for-cowork",
+      "upstream_version": "1.0.2"
+    },
+    "tags": [
+      "accounting",
+      "reconciliation",
+      "financial_reporting"
+    ],
+    "version": "3.0.2"
+  },
+  "runtime_name": "AccountingForCowork",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "data_source": {
+        "description": "Optional. Where the evidence comes from.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The question to answer, stated as a question.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.2"
+}

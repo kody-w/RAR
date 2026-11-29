@@ -1,0 +1,75 @@
+{
+  "agent": "@aibast-library/ask_hr",
+  "agent_file": "ask_hr_agent.py",
+  "agent_sha256": "50cbf58c92cfb74156df9cac3ea91281173ea2d0c1ed7084b9d6d86e8bb04403",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "AskHr",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.",
+    "display_name": "Ask HR Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/human_resources_stacks/ask_hr_stack/ask_hr_agent.py"
+    },
+    "name": "@aibast-library/ask_hr",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "5f08675231ffd5af",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "ask-hr",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/human_resources_stacks/ask_hr_stack/ask_hr_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "hr",
+      "human_resources",
+      "benefits",
+      "time_off",
+      "employee_self_service"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "AskHr",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/building_permit_processing",
+  "agent_file": "building_permit_processing_agent.py",
+  "agent_sha256": "0d8442f7a2046f7ea846917b9f058e25e1acaf0da3cfd8c4694491fca8a89686",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "BuildingPermitProcessing",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction.",
+    "display_name": "Building Permit Processing Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/slg_government_stacks/building_permit_processing_stack/building_permit_processing_agent.py"
+    },
+    "name": "@aibast-library/building_permit_processing",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "b235903bfff0bfd4",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "building-permit-processing",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/slg_government_stacks/building_permit_processing_stack/building_permit_processing_agent.py",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "permits",
+      "building",
+      "zoning",
+      "inspection",
+      "local_government",
+      "fees"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "BuildingPermitProcessing",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

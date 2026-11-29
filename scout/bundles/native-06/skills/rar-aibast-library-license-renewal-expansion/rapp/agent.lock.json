@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/license_renewal_expansion",
+  "agent_file": "license_renewal_expansion_agent.py",
+  "agent_sha256": "86e73d6d7c46ed3b2a16c356013cbb49af56b8a0b249c6774378916f4e407449",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "LicenseRenewalExpansion",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.",
+    "display_name": "License Renewal and Expansion Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/software_dp_stacks/license_renewal_expansion_stack/license_renewal_expansion_agent.py"
+    },
+    "name": "@aibast-library/license_renewal_expansion",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "2106a9c4fa651503",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "license-renewal-expansion",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/software_dp_stacks/license_renewal_expansion_stack/license_renewal_expansion_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "license",
+      "renewal",
+      "expansion",
+      "churn",
+      "revenue",
+      "saas"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "LicenseRenewalExpansion",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The input to convert — path, URL or payload.",
+        "type": "string"
+      },
+      "target_format": {
+        "description": "Optional. The desired output format.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

@@ -1,0 +1,72 @@
+{
+  "agent": "@cat-agent-skills/sharepoint_file_creation",
+  "agent_file": "sharepoint_file_creation_agent.py",
+  "agent_sha256": "7b1b57ea4ab72f3c0ace2cf44f0e8811a9663c551a7892be3a7a9357464e5248",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "SharepointFileCreation",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Lewis Baybutt",
+    "category": "integrations",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.",
+    "display_name": "SharePoint File Creation",
+    "name": "@cat-agent-skills/sharepoint_file_creation",
+    "platforms": [
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "8ede2f22ae89553d",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "sharepoint-file-creation",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-file-creation",
+      "upstream_version": "1.0.1"
+    },
+    "tags": [
+      "sharepoint",
+      "files",
+      "upload",
+      "microsoft_365"
+    ],
+    "version": "3.0.1"
+  },
+  "runtime_name": "SharepointFileCreation",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.1"
+}

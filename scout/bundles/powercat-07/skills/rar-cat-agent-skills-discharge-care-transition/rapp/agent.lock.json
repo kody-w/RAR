@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/discharge_care_transition",
+  "agent_file": "discharge_care_transition_agent.py",
+  "agent_sha256": "6a26a600eacb21db7f41928f06d61925762f1b0facd6b606aded2bd1e01093e9",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "DischargeCareTransition",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
+    "display_name": "Discharge Transition Packet",
+    "name": "@cat-agent-skills/discharge_care_transition",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "0e0f32c25d7f6237",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "discharge-care-transition",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#discharge-care-transition",
+      "upstream_version": "1.0.3"
+    },
+    "tags": [
+      "healthcare",
+      "discharge",
+      "care_transition",
+      "medication_reconciliation",
+      "patient_instructions",
+      "follow_up"
+    ],
+    "version": "3.0.3"
+  },
+  "runtime_name": "DischargeCareTransition",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.3"
+}

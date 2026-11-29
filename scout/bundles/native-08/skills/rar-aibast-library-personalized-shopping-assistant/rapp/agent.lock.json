@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/personalized_shopping_assistant",
+  "agent_file": "personalized_shopping_assistant_agent.py",
+  "agent_sha256": "506bddac2afdcea0d4f179e33323351b60f6803f94501e92f97515c8411a2e6e",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PersonalizedShoppingAssistant",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review.",
+    "display_name": "Personalized Shopping Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/b2c_sales_stacks/personalized_shopping_assistant_stack/personalized_shopping_assistant_agent.py"
+    },
+    "name": "@aibast-library/personalized_shopping_assistant",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "e5e0fbf20b3c1a66",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "personalized-shopping-assistant",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2c_sales_stacks/personalized_shopping_assistant_stack/personalized_shopping_assistant_agent.py",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "shopping",
+      "personalization",
+      "recommendations",
+      "style",
+      "inventory",
+      "b2c"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "PersonalizedShoppingAssistant",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

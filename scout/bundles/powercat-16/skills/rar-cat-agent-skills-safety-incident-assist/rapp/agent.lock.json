@@ -1,0 +1,73 @@
+{
+  "agent": "@cat-agent-skills/safety_incident_assist",
+  "agent_file": "safety_incident_assist_agent.py",
+  "agent_sha256": "d8e565af6fbca16137e2e1543ac7bcc2b7b8a5eebde5ef029171f6b9f71a1c19",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "SafetyIncidentAssist",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
+    "display_name": "Safety Incident Assist",
+    "name": "@cat-agent-skills/safety_incident_assist",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "3617b047102aba03",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "safety-incident-assist",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#safety-incident-assist",
+      "upstream_version": "0.1.0"
+    },
+    "tags": [
+      "safety",
+      "ehs",
+      "incident",
+      "manufacturing",
+      "drafting"
+    ],
+    "version": "2.1.0"
+  },
+  "runtime_name": "SafetyIncidentAssist",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "2.1.0"
+}

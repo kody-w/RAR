@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
+  "agent_file": "engagement_mobilization_onboarding_pack_agent.py",
+  "agent_sha256": "4d8a8cdcaff441599fb55e217aa4af62b6c1e7589cbd17268db106cc05d78230",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "EngagementMobilizationOnboardingPack",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "A cited onboarding pack for a new engagement joiner: digest the SOW scope, separate confirmed from proposed staff, match only released prior knowledge, apply the ethical-wall register and draft least-privilege access requests and a first-week plan.",
+    "display_name": "Engagement Mobilization Pack",
+    "name": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "688ca65ee7a1df4b",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "engagement-mobilization-onboarding-pack",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#engagement-mobilization-onboarding-pack",
+      "upstream_version": "1.0.7"
+    },
+    "tags": [
+      "professional_services",
+      "onboarding",
+      "mobilization",
+      "ethical_walls",
+      "access",
+      "knowledge_reuse"
+    ],
+    "version": "3.0.7"
+  },
+  "runtime_name": "EngagementMobilizationOnboardingPack",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.7"
+}

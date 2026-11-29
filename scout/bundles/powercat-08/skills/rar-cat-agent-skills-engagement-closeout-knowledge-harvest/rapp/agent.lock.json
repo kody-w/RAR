@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/engagement_closeout_knowledge_harvest",
+  "agent_file": "engagement_closeout_knowledge_harvest_agent.py",
+  "agent_sha256": "7672d9f5d72f69b82ee44ad6d64b156058b08902d4588f4c0ffaab23dc143938",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "EngagementCloseoutKnowledgeHarvest",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice review.",
+    "display_name": "Closeout Knowledge Harvest",
+    "name": "@cat-agent-skills/engagement_closeout_knowledge_harvest",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "a42387aeddf6e9e6",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "engagement-closeout-knowledge-harvest",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#engagement-closeout-knowledge-harvest",
+      "upstream_version": "1.0.5"
+    },
+    "tags": [
+      "professional_services",
+      "closeout",
+      "knowledge_management",
+      "lessons_learned",
+      "reuse",
+      "confidentiality"
+    ],
+    "version": "3.0.5"
+  },
+  "runtime_name": "EngagementCloseoutKnowledgeHarvest",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.5"
+}

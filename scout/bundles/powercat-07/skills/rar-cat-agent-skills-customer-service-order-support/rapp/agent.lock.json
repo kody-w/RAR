@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/customer_service_order_support",
+  "agent_file": "customer_service_order_support_agent.py",
+  "agent_sha256": "eced82c56caee9778c74c8c43d74699be5090f3ecf33aa8cc7ca64563d550bd0",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CustomerServiceOrderSupport",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone.",
+    "display_name": "Customer Service & Order Support",
+    "name": "@cat-agent-skills/customer_service_order_support",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "9b017afab0ba34c1",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "customer-service-order-support",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#customer-service-order-support",
+      "upstream_version": "1.0.4"
+    },
+    "tags": [
+      "retailer",
+      "customer_service",
+      "contact_centre",
+      "wismo",
+      "intent",
+      "escalation"
+    ],
+    "version": "3.0.4"
+  },
+  "runtime_name": "CustomerServiceOrderSupport",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.4"
+}

@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/ai_customer_assistant",
+  "agent_file": "ai_customer_assistant_agent.py",
+  "agent_sha256": "20044a481c2d0aa5a644d574a23bb01666a54f4cf547b947f5253710ab585d67",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "AiCustomerAssistant",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.",
+    "display_name": "Customer Escalations Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/general_stacks/ai_customer_assistant_stack/ai_customer_assistant_agent.py"
+    },
+    "name": "@aibast-library/ai_customer_assistant",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "4858bd5fafa5141e",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "ai-customer-assistant",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/general_stacks/ai_customer_assistant_stack/ai_customer_assistant_agent.py",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "customer_service",
+      "support",
+      "knowledge_base",
+      "escalation",
+      "satisfaction"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "AiCustomerAssistant",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "environment": {
+        "description": "Optional. Where it happens, and where it does not.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The symptom — what was observed, not what you think caused it.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

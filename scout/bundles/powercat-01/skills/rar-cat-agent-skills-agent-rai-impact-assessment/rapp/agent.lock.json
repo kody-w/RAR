@@ -1,0 +1,73 @@
+{
+  "agent": "@cat-agent-skills/agent_rai_impact_assessment",
+  "agent_file": "agent_rai_impact_assessment_agent.py",
+  "agent_sha256": "46e8272a450794cf1697e332765b40b1c44c9e03f00e4c6c43a4a8161379170b",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "AgentRaiImpactAssessment",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Arindam Choudhury",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.",
+    "display_name": "Agent RAI Impact Assessment",
+    "name": "@cat-agent-skills/agent_rai_impact_assessment",
+    "platforms": [
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "13997762add9168d",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "agent-rai-impact-assessment",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agent-rai-impact-assessment",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "responsible_ai",
+      "agents",
+      "architecture",
+      "risk_assessment",
+      "governance"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "AgentRaiImpactAssessment",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

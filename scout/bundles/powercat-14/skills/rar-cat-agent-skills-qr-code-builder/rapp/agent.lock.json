@@ -1,0 +1,73 @@
+{
+  "agent": "@cat-agent-skills/qr_code_builder",
+  "agent_file": "qr_code_builder_agent.py",
+  "agent_sha256": "70f4a27d7f9b5af194a0f49f4c7bc11e90c12b8ad6fa85051c63ccb67f6ab02a",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "QrCodeBuilder",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Bobby Chang",
+    "category": "creative",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Make branded, scannable QR codes (PNG, SVG, PDF, JPG, WEBP) for a link, Wi-Fi, contact card, email, SMS, phone, map, or event, with optional shapes, colors, logo, caption, and outer frame.",
+    "display_name": "QR Code Builder",
+    "name": "@cat-agent-skills/qr_code_builder",
+    "platforms": [
+      "Cowork",
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "85e03cd4040b49df",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "qr-code-builder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#qr-code-builder",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "qr_code",
+      "design",
+      "productivity",
+      "assets"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "QrCodeBuilder",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "constraints": {
+        "description": "Optional. Hard constraints — budget, platform, deadline, compliance.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being designed.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

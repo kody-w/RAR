@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/store_task_promotion_execution",
+  "agent_file": "store_task_promotion_execution_agent.py",
+  "agent_sha256": "73cb9ffc8f3bfb09d23ee6d00e82f85be36781d028d3b5ecaaf4ea1027a41335",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "StoreTaskPromotionExecution",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief.",
+    "display_name": "Store Task & Promotion Execution",
+    "name": "@cat-agent-skills/store_task_promotion_execution",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "64379dca3e8a5833",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "store-task-promotion-execution",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#store-task-promotion-execution",
+      "upstream_version": "1.0.5"
+    },
+    "tags": [
+      "retailer",
+      "store_operations",
+      "promotion",
+      "campaign",
+      "execution",
+      "readiness"
+    ],
+    "version": "3.0.5"
+  },
+  "runtime_name": "StoreTaskPromotionExecution",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.5"
+}

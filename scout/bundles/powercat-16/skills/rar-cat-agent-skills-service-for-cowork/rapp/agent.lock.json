@@ -1,0 +1,71 @@
+{
+  "agent": "@cat-agent-skills/service_for_cowork",
+  "agent_file": "service_for_cowork_agent.py",
+  "agent_sha256": "7df81f600fed922b7be3fcaecbdf33a67105dc2d36d28b0a8ea5dd69c46289cb",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ServiceForCowork",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Investigate, respond, and resolve customer needs faster.",
+    "display_name": "Service",
+    "name": "@cat-agent-skills/service_for_cowork",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "aa2b4f303d76ea08",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "service-for-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#service-for-cowork",
+      "upstream_version": "1.0.1"
+    },
+    "tags": [
+      "customer_service",
+      "case_management",
+      "knowledge"
+    ],
+    "version": "3.0.1"
+  },
+  "runtime_name": "ServiceForCowork",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "data_source": {
+        "description": "Optional. Where the evidence comes from.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The question to answer, stated as a question.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.1"
+}
