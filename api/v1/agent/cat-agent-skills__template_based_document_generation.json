@@ -29,7 +29,7 @@
   "size_kb": 13.7,
   "sha256": "9b59a07ed7400e0600cafa8841edca99719bc5a37b30c5ed535f4ddc81c8567d",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__template_based_document_generation.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/template_based_document_generation_agent.py",

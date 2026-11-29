@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__store_associate_assist",
+  "name": "Store Associate Assist",
+  "rar_name": "@cat-agent-skills/store_associate_assist",
+  "rappid": "rappid:@cat-agent-skills/store_associate_assist:27592ed3be26b7340a2790b14ecc29c4e73073115cc92147ba8d73ad530cfa99",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.9",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "retailer",
+    "store_operations",
+    "associate",
+    "policy",
+    "promotion",
+    "product_compare"
+  ],
+  "description": "The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.3,
+  "sha256": "9060e24fd8ccb773cb27d458f7eedd84f5df9f7ccbeec95ac277f63daaa5a642",
+  "has_card": false,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__store_associate_assist.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/store_associate_assist_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__store_associate_assist.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__store_associate_assist.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/store_associate_assist_agent.py"
+}

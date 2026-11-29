@@ -28,7 +28,7 @@
   "size_kb": 13.8,
   "sha256": "b12274990e3ecbaa522cd4cfd2a2e0f4ab7b72826b41e66600f63f5671110308",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__fsi_asset_management.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/fsi_asset_management_agent.py",

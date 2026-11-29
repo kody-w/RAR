@@ -29,7 +29,7 @@
   "size_kb": 13.9,
   "sha256": "ed4d636aba1daf43909e5bef29ce3f49ae779abc2d7d6f949a75f2ca32e73a7d",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__prior_auth_assist.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/prior_auth_assist_agent.py",

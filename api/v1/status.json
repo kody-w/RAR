@@ -1,56 +1,56 @@
 {
   "schema": "rar-static-api-status/1.0",
-  "generated": "2026-11-29T16:38:48Z",
+  "generated": "2026-11-29T16:42:59Z",
   "summary": {
-    "agents": 379,
-    "publishers": 11,
+    "agents": 284,
+    "publishers": 10,
     "categories": 14,
-    "business": 375,
-    "consumer": 300,
+    "business": 281,
+    "consumer": 244,
     "use_cases": 23,
-    "index_terms": 3255
+    "index_terms": 2737
   },
   "endpoints": [
     {
       "name": "catalog",
-      "count": 379,
-      "sha8": "7875f07cec75",
-      "version_path": "versions/api/v1/catalog/7875f07cec75.json",
+      "count": 284,
+      "sha8": "873f16b6cb72",
+      "version_path": "versions/api/v1/catalog/873f16b6cb72.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/catalog.json"
     },
     {
       "name": "taxonomy",
       "count": 14,
-      "sha8": "11a7dc0d3bdd",
-      "version_path": "versions/api/v1/taxonomy/11a7dc0d3bdd.json",
+      "sha8": "07d41f59d559",
+      "version_path": "versions/api/v1/taxonomy/07d41f59d559.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/taxonomy.json"
     },
     {
       "name": "match",
       "count": 23,
-      "sha8": "0eac0039bebc",
-      "version_path": "versions/api/v1/match/0eac0039bebc.json",
+      "sha8": "df9cccb3734c",
+      "version_path": "versions/api/v1/match/df9cccb3734c.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/match.json"
     },
     {
       "name": "audience/business",
-      "count": 375,
-      "sha8": "7f03f6150cce",
-      "version_path": "versions/api/v1/audience/business/7f03f6150cce.json",
+      "count": 281,
+      "sha8": "5bfc25baa88a",
+      "version_path": "versions/api/v1/audience/business/5bfc25baa88a.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/business.json"
     },
     {
       "name": "audience/consumer",
-      "count": 300,
-      "sha8": "902a685da594",
-      "version_path": "versions/api/v1/audience/consumer/902a685da594.json",
+      "count": 244,
+      "sha8": "31546e2127e8",
+      "version_path": "versions/api/v1/audience/consumer/31546e2127e8.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/consumer.json"
     },
     {
       "name": "audience/map",
-      "count": 379,
-      "sha8": "e52f71bdf15e",
-      "version_path": "versions/api/v1/audience/map/e52f71bdf15e.json",
+      "count": 284,
+      "sha8": "5433cff6776a",
+      "version_path": "versions/api/v1/audience/map/5433cff6776a.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/map.json"
     },
     {
