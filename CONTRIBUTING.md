@@ -287,14 +287,24 @@ A new stack starts with `"maturity": "staging"` in its `pack.json`. It leaves st
 recorded in public so the next person learns from it:
 
 - **It graduates.** Set `"maturity": "production"` and add `"graduated": {"since": "YYYY-MM-DD", "reason": "..."}`.
-  The intended trigger is use, not opinion: two pulls from the staging release. Until stack pulls are counted, the
-  reason names the evidence of real use instead.
+  The trigger is use, not opinion: two pulls from the staging release.
 - **It is retired.** Set `"status": "retired"` and add `"retired": {"since", "reason", "replacement"}`. The stack
   stays in the catalog with its files and its reason, so the same idea is not rebuilt and the same mistake is not
   made twice. A retired stack never becomes production.
 
 A stack that has sat in staging for 30 days with no pull is reviewed and takes one of the two exits. The build refuses
 a stack that leaves staging without a reason. Both records are published in `registry.json` under `stack_packs[]`.
+
+**How pulls are counted.** Each release carries every staging stack as one zip asset,
+`rar-stack-<name>.zip` (agent assets are `rar_<publisher>_<slug>.py`, so the names cannot collide). Pull one with
+`https://github.com/kody-w/RAR/releases/latest/download/rar-stack-<name>.zip`. The daily harvest records the pulls
+in `api/v1/stats/downloads.json` under `stacks`, beside `agents`. `python scripts/graduate_staging.py` prints who
+would graduate, retire or stay; `--write` edits the `pack.json` files and nothing else. Two caveats:
+
+- The count is anonymous, so maintainers' own test pulls count too. Do not test-pull a staging stack's asset.
+- A new release starts its asset counters at zero. The harvest sums each asset across every release it appeared in,
+  as it already does for agents, so a new release never erases pulls. A stack with no entry under `stacks` has never
+  been carried by a release: its pulls are unknown, not zero, and it is never retired for having none.
 
 ## Quality Tiers
 
