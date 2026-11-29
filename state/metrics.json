@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-11-28T14:19:18Z",
+ "generated_at": "2026-11-29T14:22:52Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -10,26 +10,26 @@
   "forks": 1,
   "watchers": 0,
   "open_issues": 39,
-  "size_kb": 132379,
+  "size_kb": 129270,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-11-28T05:48:25Z",
+  "pushed_at": "2026-11-29T04:56:39Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 19576,
-  "clones": 18950,
+  "downloads": 19788,
+  "clones": 19162,
   "cdn_hits": 577,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 12846,
-  "ci_clone_estimate": 6104,
-  "page_views": 345,
-  "clone_uniques_14d": 278,
+  "clones_excluding_ci_estimate": 13002,
+  "ci_clone_estimate": 6160,
+  "page_views": 353,
+  "clone_uniques_14d": 314,
   "view_uniques_14d": 11,
-  "clone_uniques_daily_sum": 3417,
-  "view_uniques_daily_sum": 160,
-  "days_tracked": 109,
+  "clone_uniques_daily_sum": 3486,
+  "view_uniques_daily_sum": 162,
+  "days_tracked": 110,
   "tracking_since": "2026-07-14",
   "agents": 229,
   "swarms": 2,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-08-30",
-   "clones": 86,
-   "clone_uniques": 17,
-   "views": 1,
-   "cdn": 0
-  },
   {
    "date": "2026-08-31",
    "clones": 196,
@@ -677,6 +670,13 @@
    "clone_uniques": 40,
    "views": 4,
    "cdn": 0
+  },
+  {
+   "date": "2026-11-28",
+   "clones": 212,
+   "clone_uniques": 69,
+   "views": 8,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,13 +684,19 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 9,
-    "uniques": 6
+    "count": 10,
+    "uniques": 5
    },
    {
     "path": "/kody-w/RAR/stargazers",
     "title": "/stargazers",
-    "count": 3,
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/blob/main/stacks/two-worlds/two_worlds_agent.py",
+    "title": "/blob/main/stacks/two-worlds/two_worlds_agent.py",
+    "count": 2,
     "uniques": 1
    },
    {
@@ -700,44 +706,38 @@
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/925b507572b30cb716a48ccd8b9cdfc9a5745f08/api/v1/agent/kody-w__connected_solution_agent.py",
-    "title": "/blob/925b507572b30cb716a48ccd8b9cdfc9a5745f08/api/v1/agent/kody-w__connected_solution_agent.py",
+    "path": "/kody-w/RAR/tree/main/stacks/two-worlds",
+    "title": "/tree/main/stacks/two-worlds",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/blob/de1691d21ef2219911ad59ec1966361f7af17235/CONSTITUTION.md",
+    "title": "/blob/de1691d21ef2219911ad59ec1966361f7af17235/CONSTITUTION.md",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brain/SKILL.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brain/SKILL.md",
+    "path": "/kody-w/RAR/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
+    "title": "/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brainstem-skill/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brainstem-skill/README.md",
+    "path": "/kody-w/RAR/discussions/384",
+    "title": "/discussions/384",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/README.md",
+    "path": "/kody-w/RAR/discussions/451",
+    "title": "/discussions/451",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/pack.json",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/pack.json",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/markdown-medic/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/markdown-medic/README.md",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-business/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-business/README.md",
+    "path": "/kody-w/RAR/issues/942",
+    "title": "/issues/942",
     "count": 1,
     "uniques": 1
    }
@@ -745,19 +745,24 @@
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 7,
-    "uniques": 5
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "referrer": "teams.public.onecdn.static.microsoft",
+    "count": 2,
+    "uniques": 1
    }
   ],
-  "clones_14d": 1610,
-  "views_14d": 32,
+  "clones_14d": 1727,
+  "views_14d": 26,
   "live": true,
-  "as_of": "2026-11-28T14:19:18Z"
+  "as_of": "2026-11-29T14:22:52Z"
  },
  "cdn": {
   "total_hits": 577,
   "bandwidth": 7196782,
-  "rank": 836340,
+  "rank": 840245,
   "agent_hits": 32,
   "files": [
    {

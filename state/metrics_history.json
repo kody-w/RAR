@@ -448,23 +448,33 @@
   "2026-11-27": {
    "count": 524,
    "uniques": 40
+  },
+  "2026-11-28": {
+   "count": 212,
+   "uniques": 69
   }
  },
  "last_known": {
-  "at": "2026-11-28T14:19:18Z",
-  "clone_uniques_14d": 278,
-  "clones_14d": 1610,
+  "at": "2026-11-29T14:22:52Z",
+  "clone_uniques_14d": 314,
+  "clones_14d": 1727,
   "paths": [
    {
-    "count": 9,
+    "count": 10,
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "uniques": 6
+    "uniques": 5
    },
    {
-    "count": 3,
+    "count": 4,
     "path": "/kody-w/RAR/stargazers",
     "title": "/stargazers",
+    "uniques": 1
+   },
+   {
+    "count": 2,
+    "path": "/kody-w/RAR/blob/main/stacks/two-worlds/two_worlds_agent.py",
+    "title": "/blob/main/stacks/two-worlds/two_worlds_agent.py",
     "uniques": 1
    },
    {
@@ -474,57 +484,56 @@
     "uniques": 1
    },
    {
-    "count": 1,
-    "path": "/kody-w/RAR/blob/925b507572b30cb716a48ccd8b9cdfc9a5745f08/api/v1/agent/kody-w__connected_solution_agent.py",
-    "title": "/blob/925b507572b30cb716a48ccd8b9cdfc9a5745f08/api/v1/agent/kody-w__connected_solution_agent.py",
+    "count": 2,
+    "path": "/kody-w/RAR/tree/main/stacks/two-worlds",
+    "title": "/tree/main/stacks/two-worlds",
     "uniques": 1
    },
    {
     "count": 1,
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brain/SKILL.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brain/SKILL.md",
+    "path": "/kody-w/RAR/blob/de1691d21ef2219911ad59ec1966361f7af17235/CONSTITUTION.md",
+    "title": "/blob/de1691d21ef2219911ad59ec1966361f7af17235/CONSTITUTION.md",
     "uniques": 1
    },
    {
     "count": 1,
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brainstem-skill/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brainstem-skill/README.md",
+    "path": "/kody-w/RAR/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
+    "title": "/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
     "uniques": 1
    },
    {
     "count": 1,
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/README.md",
+    "path": "/kody-w/RAR/discussions/384",
+    "title": "/discussions/384",
     "uniques": 1
    },
    {
     "count": 1,
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/pack.json",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/pack.json",
+    "path": "/kody-w/RAR/discussions/451",
+    "title": "/discussions/451",
     "uniques": 1
    },
    {
     "count": 1,
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/markdown-medic/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/markdown-medic/README.md",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-business/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-business/README.md",
+    "path": "/kody-w/RAR/issues/942",
+    "title": "/issues/942",
     "uniques": 1
    }
   ],
   "referrers": [
    {
-    "count": 7,
+    "count": 5,
     "referrer": "github.com",
-    "uniques": 5
+    "uniques": 4
+   },
+   {
+    "count": 2,
+    "referrer": "teams.public.onecdn.static.microsoft",
+    "uniques": 1
    }
   ],
   "view_uniques_14d": 11,
-  "views_14d": 32
+  "views_14d": 26
  },
  "snapshots": [
   {
@@ -2356,6 +2365,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 160,
    "views_all_time": 345
+  },
+  {
+   "at": "2026-11-29T14:22:52Z",
+   "cdn_all_time": 577,
+   "clone_uniques_all_time": 3486,
+   "clones_all_time": 19162,
+   "days_tracked": 110,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 162,
+   "views_all_time": 353
   }
  ],
  "views": {
@@ -2793,6 +2812,10 @@
   },
   "2026-11-27": {
    "count": 4,
+   "uniques": 2
+  },
+  "2026-11-28": {
+   "count": 8,
    "uniques": 2
   }
  }
