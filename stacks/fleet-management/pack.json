@@ -3,6 +3,7 @@
   "name": "fleet-management",
   "display_name": "Fleet Management",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Drop-in pack that turns one brainstem into a fleet controller for a network of Mac-mini brainstems. Two files: fleet_agent.py (the SSH-driven fleet adapter \u2014 discover, authorize, exec, read, write, tail, chat any twin on any peer, mesh-exec, mesh-chat, plus brainstem-aware actions like provision_brainstem / install_agent / hatch_egg / boot_federation; AND escape-hatch actions custom / extend / cap / list_caps so the brainstem can invent new capabilities at runtime) + twin_egg_hatcher_agent.py (the generic single-file scale-aware hatcher used to deploy agents / twins / neighborhoods / containers across the fleet). Together they make the entire local mini fleet addressable from one brainstem chat. Pairs with the organism-lifecycle stack (Twin + EggHatcher) for full peer-to-peer federation. SSH key-auth required; first run of action='authorize' generates a key and emits the one-line paste command for each mini operator.",
   "files": {
     "fleet_agent.py": {

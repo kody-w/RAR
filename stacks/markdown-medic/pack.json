@@ -3,6 +3,7 @@
   "name": "markdown-medic",
   "display_name": "Markdown Medic",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Check a markdown file or docs folder for broken relative links and images, skipped heading levels and duplicate anchors, or generate a table of contents. Never makes network calls.",
   "kind_label": "rapplication",
   "install": {

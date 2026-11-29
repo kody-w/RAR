@@ -3,6 +3,7 @@
   "name": "wildhaven-ceo",
   "display_name": "WildhavenCEO",
   "version": "0.1.1",
+  "maturity": "staging",
   "purpose": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Requires host LLM dispatch.",
   "kind_label": "rapplication",
   "install": {

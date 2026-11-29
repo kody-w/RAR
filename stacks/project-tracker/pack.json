@@ -3,6 +3,12 @@
   "name": "project-tracker",
   "display_name": "Project Tracker",
   "version": "1.0.0",
+  "status": "retired",
+  "retired": {
+    "since": "2026-11-29",
+    "reason": "Its agent file is byte for byte the catalog agent @kody-w/project_tracker_agent; install that instead. Kept for its history.",
+    "replacement": "@kody-w/project_tracker_agent"
+  },
   "purpose": "A local-first tracker for a portfolio of AI-agent projects and their MVP statements. The web UI is a 1:1 clone of the aibast-agents-library project-tracker tool; the bundled ProjectTracker agent manages the same portfolio headlessly over /chat. Both speak the tool's native projectTrackerData JSON, so exports and imports round-trip with it. Self-contained and stdlib-only: the UI works offline via localStorage, and unifies with the agent's on-device store when the rapplication's local server is running.",
   "kind_label": "rapplication",
   "install": {

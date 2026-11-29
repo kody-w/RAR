@@ -3,6 +3,7 @@
   "name": "bookfactory",
   "display_name": "BookFactory",
   "version": "0.3.1",
+  "maturity": "staging",
   "purpose": "Five-persona content pipeline (Writer \u2192 Editor \u2192 CEO \u2192 Publisher \u2192 Reviewer). Requires host LLM dispatch; returns a chapter on success or an explicit incomplete report on failure.",
   "kind_label": "rapplication",
   "install": {

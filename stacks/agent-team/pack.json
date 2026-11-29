@@ -3,6 +3,7 @@
   "name": "agent-team",
   "display_name": "AgentTeam",
   "version": "0.1.0",
+  "maturity": "staging",
   "purpose": "The persona-routing brain of Bill Whalen's Agent Team Starter Kit, ported to a single rapplication. Given a project goal, returns the outcome frame, persona route, paste-ready GitHub issue body, and the needs-you questions the team would surface.",
   "kind_label": "rapplication",
   "install": {

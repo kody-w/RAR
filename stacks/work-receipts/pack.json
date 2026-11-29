@@ -3,6 +3,7 @@
   "name": "work-receipts",
   "display_name": "Work Receipts",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "A plain record of what your AI did and when, from the journal on this computer: a report for any range of days, a CSV export with its fingerprint, and search.",
   "install": {
     "type": "agent_pack",

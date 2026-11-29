@@ -3,6 +3,7 @@
   "name": "money-watch",
   "display_name": "Money Watch",
   "version": "1.0.0",
+  "maturity": "staging",
   "purpose": "Read your bank and card exports on this computer only: it catches price rises, duplicate charges and renewals coming up, and tells you once. Nothing is ever sent anywhere.",
   "install": {
     "type": "agent_pack",

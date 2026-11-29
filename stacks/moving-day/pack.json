@@ -3,6 +3,7 @@
   "name": "moving-day",
   "display_name": "Moving Day",
   "version": "1.2.0",
+  "maturity": "staging",
   "purpose": "Your new computer becomes your old one, and another Mac can cover for this one. Pack once or keep a nightly standby copy in iCloud Drive; unpack or take over on the other Mac in one sentence. Agents, soul, memory, model, private topics and packs come along as a verified rapp/1 egg; sign-in and secrets never do.",
   "install": {
     "type": "agent_pack",

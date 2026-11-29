@@ -3,6 +3,7 @@
   "name": "private-mode",
   "display_name": "Private Mode",
   "version": "1.0.3",
+  "maturity": "staging",
   "purpose": "Edit private topic substrings. Requires the active providers layer to route matching chats locally or refuse; unreadable or invalid policies refuse chat. The editor cannot verify host enforcement.",
   "install": {
     "type": "agent_pack",
