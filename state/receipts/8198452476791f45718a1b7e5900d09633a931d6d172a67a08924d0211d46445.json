@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/adaptive_card_define_sales_teams",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "5654b12261f747c645d0c4c7b696748cac2b962721583ef336dc337d8c514c57"
+ },
+ "canonical_path": "agents/@cowork-cookbook/adaptive_card_define_sales_teams_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_8198452476791f45718a1b7e5900d09633a931d6d172a67a08924d0211d46445",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "34fd94c017a473aa96c22ac7df8acb4983d8f11bb7aef2e3e7e1d4fad880f36e",
+  "receipt": "rar_b46bda76a34b9cfee441e697723cebe148eed44457cb0fd2d3013a9021589c31",
+  "version": "3.0.2"
+ },
+ "quality_tier": "community",
+ "request_id": "req_8198452476791f45718a1b7e",
+ "revision_id": "8198452476791f45718a1b7e5900d09633a931d6d172a67a08924d0211d46445",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.3"
+}

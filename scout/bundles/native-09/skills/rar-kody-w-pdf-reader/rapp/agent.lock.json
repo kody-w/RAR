@@ -1,0 +1,46 @@
+{
+  "agent": "@kody-w/pdf_reader_agent",
+  "agent_file": "pdf_reader_agent.py",
+  "agent_sha256": "aead7efc9eca21d1fff112ee0657a10a097b88516de1a8b5bc91fa3f69dc3aa4",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PdfReaderAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "kody-w",
+    "category": "productivity",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Lists the PDFs handed to this Brainstem and reads the text of one, a page range at a time; read-only, no network.",
+    "display_name": "PDF Reader",
+    "name": "@kody-w/pdf_reader_agent",
+    "quality_tier": "community",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "pdf",
+      "documents",
+      "reader",
+      "phone",
+      "offline"
+    ],
+    "version": "1.0.7"
+  },
+  "runtime_name": "PdfReader",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "file": {
+        "description": "The PDF's file name from the list, or \"\" to list the PDFs available.",
+        "type": "string"
+      },
+      "look_for": {
+        "description": "A few words for what they asked about, like \"rent\" or \"start date\". Fill it whenever they ask a question, so the answer is found on any page.",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "version": "1.0.7"
+}

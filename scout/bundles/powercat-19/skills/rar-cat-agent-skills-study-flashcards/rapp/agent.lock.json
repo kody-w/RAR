@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/study_flashcards",
+  "agent_file": "study_flashcards_agent.py",
+  "agent_sha256": "6329ae44d614efea3b477907f5c686598a60a6dffd2d6fe9205f20f1ca774204",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "StudyFlashcards",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Bobby Chang",
+    "category": "productivity",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn your notes, slides, PDFs, or pasted text into source-grounded flashcards and a practice quiz — delivered as a self-contained interactive HTML study app with spaced repetition.",
+    "display_name": "Study Flashcards",
+    "name": "@cat-agent-skills/study_flashcards",
+    "platforms": [
+      "Cowork",
+      "Copilot Studio",
+      "Scout"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "73896e16283e8d32",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "study-flashcards",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#study-flashcards",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "learning",
+      "productivity",
+      "documents",
+      "html"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "StudyFlashcards",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

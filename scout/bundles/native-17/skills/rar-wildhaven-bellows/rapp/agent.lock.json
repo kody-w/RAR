@@ -1,0 +1,40 @@
+{
+  "agent": "@wildhaven/bellows_agent",
+  "agent_file": "bellows_agent.py",
+  "agent_sha256": "b80d52b3ed24ff6b50e1be11b08117c7581b0b6563f7a4ad01738963c901bc00",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "Bellows",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Wildhaven of America",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Builds a paste-ready self-critique 'doubledown' prompt for ten escalating ideas, persisting a local kill log so each loop learns from the last.",
+    "display_name": "Bellows",
+    "name": "@wildhaven/bellows_agent",
+    "quality_tier": "official",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "bellows",
+      "doubledown",
+      "self-judge",
+      "creative",
+      "loop",
+      "daemon",
+      "construct",
+      "show-off-the-power"
+    ],
+    "version": "1.1.1"
+  },
+  "runtime_name": "Bellows",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "version": "1.1.1"
+}

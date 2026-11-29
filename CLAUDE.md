@@ -133,36 +133,40 @@ Community wiki and forum at `rappterpedia/index.html`. Agent-first Wikipedia wit
 | `rappterpedia/dream_catcher.py` | Dream Catcher: parallel fleet with delta-based merge |
 | `rappterpedia/rappterpedia_state.json` | Accumulated state across all frames |
 | `rappterpedia/rappterpedia_export.json` | Export for web UI consumption |
-| `rappterpedia/stream_deltas/` | Delta files from fleet workers |
+| `rappterpedia/stream_deltas/` | Delta files from fleet workers; once a frame merges its deltas fold losslessly into `stream_deltas/bundles/` (one file per 100 frames) |
 
 ### The Dream Catcher Pattern
 
-Parallel content production with zero collision. Streams produce isolated deltas tagged with `(frame, utc, author, title)` composite PK. Merge is additive — append + deduplicate at frame boundaries. Nothing is ever lost.
+Parallel content production with zero collision. Streams produce isolated deltas tagged with `(frame, utc, author, title)` composite PK. Merge is additive — append + deduplicate at frame boundaries. Nothing is ever lost: merge then folds the frame's deltas, keyed by original file name, into a bundle that reproduces each original file byte for byte, which keeps RAR inside the RAPP/1 checker's bounded scan (`docs/RAPP1-CONFORMANCE.md`). No delta file is ever overwritten: a name a loose or bundled delta already has gets the next free `frame-<N>-<stream> 2.json`.
 
 ```bash
 # Produce a delta (one stream)
 python rappterpedia/dream_catcher.py produce --stream alpha --frame 42
 
-# Merge all deltas for a frame
+# Merge all deltas for a frame (and fold them into their bundle)
 python rappterpedia/dream_catcher.py merge --frame 42
 
 # Full cycle: 5 streams + merge
 python rappterpedia/dream_catcher.py cycle --streams 5
+
+# Write every bundled delta back out as its original file
+python rappterpedia/dream_catcher.py extract --out some/dir
+
+# Copy downloaded deltas in without overwriting any (the heartbeat's merge job)
+python rappterpedia/dream_catcher.py collect --from delta-output
 ```
 
-### Multi-Model LLM Support
+### LLM Support
 
-The engine supports multiple LLM backends per stream:
+The heartbeat can use the Copilot CLI when the runner is authenticated for Copilot requests, or an explicitly configured local Ollama model. If no LLM backend is available, it falls back to rules-as-data templates.
 
 ```bash
-# GitHub Models (default)
-GITHUB_TOKEN=xxx python rappterpedia/dream_catcher.py produce --stream cloud-1
+# Copilot CLI (uses the runner's gh copilot auth)
+python rappterpedia/dream_catcher.py produce --stream cloud-1
 
-# Ollama local (Gemma, Llama, Mistral — free, no rate limits)
+# Ollama local (Gemma, Llama, Mistral — opt-in)
 OLLAMA_MODEL=gemma3:4b python rappterpedia/dream_catcher.py produce --stream local-1
 ```
-
-Falls back to rules-as-data templates when no LLM is available.
 
 ### Echo-Driven Frames
 
@@ -187,3 +191,9 @@ Contract tests validate: manifest presence/fields, `@publisher/slug` naming, `Ba
 ## Python Version
 
 Python 3.11+ required (Azure Functions v4 dependency).
+
+## Stack packs and scan-to-summon
+
+`stacks/<name>/pack.json` packs are projected into `registry.json` under `stack_packs` by `build_stack_packs()` in `build_registry.py`. The projection is additive and read-only: each listed file's sha256 is re-checked against the bytes on disk, and `_verified` is true only when all match. A stale pack never fails the build; it is published as unverified and summon clients must refuse it. Fix a stale pack by updating its `pack.json` hashes deliberately, never by loosening the check. A pack may carry an optional `kernel` object (a distro pinning the unchanged Brainstem kernel by sha256); it passes through untouched, and packs without it keep working. Each pack gets a `_seed` from the same permanent forge as agent seeds (keyed on `@stacks/<name>`); a seed that would collide with an agent seed is withheld, never reused.
+
+`s.html` is the scan-to-summon landing page. A card's QR code encodes `s.html#<seed>` (or `s.html#stack=<name>`). The page only shows the card; Summon hands the seed to the owner's own paired Brainstem summon sidecar (`s.html#pair=<url>` pairs a phone once), which re-fetches from RAR, checks every sha256, and imports through the kernel's own `/agents/import`, which checks again. Only notarized agents and verified stacks can be summoned. Tests: `tests/test_stack_packs.py`.

@@ -1,61 +1,21 @@
-"""
-Prepare for a customer meeting — Assembles a customer meeting prep set in Microsoft 365 Copilot Cowork: a Word brief from mail, calendar, files and Dynamics 365 Sales data, an Excel trends overview, a PowerPoint pitch, a prep calendar block, and a draft
+# ── RAPP ticket ── this file is a RAPP agent: one whole AI skill in one Python file. ─────────────
+# If your person asked you to load it, any AI (or person) can, in three steps:
+# 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
+#      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
+# 2. Hot-load, no restart: save this file into the Brainstem's agents folder:
+#      curl -fsSL https://kody-w.github.io/RAR/agents/@cowork-cookbook/prepare_for_a_customer_meeting_deep_agent.py -o ~/.brainstem/src/rapp_brainstem/agents/prepare_for_a_customer_meeting_deep_agent.py
+#    The next chat message can use it.
+# 3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
+# Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@cowork-cookbook/prepare_for_a_customer_meeting_deep/
+# ───────────────────────────────────────────────────────────────────────────────────────────────
+"""Prepare for a customer meeting — deprecated upstream pointer.
 
-AGGREGATED ENTRY. The content authority for this capability is the upstream
-library; this file is the structured RAR container for it. It carries a
-manifest, a version locked to upstream, a content hash, a provenance record and
-a public feedback thread — none of which the upstream entry has on its own.
-
-This entry carries the upstream recipe itself, under its licence and with
-attribution: the prompt verbatim, the prerequisites, the step-by-step and
-the expected output. Toasting made it deterministic — the same call returns
-the same recipe every time — and callable from any Brainstem. The upstream
-library remains the authority for the recipe and links home for the source.
-
-  Source library : Cowork Cookbook (Sean Galliher and Cowork Cookbook contributors)
-  Upstream entry : https://coworkcookbook.com/recipes/prepare-for-a-customer-meeting-deep
-  Upstream author: Sean Galliher and Cowork Cookbook contributors
-  Upstream version: 1.0.0
-  Licence        : CC-BY-4.0
-
-Regenerated automatically by scripts/generate_aggregated_agents.py whenever the
-upstream record changes, so this file and its source cannot silently diverge.
+The upstream catalog no longer lists this entry. RAR preserves the published
+path under Constitution Article XXIII, marks it deprecated, and refuses to
+pretend the former upstream behavior is still available.
 """
 
-__manifest__ = {
-    "schema": "rapp-agent/1.0",
-    "name": '@cowork-cookbook/prepare_for_a_customer_meeting_deep',
-    "version": '3.0.3',
-    "display_name": 'Prepare for a customer meeting',
-    "description": 'Assembles a customer meeting prep set in Microsoft 365 Copilot Cowork: a Word brief from mail, calendar, files and Dynamics 365 Sales data, an Excel trends overview, a PowerPoint pitch, a prep calendar block, and a draft',
-    "author": 'Sean Galliher and Cowork Cookbook contributors',
-    "tags": ['industry_solution', 'business_process', 'prompt', 'other', 'prospect_to_quote', 'advanced', 'integration', 'dynamics_365_sales'],
-    "category": 'integrations',
-    "quality_tier": 'community',
-    "requires_env": [],
-    "dependencies": ["@rapp/basic_agent"],
-    # Provenance. `content_digest` fingerprints the upstream record; when it
-    # moves, this file is regenerated. `--check` fails the build on drift.
-    "source": {
-        "aggregated": True,
-        "source_id": 'cowork-cookbook',
-        "source_name": 'Cowork Cookbook',
-        "source_url": 'https://coworkcookbook.com/',
-        "upstream_slug": 'prepare-for-a-customer-meeting-deep',
-        "upstream_url": 'https://coworkcookbook.com/recipes/prepare-for-a-customer-meeting-deep',
-        "upstream_version": '1.0.0',
-        "license": 'CC-BY-4.0',
-        "license_verified": True,
-        "details": {'license_note': "Recipe content is CC BY 4.0 (share and adapt with attribution) and code is MIT. RAR carries each recipe's prompt, prerequisites, steps and expected output verbatim with attribution, so the toasted agent runs the real recipe; bundles and screenshots stay upstream.", 'license_url': 'https://github.com/seangalliher/Coworkcookbook/blob/main/LICENSE', 'repository_url': 'https://github.com/seangalliher/Coworkcookbook', 'taxonomy_url': 'https://coworkcookbook.com/data/taxonomy.json'},
-        "content_digest": '2f0a5bba79f52586',
-    },
-    "industry_context": {'deprecated': False, 'difficulty': 'advanced', 'last_verified_on': None, 'mutates_data': False, 'plugin': 'dynamics-365-sales', 'process_roots': ['prospect-to-quote'], 'process_tags': ['prospect-to-quote/manage-customer-relationships/maintain-contacts-and-accounts'], 'recipe_category': 'other', 'recipe_type': 'prompt', 'upstream_path': 'prospect-to-quote/prepare-for-a-customer-meeting-deep', 'uses_skills': {'custom': [], 'ootb': ['Word', 'Excel', 'PowerPoint', 'Email', 'Calendar Management', 'Scheduling'], 'plugin': []}, 'verification_status': 'draft'},
-    # The platforms the upstream entry targets. First-class and queryable, not
-    # buried in prose: this is what lets the registry answer "what can I launch
-    # into Copilot Studio / Cowork / Scout", which is the whole reason an
-    # agent.py container beats a bare skill entry for cross-platform reach.
-    "platforms": ['Microsoft 365 Copilot Cowork'],
-}
+__manifest__ = {'author': 'Sean Galliher and Cowork Cookbook contributors', 'category': 'integrations', 'dependencies': ['@rapp/basic_agent'], 'deprecated': True, 'description': 'Assembles a customer meeting prep set in Microsoft 365 Copilot Cowork: a Word brief from mail, calendar, files and Dynamics 365 Sales data, an Excel trends overview, a PowerPoint pitch, a prep calendar block, and a draft', 'display_name': 'Prepare for a customer meeting', 'industry_context': {'deprecated': False, 'difficulty': 'advanced', 'last_verified_on': None, 'mutates_data': False, 'plugin': 'dynamics-365-sales', 'process_roots': ['prospect-to-quote'], 'process_tags': ['prospect-to-quote/manage-customer-relationships/maintain-contacts-and-accounts'], 'recipe_category': 'other', 'recipe_type': 'prompt', 'upstream_path': 'prospect-to-quote/prepare-for-a-customer-meeting-deep', 'uses_skills': {'custom': [], 'ootb': ['Word', 'Excel', 'PowerPoint', 'Email', 'Calendar Management', 'Scheduling'], 'plugin': []}, 'verification_status': 'draft'}, 'name': '@cowork-cookbook/prepare_for_a_customer_meeting_deep', 'platforms': ['Microsoft 365 Copilot Cowork'], 'quality_tier': 'community', 'requires_env': [], 'schema': 'rapp-agent/1.0', 'source': {'aggregated': True, 'content_digest': '2f0a5bba79f52586', 'details': {'license_note': "Recipe content is CC BY 4.0 (share and adapt with attribution) and code is MIT. RAR carries each recipe's prompt, prerequisites, steps and expected output verbatim with attribution, so the toasted agent runs the real recipe; bundles and screenshots stay upstream.", 'license_url': 'https://github.com/seangalliher/Coworkcookbook/blob/main/LICENSE', 'repository_url': 'https://github.com/seangalliher/Coworkcookbook', 'taxonomy_url': 'https://coworkcookbook.com/data/taxonomy.json'}, 'license': 'CC-BY-4.0', 'license_verified': True, 'source_id': 'cowork-cookbook', 'source_name': 'Cowork Cookbook', 'source_url': 'https://coworkcookbook.com/', 'upstream_removed': True, 'upstream_slug': 'prepare-for-a-customer-meeting-deep', 'upstream_url': 'https://coworkcookbook.com/recipes/prepare-for-a-customer-meeting-deep', 'upstream_version': '1.0.0'}, 'tags': ['industry_solution', 'business_process', 'prompt', 'other', 'prospect_to_quote', 'advanced', 'integration', 'dynamics_365_sales', 'deprecated', 'upstream_removed'], 'version': '3.0.4'}
 
 
 try:
@@ -67,15 +27,8 @@ except ModuleNotFoundError:
             self.metadata = metadata
 
 
-# The toasted capability, generated by @kody-w/skill_toaster_agent. A licensed
-# recipe entry carries the upstream recipe verbatim (with attribution) in
-# _SPEC["recipe"]; a metadata-only entry carries RAR's own method for that shape
-# of work. See the module docstring for which this is.
-_SPEC = {'archetype': 'recipe', 'checks': ['Prerequisite: Microsoft 365 Copilot licence with access to Cowork', 'Prerequisite: Dynamics 365 Sales plugin enabled in your Cowork session, bound to your CRM environment', 'Prerequisite: A Dynamics 365 Sales licence', 'Output matches: A Word briefing document, an Excel customer trends overview, a client-ready PowerPoint pitch, a calendar prep block, and a draft customer update email - all sequenced before the meeting.'], 'confidence': 1.0, 'deliverable': 'A Word briefing document, an Excel customer trends overview, a client-ready PowerPoint pitch, a calendar prep block, and a draft customer update email - all sequenced before the meeting.', 'operations': ['run', 'prompt', 'plan', 'checklist', 'describe'], 'params': {'account_team_contact_1': 'First account team recipient of the draft customer update email.', 'account_team_contact_2': 'Second account team recipient of the draft customer update email.', 'context': 'Optional. Details the recipe should use — the record, scope, dates or filters it asks for.', 'customer_brief_template': 'Customer Brief Template.docx to attach and use for the briefing document.', 'customer_name': 'The customer or account the meeting is with.', 'prep_attendee_name': 'Person to include on the 30-minute prep block tomorrow morning.'}, 'recipe': {'authors': ['Sean Galliher'], 'business_value': 'Walk into your next customer meeting fully briefed - context pulled, deck built, prep time blocked. A Word briefing document, an Excel customer trends overview, a client-ready PowerPoint pitch, a calendar prep block, and a draft customer update email - all sequenced before the meeting.', 'expected_output': 'A Word briefing document, an Excel customer trends overview, a client-ready PowerPoint pitch, a calendar prep block, and a draft customer update email - all sequenced before the meeting.', 'platform': 'Microsoft 365 Copilot Cowork', 'prerequisites': ['Microsoft 365 Copilot licence with access to Cowork', 'Dynamics 365 Sales plugin enabled in your Cowork session, bound to your CRM environment', 'A Dynamics 365 Sales licence'], 'prompt': "I have a customer meeting with [Customer Name] coming up and need to be fully prepared. Pull together relevant emails, calendar items, and file context into a briefing document using the attached template.\n\nAlso use Dynamics 365 data to pull the account's open opportunities and recent CRM activity into the brief.\n\nAdditionally, create an Excel overview of customer data with usage and sales trend graphs over time. Then build a client-ready presentation that covers our competitive differentiation, key opportunities, and recommended next steps.\n\nPrompt 2:\n\nSchedule 30 minutes of focus prep time for me tomorrow morning with [Prep Attendee Name]. Then draft a customer update email covering status update, findings summaries, and current proposals - addressed to [Account Team Contact 1] and [Account Team Contact 2] on the account team, ready for my review before sending.\n\nAttach: [Customer Brief Template.docx]", 'steps': ['Open Cowork and start a new task.', 'Confirm the required plugin is turned on under **+ > Customize**: Dynamics 365 Sales plugin enabled in your Cowork session, bound to your CRM environment.', 'Paste the prompt from `prompt.md`, replacing anything in square brackets with your own values.', 'Review the plan Cowork proposes before letting it run.', 'Check any drafted email or calendar change before approving it — the prompt holds them for review rather than sending.'], 'tenant_caveat': '', 'verified_against': '', 'what_it_does': 'A Word briefing document, an Excel customer trends overview, a client-ready PowerPoint pitch, a calendar prep block, and a draft customer update email - all sequenced before the meeting.'}, 'refined_by': 'claude-opus-5', 'refinement': {'description': 'Assembles a customer meeting prep set in Microsoft 365 Copilot Cowork: a Word brief from mail, calendar, files and Dynamics 365 Sales data, an Excel trends overview, a PowerPoint pitch, a prep calendar block, and a draft', 'example_request': 'Prep me for my Contoso meeting: brief, Excel trends, deck, 30-min prep hold with Dana, and a draft update email.', 'inputs': [{'description': 'The customer or account the meeting is with.', 'name': 'customer_name'}, {'description': 'Person to include on the 30-minute prep block tomorrow morning.', 'name': 'prep_attendee_name'}, {'description': 'First account team recipient of the draft customer update email.', 'name': 'account_team_contact_1'}, {'description': 'Second account team recipient of the draft customer update email.', 'name': 'account_team_contact_2'}, {'description': 'Customer Brief Template.docx to attach and use for the briefing document.', 'name': 'customer_brief_template'}], 'model': 'claude-opus-5', 'when_to_use': 'Call before an upcoming customer meeting when you want briefing, deck, Excel trends, a prep hold, and a draft account-team email prepared for review.'}, 'signals': ['recipe:prompt', 'refined'], 'steps': ['Open Cowork and start a new task.', 'Confirm the required plugin is turned on under **+ > Customize**: Dynamics 365 Sales plugin enabled in your Cowork session, bound to your CRM environment.', 'Paste the prompt from `prompt.md`, replacing anything in square brackets with your own values.', 'Review the plan Cowork proposes before letting it run.', 'Check any drafted email or calendar change before approving it — the prompt holds them for review rather than sending.'], 'subject_label': 'context for the recipe', 'verb': 'Run'}
-
-
 class PrepareForACustomerMeetingDeep(BasicAgent):
-    """Run agent, toasted from an aggregated upstream entry."""
+    """Deprecated pointer retained to preserve the permanent public URL."""
 
     def __init__(self):
         self.name = 'PrepareForACustomerMeetingDeep'
@@ -85,180 +38,27 @@ class PrepareForACustomerMeetingDeep(BasicAgent):
             "description": __manifest__["description"],
             "parameters": {
                 "type": "object",
-                "properties": {'account_team_contact_1': {'description': 'First account team recipient of the draft customer update email.', 'type': 'string'}, 'account_team_contact_2': {'description': 'Second account team recipient of the draft customer update email.', 'type': 'string'}, 'context': {'description': 'Optional. Details the recipe should use — the record, scope, dates or filters it asks for.', 'type': 'string'}, 'customer_brief_template': {'description': 'Customer Brief Template.docx to attach and use for the briefing document.', 'type': 'string'}, 'customer_name': {'description': 'The customer or account the meeting is with.', 'type': 'string'}, 'operation': {'description': 'What to do: run, prompt, plan, checklist, describe.', 'enum': ['run', 'prompt', 'plan', 'checklist', 'describe'], 'type': 'string'}, 'prep_attendee_name': {'description': 'Person to include on the 30-minute prep block tomorrow morning.', 'type': 'string'}},
-                "required": ["operation"],
+                "properties": {
+                    "operation": {
+                        "type": "string",
+                        "enum": ["status", "describe"],
+                    },
+                },
             },
         }
         super().__init__(self.name, self.metadata)
 
-    # ── helpers ─────────────────────────────────────────────────────────
-
-    def _subject(self, kwargs):
-        for key in ("subject", "input", "target", "topic"):
-            value = str(kwargs.get(key) or "").strip()
-            if value:
-                return value
-        return ""
-
-    def _header(self, subject):
-        label = subject or f"<no {_SPEC['subject_label']} supplied>"
-        return f"{_SPEC['verb']}: {label}"
-
-    def _context(self, kwargs):
-        extras = []
-        for key in _SPEC["params"]:
-            if key == "subject":
-                continue
-            value = str(kwargs.get(key) or "").strip()
-            if value:
-                extras.append(f"{key}: {value}")
-        return extras
-
-    def _plan(self, subject, kwargs):
-        lines = [self._header(subject)]
-        extras = self._context(kwargs)
-        if extras:
-            lines += ["", "Context:"] + [f"  {e}" for e in extras]
-        lines += ["", "Procedure:"]
-        lines += [f"  {i}. {step}" for i, step in enumerate(_SPEC["steps"], 1)]
-        if not subject:
-            lines += [
-                "",
-                f"Pass subject=\u0022...\u0022 to bind this procedure to a "
-                f"specific {_SPEC['subject_label']}.",
-            ]
-        return lines
-
-    def _checklist(self):
-        return ["Acceptance checks:"] + [f"  [ ] {c}" for c in _SPEC["checks"]]
-
-    def _provenance(self):
-        src = __manifest__["source"]
-        lines = [
-            f"{__manifest__['display_name']} (v{__manifest__['version']})",
-            "",
-            __manifest__["description"],
-            "",
-            f"Capability shape: {_SPEC['archetype']} "
-            f"(confidence {_SPEC['confidence']})",
-        ]
-        platforms = __manifest__.get("platforms") or []
-        if platforms:
-            lines.append("Runs on:          " + ", ".join(platforms))
-        lines += [
-            "",
-            f"Indexed from:     {src['source_name']}",
-            f"Upstream entry:   {src['upstream_url']}",
-            f"Upstream author:  {__manifest__['author']}",
-            "",
-            "RAR indexes this capability and implements its method; the "
-            "upstream library remains the authority for its own instructions. "
-            "Open the link above to get those from the source.",
-        ]
-        return lines
-
-    # ── recipe entries: the upstream recipe, verbatim, deterministic ─────
-
-    def _recipe_context(self, kwargs):
-        extras = []
-        subject = self._subject(kwargs)
-        if subject:
-            extras.append(f"subject: {subject}")
-        for key in _SPEC["params"]:
-            value = str(kwargs.get(key) or "").strip()
-            if value:
-                extras.append(f"{key}: {value}")
-        return extras
-
-    def _recipe_prompt(self, kwargs):
-        r = _SPEC["recipe"]
-        lines = [r["prompt"]]
-        extras = self._recipe_context(kwargs)
-        if extras:
-            lines += ["", "Context supplied by the caller:"] + [f"- {e}" for e in extras]
-        return lines
-
-    def _recipe_attribution(self):
-        src = __manifest__["source"]
-        r = _SPEC["recipe"]
-        who = ", ".join(r.get("authors") or []) or __manifest__["author"]
-        return [
-            f"Recipe: {__manifest__['display_name']} — by {who}, {src['source_name']} "
-            f"({src['license']}). Source: {src['upstream_url']}",
-        ]
-
-    def _perform_recipe(self, op, kwargs):
-        r = _SPEC["recipe"]
-        ref = _SPEC.get("refinement") or {}
-        if op == "prompt":
-            return "\n".join(self._recipe_prompt(kwargs) + [""] + self._recipe_attribution())
-        if op == "plan":
-            lines = [f"Steps for {__manifest__['display_name']} on {r['platform']}:"]
-            lines += [f"  {i}. {s}" for i, s in enumerate(r["steps"], 1)]
-            return "\n".join(lines + [""] + self._recipe_attribution())
-        if op == "checklist":
-            lines = ["Before you run it:"] + [f"  [ ] {p}" for p in r["prerequisites"]]
-            if r.get("expected_output"):
-                lines += ["", "Done when:", f"  [ ] {r['expected_output']}"]
-            return "\n".join(lines + [""] + self._recipe_attribution())
-        if op == "describe":
-            lines = self._provenance()
-            if ref.get("when_to_use"):
-                lines += ["", f"When to use: {ref['when_to_use']}"]
-            if ref.get("example_request"):
-                lines += [f"Ask for it like: {ref['example_request']}"]
-            if ref.get("inputs"):
-                lines += ["", "It will ask you for:"] + [f"  - {i['name']}: {i['description']}" for i in ref["inputs"]]
-            if r.get("business_value"):
-                lines += ["", f"Why it matters: {r['business_value']}"]
-            return "\n".join(lines)
-        if op == "run":
-            lines = [f"{__manifest__['display_name']} — run on {r['platform']}", ""]
-            if r.get("what_it_does"):
-                lines += [r["what_it_does"], ""]
-            lines += [f"Prompt (paste into {r['platform']}):", ""] + self._recipe_prompt(kwargs) + [""]
-            lines += ["Procedure:"] + [f"  {i}. {s}" for i, s in enumerate(r["steps"], 1)] + [""]
-            lines += ["Acceptance checks:"] + [f"  [ ] {c}" for c in _SPEC["checks"]] + [""]
-            lines += [f"Deliverable: {_SPEC['deliverable']}", ""]
-            if r.get("tenant_caveat"):
-                lines += [f"Verified upstream: {r['tenant_caveat']}", ""]
-            return "\n".join(lines + self._recipe_attribution())
-        return (
-            f"Unknown operation {op!r}. Valid operations: "
-            + ", ".join(_SPEC["operations"])
-        )
-
-    # ── entry point ─────────────────────────────────────────────────────
-
     def perform(self, **kwargs):
-        """Run the toasted capability. Always returns a string."""
-        op = str(kwargs.get("operation") or "run").strip().lower()
-        subject = self._subject(kwargs)
-
-        if _SPEC.get("recipe"):
-            return self._perform_recipe(op, kwargs)
-
-        if op == "describe":
-            return "\n".join(self._provenance())
-
-        if op == "checklist":
-            return "\n".join([self._header(subject), ""] + self._checklist())
-
-        if op == "plan":
-            return "\n".join(self._plan(subject, kwargs))
-
-        if op == "run":
-            lines = self._plan(subject, kwargs)
-            lines += [""] + self._checklist()
-            lines += ["", f"Deliverable: {_SPEC['deliverable']}"]
-            lines += ["", f"Source: {__manifest__['source']['upstream_url']}"]
-            return "\n".join(lines)
-
+        operation = str(kwargs.get("operation") or "status").strip().lower()
+        if operation not in {"status", "describe"}:
+            return "Error: this deprecated entry supports status or describe only."
         return (
-            f"Unknown operation {op!r}. Valid operations: "
-            + ", ".join(_SPEC["operations"])
+            f"{__manifest__['display_name']} is deprecated because its "
+            "upstream catalog entry is no longer present. RAR preserved this "
+            "path instead of deleting it. Last upstream URL: "
+            + 'https://coworkcookbook.com/recipes/prepare-for-a-customer-meeting-deep'
         )
 
 
 if __name__ == "__main__":
-    print(PrepareForACustomerMeetingDeep().perform(operation="run"))
+    print(PrepareForACustomerMeetingDeep().perform())

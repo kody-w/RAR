@@ -1,0 +1,76 @@
+{
+  "agent": "@aibast-library/customer_sentiment_churn",
+  "agent_file": "customer_sentiment_churn_agent.py",
+  "agent_sha256": "4c9a853db97311e7245621b083f3de884a306a7b6d31ca2d20d64addacb27008",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CustomerSentimentChurn",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Deliver AI-powered sentiment intelligence that detects churn risk early and enables proactive retention strategies.",
+    "display_name": "Customer Sentiment and Churn Prediction Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/customer_sentiment_churn_stack/customer_sentiment_churn_agent.py"
+    },
+    "name": "@aibast-library/customer_sentiment_churn",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "e380543b8d37d3d2",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "customer-sentiment-churn",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/customer_sentiment_churn_stack/customer_sentiment_churn_agent.py",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "sentiment",
+      "churn",
+      "retention",
+      "nps",
+      "analytics",
+      "financial_services"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "CustomerSentimentChurn",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

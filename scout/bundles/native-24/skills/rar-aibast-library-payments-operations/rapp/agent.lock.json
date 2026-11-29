@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/payments_operations",
+  "agent_file": "payments_operations_agent.py",
+  "agent_sha256": "b868bf894b8c14ee44b67525fb2e9fe2904a446d9020f253b3ac700136ab8d7f",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PaymentsOperations",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while…",
+    "display_name": "Payments Operations Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/payments_operations_stack/payments_operations_agent.py"
+    },
+    "name": "@aibast-library/payments_operations",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "ec5e9b4f3e2c583b",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "payments-operations",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/payments_operations_stack/payments_operations_agent.py",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "payments",
+      "operations",
+      "exceptions",
+      "reconciliation",
+      "financial_services"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "PaymentsOperations",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

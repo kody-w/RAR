@@ -1,0 +1,34 @@
+{
+  "agent": "@kody-w/rapp_x_notary_canary_agent",
+  "agent_file": "rapp_x_notary_canary_agent.py",
+  "agent_sha256": "c006e2637b31eb84db60a7832d730b37cd004d497b7d7ae589f2464706f03918",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "RappXNotaryCanaryAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Kody W",
+    "category": "devtools",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Validates the Issues-backed RAR notarization lifecycle.",
+    "display_name": "RAPP X Notary Canary",
+    "name": "@kody-w/rapp_x_notary_canary_agent",
+    "quality_tier": "community",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "canary",
+      "notary",
+      "rapp_x"
+    ],
+    "version": "1.2.0"
+  },
+  "runtime_name": "RappXNotaryCanaryAgent",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {},
+    "type": "object"
+  },
+  "version": "1.2.0"
+}

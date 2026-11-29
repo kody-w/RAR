@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/demo_data_process_freight_invoices",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "8e3ea9df376fcab9521c18a08b54d87b773e3f6de59a46d848853f837df2b31b"
+ },
+ "canonical_path": "agents/@cowork-cookbook/demo_data_process_freight_invoices_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_89ff487ca9260774a68a8d4fb05c236aa344055c71356fb445b1908dc0b6e1e0",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "5dc1930d39b953e43b037740efb01bbd0c0b2f29d4f1c2aae58f47847016146f",
+  "receipt": "rar_0143a8e2c9c30b905f032b8471df6c9f98cdca9e23bfd382adc6141c5f5f3c83",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_89ff487ca9260774a68a8d4f",
+ "revision_id": "89ff487ca9260774a68a8d4fb05c236aa344055c71356fb445b1908dc0b6e1e0",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

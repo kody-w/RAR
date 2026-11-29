@@ -1,0 +1,75 @@
+{
+  "agent": "@aibast-library/win_loss_analysis",
+  "agent_file": "win_loss_analysis_agent.py",
+  "agent_sha256": "f17a235923544aeac87587da854652e9a3cbdc3004079e12f2b3809db530e65a",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "WinLossAnalysis",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement.",
+    "display_name": "Win Loss Analysis Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/win_loss_analysis_stack/win_loss_analysis_agent.py"
+    },
+    "name": "@aibast-library/win_loss_analysis",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "e59dd8c6141b145b",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "win-loss-analysis",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/win_loss_analysis_stack/win_loss_analysis_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "b2b",
+      "sales",
+      "win_loss",
+      "competitive_intel",
+      "revenue_recovery"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "WinLossAnalysis",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

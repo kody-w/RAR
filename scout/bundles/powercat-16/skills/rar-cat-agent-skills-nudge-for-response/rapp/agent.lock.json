@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/nudge_for_response",
+  "agent_file": "nudge_for_response_agent.py",
+  "agent_sha256": "f78269f2edbec3b41e3765bd8554fdabf33ed058cce93b524dc5e8614d77d16e",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "NudgeForResponse",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Payal Awasthi",
+    "category": "productivity",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Every weekday at 9:00 AM, finds sent emails with an ask that has gone unanswered for 3+ business days, saves brief polite nudge replies as drafts for manual review, and posts a Teams summary. Never sends mail.",
+    "display_name": "Nudge for Response",
+    "name": "@cat-agent-skills/nudge_for_response",
+    "platforms": [
+      "Scout"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "272dec701ecccba8",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "nudge-for-response",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#nudge-for-response",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "automation",
+      "email",
+      "follow_up",
+      "drafts",
+      "teams",
+      "workiq",
+      "productivity"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "NudgeForResponse",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The process to automate.",
+        "type": "string"
+      },
+      "trigger": {
+        "description": "Optional. What starts it — schedule, event or manual.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

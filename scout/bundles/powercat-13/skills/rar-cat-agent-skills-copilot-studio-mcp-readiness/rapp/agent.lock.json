@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/copilot_studio_mcp_readiness",
+  "agent_file": "copilot_studio_mcp_readiness_agent.py",
+  "agent_sha256": "c0b148c3e874caa4f5f2586795659b0e32c7719af53861bb0826d4627697da74",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CopilotStudioMcpReadiness",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Elliot Margot",
+    "category": "integrations",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Check an MCP server against the constraints Microsoft documents for Copilot Studio before you wire it up: transport, tool schema shapes that silently drop a tool, supported authentication, orchestration fit, and connector data policy. Returns a per-check verdict with the fix on the server side.",
+    "display_name": "Copilot Studio MCP Readiness",
+    "name": "@cat-agent-skills/copilot_studio_mcp_readiness",
+    "platforms": [
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "2d55967bc24eab23",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "copilot-studio-mcp-readiness",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-mcp-readiness",
+      "upstream_version": "1.0.1"
+    },
+    "tags": [
+      "mcp",
+      "tools",
+      "copilot_studio",
+      "integration",
+      "schema",
+      "authentication",
+      "governance"
+    ],
+    "version": "3.0.1"
+  },
+  "runtime_name": "CopilotStudioMcpReadiness",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.1"
+}

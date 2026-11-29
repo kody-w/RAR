@@ -1,0 +1,81 @@
+{
+  "agent": "@aibast-library/energy_regulatory_reporting",
+  "agent_file": "energy_regulatory_reporting_agent.py",
+  "agent_sha256": "799c192ea31156c2b3a63c401e791e63b012005781b54ebaeadbc249c6abe2fa",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "EnergyRegulatoryReporting",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.",
+    "display_name": "Regulatory Reporting Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/energy_stacks/regulatory_reporting_stack/regulatory_reporting_agent.py"
+    },
+    "name": "@aibast-library/energy_regulatory_reporting",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "a66061dce7e9d66d",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "energy-regulatory-reporting",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/regulatory_reporting_stack/regulatory_reporting_agent.py",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "regulatory",
+      "reporting",
+      "epa",
+      "ferc",
+      "audit",
+      "compliance",
+      "energy"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "EnergyRegulatoryReporting",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

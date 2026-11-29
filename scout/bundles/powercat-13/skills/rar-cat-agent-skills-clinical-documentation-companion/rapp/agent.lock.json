@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/clinical_documentation_companion",
+  "agent_file": "clinical_documentation_companion_agent.py",
+  "agent_sha256": "e205f7550bed27bf4527e60b9be0dec047a976c1de773f5c6bc2208d15798c9c",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ClinicalDocumentationCompanion",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "The documents that follow a signed visit note: draft the referral letter, after-visit summary and clinician handoff, build the coding rationale for codes already on the claim and check quality measures, each cited to a line of the note.",
+    "display_name": "Clinical Docs Companion",
+    "name": "@cat-agent-skills/clinical_documentation_companion",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "cf1bc10c06c22185",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "clinical-documentation-companion",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#clinical-documentation-companion",
+      "upstream_version": "1.0.3"
+    },
+    "tags": [
+      "healthcare",
+      "clinical_documentation",
+      "referral",
+      "after_visit_summary",
+      "quality_measures",
+      "coding"
+    ],
+    "version": "3.0.3"
+  },
+  "runtime_name": "ClinicalDocumentationCompanion",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.3"
+}

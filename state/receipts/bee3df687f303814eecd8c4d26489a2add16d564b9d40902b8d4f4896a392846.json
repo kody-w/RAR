@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/adaptive_card_define_business_intelligence_reporting_and_analytics_strategy",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "fe115f8ae30ad31c00cba69471a173d873fad28cc3c7ef9eb25485bc585501d4"
+ },
+ "canonical_path": "agents/@cowork-cookbook/adaptive_card_define_business_intelligence_reporting_and_analytics_strategy_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_bee3df687f303814eecd8c4d26489a2add16d564b9d40902b8d4f4896a392846",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "1e5015dc3b2fe99ad9895df68537240e143705f6c63456b3a19f18271a5d9f77",
+  "receipt": "rar_258aa0787c4a1bc7fc53dcb85ea3ea63ad9425f8ee0052276895f6cae4c0e01c",
+  "version": "3.0.2"
+ },
+ "quality_tier": "community",
+ "request_id": "req_bee3df687f303814eecd8c4d",
+ "revision_id": "bee3df687f303814eecd8c4d26489a2add16d564b9d40902b8d4f4896a392846",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.3"
+}

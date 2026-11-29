@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/meeting_moments_library_builder_cowork",
+  "agent_file": "meeting_moments_library_builder_cowork_agent.py",
+  "agent_sha256": "c056dbcf5638f42d31ce1342feae13b1d1d8dc3c22c05e43b1f94a4a055234cc",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "MeetingMomentsLibraryBuilderCowork",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Sandra Boucenna",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
+    "display_name": "Meeting Moments Library Builder for Cowork",
+    "name": "@cat-agent-skills/meeting_moments_library_builder_cowork",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "fef8b3e3a15ad022",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "meeting-moments-library-builder-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#meeting-moments-library-builder-cowork",
+      "upstream_version": "1.2.0"
+    },
+    "tags": [
+      "meetings",
+      "transcripts",
+      "knowledge",
+      "library",
+      "deep_links",
+      "productivity"
+    ],
+    "version": "3.2.0"
+  },
+  "runtime_name": "MeetingMomentsLibraryBuilderCowork",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The input to convert — path, URL or payload.",
+        "type": "string"
+      },
+      "target_format": {
+        "description": "Optional. The desired output format.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.2.0"
+}

@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__copilot_studio_agent_inventory_audit",
+  "name": "Copilot Studio Agent Inventory Audit",
+  "rar_name": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
+  "rappid": "rappid:@cat-agent-skills/copilot_studio_agent_inventory_audit:735832059724be30d8827a00ded39ef1cd9a9133b818a84b7d8d023711111f8c",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@cat-agent-skills",
+  "category": "devtools",
+  "tags": [
+    "copilot_studio",
+    "governance",
+    "security",
+    "agent",
+    "power_platform",
+    "admin",
+    "audit",
+    "python"
+  ],
+  "description": "Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.",
+  "author": "Arindam Choudhury",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.2,
+  "sha256": "2722f70e506a8be9cc660b5333b1ff513093c94417a9c42b2e32ea2fb1c415ff",
+  "has_card": false,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__copilot_studio_agent_inventory_audit.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/copilot_studio_agent_inventory_audit_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_studio_agent_inventory_audit.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_studio_agent_inventory_audit.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/copilot_studio_agent_inventory_audit_agent.py"
+}

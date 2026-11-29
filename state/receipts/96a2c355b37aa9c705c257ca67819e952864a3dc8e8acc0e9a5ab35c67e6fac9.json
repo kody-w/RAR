@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/dashboard_manage_bills_of_materials",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "74d6f71d7626697eda22543c2b2b15bfebff7dd553dc0bd8fcb28421eeb02fb8"
+ },
+ "canonical_path": "agents/@cowork-cookbook/dashboard_manage_bills_of_materials_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_96a2c355b37aa9c705c257ca67819e952864a3dc8e8acc0e9a5ab35c67e6fac9",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "9ebd8c616baad91e05d1bf7080e6cbc272c8d43a337ca3d62c073a3b4dbaa9a9",
+  "receipt": "rar_0b79739e5d94ec6decf2b1e80c9ce397249833b31e086cf45f1f2d239537df66",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_96a2c355b37aa9c705c257ca",
+ "revision_id": "96a2c355b37aa9c705c257ca67819e952864a3dc8e8acc0e9a5ab35c67e6fac9",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

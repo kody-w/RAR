@@ -10,6 +10,8 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import pytest
+from tools.stamp_ticket import strip_ticket
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -110,6 +112,55 @@ def git_history_contains_sha256(path, expected_sha256):
     return False
 
 
+def recorded_source_bytes(record, path, root=ROOT):
+    commit = record["source_commit"]
+    if commit == "working-tree":
+        source = path.read_bytes()
+    else:
+        assert re.fullmatch(r"[a-f0-9]{40}", commit), "invalid source commit"
+        source = subprocess.check_output(
+            ["git", "show", f"{commit}:{path.relative_to(root).as_posix()}"],
+            cwd=root,
+        )
+    assert hashlib.sha256(source.replace(b"\r\n", b"\n")).hexdigest() == record["source_sha256"]
+    return source
+
+
+@pytest.mark.parametrize("recorded", ["stamp-commit", "working-tree"])
+def test_recorded_source_binds_ticketed_bytes_not_the_historical_commit(tmp_path, monkeypatch, recorded):
+    from tools.stamp_ticket import stamp_source
+
+    agent = {"name": IDENTITY, "_file": AGENT.relative_to(ROOT).as_posix()}
+    original = b'"""Original agent documentation."""\nVALUE = 1\n'
+    stamped = stamp_source(original, agent)
+    path = tmp_path / agent["_file"]
+    path.parent.mkdir(parents=True)
+    path.write_bytes(stamped)
+    historical_commit, stamp_commit = "a" * 40, "b" * 40
+    blobs = {historical_commit: original, stamp_commit: stamped}
+
+    def show(command, **kwargs):
+        assert command[:2] == ["git", "show"]
+        commit, relative = command[2].split(":", 1)
+        assert relative == agent["_file"]
+        return blobs[commit]
+
+    monkeypatch.setattr(subprocess, "check_output", show)
+    record = {
+        "source_commit": stamp_commit if recorded == "stamp-commit" else recorded,
+        "source_sha256": hashlib.sha256(stamped).hexdigest(),
+    }
+    source = recorded_source_bytes(record, path, tmp_path)
+    assert source == stamped
+    assert strip_ticket(source, agent) == blobs[historical_commit]
+    with pytest.raises(AssertionError):
+        recorded_source_bytes({**record, "source_commit": historical_commit}, path, tmp_path)
+    blobs[stamp_commit] = stamped.replace(b"VALUE = 1", b"VALUE = 2")
+    path.write_bytes(blobs[stamp_commit])
+    with pytest.raises(AssertionError):
+        recorded_source_bytes(record, path, tmp_path)
+
+
 def load_agent_module():
     spec = importlib.util.spec_from_file_location(
         "_rapp_projects_build_receipt",
@@ -127,7 +178,14 @@ def test_ten_frame_build_receipt_is_exact_and_linked():
     frames = json.loads(RECEIPT.read_text(encoding="utf-8"))
 
     assert isinstance(frames, list)
-    assert len(frames) == 11
+    # Ten immutable build frames, one publication reconciliation, then one
+    # dependency reconciliation per rapp_skill foundation move. Append-only.
+    assert len(frames) >= 11
+    dependency_frames = frames[11:]
+    assert all(
+        frame["payload"]["name"] == "dependency-reconciliation"
+        for frame in dependency_frames
+    )
     assert [frame["frame_hash"] for frame in frames[:10]] == (
         PREFIX_FRAME_HASHES
     )
@@ -137,10 +195,12 @@ def test_ten_frame_build_receipt_is_exact_and_linked():
         separators=(",", ":"),
     ).encode("utf-8")
     assert hashlib.sha256(prefix).hexdigest() == PREFIX_SHA256
-    assert [frame["seq"] for frame in frames] == list(range(11))
-    assert [frame["payload"]["frame"] for frame in frames] == list(range(1, 12))
+    assert [frame["seq"] for frame in frames] == list(range(len(frames)))
+    assert [frame["payload"]["frame"] for frame in frames] == (
+        list(range(1, len(frames) + 1))
+    )
     assert [frame["payload"]["source_commit"] for frame in frames] == (
-        SOURCE_COMMITS
+        SOURCE_COMMITS + [SOURCE_COMMITS[-1]] * len(dependency_frames)
     )
     assert len({frame["stream_id"] for frame in frames}) == 1
     assert re.fullmatch(
@@ -190,14 +250,14 @@ def test_ten_frame_build_receipt_is_exact_and_linked():
         assert frame_utc >= datetime.fromisoformat(committed_at)
         previous = frame
 
-    reconciliation = frames[-1]["payload"]["reconciliation"]
-    assert frames[-2]["payload_hash"] == PRIOR_PAYLOAD_HASH
-    assert frames[-2]["payload"]["evidence"]["api_sha256"] == PRIOR_API_SHA256
-    assert frames[-1]["prev"] == PRIOR_PAYLOAD_HASH
-    assert frames[-1]["utc"] == "2026-09-01T00:25:56.072Z"
-    assert frames[-1]["payload_hash"] == RECONCILIATION_PAYLOAD_HASH
-    assert frames[-1]["frame_hash"] == RECONCILIATION_FRAME_HASH
-    assert frames[-1]["payload"]["evidence"]["api_sha256"] == (
+    reconciliation = frames[10]["payload"]["reconciliation"]
+    assert frames[9]["payload_hash"] == PRIOR_PAYLOAD_HASH
+    assert frames[9]["payload"]["evidence"]["api_sha256"] == PRIOR_API_SHA256
+    assert frames[10]["prev"] == PRIOR_PAYLOAD_HASH
+    assert frames[10]["utc"] == "2026-09-01T00:25:56.072Z"
+    assert frames[10]["payload_hash"] == RECONCILIATION_PAYLOAD_HASH
+    assert frames[10]["frame_hash"] == RECONCILIATION_FRAME_HASH
+    assert frames[10]["payload"]["evidence"]["api_sha256"] == (
         POST_HOLO_API_SHA256
     )
     assert reconciliation == {
@@ -209,6 +269,43 @@ def test_ten_frame_build_receipt_is_exact_and_linked():
         "prior_frame_hash": PREFIX_FRAME_HASHES[-1],
         "post_holo_card_sha256": POST_HOLO_CARD_SHA256,
     }
+
+    # Each dependency frame changes exactly the rapp_skill binding and names
+    # the binding it replaced; everything else is carried forward untouched.
+    binding_keys = {
+        "rapp_skill_version",
+        "rapp_skill_source_sha256",
+        "rapp_skill_skill_sha256",
+    }
+    for before, frame in zip(frames[10:], dependency_frames):
+        payload = frame["payload"]
+        expected = json.loads(json.dumps(before["payload"]))
+        expected["frame"] = payload["frame"]
+        expected["name"] = "dependency-reconciliation"
+        expected["evidence"].update(
+            {key: payload["evidence"][key] for key in binding_keys}
+        )
+        expected["reconciliation"] = {
+            "reason": (
+                "The rapp_skill foundation this publication was proven "
+                "against moved; bind the receipt to the version the catalog "
+                "publishes now."
+            ),
+            "prior_frame_hash": before["frame_hash"],
+            "prior_rapp_skill_version": (
+                before["payload"]["evidence"]["rapp_skill_version"]
+            ),
+            "prior_rapp_skill_source_sha256": (
+                before["payload"]["evidence"]["rapp_skill_source_sha256"]
+            ),
+            "prior_rapp_skill_skill_sha256": (
+                before["payload"]["evidence"]["rapp_skill_skill_sha256"]
+            ),
+        }
+        assert payload == expected
+        assert payload["evidence"]["rapp_skill_version"] != (
+            before["payload"]["evidence"]["rapp_skill_version"]
+        )
 
 
 def test_build_receipt_binds_the_generated_publication():
@@ -236,7 +333,6 @@ def test_build_receipt_binds_the_generated_publication():
         AGENT.read_bytes().replace(b"\r\n", b"\n")
     ).hexdigest()
     skill_sha256 = hashlib.sha256(skill.read_bytes()).hexdigest()
-    api_sha256 = hashlib.sha256(API_RECORD.read_bytes()).hexdigest()
     api = json.loads(API_RECORD.read_text(encoding="utf-8"))
     registry = json.loads(REGISTRY.read_text(encoding="utf-8"))
     [registry_record] = [
@@ -258,18 +354,21 @@ def test_build_receipt_binds_the_generated_publication():
             POST_HOLO_CARD_SHA256
         )
         assert registry_record["_card_sha256"] == POST_HOLO_CARD_SHA256
-        assert api_sha256 == POST_HOLO_API_SHA256
+        assert evidence["api_sha256"] == POST_HOLO_API_SHA256
     else:
         evidence = frames[-2]["payload"]["evidence"]
         assert "_card_sha256" not in registry_record
-        assert api_sha256 == PRIOR_API_SHA256
+        assert evidence["api_sha256"] == PRIOR_API_SHA256
     front = json.loads(FRONT.read_text(encoding="utf-8"))
     [front_record] = [
         item for item in front["items"] if item["ref"] == IDENTITY
     ]
     assert evidence["agent_version"] == "1.0.3"
-    assert evidence["source_sha256"] == source_sha256
-    assert evidence["skill_sha256"] == skill_sha256
+    historical_source = strip_ticket(AGENT.read_bytes(), registry_record)
+    assert evidence["source_sha256"] == hashlib.sha256(
+        historical_source.replace(b"\r\n", b"\n")
+    ).hexdigest()
+    assert git_history_contains_sha256(skill, evidence["skill_sha256"])
     assert git_history_contains_sha256(
         API_RECORD,
         evidence["api_sha256"],
@@ -279,7 +378,15 @@ def test_build_receipt_binds_the_generated_publication():
     assert front_record["audience"] == evidence["front_audience"] == "both"
     assert record["source_sha256"] == source_sha256
     assert record["skill_sha256"] == skill_sha256
-    assert record["source_commit"] == evidence["agent_source_commit"]
+    # Current provenance pins the stamped bytes; build evidence pins the
+    # immutable pre-ticket source. They need not name the same commit.
+    published_source = recorded_source_bytes(record, AGENT)
+    assert published_source == AGENT.read_bytes()
+    historical_blob = subprocess.check_output(
+        ["git", "show", f"{evidence['agent_source_commit']}:{AGENT.relative_to(ROOT).as_posix()}"],
+        cwd=ROOT,
+    )
+    assert historical_blob == strip_ticket(published_source, registry_record) == historical_source
     assert evidence["source_tests"] >= 97
     assert evidence["targeted_tests"] >= 98
     assert evidence["publication_release_tests"] >= 179
@@ -297,7 +404,7 @@ def test_build_receipt_binds_the_generated_publication():
     assert evidence["rapp_sdk_sha256"] == (
         "aba04a57390d98276eadd9c7decd821bb53549730daec3491cffee45ada48eb2"
     )
-    assert evidence["rapp_skill_version"] == "1.3.1"
+    assert evidence["rapp_skill_version"] == rapp_skill_record["version"]
     assert evidence["rapp_skill_source_sha256"] == (
         rapp_skill_record["source_sha256"]
     )
@@ -307,7 +414,13 @@ def test_build_receipt_binds_the_generated_publication():
     assert evidence["rapp_proof"] == "pass"
     lifecycle = json.loads(LIFECYCLE.read_text(encoding="utf-8"))
     lifecycle_record = lifecycle["agents"][IDENTITY]
-    assert lifecycle_record["latest_receipt"] == evidence["rar_receipt"]
+    current_receipt_path = RECEIPTS / (
+        lifecycle_record["latest_receipt"].removeprefix("rar_") + ".json"
+    )
+    current_receipt = json.loads(current_receipt_path.read_text(encoding="utf-8"))
+    assert current_receipt["artifact"]["digest"] == source_sha256
+    assert current_receipt["previous"]["receipt"] == evidence["rar_receipt"]
+    assert current_receipt["previous"]["digest"] == evidence["source_sha256"]
     receipt_path = RECEIPTS / (
         evidence["rar_receipt"].removeprefix("rar_") + ".json"
     )
@@ -315,5 +428,5 @@ def test_build_receipt_binds_the_generated_publication():
     assert evidence["notary_policy"] == "rar-maintainer-migration/1.0"
     assert evidence["notary_check"] == "pass"
     assert receipt["acceptance"]["policy"] == evidence["notary_policy"]
-    assert receipt["artifact"]["digest"] == source_sha256
+    assert receipt["artifact"]["digest"] == evidence["source_sha256"]
     assert receipt["agent"] == IDENTITY

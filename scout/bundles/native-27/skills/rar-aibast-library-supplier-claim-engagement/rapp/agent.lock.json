@@ -1,0 +1,76 @@
+{
+  "agent": "@aibast-library/supplier_claim_engagement",
+  "agent_file": "supplier_claim_engagement_agent.py",
+  "agent_sha256": "93bca25dcd8f0f7a2f79ba30cea2d1234b2753f3b1d4cfad7fe633b8c357be4b",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "SupplierClaimEngagement",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator.",
+    "display_name": "Supplier Claim Engagement Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/retail_cpg_stacks/supplier_claim_engagement_stack/supplier_claim_engagement_agent.py"
+    },
+    "name": "@aibast-library/supplier_claim_engagement",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "e89efef4591acf07",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "supplier-claim-engagement",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/retail_cpg_stacks/supplier_claim_engagement_stack/supplier_claim_engagement_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "retail",
+      "supplier",
+      "claims",
+      "returns",
+      "service_levels",
+      "retail_cpg"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "SupplierClaimEngagement",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

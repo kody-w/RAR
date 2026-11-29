@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__tiered_huddle_board",
+  "name": "Tiered Huddle Board Agent",
+  "rar_name": "@aibast-library/tiered_huddle_board",
+  "rappid": "rappid:@aibast-library/tiered_huddle_board:bbfe51e6603df7d12264b4e18b6dc99045db82815f54f8581709fb90102a77dd",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "healthcare",
+    "tiered_huddles",
+    "nursing_operations",
+    "escalation",
+    "hospital_operations"
+  ],
+  "description": "Run a hospital's daily tiered huddles from one live board built on a synthetic snapshot: every lane from Tier 1 through the Executive tier with each issue's clock against its tier's target, what is past target and what is waiting on the person asking, an escalation draft that restarts the clock at the next tier's target with the reason the next tier reads first and the people to page by name, the\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.7,
+  "sha256": "b44f8c034ead81bf0274d775fdfdb96375110ecb077a2dbc2cf4ef7627a0037a",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__tiered_huddle_board.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/tiered_huddle_board_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__tiered_huddle_board.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__tiered_huddle_board.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/tiered_huddle_board_agent.py"
+}

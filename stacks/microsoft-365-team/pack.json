@@ -2,18 +2,18 @@
   "schema": "rapp-rar-stack/1.0",
   "name": "microsoft-365-team",
   "display_name": "Microsoft 365 Team Starter",
-  "version": "1.0.0",
-  "purpose": "Drop-in pack for Microsoft Solution Engineers. Two files: factory_agent.py (plants new MS-themed neighborhoods under your GitHub handle in 4 modes: local/private/public/egg) + microsoft-365-team.egg (the canonical content \u2014 11 agents including WorkIQ for M365 access, MS-stack-shaped Twin with field patterns for Copilot Studio / Power Platform / consent delays, plus the canonical workflow gate set). Sneakernet-portable per the kernel two-file rule. PII never enters the planted repo by default per PUBLIC_PRIVATE_BOUNDARY \u00a71.5.",
+  "version": "1.1.0",
+  "purpose": "Drop-in pack for Microsoft Solution Engineers. Two files: factory_agent.py (plants new MS-themed neighborhoods under your GitHub handle in 4 modes: local/private/public/egg) + microsoft-365-team.egg (the canonical content — 11 agents including WorkIQ for M365 access, MS-stack-shaped Twin with field patterns for Copilot Studio / Power Platform / consent delays, plus the canonical workflow gate set). Sneakernet-portable per the kernel two-file rule. PII never enters the planted repo by default per PUBLIC_PRIVATE_BOUNDARY §1.5.",
   "files": {
-    "factory_agent.py": {
+    "neighborhood_factory_agent.py": {
       "purpose": "Drop into local brainstem agents/. Run NeighborhoodFactory to plant.",
       "size": 16396,
       "sha256": "79010b3038bca259d6e584da4e494eee71ae5b9f9140a1d8c470e6b0c36c6980"
     },
     "microsoft-365-team.egg": {
       "purpose": "Template content (11 agents). The factory pulls + customizes this at plant time.",
-      "size": 71456,
-      "sha256": "983381582c32cad96e4af722133ab55c66004ad0570cbe422b5d583cce288f99"
+      "size": 202942,
+      "sha256": "bd5dc14d7892800bce72ae1f8b3ff303ffd5e693f9d4da1632e9867a26d6531d"
     }
   },
   "agents_in_template": 11,
@@ -21,5 +21,8 @@
   "see_also": [
     "https://github.com/kody-w/microsoft-365-team",
     "https://github.com/kody-w/RAPP/blob/main/pages/docs/PUBLIC_PRIVATE_BOUNDARY.md"
-  ]
+  ],
+  "renamed": {
+    "factory_agent.py": "alias of neighborhood_factory_agent.py (same bytes; the old URL stays served; agent files are named *_factory_agent.py)"
+  }
 }

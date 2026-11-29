@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/teams_update_forecast_marketing_campaign_targets",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "56d569465f3e91fde3243b82f9b0e0a7120eb6ffe40060798168f1951ce76c44"
+ },
+ "canonical_path": "agents/@cowork-cookbook/teams_update_forecast_marketing_campaign_targets_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_7b68545e2d5b23d7f18ea0459b80124c0d9a95b33c4a5565af90a0ee93fff523",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "867f2a8e2d8ce15e77cac3e65aeda1122d53aa228b68dee6b8a223d09ccf8aaf",
+  "receipt": "rar_d6d095add3285018300aa1d74a66e0ecd7e44e93d656b6272aac3e35d67659c8",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_7b68545e2d5b23d7f18ea045",
+ "revision_id": "7b68545e2d5b23d7f18ea0459b80124c0d9a95b33c4a5565af90a0ee93fff523",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/deal_competitor_intel",
+  "agent_file": "deal_competitor_intel_agent.py",
+  "agent_sha256": "7f05c2326d3ef6dc63e504c868d949ad8d41266014c7b4a52945fd8329590904",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "DealCompetitorIntel",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Competitive snapshots, threat scoring, counter-strategies, and win/loss pattern analysis per deal.",
+    "display_name": "Deal Competitor Intelligence",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/competitor_intelligence_agent.py"
+    },
+    "name": "@aibast-library/deal_competitor_intel",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "4a3e6e8e3a325504",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "deal-competitor-intel",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/competitor_intelligence_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "b2b",
+      "sales",
+      "competitive_intelligence",
+      "deal_progression",
+      "strategy"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "DealCompetitorIntel",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "constraints": {
+        "description": "Optional. Hard constraints — budget, platform, deadline, compliance.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being designed.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

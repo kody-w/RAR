@@ -1,0 +1,45 @@
+{
+  "agent": "@rapp/learn_new",
+  "agent_file": "learn_new_agent.py",
+  "agent_sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "LearnNewAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "RAPP",
+    "category": "core",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback.",
+    "display_name": "LearnNew",
+    "example_call": {
+      "args": {
+        "action": "create",
+        "description": "An agent that researches an enterprise account before a sales call"
+      }
+    },
+    "name": "@rapp/learn_new",
+    "quality_tier": "official",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "meta",
+      "generator",
+      "scaffolding",
+      "learn",
+      "swarm",
+      "templates",
+      "aibast"
+    ],
+    "version": "3.4.1"
+  },
+  "runtime_name": "LearnNew",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "version": "3.4.1"
+}

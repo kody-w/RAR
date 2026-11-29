@@ -16,6 +16,8 @@ import sys
 import zipfile
 
 import pytest
+from scripts import build_scout_exports
+from tools.stamp_ticket import stamp_source, strip_ticket
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -74,7 +76,7 @@ def load_rapp_skill_module():
 
 def test_rapp_skill_pins_the_current_conformant_sdk():
     module = load_rapp_skill_module()
-    assert module.__manifest__["version"] == "1.3.1"
+    assert module.__manifest__["version"] == "1.3.2"
     assert module.RAPP1_COMMIT == (
         "caf6ef276cafa92aa744499af90dc1a28559941a"
     )
@@ -180,7 +182,8 @@ def test_plural_skill_has_hotload_and_bootstrap_contract():
 
 
 def test_every_primary_skill_is_reversible_and_exactly_pinned():
-    assert len(CATALOG["skills"]) >= 300
+    # Floor guards against a collapsed catalog; ~238 real skills remain after the 2026-10-20 Cowork Cookbook archive.
+    assert len(CATALOG["skills"]) >= 200
     for record in CATALOG["skills"]:
         directory = primary_skill_dir(record)
         skill_path = directory / "SKILL.md"
@@ -213,7 +216,74 @@ def test_every_primary_skill_is_reversible_and_exactly_pinned():
             assert sha256(target.read_bytes()) == file["sha256"]
 
 
-def test_drifted_current_files_use_notarized_historical_bytes():
+def assert_source_provenance(record, registry):
+    if re.fullmatch(r"[a-f0-9]{40}", record["source_commit"]):
+        committed = subprocess.check_output(
+            ["git", "show", f"{record['source_commit']}:{registry['_file']}"],
+            cwd=ROOT,
+        )
+        assert sha256(lf(committed)) == record["source_sha256"] == registry["_sha256"]
+        return
+    assert record["source_commit"] == "working-tree"
+    source = (ROOT / registry["_file"]).read_bytes()
+    original = strip_ticket(source, registry)
+    assert original != source, "only exact ticket migrations may lack a git source commit"
+    lifecycle = json.loads((ROOT / "state" / "agent_lifecycle.json").read_text())
+    receipt_id = lifecycle["agents"][record["identity"]]["latest_receipt"]
+    receipt = json.loads(
+        (ROOT / "state" / "receipts" / f"{receipt_id.removeprefix('rar_')}.json").read_text()
+    )
+    assert receipt["artifact"]["digest"] == record["source_sha256"] == sha256(lf(source))
+    assert receipt["previous"]["digest"] == sha256(lf(original))
+    committed = subprocess.check_output(
+        ["git", "show", f"{registry['_latest_commit_sha']}:{registry['_file']}"],
+        cwd=ROOT,
+    )
+    if committed != original:
+        history = subprocess.check_output(
+            ["git", "log", "--format=%H", "--", registry["_file"]], cwd=ROOT, text=True,
+        ).splitlines()
+        assert any(
+            subprocess.check_output(
+                ["git", "show", f"{commit}:{registry['_file']}"], cwd=ROOT,
+            ) == original
+            for commit in history
+        )
+
+
+@pytest.mark.parametrize("ticketed", [False, True])
+def test_source_resolver_pins_the_commit_with_matching_bytes_after_stamping(tmp_path, monkeypatch, ticketed):
+    entry = {
+        "name": "@test/example_agent",
+        "_file": "agents/@test/example_agent.py",
+    }
+    original = b'"""Original agent documentation."""\nVALUE = 1\n'
+    stamped = stamp_source(original, entry)
+    path = tmp_path / entry["_file"]
+    path.parent.mkdir(parents=True)
+    path.write_bytes(stamped)
+    original_commit, stamp_commit = "a" * 40, "b" * 40
+    expected = stamped if ticketed else original
+    entry["_sha256"] = sha256(expected)
+
+    def run(command, **kwargs):
+        if command[:2] == ["git", "log"]:
+            output = f"{stamp_commit}\n{original_commit}\n"
+        else:
+            assert command[:2] == ["git", "show"]
+            commit, relative = command[2].split(":", 1)
+            assert relative == entry["_file"]
+            output = {original_commit: original, stamp_commit: stamped}[commit]
+        return subprocess.CompletedProcess(command, 0, stdout=output)
+
+    monkeypatch.setattr(build_scout_exports, "ROOT", tmp_path)
+    monkeypatch.setattr(build_scout_exports.subprocess, "run", run)
+    assert build_scout_exports._resolve_registry_source(entry, path) == (
+        expected, stamp_commit if ticketed else original_commit,
+    )
+
+
+def test_drifted_current_files_use_notarized_historical_bytes_or_exact_tickets():
     registry_by_name = {entry["name"]: entry for entry in REGISTRY}
     catalog_by_name = {entry["identity"]: entry for entry in CATALOG["skills"]}
     recovered = [
@@ -225,10 +295,11 @@ def test_drifted_current_files_use_notarized_historical_bytes():
         record = catalog_by_name[identity]
         registry = registry_by_name[identity]
         assert record["source_sha256"] == registry["_sha256"]
-        assert re.fullmatch(r"[a-f0-9]{40}", record["source_commit"])
+        assert_source_provenance(record, registry)
 
 
-def test_every_committed_registry_skill_has_a_git_source_commit():
+def test_every_registry_skill_has_a_git_source_commit_or_notarized_exact_ticket():
+    registry_by_name = {entry["name"]: entry for entry in REGISTRY}
     records = [
         entry
         for entry in CATALOG["skills"]
@@ -236,8 +307,7 @@ def test_every_committed_registry_skill_has_a_git_source_commit():
     ]
     assert records
     for record in records:
-        assert record["source_commit"] != "working-tree"
-        assert re.fullmatch(r"[a-f0-9]{40}", record["source_commit"])
+        assert_source_provenance(record, registry_by_name[record["identity"]])
 
 
 def test_powercat_channel_projects_or_explicitly_defers_every_skill():
@@ -255,6 +325,7 @@ def test_powercat_channel_projects_or_explicitly_defers_every_skill():
         item["identity"]
         for item in CATALOG["skipped"]
         if item.get("aggregate_id")
+        and str(item.get("identity") or "").startswith("@cat-agent-skills/")
     }
     aggregate_refs = {
         item["ref"]
@@ -270,6 +341,12 @@ def test_cowork_cookbook_channel_projects_every_recipe():
         item["identity"]
         for item in CATALOG["skills"]
         if item["channel"] == "cowork-cookbook"
+    }
+    deferred = {
+        item["identity"]
+        for item in CATALOG["skipped"]
+        if item.get("aggregate_id")
+        and str(item.get("identity") or "").startswith("@cowork-cookbook/")
     }
     expected = {
         entry["name"]
@@ -287,7 +364,8 @@ def test_cowork_cookbook_channel_projects_every_recipe():
         return
     assert len(expected) == 1481
     assert projected == expected
-    assert aggregate_refs == projected
+    # A recipe published upstream but not yet notarized here is deferred, never dropped silently.
+    assert aggregate_refs == projected | deferred
 
 
 def test_workflow_bundles_contain_only_the_bound_skill():
@@ -826,3 +904,101 @@ def test_catalog_coverage_and_explicit_exclusions():
     )
     assert skipped
     assert all(item.get("reason") for item in CATALOG["skipped"])
+
+
+def test_install_agent_prefers_the_counted_release_asset_and_pins_the_sha(tmp_path, monkeypatch):
+    """A stranger's plugin can install one public RAR agent: release asset first (the only
+    download GitHub counts), raw main second, and nothing is written unless the bytes hash to
+    the registry's _sha256."""
+    module = load_rapp_skill_module()
+    agent = module.Agent() if hasattr(module, "Agent") else module.RappSkillAgent()
+    brainstem_dir = tmp_path / "brainstem"
+    agents_dir = brainstem_dir / "agents"
+    agents_dir.mkdir(parents=True)
+    source = b"class HelloWorldAgent:\n    pass\n"
+    digest = hashlib.sha256(source).hexdigest()
+    registry = {"agents": [{
+        "name": "@kody-w/hello_world_agent",
+        "version": "1.0.3",
+        "_sha256": digest,
+        "_install_filename": "rar_kody_w_hello_world_agent.py",
+        "_file": "agents/@kody-w/hello_world_agent.py",
+    }]}
+    registry_path = tmp_path / "registry.json"
+    registry_path.write_text(json.dumps(registry), encoding="utf-8")
+
+    monkeypatch.setattr(
+        agent,
+        "_health_payload",
+        lambda _kwargs: (
+            {"base_url": "http://localhost:7071", "timeout_seconds": 30, "secret": ""},
+            {"brainstem_dir": str(brainstem_dir), "agents": ["ContextMemory"]},
+        ),
+    )
+    monkeypatch.setattr(
+        module,
+        "_request_json",
+        lambda *_args, **_kwargs: {"brainstem_dir": str(brainstem_dir), "agents": ["ContextMemory", "HelloWorldAgent"]},
+    )
+    fetched = []
+
+    def fake_fetch(url, expected, _timeout=None):
+        fetched.append(url)
+        if url.startswith(module.RAR_RELEASE_DOWNLOAD_BASE) and fail_release:
+            raise module.BridgeRequestError("download-failed", "no release yet")
+        assert expected == digest
+        return source
+
+    monkeypatch.setattr(module, "_fetch_verified", fake_fetch)
+
+    # 1. the counted asset is used when it exists
+    fail_release = False
+    installed = json.loads(agent.perform(operation="install_agent", agent="@kody-w/hello_world_agent", registry_url=str(registry_path)))
+    assert installed["status"] == "ok", installed
+    assert installed["result"] == "installed"
+    assert installed["counted"] is True
+    assert installed["source"] == module.RAR_RELEASE_DOWNLOAD_BASE + "rar_kody_w_hello_world_agent.py"
+    assert installed["new_agents"] == ["HelloWorldAgent"]
+    assert (agents_dir / "rar_kody_w_hello_world_agent.py").read_bytes() == source
+
+    # 2. same bytes again: already installed, nothing fetched twice into a different file
+    again = json.loads(agent.perform(operation="install_agent", agent="hello_world_agent", registry_url=str(registry_path)))
+    assert again["status"] == "error" or again["result"] == "already-installed"
+
+    # 3. no release asset: raw main is the fallback, still sha-checked, and not counted
+    (agents_dir / "rar_kody_w_hello_world_agent.py").unlink()
+    fail_release = True
+    fallback = json.loads(agent.perform(operation="install_agent", agent="@kody-w/hello_world_agent", registry_url=str(registry_path)))
+    assert fallback["status"] == "ok", fallback
+    assert fallback["counted"] is False
+    assert fallback["source"] == module.RAR_RAW_BASE + "agents/@kody-w/hello_world_agent.py"
+
+    # 4. a local file that differs is never overwritten without force
+    (agents_dir / "rar_kody_w_hello_world_agent.py").write_text("mine\n", encoding="utf-8")
+    refused = json.loads(agent.perform(operation="install_agent", agent="@kody-w/hello_world_agent", registry_url=str(registry_path)))
+    assert refused["code"] == "existing-agent-differs"
+
+    # 5. an unknown name is a clean error, nothing written
+    missing = json.loads(agent.perform(operation="install_agent", agent="@nobody/nothing_agent", registry_url=str(registry_path)))
+    assert missing["code"] == "agent-not-in-registry"
+
+
+def test_a_new_skill_never_moves_a_published_one():
+    """A bundle address is published; growing the catalog must not renumber it."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "_scout_exports", ROOT / "scripts" / "build_scout_exports.py")
+    exports = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(exports)
+
+    def place(names, previous):
+        placed = exports._place_in_bundles(
+            "native", [({"skill_name": name}, 10) for name in names], previous)
+        return {r["skill_name"]: f"native-{i:02d}" for i, group in placed.items() for r in group}
+
+    first = [f"skill-{i:03d}" for i in range(20, 60)]
+    before = place(first, {})
+    grown = place(first + [f"skill-{i:03d}" for i in range(0, 20)] + ["zz-last"], before)
+    assert {name: grown[name] for name in first} == before
+    assert max(list(grown.values()).count(b) for b in set(grown.values())) <= exports.MAX_BUNDLE_SKILLS
+    assert place(first, {}) == before          # and a first build is still deterministic

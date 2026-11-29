@@ -1,0 +1,39 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__study_flashcards",
+  "name": "Study Flashcards",
+  "rar_name": "@cat-agent-skills/study_flashcards",
+  "rappid": "rappid:@cat-agent-skills/study_flashcards:9133f3ae6750a9a36b9940a226f31b6ad147ebf6f51d1d0965450eae33cd0383",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "learning",
+    "productivity",
+    "documents",
+    "html"
+  ],
+  "description": "Turn your notes, slides, PDFs, or pasted text into source-grounded flashcards and a practice quiz \u2014 delivered as a self-contained interactive HTML study app with spaced repetition.",
+  "author": "Bobby Chang",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.5,
+  "sha256": "6329ae44d614efea3b477907f5c686598a60a6dffd2d6fe9205f20f1ca774204",
+  "has_card": false,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__study_flashcards.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/study_flashcards_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__study_flashcards.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__study_flashcards.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/study_flashcards_agent.py"
+}

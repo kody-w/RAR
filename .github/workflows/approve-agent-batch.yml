@@ -114,6 +114,7 @@ jobs:
           python build_registry.py
           python scripts/check_url_stability.py --update
           python scripts/build_pokedex_api.py
+          python scripts/build_skills_catalog.py
           python scripts/build_static_api.py
           python scripts/build_front_page.py
           python -m pytest -q
@@ -169,7 +170,8 @@ jobs:
           PY
           git config user.name "RAPP Registry Bot"
           git config user.email "rapp-bot@users.noreply.github.com"
-          git add agents/ staging/ state/ registry.json cards/ api/v1/ manifest.json
+          git add agents/ a/ staging/ state/ registry.json cards/ api/v1/ manifest.json
+          git add versions
           test -n "$(git diff --cached --name-only)"
           git commit \
             -m "Notarize approved RAR mutation batch" \
@@ -189,9 +191,11 @@ jobs:
           python build_registry.py
           python scripts/check_url_stability.py --update
           python scripts/build_pokedex_api.py
+          python scripts/build_skills_catalog.py
           python scripts/build_static_api.py
           python scripts/build_front_page.py
           git add registry.json state/published_paths.json api/v1/ manifest.json
+          git add versions
           if ! git diff --cached --quiet; then
             git commit -m "Refresh registry projections for notarized batch [skip ci]"
             git push origin HEAD:main

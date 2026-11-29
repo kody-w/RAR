@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/work_order_assist",
+  "agent_file": "work_order_assist_agent.py",
+  "agent_sha256": "2958936c1579ed3672e0dbd00ef3791d17f6ba027ff6453069f3b9c888b11843",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "WorkOrderAssist",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Everything a technician or planner needs for a work order in one place: asset context, the relevant SOPs and OEM manuals, the most similar past jobs ranked, a parts-readiness check against the storeroom and supersession table, and clean drafted notes with the next best action.",
+    "display_name": "Work Order Assistant",
+    "name": "@cat-agent-skills/work_order_assist",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "2392558b55dbbe03",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "work-order-assist",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#work-order-assist",
+      "upstream_version": "4.0.1"
+    },
+    "tags": [
+      "maintenance",
+      "work_order",
+      "cmms",
+      "sop",
+      "parts",
+      "storeroom"
+    ],
+    "version": "6.0.1"
+  },
+  "runtime_name": "WorkOrderAssist",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "6.0.1"
+}

@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/adaptive_card_cancel_sales_orders",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "28538d058b8d89125b13e5bfea51ac21f9f3c0adb17e9da75cec5bbfad1ca9cb"
+ },
+ "canonical_path": "agents/@cowork-cookbook/adaptive_card_cancel_sales_orders_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_771bab07f35f154102199b000140eae11e1d718f208d5633f5486f6862215419",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "ce44515de8e7fe35522e9f001596dd1bed86372089566e8385e065aa790f77dc",
+  "receipt": "rar_1404194b05f3daba643c3f6403e952fe09605e375f48891c7592002181fa63f6",
+  "version": "3.0.2"
+ },
+ "quality_tier": "community",
+ "request_id": "req_771bab07f35f154102199b00",
+ "revision_id": "771bab07f35f154102199b000140eae11e1d718f208d5633f5486f6862215419",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.3"
+}

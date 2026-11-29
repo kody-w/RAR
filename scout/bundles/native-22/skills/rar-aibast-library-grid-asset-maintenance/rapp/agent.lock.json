@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/grid_asset_maintenance",
+  "agent_file": "grid_asset_maintenance_agent.py",
+  "agent_sha256": "67d369b36afa7136fcf0212fecbc5583a97c5a2ef19c5e1b8e781b7c4e255a93",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "GridAssetMaintenance",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Rank a distribution company's grid assets (power transformers, switchgear, underground cables and overhead lines) by failure probability over 30, 90 and 180 days from a synthetic condition-monitoring snapshot, draft the preventive work order with asset history, materials, long-lead parts and crew pre-assignment, check a completed job's field record before the asset register and fixed asset regist…",
+    "display_name": "Predictive Asset Maintenance Intelligence Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/energy_stacks/grid_asset_maintenance_stack/grid_asset_maintenance_agent.py"
+    },
+    "name": "@aibast-library/grid_asset_maintenance",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "c68f48b3f30aa572",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "grid-asset-maintenance",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/grid_asset_maintenance_stack/grid_asset_maintenance_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "energy",
+      "utilities",
+      "grid_assets",
+      "predictive_maintenance",
+      "asset_management",
+      "reliability"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "GridAssetMaintenance",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

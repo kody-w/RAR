@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/quality_inspection",
+  "agent_file": "quality_inspection_agent.py",
+  "agent_sha256": "03fc93e8ddb40eae8434a85b5e851f8ab672b7e89e41eff1bee14979cf9dfc54",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "QualityInspection",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
+    "display_name": "Quality Inspection & Nonconformance",
+    "name": "@cat-agent-skills/quality_inspection",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "4b8683ed632fcc72",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "quality-inspection",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#quality-inspection",
+      "upstream_version": "3.1.1"
+    },
+    "tags": [
+      "quality",
+      "inspection",
+      "ncr",
+      "nonconformance",
+      "tolerance",
+      "mrb"
+    ],
+    "version": "5.1.1"
+  },
+  "runtime_name": "QualityInspection",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "5.1.1"
+}

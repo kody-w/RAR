@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/dashboard_manage_service_truck_inventory",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "24f59566b986b7b45fd9c97c3e6aa6990ad7313984a0d8ec0e0b3b94db98f276"
+ },
+ "canonical_path": "agents/@cowork-cookbook/dashboard_manage_service_truck_inventory_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_0cf7c767bb800a238b66eb516d31dd3b6f9ff5826673fdb780effd67ba7f9096",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "d3c0f532fd640e099a6e0ca7e2e89dce10c9622df7a03e4cd01af91cd3e87d66",
+  "receipt": "rar_7d6db490cfa2a3735f665f226cd6ff79b8c100e5c835d8ab06178c8109a8fdc5",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_0cf7c767bb800a238b66eb51",
+ "revision_id": "0cf7c767bb800a238b66eb516d31dd3b6f9ff5826673fdb780effd67ba7f9096",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

@@ -28,7 +28,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install test deps
-        run: pip install pytest pyyaml
+        run: pip install pytest pyyaml requests  # requests: the admission checks the rehearsal runs need it, as in approve-agent.yml
 
       # Snapshot BEFORE anything can rewrite it. The test suite itself runs
       # build_registry.py, so from the next step onward registry.json is a
@@ -43,6 +43,14 @@ jobs:
       - name: Full test suite
         shell: bash
         run: pytest -v --tb=short 2>&1 | tee /tmp/test_output.txt
+
+      # Updating an agent is exercised daily; a brand-new agent's first publish is the path that rots
+      # (PyPI, npm and crates all learned this). The rehearsal runs the real submit, intake, approval and
+      # admission steps in a throwaway copy and fails if approval would leave a built file uncommitted.
+      # It publishes nothing: no issue is opened and nothing is pushed.
+      - name: Rehearse a brand-new agent's first publish
+        shell: bash
+        run: python scripts/rehearse_first_publish.py 2>&1 | tee -a /tmp/test_output.txt
 
       - name: Rebuild registry (integrity check)
         shell: bash
@@ -163,6 +171,24 @@ jobs:
               sys.exit(1)
           print('✓ Security scan passed')
           "
+
+      # The RAPP/1 bounded-scan budget (docs/RAPP1-CONFORMANCE.md). The Test
+      # Suite checks it on every pull request and push, but the commits bots
+      # push to main never start the Test Suite, so it is measured here as
+      # well. Last, and not gated on the steps above: it cannot hide their
+      # failures, and they cannot hide it. Its summary always goes to the job
+      # log, and into the log the failure issue quotes only when it trips, so
+      # an OK summary never crowds another step's failure out of that excerpt.
+      - name: RAPP/1 bounded-scan budget
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          if python scripts/check_rapp_scan_budget.py > /tmp/rapp_scan_budget.txt 2>&1; then
+            cat /tmp/rapp_scan_budget.txt
+          else
+            tee -a /tmp/test_output.txt < /tmp/rapp_scan_budget.txt
+            exit 1
+          fi
 
       - name: Open issue on failure
         if: failure()

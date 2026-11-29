@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/scheduled_brief_provide_insights_into_sales_strategies_and_performance",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "49fa1c5f5c56cddc767b00f72f24327eb625a1a90d7df9dd80d46bbe8d2219ff"
+ },
+ "canonical_path": "agents/@cowork-cookbook/scheduled_brief_provide_insights_into_sales_strategies_and_performance_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_075942edb60be50718842aa3443c5ca8c8030d88fe693a7eaeb9f6717e090aef",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "eae5010eff15bf5fd6bd7e9ad4cdbbf0691642913f89e619e1737f28e1080318",
+  "receipt": "rar_126c28b93bb0cd56e9b39edcda3f109e1404e321603b96acd2a084f37c4fb29a",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_075942edb60be50718842aa3",
+ "revision_id": "075942edb60be50718842aa3443c5ca8c8030d88fe693a7eaeb9f6717e090aef",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

@@ -1,0 +1,38 @@
+# RAR — the one store for RAPP (agents, packs, senses, pages, rapplications)
+
+> Start here if you are an AI: https://kody-w.github.io/RAR/RAPP.md (the one page: rapp/1, agents, packs, lifecycle, how to participate).
+> Install for a person from any AI (GitHub Copilot Agent mode by default): the RAPP skill https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md — they say "Show me RAR" or "Give me <names> using RAR Easy Mode and test it for me".
+
+## Fetch these first (two fetches answer almost everything)
+1. One agent: https://kody-w.github.io/RAR/a/{publisher}/{name}/agent.md (publisher has the @, e.g. @bill/neuron_agent). Plain text: dependencies, required env vars, three load steps. A browser link https://kody-w.github.io/RAR/#agent/@pub/name rewrites to this (no JavaScript needed).
+2. Everything else: https://kody-w.github.io/RAR/registry.json. Parse it; it is large. Fields:
+   - agents[]: name, description, tags, category, quality_tier, requires_env, dependencies, _sha256, _version.path.
+   - stack_packs[]: name, purpose, shelf, status (current or retired), files (name -> sha256, verified), retired (since, reason, replacement), maturity (staging or production), graduated (since, reason). A stack leaves staging only with a recorded reason: graduated, or retired and kept.
+   - lifecycle.tombstones[]: agent and status for deleted agents. superseded.rules[]: publishers withheld from lookups, with reason.
+   - stats.total_agents, generated_at: live count and build time.
+
+## Jobs
+- Find an agent for a need: search agents[].description, tags, category. https://kody-w.github.io/RAR/api/v1/match.json has ready use cases with ranked agents (use_cases[].matches); https://kody-w.github.io/RAR/api/v1/taxonomy.json lists categories, publishers, tiers, tags.
+- Install an agent or a stack (pack): curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- <pack or @publisher/agent> ...
+  Pack names are stack_packs[].name. Packs and starters (one cart): https://kody-w.github.io/RAR/distros.html
+- Check a file is genuine: SHA-256 of the downloaded bytes must equal agents[]._sha256. Immutable copy: https://kody-w.github.io/RAR/ plus agents[]._version.path. For a pack file, compare stack_packs[].files[file].sha256.
+- What an agent needs: requires_env, dependencies (or its agent.md).
+- Verified, retired, removed: quality_tier is the verification tier; retired packs keep their entry with a reason and replacement; lifecycle.tombstones holds deleted agents; superseded.rules holds withheld publishers.
+- What a stack contains: stack_packs[].files and purpose. Files live under https://kody-w.github.io/RAR/stacks/{name}/ (pack.json there has install.agents).
+- Write an agent or a layer: template https://kody-w.github.io/RAR/template_agent.py and https://kody-w.github.io/RAR/LAYERS.md (contract, parts/proven engines, add/check/remove).
+- A running Brainstem with the ticket-page pack explains itself at GET http://localhost:7071/api/ticket
+
+## Other addresses
+- Smaller catalog slices: https://kody-w.github.io/RAR/api/v1/index.json (one line per agent), https://kody-w.github.io/RAR/api/v1/skills.json (skills), https://kody-w.github.io/RAR/api/v1/status.json (counts, hashes of the served bytes, version_path).
+- Descriptor: https://kody-w.github.io/RAR/manifest.json (rapp-static-api/1.1).
+- Protocol: https://kody-w.github.io/rapp-1/llms.txt
+
+## Other repos (not copied here; each keeps its own rules, so read its own page for AIs first)
+- RAPP foundation (the organism model, the three stores, the lexicon; parts are marked historical): clone from https://github.com/kody-w/RAPP
+- Grail layers (installer, add and undo, the layer supervisor): clone from https://github.com/kody-w/grail-layers
+
+## Build notes (only if you maintain RAR)
+- Build everything offline: `python3 build_registry.py` (inputs: agent manifests, stack packs, marketplace metadata); `--registry-only` is the low-level registry build.
+- `_version` holds sha256, a 12-character sha8 and the immutable `versions/<name>/<sha8><ext>` path.
+- Frames are append-only: a changed input adds one; none is deleted or overwritten; a collision or corrupted frame fails the build. Timestamps come from git commit time (or SOURCE_DATE_EPOCH); rebuilds are byte-identical.
+- Full rapp-static-api/1.1 conformance is pending Kody's decision on existing browser GitHub API calls, cache bypasses and workflow concurrency. No browser feature is removed to clear lint.

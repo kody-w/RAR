@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/supplier_disruption",
+  "agent_file": "supplier_disruption_agent.py",
+  "agent_sha256": "ce1a0c957ba5c52907213eb24b35cf9eb59e1fe0ba0db5238a2bc4b25e003e1e",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "SupplierDisruption",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Get ahead of a supply problem: take a late PO, shipment delay or supplier notice, map the shortage through BOM where-used to the affected products, lines, open orders and at-risk dates, recommend expedite / substitute / reschedule, and draft both the supplier follow-up and the internal escalation brief.",
+    "display_name": "Supplier Disruption Assist",
+    "name": "@cat-agent-skills/supplier_disruption",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "6619096cdb58492e",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "supplier-disruption",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#supplier-disruption",
+      "upstream_version": "1.4.3"
+    },
+    "tags": [
+      "supply_chain",
+      "procurement",
+      "shortage",
+      "po",
+      "erp",
+      "mrp"
+    ],
+    "version": "3.4.3"
+  },
+  "runtime_name": "SupplierDisruption",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.4.3"
+}

@@ -1,0 +1,71 @@
+{
+  "agent": "@cat-agent-skills/finance_for_cowork",
+  "agent_file": "finance_for_cowork_agent.py",
+  "agent_sha256": "dea73ae33346360abd869ff6a66deaa96a62a25b4236c16f39284f75e0c75152",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "FinanceForCowork",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Finance close, review prep, audits, and three-statement, DCF and LBO models.",
+    "display_name": "Finance",
+    "name": "@cat-agent-skills/finance_for_cowork",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "7fd819d3815eb15a",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "finance-for-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#finance-for-cowork",
+      "upstream_version": "1.0.7"
+    },
+    "tags": [
+      "finance",
+      "financial_modeling",
+      "reporting"
+    ],
+    "version": "3.0.7"
+  },
+  "runtime_name": "FinanceForCowork",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "data_source": {
+        "description": "Optional. Where the evidence comes from.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The question to answer, stated as a question.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.7"
+}

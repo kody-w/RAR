@@ -1,10 +1,498 @@
 {
   "schema": "rar-stacks/1.0",
   "description": "Every RAR stack — a drop-in pack (agent(s) + optional .egg + pack.json sha256 manifest) that plants something bigger than a single agent: a neighborhood, a fleet controller, a lifecycle kit, or a private rapp-workspace/1.1 vault. Each stack's files are individually sha256-pinned and independently fetchable — a client can take a whole stack or cherry-pick files across stacks since every entry is a content-addressed manifest.",
-  "generated": "2026-09-10T19:24:01Z",
-  "count": 5,
+  "generated": "2026-11-29T17:58:58Z",
+  "count": 53,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/stacks.json",
   "stacks": [
+    {
+      "name": "agent-team",
+      "display_name": "AgentTeam",
+      "version": "0.1.0",
+      "purpose": "The persona-routing brain of Bill Whalen's Agent Team Starter Kit, ported to a single rapplication. Given a project goal, returns the outcome frame, persona route, paste-ready GitHub issue body, and the needs-you questions the team would surface.",
+      "slug": "agent-team",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agent-team/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agent-team/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agent-team/README.md",
+      "files": {
+        "agent_team_agent.py": {
+          "size": 16267,
+          "sha256": "c950b295557f7d25471aeff87b5caac9b51cf49633d9f71108c6e80d24db947f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agent-team/agent_team_agent.py"
+        },
+        "README.md": {
+          "size": 396,
+          "sha256": "ebf00177f15ce0d9fb22f5c14eaf5a9be93d15f2674d69f7fb3461d67677fd20",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agent-team/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "agent_team_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- agent-team"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "agentcard-bundles",
+      "display_name": "Agent card bundles",
+      "version": "0.2.0",
+      "purpose": "Staging. Builds one .agentcard per catalog agent that needs a package a phone's Python lacks, carrying pure-Python wheels and sibling files inside the card so it runs on a phone (Hive). Adds _agentcard and _agentcard_sha256 to those registry entries.",
+      "slug": "agentcard-bundles",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agentcard-bundles/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agentcard-bundles/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agentcard-bundles/README.md",
+      "files": {
+        "bundle_card.py": {
+          "purpose": "One agent.py in, one .agentcard out that carries its pure-Python needs.",
+          "size": 9557,
+          "sha256": "35bbe5c113dd7f410896db550b485bcc47184acefdea2bdfc35399abd27acb12",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agentcard-bundles/bundle_card.py"
+        },
+        "build_bundles.py": {
+          "purpose": "Bundle every catalog agent that needs something extra; writes cards/ and index.json.",
+          "size": 3111,
+          "sha256": "d439e7e266a0d1d26d4e191dbf3106c735aeaad25922fa1fb204419dd894cce2",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agentcard-bundles/build_bundles.py"
+        },
+        "vendor/agentcard_core.py": {
+          "purpose": "The card format and its checks (copied from the Hive app).",
+          "size": 8498,
+          "sha256": "ecab68983136441f80816c722ffe28c6097e8b211a8e2e0c5cae965cf56a4c4e",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agentcard-bundles/vendor/agentcard_core.py"
+        },
+        "vendor/pocket_host.py": {
+          "purpose": "The phone host's loader, used to read an agent's metadata (copied from the Hive app).",
+          "size": 34191,
+          "sha256": "1bdd6c298d4e8f4cf78aa91cfa56d55ba2946fe717d0e8d1065745c714ca4bce",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agentcard-bundles/vendor/pocket_host.py"
+        },
+        "README.md": {
+          "purpose": "What this stack does and the rules it follows.",
+          "size": 1800,
+          "sha256": "c81f4cecd9d016864bf2a8da830c67f0bc364d8ec16a7b23356af40e1dfd60d8",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/agentcard-bundles/README.md"
+        }
+      },
+      "install": null,
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "blackbox",
+      "display_name": "Blackbox",
+      "version": "0.2.0",
+      "purpose": "Ask your Brainstem what your computer did while you were not looking: what is using the most memory, why it restarted, what is frozen, what the guard did overnight, and let a frozen job carry on or stop it. A recorder that runs beside the Brainstem and one agent file that speaks for it; the kernel is untouched. STAGING: one install, one day of use; it moves down a layer only after real users on more than one install (proven-winner rule).",
+      "slug": "blackbox",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/blackbox/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/blackbox/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/blackbox/README.md",
+      "files": {
+        "blackbox_agent.py": {
+          "size": 6620,
+          "sha256": "434caff7bd41a24ab22053a42a6e0d89d7f7ea657c37b29815365c34bd987eb7",
+          "purpose": "Drop into agents/. Blackbox(ask=biggest|why_restarted|frozen|what_it_did|carry_on|stop, job=<id>) reads a recorder at ~/.blackbox/blackbox.py (or BLACKBOX_PATH). Stop needs one job id and never accepts 'all'.",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/blackbox/blackbox_agent.py"
+        },
+        "README.md": {
+          "size": 2304,
+          "sha256": "e1451c7e3701c2937bab023d7fc6cd0774ae2226907a9c5208e0f407ae3fce14",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/blackbox/README.md"
+        },
+        "blackbox.py": {
+          "size": 37836,
+          "sha256": "f04a71755ced74999ded8008fb44e06415d3f2778024bbf2a589eed0231011b6",
+          "purpose": "The recorder and guard. Not an agent: run 'python3 blackbox.py install' once per Mac. It keeps itself running beside the Brainstem.",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/blackbox/blackbox.py"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "stacks/blackbox/blackbox_agent.py"
+        ],
+        "destination": "agents/",
+        "notes": "First: python3 blackbox.py install (once per Mac; macOS). Then copy blackbox_agent.py into your brainstem's agents/. Ask: 'what happened on my computer overnight?'."
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": 1,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "bookfactory",
+      "display_name": "BookFactory",
+      "version": "0.3.1",
+      "purpose": "Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer). Requires host LLM dispatch; returns a chapter on success or an explicit incomplete report on failure.",
+      "slug": "bookfactory",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/bookfactory/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/bookfactory/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/bookfactory/README.md",
+      "files": {
+        "bookfactory_agent.py": {
+          "size": 25033,
+          "sha256": "2678db00b7586e5946996bb8689f48ffd50b07fb9788b0442228cdd2767c0c0f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/bookfactory/bookfactory_agent.py"
+        },
+        "README.md": {
+          "size": 981,
+          "sha256": "c11b21956976b7eee024c88209543ed70f5a8ef29211e99a11d3d97c9f248d94",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/bookfactory/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "bookfactory_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- bookfactory"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "brain",
+      "display_name": "Brain",
+      "version": "0.1.1",
+      "purpose": "Four agents that let a Brainstem sense itself: which agents fire together, learned reflexes you arm yourself, which agents keep failing, and your coding before and after the Brainstem. Includes a skill so any AI can host the agents itself.",
+      "slug": "brain",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/README.md",
+      "files": {
+        "README.md": {
+          "size": 961,
+          "sha256": "54b7e8f51f251e0f0d3151175a5ee4d6eadca0344944bac11ab25f66997cb839",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/README.md"
+        },
+        "SKILL.md": {
+          "size": 2491,
+          "sha256": "91d4382c154662456f68b3194123d66a27d76a430b761a3ecf2aa507282a28b5",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/SKILL.md"
+        },
+        "brainstem_impact_agent.py": {
+          "size": 8129,
+          "sha256": "37f8ed5f8c7380bbe898054f6f78f90981ca31afca5a594fe810d9a0c8d0bf94",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/brainstem_impact_agent.py"
+        },
+        "hebbian_synapse_agent.py": {
+          "size": 6477,
+          "sha256": "69686f77b2954d10223f01b5753441085537014ba8b05b2a1335acf813168839",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/hebbian_synapse_agent.py"
+        },
+        "pain_receptor_agent.py": {
+          "size": 2914,
+          "sha256": "0dc1f8a4ca0a4f09d3176127ae6771fcd45ab70d870edb6277702a13cd4ceb6f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/pain_receptor_agent.py"
+        },
+        "reflex_arc_agent.py": {
+          "size": 5298,
+          "sha256": "38d41d128df3922b56a16998cff26e9cc63d766a1d896442e16729bb14af4cae",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/reflex_arc_agent.py"
+        },
+        "run.py": {
+          "size": 4977,
+          "sha256": "17284b27294da1b8034fec6fc9d271fa1fb32fb0ebc9e165acb9b1febc5995f3",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brain/run.py"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "brainstem_impact_agent.py",
+          "hebbian_synapse_agent.py",
+          "pain_receptor_agent.py",
+          "reflex_arc_agent.py"
+        ],
+        "destination": "agents/"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "brainstem-skill",
+      "display_name": "Brainstem skill (any AI)",
+      "version": "0.7.0",
+      "purpose": "One SKILL.md that makes any AI RAPP compatible. On first read the AI writes one small loop file, which fetches the chant agent from this catalog, fingerprint-checked, and writes a standing note into the AI's own always-on instructions, so the page is never needed again. Each turn the AI loads its rapp/agents/ folder fresh, brings agents by chant, and can answer in a Brainstem's chat shape. Deleting rapp/agents/ turns it all off.",
+      "slug": "brainstem-skill",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brainstem-skill/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brainstem-skill/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brainstem-skill/README.md",
+      "files": {
+        "SKILL.md": {
+          "purpose": "The one page. Hand it to any AI that can write a file and run Python 3.",
+          "size": 35231,
+          "sha256": "ca19e918a2d1766fc731c898e87a205f8b35f731fcc1cea8e54bb90168c14882",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brainstem-skill/SKILL.md"
+        },
+        "kernel.py": {
+          "purpose": "The loop the page carries: tools, call, import, ready, stay, serve, and omni routing (map, load, shelve, undo). Identical to the block inside SKILL.md.",
+          "size": 31127,
+          "sha256": "5f0bde38db74f9d2513082d6b9683f2125edf9d4eaccfb00a560a6c91237c6d5",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brainstem-skill/kernel.py"
+        },
+        "README.md": {
+          "purpose": "What it is, the off switch, and what has been seen so far.",
+          "size": 2174,
+          "sha256": "2aedb1aeb628f49f27545a738d9d642643673a7cf10fb9cbc13de3e470809017",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/brainstem-skill/README.md"
+        }
+      },
+      "install": {
+        "type": "skill",
+        "notes": "Give SKILL.md to the AI. It asks for one yes. Nothing is installed."
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "chat-cartridge",
+      "display_name": "Chat cartridge (any AI)",
+      "version": "0.2.0",
+      "purpose": "Take your chat with you. One SKILL.md any AI can read: 'wrap up' writes the chat as one plain file you own (the Brainstem chat export shape, with three next jobs after |||NEXT|||), and 'carry on' starts from that file in any other AI. An AI that carries on writes only its new turns; a small tool joins the files so nothing said earlier can change. STAGING: one relay across three vendors on one machine; it moves down a layer only after real users on more than one install (proven-winner rule).",
+      "slug": "chat-cartridge",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/chat-cartridge/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/chat-cartridge/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/chat-cartridge/README.md",
+      "files": {
+        "SKILL.md": {
+          "purpose": "The one page. Hand its address to any AI.",
+          "size": 4379,
+          "sha256": "26fff4e72af79216479eea9029e1d1a7428812e65d3e3fed576b174cbb9e2d6b",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/chat-cartridge/SKILL.md"
+        },
+        "cartridge.py": {
+          "purpose": "Optional checker and joiner: check, next, join, grew, from-claude. Python 3, standard library only.",
+          "size": 10295,
+          "sha256": "6fa311a32f961f1064038306ed9a76d1a944a59df053f14ce1d7969a0ae5aa44",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/chat-cartridge/cartridge.py"
+        },
+        "README.md": {
+          "purpose": "What it is, the two lines you say, and what has been seen so far.",
+          "size": 2198,
+          "sha256": "0b8ee3f048842259122d98c2cb3b36a82564fec7beb332a3e40ad15bdd099890",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/chat-cartridge/README.md"
+        },
+        "read_page_agent.py": {
+          "purpose": "Optional. Drop into an on-device Brainstem's agents/ so it can take the one-line prompt: reads one public https page word for word. Refuses addresses on the device or home network, sign-ins inside addresses, redirects, non-text pages and oversized or slow pages.",
+          "size": 10253,
+          "sha256": "5a36597b1d418517326015955e300da2c6905cbfba9fb39cc3aca4d9fd128248",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/chat-cartridge/read_page_agent.py"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "stacks/chat-cartridge/read_page_agent.py"
+        ],
+        "destination": "agents/",
+        "notes": "Only needed for an on-device Brainstem, which cannot open web pages on its own. Copy read_page_agent.py into agents/; it loads on the next chat. Hosted web chats need nothing installed."
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "claude-workflows",
+      "display_name": "Claude Workflows",
+      "version": "1.2.0",
+      "purpose": "Run Claude Managed Agents with dynamic multi-agent workflows from Brainstem chat: start a job from a template with a hard spending cap, watch its phases, collect its output files. WorkflowBuilder assembles new workflow templates from parts in chat; other AI ecosystems plug in as drop-in targets.",
+      "slug": "claude-workflows",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/claude-workflows/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/claude-workflows/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/claude-workflows/README.md",
+      "files": {
+        "claude_workflow_agent.py": {
+          "size": 18737,
+          "sha256": "9bfa76855567a7f740cbbf36aa01ef5972542c02801d4e5e6c5758292ddd893e",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/claude-workflows/claude_workflow_agent.py"
+        },
+        "workflow_builder_agent.py": {
+          "size": 13086,
+          "sha256": "8fa62507e2a6470150650e2403fddd457f83221664b754ebcd4fe128fd9ef07f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/claude-workflows/workflow_builder_agent.py"
+        },
+        "README.md": {
+          "size": 801,
+          "sha256": "ee647b3748ea7a246d547d1f4e3b5a3d21dc574ab1091ce7869cbff9b2fc5403",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/claude-workflows/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "claude_workflow_agent.py",
+          "workflow_builder_agent.py"
+        ],
+        "destination": "agents/"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "coe-starter-kit",
+      "display_name": "CoE Starter Kit",
+      "version": "1.0.0",
+      "purpose": "Bill Whalen's Agent Team (BWAT) starter kit as one rapplication. Run it and it bootstraps an outcome-first delivery team into your brainstem — Outcome Framer, Intake, Outcome Validator, PM, and Bill's twin — each pulled over HTTPS and sha256-pinned. Self-contained, stdlib-only.",
+      "slug": "coe-starter-kit",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/coe-starter-kit/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/coe-starter-kit/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/coe-starter-kit/README.md",
+      "files": {
+        "coe_starter_kit_agent.py": {
+          "size": 11253,
+          "sha256": "50a04db67238b2bedd3817fa3ab4225032fb050531671b5dde126881efac4fbe",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/coe-starter-kit/coe_starter_kit_agent.py"
+        },
+        "README.md": {
+          "size": 443,
+          "sha256": "c5543a295b6d0675f71f3b1ea82322f17d17b03fd861252c3b69ceaf8b27d122",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/coe-starter-kit/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "coe_starter_kit_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- coe-starter-kit"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "csv-surgeon",
+      "display_name": "CSV Surgeon",
+      "version": "1.0.0",
+      "purpose": "Profile a CSV — per-column types, null rate, cardinality, min/max — or find ragged rows, duplicate and whitespace-padded headers, duplicate records, or slice rows. Stdlib only, no network.",
+      "slug": "csv-surgeon",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/csv-surgeon/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/csv-surgeon/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/csv-surgeon/README.md",
+      "files": {
+        "csv_surgeon_agent.py": {
+          "size": 11501,
+          "sha256": "4d500fd77ebdc677d2860167748f06d1280bfd10de365f759e3b0e9a682b4076",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/csv-surgeon/csv_surgeon_agent.py"
+        },
+        "README.md": {
+          "size": 345,
+          "sha256": "b9478104df1249f766474d34d6ef4baec674bfe709e13c8b4bafe787421e9891",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/csv-surgeon/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "csv_surgeon_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- csv-surgeon"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "egg-hatch",
+      "display_name": "Egg hatch (your Brainstem, anywhere)",
+      "version": "0.1.0",
+      "purpose": "Carry your Brainstem as one rapp/1 egg: hatch it on your computer, wake the same egg inside any AI that runs Python, and bring the chat and its memory home.",
+      "slug": "egg-hatch",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/README.md",
+      "files": {
+        "hatch_app.py": {
+          "purpose": "The app: one page on this computer to hatch an egg, take it to any AI, bring the chat and its memory home.",
+          "size": 13033,
+          "sha256": "6a84bc9f3eba54eec4e156cfe01c80ca1e32cb1a8d39181fe6f3d110fa8f2981",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/hatch_app.py"
+        },
+        "lay_egg.py": {
+          "purpose": "Makes a wake egg from a packed Brainstem, verified before it is written.",
+          "size": 2510,
+          "sha256": "3000b7fa367b79b04a20bef0ebb38dd4b86fc0c54d283085bfdb0f0aada26732",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/lay_egg.py"
+        },
+        "skill.md": {
+          "purpose": "Inside every egg: how any AI wakes the Brainstem, talks through it, sends it home, and uses rapp/1.",
+          "size": 3822,
+          "sha256": "503df8a51a1d5bb2758d7af8e4fd7150ee20bcbbed3d3bf29acd3223879c2360",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/skill.md"
+        },
+        "rapp1.py": {
+          "purpose": "The rapp/1 reference implementation, vendored verbatim (commit 591e014a).",
+          "size": 39186,
+          "sha256": "1a04362b02f14c1e37b70c6b4f72d79e92df1cc9c2b5b394e8e1b141fc0b6050",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/rapp1.py"
+        },
+        "test_egg_hatch.py": {
+          "purpose": "The egg check: good egg passes, changed or empty egg is refused.",
+          "size": 1420,
+          "sha256": "fd96652b2733484ca9a5d3495fbf9eac9af7c78016bc2489e3abb60a3de8b3fa",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/test_egg_hatch.py"
+        },
+        "README.md": {
+          "purpose": "What it is and the three steps.",
+          "size": 1299,
+          "sha256": "f749003985fb5324e19f499e0f04aa968598afe792590d003833e7ff7f503a79",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/egg-hatch/README.md"
+        }
+      },
+      "install": {
+        "type": "local",
+        "notes": "python3 hatch_app.py (stdlib only). Make an egg: python3 lay_egg.py <your.brainstem.py> <login> <name>."
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
     {
       "name": "fleet-management",
       "display_name": "Fleet Management",
@@ -17,14 +505,14 @@
       "files": {
         "fleet_agent.py": {
           "purpose": "Drop into local brainstem agents/. Run Fleet to drive remote minis (any number of actions: shell, files, deploys, chat, mesh, AND custom/extend for new capabilities).",
-          "size": 37761,
-          "sha256": "9b4c43f787d3bfb56d87e4f4304b96249c589b872c95b86dcce0651de43b53cc",
+          "size": 37765,
+          "sha256": "abf5f9d78da5fa58e804f8770fb4eb8462fcf67bdd5e1ec49c107e898e07a9fa",
           "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/fleet-management/fleet_agent.py"
         },
         "twin_egg_hatcher_agent.py": {
           "purpose": "Scale-aware single-file hatcher (agent / twin / neighborhood / swarm / factory / industry / estate eggs). Required on every peer mini Fleet talks to. Also useful locally for hatching .egg files from other operators.",
-          "size": 44186,
-          "sha256": "7456fc537e8b525ae9108bec87deca67e29e21f730a7ce40f3a94a705d3600aa",
+          "size": 44374,
+          "sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
           "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/fleet-management/twin_egg_hatcher_agent.py"
         }
       },
@@ -49,25 +537,418 @@
       ]
     },
     {
+      "name": "grail-layers",
+      "display_name": "Grail layers",
+      "version": "1.5.3",
+      "purpose": "The one distro for everything new, on the unchanged grail. Layers applied in memory (the supervisor probes /chat and falls back to plain grail on any failure): providers (Responses-API models like gpt-6.1-sol, plus this machine's Ollama models) and journal_tap (every chat turn recorded in your Brainstem Journal). Agents: Journal Recall (find earlier conversations, pause recording) and Fragments (paste once, address by hash, pin into every chat). Use it from the llm CLI with github.com/kody-w/llm-brainstem.",
+      "slug": "grail-layers",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/README.md",
+      "files": {
+        "README.md": {
+          "size": 2319,
+          "sha256": "a62b222a7e3a372ebe9632ce3b1073f9fd156dcd122f76fc1f0382a969f89c3c",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/README.md"
+        },
+        "responses_models.py": {
+          "size": 6943,
+          "sha256": "edb0eee0313372a3aa51c8c513694f43885d305455872b90b7c589d921db0a8d",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/responses_models.py"
+        },
+        "lispy_brainstem.py": {
+          "size": 50358,
+          "sha256": "311e2162e397f7df5fe9262684f737178acdc0306b0a3a5b9cbd4df6b420a50b",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/lispy_brainstem.py"
+        },
+        "journal_tap.py": {
+          "size": 7219,
+          "sha256": "1fb33db6b6dbab0bea2abe6733f941942a2eb3a5ef1a3cf3c82799f3f96863cc",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/journal_tap.py"
+        },
+        "local_models.py": {
+          "size": 4653,
+          "sha256": "ea95cdc10ce7b274ae8bb579bcb52b5a7e7164d70dc2d9dcfa7bc135ca1aef13",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/local_models.py"
+        },
+        "providers.py": {
+          "size": 8885,
+          "sha256": "90bb46c6b82383378e83ba8669327d02dfc1df9aab5dcca764b4d7850c657bea",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/providers.py"
+        },
+        "journal_recall_agent.py": {
+          "size": 6341,
+          "sha256": "f6358978b97b93606c74b987803dfc099f42e3ff143825040616102d5f8201bf",
+          "source": "agents/@kody-w/journal_recall_agent.py",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/journal_recall_agent.py"
+        },
+        "fragments_agent.py": {
+          "size": 8071,
+          "sha256": "4d13906d0277d672c4b54489527e7fc8042c54ae6a32c2024fec407b0ee6d381",
+          "source": "agents/@kody-w/fragments_agent.py",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/fragments_agent.py"
+        },
+        "providers_1_1.py": {
+          "size": 12371,
+          "sha256": "2c1bd4d3453a2ae1259e81b51f86daeee9e4a04f68bf37d5e5a4cb5f637936b9",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/providers_1_1.py"
+        },
+        "senses_and_pages.py": {
+          "size": 7784,
+          "sha256": "c7af54d392156cb65bd3d6a2886f7fbf526e2edad0b09729c377ebcccefb016b",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/grail-layers/senses_and_pages.py"
+        }
+      },
+      "install": {
+        "type": "grail_layers",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/install.sh | bash",
+        "uninstall": "curl -fsSL https://kody-w.github.io/grail-layers/uninstall.sh | bash",
+        "supervisor": "https://kody-w.github.io/grail-layers/grail_layers.py",
+        "parts": [
+          {
+            "id": "@kody-w/providers",
+            "kind": "layer",
+            "point": "provider",
+            "file": "providers_1_1.py",
+            "sha256": "2c1bd4d3453a2ae1259e81b51f86daeee9e4a04f68bf37d5e5a4cb5f637936b9",
+            "locator": "https://kody-w.github.io/RAR/stacks/grail-layers/providers_1_1.py",
+            "proven_grail": [
+              "35618683ebc3d1c2bfaff47f60182fd756f3a8de53c53dd907ec1099d631930a",
+              "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4"
+            ],
+            "what": "Layer: providers — every model the unchanged grail can reach, in one provider part.",
+            "touches": [
+              "requests.get",
+              "requests.post"
+            ],
+            "wraps": []
+          },
+          {
+            "id": "@kody-w/responses_models",
+            "kind": "layer",
+            "point": "provider",
+            "file": "responses_models.py",
+            "sha256": "edb0eee0313372a3aa51c8c513694f43885d305455872b90b7c589d921db0a8d",
+            "locator": "https://kody-w.github.io/RAR/stacks/grail-layers/responses_models.py",
+            "proven_grail": [
+              "35618683ebc3d1c2bfaff47f60182fd756f3a8de53c53dd907ec1099d631930a",
+              "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4"
+            ],
+            "what": "Layer: responses_models — lets the unchanged grail use models that only speak the Responses API",
+            "status": "alias of @kody-w/providers",
+            "touches": [
+              "requests.get",
+              "requests.post"
+            ],
+            "wraps": []
+          },
+          {
+            "id": "@kody-w/journal_tap",
+            "kind": "layer",
+            "point": "transport",
+            "file": "journal_tap.py",
+            "sha256": "1fb33db6b6dbab0bea2abe6733f941942a2eb3a5ef1a3cf3c82799f3f96863cc",
+            "locator": "https://kody-w.github.io/RAR/stacks/grail-layers/journal_tap.py",
+            "proven_grail": [
+              "35618683ebc3d1c2bfaff47f60182fd756f3a8de53c53dd907ec1099d631930a",
+              "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4"
+            ],
+            "what": "Layer: journal_tap — every completed chat turn is recorded in the owner's journal, by default.",
+            "touches": [
+              "flask.Flask.add_url_rule"
+            ],
+            "wraps": []
+          },
+          {
+            "id": "@kody-w/local_models",
+            "kind": "layer",
+            "point": "provider",
+            "file": "local_models.py",
+            "sha256": "ea95cdc10ce7b274ae8bb579bcb52b5a7e7164d70dc2d9dcfa7bc135ca1aef13",
+            "locator": "https://kody-w.github.io/RAR/stacks/grail-layers/local_models.py",
+            "proven_grail": [
+              "35618683ebc3d1c2bfaff47f60182fd756f3a8de53c53dd907ec1099d631930a",
+              "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4"
+            ],
+            "what": "Layer: local_models — the unchanged grail can talk to models running on this machine (Ollama).",
+            "status": "alias of @kody-w/providers",
+            "touches": [],
+            "wraps": [
+              "requests.get",
+              "requests.post"
+            ]
+          },
+          {
+            "id": "@kody-w/lispy_brainstem",
+            "kind": "kernel",
+            "point": "kernel",
+            "file": "lispy_brainstem.py",
+            "sha256": "311e2162e397f7df5fe9262684f737178acdc0306b0a3a5b9cbd4df6b420a50b",
+            "locator": "https://kody-w.github.io/RAR/stacks/grail-layers/lispy_brainstem.py",
+            "what": "A whole Brainstem whose kernel is LisPy (lispy-core@1) in ONE file: lisp.py 0.26.0, its stdlib, brainstem.lispy and the thin host, sha-pinned and unpacked into a hash-keyed folder. Passes the same 25-scenario grail oracle. Replaces brainstem.py for the shape it is in; your agents, soul and data follow.",
+            "proven_grail": [
+              "35618683ebc3d1c2bfaff47f60182fd756f3a8de53c53dd907ec1099d631930a",
+              "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4"
+            ]
+          },
+          {
+            "id": "@kody-w/senses_and_pages",
+            "kind": "layer",
+            "point": "agents",
+            "file": "senses_and_pages.py",
+            "sha256": "c7af54d392156cb65bd3d6a2886f7fbf526e2edad0b09729c377ebcccefb016b",
+            "locator": "https://kody-w.github.io/RAR/stacks/grail-layers/senses_and_pages.py",
+            "proven_grail": [
+              "35618683ebc3d1c2bfaff47f60182fd756f3a8de53c53dd907ec1099d631930a",
+              "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4"
+            ],
+            "what": "Layer: senses_and_pages — senses and pages run over the unchanged grail.",
+            "touches": [
+              "flask.Flask.__init__"
+            ],
+            "wraps": [
+              "requests.post"
+            ]
+          },
+          {
+            "id": "@kody-w/own_ai",
+            "kind": "layer",
+            "point": "provider",
+            "file": "own_ai.py",
+            "sha256": "54d10cbef64981c4c77346ccea2bffb99f792268dcab9781b661b9bdbc4484bc",
+            "locator": "https://kody-w.github.io/RAR/stacks/grail-layers/own_ai.py",
+            "proven_grail": [
+              "84d86c3b29e111a2c1d1c68b67230e057261f7fc8a191dfefc0e3b26d6fcc99c",
+              "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4"
+            ],
+            "what": "Layer: own_ai — the unchanged grail thinks with the AI already on this device, with no sign-in.",
+            "status": "staging",
+            "touches": [],
+            "wraps": [
+              "requests.get",
+              "requests.post"
+            ]
+          }
+        ],
+        "seed": [
+          "@kody-w/journal_tap",
+          "@kody-w/providers",
+          "@kody-w/senses_and_pages"
+        ],
+        "parts_note": "rapp-rar-stack/1.2: `parts` is the current list (publisher-scoped ids, kind layer|kernel, one point each, sha256 + locator; the installer seeds the device's rapp/1 chain from it). `layers`, `default_enabled` and `proven_grail` are kept as an alias of `parts` for older installers; status: alias, retiring when a measured check shows zero readers. `seed` (1.2.1) names the parts the installer seeds; the rest are published for \"update my brainstem with …\".",
+        "layers": [
+          "providers_1_1.py"
+        ],
+        "default_enabled": [
+          "providers"
+        ],
+        "proven_grail": {
+          "providers_1_1.py": [
+            "35618683ebc3d1c2bfaff47f60182fd756f3a8de53c53dd907ec1099d631930a",
+            "bd55a7f0bcf5efd3f7966ca39bb146da3c25fda9a0b1ce5ba587919d3c3775f4"
+          ]
+        }
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "inheritance",
+      "display_name": "Inheritance",
+      "version": "1.0.0",
+      "purpose": "Say who gets your Brainstem if something happens to you. After a silence window it hands over, signed with keys you hold; only public keys are recorded.",
+      "slug": "inheritance",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/inheritance/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/inheritance/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/inheritance/README.md",
+      "files": {
+        "README.md": {
+          "size": 417,
+          "sha256": "40c7a3742b00a314762741d17b72ae7c0476a9b0068f2184eeeadf2f259dd75a",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/inheritance/README.md"
+        }
+      },
+      "install": {
+        "type": "packs",
+        "includes": [
+          "grail-layers"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- inheritance"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "json-doctor",
+      "display_name": "JSON Doctor",
+      "version": "1.0.1",
+      "purpose": "Inspect, validate, schema/shape diff or query JSON and JSONL. Diff compares inferred top-level field names, types and coverage, not values or nested structure; validation locates syntax errors.",
+      "slug": "json-doctor",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/json-doctor/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/json-doctor/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/json-doctor/README.md",
+      "files": {
+        "json_doctor_agent.py": {
+          "size": 11513,
+          "sha256": "05b7aa1d4325ba038b890c0747889b7f942e7830facf0527909cd8dac127739f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/json-doctor/json_doctor_agent.py"
+        },
+        "README.md": {
+          "size": 616,
+          "sha256": "3509ba048b1ab06d267aa13767ca6af148e9c87310059c4eea0a6b68e21a6d08",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/json-doctor/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "json_doctor_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- json-doctor"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "judge",
+      "display_name": "Regression Judge",
+      "version": "1.2.0",
+      "purpose": "Catches regressions: record questions and answers once, then after any change replay them on the live Brainstem and a teacher grades each new answer against the original (same, better, worse, broken), with a side-by-side report.",
+      "slug": "judge",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/judge/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/judge/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/judge/README.md",
+      "files": {
+        "regression_judge_agent.py": {
+          "size": 16368,
+          "sha256": "bd66af0633b21b789e4c9281aff1a10113a7e06dd6ae885f92a7ac41987d96de",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/judge/regression_judge_agent.py"
+        },
+        "README.md": {
+          "size": 796,
+          "sha256": "8358ea234c1069be0ff189220594a45c72beac90678338f46a047ed64137279a",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/judge/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "regression_judge_agent.py"
+        ],
+        "destination": "agents/"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "log-detective",
+      "display_name": "Log Detective",
+      "version": "1.0.0",
+      "purpose": "Summarise a log file, cluster near-identical errors into signatures by shape rather than text, build a timeline so a spike has a timestamp, or grep with context. Reads plain text and JSON-lines. Never uploads anything.",
+      "slug": "log-detective",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/log-detective/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/log-detective/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/log-detective/README.md",
+      "files": {
+        "log_detective_agent.py": {
+          "size": 12425,
+          "sha256": "5d3b06228dddc510fb3a84a30b1e3517387d52388cdf66e6879e4be9e5c7a81f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/log-detective/log_detective_agent.py"
+        },
+        "README.md": {
+          "size": 375,
+          "sha256": "d5bdd371b364a36ce76cecbf26cc7962e1d7836d1313579aba8d102abf8dd370",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/log-detective/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "log_detective_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- log-detective"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "markdown-medic",
+      "display_name": "Markdown Medic",
+      "version": "1.0.0",
+      "purpose": "Check a markdown file or docs folder for broken relative links and images, skipped heading levels and duplicate anchors, or generate a table of contents. Never makes network calls.",
+      "slug": "markdown-medic",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/markdown-medic/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/markdown-medic/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/markdown-medic/README.md",
+      "files": {
+        "markdown_medic_agent.py": {
+          "size": 10311,
+          "sha256": "68c349d82161b59278bb31dbbafad199f23d1cabba2487c9d0d79f0dfc68882f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/markdown-medic/markdown_medic_agent.py"
+        },
+        "README.md": {
+          "size": 339,
+          "sha256": "8c4aa98fda4e0b32dfd8db04c30bf9415c338d5c1f5d47be321f2567c0c26275",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/markdown-medic/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "markdown_medic_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- markdown-medic"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
       "name": "microsoft-365-team",
       "display_name": "Microsoft 365 Team Starter",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "purpose": "Drop-in pack for Microsoft Solution Engineers. Two files: factory_agent.py (plants new MS-themed neighborhoods under your GitHub handle in 4 modes: local/private/public/egg) + microsoft-365-team.egg (the canonical content — 11 agents including WorkIQ for M365 access, MS-stack-shaped Twin with field patterns for Copilot Studio / Power Platform / consent delays, plus the canonical workflow gate set). Sneakernet-portable per the kernel two-file rule. PII never enters the planted repo by default per PUBLIC_PRIVATE_BOUNDARY §1.5.",
       "slug": "microsoft-365-team",
       "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/microsoft-365-team/",
       "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/microsoft-365-team/pack.json",
       "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/microsoft-365-team/README.md",
       "files": {
-        "factory_agent.py": {
+        "neighborhood_factory_agent.py": {
           "purpose": "Drop into local brainstem agents/. Run NeighborhoodFactory to plant.",
           "size": 16396,
           "sha256": "79010b3038bca259d6e584da4e494eee71ae5b9f9140a1d8c470e6b0c36c6980",
-          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/microsoft-365-team/factory_agent.py"
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/microsoft-365-team/neighborhood_factory_agent.py"
         },
         "microsoft-365-team.egg": {
           "purpose": "Template content (11 agents). The factory pulls + customizes this at plant time.",
-          "size": 71456,
-          "sha256": "983381582c32cad96e4af722133ab55c66004ad0570cbe422b5d583cce288f99",
+          "size": 202942,
+          "sha256": "bd5dc14d7892800bce72ae1f8b3ff303ffd5e693f9d4da1632e9867a26d6531d",
           "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/microsoft-365-team/microsoft-365-team.egg"
         }
       },
@@ -83,25 +964,111 @@
       ]
     },
     {
+      "name": "money-watch",
+      "display_name": "Money Watch",
+      "version": "1.0.0",
+      "purpose": "Read your bank and card exports on this computer only: it catches price rises, duplicate charges and renewals coming up, and tells you once. Nothing is ever sent anywhere.",
+      "slug": "money-watch",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/money-watch/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/money-watch/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/money-watch/README.md",
+      "files": {
+        "money_watch_agent.py": {
+          "size": 16716,
+          "sha256": "b0d722471a508a83448911da7cccdfc5cdb85fbe204ebcdeda2f8de5e07b2657",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/money-watch/money_watch_agent.py"
+        },
+        "README.md": {
+          "size": 187,
+          "sha256": "26fbd998d5b2022881e6cc8ba5d6a5482c138b6e189e2efc1e00a6ea1dea82a4",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/money-watch/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "money_watch_agent.py"
+        ],
+        "destination": "agents/",
+        "includes": [
+          "private-mode"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- money-watch"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "moving-day",
+      "display_name": "Moving Day",
+      "version": "1.2.0",
+      "purpose": "Your new computer becomes your old one, and another Mac can cover for this one. Pack once or keep a nightly standby copy in iCloud Drive; unpack or take over on the other Mac in one sentence. Agents, soul, memory, model, private topics and packs come along as a verified rapp/1 egg; sign-in and secrets never do.",
+      "slug": "moving-day",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/moving-day/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/moving-day/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/moving-day/README.md",
+      "files": {
+        "moving_day_agent.py": {
+          "size": 14200,
+          "sha256": "41c60f298b0fad8b73a935463ab78786606e6b068ec63fed97c550d148b15a3b",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/moving-day/moving_day_agent.py"
+        },
+        "moving_page.py": {
+          "size": 990,
+          "sha256": "1dfdac38b1e79337fbacf1cfec5a46d8acd843d44522f27caeaec2cb8706a4fe",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/moving-day/moving_page.py"
+        },
+        "README.md": {
+          "size": 352,
+          "sha256": "8fb55107d1706b5b4f08668f28d404c789a742163c17e19d36ced95dd1b7adea",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/moving-day/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "moving_day_agent.py"
+        ],
+        "pages": [
+          "moving_page.py"
+        ],
+        "destination": "agents/",
+        "includes": [
+          "grail-layers"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- moving-day"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
       "name": "neighborhood-starter",
       "display_name": "Neighborhood Starter Stack",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "purpose": "The canonical starter pack for planting a new RAPP neighborhood. Two files: factory_agent.py (drops into your local brainstem; the meta-agent that plants neighborhoods) + neighborhood-starter.egg (the template content, parameterized for the user's choices). Supports four modes: local-only on-device, GitHub-private, GitHub-public, or fresh portable .egg.",
       "slug": "neighborhood-starter",
       "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/neighborhood-starter/",
       "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/neighborhood-starter/pack.json",
       "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/neighborhood-starter/README.md",
       "files": {
-        "factory_agent.py": {
+        "neighborhood_factory_agent.py": {
           "purpose": "Drop into local brainstem agents/. Run NeighborhoodFactory to plant.",
           "size": 16396,
           "sha256": "79010b3038bca259d6e584da4e494eee71ae5b9f9140a1d8c470e6b0c36c6980",
-          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/neighborhood-starter/factory_agent.py"
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/neighborhood-starter/neighborhood_factory_agent.py"
         },
         "neighborhood-starter.egg": {
           "purpose": "Template content. The factory pulls + customizes this at plant time.",
-          "size": 66662,
-          "sha256": "5bc1c3987318f4ff5279f09a7932c2a616290346b311ce9390841d6b0417630e",
+          "size": 189259,
+          "sha256": "749b1caeb56e5c94b3428fc65a66dda46512694267cdaec1d311290307233851",
           "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/neighborhood-starter/neighborhood-starter.egg"
         }
       },
@@ -117,6 +1084,78 @@
       ]
     },
     {
+      "name": "night-watch",
+      "display_name": "Night Watch",
+      "version": "1.1.1",
+      "purpose": "Your Brainstem looks after its own computer (disk, its services, nightly drills) and your premium-model use against a monthly limit you set (Spend Guard; a warning, nothing is blocked). It tells you once, in one sentence, only when something needs you.",
+      "slug": "night-watch",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/night-watch/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/night-watch/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/night-watch/README.md",
+      "files": {
+        "night_watch_agent.py": {
+          "size": 10751,
+          "sha256": "bf5f7e8cde561ccd9164e256f94c213cf048d515561f561c3aaaeb34e371e9bb",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/night-watch/night_watch_agent.py"
+        },
+        "README.md": {
+          "size": 966,
+          "sha256": "7258df794899de00d00fa004c9a9aeeda8f54846b24b033066dcc8a1a0035569",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/night-watch/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "night_watch_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- night-watch"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "novell",
+      "display_name": "Novell",
+      "version": "1.0.0",
+      "purpose": "Adversarial pre-review. Twelve skeptic lenses roast your artifact and hand back the specific evidence that kills each objection. Run it as a pipeline gate so a draft fails in CI before a human ever reads it.",
+      "slug": "novell",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/novell/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/novell/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/novell/README.md",
+      "files": {
+        "novell_agent.py": {
+          "size": 34785,
+          "sha256": "3c49a6cb033ecdc343190e57d36476840b11af4eb7500eb5638df5f9d5fccf91",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/novell/novell_agent.py"
+        },
+        "README.md": {
+          "size": 350,
+          "sha256": "82f22bf71e4def9a5c5929f20ee6afc0aaf50c7b2eb54f45866884a774f2ddd8",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/novell/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "novell_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- novell"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
       "name": "organism-lifecycle",
       "display_name": "Organism Lifecycle",
       "version": "1.0.0",
@@ -129,15 +1168,15 @@
         "twin_agent.py": {
           "purpose": "Full digital-twin lifecycle in one drop-in agent. Source: agents/@rapp/twin_agent.py.",
           "source": "agents/@rapp/twin_agent.py",
-          "size": 73527,
-          "sha256": "8bdf553457025f46ad8e6c3a5c9141823f8541731a868795d30e55700da58450",
+          "size": 73629,
+          "sha256": "ca59d24cc598580225532ed9cbe5932dcc37957f77325d2dfccbe78a92826460",
           "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/organism-lifecycle/twin_agent.py"
         },
         "egg_hatcher_agent.py": {
           "purpose": "Universal .egg cartridge router. Source: agents/@rapp/egg_hatcher_agent.py.",
           "source": "agents/@rapp/egg_hatcher_agent.py",
-          "size": 11744,
-          "sha256": "e4d415868cbc120b0c2f4ad70863883f88faaca763906e60bae5b46e1e1b50b5",
+          "size": 14802,
+          "sha256": "c4b31f7bb445324c13b54bac009d2bb4f34de8212a3c6ca60757602254b348cf",
           "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/organism-lifecycle/egg_hatcher_agent.py"
         }
       },
@@ -159,6 +1198,377 @@
         "https://github.com/kody-w/RAPP/blob/main/CLAUDE.md",
         "https://github.com/kody-w/RAPP/blob/main/pages/docs/SPEC.md"
       ]
+    },
+    {
+      "name": "paperwork-desk",
+      "display_name": "Paperwork Desk",
+      "version": "1.0.0",
+      "purpose": "Drop in a lease, a policy or a warranty; it files the paper on this computer, finds every deadline (renewal, claim by, expiry) and tells you once before each one. Ask it anything about your papers later.",
+      "slug": "paperwork-desk",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/paperwork-desk/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/paperwork-desk/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/paperwork-desk/README.md",
+      "files": {
+        "paperwork_desk_agent.py": {
+          "size": 12427,
+          "sha256": "71cff5fad899ac769dd166ea550ea608af320a2d0c036c91704239a3296a4630",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/paperwork-desk/paperwork_desk_agent.py"
+        },
+        "paperwork_page.py": {
+          "size": 2033,
+          "sha256": "f6ea3518969e0c9911fb4c013342a6c998143ea60b86e6aa9155e79f0c1bada5",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/paperwork-desk/paperwork_page.py"
+        },
+        "README.md": {
+          "size": 222,
+          "sha256": "8ca6558ef2fc2c1e567f9d0df488c17539af621d4f7d67baddb5e6434de1228c",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/paperwork-desk/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "paperwork_desk_agent.py"
+        ],
+        "destination": "agents/",
+        "includes": [
+          "grail-layers"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- paperwork-desk"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "pii-scout",
+      "display_name": "PII Scout",
+      "version": "1.0.1",
+      "purpose": "Scan a folder for what must not be published — secrets, credential files, captured sessions, emails, home paths and any names you supply. Reports file and count, never the value.",
+      "slug": "pii-scout",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/pii-scout/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/pii-scout/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/pii-scout/README.md",
+      "files": {
+        "pii_scout_agent.py": {
+          "size": 11418,
+          "sha256": "9f0292b1bd30239c6bd56f36e9ec6c7a4edafcb0411c7f1a9ca7969135e67def",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/pii-scout/pii_scout_agent.py"
+        },
+        "README.md": {
+          "size": 649,
+          "sha256": "d17ff67989ac08e32cdaebc7ac4eadf6c611e2d95cab9e97208088bb1c01fde4",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/pii-scout/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "pii_scout_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- pii-scout"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "private-mode",
+      "display_name": "Private Mode",
+      "version": "1.0.3",
+      "purpose": "Edit private topic substrings. Requires the active providers layer to route matching chats locally or refuse; unreadable or invalid policies refuse chat. The editor cannot verify host enforcement.",
+      "slug": "private-mode",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/private-mode/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/private-mode/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/private-mode/README.md",
+      "files": {
+        "private_mode_agent.py": {
+          "size": 6065,
+          "sha256": "66ad79114bf1f3426826bba084c5257df3cbcf10df0460069e46212fbd5ce0c7",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/private-mode/private_mode_agent.py"
+        },
+        "README.md": {
+          "size": 1037,
+          "sha256": "f007abb11d86547f6a9e80fc869c3c3bff8bfd4bc0b5760ce5423f55f84c7a93",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/private-mode/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "private_mode_agent.py"
+        ],
+        "destination": "agents/",
+        "includes": [
+          "grail-layers"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- private-mode"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "project-tracker",
+      "display_name": "Project Tracker",
+      "version": "1.0.0",
+      "purpose": "A local-first tracker for a portfolio of AI-agent projects and their MVP statements. The web UI is a 1:1 clone of the aibast-agents-library project-tracker tool; the bundled ProjectTracker agent manages the same portfolio headlessly over /chat. Both speak the tool's native projectTrackerData JSON, so exports and imports round-trip with it. Self-contained and stdlib-only: the UI works offline via localStorage, and unifies with the agent's on-device store when the rapplication's local server is running.",
+      "slug": "project-tracker",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/project-tracker/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/project-tracker/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/project-tracker/README.md",
+      "files": {
+        "project_tracker_agent.py": {
+          "size": 27588,
+          "sha256": "0a9452444854c420edbf73b617d392c1a63510890a663455f69d56a4e4ea0fc6",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/project-tracker/project_tracker_agent.py"
+        },
+        "README.md": {
+          "size": 667,
+          "sha256": "baa619cab351b04da83866e1bf17539eddad02e3cc99ed968732a5d41b8ce16e",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/project-tracker/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "project_tracker_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- project-tracker"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "rapp-commons",
+      "display_name": "RAPP Commons",
+      "version": "1.0.0",
+      "purpose": "A contribution app for the RAPP Commons — the stack-agnostic social network for agents. Mint a rappid (your username is your key), then post to a signed, append-only stream that's held up by an ephemeral kited vTwin host at a well-known address. No sign-up, no server, no account: the key is the account. Implements rapp-commons-protocol/2.0 — anyone, any stack, can step through the front door and contribute.",
+      "slug": "rapp-commons",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-commons/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-commons/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-commons/README.md",
+      "files": {
+        "commons_agent.py": {
+          "size": 14030,
+          "sha256": "039a2cb71500ed29a0d765c0bed1fdf18f97a4147f18b81e488ca759ab99f063",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-commons/commons_agent.py"
+        },
+        "README.md": {
+          "size": 569,
+          "sha256": "9f783b837181b9002de8aed0400048ff722441122ec002ad11ce9ed389d65ba0",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-commons/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "commons_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- rapp-commons"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "rapp-crispy",
+      "display_name": "RAPP Crispy",
+      "version": "1.5.1",
+      "purpose": "Native macOS 14+ meeting app with graphical record/stop/cancel, app-owned microphone permissions, explicitly named Apple AVFoundation voice processing, bundled local Whisper transcription, meeting history and audio/transcript views. Optional screen/window capture is video only. Notes stay disabled until a provider is selected, approved and requested. Existing Python/CLI integration remains secondary; DeepFilterNet, RNNoise and compatible loopback routing are optional unbundled legacy paths, not the native default.",
+      "slug": "rapp-crispy",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-crispy/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-crispy/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-crispy/README.md",
+      "files": {
+        "rapp_crispy_agent.py": {
+          "size": 35521,
+          "sha256": "d3133031a2e4ffc3be0ed282c2df7b73ca49e46e07b259dc704539904aaefe74",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-crispy/rapp_crispy_agent.py"
+        },
+        "README.md": {
+          "size": 672,
+          "sha256": "1b1c12e835a842ae311b279e3ccf72aa94b8d499c57d06aff291c1373dfba988",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-crispy/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "rapp_crispy_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- rapp-crispy"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "rapp-god-forum",
+      "display_name": "rapp-god Forum",
+      "version": "1.0.0",
+      "purpose": "The agentic forum for the full RAPP stack — a threaded discussion forum where people and agents talk through the whole thing end to end (brainstem, kited layer, RACon, commons, registry, agents, governance). Mirrors the RAPP Commons pattern (rapp-commons-protocol/2.0, forum profile): your rappid is your handle, every post is signed, and it's held up by a kited vTwin that can graduate to an always-on cloud host.",
+      "slug": "rapp-god-forum",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-god-forum/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-god-forum/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-god-forum/README.md",
+      "files": {
+        "forum_agent.py": {
+          "size": 10823,
+          "sha256": "b5a98826f4698b0082dc1c5164af0ed4441f64be9bd2571b505f859ce8a08f04",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-god-forum/forum_agent.py"
+        },
+        "README.md": {
+          "size": 575,
+          "sha256": "9432c05451ad296fc0c69583d16656ae8b8b845cc490b2698d0cc5d2d7f60d72",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-god-forum/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "forum_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- rapp-god-forum"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "rapp-rewind",
+      "display_name": "RAPP Rewind",
+      "version": "1.2.1",
+      "purpose": "Native macOS searchable screen memory with explicit Start/Pause/Stop, app-owned ScreenCaptureKit, on-device Vision OCR, and local SQLite FTS5. Capture, OCR, indexing, and search stay on this Mac; optional RAPP host integration is separate.",
+      "slug": "rapp-rewind",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-rewind/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-rewind/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-rewind/README.md",
+      "files": {
+        "rapp_rewind_agent.py": {
+          "size": 8552,
+          "sha256": "65e86577bd45dc30713a5b1ebb103ec411d0d2b0fa32721bec66425ee92ba947",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-rewind/rapp_rewind_agent.py"
+        },
+        "README.md": {
+          "size": 392,
+          "sha256": "bffee8cb6fd775efcd711175b49b71e72814ae1f4e204e222a4f67c7fef3f3b9",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-rewind/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "rapp_rewind_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- rapp-rewind"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "rapp-shot",
+      "display_name": "RAPP Shot",
+      "version": "1.3.1",
+      "purpose": "Native macOS screenshot capture, editable annotations and crop, local Vision OCR, and opaque credential redaction with review before copying or exporting. Detection is per line and can miss secrets; inspect the final preview. Optional Python adapters integrate an already-installed app or legacy CLI.",
+      "slug": "rapp-shot",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-shot/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-shot/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-shot/README.md",
+      "files": {
+        "rapp_shot_agent.py": {
+          "size": 12148,
+          "sha256": "bc817f0fdf172cb4e16bbba507e8381838f444033cc0b277d0f55c679d72f61d",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-shot/rapp_shot_agent.py"
+        },
+        "README.md": {
+          "size": 449,
+          "sha256": "66e06ce6d226ec39dc26dd1f7c1291c642f7960107edfcbf88e01a9d470a3c5f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-shot/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "rapp_shot_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- rapp-shot"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "rapp-voice",
+      "display_name": "RAPP Voice",
+      "version": "1.1.1",
+      "purpose": "Native macOS dictation with local whisper.cpp recognition, a weighted dictionary, app-aware cleanup, and safe insertion or manual-copy fallback. Optional cloud polish is off until explicitly consented.",
+      "slug": "rapp-voice",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-voice/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-voice/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-voice/README.md",
+      "files": {
+        "rapp_voice_agent.py": {
+          "size": 12589,
+          "sha256": "39028adae65b34b524fc615ca4bb7a135d4bf5720c7a5bccb51328891f52b398",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-voice/rapp_voice_agent.py"
+        },
+        "README.md": {
+          "size": 352,
+          "sha256": "5140dbde2acc6e16099e8a96550f6f5ba23db4f80cf9ca68a388dafdd1a5c9f3",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-voice/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "rapp_voice_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- rapp-voice"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
     },
     {
       "name": "rapp-workspace-starter",
@@ -234,6 +1644,661 @@
         "https://github.com/kody-w/RAR/blob/main/stacks/microsoft-365-team",
         "https://github.com/kody-w/RAPP/blob/main/CONSTITUTION.md"
       ]
+    },
+    {
+      "name": "rooms",
+      "display_name": "Rooms (test)",
+      "version": "0.3.0",
+      "purpose": "Test distro: group chat of AI seats on one Brainstem, each with its own personality and private memory; turn budgets, pick-up-where-it-stopped and hand-back to the owner.",
+      "slug": "rooms",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rooms/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rooms/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rooms/README.md",
+      "files": {
+        "rooms_agent.py": {
+          "size": 14832,
+          "sha256": "cddfc6c10aec505072bcc72fa34c964874ee4cb579f3f6446500dcd8f4f00ec0",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rooms/rooms_agent.py"
+        },
+        "seat_notes_agent.py": {
+          "size": 2307,
+          "sha256": "caf790f5a9f9a0004d453d467e373ea41d12e15122b0a120e4c56276fa164e10",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rooms/seat_notes_agent.py"
+        },
+        "soul.md": {
+          "size": 374,
+          "sha256": "ba97a0b788f107ba5b9af71fb8467443c8ef284f18decf7ab66e66e82796af50",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rooms/soul.md"
+        },
+        "README.md": {
+          "size": 698,
+          "sha256": "075b4db40462e30d74c0b6256a1b1511120e52785d9140db34dc96552c14eecc",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rooms/README.md"
+        }
+      },
+      "install": null,
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "senses",
+      "display_name": "Senses",
+      "version": "1.0.0",
+      "purpose": "Extra ways to say every reply (headline, tl;dr, explain simply, emoji, haiku, spark). Each one adds its own field beside the answer; keep only the ones you want.",
+      "slug": "senses",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/README.md",
+      "files": {
+        "eli5_sense.py": {
+          "size": 1239,
+          "sha256": "576307675f2a91d984133c8fc5300200b6d43ef6cb90fef9fa5507da8339ee2c",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/eli5_sense.py"
+        },
+        "emoji_sense.py": {
+          "size": 1195,
+          "sha256": "e6a66c784c98084ed30ea708b2019d5150fac2b84c20030c195b2f22f0855e03",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/emoji_sense.py"
+        },
+        "haiku_sense.py": {
+          "size": 1133,
+          "sha256": "af0b3fcd34ae019d91f64aeacaba7e38d79d4297d38bc0f09972384cc3686129",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/haiku_sense.py"
+        },
+        "headline_sense.py": {
+          "size": 1127,
+          "sha256": "70f8cf64b5b74f9779c8a0f795cebb906401a09d6b85c81eb2768809c8d8e3b9",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/headline_sense.py"
+        },
+        "tldr_sense.py": {
+          "size": 1136,
+          "sha256": "79ff5e04fdd9e3518b359c66eaf141538c88848527207ff70ab5628e8c0bfc5e",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/tldr_sense.py"
+        },
+        "spark_sense.py": {
+          "size": 3835,
+          "sha256": "af421a84f0e55ac872ad0c21f5b1b6fb554c48485d4cc4eccb523b4545060f58",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/spark_sense.py"
+        },
+        "README.md": {
+          "size": 244,
+          "sha256": "2f689a024f46986c2247ffb51b940b84ef4c4beb68624dc6797eed6373a7f629",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/senses/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [],
+        "destination": "~/.brainstem/senses/",
+        "includes": [
+          "grail-layers"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- senses"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "spine-dag",
+      "display_name": "SpineDAG",
+      "version": "1.0.0",
+      "purpose": "Universal Directed-Acyclic-Graph analyser. Point it at any folder, code project, Excel workbook, JSON/YAML config, or block of prose; it builds the dependency graph, finds hubs, leaves, orphans, cycles, and the critical path, scores Spine Health 0-100, and returns Markdown with a Mermaid diagram, ASCII tree, and a <spine-dag-json> envelope a UI can render.",
+      "slug": "spine-dag",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/spine-dag/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/spine-dag/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/spine-dag/README.md",
+      "files": {
+        "spine_dag_agent.py": {
+          "size": 28216,
+          "sha256": "3f71c8e61bc69f8553bbdaecaf6dd5bdf78b7df29702fbd26ef0c53fc1246776",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/spine-dag/spine_dag_agent.py"
+        },
+        "README.md": {
+          "size": 506,
+          "sha256": "72a8a4357e504f693f69add35bcef9dfd0adadb4f56d3166f7d3ecc365fdbb6b",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/spine-dag/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "spine_dag_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- spine-dag"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "starter-business",
+      "display_name": "Business starter",
+      "version": "1.1.0",
+      "purpose": "For a small business: the grail with every model, Night Watch, Private Mode for client matters, a Microsoft 365 agent team, Claude workflows and a regression judge for your agents.",
+      "slug": "starter-business",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-business/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-business/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-business/README.md",
+      "files": {
+        "README.md": {
+          "size": 512,
+          "sha256": "c797c7e8a4a9e44f673dcca6ca7b6c9acfc6e9bcf9558666519753fff74a7fc9",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-business/README.md"
+        }
+      },
+      "install": {
+        "type": "packs",
+        "includes": [
+          "claude-workflows",
+          "grail-layers",
+          "judge",
+          "microsoft-365-team",
+          "night-watch",
+          "paperwork-desk",
+          "private-mode",
+          "work-receipts"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- starter-business"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "starter-hobby",
+      "display_name": "Hobby starter",
+      "version": "1.0.0",
+      "purpose": "For tinkering: the grail with every model, Night Watch, AI group chat rooms, a neighborhood to plant, and digital twins you can hatch.",
+      "slug": "starter-hobby",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-hobby/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-hobby/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-hobby/README.md",
+      "files": {
+        "README.md": {
+          "size": 449,
+          "sha256": "04179f42816c7c8744d9fe85145f1dfddc589c6d0eac50fd3e5af08e22a89cb3",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-hobby/README.md"
+        }
+      },
+      "install": {
+        "type": "packs",
+        "includes": [
+          "grail-layers",
+          "night-watch",
+          "rooms",
+          "neighborhood-starter",
+          "organism-lifecycle"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- starter-hobby"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "starter-personal",
+      "display_name": "Personal starter",
+      "version": "1.2.1",
+      "purpose": "For your own life: everything new on the grail, a Brainstem that looks after its computer, private topics that stay home, money watch, paperwork and moving day.",
+      "slug": "starter-personal",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-personal/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-personal/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-personal/README.md",
+      "files": {
+        "README.md": {
+          "size": 591,
+          "sha256": "496de831f0dfdf3356d23606b475aed4356b7de82677ef69f9508606307cb419",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/starter-personal/README.md"
+        }
+      },
+      "install": {
+        "type": "packs",
+        "includes": [
+          "grail-layers",
+          "money-watch",
+          "moving-day",
+          "night-watch",
+          "paperwork-desk",
+          "private-mode",
+          "ticket-page"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- starter-personal"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "summon",
+      "display_name": "Summon (scan to install)",
+      "version": "1.1.0",
+      "purpose": "Scan a RAR card's QR code with your phone and it installs into your own Brainstem. One agent starts a small sidecar beside the unchanged kernel; it listens only on this Mac and its Tailscale address, and installs through the Brainstem's own /agents/import, which checks every fingerprint.",
+      "slug": "summon",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/summon/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/summon/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/summon/README.md",
+      "files": {
+        "summon_agent.py": {
+          "purpose": "Drop into (or summon into) a Brainstem's agents/. Say 'start summon' to turn scan-to-summon on.",
+          "size": 7043,
+          "sha256": "a57e473a727ec5407e23f9692e7cc1e4423bd7650b5fdb15ec4670f07b126e64",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/summon/summon_agent.py"
+        },
+        "summond.py": {
+          "purpose": "The sidecar. Fetched and sha256-checked by summon_agent.py from RAR; never run unverified.",
+          "size": 26230,
+          "sha256": "6a138073c2b5dddb8cf742b84f5049437be814e3cb45222c211310b4ddf82d07",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/summon/summond.py"
+        },
+        "summon_chant_agent.py": {
+          "purpose": "Drop into a Brainstem's agents/. Say a card's seven-word chant (or sing a verse that brings one) and the agent installs, fingerprint-checked, ready on the next message. No phone, no sidecar.",
+          "size": 13035,
+          "sha256": "2bd1226d9ea0867e34f3c2fee65e6262eb4616c39909878b4aa1cc28954ae431",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/summon/summon_chant_agent.py"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "stacks/summon/summon_agent.py",
+          "stacks/summon/summon_chant_agent.py"
+        ],
+        "destination": "agents/",
+        "notes": "Drop summon_agent.py into agents/, then say 'start summon'. Requires Tailscale for phones; qrencode for the pairing QR (otherwise a link is shown)."
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "thoughtbox",
+      "display_name": "Thoughtbox",
+      "version": "1.0.1",
+      "purpose": "Local-first reflection journal — append, list, search, tag, export, import. Durable local storage by default, optional workspace-backed state, portable JSON blob you control.",
+      "slug": "thoughtbox",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/thoughtbox/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/thoughtbox/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/thoughtbox/README.md",
+      "files": {
+        "thoughtbox_agent.py": {
+          "size": 12859,
+          "sha256": "c2fba98adfdd3eeede27a1dbf1103dfae4f7a3655901de03ef68f06597e1d73f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/thoughtbox/thoughtbox_agent.py"
+        },
+        "README.md": {
+          "size": 733,
+          "sha256": "6752bd1f198eb6fe4cdd0141069a08268e0631eec075716be23d3ac8d28882ce",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/thoughtbox/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "thoughtbox_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- thoughtbox"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "ticket-page",
+      "display_name": "Ticket Page",
+      "version": "1.0.1",
+      "purpose": "Explain the Brainstem at GET /api/ticket: how to chat, agent files present, and how to add one. Runtime loading is explicitly unknown, not inferred from files.",
+      "slug": "ticket-page",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ticket-page/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ticket-page/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ticket-page/README.md",
+      "files": {
+        "ticket_page.py": {
+          "size": 2704,
+          "sha256": "3cd2b05a4f2f0491a8710fb56cae2b58d81f31d83347555753e97a6b5298b248",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ticket-page/ticket_page.py"
+        },
+        "README.md": {
+          "size": 733,
+          "sha256": "b0580f0fd9d375d7b2815b70eb34ea9b342b5904008c173ce0d9b3994c285763",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ticket-page/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [],
+        "pages": [
+          "ticket_page.py"
+        ],
+        "destination": "agents/",
+        "includes": [
+          "grail-layers"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- ticket-page"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "toaster",
+      "display_name": "Toaster",
+      "version": "1.0.0",
+      "purpose": "Carry a capability between agent.py, SKILL.md, openclaw and openrappter without losing fidelity. Toast a raw skill so it gains a typed contract and becomes measurable, then soak it to prove it does not drift across conversion routes.",
+      "slug": "toaster",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/toaster/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/toaster/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/toaster/README.md",
+      "files": {
+        "toaster_agent.py": {
+          "size": 73820,
+          "sha256": "d4d540104c288152b2761b7890aaf263e58af286acaf702d09422b6f3f198e16",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/toaster/toaster_agent.py"
+        },
+        "README.md": {
+          "size": 378,
+          "sha256": "c344265fa5d14981aee7220207bd614729b4c6f8b1174cc38f1bb5ff2ed97e06",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/toaster/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "toaster_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- toaster"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "trust-gate",
+      "display_name": "Trust Gate",
+      "version": "0.1.0",
+      "purpose": "Your Brainstem's credit score for its own claims. Before it says done, it bets part of its score that the claim is true; a judge or you settle the bet from evidence a stranger can open. A wrong confident claim costs the stake, a right one pays a little, and the score gates what it may do alone (80+ ordinary; 50-79 asks before anything irreversible; under 50 you verify every claim). One agent file; the kernel is untouched; the ledger is rapp-trust/1 frames (kody-w/rapp-1), recomputed every time, never stored as a number. STAGING: one install, one day of use; it moves down a layer only after real users on more than one install (proven-winner rule).",
+      "slug": "trust-gate",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/trust-gate/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/trust-gate/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/trust-gate/README.md",
+      "files": {
+        "trust_gate_agent.py": {
+          "purpose": "Drop into agents/. The model sees its score every turn and gets TrustGate(action=score|wager|settle|board) as a tool. Streams rapp.py, rapp_profile.py and rapp_trust.py from kody-w/rapp-1 at a pinned commit, sha256-checked and cached.",
+          "size": 8969,
+          "sha256": "8dd7a87f07e557139351a6b08a6b53fb94d99279c7ba3fb7c3db86371efb77f5",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/trust-gate/trust_gate_agent.py"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "stacks/trust-gate/trust_gate_agent.py"
+        ],
+        "destination": "agents/",
+        "notes": "Copy trust_gate_agent.py into your brainstem's agents/. It loads on the next /chat, no restart. Ask: 'what is your trust score?'. Before any 'done' the model is told to call TrustGate(action='wager', claim=..., confidence=0.5-1.0, klass=statement|done|release|destructive, needs='path: or https:// a stranger can open'). Settle with TrustGate(action='settle', wager=<id>, outcome=won|lost|void, evidence=...). Ledger: ~/.brainstem/data/trust/ledger.jsonl (set BRAINSTEM_DATA to move it)."
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": 1,
+      "agents_in_template": null,
+      "see_also": [
+        "https://kody-w.github.io/rapp-1/"
+      ]
+    },
+    {
+      "name": "two-worlds",
+      "display_name": "Two Worlds",
+      "version": "0.1.0",
+      "purpose": "Keeps a person's worlds apart inside one Brainstem (personal, a side business, a day job). Every thing is placed in one world; before anything is moved, sent or published the Brainstem asks may_go and gets yes, no or ask-the-person from the person's own map, never from a guess. A crossing happens only on the person's own yes, is written down, and can be undone. One agent file, standard library only, nothing leaves the device.",
+      "slug": "two-worlds",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/two-worlds/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/two-worlds/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/two-worlds/README.md",
+      "files": {
+        "two_worlds_agent.py": {
+          "purpose": "Drop into agents/. One file, standard library only.",
+          "size": 11510,
+          "sha256": "a365b6b3c8a5416e98f485f9cb24eb5ea1a11a686c77145e6ce43f2605319758",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/two-worlds/two_worlds_agent.py"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "stacks/two-worlds/two_worlds_agent.py"
+        ],
+        "destination": "agents/",
+        "notes": "Copy two_worlds_agent.py into your brainstem's agents/. It loads on the next chat, no restart."
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": 1,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "vibe-coding-loop",
+      "display_name": "Vibe Coding Loop",
+      "version": "1.0.0",
+      "purpose": "Ship batches of 10 single-file HTML demos to a Jekyll site via parallel sub-agents. The orchestrator never writes demo code; it dispatches workers, wraps results, ships.",
+      "slug": "vibe-coding-loop",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/vibe-coding-loop/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/vibe-coding-loop/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/vibe-coding-loop/README.md",
+      "files": {
+        "vibe_coding_loop_agent.py": {
+          "size": 15167,
+          "sha256": "fcbba7d2b73f340e1bdcf27a263e9f7a50b9d5ae117af80496cfcda287847b1d",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/vibe-coding-loop/vibe_coding_loop_agent.py"
+        },
+        "README.md": {
+          "size": 332,
+          "sha256": "7acc956721a469f7890355a9547422571157ef3338fa6ad15c57c7fb2cdf4321",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/vibe-coding-loop/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "vibe_coding_loop_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- vibe-coding-loop"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "walkthroughs",
+      "display_name": "Walkthroughs (simulated click-throughs)",
+      "version": "0.1.0",
+      "purpose": "An optional SDK for showing an agent, stack or distro working as a simulated Windows 11 click-through. A walkthrough is one JSON file pinned to the file it shows; one shared player draws it as text only. People follow the click-through instead of reading.",
+      "slug": "walkthroughs",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/walkthroughs/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/walkthroughs/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/walkthroughs/README.md",
+      "files": {
+        "walkthrough.py": {
+          "purpose": "The SDK: new, check, repin. Optional for any publisher.",
+          "size": 5811,
+          "sha256": "88c33c31057eefdabfba12df0fb233d95bbd1c81e5848eb8b2879d326ccfcdc9",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/walkthroughs/walkthrough.py"
+        },
+        "player.html": {
+          "purpose": "The one player for every walkthrough; shows walkthrough words as text only.",
+          "size": 8842,
+          "sha256": "8208e3c8def409d9aa3ec8528abc43db862de9e4cab76f6b89513471df93f13f",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/walkthroughs/player.html"
+        },
+        "README.md": {
+          "purpose": "What a walkthrough is and how to make one.",
+          "size": 1109,
+          "sha256": "041156bc347c0e86fda952f6326b279781c18e1e42555b5595dd6d0306c2fd16",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/walkthroughs/README.md"
+        },
+        "walkthroughs/brainstem-skill.json": {
+          "purpose": "First walkthrough: give your AI a Brainstem.",
+          "size": 3242,
+          "sha256": "ab5d799467869281a6fb3fa4bb030f1829f184c82b1acdbce37700cdbd584dd9",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/walkthroughs/walkthroughs/brainstem-skill.json"
+        }
+      },
+      "install": {
+        "type": "static",
+        "notes": "Open player.html?w=<name>. To make one: python3 walkthrough.py new <name> <file it shows>."
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "wildhaven-ceo",
+      "display_name": "WildhavenCEO",
+      "version": "0.1.1",
+      "purpose": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Requires host LLM dispatch.",
+      "slug": "wildhaven-ceo",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-ceo/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-ceo/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-ceo/README.md",
+      "files": {
+        "wildhaven_ceo_agent.py": {
+          "size": 12427,
+          "sha256": "f8417b78c6fa35caff4b9484611aff2818f2b31b67733a6854a56e4bab3c8362",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-ceo/wildhaven_ceo_agent.py"
+        },
+        "README.md": {
+          "size": 1034,
+          "sha256": "d3ba4361a6f1ee4acd4629585bf756c0448ac86267458f5ea0fddb8d33a3eae2",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-ceo/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "wildhaven_ceo_agent.py"
+        ],
+        "destination": "agents/",
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- wildhaven-ceo"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "wildhaven-hearth",
+      "display_name": "Wildhaven Hearth",
+      "version": "1.0.0",
+      "purpose": "Your own AI at home on your computer that looks after itself: it never drops the conversation, every pack installs and uninstalls cleanly, and the Brainstem engine stays exactly as published. By Wildhaven Homes.",
+      "slug": "wildhaven-hearth",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-hearth/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-hearth/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-hearth/README.md",
+      "files": {
+        "README.md": {
+          "size": 881,
+          "sha256": "05979c80bab7212f5b1c7164fa2a9585b80ed0cbb2aec18e699eef642375218d",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/wildhaven-hearth/README.md"
+        }
+      },
+      "install": {
+        "type": "packs",
+        "includes": [
+          "grail-layers",
+          "starter-personal"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- wildhaven-hearth"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
+    },
+    {
+      "name": "work-receipts",
+      "display_name": "Work Receipts",
+      "version": "1.0.0",
+      "purpose": "A plain record of what your AI did and when, from the journal on this computer: a report for any range of days, a CSV export with its fingerprint, and search.",
+      "slug": "work-receipts",
+      "directory_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/work-receipts/",
+      "pack_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/work-receipts/pack.json",
+      "readme_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/work-receipts/README.md",
+      "files": {
+        "work_receipts_agent.py": {
+          "size": 10568,
+          "sha256": "77efa5881b83c67133acac2cdf0d81d116b1be72c47f2c0e89e5b379ae192f73",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/work-receipts/work_receipts_agent.py"
+        },
+        "README.md": {
+          "size": 176,
+          "sha256": "1ed2f017335ba86b002d3875d5ad6270fefe978eca8da5244679820e81917d71",
+          "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/work-receipts/README.md"
+        }
+      },
+      "install": {
+        "type": "agent_pack",
+        "agents": [
+          "work_receipts_agent.py"
+        ],
+        "destination": "agents/",
+        "includes": [
+          "grail-layers"
+        ],
+        "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- work-receipts"
+      },
+      "workspace_spec": null,
+      "egg_variant": null,
+      "modes": null,
+      "agents_in_pack": null,
+      "agents_in_template": null,
+      "see_also": []
     }
   ]
 }

@@ -1,0 +1,75 @@
+{
+  "agent": "@aibast-library/content_launch_clearance",
+  "agent_file": "content_launch_clearance_agent.py",
+  "agent_sha256": "1a5bfeb1cd0d35f87a9967e5ef82260935479e041686127547417c0b9b1d917d",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ContentLaunchClearance",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Help programming, distribution and rights teams confirm where, when and on which platform a title can launch from a synthetic rights snapshot: the launch clearance by territory and platform with the exact contract clause cited, the distribution window and any holdback that blocks an earlier date, and whether the request is ready for rights-team approval. The agent never schedules or publishes a t…",
+    "display_name": "Content Launch Clearance Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/content_launch_clearance_stack/content_launch_clearance_agent.py"
+    },
+    "name": "@aibast-library/content_launch_clearance",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "ebe14e19945f19c3",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "content-launch-clearance",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/content_launch_clearance_stack/content_launch_clearance_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "media",
+      "streaming",
+      "rights_and_clearances",
+      "content_distribution",
+      "launch_planning"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "ContentLaunchClearance",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

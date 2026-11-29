@@ -1,0 +1,40 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.create",
+ "agent": "@cat-agent-skills/education_for_cowork",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "09aebdc73bf5d2693b9c9cd7b755a288e81df00f2dfbefcc0404ed12c24657d7"
+ },
+ "canonical_path": "agents/@cat-agent-skills/education_for_cowork_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_5cafcd647ad7820e21259a984680bb9d8d0c8961f45ba8c60932fb5cf19257ae",
+ "issuer": "github:kody-w/RAR",
+ "previous": null,
+ "quality_tier": "frontier",
+ "request_id": "req_5cafcd647ad7820e21259a98",
+ "revision_id": "5cafcd647ad7820e21259a984680bb9d8d0c8961f45ba8c60932fb5cf19257ae",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.0"
+}

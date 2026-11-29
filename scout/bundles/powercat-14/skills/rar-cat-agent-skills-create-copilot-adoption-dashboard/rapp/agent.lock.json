@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/create_copilot_adoption_dashboard",
+  "agent_file": "create_copilot_adoption_dashboard_agent.py",
+  "agent_sha256": "0d787f8e619c5a2311d8a2aed5248188d98fbee89fabcddede6bae453ea83a72",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CreateCopilotAdoptionDashboard",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Sead Borovina",
+    "category": "pipeline",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Using exported files from MAC usage reports, build html Copilot Adoption Dashboard with integrated framework that suggest next steps",
+    "display_name": "Copilot Adoption Dashboard",
+    "name": "@cat-agent-skills/create_copilot_adoption_dashboard",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "93bbfbf45337f23c",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "create-copilot-adoption-dashboard",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#create-copilot-adoption-dashboard",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "copilot",
+      "adoption",
+      "data",
+      "dashboard",
+      "kpis",
+      "measure"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "CreateCopilotAdoptionDashboard",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "data_source": {
+        "description": "Optional. Where the evidence comes from.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The question to answer, stated as a question.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

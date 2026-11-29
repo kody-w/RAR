@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/first_time_fix",
+  "agent_file": "first_time_fix_agent.py",
+  "agent_sha256": "4a0cff1f5cc2e790a0a6309bfafd6110c654d8ba4710d2cc9b5c34a51e37bf6e",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "FirstTimeFix",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Help contact center and field service agents resolve a customer's connection issue on the first call from a synthetic broadband snapshot: the service status with the guided connection fix, local network work that could be affecting the service, previous visit outcomes with technician notes, and the recommended technician with the job preparation when a visit is needed. The agent never books, chan…",
+    "display_name": "First-Time Fix Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/first_time_fix_stack/first_time_fix_agent.py"
+    },
+    "name": "@aibast-library/first_time_fix",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "fd28e7bbf86e50eb",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "first-time-fix",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/first_time_fix_stack/first_time_fix_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "telecommunications",
+      "broadband",
+      "contact_center",
+      "field_service",
+      "first_call_resolution"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "FirstTimeFix",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "environment": {
+        "description": "Optional. Where it happens, and where it does not.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The symptom — what was observed, not what you think caused it.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

@@ -1,0 +1,81 @@
+{
+  "agent": "@kody-w/twin_egg_hatcher",
+  "agent_file": "twin_egg_hatcher_agent.py",
+  "agent_sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "HatchTwinEggAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Kody Wildfeuer",
+    "category": "core",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Generic single-file hatcher for any RAPP digital-organism twin. Loads identity from cwd auto-detect, --source REPO (raw GitHub), or --egg PATH (zip), then materializes ~/.rapp/twins/<hash>/. The global brainstem's built-in Twin agent boots/chats with it immediately.",
+    "display_name": "HatchTwinEgg",
+    "distinct_from": {
+      "@rapp/egg_hatcher": "egg_hatcher routes any .egg to a handler by its manifest type; this hatcher materializes a twin workspace from a checkout, repo or egg at every scale"
+    },
+    "name": "@kody-w/twin_egg_hatcher",
+    "quality_tier": "community",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "twin",
+      "egg",
+      "hatcher",
+      "organism",
+      "federation",
+      "single-file",
+      "rapp"
+    ],
+    "version": "1.1.0"
+  },
+  "runtime_name": "HatchTwinEgg",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "action": {
+        "description": "What to do.  Defaults to 'status'.",
+        "enum": [
+          "hatch",
+          "rollback",
+          "status",
+          "list_twins"
+        ],
+        "type": "string"
+      },
+      "description": {
+        "description": "Optional human description recorded in the twin's rappid.json.",
+        "type": "string"
+      },
+      "egg": {
+        "description": "Path to a .egg file (zip).  Used for private/air-gapped twins.",
+        "type": "string"
+      },
+      "mode": {
+        "description": "Where to hatch.  'twin' (default) = local workspace; 'global' = extend kernel.",
+        "enum": [
+          "twin",
+          "global"
+        ],
+        "type": "string"
+      },
+      "name": {
+        "description": "Optional alias to record alongside the source's rappid.json (does not change rappid).",
+        "type": "string"
+      },
+      "rappid": {
+        "description": "For action='rollback', the rappid of the twin to un-hatch (default: cwd auto-detect).",
+        "type": "string"
+      },
+      "source": {
+        "description": "owner/repo or github URL (e.g. 'kody-w/heimdall').  Set GH_TOKEN for private repos.",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "version": "1.1.0"
+}

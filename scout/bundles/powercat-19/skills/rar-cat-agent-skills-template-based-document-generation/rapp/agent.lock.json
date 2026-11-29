@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/template_based_document_generation",
+  "agent_file": "template_based_document_generation_agent.py",
+  "agent_sha256": "9b59a07ed7400e0600cafa8841edca99719bc5a37b30c5ed535f4ddc81c8567d",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "TemplateBasedDocumentGeneration",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "sgshaji",
+    "category": "devtools",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Populate an existing Word template from supplied data while preserving branding, repeating table rows, and reporting missing values and changes for review.",
+    "display_name": "Template-Based Document Generation",
+    "name": "@cat-agent-skills/template_based_document_generation",
+    "platforms": [
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "bab9b65da5bfa1fe",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "template-based-document-generation",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#template-based-document-generation",
+      "upstream_version": "3.8.0"
+    },
+    "tags": [
+      "word",
+      "docx",
+      "templates",
+      "documents",
+      "automation",
+      "python"
+    ],
+    "version": "5.8.0"
+  },
+  "runtime_name": "TemplateBasedDocumentGeneration",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "5.8.0"
+}

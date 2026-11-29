@@ -647,6 +647,16 @@ def _render_root_foundation(toaster):
     return legacy_skill, plural_skill
 
 
+def _federated_unfetchable_reason(entry):
+    """A store entry without a singleton address (e.g. a newer store schema) is
+    skipped with a reason instead of failing the whole daily refresh."""
+    if not str(entry.get("singleton_url") or "").strip():
+        if str(entry.get("application_schema") or "").startswith("rapp-application/2"):
+            return "complete application: installs as a whole package (egg), not a single-file skill"
+        return "federated rapplication has no singleton_url to fetch"
+    return None
+
+
 def _fetch_federated(entry):
     request = urllib.request.Request(
         entry["singleton_url"],
@@ -710,6 +720,54 @@ def _catalog_files(skill_dir, scout_relative):
             "url": f"{RAW_BASE}/{published}",
         })
     return files
+
+
+def _previous_bundle_assignment():
+    """Which bundle each skill sits in today, from the published catalog (empty on a first build)."""
+    try:
+        catalog = json.loads(
+            (OUTPUT / "catalog" / "catalog.json").read_text(encoding="utf-8")
+        )
+        return {
+            skill["skill_name"]: skill["bundle"]
+            for skill in catalog.get("skills", [])
+            if isinstance(skill.get("bundle"), str)
+        }
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+
+
+def _place_in_bundles(channel, sized_records, previous):
+    """Bundle number -> records. A skill keeps its bundle; new ones fill free places, then new bundles."""
+    placed = {}
+    sizes = {}
+    waiting = []
+    for record, size in sorted(
+        sized_records,
+        key=lambda item: item[0]["skill_name"],
+    ):
+        home = previous.get(record["skill_name"], "")
+        match = re.fullmatch(re.escape(channel) + r"-(\d+)", home)
+        index = int(match.group(1)) if match else 0
+        if (
+            index
+            and len(placed.get(index, [])) < MAX_BUNDLE_SKILLS
+            and sizes.get(index, 0) + size <= MAX_BUNDLE_BYTES
+        ):
+            placed.setdefault(index, []).append(record)
+            sizes[index] = sizes.get(index, 0) + size
+        else:
+            waiting.append((record, size))
+    index = 1
+    for record, size in waiting:
+        while (
+            len(placed.get(index, [])) >= MAX_BUNDLE_SKILLS
+            or (index in placed and sizes[index] + size > MAX_BUNDLE_BYTES)
+        ):
+            index += 1
+        placed.setdefault(index, []).append(record)
+        sizes[index] = sizes.get(index, 0) + size
+    return placed
 
 
 def _publish_skill_bundles(staging, records):
@@ -787,28 +845,22 @@ def _publish_skill_bundles(staging, records):
             continue
         by_channel.setdefault(record["channel"], []).append(record)
 
+    previous = _previous_bundle_assignment()
     for channel in sorted(by_channel):
-        groups = []
-        current = []
-        current_bytes = 0
-        for record in sorted(
-            by_channel[channel],
-            key=lambda item: item["skill_name"],
-        ):
-            size = _directory_size(Path(record["_skill_dir"]))
-            if current and (
-                len(current) >= MAX_BUNDLE_SKILLS
-                or current_bytes + size > MAX_BUNDLE_BYTES
-            ):
-                groups.append(current)
-                current = []
-                current_bytes = 0
-            current.append(record)
-            current_bytes += size
-        if current:
-            groups.append(current)
+        # A bundle's address is published (people import it by URL), so a skill keeps the
+        # bundle it already has. New skills take the free places, then new bundles at the
+        # end. Packing alphabetically from scratch moved 202 of 247 skills when 150 were added.
+        placed = _place_in_bundles(
+            channel,
+            [
+                (record, _directory_size(Path(record["_skill_dir"])))
+                for record in by_channel[channel]
+            ],
+            previous,
+        )
 
-        for index, group in enumerate(groups, 1):
+        for index in sorted(placed):
+            group = sorted(placed[index], key=lambda item: item["skill_name"])
             bundle_id = f"{channel}-{index:02d}"
             root = staging / "bundles" / bundle_id
             total_bytes = 0
@@ -974,6 +1026,18 @@ def build(check=False):
                             "container agent to Toast reversibly"
                         ),
                     })
+                elif (
+                    reference.startswith("@cowork-cookbook/")
+                    and reference not in registry_names
+                ):
+                    skipped.append({
+                        "identity": reference,
+                        "aggregate_id": item.get("source_slug"),
+                        "reason": (
+                            "aggregated Cowork Cookbook recipe is not notarized "
+                            "in RAR yet"
+                        ),
+                    })
 
         if config.get("include_federated_rapplications", True):
             excluded_federation = config.get("exclude_federation") or {}
@@ -991,6 +1055,14 @@ def build(check=False):
                         "identity": identity or entry.get("id"),
                         "federation_id": entry.get("id"),
                         "reason": "federated rapplication is not public",
+                    })
+                    continue
+                unfetchable = _federated_unfetchable_reason(entry)
+                if unfetchable:
+                    skipped.append({
+                        "identity": identity or entry.get("id"),
+                        "federation_id": entry.get("id"),
+                        "reason": unfetchable,
                     })
                     continue
                 raw = _fetch_federated(entry)

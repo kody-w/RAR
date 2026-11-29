@@ -1,0 +1,76 @@
+{
+  "agent": "@cat-agent-skills/cowork_consumption_advisor",
+  "agent_file": "cowork_consumption_advisor_agent.py",
+  "agent_sha256": "178d4c27e759fa24b3032676a1c19f302ece8181bc7f150ce60a98d398039363",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CoworkConsumptionAdvisor",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Bojan Buhac",
+    "category": "analysis",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn Microsoft 365 Cost Management exports into an interactive Cowork and Work IQ consumption report, with service breakdowns, spending-limit analysis, forecasts, and evidence-backed recommendations.",
+    "display_name": "Cowork & Work IQ Consumption Advisor",
+    "name": "@cat-agent-skills/cowork_consumption_advisor",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "45ffdc3542918e18",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "cowork-consumption-advisor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#cowork-consumption-advisor",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "cowork",
+      "work_iq",
+      "copilot_credits",
+      "consumption",
+      "cost_management",
+      "finops",
+      "dashboard",
+      "analysis"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "CoworkConsumptionAdvisor",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "data_source": {
+        "description": "Optional. Where the evidence comes from.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The question to answer, stated as a question.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

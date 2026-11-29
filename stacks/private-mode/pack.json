@@ -1,0 +1,28 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "private-mode",
+  "display_name": "Private Mode",
+  "version": "1.0.3",
+  "purpose": "Edit private topic substrings. Requires the active providers layer to route matching chats locally or refuse; unreadable or invalid policies refuse chat. The editor cannot verify host enforcement.",
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "private_mode_agent.py"
+    ],
+    "destination": "agents/",
+    "includes": [
+      "grail-layers"
+    ],
+    "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- private-mode"
+  },
+  "files": {
+    "private_mode_agent.py": {
+      "size": 6065,
+      "sha256": "66ad79114bf1f3426826bba084c5257df3cbcf10df0460069e46212fbd5ce0c7"
+    },
+    "README.md": {
+      "size": 1037,
+      "sha256": "f007abb11d86547f6a9e80fc869c3c3bff8bfd4bc0b5760ce5423f55f84c7a93"
+    }
+  }
+}

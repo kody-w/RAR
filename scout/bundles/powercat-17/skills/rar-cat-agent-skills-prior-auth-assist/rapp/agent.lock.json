@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/prior_auth_assist",
+  "agent_file": "prior_auth_assist_agent.py",
+  "agent_sha256": "ed4d636aba1daf43909e5bef29ce3f49ae779abc2d7d6f949a75f2ca32e73a7d",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PriorAuthAssist",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.",
+    "display_name": "Prior Authorization Packet",
+    "name": "@cat-agent-skills/prior_auth_assist",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "9e3083e1e7e3e1c2",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "prior-auth-assist",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#prior-auth-assist",
+      "upstream_version": "1.0.3"
+    },
+    "tags": [
+      "healthcare",
+      "prior_authorization",
+      "payer",
+      "utilization_management",
+      "medical_necessity",
+      "revenue_cycle"
+    ],
+    "version": "3.0.3"
+  },
+  "runtime_name": "PriorAuthAssist",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.3"
+}

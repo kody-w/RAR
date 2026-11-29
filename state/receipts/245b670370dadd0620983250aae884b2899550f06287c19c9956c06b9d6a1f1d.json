@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/d365_forecast_to_plan",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "3c79e0b589ca43732361a905150e7b1d1000aa38edbabdff16856a48d1d84555"
+ },
+ "canonical_path": "agents/@cowork-cookbook/d365_forecast_to_plan_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_245b670370dadd0620983250aae884b2899550f06287c19c9956c06b9d6a1f1d",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "41c7eb3df0ed6f88a8f92d34d527f540fadf5ab3e7f614dc6e783bbabe5991bd",
+  "receipt": "rar_a3988cf9fa1fd1c00ed72bf15b31247701bb99299538d1b57adb1471d48a6deb",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_245b670370dadd0620983250",
+ "revision_id": "245b670370dadd0620983250aae884b2899550f06287c19c9956c06b9d6a1f1d",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

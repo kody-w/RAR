@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__copilot_studio_mcp_readiness",
+  "name": "Copilot Studio MCP Readiness",
+  "rar_name": "@cat-agent-skills/copilot_studio_mcp_readiness",
+  "rappid": "rappid:@cat-agent-skills/copilot_studio_mcp_readiness:313b8ff989a63201cdb13b1a0eadc838575235b46bf81fdc30ce3a1da9cc45f8",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "integrations",
+  "tags": [
+    "mcp",
+    "tools",
+    "copilot_studio",
+    "integration",
+    "schema",
+    "authentication",
+    "governance"
+  ],
+  "description": "Check an MCP server against the constraints Microsoft documents for Copilot Studio before you wire it up: transport, tool schema shapes that silently drop a tool, supported authentication, orchestration fit, and connector data policy. Returns a per-check verdict with the fix on the server side.",
+  "author": "Elliot Margot",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.2,
+  "sha256": "c0b148c3e874caa4f5f2586795659b0e32c7719af53861bb0826d4627697da74",
+  "has_card": false,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__copilot_studio_mcp_readiness.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/copilot_studio_mcp_readiness_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_studio_mcp_readiness.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_studio_mcp_readiness.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/copilot_studio_mcp_readiness_agent.py"
+}

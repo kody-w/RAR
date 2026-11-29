@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/denials_appeals_response",
+  "agent_file": "denials_appeals_response_agent.py",
+  "agent_sha256": "e7108ef26bc6420365a92573a9a95a53e91c61eccc5d3c1b57057bc9cf687ac9",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "DenialsAppealsResponse",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.",
+    "display_name": "Denials & Appeals Response",
+    "name": "@cat-agent-skills/denials_appeals_response",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "a04c70d11397845e",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "denials-appeals-response",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#denials-appeals-response",
+      "upstream_version": "1.0.3"
+    },
+    "tags": [
+      "healthcare",
+      "denials",
+      "appeals",
+      "revenue_cycle",
+      "payer",
+      "claims"
+    ],
+    "version": "3.0.3"
+  },
+  "runtime_name": "DenialsAppealsResponse",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.3"
+}

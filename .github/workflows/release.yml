@@ -37,6 +37,10 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          # the receipt tests check referenced commits with git cat-file; a shallow
+          # checkout cannot see them (test.yml's full job already fetches everything)
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -245,6 +249,7 @@ jobs:
                   manifest.json api/v1/catalog.json api/v1/taxonomy.json \
                   api/v1/match.json api/v1/status.json api/v1/badge.json \
                   api/v1/audience
+          git add versions api/v1/front.json api/v1/index.json api/v1/agent api/v1/sprite api/v1/skills.json api/v1/marketplaces.json
           # Read from env, so the name is an argv element and is never parsed
           # as shell. Interpolating the input here would splice operator free
           # text straight into the command line.

@@ -1,30 +1,30 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-09-10T19:23:35Z",
+  "generated": "2026-11-29T17:11:00Z",
   "categories": [
     {
-      "name": "integrations",
-      "count": 1476
-    },
-    {
       "name": "general",
-      "count": 64
+      "count": 171
     },
     {
       "name": "productivity",
-      "count": 45
+      "count": 57
     },
     {
       "name": "core",
-      "count": 33
+      "count": 36
     },
     {
       "name": "devtools",
-      "count": 27
+      "count": 32
+    },
+    {
+      "name": "integrations",
+      "count": 24
     },
     {
       "name": "pipeline",
-      "count": 18
+      "count": 19
     },
     {
       "name": "analysis",
@@ -32,7 +32,7 @@
     },
     {
       "name": "creative",
-      "count": 10
+      "count": 11
     },
     {
       "name": "platform",
@@ -41,6 +41,10 @@
     {
       "name": "workflow",
       "count": 5
+    },
+    {
+      "name": "memory",
+      "count": 2
     },
     {
       "name": "b2b_sales",
@@ -57,20 +61,20 @@
   ],
   "publishers": [
     {
-      "name": "@cowork-cookbook",
-      "count": 1481
+      "name": "@cat-agent-skills",
+      "count": 152
     },
     {
-      "name": "@cat-agent-skills",
-      "count": 97
+      "name": "@aibast-library",
+      "count": 95
     },
     {
       "name": "@kody-w",
-      "count": 68
+      "count": 77
     },
     {
       "name": "@rapp",
-      "count": 23
+      "count": 24
     },
     {
       "name": "@discreetRappers",
@@ -103,20 +107,20 @@
   ],
   "quality_tiers": [
     {
-      "name": "community",
-      "count": 1274
-    },
-    {
-      "name": "verified",
-      "count": 281
-    },
-    {
       "name": "frontier",
-      "count": 97
+      "count": 247
+    },
+    {
+      "name": "community",
+      "count": 76
     },
     {
       "name": "official",
       "count": 46
+    },
+    {
+      "name": "verified",
+      "count": 8
     },
     {
       "name": "private",
@@ -125,207 +129,107 @@
   ],
   "tags": [
     {
-      "name": "industry_solution",
-      "count": 1481
-    },
-    {
-      "name": "business_process",
-      "count": 1481
-    },
-    {
-      "name": "integration",
-      "count": 1459
-    },
-    {
-      "name": "prompt",
-      "count": 1444
-    },
-    {
-      "name": "intermediate",
-      "count": 1434
-    },
-    {
-      "name": "dynamics_365_erp",
-      "count": 1413
-    },
-    {
-      "name": "administer_to_operate",
-      "count": 268
-    },
-    {
-      "name": "audit",
-      "count": 161
-    },
-    {
-      "name": "report",
-      "count": 152
-    },
-    {
-      "name": "dashboard",
-      "count": 148
-    },
-    {
-      "name": "scheduled_brief",
-      "count": 148
-    },
-    {
-      "name": "teams_update",
-      "count": 138
-    },
-    {
-      "name": "bulk_update",
-      "count": 137
-    },
-    {
-      "name": "ppt_exec",
-      "count": 135
-    },
-    {
-      "name": "adaptive_card",
-      "count": 133
-    },
-    {
-      "name": "configure",
-      "count": 129
-    },
-    {
-      "name": "demo_data",
-      "count": 126
-    },
-    {
-      "name": "hire_to_retire",
-      "count": 116
-    },
-    {
-      "name": "record_to_report",
-      "count": 106
-    },
-    {
-      "name": "forecast_to_plan",
-      "count": 93
-    },
-    {
-      "name": "source_to_pay",
-      "count": 93
-    },
-    {
-      "name": "order_to_cash",
-      "count": 91
-    },
-    {
-      "name": "acquire_to_dispose",
-      "count": 90
-    },
-    {
-      "name": "inventory_to_deliver",
-      "count": 85
-    },
-    {
-      "name": "concept_to_market",
-      "count": 82
-    },
-    {
-      "name": "other",
-      "count": 81
-    },
-    {
-      "name": "project_to_profit",
-      "count": 77
-    },
-    {
-      "name": "case_to_resolution",
-      "count": 77
-    },
-    {
-      "name": "service_to_deliver",
-      "count": 77
-    },
-    {
-      "name": "prospect_to_quote",
-      "count": 76
-    },
-    {
-      "name": "plan_to_produce",
-      "count": 65
-    },
-    {
-      "name": "design_to_retire",
-      "count": 65
-    },
-    {
       "name": "productivity",
-      "count": 42
+      "count": 50
     },
     {
-      "name": "advanced",
-      "count": 33
+      "name": "sales",
+      "count": 28
     },
     {
-      "name": "prompt_skill",
-      "count": 33
-    },
-    {
-      "name": "read_only",
+      "name": "b2b",
       "count": 24
     },
     {
       "name": "automation",
-      "count": 21
+      "count": 23
     },
     {
-      "name": "dynamics_365_sales",
-      "count": 21
-    },
-    {
-      "name": "work_management",
+      "name": "pipeline",
       "count": 20
+    },
+    {
+      "name": "copilot_studio",
+      "count": 18
     },
     {
       "name": "content",
       "count": 18
     },
     {
+      "name": "email",
+      "count": 17
+    },
+    {
+      "name": "financial_services",
+      "count": 16
+    },
+    {
+      "name": "teams",
+      "count": 16
+    },
+    {
+      "name": "documents",
+      "count": 15
+    },
+    {
       "name": "writing",
       "count": 15
     },
     {
-      "name": "beginner",
-      "count": 14
+      "name": "compliance",
+      "count": 13
     },
     {
       "name": "rapplication",
       "count": 13
     },
     {
-      "name": "documents",
+      "name": "healthcare",
       "count": 12
     },
     {
-      "name": "teams",
+      "name": "governance",
       "count": 12
     },
     {
-      "name": "email",
-      "count": 12
+      "name": "energy",
+      "count": 11
     },
     {
-      "name": "copilot_studio",
-      "count": 12
-    },
-    {
-      "name": "pipeline",
-      "count": 12
-    },
-    {
-      "name": "fabric_iq",
-      "count": 10
+      "name": "professional_services",
+      "count": 11
     },
     {
       "name": "meta",
+      "count": 11
+    },
+    {
+      "name": "deal_progression",
+      "count": 10
+    },
+    {
+      "name": "power_platform",
       "count": 10
     },
     {
       "name": "powerpoint",
+      "count": 10
+    },
+    {
+      "name": "python",
+      "count": 10
+    },
+    {
+      "name": "manufacturing",
+      "count": 9
+    },
+    {
+      "name": "audit",
+      "count": 9
+    },
+    {
+      "name": "presentations",
       "count": 9
     },
     {
@@ -337,19 +241,23 @@
       "count": 9
     },
     {
-      "name": "analysis",
-      "count": 8
-    },
-    {
-      "name": "presentations",
-      "count": 8
-    },
-    {
-      "name": "governance",
-      "count": 8
-    },
-    {
       "name": "sharepoint",
+      "count": 9
+    },
+    {
+      "name": "architecture",
+      "count": 8
+    },
+    {
+      "name": "scripts",
+      "count": 8
+    },
+    {
+      "name": "meetings",
+      "count": 8
+    },
+    {
+      "name": "microsoft_365",
       "count": 8
     },
     {
@@ -361,15 +269,39 @@
       "count": 8
     },
     {
+      "name": "procurement",
+      "count": 7
+    },
+    {
+      "name": "marketing",
+      "count": 7
+    },
+    {
+      "name": "memory",
+      "count": 7
+    },
+    {
       "name": "copilot-studio",
       "count": 7
     },
     {
-      "name": "scripts",
+      "name": "analysis",
       "count": 7
     },
     {
-      "name": "python",
+      "name": "html",
+      "count": 7
+    },
+    {
+      "name": "design",
+      "count": 7
+    },
+    {
+      "name": "calendar",
+      "count": 7
+    },
+    {
+      "name": "knowledge",
       "count": 7
     },
     {
@@ -377,7 +309,27 @@
       "count": 7
     },
     {
-      "name": "microsoft_365",
+      "name": "planning",
+      "count": 6
+    },
+    {
+      "name": "risk",
+      "count": 6
+    },
+    {
+      "name": "analytics",
+      "count": 6
+    },
+    {
+      "name": "retail",
+      "count": 6
+    },
+    {
+      "name": "quality",
+      "count": 6
+    },
+    {
+      "name": "decision_making",
       "count": 6
     },
     {
@@ -385,23 +337,11 @@
       "count": 6
     },
     {
-      "name": "html",
+      "name": "agent",
       "count": 6
     },
     {
-      "name": "marketing",
-      "count": 6
-    },
-    {
-      "name": "design",
-      "count": 6
-    },
-    {
-      "name": "power_platform",
-      "count": 6
-    },
-    {
-      "name": "miro",
+      "name": "data",
       "count": 6
     },
     {
@@ -413,19 +353,55 @@
       "count": 6
     },
     {
+      "name": "risk_assessment",
+      "count": 5
+    },
+    {
+      "name": "customer_service",
+      "count": 5
+    },
+    {
+      "name": "legal",
+      "count": 5
+    },
+    {
+      "name": "utilities",
+      "count": 5
+    },
+    {
+      "name": "routing",
+      "count": 5
+    },
+    {
+      "name": "onboarding",
+      "count": 5
+    },
+    {
+      "name": "generator",
+      "count": 5
+    },
+    {
+      "name": "scaffolding",
+      "count": 5
+    },
+    {
+      "name": "copilot",
+      "count": 5
+    },
+    {
+      "name": "brainstem",
+      "count": 5
+    },
+    {
+      "name": "dataverse",
+      "count": 5
+    },
+    {
       "name": "core",
       "count": 5
     },
     {
-      "name": "quality",
-      "count": 5
-    },
-    {
-      "name": "decision_making",
-      "count": 5
-    },
-    {
-      "name": "agent",
+      "name": "pdf",
       "count": 5
     },
     {
@@ -433,27 +409,15 @@
       "count": 5
     },
     {
-      "name": "data",
+      "name": "mcp",
       "count": 5
     },
     {
-      "name": "architecture",
-      "count": 5
-    },
-    {
-      "name": "knowledge",
-      "count": 5
-    },
-    {
-      "name": "blueprint",
+      "name": "retailer",
       "count": 5
     },
     {
       "name": "visualization",
-      "count": 5
-    },
-    {
-      "name": "monday_com",
       "count": 5
     },
     {
@@ -493,7 +457,55 @@
       "count": 5
     },
     {
-      "name": "memory",
+      "name": "orchestration",
+      "count": 4
+    },
+    {
+      "name": "maintenance",
+      "count": 4
+    },
+    {
+      "name": "briefing",
+      "count": 4
+    },
+    {
+      "name": "b2c",
+      "count": 4
+    },
+    {
+      "name": "churn",
+      "count": 4
+    },
+    {
+      "name": "deploy",
+      "count": 4
+    },
+    {
+      "name": "advisor",
+      "count": 4
+    },
+    {
+      "name": "supply_chain",
+      "count": 4
+    },
+    {
+      "name": "scheduling",
+      "count": 4
+    },
+    {
+      "name": "contracts",
+      "count": 4
+    },
+    {
+      "name": "demo",
+      "count": 4
+    },
+    {
+      "name": "finance",
+      "count": 4
+    },
+    {
+      "name": "insights",
       "count": 4
     },
     {
@@ -505,15 +517,11 @@
       "count": 4
     },
     {
-      "name": "dataverse",
-      "count": 4
-    },
-    {
       "name": "power-platform",
       "count": 4
     },
     {
-      "name": "meetings",
+      "name": "accessibility",
       "count": 4
     },
     {
@@ -521,11 +529,23 @@
       "count": 4
     },
     {
+      "name": "agents",
+      "count": 4
+    },
+    {
+      "name": "security",
+      "count": 4
+    },
+    {
+      "name": "follow_up",
+      "count": 4
+    },
+    {
       "name": "authoring",
       "count": 4
     },
     {
-      "name": "calendar",
+      "name": "templates",
       "count": 4
     },
     {
@@ -537,15 +557,23 @@
       "count": 4
     },
     {
+      "name": "integration",
+      "count": 4
+    },
+    {
+      "name": "dashboard",
+      "count": 4
+    },
+    {
+      "name": "education",
+      "count": 4
+    },
+    {
       "name": "review",
       "count": 4
     },
     {
-      "name": "compliance",
-      "count": 4
-    },
-    {
-      "name": "planning",
+      "name": "outlook",
       "count": 4
     },
     {
@@ -554,22 +582,6 @@
     },
     {
       "name": "discovery",
-      "count": 4
-    },
-    {
-      "name": "sales",
-      "count": 4
-    },
-    {
-      "name": "prompt_blueprint",
-      "count": 4
-    },
-    {
-      "name": "generator",
-      "count": 4
-    },
-    {
-      "name": "scaffolding",
       "count": 4
     },
     {
@@ -601,23 +613,103 @@
       "count": 4
     },
     {
+      "name": "escalation",
+      "count": 3
+    },
+    {
+      "name": "media",
+      "count": 3
+    },
+    {
+      "name": "human_review",
+      "count": 3
+    },
+    {
+      "name": "claims",
+      "count": 3
+    },
+    {
+      "name": "nps",
+      "count": 3
+    },
+    {
+      "name": "retention",
+      "count": 3
+    },
+    {
+      "name": "recommendations",
+      "count": 3
+    },
+    {
+      "name": "forecasting",
+      "count": 3
+    },
+    {
+      "name": "sustainability",
+      "count": 3
+    },
+    {
+      "name": "regulatory",
+      "count": 3
+    },
+    {
+      "name": "reporting",
+      "count": 3
+    },
+    {
+      "name": "field_service",
+      "count": 3
+    },
+    {
+      "name": "portfolio",
+      "count": 3
+    },
+    {
+      "name": "reliability",
+      "count": 3
+    },
+    {
+      "name": "inventory",
+      "count": 3
+    },
+    {
+      "name": "community",
+      "count": 3
+    },
+    {
+      "name": "readiness",
+      "count": 3
+    },
+    {
+      "name": "communication",
+      "count": 3
+    },
+    {
+      "name": "operations",
+      "count": 3
+    },
+    {
+      "name": "style",
+      "count": 3
+    },
+    {
+      "name": "staffing",
+      "count": 3
+    },
+    {
+      "name": "returns",
+      "count": 3
+    },
+    {
+      "name": "store_operations",
+      "count": 3
+    },
+    {
+      "name": "billing",
+      "count": 3
+    },
+    {
       "name": "github",
-      "count": 3
-    },
-    {
-      "name": "accessibility",
-      "count": 3
-    },
-    {
-      "name": "pdf",
-      "count": 3
-    },
-    {
-      "name": "demo",
-      "count": 3
-    },
-    {
-      "name": "copilot",
       "count": 3
     },
     {
@@ -641,23 +733,39 @@
       "count": 3
     },
     {
-      "name": "templates",
-      "count": 3
-    },
-    {
       "name": "matplotlib",
       "count": 3
     },
     {
-      "name": "agents",
+      "name": "validation",
       "count": 3
     },
     {
-      "name": "orchestration",
+      "name": "cowork",
       "count": 3
     },
     {
-      "name": "education",
+      "name": "work_iq",
+      "count": 3
+    },
+    {
+      "name": "skills",
+      "count": 3
+    },
+    {
+      "name": "learning",
+      "count": 3
+    },
+    {
+      "name": "files",
+      "count": 3
+    },
+    {
+      "name": "triage",
+      "count": 3
+    },
+    {
+      "name": "handoff",
       "count": 3
     },
     {
@@ -665,19 +773,11 @@
       "count": 3
     },
     {
-      "name": "routing",
-      "count": 3
-    },
-    {
       "name": "social_media",
       "count": 3
     },
     {
-      "name": "mcp",
-      "count": 3
-    },
-    {
-      "name": "insights",
+      "name": "transcripts",
       "count": 3
     },
     {
@@ -685,11 +785,11 @@
       "count": 3
     },
     {
-      "name": "observability",
+      "name": "workiq",
       "count": 3
     },
     {
-      "name": "legal",
+      "name": "observability",
       "count": 3
     },
     {
@@ -725,11 +825,7 @@
       "count": 3
     },
     {
-      "name": "deploy",
-      "count": 3
-    },
-    {
-      "name": "brainstem",
+      "name": "context",
       "count": 3
     },
     {
@@ -738,6 +834,10 @@
     },
     {
       "name": "protocol",
+      "count": 3
+    },
+    {
+      "name": "install",
       "count": 3
     },
     {
@@ -754,6 +854,10 @@
     },
     {
       "name": "organism",
+      "count": 3
+    },
+    {
+      "name": "offline",
       "count": 3
     },
     {
@@ -781,6 +885,182 @@
       "count": 3
     },
     {
+      "name": "account_intelligence",
+      "count": 2
+    },
+    {
+      "name": "stakeholder_mapping",
+      "count": 2
+    },
+    {
+      "name": "competitive_intel",
+      "count": 2
+    },
+    {
+      "name": "hr",
+      "count": 2
+    },
+    {
+      "name": "human_resources",
+      "count": 2
+    },
+    {
+      "name": "benefits",
+      "count": 2
+    },
+    {
+      "name": "predictive",
+      "count": 2
+    },
+    {
+      "name": "government",
+      "count": 2
+    },
+    {
+      "name": "permits",
+      "count": 2
+    },
+    {
+      "name": "inspection",
+      "count": 2
+    },
+    {
+      "name": "quality_measures",
+      "count": 2
+    },
+    {
+      "name": "conversion",
+      "count": 2
+    },
+    {
+      "name": "insurance",
+      "count": 2
+    },
+    {
+      "name": "fraud",
+      "count": 2
+    },
+    {
+      "name": "competitive_intelligence",
+      "count": 2
+    },
+    {
+      "name": "win_loss",
+      "count": 2
+    },
+    {
+      "name": "revenue",
+      "count": 2
+    },
+    {
+      "name": "sentiment",
+      "count": 2
+    },
+    {
+      "name": "strategy",
+      "count": 2
+    },
+    {
+      "name": "scoring",
+      "count": 2
+    },
+    {
+      "name": "knowledge_management",
+      "count": 2
+    },
+    {
+      "name": "investigation",
+      "count": 2
+    },
+    {
+      "name": "kyc",
+      "count": 2
+    },
+    {
+      "name": "asset_management",
+      "count": 2
+    },
+    {
+      "name": "warehouse",
+      "count": 2
+    },
+    {
+      "name": "rebalancing",
+      "count": 2
+    },
+    {
+      "name": "credit",
+      "count": 2
+    },
+    {
+      "name": "underwriting",
+      "count": 2
+    },
+    {
+      "name": "campaign",
+      "count": 2
+    },
+    {
+      "name": "erp",
+      "count": 2
+    },
+    {
+      "name": "intake",
+      "count": 2
+    },
+    {
+      "name": "reminders",
+      "count": 2
+    },
+    {
+      "name": "reconciliation",
+      "count": 2
+    },
+    {
+      "name": "licenses",
+      "count": 2
+    },
+    {
+      "name": "personalization",
+      "count": 2
+    },
+    {
+      "name": "rfp",
+      "count": 2
+    },
+    {
+      "name": "pricing",
+      "count": 2
+    },
+    {
+      "name": "drafting",
+      "count": 2
+    },
+    {
+      "name": "knowledge_reuse",
+      "count": 2
+    },
+    {
+      "name": "bench",
+      "count": 2
+    },
+    {
+      "name": "design_review",
+      "count": 2
+    },
+    {
+      "name": "associate",
+      "count": 2
+    },
+    {
+      "name": "supplier",
+      "count": 2
+    },
+    {
+      "name": "time_entry",
+      "count": 2
+    },
+    {
       "name": "platform",
       "count": 2
     },
@@ -789,23 +1069,15 @@
       "count": 2
     },
     {
+      "name": "action_items",
+      "count": 2
+    },
+    {
       "name": "evaluation",
       "count": 2
     },
     {
-      "name": "analytics",
-      "count": 2
-    },
-    {
-      "name": "operations",
-      "count": 2
-    },
-    {
-      "name": "security",
-      "count": 2
-    },
-    {
-      "name": "risk",
+      "name": "responsible_ai",
       "count": 2
     },
     {
@@ -813,7 +1085,11 @@
       "count": 2
     },
     {
-      "name": "follow_up",
+      "name": "report",
+      "count": 2
+    },
+    {
+      "name": "inbox",
       "count": 2
     },
     {
@@ -829,7 +1105,19 @@
       "count": 2
     },
     {
+      "name": "word",
+      "count": 2
+    },
+    {
       "name": "voice",
+      "count": 2
+    },
+    {
+      "name": "problem_solving",
+      "count": 2
+    },
+    {
+      "name": "project_planning",
       "count": 2
     },
     {
@@ -841,15 +1129,27 @@
       "count": 2
     },
     {
-      "name": "advisor",
-      "count": 2
-    },
-    {
       "name": "digest",
       "count": 2
     },
     {
       "name": "qa",
+      "count": 2
+    },
+    {
+      "name": "plugins",
+      "count": 2
+    },
+    {
+      "name": "evidence",
+      "count": 2
+    },
+    {
+      "name": "revenue_cycle",
+      "count": 2
+    },
+    {
+      "name": "payer",
       "count": 2
     },
     {
@@ -861,15 +1161,7 @@
       "count": 2
     },
     {
-      "name": "sustainability",
-      "count": 2
-    },
-    {
       "name": "greenwashing",
-      "count": 2
-    },
-    {
-      "name": "learning",
       "count": 2
     },
     {
@@ -877,15 +1169,23 @@
       "count": 2
     },
     {
-      "name": "communication",
+      "name": "spreading",
       "count": 2
     },
     {
-      "name": "files",
+      "name": "excel",
       "count": 2
     },
     {
-      "name": "handoff",
+      "name": "xlsx",
+      "count": 2
+    },
+    {
+      "name": "gantt",
+      "count": 2
+    },
+    {
+      "name": "project_management",
       "count": 2
     },
     {
@@ -897,7 +1197,19 @@
       "count": 2
     },
     {
-      "name": "healthcare",
+      "name": "grounding",
+      "count": 2
+    },
+    {
+      "name": "sentinel",
+      "count": 2
+    },
+    {
+      "name": "cmms",
+      "count": 2
+    },
+    {
+      "name": "work_order",
       "count": 2
     },
     {
@@ -906,10 +1218,6 @@
     },
     {
       "name": "personas",
-      "count": 2
-    },
-    {
-      "name": "risk_assessment",
       "count": 2
     },
     {
@@ -929,7 +1237,15 @@
       "count": 2
     },
     {
-      "name": "skills",
+      "name": "alm",
+      "count": 2
+    },
+    {
+      "name": "sop",
+      "count": 2
+    },
+    {
+      "name": "debugging",
       "count": 2
     },
     {
@@ -941,7 +1257,7 @@
       "count": 2
     },
     {
-      "name": "style",
+      "name": "promotion",
       "count": 2
     },
     {
@@ -953,19 +1269,7 @@
       "count": 2
     },
     {
-      "name": "contracts",
-      "count": 2
-    },
-    {
       "name": "diagrams",
-      "count": 2
-    },
-    {
-      "name": "briefing",
-      "count": 2
-    },
-    {
-      "name": "prezi",
       "count": 2
     },
     {
@@ -985,19 +1289,11 @@
       "count": 2
     },
     {
-      "name": "workiq",
-      "count": 2
-    },
-    {
       "name": "executive",
       "count": 2
     },
     {
       "name": "recon",
-      "count": 2
-    },
-    {
-      "name": "onboarding",
       "count": 2
     },
     {
@@ -1031,298 +1327,6 @@
     {
       "name": "chain",
       "count": 2
-    },
-    {
-      "name": "virtual-world",
-      "count": 2
-    },
-    {
-      "name": "pac",
-      "count": 2
-    },
-    {
-      "name": "assimilated",
-      "count": 2
-    },
-    {
-      "name": "forge",
-      "count": 2
-    },
-    {
-      "name": "deployment",
-      "count": 2
-    },
-    {
-      "name": "parity",
-      "count": 2
-    },
-    {
-      "name": "hyperframes",
-      "count": 2
-    },
-    {
-      "name": "stub",
-      "count": 2
-    },
-    {
-      "name": "leviathan",
-      "count": 2
-    },
-    {
-      "name": "package-manager",
-      "count": 2
-    },
-    {
-      "name": "install",
-      "count": 2
-    },
-    {
-      "name": "rar",
-      "count": 2
-    },
-    {
-      "name": "summon",
-      "count": 2
-    },
-    {
-      "name": "claude-code",
-      "count": 2
-    },
-    {
-      "name": "rappter",
-      "count": 2
-    },
-    {
-      "name": "youtube",
-      "count": 2
-    },
-    {
-      "name": "swarm",
-      "count": 2
-    },
-    {
-      "name": "multi-agent",
-      "count": 2
-    },
-    {
-      "name": "codegen",
-      "count": 2
-    },
-    {
-      "name": "aibast",
-      "count": 2
-    },
-    {
-      "name": "prototype",
-      "count": 2
-    },
-    {
-      "name": "builder",
-      "count": 2
-    },
-    {
-      "name": "rappterbook",
-      "count": 2
-    },
-    {
-      "name": "community",
-      "count": 2
-    },
-    {
-      "name": "cubby",
-      "count": 2
-    },
-    {
-      "name": "alignment",
-      "count": 2
-    },
-    {
-      "name": "steward",
-      "count": 2
-    },
-    {
-      "name": "hatch",
-      "count": 2
-    },
-    {
-      "name": "lifecycle",
-      "count": 2
-    },
-    {
-      "name": "fleet",
-      "count": 2
-    },
-    {
-      "name": "moment-pipeline",
-      "count": 2
-    },
-    {
-      "name": "rappterbook-engine",
-      "count": 2
-    },
-    {
-      "name": "canon",
-      "count": 2
-    },
-    {
-      "name": "anchor",
-      "count": 2
-    },
-    {
-      "name": "build",
-      "count": 2
-    },
-    {
-      "name": "census",
-      "count": 2
-    },
-    {
-      "name": "hive",
-      "count": 2
-    },
-    {
-      "name": "shape",
-      "count": 2
-    },
-    {
-      "name": "daemon",
-      "count": 2
-    },
-    {
-      "name": "neuron",
-      "count": 1
-    },
-    {
-      "name": "d365",
-      "count": 1
-    },
-    {
-      "name": "assimilation",
-      "count": 1
-    },
-    {
-      "name": "acroform",
-      "count": 1
-    },
-    {
-      "name": "forms",
-      "count": 1
-    },
-    {
-      "name": "tasks",
-      "count": 1
-    },
-    {
-      "name": "action_items",
-      "count": 1
-    },
-    {
-      "name": "quality_assurance",
-      "count": 1
-    },
-    {
-      "name": "go_live",
-      "count": 1
-    },
-    {
-      "name": "diagnostics",
-      "count": 1
-    },
-    {
-      "name": "runtime",
-      "count": 1
-    },
-    {
-      "name": "capabilities",
-      "count": 1
-    },
-    {
-      "name": "snapshots",
-      "count": 1
-    },
-    {
-      "name": "optimization",
-      "count": 1
-    },
-    {
-      "name": "post_launch",
-      "count": 1
-    },
-    {
-      "name": "backlog",
-      "count": 1
-    },
-    {
-      "name": "prompt_injection",
-      "count": 1
-    },
-    {
-      "name": "responsible_ai",
-      "count": 1
-    },
-    {
-      "name": "agentic_workflow",
-      "count": 1
-    },
-    {
-      "name": "ai",
-      "count": 1
-    },
-    {
-      "name": "scoring",
-      "count": 1
-    },
-    {
-      "name": "intake",
-      "count": 1
-    },
-    {
-      "name": "case_study",
-      "count": 1
-    },
-    {
-      "name": "inbox",
-      "count": 1
-    },
-    {
-      "name": "reminder",
-      "count": 1
-    },
-    {
-      "name": "seo",
-      "count": 1
-    },
-    {
-      "name": "structure",
-      "count": 1
-    },
-    {
-      "name": "events",
-      "count": 1
-    },
-    {
-      "name": "branding",
-      "count": 1
-    },
-    {
-      "name": "word",
-      "count": 1
-    },
-    {
-      "name": "workload",
-      "count": 1
-    },
-    {
-      "name": "focus",
-      "count": 1
-    },
-    {
-      "name": "work_life_balance",
-      "count": 1
-    },
-    {
-      "name": "deep_work",
-      "count": 1
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "agent": "@cat-agent-skills/fsi_commercial_banking",
+  "agent_file": "fsi_commercial_banking_agent.py",
+  "agent_sha256": "0c65cbb57dc132b7b41f9becac8e6610ac11f3fab1e30b6d16e05ab5674ef2fc",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "FsiCommercialBanking",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
+    "display_name": "Commercial Banking",
+    "name": "@cat-agent-skills/fsi_commercial_banking",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "f49f3700885f66d3",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "fsi-commercial-banking",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#fsi-commercial-banking",
+      "upstream_version": "1.0.1"
+    },
+    "tags": [
+      "financial_services",
+      "commercial_banking",
+      "credit",
+      "covenants",
+      "spreading"
+    ],
+    "version": "3.0.1"
+  },
+  "runtime_name": "FsiCommercialBanking",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.1"
+}
