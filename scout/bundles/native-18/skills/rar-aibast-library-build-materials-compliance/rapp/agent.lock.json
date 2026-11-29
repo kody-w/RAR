@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/build_materials_compliance",
+  "agent_file": "build_materials_compliance_agent.py",
+  "agent_sha256": "4de09c39fca3786dc1f18da1588c5fefeeb4db96b978c1ef1b7e7d4cfb6ec915",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "BuildMaterialsCompliance",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready.",
+    "display_name": "Build Materials Compliance Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/build_materials_compliance_stack/build_materials_compliance_agent.py"
+    },
+    "name": "@aibast-library/build_materials_compliance",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "5c328de333f9dec0",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "build-materials-compliance",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/manufacturing_stacks/build_materials_compliance_stack/build_materials_compliance_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "manufacturing",
+      "construction",
+      "materials",
+      "compliance",
+      "procurement",
+      "bill_of_materials"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "BuildMaterialsCompliance",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

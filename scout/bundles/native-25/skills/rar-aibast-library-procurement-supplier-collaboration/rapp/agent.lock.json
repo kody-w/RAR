@@ -1,0 +1,81 @@
+{
+  "agent": "@aibast-library/procurement_supplier_collaboration",
+  "agent_file": "procurement_supplier_collaboration_agent.py",
+  "agent_sha256": "4b16129225f94cc6a657e0663c5a50e24e62ea79793e4d0f7d526b8758462e18",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ProcurementSupplierCollaboration",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Run a utility's source-to-pay cycle for network materials from a synthetic snapshot: requisitions from the maintenance plan, capital projects and stock replenishment with the recommended route (framework direct award, mini-competition or open tender) and eligible supplier shortlist, answers to supplier questions from the published RFQ pack, weighted bid scoring with a ranked recommendation, purch…",
+    "display_name": "Procurement and Supplier Collaboration Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/energy_stacks/procurement_supplier_collaboration_stack/procurement_supplier_collaboration_agent.py"
+    },
+    "name": "@aibast-library/procurement_supplier_collaboration",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "a20f20c288c88cfc",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "procurement-supplier-collaboration",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/procurement_supplier_collaboration_stack/procurement_supplier_collaboration_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "procurement",
+      "sourcing",
+      "supplier_collaboration",
+      "bid_evaluation",
+      "three_way_match",
+      "energy",
+      "utilities"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "ProcurementSupplierCollaboration",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "constraints": {
+        "description": "Optional. Hard constraints — budget, platform, deadline, compliance.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being designed.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

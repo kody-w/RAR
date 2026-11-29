@@ -1,0 +1,75 @@
+{
+  "agent": "@aibast-library/next_best_action",
+  "agent_file": "next_best_action_agent.py",
+  "agent_sha256": "28f4c6dc1a23242454a702bcc8b2af389085c155dd7841495ae95deb84c7cf35",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "NextBestAction",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Recommends prioritized actions, sequences tasks, forecasts impact, and optimizes rep assignments.",
+    "display_name": "Next Best Action",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/next_best_action_agent.py"
+    },
+    "name": "@aibast-library/next_best_action",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "385e665601e977f8",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "next-best-action",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/next_best_action_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "b2b",
+      "sales",
+      "next_best_action",
+      "deal_progression",
+      "recommendations"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "NextBestAction",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

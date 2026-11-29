@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__production_line_optimization",
+  "name": "Product Line Optimization Agent",
+  "rar_name": "@aibast-library/production_line_optimization",
+  "rappid": "rappid:@aibast-library/production_line_optimization:eaffc924e0a6489b1701d0b1787795bc928c25d32eb49bd21c4d57794dfbb252",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.2.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "production",
+    "oee",
+    "bottleneck",
+    "throughput",
+    "manufacturing"
+  ],
+  "description": "Provide intelligent production capacity analysis and optimization planning to boost throughput and efficiency while maintaining quality.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.5,
+  "sha256": "d3071847fb9018b8afd3539759e65348c3b69dd3fe4b8859eb90df980507de9d",
+  "has_card": false,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__production_line_optimization.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/production_line_optimization_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__production_line_optimization.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__production_line_optimization.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/production_line_optimization_agent.py"
+}

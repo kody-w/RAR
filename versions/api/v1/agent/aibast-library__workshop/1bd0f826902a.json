@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__workshop",
+  "name": "AIBAST Workshop Engine",
+  "rar_name": "@aibast-library/workshop",
+  "rappid": "rappid:@aibast-library/workshop:bcc5321caaedaf311c033cca72b6558e56eeef0a4fb0ccfff02ee2aa0e7fdebb",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "workshop",
+    "personless_harness",
+    "brainstem",
+    "copilot_studio",
+    "generic"
+  ],
+  "description": "Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.7,
+  "sha256": "15b4728a6b729dbd5fe1dedcb4736729f638d7218b6323983d606663b0ee1126",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__workshop.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/workshop_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__workshop.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__workshop.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/workshop_agent.py"
+}

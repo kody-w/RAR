@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/engagement_staffing_bench_match",
+  "agent_file": "engagement_staffing_bench_match_agent.py",
+  "agent_sha256": "afdd2e1acc2f0b8907d6cbb7e9c2cc474292e7e4ce4133369cc914a34c22233d",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "EngagementStaffingBenchMatch",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.",
+    "display_name": "Staffing & Bench Match",
+    "name": "@cat-agent-skills/engagement_staffing_bench_match",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "00170242168740c8",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "engagement-staffing-bench-match",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#engagement-staffing-bench-match",
+      "upstream_version": "1.1.14"
+    },
+    "tags": [
+      "professional_services",
+      "staffing",
+      "resource_management",
+      "bench",
+      "independence",
+      "conflicts"
+    ],
+    "version": "3.1.14"
+  },
+  "runtime_name": "EngagementStaffingBenchMatch",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.14"
+}

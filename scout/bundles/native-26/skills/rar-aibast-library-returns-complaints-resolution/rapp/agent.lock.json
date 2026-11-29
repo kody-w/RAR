@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/returns_complaints_resolution",
+  "agent_file": "returns_complaints_resolution_agent.py",
+  "agent_sha256": "f103ae7874bd7a35563ac72fb6db062facccd5ed0f626f92d7a594fc2c3074b1",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ReturnsComplaintsResolution",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Draft privacy-safe return reviews, complaint classifications, resolution options, and aggregate trend analysis for authorized human decision-makers.",
+    "display_name": "Returns and Complaints Resolution Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/retail_cpg_stacks/returns_complaints_resolution_stack/returns_complaints_resolution_agent.py"
+    },
+    "name": "@aibast-library/returns_complaints_resolution",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "f112ff173ff9b0a3",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "returns-complaints-resolution",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/retail_cpg_stacks/returns_complaints_resolution_stack/returns_complaints_resolution_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "returns",
+      "complaints",
+      "customer_service",
+      "resolution",
+      "retail"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "ReturnsComplaintsResolution",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

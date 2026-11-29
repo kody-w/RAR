@@ -1,0 +1,40 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.create",
+ "agent": "@cat-agent-skills/kql_grounded_queries",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "80953402d9764c860c4865c2476d08cc6f8eb14f6ad58ec7f6638a644664d822"
+ },
+ "canonical_path": "agents/@cat-agent-skills/kql_grounded_queries_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_a5c9c1a4c340ebc5da405158444620e76bd36ad75502bda56b65a5db8fae5fe6",
+ "issuer": "github:kody-w/RAR",
+ "previous": null,
+ "quality_tier": "frontier",
+ "request_id": "req_a5c9c1a4c340ebc5da405158",
+ "revision_id": "a5c9c1a4c340ebc5da405158444620e76bd36ad75502bda56b65a5db8fae5fe6",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.0"
+}

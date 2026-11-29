@@ -1,0 +1,71 @@
+{
+  "agent": "@cat-agent-skills/education_for_cowork",
+  "agent_file": "education_for_cowork_agent.py",
+  "agent_sha256": "09aebdc73bf5d2693b9c9cd7b755a288e81df00f2dfbefcc0404ed12c24657d7",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "EducationForCowork",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Helps education teams with teaching, governance, and institution workflows.",
+    "display_name": "Education",
+    "name": "@cat-agent-skills/education_for_cowork",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "7d278dd8b0f951e5",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "education-for-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#education-for-cowork",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "education",
+      "teaching",
+      "governance"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "EducationForCowork",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

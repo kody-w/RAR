@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/dashboard_manage_employee_travel",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "ed02bfe71fd54fee1dcef179bd115521f7738aaac40193f7598a0282e9f91480"
+ },
+ "canonical_path": "agents/@cowork-cookbook/dashboard_manage_employee_travel_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_d2c9996ad8e3398c1c8ecd4c0906ab4bcedf866846d49494b8e7542a8b93ef38",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "e64638e18474766cdf74cfc2f8008317dd17ed30603fc8fd9717a2350ecf30ed",
+  "receipt": "rar_32c6a48fb1729c9b0e11763975a0fa02b018f3b2c71d197a86d2e3b6edc1ca33",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_d2c9996ad8e3398c1c8ecd4c",
+ "revision_id": "d2c9996ad8e3398c1c8ecd4c0906ab4bcedf866846d49494b8e7542a8b93ef38",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

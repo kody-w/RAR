@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/deal_progression",
+  "agent_file": "deal_progression_agent.py",
+  "agent_sha256": "77ffd6e9bb5faba5901d0760262734b7970c1f5be045496f3b0063f98a68b75c",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "DealProgression",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Automate sales pipeline management to keep deals moving, increase forecast confidence, and improve team productivity.",
+    "display_name": "Deal Progression Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/deal_progression_agent.py"
+    },
+    "name": "@aibast-library/deal_progression",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "3293c19fe46ed769",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "deal-progression",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/deal_progression_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "b2b",
+      "sales",
+      "deal_progression",
+      "pipeline",
+      "forecasting"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "DealProgression",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The process to automate.",
+        "type": "string"
+      },
+      "trigger": {
+        "description": "Optional. What starts it — schedule, event or manual.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

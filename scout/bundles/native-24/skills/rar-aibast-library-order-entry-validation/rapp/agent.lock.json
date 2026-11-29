@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/order_entry_validation",
+  "agent_file": "order_entry_validation_agent.py",
+  "agent_sha256": "ea1b42679ef4da90ef45a0b0e9760b168fdeafa919a718b81f804fe4b5c7bcd6",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "OrderEntryValidation",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry.",
+    "display_name": "Order Entry Validation Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/order_entry_validation_stack/order_entry_validation_agent.py"
+    },
+    "name": "@aibast-library/order_entry_validation",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "36a38519285e746e",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "order-entry-validation",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/manufacturing_stacks/order_entry_validation_stack/order_entry_validation_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "manufacturing",
+      "order_entry",
+      "purchase_order",
+      "quote_validation",
+      "sales_operations",
+      "erp"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "OrderEntryValidation",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

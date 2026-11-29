@@ -215,3 +215,13 @@ def test_no_seed_collisions_across_agents_and_swarms():
             f"both have seed {seed}"
         )
         seen[seed] = item["name"]
+
+
+def test_withheld_copy_is_not_a_double_of_its_live_channel_entry():
+    """A copy withheld by state/superseded.json shares its name with the channel entry that replaced it."""
+    copy = {"name": "@old-copies/claims", "display_name": "Claims"}
+    live = {"name": "@channel/claims", "display_name": "Claims"}
+    other = {"name": "@someone/claims_two", "display_name": "Claims"}
+    assert build_registry._duplicate_display_names([copy, live]) == [("Claims", "@old-copies/claims", "@channel/claims")]
+    assert build_registry._duplicate_display_names([live]) == []                      # the copy withheld: no double
+    assert build_registry._duplicate_display_names([live, other]) == [("Claims", "@channel/claims", "@someone/claims_two")]  # two live ones still block

@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/prompt_to_set_agenda",
+  "agent_file": "prompt_to_set_agenda_agent.py",
+  "agent_sha256": "b0dc69f230e4795bec5dd26c6effa3eb45de5e4f36605176b832645506412a24",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PromptToSetAgenda",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Payal Awasthi",
+    "category": "integrations",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.",
+    "display_name": "Prompt to Set Agenda",
+    "name": "@cat-agent-skills/prompt_to_set_agenda",
+    "platforms": [
+      "Scout"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "9d0dd17530ef2ed7",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "prompt-to-set-agenda",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "automation",
+      "meetings",
+      "agenda",
+      "calendar",
+      "outlook",
+      "teams",
+      "productivity"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "PromptToSetAgenda",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The process to automate.",
+        "type": "string"
+      },
+      "trigger": {
+        "description": "Optional. What starts it — schedule, event or manual.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

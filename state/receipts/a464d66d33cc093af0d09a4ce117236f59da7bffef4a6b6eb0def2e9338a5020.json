@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/ppt_exec_contract_suppliers_for_goods",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "4112ef33aee23d3ff01dfa15b0950279a9d3ba1f388c845099589fad31d1e1d2"
+ },
+ "canonical_path": "agents/@cowork-cookbook/ppt_exec_contract_suppliers_for_goods_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_a464d66d33cc093af0d09a4ce117236f59da7bffef4a6b6eb0def2e9338a5020",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "6f51e6345ccb376d2814e55c235e247d0548216a5b2b521d03dced2e748ea11c",
+  "receipt": "rar_77c4d401a9f5aec96c6f8988249a2b814da91e66962b12389b9c61d81edf56fb",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_a464d66d33cc093af0d09a4c",
+ "revision_id": "a464d66d33cc093af0d09a4ce117236f59da7bffef4a6b6eb0def2e9338a5020",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

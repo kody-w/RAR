@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__wealth_insights_generator",
+  "name": "Wealth Insights Generator Agent",
+  "rar_name": "@aibast-library/wealth_insights_generator",
+  "rappid": "rappid:@aibast-library/wealth_insights_generator:c64e8c3e3c907595aa38939e6c2268b55397996b7f733b959e8140984a932ebb",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "analysis",
+  "tags": [
+    "wealth",
+    "insights",
+    "market",
+    "performance",
+    "analytics",
+    "financial_services"
+  ],
+  "description": "Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.0,
+  "sha256": "f9254d3006e3e57542d79e353dedb7820041e04f5a4d8323ea97b24836f1dac8",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__wealth_insights_generator.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/wealth_insights_generator_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__wealth_insights_generator.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__wealth_insights_generator.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/wealth_insights_generator_agent.py"
+}

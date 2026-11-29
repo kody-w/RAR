@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/deliverable_review_quality_gate",
+  "agent_file": "deliverable_review_quality_gate_agent.py",
+  "agent_sha256": "86c63d347336741c8b851f89ed96485dcbf28aa0e6301bcf229973bdac0d62db",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "DeliverableReviewQualityGate",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Microsoft",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.",
+    "display_name": "Deliverable Quality Gate",
+    "name": "@cat-agent-skills/deliverable_review_quality_gate",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "e297f6a024c450c9",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "deliverable-review-quality-gate",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#deliverable-review-quality-gate",
+      "upstream_version": "1.0.9"
+    },
+    "tags": [
+      "professional_services",
+      "quality_review",
+      "deliverable",
+      "qrm",
+      "evidence",
+      "release_gate"
+    ],
+    "version": "3.0.9"
+  },
+  "runtime_name": "DeliverableReviewQualityGate",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.9"
+}

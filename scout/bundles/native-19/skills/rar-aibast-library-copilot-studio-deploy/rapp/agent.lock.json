@@ -1,0 +1,77 @@
+{
+  "agent": "@aibast-library/copilot_studio_deploy",
+  "agent_file": "copilot_studio_deploy_agent.py",
+  "agent_sha256": "1fbbd9cacd71b99aa1cf5aed1816bf954d9f9e38cf5dccf4c5a30cb39b9faa39",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "CopilotStudioDeploy",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.",
+    "display_name": "Deploy to Copilot Studio",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/templates/copilot_studio_deploy_agent.py"
+    },
+    "name": "@aibast-library/copilot_studio_deploy",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "b5986d06c1510ad2",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "copilot-studio-deploy",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/templates/copilot_studio_deploy_agent.py",
+      "upstream_version": "0.1.0"
+    },
+    "tags": [
+      "copilot_studio",
+      "deploy",
+      "power_platform"
+    ],
+    "version": "2.1.0"
+  },
+  "runtime_name": "CopilotStudioDeploy",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The input to convert — path, URL or payload.",
+        "type": "string"
+      },
+      "target_format": {
+        "description": "Optional. The desired output format.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "2.1.0"
+}

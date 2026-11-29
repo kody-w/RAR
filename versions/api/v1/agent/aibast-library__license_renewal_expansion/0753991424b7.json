@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__license_renewal_expansion",
+  "name": "License Renewal and Expansion Agent",
+  "rar_name": "@aibast-library/license_renewal_expansion",
+  "rappid": "rappid:@aibast-library/license_renewal_expansion:2134dca4a5fecf09f73248fccbaca24378b3da8b0bf72e9175f56301e29350e0",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "license",
+    "renewal",
+    "expansion",
+    "churn",
+    "revenue",
+    "saas"
+  ],
+  "description": "Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.1,
+  "sha256": "86e73d6d7c46ed3b2a16c356013cbb49af56b8a0b249c6774378916f4e407449",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__license_renewal_expansion.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/license_renewal_expansion_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__license_renewal_expansion.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__license_renewal_expansion.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/license_renewal_expansion_agent.py"
+}

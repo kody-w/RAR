@@ -1,0 +1,77 @@
+{
+  "agent": "@aibast-library/grid_outage_response",
+  "agent_file": "grid_outage_response_agent.py",
+  "agent_sha256": "a51b3fd526875daa1138a2e5e288bb75a09dfbbf54c795acbc16cbe3b34fd70e",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "GridOutageResponse",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance.",
+    "display_name": "Grid Outage Response Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/energy_stacks/grid_outage_response_stack/grid_outage_response_agent.py"
+    },
+    "name": "@aibast-library/grid_outage_response",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "be87a549ac09840c",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "grid-outage-response",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/grid_outage_response_stack/grid_outage_response_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "energy",
+      "utilities",
+      "outage",
+      "saidi",
+      "saifi",
+      "field_service",
+      "reliability"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "GridOutageResponse",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

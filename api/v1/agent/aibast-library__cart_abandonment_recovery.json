@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__cart_abandonment_recovery",
+  "name": "Cart Abandonment Recovery Agent",
+  "rar_name": "@aibast-library/cart_abandonment_recovery",
+  "rappid": "rappid:@aibast-library/cart_abandonment_recovery:3709ad87427c885341231073966e6df466155d70c4385ee82c51ca3e7b9f853d",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "productivity",
+  "tags": [
+    "cart_abandonment",
+    "recovery",
+    "ecommerce",
+    "conversion",
+    "email",
+    "b2c"
+  ],
+  "description": "Draft privacy-safe abandoned-cart analysis, recovery concepts, incentive scenarios, and aggregate conversion reporting for human review.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.0,
+  "sha256": "b6b8ae620918b76b579ba7163f501c3f1eacefaa6c1cca925953623674f31b0d",
+  "has_card": false,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__cart_abandonment_recovery.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/cart_abandonment_recovery_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__cart_abandonment_recovery.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__cart_abandonment_recovery.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/cart_abandonment_recovery_agent.py"
+}

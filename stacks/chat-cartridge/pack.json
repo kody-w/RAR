@@ -1,0 +1,49 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "chat-cartridge",
+  "display_name": "Chat cartridge (any AI)",
+  "version": "0.2.0",
+  "maturity": "staging",
+  "purpose": "Take your chat with you. One SKILL.md any AI can read: 'wrap up' writes the chat as one plain file you own (the Brainstem chat export shape, with three next jobs after |||NEXT|||), and 'carry on' starts from that file in any other AI. An AI that carries on writes only its new turns; a small tool joins the files so nothing said earlier can change. STAGING: one relay across three vendors on one machine; it moves down a layer only after real users on more than one install (proven-winner rule).",
+  "files": {
+    "SKILL.md": {
+      "purpose": "The one page. Hand its address to any AI.",
+      "size": 4379,
+      "sha256": "26fff4e72af79216479eea9029e1d1a7428812e65d3e3fed576b174cbb9e2d6b"
+    },
+    "cartridge.py": {
+      "purpose": "Optional checker and joiner: check, next, join, grew, from-claude. Python 3, standard library only.",
+      "size": 10295,
+      "sha256": "6fa311a32f961f1064038306ed9a76d1a944a59df053f14ce1d7969a0ae5aa44"
+    },
+    "README.md": {
+      "purpose": "What it is, the two lines you say, and what has been seen so far.",
+      "size": 2198,
+      "sha256": "0b8ee3f048842259122d98c2cb3b36a82564fec7beb332a3e40ad15bdd099890"
+    },
+    "read_page_agent.py": {
+      "purpose": "Optional. Drop into an on-device Brainstem's agents/ so it can take the one-line prompt: reads one public https page word for word. Refuses addresses on the device or home network, sign-ins inside addresses, redirects, non-text pages and oversized or slow pages.",
+      "size": 10253,
+      "sha256": "5a36597b1d418517326015955e300da2c6905cbfba9fb39cc3aca4d9fd128248"
+    }
+  },
+  "capabilities": [
+    "skill",
+    "any-ai",
+    "chat export",
+    "handover",
+    "next jobs"
+  ],
+  "pairs_with": [
+    "brainstem-skill",
+    "senses"
+  ],
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "stacks/chat-cartridge/read_page_agent.py"
+    ],
+    "destination": "agents/",
+    "notes": "Only needed for an on-device Brainstem, which cannot open web pages on its own. Copy read_page_agent.py into agents/; it loads on the next chat. Hosted web chats need nothing installed."
+  }
+}

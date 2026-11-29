@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/product_feedback_synthesizer",
+  "agent_file": "product_feedback_synthesizer_agent.py",
+  "agent_sha256": "f7740184c76b16ec79b61cd4b031eceaa708418449a2a1db06a0aea83bda04ef",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ProductFeedbackSynthesizer",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn fragmented feedback into actionable insights that accelerate product improvements, prevent churn, and optimize engineering priorities.",
+    "display_name": "Product Feedback Synthesizer Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/software_dp_stacks/product_feedback_synthesizer_stack/product_feedback_synthesizer_agent.py"
+    },
+    "name": "@aibast-library/product_feedback_synthesizer",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "615b890aa204a6a0",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "product-feedback-synthesizer",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/software_dp_stacks/product_feedback_synthesizer_stack/product_feedback_synthesizer_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "feedback",
+      "product",
+      "feature_requests",
+      "sentiment",
+      "roadmap",
+      "nps"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "ProductFeedbackSynthesizer",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "constraints": {
+        "description": "Optional. Hard constraints — budget, platform, deadline, compliance.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being designed.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

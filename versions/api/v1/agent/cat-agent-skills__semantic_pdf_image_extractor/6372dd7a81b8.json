@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__semantic_pdf_image_extractor",
+  "name": "Semantic PDF Image Extractor",
+  "rar_name": "@cat-agent-skills/semantic_pdf_image_extractor",
+  "rappid": "rappid:@cat-agent-skills/semantic_pdf_image_extractor:7ab67ff7a45251c471ec79a2fd8d405dbf4de697ceb49aef293766839bed2a20",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "pdf",
+    "images",
+    "document_processing",
+    "computer_vision",
+    "knowledge_retrieval"
+  ],
+  "description": "Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.",
+  "author": "Bas",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.7,
+  "sha256": "3f973579b7bafacbdde97a663687ba40253fde9de78c4ab312cd4ef5f6832644",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__semantic_pdf_image_extractor.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/semantic_pdf_image_extractor_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__semantic_pdf_image_extractor.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__semantic_pdf_image_extractor.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/semantic_pdf_image_extractor_agent.py"
+}

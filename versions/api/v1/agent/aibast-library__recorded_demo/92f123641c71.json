@@ -1,0 +1,38 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__recorded_demo",
+  "name": "Recorded demo",
+  "rar_name": "@aibast-library/recorded_demo",
+  "rappid": "rappid:@aibast-library/recorded_demo:f804acc44f019790a430a81593229be5f081f921767e4ac5592d7010963321b7",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "2.1.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "demo",
+    "recorded",
+    "walkthrough"
+  ],
+  "description": "Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.2,
+  "sha256": "9136da18cf038f82532ba455e3cfb467d31ab4620c1cee9a5d723caa0acb105d",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__recorded_demo.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/recorded_demo_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__recorded_demo.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__recorded_demo.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/recorded_demo_agent.py"
+}

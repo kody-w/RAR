@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/inbox_triage",
+  "agent_file": "inbox_triage_agent.py",
+  "agent_sha256": "a4a35cacf1163b1c4218913d597cfe306b584f6294a70c6afec0b4d80bcac2ca",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "InboxTriage",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Jagmeet Chabra (Microsoft)",
+    "category": "productivity",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from.",
+    "display_name": "Inbox Triage",
+    "name": "@cat-agent-skills/inbox_triage",
+    "platforms": [
+      "Cowork",
+      "Scout"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "deedd54620322de9",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "inbox-triage",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#inbox-triage",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "productivity",
+      "email",
+      "inbox",
+      "outlook",
+      "cleanup",
+      "triage"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "InboxTriage",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

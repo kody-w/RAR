@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__returns_refund_case",
+  "name": "Returns & Refund Case",
+  "rar_name": "@cat-agent-skills/returns_refund_case",
+  "rappid": "rappid:@cat-agent-skills/returns_refund_case:fb578befb8b00680ced837c477a9e0a0dac8c7ccbfeae55d6f18aed3bacba074",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.4",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "retailer",
+    "returns",
+    "refund",
+    "reverse_commerce",
+    "eligibility",
+    "fraud_signals"
+  ],
+  "description": "Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.0,
+  "sha256": "fee378020df3aa13d05a6870b795aecdd90557a888f7749bf02e12c213bceb95",
+  "has_card": false,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__returns_refund_case.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/returns_refund_case_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__returns_refund_case.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__returns_refund_case.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/returns_refund_case_agent.py"
+}

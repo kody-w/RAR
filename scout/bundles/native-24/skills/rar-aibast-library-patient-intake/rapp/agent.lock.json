@@ -1,0 +1,76 @@
+{
+  "agent": "@aibast-library/patient_intake",
+  "agent_file": "patient_intake_agent.py",
+  "agent_sha256": "3d70154a36cf9bbf7fa3dca0faf7828baff66dce778bd29b258f7a22939d9cd8",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PatientIntake",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records.",
+    "display_name": "Patient Intake and Scheduling Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/healthcare_stacks/patient_intake_stack/patient_intake_agent.py"
+    },
+    "name": "@aibast-library/patient_intake",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "a5f83633be799f6e",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "patient-intake",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/healthcare_stacks/patient_intake_stack/patient_intake_agent.py",
+      "upstream_version": "1.2.0"
+    },
+    "tags": [
+      "intake",
+      "scheduling",
+      "coverage_evidence",
+      "reminders",
+      "healthcare",
+      "human_review"
+    ],
+    "version": "3.2.0"
+  },
+  "runtime_name": "PatientIntake",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to apply this capability to.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.2.0"
+}

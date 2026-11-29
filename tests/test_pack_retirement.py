@@ -198,3 +198,30 @@ renderInstallablePacks();
 assert.match(elements['installable-packs'].innerHTML, /Old pack \\(retired\\)/);
 assert.match(elements['installable-packs'].innerHTML, /@kody-w\\/vibe_coding_loop/);
 """)
+
+
+GRADUATED = {"since": "2026-11-29", "reason": "Used by a real newcomer and on two hosts."}
+
+
+def test_graduation_is_published_with_its_reason(tmp_path):
+    _pack(tmp_path, "new", maturity="staging")
+    [staging] = build_registry.build_stack_packs(set(), tmp_path)
+    assert staging["maturity"] == "staging" and "graduated" not in staging
+    path = tmp_path / "new" / "pack.json"
+    pack = json.loads(path.read_text())
+    pack.update(maturity="production", graduated=GRADUATED)
+    path.write_text(json.dumps(pack))
+    [after] = build_registry.build_stack_packs(set(), tmp_path)
+    assert after["maturity"] == "production" and after["graduated"] == GRADUATED
+
+
+@pytest.mark.parametrize("fields", [
+    {"maturity": "production"},                                    # left staging without saying why
+    {"maturity": "staging", "graduated": GRADUATED},               # says it graduated but is still staging
+    {"maturity": "production", "graduated": {"since": "2026-11-29", "reason": " "}},
+    {"maturity": "beta"},
+])
+def test_nothing_leaves_staging_silently(tmp_path, fields):
+    _pack(tmp_path, "new", **fields)
+    with pytest.raises(ValueError):
+        build_registry.build_stack_packs(set(), tmp_path)

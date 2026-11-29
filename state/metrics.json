@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-11-19T14:30:24Z",
+ "generated_at": "2026-11-29T14:22:52Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,34 +9,34 @@
   "stars": 4,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 30,
-  "size_kb": 135469,
+  "open_issues": 39,
+  "size_kb": 129270,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-11-19T09:43:19Z",
+  "pushed_at": "2026-11-29T04:56:39Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 18332,
-  "clones": 17706,
+  "downloads": 19788,
+  "clones": 19162,
   "cdn_hits": 577,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 12106,
-  "ci_clone_estimate": 5600,
-  "page_views": 331,
-  "clone_uniques_14d": 401,
-  "view_uniques_14d": 17,
-  "clone_uniques_daily_sum": 3172,
-  "view_uniques_daily_sum": 151,
-  "days_tracked": 100,
+  "clones_excluding_ci_estimate": 13002,
+  "ci_clone_estimate": 6160,
+  "page_views": 353,
+  "clone_uniques_14d": 314,
+  "view_uniques_14d": 11,
+  "clone_uniques_daily_sum": 3486,
+  "view_uniques_daily_sum": 162,
+  "days_tracked": 110,
   "tracking_since": "2026-07-14",
-  "agents": 227,
+  "agents": 229,
   "swarms": 2,
   "publishers": 10,
   "categories": 14,
-  "total_lines": 142467,
-  "total_kb": 6761.2,
+  "total_lines": 142862,
+  "total_kb": 6780.2,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,76 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-07-25",
-   "clones": 138,
-   "clone_uniques": 21,
-   "views": 13,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-26",
-   "clones": 202,
-   "clone_uniques": 41,
-   "views": 7,
-   "cdn": 0
-  },
-  {
-   "date": "2026-07-27",
-   "clones": 128,
-   "clone_uniques": 26,
-   "views": 26,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-01",
-   "clones": 0,
-   "clone_uniques": 0,
-   "views": 0,
-   "cdn": 7
-  },
-  {
-   "date": "2026-08-25",
-   "clones": 113,
-   "clone_uniques": 5,
-   "views": 4,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-26",
-   "clones": 215,
-   "clone_uniques": 21,
-   "views": 2,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-27",
-   "clones": 62,
-   "clone_uniques": 14,
-   "views": 8,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-28",
-   "clones": 258,
-   "clone_uniques": 24,
-   "views": 0,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-29",
-   "clones": 116,
-   "clone_uniques": 19,
-   "views": 5,
-   "cdn": 0
-  },
-  {
-   "date": "2026-08-30",
-   "clones": 86,
-   "clone_uniques": 17,
-   "views": 1,
-   "cdn": 0
-  },
   {
    "date": "2026-08-31",
    "clones": 196,
@@ -677,6 +607,76 @@
    "clone_uniques": 13,
    "views": 1,
    "cdn": 0
+  },
+  {
+   "date": "2026-11-19",
+   "clones": 85,
+   "clone_uniques": 18,
+   "views": 4,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-20",
+   "clones": 81,
+   "clone_uniques": 22,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-21",
+   "clones": 90,
+   "clone_uniques": 28,
+   "views": 2,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-22",
+   "clones": 100,
+   "clone_uniques": 36,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-23",
+   "clones": 89,
+   "clone_uniques": 31,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-24",
+   "clones": 62,
+   "clone_uniques": 17,
+   "views": 1,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-25",
+   "clones": 69,
+   "clone_uniques": 29,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-26",
+   "clones": 144,
+   "clone_uniques": 24,
+   "views": 0,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-27",
+   "clones": 524,
+   "clone_uniques": 40,
+   "views": 4,
+   "cdn": 0
+  },
+  {
+   "date": "2026-11-28",
+   "clones": 212,
+   "clone_uniques": 69,
+   "views": 8,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,60 +684,60 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 6,
-    "uniques": 4
+    "count": 10,
+    "uniques": 5
    },
    {
-    "path": "/kody-w/RAR/blob/925b507572b30cb716a48ccd8b9cdfc9a5745f08/api/v1/agent/kody-w__connected_solution_agent.py",
-    "title": "/blob/925b507572b30cb716a48ccd8b9cdfc9a5745f08/api/v1/agent/kody-w__connected_solution_agent.py",
+    "path": "/kody-w/RAR/stargazers",
+    "title": "/stargazers",
+    "count": 4,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/blob/main/stacks/two-worlds/two_worlds_agent.py",
+    "title": "/blob/main/stacks/two-worlds/two_worlds_agent.py",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/tree/main/stacks/two-worlds",
+    "title": "/tree/main/stacks/two-worlds",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/blob/de1691d21ef2219911ad59ec1966361f7af17235/CONSTITUTION.md",
+    "title": "/blob/de1691d21ef2219911ad59ec1966361f7af17235/CONSTITUTION.md",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brain/SKILL.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brain/SKILL.md",
+    "path": "/kody-w/RAR/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
+    "title": "/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brainstem-skill/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/brainstem-skill/README.md",
+    "path": "/kody-w/RAR/discussions/384",
+    "title": "/discussions/384",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/README.md",
+    "path": "/kody-w/RAR/discussions/451",
+    "title": "/discussions/451",
     "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/pack.json",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/claude-workflows/pack.json",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/markdown-medic/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/markdown-medic/README.md",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-business/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-business/README.md",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-business/pack.json",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-business/pack.json",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-personal/README.md",
-    "title": "/blob/cc8fb37bd1fee38aa5f9661052872f7424974453/stacks/starter-personal/README.md",
+    "path": "/kody-w/RAR/issues/942",
+    "title": "/issues/942",
     "count": 1,
     "uniques": 1
    }
@@ -745,24 +745,24 @@
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 6,
-    "uniques": 5
+    "count": 5,
+    "uniques": 4
    },
    {
-    "referrer": "Bing",
+    "referrer": "teams.public.onecdn.static.microsoft",
     "count": 2,
-    "uniques": 2
+    "uniques": 1
    }
   ],
-  "clones_14d": 2687,
-  "views_14d": 39,
+  "clones_14d": 1727,
+  "views_14d": 26,
   "live": true,
-  "as_of": "2026-11-19T14:30:24Z"
+  "as_of": "2026-11-29T14:22:52Z"
  },
  "cdn": {
   "total_hits": 577,
   "bandwidth": 7196782,
-  "rank": 807248,
+  "rank": 840245,
   "agent_hits": 32,
   "files": [
    {
@@ -2534,6 +2534,40 @@
   ],
   "newest": [
    {
+    "name": "@kody-w/pdf_reader_agent",
+    "display_name": "PDF Reader",
+    "publisher": "@kody-w",
+    "category": "productivity",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 272,
+    "size_kb": 11.6,
+    "added_at": "2026-11-27T05:22:10Z",
+    "file": "agents/@kody-w/pdf_reader_agent.py",
+    "description": "Lists the PDFs handed to this Brainstem and reads the text of one, a page range at a time; read-only, no network."
+   },
+   {
+    "name": "@kody-w/replay_agent",
+    "display_name": "Replay",
+    "publisher": "@kody-w",
+    "category": "core",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 123,
+    "size_kb": 7.4,
+    "added_at": "2026-11-20T00:30:03Z",
+    "file": "agents/@kody-w/replay_agent.py",
+    "description": "Make a shared chat file run on this Brainstem: loads the exact agent versions the file points to, checked by fingerprint, and unloads them again."
+   },
+   {
     "name": "@rapp/start_brainstem_agent",
     "display_name": "Start Brainstem",
     "publisher": "@rapp",
@@ -2753,40 +2787,6 @@
     "added_at": "2026-08-31T11:52:12-04:00",
     "file": "agents/@kody-w/rapp_projects_agent.py",
     "description": "Coordinates local-first projects through strict RAPP/1 work chains, verified derived boards, artifact receipts, and deterministic eggs."
-   },
-   {
-    "name": "@kody-w/hologram_dogg",
-    "display_name": "HologramDOGG",
-    "publisher": "@kody-w",
-    "category": "integrations",
-    "tier": "community",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 235,
-    "size_kb": 9.4,
-    "added_at": "2026-08-29T00:44:02Z",
-    "file": "agents/@kody-w/hologram_dogg_agent.py",
-    "description": "Lists the public RAR hologram DOGG channel and asks a local RAPP Zoo to summon a named, hash-verified character or data projection. Downloads data only; the zoo owns the sandboxed renderer."
-   },
-   {
-    "name": "@cat-agent-skills/agent_performance_triage",
-    "display_name": "Agent Performance Triage",
-    "publisher": "@cat-agent-skills",
-    "category": "analysis",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.5,
-    "added_at": "2026-08-28T04:52:39Z",
-    "file": "agents/@cat-agent-skills/agent_performance_triage_agent.py",
-    "description": "Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog."
    }
   ],
   "publishers": [
@@ -2801,11 +2801,11 @@
    },
    {
     "name": "@kody-w",
-    "agents": 75,
+    "agents": 77,
     "downloads": 4,
     "score": 1,
     "reviews": 1,
-    "lines": 69373,
+    "lines": 69768,
     "rating": 5.0
    },
    {
@@ -2884,7 +2884,7 @@
   "categories": [
    {
     "name": "productivity",
-    "agents": 48,
+    "agents": 49,
     "downloads": 4,
     "score": 0,
     "reviews": 0
@@ -2898,7 +2898,7 @@
    },
    {
     "name": "core",
-    "agents": 35,
+    "agents": 36,
     "downloads": 8,
     "score": 1,
     "reviews": 0
@@ -2983,7 +2983,7 @@
   ],
   "tiers": {
    "frontier": 97,
-   "community": 74,
+   "community": 76,
    "official": 46,
    "verified": 8,
    "private": 2

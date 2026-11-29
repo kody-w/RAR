@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__inventory_visibility",
+  "name": "Inventory Visibility Agent",
+  "rar_name": "@aibast-library/inventory_visibility",
+  "rappid": "rappid:@aibast-library/inventory_visibility:8aca2e097c6f6407d86ac5bba49686719e876d3db2538ab2fc2826a9baa9825f",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.1.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "inventory",
+    "stock_management",
+    "replenishment",
+    "omni_channel",
+    "retail"
+  ],
+  "description": "Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.2,
+  "sha256": "6947a99b6f2194b1cf5a5f8481d9337a478f8f5343ddcdeca058fb91ef5c6a4c",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__inventory_visibility.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/inventory_visibility_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__inventory_visibility.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__inventory_visibility.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/inventory_visibility_agent.py"
+}

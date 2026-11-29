@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__permit_license_management",
+  "name": "Permit Management Agent",
+  "rar_name": "@aibast-library/permit_license_management",
+  "rappid": "rappid:@aibast-library/permit_license_management:e782659016a072c9f8bb1a484ae0654fb31f91a02314ae37c4428356a36ebdbb",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.2.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "permits",
+    "licenses",
+    "compliance",
+    "regulatory",
+    "energy",
+    "renewals"
+  ],
+  "description": "Review a synthetic renewables permit portfolio: status, permits expiring soon, renewal calendar, the emergency renewal package, compliance gaps, and application status. Use for permit and license tracking or audit-readiness questions. The agent never submits, renews, amends, or represents approval of a permit, and never sends notices; authorized staff must review and use future authenticated fili\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.8,
+  "sha256": "ebd029e9bb53144719df01f62ec15f7b431125872f38b21ad228e96a05042e7d",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__permit_license_management.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/permit_license_management_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__permit_license_management.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__permit_license_management.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/permit_license_management_agent.py"
+}

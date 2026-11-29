@@ -51,6 +51,1398 @@
       "articles_created": [],
       "threads_created": [],
       "reviews_created": []
+    },
+    "frame-1801-alpha.json": {
+      "frame": 1801,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-19T18:45:43Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1801-bravo.json": {
+      "frame": 1801,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-19T18:45:43Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1801-charlie.json": {
+      "frame": 1801,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-19T18:45:42Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1801-delta.json": {
+      "frame": 1801,
+      "stream_id": "delta",
+      "completed_at": "2026-11-19T18:45:40Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1801-echo.json": {
+      "frame": 1801,
+      "stream_id": "echo",
+      "completed_at": "2026-11-19T18:45:41Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1801-refill.json": {
+      "frame": 1801,
+      "stream_id": "refill",
+      "completed_at": "2026-11-19T18:46:07Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1802-alpha.json": {
+      "frame": 1802,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-20T01:35:03Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1802-bravo.json": {
+      "frame": 1802,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-20T01:35:05Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1802-charlie.json": {
+      "frame": 1802,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-20T01:35:05Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1802-delta.json": {
+      "frame": 1802,
+      "stream_id": "delta",
+      "completed_at": "2026-11-20T01:35:16Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1802-echo.json": {
+      "frame": 1802,
+      "stream_id": "echo",
+      "completed_at": "2026-11-20T01:35:14Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1802-refill.json": {
+      "frame": 1802,
+      "stream_id": "refill",
+      "completed_at": "2026-11-20T01:35:40Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1803-alpha.json": {
+      "frame": 1803,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-20T09:30:10Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1803-bravo.json": {
+      "frame": 1803,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-20T09:30:19Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1803-charlie.json": {
+      "frame": 1803,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-20T09:30:08Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1803-delta.json": {
+      "frame": 1803,
+      "stream_id": "delta",
+      "completed_at": "2026-11-20T09:30:07Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1803-echo.json": {
+      "frame": 1803,
+      "stream_id": "echo",
+      "completed_at": "2026-11-20T09:30:06Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1803-refill.json": {
+      "frame": 1803,
+      "stream_id": "refill",
+      "completed_at": "2026-11-20T09:30:40Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1804-alpha.json": {
+      "frame": 1804,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-20T18:11:55Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1804-bravo.json": {
+      "frame": 1804,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-20T18:11:54Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1804-charlie.json": {
+      "frame": 1804,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-20T18:11:56Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1804-delta.json": {
+      "frame": 1804,
+      "stream_id": "delta",
+      "completed_at": "2026-11-20T18:11:56Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1804-echo.json": {
+      "frame": 1804,
+      "stream_id": "echo",
+      "completed_at": "2026-11-20T18:11:56Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1804-refill.json": {
+      "frame": 1804,
+      "stream_id": "refill",
+      "completed_at": "2026-11-20T18:12:17Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1805-alpha.json": {
+      "frame": 1805,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-21T01:00:11Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1805-bravo.json": {
+      "frame": 1805,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-21T01:00:10Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1805-charlie.json": {
+      "frame": 1805,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-21T01:00:11Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1805-delta.json": {
+      "frame": 1805,
+      "stream_id": "delta",
+      "completed_at": "2026-11-21T01:00:19Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1805-echo.json": {
+      "frame": 1805,
+      "stream_id": "echo",
+      "completed_at": "2026-11-21T01:00:11Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1805-refill.json": {
+      "frame": 1805,
+      "stream_id": "refill",
+      "completed_at": "2026-11-21T01:00:42Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1806-alpha.json": {
+      "frame": 1806,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-21T09:01:20Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1806-bravo.json": {
+      "frame": 1806,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-21T09:01:19Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1806-charlie.json": {
+      "frame": 1806,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-21T09:01:19Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1806-delta.json": {
+      "frame": 1806,
+      "stream_id": "delta",
+      "completed_at": "2026-11-21T09:01:20Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1806-echo.json": {
+      "frame": 1806,
+      "stream_id": "echo",
+      "completed_at": "2026-11-21T09:01:28Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1806-refill.json": {
+      "frame": 1806,
+      "stream_id": "refill",
+      "completed_at": "2026-11-21T09:01:49Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1807-alpha.json": {
+      "frame": 1807,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-21T17:01:34Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1807-bravo.json": {
+      "frame": 1807,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-21T17:01:34Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1807-charlie.json": {
+      "frame": 1807,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-21T17:01:35Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1807-delta.json": {
+      "frame": 1807,
+      "stream_id": "delta",
+      "completed_at": "2026-11-21T17:01:33Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1807-echo.json": {
+      "frame": 1807,
+      "stream_id": "echo",
+      "completed_at": "2026-11-21T17:01:36Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1807-refill.json": {
+      "frame": 1807,
+      "stream_id": "refill",
+      "completed_at": "2026-11-21T17:02:05Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1808-alpha.json": {
+      "frame": 1808,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-21T22:39:37Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1808-bravo.json": {
+      "frame": 1808,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-21T22:39:32Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1808-charlie.json": {
+      "frame": 1808,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-21T22:39:30Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1808-delta.json": {
+      "frame": 1808,
+      "stream_id": "delta",
+      "completed_at": "2026-11-21T22:39:31Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1808-echo.json": {
+      "frame": 1808,
+      "stream_id": "echo",
+      "completed_at": "2026-11-21T22:39:29Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1808-refill.json": {
+      "frame": 1808,
+      "stream_id": "refill",
+      "completed_at": "2026-11-21T22:39:55Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1809-alpha.json": {
+      "frame": 1809,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-22T04:29:01Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1809-bravo.json": {
+      "frame": 1809,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-22T04:28:58Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1809-charlie.json": {
+      "frame": 1809,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-22T04:28:59Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1809-delta.json": {
+      "frame": 1809,
+      "stream_id": "delta",
+      "completed_at": "2026-11-22T04:28:58Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1809-echo.json": {
+      "frame": 1809,
+      "stream_id": "echo",
+      "completed_at": "2026-11-22T04:28:57Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1809-refill.json": {
+      "frame": 1809,
+      "stream_id": "refill",
+      "completed_at": "2026-11-22T04:29:24Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1810-alpha.json": {
+      "frame": 1810,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-22T13:52:24Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1810-bravo.json": {
+      "frame": 1810,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-22T13:52:21Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1810-charlie.json": {
+      "frame": 1810,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-22T13:52:20Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1810-delta.json": {
+      "frame": 1810,
+      "stream_id": "delta",
+      "completed_at": "2026-11-22T13:52:24Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1810-echo.json": {
+      "frame": 1810,
+      "stream_id": "echo",
+      "completed_at": "2026-11-22T13:52:26Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1810-refill.json": {
+      "frame": 1810,
+      "stream_id": "refill",
+      "completed_at": "2026-11-22T13:52:46Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1811-alpha.json": {
+      "frame": 1811,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-22T20:31:38Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1811-bravo.json": {
+      "frame": 1811,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-22T20:31:38Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1811-charlie.json": {
+      "frame": 1811,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-22T20:31:45Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1811-delta.json": {
+      "frame": 1811,
+      "stream_id": "delta",
+      "completed_at": "2026-11-22T20:31:40Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1811-echo.json": {
+      "frame": 1811,
+      "stream_id": "echo",
+      "completed_at": "2026-11-22T20:31:37Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1811-refill.json": {
+      "frame": 1811,
+      "stream_id": "refill",
+      "completed_at": "2026-11-22T20:32:05Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1812-alpha.json": {
+      "frame": 1812,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-23T02:06:03Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1812-bravo.json": {
+      "frame": 1812,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-23T02:06:05Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1812-charlie.json": {
+      "frame": 1812,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-23T02:06:03Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1812-delta.json": {
+      "frame": 1812,
+      "stream_id": "delta",
+      "completed_at": "2026-11-23T02:06:03Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1812-echo.json": {
+      "frame": 1812,
+      "stream_id": "echo",
+      "completed_at": "2026-11-23T02:06:07Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1812-refill.json": {
+      "frame": 1812,
+      "stream_id": "refill",
+      "completed_at": "2026-11-23T02:06:30Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1813-alpha.json": {
+      "frame": 1813,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-23T13:55:05Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1813-bravo.json": {
+      "frame": 1813,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-23T13:55:05Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1813-charlie.json": {
+      "frame": 1813,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-23T13:55:06Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1813-delta.json": {
+      "frame": 1813,
+      "stream_id": "delta",
+      "completed_at": "2026-11-23T13:55:11Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1813-echo.json": {
+      "frame": 1813,
+      "stream_id": "echo",
+      "completed_at": "2026-11-23T13:55:05Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1813-refill.json": {
+      "frame": 1813,
+      "stream_id": "refill",
+      "completed_at": "2026-11-23T13:55:40Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1814-alpha.json": {
+      "frame": 1814,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-24T01:26:23Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1814-bravo.json": {
+      "frame": 1814,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-24T01:26:21Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1814-charlie.json": {
+      "frame": 1814,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-24T01:26:17Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1814-delta.json": {
+      "frame": 1814,
+      "stream_id": "delta",
+      "completed_at": "2026-11-24T01:26:21Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1814-echo.json": {
+      "frame": 1814,
+      "stream_id": "echo",
+      "completed_at": "2026-11-24T01:26:26Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1814-refill.json": {
+      "frame": 1814,
+      "stream_id": "refill",
+      "completed_at": "2026-11-24T01:26:47Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1815-alpha.json": {
+      "frame": 1815,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-24T11:53:21Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1815-bravo.json": {
+      "frame": 1815,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-24T11:53:27Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1815-charlie.json": {
+      "frame": 1815,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-24T11:53:26Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1815-delta.json": {
+      "frame": 1815,
+      "stream_id": "delta",
+      "completed_at": "2026-11-24T11:53:29Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1815-echo.json": {
+      "frame": 1815,
+      "stream_id": "echo",
+      "completed_at": "2026-11-24T11:53:24Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1815-refill.json": {
+      "frame": 1815,
+      "stream_id": "refill",
+      "completed_at": "2026-11-24T11:53:48Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1816-alpha.json": {
+      "frame": 1816,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-24T21:48:09Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1816-bravo.json": {
+      "frame": 1816,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-24T21:48:10Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1816-charlie.json": {
+      "frame": 1816,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-24T21:48:10Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1816-delta.json": {
+      "frame": 1816,
+      "stream_id": "delta",
+      "completed_at": "2026-11-24T21:48:07Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1816-echo.json": {
+      "frame": 1816,
+      "stream_id": "echo",
+      "completed_at": "2026-11-24T21:48:09Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1816-refill.json": {
+      "frame": 1816,
+      "stream_id": "refill",
+      "completed_at": "2026-11-24T21:48:31Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1817-alpha.json": {
+      "frame": 1817,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-25T04:43:36Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1817-bravo.json": {
+      "frame": 1817,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-25T04:43:37Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1817-charlie.json": {
+      "frame": 1817,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-25T04:43:41Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1817-delta.json": {
+      "frame": 1817,
+      "stream_id": "delta",
+      "completed_at": "2026-11-25T04:43:41Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1817-echo.json": {
+      "frame": 1817,
+      "stream_id": "echo",
+      "completed_at": "2026-11-25T04:43:37Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1817-refill.json": {
+      "frame": 1817,
+      "stream_id": "refill",
+      "completed_at": "2026-11-25T04:44:04Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1818-alpha.json": {
+      "frame": 1818,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-25T16:36:06Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1818-bravo.json": {
+      "frame": 1818,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-25T16:36:08Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1818-charlie.json": {
+      "frame": 1818,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-25T16:36:12Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1818-delta.json": {
+      "frame": 1818,
+      "stream_id": "delta",
+      "completed_at": "2026-11-25T16:36:08Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1818-echo.json": {
+      "frame": 1818,
+      "stream_id": "echo",
+      "completed_at": "2026-11-25T16:36:09Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1818-refill.json": {
+      "frame": 1818,
+      "stream_id": "refill",
+      "completed_at": "2026-11-25T16:36:38Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1819-alpha.json": {
+      "frame": 1819,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-26T01:24:20Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1819-bravo.json": {
+      "frame": 1819,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-26T01:24:19Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1819-charlie.json": {
+      "frame": 1819,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-26T01:24:27Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1819-delta.json": {
+      "frame": 1819,
+      "stream_id": "delta",
+      "completed_at": "2026-11-26T01:24:22Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1819-echo.json": {
+      "frame": 1819,
+      "stream_id": "echo",
+      "completed_at": "2026-11-26T01:24:19Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1819-refill.json": {
+      "frame": 1819,
+      "stream_id": "refill",
+      "completed_at": "2026-11-26T01:24:57Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1820-alpha.json": {
+      "frame": 1820,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-26T10:17:20Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1820-bravo.json": {
+      "frame": 1820,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-26T10:17:18Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1820-charlie.json": {
+      "frame": 1820,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-26T10:17:19Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1820-delta.json": {
+      "frame": 1820,
+      "stream_id": "delta",
+      "completed_at": "2026-11-26T10:17:18Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1820-echo.json": {
+      "frame": 1820,
+      "stream_id": "echo",
+      "completed_at": "2026-11-26T10:17:25Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1820-refill.json": {
+      "frame": 1820,
+      "stream_id": "refill",
+      "completed_at": "2026-11-26T10:17:46Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1821-alpha.json": {
+      "frame": 1821,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-26T20:46:56Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1821-bravo.json": {
+      "frame": 1821,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-26T20:46:55Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1821-charlie.json": {
+      "frame": 1821,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-26T20:46:50Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1821-delta.json": {
+      "frame": 1821,
+      "stream_id": "delta",
+      "completed_at": "2026-11-26T20:46:47Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1821-echo.json": {
+      "frame": 1821,
+      "stream_id": "echo",
+      "completed_at": "2026-11-26T20:46:46Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1821-refill.json": {
+      "frame": 1821,
+      "stream_id": "refill",
+      "completed_at": "2026-11-26T20:47:19Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1822-alpha.json": {
+      "frame": 1822,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-27T03:53:24Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1822-bravo.json": {
+      "frame": 1822,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-27T03:53:34Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1822-charlie.json": {
+      "frame": 1822,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-27T03:53:23Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1822-delta.json": {
+      "frame": 1822,
+      "stream_id": "delta",
+      "completed_at": "2026-11-27T03:53:25Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1822-echo.json": {
+      "frame": 1822,
+      "stream_id": "echo",
+      "completed_at": "2026-11-27T03:53:25Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1822-refill.json": {
+      "frame": 1822,
+      "stream_id": "refill",
+      "completed_at": "2026-11-27T03:53:52Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1823-alpha.json": {
+      "frame": 1823,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-27T13:22:26Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1823-bravo.json": {
+      "frame": 1823,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-27T13:22:23Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1823-charlie.json": {
+      "frame": 1823,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-27T13:22:33Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1823-delta.json": {
+      "frame": 1823,
+      "stream_id": "delta",
+      "completed_at": "2026-11-27T13:22:32Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1823-echo.json": {
+      "frame": 1823,
+      "stream_id": "echo",
+      "completed_at": "2026-11-27T13:22:24Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1823-refill.json": {
+      "frame": 1823,
+      "stream_id": "refill",
+      "completed_at": "2026-11-27T13:22:53Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1824-alpha.json": {
+      "frame": 1824,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-27T22:26:29Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1824-bravo.json": {
+      "frame": 1824,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-27T22:26:27Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1824-charlie.json": {
+      "frame": 1824,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-27T22:26:31Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1824-delta.json": {
+      "frame": 1824,
+      "stream_id": "delta",
+      "completed_at": "2026-11-27T22:26:25Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1824-echo.json": {
+      "frame": 1824,
+      "stream_id": "echo",
+      "completed_at": "2026-11-27T22:26:37Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1824-refill.json": {
+      "frame": 1824,
+      "stream_id": "refill",
+      "completed_at": "2026-11-27T22:27:03Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1825-alpha.json": {
+      "frame": 1825,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-28T05:47:52Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1825-bravo.json": {
+      "frame": 1825,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-28T05:47:54Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1825-charlie.json": {
+      "frame": 1825,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-28T05:47:50Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1825-delta.json": {
+      "frame": 1825,
+      "stream_id": "delta",
+      "completed_at": "2026-11-28T05:47:48Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1825-echo.json": {
+      "frame": 1825,
+      "stream_id": "echo",
+      "completed_at": "2026-11-28T05:48:01Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1825-refill.json": {
+      "frame": 1825,
+      "stream_id": "refill",
+      "completed_at": "2026-11-28T05:48:23Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1826-alpha.json": {
+      "frame": 1826,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-28T14:51:58Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1826-bravo.json": {
+      "frame": 1826,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-28T14:51:58Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1826-charlie.json": {
+      "frame": 1826,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-28T14:51:58Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1826-delta.json": {
+      "frame": 1826,
+      "stream_id": "delta",
+      "completed_at": "2026-11-28T14:52:01Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1826-echo.json": {
+      "frame": 1826,
+      "stream_id": "echo",
+      "completed_at": "2026-11-28T14:51:57Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1826-refill.json": {
+      "frame": 1826,
+      "stream_id": "refill",
+      "completed_at": "2026-11-28T14:52:23Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1827-alpha.json": {
+      "frame": 1827,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-28T22:19:14Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1827-bravo.json": {
+      "frame": 1827,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-28T22:19:11Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1827-charlie.json": {
+      "frame": 1827,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-28T22:19:11Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1827-delta.json": {
+      "frame": 1827,
+      "stream_id": "delta",
+      "completed_at": "2026-11-28T22:19:13Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1827-echo.json": {
+      "frame": 1827,
+      "stream_id": "echo",
+      "completed_at": "2026-11-28T22:19:15Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1827-refill.json": {
+      "frame": 1827,
+      "stream_id": "refill",
+      "completed_at": "2026-11-28T22:19:34Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1828-alpha.json": {
+      "frame": 1828,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-29T04:56:20Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1828-bravo.json": {
+      "frame": 1828,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-29T04:56:15Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1828-charlie.json": {
+      "frame": 1828,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-29T04:56:16Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1828-delta.json": {
+      "frame": 1828,
+      "stream_id": "delta",
+      "completed_at": "2026-11-29T04:56:16Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1828-echo.json": {
+      "frame": 1828,
+      "stream_id": "echo",
+      "completed_at": "2026-11-29T04:56:17Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1828-refill.json": {
+      "frame": 1828,
+      "stream_id": "refill",
+      "completed_at": "2026-11-29T04:56:37Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1829-alpha.json": {
+      "frame": 1829,
+      "stream_id": "alpha",
+      "completed_at": "2026-11-29T14:51:23Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1829-bravo.json": {
+      "frame": 1829,
+      "stream_id": "bravo",
+      "completed_at": "2026-11-29T14:51:15Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1829-charlie.json": {
+      "frame": 1829,
+      "stream_id": "charlie",
+      "completed_at": "2026-11-29T14:51:12Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1829-delta.json": {
+      "frame": 1829,
+      "stream_id": "delta",
+      "completed_at": "2026-11-29T14:51:18Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1829-echo.json": {
+      "frame": 1829,
+      "stream_id": "echo",
+      "completed_at": "2026-11-29T14:51:14Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1829-refill.json": {
+      "frame": 1829,
+      "stream_id": "refill",
+      "completed_at": "2026-11-29T14:51:47Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
     }
   },
   "sha256": {
@@ -59,6 +1451,180 @@
     "frame-1800-charlie.json": "398a4b02479ffeab9fa7080d12b2480159c8eca622ef4ef9bcbfe35984708b00",
     "frame-1800-delta.json": "d4eefd984c54a73a342ba17287ad748efed832c26967f25534daf257261ba70c",
     "frame-1800-echo.json": "f4b2fb4ba7b7f970b89b283bc159915643d02846d1d0c6b44328229d9a6da66e",
-    "frame-1800-refill.json": "f615ac9e13e974ba225fff0db1b973e32cd41044fc5832276782103f9e571900"
+    "frame-1800-refill.json": "f615ac9e13e974ba225fff0db1b973e32cd41044fc5832276782103f9e571900",
+    "frame-1801-alpha.json": "5ad131a2f120ef72b00a46131d46e522592eaab5f57d705a03d633ca425433e9",
+    "frame-1801-bravo.json": "c4f20e9c84bac5f9c325e7de2767fc35dc303fcc3f745003f62f8b9ce1720686",
+    "frame-1801-charlie.json": "8088e60f7727c7874ba69e16f8f13b12e7af070370adc3ac6de76b662b585807",
+    "frame-1801-delta.json": "d050424ac4ab844e332220940bf31bdd0a3f08b648651eb70cdb408f736167c7",
+    "frame-1801-echo.json": "6df6d95f9ed7ca1394cb2ad78129b595b3660ae27a5e45ac042ec6a9a2cae3a0",
+    "frame-1801-refill.json": "c887e9e718206ea830b686fea540cf6864c4881ed286dcbfb53f11bd87a61fd5",
+    "frame-1802-alpha.json": "f3e8c68104ac9ca4d367871b2fa517b9257c6efac946cda7b9bdfcf52b855caf",
+    "frame-1802-bravo.json": "d3923fc7c29bf2e65d457d867d2036c605db9ff9ca37528f602fd0c99b2c6ff8",
+    "frame-1802-charlie.json": "c4536282b484666fd8eb8feac7c4acb62cfc67eb58ae2112290419c61206a2cb",
+    "frame-1802-delta.json": "a7d688a1c280525998482368762a6bfc3c622b16ae2e3e737e61d4cd32354f05",
+    "frame-1802-echo.json": "25935bf7852beec1f7b3bc4de631ba05b661ec150d3223dc39988a44920e4b4d",
+    "frame-1802-refill.json": "082adc96e1f1322c89df1fccae8d32c1ac3d4b5f629518572e04a53487ba9e2f",
+    "frame-1803-alpha.json": "0de8603e161b20f1b1b11cf7c171b12b7f30fb4881935a137abedcd01f5a0721",
+    "frame-1803-bravo.json": "ab26f4fea35e730f075865a22680e390fd64c5f22bdb9bee438ecfb5eb436eca",
+    "frame-1803-charlie.json": "e870c81b61c8b97eba019edc1605a442a39f81e72ab8b0627ed592c2d2c5a6a3",
+    "frame-1803-delta.json": "71e6521a817e43190ab7e5a8f6676118adbddc3b924e914e9a0ea98278ed209c",
+    "frame-1803-echo.json": "36c2d86f08bb83aee44255676187d9fe8a119237b5abef7712622df88048d5b0",
+    "frame-1803-refill.json": "b77c3a489ac78bf3cdd55a5e3a18b7af89fd27028919e9af94b8b5d07505bac8",
+    "frame-1804-alpha.json": "eb7b04514069a65b5b8f66456c3c8bacda4e42dae267d08217b6f0fac031bc11",
+    "frame-1804-bravo.json": "bfdf9ae07f16facff91a09bf2604404081aef9852a058109b1f7e19669ede440",
+    "frame-1804-charlie.json": "9c85d2e2baf80fe34c33548f03c47611e42f0b645e99c2b551e96879af16a40d",
+    "frame-1804-delta.json": "e2fd4a5b5aa4ee9b2bffd8da870b859511449f5cc076f790e93c39d65b8526e6",
+    "frame-1804-echo.json": "0ee208302de7755703919560a4adf88b9b82411ca11b1121c88c0c1ab0129dba",
+    "frame-1804-refill.json": "ad635e92d6f78d7e6b5e04abf460f0771c880bd792eb4c49e6d34d41fba7e084",
+    "frame-1805-alpha.json": "853eead995469da8d311e3e9b2ef4d13b6327bd27cbf78ffbf71e786e6d299d3",
+    "frame-1805-bravo.json": "686b142bd7509418296b22812f6e9ff40603e7e366c458ace360bd79257a7533",
+    "frame-1805-charlie.json": "59f9b5f2a8d6f4b5e58f5351e4f975514c85981afe6d24d50d518df3435cc7a5",
+    "frame-1805-delta.json": "fd0a0d2750ece8f37541a34c91f68c0cf2a56cc76da8d6c860c64ce5cea79f27",
+    "frame-1805-echo.json": "0138eee84ca5b8f6a49644a2597dc3f3df922e39528bf1f8ed8e11c865dd2a95",
+    "frame-1805-refill.json": "05fc223f345fa52c7abc33d3f72c7403a6d9d6b09ae5f393727c52ef593e858d",
+    "frame-1806-alpha.json": "26b7be563ad1a4f4f385d27dbdfbd1559fc4cbe36e443c1334e9de168e2f2d38",
+    "frame-1806-bravo.json": "65868508b7f7da671d2e5cc705c403c485f788b8fd14ffb8f49dc10350ded3e6",
+    "frame-1806-charlie.json": "070d2bef57fb2da7c2b9c717e1f1404ba3b7ad256ec778bdf32eaaad10bdc495",
+    "frame-1806-delta.json": "c5cac7f51ba5b3f232a5f0acd114a084b56d342873665ab4e546402f2596e147",
+    "frame-1806-echo.json": "eb2c2beebf43d41a987aec7cb83f8c8f4c8f39dc8ee1e086c31c4ea03fd9d0cf",
+    "frame-1806-refill.json": "40849b6ca1f704f99c6b2a6dc93881b781e7aa67a54a88a15cd81a78d943f36b",
+    "frame-1807-alpha.json": "3699251ec766c7665823ad23b594a51d41ce097fde6ce2d13250b60590d8a674",
+    "frame-1807-bravo.json": "c1ae9ac350f7f7644090815001bf2ddfdbabcdb5c784a1c396498eb9383b0f7b",
+    "frame-1807-charlie.json": "d5254b2bd613364a312a18ac1da02881be1f6e0c3879d24d31d10ae074efd8a2",
+    "frame-1807-delta.json": "a4b9b8c34296a1329b76c962dcf9d796f085f783147e1f3991060622c25a3f50",
+    "frame-1807-echo.json": "85d6902b686ef4cfd2d2924aa4119d353ce44b2fe371a50651bf93f1f46d08f8",
+    "frame-1807-refill.json": "4aa341f9dd3f14ac0a11c33d22d4a75f0de16a4f94393205108e3a11ac0bd1b8",
+    "frame-1808-alpha.json": "78f1f502d86ca069b12de07c6e5ed173f078c30ef5cf15e50a1347c71b5b0e1b",
+    "frame-1808-bravo.json": "949e4157d2645134a900a657f0c5cca3bf949e39f9fa76dfcc97df58f5746021",
+    "frame-1808-charlie.json": "8bd0bdeba6994819a8eb6879564bf178a67c6fad79527e81212846fbfb41eec0",
+    "frame-1808-delta.json": "a2ebdf361f33bec199e3e70e160d285ecab78a77b6b5833dc8bfd21516407840",
+    "frame-1808-echo.json": "8b3463c67f4647b29873c96227ff5dd05e3bacc381441a0875fa41b43ed27e8a",
+    "frame-1808-refill.json": "1f1615ea7931d5adb52f93c1f7830f44cc774ff78cfc6a9d0837747d4e3715f2",
+    "frame-1809-alpha.json": "9886a728e957e1cd1f935b5f2d8ee0042f3694f4ea608ae44d0ca3eb2018d788",
+    "frame-1809-bravo.json": "c7e22d809d74a34443954be72b7933ee8d7e4dd1903fc48b5c359f5bdf257cd4",
+    "frame-1809-charlie.json": "11495ef2bcae75b71e3549d00f88429c3a88b5baa72bd9c46b9bf0c2e69b06dc",
+    "frame-1809-delta.json": "d2ace707916e6c7610e079d8355dea56122aabc50d1da02ff86bf09fb159d0b0",
+    "frame-1809-echo.json": "3e8ae8b0cf4d5fe9353414a409ebc674ee42822619c68b0e04b0f5c16f47ef09",
+    "frame-1809-refill.json": "6ee473839f42df39b7a850fa995e10eeeb29e4caff59aee5762dcc97e6f2bd9d",
+    "frame-1810-alpha.json": "1bbc9eb58140ba6284e8c696c851dc3b6c6efe79ac8961b5c1fcf9c22d063ec6",
+    "frame-1810-bravo.json": "af3949627d0a067ed7c49ae409d646e7a1c951824ffdf84652f688165b1124a4",
+    "frame-1810-charlie.json": "1d58b2c162e2b4c7e2ae46cc1c257fda3a040a6bba5e2289465fe29791dc8a61",
+    "frame-1810-delta.json": "4eaaa7ca36fb0fae1c9ba16fd73bb08e2570c0cfb1318be80ee59b01c349eced",
+    "frame-1810-echo.json": "989789d0538ecebc940b3ab8dfdf5fdeb3b7d3227b81e068c61ced6061025d0b",
+    "frame-1810-refill.json": "c8fe3cb5bd7859bd14a2ee45640ed077b3a2f79e9da7c628118ca9459b1cd1bc",
+    "frame-1811-alpha.json": "d17d9570385c97633a3fca1367cbed1a7f457ff3bd395322039052bb4ab26999",
+    "frame-1811-bravo.json": "d789037e1d788ac6a6ccee777b5a65c1854e7b89ab69a26b9439a196b33b230f",
+    "frame-1811-charlie.json": "66eeb2836d08204ccd97115604f583ba8f4e6380f5aab4dfd2fa33b5d35144cc",
+    "frame-1811-delta.json": "e8fcf3aeb7ce7452fc56d557b6912a7bc779475244b32ff765f63a71d5b1dde2",
+    "frame-1811-echo.json": "5c8503d7621b6c8f18cffb41e5e56d7825e6689b12ece4794af3f9957f7f280d",
+    "frame-1811-refill.json": "895af46adfd98305d58b932cb392141b3101fbc1d4cb9179d5fa58ae6d71e7ff",
+    "frame-1812-alpha.json": "1eca96e35c3504b1e3236aab097aa77d0887160b3313e652b038ddfa10eedbcd",
+    "frame-1812-bravo.json": "b04f8e3d7ea5d2f2522393c9de971a2f8a90f03841207ed96b72d99b02b539e1",
+    "frame-1812-charlie.json": "a9245e7ec7096e6039af9d200d584152d226f95813ddf256405e271d4aa50700",
+    "frame-1812-delta.json": "cb6c4a2d0c88e46fca9b7c0d87e0bc2860184b20a9c7478647ef13345e51399b",
+    "frame-1812-echo.json": "fc81bbc811455a521652e6c9dd2c5e161fa447bba78a4e2b69dd2b0156f1494c",
+    "frame-1812-refill.json": "ab59d49b640b6f266f2e5afcf3d0630a0f8e00d1c1da51c6b0bea043a8e4c1d1",
+    "frame-1813-alpha.json": "3249e5fefd9a01c9ec04a29e21c32228ba9a6ab8c383b7a13a28b3705317e965",
+    "frame-1813-bravo.json": "8fd5e2d0e13f43f284060c600413959f74f38cd6ce2cbab6ea89ab48e86c8b96",
+    "frame-1813-charlie.json": "2b2af992f34768c94527e0eeeb7dee6cfe296108f30544b7dba511879406cead",
+    "frame-1813-delta.json": "6a09e35f0595ffcacda7ae3411527a56abecdf4441670c53db5b81c21d2cc0cf",
+    "frame-1813-echo.json": "7e2b92727df522ea2c0341093dd265ce4154f15b532f01504ecb427ade52c4c6",
+    "frame-1813-refill.json": "79d46ebaabcd8f45c82fa0a326a47957bb23bb6986113385258c516193cdeaa1",
+    "frame-1814-alpha.json": "d13b6c021d9dee6319ec508f869ce0c91ef9488b60a9404b4c8b5a40f6d70525",
+    "frame-1814-bravo.json": "1e958cb8992f3fa6f36c301b96ac169b8add0718a17da6171b4a40e5ee1b06ca",
+    "frame-1814-charlie.json": "59fb49ef246b012f877dab37cde5fb53d12a0f966671a129129870bf357c7ac7",
+    "frame-1814-delta.json": "ff32bc1de1baa1a4d30de90e305b7f01b7d2a161f33b92f10b1c5ae400e885e9",
+    "frame-1814-echo.json": "ee8e3dcdebe5d7e2a574f96106c85a0491ef40c9781b6e8410cec9214ec0ba34",
+    "frame-1814-refill.json": "0f21a459b1ac38a4458ca9112295c32475660c0b3f5829fc0f3aef708d55e195",
+    "frame-1815-alpha.json": "9fda28f63e8e980156758b18555ecc5e286864e8593cd76eff102bef92ae0028",
+    "frame-1815-bravo.json": "602d466c63e6f35b9b6a6b5205daa28ff93062c67ac007cfc1c2920754a2e25c",
+    "frame-1815-charlie.json": "49e3c0a5d0cc002aa1c8a387b80911194a2915041c54bdea256457ffddd3a71a",
+    "frame-1815-delta.json": "2b46b40e69aae029f76ddc3c31d468e090f280d408dbd3395fd1de167ae9467d",
+    "frame-1815-echo.json": "d7764a0deac2a010fbb797169d3ebefa2f645ca2a49a09b2bc0511a919a37acb",
+    "frame-1815-refill.json": "f6e9c290371cf08c4e81f2476a1865d6ed93770424c7d336d99fb97c86fcf1b3",
+    "frame-1816-alpha.json": "84231e38a631f119498c0327716ef39e765d93cdca3849a635ff4dd84baeacd5",
+    "frame-1816-bravo.json": "1d7971e9adadb096648e5331448165ec6ddabb4f68ebd6b62d057384a5e0ca0c",
+    "frame-1816-charlie.json": "fa1029f2c36514dde8467edc4598f12fef9916b936817dbec30c19157c8260a8",
+    "frame-1816-delta.json": "4b33235ec7578a340e68e3f53b910e083963506ea4623cf76727f6e00e8c2e54",
+    "frame-1816-echo.json": "2f92180c8d28a59913151227971447cee531fcd7e32108ccd2980456f468b87c",
+    "frame-1816-refill.json": "df14522edb0c36d4c0adf6d8f350341db88ac070036063a406e6044edd55f5ac",
+    "frame-1817-alpha.json": "fc5f626dfa7aa67497350767fb97a2f3b7a5a4c5056737268dc503c7e2a4e598",
+    "frame-1817-bravo.json": "76b49151c95d22ea225217baedc9eac6451ee7caea898fea84441b7c86bdd0b3",
+    "frame-1817-charlie.json": "0de9af12e93994e14cd7cbb2e74a954812a5dc6a939d4844159ba18faef2940d",
+    "frame-1817-delta.json": "992cbbeda04b8e8c8564a7672ceae03e90908daf9d01451033bd181e624f4538",
+    "frame-1817-echo.json": "a59cef92a51abab80593c0db3b99fd8a9f7b3a7abcef9e749f0868ee5502c2ea",
+    "frame-1817-refill.json": "e604209b5f2d7d17b14c127e35e94d1d5c8b36e01379e3f99689d76a7e1c0bb6",
+    "frame-1818-alpha.json": "6dc3f611c06dc447edfc05b6ea4ca3b76d9cfb99d64c9cec7c2b449bea328964",
+    "frame-1818-bravo.json": "af81f89633e69df731ff99bb9d76850d1def9cbff6fb21ef452e7cc2afad374a",
+    "frame-1818-charlie.json": "2542a66f4838482bab122ac41e8aea878f75f15057f88bb068b33313d7438e07",
+    "frame-1818-delta.json": "04763bc33c7fcde19539d3dd0d9c248f8454dbedf6216cf0748072c0ca13903f",
+    "frame-1818-echo.json": "e1a8fa0553952c4d5bff1ef1591c50633e9e938760fd5beb5515385e78253602",
+    "frame-1818-refill.json": "f75e731a2ec8a01f78e5fc74ec33477c02fddc38649163d2bea730cfe2e9bf75",
+    "frame-1819-alpha.json": "dac5e4451c8ec41ebe89a350e619d3437730b950a2188015faa74e8606518bb0",
+    "frame-1819-bravo.json": "cc831e5b73782950ad3d9b07852f78bfa4fc61f869dbc865135115897845be2c",
+    "frame-1819-charlie.json": "7b15906140da7a247c19ba1f8f758156ee89d0d4549d8ace8bfba57eaa9206af",
+    "frame-1819-delta.json": "93cbc0928a9456774caecb7f2076b61f4eff022f8539e0c01c303221f71b03ff",
+    "frame-1819-echo.json": "a49a0060b02d47075fb09185beedd8f4db7bd9bee198e43526af53a38f9e86b0",
+    "frame-1819-refill.json": "963bba23a9874154e66b023f50160705cd3d99f277efedeb28af9d081c7c7561",
+    "frame-1820-alpha.json": "311377f0a36198f472b74b4da071adcb65cd20c7b4319c1bfb689626fbb9c259",
+    "frame-1820-bravo.json": "bc776cf490e6a4e2956c0e1f2e05a301ee962b8797b3221527d06c7530b839e8",
+    "frame-1820-charlie.json": "be0cbab245626b4ae3b884287b2c2e76e0954d1bb164f27fdaa8183de65ad840",
+    "frame-1820-delta.json": "5054ffe435f080324af8fa14aceb0b88235e06bdc2bb05b42adaa7988080e8ad",
+    "frame-1820-echo.json": "382413e781eccde4dbfe5f8b46a31c1e4f974c5f7e9119864ade322fd97bc72e",
+    "frame-1820-refill.json": "3cf6153ef1544966ce9cc1d3b3034837acb2679eadcc11eeefa7162b08cf6e50",
+    "frame-1821-alpha.json": "687a5b007890f017e44b7350ee35727bf267f800d146931ccdad7b49de84ecba",
+    "frame-1821-bravo.json": "1a229ba828153f4472dad75793fdc4e8189483156dc464d14840f3e76e35adf7",
+    "frame-1821-charlie.json": "32a29f807dda482824d6c15d45a983c96479c17c47ac04c7f081edc08023a9a5",
+    "frame-1821-delta.json": "d2347ce5c05db6ec0a7045e09d8fb5a50ef99f3c48b62eb20deb2002ad1de993",
+    "frame-1821-echo.json": "c03b6814195dbcb044f5853bd9ccd8838d2ca142d39adaa34cf63b31dcbe0a59",
+    "frame-1821-refill.json": "e56afcd15e5f6428588c575daeb4e14d124265df8a44f3e73e3572643dd876b9",
+    "frame-1822-alpha.json": "d3b26069308d873bed7b41d84470f67120134d3531e365da0b350e66a8086617",
+    "frame-1822-bravo.json": "d0b8afe38276d78c0d38c7b5e717bd6cb87075d122a61d9a4dfe7604035d49c9",
+    "frame-1822-charlie.json": "ad0d8976a2c906d1c790e2cf32d7db8a3f39a6cb1f3f445807a52905647a3198",
+    "frame-1822-delta.json": "3d7767609e1bc644cf7961cc3522ff983674c99ebd54e157d8497226ad6c563b",
+    "frame-1822-echo.json": "a2ec103fec8d3b4c186a79c24f8976cae97d51b86acb2efd6515c66486314adb",
+    "frame-1822-refill.json": "7bc3deed4b8fd485e3bb993aaa266e11dd1dcfbf80b2f065e85a10ef3ae2b7ef",
+    "frame-1823-alpha.json": "717cdc7213f6452234301498f04faa81a0ec5557e124da83182c03f33f830289",
+    "frame-1823-bravo.json": "3e7412ba9c349feab85e4158a376d23f250734cf4e8fac202903c96e2035685a",
+    "frame-1823-charlie.json": "b59e3534efc582accbd09167ff49e179cde887085fcbe9683bfcac86e42a7abf",
+    "frame-1823-delta.json": "3fb82611655e738e6c4086a69ec5e95232d36778ee12e25e3704b98c60b57b84",
+    "frame-1823-echo.json": "5ef72554f0988b1bb6f91ccb15e40360a7c2356b784fa6c860623c15815adc5d",
+    "frame-1823-refill.json": "ccdd8afa721356c42599950defac09032dce1a1af495563d6dda5e03387059e0",
+    "frame-1824-alpha.json": "8a38c1395d8af1e6748a6d91d53719418602d10b5b2fb4da9cd79c80e6c8fe56",
+    "frame-1824-bravo.json": "27d2b40fdf02fb0bfbc71f3519378d8f9547db1bccf49c7444f53b9d6465b2c8",
+    "frame-1824-charlie.json": "89640f3cd87f22e50a3d2e820c2ce6979e160241f73e8ba505094eff4643f1fe",
+    "frame-1824-delta.json": "c8b34c641bcf191ada8121c4943779ee62553604fda571900616735b26dd0f38",
+    "frame-1824-echo.json": "06d52f57167664d66be9c6c50f968c9a708e7922420e3bc017ef252e0fe8c586",
+    "frame-1824-refill.json": "51175389b748484750b5b88ebacc49651eda5d6e4c343485badde7413f267f05",
+    "frame-1825-alpha.json": "7bf0bfbf2912012607962bc206759d3b40c8086ab6d6a6155e8951324459763e",
+    "frame-1825-bravo.json": "bb81a5d584a68cce6d753397809f6deb670f5f855e73cd5147841f14aa9c9d82",
+    "frame-1825-charlie.json": "e1bd3552203921e1f38fe4f9f53e4f3ae520927eb742ace8e026fd6c145630b8",
+    "frame-1825-delta.json": "e8cf011712b2e546ad6353461aae49f41954d96dc52d4956f6e478876e34d835",
+    "frame-1825-echo.json": "556a952cfe2449f1088d3ebb6b724b764ae00ee9ac7a846b456bfe85ac46a43f",
+    "frame-1825-refill.json": "0b022cdb754fd53106883a396f37e898051684b80f2f2e2a5bde39e7cf561cd7",
+    "frame-1826-alpha.json": "fed765d51ea4a47aac607576d32045e6208f9a201bb87440c3e28d251e99caa6",
+    "frame-1826-bravo.json": "940f6e34b2e400d260223c0041f529804cb967dc6188345c93b75bda94197236",
+    "frame-1826-charlie.json": "6082d339291cb82490bd1c6138eff459496dc104307f04e2ed7bceae71855b90",
+    "frame-1826-delta.json": "3c0fc11df38a5393bac58e63a51ef964e63ec925a90a319a6b023f600c6fc410",
+    "frame-1826-echo.json": "38273cc0d6b271d6cd5f852331e00a6de65fe5882c21b95d9610b7f3326fa351",
+    "frame-1826-refill.json": "4f52ec8c91f6e8043700cee8e1cefd7c3f1b062c9be35c5f3dd1bd4b6280007e",
+    "frame-1827-alpha.json": "fee8f22cdc400dcea1239878530248b173d71fae84e4b5fe9f09ee7c988c3785",
+    "frame-1827-bravo.json": "f1ca587b0a806a4966dc1b345d0ab9b9976ec8e704fb7911b2ce439d0b038cd0",
+    "frame-1827-charlie.json": "5991bad3116834d59da3b54703d05d4c28331660c82a5a018b5c67ddac196a73",
+    "frame-1827-delta.json": "bea694c69df21f887ee053252914b5135bf5f13a67dd408aad02380876c9a612",
+    "frame-1827-echo.json": "89907c697cde2df4464fd919ad506dc2eb0a6f10c1d24e87a14b9fd492abf96f",
+    "frame-1827-refill.json": "c3876b86d8b764f8c78fde3aa25c30de578b40a42f84b587e37714b4629081a2",
+    "frame-1828-alpha.json": "6b24a6ca5ec52c1f674144cc983572e591d285d16c638134e8ac32f73b9f5eaa",
+    "frame-1828-bravo.json": "733a368fda50072e45cca8a7306e222450153496a5457d62b73a2ba54be4ce3b",
+    "frame-1828-charlie.json": "8b543ec43df7f8c2776d4c2ea733555ee14156835606122752807ce4cd6db078",
+    "frame-1828-delta.json": "514fa55c1d9006e1da74827f16dedcf08015b35d0644116810c0afa3f100cae9",
+    "frame-1828-echo.json": "f15ff9191ec12f4f5cf8ba45def6707b2d59bb1eab9ea88395d704a3268931a8",
+    "frame-1828-refill.json": "ed77a8c48b11794d1aa4218544607368e03bd84fed726cee8baa5f1009017aa7",
+    "frame-1829-alpha.json": "1527eda58088010be04d90cbd47efcf2ffa531ba55719dce68841ac1ba1eca81",
+    "frame-1829-bravo.json": "edec2412f93cfc5ee0c95e578ba8a025a6ae4fba9693517463cba1371b88afa0",
+    "frame-1829-charlie.json": "77c836ea227f2fca104343cc1ad3a9746708d44a0b5ccb30e452c878e3216eeb",
+    "frame-1829-delta.json": "0af628871f8d6c972ed9ed4753ff350f4a15e85cc5ec4cda5238e07e395861e1",
+    "frame-1829-echo.json": "36c88912729d44ec3616690fd3271360f1477c98d9878b2d9da3eab8c98f1bf8",
+    "frame-1829-refill.json": "c0aa845a4094a98a5300cc71459d43f182c4266dd690a3bcd627654ad2805912"
   }
 }

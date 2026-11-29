@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__activity_gap",
+  "name": "Activity Gap Analyzer",
+  "rar_name": "@aibast-library/activity_gap",
+  "rappid": "rappid:@aibast-library/activity_gap:c7e2dd38fb0c79981160b285b21c29aa28d5281bb5d3f793054c1cb51e833566",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "b2b",
+    "sales",
+    "activity_gap",
+    "deal_progression",
+    "pipeline"
+  ],
+  "description": "Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.9,
+  "sha256": "4cd19126dcff50f1202d446882d983898373ad41c2c95283108872aefc330f91",
+  "has_card": false,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__activity_gap.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/activity_gap_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__activity_gap.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__activity_gap.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/activity_gap_agent.py"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__action_prioritization",
+  "name": "Action Prioritization",
+  "rar_name": "@aibast-library/action_prioritization",
+  "rappid": "rappid:@aibast-library/action_prioritization:7e62c48d151de27e8f6f1e709ea143707d0bf6ac489cfd61cef3620872639e6f",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "b2b",
+    "sales",
+    "action_prioritization",
+    "planning",
+    "resource_allocation"
+  ],
+  "description": "Prioritizes sales actions, generates daily plans, and optimizes resource allocation across deals.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.9,
+  "sha256": "03fafd53319641344c96ecbe0221fd0c6528eab7750f15f89e27c39ba724bf3b",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__action_prioritization.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/action_prioritization_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__action_prioritization.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__action_prioritization.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/action_prioritization_agent.py"
+}

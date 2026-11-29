@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__supplier_disruption",
+  "name": "Supplier Disruption Assist",
+  "rar_name": "@cat-agent-skills/supplier_disruption",
+  "rappid": "rappid:@cat-agent-skills/supplier_disruption:f16d0fb01f80a4b825394cc9a982c51effcdccb83aab04ead813fd611cd27a26",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.4.3",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "supply_chain",
+    "procurement",
+    "shortage",
+    "po",
+    "erp",
+    "mrp"
+  ],
+  "description": "Get ahead of a supply problem: take a late PO, shipment delay or supplier notice, map the shortage through BOM where-used to the affected products, lines, open orders and at-risk dates, recommend expedite / substitute / reschedule, and draft both the supplier follow-up and the internal escalation brief.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.8,
+  "sha256": "ce1a0c957ba5c52907213eb24b35cf9eb59e1fe0ba0db5238a2bc4b25e003e1e",
+  "has_card": false,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__supplier_disruption.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/supplier_disruption_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__supplier_disruption.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__supplier_disruption.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/supplier_disruption_agent.py"
+}

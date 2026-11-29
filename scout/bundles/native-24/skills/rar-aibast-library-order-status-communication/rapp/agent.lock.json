@@ -1,0 +1,79 @@
+{
+  "agent": "@aibast-library/order_status_communication",
+  "agent_file": "order_status_communication_agent.py",
+  "agent_sha256": "75babeb58e390d516efaa0eb9fb583edf77cb07e3c9a3d08d21a1e89c47ef767",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "OrderStatusCommunication",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Analyze a fixed synthetic order snapshot and prepare review-ready status, delay, recovery, and customer-message drafts. Never send a customer update or change an order, shipment, or production schedule.",
+    "display_name": "Order Status Communications Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/order_status_communication_stack/order_status_communication_agent.py"
+    },
+    "name": "@aibast-library/order_status_communication",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "653ce2d6c2657abb",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "order-status-communication",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/manufacturing_stacks/order_status_communication_stack/order_status_communication_agent.py",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "orders",
+      "communication",
+      "shipment",
+      "customer_service",
+      "manufacturing"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "OrderStatusCommunication",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

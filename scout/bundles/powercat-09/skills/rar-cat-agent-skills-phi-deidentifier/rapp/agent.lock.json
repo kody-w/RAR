@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/phi_deidentifier",
   "agent_file": "phi_deidentifier_agent.py",
-  "agent_sha256": "16e1403a1f0863adf1bb25718efd284fb7ff0d47691a8a8a03966fd450a14530",
+  "agent_sha256": "77b48fe098a6dec2baf3dcc034e398f412505f61d6996ffd77a77d54ce38e7c7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PhiDeidentifier",
   "host_dependencies": [],
@@ -24,7 +24,7 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "4c6bd1961fad5f45",
+      "content_digest": "3f01dadc878ece3e",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
@@ -32,7 +32,7 @@
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "phi-deidentifier",
       "upstream_url": "https://microsoft.github.io/cat-agent-skills/#phi-deidentifier",
-      "upstream_version": "1.0.0"
+      "upstream_version": "1.1.0"
     },
     "tags": [
       "healthcare",
@@ -44,7 +44,7 @@
       "compliance",
       "scripts"
     ],
-    "version": "3.0.2"
+    "version": "3.1.0"
   },
   "runtime_name": "PhiDeidentifier",
   "schema": "rapp-agent-lock/1.0",
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.1.0"
 }

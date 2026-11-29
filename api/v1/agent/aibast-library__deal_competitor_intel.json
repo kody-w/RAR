@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__deal_competitor_intel",
+  "name": "Deal Competitor Intelligence",
+  "rar_name": "@aibast-library/deal_competitor_intel",
+  "rappid": "rappid:@aibast-library/deal_competitor_intel:2263026f753dd9f7b20b2dbcf34846474a3d829d216e2306125198242531db4c",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "b2b",
+    "sales",
+    "competitive_intelligence",
+    "deal_progression",
+    "strategy"
+  ],
+  "description": "Competitive snapshots, threat scoring, counter-strategies, and win/loss pattern analysis per deal.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.9,
+  "sha256": "7f05c2326d3ef6dc63e504c868d949ad8d41266014c7b4a52945fd8329590904",
+  "has_card": false,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__deal_competitor_intel.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_competitor_intel_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__deal_competitor_intel.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__deal_competitor_intel.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/deal_competitor_intel_agent.py"
+}

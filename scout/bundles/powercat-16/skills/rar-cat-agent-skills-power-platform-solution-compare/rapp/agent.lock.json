@@ -1,0 +1,76 @@
+{
+  "agent": "@cat-agent-skills/power_platform_solution_compare",
+  "agent_file": "power_platform_solution_compare_agent.py",
+  "agent_sha256": "4e04a599a3550cd6b7f7a6d29e89b703ad74272a43d2afd1b9fcd285c7191d71",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PowerPlatformSolutionCompare",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Arindam Choudhury",
+    "category": "devtools",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.",
+    "display_name": "Power Platform Solution Compare",
+    "name": "@cat-agent-skills/power_platform_solution_compare",
+    "platforms": [
+      "Cowork",
+      "Scout"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "13a3515c8493b0c9",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "power-platform-solution-compare",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#power-platform-solution-compare",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "power_platform",
+      "dataverse",
+      "alm",
+      "solutions",
+      "change_review",
+      "python",
+      "scripts"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "PowerPlatformSolutionCompare",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The process to automate.",
+        "type": "string"
+      },
+      "trigger": {
+        "description": "Optional. What starts it — schedule, event or manual.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

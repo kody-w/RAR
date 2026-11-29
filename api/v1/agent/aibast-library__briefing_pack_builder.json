@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__briefing_pack_builder",
+  "name": "Briefing Pack Builder Agent",
+  "rar_name": "@aibast-library/briefing_pack_builder",
+  "rappid": "rappid:@aibast-library/briefing_pack_builder:2c9ff2f966e381be5cca258374ebe0699138d3f70ce8a6b5cd4aa87a37cf9137",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "government",
+    "state_and_local",
+    "briefing",
+    "budget_hearing",
+    "document_drafting"
+  ],
+  "description": "Turn a government team's source documents into cited, template-ready briefs in minutes, with conflicting figures flagged and missing content named, so specialists verify instead of rebuild.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.3,
+  "sha256": "4b5a0b1747a9c0e5a094edb3f6a31017a5085f293faac0ed87c23c622aad6617",
+  "has_card": false,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__briefing_pack_builder.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/briefing_pack_builder_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__briefing_pack_builder.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__briefing_pack_builder.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/briefing_pack_builder_agent.py"
+}

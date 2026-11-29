@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__fs_regulatory_compliance",
+  "name": "Regulatory Compliance Agent",
+  "rar_name": "@aibast-library/fs_regulatory_compliance",
+  "rappid": "rappid:@aibast-library/fs_regulatory_compliance:b4de6e952467bd7028c41088155594d12b019f6aa1d1bc4ba189959799298e9e",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "4.1.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "compliance",
+    "mifid_ii",
+    "trade_surveillance",
+    "best_execution",
+    "transaction_reporting",
+    "certifications",
+    "financial_services"
+  ],
+  "description": "Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.3,
+  "sha256": "3de566807fe08395af2bec7b311fa5c809e2050ab8c126e93af10eca0ac1447a",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__fs_regulatory_compliance.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/fs_regulatory_compliance_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__fs_regulatory_compliance.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__fs_regulatory_compliance.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/fs_regulatory_compliance_agent.py"
+}

@@ -551,6 +551,22 @@ def validate_stack_pack_status(packs: dict[str, dict]) -> None:
         status = pack.get("status", "current")
         if status not in ("current", "retired"):
             raise ValueError(f"{name}: unsupported pack status {status!r}")
+        # Leaving staging is recorded, either way. A pack that graduates says since when and why;
+        # one that never will is retired with its reason kept (below). Nothing leaves silently.
+        maturity = pack.get("maturity")
+        if maturity not in (None, "staging", "production"):
+            raise ValueError(f"{name}: unsupported pack maturity {maturity!r}")
+        graduated = pack.get("graduated")
+        if graduated is not None:
+            if maturity != "production":
+                raise ValueError(f"{name}: graduated metadata requires maturity 'production'")
+            since = graduated.get("since") if isinstance(graduated, dict) else None
+            if not isinstance(since, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", since):
+                raise ValueError(f"{name}: graduated.since must be a YYYY-MM-DD date")
+            if not isinstance(graduated.get("reason"), str) or not graduated["reason"].strip():
+                raise ValueError(f"{name}: graduated.reason must be non-empty text")
+        elif maturity == "production":
+            raise ValueError(f"{name}: maturity 'production' requires graduated metadata (since, reason)")
         if status != "retired":
             if "retired" in pack:
                 raise ValueError(f"{name}: retired metadata requires status 'retired'")
@@ -637,6 +653,10 @@ def build_stack_packs(taken_seeds: set, root: Path = Path("stacks")) -> list[dic
         }
         if "retired" in pack:
             entry["retired"] = pack["retired"]
+        if pack.get("maturity"):
+            entry["maturity"] = pack["maturity"]
+        if "graduated" in pack:
+            entry["graduated"] = pack["graduated"]
         if isinstance(pack.get("kernel"), dict):
             entry["kernel"] = pack["kernel"]
         # The shelf a person browses: starters fill the cart, apps came from the RAPP Store, packs are the rest.
@@ -920,6 +940,18 @@ def _validated_tombstones(
 SUPERSEDED_FILE = Path("state/superseded.json")
 
 
+def _duplicate_display_names(agents) -> list:
+    """(display_name, first agent, later agent) for every user-facing name used by two agents."""
+    seen, found = {}, []
+    for a in agents:
+        dn = a.get("display_name", "")
+        if dn in seen:
+            found.append((dn, seen[dn], a["name"]))
+        else:
+            seen[dn] = a["name"]
+    return found
+
+
 def _load_superseded() -> dict:
     """Withhold-from-lookup rules. Missing file = no rules; a malformed file is an error, never silently empty."""
     if not SUPERSEDED_FILE.exists():
@@ -1098,6 +1130,13 @@ def build_registry():
             manifest["_stack"] = stack_name
             manifest["_stack_vertical"] = stack_vertical
         manifest["_sha256"] = sha256
+        # stacks/agentcard-bundles (status: staging): an .agentcard that carries what this agent needs
+        # (pure-Python wheels, sibling files) so it can run on a phone. Absent for most agents.
+        _ac = Path("stacks/agentcard-bundles/cards") / Path(serialized_path).relative_to("agents").with_suffix(".agentcard") \
+            if serialized_path.startswith("agents/") else None
+        if _ac is not None and _ac.is_file():
+            manifest["_agentcard"] = _ac.as_posix()
+            manifest["_agentcard_sha256"] = compute_sha256(_ac)
         manifest.update(_lifecycle_metadata(
             name=name,
             version=str(manifest.get("version", "")),
@@ -1354,14 +1393,7 @@ def build_registry():
             seen_seeds[seed] = s["name"]
 
     # Detect duplicate display_names (different manifest names, same user-facing name)
-    seen_display = {}
-    duplicates = []
-    for a in agents:
-        dn = a.get("display_name", "")
-        if dn in seen_display:
-            duplicates.append((dn, seen_display[dn], a["name"]))
-        else:
-            seen_display[dn] = a["name"]
+    duplicates = _duplicate_display_names(agents)
 
     # ─── Build stacks index (backward compat) ──────────────���─────────
     stacks = {}
@@ -1421,6 +1453,8 @@ def build_registry():
             return n in names or any(n.startswith(pb + "/") for pb in pubs)
         withheld_names = {a["name"] for a in agents if _withheld(a)}
         agents = [a for a in agents if a["name"] not in withheld_names]
+        # A withheld copy is in no lookup, so it cannot be a double of the live channel entry that replaced it.
+        duplicates = _duplicate_display_names(agents)
         def _names(members):
             return [str(m if isinstance(m, str) else (m or {}).get("name", "")) for m in (members or [])]
         # swarms: drop any that reference a withheld agent (a swarm with a dark member is not runnable)

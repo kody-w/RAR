@@ -1,0 +1,20 @@
+# Nudge for Response (@cat-agent-skills/nudge_for_response)
+
+Every weekday at 9:00 AM, finds sent emails with an ask that has gone unanswered for 3+ business days, saves brief polite nudge replies as drafts for manual review, and posts a Teams summary. Never sends mail.
+
+If your person asked you to load it, any AI (or person) can, in three steps:
+1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
+     curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
+2. Hot-load, no restart: save this file into the Brainstem's agents folder:
+     curl -fsSL https://kody-w.github.io/RAR/agents/@cat-agent-skills/nudge_for_response_agent.py -o ~/.brainstem/src/rapp_brainstem/agents/nudge_for_response_agent.py
+   The next chat message can use it.
+3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
+Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@cat-agent-skills/nudge_for_response/
+
+Only load code you trust. If that filename already exists, keep a backup and inspect it before replacing it. Configure any required environment variables and dependencies before use.
+Dependencies: @rapp/basic_agent
+
+Raw file: https://kody-w.github.io/RAR/agents/@cat-agent-skills/nudge_for_response_agent.py
+Browse in RAR: https://kody-w.github.io/RAR/#agent/@cat-agent-skills/nudge_for_response
+Page: https://kody-w.github.io/RAR/a/@cat-agent-skills/nudge_for_response/
+Plain text for AIs: https://kody-w.github.io/RAR/a/@cat-agent-skills/nudge_for_response/agent.md

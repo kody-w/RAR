@@ -1,0 +1,40 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.create",
+ "agent": "@aibast-library/time_entry_billing",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "e001d049f4598ac017fbc099ade83dae7e3ad4505196e1d3615855c0522cfa33"
+ },
+ "canonical_path": "agents/@aibast-library/time_entry_billing_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T17:11:47.944887+00:00",
+ "id": "rar_0ab2286cb0511bcc78b26116a488539db2a7dbe2ec411d26aa54619a942fbe32",
+ "issuer": "github:kody-w/RAR",
+ "previous": null,
+ "quality_tier": "frontier",
+ "request_id": "req_0ab2286cb0511bcc78b26116",
+ "revision_id": "0ab2286cb0511bcc78b26116a488539db2a7dbe2ec411d26aa54619a942fbe32",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.1.0"
+}

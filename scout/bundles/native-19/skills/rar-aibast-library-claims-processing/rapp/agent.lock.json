@@ -1,0 +1,80 @@
+{
+  "agent": "@aibast-library/claims_processing",
+  "agent_file": "claims_processing_agent.py",
+  "agent_sha256": "5dc490df07719ed502f8772bb8b48b4baabacf7b3935747fd673dae48da19efe",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ClaimsProcessing",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "AIBAST",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Automate claims processing workflows to deliver faster, consistent, and more compliant claim outcomes.",
+    "display_name": "Claims Processing Agent",
+    "industry_context": {
+      "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/claims_processing_stack/claims_processing_agent.py"
+    },
+    "name": "@aibast-library/claims_processing",
+    "platforms": [
+      "rapp-brainstem"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "8720e1bfdde5578b",
+      "details": {
+        "license_note": "Public Microsoft repository with an MIT LICENSE file at the root; indexed as catalog metadata only, bodies stay upstream."
+      },
+      "license": "MIT",
+      "license_verified": true,
+      "source_id": "aibast-agents-library",
+      "source_name": "AIBAST Agents Library",
+      "source_url": "https://microsoft.github.io/aibast-agents-library/",
+      "upstream_slug": "claims-processing",
+      "upstream_url": "https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/claims_processing_stack/claims_processing_agent.py",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "claims",
+      "insurance",
+      "adjudication",
+      "fraud",
+      "settlement",
+      "financial_services"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "ClaimsProcessing",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The process to automate.",
+        "type": "string"
+      },
+      "trigger": {
+        "description": "Optional. What starts it — schedule, event or manual.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

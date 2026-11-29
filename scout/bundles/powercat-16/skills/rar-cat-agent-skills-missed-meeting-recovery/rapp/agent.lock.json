@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/missed_meeting_recovery",
+  "agent_file": "missed_meeting_recovery_agent.py",
+  "agent_sha256": "7907051e160e11af4f40300a8a1e0d152a6a9c51535ca1521fa0398ad778f848",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "MissedMeetingRecovery",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Payal Awasthi",
+    "category": "productivity",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "When you miss or decline a calendar meeting, pulls the transcript, meeting chat, or event details and produces a recap with the decisions made and the action items assigned to you, then sends it to you by email and Teams chat.",
+    "display_name": "Missed-Meeting Recovery",
+    "name": "@cat-agent-skills/missed_meeting_recovery",
+    "platforms": [
+      "Scout"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "e82998f28ecc37b7",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "missed-meeting-recovery",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#missed-meeting-recovery",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "automation",
+      "meetings",
+      "calendar",
+      "transcripts",
+      "action_items",
+      "email",
+      "teams"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "MissedMeetingRecovery",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The process to automate.",
+        "type": "string"
+      },
+      "trigger": {
+        "description": "Optional. What starts it — schedule, event or manual.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

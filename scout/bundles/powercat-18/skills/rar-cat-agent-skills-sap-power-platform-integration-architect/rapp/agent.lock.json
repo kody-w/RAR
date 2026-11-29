@@ -1,0 +1,76 @@
+{
+  "agent": "@cat-agent-skills/sap_power_platform_integration_architect",
+  "agent_file": "sap_power_platform_integration_architect_agent.py",
+  "agent_sha256": "337d93f902647476a5cfd3c27cac2d1db528d0f4529c158cd0bb3e206ac7f56d",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "SapPowerPlatformIntegrationArchitect",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "César Calvo Cobo",
+    "category": "integrations",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform — connector, gateway, API layer, single sign-on — with a shareable HTML architecture report.",
+    "display_name": "SAP–Power Platform Integration Architect",
+    "name": "@cat-agent-skills/sap_power_platform_integration_architect",
+    "platforms": [
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "c38a8fbd0012599b",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "sap-power-platform-integration-architect",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect",
+      "upstream_version": "0.3.1"
+    },
+    "tags": [
+      "sap",
+      "power_platform",
+      "copilot_studio",
+      "joule",
+      "integration",
+      "architecture",
+      "advisor",
+      "extensibility"
+    ],
+    "version": "2.3.1"
+  },
+  "runtime_name": "SapPowerPlatformIntegrationArchitect",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "constraints": {
+        "description": "Optional. Hard constraints — budget, platform, deadline, compliance.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being designed.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "2.3.1"
+}

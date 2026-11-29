@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/ppt_exec_take_inventory_on_hardware_and_devices",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "dae28612f15e35bd91680a5203dce906c5d819e8c272f0c1322b7f3f06844d77"
+ },
+ "canonical_path": "agents/@cowork-cookbook/ppt_exec_take_inventory_on_hardware_and_devices_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_562114e711e1a22c4482a3f788857d7b4ad1880cd504966eddeea54507a3ca6b",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "66fa3ea2bfb45747e8e3e63bd958c12eec5ab5a9d968adc9907397fa166006a2",
+  "receipt": "rar_337627c932c1ba9b4939a28f743a8b3756280b50d26c18b774110ef63d5fb90d",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_562114e711e1a22c4482a3f7",
+ "revision_id": "562114e711e1a22c4482a3f788857d7b4ad1880cd504966eddeea54507a3ca6b",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}
