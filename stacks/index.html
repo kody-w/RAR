@@ -94,10 +94,10 @@
 <header>
   <div class="logo"><div class="logo-mark">R</div><span>RAPP Agent Repository</span></div>
   <div>
-    <a href="index.html">Agents</a>
-    <a href="discover.html">For Work</a>
-    <a href="stacks.html">Stacks</a>
-    <a href="store.html">Advanced</a>
+    <a href="../index.html">Agents</a>
+    <a href="../discover.html">For Work</a>
+    <a href="./">Stacks</a>
+    <a href="../store.html">Advanced</a>
   </div>
 </header>
 
@@ -124,7 +124,7 @@
 async function main() {
   const root = document.getElementById('stacks-root');
   try {
-    const res = await fetch('api/v1/stacks.json?t=' + Date.now());
+    const res = await fetch('../api/v1/stacks.json');
     if (!res.ok) throw new Error('fetch failed: ' + res.status);
     const data = await res.json();
     if (!data.stacks || !data.stacks.length) {
