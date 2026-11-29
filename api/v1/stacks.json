@@ -1,7 +1,7 @@
 {
   "schema": "rar-stacks/1.0",
   "description": "Every RAR stack — a drop-in pack (agent(s) + optional .egg + pack.json sha256 manifest) that plants something bigger than a single agent: a neighborhood, a fleet controller, a lifecycle kit, or a private rapp-workspace/1.1 vault. Each stack's files are individually sha256-pinned and independently fetchable — a client can take a whole stack or cherry-pick files across stacks since every entry is a content-addressed manifest.",
-  "generated": "2026-11-29T18:17:49Z",
+  "generated": "2026-11-29T18:25:09Z",
   "count": 53,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/stacks.json",
   "stacks": [
@@ -1625,7 +1625,7 @@
         "rapp-workspace-starter.egg": {
           "purpose": "Template content (rapp/1 §9 organism egg, 24 files, PII-free, verify_egg-clean). The factory pulls + verifies + customizes this at plant time.",
           "size": 58481,
-          "sha256": "f894e3ffd76062f3b096bdf56bd6ea8f35c16f08bcc597ccd4f3806f2fae4e5c",
+          "sha256": "de1db484cc2ec8b9658cb48bdb3ae5d158152e9e9c7947fe89be0ddd2c96490c",
           "raw_url": "https://raw.githubusercontent.com/kody-w/RAR/main/stacks/rapp-workspace-starter/rapp-workspace-starter.egg"
         }
       },

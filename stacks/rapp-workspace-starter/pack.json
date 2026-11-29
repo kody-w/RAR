@@ -44,7 +44,7 @@
     "rapp-workspace-starter.egg": {
       "purpose": "Template content (rapp/1 \u00a79 organism egg, 24 files, PII-free, verify_egg-clean). The factory pulls + verifies + customizes this at plant time.",
       "size": 58481,
-      "sha256": "f894e3ffd76062f3b096bdf56bd6ea8f35c16f08bcc597ccd4f3806f2fae4e5c"
+      "sha256": "de1db484cc2ec8b9658cb48bdb3ae5d158152e9e9c7947fe89be0ddd2c96490c"
     }
   },
   "workspace_spec": "rapp-workspace/1.1",
