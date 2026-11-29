@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__deal_health_score",
+  "name": "Deal Health Score",
+  "rar_name": "@aibast-library/deal_health_score",
+  "rappid": "rappid:@aibast-library/deal_health_score:698f1c8a67e81a5f4426f5d898b83d64dee801dce3c08ef5d41a78d6e73753f9",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "b2b",
+    "sales",
+    "deal_health",
+    "scoring",
+    "pipeline"
+  ],
+  "description": "Calculates deal health scores, trend analysis, benchmark comparison, and health alerts.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.9,
+  "sha256": "0647c1d23be8f0583dac2cfb06d4184b52a6f990f23da104e0d5f739169807cf",
+  "has_card": false,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__deal_health_score.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_health_score_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__deal_health_score.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__deal_health_score.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/deal_health_score_agent.py"
+}

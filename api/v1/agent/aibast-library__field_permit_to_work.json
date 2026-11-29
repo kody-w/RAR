@@ -29,7 +29,7 @@
   "size_kb": 14.7,
   "sha256": "bfaf830675ac771133441d3937c71a74eff0ddb3aea2b6754c66d520eb84f76f",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__field_permit_to_work.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/field_permit_to_work_agent.py",

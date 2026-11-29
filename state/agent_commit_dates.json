@@ -508,6 +508,386 @@
    "added": "2026-04-03T16:15:52-04:00",
    "updated": "2026-04-03T16:15:52-04:00"
   },
+  "agents/@aibast-library/account_intelligence_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/account_intelligence_orchestrator_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/account_messaging_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/account_risk_assessment_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/action_prioritization_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/activity_gap_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/ai_customer_assistant_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/ask_hr_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/asset_maintenance_forecast_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/benefits_enrollment_assistant_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/briefing_pack_builder_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/build_materials_compliance_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/building_permit_processing_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/campaign_delivery_optimizer_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/care_gap_closure_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/cart_abandonment_recovery_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/claims_processing_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/client_health_score_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/clinical_notes_summarizer_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/competitive_intelligence_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/content_launch_clearance_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/contract_risk_review_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/copilot_studio_deploy_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/cross_selling_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/customer_loyalty_rewards_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/customer_sentiment_churn_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/deal_competitor_intel_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/deal_health_score_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/deal_progression_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/deal_risk_assessment_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/deal_stakeholder_engagement_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/deal_tracking_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/emission_tracking_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/energy_regulatory_reporting_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/engineering_standards_advisor_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/field_permit_to_work_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/field_service_dispatch_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/financial_advisor_copilot_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/first_time_fix_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/fraud_detection_alert_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/fs_customer_onboarding_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/fs_regulatory_compliance_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/grid_asset_maintenance_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/grid_outage_response_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/industry_agent_generator_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/inventory_rebalancing_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/inventory_visibility_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/license_renewal_expansion_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/live_event_launch_planner_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/loan_origination_assistant_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/ma_target_sourcing_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/maintenance_scheduling_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/meeting_prep_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/next_best_action_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/omnichannel_engagement_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/order_entry_validation_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/order_status_communication_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/patient_intake_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/payments_operations_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/permit_license_management_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/personalized_marketing_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/personalized_shopping_assistant_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/pipeline_velocity_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/portfolio_rebalancing_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/prior_authorization_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/procurement_agent_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/procurement_supplier_collaboration_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/procurement_support_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/product_feedback_synthesizer_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/production_line_optimization_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/proposal_generation_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/public_correspondence_response_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/recorded_demo_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/reporting_package_validation_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/resource_utilization_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/returns_complaints_resolution_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/revenue_forecast_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/sales_qualification_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/solution_design_review_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/staffing_territory_planning_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/stakeholder_intelligence_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/stalled_deal_detection_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/store_associate_copilot_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/supplier_claim_engagement_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/supplier_risk_monitoring_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/supply_chain_disruption_alert_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/tiered_huddle_board_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/time_entry_billing_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/underwriting_support_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/utility_billing_assistance_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/warranty_registration_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/wealth_insights_generator_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/win_loss_analysis_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/win_probability_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
+  "agents/@aibast-library/workshop_agent.py": {
+   "added": "2026-11-29T17:15:08Z",
+   "updated": "2026-11-29T17:15:08Z"
+  },
   "agents/@bill/neuron_agent.py": {
    "added": "2026-05-12T13:37:05-04:00",
    "updated": "2026-11-04T15:05:48-05:00"

@@ -28,7 +28,7 @@
   "size_kb": 14.1,
   "sha256": "6ecdbb2adb65206e83059ed1e21b6cf1a815d40d0d5cb0c736d2cc18b67e4370",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__account_intelligence_orchestrator.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/account_intelligence_orchestrator_agent.py",

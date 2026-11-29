@@ -28,7 +28,7 @@
   "size_kb": 14.1,
   "sha256": "5acb3eefbf84a597fe43c89c0d4bc51b56ffed83b27dbcc527151d43a00faf3a",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__contract_risk_review.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/contract_risk_review_agent.py",

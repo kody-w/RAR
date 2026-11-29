@@ -28,7 +28,7 @@
   "size_kb": 14.5,
   "sha256": "445d87ca6be59cdfd91fd901b53638a08ea7dd50046331cf4b438b9f769d85e8",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__benefits_enrollment_assistant.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/benefits_enrollment_assistant_agent.py",

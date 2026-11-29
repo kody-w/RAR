@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__client_health_score",
+  "name": "Client Health Score Agent",
+  "rar_name": "@aibast-library/client_health_score",
+  "rappid": "rappid:@aibast-library/client_health_score:11e83b25bb9429a68cb33efc1f8a4dca430410885bcdd2f7c6c6a20c755ae872",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.1.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "client_health",
+    "nps",
+    "retention",
+    "professional_services",
+    "churn"
+  ],
+  "description": "Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.1,
+  "sha256": "055214fc57f397a7300883cf31153e1cd8782ab4b6c0e2e5da2980e1609a913c",
+  "has_card": false,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__client_health_score.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/client_health_score_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__client_health_score.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__client_health_score.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/client_health_score_agent.py"
+}

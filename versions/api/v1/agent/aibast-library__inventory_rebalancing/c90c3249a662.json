@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__inventory_rebalancing",
+  "name": "Inventory Rebalancing Agent",
+  "rar_name": "@aibast-library/inventory_rebalancing",
+  "rappid": "rappid:@aibast-library/inventory_rebalancing:623eab16eb3ba5d05c223a36be915cf06de5892bdefcaa132b07b3754d0afbcf",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "inventory",
+    "warehouse",
+    "supply_chain",
+    "rebalancing",
+    "manufacturing"
+  ],
+  "description": "Analyze a fixed synthetic inventory snapshot and recommend review-ready rebalancing options. Never claim that inventory was moved, reordered, returned, or liquidated.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.2,
+  "sha256": "35e04309a6cafb3e964c6e0b3cc71368ee9a3bdd2204c82eff7ef0b7fd46c8f2",
+  "has_card": false,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__inventory_rebalancing.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/inventory_rebalancing_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__inventory_rebalancing.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__inventory_rebalancing.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/inventory_rebalancing_agent.py"
+}

@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-11-29T17:11:00Z",
+  "generated": "2026-11-29T17:45:11Z",
   "count": 379,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -48,7 +48,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -94,7 +94,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.1,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -140,7 +140,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -186,7 +186,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -232,7 +232,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -278,7 +278,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -324,7 +324,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -370,7 +370,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -418,7 +418,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -464,7 +464,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -510,7 +510,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -557,7 +557,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.6,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -604,7 +604,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -650,7 +650,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.8,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -696,7 +696,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.6,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -743,7 +743,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -790,7 +790,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -836,7 +836,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.1,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -882,7 +882,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.8,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -928,7 +928,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -974,7 +974,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1020,7 +1020,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.1,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1064,7 +1064,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1110,7 +1110,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1159,7 +1159,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.8,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1206,7 +1206,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1252,7 +1252,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1298,7 +1298,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1344,7 +1344,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1390,7 +1390,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1436,7 +1436,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1482,7 +1482,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1529,7 +1529,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.6,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1577,7 +1577,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.7,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1624,7 +1624,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.6,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1671,7 +1671,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.7,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1718,7 +1718,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.7,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1764,7 +1764,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1810,7 +1810,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1857,7 +1857,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1903,7 +1903,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1951,7 +1951,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -1998,7 +1998,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.8,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2046,7 +2046,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2092,7 +2092,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2138,7 +2138,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2184,7 +2184,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2231,7 +2231,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.1,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2277,7 +2277,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.6,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2324,7 +2324,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2370,7 +2370,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2416,7 +2416,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2462,7 +2462,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2508,7 +2508,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2555,7 +2555,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.7,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2602,7 +2602,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2648,7 +2648,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.1,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2695,7 +2695,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.6,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2741,7 +2741,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.7,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2788,7 +2788,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.8,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2834,7 +2834,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2881,7 +2881,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2927,7 +2927,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -2974,7 +2974,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3020,7 +3020,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.6,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3066,7 +3066,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3114,7 +3114,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.8,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3160,7 +3160,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3207,7 +3207,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.1,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3253,7 +3253,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3300,7 +3300,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3347,7 +3347,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3391,7 +3391,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3437,7 +3437,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.9,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3483,7 +3483,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3529,7 +3529,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.1,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3575,7 +3575,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3622,7 +3622,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3668,7 +3668,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.6,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3714,7 +3714,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3760,7 +3760,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.4,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3806,7 +3806,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3852,7 +3852,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3899,7 +3899,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.8,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3945,7 +3945,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -3991,7 +3991,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.5,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4037,7 +4037,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.7,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4083,7 +4083,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.1,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4130,7 +4130,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4177,7 +4177,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.7,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4223,7 +4223,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4270,7 +4270,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 14.0,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4316,7 +4316,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.3,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4362,7 +4362,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.2,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -4408,7 +4408,7 @@
       "stats": {
         "lines": 274,
         "size_kb": 13.7,
-        "added_at": null
+        "added_at": "2026-11-29T17:15:08Z"
       }
     },
     {
@@ -17848,6 +17848,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 7315072644058721906,
       "_incantation": "DREDGE MONARCH PANTHER MOTE REEF ECLIPSE TEMPER"
@@ -17914,6 +17915,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 17857655508060635136,
       "_incantation": "FORGE FIRE PANTHER CORRODE RAIDER ORDEAL BIND"
@@ -17936,11 +17938,16 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "3f002f0d8dc97e54edb941131aa59af3d0529b1c42f78ca6bc9f8a677fc3b4c3",
+          "sha256": "2aedb1aeb628f49f27545a738d9d642643673a7cf10fb9cbc13de3e470809017",
           "verified": true
         }
       },
       "_verified": true,
+      "maturity": "production",
+      "graduated": {
+        "since": "2026-11-29",
+        "reason": "In real use: a newcomer's first session drove version 0.7.0, and it runs on more than one AI host. Graduated on that evidence because pulls of stack files are not counted yet."
+      },
       "shelf": "pack",
       "_seed": 704495441362295112,
       "_incantation": "JUST SEAL RAY TRANSCEND FROZEN WEDGE FORGE"
@@ -17972,6 +17979,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 6545101049194757426,
       "_incantation": "DEEP BROKE RAY TYPHOON SPITE THEME SMELT"
@@ -18084,6 +18092,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 16249993045108855891,
       "_incantation": "GLEN MARK RAY TERSE TREATY DEN CARVE"
@@ -18960,6 +18969,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 3821656694871568665,
       "_incantation": "GROWL STAMP CONDOR SWARM WILD STILL RUNE"
@@ -18979,6 +18989,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 4389297860680622080,
       "_incantation": "FORGE CHISEL PANTHER LORE STRUT FRAGMENT RUNE"
@@ -19038,6 +19049,7 @@
         }
       },
       "_verified": true,
+      "maturity": "staging",
       "shelf": "pack",
       "_seed": 6305768983199357049,
       "_incantation": "RELIC URN PANTHER JOIST STRAIN RAMP SMELT"

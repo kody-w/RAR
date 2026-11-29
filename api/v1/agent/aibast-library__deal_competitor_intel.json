@@ -28,7 +28,7 @@
   "size_kb": 13.9,
   "sha256": "7f05c2326d3ef6dc63e504c868d949ad8d41266014c7b4a52945fd8329590904",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__deal_competitor_intel.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_competitor_intel_agent.py",
