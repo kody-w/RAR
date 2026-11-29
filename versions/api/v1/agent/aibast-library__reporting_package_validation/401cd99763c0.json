@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__reporting_package_validation",
+  "name": "Reporting Package Validation Agent",
+  "rar_name": "@aibast-library/reporting_package_validation",
+  "rappid": "rappid:@aibast-library/reporting_package_validation:3d6c341f1f420aae9af4bb1dae6fa88998dbe0fd9d3c4cd23b4d0aa73bbd410c",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "finance",
+    "fp_and_a",
+    "month_end_close",
+    "variance_analysis",
+    "reporting_validation"
+  ],
+  "description": "Validate a month-end reporting package before anyone builds the executive pack: file intake with source lineage, integrity checks that separate missing data from a reported zero, division variance against budget with explanation thresholds, driver bridge reconciliation, an owner-routed exception queue, and a draft executive summary. The agent is read-only; it never posts a journal, edits a submis\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.9,
+  "sha256": "a44deb6554e1a47d2e16cfd68bce5469435b60873a1fb7e857c477f1272f9b28",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__reporting_package_validation.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/reporting_package_validation_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__reporting_package_validation.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__reporting_package_validation.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/reporting_package_validation_agent.py"
+}

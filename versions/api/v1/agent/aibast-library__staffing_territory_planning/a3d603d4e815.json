@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__staffing_territory_planning",
+  "name": "Staffing Territory Planning Agent",
+  "rar_name": "@aibast-library/staffing_territory_planning",
+  "rappid": "rappid:@aibast-library/staffing_territory_planning:6c645251464dd443c725cb3ab161e272e7235346b30cb6424e83acd9c0d73e18",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "professional_services",
+    "staffing",
+    "territory_planning",
+    "market_sizing",
+    "sales_planning"
+  ],
+  "description": "Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.2,
+  "sha256": "d03cd9f8007706116bf6b04235c3fa1be4d7744c2f2779925332415502c34e78",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__staffing_territory_planning.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/staffing_territory_planning_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__staffing_territory_planning.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__staffing_territory_planning.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/staffing_territory_planning_agent.py"
+}

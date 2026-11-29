@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__procurement_supplier_collaboration",
+  "name": "Procurement and Supplier Collaboration Agent",
+  "rar_name": "@aibast-library/procurement_supplier_collaboration",
+  "rappid": "rappid:@aibast-library/procurement_supplier_collaboration:305c68c773a2414d20345d7ad14d80460a687b7b41ab9f3aa79617b789aa475e",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "procurement",
+    "sourcing",
+    "supplier_collaboration",
+    "bid_evaluation",
+    "three_way_match",
+    "energy",
+    "utilities"
+  ],
+  "description": "Run a utility's source-to-pay cycle for network materials from a synthetic snapshot: requisitions from the maintenance plan, capital projects and stock replenishment with the recommended route (framework direct award, mini-competition or open tender) and eligible supplier shortlist, answers to supplier questions from the published RFQ pack, weighted bid scoring with a ranked recommendation, purch\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.8,
+  "sha256": "4b16129225f94cc6a657e0663c5a50e24e62ea79793e4d0f7d526b8758462e18",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__procurement_supplier_collaboration.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/procurement_supplier_collaboration_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__procurement_supplier_collaboration.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__procurement_supplier_collaboration.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/procurement_supplier_collaboration_agent.py"
+}

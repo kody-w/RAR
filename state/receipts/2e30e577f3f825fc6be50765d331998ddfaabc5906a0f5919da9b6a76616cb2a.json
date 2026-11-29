@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/ppt_exec_develop_leave_and_absence_policies",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "cbbda27fbe74fb2a2e89d40971336c8b7b682b199d72ce119ed0f0b953b7a109"
+ },
+ "canonical_path": "agents/@cowork-cookbook/ppt_exec_develop_leave_and_absence_policies_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_2e30e577f3f825fc6be50765d331998ddfaabc5906a0f5919da9b6a76616cb2a",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "85a21a6017db2afdf67ceea2a4513b9efb81377e2492e8ccf96f1eefdae79fc2",
+  "receipt": "rar_7feedbddba274466df2ee03662c807ddf9c2747c82dd0ee9b2c94ef314f2089e",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_2e30e577f3f825fc6be50765",
+ "revision_id": "2e30e577f3f825fc6be50765d331998ddfaabc5906a0f5919da9b6a76616cb2a",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

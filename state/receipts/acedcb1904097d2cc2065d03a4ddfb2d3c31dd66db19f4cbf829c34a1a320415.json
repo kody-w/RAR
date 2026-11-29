@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/ppt_exec_perform_market_research",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "d4128a92fc8d252de5e2d85ba6c88b317d36b6c289d0fc396970593ec65d4947"
+ },
+ "canonical_path": "agents/@cowork-cookbook/ppt_exec_perform_market_research_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_acedcb1904097d2cc2065d03a4ddfb2d3c31dd66db19f4cbf829c34a1a320415",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "f4196a5daf5e170779127cacf46cdc85ab742867951b6334f846ad683b25725f",
+  "receipt": "rar_d1e2141b52bd042f077d314ff21deb17463b605ca2bc4cf99ea8471637ed97fd",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_acedcb1904097d2cc2065d03",
+ "revision_id": "acedcb1904097d2cc2065d03a4ddfb2d3c31dd66db19f4cbf829c34a1a320415",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__care_gap_closure",
+  "name": "Care Gap Closure Agent",
+  "rar_name": "@aibast-library/care_gap_closure",
+  "rappid": "rappid:@aibast-library/care_gap_closure:69f1ef25d321c320efb6c7b17bdff1c269bc6e7340c3a6afa4c805eaa423479d",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.1.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "care_gaps",
+    "quality_measures",
+    "outreach_draft",
+    "healthcare",
+    "human_review"
+  ],
+  "description": "Prioritizes synthetic Medicare Advantage care gaps before the HEDIS deadline: panel status, top gaps by revenue and reachability, diabetes risk tiers and barriers, a barrier-specific outreach strategy, campaign projection, and monitoring alerts, plus source-evidence views (gap_analysis, cohort_review, outreach_draft, quality_dashboard). Human clinical and quality review is required; it never dete\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.6,
+  "sha256": "d42368077529d810412b4d87844a0f057456266e74dc79ebd4819ee03cff591f",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__care_gap_closure.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/care_gap_closure_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__care_gap_closure.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__care_gap_closure.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/care_gap_closure_agent.py"
+}

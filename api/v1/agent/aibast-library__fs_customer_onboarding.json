@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__fs_customer_onboarding",
+  "name": "Customer Onboarding Agent",
+  "rar_name": "@aibast-library/fs_customer_onboarding",
+  "rappid": "rappid:@aibast-library/fs_customer_onboarding:fafc4d930315b833b7effbc76682ea3bac58e7252512099418e9ebe0195789c4",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.1.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "kyc",
+    "onboarding",
+    "account_setup",
+    "compliance",
+    "financial_services"
+  ],
+  "description": "Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.2,
+  "sha256": "53130186aafcb078937f3d6f7f922ee9db7c42628e7fdb74e523a6adc2df9d19",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__fs_customer_onboarding.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/fs_customer_onboarding_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__fs_customer_onboarding.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__fs_customer_onboarding.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/fs_customer_onboarding_agent.py"
+}

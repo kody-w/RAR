@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/teams_update_configure_and_manage_microsoft_teams_integrations",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "85133cc82bcf9fef2768d48e2bd2cbc1e51017b7e887dd5e5ca1b0a195a29a6c"
+ },
+ "canonical_path": "agents/@cowork-cookbook/teams_update_configure_and_manage_microsoft_teams_integrations_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_561260403acb4929003a2b89ddaf9de745d231755571dcbd1c0caccd3f1e4f12",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "e2e5dc5f82fd832f1385e05c43c5e66cea5460b9e7083daa3880e9e99c644f18",
+  "receipt": "rar_68d6e2aebcad69650dddbb81095ff913124fe391dc2152ffde520768498ba048",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_561260403acb4929003a2b89",
+ "revision_id": "561260403acb4929003a2b89ddaf9de745d231755571dcbd1c0caccd3f1e4f12",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

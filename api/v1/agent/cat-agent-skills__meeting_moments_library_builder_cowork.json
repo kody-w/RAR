@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__meeting_moments_library_builder_cowork",
+  "name": "Meeting Moments Library Builder for Cowork",
+  "rar_name": "@cat-agent-skills/meeting_moments_library_builder_cowork",
+  "rappid": "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:e67db386d886f3b21641c099cf03a27dde142a65e84a6d37002130d6492bc13b",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.2.0",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "meetings",
+    "transcripts",
+    "knowledge",
+    "library",
+    "deep_links",
+    "productivity"
+  ],
+  "description": "Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
+  "author": "Sandra Boucenna",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.9,
+  "sha256": "c056dbcf5638f42d31ce1342feae13b1d1d8dc3c22c05e43b1f94a4a055234cc",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__meeting_moments_library_builder_cowork.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/meeting_moments_library_builder_cowork_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__meeting_moments_library_builder_cowork.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__meeting_moments_library_builder_cowork.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/meeting_moments_library_builder_cowork_agent.py"
+}

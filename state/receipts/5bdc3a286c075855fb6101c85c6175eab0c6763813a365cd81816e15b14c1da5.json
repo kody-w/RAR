@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/pipeline_health_dashboard",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "91612db1199a2f4770b286224b880ee0ce847c110f0cfc486f4ec6466a217ac8"
+ },
+ "canonical_path": "agents/@cowork-cookbook/pipeline_health_dashboard_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_5bdc3a286c075855fb6101c85c6175eab0c6763813a365cd81816e15b14c1da5",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "7b13e935c0a3872c04e9c224871968fd0e6fb88c98a7bc78661831acdadc1a58",
+  "receipt": "rar_bc654eed769d87ad865ec902d13e1b62e9c526da612de3b8b1a5415b054b3840",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_5bdc3a286c075855fb6101c8",
+ "revision_id": "5bdc3a286c075855fb6101c85c6175eab0c6763813a365cd81816e15b14c1da5",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

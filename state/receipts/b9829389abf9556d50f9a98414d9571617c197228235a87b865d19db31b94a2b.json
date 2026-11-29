@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/dashboard_establish_banking_relationships",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "4b61d3fe248f1dcb6d0dec15baac3232ad496c7ae8a114694e2a52d51b43b428"
+ },
+ "canonical_path": "agents/@cowork-cookbook/dashboard_establish_banking_relationships_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_b9829389abf9556d50f9a98414d9571617c197228235a87b865d19db31b94a2b",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "e458c38e55ac5441c7cd334b9311356a43a79b8cc298e4c72a7fb12863f32765",
+  "receipt": "rar_1b931df57ad1e6706f0867d7269361df66e47d17673efa61ec000cc01e9398d6",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_b9829389abf9556d50f9a984",
+ "revision_id": "b9829389abf9556d50f9a98414d9571617c197228235a87b865d19db31b94a2b",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/demo_data_develop_financial_period_strategy",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "57e37e14da7c6ea620050fe656d72033a0e149bd1d6bcf61bf9b8039fdc57ce4"
+ },
+ "canonical_path": "agents/@cowork-cookbook/demo_data_develop_financial_period_strategy_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_cb8a5c1cbea99129ddbccaf6d67be3f1efc10ba79c320d84b2ef9a1c9083072b",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "c36def832cfa1cdd7bebc56cb2cc9a2e3884d566f4a70665097f90b778507fce",
+  "receipt": "rar_5c4f4bf0bc39cec20a39d5effe8b403c14f73963df90484b68e8c61d7ad92468",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_cb8a5c1cbea99129ddbccaf6",
+ "revision_id": "cb8a5c1cbea99129ddbccaf6d67be3f1efc10ba79c320d84b2ef9a1c9083072b",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

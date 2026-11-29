@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/teams_update_conduct_post_sale_follow_up",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "4af0033175d54c71cf1a08347be2e221c4e2a1eccf7db9d71a29a0a0a3892041"
+ },
+ "canonical_path": "agents/@cowork-cookbook/teams_update_conduct_post_sale_follow_up_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_5172ff0335f6b2aa6d614b79889ddcb472241897864481621d534b797334c352",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "abb709b04aff55579fbf712f72ae0b63bb9543040b6b648f4b0900a4b07991d2",
+  "receipt": "rar_f052e9feab8b03a8a6bbf488d8aeadff13a74e16c81937a78356b87987d053b2",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_5172ff0335f6b2aa6d614b79",
+ "revision_id": "5172ff0335f6b2aa6d614b79889ddcb472241897864481621d534b797334c352",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/dashboard_plan_logistics_and_distribution",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "1cf8b94eb4d3ff23c8c3bd16b9c0ae7f7c6042d48fc06ed59816f0ff2f677b31"
+ },
+ "canonical_path": "agents/@cowork-cookbook/dashboard_plan_logistics_and_distribution_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_40af7a36f350a37033ffe35e0a6f4e19f7f5d7b99386d01af8af1ed4487b8d7d",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "43b81d8ec0ca582fd6f14f2a54bb2b73b6215d961a2c009a78cee44e76b79d33",
+  "receipt": "rar_77e76f57918bbcb59d3f624700679d9015f316b9a286ed8d66c3847d9ec30e1d",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_40af7a36f350a37033ffe35e",
+ "revision_id": "40af7a36f350a37033ffe35e0a6f4e19f7f5d7b99386d01af8af1ed4487b8d7d",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

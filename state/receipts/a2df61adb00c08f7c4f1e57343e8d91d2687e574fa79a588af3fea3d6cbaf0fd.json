@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/depreciation_forecast",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "2404672876f304c8256f5d5f1838f26e13630c439ef80da78e9f003060882435"
+ },
+ "canonical_path": "agents/@cowork-cookbook/depreciation_forecast_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_a2df61adb00c08f7c4f1e57343e8d91d2687e574fa79a588af3fea3d6cbaf0fd",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "2be3bba3d408e20018e12acea0bbe4fa842ea54647bc556fb764067530904a62",
+  "receipt": "rar_52f6765fb6fc1571f72fdb4115f2d8ca354038f416567fc96c05ba14531dff1b",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_a2df61adb00c08f7c4f1e573",
+ "revision_id": "a2df61adb00c08f7c4f1e57343e8d91d2687e574fa79a588af3fea3d6cbaf0fd",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

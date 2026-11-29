@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-11-29"
+ },
+ "action": "agent.update",
+ "agent": "@cowork-cookbook/demo_data_define_kpis_for_call_center_performance",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "bc4b442a01e8c90d6a0fd4f00d05e26981b7570e03e79a94e9cf1f3098673a9d"
+ },
+ "canonical_path": "agents/@cowork-cookbook/demo_data_define_kpis_for_call_center_performance_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-11-29T16:39:52.984309+00:00",
+ "id": "rar_93b994e29012651b2ed8bf7a1598d0492f27f7fd1d9afb3828da00f6870c8d84",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "60baf40072a42b9f51d8c23b408a727fa783eb705aa89695e4ae4640fae32d56",
+  "receipt": "rar_e2cdbc68cd4d3e6b1646370d66f7b6e4011f448b38671c0770b41c2c9afd55db",
+  "version": "3.0.3"
+ },
+ "quality_tier": "community",
+ "request_id": "req_93b994e29012651b2ed8bf7a",
+ "revision_id": "93b994e29012651b2ed8bf7a1598d0492f27f7fd1d9afb3828da00f6870c8d84",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}
