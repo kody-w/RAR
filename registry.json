@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-11-30T14:43:45Z",
+  "generated_at": "2026-11-30T14:48:34Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -26088,6 +26088,30 @@
       "shelf": "pack",
       "_seed": 11298904168309211136,
       "_incantation": "FORGE FUSE PANTHER SILL STEPPE PROPHECY BRAND"
+    },
+    {
+      "name": "hive-release-rehearsal",
+      "display_name": "Hive release rehearsal",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/hive-release-rehearsal",
+      "purpose": "Rehearse, on a made-up estate, how one signed registry could pin every file of a Hive release, say that a member was replaced, and say which key may speak on one stream. Carries the idea of a closed proposal to the standard (kody-w/rapp-1#45) as a stack: one script that runs the proposal's own rehea",
+      "files": {
+        "rehearse.py": {
+          "sha256": "fe451aaa2b7da4a622d0d76e54a95170b31c210ff84eb9e87376828669f9f803",
+          "verified": true
+        },
+        "README.md": {
+          "sha256": "7835bd4c3da03d51a049d1b988395ef26b8541fbfc98e37d02724eb0f2ce2a6b",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 5162415579101533541,
+      "_incantation": "WANE RISK PANTHER STANCE SCROLL TRUSS SHARD"
     },
     {
       "name": "inheritance",
