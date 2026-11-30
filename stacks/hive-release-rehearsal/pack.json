@@ -1,0 +1,39 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "hive-release-rehearsal",
+  "display_name": "Hive release rehearsal",
+  "version": "0.1.0",
+  "maturity": "staging",
+  "purpose": "Rehearse, on a made-up estate, how one signed registry could pin every file of a Hive release, say that a member was replaced, and say which key may speak on one stream. Carries the idea of a closed proposal to the standard (kody-w/rapp-1#45) as a stack: one script that runs the proposal's own rehearsal at a pinned commit, and a pointer to its design. Unsigned drafts only, so a pass is a rehearsal and never authority. Nothing is copied from the standard and the standard is unchanged. STAGING: no real estate yet; it moves down a layer only after real users on more than one install (proven-winner rule).",
+  "files": {
+    "rehearse.py": {
+      "purpose": "The rehearsal. Fetches three public files from the kept branch at a pinned commit, sha256-checked, runs them in a throwaway folder, prints N of M. Python 3, standard library only.",
+      "size": 2547,
+      "sha256": "fe451aaa2b7da4a622d0d76e54a95170b31c210ff84eb9e87376828669f9f803"
+    },
+    "README.md": {
+      "purpose": "The three questions it answers, how to run it, what stayed on the kept branch, and the words that need the owner's ruling.",
+      "size": 4143,
+      "sha256": "7835bd4c3da03d51a049d1b988395ef26b8541fbfc98e37d02724eb0f2ce2a6b"
+    }
+  },
+  "capabilities": [
+    "hive",
+    "registry",
+    "release scope",
+    "rehearsal",
+    "pinned public reference (no vendoring)"
+  ],
+  "install": {
+    "type": "local",
+    "notes": "Nothing to install. python3 rehearse.py (stdlib only, needs the internet once). It prints '43 of 43' when every step passes."
+  },
+  "evidence": {
+    "first_live_loop": "2026-11-30: rehearse.py printed '43 of 43' on one Mac, on Python 3.9 and 3.15; the branch's full registry run printed 271 of 271 with 5 skipped (no signing library)",
+    "where": "one machine; no estate has used it; closed proposal kody-w/rapp-1#45, kept branch experimental/rapp1-core-rev17"
+  },
+  "see_also": [
+    "https://github.com/kody-w/rapp-1/pull/45",
+    "https://github.com/kody-w/rapp-1/tree/9646957221e34b5f86ead92f3688e668d71ba1c0"
+  ]
+}
