@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-11-29T19:56:41Z",
+  "generated_at": "2026-11-30T14:43:45Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -26917,6 +26917,30 @@
       "shelf": "pack",
       "_seed": 9669355720365047808,
       "_incantation": "FORGE FORGE PANTHER PORTENT BASALT AIM CHISEL"
+    },
+    {
+      "name": "tile-lineage",
+      "display_name": "Tile lineage",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/tile-lineage",
+      "purpose": "A tile that remembers every frame and every lens it was made from, so anyone can make it again and get the same bytes. Carries the idea of a closed proposal to the standard (kody-w/rapp-1#25) as a stack: one check script that runs the proposal's own 49 checks at a pinned commit, and a pointer to its",
+      "files": {
+        "check_tiles.py": {
+          "sha256": "9280074276c74f09824be478516b20df3b1892f25e1f5a52969a02a2881ec832",
+          "verified": true
+        },
+        "README.md": {
+          "sha256": "cd279dc6aeaa06374be962c86e4ea7b27ea5cc3bbfda5712e1e154827c7fe667",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 7110353474571341822,
+      "_incantation": "PINNACLE WHISK PANTHER MOTE STARK WARP TEMPER"
     },
     {
       "name": "toaster",
