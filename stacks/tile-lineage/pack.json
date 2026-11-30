@@ -1,0 +1,42 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "tile-lineage",
+  "display_name": "Tile lineage",
+  "version": "0.1.0",
+  "maturity": "staging",
+  "purpose": "A tile that remembers every frame and every lens it was made from, so anyone can make it again and get the same bytes. Carries the idea of a closed proposal to the standard (kody-w/rapp-1#25) as a stack: one check script that runs the proposal's own 49 checks at a pinned commit, and a pointer to its text. Nothing is copied from the standard and the standard is unchanged. STAGING: no install yet; it moves down a layer only after real users on more than one install (proven-winner rule).",
+  "files": {
+    "check_tiles.py": {
+      "purpose": "The check. Fetches two public files from the kept branch at a pinned commit, sha256-checked, runs them in a throwaway folder, prints N of M. Python 3, standard library only.",
+      "size": 2147,
+      "sha256": "9280074276c74f09824be478516b20df3b1892f25e1f5a52969a02a2881ec832"
+    },
+    "README.md": {
+      "purpose": "What it says in short, how to check it, what stayed on the kept branch, and the words that need the owner's ruling.",
+      "size": 4540,
+      "sha256": "cd279dc6aeaa06374be962c86e4ea7b27ea5cc3bbfda5712e1e154827c7fe667"
+    }
+  },
+  "capabilities": [
+    "tile",
+    "lens",
+    "lineage",
+    "replay",
+    "pinned public reference (no vendoring)"
+  ],
+  "install": {
+    "type": "local",
+    "notes": "Nothing to install. python3 check_tiles.py (stdlib only, needs the internet once). It prints '49 of 49' when every check passes."
+  },
+  "evidence": {
+    "first_live_loop": "2026-11-30: check_tiles.py printed '49 of 49' on one Mac, on Python 3.9 and 3.15",
+    "where": "one machine; no install has used it; closed proposal kody-w/rapp-1#25, kept branch copilot/rapp-tile-lineage"
+  },
+  "pairs_with": [
+    "grail-layers"
+  ],
+  "see_also": [
+    "https://github.com/kody-w/rapp-1/pull/25",
+    "https://github.com/kody-w/rapp-1/tree/5384d2127c68edc4607d3617fd9dcf507ed6b9e0"
+  ]
+}
