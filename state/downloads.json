@@ -889,8 +889,10 @@
       "asset": "rar_wildhaven_penumbra_agent.py"
     }
   },
+  "stacks": {},
   "totals": {
     "downloads": 49,
+    "stack_downloads": 0,
     "attributed_downloads": 49,
     "unattributed_downloads": 0,
     "assets_published": 222,
