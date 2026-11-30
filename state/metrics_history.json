@@ -452,21 +452,25 @@
   "2026-11-28": {
    "count": 212,
    "uniques": 69
+  },
+  "2026-11-29": {
+   "count": 813,
+   "uniques": 111
   }
  },
  "last_known": {
-  "at": "2026-11-29T14:22:52Z",
-  "clone_uniques_14d": 314,
-  "clones_14d": 1727,
+  "at": "2026-11-30T17:06:14Z",
+  "clone_uniques_14d": 395,
+  "clones_14d": 2479,
   "paths": [
    {
-    "count": 10,
+    "count": 9,
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "uniques": 5
+    "uniques": 4
    },
    {
-    "count": 4,
+    "count": 3,
     "path": "/kody-w/RAR/stargazers",
     "title": "/stargazers",
     "uniques": 1
@@ -503,6 +507,12 @@
    },
    {
     "count": 1,
+    "path": "/kody-w/RAR/discussions/1723",
+    "title": "/discussions/1723",
+    "uniques": 1
+   },
+   {
+    "count": 1,
     "path": "/kody-w/RAR/discussions/384",
     "title": "/discussions/384",
     "uniques": 1
@@ -512,17 +522,11 @@
     "path": "/kody-w/RAR/discussions/451",
     "title": "/discussions/451",
     "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/issues/942",
-    "title": "/issues/942",
-    "uniques": 1
    }
   ],
   "referrers": [
    {
-    "count": 5,
+    "count": 4,
     "referrer": "github.com",
     "uniques": 4
    },
@@ -532,8 +536,8 @@
     "uniques": 1
    }
   ],
-  "view_uniques_14d": 11,
-  "views_14d": 26
+  "view_uniques_14d": 10,
+  "views_14d": 24
  },
  "snapshots": [
   {
@@ -2375,6 +2379,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 162,
    "views_all_time": 353
+  },
+  {
+   "at": "2026-11-30T17:06:14Z",
+   "cdn_all_time": 577,
+   "clone_uniques_all_time": 3597,
+   "clones_all_time": 19975,
+   "days_tracked": 111,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 163,
+   "views_all_time": 354
   }
  ],
  "views": {
@@ -2817,6 +2831,10 @@
   "2026-11-28": {
    "count": 8,
    "uniques": 2
+  },
+  "2026-11-29": {
+   "count": 1,
+   "uniques": 1
   }
  }
 }
