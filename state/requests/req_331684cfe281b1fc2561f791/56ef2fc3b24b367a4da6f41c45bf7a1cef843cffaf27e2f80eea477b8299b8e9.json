@@ -29,5 +29,6 @@
   "slug": "keeper_agent",
   "source_body_sha256": "c3ad7d59f5efe11af9c7ba4bde587b3f900215eac08c18c012216785ed41edfc",
   "source_url": "",
-  "status": "pending_review"
+  "status": "cancelled",
+  "cancelled_at": "2026-12-01T02:49:19.061456+00:00"
 }
