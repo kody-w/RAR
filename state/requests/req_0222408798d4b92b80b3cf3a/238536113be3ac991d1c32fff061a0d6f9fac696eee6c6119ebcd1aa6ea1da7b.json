@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@rapp/learn_new",
+  "applied_at": "2026-12-01T03:37:22.086208+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "rar_bd46454f988552c3bdbc4c52a04076d7cd88ddf0e1fdceb6ee2641976a75661a",
   "base_lifecycle_sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
   "base_lifecycle_version": "3.4.1",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-01T03:35:55Z",
   "publisher": "@rapp",
   "reason": "",
+  "receipt": "rar_238536113be3ac991d1c32fff061a0d6f9fac696eee6c6119ebcd1aa6ea1da7b",
   "repository_id": 1200565697,
   "request_id": "req_0222408798d4b92b80b3cf3a",
   "revision_id": "238536113be3ac991d1c32fff061a0d6f9fac696eee6c6119ebcd1aa6ea1da7b",
@@ -29,5 +35,5 @@
   "slug": "learn_new_agent",
   "source_body_sha256": "78c92bc6c39854b616e2e020f70008b36ac6b25aacf95d1d2faee620125d175f",
   "source_url": "https://gist.githubusercontent.com/kody-w/fc564d89e1ba4ac9d3740942a708fec9/raw/e3adaa2516476ae18f5198009fd1aff59b34f28e/learn_new_agent.py",
-  "status": "pending_review"
+  "status": "applied"
 }

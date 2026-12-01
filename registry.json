@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-01T03:26:03Z",
+  "generated_at": "2026-12-01T03:36:23Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -24305,7 +24305,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@rapp/learn_new",
-      "version": "3.4.1",
+      "version": "3.5.0",
       "display_name": "LearnNew",
       "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback.",
       "author": "RAPP",
@@ -24332,36 +24332,40 @@
       },
       "_file": "agents/@rapp/learn_new_agent.py",
       "_install_filename": "rar_rapp_learn_new_agent.py",
-      "_sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
+      "_sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
       "_lifecycle": "notarized",
-      "_receipt": "rar_bd46454f988552c3bdbc4c52a04076d7cd88ddf0e1fdceb6ee2641976a75661a",
+      "_receipt": "rar_238536113be3ac991d1c32fff061a0d6f9fac696eee6c6119ebcd1aa6ea1da7b",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1809,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 2538772095262668015,
-      "_size_kb": 93.6,
-      "_lines": 2198,
+      "_size_kb": 104.8,
+      "_lines": 2404,
       "_has_card": true,
       "_added_at": "2026-04-20T12:38:45-04:00",
       "_first_commit_sha": "1e4054692e4a9b1edc6ff96245ef02af9bb4f9b3",
       "_latest_commit_sha": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
-      "_card_sha256": "df848009cc78daf0ff4b299752b94d78741ebba289009d40f836970da5ede230",
+      "_card_sha256": "b66d0b64d6c83788e2fa5c5e4d58c5819cede13ba5b5dae1740ffdc3eeb7b2dc",
       "_version": {
-        "sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
-        "sha8": "3cc1431dca7e",
-        "path": "versions/@rapp/learn_new/3cc1431dca7e.py"
+        "sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
+        "sha8": "dc62184c0c37",
+        "path": "versions/@rapp/learn_new/dc62184c0c37.py"
       }
     },
     {

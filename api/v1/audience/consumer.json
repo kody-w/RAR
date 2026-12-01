@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "consumer",
   "description": "Agents appropriate for an individual audience. Enterprise-only agents are excluded.",
-  "generated": "2026-12-01T03:26:03Z",
+  "generated": "2026-12-01T03:36:23Z",
   "count": 302,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/consumer.json",
   "agents": [
@@ -13119,7 +13119,7 @@
       "name": "@rapp/learn_new",
       "display_name": "LearnNew",
       "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback.",
-      "version": "3.4.1",
+      "version": "3.5.0",
       "publisher": "@rapp",
       "author": "RAPP",
       "category": "core",
@@ -13142,17 +13142,17 @@
         "path": "agents/@rapp/learn_new_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/learn_new_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@rapp/learn_new_agent.py",
-        "sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
+        "sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
         "pages": "https://kody-w.github.io/RAR/agents/@rapp/learn_new_agent.py",
         "version": {
-          "sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
-          "sha8": "3cc1431dca7e",
-          "path": "versions/@rapp/learn_new/3cc1431dca7e.py"
+          "sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
+          "sha8": "dc62184c0c37",
+          "path": "versions/@rapp/learn_new/dc62184c0c37.py"
         }
       },
       "stats": {
-        "lines": 2198,
-        "size_kb": 93.6,
+        "lines": 2404,
+        "size_kb": 104.8,
         "added_at": "2026-04-20T12:38:45-04:00"
       }
     },

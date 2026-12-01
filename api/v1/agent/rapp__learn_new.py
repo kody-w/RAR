@@ -100,7 +100,7 @@ except ImportError:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@rapp/learn_new",
-    "version": "3.4.1",
+    "version": "3.5.0",
     "display_name": "LearnNew",
     "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback.",
     "author": "RAPP",
@@ -191,6 +191,190 @@ _STOPWORDS = {
     'which', 'their', 'your', 'they', 'it', 'is', 'are', 'be', 'can', 'need', 'needs',
     'me', 'my', 'i', 'new', 'thing', 'something', 'help', 'helps', 'using', 'use',
 }
+
+
+# ── The public catalog (RAR): find an agent that already exists, bring it, keep it ──
+# A minimal Brainstem starts with almost nothing loaded. Before writing a new agent, look for one
+# that is already published: fetched by id, fingerprint checked, tried in its own process, then loaded.
+
+_CAT_SHELF = os.environ.get("BRAINSTEM_SHELF", "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/")
+_CAT_AGENTS = os.path.dirname(os.path.abspath(__file__))
+_CAT_KERNEL_FILES = {"basic_agent.py", "context_memory_agent.py", "manage_memory_agent.py", "hacker_news_agent.py", "learn_new_agent.py"}
+_CAT_NAME = re.compile(r"^[a-z][a-z0-9_]{1,40}$")
+_CAT_ID = re.compile(r"^[A-Za-z0-9_.-]{1,120}$")
+
+
+def _cat_get(path, limit=2_000_000):
+    with urllib.request.urlopen(_CAT_SHELF + path, timeout=30) as r:
+        return r.read(limit + 1)
+
+
+def _cat_repo():
+    """The person's repo checkout (where memory lives), or None when memory is not synced to a repo."""
+    try:
+        import local_storage
+        d = local_storage._DATA_DIR
+        return d if os.path.isdir(os.path.join(d, ".git")) else None
+    except Exception:
+        return None
+
+
+def _cat_list_path(folder):
+    return os.path.join(folder, "agents", "shelf.json")
+
+
+def _cat_read_list(folder):
+    try:
+        return json.load(open(_cat_list_path(folder)))
+    except Exception:
+        return {"schema": "shelf-kept/1", "agents": {}}
+
+
+def _cat_brought():
+    try:
+        return json.load(open(os.path.join(_CAT_AGENTS, ".brought.json")))
+    except Exception:
+        return {}
+
+
+def _cat_works(path, name):
+    """Try the file in a process of its own before it is loaded: it must load and hold an agent,
+    and if it carries its own tests (--self-test) they must pass. A fingerprint proves it is the
+    right file; this proves it runs here."""
+    import subprocess, sys
+    root = os.path.dirname(_CAT_AGENTS)
+    code = ("import sys,importlib.util;sys.path.insert(0,%r);"
+            "import importlib.machinery as im;s=importlib.util.spec_from_file_location('candidate',%r,loader=im.SourceFileLoader('candidate',%r));m=importlib.util.module_from_spec(s);s.loader.exec_module(m);"
+            "from agents.basic_agent import BasicAgent;"
+            "c=[v for v in vars(m).values() if isinstance(v,type) and issubclass(v,BasicAgent) and v is not BasicAgent];"
+            "assert c,'no agent class in the file';a=c[0]();assert a.name and a.metadata.get('description'),'agent has no name or description'"
+            % (root, path, path))
+    try:
+        r = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, timeout=60, cwd=root)
+        if r.returncode != 0:
+            return False, (r.stderr.strip().splitlines() or ["it did not load"])[-1][:200]
+        if b"--self-test" in open(path, "rb").read():
+            run = ("import sys,runpy;sys.path.insert(0,%r);sys.argv=[%r,'--self-test'];runpy.run_path(%r,run_name='__main__')" % (root, path, path))
+            r = subprocess.run([sys.executable, "-c", run], capture_output=True, text=True, timeout=300, cwd=root)
+            if r.returncode != 0:
+                return False, "its own tests failed: " + ((r.stdout + r.stderr).strip().splitlines() or ["no output"])[-1][:160]
+    except subprocess.TimeoutExpired:
+        return False, "it took too long to load or test"
+    return True, ""
+
+
+def _cat_look(words):
+    index = json.loads(_cat_get("index.json", 8_000_000)).get("agents") or []
+    want = [w for w in re.findall(r"[a-z0-9]+", (words or "").lower()) if len(w) > 2]
+    if not want:
+        return {"ok": False, "summary": "Say in a few words what the job is."}
+    scored = []
+    for a in index:
+        hay = " ".join(str(a.get(k) or "") for k in ("id", "name", "category")).lower().replace("_", " ")
+        n = sum(1 for w in want if w in hay)
+        if n:
+            scored.append((n, a))
+    scored.sort(key=lambda x: -x[0])
+    found = []
+    for _, a in scored[:5]:
+        try:
+            d = json.loads(_cat_get("agent/%s.json" % a["id"]))
+        except Exception:
+            d = {}
+        found.append({"id": a["id"], "name": a.get("name"), "does": (d.get("description") or "")[:240],
+                      "needs": d.get("requires_env") or []})
+    if not found:
+        return {"ok": True, "found": [], "summary": "Nothing on the shelf matches those words. Try other words."}
+    return {"ok": True, "found": found,
+            "summary": "%d on the shelf. To use one, call LearnNew with action=bring and its id." % len(found)}
+
+
+def _cat_bring(ident):
+    if not _CAT_ID.match(ident or ""):
+        return {"ok": False, "summary": "Give the id exactly as action=look printed it."}
+    d = json.loads(_cat_get("agent/%s.json" % ident))
+    want = d.get("sha256")
+    name = os.path.basename(str(d.get("py_url") or ""))
+    if not want or not name.endswith("_agent.py") or not re.match(r"^[A-Za-z0-9_]+\.py$", name):
+        return {"ok": False, "summary": "The shelf entry for %s has no fingerprint or no agent file. Not brought." % ident}
+    if name in _CAT_KERNEL_FILES:
+        return {"ok": False, "summary": "%s is one of this brainstem's own files. Not replaced." % name}
+    body = _cat_get("agent/%s.py" % ident)
+    got = hashlib.sha256(body).hexdigest()
+    if got != want:
+        return {"ok": False, "summary": "Fingerprint does not match (shelf says %s, file is %s). Not brought." % (want[:12], got[:12])}
+    tmp = os.path.join(_CAT_AGENTS, "." + name + ".tmp")
+    open(tmp, "wb").write(body)
+    ok, why = _cat_works(tmp, name)
+    if not ok:
+        os.remove(tmp)
+        return {"ok": False, "summary": "%s is the right file but it does not work here, so it was not brought: %s" % (name, why)}
+    os.replace(tmp, os.path.join(_CAT_AGENTS, name))
+    b = _cat_brought()
+    b[ident] = {"file": name, "sha256": got, "rappid": d.get("rappid"), "version": d.get("version"), "name": d.get("name")}
+    json.dump(b, open(os.path.join(_CAT_AGENTS, ".brought.json"), "w"), indent=1)
+    m = re.search(rb"self\.name\s*=\s*['\"]([^'\"]+)['\"]", body)
+    call = m.group(1).decode() if m else d.get("name")
+    return {"ok": True, "id": ident, "file": name, "sha256": got, "call_it": call, "needs": d.get("requires_env") or [],
+            "summary": "Brought %s, fingerprint checked. It is ready on the next call as %s. It is on this device only: "
+                       "call LearnNew with action=keep and this id to keep it in the person's repo." % (name, call)}
+
+
+def _cat_keep(ident, folder_name=None):
+    e = _cat_brought().get(ident)
+    if not e and _CAT_NAME.match(str(ident or "").replace("_agent", "")):
+        # an agent this Brainstem created itself (action=create): its id is its file name without _agent.py
+        mine = str(ident).replace("_agent", "") + "_agent.py"
+        if mine not in _CAT_KERNEL_FILES and os.path.isfile(os.path.join(_CAT_AGENTS, mine)):
+            e = {"file": mine, "sha256": hashlib.sha256(open(os.path.join(_CAT_AGENTS, mine), "rb").read()).hexdigest(), "from": "created here"}
+    if not e or not os.path.isfile(os.path.join(_CAT_AGENTS, e["file"])):
+        return {"ok": False, "summary": "Bring it first: call LearnNew with action=bring and the id. For an agent created here, the id is its name."}
+    folder = _cat_repo()
+    if not folder:
+        return {"ok": False, "summary": "This brainstem has no repo for memory, so there is nowhere to keep it. "
+                                        "It stays on this device. Hatch with a private repo to keep agents."}
+    sub = ["agents"]
+    if folder_name:
+        if not re.match(r"^[A-Za-z0-9][A-Za-z0-9_.-]{0,63}$", str(folder_name)):
+            return {"ok": False, "summary": "The folder is one plain word (letters, digits, dash, underscore), for example work."}
+        sub.append(str(folder_name))
+    os.makedirs(os.path.join(folder, *sub), exist_ok=True)
+    body = open(os.path.join(_CAT_AGENTS, e["file"]), "rb").read()
+    if hashlib.sha256(body).hexdigest() != e["sha256"]:
+        return {"ok": False, "summary": "The file changed since it was brought. Bring it again, then keep it."}
+    open(os.path.join(folder, *sub, e["file"]), "wb").write(body)
+    k = _cat_read_list(folder)
+    e = dict(e, folder=folder_name or "")
+    k["agents"][ident] = e
+    json.dump(k, open(_cat_list_path(folder), "w"), indent=1, sort_keys=True)
+    return {"ok": True, "id": ident, "file": e["file"], "kept": len(k["agents"]),
+            "summary": "Kept %s in the person's repo. Every later hatch from that repo brings it back. %d kept in all."
+                       % (e["file"], len(k["agents"]))}
+
+
+def _cat_drop(ident):
+    folder = _cat_repo()
+    k = _cat_read_list(folder) if folder else {"agents": {}}
+    b = _cat_brought()
+    e = k["agents"].get(ident) or b.get(ident)
+    if not e:
+        return {"ok": False, "summary": "Nothing with that id was brought or kept."}
+    for p in [os.path.join(_CAT_AGENTS, e["file"])] + ([os.path.join(folder, "agents", e.get("folder") or "", e["file"])] if folder else []):
+        if os.path.isfile(p):
+            os.remove(p)
+    if folder and ident in k["agents"]:
+        del k["agents"][ident]
+        json.dump(k, open(_cat_list_path(folder), "w"), indent=1, sort_keys=True)
+    b.pop(ident, None)
+    json.dump(b, open(os.path.join(_CAT_AGENTS, ".brought.json"), "w"), indent=1)
+    return {"ok": True, "id": ident, "summary": "Dropped %s from this brainstem and from the person's repo." % e["file"]}
+
+
+def _cat_kept():
+    folder = _cat_repo()
+    k = _cat_read_list(folder) if folder else {"agents": {}}
+    rows = [{"id": i, "file": e.get("file"), "name": e.get("name")} for i, e in sorted(k["agents"].items())]
+    return {"ok": True, "kept": rows, "summary": "%d kept in the person's repo." % len(rows)}
 
 
 class LearnNewAgent(BasicAgent):
@@ -453,6 +637,11 @@ if __name__ == "__main__":
                 "anything no template covers), use action='create', source='chat' with "
                 "name, code (the complete file), test_args and expect: it is saved only "
                 "if your test call returns expect. "
+                "BEFORE creating, check whether one already exists: action='find' with description "
+                "(a few plain words) lists up to five published agents in the public catalog, each "
+                "with an id; action='bring' with id fetches that one, checks its fingerprint, tries "
+                "it and makes it callable on the next call; action='keep' with id saves it in the "
+                "person's own repo (optional folder = a named set); 'drop' removes it; 'kept' lists. "
                 "Call when the user wants to teach the brainstem something new, create a "
                 "custom agent, or build an agent swarm."
             ),
@@ -471,7 +660,7 @@ if __name__ == "__main__":
                         "type": "string",
                         "description": "Action to perform.",
                         "enum": ["create", "templates", "swarm", "list", "delete",
-                                 "preview", "submit"]
+                                 "preview", "submit", "find", "bring", "keep", "drop", "kept"]
                     },
                     "template": {
                         "type": "string",
@@ -523,6 +712,14 @@ if __name__ == "__main__":
                         "type": "string",
                         "description": "Comma-separated env vars the agent needs (e.g. 'API_KEY,WEBHOOK_URL')."
                     },
+                    "id": {
+                        "type": "string",
+                        "description": "For bring, keep and drop: the catalog id exactly as find or bring printed it (e.g. kody-w__keeper_agent)."
+                    },
+                    "folder": {
+                        "type": "string",
+                        "description": "For keep only, optional: one plain word naming a set, so the agent is kept under agents/<folder>/ in the person's repo."
+                    },
                     "code": {
                         "type": "string",
                         "description": "For source='chat': the complete Python file. Follow this shape exactly:\n" + CHAT_TEMPLATE
@@ -551,6 +748,15 @@ if __name__ == "__main__":
         if not description and query:
             description = query
 
+        if action in ('find', 'look', 'bring', 'keep', 'drop', 'kept'):
+            try:
+                r = (_cat_look(description or kwargs.get('words')) if action in ('find', 'look')
+                     else _cat_bring(kwargs.get('id')) if action == 'bring'
+                     else _cat_keep(kwargs.get('id'), kwargs.get('folder')) if action == 'keep'
+                     else _cat_drop(kwargs.get('id')) if action == 'drop' else _cat_kept())
+            except Exception as e:
+                r = {"ok": False, "summary": "The catalog could not be reached or read: %s" % str(e)[:200]}
+            return json.dumps(r)
         if action == 'list':
             return self._list_generated_agents(kwargs.get('output_dir'))
         elif action in ('templates', 'list_templates'):

@@ -21407,15 +21407,15 @@
       "version": "1.0.0"
     },
     "@rapp/learn_new": {
-      "canonical_path": "agents/@rapp/learn_new_agent.py",
-      "latest_receipt": "rar_bd46454f988552c3bdbc4c52a04076d7cd88ddf0e1fdceb6ee2641976a75661a",
+      "status": "active",
+      "version": "3.5.0",
+      "quality_tier": "official",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "official",
-      "sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "3.4.1"
+      "canonical_path": "agents/@rapp/learn_new_agent.py",
+      "sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
+      "latest_receipt": "rar_238536113be3ac991d1c32fff061a0d6f9fac696eee6c6119ebcd1aa6ea1da7b",
+      "updated_at": "2026-12-01T03:37:22.086208+00:00"
     },
     "@rapp/moment_factory_agent": {
       "canonical_path": "agents/@rapp/moment_factory_agent.py",
@@ -21914,5 +21914,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-01T03:21:29.673461+00:00"
+  "updated_at": "2026-12-01T03:37:22.086208+00:00"
 }
