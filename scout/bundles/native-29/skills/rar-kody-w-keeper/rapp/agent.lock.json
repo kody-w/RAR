@@ -1,0 +1,105 @@
+{
+  "agent": "@kody-w/keeper_agent",
+  "agent_file": "keeper_agent.py",
+  "agent_sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "KeeperAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Wildhaven Homes LLC (Airaptr)",
+    "category": "productivity",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Keeps every ask the person makes, word for word, outside the chat: an ask closes only with evidence, hand work is counted until it becomes an agent, decisions keep their reason, and one chat can hand its open state to another.",
+    "display_name": "Keeper",
+    "example_call": {
+      "args": {
+        "ask": "open"
+      }
+    },
+    "license": "PolyForm-Noncommercial-1.0.0; commercial use needs a licence: https://github.com/airaptr/owner-keeper/blob/main/COMMERCIAL.md",
+    "name": "@kody-w/keeper_agent",
+    "quality_tier": "community",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "keeper",
+      "asks",
+      "memory",
+      "handover",
+      "owner"
+    ],
+    "version": "1.0.1"
+  },
+  "runtime_name": "Keeper",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "ask": {
+        "description": "What to do. 'open' when unsure.",
+        "enum": [
+          "open",
+          "left",
+          "add",
+          "not_an_ask",
+          "close",
+          "note",
+          "told",
+          "weakness",
+          "by_hand",
+          "owed",
+          "became",
+          "hand_over",
+          "absorb",
+          "decided",
+          "resume"
+        ],
+        "type": "string"
+      },
+      "evidence": {
+        "description": "For close: what a person can open to see it is finished: a link, a file path, or a count from a run.",
+        "type": "string"
+      },
+      "from_message": {
+        "description": "For add: the unsorted message id (like m12) this ask came from, so it counts as sorted.",
+        "type": "string"
+      },
+      "id": {
+        "description": "An ask id like a3, or an unsorted message id like m12.",
+        "type": "string"
+      },
+      "left": {
+        "description": "For note: what is still left to do on this ask, in plain words.",
+        "type": "string"
+      },
+      "limit": {
+        "description": "For open and left: how many to show. Default 12.",
+        "type": "integer"
+      },
+      "remedy": {
+        "description": "For weakness: what now stops it (for example: a hook that asks the Keeper every turn).",
+        "type": "string"
+      },
+      "source": {
+        "description": "For absorb: the path of another Keeper's record folder, or of a file made by hand_over.",
+        "type": "string"
+      },
+      "wanted": {
+        "description": "For by_hand: the agent action this hand step should become, in plain words.",
+        "type": "string"
+      },
+      "why": {
+        "description": "For not_an_ask: why this message asks for nothing (for example: a thank you, or a go-ahead for an ask already kept).",
+        "type": "string"
+      },
+      "words": {
+        "description": "For add: the ask in the person's own words. For told: what was done this turn. For weakness: its name.",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "version": "1.0.1"
+}
