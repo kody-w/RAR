@@ -1,7 +1,7 @@
 {
   "agent": "@rapp/learn_new",
   "agent_file": "learn_new_agent.py",
-  "agent_sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
+  "agent_sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LearnNewAgent",
   "host_dependencies": [],
@@ -32,7 +32,7 @@
       "templates",
       "aibast"
     ],
-    "version": "3.4.1"
+    "version": "3.5.0"
   },
   "runtime_name": "LearnNew",
   "schema": "rapp-agent-lock/1.0",
@@ -41,5 +41,5 @@
     "required": [],
     "type": "object"
   },
-  "version": "3.4.1"
+  "version": "3.5.0"
 }

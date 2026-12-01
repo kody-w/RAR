@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "4c71128444472de23f85b2f376d24ee13ec39a9a5f2b5fdc8fb0273eef5c71ee",
+    "scout_catalog": "25a7833af09c7202e783c014c4de1e57620b60cbd834346b00c71d288ef68602",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -39595,23 +39595,23 @@
       ],
       "slug": "rar-rapp-learn-new",
       "source": {
-        "artifact_sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
+        "artifact_sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
         "entrypoint": "scout/bundles/native-14/skills/rar-rapp-learn-new/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-14/skills/rar-rapp-learn-new/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-14/skills/rar-rapp-learn-new/SKILL.md",
-            "sha256": "10ab27c0a32bae2ca35869df739fb7c07ea660b5950fc58ca27afdf7567f8a2b",
+            "sha256": "55b06640302450e087117c4dfefed035c8e2763868ff14e06c2416ba14a92a02",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-14/skills/rar-rapp-learn-new/SKILL.md"
           },
           {
             "path": "scout/bundles/native-14/skills/rar-rapp-learn-new/learn_new_agent.py",
-            "sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
+            "sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-14/skills/rar-rapp-learn-new/learn_new_agent.py"
           },
           {
             "path": "scout/bundles/native-14/skills/rar-rapp-learn-new/rapp/agent.lock.json",
-            "sha256": "218df79d6a3d223eb1e18fa587a59e85c3acc8229934083e3873db53d1f6525a",
+            "sha256": "78368bc00435db98e1964d9e4fa6a3fd7e887e0ed7324a1d57ba6d07f85fdab3",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-14/skills/rar-rapp-learn-new/rapp/agent.lock.json"
           },
           {
@@ -39621,7 +39621,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "f4cb77c8f5035ba93e4e4ef206623401bfa9ad54",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -39635,7 +39635,7 @@
         "projection",
         "scout"
       ],
-      "version": "3.4.1"
+      "version": "3.5.0"
     },
     {
       "artifact_type": "skill",

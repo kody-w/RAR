@@ -222,7 +222,7 @@
       ]
     },
     {
-      "bytes": 674317,
+      "bytes": 702397,
       "channel": "native",
       "files": 32,
       "id": "native-14",
@@ -26918,17 +26918,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "10ab27c0a32bae2ca35869df739fb7c07ea660b5950fc58ca27afdf7567f8a2b",
+          "sha256": "55b06640302450e087117c4dfefed035c8e2763868ff14e06c2416ba14a92a02",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-14/skills/rar-rapp-learn-new/SKILL.md"
         },
         {
           "path": "learn_new_agent.py",
-          "sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
+          "sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-14/skills/rar-rapp-learn-new/learn_new_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "218df79d6a3d223eb1e18fa587a59e85c3acc8229934083e3873db53d1f6525a",
+          "sha256": "78368bc00435db98e1964d9e4fa6a3fd7e887e0ed7324a1d57ba6d07f85fdab3",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-14/skills/rar-rapp-learn-new/rapp/agent.lock.json"
         },
         {
@@ -26947,11 +26947,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-rapp-learn-new",
-      "skill_sha256": "10ab27c0a32bae2ca35869df739fb7c07ea660b5950fc58ca27afdf7567f8a2b",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "55b06640302450e087117c4dfefed035c8e2763868ff14e06c2416ba14a92a02",
+      "source_commit": "f4cb77c8f5035ba93e4e4ef206623401bfa9ad54",
       "source_kind": "rar-agent",
-      "source_sha256": "3cc1431dca7e6aee411f653c9ea2746e2161b1fe8db3fdeb5cbc72c0c803f4f9",
-      "version": "3.4.1"
+      "source_sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
+      "version": "3.5.0"
     },
     {
       "bundle": "native-15",
