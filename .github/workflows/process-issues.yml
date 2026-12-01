@@ -95,6 +95,7 @@ jobs:
         run: python build_registry.py
 
       - name: Commit staged request or state
+        id: stage_commit
         if: >
           steps.process.outputs.success == 'true' &&
           steps.process.outputs.action != 'agent.read' &&
@@ -294,6 +295,8 @@ jobs:
         uses: actions/github-script@v7
         env:
           ISSUE_NUMBER: ${{ github.event.issue.number || github.event.inputs.issue_number }}
+          VALIDATED: ${{ steps.process.outputs.success }}
+          STAGE_COMMIT: ${{ steps.stage_commit.outcome }}
         with:
           script: |
             const fs = require('fs');
@@ -301,7 +304,12 @@ jobs:
             if (!issueNumber) return;
             let detail = '';
             try { detail = fs.readFileSync('/tmp/result.txt', 'utf8'); } catch {}
-            const marker = '<!-- rar-receipt:v1 event=validation-failed -->';
+            // The push is never retried or rebased here: a save that collides fails, on purpose.
+            // But the submitter is told the truth: their agent passed, only the save collided.
+            const collided = process.env.VALIDATED === 'true' && process.env.STAGE_COMMIT === 'failure';
+            const marker = collided
+              ? `<!-- rar-receipt:v1 event=stage-collision run=${context.runId} -->`
+              : '<!-- rar-receipt:v1 event=validation-failed -->';
             const { data: comments } = await github.rest.issues.listComments({
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -313,7 +321,11 @@ jobs:
                 owner: context.repo.owner,
                 repo: context.repo.repo,
                 issue_number: issueNumber,
-                body: `${marker}\n❌ Validation failed.\n\n\`\`\`\n${detail.slice(0, 1000)}\n\`\`\``,
+                body: collided
+                  ? `${marker}\n⏳ **Your submission passed validation, but saving it collided with another change landing at the same moment.**\n\n` +
+                    `Nothing is wrong with your agent and nothing was staged. To try again, edit this issue (any edit re-runs it), ` +
+                    `or a maintainer can re-run the failed job. Submitting one agent at a time avoids this.`
+                  : `${marker}\n❌ Validation failed.\n\n\`\`\`\n${detail.slice(0, 1000)}\n\`\`\``,
               });
             }
             await github.rest.issues.addLabels({
