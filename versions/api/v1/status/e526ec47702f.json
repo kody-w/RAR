@@ -1,0 +1,64 @@
+{
+  "schema": "rar-static-api-status/1.0",
+  "generated": "2026-12-01T03:15:44Z",
+  "summary": {
+    "agents": 380,
+    "publishers": 11,
+    "categories": 14,
+    "business": 376,
+    "consumer": 301,
+    "use_cases": 23,
+    "index_terms": 3261
+  },
+  "endpoints": [
+    {
+      "name": "catalog",
+      "count": 380,
+      "sha8": "62643d2cbc15",
+      "version_path": "versions/api/v1/catalog/62643d2cbc15.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/catalog.json"
+    },
+    {
+      "name": "taxonomy",
+      "count": 14,
+      "sha8": "e72d03a84e27",
+      "version_path": "versions/api/v1/taxonomy/e72d03a84e27.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/taxonomy.json"
+    },
+    {
+      "name": "match",
+      "count": 23,
+      "sha8": "58db425e1a35",
+      "version_path": "versions/api/v1/match/58db425e1a35.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/match.json"
+    },
+    {
+      "name": "audience/business",
+      "count": 376,
+      "sha8": "100190398b69",
+      "version_path": "versions/api/v1/audience/business/100190398b69.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/business.json"
+    },
+    {
+      "name": "audience/consumer",
+      "count": 301,
+      "sha8": "0ed7eb639fab",
+      "version_path": "versions/api/v1/audience/consumer/0ed7eb639fab.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/consumer.json"
+    },
+    {
+      "name": "audience/map",
+      "count": 380,
+      "sha8": "28b9c4bc5ed4",
+      "version_path": "versions/api/v1/audience/map/28b9c4bc5ed4.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/map.json"
+    },
+    {
+      "name": "marketplaces",
+      "count": 2,
+      "sha8": "144c10a4aa9b",
+      "version_path": "versions/api/v1/marketplaces/144c10a4aa9b.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/marketplaces.json"
+    }
+  ]
+}

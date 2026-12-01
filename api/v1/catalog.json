@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-01T03:01:12Z",
+  "generated": "2026-12-01T03:15:44Z",
   "count": 380,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -17874,6 +17874,42 @@
       "_incantation": "FORGE FORGE PANTHER VALE GNU FLARE SMELT"
     },
     {
+      "name": "ai-raptr-companion",
+      "display_name": "AI Raptr companion",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/ai-raptr-companion",
+      "purpose": "Four small agents for a Brainstem that keeps you company: offer a reminder, take a note back out of memory, read back today's talk, and plain company. Everything stays in the Brainstem's own storage on your device.",
+      "files": {
+        "README.md": {
+          "sha256": "822715bbcd9926a53ad4a90d6ea1ddfa89eb7083777a4ea4fc682625c304b66d",
+          "verified": true
+        },
+        "company_agent.py": {
+          "sha256": "4872ecb4f7cabb13667cfc8ef67beb17d3f96baee1cd734164c9c14ae1a7c850",
+          "verified": true
+        },
+        "journal_today_agent.py": {
+          "sha256": "8a91f8eb143b558cb9803bc77b94e137c626e820389fd375626ec1396fca7909",
+          "verified": true
+        },
+        "notebook_forget_agent.py": {
+          "sha256": "656785f495f6e935732eabcb31c38d4ab3d069b87996a3994dfc621b6438d3b9",
+          "verified": true
+        },
+        "reminder_agent.py": {
+          "sha256": "e5cc6612a56f0d1fd41bb90495f661677e9fad8f9908a48974c11fb95e5f2688",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 14977229484770492416,
+      "_incantation": "FORGE FIRE PANTHER EXTINGUISH CHANNEL HEATHER STAMP"
+    },
+    {
       "name": "blackbox",
       "display_name": "Blackbox",
       "version": "0.2.0",
@@ -18978,6 +19014,26 @@
       "shelf": "app",
       "_seed": 8980610023134601216,
       "_incantation": "FORGE CHISEL PANTHER RAPID ION CENTURION WELD"
+    },
+    {
+      "name": "starter-ai-raptr",
+      "display_name": "AI Raptr starter",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/starter-ai-raptr",
+      "purpose": "For a Brainstem in your pocket: the companion agents in one tap.",
+      "files": {
+        "README.md": {
+          "sha256": "63f95073563972d2b7f95b03a5f7870f0fd414ba77b91538aeb753ca03e31b7a",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "starter",
+      "_seed": 182209263458844672,
+      "_incantation": "FORGE FORGE PANTHER BEAR INFUSE OATH FORGE"
     },
     {
       "name": "starter-business",
