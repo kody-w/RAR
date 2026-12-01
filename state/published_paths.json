@@ -4,8 +4,8 @@
   "policy": "Append-only. Every path listed here has been published on main and must resolve forever. Add freely. Edit in place. Deprecate with a label. Never move, never rename, never delete.",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
-  "generated": "2026-12-01T03:16:45Z",
-  "count": 2009,
+  "generated": "2026-12-01T03:22:36Z",
+  "count": 2010,
   "paths": {
     "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py": {
       "name": "@aibast-agents-library/account_intelligence",
@@ -8042,6 +8042,10 @@
     "agents/@kody-w/keeper_agent.py": {
       "name": "@kody-w/keeper_agent",
       "first_seen": "2026-12-01T02:55:32Z"
+    },
+    "agents/@kody-w/turn_limit_agent.py": {
+      "name": "@kody-w/turn_limit_agent",
+      "first_seen": "2026-12-01T03:22:36Z"
     }
   }
 }

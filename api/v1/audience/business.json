@@ -2,8 +2,8 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-01T03:01:12Z",
-  "count": 376,
+  "generated": "2026-12-01T03:16:47Z",
+  "count": 377,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
     {
@@ -15834,6 +15834,51 @@
         "lines": 6955,
         "size_kb": 389.1,
         "added_at": "2026-06-17T17:06:07-04:00"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "kody-w__turn_limit_agent",
+      "name": "@kody-w/turn_limit_agent",
+      "display_name": "TurnLimit",
+      "description": "Shows or raises how many agent calls this Brainstem allows in one turn (it starts at three) by changing that one number in the device's own Brainstem file, with a one-step undo.",
+      "version": "1.0.0",
+      "publisher": "@kody-w",
+      "author": "Wildhaven Homes LLC (Airaptr)",
+      "category": "core",
+      "tags": [
+        "limit",
+        "turn",
+        "settings",
+        "brainstem"
+      ],
+      "quality_tier": "community",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@kody-w/turn_limit_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/turn_limit_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/turn_limit_agent.py",
+        "sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
+        "pages": "https://kody-w.github.io/RAR/agents/@kody-w/turn_limit_agent.py",
+        "version": {
+          "sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
+          "sha8": "6e063eddc8ff",
+          "path": "versions/@kody-w/turn_limit_agent/6e063eddc8ff.py"
+        }
+      },
+      "stats": {
+        "lines": 170,
+        "size_kb": 9.8,
+        "added_at": null
       }
     },
     {

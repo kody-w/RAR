@@ -1,6 +1,6 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-01T02:52:48Z",
+  "generated": "2026-12-01T03:16:47Z",
   "categories": [
     {
       "name": "general",
@@ -12,7 +12,7 @@
     },
     {
       "name": "core",
-      "count": 36
+      "count": 37
     },
     {
       "name": "devtools",
@@ -70,7 +70,7 @@
     },
     {
       "name": "@kody-w",
-      "count": 78
+      "count": 79
     },
     {
       "name": "@rapp",
@@ -112,7 +112,7 @@
     },
     {
       "name": "community",
-      "count": 77
+      "count": 78
     },
     {
       "name": "official",
@@ -325,6 +325,10 @@
       "count": 6
     },
     {
+      "name": "brainstem",
+      "count": 6
+    },
+    {
       "name": "quality",
       "count": 6
     },
@@ -386,10 +390,6 @@
     },
     {
       "name": "copilot",
-      "count": 5
-    },
-    {
-      "name": "brainstem",
       "count": 5
     },
     {

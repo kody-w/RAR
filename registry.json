@@ -1,12 +1,12 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-01T03:15:44Z",
+  "generated_at": "2026-12-01T03:16:47Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "stats": {
-    "total_agents": 380,
+    "total_agents": 381,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,
@@ -23345,6 +23345,73 @@
     },
     {
       "schema": "rapp-agent/1.0",
+      "name": "@kody-w/turn_limit_agent",
+      "version": "1.0.0",
+      "display_name": "TurnLimit",
+      "description": "Shows or raises how many agent calls this Brainstem allows in one turn (it starts at three) by changing that one number in the device's own Brainstem file, with a one-step undo.",
+      "author": "Wildhaven Homes LLC (Airaptr)",
+      "license": "PolyForm-Noncommercial-1.0.0; commercial use needs a licence: https://github.com/airaptr/owner-keeper/blob/main/COMMERCIAL.md",
+      "tags": [
+        "limit",
+        "turn",
+        "settings",
+        "brainstem"
+      ],
+      "category": "core",
+      "quality_tier": "community",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "example_call": {
+        "args": {
+          "action": "look"
+        }
+      },
+      "_capabilities": [
+        "compile_exec"
+      ],
+      "_uses_exec": true,
+      "_file": "agents/@kody-w/turn_limit_agent.py",
+      "_install_filename": "rar_kody_w_turn_limit_agent.py",
+      "_sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_371fc6b26d5fba9873dac309d49ce24199210056faa97777467d919d529baa93",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": 1791,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "namespace",
+          "content_sha256",
+          "base_precondition",
+          "security_scan",
+          "registry_build",
+          "card_forge",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 12013629542624666144,
+      "_size_kb": 9.8,
+      "_lines": 170,
+      "_has_card": true,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_card_sha256": "5b575b1289e290930469f754338c957ca4b00d82d321506e78274d6f617f5408",
+      "_version": {
+        "sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
+        "sha8": "6e063eddc8ff",
+        "path": "versions/@kody-w/turn_limit_agent/6e063eddc8ff.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
       "name": "@kody-w/twin_egg_hatcher",
       "version": "1.1.0",
       "distinct_from": {
@@ -27460,7 +27527,7 @@
     "upstream": null
   },
   "summary": {
-    "total_agents": 380,
+    "total_agents": 381,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,

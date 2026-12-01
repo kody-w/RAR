@@ -1,7 +1,7 @@
 {
   "schema": "rar-audience-map/1.0",
   "description": "Compact audience verdict per agent, for clients that already have the registry and only need to filter it. b=business, c=consumer, x=both. Absent means both.",
-  "generated": "2026-12-01T02:52:48Z",
+  "generated": "2026-12-01T03:16:47Z",
   "legend": {
     "b": "business",
     "c": "consumer",
@@ -10,9 +10,9 @@
   "counts": {
     "business_only": 79,
     "consumer_only": 4,
-    "both": 297,
-    "in_business_mode": 376,
-    "in_consumer_mode": 301
+    "both": 298,
+    "in_business_mode": 377,
+    "in_consumer_mode": 302
   },
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/map.json",
   "map": {
@@ -358,6 +358,7 @@
     "@kody-w/source_capture_agent": "x",
     "@kody-w/thread_tracker_agent": "x",
     "@kody-w/transcript2prototype": "b",
+    "@kody-w/turn_limit_agent": "x",
     "@kody-w/twin_egg_hatcher": "x",
     "@kody-w/twin_me": "x",
     "@kody-w/vibe_coding_loop": "x",
@@ -1764,6 +1765,10 @@
     },
     "@kody-w/transcript2prototype": {
       "b": 3.5,
+      "c": 0.0
+    },
+    "@kody-w/turn_limit_agent": {
+      "b": 0.0,
       "c": 0.0
     },
     "@kody-w/twin_egg_hatcher": {
