@@ -456,15 +456,19 @@
   "2026-11-29": {
    "count": 813,
    "uniques": 111
+  },
+  "2026-11-30": {
+   "count": 398,
+   "uniques": 111
   }
  },
  "last_known": {
-  "at": "2026-11-30T17:06:14Z",
-  "clone_uniques_14d": 395,
-  "clones_14d": 2479,
+  "at": "2026-12-01T23:59:28Z",
+  "clone_uniques_14d": 461,
+  "clones_14d": 2802,
   "paths": [
    {
-    "count": 9,
+    "count": 11,
     "path": "/kody-w/RAR",
     "title": "Overview",
     "uniques": 4
@@ -507,6 +511,12 @@
    },
    {
     "count": 1,
+    "path": "/kody-w/RAR/discussions/1716",
+    "title": "/discussions/1716",
+    "uniques": 1
+   },
+   {
+    "count": 1,
     "path": "/kody-w/RAR/discussions/1723",
     "title": "/discussions/1723",
     "uniques": 1
@@ -516,17 +526,11 @@
     "path": "/kody-w/RAR/discussions/384",
     "title": "/discussions/384",
     "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/discussions/451",
-    "title": "/discussions/451",
-    "uniques": 1
    }
   ],
   "referrers": [
    {
-    "count": 4,
+    "count": 5,
     "referrer": "github.com",
     "uniques": 4
    },
@@ -534,10 +538,15 @@
     "count": 2,
     "referrer": "teams.public.onecdn.static.microsoft",
     "uniques": 1
+   },
+   {
+    "count": 1,
+    "referrer": "kody-w.github.io",
+    "uniques": 1
    }
   ],
-  "view_uniques_14d": 10,
-  "views_14d": 24
+  "view_uniques_14d": 12,
+  "views_14d": 30
  },
  "snapshots": [
   {
@@ -2389,6 +2398,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 163,
    "views_all_time": 354
+  },
+  {
+   "at": "2026-12-01T23:59:28Z",
+   "cdn_all_time": 577,
+   "clone_uniques_all_time": 3708,
+   "clones_all_time": 20373,
+   "days_tracked": 112,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 167,
+   "views_all_time": 360
   }
  ],
  "views": {
@@ -2835,6 +2854,10 @@
   "2026-11-29": {
    "count": 1,
    "uniques": 1
+  },
+  "2026-11-30": {
+   "count": 6,
+   "uniques": 4
   }
  }
 }

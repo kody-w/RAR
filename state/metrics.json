@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-11-30T17:06:14Z",
+ "generated_at": "2026-12-01T23:59:28Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,34 +9,34 @@
   "stars": 4,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 32,
-  "size_kb": 137156,
+  "open_issues": 33,
+  "size_kb": 135497,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-11-30T16:53:31Z",
+  "pushed_at": "2026-12-01T08:23:14Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 20601,
-  "clones": 19975,
+  "downloads": 20999,
+  "clones": 20373,
   "cdn_hits": 577,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 13759,
-  "ci_clone_estimate": 6216,
-  "page_views": 354,
-  "clone_uniques_14d": 395,
-  "view_uniques_14d": 10,
-  "clone_uniques_daily_sum": 3597,
-  "view_uniques_daily_sum": 163,
-  "days_tracked": 111,
+  "clones_excluding_ci_estimate": 14101,
+  "ci_clone_estimate": 6272,
+  "page_views": 360,
+  "clone_uniques_14d": 461,
+  "view_uniques_14d": 12,
+  "clone_uniques_daily_sum": 3708,
+  "view_uniques_daily_sum": 167,
+  "days_tracked": 112,
   "tracking_since": "2026-07-14",
-  "agents": 379,
+  "agents": 381,
   "swarms": 2,
   "publishers": 11,
   "categories": 14,
-  "total_lines": 183852,
-  "total_kb": 8871.7,
+  "total_lines": 184607,
+  "total_kb": 8921.1,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-01",
-   "clones": 202,
-   "clone_uniques": 14,
-   "views": 6,
-   "cdn": 0
-  },
   {
    "date": "2026-09-02",
    "clones": 103,
@@ -677,6 +670,13 @@
    "clone_uniques": 111,
    "views": 1,
    "cdn": 0
+  },
+  {
+   "date": "2026-11-30",
+   "clones": 398,
+   "clone_uniques": 111,
+   "views": 6,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,7 +684,7 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 9,
+    "count": 11,
     "uniques": 4
    },
    {
@@ -724,6 +724,12 @@
     "uniques": 1
    },
    {
+    "path": "/kody-w/RAR/discussions/1716",
+    "title": "/discussions/1716",
+    "count": 1,
+    "uniques": 1
+   },
+   {
     "path": "/kody-w/RAR/discussions/1723",
     "title": "/discussions/1723",
     "count": 1,
@@ -734,35 +740,34 @@
     "title": "/discussions/384",
     "count": 1,
     "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/discussions/451",
-    "title": "/discussions/451",
-    "count": 1,
-    "uniques": 1
    }
   ],
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 4,
+    "count": 5,
     "uniques": 4
    },
    {
     "referrer": "teams.public.onecdn.static.microsoft",
     "count": 2,
     "uniques": 1
+   },
+   {
+    "referrer": "kody-w.github.io",
+    "count": 1,
+    "uniques": 1
    }
   ],
-  "clones_14d": 2479,
-  "views_14d": 24,
+  "clones_14d": 2802,
+  "views_14d": 30,
   "live": true,
-  "as_of": "2026-11-30T17:06:14Z"
+  "as_of": "2026-12-01T23:59:28Z"
  },
  "cdn": {
   "total_hits": 577,
   "bandwidth": 7196782,
-  "rank": 844631,
+  "rank": 850551,
   "agent_hits": 32,
   "files": [
    {
@@ -2195,8 +2200,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2198,
-    "size_kb": 93.6,
+    "lines": 2404,
+    "size_kb": 104.8,
     "added_at": "2026-04-20T12:38:45-04:00",
     "file": "agents/@rapp/learn_new_agent.py",
     "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback."
@@ -2474,8 +2479,8 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 2198,
-    "size_kb": 93.6,
+    "lines": 2404,
+    "size_kb": 104.8,
     "added_at": "2026-04-20T12:38:45-04:00",
     "file": "agents/@rapp/learn_new_agent.py",
     "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback."
@@ -2533,6 +2538,40 @@
    }
   ],
   "newest": [
+   {
+    "name": "@kody-w/turn_limit_agent",
+    "display_name": "TurnLimit",
+    "publisher": "@kody-w",
+    "category": "core",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 170,
+    "size_kb": 9.8,
+    "added_at": "2026-12-01T03:26:03Z",
+    "file": "agents/@kody-w/turn_limit_agent.py",
+    "description": "Shows or raises how many agent calls this Brainstem allows in one turn (it starts at three) by changing that one number in the device's own Brainstem file, with a one-step undo."
+   },
+   {
+    "name": "@kody-w/keeper_agent",
+    "display_name": "Keeper",
+    "publisher": "@kody-w",
+    "category": "productivity",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 379,
+    "size_kb": 28.4,
+    "added_at": "2026-12-01T02:58:30Z",
+    "file": "agents/@kody-w/keeper_agent.py",
+    "description": "Keeps every ask the person makes, word for word, outside the chat: an ask closes only with evidence, hand work is counted until it becomes an agent, decisions keep their reason, and one chat can hand its open state to another."
+   },
    {
     "name": "@aibast-library/account_intelligence",
     "display_name": "Account Intelligence Agent",
@@ -2753,40 +2792,6 @@
     "added_at": "2026-11-29T17:15:08Z",
     "file": "agents/@aibast-library/building_permit_processing_agent.py",
     "description": "Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction."
-   },
-   {
-    "name": "@aibast-library/campaign_delivery_optimizer",
-    "display_name": "Campaign Delivery Optimizer Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 14.8,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/campaign_delivery_optimizer_agent.py",
-    "description": "Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti\u2026"
-   },
-   {
-    "name": "@aibast-library/care_gap_closure",
-    "display_name": "Care Gap Closure Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 14.6,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/care_gap_closure_agent.py",
-    "description": "Prioritizes synthetic Medicare Advantage care gaps before the HEDIS deadline: panel status, top gaps by revenue and reachability, diabetes risk tiers and barriers, a barrier-specific outreach strategy, campaign projection, and monitoring alerts, plus source-evidence views (gap_analysis, cohort_review, outreach_draft, quality_dashboard). Human clinical and quality review is required; it never dete\u2026"
    }
   ],
   "publishers": [
@@ -2810,11 +2815,11 @@
    },
    {
     "name": "@kody-w",
-    "agents": 77,
+    "agents": 79,
     "downloads": 4,
     "score": 1,
     "reviews": 1,
-    "lines": 69768,
+    "lines": 70317,
     "rating": 5.0
    },
    {
@@ -2823,7 +2828,7 @@
     "downloads": 8,
     "score": 0,
     "reviews": 0,
-    "lines": 16953,
+    "lines": 17159,
     "rating": 0.0
    },
    {
@@ -2900,14 +2905,14 @@
    },
    {
     "name": "productivity",
-    "agents": 57,
+    "agents": 58,
     "downloads": 4,
     "score": 0,
     "reviews": 0
    },
    {
     "name": "core",
-    "agents": 36,
+    "agents": 37,
     "downloads": 8,
     "score": 1,
     "reviews": 0
@@ -2992,7 +2997,7 @@
   ],
   "tiers": {
    "frontier": 247,
-   "community": 76,
+   "community": 78,
    "official": 46,
    "verified": 8,
    "private": 2
