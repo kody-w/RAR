@@ -32,7 +32,7 @@ One file, standard library only. It knows nothing about who calls it.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/keeper_agent",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "display_name": "Keeper",
     "description": "Keeps every ask the person makes, word for word, outside the chat: an ask closes only with evidence, hand work is counted until it becomes an agent, decisions keep their reason, and one chat can hand its open state to another.",
     "author": "Wildhaven Homes LLC (Airaptr)",
@@ -369,5 +369,10 @@ def _self_test():
     return n == len(out)
 
 
-if __name__ == "__main__" and sys.argv[1:] == ["--self-test"]:
-    sys.exit(0 if _self_test() else 1)
+def _main():
+    if sys.argv[1:] == ["--self-test"]:
+        sys.exit(0 if _self_test() else 1)
+
+
+if __name__ == "__main__":
+    _main()

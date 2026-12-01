@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "kody-w__keeper_agent",
+  "name": "Keeper",
+  "rar_name": "@kody-w/keeper_agent",
+  "rappid": "rappid:@kody-w/keeper_agent:4f4cb5f80ddf5c426e6441725d877e07ad47fbe132372a3eb432d0d5e7937134",
+  "_migrated_from": "rappid:@kody-w/keeper_agent:50f960cca599eaf306a39ec61934858588bd923acb6eb34fc7771695a1304626",
+  "_migrated_from_all": [
+    "rappid:@kody-w/keeper_agent:50f960cca599eaf306a39ec61934858588bd923acb6eb34fc7771695a1304626"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "1.0.1",
+  "publisher": "@kody-w",
+  "category": "productivity",
+  "tags": [
+    "keeper",
+    "asks",
+    "memory",
+    "handover",
+    "owner"
+  ],
+  "description": "Keeps every ask the person makes, word for word, outside the chat: an ask closes only with evidence, hand work is counted until it becomes an agent, decisions keep their reason, and one chat can hand its open state to another.",
+  "author": "Wildhaven Homes LLC (Airaptr)",
+  "quality_tier": "community",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 379,
+  "size_kb": 28.4,
+  "sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+  "has_card": true,
+  "added_at": "2026-12-01T02:58:30Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/kody-w__keeper_agent.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/keeper_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__keeper_agent.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__keeper_agent.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@kody-w/keeper_agent.py"
+}

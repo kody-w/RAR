@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-01T02:52:48Z",
+  "generated": "2026-12-01T03:01:12Z",
   "count": 380,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -14242,7 +14242,7 @@
       "name": "@kody-w/keeper_agent",
       "display_name": "Keeper",
       "description": "Keeps every ask the person makes, word for word, outside the chat: an ask closes only with evidence, hand work is counted until it becomes an agent, decisions keep their reason, and one chat can hand its open state to another.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "publisher": "@kody-w",
       "author": "Wildhaven Homes LLC (Airaptr)",
       "category": "productivity",
@@ -14263,18 +14263,18 @@
         "path": "agents/@kody-w/keeper_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/keeper_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/keeper_agent.py",
-        "sha256": "a2bff99a4c7f280462c55e4d1ee35dfbf53d6f9383fe3f47822509dfadb4432d",
+        "sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/keeper_agent.py",
         "version": {
-          "sha256": "a2bff99a4c7f280462c55e4d1ee35dfbf53d6f9383fe3f47822509dfadb4432d",
-          "sha8": "a2bff99a4c7f",
-          "path": "versions/@kody-w/keeper_agent/a2bff99a4c7f.py"
+          "sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+          "sha8": "06e45d3960d8",
+          "path": "versions/@kody-w/keeper_agent/06e45d3960d8.py"
         }
       },
       "stats": {
-        "lines": 374,
+        "lines": 379,
         "size_kb": 28.4,
-        "added_at": null
+        "added_at": "2026-12-01T02:58:30Z"
       }
     },
     {

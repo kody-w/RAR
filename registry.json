@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-01T02:52:48Z",
+  "generated_at": "2026-12-01T03:01:12Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -21312,7 +21312,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/keeper_agent",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "display_name": "Keeper",
       "description": "Keeps every ask the person makes, word for word, outside the chat: an ask closes only with evidence, hand work is counted until it becomes an agent, decisions keep their reason, and one chat can hand its open state to another.",
       "author": "Wildhaven Homes LLC (Airaptr)",
@@ -21337,15 +21337,15 @@
       },
       "_file": "agents/@kody-w/keeper_agent.py",
       "_install_filename": "rar_kody_w_keeper_agent.py",
-      "_sha256": "a2bff99a4c7f280462c55e4d1ee35dfbf53d6f9383fe3f47822509dfadb4432d",
+      "_sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
       "_lifecycle": "notarized",
-      "_receipt": "rar_1557b8918645480f479e0ee70cb03f9d1bdca319faaf879d0b496968cda30087",
+      "_receipt": "rar_cf2f35c57f6cf18a449009acd00818f96944bd2318f5880da0d868ec9a321a89",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": 1790,
+        "issue": 1792,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
@@ -21361,16 +21361,16 @@
       },
       "_seed": 3771836311456595581,
       "_size_kb": 28.4,
-      "_lines": 374,
+      "_lines": 379,
       "_has_card": true,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-01T02:58:30Z",
+      "_first_commit_sha": "9fb5f6ee10679402afacfdfd1ee27fb2bc19c32a",
+      "_latest_commit_sha": "9fb5f6ee10679402afacfdfd1ee27fb2bc19c32a",
       "_card_sha256": "3eefede33076b32a06a97b820c54f500da7a5932e3d95435c1cea8e7077d5d12",
       "_version": {
-        "sha256": "a2bff99a4c7f280462c55e4d1ee35dfbf53d6f9383fe3f47822509dfadb4432d",
-        "sha8": "a2bff99a4c7f",
-        "path": "versions/@kody-w/keeper_agent/a2bff99a4c7f.py"
+        "sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+        "sha8": "06e45d3960d8",
+        "path": "versions/@kody-w/keeper_agent/06e45d3960d8.py"
       }
     },
     {
