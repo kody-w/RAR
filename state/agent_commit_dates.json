@@ -7824,6 +7824,10 @@
    "added": "2026-06-17T17:06:07-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
   },
+  "agents/@kody-w/turn_limit_agent.py": {
+   "added": "2026-12-01T03:26:03Z",
+   "updated": "2026-12-01T03:26:03Z"
+  },
   "agents/@kody-w/twin_egg_hatcher_agent.py": {
    "added": "2026-05-24T21:45:25-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
