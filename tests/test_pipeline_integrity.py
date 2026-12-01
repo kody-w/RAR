@@ -764,6 +764,32 @@ class TestWorkflowSyntax:
         assert "was published, but projection" in workflow
 
     @pytest.mark.smoke
+    def test_issue_processor_names_a_save_collision_and_still_fails(self):
+        workflow = (
+            REPO_ROOT / ".github" / "workflows" / "process-issues.yml"
+        ).read_text()
+        # A collision still fails (no rebase, no retry) but is not called a validation failure.
+        assert "git pull --rebase" not in workflow
+        assert "id: stage_commit" in workflow
+        assert "steps.stage_commit.outcome" in workflow
+        assert "event=stage-collision" in workflow
+        assert "passed validation, but saving it collided" in workflow
+        assert "labels: ['failed']" in workflow
+
+    def test_sdk_waits_its_turn_before_opening_a_submission(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("rapp_sdk_wait", REPO_ROOT / "rapp_sdk.py")
+        sdk = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(sdk)
+        answers, slept = [True, True, False], []
+        waited = sdk._wait_for_quiet_intake("o/r", "t", wait=60, every=5,
+                                            busy=lambda: answers.pop(0), sleep=slept.append)
+        assert waited is True and slept == [5, 5]
+        assert sdk._wait_for_quiet_intake("o/r", "t", busy=lambda: False, sleep=slept.append) is False
+        slept.clear()                                   # never waits forever: goes anyway after `wait`
+        assert sdk._wait_for_quiet_intake("o/r", "t", wait=10, every=5, busy=lambda: True, sleep=slept.append) is True
+        assert slept == [5, 5]
+
     def test_issue_processor_reconciles_edits_and_fails_pushes(self):
         workflow = (
             REPO_ROOT / ".github" / "workflows" / "process-issues.yml"

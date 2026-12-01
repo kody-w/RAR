@@ -14,6 +14,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import time
 import os
 import re
 import subprocess
@@ -1657,6 +1658,36 @@ def _legacy_submit_agent(path: str, upstream: str = None) -> dict:
         raise RuntimeError(f"GitHub API error ({e.code}): {err_body}")
 
 
+def _intake_busy(upstream: str, token: str) -> bool:
+    """True while another submission is still being staged. Any error reads as not busy: this is a courtesy, not a lock."""
+    for status in ("in_progress", "queued"):
+        req = urllib.request.Request(
+            f"https://api.github.com/repos/{upstream}/actions/workflows/process-issues.yml/runs?status={status}&per_page=1",
+            headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github.v3+json",
+                     "User-Agent": f"RAPP-SDK/{__version__}"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                if json.loads(resp.read().decode()).get("total_count"):
+                    return True
+        except Exception:
+            return False
+    return False
+
+
+def _wait_for_quiet_intake(upstream: str, token: str, wait: float = 180.0, every: float = 6.0,
+                           busy=None, sleep=time.sleep) -> bool:
+    """Two submissions staged at the same moment collide on the save, and one fails. So wait our turn:
+    hold a new submission while another is still being staged, for up to `wait` seconds, then go anyway.
+    Returns True if it had to wait."""
+    busy = busy or (lambda: _intake_busy(upstream, token))
+    waited, spent = False, 0.0
+    while spent < wait and busy():
+        waited = True
+        sleep(every); spent += every
+    return waited
+
+
 def _post_change_issue(
     *,
     upstream: str,
@@ -1664,6 +1695,7 @@ def _post_change_issue(
     command: dict,
     token: str,
 ) -> dict:
+    _wait_for_quiet_intake(upstream, token)
     payload = json.dumps({"title": title, "body": issue_body(command)}).encode()
     req = urllib.request.Request(
         f"https://api.github.com/repos/{upstream}/issues",
