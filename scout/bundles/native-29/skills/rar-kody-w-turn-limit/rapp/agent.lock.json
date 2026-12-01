@@ -1,0 +1,58 @@
+{
+  "agent": "@kody-w/turn_limit_agent",
+  "agent_file": "turn_limit_agent.py",
+  "agent_sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "TurnLimitAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Wildhaven Homes LLC (Airaptr)",
+    "category": "core",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Shows or raises how many agent calls this Brainstem allows in one turn (it starts at three) by changing that one number in the device's own Brainstem file, with a one-step undo.",
+    "display_name": "TurnLimit",
+    "example_call": {
+      "args": {
+        "action": "look"
+      }
+    },
+    "license": "PolyForm-Noncommercial-1.0.0; commercial use needs a licence: https://github.com/airaptr/owner-keeper/blob/main/COMMERCIAL.md",
+    "name": "@kody-w/turn_limit_agent",
+    "quality_tier": "community",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "limit",
+      "turn",
+      "settings",
+      "brainstem"
+    ],
+    "version": "1.0.0"
+  },
+  "runtime_name": "TurnLimit",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "action": {
+        "description": "look: the limit now. set: change it. undo: back to three.",
+        "enum": [
+          "look",
+          "set",
+          "undo"
+        ],
+        "type": "string"
+      },
+      "to": {
+        "description": "For set: the new number of agent calls in one turn, 3 to 25.",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "action"
+    ],
+    "type": "object"
+  },
+  "version": "1.0.0"
+}

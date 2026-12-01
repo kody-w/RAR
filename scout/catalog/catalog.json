@@ -477,13 +477,14 @@
       ]
     },
     {
-      "bytes": 91554,
+      "bytes": 131340,
       "channel": "native",
-      "files": 4,
+      "files": 8,
       "id": "native-29",
       "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
       "skills": [
-        "rar-kody-w-keeper"
+        "rar-kody-w-keeper",
+        "rar-kody-w-turn-limit"
       ]
     },
     {
@@ -25751,6 +25752,67 @@
       "source_kind": "rar-agent",
       "source_sha256": "8a6a12130be0fdac137a316a07076b917304e15242b8b81c609efcb1c6a4a3d1",
       "version": "1.0.4"
+    },
+    {
+      "bundle": "native-29",
+      "channel": "native",
+      "description": "Shows or changes how many agent calls this Brainstem allows in one turn (it starts at three). Use action=set with `to` ONLY when the person asks for more calls in a turn; action=undo puts it back to three. It changes one number in this device's own Brainstem file and takes effect on the next turn.",
+      "example_args": {
+        "action": "look"
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b7376abe240852aad7f7b36bab535c80719a99224bb418e8c27a8eddb6e59b31",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-turn-limit/SKILL.md"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "99514df1f1547bccb699cfcab2f27abae8fcccd95290c902bcc4b61ce9c73762",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-turn-limit/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-turn-limit/scripts/run_agent.py"
+        },
+        {
+          "path": "turn_limit_agent.py",
+          "sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-turn-limit/turn_limit_agent.py"
+        }
+      ],
+      "identity": "@kody-w/turn_limit_agent",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+      "linked_agent": "turn_limit_agent.py",
+      "parameters": {
+        "properties": {
+          "action": {
+            "description": "look: the limit now. set: change it. undo: back to three.",
+            "enum": [
+              "look",
+              "set",
+              "undo"
+            ],
+            "type": "string"
+          },
+          "to": {
+            "description": "For set: the new number of agent calls in one turn, 3 to 25.",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-kody-w-turn-limit",
+      "skill_sha256": "b7376abe240852aad7f7b36bab535c80719a99224bb418e8c27a8eddb6e59b31",
+      "source_commit": "ff42d4d7711d2815ab41eb44ab8a8968448a244a",
+      "source_kind": "rar-agent",
+      "source_sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
+      "version": "1.0.0"
     },
     {
       "bundle": "native-13",
