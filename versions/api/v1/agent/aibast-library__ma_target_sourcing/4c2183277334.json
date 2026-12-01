@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__ma_target_sourcing",
+  "name": "M&A Target Sourcing Agent",
+  "rar_name": "@aibast-library/ma_target_sourcing",
+  "rappid": "rappid:@aibast-library/ma_target_sourcing:83f03e3136d67de48477db18497e66aae753642510ec6778e48f918571679c04",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "m_and_a",
+    "corporate_development",
+    "deal_sourcing",
+    "target_screening",
+    "financial_services"
+  ],
+  "description": "Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.4,
+  "sha256": "394fbca06a2bed77be5c265c12f0ed68cb3df949f0ba86d0569b8f2106c97087",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__ma_target_sourcing.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/ma_target_sourcing_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__ma_target_sourcing.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__ma_target_sourcing.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/ma_target_sourcing_agent.py"
+}

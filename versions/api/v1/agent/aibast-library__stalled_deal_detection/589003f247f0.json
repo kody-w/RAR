@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__stalled_deal_detection",
+  "name": "Stalled Deal Detection",
+  "rar_name": "@aibast-library/stalled_deal_detection",
+  "rappid": "rappid:@aibast-library/stalled_deal_detection:79d613928124b1fa8cbc40910c0b1035c4472e1693a9135face35decf71a591c",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "b2b",
+    "sales",
+    "stalled_deals",
+    "deal_progression",
+    "pipeline"
+  ],
+  "description": "Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.0,
+  "sha256": "af45e1e00705c3dc7da480d9dd22217bc05468c4137f6637c28afe866b56d92b",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__stalled_deal_detection.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/stalled_deal_detection_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__stalled_deal_detection.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__stalled_deal_detection.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/stalled_deal_detection_agent.py"
+}

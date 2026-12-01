@@ -1,9 +1,9 @@
 {
   "artifact_type": "skill-catalog",
   "counts": {
-    "generated_projections": 397,
+    "generated_projections": 398,
     "reviewed_submissions": 2,
-    "total": 399
+    "total": 400
   },
   "description": "Static catalog of reviewed portable skills and generated Scout projections. Skill artifact kind is independent from protocol conformance; catalog admission never implies runtime or authenticated RAPP/1 compliance.",
   "hashing": {
@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "5a5111a3b0a5ae2f97c13105f08f694f2d6dd58a1564875e80695d1bd51690b3",
+    "scout_catalog": "d130f091a7f4823be99ff2de1c6e92ef0c502ff04b4effc0b93b0705a5d70f01",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -33926,6 +33926,116 @@
         "scout"
       ],
       "version": "1.0.0"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
+      "description": "Keeps the list of everything the person asked for, so nothing is forgotten. Use it whenever someone asks what is open, what is left, what was asked, what was done, or wants to add, close or sort an ask. It is the only source for those answers: never answer them from memory. ask='open': what is not sorted and what is open, oldest first (the AI asks this at the start of every turn). ask='left': the same list in plain words for the person. ask='add': keep a new ask (needs words; from_message when it came from an unsorted message). ask='not_an_ask': mark an unsorted message as not an ask (needs id and why). ask='close': close an ask (needs id and evidence a person can open: a link, a file path, a count from a run; 'done' is refused). ask='note': say what is still left on an open ask (needs id and left). ask='told': the AI says what it did this turn (needs words). ask='weakness': keep a named AI weakness and its remedy (needs words and remedy). ask='by_hand': keep a step the AI did by hand (needs words, and wanted: the agent action it should become). ask='owed': hand steps that are not an agent action yet. ask='became': a hand step is now an agent action (needs id like h2 and evidence). ask='hand_over': the whole open state as one record, for another chat to take over. ask='absorb': take in another Keeper's record (needs source: the path of its record folder or of a hand_over file). ask='decided': keep one decision and its reason in plain words (needs words, and why), so the reasoning outlives the AI's own memory of it. ask='resume': everything an AI needs to carry on with no memory of its earlier thinking (after a sign-in change, a new chat or a summary): the last things told, the decisions and why, open asks, owed hand steps. Changes nothing. It deletes nothing and sends nothing anywhere.",
+      "display_name": "rar-kody-w-keeper",
+      "install": {
+        "bundle": "native-29",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+        "skill_name": "rar-kody-w-keeper",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-kody-w-keeper",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@kody-w/keeper_agent",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "kody",
+        "keeper",
+        "agent",
+        "keeps",
+        "list",
+        "of",
+        "everything",
+        "person",
+        "asked",
+        "so",
+        "nothing",
+        "is",
+        "forgotten",
+        "use",
+        "it",
+        "whenever",
+        "someone",
+        "asks",
+        "what",
+        "open",
+        "left",
+        "was",
+        "done",
+        "or",
+        "wants",
+        "to",
+        "add",
+        "close",
+        "sort",
+        "an",
+        "ask"
+      ],
+      "slug": "rar-kody-w-keeper",
+      "source": {
+        "artifact_sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+        "entrypoint": "scout/bundles/native-29/skills/rar-kody-w-keeper/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-keeper/SKILL.md",
+            "sha256": "29101d808dfb3ca80d183375e5a6216f56d5e600f87c904e6c31f075ccab1e32",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-keeper/keeper_agent.py",
+            "sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/keeper_agent.py"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-keeper/rapp/agent.lock.json",
+            "sha256": "2a7ba9321aec241e7fb18c622a59580c199aab6a86c90c4d5995bde81b130cc9",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-keeper/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/scripts/run_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "22f3608dbb8587c74aa14a82951553ff83fb11df",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "native",
+        "projection",
+        "scout"
+      ],
+      "version": "1.0.1"
     },
     {
       "artifact_type": "skill",

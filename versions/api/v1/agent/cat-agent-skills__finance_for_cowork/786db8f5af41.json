@@ -1,0 +1,38 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__finance_for_cowork",
+  "name": "Finance",
+  "rar_name": "@cat-agent-skills/finance_for_cowork",
+  "rappid": "rappid:@cat-agent-skills/finance_for_cowork:ff9dee02ca14a213f29439093f93b18c0a29c3be08f21fbdbc6d0b3af97d2f64",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.7",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "finance",
+    "financial_modeling",
+    "reporting"
+  ],
+  "description": "Finance close, review prep, audits, and three-statement, DCF and LBO models.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.2,
+  "sha256": "dea73ae33346360abd869ff6a66deaa96a62a25b4236c16f39284f75e0c75152",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__finance_for_cowork.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/finance_for_cowork_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__finance_for_cowork.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__finance_for_cowork.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/finance_for_cowork_agent.py"
+}

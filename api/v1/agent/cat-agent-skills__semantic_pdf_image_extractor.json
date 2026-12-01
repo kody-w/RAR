@@ -27,7 +27,7 @@
   "lines": 272,
   "size_kb": 13.7,
   "sha256": "3f973579b7bafacbdde97a663687ba40253fde9de78c4ab312cd4ef5f6832644",
-  "has_card": false,
+  "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__semantic_pdf_image_extractor.svg",

@@ -477,6 +477,16 @@
       ]
     },
     {
+      "bytes": 91554,
+      "channel": "native",
+      "files": 4,
+      "id": "native-29",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+      "skills": [
+        "rar-kody-w-keeper"
+      ]
+    },
+    {
       "bytes": 403817,
       "channel": "powercat",
       "files": 32,
@@ -23031,6 +23041,113 @@
       "source_kind": "rar-agent",
       "source_sha256": "f6358978b97b93606c74b987803dfc099f42e3ff143825040616102d5f8201bf",
       "version": "1.0.0"
+    },
+    {
+      "bundle": "native-29",
+      "channel": "native",
+      "description": "Keeps the list of everything the person asked for, so nothing is forgotten. Use it whenever someone asks what is open, what is left, what was asked, what was done, or wants to add, close or sort an ask. It is the only source for those answers: never answer them from memory. ask='open': what is not sorted and what is open, oldest first (the AI asks this at the start of every turn). ask='left': the same list in plain words for the person. ask='add': keep a new ask (needs words; from_message when it came from an unsorted message). ask='not_an_ask': mark an unsorted message as not an ask (needs id and why). ask='close': close an ask (needs id and evidence a person can open: a link, a file path, a count from a run; 'done' is refused). ask='note': say what is still left on an open ask (needs id and left). ask='told': the AI says what it did this turn (needs words). ask='weakness': keep a named AI weakness and its remedy (needs words and remedy). ask='by_hand': keep a step the AI did by hand (needs words, and wanted: the agent action it should become). ask='owed': hand steps that are not an agent action yet. ask='became': a hand step is now an agent action (needs id like h2 and evidence). ask='hand_over': the whole open state as one record, for another chat to take over. ask='absorb': take in another Keeper's record (needs source: the path of its record folder or of a hand_over file). ask='decided': keep one decision and its reason in plain words (needs words, and why), so the reasoning outlives the AI's own memory of it. ask='resume': everything an AI needs to carry on with no memory of its earlier thinking (after a sign-in change, a new chat or a summary): the last things told, the decisions and why, open asks, owed hand steps. Changes nothing. It deletes nothing and sends nothing anywhere.",
+      "example_args": {
+        "ask": "open"
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "29101d808dfb3ca80d183375e5a6216f56d5e600f87c904e6c31f075ccab1e32",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/SKILL.md"
+        },
+        {
+          "path": "keeper_agent.py",
+          "sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/keeper_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "2a7ba9321aec241e7fb18c622a59580c199aab6a86c90c4d5995bde81b130cc9",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-keeper/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@kody-w/keeper_agent",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+      "linked_agent": "keeper_agent.py",
+      "parameters": {
+        "properties": {
+          "ask": {
+            "description": "What to do. 'open' when unsure.",
+            "enum": [
+              "open",
+              "left",
+              "add",
+              "not_an_ask",
+              "close",
+              "note",
+              "told",
+              "weakness",
+              "by_hand",
+              "owed",
+              "became",
+              "hand_over",
+              "absorb",
+              "decided",
+              "resume"
+            ],
+            "type": "string"
+          },
+          "evidence": {
+            "description": "For close: what a person can open to see it is finished: a link, a file path, or a count from a run.",
+            "type": "string"
+          },
+          "from_message": {
+            "description": "For add: the unsorted message id (like m12) this ask came from, so it counts as sorted.",
+            "type": "string"
+          },
+          "id": {
+            "description": "An ask id like a3, or an unsorted message id like m12.",
+            "type": "string"
+          },
+          "left": {
+            "description": "For note: what is still left to do on this ask, in plain words.",
+            "type": "string"
+          },
+          "limit": {
+            "description": "For open and left: how many to show. Default 12.",
+            "type": "integer"
+          },
+          "remedy": {
+            "description": "For weakness: what now stops it (for example: a hook that asks the Keeper every turn).",
+            "type": "string"
+          },
+          "source": {
+            "description": "For absorb: the path of another Keeper's record folder, or of a file made by hand_over.",
+            "type": "string"
+          },
+          "wanted": {
+            "description": "For by_hand: the agent action this hand step should become, in plain words.",
+            "type": "string"
+          },
+          "why": {
+            "description": "For not_an_ask: why this message asks for nothing (for example: a thank you, or a go-ahead for an ask already kept).",
+            "type": "string"
+          },
+          "words": {
+            "description": "For add: the ask in the person's own words. For told: what was done this turn. For weakness: its name.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-kody-w-keeper",
+      "skill_sha256": "29101d808dfb3ca80d183375e5a6216f56d5e600f87c904e6c31f075ccab1e32",
+      "source_commit": "22f3608dbb8587c74aa14a82951553ff83fb11df",
+      "source_kind": "rar-agent",
+      "source_sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+      "version": "1.0.1"
     },
     {
       "bundle": "native-08",

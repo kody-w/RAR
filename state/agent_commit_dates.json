@@ -7676,6 +7676,10 @@
    "added": "2026-11-03T17:23:03-05:00",
    "updated": "2026-11-04T15:05:48-05:00"
   },
+  "agents/@kody-w/keeper_agent.py": {
+   "added": "2026-12-01T02:58:30Z",
+   "updated": "2026-12-01T03:05:22Z"
+  },
   "agents/@kody-w/kody2day_agent.py": {
    "added": "2026-08-18T21:17:02-04:00",
    "updated": "2026-11-04T15:05:48-05:00"

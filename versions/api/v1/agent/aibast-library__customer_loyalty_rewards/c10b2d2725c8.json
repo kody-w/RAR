@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__customer_loyalty_rewards",
+  "name": "Customer Loyalty and Rewards Agent",
+  "rar_name": "@aibast-library/customer_loyalty_rewards",
+  "rappid": "rappid:@aibast-library/customer_loyalty_rewards:f95cab0ba347c959df1305b8129218417b776577b96603010d032a2c8fd7e09d",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.1.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "loyalty",
+    "rewards",
+    "points",
+    "retention",
+    "churn",
+    "win_back",
+    "tier",
+    "b2c"
+  ],
+  "description": "Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.8,
+  "sha256": "283d7e14c54ac926e1b84f396f32b64bb6be150d74ee5303c4de9371521981bd",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__customer_loyalty_rewards.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/customer_loyalty_rewards_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__customer_loyalty_rewards.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__customer_loyalty_rewards.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/customer_loyalty_rewards_agent.py"
+}

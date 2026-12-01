@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__maintenance_triage",
+  "name": "Maintenance Triage",
+  "rar_name": "@cat-agent-skills/maintenance_triage",
+  "rappid": "rappid:@cat-agent-skills/maintenance_triage:dc50004f65dce4ff9eb2b9f1d7f0b25ad2bbebbe2620314b31a77d9473ba0411",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.3.1",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "maintenance",
+    "triage",
+    "cmms",
+    "reliability",
+    "failure_mode",
+    "work_order"
+  ],
+  "description": "Move a fault forward: read the fault note, alarm codes and asset history, rank the likely failure modes against OEM manuals and past work orders, prioritise by asset criticality and downtime cost, and draft the work-order update with a recommended action.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.9,
+  "sha256": "0018356dbab912fc1d3ebe935c0bf7420d3ff43d5aa6cab455c98c6f0437899a",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__maintenance_triage.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/maintenance_triage_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__maintenance_triage.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__maintenance_triage.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/maintenance_triage_agent.py"
+}

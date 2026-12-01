@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__procurement_agent",
+  "name": "Procurement Agent",
+  "rar_name": "@aibast-library/procurement_agent",
+  "rappid": "rappid:@aibast-library/procurement_agent:0effc6ec635eead6749a6575ce7775803a765224704638446d0fc65b4d65b23b",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.1.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "procurement",
+    "purchasing",
+    "vendor",
+    "approval",
+    "spend_analysis"
+  ],
+  "description": "Automate purchase order management and vendor selection to enable faster and more cost-effective purchasing.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.9,
+  "sha256": "89cd1e5730af4ae44e94d4d37983954b6c70ce8375eeafe201a811fa88fc6206",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__procurement_agent.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/procurement_agent_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__procurement_agent.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__procurement_agent.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/procurement_agent_agent.py"
+}

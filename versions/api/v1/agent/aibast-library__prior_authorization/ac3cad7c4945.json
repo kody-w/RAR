@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__prior_authorization",
+  "name": "Prior Authorization Agent",
+  "rar_name": "@aibast-library/prior_authorization",
+  "rappid": "rappid:@aibast-library/prior_authorization:a7ff09a3a97582c4164d80feeeb717ba7bea26793c21c6de4028b7cf02f236f5",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.2.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "prior_auth",
+    "evidence_packet",
+    "payer_criteria",
+    "healthcare",
+    "human_review"
+  ],
+  "description": "Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.6,
+  "sha256": "1c52bf6355210c692602f1a4eb913f418eb7999db23d7b4525ae2579cf5d749c",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__prior_authorization.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/prior_authorization_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__prior_authorization.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__prior_authorization.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/prior_authorization_agent.py"
+}

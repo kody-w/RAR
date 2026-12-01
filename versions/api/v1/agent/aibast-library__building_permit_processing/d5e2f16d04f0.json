@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__building_permit_processing",
+  "name": "Building Permit Processing Agent",
+  "rar_name": "@aibast-library/building_permit_processing",
+  "rappid": "rappid:@aibast-library/building_permit_processing:5038ed24bef04fb8f2ed3387802b6c415d871e88a841ebf280832ccc2eac4329",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.1.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "permits",
+    "building",
+    "zoning",
+    "inspection",
+    "local_government",
+    "fees"
+  ],
+  "description": "Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.2,
+  "sha256": "0d8442f7a2046f7ea846917b9f058e25e1acaf0da3cfd8c4694491fca8a89686",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__building_permit_processing.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/building_permit_processing_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__building_permit_processing.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__building_permit_processing.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/building_permit_processing_agent.py"
+}

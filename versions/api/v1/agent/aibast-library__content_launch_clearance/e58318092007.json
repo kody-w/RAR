@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__content_launch_clearance",
+  "name": "Content Launch Clearance Agent",
+  "rar_name": "@aibast-library/content_launch_clearance",
+  "rappid": "rappid:@aibast-library/content_launch_clearance:b8cc058f199f5f9f7723f44500b252fe268586634da545e87d40f2f5bdf21185",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "media",
+    "streaming",
+    "rights_and_clearances",
+    "content_distribution",
+    "launch_planning"
+  ],
+  "description": "Help programming, distribution and rights teams confirm where, when and on which platform a title can launch from a synthetic rights snapshot: the launch clearance by territory and platform with the exact contract clause cited, the distribution window and any holdback that blocks an earlier date, and whether the request is ready for rights-team approval. The agent never schedules or publishes a t\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.0,
+  "sha256": "1a5bfeb1cd0d35f87a9967e5ef82260935479e041686127547417c0b9b1d917d",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__content_launch_clearance.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/content_launch_clearance_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__content_launch_clearance.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__content_launch_clearance.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/content_launch_clearance_agent.py"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__win_probability",
+  "name": "Win Probability",
+  "rar_name": "@aibast-library/win_probability",
+  "rappid": "rappid:@aibast-library/win_probability:885a08913bff816cc021c3eeb49f2aaffbae36f72d355e33f2ba8d64cf2e8160",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "b2b",
+    "sales",
+    "win_probability",
+    "deal_progression",
+    "forecasting"
+  ],
+  "description": "Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.2,
+  "sha256": "bbef26689263e085164193917bb0c6c193392716b22a43e7f7c8531cde0087ab",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__win_probability.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/win_probability_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__win_probability.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__win_probability.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/win_probability_agent.py"
+}

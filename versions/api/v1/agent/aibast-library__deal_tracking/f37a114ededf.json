@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__deal_tracking",
+  "name": "Deal Tracking",
+  "rar_name": "@aibast-library/deal_tracking",
+  "rappid": "rappid:@aibast-library/deal_tracking:51f4c735058d7955b0ac1fa5cf48abed3f2e0d81596bfaef78d2eaf0c12af2a3",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "b2b",
+    "sales",
+    "deal_tracking",
+    "pipeline",
+    "forecasting"
+  ],
+  "description": "Tracks pipeline, deal movement, stage velocity, and forecast accuracy for enterprise sales.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.9,
+  "sha256": "611ea305e02428024a7df722afe0f9bf543c34b680b8d6cdc136c4ecb97ca147",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__deal_tracking.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/deal_tracking_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__deal_tracking.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__deal_tracking.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/deal_tracking_agent.py"
+}

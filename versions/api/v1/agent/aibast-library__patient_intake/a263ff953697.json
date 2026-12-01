@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__patient_intake",
+  "name": "Patient Intake and Scheduling Agent",
+  "rar_name": "@aibast-library/patient_intake",
+  "rappid": "rappid:@aibast-library/patient_intake:5b82a40b5731f40386732205dbd0199e0de509bce78ff1c310c40d36741e1438",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.2.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "intake",
+    "scheduling",
+    "coverage_evidence",
+    "reminders",
+    "healthcare",
+    "human_review"
+  ],
+  "description": "Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.6,
+  "sha256": "3d70154a36cf9bbf7fa3dca0faf7828baff66dce778bd29b258f7a22939d9cd8",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__patient_intake.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/patient_intake_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__patient_intake.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__patient_intake.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/patient_intake_agent.py"
+}
