@@ -1,0 +1,40 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "ai-raptr-companion",
+  "display_name": "AI Raptr companion",
+  "version": "0.1.0",
+  "maturity": "staging",
+  "purpose": "Four small agents for a Brainstem that keeps you company: offer a reminder, take a note back out of memory, read back today's talk, and plain company. Everything stays in the Brainstem's own storage on your device.",
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "company_agent.py",
+      "journal_today_agent.py",
+      "notebook_forget_agent.py",
+      "reminder_agent.py"
+    ],
+    "destination": "agents/"
+  },
+  "files": {
+    "README.md": {
+      "size": 605,
+      "sha256": "822715bbcd9926a53ad4a90d6ea1ddfa89eb7083777a4ea4fc682625c304b66d"
+    },
+    "company_agent.py": {
+      "size": 1585,
+      "sha256": "4872ecb4f7cabb13667cfc8ef67beb17d3f96baee1cd734164c9c14ae1a7c850"
+    },
+    "journal_today_agent.py": {
+      "size": 1584,
+      "sha256": "8a91f8eb143b558cb9803bc77b94e137c626e820389fd375626ec1396fca7909"
+    },
+    "notebook_forget_agent.py": {
+      "size": 2802,
+      "sha256": "656785f495f6e935732eabcb31c38d4ab3d069b87996a3994dfc621b6438d3b9"
+    },
+    "reminder_agent.py": {
+      "size": 4190,
+      "sha256": "e5cc6612a56f0d1fd41bb90495f661677e9fad8f9908a48974c11fb95e5f2688"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "starter-ai-raptr",
+  "display_name": "AI Raptr starter",
+  "version": "0.1.0",
+  "maturity": "staging",
+  "purpose": "For a Brainstem in your pocket: the companion agents in one tap.",
+  "install": {
+    "type": "packs",
+    "includes": [
+      "ai-raptr-companion"
+    ]
+  },
+  "files": {
+    "README.md": {
+      "size": 147,
+      "sha256": "63f95073563972d2b7f95b03a5f7870f0fd414ba77b91538aeb753ca03e31b7a"
+    }
+  }
+}
