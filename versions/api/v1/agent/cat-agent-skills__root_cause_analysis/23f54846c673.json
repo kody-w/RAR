@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__root_cause_analysis",
+  "name": "Root Cause Analysis",
+  "rar_name": "@cat-agent-skills/root_cause_analysis",
+  "rappid": "rappid:@cat-agent-skills/root_cause_analysis:f33cdf5a534b78fa2d30583430f8b59bbdfb083e358a6094256da175dda002e7",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@cat-agent-skills",
+  "category": "analysis",
+  "tags": [
+    "problem_solving",
+    "analysis",
+    "decision_making",
+    "investigation",
+    "debugging"
+  ],
+  "description": "Diagnose the true cause of a problem \u2014 not just its symptoms \u2014 using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.",
+  "author": "Nayananshu Garai",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.5,
+  "sha256": "83fd58afdc1fd986488ab7a8ceac4cd9d9d09d1d0d98f75207490e6e644142a2",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__root_cause_analysis.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/root_cause_analysis_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__root_cause_analysis.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__root_cause_analysis.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/root_cause_analysis_agent.py"
+}

@@ -21889,8 +21889,19 @@
       "status": "active",
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "1.0.2"
+    },
+    "@kody-w/keeper_agent": {
+      "status": "active",
+      "version": "1.0.0",
+      "quality_tier": "community",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "canonical_path": "agents/@kody-w/keeper_agent.py",
+      "sha256": "a2bff99a4c7f280462c55e4d1ee35dfbf53d6f9383fe3f47822509dfadb4432d",
+      "latest_receipt": "rar_1557b8918645480f479e0ee70cb03f9d1bdca319faaf879d0b496968cda30087",
+      "updated_at": "2026-12-01T02:54:37.999304+00:00"
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-11-29T17:11:47.944887+00:00"
+  "updated_at": "2026-12-01T02:54:37.999304+00:00"
 }

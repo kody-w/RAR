@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@kody-w/keeper_agent",
+  "applied_at": "2026-12-01T02:54:37.999304+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "",
   "base_lifecycle_sha256": "",
   "base_lifecycle_version": "",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-01T02:50:19Z",
   "publisher": "@kody-w",
   "reason": "",
+  "receipt": "rar_1557b8918645480f479e0ee70cb03f9d1bdca319faaf879d0b496968cda30087",
   "repository_id": 1200565697,
   "request_id": "req_d8caac7d62def042c8aaff55",
   "revision_id": "1557b8918645480f479e0ee70cb03f9d1bdca319faaf879d0b496968cda30087",
@@ -29,5 +35,5 @@
   "slug": "keeper_agent",
   "source_body_sha256": "9143fbe0376893df2bc2f443de274c55ff2de450537581b8eb7236fe59267898",
   "source_url": "",
-  "status": "pending_review"
+  "status": "applied"
 }

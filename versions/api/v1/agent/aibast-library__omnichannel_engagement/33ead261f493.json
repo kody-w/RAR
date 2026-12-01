@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__omnichannel_engagement",
+  "name": "Omnichannel Engagement Agent",
+  "rar_name": "@aibast-library/omnichannel_engagement",
+  "rappid": "rappid:@aibast-library/omnichannel_engagement:df7a18418caf5ebd4972721819ce6174107385d2e3b23eec20914133bf0b2214",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "omnichannel",
+    "engagement",
+    "journey",
+    "attribution",
+    "campaign",
+    "b2c"
+  ],
+  "description": "Unify one customer's interactions across channels so service and sales teams pick up where the customer left off: journey, unresolved questions, best channel and timing, proactive engagement drafts, and handoff context; plus aggregate channel analytics.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 13.7,
+  "sha256": "12145e42b58d21f5ac8f5727d098cf096694fca2b72cd2b72de5e4c050529ffd",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__omnichannel_engagement.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/omnichannel_engagement_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__omnichannel_engagement.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__omnichannel_engagement.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/omnichannel_engagement_agent.py"
+}

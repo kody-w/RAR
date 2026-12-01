@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__solution_design_review",
+  "name": "Solution Design Review Agent",
+  "rar_name": "@aibast-library/solution_design_review",
+  "rappid": "rappid:@aibast-library/solution_design_review:8cf4c8a8ffbf722b3bdce16e6b9f4713040c1b21074432993ad15abfcfd365c2",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "architecture",
+    "solution_design",
+    "design_review",
+    "non_functional_requirements",
+    "professional_services"
+  ],
+  "description": "Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 274,
+  "size_kb": 14.6,
+  "sha256": "3e0c2b01dd3f95a2700d5d9982042004a5f220a5745643761986751e26b37573",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__solution_design_review.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/solution_design_review_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__solution_design_review.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__solution_design_review.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/solution_design_review_agent.py"
+}

@@ -30,7 +30,7 @@
   "lines": 272,
   "size_kb": 14.0,
   "sha256": "80953402d9764c860c4865c2476d08cc6f8eb14f6ad58ec7f6638a644664d822",
-  "has_card": false,
+  "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__kql_grounded_queries.svg",

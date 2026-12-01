@@ -27,7 +27,7 @@
   "lines": 274,
   "size_kb": 14.7,
   "sha256": "b868bf894b8c14ee44b67525fb2e9fe2904a446d9020f253b3ac700136ab8d7f",
-  "has_card": false,
+  "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__payments_operations.svg",

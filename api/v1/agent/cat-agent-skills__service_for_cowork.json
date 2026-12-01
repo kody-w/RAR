@@ -25,7 +25,7 @@
   "lines": 272,
   "size_kb": 13.2,
   "sha256": "7df81f600fed922b7be3fcaecbdf33a67105dc2d36d28b0a8ea5dd69c46289cb",
-  "has_card": false,
+  "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__service_for_cowork.svg",

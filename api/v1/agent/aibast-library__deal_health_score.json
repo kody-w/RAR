@@ -27,7 +27,7 @@
   "lines": 274,
   "size_kb": 13.9,
   "sha256": "0647c1d23be8f0583dac2cfb06d4184b52a6f990f23da104e0d5f739169807cf",
-  "has_card": false,
+  "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__deal_health_score.svg",
