@@ -15,7 +15,7 @@
       "license_url": "",
       "license_verified": false,
       "license_note": "The GitHub repository is behind organization SAML enforcement, so the LICENSE file cannot be read programmatically. The Pages site and skills.json are publicly served. Index-only: metadata and links, never content.",
-      "item_count": 152,
+      "item_count": 157,
       "source_downloads": 1589
     },
     {
@@ -3464,6 +3464,35 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/agentic_transformation_advisor",
+      "source_id": "cat-agent-skills",
+      "source_slug": "agentic-transformation-advisor",
+      "name": "Agentic Transformation Advisor",
+      "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
+      "kind": "skill",
+      "tags": [
+        "agents",
+        "adoption",
+        "maturity-model",
+        "center-of-excellence",
+        "transformation",
+        "strategy",
+        "microsoft-learn"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Manuela Pichler",
+      "author_github": "manuelap-msft",
+      "version": "1.0.0",
+      "created_at": "2026-11-24T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#agentic-transformation-advisor",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/ai_demo_assistant",
       "source_id": "cat-agent-skills",
       "source_slug": "ai-demo-assistant",
@@ -4299,6 +4328,35 @@
       "source_signal": {
         "downloads": 0,
         "rating": 1
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/copilot_api_plugin_readiness",
+      "source_id": "cat-agent-skills",
+      "source_slug": "copilot-api-plugin-readiness",
+      "name": "Copilot API Plugin Readiness",
+      "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
+      "kind": "skill",
+      "tags": [
+        "api-plugin",
+        "openapi",
+        "declarative-agent",
+        "microsoft-365-copilot",
+        "actions",
+        "authentication",
+        "schema"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Elliot Margot",
+      "author_github": "OwnOptic",
+      "version": "1.0.0",
+      "created_at": "2026-11-25T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-api-plugin-readiness",
+      "source_signal": {
+        "downloads": 0
       }
     },
     {
@@ -6243,6 +6301,35 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/pptx_template_applier",
+      "source_id": "cat-agent-skills",
+      "source_slug": "pptx-template-applier",
+      "name": "PowerPoint Template Applier",
+      "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
+      "kind": "skill",
+      "tags": [
+        "powerpoint",
+        "branding",
+        "template",
+        "slides",
+        "design",
+        "rebrand",
+        "visual-qa"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Manuela Pichler",
+      "author_github": "manuelap-msft",
+      "version": "1.0.0",
+      "created_at": "2026-11-25T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#pptx-template-applier",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/presentation_talk_track_builder",
       "source_id": "cat-agent-skills",
       "source_slug": "presentation-talk-track-builder",
@@ -6950,6 +7037,37 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/sharepoint_site_kit",
+      "source_id": "cat-agent-skills",
+      "source_slug": "sharepoint-site-kit",
+      "name": "SharePoint Site Kit",
+      "description": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
+      "kind": "skill",
+      "tags": [
+        "sharepoint",
+        "html",
+        "site-pages",
+        "branding",
+        "landing-page",
+        "list-view",
+        "program-management",
+        "design",
+        "dark-mode"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Manuela Pichler",
+      "author_github": "manuelap-msft",
+      "version": "1.3.0",
+      "created_at": "2026-11-24T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-site-kit",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/skill_authoring_coach",
       "source_id": "cat-agent-skills",
       "source_slug": "skill-authoring-coach",
@@ -7583,11 +7701,40 @@
       "source_signal": {
         "downloads": 0
       }
+    },
+    {
+      "ref": "@cat-agent-skills/workshop_pack_builder",
+      "source_id": "cat-agent-skills",
+      "source_slug": "workshop-pack-builder",
+      "name": "Workshop Pack Builder",
+      "description": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
+      "kind": "skill",
+      "tags": [
+        "workshop",
+        "training",
+        "facilitation",
+        "learning-design",
+        "slide-deck",
+        "exercises",
+        "branding"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Manuela Pichler",
+      "author_github": "manuelap-msft",
+      "version": "1.0.0",
+      "created_at": "2026-11-24T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#workshop-pack-builder",
+      "source_signal": {
+        "downloads": 0
+      }
     }
   ],
   "totals": {
     "sources": 2,
-    "items": 247,
+    "items": 252,
     "source_downloads": 1589
   }
 }
