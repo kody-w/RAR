@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__agentic_transformation_advisor",
+  "name": "Agentic Transformation Advisor",
+  "rar_name": "@cat-agent-skills/agentic_transformation_advisor",
+  "rappid": "rappid:@cat-agent-skills/agentic_transformation_advisor:661bc7df9fcdf58a729033eaae591cf0f8f7ab9767da5b542b0a33b6e607cd55",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "agents",
+    "adoption",
+    "maturity_model",
+    "center_of_excellence",
+    "transformation",
+    "strategy",
+    "microsoft_learn"
+  ],
+  "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
+  "author": "Manuela Pichler",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.7,
+  "sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agentic_transformation_advisor.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agentic_transformation_advisor_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agentic_transformation_advisor.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agentic_transformation_advisor.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/agentic_transformation_advisor_agent.py"
+}

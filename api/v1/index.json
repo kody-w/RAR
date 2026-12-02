@@ -3,8 +3,8 @@
   "name": "RAR Pokédex API",
   "description": "Static catalog API for bare RAPP agents (single-file Python, BasicAgent subclass, perform()). Mirrors the RAPP_Store API shape so the rapp-zoo can browse all federation stores with the same client code. Each entry has a sprite, a downloadable .py (and .card holocard if shipped), lineage back to the species root, and stats (lines, size, sha256).",
   "version": "1.0.0",
-  "generated_at": "2026-12-01T03:36:23Z",
-  "count": 381,
+  "generated_at": "2026-12-02T04:15:07Z",
+  "count": 386,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/index.json",
   "agents": [
     {
@@ -1386,6 +1386,19 @@
       "card": null
     },
     {
+      "id": "cat-agent-skills__agentic_transformation_advisor",
+      "name": "Agentic Transformation Advisor",
+      "rar_name": "@cat-agent-skills/agentic_transformation_advisor",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agentic_transformation_advisor.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agentic_transformation_advisor.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agentic_transformation_advisor.py",
+      "card": null
+    },
+    {
       "id": "cat-agent-skills__ai_demo_assistant",
       "name": "AI Demo Assistant",
       "rar_name": "@cat-agent-skills/ai_demo_assistant",
@@ -1760,6 +1773,19 @@
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_agents_news_scout.json",
       "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__copilot_agents_news_scout.svg",
       "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_agents_news_scout.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__copilot_api_plugin_readiness",
+      "name": "Copilot API Plugin Readiness",
+      "rar_name": "@cat-agent-skills/copilot_api_plugin_readiness",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_api_plugin_readiness.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__copilot_api_plugin_readiness.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_api_plugin_readiness.py",
       "card": null
     },
     {
@@ -2634,6 +2660,19 @@
       "card": null
     },
     {
+      "id": "cat-agent-skills__pptx_template_applier",
+      "name": "PowerPoint Template Applier",
+      "rar_name": "@cat-agent-skills/pptx_template_applier",
+      "publisher": "@cat-agent-skills",
+      "category": "productivity",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__pptx_template_applier.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__pptx_template_applier.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__pptx_template_applier.py",
+      "card": null
+    },
+    {
       "id": "cat-agent-skills__presentation_talk_track_builder",
       "name": "Presentation Talk Track Builder",
       "rar_name": "@cat-agent-skills/presentation_talk_track_builder",
@@ -2959,6 +2998,19 @@
       "card": null
     },
     {
+      "id": "cat-agent-skills__sharepoint_site_kit",
+      "name": "SharePoint Site Kit",
+      "rar_name": "@cat-agent-skills/sharepoint_site_kit",
+      "publisher": "@cat-agent-skills",
+      "category": "integrations",
+      "version": "3.3.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__sharepoint_site_kit.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__sharepoint_site_kit.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__sharepoint_site_kit.py",
+      "card": null
+    },
+    {
       "id": "cat-agent-skills__skill_authoring_coach",
       "name": "Skill Authoring Coach",
       "rar_name": "@cat-agent-skills/skill_authoring_coach",
@@ -3242,6 +3294,19 @@
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__work_order_assist.json",
       "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__work_order_assist.svg",
       "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__work_order_assist.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__workshop_pack_builder",
+      "name": "Workshop Pack Builder",
+      "rar_name": "@cat-agent-skills/workshop_pack_builder",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__workshop_pack_builder.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__workshop_pack_builder.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__workshop_pack_builder.py",
       "card": null
     },
     {

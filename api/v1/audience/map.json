@@ -1,18 +1,18 @@
 {
   "schema": "rar-audience-map/1.0",
   "description": "Compact audience verdict per agent, for clients that already have the registry and only need to filter it. b=business, c=consumer, x=both. Absent means both.",
-  "generated": "2026-12-01T03:16:47Z",
+  "generated": "2026-12-02T04:15:07Z",
   "legend": {
     "b": "business",
     "c": "consumer",
     "x": "both"
   },
   "counts": {
-    "business_only": 79,
+    "business_only": 80,
     "consumer_only": 4,
-    "both": 298,
-    "in_business_mode": 377,
-    "in_consumer_mode": 302
+    "both": 302,
+    "in_business_mode": 382,
+    "in_consumer_mode": 306
   },
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/map.json",
   "map": {
@@ -122,6 +122,7 @@
     "@cat-agent-skills/agent_performance_triage": "x",
     "@cat-agent-skills/agent_rai_impact_assessment": "x",
     "@cat-agent-skills/agent_red_team": "b",
+    "@cat-agent-skills/agentic_transformation_advisor": "x",
     "@cat-agent-skills/ai_demo_assistant": "x",
     "@cat-agent-skills/ai_first_process_redesign": "x",
     "@cat-agent-skills/ai_usecase_assessment": "b",
@@ -151,6 +152,7 @@
     "@cat-agent-skills/content_quality_auditor": "b",
     "@cat-agent-skills/copilot_agent_advisor": "x",
     "@cat-agent-skills/copilot_agents_news_scout": "b",
+    "@cat-agent-skills/copilot_api_plugin_readiness": "x",
     "@cat-agent-skills/copilot_studio_adaptive_card_builder": "x",
     "@cat-agent-skills/copilot_studio_agent_inventory_audit": "b",
     "@cat-agent-skills/copilot_studio_agent_test": "x",
@@ -218,6 +220,7 @@
     "@cat-agent-skills/power_bi_model_review": "x",
     "@cat-agent-skills/power_platform_solution_compare": "x",
     "@cat-agent-skills/powerpoint_deck_designer": "x",
+    "@cat-agent-skills/pptx_template_applier": "x",
     "@cat-agent-skills/presentation_talk_track_builder": "x",
     "@cat-agent-skills/prior_auth_assist": "x",
     "@cat-agent-skills/process_sop_architect": "x",
@@ -243,6 +246,7 @@
     "@cat-agent-skills/sharepoint_file_creation": "b",
     "@cat-agent-skills/sharepoint_list_formatter": "x",
     "@cat-agent-skills/sharepoint_list_insight_report_generator": "b",
+    "@cat-agent-skills/sharepoint_site_kit": "b",
     "@cat-agent-skills/skill_authoring_coach": "x",
     "@cat-agent-skills/spend_more_time_with_friends_and_family": "b",
     "@cat-agent-skills/stoic_negotiator": "x",
@@ -265,6 +269,7 @@
     "@cat-agent-skills/work_iq_signalboard": "x",
     "@cat-agent-skills/work_iq_sphere": "x",
     "@cat-agent-skills/work_order_assist": "x",
+    "@cat-agent-skills/workshop_pack_builder": "x",
     "@discreetRappers/agent_generator_agent": "x",
     "@discreetRappers/agent_transpiler_agent": "x",
     "@discreetRappers/architecture_diagram_agent": "x",
@@ -823,6 +828,10 @@
       "b": 5.5,
       "c": 0.0
     },
+    "@cat-agent-skills/agentic_transformation_advisor": {
+      "b": 0.0,
+      "c": 0.0
+    },
     "@cat-agent-skills/ai_demo_assistant": {
       "b": 0.6,
       "c": 0.0
@@ -937,6 +946,10 @@
     },
     "@cat-agent-skills/copilot_agents_news_scout": {
       "b": 4.0,
+      "c": 0.0
+    },
+    "@cat-agent-skills/copilot_api_plugin_readiness": {
+      "b": 0.0,
       "c": 0.0
     },
     "@cat-agent-skills/copilot_studio_adaptive_card_builder": {
@@ -1207,6 +1220,10 @@
       "b": 0.0,
       "c": 0.0
     },
+    "@cat-agent-skills/pptx_template_applier": {
+      "b": 1.5,
+      "c": 1.5
+    },
     "@cat-agent-skills/presentation_talk_track_builder": {
       "b": 1.5,
       "c": 1.5
@@ -1307,6 +1324,10 @@
       "b": 4.0,
       "c": 0.0
     },
+    "@cat-agent-skills/sharepoint_site_kit": {
+      "b": 4.0,
+      "c": 0.0
+    },
     "@cat-agent-skills/skill_authoring_coach": {
       "b": 0.0,
       "c": 0.0
@@ -1392,6 +1413,10 @@
       "c": 1.5
     },
     "@cat-agent-skills/work_order_assist": {
+      "b": 0.0,
+      "c": 0.0
+    },
+    "@cat-agent-skills/workshop_pack_builder": {
       "b": 0.0,
       "c": 0.0
     },

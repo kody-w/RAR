@@ -1,12 +1,12 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-01T03:41:34Z",
+  "generated_at": "2026-12-02T04:15:07Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "stats": {
-    "total_agents": 381,
+    "total_agents": 386,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,
@@ -7982,6 +7982,76 @@
     },
     {
       "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/agentic_transformation_advisor",
+      "version": "3.0.0",
+      "display_name": "Agentic Transformation Advisor",
+      "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
+      "author": "Manuela Pichler",
+      "tags": [
+        "agents",
+        "adoption",
+        "maturity_model",
+        "center_of_excellence",
+        "transformation",
+        "strategy",
+        "microsoft_learn"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "agentic-transformation-advisor",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agentic-transformation-advisor",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "674e918c25d8214c"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/agentic_transformation_advisor_agent.py",
+      "_install_filename": "rar_cat_agent_skills_agentic_transformation_advisor_agent.py",
+      "_sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_c0243eca50336b9740bf5ed58a131c2d196faee0b7e3e33f1432323b885838e8",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 26949576282942089226,
+      "_size_kb": 13.7,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+        "sha8": "c5afccc7f2e9",
+        "path": "versions/@cat-agent-skills/agentic_transformation_advisor/c5afccc7f2e9.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
       "name": "@cat-agent-skills/ai_demo_assistant",
       "version": "3.0.2",
       "display_name": "AI Demo Assistant",
@@ -10022,6 +10092,76 @@
         "sha256": "0121f58ca0194995eceb2c1c014371e45312be27668c438506c656cc63bd9d96",
         "sha8": "0121f58ca019",
         "path": "versions/@cat-agent-skills/copilot_agents_news_scout/0121f58ca019.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/copilot_api_plugin_readiness",
+      "version": "3.0.0",
+      "display_name": "Copilot API Plugin Readiness",
+      "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
+      "author": "Elliot Margot",
+      "tags": [
+        "api_plugin",
+        "openapi",
+        "declarative_agent",
+        "microsoft_365_copilot",
+        "actions",
+        "authentication",
+        "schema"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "copilot-api-plugin-readiness",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-api-plugin-readiness",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "95d8b7f742bde4ba"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/copilot_api_plugin_readiness_agent.py",
+      "_install_filename": "rar_cat_agent_skills_copilot_api_plugin_readiness_agent.py",
+      "_sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_50816b41db953ccbc1803a1f86cdaa6b79cf6b80b3ff55fe9f4684039acec68f",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 23413316042229689004,
+      "_size_kb": 14.2,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
+        "sha8": "9174a9a8d42d",
+        "path": "versions/@cat-agent-skills/copilot_api_plugin_readiness/9174a9a8d42d.py"
       }
     },
     {
@@ -14746,6 +14886,76 @@
     },
     {
       "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/pptx_template_applier",
+      "version": "3.0.0",
+      "display_name": "PowerPoint Template Applier",
+      "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
+      "author": "Manuela Pichler",
+      "tags": [
+        "powerpoint",
+        "branding",
+        "template",
+        "slides",
+        "design",
+        "rebrand",
+        "visual_qa"
+      ],
+      "category": "productivity",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "pptx-template-applier",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#pptx-template-applier",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "6798282c11512fe1"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/pptx_template_applier_agent.py",
+      "_install_filename": "rar_cat_agent_skills_pptx_template_applier_agent.py",
+      "_sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_accdd3bf50562f49bd3cd0ce7e00237a19000a83864c42b233c4ffc8e7045c7f",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 31014766105649360329,
+      "_size_kb": 13.6,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
+        "sha8": "63c997896342",
+        "path": "versions/@cat-agent-skills/pptx_template_applier/63c997896342.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
       "name": "@cat-agent-skills/presentation_talk_track_builder",
       "version": "3.0.2",
       "display_name": "Presentation Talk Track Builder",
@@ -16488,6 +16698,77 @@
     },
     {
       "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/sharepoint_site_kit",
+      "version": "3.3.0",
+      "display_name": "SharePoint Site Kit",
+      "description": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
+      "author": "Manuela Pichler",
+      "tags": [
+        "sharepoint",
+        "html",
+        "site_pages",
+        "branding",
+        "landing_page",
+        "list_view",
+        "program_management",
+        "design"
+      ],
+      "category": "integrations",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "sharepoint-site-kit",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-site-kit",
+        "upstream_version": "1.3.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "8d034a4c4b1b60db"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/sharepoint_site_kit_agent.py",
+      "_install_filename": "rar_cat_agent_skills_sharepoint_site_kit_agent.py",
+      "_sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_69f939b196b7c1cbe9fefb4ed335f6c87cdd53317390a0507e4e2f4843ada848",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 27888478149581747348,
+      "_size_kb": 13.7,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
+        "sha8": "2bf5842773e9",
+        "path": "versions/@cat-agent-skills/sharepoint_site_kit/2bf5842773e9.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
       "name": "@cat-agent-skills/skill_authoring_coach",
       "version": "2.1.2",
       "display_name": "Skill Authoring Coach",
@@ -18033,6 +18314,76 @@
         "sha256": "2958936c1579ed3672e0dbd00ef3791d17f6ba027ff6453069f3b9c888b11843",
         "sha8": "2958936c1579",
         "path": "versions/@cat-agent-skills/work_order_assist/2958936c1579.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/workshop_pack_builder",
+      "version": "3.0.0",
+      "display_name": "Workshop Pack Builder",
+      "description": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
+      "author": "Manuela Pichler",
+      "tags": [
+        "workshop",
+        "training",
+        "facilitation",
+        "learning_design",
+        "slide_deck",
+        "exercises",
+        "branding"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "workshop-pack-builder",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#workshop-pack-builder",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "74eac3ff3fce3fe0"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/workshop_pack_builder_agent.py",
+      "_install_filename": "rar_cat_agent_skills_workshop_pack_builder_agent.py",
+      "_sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_15266f7cdfb805ffdeae1ee51bac4585af13359462ae6f9e230806e719708145",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 21954389022587366516,
+      "_size_kb": 13.5,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
+        "sha8": "a6c782717cf4",
+        "path": "versions/@cat-agent-skills/workshop_pack_builder/a6c782717cf4.py"
       }
     },
     {
@@ -27531,7 +27882,7 @@
     "upstream": null
   },
   "summary": {
-    "total_agents": 381,
+    "total_agents": 386,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,

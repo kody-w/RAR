@@ -1,14 +1,14 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-01T03:16:47Z",
+  "generated": "2026-12-02T04:15:07Z",
   "categories": [
     {
       "name": "general",
-      "count": 171
+      "count": 174
     },
     {
       "name": "productivity",
-      "count": 58
+      "count": 59
     },
     {
       "name": "core",
@@ -20,7 +20,7 @@
     },
     {
       "name": "integrations",
-      "count": 24
+      "count": 25
     },
     {
       "name": "pipeline",
@@ -62,7 +62,7 @@
   "publishers": [
     {
       "name": "@cat-agent-skills",
-      "count": 152
+      "count": 157
     },
     {
       "name": "@aibast-library",
@@ -108,7 +108,7 @@
   "quality_tiers": [
     {
       "name": "frontier",
-      "count": 247
+      "count": 252
     },
     {
       "name": "community",
@@ -205,6 +205,10 @@
       "count": 11
     },
     {
+      "name": "powerpoint",
+      "count": 11
+    },
+    {
       "name": "deal_progression",
       "count": 10
     },
@@ -213,11 +217,11 @@
       "count": 10
     },
     {
-      "name": "powerpoint",
+      "name": "python",
       "count": 10
     },
     {
-      "name": "python",
+      "name": "sharepoint",
       "count": 10
     },
     {
@@ -241,7 +245,7 @@
       "count": 9
     },
     {
-      "name": "sharepoint",
+      "name": "design",
       "count": 9
     },
     {
@@ -262,6 +266,10 @@
     },
     {
       "name": "microsoft_365",
+      "count": 8
+    },
+    {
+      "name": "html",
       "count": 8
     },
     {
@@ -286,14 +294,6 @@
     },
     {
       "name": "analysis",
-      "count": 7
-    },
-    {
-      "name": "html",
-      "count": 7
-    },
-    {
-      "name": "design",
       "count": 7
     },
     {
@@ -402,6 +402,10 @@
     },
     {
       "name": "pdf",
+      "count": 5
+    },
+    {
+      "name": "agents",
       "count": 5
     },
     {
@@ -529,10 +533,6 @@
       "count": 4
     },
     {
-      "name": "agents",
-      "count": 4
-    },
-    {
       "name": "security",
       "count": 4
     },
@@ -542,6 +542,10 @@
     },
     {
       "name": "authoring",
+      "count": 4
+    },
+    {
+      "name": "branding",
       "count": 4
     },
     {
@@ -582,6 +586,10 @@
     },
     {
       "name": "discovery",
+      "count": 4
+    },
+    {
+      "name": "slides",
       "count": 4
     },
     {
@@ -638,6 +646,10 @@
     },
     {
       "name": "recommendations",
+      "count": 3
+    },
+    {
+      "name": "strategy",
       "count": 3
     },
     {
@@ -757,6 +769,10 @@
       "count": 3
     },
     {
+      "name": "training",
+      "count": 3
+    },
+    {
       "name": "files",
       "count": 3
     },
@@ -794,10 +810,6 @@
     },
     {
       "name": "transpiler",
-      "count": 3
-    },
-    {
-      "name": "slides",
       "count": 3
     },
     {
@@ -957,10 +969,6 @@
       "count": 2
     },
     {
-      "name": "strategy",
-      "count": 2
-    },
-    {
       "name": "scoring",
       "count": 2
     },
@@ -1061,6 +1069,10 @@
       "count": 2
     },
     {
+      "name": "workshop",
+      "count": 2
+    },
+    {
       "name": "platform",
       "count": 2
     },
@@ -1078,6 +1090,14 @@
     },
     {
       "name": "responsible_ai",
+      "count": 2
+    },
+    {
+      "name": "adoption",
+      "count": 2
+    },
+    {
+      "name": "microsoft_learn",
       "count": 2
     },
     {
@@ -1133,6 +1153,18 @@
       "count": 2
     },
     {
+      "name": "microsoft_365_copilot",
+      "count": 2
+    },
+    {
+      "name": "authentication",
+      "count": 2
+    },
+    {
+      "name": "schema",
+      "count": 2
+    },
+    {
       "name": "qa",
       "count": 2
     },
@@ -1162,10 +1194,6 @@
     },
     {
       "name": "greenwashing",
-      "count": 2
-    },
-    {
-      "name": "training",
       "count": 2
     },
     {
@@ -1298,34 +1326,6 @@
     },
     {
       "name": "wiki",
-      "count": 2
-    },
-    {
-      "name": "competition",
-      "count": 2
-    },
-    {
-      "name": "self-improvement",
-      "count": 2
-    },
-    {
-      "name": "tournament",
-      "count": 2
-    },
-    {
-      "name": "heartbeat",
-      "count": 2
-    },
-    {
-      "name": "verification",
-      "count": 2
-    },
-    {
-      "name": "determinism",
-      "count": 2
-    },
-    {
-      "name": "chain",
       "count": 2
     }
   ]

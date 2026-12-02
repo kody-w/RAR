@@ -2321,6 +2321,17 @@
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "3.0.2"
     },
+    "@cat-agent-skills/agentic_transformation_advisor": {
+      "canonical_path": "agents/@cat-agent-skills/agentic_transformation_advisor_agent.py",
+      "latest_receipt": "rar_c0243eca50336b9740bf5ed58a131c2d196faee0b7e3e33f1432323b885838e8",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "quality_tier": "frontier",
+      "sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+      "status": "active",
+      "updated_at": "2026-12-02T07:15:26.493958+00:00",
+      "version": "3.0.0"
+    },
     "@cat-agent-skills/ai_demo_assistant": {
       "canonical_path": "agents/@cat-agent-skills/ai_demo_assistant_agent.py",
       "latest_receipt": "rar_6f4a6d2fb9f93086e14d488b8e9320b8110f85d36484d144f934e1a30a9690d0",
@@ -2639,6 +2650,17 @@
       "status": "active",
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "3.0.2"
+    },
+    "@cat-agent-skills/copilot_api_plugin_readiness": {
+      "canonical_path": "agents/@cat-agent-skills/copilot_api_plugin_readiness_agent.py",
+      "latest_receipt": "rar_50816b41db953ccbc1803a1f86cdaa6b79cf6b80b3ff55fe9f4684039acec68f",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "quality_tier": "frontier",
+      "sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
+      "status": "active",
+      "updated_at": "2026-12-02T07:15:26.493958+00:00",
+      "version": "3.0.0"
     },
     "@cat-agent-skills/copilot_studio_adaptive_card_builder": {
       "canonical_path": "agents/@cat-agent-skills/copilot_studio_adaptive_card_builder_agent.py",
@@ -3377,6 +3399,17 @@
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "3.0.2"
     },
+    "@cat-agent-skills/pptx_template_applier": {
+      "canonical_path": "agents/@cat-agent-skills/pptx_template_applier_agent.py",
+      "latest_receipt": "rar_accdd3bf50562f49bd3cd0ce7e00237a19000a83864c42b233c4ffc8e7045c7f",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "quality_tier": "frontier",
+      "sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
+      "status": "active",
+      "updated_at": "2026-12-02T07:15:26.493958+00:00",
+      "version": "3.0.0"
+    },
     "@cat-agent-skills/presentation_talk_track_builder": {
       "canonical_path": "agents/@cat-agent-skills/presentation_talk_track_builder_agent.py",
       "latest_receipt": "rar_8ca4b19f2d457f0b02869c9cf7de397b20958426d57c29f4908e50ff490d9e1e",
@@ -3652,6 +3685,17 @@
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "3.0.2"
     },
+    "@cat-agent-skills/sharepoint_site_kit": {
+      "canonical_path": "agents/@cat-agent-skills/sharepoint_site_kit_agent.py",
+      "latest_receipt": "rar_69f939b196b7c1cbe9fefb4ed335f6c87cdd53317390a0507e4e2f4843ada848",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "quality_tier": "frontier",
+      "sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
+      "status": "active",
+      "updated_at": "2026-12-02T07:15:26.493958+00:00",
+      "version": "3.3.0"
+    },
     "@cat-agent-skills/skill_authoring_coach": {
       "canonical_path": "agents/@cat-agent-skills/skill_authoring_coach_agent.py",
       "latest_receipt": "rar_326cd5b7faa3a07e006f1e9bd5fef174a939e35ddc112e4d19a2fafa48fe01b1",
@@ -3893,6 +3937,17 @@
       "status": "active",
       "updated_at": "2026-11-29T16:39:52.984309+00:00",
       "version": "6.0.1"
+    },
+    "@cat-agent-skills/workshop_pack_builder": {
+      "canonical_path": "agents/@cat-agent-skills/workshop_pack_builder_agent.py",
+      "latest_receipt": "rar_15266f7cdfb805ffdeae1ee51bac4585af13359462ae6f9e230806e719708145",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "quality_tier": "frontier",
+      "sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
+      "status": "active",
+      "updated_at": "2026-12-02T07:15:26.493958+00:00",
+      "version": "3.0.0"
     },
     "@cowork-cookbook/3d_warehouse_heatmap": {
       "canonical_path": "agents/@cowork-cookbook/3d_warehouse_heatmap_agent.py",
@@ -20812,6 +20867,17 @@
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "1.0.0"
     },
+    "@kody-w/keeper_agent": {
+      "canonical_path": "agents/@kody-w/keeper_agent.py",
+      "latest_receipt": "rar_cf2f35c57f6cf18a449009acd00818f96944bd2318f5880da0d868ec9a321a89",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "quality_tier": "community",
+      "sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
+      "status": "active",
+      "updated_at": "2026-12-01T03:02:25.497367+00:00",
+      "version": "1.0.1"
+    },
     "@kody-w/kody2day_agent": {
       "canonical_path": "agents/@kody-w/kody2day_agent.py",
       "latest_receipt": "rar_b0cf75965d0e6bb95d6e5d577fcf184941058c9c277d24eff9af71797609f3ab",
@@ -21219,6 +21285,17 @@
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "1.0.4"
     },
+    "@kody-w/turn_limit_agent": {
+      "canonical_path": "agents/@kody-w/turn_limit_agent.py",
+      "latest_receipt": "rar_371fc6b26d5fba9873dac309d49ce24199210056faa97777467d919d529baa93",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "quality_tier": "community",
+      "sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
+      "status": "active",
+      "updated_at": "2026-12-01T03:21:29.673461+00:00",
+      "version": "1.0.0"
+    },
     "@kody-w/twin_egg_hatcher": {
       "canonical_path": "agents/@kody-w/twin_egg_hatcher_agent.py",
       "latest_receipt": "rar_a1f26925211d971476671d750e73bfa611cc48c62ada4a77cb26ea36ac5d24d8",
@@ -21407,15 +21484,15 @@
       "version": "1.0.0"
     },
     "@rapp/learn_new": {
-      "status": "active",
-      "version": "3.5.0",
-      "quality_tier": "official",
+      "canonical_path": "agents/@rapp/learn_new_agent.py",
+      "latest_receipt": "rar_238536113be3ac991d1c32fff061a0d6f9fac696eee6c6119ebcd1aa6ea1da7b",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "canonical_path": "agents/@rapp/learn_new_agent.py",
+      "quality_tier": "official",
       "sha256": "dc62184c0c378247bfa524e2a3ba48841d2c5941ca82d6971ce5322dc946fbe9",
-      "latest_receipt": "rar_238536113be3ac991d1c32fff061a0d6f9fac696eee6c6119ebcd1aa6ea1da7b",
-      "updated_at": "2026-12-01T03:37:22.086208+00:00"
+      "status": "active",
+      "updated_at": "2026-12-01T03:37:22.086208+00:00",
+      "version": "3.5.0"
     },
     "@rapp/moment_factory_agent": {
       "canonical_path": "agents/@rapp/moment_factory_agent.py",
@@ -21889,30 +21966,8 @@
       "status": "active",
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "1.0.2"
-    },
-    "@kody-w/keeper_agent": {
-      "status": "active",
-      "version": "1.0.1",
-      "quality_tier": "community",
-      "owner_github_id": 1735900,
-      "owner_github_login": "kody-w",
-      "canonical_path": "agents/@kody-w/keeper_agent.py",
-      "sha256": "06e45d3960d8e9852331efcb9a0358a1069ef18933f881f8157598b5addf8bab",
-      "latest_receipt": "rar_cf2f35c57f6cf18a449009acd00818f96944bd2318f5880da0d868ec9a321a89",
-      "updated_at": "2026-12-01T03:02:25.497367+00:00"
-    },
-    "@kody-w/turn_limit_agent": {
-      "status": "active",
-      "version": "1.0.0",
-      "quality_tier": "community",
-      "owner_github_id": 1735900,
-      "owner_github_login": "kody-w",
-      "canonical_path": "agents/@kody-w/turn_limit_agent.py",
-      "sha256": "6e063eddc8ff3330e2c172b5a3caad1be9c0d9d6dd1bbb6f90b8cfa5c737d49f",
-      "latest_receipt": "rar_371fc6b26d5fba9873dac309d49ce24199210056faa97777467d919d529baa93",
-      "updated_at": "2026-12-01T03:21:29.673461+00:00"
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-01T03:37:22.086208+00:00"
+  "updated_at": "2026-12-02T07:15:26.493958+00:00"
 }
