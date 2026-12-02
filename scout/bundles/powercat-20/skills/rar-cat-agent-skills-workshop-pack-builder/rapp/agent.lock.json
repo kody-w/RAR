@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/workshop_pack_builder",
+  "agent_file": "workshop_pack_builder_agent.py",
+  "agent_sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "WorkshopPackBuilder",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Manuela Pichler",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
+    "display_name": "Workshop Pack Builder",
+    "name": "@cat-agent-skills/workshop_pack_builder",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "74eac3ff3fce3fe0",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "workshop-pack-builder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#workshop-pack-builder",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "workshop",
+      "training",
+      "facilitation",
+      "learning_design",
+      "slide_deck",
+      "exercises",
+      "branding"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "WorkshopPackBuilder",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

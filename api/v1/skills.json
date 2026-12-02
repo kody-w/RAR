@@ -1,9 +1,9 @@
 {
   "artifact_type": "skill-catalog",
   "counts": {
-    "generated_projections": 399,
+    "generated_projections": 404,
     "reviewed_submissions": 2,
-    "total": 401
+    "total": 406
   },
   "description": "Static catalog of reviewed portable skills and generated Scout projections. Skill artifact kind is independent from protocol conformance; catalog admission never implies runtime or authenticated RAPP/1 compliance.",
   "hashing": {
@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "da2360681c831c407f939f09f4787bea6a583347187bbedfaff43ae72c4b77ad",
+    "scout_catalog": "b4be7c41e70e0ae2532c16012fb510d4ef2877a24809684c07ed12dd5ae8535d",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -13227,6 +13227,106 @@
       "catalog_origin": "generated-projection",
       "category": "projection",
       "compatibility": {},
+      "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
+      "display_name": "rar-cat-agent-skills-agentic-transformation-advisor",
+      "install": {
+        "bundle": "powercat-20",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
+        "skill_name": "rar-cat-agent-skills-agentic-transformation-advisor",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-cat-agent-skills-agentic-transformation-advisor",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@cat-agent-skills/agentic_transformation_advisor",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "cat",
+        "agent",
+        "skills",
+        "agentic",
+        "transformation",
+        "advisor",
+        "build",
+        "leader",
+        "ready",
+        "adoption",
+        "pack",
+        "microsoft",
+        "learn",
+        "patterns",
+        "maturity",
+        "model",
+        "center",
+        "of",
+        "excellence",
+        "guidance",
+        "powercat"
+      ],
+      "slug": "rar-cat-agent-skills-agentic-transformation-advisor",
+      "source": {
+        "artifact_sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+        "entrypoint": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/SKILL.md",
+            "sha256": "03047e87b0c6110b85dbb1584db629b48782cd19f366ccd721f9bb72b66fbfa6",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/agentic_transformation_advisor_agent.py",
+            "sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/agentic_transformation_advisor_agent.py"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/rapp/agent.lock.json",
+            "sha256": "fd20c6a19f4f1d7eb3ff592cc09aa3bbc2a96bb3613dbe37fc29adc8e59bb25b",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-transformation-advisor/scripts/run_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "powercat",
+        "projection",
+        "scout"
+      ],
+      "version": "3.0.0"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
       "description": "Turns a customer name, line of business, and personas into a ready-to-seed Microsoft 365 Copilot demo — fictional Word/PowerPoint/Excel example files plus a full delivery and provisioning plan, with optional one-click seeding to OneDrive and Teams.",
       "display_name": "rar-cat-agent-skills-ai-demo-assistant",
       "install": {
@@ -16214,6 +16314,116 @@
         "scout"
       ],
       "version": "3.0.2"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
+      "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
+      "display_name": "rar-cat-agent-skills-copilot-api-plugin-readiness",
+      "install": {
+        "bundle": "powercat-20",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
+        "skill_name": "rar-cat-agent-skills-copilot-api-plugin-readiness",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-cat-agent-skills-copilot-api-plugin-readiness",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@cat-agent-skills/copilot_api_plugin_readiness",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "cat",
+        "agent",
+        "skills",
+        "copilot",
+        "api",
+        "plugin",
+        "readiness",
+        "check",
+        "an",
+        "openapi",
+        "description",
+        "manifest",
+        "against",
+        "constraints",
+        "microsoft",
+        "documents",
+        "365",
+        "declarative",
+        "actions",
+        "operation",
+        "ids",
+        "can",
+        "never",
+        "bind",
+        "unsupported",
+        "schema",
+        "shapes",
+        "supported",
+        "authentication",
+        "confirmations",
+        "card"
+      ],
+      "slug": "rar-cat-agent-skills-copilot-api-plugin-readiness",
+      "source": {
+        "artifact_sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
+        "entrypoint": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/SKILL.md",
+            "sha256": "c67bae3b9fa39c0fdce17f96872dce624f20c5dd56de51ab81c7100ea3853d64",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/copilot_api_plugin_readiness_agent.py",
+            "sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/copilot_api_plugin_readiness_agent.py"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/rapp/agent.lock.json",
+            "sha256": "f56513c8dec15cd815116e24d1c6ead65d14864ab6e62891ee9bf57b57e7a43d",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-copilot-api-plugin-readiness/scripts/run_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "powercat",
+        "projection",
+        "scout"
+      ],
+      "version": "3.0.0"
     },
     {
       "artifact_type": "skill",
@@ -23316,6 +23526,116 @@
       "catalog_origin": "generated-projection",
       "category": "projection",
       "compatibility": {},
+      "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
+      "display_name": "rar-cat-agent-skills-pptx-template-applier",
+      "install": {
+        "bundle": "powercat-20",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
+        "skill_name": "rar-cat-agent-skills-pptx-template-applier",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-cat-agent-skills-pptx-template-applier",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@cat-agent-skills/pptx_template_applier",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "cat",
+        "agent",
+        "skills",
+        "pptx",
+        "template",
+        "applier",
+        "move",
+        "an",
+        "existing",
+        "deck",
+        "onto",
+        "your",
+        "brand",
+        "every",
+        "slide",
+        "mapped",
+        "to",
+        "right",
+        "layout",
+        "theme",
+        "colors",
+        "fonts",
+        "applied",
+        "content",
+        "notes",
+        "kept",
+        "intact",
+        "visual",
+        "check",
+        "before",
+        "you"
+      ],
+      "slug": "rar-cat-agent-skills-pptx-template-applier",
+      "source": {
+        "artifact_sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
+        "entrypoint": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/SKILL.md",
+            "sha256": "b6168c816b954a4e28c9f09441207985841339155214159526c906067fefeabb",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/pptx_template_applier_agent.py",
+            "sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/pptx_template_applier_agent.py"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/rapp/agent.lock.json",
+            "sha256": "a9e85d3dd23c873200f726cea66928b532cf6acb7240a74da240ad9413bb36d1",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-pptx-template-applier/scripts/run_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "powercat",
+        "projection",
+        "scout"
+      ],
+      "version": "3.0.0"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
       "description": "Writes natural, first-person spoken presenter scripts for the slides in a deck. Treats existing speaker notes as authoritative when they contradict slide text. Calibrates length to a target duration and speaking pace and returns a timing table. Never modifies visible slide content.",
       "display_name": "rar-cat-agent-skills-presentation-talk-track-builder",
       "install": {
@@ -25927,6 +26247,114 @@
       "catalog_origin": "generated-projection",
       "category": "projection",
       "compatibility": {},
+      "description": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
+      "display_name": "rar-cat-agent-skills-sharepoint-site-kit",
+      "install": {
+        "bundle": "powercat-20",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
+        "skill_name": "rar-cat-agent-skills-sharepoint-site-kit",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-cat-agent-skills-sharepoint-site-kit",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@cat-agent-skills/sharepoint_site_kit",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "cat",
+        "agent",
+        "skills",
+        "sharepoint",
+        "site",
+        "kit",
+        "turn",
+        "program",
+        "plan",
+        "team",
+        "workstream",
+        "folders",
+        "modern",
+        "branded",
+        "html",
+        "landing",
+        "page",
+        "styled",
+        "your",
+        "powerpoint",
+        "template",
+        "or",
+        "photo",
+        "filterable",
+        "list",
+        "views",
+        "simple",
+        "upkeep",
+        "powercat"
+      ],
+      "slug": "rar-cat-agent-skills-sharepoint-site-kit",
+      "source": {
+        "artifact_sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
+        "entrypoint": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/SKILL.md",
+            "sha256": "bdbbbbd8d7270ea795392533b4d6becd48232b9bc888f929ec120c836fbecd78",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/rapp/agent.lock.json",
+            "sha256": "3e3c327e8a14632ec96e7cad3ec04d94b2d7b512cb8e40c6de359465885fcf07",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/scripts/run_agent.py"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/sharepoint_site_kit_agent.py",
+            "sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-sharepoint-site-kit/sharepoint_site_kit_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "powercat",
+        "projection",
+        "scout"
+      ],
+      "version": "3.3.0"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
       "description": "Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.",
       "display_name": "rar-cat-agent-skills-skill-authoring-coach",
       "install": {
@@ -28238,6 +28666,114 @@
         "scout"
       ],
       "version": "6.0.1"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
+      "description": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
+      "display_name": "rar-cat-agent-skills-workshop-pack-builder",
+      "install": {
+        "bundle": "powercat-20",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
+        "skill_name": "rar-cat-agent-skills-workshop-pack-builder",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-cat-agent-skills-workshop-pack-builder",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@cat-agent-skills/workshop_pack_builder",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "cat",
+        "agent",
+        "skills",
+        "workshop",
+        "pack",
+        "builder",
+        "turn",
+        "your",
+        "decks",
+        "documents",
+        "urls",
+        "ready",
+        "to",
+        "run",
+        "on",
+        "any",
+        "topic",
+        "agenda",
+        "slide",
+        "deck",
+        "facilitator",
+        "guide",
+        "participant",
+        "workbook",
+        "all",
+        "grounded",
+        "in",
+        "sources",
+        "powercat"
+      ],
+      "slug": "rar-cat-agent-skills-workshop-pack-builder",
+      "source": {
+        "artifact_sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
+        "entrypoint": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/SKILL.md",
+            "sha256": "a7deaf5bc1ca7f6b1509ebdde36e3d6f6add67827ba05279ac2c2c6ea10f6afd",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/rapp/agent.lock.json",
+            "sha256": "bab5dc64fc8146cb8eba283806fa2746a4626ce0154d85415a70c661801c5004",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/scripts/run_agent.py"
+          },
+          {
+            "path": "scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/workshop_pack_builder_agent.py",
+            "sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-workshop-pack-builder/workshop_pack_builder_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "powercat",
+        "projection",
+        "scout"
+      ],
+      "version": "3.0.0"
     },
     {
       "artifact_type": "skill",

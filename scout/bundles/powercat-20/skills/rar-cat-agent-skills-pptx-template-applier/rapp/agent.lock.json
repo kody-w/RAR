@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/pptx_template_applier",
+  "agent_file": "pptx_template_applier_agent.py",
+  "agent_sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "PptxTemplateApplier",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Manuela Pichler",
+    "category": "productivity",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
+    "display_name": "PowerPoint Template Applier",
+    "name": "@cat-agent-skills/pptx_template_applier",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "6798282c11512fe1",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "pptx-template-applier",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#pptx-template-applier",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "powerpoint",
+      "branding",
+      "template",
+      "slides",
+      "design",
+      "rebrand",
+      "visual_qa"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "PptxTemplateApplier",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

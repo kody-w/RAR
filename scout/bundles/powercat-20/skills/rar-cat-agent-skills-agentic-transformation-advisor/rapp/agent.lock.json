@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/agentic_transformation_advisor",
+  "agent_file": "agentic_transformation_advisor_agent.py",
+  "agent_sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "AgenticTransformationAdvisor",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Manuela Pichler",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
+    "display_name": "Agentic Transformation Advisor",
+    "name": "@cat-agent-skills/agentic_transformation_advisor",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "674e918c25d8214c",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "agentic-transformation-advisor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agentic-transformation-advisor",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "agents",
+      "adoption",
+      "maturity_model",
+      "center_of_excellence",
+      "transformation",
+      "strategy",
+      "microsoft_learn"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "AgenticTransformationAdvisor",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "constraints": {
+        "description": "Optional. Hard constraints — budget, platform, deadline, compliance.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being designed.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}
