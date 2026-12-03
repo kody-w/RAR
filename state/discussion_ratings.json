@@ -1593,6 +1593,21 @@
       "url": "https://github.com/kody-w/RAR/discussions/608",
       "number": 608
     },
+    "@cat-agent-skills/agentic_transformation_advisor": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1826",
+      "number": 1826
+    },
     "@cat-agent-skills/ai_demo_assistant": {
       "upvotes": 0,
       "downloads": 0,
@@ -2027,6 +2042,21 @@
       },
       "url": "https://github.com/kody-w/RAR/discussions/451",
       "number": 451
+    },
+    "@cat-agent-skills/copilot_api_plugin_readiness": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1827",
+      "number": 1827
     },
     "@cat-agent-skills/copilot_studio_adaptive_card_builder": {
       "upvotes": 0,
@@ -3033,6 +3063,21 @@
       "url": "https://github.com/kody-w/RAR/discussions/485",
       "number": 485
     },
+    "@cat-agent-skills/pptx_template_applier": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1828",
+      "number": 1828
+    },
     "@cat-agent-skills/presentation_talk_track_builder": {
       "upvotes": 0,
       "downloads": 0,
@@ -3047,6 +3092,21 @@
       },
       "url": "https://github.com/kody-w/RAR/discussions/486",
       "number": 486
+    },
+    "@cat-agent-skills/prior_auth_assist": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1829",
+      "number": 1829
     },
     "@cat-agent-skills/process_sop_architect": {
       "upvotes": 0,
@@ -3063,6 +3123,81 @@
       "url": "https://github.com/kody-w/RAR/discussions/487",
       "number": 487
     },
+    "@cat-agent-skills/product_content_catalog_enrichment": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1830",
+      "number": 1830
+    },
+    "@cat-agent-skills/project_planning_cowork": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1831",
+      "number": 1831
+    },
+    "@cat-agent-skills/prompt_to_set_agenda": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1832",
+      "number": 1832
+    },
+    "@cat-agent-skills/qr_code_builder": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1833",
+      "number": 1833
+    },
+    "@cat-agent-skills/quality_inspection": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1834",
+      "number": 1834
+    },
     "@cat-agent-skills/redlining_content": {
       "upvotes": 0,
       "downloads": 0,
@@ -3077,6 +3212,21 @@
       },
       "url": "https://github.com/kody-w/RAR/discussions/488",
       "number": 488
+    },
+    "@cat-agent-skills/reg_submission_authoring": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1835",
+      "number": 1835
     },
     "@cat-agent-skills/regulation_monitor": {
       "upvotes": 0,
@@ -3093,6 +3243,36 @@
       "url": "https://github.com/kody-w/RAR/discussions/489",
       "number": 489
     },
+    "@cat-agent-skills/reschedule_declined_1_1": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1836",
+      "number": 1836
+    },
+    "@cat-agent-skills/returns_refund_case": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1837",
+      "number": 1837
+    },
     "@cat-agent-skills/rich_html_presentation": {
       "upvotes": 0,
       "downloads": 0,
@@ -3108,6 +3288,21 @@
       "url": "https://github.com/kody-w/RAR/discussions/490",
       "number": 490
     },
+    "@cat-agent-skills/root_cause_analysis": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1838",
+      "number": 1838
+    },
     "@cat-agent-skills/route_map_visualizer": {
       "upvotes": 0,
       "downloads": 0,
@@ -3122,6 +3317,21 @@
       },
       "url": "https://github.com/kody-w/RAR/discussions/569",
       "number": 569
+    },
+    "@cat-agent-skills/safety_incident_assist": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1839",
+      "number": 1839
     },
     "@cat-agent-skills/scrollytelling_data": {
       "upvotes": 0,

@@ -3489,7 +3489,8 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#agentic-transformation-advisor",
       "source_signal": {
-        "downloads": 0
+        "downloads": 0,
+        "rating": 1
       }
     },
     {
@@ -5921,7 +5922,8 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#monte-carlo-analysis",
       "source_signal": {
-        "downloads": 0
+        "downloads": 0,
+        "rating": 1
       }
     },
     {
@@ -7324,7 +7326,8 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#template-based-document-generation",
       "source_signal": {
-        "downloads": 0
+        "downloads": 0,
+        "rating": 1
       }
     },
     {
