@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-01T23:59:28Z",
+ "generated_at": "2026-12-03T05:14:54Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -10,33 +10,33 @@
   "forks": 1,
   "watchers": 0,
   "open_issues": 33,
-  "size_kb": 135497,
+  "size_kb": 137360,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-01T08:23:14Z",
+  "pushed_at": "2026-12-02T07:27:28Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 20999,
-  "clones": 20373,
+  "downloads": 21200,
+  "clones": 20574,
   "cdn_hits": 577,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 14101,
-  "ci_clone_estimate": 6272,
-  "page_views": 360,
-  "clone_uniques_14d": 461,
-  "view_uniques_14d": 12,
-  "clone_uniques_daily_sum": 3708,
-  "view_uniques_daily_sum": 167,
-  "days_tracked": 112,
+  "clones_excluding_ci_estimate": 14246,
+  "ci_clone_estimate": 6328,
+  "page_views": 367,
+  "clone_uniques_14d": 456,
+  "view_uniques_14d": 16,
+  "clone_uniques_daily_sum": 3753,
+  "view_uniques_daily_sum": 173,
+  "days_tracked": 113,
   "tracking_since": "2026-07-14",
-  "agents": 381,
+  "agents": 386,
   "swarms": 2,
   "publishers": 11,
   "categories": 14,
-  "total_lines": 184607,
-  "total_kb": 8921.1,
+  "total_lines": 185967,
+  "total_kb": 8989.8,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-02",
-   "clones": 103,
-   "clone_uniques": 12,
-   "views": 8,
-   "cdn": 0
-  },
   {
    "date": "2026-09-03",
    "clones": 94,
@@ -677,6 +670,13 @@
    "clone_uniques": 111,
    "views": 6,
    "cdn": 0
+  },
+  {
+   "date": "2026-12-01",
+   "clones": 201,
+   "clone_uniques": 45,
+   "views": 7,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,7 +684,7 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 11,
+    "count": 12,
     "uniques": 4
    },
    {
@@ -759,15 +759,15 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 2802,
-  "views_14d": 30,
+  "clones_14d": 2924,
+  "views_14d": 37,
   "live": true,
-  "as_of": "2026-12-01T23:59:28Z"
+  "as_of": "2026-12-03T05:14:54Z"
  },
  "cdn": {
   "total_hits": 577,
   "bandwidth": 7196782,
-  "rank": 850551,
+  "rank": 855305,
   "agent_hits": 32,
   "files": [
    {
@@ -2797,11 +2797,11 @@
   "publishers": [
    {
     "name": "@cat-agent-skills",
-    "agents": 152,
+    "agents": 157,
     "downloads": 20,
     "score": 0,
     "reviews": 0,
-    "lines": 41344,
+    "lines": 42704,
     "rating": 0.0
    },
    {
@@ -2898,14 +2898,14 @@
   "categories": [
    {
     "name": "general",
-    "agents": 171,
+    "agents": 174,
     "downloads": 20,
     "score": 0,
     "reviews": 0
    },
    {
     "name": "productivity",
-    "agents": 58,
+    "agents": 59,
     "downloads": 4,
     "score": 0,
     "reviews": 0
@@ -2926,7 +2926,7 @@
    },
    {
     "name": "integrations",
-    "agents": 24,
+    "agents": 25,
     "downloads": 0,
     "score": 0,
     "reviews": 0
@@ -2996,7 +2996,7 @@
    }
   ],
   "tiers": {
-   "frontier": 247,
+   "frontier": 252,
    "community": 78,
    "official": 46,
    "verified": 8,

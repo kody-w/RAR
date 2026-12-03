@@ -460,15 +460,19 @@
   "2026-11-30": {
    "count": 398,
    "uniques": 111
+  },
+  "2026-12-01": {
+   "count": 201,
+   "uniques": 45
   }
  },
  "last_known": {
-  "at": "2026-12-01T23:59:28Z",
-  "clone_uniques_14d": 461,
-  "clones_14d": 2802,
+  "at": "2026-12-03T05:14:54Z",
+  "clone_uniques_14d": 456,
+  "clones_14d": 2924,
   "paths": [
    {
-    "count": 11,
+    "count": 12,
     "path": "/kody-w/RAR",
     "title": "Overview",
     "uniques": 4
@@ -545,8 +549,8 @@
     "uniques": 1
    }
   ],
-  "view_uniques_14d": 12,
-  "views_14d": 30
+  "view_uniques_14d": 16,
+  "views_14d": 37
  },
  "snapshots": [
   {
@@ -2408,6 +2412,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 167,
    "views_all_time": 360
+  },
+  {
+   "at": "2026-12-03T05:14:54Z",
+   "cdn_all_time": 577,
+   "clone_uniques_all_time": 3753,
+   "clones_all_time": 20574,
+   "days_tracked": 113,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 173,
+   "views_all_time": 367
   }
  ],
  "views": {
@@ -2858,6 +2872,10 @@
   "2026-11-30": {
    "count": 6,
    "uniques": 4
+  },
+  "2026-12-01": {
+   "count": 7,
+   "uniques": 6
   }
  }
 }
