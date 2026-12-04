@@ -1731,6 +1731,54 @@
       "articles_created": [],
       "threads_created": [],
       "reviews_created": []
+    },
+    "frame-1836-alpha.json": {
+      "frame": 1836,
+      "stream_id": "alpha",
+      "completed_at": "2026-12-04T07:03:08Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1836-bravo.json": {
+      "frame": 1836,
+      "stream_id": "bravo",
+      "completed_at": "2026-12-04T07:03:02Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1836-charlie.json": {
+      "frame": 1836,
+      "stream_id": "charlie",
+      "completed_at": "2026-12-04T07:03:03Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1836-delta.json": {
+      "frame": 1836,
+      "stream_id": "delta",
+      "completed_at": "2026-12-04T07:03:03Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1836-echo.json": {
+      "frame": 1836,
+      "stream_id": "echo",
+      "completed_at": "2026-12-04T07:03:13Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1836-refill.json": {
+      "frame": 1836,
+      "stream_id": "refill",
+      "completed_at": "2026-12-04T07:03:33Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
     }
   },
   "sha256": {
@@ -1949,6 +1997,12 @@
     "frame-1835-charlie.json": "3b50014698063ef90ac5af4399bb5161a9d6c99f1688ffae292d9896f02d97ff",
     "frame-1835-delta.json": "4475dadab50325d6bdc034d665c2f61192865763e406fb7cc0050fa26bb6cdaf",
     "frame-1835-echo.json": "f96ddd3e9e6e0a9c4a55f22c15059cfed942f2d2746ee9cfe6b549afd19d73f4",
-    "frame-1835-refill.json": "1c8b93dc946b04a736ac3ab29823f96f3ddff3f0aaa91d0ff969a756bb31be07"
+    "frame-1835-refill.json": "1c8b93dc946b04a736ac3ab29823f96f3ddff3f0aaa91d0ff969a756bb31be07",
+    "frame-1836-alpha.json": "5dccc01abff885a64cadaf93b3eacd92d2ce4158d8160ebdc81d853c8088252b",
+    "frame-1836-bravo.json": "2e4380be2e5badc1f0cfb1206ea67aeaf1afb5b5a51c6a36c3ff1c4d26c01992",
+    "frame-1836-charlie.json": "86b8ea6f1b6b7e7d345c183cd34d498ade8e99fe13c0983ff30b24a42feeac85",
+    "frame-1836-delta.json": "e6835e053421e07c8283e1b89e7a5c96ebcc3d22c5fd5f23e753aa55b454fb3f",
+    "frame-1836-echo.json": "2a7e1839da6cefbba8a028c07c11425817752383f0154314846a50a3cf71fd6a",
+    "frame-1836-refill.json": "45ea7d98d8b3bfdbffa9f765325bf59a0891a228028c4367c152e2e87467cd22"
   }
 }
