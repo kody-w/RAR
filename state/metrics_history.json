@@ -10,7 +10,8 @@
   "2026-10-27": 4,
   "2026-11-02": 105,
   "2026-11-10": 4,
-  "2026-11-11": 13
+  "2026-11-11": 13,
+  "2026-12-02": 4
  },
  "clones": {
   "2026-07-14": {
@@ -464,18 +465,22 @@
   "2026-12-01": {
    "count": 201,
    "uniques": 45
+  },
+  "2026-12-02": {
+   "count": 44,
+   "uniques": 21
   }
  },
  "last_known": {
-  "at": "2026-12-03T05:14:54Z",
-  "clone_uniques_14d": 456,
-  "clones_14d": 2924,
+  "at": "2026-12-04T06:05:04Z",
+  "clone_uniques_14d": 465,
+  "clones_14d": 2912,
   "paths": [
    {
-    "count": 12,
+    "count": 14,
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "uniques": 4
+    "uniques": 5
    },
    {
     "count": 3,
@@ -509,12 +514,6 @@
    },
    {
     "count": 1,
-    "path": "/kody-w/RAR/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
-    "title": "/blob/main/scout/bundles/native-12/skills/rar-kody-w-self-compact/SKILL.md",
-    "uniques": 1
-   },
-   {
-    "count": 1,
     "path": "/kody-w/RAR/discussions/1716",
     "title": "/discussions/1716",
     "uniques": 1
@@ -527,16 +526,22 @@
    },
    {
     "count": 1,
-    "path": "/kody-w/RAR/discussions/384",
-    "title": "/discussions/384",
+    "path": "/kody-w/RAR/discussions/1817",
+    "title": "/discussions/1817",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/kody-w/RAR/discussions/1819",
+    "title": "/discussions/1819",
     "uniques": 1
    }
   ],
   "referrers": [
    {
-    "count": 5,
+    "count": 6,
     "referrer": "github.com",
-    "uniques": 4
+    "uniques": 5
    },
    {
     "count": 2,
@@ -549,8 +554,8 @@
     "uniques": 1
    }
   ],
-  "view_uniques_14d": 16,
-  "views_14d": 37
+  "view_uniques_14d": 17,
+  "views_14d": 40
  },
  "snapshots": [
   {
@@ -2422,6 +2427,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 173,
    "views_all_time": 367
+  },
+  {
+   "at": "2026-12-04T06:05:04Z",
+   "cdn_all_time": 581,
+   "clone_uniques_all_time": 3774,
+   "clones_all_time": 20618,
+   "days_tracked": 114,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 176,
+   "views_all_time": 371
   }
  ],
  "views": {
@@ -2876,6 +2891,10 @@
   "2026-12-01": {
    "count": 7,
    "uniques": 6
+  },
+  "2026-12-02": {
+   "count": 4,
+   "uniques": 3
   }
  }
 }
