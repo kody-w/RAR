@@ -11,7 +11,8 @@
   "2026-11-02": 105,
   "2026-11-10": 4,
   "2026-11-11": 13,
-  "2026-12-02": 4
+  "2026-12-02": 4,
+  "2026-12-03": 2
  },
  "clones": {
   "2026-07-14": {
@@ -469,18 +470,26 @@
   "2026-12-02": {
    "count": 44,
    "uniques": 21
+  },
+  "2026-12-03": {
+   "count": 54,
+   "uniques": 23
+  },
+  "2026-12-04": {
+   "count": 78,
+   "uniques": 23
   }
  },
  "last_known": {
-  "at": "2026-12-04T06:05:04Z",
-  "clone_uniques_14d": 465,
-  "clones_14d": 2912,
+  "at": "2026-12-05T14:29:35Z",
+  "clone_uniques_14d": 466,
+  "clones_14d": 2878,
   "paths": [
    {
-    "count": 14,
+    "count": 13,
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "uniques": 5
+    "uniques": 4
    },
    {
     "count": 3,
@@ -492,12 +501,6 @@
     "count": 2,
     "path": "/kody-w/RAR/blob/main/stacks/two-worlds/two_worlds_agent.py",
     "title": "/blob/main/stacks/two-worlds/two_worlds_agent.py",
-    "uniques": 1
-   },
-   {
-    "count": 2,
-    "path": "/kody-w/RAR/issues",
-    "title": "/issues",
     "uniques": 1
    },
    {
@@ -535,13 +538,19 @@
     "path": "/kody-w/RAR/discussions/1819",
     "title": "/discussions/1819",
     "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/kody-w/RAR/discussions/388",
+    "title": "/discussions/388",
+    "uniques": 1
    }
   ],
   "referrers": [
    {
-    "count": 6,
+    "count": 4,
     "referrer": "github.com",
-    "uniques": 5
+    "uniques": 3
    },
    {
     "count": 2,
@@ -555,7 +564,7 @@
    }
   ],
   "view_uniques_14d": 17,
-  "views_14d": 40
+  "views_14d": 38
  },
  "snapshots": [
   {
@@ -2437,6 +2446,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 176,
    "views_all_time": 371
+  },
+  {
+   "at": "2026-12-05T14:29:35Z",
+   "cdn_all_time": 583,
+   "clone_uniques_all_time": 3820,
+   "clones_all_time": 20750,
+   "days_tracked": 116,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 179,
+   "views_all_time": 374
   }
  ],
  "views": {
@@ -2895,6 +2914,14 @@
   "2026-12-02": {
    "count": 4,
    "uniques": 3
+  },
+  "2026-12-03": {
+   "count": 1,
+   "uniques": 1
+  },
+  "2026-12-04": {
+   "count": 2,
+   "uniques": 2
   }
  }
 }

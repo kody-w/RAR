@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-04T06:05:04Z",
+ "generated_at": "2026-12-05T14:29:35Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,27 +9,27 @@
   "stars": 4,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 34,
-  "size_kb": 138055,
+  "open_issues": 35,
+  "size_kb": 140022,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-03T09:41:27Z",
+  "pushed_at": "2026-12-05T12:35:45Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 21248,
-  "clones": 20618,
-  "cdn_hits": 581,
+  "downloads": 21382,
+  "clones": 20750,
+  "cdn_hits": 583,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 15602,
-  "ci_clone_estimate": 5016,
-  "page_views": 371,
-  "clone_uniques_14d": 465,
+  "clones_excluding_ci_estimate": 15646,
+  "ci_clone_estimate": 5104,
+  "page_views": 374,
+  "clone_uniques_14d": 466,
   "view_uniques_14d": 17,
-  "clone_uniques_daily_sum": 3774,
-  "view_uniques_daily_sum": 176,
-  "days_tracked": 114,
+  "clone_uniques_daily_sum": 3820,
+  "view_uniques_daily_sum": 179,
+  "days_tracked": 116,
   "tracking_since": "2026-07-14",
   "agents": 386,
   "swarms": 2,
@@ -48,20 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-04",
-   "clones": 96,
-   "clone_uniques": 19,
-   "views": 3,
-   "cdn": 0
-  },
-  {
-   "date": "2026-09-05",
-   "clones": 103,
-   "clone_uniques": 20,
-   "views": 1,
-   "cdn": 0
-  },
   {
    "date": "2026-09-06",
    "clones": 108,
@@ -677,6 +663,20 @@
    "clone_uniques": 21,
    "views": 4,
    "cdn": 4
+  },
+  {
+   "date": "2026-12-03",
+   "clones": 54,
+   "clone_uniques": 23,
+   "views": 1,
+   "cdn": 2
+  },
+  {
+   "date": "2026-12-04",
+   "clones": 78,
+   "clone_uniques": 23,
+   "views": 2,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,8 +684,8 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 14,
-    "uniques": 5
+    "count": 13,
+    "uniques": 4
    },
    {
     "path": "/kody-w/RAR/stargazers",
@@ -696,12 +696,6 @@
    {
     "path": "/kody-w/RAR/blob/main/stacks/two-worlds/two_worlds_agent.py",
     "title": "/blob/main/stacks/two-worlds/two_worlds_agent.py",
-    "count": 2,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/issues",
-    "title": "/issues",
     "count": 2,
     "uniques": 1
    },
@@ -740,13 +734,19 @@
     "title": "/discussions/1819",
     "count": 1,
     "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/discussions/388",
+    "title": "/discussions/388",
+    "count": 1,
+    "uniques": 1
    }
   ],
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 6,
-    "uniques": 5
+    "count": 4,
+    "uniques": 3
    },
    {
     "referrer": "teams.public.onecdn.static.microsoft",
@@ -759,15 +759,15 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 2912,
-  "views_14d": 40,
+  "clones_14d": 2878,
+  "views_14d": 38,
   "live": true,
-  "as_of": "2026-12-04T06:05:04Z"
+  "as_of": "2026-12-05T14:29:35Z"
  },
  "cdn": {
-  "total_hits": 581,
-  "bandwidth": 7214371,
-  "rank": 854603,
+  "total_hits": 583,
+  "bandwidth": 7850374,
+  "rank": 856287,
   "agent_hits": 32,
   "files": [
    {
