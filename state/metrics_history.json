@@ -12,7 +12,8 @@
   "2026-11-10": 4,
   "2026-11-11": 13,
   "2026-12-02": 4,
-  "2026-12-03": 2
+  "2026-12-03": 2,
+  "2026-12-04": 2
  },
  "clones": {
   "2026-07-14": {
@@ -478,15 +479,19 @@
   "2026-12-04": {
    "count": 78,
    "uniques": 23
+  },
+  "2026-12-05": {
+   "count": 154,
+   "uniques": 13
   }
  },
  "last_known": {
-  "at": "2026-12-05T14:29:35Z",
-  "clone_uniques_14d": 466,
-  "clones_14d": 2878,
+  "at": "2026-12-06T14:30:45Z",
+  "clone_uniques_14d": 459,
+  "clones_14d": 2942,
   "paths": [
    {
-    "count": 13,
+    "count": 11,
     "path": "/kody-w/RAR",
     "title": "Overview",
     "uniques": 4
@@ -563,7 +568,7 @@
     "uniques": 1
    }
   ],
-  "view_uniques_14d": 17,
+  "view_uniques_14d": 19,
   "views_14d": 38
  },
  "snapshots": [
@@ -2456,6 +2461,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 179,
    "views_all_time": 374
+  },
+  {
+   "at": "2026-12-06T14:30:45Z",
+   "cdn_all_time": 585,
+   "clone_uniques_all_time": 3833,
+   "clones_all_time": 20904,
+   "days_tracked": 117,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 181,
+   "views_all_time": 376
   }
  ],
  "views": {
@@ -2920,6 +2935,10 @@
    "uniques": 1
   },
   "2026-12-04": {
+   "count": 2,
+   "uniques": 2
+  },
+  "2026-12-05": {
    "count": 2,
    "uniques": 2
   }

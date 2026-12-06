@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-05T14:29:35Z",
+ "generated_at": "2026-12-06T14:30:45Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,27 +9,27 @@
   "stars": 4,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 35,
-  "size_kb": 140022,
+  "open_issues": 36,
+  "size_kb": 141276,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-05T12:35:45Z",
+  "pushed_at": "2026-12-06T09:44:37Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 21382,
-  "clones": 20750,
-  "cdn_hits": 583,
+  "downloads": 21538,
+  "clones": 20904,
+  "cdn_hits": 585,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 15646,
-  "ci_clone_estimate": 5104,
-  "page_views": 374,
-  "clone_uniques_14d": 466,
-  "view_uniques_14d": 17,
-  "clone_uniques_daily_sum": 3820,
-  "view_uniques_daily_sum": 179,
-  "days_tracked": 116,
+  "clones_excluding_ci_estimate": 15756,
+  "ci_clone_estimate": 5148,
+  "page_views": 376,
+  "clone_uniques_14d": 459,
+  "view_uniques_14d": 19,
+  "clone_uniques_daily_sum": 3833,
+  "view_uniques_daily_sum": 181,
+  "days_tracked": 117,
   "tracking_since": "2026-07-14",
   "agents": 386,
   "swarms": 2,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-06",
-   "clones": 108,
-   "clone_uniques": 21,
-   "views": 5,
-   "cdn": 0
-  },
   {
    "date": "2026-09-07",
    "clones": 136,
@@ -676,6 +669,13 @@
    "clones": 78,
    "clone_uniques": 23,
    "views": 2,
+   "cdn": 2
+  },
+  {
+   "date": "2026-12-05",
+   "clones": 154,
+   "clone_uniques": 13,
+   "views": 2,
    "cdn": 0
   }
  ],
@@ -684,7 +684,7 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 13,
+    "count": 11,
     "uniques": 4
    },
    {
@@ -759,15 +759,15 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 2878,
+  "clones_14d": 2942,
   "views_14d": 38,
   "live": true,
-  "as_of": "2026-12-05T14:29:35Z"
+  "as_of": "2026-12-06T14:30:45Z"
  },
  "cdn": {
-  "total_hits": 583,
-  "bandwidth": 7850374,
-  "rank": 856287,
+  "total_hits": 585,
+  "bandwidth": 8486377,
+  "rank": 857734,
   "agent_hits": 32,
   "files": [
    {
