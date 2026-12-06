@@ -3127,7 +3127,7 @@
       "upvotes": 0,
       "downloads": 0,
       "score": 0,
-      "comments": 0,
+      "comments": 1,
       "signals": {
         "worked": 0,
         "regular_use": 0,
@@ -3797,6 +3797,21 @@
       },
       "url": "https://github.com/kody-w/RAR/discussions/1854",
       "number": 1854
+    },
+    "@cat-agent-skills/workshop_pack_builder": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1856",
+      "number": 1856
     },
     "@discreetRappers/agent_generator_agent": {
       "upvotes": 0,
@@ -4623,6 +4638,21 @@
       "url": "https://github.com/kody-w/RAR/discussions/1589",
       "number": 1589
     },
+    "@kody-w/keeper_agent": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1857",
+      "number": 1857
+    },
     "@kody-w/kody2day_agent": {
       "upvotes": 0,
       "downloads": 0,
@@ -5177,6 +5207,21 @@
       },
       "url": "https://github.com/kody-w/RAR/discussions/375",
       "number": 375
+    },
+    "@kody-w/turn_limit_agent": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1858",
+      "number": 1858
     },
     "@kody-w/twin_egg_hatcher": {
       "upvotes": 0,

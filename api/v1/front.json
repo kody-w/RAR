@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-05T10:01:00Z",
+  "generated": "2026-12-06T14:30:46Z",
   "counts": {
     "native": 386,
     "aggregated": 0,
@@ -13186,80 +13186,6 @@
     },
     {
       "rank": 193,
-      "ref": "@cat-agent-skills/product_content_catalog_enrichment",
-      "title": "Product Content & Catalog Enrichment",
-      "description": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
-      "origin": "native",
-      "category": "general",
-      "tags": [
-        "retailer",
-        "merchandising",
-        "pim",
-        "gdsn",
-        "gtin",
-        "catalog"
-      ],
-      "audience": "both",
-      "url": "https://kody-w.github.io/RAR/#agent/%40cat-agent-skills%2Fproduct_content_catalog_enrichment",
-      "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/product_content_catalog_enrichment_agent.py",
-      "source": {
-        "id": "cat-agent-skills",
-        "display_name": "CAT Agent Skills",
-        "home_url": "https://microsoft.github.io/cat-agent-skills/",
-        "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#product-content-catalog-enrichment"
-      },
-      "score": 53.3,
-      "origin_rank": 193,
-      "origin_size": 386,
-      "components": {
-        "community": 0.2958,
-        "depth": 0.7014,
-        "freshness": 0.9917,
-        "tier": 0.3
-      },
-      "scores_on": [
-        "community",
-        "depth",
-        "freshness",
-        "tier"
-      ],
-      "scored_at_median": [
-        "community"
-      ],
-      "signals": {
-        "rar": {
-          "upvotes": 0,
-          "comments": 0,
-          "engagement": 0,
-          "channels": {},
-          "tier": "frontier",
-          "age_days": 1,
-          "lines": 272,
-          "has_card": true
-        },
-        "source": {
-          "id": "cat-agent-skills",
-          "display_name": "CAT Agent Skills",
-          "downloads": 0,
-          "rating": null,
-          "featured": false,
-          "has_bundle": true,
-          "author": "Microsoft",
-          "entry_chars": 291,
-          "published_age_days": 87
-        }
-      },
-      "why": [
-        "no community feedback yet - scored at the population median",
-        "frontier tier",
-        "added 1 day ago",
-        "272 lines",
-        "has a rendered card"
-      ]
-    },
-    {
-      "rank": 194,
       "ref": "@cat-agent-skills/project_planning_cowork",
       "title": "Project Planning",
       "description": "Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.",
@@ -13283,7 +13209,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#project-planning-cowork"
       },
       "score": 53.3,
-      "origin_rank": 194,
+      "origin_rank": 193,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13332,7 +13258,7 @@
       ]
     },
     {
-      "rank": 195,
+      "rank": 194,
       "ref": "@cat-agent-skills/prompt_to_set_agenda",
       "title": "Prompt to Set Agenda",
       "description": "Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.",
@@ -13358,7 +13284,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda"
       },
       "score": 53.3,
-      "origin_rank": 195,
+      "origin_rank": 194,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13407,7 +13333,7 @@
       ]
     },
     {
-      "rank": 196,
+      "rank": 195,
       "ref": "@cat-agent-skills/qr_code_builder",
       "title": "QR Code Builder",
       "description": "Make branded, scannable QR codes (PNG, SVG, PDF, JPG, WEBP) for a link, Wi-Fi, contact card, email, SMS, phone, map, or event, with optional shapes, colors, logo, caption, and outer frame.",
@@ -13430,7 +13356,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#qr-code-builder"
       },
       "score": 53.3,
-      "origin_rank": 196,
+      "origin_rank": 195,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13479,7 +13405,7 @@
       ]
     },
     {
-      "rank": 197,
+      "rank": 196,
       "ref": "@cat-agent-skills/quality_inspection",
       "title": "Quality Inspection & Nonconformance",
       "description": "Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
@@ -13504,7 +13430,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#quality-inspection"
       },
       "score": 53.3,
-      "origin_rank": 197,
+      "origin_rank": 196,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13553,7 +13479,7 @@
       ]
     },
     {
-      "rank": 198,
+      "rank": 197,
       "ref": "@cat-agent-skills/reg_submission_authoring",
       "title": "Reg Submission Authoring",
       "description": "A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.",
@@ -13578,7 +13504,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#reg-submission-authoring"
       },
       "score": 53.3,
-      "origin_rank": 198,
+      "origin_rank": 197,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13627,7 +13553,7 @@
       ]
     },
     {
-      "rank": 199,
+      "rank": 198,
       "ref": "@cat-agent-skills/reschedule_declined_1_1",
       "title": "Reschedule Declined 1:1",
       "description": "When a one-on-one meeting is declined — by you or by the other person — finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
@@ -13654,7 +13580,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#reschedule-declined-1-1"
       },
       "score": 53.3,
-      "origin_rank": 199,
+      "origin_rank": 198,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13703,7 +13629,7 @@
       ]
     },
     {
-      "rank": 200,
+      "rank": 199,
       "ref": "@cat-agent-skills/returns_refund_case",
       "title": "Returns & Refund Case",
       "description": "Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
@@ -13728,7 +13654,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#returns-refund-case"
       },
       "score": 53.3,
-      "origin_rank": 200,
+      "origin_rank": 199,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13777,7 +13703,7 @@
       ]
     },
     {
-      "rank": 201,
+      "rank": 200,
       "ref": "@cat-agent-skills/root_cause_analysis",
       "title": "Root Cause Analysis",
       "description": "Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.",
@@ -13801,7 +13727,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#root-cause-analysis"
       },
       "score": 53.3,
-      "origin_rank": 201,
+      "origin_rank": 200,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13850,7 +13776,7 @@
       ]
     },
     {
-      "rank": 202,
+      "rank": 201,
       "ref": "@cat-agent-skills/safety_incident_assist",
       "title": "Safety Incident Assist",
       "description": "Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
@@ -13874,7 +13800,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#safety-incident-assist"
       },
       "score": 53.3,
-      "origin_rank": 202,
+      "origin_rank": 201,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13923,7 +13849,7 @@
       ]
     },
     {
-      "rank": 203,
+      "rank": 202,
       "ref": "@cat-agent-skills/sales_for_cowork",
       "title": "Sales",
       "description": "Delegate sales work and turn customer context into action with Copilot Cowork.",
@@ -13946,7 +13872,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#sales-for-cowork"
       },
       "score": 53.3,
-      "origin_rank": 203,
+      "origin_rank": 202,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -13995,7 +13921,7 @@
       ]
     },
     {
-      "rank": 204,
+      "rank": 203,
       "ref": "@cat-agent-skills/sap_power_platform_integration_architect",
       "title": "SAP–Power Platform Integration Architect",
       "description": "Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform — connector, gateway, API layer, single sign-on — with a shareable HTML architecture report.",
@@ -14022,7 +13948,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect"
       },
       "score": 53.3,
-      "origin_rank": 204,
+      "origin_rank": 203,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14071,7 +13997,7 @@
       ]
     },
     {
-      "rank": 205,
+      "rank": 204,
       "ref": "@cat-agent-skills/semantic_pdf_image_extractor",
       "title": "Semantic PDF Image Extractor",
       "description": "Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.",
@@ -14095,7 +14021,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor"
       },
       "score": 53.3,
-      "origin_rank": 205,
+      "origin_rank": 204,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14144,7 +14070,7 @@
       ]
     },
     {
-      "rank": 206,
+      "rank": 205,
       "ref": "@cat-agent-skills/service_for_cowork",
       "title": "Service",
       "description": "Investigate, respond, and resolve customer needs faster.",
@@ -14166,7 +14092,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#service-for-cowork"
       },
       "score": 53.3,
-      "origin_rank": 206,
+      "origin_rank": 205,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14215,7 +14141,7 @@
       ]
     },
     {
-      "rank": 207,
+      "rank": 206,
       "ref": "@cat-agent-skills/sharepoint_file_creation",
       "title": "SharePoint File Creation",
       "description": "Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.",
@@ -14238,7 +14164,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-file-creation"
       },
       "score": 53.3,
-      "origin_rank": 207,
+      "origin_rank": 206,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14287,7 +14213,7 @@
       ]
     },
     {
-      "rank": 208,
+      "rank": 207,
       "ref": "@cat-agent-skills/store_associate_assist",
       "title": "Store Associate Assist",
       "description": "The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
@@ -14312,7 +14238,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#store-associate-assist"
       },
       "score": 53.3,
-      "origin_rank": 208,
+      "origin_rank": 207,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14361,7 +14287,7 @@
       ]
     },
     {
-      "rank": 209,
+      "rank": 208,
       "ref": "@cat-agent-skills/store_task_promotion_execution",
       "title": "Store Task & Promotion Execution",
       "description": "Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief.",
@@ -14386,7 +14312,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#store-task-promotion-execution"
       },
       "score": 53.3,
-      "origin_rank": 209,
+      "origin_rank": 208,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14435,7 +14361,7 @@
       ]
     },
     {
-      "rank": 210,
+      "rank": 209,
       "ref": "@cat-agent-skills/study_flashcards",
       "title": "Study Flashcards",
       "description": "Turn your notes, slides, PDFs, or pasted text into source-grounded flashcards and a practice quiz — delivered as a self-contained interactive HTML study app with spaced repetition.",
@@ -14458,7 +14384,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#study-flashcards"
       },
       "score": 53.3,
-      "origin_rank": 210,
+      "origin_rank": 209,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14507,7 +14433,7 @@
       ]
     },
     {
-      "rank": 211,
+      "rank": 210,
       "ref": "@cat-agent-skills/supplier_disruption",
       "title": "Supplier Disruption Assist",
       "description": "Get ahead of a supply problem: take a late PO, shipment delay or supplier notice, map the shortage through BOM where-used to the affected products, lines, open orders and at-risk dates, recommend expedite / substitute / reschedule, and draft both the supplier follow-up and the internal escalation brief.",
@@ -14532,7 +14458,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#supplier-disruption"
       },
       "score": 53.3,
-      "origin_rank": 211,
+      "origin_rank": 210,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14581,7 +14507,7 @@
       ]
     },
     {
-      "rank": 212,
+      "rank": 211,
       "ref": "@cat-agent-skills/template_based_document_generation",
       "title": "Template-Based Document Generation",
       "description": "Populate an existing Word template from supplied data while preserving branding, repeating table rows, and reporting missing values and changes for review.",
@@ -14606,7 +14532,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#template-based-document-generation"
       },
       "score": 53.3,
-      "origin_rank": 212,
+      "origin_rank": 211,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14655,7 +14581,7 @@
       ]
     },
     {
-      "rank": 213,
+      "rank": 212,
       "ref": "@cat-agent-skills/time_expense_narrative_compliance",
       "title": "Time & Expense Narrative Check",
       "description": "Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only.",
@@ -14680,7 +14606,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#time-expense-narrative-compliance"
       },
       "score": 53.3,
-      "origin_rank": 213,
+      "origin_rank": 212,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14729,7 +14655,7 @@
       ]
     },
     {
-      "rank": 214,
+      "rank": 213,
       "ref": "@cat-agent-skills/work_iq_sphere",
       "title": "Work IQ Sphere",
       "description": "Turn your Microsoft 365 work into an interactive 3D Work IQ sphere, a customer-safe view, and a matching PowerPoint slide.",
@@ -14753,7 +14679,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#work-iq-sphere"
       },
       "score": 53.3,
-      "origin_rank": 214,
+      "origin_rank": 213,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14802,7 +14728,7 @@
       ]
     },
     {
-      "rank": 215,
+      "rank": 214,
       "ref": "@cat-agent-skills/work_order_assist",
       "title": "Work Order Assistant",
       "description": "Everything a technician or planner needs for a work order in one place: asset context, the relevant SOPs and OEM manuals, the most similar past jobs ranked, a parts-readiness check against the storeroom and supersession table, and clean drafted notes with the next best action.",
@@ -14827,7 +14753,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/#work-order-assist"
       },
       "score": 53.3,
-      "origin_rank": 215,
+      "origin_rank": 214,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14876,7 +14802,7 @@
       ]
     },
     {
-      "rank": 216,
+      "rank": 215,
       "ref": "@kody-w/bond_rhythm_agent",
       "title": "Bond Pulse",
       "description": "Audits local-versus-global RAPP repo drift, classifies push/pull direction, suggests operator actions, and records rhythm bond events.",
@@ -14895,7 +14821,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/ecosystem-grail-stack/bond_rhythm_agent.py",
       "source": null,
       "score": 53.3,
-      "origin_rank": 216,
+      "origin_rank": 215,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14934,7 +14860,7 @@
       ]
     },
     {
-      "rank": 217,
+      "rank": 216,
       "ref": "@kody-w/replay_agent",
       "title": "Replay",
       "description": "Make a shared chat file run on this Brainstem: loads the exact agent versions the file points to, checked by fingerprint, and unloads them again.",
@@ -14952,7 +14878,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/replay_agent.py",
       "source": null,
       "score": 53.3,
-      "origin_rank": 217,
+      "origin_rank": 216,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -14991,7 +14917,7 @@
       ]
     },
     {
-      "rank": 218,
+      "rank": 217,
       "ref": "@kody-w/copilot_studio_forge_agent",
       "title": "CopilotStudioForge",
       "description": "Authors Copilot Studio, M365, and Foundry artifacts from RAPP agents through four embedded engines — bundles, topics, solutions, and exports.",
@@ -15012,7 +14938,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/copilot_studio_forge_agent.py",
       "source": null,
       "score": 52.9,
-      "origin_rank": 218,
+      "origin_rank": 217,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15051,7 +14977,7 @@
       ]
     },
     {
-      "rank": 219,
+      "rank": 218,
       "ref": "@rapp/commons_post",
       "title": "CommonsPost",
       "description": "Composes a canonical rapp-commons-event/1.0 signing intent for the RAPP Commons stream; the host environment signs and posts it.",
@@ -15069,7 +14995,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/commons_post_agent.py",
       "source": null,
       "score": 52.9,
-      "origin_rank": 219,
+      "origin_rank": 218,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15108,7 +15034,7 @@
       ]
     },
     {
-      "rank": 220,
+      "rank": 219,
       "ref": "@kody-w/microsoft_deck_studio_agent",
       "title": "Microsoft Deck Studio",
       "description": "Generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx) deck from a JSON spec of slides and layouts.",
@@ -15130,7 +15056,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/microsoft_deck_studio_agent.py",
       "source": null,
       "score": 52.7,
-      "origin_rank": 220,
+      "origin_rank": 219,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15169,7 +15095,7 @@
       ]
     },
     {
-      "rank": 221,
+      "rank": 220,
       "ref": "@kody-w/flight_recorder",
       "title": "FlightRecorder",
       "description": "Records both sides of every brainstem /chat conversation to append-only local JSONL files, with search, export, pause, and wipe controls.",
@@ -15191,7 +15117,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/flight_recorder_agent.py",
       "source": null,
       "score": 52.5,
-      "origin_rank": 221,
+      "origin_rank": 220,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15230,7 +15156,7 @@
       ]
     },
     {
-      "rank": 222,
+      "rank": 221,
       "ref": "@kody-w/art_generator_agent",
       "title": "Art Generator",
       "description": "Generates original PNG artwork with Azure GPT Image 2, falls back to GPT Image 1.5 on failure, saves it locally, and optionally opens it.",
@@ -15247,7 +15173,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/art_generator_agent.py",
       "source": null,
       "score": 52.1,
-      "origin_rank": 222,
+      "origin_rank": 221,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15286,7 +15212,7 @@
       ]
     },
     {
-      "rank": 223,
+      "rank": 222,
       "ref": "@kody-w/fragments_agent",
       "title": "Fragments",
       "description": "Paste a document once and address it by a short hash forever: store, get, pin into every chat, unpin, forget, list. Fragment text stays untrusted data on the device.",
@@ -15304,7 +15230,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/fragments_agent.py",
       "source": null,
       "score": 52.1,
-      "origin_rank": 223,
+      "origin_rank": 222,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15343,7 +15269,7 @@
       ]
     },
     {
-      "rank": 224,
+      "rank": 223,
       "ref": "@kody-w/context_memory_agent",
       "title": "ContextMemory",
       "description": "Recalls stored memories and conversation context from the brainstem's JSON memory store, per-user or shared.",
@@ -15360,7 +15286,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/context_memory_agent.py",
       "source": null,
       "score": 52.0,
-      "origin_rank": 224,
+      "origin_rank": 223,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15399,7 +15325,7 @@
       ]
     },
     {
-      "rank": 225,
+      "rank": 224,
       "ref": "@kody-w/recon_deck_agent",
       "title": "ReconDeck",
       "description": "Builds a recon briefing on a topic by querying Hacker News top stories and Rappterbook agent profiles over HTTP.",
@@ -15420,7 +15346,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/recon_deck_agent.py",
       "source": null,
       "score": 51.7,
-      "origin_rank": 225,
+      "origin_rank": 224,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15459,7 +15385,7 @@
       ]
     },
     {
-      "rank": 226,
+      "rank": 225,
       "ref": "@kody-w/twin_me",
       "title": "TwinMe",
       "description": "Packs a PII-stripped .egg of the current brainstem's persona, custom agents, and calibration baseline, refusing if its content scan finds leaks.",
@@ -15480,7 +15406,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/twin_me_agent.py",
       "source": null,
       "score": 51.6,
-      "origin_rank": 226,
+      "origin_rank": 225,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15519,7 +15445,7 @@
       ]
     },
     {
-      "rank": 227,
+      "rank": 226,
       "ref": "@kody-w/copilot_studio_deploy_agent",
       "title": "CopilotStudioDeploy",
       "description": "Deploys Copilot Studio agents into Dataverse four ways: REST ImportSolutionAsync, the pac CLI pipeline, the quality-gated FACTORY chain, or the NEW-experience MCP shape (BlastBox two-solution: inline-MCP connector + new-generation connected agents, channel-less parents, publish-verified).",
@@ -15548,7 +15474,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/copilot_studio_deploy_agent.py",
       "source": null,
       "score": 51.5,
-      "origin_rank": 227,
+      "origin_rank": 226,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15587,7 +15513,7 @@
       ]
     },
     {
-      "rank": 228,
+      "rank": 227,
       "ref": "@kody-w/journal_recall_agent",
       "title": "Journal Recall",
       "description": "Finds earlier conversations in the owner's Brainstem Journal (what did I ask about X, what did we say last Tuesday) and pauses or resumes the journal's recording from chat.",
@@ -15605,7 +15531,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/journal_recall_agent.py",
       "source": null,
       "score": 51.3,
-      "origin_rank": 228,
+      "origin_rank": 227,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15644,7 +15570,7 @@
       ]
     },
     {
-      "rank": 229,
+      "rank": 228,
       "ref": "@kody-w/rappterbook_agent",
       "title": "Rappterbook",
       "description": "Fetches Rappterbook agent profiles, trending posts, stats, and channels read-only from the project's GitHub state files.",
@@ -15663,7 +15589,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rappterbook_agent.py",
       "source": null,
       "score": 51.3,
-      "origin_rank": 229,
+      "origin_rank": 228,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15702,7 +15628,7 @@
       ]
     },
     {
-      "rank": 230,
+      "rank": 229,
       "ref": "@rapp/estate_outbound",
       "title": "EstateOutbound",
       "description": "Writes an already-signed neighborhood event into ~/.brainstem/outbound/ for federation roll-up; pushing to the estate repo stays manual.",
@@ -15720,7 +15646,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/estate_outbound_agent.py",
       "source": null,
       "score": 51.3,
-      "origin_rank": 230,
+      "origin_rank": 229,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15759,7 +15685,7 @@
       ]
     },
     {
-      "rank": 231,
+      "rank": 230,
       "ref": "@howardh/prompt_to_video_agent",
       "title": "PromptToVideo",
       "description": "Renders videos from structured scene descriptions using Remotion — title, content, quote, and list scenes with style presets.",
@@ -15779,7 +15705,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@howardh/prompt_to_video_agent.py",
       "source": null,
       "score": 50.9,
-      "origin_rank": 231,
+      "origin_rank": 230,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15818,7 +15744,7 @@
       ]
     },
     {
-      "rank": 232,
+      "rank": 231,
       "ref": "@howardh/recon_agent",
       "title": "Recon",
       "description": "Scans any URL and produces an auto-opening HTML recon report covering tech stack, security headers, SSL, performance, and API schema.",
@@ -15839,7 +15765,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@howardh/recon_agent.py",
       "source": null,
       "score": 50.9,
-      "origin_rank": 232,
+      "origin_rank": 231,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15878,7 +15804,7 @@
       ]
     },
     {
-      "rank": 233,
+      "rank": 232,
       "ref": "@howardh/training_quest_agent",
       "title": "TrainingQuest",
       "description": "Generates a gamified HTML onboarding quest from the brainstem's loaded agents, with checkpoints, progress tracking, and copyable prompts.",
@@ -15897,7 +15823,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@howardh/training_quest_agent.py",
       "source": null,
       "score": 50.9,
-      "origin_rank": 233,
+      "origin_rank": 232,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15936,7 +15862,7 @@
       ]
     },
     {
-      "rank": 234,
+      "rank": 233,
       "ref": "@howardh/tuftelove_agent",
       "title": "TufteLove",
       "description": "Advises on and reviews agent UI design using Tufte principles and Microsoft's Agent Oversight pattern taxonomy.",
@@ -15957,7 +15883,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@howardh/tuftelove_agent.py",
       "source": null,
       "score": 50.9,
-      "origin_rank": 234,
+      "origin_rank": 233,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -15996,7 +15922,7 @@
       ]
     },
     {
-      "rank": 235,
+      "rank": 234,
       "ref": "@howardh/vaultmind_agent",
       "title": "VaultMind",
       "description": "Manages an Obsidian vault through 28 actions — 30-60-90 plans, OKRs, Kanban boards, dashboards, briefs, wiki ingestion, and health checks.",
@@ -16018,7 +15944,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@howardh/vaultmind_agent.py",
       "source": null,
       "score": 50.9,
-      "origin_rank": 235,
+      "origin_rank": 234,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16057,7 +15983,7 @@
       ]
     },
     {
-      "rank": 236,
+      "rank": 235,
       "ref": "@kody-w/predictive_asset_maintenance_intelligence",
       "title": "Predictive Asset Maintenance Intelligence",
       "description": "Simulates a grid predictive-maintenance pipeline — telemetry scoring, failure ranking, work-order and capex drafts — from seeded synthetic demo data.",
@@ -16075,7 +16001,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/predictive_asset_maintenance_intelligence_agent.py",
       "source": null,
       "score": 50.9,
-      "origin_rank": 236,
+      "origin_rank": 235,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16114,7 +16040,7 @@
       ]
     },
     {
-      "rank": 237,
+      "rank": 236,
       "ref": "@kody-w/twin_egg_hatcher",
       "title": "HatchTwinEgg",
       "description": "Generic single-file hatcher for any RAPP digital-organism twin. Loads identity from cwd auto-detect, --source REPO (raw GitHub), or --egg PATH (zip), then materializes ~/.rapp/twins/<hash>/. The global brainstem's built-in Twin agent boots/chats with it immediately.",
@@ -16134,7 +16060,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/twin_egg_hatcher_agent.py",
       "source": null,
       "score": 50.9,
-      "origin_rank": 237,
+      "origin_rank": 236,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16173,7 +16099,7 @@
       ]
     },
     {
-      "rank": 238,
+      "rank": 237,
       "ref": "@kody-w/bakeoff_factory",
       "title": "BakeoffFactory",
       "description": "Runs a persistent tournament where prompt variants compete on a text task, an LLM judge scores outputs, and the worst variant mutates toward the best.",
@@ -16193,7 +16119,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/bakeoff_factory_agent.py",
       "source": null,
       "score": 50.6,
-      "origin_rank": 238,
+      "origin_rank": 237,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16232,7 +16158,7 @@
       ]
     },
     {
-      "rank": 239,
+      "rank": 238,
       "ref": "@kody-w/estate_factory",
       "title": "EstateFactory",
       "description": "Generates a complete digital estate from an intent — org tree, factory agent stubs, souls, HTML dashboard — via brainstem or LLM APIs when available.",
@@ -16251,7 +16177,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/estate_factory_agent.py",
       "source": null,
       "score": 50.6,
-      "origin_rank": 239,
+      "origin_rank": 238,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16290,7 +16216,7 @@
       ]
     },
     {
-      "rank": 240,
+      "rank": 239,
       "ref": "@kody-w/perpetual_loop_factory",
       "title": "PerpetualLoopFactory",
       "description": "Spawns a self-running loop of local twin brainstems that take turns appending frames to a git-tracked artifact, with audit and dashboard daemons.",
@@ -16310,7 +16236,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/perpetual_loop_factory_agent.py",
       "source": null,
       "score": 50.2,
-      "origin_rank": 240,
+      "origin_rank": 239,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16349,7 +16275,7 @@
       ]
     },
     {
-      "rank": 241,
+      "rank": 240,
       "ref": "@kody-w/ez_sharpen_agent",
       "title": "EZSharpen",
       "description": "Grows in-between detail for recorded commons frames by bounded interpolation, keeping only candidates consistent with signed neighbor frames.",
@@ -16367,7 +16293,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/ez_sharpen_agent.py",
       "source": null,
       "score": 50.0,
-      "origin_rank": 241,
+      "origin_rank": 240,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16406,7 +16332,7 @@
       ]
     },
     {
-      "rank": 242,
+      "rank": 241,
       "ref": "@howardh/chief_of_staff_agent",
       "title": "ChiefOfStaff",
       "description": "Generates M365-grounded briefs, inbox triage, meeting prep, commitment tracking, and drafts via the WorkIQ CLI, plus HN/DDG signal scans.",
@@ -16426,7 +16352,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@howardh/chief_of_staff_agent.py",
       "source": null,
       "score": 49.9,
-      "origin_rank": 242,
+      "origin_rank": 241,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16465,7 +16391,7 @@
       ]
     },
     {
-      "rank": 243,
+      "rank": 242,
       "ref": "@rarbookworld/bookfactory",
       "title": "BookFactory (converged singleton)",
       "description": "Writes, edits, gates, and publishes a chapter through five inlined LLM personas over Azure OpenAI, with structured verdicts that halt on hold.",
@@ -16483,7 +16409,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rarbookworld/bookfactory_agent.py",
       "source": null,
       "score": 49.6,
-      "origin_rank": 243,
+      "origin_rank": 242,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16522,7 +16448,7 @@
       ]
     },
     {
-      "rank": 244,
+      "rank": 243,
       "ref": "@rarbookworld/momentfactory",
       "title": "MomentFactory (converged singleton)",
       "description": "Converts a moment (commit, message, idea) into a publishable Drop through seven inlined LLM personas, calling Azure OpenAI.",
@@ -16540,7 +16466,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rarbookworld/momentfactory_agent.py",
       "source": null,
       "score": 49.6,
-      "origin_rank": 244,
+      "origin_rank": 243,
       "origin_size": 386,
       "components": {
         "community": 0.2958,
@@ -16575,6 +16501,78 @@
         "community tier",
         "added 225 days ago",
         "537 lines",
+        "has a rendered card"
+      ]
+    },
+    {
+      "rank": 244,
+      "ref": "@cat-agent-skills/product_content_catalog_enrichment",
+      "title": "Product Content & Catalog Enrichment",
+      "description": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
+      "origin": "native",
+      "category": "general",
+      "tags": [
+        "retailer",
+        "merchandising",
+        "pim",
+        "gdsn",
+        "gtin",
+        "catalog"
+      ],
+      "audience": "both",
+      "url": "https://kody-w.github.io/RAR/#agent/%40cat-agent-skills%2Fproduct_content_catalog_enrichment",
+      "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/product_content_catalog_enrichment_agent.py",
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified",
+        "url": "https://microsoft.github.io/cat-agent-skills/#product-content-catalog-enrichment"
+      },
+      "score": 49.4,
+      "origin_rank": 244,
+      "origin_size": 386,
+      "components": {
+        "community": 0.1867,
+        "depth": 0.7014,
+        "freshness": 0.9917,
+        "tier": 0.3
+      },
+      "scores_on": [
+        "community",
+        "depth",
+        "freshness",
+        "tier"
+      ],
+      "scored_at_median": [],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 1,
+          "engagement": 0,
+          "channels": {},
+          "tier": "frontier",
+          "age_days": 1,
+          "lines": 272,
+          "has_card": true
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "display_name": "CAT Agent Skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "Microsoft",
+          "entry_chars": 291,
+          "published_age_days": 87
+        }
+      },
+      "why": [
+        "1 comment",
+        "frontier tier",
+        "added 1 day ago",
+        "272 lines",
         "has a rendered card"
       ]
     },
