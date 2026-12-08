@@ -30,7 +30,7 @@
   "size_kb": 13.5,
   "sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-12-02T07:18:43Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__workshop_pack_builder.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/workshop_pack_builder_agent.py",

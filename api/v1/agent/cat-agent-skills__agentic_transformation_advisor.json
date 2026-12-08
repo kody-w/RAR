@@ -30,7 +30,7 @@
   "size_kb": 13.7,
   "sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-12-02T07:18:43Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agentic_transformation_advisor.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agentic_transformation_advisor_agent.py",

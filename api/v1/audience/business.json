@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-02T04:15:07Z",
+  "generated": "2026-12-08T22:29:11Z",
   "count": 382,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -4930,7 +4930,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.7,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -6286,7 +6286,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -9484,7 +9484,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.6,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -10690,7 +10690,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.7,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -11770,7 +11770,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.5,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {

@@ -936,6 +936,10 @@
    "added": "2026-08-28T04:52:39Z",
    "updated": "2026-11-04T15:05:48-05:00"
   },
+  "agents/@cat-agent-skills/agentic_transformation_advisor_agent.py": {
+   "added": "2026-12-02T07:18:43Z",
+   "updated": "2026-12-02T07:18:43Z"
+  },
   "agents/@cat-agent-skills/ai_demo_assistant_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
@@ -1051,6 +1055,10 @@
   "agents/@cat-agent-skills/copilot_agents_news_scout_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
+  },
+  "agents/@cat-agent-skills/copilot_api_plugin_readiness_agent.py": {
+   "added": "2026-12-02T07:18:43Z",
+   "updated": "2026-12-02T07:18:43Z"
   },
   "agents/@cat-agent-skills/copilot_studio_adaptive_card_builder_agent.py": {
    "added": "2026-11-29T16:42:59Z",
@@ -1320,6 +1328,10 @@
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
   },
+  "agents/@cat-agent-skills/pptx_template_applier_agent.py": {
+   "added": "2026-12-02T07:18:43Z",
+   "updated": "2026-12-02T07:18:43Z"
+  },
   "agents/@cat-agent-skills/presentation_talk_track_builder_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
@@ -1420,6 +1432,10 @@
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
   },
+  "agents/@cat-agent-skills/sharepoint_site_kit_agent.py": {
+   "added": "2026-12-02T07:18:43Z",
+   "updated": "2026-12-02T07:18:43Z"
+  },
   "agents/@cat-agent-skills/skill_authoring_coach_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
@@ -1507,6 +1523,10 @@
   "agents/@cat-agent-skills/work_order_assist_agent.py": {
    "added": "2026-11-29T16:42:59Z",
    "updated": "2026-11-29T16:42:59Z"
+  },
+  "agents/@cat-agent-skills/workshop_pack_builder_agent.py": {
+   "added": "2026-12-02T07:18:43Z",
+   "updated": "2026-12-02T07:18:43Z"
   },
   "agents/@cowork-cookbook/3d_warehouse_heatmap_agent.py": {
    "added": "2026-08-28T04:52:39Z",

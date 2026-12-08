@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-02T04:15:07Z",
+  "generated_at": "2026-12-08T22:29:11Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -8041,9 +8041,9 @@
       "_size_kb": 13.7,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-02T07:18:43Z",
+      "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_version": {
         "sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
         "sha8": "c5afccc7f2e9",
@@ -10155,9 +10155,9 @@
       "_size_kb": 14.2,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-02T07:18:43Z",
+      "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_version": {
         "sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
         "sha8": "9174a9a8d42d",
@@ -14945,9 +14945,9 @@
       "_size_kb": 13.6,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-02T07:18:43Z",
+      "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_version": {
         "sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
         "sha8": "63c997896342",
@@ -16758,9 +16758,9 @@
       "_size_kb": 13.7,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-02T07:18:43Z",
+      "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_version": {
         "sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
         "sha8": "2bf5842773e9",
@@ -18377,9 +18377,9 @@
       "_size_kb": 13.5,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-02T07:18:43Z",
+      "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_version": {
         "sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
         "sha8": "a6c782717cf4",
@@ -27052,6 +27052,26 @@
       "shelf": "app",
       "_seed": 1651304922999693312,
       "_incantation": "FORGE CHISEL PANTHER BLOOM REMAIN FEINT ANVIL"
+    },
+    {
+      "name": "openrappter-homeowner",
+      "display_name": "OpenRappter: homeowner",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/openrappter-homeowner",
+      "purpose": "Layers for OpenRappter at home: habits that run between turns and answers from saved chats before sign-in. Each layer comes on only for people with access to its repo; several set-ups can be chosen together.",
+      "files": {
+        "README.md": {
+          "sha256": "f5e32ef5983bb6b4a4447a35f374389e3f583cc90a36ae7bc427ddf887348d60",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 8029801085247946752,
+      "_incantation": "FORGE FORGE PANTHER DROIT FEDERATION PORTCULLIS TEMPER"
     },
     {
       "name": "organism-lifecycle",

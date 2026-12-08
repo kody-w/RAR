@@ -31,7 +31,7 @@
   "size_kb": 13.7,
   "sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-12-02T07:18:43Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__sharepoint_site_kit.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/sharepoint_site_kit_agent.py",

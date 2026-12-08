@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-02T04:15:07Z",
+  "generated": "2026-12-08T22:29:11Z",
   "count": 386,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -4975,7 +4975,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.7,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -6375,7 +6375,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 14.2,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -9573,7 +9573,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.6,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -10779,7 +10779,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.7,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -11859,7 +11859,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.5,
-        "added_at": null
+        "added_at": "2026-12-02T07:18:43Z"
       }
     },
     {
@@ -18875,6 +18875,26 @@
       "shelf": "app",
       "_seed": 1651304922999693312,
       "_incantation": "FORGE CHISEL PANTHER BLOOM REMAIN FEINT ANVIL"
+    },
+    {
+      "name": "openrappter-homeowner",
+      "display_name": "OpenRappter: homeowner",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/openrappter-homeowner",
+      "purpose": "Layers for OpenRappter at home: habits that run between turns and answers from saved chats before sign-in. Each layer comes on only for people with access to its repo; several set-ups can be chosen together.",
+      "files": {
+        "README.md": {
+          "sha256": "f5e32ef5983bb6b4a4447a35f374389e3f583cc90a36ae7bc427ddf887348d60",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 8029801085247946752,
+      "_incantation": "FORGE FORGE PANTHER DROIT FEDERATION PORTCULLIS TEMPER"
     },
     {
       "name": "organism-lifecycle",
