@@ -1,0 +1,25 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "openrappter-homeowner",
+  "display_name": "OpenRappter: homeowner",
+  "version": "0.1.0",
+  "maturity": "staging",
+  "purpose": "Layers for OpenRappter at home: habits that run between turns and answers from saved chats before sign-in. Each layer comes on only for people with access to its repo; several set-ups can be chosen together.",
+  "install": {
+    "type": "openrappter_layers",
+    "layers": [
+      {
+        "name": "hologram",
+        "repo": "airaptr/openrappter-layer-hologram"
+      }
+    ],
+    "choose": "openrappter --stack openrappter-homeowner",
+    "drop": "openrappter --stack-off openrappter-homeowner"
+  },
+  "files": {
+    "README.md": {
+      "size": 472,
+      "sha256": "f5e32ef5983bb6b4a4447a35f374389e3f583cc90a36ae7bc427ddf887348d60"
+    }
+  }
+}
