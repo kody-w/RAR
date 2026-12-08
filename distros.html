@@ -230,7 +230,10 @@
     "summon": '<rect x="18" y="18" width="46" height="46" rx="4" fill="none" stroke="#212529" stroke-width="8"/><rect x="31" y="31" width="20" height="20" fill="#212529"/><rect x="86" y="18" width="46" height="46" rx="4" fill="none" stroke="#212529" stroke-width="8"/><rect x="99" y="31" width="20" height="20" fill="#212529"/><rect x="18" y="86" width="46" height="46" rx="4" fill="none" stroke="#212529" stroke-width="8"/><rect x="31" y="99" width="20" height="20" fill="#212529"/><path d="M110 82 l7 18 18 7 -18 7 -7 18 -7 -18 -18 -7 18 -7Z" fill="#ffc107"/>'
   };
   var MONITOR = '<rect x="16" y="16" width="118" height="84" rx="10" fill="none" stroke="#000" stroke-width="9"/><path d="M16 82 H134" stroke="#000" stroke-width="9"/><circle cx="75" cy="91" r="5" fill="#000"/><path d="M62 100 L56 128 M88 100 L94 128 M44 130 H106" stroke="#000" stroke-width="9" stroke-linecap="round"/>';
-  function logo(name) { return '<svg viewBox="0 0 150 150" aria-hidden="true">' + (ICON[name] || MONITOR) + "</svg>"; }
+  // OpenRappter set-ups (stacks named openrappter-*): the creature's mark, so they read apart from Brainstem packs.
+  var RAPPTER = '<circle cx="75" cy="75" r="62" fill="#6f42c1"/><path d="M38 98 C40 70 58 46 88 44 C104 43 116 50 120 60 L106 64 L118 70 C112 82 98 88 84 88 L74 108 L64 92 C56 96 48 98 38 98Z" fill="#fff"/><circle cx="96" cy="58" r="5" fill="#6f42c1"/><path d="M66 50 L58 34 L74 44 M80 45 L78 28 L90 43" fill="#fff"/>';
+  function isRappter(name) { return /^openrappter-/.test(name); }
+  function logo(name) { return '<svg viewBox="0 0 150 150" aria-hidden="true">' + (ICON[name] || (isRappter(name) ? RAPPTER : MONITOR)) + "</svg>"; }
   var I_FILES = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 0h5.5L14 4.5V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zm5 1v3.5A1.5 1.5 0 0 0 10.5 6H13v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5z"/></svg>';
   var I_SIZE = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.5 11a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zM3 10.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/><path d="M16 11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V9.51c0-.418.105-.83.305-1.197l2.472-4.531A1.5 1.5 0 0 1 4.094 3h7.812a1.5 1.5 0 0 1 1.317.782l2.472 4.53c.2.368.305.78.305 1.198V11zM3.655 4.26 1.592 8.043C1.724 8.014 1.86 8 2 8h12c.14 0 .276.014.408.042L12.345 4.26a.5.5 0 0 0-.439-.26H4.094a.5.5 0 0 0-.44.26zM1 10v1a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1z"/></svg>';
 
@@ -351,7 +354,8 @@
       "<div class='minipack' role='button' tabindex='0' aria-label='Rip open the " + esc(p.display_name) + " pack'><div class='crimp'></div>" +
       "<div class='brand'>RAR</div><div class='art'>" + logo(p.name) + "</div><div class='seal'>Sealed pack</div>" +
       "<div class='count'>" + n + " card" + (n === 1 ? "" : "s") + " \u00b7 1 summon card</div></div><div class='tags'><span class='pill blue'>RAR</span>" +
-      "<span class='pill green'>" + (/^starter-/.test(p.name) ? "starter" : p.shelf === "app" ? "app" : p.kernel ? "distro" : "pack") + "</span>" +
+      "<span class='pill green'>" + (/^starter-/.test(p.name) ? "starter" : isRappter(p.name) ? "set-up" : p.shelf === "app" ? "app" : p.kernel ? "distro" : "pack") + "</span>" +
+      (isRappter(p.name) ? "<span class='pill' style='background:#6f42c1;color:#fff'>OpenRappter</span>" : "") +
       (p.status === "retired" ? "<span class='pill gray'>retired</span>" : "") +
       (ok ? "" : "<span class='pill gray'>unverified</span>") + "</div></div>" +
       (p.status === "retired" ? "<p class='retirement'>Retired " + esc(p.retired.since) + ": " + esc(p.retired.reason) +
