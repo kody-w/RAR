@@ -1,0 +1,31 @@
+{
+  "brainstem_version": "openrappter",
+  "manifest": {
+    "name": "Space check",
+    "summary": "How much free space is left on your disk."
+  },
+  "session_id": "space_check",
+  "turns": [
+    {
+      "agent_calls": null,
+      "content": "How much space do I have left?",
+      "role": "user"
+    },
+    {
+      "agent_calls": [
+        {
+          "agent_sha256": "124a64640e3a9b89e4de11d814866e01fb375861abf260886fa3589e1c72422f",
+          "args": {
+            "folder": {
+              "ask": "Which folder's disk should I check? Say home if you're not sure.",
+              "example": "home"
+            }
+          },
+          "name": "SpaceCheckAgent"
+        }
+      ],
+      "content": "",
+      "role": "assistant"
+    }
+  ]
+}
