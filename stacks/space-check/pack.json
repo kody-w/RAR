@@ -1,0 +1,34 @@
+{
+  "display_name": "OpenRappter: Space check",
+  "files": {
+    "README.md": {
+      "sha256": "75fdb02f121af67565b8addad62c7b169e760b1daa0cea63b0941f18597e0759",
+      "size": 387
+    },
+    "saved/space_check.brainstem.json": {
+      "sha256": "63595013d9c8b56d08706396eec768702a6f07a2dd2811917f03f52669f4d232",
+      "size": 741
+    },
+    "space_check_agent.py": {
+      "sha256": "124a64640e3a9b89e4de11d814866e01fb375861abf260886fa3589e1c72422f",
+      "size": 1166
+    }
+  },
+  "install": {
+    "agents": [
+      "space_check_agent.py"
+    ],
+    "destination": "agents/",
+    "one_liner": "openrappter --summon-distro space-check",
+    "rappid": "rappid:@kody-w/space-check:8e32cd756b919e89ed2f28254171f34742b58323648425e00e4f0a9a9698186c",
+    "saved_chats": [
+      "saved/space_check.brainstem.json"
+    ],
+    "type": "agent_pack"
+  },
+  "maturity": "staging",
+  "name": "space-check",
+  "purpose": "Tells you how much room is left on your computer, with no model and no sign-in. A saved chat names exactly which helper runs and asks you only which folder; any Brainstem can also use the helper on its own.",
+  "schema": "rapp-rar-stack/1.2",
+  "version": "0.1.0"
+}
