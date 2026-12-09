@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-08T22:29:11Z",
+  "generated_at": "2026-12-09T03:35:03Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27473,6 +27473,34 @@
       "shelf": "pack",
       "_seed": 2225479605945368576,
       "_incantation": "FORGE FORGE PANTHER ENIGMA BLISS BROADSWORD ANVIL"
+    },
+    {
+      "name": "space-check",
+      "display_name": "OpenRappter: Space check",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/space-check",
+      "purpose": "Tells you how much room is left on your computer, with no model and no sign-in. A saved chat names exactly which helper runs and asks you only which folder; any Brainstem can also use the helper on its own.",
+      "files": {
+        "README.md": {
+          "sha256": "75fdb02f121af67565b8addad62c7b169e760b1daa0cea63b0941f18597e0759",
+          "verified": true
+        },
+        "saved/space_check.brainstem.json": {
+          "sha256": "63595013d9c8b56d08706396eec768702a6f07a2dd2811917f03f52669f4d232",
+          "verified": true
+        },
+        "space_check_agent.py": {
+          "sha256": "124a64640e3a9b89e4de11d814866e01fb375861abf260886fa3589e1c72422f",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 13945643211457306624,
+      "_incantation": "FORGE CHISEL PANTHER FRIDGE GRUDGE HIVE STAMP"
     },
     {
       "name": "spine-dag",
