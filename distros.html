@@ -133,7 +133,7 @@
   .card { width: 260px; min-height: 360px; border-radius: 14px; background: #0d1117; border: 1px solid #30363d;
           padding: 16px; display: flex; flex-direction: column; gap: 8px; cursor: pointer; position: relative;
           animation: flip .55s cubic-bezier(.2,.9,.3,1.1) both; box-shadow: 0 30px 70px rgba(0,0,0,.7); }
-  .card::before { content: ""; position: absolute; inset: -1px; border-radius: 14px; padding: 1.5px; opacity: .8;
+  .card::before { content: ""; position: absolute; inset: -1px; border-radius: 14px; padding: 1.5px; opacity: .8; pointer-events: none;
           background: var(--edge, linear-gradient(135deg, #58a6ff, #bc8cff));
           -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
   @keyframes flip { from { transform: rotateY(180deg) scale(.7); opacity: 0; } 60% { opacity: 1; } to { transform: none; opacity: 1; } }
