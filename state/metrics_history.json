@@ -491,15 +491,19 @@
   "2026-12-07": {
    "count": 46,
    "uniques": 17
+  },
+  "2026-12-08": {
+   "count": 85,
+   "uniques": 5
   }
  },
  "last_known": {
-  "at": "2026-12-08T16:52:59Z",
-  "clone_uniques_14d": 443,
-  "clones_14d": 2896,
+  "at": "2026-12-09T19:05:48Z",
+  "clone_uniques_14d": 430,
+  "clones_14d": 2919,
   "paths": [
    {
-    "count": 13,
+    "count": 14,
     "path": "/kody-w/RAR",
     "title": "Overview",
     "uniques": 5
@@ -561,23 +565,23 @@
   ],
   "referrers": [
    {
-    "count": 12,
+    "count": 11,
     "referrer": "github.com",
     "uniques": 7
+   },
+   {
+    "count": 3,
+    "referrer": "kody-w.github.io",
+    "uniques": 1
    },
    {
     "count": 2,
     "referrer": "teams.public.onecdn.static.microsoft",
     "uniques": 1
-   },
-   {
-    "count": 1,
-    "referrer": "kody-w.github.io",
-    "uniques": 1
    }
   ],
-  "view_uniques_14d": 27,
-  "views_14d": 53
+  "view_uniques_14d": 28,
+  "views_14d": 56
  },
  "snapshots": [
   {
@@ -2499,6 +2503,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 192,
    "views_all_time": 393
+  },
+  {
+   "at": "2026-12-09T19:05:48Z",
+   "cdn_all_time": 585,
+   "clone_uniques_all_time": 3873,
+   "clones_all_time": 21132,
+   "days_tracked": 120,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 195,
+   "views_all_time": 397
   }
  ],
  "views": {
@@ -2977,6 +2991,10 @@
   "2026-12-07": {
    "count": 9,
    "uniques": 5
+  },
+  "2026-12-08": {
+   "count": 4,
+   "uniques": 3
   }
  }
 }

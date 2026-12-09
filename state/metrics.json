@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-08T16:52:59Z",
+ "generated_at": "2026-12-09T19:05:48Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,27 +9,27 @@
   "stars": 4,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 38,
-  "size_kb": 131480,
+  "open_issues": 39,
+  "size_kb": 132703,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-08T12:41:21Z",
+  "pushed_at": "2026-12-09T14:01:46Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 21681,
-  "clones": 21047,
+  "downloads": 21766,
+  "clones": 21132,
   "cdn_hits": 585,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 15811,
-  "ci_clone_estimate": 5236,
-  "page_views": 393,
-  "clone_uniques_14d": 443,
-  "view_uniques_14d": 27,
-  "clone_uniques_daily_sum": 3868,
-  "view_uniques_daily_sum": 192,
-  "days_tracked": 119,
+  "clones_excluding_ci_estimate": 15852,
+  "ci_clone_estimate": 5280,
+  "page_views": 397,
+  "clone_uniques_14d": 430,
+  "view_uniques_14d": 28,
+  "clone_uniques_daily_sum": 3873,
+  "view_uniques_daily_sum": 195,
+  "days_tracked": 120,
   "tracking_since": "2026-07-14",
   "agents": 386,
   "swarms": 2,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-09",
-   "clones": 93,
-   "clone_uniques": 23,
-   "views": 6,
-   "cdn": 0
-  },
   {
    "date": "2026-09-10",
    "clones": 129,
@@ -677,6 +670,13 @@
    "clone_uniques": 17,
    "views": 9,
    "cdn": 0
+  },
+  {
+   "date": "2026-12-08",
+   "clones": 85,
+   "clone_uniques": 5,
+   "views": 4,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,7 +684,7 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 13,
+    "count": 14,
     "uniques": 5
    },
    {
@@ -745,29 +745,29 @@
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 12,
+    "count": 11,
     "uniques": 7
+   },
+   {
+    "referrer": "kody-w.github.io",
+    "count": 3,
+    "uniques": 1
    },
    {
     "referrer": "teams.public.onecdn.static.microsoft",
     "count": 2,
     "uniques": 1
-   },
-   {
-    "referrer": "kody-w.github.io",
-    "count": 1,
-    "uniques": 1
    }
   ],
-  "clones_14d": 2896,
-  "views_14d": 53,
+  "clones_14d": 2919,
+  "views_14d": 56,
   "live": true,
-  "as_of": "2026-12-08T16:52:59Z"
+  "as_of": "2026-12-09T19:05:48Z"
  },
  "cdn": {
   "total_hits": 585,
   "bandwidth": 8486377,
-  "rank": 863442,
+  "rank": 867070,
   "agent_hits": 32,
   "files": [
    {
@@ -2539,6 +2539,91 @@
   ],
   "newest": [
    {
+    "name": "@cat-agent-skills/agentic_transformation_advisor",
+    "display_name": "Agentic Transformation Advisor",
+    "publisher": "@cat-agent-skills",
+    "category": "general",
+    "tier": "frontier",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 272,
+    "size_kb": 13.7,
+    "added_at": "2026-12-02T07:18:43Z",
+    "file": "agents/@cat-agent-skills/agentic_transformation_advisor_agent.py",
+    "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance."
+   },
+   {
+    "name": "@cat-agent-skills/copilot_api_plugin_readiness",
+    "display_name": "Copilot API Plugin Readiness",
+    "publisher": "@cat-agent-skills",
+    "category": "general",
+    "tier": "frontier",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 272,
+    "size_kb": 14.2,
+    "added_at": "2026-12-02T07:18:43Z",
+    "file": "agents/@cat-agent-skills/copilot_api_plugin_readiness_agent.py",
+    "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix."
+   },
+   {
+    "name": "@cat-agent-skills/pptx_template_applier",
+    "display_name": "PowerPoint Template Applier",
+    "publisher": "@cat-agent-skills",
+    "category": "productivity",
+    "tier": "frontier",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 272,
+    "size_kb": 13.6,
+    "added_at": "2026-12-02T07:18:43Z",
+    "file": "agents/@cat-agent-skills/pptx_template_applier_agent.py",
+    "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file."
+   },
+   {
+    "name": "@cat-agent-skills/sharepoint_site_kit",
+    "display_name": "SharePoint Site Kit",
+    "publisher": "@cat-agent-skills",
+    "category": "integrations",
+    "tier": "frontier",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 272,
+    "size_kb": 13.7,
+    "added_at": "2026-12-02T07:18:43Z",
+    "file": "agents/@cat-agent-skills/sharepoint_site_kit_agent.py",
+    "description": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep."
+   },
+   {
+    "name": "@cat-agent-skills/workshop_pack_builder",
+    "display_name": "Workshop Pack Builder",
+    "publisher": "@cat-agent-skills",
+    "category": "general",
+    "tier": "frontier",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 272,
+    "size_kb": 13.5,
+    "added_at": "2026-12-02T07:18:43Z",
+    "file": "agents/@cat-agent-skills/workshop_pack_builder_agent.py",
+    "description": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources."
+   },
+   {
     "name": "@kody-w/turn_limit_agent",
     "display_name": "TurnLimit",
     "publisher": "@kody-w",
@@ -2707,91 +2792,6 @@
     "added_at": "2026-11-29T17:15:08Z",
     "file": "agents/@aibast-library/ask_hr_agent.py",
     "description": "Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions."
-   },
-   {
-    "name": "@aibast-library/asset_maintenance_forecast",
-    "display_name": "Asset Maintenance Forecast Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 14.4,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/asset_maintenance_forecast_agent.py",
-    "description": "Analyze a synthetic wind-farm telemetry snapshot for turbine risk, failure forecasting, maintenance budgets, and a draft bundled maintenance plan. Use for reliability and maintenance-planning questions only. The agent never creates work orders, schedules crews, or directs field work; a qualified asset owner must approve any action through future authenticated tools."
-   },
-   {
-    "name": "@aibast-library/benefits_enrollment_assistant",
-    "display_name": "Benefits Enrollment Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 14.5,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/benefits_enrollment_assistant_agent.py",
-    "description": "Guide employees through open enrollment and life-event benefit changes by explaining the enrollment window and change rules, comparing plan costs for their coverage tier, checking whether their providers are in network, tracking required documents, and preparing a draft election, while eligibility decisions and submissions stay with the employee and benefits staff."
-   },
-   {
-    "name": "@aibast-library/briefing_pack_builder",
-    "display_name": "Briefing Pack Builder Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 14.3,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/briefing_pack_builder_agent.py",
-    "description": "Turn a government team's source documents into cited, template-ready briefs in minutes, with conflicting figures flagged and missing content named, so specialists verify instead of rebuild."
-   },
-   {
-    "name": "@aibast-library/build_materials_compliance",
-    "display_name": "Build Materials Compliance Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 14.6,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/build_materials_compliance_agent.py",
-    "description": "Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready."
-   },
-   {
-    "name": "@aibast-library/building_permit_processing",
-    "display_name": "Building Permit Processing Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 14.2,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/building_permit_processing_agent.py",
-    "description": "Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction."
    }
   ],
   "publishers": [
