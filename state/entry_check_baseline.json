@@ -1,0 +1,749 @@
+{
+ "schema": "rar-entry-check-baseline/1.0",
+ "note": "Existing entries that broke the shared-field pattern on 2026-12-09. Report-only for these; the list may only shrink.",
+ "entries": {
+  "@aibast-library/asset_maintenance_forecast": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/benefits_enrollment_assistant": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/build_materials_compliance": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/campaign_delivery_optimizer": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/care_gap_closure": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/clinical_notes_summarizer": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/content_launch_clearance": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/customer_loyalty_rewards": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/emission_tracking": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/energy_regulatory_reporting": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/engineering_standards_advisor": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/field_permit_to_work": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/field_service_dispatch": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/first_time_fix": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/grid_asset_maintenance": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/live_event_launch_planner": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/ma_target_sourcing": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/maintenance_scheduling": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/omnichannel_engagement": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/order_entry_validation": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/order_status_communication": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/patient_intake": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/payments_operations": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/permit_license_management": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/prior_authorization": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/procurement_supplier_collaboration": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/public_correspondence_response": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/reporting_package_validation": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/solution_design_review": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/staffing_territory_planning": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/supplier_claim_engagement": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/supply_chain_disruption_alert": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/tiered_huddle_board": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/utility_billing_assistance": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@aibast-library/warranty_registration": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@bill/neuron_agent": [
+   "missing platforms"
+  ],
+  "@borg/borg_agent": [
+   "missing platforms"
+  ],
+  "@cat-agent-skills/accessibility_pass": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/ai_demo_assistant": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/ai_usecase_assessment": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/awaiting_reply": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/b2b_outreach_suite": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/breathing_room": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/browser_uat_analyst": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/business_os": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/call_for_speakers_digest": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/clinical_documentation_companion": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/clipchamp_video": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/clt_hr_assistant": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/competitive_battlecard_builder": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/copilot_agent_advisor": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/copilot_api_plugin_readiness": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/copilot_studio_agent_inventory_audit": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/copilot_studio_knowledge_readiness": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/copilot_studio_mcp_readiness": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/copilot_studio_test_planner": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/copilot_studio_topic_blueprint": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/customer_service_order_support": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/deliverable_review_quality_gate": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/denials_appeals_response": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/discharge_care_transition": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/engagement_closeout_knowledge_harvest": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/engagement_mobilization_onboarding_pack": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/engagement_staffing_bench_match": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/eu_greenwashing_analysis": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/exam_prep_learning_plan_builder": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/financial_statement_spreading": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/generating_podcast_script": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/idea_refiner": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/inbox_triage": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/institutional_knowledge": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/iterative_file_editing": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/kql_grounded_queries": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/lab_column_mapper": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/maintenance_triage": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/mct_excellence_iq": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/meeting_analyzer": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/microsoft_ai_platform_advisor": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/missed_meeting_recovery": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/monte_carlo_analysis": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/nudge_for_response": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/own_voice_builder": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/pattern_radar": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/pattern_radar_automation": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/persona_reaction_panel": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/power_automate_documentation": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/powerpoint_deck_designer": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/presentation_talk_track_builder": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/prior_auth_assist": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/product_content_catalog_enrichment": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/prompt_to_set_agenda": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/quality_inspection": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/reg_submission_authoring": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/regulation_monitor": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/reschedule_declined_1_1": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/returns_refund_case": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/route_map_visualizer": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/sap_power_platform_integration_architect": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/sharepoint_list_insight_report_generator": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/spend_more_time_with_friends_and_family": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/stoic_negotiator": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/store_associate_assist": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/store_task_promotion_execution": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/style_analyzer": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/supplier_disruption": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/time_expense_narrative_compliance": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/travel_cost_estimator": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/vendor_contract_risk_review": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@cat-agent-skills/work_order_assist": [
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@discreetRappers/agent_generator_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/agent_transpiler_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/architecture_diagram_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/copilot_studio_transpiler_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/demo_script_generator_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/dynamics_crud_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/email_drafting_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/powerpoint_generator_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/project_tracker_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/rapp_pipeline_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/sales_assistant_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/scripted_demo_agent": [
+   "missing platforms"
+  ],
+  "@discreetRappers/sharepoint_contract_analysis_agent": [
+   "missing platforms"
+  ],
+  "@howardh/cardsmith_agent": [
+   "missing platforms"
+  ],
+  "@howardh/chief_of_staff_agent": [
+   "missing platforms"
+  ],
+  "@howardh/markdown_to_slides_agent": [
+   "missing platforms"
+  ],
+  "@howardh/prompt_to_video_agent": [
+   "missing platforms"
+  ],
+  "@howardh/recon_agent": [
+   "missing platforms"
+  ],
+  "@howardh/training_quest_agent": [
+   "missing platforms"
+  ],
+  "@howardh/tuftelove_agent": [
+   "missing platforms"
+  ],
+  "@howardh/vaultmind_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/agent_team_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/agent_workbench": [
+   "missing platforms"
+  ],
+  "@kody-w/arena_compete_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/art_generator_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/bakeoff_factory": [
+   "missing platforms"
+  ],
+  "@kody-w/bond_rhythm_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/buzzsaw": [
+   "missing platforms"
+  ],
+  "@kody-w/chain_composer_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/commons_life_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/commons_show_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/connected_solution_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/context_memory_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/copilot_studio_deploy_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/copilot_studio_forge_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/copilot_studio_parity_deploy": [
+   "missing platforms"
+  ],
+  "@kody-w/copilot_studio_probe_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/deal_desk_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/double_jump_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/education_shorts_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/estate_factory": [
+   "missing platforms"
+  ],
+  "@kody-w/example_private": [
+   "missing platforms"
+  ],
+  "@kody-w/ez_sharpen_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/factory": [
+   "missing platforms"
+  ],
+  "@kody-w/first_hour_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/flight_recorder": [
+   "missing platforms"
+  ],
+  "@kody-w/fragments_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/full_rapp_leviathan": [
+   "missing platforms"
+  ],
+  "@kody-w/git_warehouse_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/github_agent_library_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/hello_world_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/hologram_dogg": [
+   "missing platforms"
+  ],
+  "@kody-w/host_compat_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/install_rappter_distro_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/journal_recall_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/keeper_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/kody2day_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/kody2day_studio_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/launch_to_public_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/legal_helper": [
+   "missing platforms"
+  ],
+  "@kody-w/manage_memory_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/matrix_arena_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/microsoft_deck_studio_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/neuron_swarm": [
+   "missing platforms"
+  ],
+  "@kody-w/parallel_dimensions_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/pdf_reader_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/perpetual_loop_factory": [
+   "missing platforms"
+  ],
+  "@kody-w/plant_seed_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/play_youtube_video_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/power_apps_code_app_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/predictive_asset_maintenance_intelligence": [
+   "missing platforms"
+  ],
+  "@kody-w/project_tracker_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/prompt_extractor": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/prototype_lock_factory_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/rapp_leviathan_factory": [
+   "missing platforms"
+  ],
+  "@kody-w/rapp_projects": [
+   "missing platforms"
+  ],
+  "@kody-w/rapp_sdk_builder": [
+   "missing platforms"
+  ],
+  "@kody-w/rapp_sentinel_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/rapp_skill_bridge_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/rapp_x_notary_canary_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/rappter_engine_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/rappterbook_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/rappterpedia_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/rar_installer_troubleshooter_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/rar_remote_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/recon_deck_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/replay_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/second_life_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/self_compact_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/skill_toaster_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/source_capture_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/thread_tracker_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/transcript2prototype": [
+   "missing platforms"
+  ],
+  "@kody-w/turn_limit_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/twin_egg_hatcher": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@kody-w/twin_me": [
+   "missing platforms"
+  ],
+  "@kody-w/vibe_coding_loop": [
+   "missing platforms"
+  ],
+  "@kody-w/windows_vm_install_lab_agent": [
+   "missing platforms"
+  ],
+  "@kody-w/workiq": [
+   "missing platforms"
+  ],
+  "@kody-w/wp_publish_agent": [
+   "missing platforms"
+  ],
+  "@rapp/basic_agent": [
+   "missing platforms"
+  ],
+  "@rapp/commons_post": [
+   "missing platforms"
+  ],
+  "@rapp/drift": [
+   "missing platforms"
+  ],
+  "@rapp/drift_watcher": [
+   "missing platforms"
+  ],
+  "@rapp/egg_hatcher": [
+   "missing platforms"
+  ],
+  "@rapp/estate_outbound": [
+   "missing platforms"
+  ],
+  "@rapp/exec_brief_agent": [
+   "missing platforms"
+  ],
+  "@rapp/fleet_commander": [
+   "missing platforms"
+  ],
+  "@rapp/forge_provenance_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@rapp/hacker_news": [
+   "missing platforms"
+  ],
+  "@rapp/learn_new": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@rapp/moment_factory_agent": [
+   "missing platforms"
+  ],
+  "@rapp/ping_agent": [
+   "missing platforms"
+  ],
+  "@rapp/pitch_deck_agent": [
+   "missing platforms"
+  ],
+  "@rapp/rapp": [
+   "missing platforms"
+  ],
+  "@rapp/rapp_dogg_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@rapp/rapp_publish_agent": [
+   "missing platforms"
+  ],
+  "@rapp/rapplication_agent": [
+   "missing platforms"
+  ],
+  "@rapp/rar_steward": [
+   "missing platforms"
+  ],
+  "@rapp/start_brainstem_agent": [
+   "missing platforms"
+  ],
+  "@rapp/store_navigator_agent": [
+   "missing platforms"
+  ],
+  "@rapp/swarm_factory_agent": [
+   "missing platforms"
+  ],
+  "@rapp/twin_agent": [
+   "missing platforms"
+  ],
+  "@rapp/vibe_builder_agent": [
+   "missing platforms"
+  ],
+  "@rapter/hive_census_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@rapter/hive_shape_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@rapter/rapp_dogg_agent": [
+   "missing platforms",
+   "one_line is not one line (over 200 characters or several lines)"
+  ],
+  "@rarbookworld/bookfactory": [
+   "missing platforms"
+  ],
+  "@rarbookworld/momentfactory": [
+   "missing platforms"
+  ],
+  "@wildhaven/bellows_agent": [
+   "missing platforms"
+  ],
+  "@wildhaven/ceo_agent": [
+   "missing platforms"
+  ],
+  "@wildhaven/penumbra_agent": [
+   "missing platforms"
+  ]
+ },
+ "aliases": []
+}

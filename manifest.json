@@ -6,7 +6,7 @@
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
   "pages_base": "https://kody-w.github.io/RAR",
-  "generated": "2026-11-05T03:14:46Z",
+  "generated": "2026-12-09T19:05:49Z",
   "cors": "open — GitHub raw and jsDelivr both send Access-Control-Allow-Origin: *",
   "auth": "none",
   "stability": "Agent source paths are frozen permanently under CONSTITUTION.md Article XXIII and verified in CI on every pull request. A URL that resolves today resolves forever.",
@@ -81,6 +81,11 @@
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/index.json",
       "description": "Federation feed consumed by the rapp-zoo. Separate shape, maintained by build_pokedex_api.py.",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/index.json"
+    },
+    "resolve": {
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/resolve.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/resolve.json",
+      "description": "The resolving rule as data: a name, 'name @vN' or an old alias resolves to exactly one file, or to a plain refusal (unknown, ambiguous). See scripts/rar_resolve.py."
     }
   },
   "recipes": {

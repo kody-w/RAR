@@ -52,6 +52,7 @@ from tempfile import TemporaryDirectory
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 from scripts.static_api import commit_timestamp, json_bytes, publish_frame, stable_document, write_json
+from scripts import rar_resolve
 
 REGISTRY = REPO_ROOT / "registry.json"
 API_DIR = REPO_ROOT / "api" / "v1"
@@ -78,7 +79,11 @@ OWNED_PATHS = [
     AUDIENCE_DIR / "business.json",
     AUDIENCE_DIR / "consumer.json",
     AUDIENCE_DIR / "map.json",
+    API_DIR / "resolve.json",
 ]
+# Existing entries that broke the shared-field pattern when the check arrived. The check is
+# report-only for these (ratchet) and enforcing for everything else; the file may only shrink.
+ENTRY_BASELINE = REPO_ROOT / "state" / "entry_check_baseline.json"
 
 # Paths owned by build_pokedex_api.py. Guarded so a future edit here cannot
 # quietly clobber the federation feed the rapp-zoo depends on.
@@ -299,6 +304,8 @@ def lean_record(agent: dict, audience: str) -> dict:
             "pages": f"{PAGES_BASE}/{rel}",
             "version": agent.get("_version"),
         },
+        # Shared fields: list without opening code. Missing ones are named, never filled.
+        "shared": rar_resolve.entry_fields(agent),
         "stats": {
             "lines": agent.get("_lines", 0),
             "size_kb": agent.get("_size_kb", 0),
@@ -856,6 +863,37 @@ def main() -> int:
         ],
     }
 
+    # ── resolve index + the entry check (ratchet: report-only for baseline entries)
+    resolve_doc = rar_resolve.build_index(
+        registry, REPO_ROOT,
+        json.loads((REPO_ROOT / "aliases.json").read_text(encoding="utf-8")),
+    )
+    resolve_doc["self_url"] = f"{RAW_BASE}/api/v1/resolve.json"
+    entry_check = rar_resolve.check_entries(registry, resolve_doc)
+    baseline = (json.loads(ENTRY_BASELINE.read_text(encoding="utf-8"))
+                if ENTRY_BASELINE.exists() else {"entries": {}, "aliases": []})
+    new_failures = rar_resolve.ratchet(entry_check, baseline)
+    passing = sum(1 for p in entry_check["entries"].values() if not p)
+    resolve_doc["check"] = {
+        "passing": passing, "total": len(entry_check["entries"]),
+        "baseline_file": "state/entry_check_baseline.json",
+        "failing": {n: p for n, p in sorted(entry_check["entries"].items()) if p},
+        "aliases_unresolved": entry_check["aliases"],
+    }
+    resolve_sha8 = sha8(resolve_doc)   # no timestamp: the same names give the same bytes
+    status["endpoints"].append({"name": "resolve", "count": len(resolve_doc["names"]),
+                                "sha8": resolve_sha8,
+                                "version_path": f"versions/api/v1/resolve/{resolve_sha8}.json",
+                                "pages_url": f"{PAGES_BASE}/api/v1/resolve.json"})
+    manifest["endpoints"]["resolve"] = {
+        "url": f"{RAW_BASE}/api/v1/resolve.json",
+        "pages_url": f"{PAGES_BASE}/api/v1/resolve.json",
+        "description": (
+            "The resolving rule as data: a name, 'name @vN' or an old alias resolves to exactly "
+            "one file, or to a plain refusal (unknown, ambiguous). See scripts/rar_resolve.py."
+        ),
+    }
+
     # ── write
     outputs = [
         (MANIFEST, manifest),
@@ -868,6 +906,7 @@ def main() -> int:
         (AUDIENCE_DIR / "map.json", audience_map),
         (API_DIR / "status.json", status),
         (API_DIR / "badge.json", badge),
+        (API_DIR / "resolve.json", resolve_doc),
     ]
 
     print(f"{'Checking' if args.check else 'Building'} headless static API")
@@ -897,8 +936,15 @@ def main() -> int:
             print(f"  {'checked' if args.check else 'wrote'} "
                   f"{relative.as_posix():<34} {size/1024:7.1f} KB")
 
+    print(f"  entry check: {passing} of {len(entry_check['entries'])} entries pass; "
+          f"{len(new_failures)} new failure(s) outside the baseline")
     print()
     print("  untouched: api/v1/index.json, api/v1/agent/**, api/v1/sprite/**")
+    if new_failures:
+        print("Entry check failed (new entries must carry every shared field):", file=sys.stderr)
+        for failure in new_failures:
+            print(f"  {failure}", file=sys.stderr)
+        return 1
     if drift:
         print("Static API drift detected:", file=sys.stderr)
         for difference in drift:

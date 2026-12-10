@@ -25,6 +25,8 @@ on:
       - 'build_registry.py'
       - 'scripts/static_api.py'
       - 'scripts/build_static_api.py'
+      - 'scripts/rar_resolve.py'
+      - 'state/entry_check_baseline.json'
       - 'scripts/build_front_page.py'
       - 'tools/stamp_ticket.py'
       - 'tools/build_agent_pages.py'
@@ -199,7 +201,7 @@ jobs:
                   manifest.json api/v1/catalog.json api/v1/taxonomy.json \
                   api/v1/match.json api/v1/marketplaces.json \
                   api/v1/skills.json \
-                  api/v1/status.json api/v1/badge.json \
+                  api/v1/status.json api/v1/badge.json api/v1/resolve.json \
                   api/v1/audience api/v1/index.json api/v1/agent api/v1/sprite
           git add versions api/v1/front.json
           python scripts/tombstone.py --list | while IFS= read -r stub; do git add -- "$stub"; done
