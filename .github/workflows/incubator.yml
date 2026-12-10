@@ -1,9 +1,9 @@
 name: incubator
 on:
   push:
-    paths: ["incubator/**", ".github/workflows/incubator.yml"]
+    paths: ["incubator/**", "scripts/intake_sorter_agent.py", ".github/workflows/incubator.yml"]
   pull_request:
-    paths: ["incubator/**", ".github/workflows/incubator.yml"]
+    paths: ["incubator/**", "scripts/intake_sorter_agent.py", ".github/workflows/incubator.yml"]
 permissions:
   contents: read
 jobs:
@@ -15,3 +15,5 @@ jobs:
         with:
           python-version: "3.11"
       - run: python3 incubator/build_incubator.py --check
+      # Agent submissions waiting in incubator/agents: show the sorter's answer for each (report only).
+      - run: python3 scripts/intake_sorter_agent.py --incubator

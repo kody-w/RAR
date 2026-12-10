@@ -1,0 +1,71 @@
+{
+  "schema": "rar-static-api-status/1.0",
+  "generated": "2026-12-09T19:05:49Z",
+  "summary": {
+    "agents": 386,
+    "publishers": 11,
+    "categories": 14,
+    "business": 382,
+    "consumer": 306,
+    "use_cases": 23,
+    "index_terms": 3287
+  },
+  "endpoints": [
+    {
+      "name": "catalog",
+      "count": 386,
+      "sha8": "e64108775d2c",
+      "version_path": "versions/api/v1/catalog/e64108775d2c.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/catalog.json"
+    },
+    {
+      "name": "taxonomy",
+      "count": 14,
+      "sha8": "fcdb3f70bf1a",
+      "version_path": "versions/api/v1/taxonomy/fcdb3f70bf1a.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/taxonomy.json"
+    },
+    {
+      "name": "match",
+      "count": 23,
+      "sha8": "0980d96dc9b3",
+      "version_path": "versions/api/v1/match/0980d96dc9b3.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/match.json"
+    },
+    {
+      "name": "audience/business",
+      "count": 382,
+      "sha8": "73c44025ee14",
+      "version_path": "versions/api/v1/audience/business/73c44025ee14.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/business.json"
+    },
+    {
+      "name": "audience/consumer",
+      "count": 306,
+      "sha8": "8f6f5f157cfc",
+      "version_path": "versions/api/v1/audience/consumer/8f6f5f157cfc.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/consumer.json"
+    },
+    {
+      "name": "audience/map",
+      "count": 386,
+      "sha8": "ead49c223458",
+      "version_path": "versions/api/v1/audience/map/ead49c223458.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/map.json"
+    },
+    {
+      "name": "marketplaces",
+      "count": 2,
+      "sha8": "144c10a4aa9b",
+      "version_path": "versions/api/v1/marketplaces/144c10a4aa9b.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/marketplaces.json"
+    },
+    {
+      "name": "resolve",
+      "count": 386,
+      "sha8": "afb7133b7a2f",
+      "version_path": "versions/api/v1/resolve/afb7133b7a2f.json",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/resolve.json"
+    }
+  ]
+}
