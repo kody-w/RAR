@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-09T03:35:03Z",
+  "generated_at": "2026-12-11T00:35:29Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -26760,6 +26760,34 @@
       "shelf": "pack",
       "_seed": 11298904168309211136,
       "_incantation": "FORGE FUSE PANTHER SILL STEPPE PROPHECY BRAND"
+    },
+    {
+      "name": "guid-memory",
+      "display_name": "GUID Memory",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.0",
+      "status": "current",
+      "path": "stacks/guid-memory",
+      "purpose": "Run any published member on a plain Brainstem with its memory streamed in by GUID: a sidecar stages the member's agent.py and memory.json, sends the chat, reads the memory back and leaves the Brainstem bare. The kernel is untouched. STAGING: one owner, two hosts; it moves down a layer only after rea",
+      "files": {
+        "README.md": {
+          "sha256": "d9e3b12e78af308aca948dd0b365fdaf2a17dae80dd024ba103e5b1c3d3ddfc7",
+          "verified": true
+        },
+        "guid_memory.py": {
+          "sha256": "0c433d04bcb1b5352ea60dee407bb0839c2c4afa1a5b8c3808e072b3c80810ce",
+          "verified": true
+        },
+        "split.py": {
+          "sha256": "121120bc9608dcbe7cee732b751e9b2d1c60874c897d8d9326573f53622351f3",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 8159440472482780882,
+      "_incantation": "FORTRESS MARK RAY WIELD SURGE VINE WELD"
     },
     {
       "name": "hive-release-rehearsal",
