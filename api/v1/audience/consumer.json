@@ -2,8 +2,8 @@
   "schema": "rar-catalog/1.0",
   "audience": "consumer",
   "description": "Agents appropriate for an individual audience. Enterprise-only agents are excluded.",
-  "generated": "2026-12-11T14:12:36Z",
-  "count": 307,
+  "generated": "2026-12-11T15:55:01Z",
+  "count": 308,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/consumer.json",
   "agents": [
     {
@@ -10720,6 +10720,51 @@
         "lines": 49,
         "size_kb": 2.4,
         "added_at": "2026-04-06T16:39:03-04:00"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "kody-w__herd_agent",
+      "name": "@kody-w/herd_agent",
+      "display_name": "Herd",
+      "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr.",
+      "version": "1.0.0",
+      "publisher": "@kody-w",
+      "author": "OpenRappter",
+      "category": "core",
+      "tags": [
+        "digest",
+        "herdr",
+        "agents",
+        "claude",
+        "codex",
+        "copilot"
+      ],
+      "quality_tier": "community",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [],
+      "source": {
+        "path": "agents/@kody-w/herd_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/herd_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/herd_agent.py",
+        "sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+        "pages": "https://kody-w.github.io/RAR/agents/@kody-w/herd_agent.py",
+        "version": {
+          "sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+          "sha8": "5299a8423abb",
+          "path": "versions/@kody-w/herd_agent/5299a8423abb.py"
+        }
+      },
+      "stats": {
+        "lines": 921,
+        "size_kb": 48.5,
+        "added_at": null
       }
     },
     {

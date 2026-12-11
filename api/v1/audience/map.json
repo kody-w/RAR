@@ -1,7 +1,7 @@
 {
   "schema": "rar-audience-map/1.0",
   "description": "Compact audience verdict per agent, for clients that already have the registry and only need to filter it. b=business, c=consumer, x=both. Absent means both.",
-  "generated": "2026-12-11T14:08:04Z",
+  "generated": "2026-12-11T15:55:01Z",
   "legend": {
     "b": "business",
     "c": "consumer",
@@ -10,9 +10,9 @@
   "counts": {
     "business_only": 80,
     "consumer_only": 4,
-    "both": 303,
-    "in_business_mode": 383,
-    "in_consumer_mode": 307
+    "both": 304,
+    "in_business_mode": 384,
+    "in_consumer_mode": 308
   },
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/map.json",
   "map": {
@@ -322,6 +322,7 @@
     "@kody-w/git_warehouse_agent": "x",
     "@kody-w/github_agent_library_agent": "x",
     "@kody-w/hello_world_agent": "x",
+    "@kody-w/herd_agent": "x",
     "@kody-w/hologram_dogg": "x",
     "@kody-w/host_compat_agent": "x",
     "@kody-w/install_rappter_distro_agent": "x",
@@ -1626,6 +1627,10 @@
       "c": 0.0
     },
     "@kody-w/hello_world_agent": {
+      "b": 0.0,
+      "c": 0.0
+    },
+    "@kody-w/herd_agent": {
       "b": 0.0,
       "c": 0.0
     },

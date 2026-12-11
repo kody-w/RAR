@@ -1,6 +1,6 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-11T14:08:04Z",
+  "generated": "2026-12-11T15:55:01Z",
   "categories": [
     {
       "name": "general",
@@ -12,7 +12,7 @@
     },
     {
       "name": "core",
-      "count": 38
+      "count": 39
     },
     {
       "name": "devtools",
@@ -70,7 +70,7 @@
     },
     {
       "name": "@kody-w",
-      "count": 80
+      "count": 81
     },
     {
       "name": "@rapp",
@@ -112,7 +112,7 @@
     },
     {
       "name": "community",
-      "count": 79
+      "count": 80
     },
     {
       "name": "official",
@@ -297,6 +297,10 @@
       "count": 7
     },
     {
+      "name": "agents",
+      "count": 7
+    },
+    {
       "name": "calendar",
       "count": 7
     },
@@ -325,6 +329,10 @@
       "count": 6
     },
     {
+      "name": "copilot",
+      "count": 6
+    },
+    {
       "name": "brainstem",
       "count": 6
     },
@@ -338,10 +346,6 @@
     },
     {
       "name": "assessment",
-      "count": 6
-    },
-    {
-      "name": "agents",
       "count": 6
     },
     {
@@ -390,10 +394,6 @@
     },
     {
       "name": "scaffolding",
-      "count": 5
-    },
-    {
-      "name": "copilot",
       "count": 5
     },
     {
@@ -746,6 +746,10 @@
     },
     {
       "name": "matplotlib",
+      "count": 3
+    },
+    {
+      "name": "digest",
       "count": 3
     },
     {
@@ -1146,10 +1150,6 @@
     },
     {
       "name": "conference",
-      "count": 2
-    },
-    {
-      "name": "digest",
       "count": 2
     },
     {
