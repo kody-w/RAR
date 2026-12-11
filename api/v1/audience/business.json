@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-11T15:59:36Z",
+  "generated": "2026-12-11T16:32:33Z",
   "count": 384,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -14203,7 +14203,7 @@
       "name": "@kody-w/herd_agent",
       "display_name": "Herd",
       "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "@kody-w",
       "author": "OpenRappter",
       "category": "core",
@@ -14223,17 +14223,17 @@
         "path": "agents/@kody-w/herd_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/herd_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/herd_agent.py",
-        "sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+        "sha256": "191f55630cef394ccfbb51b08e4403a20f246a4e7ec39d203602d3a4583556e8",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/herd_agent.py",
         "version": {
-          "sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
-          "sha8": "5299a8423abb",
-          "path": "versions/@kody-w/herd_agent/5299a8423abb.py"
+          "sha256": "191f55630cef394ccfbb51b08e4403a20f246a4e7ec39d203602d3a4583556e8",
+          "sha8": "191f55630cef",
+          "path": "versions/@kody-w/herd_agent/191f55630cef.py"
         }
       },
       "stats": {
-        "lines": 921,
-        "size_kb": 48.5,
+        "lines": 1157,
+        "size_kb": 61.6,
         "added_at": "2026-12-11T15:59:36Z"
       }
     },

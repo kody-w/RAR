@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-11T15:59:36Z",
+  "generated_at": "2026-12-11T16:32:33Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -21508,7 +21508,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/herd_agent",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "display_name": "Herd",
       "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr.",
       "author": "OpenRappter",
@@ -21531,15 +21531,15 @@
       },
       "_file": "agents/@kody-w/herd_agent.py",
       "_install_filename": "rar_kody_w_herd_agent.py",
-      "_sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+      "_sha256": "191f55630cef394ccfbb51b08e4403a20f246a4e7ec39d203602d3a4583556e8",
       "_lifecycle": "notarized",
-      "_receipt": "rar_49fe136f0a1d6ad1c297a5654537903abdf335b9c5f012bdbfa061b9badbfd50",
+      "_receipt": "rar_66fe6338f60b236126b2e9e991bd63e5b2a790e24833cd596e76a071f13bb9e8",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": 1869,
+        "issue": 1870,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
@@ -21554,17 +21554,17 @@
         ]
       },
       "_seed": 12432379602625368334,
-      "_size_kb": 48.5,
-      "_lines": 921,
+      "_size_kb": 61.6,
+      "_lines": 1157,
       "_has_card": true,
       "_added_at": "2026-12-11T15:59:36Z",
       "_first_commit_sha": "151e7ad566d9780bdaab7c89d998c4d0f064db49",
       "_latest_commit_sha": "151e7ad566d9780bdaab7c89d998c4d0f064db49",
-      "_card_sha256": "7d2accda1fa96bc1751c4cea0901efa6391837a81b2738bff56c2917b9fdb765",
+      "_card_sha256": "800bccfaa161fbff85dfbf515e8e33c340a56be42ac81d844954ce9401b36fd7",
       "_version": {
-        "sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
-        "sha8": "5299a8423abb",
-        "path": "versions/@kody-w/herd_agent/5299a8423abb.py"
+        "sha256": "191f55630cef394ccfbb51b08e4403a20f246a4e7ec39d203602d3a4583556e8",
+        "sha8": "191f55630cef",
+        "path": "versions/@kody-w/herd_agent/191f55630cef.py"
       }
     },
     {
