@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "consumer",
   "description": "Agents appropriate for an individual audience. Enterprise-only agents are excluded.",
-  "generated": "2026-12-11T14:08:04Z",
+  "generated": "2026-12-11T14:12:36Z",
   "count": 307,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/consumer.json",
   "agents": [
@@ -9348,7 +9348,7 @@
       "stats": {
         "lines": 714,
         "size_kb": 32.1,
-        "added_at": null
+        "added_at": "2026-12-11T14:12:36Z"
       }
     },
     {

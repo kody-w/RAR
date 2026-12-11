@@ -1,0 +1,66 @@
+{
+  "agent": "@kody-w/agent_organizer_agent",
+  "agent_file": "agent_organizer_agent.py",
+  "agent_sha256": "2d7c9277bf6c1d2e2e64e92684dd97743354ddcad53285944bcc91368c019417",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "AgentOrganizerAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "kody-w",
+    "category": "core",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Automatically files agents into folders and keeps Brainstem's flat AGENTS_PATH in sync via hardlinks.",
+    "display_name": "Agent Organizer",
+    "name": "@kody-w/agent_organizer_agent",
+    "quality_tier": "community",
+    "requires_env": [],
+    "say": [
+      "organize my agents",
+      "move the orders agents to John projects",
+      "disable the battery agent"
+    ],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "organize",
+      "agents",
+      "folders",
+      "library"
+    ],
+    "version": "1.0.0"
+  },
+  "runtime_name": "AgentOrganizer",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "action": {
+        "description": "status shows the folder tree; move files agents into a folder; disable/enable turns agents off/on; pin keeps an agent at the top level; undo reverts the last change.",
+        "enum": [
+          "status",
+          "sync",
+          "move",
+          "disable",
+          "enable",
+          "pin",
+          "undo",
+          "install"
+        ],
+        "type": "string"
+      },
+      "agents": {
+        "description": "Comma-separated agent files, stems or names, e.g. 'battery' or 'orders_app_agent.py, teams_sms'.",
+        "type": "string"
+      },
+      "folder": {
+        "description": "Target folder for move, relative to the library; nested paths allowed, e.g. 'John projects/Orders App'.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
+    "type": "object"
+  },
+  "version": "1.0.0"
+}
