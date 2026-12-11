@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-10T20:59:44Z",
+ "generated_at": "2026-12-11T22:06:08Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -10,33 +10,33 @@
   "forks": 1,
   "watchers": 0,
   "open_issues": 40,
-  "size_kb": 133256,
+  "size_kb": 139264,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-10T06:01:44Z",
+  "pushed_at": "2026-12-11T21:02:23Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 21766,
-  "clones": 21132,
+  "downloads": 21856,
+  "clones": 21222,
   "cdn_hits": 585,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 15852,
-  "ci_clone_estimate": 5280,
-  "page_views": 397,
-  "clone_uniques_14d": 430,
+  "clones_excluding_ci_estimate": 15898,
+  "ci_clone_estimate": 5324,
+  "page_views": 398,
+  "clone_uniques_14d": 431,
   "view_uniques_14d": 28,
-  "clone_uniques_daily_sum": 3873,
-  "view_uniques_daily_sum": 195,
-  "days_tracked": 120,
+  "clone_uniques_daily_sum": 3893,
+  "view_uniques_daily_sum": 196,
+  "days_tracked": 121,
   "tracking_since": "2026-07-14",
-  "agents": 386,
+  "agents": 388,
   "swarms": 2,
   "publishers": 11,
   "categories": 14,
-  "total_lines": 185967,
-  "total_kb": 8989.8,
+  "total_lines": 187838,
+  "total_kb": 9083.5,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-10",
-   "clones": 129,
-   "clone_uniques": 31,
-   "views": 22,
-   "cdn": 0
-  },
   {
    "date": "2026-09-11",
    "clones": 112,
@@ -677,6 +670,13 @@
    "clone_uniques": 5,
    "views": 4,
    "cdn": 0
+  },
+  {
+   "date": "2026-12-09",
+   "clones": 90,
+   "clone_uniques": 20,
+   "views": 1,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,7 +684,7 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 14,
+    "count": 15,
     "uniques": 5
    },
    {
@@ -759,15 +759,15 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 2919,
-  "views_14d": 56,
+  "clones_14d": 2940,
+  "views_14d": 57,
   "live": true,
-  "as_of": "2026-12-10T20:59:44Z"
+  "as_of": "2026-12-11T22:06:08Z"
  },
  "cdn": {
   "total_hits": 585,
   "bandwidth": 8486377,
-  "rank": 870877,
+  "rank": 873593,
   "agent_hits": 32,
   "files": [
    {
@@ -2539,6 +2539,40 @@
   ],
   "newest": [
    {
+    "name": "@kody-w/herd_agent",
+    "display_name": "Herd",
+    "publisher": "@kody-w",
+    "category": "core",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 1157,
+    "size_kb": 61.6,
+    "added_at": "2026-12-11T15:59:36Z",
+    "file": "agents/@kody-w/herd_agent.py",
+    "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr."
+   },
+   {
+    "name": "@kody-w/agent_organizer_agent",
+    "display_name": "Agent Organizer",
+    "publisher": "@kody-w",
+    "category": "core",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 714,
+    "size_kb": 32.1,
+    "added_at": "2026-12-11T14:12:36Z",
+    "file": "agents/@kody-w/agent_organizer_agent.py",
+    "description": "Automatically files agents into folders and keeps Brainstem's flat AGENTS_PATH in sync via hardlinks."
+   },
+   {
     "name": "@cat-agent-skills/agentic_transformation_advisor",
     "display_name": "Agentic Transformation Advisor",
     "publisher": "@cat-agent-skills",
@@ -2758,40 +2792,6 @@
     "added_at": "2026-11-29T17:15:08Z",
     "file": "agents/@aibast-library/activity_gap_agent.py",
     "description": "Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact."
-   },
-   {
-    "name": "@aibast-library/ai_customer_assistant",
-    "display_name": "Customer Escalations Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 14.0,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/ai_customer_assistant_agent.py",
-    "description": "Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates."
-   },
-   {
-    "name": "@aibast-library/ask_hr",
-    "display_name": "Ask HR Agent",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 13.2,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/ask_hr_agent.py",
-    "description": "Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions."
    }
   ],
   "publishers": [
@@ -2815,11 +2815,11 @@
    },
    {
     "name": "@kody-w",
-    "agents": 79,
+    "agents": 81,
     "downloads": 4,
     "score": 1,
     "reviews": 1,
-    "lines": 70317,
+    "lines": 72188,
     "rating": 5.0
    },
    {
@@ -2912,7 +2912,7 @@
    },
    {
     "name": "core",
-    "agents": 37,
+    "agents": 39,
     "downloads": 8,
     "score": 1,
     "reviews": 0
@@ -2997,7 +2997,7 @@
   ],
   "tiers": {
    "frontier": 252,
-   "community": 78,
+   "community": 80,
    "official": 46,
    "verified": 8,
    "private": 2
