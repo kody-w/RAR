@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-11T14:12:36Z",
+  "generated_at": "2026-12-11T14:14:12Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -19082,7 +19082,7 @@
       "_install_filename": "rar_discreetrappers_sharepoint_contract_analysis_agent.py",
       "_sha256": "6bfac36ced9e10e89b7a35b6e3a7464d3cc66e4f8832feedbbde899852aa3893",
       "_agentcard": "stacks/agentcard-bundles/cards/@discreetRappers/sharepoint_contract_analysis_agent.agentcard",
-      "_agentcard_sha256": "eca70bfabae2c7f26b3e210c98a0a564f93e2f16b83f05f276b4b400d72ed3ac",
+      "_agentcard_sha256": "52892d02447ef5233485cb58913e3565eaccde14e10a6f3a9af8be7e73bfc67e",
       "_lifecycle": "notarized",
       "_receipt": "rar_4b7017d3cc98ed91c57ed861d656e008e6b664c5440ed4b91de0dd3ca0620608",
       "_controller": {
@@ -22226,7 +22226,7 @@
       "_install_filename": "rar_kody_w_pdf_reader_agent.py",
       "_sha256": "aead7efc9eca21d1fff112ee0657a10a097b88516de1a8b5bc91fa3f69dc3aa4",
       "_agentcard": "stacks/agentcard-bundles/cards/@kody-w/pdf_reader_agent.agentcard",
-      "_agentcard_sha256": "69c18b028b311ae786e9a4fbf0a91e5ad8a8f8e958e7d6933f8863531f0f6219",
+      "_agentcard_sha256": "66e54df7da2cbeb91ce01deb4e4cab3cb5d69a1633e467cd69f6a671e09b7715",
       "_lifecycle": "notarized",
       "_receipt": "rar_4fb286e64b14889fbbad401174706c4bc2a144725cfe0243e2e7d86cd0806fd4",
       "_controller": {
