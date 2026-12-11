@@ -1,9 +1,9 @@
 {
   "artifact_type": "skill-catalog",
   "counts": {
-    "generated_projections": 405,
+    "generated_projections": 406,
     "reviewed_submissions": 2,
-    "total": 407
+    "total": 408
   },
   "description": "Static catalog of reviewed portable skills and generated Scout projections. Skill artifact kind is independent from protocol conformance; catalog admission never implies runtime or authenticated RAPP/1 compliance.",
   "hashing": {
@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "b3b68ab1731ccc06eaff24a8dc76cd87b3445cb81c4d2d335bb58b97dc3c5bd3",
+    "scout_catalog": "d6b93e0e8b68d15a951a65eee0f6fcb22ab0fdc9390aaee5dcf448d6bb3d9f5b",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -34148,6 +34148,108 @@
         "scout"
       ],
       "version": "1.0.3"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
+      "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr.",
+      "display_name": "rar-kody-w-herd",
+      "install": {
+        "bundle": "native-29",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+        "skill_name": "rar-kody-w-herd",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-kody-w-herd",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@kody-w/herd_agent",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "kody",
+        "herd",
+        "agent",
+        "every",
+        "coding",
+        "helper",
+        "on",
+        "computer",
+        "claude",
+        "code",
+        "codex",
+        "copilot",
+        "cli",
+        "gemini",
+        "more",
+        "run",
+        "watched",
+        "steered",
+        "openrappter",
+        "digest",
+        "of",
+        "herdr",
+        "native"
+      ],
+      "slug": "rar-kody-w-herd",
+      "source": {
+        "artifact_sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+        "entrypoint": "scout/bundles/native-29/skills/rar-kody-w-herd/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-herd/SKILL.md",
+            "sha256": "5d54dc5584ef994416b2ccb628d5460e435bbf4b886fdec693c81e06bd94a890",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-herd/herd_agent.py",
+            "sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/herd_agent.py"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-herd/rapp/agent.lock.json",
+            "sha256": "8a989042b27b4f9148b4e20ec273a130e93a025b28b879da4843b1c850280dd5",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-herd/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/scripts/run_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "151e7ad566d9780bdaab7c89d998c4d0f064db49",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "native",
+        "projection",
+        "scout"
+      ],
+      "version": "1.0.0"
     },
     {
       "artifact_type": "skill",

@@ -1,0 +1,41 @@
+{
+  "agent": "@kody-w/herd_agent",
+  "agent_file": "herd_agent.py",
+  "agent_sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "HerdAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "OpenRappter",
+    "category": "core",
+    "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr.",
+    "digest": {
+      "home": "https://herdr.dev",
+      "license": "Apache-2.0",
+      "product": "herdr",
+      "session": "openrappter"
+    },
+    "display_name": "Herd",
+    "example_call": "Start Claude Code in ~/src/app and have it fix the failing test.",
+    "name": "@kody-w/herd_agent",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "digest",
+      "herdr",
+      "agents",
+      "claude",
+      "codex",
+      "copilot"
+    ],
+    "version": "1.0.0"
+  },
+  "runtime_name": "Herd",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {},
+    "required": [],
+    "type": "object"
+  },
+  "version": "1.0.0"
+}

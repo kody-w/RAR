@@ -477,13 +477,14 @@
       ]
     },
     {
-      "bytes": 227233,
+      "bytes": 360967,
       "channel": "native",
-      "files": 12,
+      "files": 16,
       "id": "native-29",
       "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
       "skills": [
         "rar-kody-w-agent-organizer",
+        "rar-kody-w-herd",
         "rar-kody-w-keeper",
         "rar-kody-w-turn-limit"
       ]
@@ -23116,6 +23117,49 @@
       "source_kind": "rar-agent",
       "source_sha256": "dacc1cacd80777c63efa1e7ea140fca761df3a6f0df5d0bf116748ea30823009",
       "version": "1.0.3"
+    },
+    {
+      "bundle": "native-29",
+      "channel": "native",
+      "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5d54dc5584ef994416b2ccb628d5460e435bbf4b886fdec693c81e06bd94a890",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/SKILL.md"
+        },
+        {
+          "path": "herd_agent.py",
+          "sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/herd_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "8a989042b27b4f9148b4e20ec273a130e93a025b28b879da4843b1c850280dd5",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@kody-w/herd_agent",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+      "linked_agent": "herd_agent.py",
+      "parameters": {
+        "properties": {},
+        "required": [],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-kody-w-herd",
+      "skill_sha256": "5d54dc5584ef994416b2ccb628d5460e435bbf4b886fdec693c81e06bd94a890",
+      "source_commit": "151e7ad566d9780bdaab7c89d998c4d0f064db49",
+      "source_kind": "rar-agent",
+      "source_sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+      "version": "1.0.0"
     },
     {
       "bundle": "native-08",

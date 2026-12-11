@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-11T15:55:01Z",
+  "generated": "2026-12-11T15:59:36Z",
   "counts": {
     "native": 388,
     "aggregated": 0,
@@ -51,11 +51,11 @@
     "median_fill": "A component with no signal is filled with the median of every row that does carry it, and the row lists that component in `scored_at_median`. Absence of signal is not negative signal.",
     "order": "Rows are ordered by `origin_percentile` — position within their own origin — not by raw score, because a score is only comparable inside its origin. Sorting the raw numbers globally would hand the whole top of the page to whichever origin has the more generous signal distribution.",
     "deduplication": "A ref found in both the registry and a crawled index is ONE row. The skill toaster materialises index entries into real hosted agents, so the hosted agent is canonical and the index row becomes its provenance: `source` is populated and the source's own counters ride in `signals.source`, never added to RAR's.",
-    "clock": "Ages are measured from the newest timestamp in the inputs (2026-12-11T14:12:36Z), not from build time, so the same inputs always produce the same ages.",
+    "clock": "Ages are measured from the newest timestamp in the inputs (2026-12-11T15:59:36Z), not from build time, so the same inputs always produce the same ages.",
     "medians": {
       "community": 0.2958,
       "depth": 0.704,
-      "freshness": 0.5127,
+      "freshness": 0.5124,
       "reach": 0.5,
       "tier": 0.3
     }
@@ -84,7 +84,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 1.0,
+        "freshness": 0.9996,
         "tier": 0.55
       },
       "scores_on": [
@@ -119,6 +119,64 @@
     },
     {
       "rank": 2,
+      "ref": "@kody-w/herd_agent",
+      "title": "Herd",
+      "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr.",
+      "origin": "native",
+      "category": "core",
+      "tags": [
+        "digest",
+        "herdr",
+        "agents",
+        "claude",
+        "codex",
+        "copilot"
+      ],
+      "audience": "both",
+      "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fherd_agent",
+      "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/herd_agent.py",
+      "source": null,
+      "score": 65.2,
+      "origin_rank": 2,
+      "origin_size": 388,
+      "components": {
+        "community": 0.2958,
+        "depth": 1.0,
+        "freshness": 1.0,
+        "tier": 0.55
+      },
+      "scores_on": [
+        "community",
+        "depth",
+        "freshness",
+        "tier"
+      ],
+      "scored_at_median": [
+        "community"
+      ],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": "community",
+          "age_days": 0,
+          "lines": 921,
+          "has_card": true
+        },
+        "source": null
+      },
+      "why": [
+        "no community feedback yet - scored at the population median",
+        "community tier",
+        "newest in the registry",
+        "921 lines",
+        "has a rendered card"
+      ]
+    },
+    {
+      "rank": 3,
       "ref": "@rapp/rapp_dogg_agent",
       "title": "RAPP DOGG",
       "description": "Hotload one file and a brainstem knows rapp/1 exactly instead of guessing. Pulls the current protocol canon — frame rules, identity minting law, kind families, egg determinism, the exchange contract, and the vocabulary with each term's status — from a public, static, unauthenticated DOGG anchor, and injects it into the system prompt every turn. Read-only: installs nothing, executes nothing it fetches.",
@@ -141,12 +199,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/rapp_dogg_agent.py",
       "source": null,
       "score": 65.0,
-      "origin_rank": 2,
+      "origin_rank": 3,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.5398,
+        "freshness": 0.5396,
         "tier": 1.0
       },
       "scores_on": [
@@ -180,7 +238,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "ref": "@kody-w/skill_toaster_agent",
       "title": "SkillToaster",
       "description": "Turns an aggregated third-party entry into a real, deterministic RAPP agent: licensed recipes are carried verbatim with attribution (prompt, prerequisites, steps, expected output), metadata-only entries get a method for their shape, and a model pass through the local Brainstem can enrich either into a cached, digest-keyed refinement the build consumes.",
@@ -198,12 +256,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/skill_toaster_agent.py",
       "source": null,
       "score": 63.4,
-      "origin_rank": 3,
+      "origin_rank": 4,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4678,
+        "freshness": 0.4676,
         "tier": 1.0
       },
       "scores_on": [
@@ -237,7 +295,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "ref": "@kody-w/rapp_sentinel_agent",
       "title": "RAPP Sentinel",
       "description": "Run the RAPP Sentinel from the brainstem: free health verdicts over your declared GitHub targets, a roll-call of N mutually-verifying AI watchers, published heads peers can check, overnight standup reports — a watchdog that can't quietly lie.",
@@ -258,12 +316,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rapp_sentinel_agent.py",
       "source": null,
       "score": 62.3,
-      "origin_rank": 4,
+      "origin_rank": 5,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.8979,
-        "freshness": 0.516,
+        "freshness": 0.5157,
         "tier": 1.0
       },
       "scores_on": [
@@ -297,7 +355,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "ref": "@rapter/rapp_dogg_agent",
       "title": "RapterBox RAPP DOGG",
       "description": "Hotload one file and a brainstem knows rapp/1 exactly instead of guessing. Pulls the current protocol canon — frame rules, identity minting law, kind families, egg determinism, the exchange contract, and the vocabulary with each term's status — from a public, static, unauthenticated DOGG anchor, and injects it into the system prompt every turn. Read-only: installs nothing, executes nothing it fetches.",
@@ -320,12 +378,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapter/rapp_dogg_agent.py",
       "source": null,
       "score": 61.8,
-      "origin_rank": 5,
+      "origin_rank": 6,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.5399,
+        "freshness": 0.5397,
         "tier": 0.85
       },
       "scores_on": [
@@ -359,7 +417,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "ref": "@kody-w/connected_solution_agent",
       "title": "ConnectedSolution",
       "description": "Packages a BasicAgent stack into an import-ready Copilot Studio connected-agents solution zip, optionally publishing via the Dataverse Web API.",
@@ -378,12 +436,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/connected_solution_agent.py",
       "source": null,
       "score": 61.4,
-      "origin_rank": 6,
+      "origin_rank": 7,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3712,
+        "freshness": 0.3711,
         "tier": 1.0
       },
       "scores_on": [
@@ -417,7 +475,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "ref": "@kody-w/source_capture_agent",
       "title": "Source Capture",
       "description": "Archive assistant-fed browser chats and CLI exports locally, with cross-source SQLite search and JSONL/Markdown export. Claude, ChatGPT and Gemini tested on simulated UIs only.",
@@ -435,12 +493,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/source_capture_agent.py",
       "source": null,
       "score": 61.1,
-      "origin_rank": 7,
+      "origin_rank": 8,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.8076,
+        "freshness": 0.8072,
         "tier": 0.55
       },
       "scores_on": [
@@ -474,7 +532,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "ref": "@kody-w/transcript2prototype",
       "title": "Transcript2Prototype",
       "description": "Turns a business transcript into a working prototype — demo script, injected M365 demo iframe, generated agents, twin test runs, factory export.",
@@ -495,12 +553,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/transcript2prototype_agent.py",
       "source": null,
       "score": 61.1,
-      "origin_rank": 8,
+      "origin_rank": 9,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3603,
+        "freshness": 0.3602,
         "tier": 1.0
       },
       "scores_on": [
@@ -534,7 +592,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "ref": "@rapp/drift",
       "title": "DriftAgent",
       "description": "Fetches canonical RAPP spec sources from GitHub, detects schema-version drift, and reports which source wins per the fixed authority order.",
@@ -553,12 +611,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/drift_agent.py",
       "source": null,
       "score": 60.8,
-      "origin_rank": 9,
+      "origin_rank": 10,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3444,
+        "freshness": 0.3443,
         "tier": 1.0
       },
       "scores_on": [
@@ -592,7 +650,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 11,
       "ref": "@rapp/rapp",
       "title": "RappAgent",
       "description": "Navigates the whole RAPP estate — identity, doors, local cubbies, shared neighborhood repos, eggs, super-RAR search — and serves the spec map.",
@@ -615,12 +673,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/rapp_agent.py",
       "source": null,
       "score": 60.8,
-      "origin_rank": 10,
+      "origin_rank": 11,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3444,
+        "freshness": 0.3443,
         "tier": 1.0
       },
       "scores_on": [
@@ -654,7 +712,7 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 12,
       "ref": "@kody-w/keeper_agent",
       "title": "Keeper",
       "description": "Keeps every ask the person makes, word for word, outside the chat: an ask closes only with evidence, hand work is counted until it becomes an agent, decisions keep their reason, and one chat can hand its open state to another.",
@@ -671,13 +729,13 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fkeeper_agent",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/keeper_agent.py",
       "source": null,
-      "score": 60.6,
-      "origin_rank": 11,
+      "score": 60.5,
+      "origin_rank": 12,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.8415,
-        "freshness": 0.9413,
+        "freshness": 0.9409,
         "tier": 0.55
       },
       "scores_on": [
@@ -696,7 +754,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "community",
-          "age_days": 10,
+          "age_days": 11,
           "lines": 379,
           "has_card": true
         },
@@ -705,13 +763,13 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "community tier",
-        "added 10 days ago",
+        "added 11 days ago",
         "379 lines",
         "has a rendered card"
       ]
     },
     {
-      "rank": 12,
+      "rank": 13,
       "ref": "@rapp/rar_steward",
       "title": "RarStewardAgent",
       "description": "Surveys the public RAR catalog over HTTP for health, duplicate clusters, and junk candidates, returning operator-mediated cleanup guidance.",
@@ -731,12 +789,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/rar_steward_agent.py",
       "source": null,
       "score": 60.4,
-      "origin_rank": 12,
+      "origin_rank": 13,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.9804,
-        "freshness": 0.3444,
+        "freshness": 0.3443,
         "tier": 1.0
       },
       "scores_on": [
@@ -770,7 +828,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 14,
       "ref": "@kody-w/agent_workbench",
       "title": "Agent Workbench",
       "description": "Scaffolds, validates, dry-runs, diffs, and publishes single-file RAPP agents against the registry via GitHub Issues-as-API.",
@@ -788,13 +846,13 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fagent_workbench",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/agent_workbench_agent.py",
       "source": null,
-      "score": 60.2,
-      "origin_rank": 13,
+      "score": 60.1,
+      "origin_rank": 14,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -828,7 +886,7 @@
       ]
     },
     {
-      "rank": 14,
+      "rank": 15,
       "ref": "@kody-w/github_agent_library_agent",
       "title": "GitHubAgentLibrary",
       "description": "Browses, searches, and installs agents from the kody-w/AI-Agent-Templates GitHub repo into local agent storage.",
@@ -844,13 +902,13 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fgithub_agent_library_agent",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/github_agent_library_agent.py",
       "source": null,
-      "score": 60.2,
-      "origin_rank": 14,
+      "score": 60.1,
+      "origin_rank": 15,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -884,7 +942,7 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 16,
       "ref": "@kody-w/install_rappter_distro_agent",
       "title": "Install Rappter Distro",
       "description": "Installs the full rappter-distro over a bare kernel by fetching files from raw.githubusercontent.com with per-file sha256 verification.",
@@ -901,13 +959,13 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Finstall_rappter_distro_agent",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/install_rappter_distro_agent.py",
       "source": null,
-      "score": 60.2,
-      "origin_rank": 15,
+      "score": 60.1,
+      "origin_rank": 16,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -941,7 +999,7 @@
       ]
     },
     {
-      "rank": 16,
+      "rank": 17,
       "ref": "@kody-w/rappterpedia_agent",
       "title": "RappterpediaAgent",
       "description": "Generates wiki articles, forum threads, and replies for the Rappterpedia knowledge base from rules-as-data templates.",
@@ -959,13 +1017,13 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Frappterpedia_agent",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rappterpedia_agent.py",
       "source": null,
-      "score": 60.2,
-      "origin_rank": 16,
+      "score": 60.1,
+      "origin_rank": 17,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -999,7 +1057,7 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 18,
       "ref": "@kody-w/rar_remote_agent",
       "title": "RAR Remote Agent",
       "description": "Discovers, searches, installs, votes on, reviews, and submits RAR agents via GitHub raw fetches and Issues, using the brainstem's GitHub token.",
@@ -1018,13 +1076,13 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Frar_remote_agent",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rar_remote_agent.py",
       "source": null,
-      "score": 60.2,
-      "origin_rank": 17,
+      "score": 60.1,
+      "origin_rank": 18,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -1058,7 +1116,7 @@
       ]
     },
     {
-      "rank": 18,
+      "rank": 19,
       "ref": "@kody-w/workiq",
       "title": "WorkIQ",
       "description": "Queries Microsoft 365 through the official Work IQ CLI, including direct entity reads for live Teams data when semantic ask results are insufficient.",
@@ -1077,13 +1135,13 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fworkiq",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/workiq_agent.py",
       "source": null,
-      "score": 60.2,
-      "origin_rank": 18,
+      "score": 60.1,
+      "origin_rank": 19,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -1117,7 +1175,7 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 20,
       "ref": "@kody-w/kody2day_studio_agent",
       "title": "Kody2day Studio",
       "description": "Make the daily Kody2day episode: the day's digest → Claude writes the RAPP lesson, Copilot refutes it, the education-shorts pack renders a narrated 16:9 explainer plus byte-sized Shorts → queue with YouTube metadata.",
@@ -1138,12 +1196,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/kody2day_studio_agent.py",
       "source": null,
       "score": 59.9,
-      "origin_rank": 19,
+      "origin_rank": 20,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.7879,
-        "freshness": 0.5161,
+        "freshness": 0.5159,
         "tier": 1.0
       },
       "scores_on": [
@@ -1162,7 +1220,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "official",
-          "age_days": 114,
+          "age_days": 115,
           "lines": 338,
           "has_card": true
         },
@@ -1171,13 +1229,13 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "official tier",
-        "added 114 days ago",
+        "added 115 days ago",
         "338 lines",
         "has a rendered card"
       ]
     },
     {
-      "rank": 20,
+      "rank": 21,
       "ref": "@kody-w/rappter_engine_agent",
       "title": "RappterEngine",
       "description": "Provides a base class for rules-as-data content engines — subclass it, override tick(), and run it as a CLI or brainstem tool.",
@@ -1196,12 +1254,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rappter_engine_agent.py",
       "source": null,
       "score": 59.8,
-      "origin_rank": 20,
+      "origin_rank": 21,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.9856,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -1235,7 +1293,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "ref": "@kody-w/rapp_sdk_builder",
       "title": "RAPP SDK Builder",
       "description": "Mints rappids, builds and verifies rapp/1 frames, scaffolds organism seeds, and lints public GitHub repos for RAPP spec compliance.",
@@ -1254,12 +1312,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rapp_sdk_builder_agent.py",
       "source": null,
       "score": 59.7,
-      "origin_rank": 21,
+      "origin_rank": 22,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.8704,
-        "freshness": 0.423,
+        "freshness": 0.4228,
         "tier": 1.0
       },
       "scores_on": [
@@ -1293,7 +1351,7 @@
       ]
     },
     {
-      "rank": 22,
+      "rank": 23,
       "ref": "@rapp/twin_agent",
       "title": "Twin",
       "description": "Manages the local digital-twin lifecycle — summon, hatch eggs, boot each twin as its own brainstem, stop, chat, inspect — under ~/.rapp/twins/.",
@@ -1314,12 +1372,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/twin_agent.py",
       "source": null,
       "score": 59.6,
-      "origin_rank": 22,
+      "origin_rank": 23,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2906,
+        "freshness": 0.2904,
         "tier": 1.0
       },
       "scores_on": [
@@ -1353,7 +1411,7 @@
       ]
     },
     {
-      "rank": 23,
+      "rank": 24,
       "ref": "@wildhaven/bellows_agent",
       "title": "Bellows",
       "description": "Builds a paste-ready self-critique 'doubledown' prompt for ten escalating ideas, persisting a local kill log so each loop learns from the last.",
@@ -1374,12 +1432,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@wildhaven/bellows_agent.py",
       "source": null,
       "score": 59.4,
-      "origin_rank": 23,
+      "origin_rank": 24,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.979,
-        "freshness": 0.2992,
+        "freshness": 0.2991,
         "tier": 1.0
       },
       "scores_on": [
@@ -1413,7 +1471,7 @@
       ]
     },
     {
-      "rank": 24,
+      "rank": 25,
       "ref": "@rapp/exec_brief_agent",
       "title": "Executive Brief",
       "description": "Produces an executive brief on a topic by chaining four inlined LLM personas over Azure OpenAI, OpenAI, or a local Copilot session.",
@@ -1429,12 +1487,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/exec_brief_agent.py",
       "source": null,
       "score": 59.2,
-      "origin_rank": 24,
+      "origin_rank": 25,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2684,
+        "freshness": 0.2683,
         "tier": 1.0
       },
       "scores_on": [
@@ -1468,7 +1526,7 @@
       ]
     },
     {
-      "rank": 25,
+      "rank": 26,
       "ref": "@rapp/moment_factory_agent",
       "title": "MomentFactory",
       "description": "Converts a moment (commit, message, idea) into a publishable Drop — hook, body, channel, card, and seed — through seven inlined LLM personas.",
@@ -1486,12 +1544,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/moment_factory_agent.py",
       "source": null,
       "score": 59.2,
-      "origin_rank": 25,
+      "origin_rank": 26,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2684,
+        "freshness": 0.2683,
         "tier": 1.0
       },
       "scores_on": [
@@ -1525,7 +1583,7 @@
       ]
     },
     {
-      "rank": 26,
+      "rank": 27,
       "ref": "@rapp/pitch_deck_agent",
       "title": "PitchDeck",
       "description": "Generates a self-contained HTML executive pitch deck from a topic — one LLM call shapes the narrative, a fixed template assembles the slides.",
@@ -1544,12 +1602,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/pitch_deck_agent.py",
       "source": null,
       "score": 59.2,
-      "origin_rank": 26,
+      "origin_rank": 27,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2684,
+        "freshness": 0.2683,
         "tier": 1.0
       },
       "scores_on": [
@@ -1583,7 +1641,7 @@
       ]
     },
     {
-      "rank": 27,
+      "rank": 28,
       "ref": "@rapp/rapp_publish_agent",
       "title": "RappPublish",
       "description": "Classifies a RAPP artifact (agent, rapplication, or sense) and opens the matching submission issue in its store repo via the GitHub API.",
@@ -1602,12 +1660,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/rapp_publish_agent.py",
       "source": null,
       "score": 59.2,
-      "origin_rank": 27,
+      "origin_rank": 28,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2685,
+        "freshness": 0.2684,
         "tier": 1.0
       },
       "scores_on": [
@@ -1641,7 +1699,7 @@
       ]
     },
     {
-      "rank": 28,
+      "rank": 29,
       "ref": "@rapp/rapplication_agent",
       "title": "Rapplication",
       "description": "Bundles a single-file agent (and optional service) into a publish-ready rapplication directory with manifest.json and a catalog index entry.",
@@ -1659,12 +1717,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/rapplication_agent.py",
       "source": null,
       "score": 59.2,
-      "origin_rank": 28,
+      "origin_rank": 29,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2685,
+        "freshness": 0.2684,
         "tier": 1.0
       },
       "scores_on": [
@@ -1698,7 +1756,7 @@
       ]
     },
     {
-      "rank": 29,
+      "rank": 30,
       "ref": "@rapp/vibe_builder_agent",
       "title": "VibeBuilder",
       "description": "Builds a complete rapplication (agent + service) from a natural language description.",
@@ -1714,12 +1772,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/vibe_builder_agent.py",
       "source": null,
       "score": 59.2,
-      "origin_rank": 29,
+      "origin_rank": 30,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2684,
+        "freshness": 0.2683,
         "tier": 1.0
       },
       "scores_on": [
@@ -1753,7 +1811,7 @@
       ]
     },
     {
-      "rank": 30,
+      "rank": 31,
       "ref": "@kody-w/kody2day_agent",
       "title": "Kody2day",
       "description": "Keep up with Kody: today's digest of what he shipped across his public GitHub, any past day, a multi-day catch-up, or a search by repo — Kody's own commits separated from the fleet of bots.",
@@ -1773,12 +1831,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/kody2day_agent.py",
       "source": null,
       "score": 59.1,
-      "origin_rank": 30,
+      "origin_rank": 31,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.7473,
-        "freshness": 0.516,
+        "freshness": 0.5158,
         "tier": 1.0
       },
       "scores_on": [
@@ -1812,7 +1870,7 @@
       ]
     },
     {
-      "rank": 31,
+      "rank": 32,
       "ref": "@rapp/fleet_commander",
       "title": "FleetCommander",
       "description": "Builds new RAR agents from a natural-language spec — plans, writes pytest tests, generates code via the Copilot CLI, iterates, and publishes.",
@@ -1831,12 +1889,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/fleet_commander_agent.py",
       "source": null,
       "score": 59.0,
-      "origin_rank": 31,
+      "origin_rank": 32,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.259,
+        "freshness": 0.2589,
         "tier": 1.0
       },
       "scores_on": [
@@ -1870,7 +1928,7 @@
       ]
     },
     {
-      "rank": 32,
+      "rank": 33,
       "ref": "@rapp/learn_new",
       "title": "LearnNew",
       "description": "Creates new single-file RAPP agents by adapting a real published agent from the public microsoft/aibast-agents-library (sha256-verified, MIT-attributed, mutated not regenerated); or, with source='chat', saves an agent the chat model wrote only after its own test call passes; built-in scratch templates remain as an explicit fallback.",
@@ -1890,12 +1948,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/learn_new_agent.py",
       "source": null,
       "score": 58.9,
-      "origin_rank": 32,
+      "origin_rank": 33,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2575,
+        "freshness": 0.2574,
         "tier": 1.0
       },
       "scores_on": [
@@ -1929,7 +1987,7 @@
       ]
     },
     {
-      "rank": 33,
+      "rank": 34,
       "ref": "@rapp/swarm_factory_agent",
       "title": "SwarmFactory",
       "description": "Generates, builds, installs, and uninstalls RAPP swarms — converging local agents into single shareable .py files via the RAPP Store catalog.",
@@ -1947,12 +2005,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/swarm_factory_agent.py",
       "source": null,
       "score": 58.9,
-      "origin_rank": 33,
+      "origin_rank": 34,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2575,
+        "freshness": 0.2574,
         "tier": 1.0
       },
       "scores_on": [
@@ -1986,7 +2044,7 @@
       ]
     },
     {
-      "rank": 34,
+      "rank": 35,
       "ref": "@rapp/drift_watcher",
       "title": "DriftWatcherAgent",
       "description": "Watches drift-labeled GitHub Issues via the gh CLI and stages each proposed fix as a pull request; proposes only, never merges or closes.",
@@ -2008,12 +2066,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/drift_watcher_agent.py",
       "source": null,
       "score": 58.8,
-      "origin_rank": 34,
+      "origin_rank": 35,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.9057,
-        "freshness": 0.3454,
+        "freshness": 0.3452,
         "tier": 1.0
       },
       "scores_on": [
@@ -2047,7 +2105,7 @@
       ]
     },
     {
-      "rank": 35,
+      "rank": 36,
       "ref": "@rapp/forge_provenance_agent",
       "title": "Forge Provenance",
       "description": "Stamp a forged artifact bundle with the fingerprint of the RAPP agent it came from, then prove later that it never drifted. Reports per file: current, STALE (source moved), HAND-EDITED (derived file was edited and the edit will be lost), MISSING, or UNSTAMPED (provenance unknown, which never renders as healthy). Fingerprints the agent's declarative surface, read with ast and never imported, so a comment change does not cry wolf but a description change does.",
@@ -2068,12 +2126,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/forge_provenance_agent.py",
       "source": null,
       "score": 58.7,
-      "origin_rank": 35,
+      "origin_rank": 36,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.7054,
-        "freshness": 0.5399,
+        "freshness": 0.5397,
         "tier": 1.0
       },
       "scores_on": [
@@ -2107,7 +2165,7 @@
       ]
     },
     {
-      "rank": 36,
+      "rank": 37,
       "ref": "@kody-w/education_shorts_agent",
       "title": "Education Shorts",
       "description": "Turns a topic into an animated 9:16 educational YouTube Short: linted script, HyperFrames composition, check, MP4 — every stage a file on a chained ledger.",
@@ -2126,12 +2184,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/education_shorts_agent.py",
       "source": null,
       "score": 58.0,
-      "origin_rank": 36,
+      "origin_rank": 37,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.6975,
-        "freshness": 0.5157,
+        "freshness": 0.5154,
         "tier": 1.0
       },
       "scores_on": [
@@ -2165,7 +2223,7 @@
       ]
     },
     {
-      "rank": 37,
+      "rank": 38,
       "ref": "@rapp/egg_hatcher",
       "title": "EggHatcher",
       "description": "Introspects any .egg cartridge (local path or URL) and routes it by manifest schema/type to hatch, install, or mount; refuses unknown kinds.",
@@ -2184,12 +2242,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/egg_hatcher_agent.py",
       "source": null,
       "score": 57.6,
-      "origin_rank": 37,
+      "origin_rank": 38,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.9044,
-        "freshness": 0.2906,
+        "freshness": 0.2904,
         "tier": 1.0
       },
       "scores_on": [
@@ -2223,7 +2281,7 @@
       ]
     },
     {
-      "rank": 38,
+      "rank": 39,
       "ref": "@rapter/hive_shape_agent",
       "title": "Hive Shape",
       "description": "Look at every cubby in a hive at once and report its SHAPE — divergence (who disagrees about what the world is), silence (who did not answer, always named), mass (where the population actually lives), and spread (how unlike each other the members are). Private by construction: publishes nothing, writes no frame, and leaves the picture on the operator's machine.",
@@ -2244,12 +2302,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapter/hive_shape_agent.py",
       "source": null,
       "score": 57.5,
-      "origin_rank": 38,
+      "origin_rank": 39,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.801,
-        "freshness": 0.5399,
+        "freshness": 0.5397,
         "tier": 0.85
       },
       "scores_on": [
@@ -2283,7 +2341,7 @@
       ]
     },
     {
-      "rank": 39,
+      "rank": 40,
       "ref": "@rapp/store_navigator_agent",
       "title": "StoreNavigator",
       "description": "Lists, searches, compares, and recommends rapplications from the RAPP_Store catalog over HTTP, with keyword scoring when no LLM is available.",
@@ -2301,12 +2359,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/store_navigator_agent.py",
       "source": null,
       "score": 57.3,
-      "origin_rank": 39,
+      "origin_rank": 40,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.9136,
-        "freshness": 0.2684,
+        "freshness": 0.2683,
         "tier": 1.0
       },
       "scores_on": [
@@ -2340,7 +2398,7 @@
       ]
     },
     {
-      "rank": 40,
+      "rank": 41,
       "ref": "@kody-w/pdf_reader_agent",
       "title": "PDF Reader",
       "description": "Lists the PDFs handed to this Brainstem and reads the text of one, a page range at a time; read-only, no network.",
@@ -2358,12 +2416,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/pdf_reader_agent.py",
       "source": null,
       "score": 57.1,
-      "origin_rank": 40,
+      "origin_rank": 41,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9204,
+        "freshness": 0.92,
         "tier": 0.55
       },
       "scores_on": [
@@ -2397,7 +2455,7 @@
       ]
     },
     {
-      "rank": 41,
+      "rank": 42,
       "ref": "@kody-w/launch_to_public_agent",
       "title": "Launch to Public",
       "description": "Snapshots the local brainstem via bond.py and plants it onto a public GitHub repo with a continuation manifest and launch fingerprint.",
@@ -2416,12 +2474,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/ecosystem-grail-stack/launch_to_public_agent.py",
       "source": null,
       "score": 56.4,
-      "origin_rank": 41,
+      "origin_rank": 42,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2875,
+        "freshness": 0.2874,
         "tier": 0.85
       },
       "scores_on": [
@@ -2455,7 +2513,7 @@
       ]
     },
     {
-      "rank": 42,
+      "rank": 43,
       "ref": "@kody-w/plant_seed_agent",
       "title": "Plant Seed",
       "description": "Creates a grail-complete public seed repo (neighborhood or twin) via the gh CLI, showing the full file plan first with dry-run on by default.",
@@ -2475,12 +2533,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/ecosystem-grail-stack/plant_seed_agent.py",
       "source": null,
       "score": 56.4,
-      "origin_rank": 42,
+      "origin_rank": 43,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2875,
+        "freshness": 0.2874,
         "tier": 0.85
       },
       "scores_on": [
@@ -2514,7 +2572,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 44,
       "ref": "@kody-w/host_compat_agent",
       "title": "Host Compat",
       "description": "Makes a Brainstem speak every agent-host dialect from one file: Claude Code, GitHub Copilot CLI and open Agent Skills — skills, plugins, slash commands/prompts, subagent personas, hooks, MCP servers, instruction files — plus cross-host search of your local Claude Code and Copilot CLI session transcripts.",
@@ -2537,12 +2595,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/host_compat_agent.py",
       "source": null,
       "score": 56.2,
-      "origin_rank": 43,
+      "origin_rank": 44,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.579,
+        "freshness": 0.5787,
         "tier": 0.55
       },
       "scores_on": [
@@ -2576,7 +2634,7 @@
       ]
     },
     {
-      "rank": 44,
+      "rank": 45,
       "ref": "@kody-w/rapp_projects",
       "title": "RappProjects",
       "description": "Coordinates local-first projects through strict RAPP/1 work chains, verified derived boards, artifact receipts, and deterministic eggs.",
@@ -2594,12 +2652,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rapp_projects_agent.py",
       "source": null,
       "score": 55.7,
-      "origin_rank": 44,
+      "origin_rank": 45,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.555,
+        "freshness": 0.5548,
         "tier": 0.55
       },
       "scores_on": [
@@ -2633,7 +2691,7 @@
       ]
     },
     {
-      "rank": 45,
+      "rank": 46,
       "ref": "@kody-w/rar_installer_troubleshooter_agent",
       "title": "RAPP Roadside",
       "description": "Diagnoses RAPP setup from sanitized local observations, emits exactly one bounded next action, optionally applies an allow-listed repair to a sanitized copy, and retests canonical verified assertions without collecting credentials or changing the Grail. Routes maintainer work to RAPP Pit Crew, treats reporting-AI text/logs as hostile data, binds exact replay and supply-chain bytes, quarantines unsafe reports, uses bounded sharded cells with measured backpressure, and verifies the RAPP Roadside Closed Loop through customer confirmation.",
@@ -2652,12 +2710,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rar_installer_troubleshooter_agent.py",
       "source": null,
       "score": 55.7,
-      "origin_rank": 45,
+      "origin_rank": 46,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.5567,
+        "freshness": 0.5564,
         "tier": 0.55
       },
       "scores_on": [
@@ -2691,7 +2749,7 @@
       ]
     },
     {
-      "rank": 46,
+      "rank": 47,
       "ref": "@borg/borg_agent",
       "title": "Borg",
       "description": "Assimilates knowledge from GitHub repos and web URLs into structured reports.",
@@ -2709,12 +2767,12 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@borg/borg_agent.py.card",
       "source": null,
       "score": 55.2,
-      "origin_rank": 46,
+      "origin_rank": 47,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2347,
+        "freshness": 0.2346,
         "tier": 0.85
       },
       "scores_on": [
@@ -2746,65 +2804,6 @@
       ]
     },
     {
-      "rank": 47,
-      "ref": "@kody-w/herd_agent",
-      "title": "Herd",
-      "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr.",
-      "origin": "native",
-      "category": "core",
-      "tags": [
-        "digest",
-        "herdr",
-        "agents",
-        "claude",
-        "codex",
-        "copilot"
-      ],
-      "audience": "both",
-      "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fherd_agent",
-      "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/herd_agent.py",
-      "source": null,
-      "score": 54.8,
-      "origin_rank": 47,
-      "origin_size": 388,
-      "components": {
-        "community": 0.2958,
-        "depth": 1.0,
-        "freshness": 0.5127,
-        "tier": 0.55
-      },
-      "scores_on": [
-        "community",
-        "depth",
-        "freshness",
-        "tier"
-      ],
-      "scored_at_median": [
-        "community",
-        "freshness"
-      ],
-      "signals": {
-        "rar": {
-          "upvotes": 0,
-          "comments": 0,
-          "engagement": 0,
-          "channels": {},
-          "tier": "community",
-          "age_days": null,
-          "lines": 921,
-          "has_card": true
-        },
-        "source": null
-      },
-      "why": [
-        "no community feedback yet - scored at the population median",
-        "community tier",
-        "no recorded add date - scored at the population median",
-        "921 lines",
-        "has a rendered card"
-      ]
-    },
-    {
       "rank": 48,
       "ref": "@kody-w/windows_vm_install_lab_agent",
       "title": "Windows VM Install Lab",
@@ -2828,7 +2827,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.5133,
+        "freshness": 0.5131,
         "tier": 0.55
       },
       "scores_on": [
@@ -2847,7 +2846,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "community",
-          "age_days": 115,
+          "age_days": 116,
           "lines": 818,
           "has_card": true
         },
@@ -2856,7 +2855,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "community tier",
-        "added 115 days ago",
+        "added 116 days ago",
         "818 lines",
         "has a rendered card"
       ]
@@ -2884,7 +2883,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5679,
-        "freshness": 0.9414,
+        "freshness": 0.941,
         "tier": 0.55
       },
       "scores_on": [
@@ -2903,7 +2902,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "community",
-          "age_days": 10,
+          "age_days": 11,
           "lines": 170,
           "has_card": true
         },
@@ -2912,7 +2911,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "community tier",
-        "added 10 days ago",
+        "added 11 days ago",
         "170 lines",
         "has a rendered card"
       ]
@@ -2942,7 +2941,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7433,
-        "freshness": 0.756,
+        "freshness": 0.7557,
         "tier": 0.55
       },
       "scores_on": [
@@ -2999,7 +2998,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4946,
+        "freshness": 0.4944,
         "tier": 0.55
       },
       "scores_on": [
@@ -3056,7 +3055,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4947,
+        "freshness": 0.4944,
         "tier": 0.55
       },
       "scores_on": [
@@ -3116,7 +3115,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.55
       },
       "scores_on": [
@@ -3175,7 +3174,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.649,
-        "freshness": 0.5399,
+        "freshness": 0.5397,
         "tier": 0.85
       },
       "scores_on": [
@@ -3231,7 +3230,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6504,
-        "freshness": 0.8381,
+        "freshness": 0.8378,
         "tier": 0.55
       },
       "scores_on": [
@@ -3289,7 +3288,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.8939,
-        "freshness": 0.2875,
+        "freshness": 0.2874,
         "tier": 0.85
       },
       "scores_on": [
@@ -3347,7 +3346,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.9712,
-        "freshness": 0.5127,
+        "freshness": 0.5124,
         "tier": 0.55
       },
       "scores_on": [
@@ -3406,7 +3405,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7315,
-        "freshness": 0.2992,
+        "freshness": 0.2991,
         "tier": 1.0
       },
       "scores_on": [
@@ -3463,7 +3462,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4719,
+        "freshness": 0.4717,
         "tier": 0.55
       },
       "scores_on": [
@@ -3522,7 +3521,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.78,
-        "freshness": 0.2363,
+        "freshness": 0.2362,
         "tier": 1.0
       },
       "scores_on": [
@@ -3579,7 +3578,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.708,
-        "freshness": 0.756,
+        "freshness": 0.7557,
         "tier": 0.55
       },
       "scores_on": [
@@ -3635,7 +3634,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6923,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -3692,7 +3691,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6962,
-        "freshness": 0.756,
+        "freshness": 0.7557,
         "tier": 0.55
       },
       "scores_on": [
@@ -3752,7 +3751,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6792,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -3811,7 +3810,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4457,
+        "freshness": 0.4455,
         "tier": 0.55
       },
       "scores_on": [
@@ -3871,7 +3870,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4431,
+        "freshness": 0.4429,
         "tier": 0.55
       },
       "scores_on": [
@@ -3933,7 +3932,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4409,
+        "freshness": 0.4407,
         "tier": 0.55
       },
       "scores_on": [
@@ -3989,7 +3988,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.8402,
-        "freshness": 0.2875,
+        "freshness": 0.2874,
         "tier": 0.85
       },
       "scores_on": [
@@ -4046,7 +4045,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6687,
-        "freshness": 0.2908,
+        "freshness": 0.2906,
         "tier": 1.0
       },
       "scores_on": [
@@ -4106,7 +4105,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.4025,
+        "freshness": 0.4023,
         "tier": 0.55
       },
       "scores_on": [
@@ -4171,7 +4170,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9478,
+        "freshness": 0.9474,
         "tier": 0.3
       },
       "scores_on": [
@@ -4246,7 +4245,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9478,
+        "freshness": 0.9474,
         "tier": 0.3
       },
       "scores_on": [
@@ -4321,7 +4320,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9478,
+        "freshness": 0.9474,
         "tier": 0.3
       },
       "scores_on": [
@@ -4397,7 +4396,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9478,
+        "freshness": 0.9474,
         "tier": 0.3
       },
       "scores_on": [
@@ -4472,7 +4471,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9478,
+        "freshness": 0.9474,
         "tier": 0.3
       },
       "scores_on": [
@@ -4543,7 +4542,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3928,
+        "freshness": 0.3926,
         "tier": 0.55
       },
       "scores_on": [
@@ -4606,7 +4605,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -4679,7 +4678,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -4752,7 +4751,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -4825,7 +4824,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -4898,7 +4897,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -4971,7 +4970,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5044,7 +5043,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5117,7 +5116,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5192,7 +5191,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5265,7 +5264,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5338,7 +5337,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5412,7 +5411,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5486,7 +5485,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5559,7 +5558,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5632,7 +5631,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5706,7 +5705,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5780,7 +5779,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5853,7 +5852,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5926,7 +5925,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -5999,7 +5998,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6072,7 +6071,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6145,7 +6144,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6216,7 +6215,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6289,7 +6288,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6365,7 +6364,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6439,7 +6438,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6512,7 +6511,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6585,7 +6584,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6658,7 +6657,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6731,7 +6730,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6804,7 +6803,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6877,7 +6876,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -6951,7 +6950,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7026,7 +7025,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7100,7 +7099,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7174,7 +7173,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7248,7 +7247,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7321,7 +7320,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7394,7 +7393,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7468,7 +7467,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7541,7 +7540,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7616,7 +7615,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7690,7 +7689,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7765,7 +7764,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7838,7 +7837,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7911,7 +7910,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -7984,7 +7983,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8058,7 +8057,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8131,7 +8130,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8205,7 +8204,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8278,7 +8277,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8351,7 +8350,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8424,7 +8423,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8497,7 +8496,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8571,7 +8570,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8645,7 +8644,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8718,7 +8717,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8792,7 +8791,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8865,7 +8864,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -8939,7 +8938,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9012,7 +9011,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9086,7 +9085,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9159,7 +9158,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9233,7 +9232,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9306,7 +9305,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9379,7 +9378,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9454,7 +9453,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9527,7 +9526,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9601,7 +9600,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9674,7 +9673,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9748,7 +9747,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9822,7 +9821,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9893,7 +9892,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -9966,7 +9965,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10039,7 +10038,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10112,7 +10111,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10185,7 +10184,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10259,7 +10258,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10332,7 +10331,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10405,7 +10404,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10478,7 +10477,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10551,7 +10550,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10624,7 +10623,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10698,7 +10697,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10771,7 +10770,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10844,7 +10843,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10917,7 +10916,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -10990,7 +10989,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -11064,7 +11063,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -11138,7 +11137,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -11211,7 +11210,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -11285,7 +11284,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -11358,7 +11357,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -11431,7 +11430,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -11504,7 +11503,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.704,
-        "freshness": 0.9337,
+        "freshness": 0.9333,
         "tier": 0.3
       },
       "scores_on": [
@@ -11571,7 +11570,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5063,
-        "freshness": 0.8828,
+        "freshness": 0.8825,
         "tier": 0.55
       },
       "scores_on": [
@@ -11632,7 +11631,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -11705,7 +11704,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -11777,7 +11776,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -11851,7 +11850,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -11925,7 +11924,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12001,7 +12000,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12076,7 +12075,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12152,7 +12151,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12228,7 +12227,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12302,7 +12301,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12376,7 +12375,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12450,7 +12449,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12524,7 +12523,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12598,7 +12597,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12669,7 +12668,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12743,7 +12742,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12817,7 +12816,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12891,7 +12890,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -12962,7 +12961,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13038,7 +13037,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13111,7 +13110,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13184,7 +13183,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13257,7 +13256,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13331,7 +13330,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13407,7 +13406,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13478,7 +13477,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13552,7 +13551,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13626,7 +13625,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13701,7 +13700,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13776,7 +13775,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13851,7 +13850,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13925,7 +13924,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -13998,7 +13997,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14073,7 +14072,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14145,7 +14144,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14219,7 +14218,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14293,7 +14292,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14369,7 +14368,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14443,7 +14442,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14516,7 +14515,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14589,7 +14588,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14661,7 +14660,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14737,7 +14736,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14810,7 +14809,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14881,7 +14880,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -14953,7 +14952,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15027,7 +15026,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15101,7 +15100,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15173,7 +15172,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15247,7 +15246,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15321,7 +15320,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15395,7 +15394,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15468,7 +15467,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15542,7 +15541,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -15607,13 +15606,13 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fflight_recorder",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/flight_recorder_agent.py",
       "source": null,
-      "score": 52.0,
+      "score": 51.9,
       "origin_rank": 227,
       "origin_size": 388,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3814,
+        "freshness": 0.3813,
         "tier": 0.55
       },
       "scores_on": [
@@ -15669,7 +15668,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.598,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -15725,7 +15724,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.8442,
-        "freshness": 0.5133,
+        "freshness": 0.513,
         "tier": 0.55
       },
       "scores_on": [
@@ -15744,7 +15743,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "community",
-          "age_days": 115,
+          "age_days": 116,
           "lines": 381,
           "has_card": true
         },
@@ -15753,7 +15752,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "community tier",
-        "added 115 days ago",
+        "added 116 days ago",
         "381 lines",
         "has a rendered card"
       ]
@@ -15785,7 +15784,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5875,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -15853,7 +15852,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3404,
+        "freshness": 0.3402,
         "tier": 0.55
       },
       "scores_on": [
@@ -15910,7 +15909,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5351,
-        "freshness": 0.8054,
+        "freshness": 0.805,
         "tier": 0.55
       },
       "scores_on": [
@@ -15929,7 +15928,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "community",
-          "age_days": 37,
+          "age_days": 38,
           "lines": 145,
           "has_card": true
         },
@@ -15938,7 +15937,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "community tier",
-        "added 37 days ago",
+        "added 38 days ago",
         "145 lines",
         "has a rendered card"
       ]
@@ -15970,7 +15969,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3418,
+        "freshness": 0.3417,
         "tier": 0.55
       },
       "scores_on": [
@@ -16028,7 +16027,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5679,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 1.0
       },
       "scores_on": [
@@ -16085,7 +16084,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5914,
-        "freshness": 0.2908,
+        "freshness": 0.2907,
         "tier": 1.0
       },
       "scores_on": [
@@ -16144,7 +16143,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.55
       },
       "scores_on": [
@@ -16204,7 +16203,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.55
       },
       "scores_on": [
@@ -16262,7 +16261,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.55
       },
       "scores_on": [
@@ -16322,7 +16321,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.55
       },
       "scores_on": [
@@ -16383,7 +16382,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.55
       },
       "scores_on": [
@@ -16440,7 +16439,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.3133,
+        "freshness": 0.3132,
         "tier": 0.55
       },
       "scores_on": [
@@ -16499,7 +16498,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.55
       },
       "scores_on": [
@@ -16556,7 +16555,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.4985,
-        "freshness": 0.8045,
+        "freshness": 0.8042,
         "tier": 0.55
       },
       "scores_on": [
@@ -16615,7 +16614,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2994,
+        "freshness": 0.2993,
         "tier": 0.55
       },
       "scores_on": [
@@ -16673,7 +16672,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2995,
+        "freshness": 0.2993,
         "tier": 0.55
       },
       "scores_on": [
@@ -16732,7 +16731,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2805,
+        "freshness": 0.2804,
         "tier": 0.55
       },
       "scores_on": [
@@ -16791,7 +16790,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.27,
+        "freshness": 0.2699,
         "tier": 0.55
       },
       "scores_on": [
@@ -16848,7 +16847,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.8992,
-        "freshness": 0.3668,
+        "freshness": 0.3666,
         "tier": 0.55
       },
       "scores_on": [
@@ -16905,7 +16904,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2564,
+        "freshness": 0.2563,
         "tier": 0.55
       },
       "scores_on": [
@@ -16962,7 +16961,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2564,
+        "freshness": 0.2563,
         "tier": 0.55
       },
       "scores_on": [
@@ -17018,7 +17017,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17075,7 +17074,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17132,7 +17131,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17189,7 +17188,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17246,7 +17245,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17303,7 +17302,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17358,7 +17357,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17415,7 +17414,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17471,7 +17470,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17528,7 +17527,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17585,7 +17584,7 @@
       "components": {
         "community": 0.2958,
         "depth": 1.0,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -17640,7 +17639,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5089,
-        "freshness": 0.2761,
+        "freshness": 0.2759,
         "tier": 1.0
       },
       "scores_on": [
@@ -17698,7 +17697,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7499,
-        "freshness": 0.4706,
+        "freshness": 0.4704,
         "tier": 0.55
       },
       "scores_on": [
@@ -17717,7 +17716,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "community",
-          "age_days": 130,
+          "age_days": 131,
           "lines": 309,
           "has_card": true
         },
@@ -17726,7 +17725,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "community tier",
-        "added 130 days ago",
+        "added 131 days ago",
         "309 lines",
         "has a rendered card"
       ]
@@ -17757,7 +17756,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.8337,
-        "freshness": 0.3801,
+        "freshness": 0.3799,
         "tier": 0.55
       },
       "scores_on": [
@@ -17776,7 +17775,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "community",
-          "age_days": 167,
+          "age_days": 168,
           "lines": 373,
           "has_card": true
         },
@@ -17785,7 +17784,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "community tier",
-        "added 167 days ago",
+        "added 168 days ago",
         "373 lines",
         "has a rendered card"
       ]
@@ -17814,7 +17813,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7198,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.55
       },
       "scores_on": [
@@ -17878,7 +17877,7 @@
       "components": {
         "community": 0.1867,
         "depth": 0.7014,
-        "freshness": 0.9336,
+        "freshness": 0.9332,
         "tier": 0.3
       },
       "scores_on": [
@@ -17941,7 +17940,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.471,
-        "freshness": 0.7305,
+        "freshness": 0.7301,
         "tier": 0.55
       },
       "scores_on": [
@@ -17999,7 +17998,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.653,
-        "freshness": 0.5466,
+        "freshness": 0.5464,
         "tier": 0.55
       },
       "scores_on": [
@@ -18056,7 +18055,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.8062,
-        "freshness": 0.3668,
+        "freshness": 0.3666,
         "tier": 0.55
       },
       "scores_on": [
@@ -18111,7 +18110,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.45,
-        "freshness": 0.2685,
+        "freshness": 0.2684,
         "tier": 1.0
       },
       "scores_on": [
@@ -18172,7 +18171,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.8612,
-        "freshness": 0.2924,
+        "freshness": 0.2923,
         "tier": 0.55
       },
       "scores_on": [
@@ -18231,7 +18230,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.869,
-        "freshness": 0.2807,
+        "freshness": 0.2805,
         "tier": 0.55
       },
       "scores_on": [
@@ -18288,7 +18287,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.9057,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -18345,7 +18344,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7787,
-        "freshness": 0.3668,
+        "freshness": 0.3666,
         "tier": 0.55
       },
       "scores_on": [
@@ -18400,7 +18399,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.45,
-        "freshness": 0.2376,
+        "freshness": 0.2375,
         "tier": 1.0
       },
       "scores_on": [
@@ -18455,7 +18454,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.8232,
-        "freshness": 0.2777,
+        "freshness": 0.2776,
         "tier": 0.55
       },
       "scores_on": [
@@ -18512,7 +18511,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7748,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.55
       },
       "scores_on": [
@@ -18569,7 +18568,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7185,
-        "freshness": 0.3669,
+        "freshness": 0.3667,
         "tier": 0.55
       },
       "scores_on": [
@@ -18625,7 +18624,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5613,
-        "freshness": 0.5133,
+        "freshness": 0.5131,
         "tier": 0.55
       },
       "scores_on": [
@@ -18644,7 +18643,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "community",
-          "age_days": 115,
+          "age_days": 116,
           "lines": 165,
           "has_card": true
         },
@@ -18653,7 +18652,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "community tier",
-        "added 115 days ago",
+        "added 116 days ago",
         "165 lines",
         "has a rendered card"
       ]
@@ -18690,7 +18689,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5819,
+        "freshness": 0.5817,
         "tier": 0.3
       },
       "scores_on": [
@@ -18766,7 +18765,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5819,
+        "freshness": 0.5817,
         "tier": 0.3
       },
       "scores_on": [
@@ -18833,7 +18832,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6556,
-        "freshness": 0.3669,
+        "freshness": 0.3667,
         "tier": 0.55
       },
       "scores_on": [
@@ -18890,7 +18889,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6373,
-        "freshness": 0.3669,
+        "freshness": 0.3667,
         "tier": 0.55
       },
       "scores_on": [
@@ -18956,7 +18955,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.544,
+        "freshness": 0.5438,
         "tier": 0.3
       },
       "scores_on": [
@@ -19032,7 +19031,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.544,
+        "freshness": 0.5438,
         "tier": 0.3
       },
       "scores_on": [
@@ -19099,7 +19098,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6268,
-        "freshness": 0.3668,
+        "freshness": 0.3666,
         "tier": 0.55
       },
       "scores_on": [
@@ -19165,7 +19164,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5309,
+        "freshness": 0.5307,
         "tier": 0.3
       },
       "scores_on": [
@@ -19241,7 +19240,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5309,
+        "freshness": 0.5307,
         "tier": 0.3
       },
       "scores_on": [
@@ -19313,7 +19312,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5309,
+        "freshness": 0.5307,
         "tier": 0.3
       },
       "scores_on": [
@@ -19381,7 +19380,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.6674,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.55
       },
       "scores_on": [
@@ -19444,7 +19443,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5157,
+        "freshness": 0.5154,
         "tier": 0.3
       },
       "scores_on": [
@@ -19518,7 +19517,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5127,
+        "freshness": 0.5124,
         "tier": 0.3
       },
       "scores_on": [
@@ -19594,7 +19593,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5127,
+        "freshness": 0.5124,
         "tier": 0.3
       },
       "scores_on": [
@@ -19670,7 +19669,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5127,
+        "freshness": 0.5124,
         "tier": 0.3
       },
       "scores_on": [
@@ -19744,7 +19743,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.5127,
+        "freshness": 0.5124,
         "tier": 0.3
       },
       "scores_on": [
@@ -19812,7 +19811,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5587,
-        "freshness": 0.4025,
+        "freshness": 0.4023,
         "tier": 0.55
       },
       "scores_on": [
@@ -19877,7 +19876,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -19952,7 +19951,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -20026,7 +20025,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -20100,7 +20099,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -20176,7 +20175,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -20252,7 +20251,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -20328,7 +20327,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -20402,7 +20401,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -20474,7 +20473,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4937,
+        "freshness": 0.4935,
         "tier": 0.3
       },
       "scores_on": [
@@ -20548,7 +20547,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -20567,7 +20566,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -20586,7 +20585,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -20621,7 +20620,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -20640,7 +20639,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -20659,7 +20658,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -20694,7 +20693,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -20713,7 +20712,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -20732,7 +20731,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -20768,7 +20767,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -20787,7 +20786,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -20806,7 +20805,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -20842,7 +20841,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -20861,7 +20860,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -20880,7 +20879,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -20913,7 +20912,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -20932,7 +20931,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -20951,7 +20950,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -20989,7 +20988,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21008,7 +21007,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21027,7 +21026,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21063,7 +21062,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21082,7 +21081,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21101,7 +21100,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21138,7 +21137,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21157,7 +21156,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21176,7 +21175,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21212,7 +21211,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21231,7 +21230,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21250,7 +21249,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21286,7 +21285,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21305,7 +21304,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21324,7 +21323,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21360,7 +21359,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21379,7 +21378,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21398,7 +21397,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21434,7 +21433,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21453,7 +21452,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21472,7 +21471,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21507,7 +21506,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21526,7 +21525,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21545,7 +21544,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21582,7 +21581,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21601,7 +21600,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21620,7 +21619,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21654,7 +21653,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21673,7 +21672,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21692,7 +21691,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21727,7 +21726,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21746,7 +21745,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21765,7 +21764,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21799,7 +21798,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21818,7 +21817,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21837,7 +21836,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21870,7 +21869,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21889,7 +21888,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21908,7 +21907,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -21946,7 +21945,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -21965,7 +21964,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -21984,7 +21983,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22016,7 +22015,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22035,7 +22034,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22054,7 +22053,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22087,7 +22086,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22106,7 +22105,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22125,7 +22124,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22160,7 +22159,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22179,7 +22178,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22198,7 +22197,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22234,7 +22233,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22253,7 +22252,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22272,7 +22271,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22308,7 +22307,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22327,7 +22326,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22346,7 +22345,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22383,7 +22382,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22402,7 +22401,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22421,7 +22420,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22455,7 +22454,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22474,7 +22473,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22493,7 +22492,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22530,7 +22529,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22549,7 +22548,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22568,7 +22567,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22604,7 +22603,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22623,7 +22622,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22642,7 +22641,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22678,7 +22677,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22697,7 +22696,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22716,7 +22715,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22752,7 +22751,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22771,7 +22770,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22790,7 +22789,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22823,7 +22822,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22842,7 +22841,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22861,7 +22860,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22897,7 +22896,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22916,7 +22915,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -22935,7 +22934,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -22971,7 +22970,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -22990,7 +22989,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23009,7 +23008,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23047,7 +23046,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23066,7 +23065,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23085,7 +23084,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23120,7 +23119,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23139,7 +23138,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23158,7 +23157,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23193,7 +23192,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23212,7 +23211,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23231,7 +23230,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23268,7 +23267,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23287,7 +23286,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23306,7 +23305,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23341,7 +23340,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23360,7 +23359,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23379,7 +23378,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23416,7 +23415,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23435,7 +23434,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23454,7 +23453,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23489,7 +23488,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23508,7 +23507,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23527,7 +23526,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23565,7 +23564,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23584,7 +23583,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23603,7 +23602,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23638,7 +23637,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23657,7 +23656,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23676,7 +23675,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23710,7 +23709,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23729,7 +23728,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23748,7 +23747,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23783,7 +23782,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23802,7 +23801,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23821,7 +23820,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23859,7 +23858,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23878,7 +23877,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23897,7 +23896,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -23934,7 +23933,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -23953,7 +23952,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -23972,7 +23971,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24010,7 +24009,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24029,7 +24028,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24048,7 +24047,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24084,7 +24083,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24103,7 +24102,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24122,7 +24121,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24158,7 +24157,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24177,7 +24176,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24196,7 +24195,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24232,7 +24231,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24251,7 +24250,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24270,7 +24269,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24307,7 +24306,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24326,7 +24325,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24345,7 +24344,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24380,7 +24379,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24399,7 +24398,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24418,7 +24417,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24456,7 +24455,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24475,7 +24474,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24494,7 +24493,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24529,7 +24528,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24548,7 +24547,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24567,7 +24566,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24602,7 +24601,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24621,7 +24620,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24640,7 +24639,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24674,7 +24673,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24693,7 +24692,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24712,7 +24711,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24748,7 +24747,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24767,7 +24766,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24786,7 +24785,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24820,7 +24819,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24839,7 +24838,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24858,7 +24857,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24893,7 +24892,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24912,7 +24911,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -24931,7 +24930,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -24966,7 +24965,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -24985,7 +24984,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25004,7 +25003,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25036,7 +25035,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25055,7 +25054,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25074,7 +25073,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25109,7 +25108,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25128,7 +25127,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25147,7 +25146,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25182,7 +25181,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25201,7 +25200,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25220,7 +25219,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25254,7 +25253,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25273,7 +25272,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25292,7 +25291,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25327,7 +25326,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25346,7 +25345,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25365,7 +25364,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25400,7 +25399,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25419,7 +25418,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25438,7 +25437,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25473,7 +25472,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25492,7 +25491,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25511,7 +25510,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25545,7 +25544,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25564,7 +25563,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25583,7 +25582,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25619,7 +25618,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25638,7 +25637,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25657,7 +25656,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25694,7 +25693,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25713,7 +25712,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25732,7 +25731,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25766,7 +25765,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25785,7 +25784,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25804,7 +25803,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25840,7 +25839,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25859,7 +25858,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25878,7 +25877,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25915,7 +25914,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -25934,7 +25933,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -25953,7 +25952,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -25990,7 +25989,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -26009,7 +26008,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -26028,7 +26027,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -26065,7 +26064,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
-        "freshness": 0.4652,
+        "freshness": 0.465,
         "tier": 0.3
       },
       "scores_on": [
@@ -26084,7 +26083,7 @@
           "engagement": 0,
           "channels": {},
           "tier": "frontier",
-          "age_days": 132,
+          "age_days": 133,
           "lines": 272,
           "has_card": true
         },
@@ -26103,7 +26102,7 @@
       "why": [
         "no community feedback yet - scored at the population median",
         "frontier tier",
-        "added 132 days ago",
+        "added 133 days ago",
         "272 lines",
         "has a rendered card"
       ]
@@ -26130,7 +26129,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.45,
-        "freshness": 0.4313,
+        "freshness": 0.4311,
         "tier": 0.55
       },
       "scores_on": [
@@ -26187,7 +26186,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5142,
-        "freshness": 0.3668,
+        "freshness": 0.3666,
         "tier": 0.55
       },
       "scores_on": [
@@ -26243,7 +26242,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.5535,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -26298,7 +26297,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.4592,
-        "freshness": 0.2995,
+        "freshness": 0.2994,
         "tier": 0.55
       },
       "scores_on": [
@@ -26353,7 +26352,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.45,
-        "freshness": 0.2377,
+        "freshness": 0.2376,
         "tier": 0.55
       },
       "scores_on": [
@@ -26408,7 +26407,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.45,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.3
       },
       "scores_on": [
@@ -26464,7 +26463,7 @@
       "components": {
         "community": 0.2958,
         "depth": 0.45,
-        "freshness": 0.314,
+        "freshness": 0.3139,
         "tier": 0.3
       },
       "scores_on": [
