@@ -1,8 +1,8 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-11T00:35:29Z",
-  "count": 386,
+  "generated": "2026-12-11T14:08:04Z",
+  "count": 387,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
     {
@@ -12860,6 +12860,51 @@
         "lines": 3267,
         "size_kb": 147.3,
         "added_at": "2026-05-24T21:45:25-04:00"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "kody-w__agent_organizer_agent",
+      "name": "@kody-w/agent_organizer_agent",
+      "display_name": "Agent Organizer",
+      "description": "Automatically files agents into folders and keeps Brainstem's flat AGENTS_PATH in sync via hardlinks.",
+      "version": "1.0.0",
+      "publisher": "@kody-w",
+      "author": "kody-w",
+      "category": "core",
+      "tags": [
+        "organize",
+        "agents",
+        "folders",
+        "library"
+      ],
+      "quality_tier": "community",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@kody-w/agent_organizer_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/agent_organizer_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/agent_organizer_agent.py",
+        "sha256": "2d7c9277bf6c1d2e2e64e92684dd97743354ddcad53285944bcc91368c019417",
+        "pages": "https://kody-w.github.io/RAR/agents/@kody-w/agent_organizer_agent.py",
+        "version": {
+          "sha256": "2d7c9277bf6c1d2e2e64e92684dd97743354ddcad53285944bcc91368c019417",
+          "sha8": "2d7c9277bf6c",
+          "path": "versions/@kody-w/agent_organizer_agent/2d7c9277bf6c.py"
+        }
+      },
+      "stats": {
+        "lines": 714,
+        "size_kb": 32.1,
+        "added_at": null
       }
     },
     {

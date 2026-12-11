@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__copilot_api_plugin_readiness",
+  "name": "Copilot API Plugin Readiness",
+  "rar_name": "@cat-agent-skills/copilot_api_plugin_readiness",
+  "rappid": "rappid:@cat-agent-skills/copilot_api_plugin_readiness:85b5934a9667d1e629a00f6ccb97852ebefe04bccc7cce1e507afe4c7a6b5622",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.0.0",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "api_plugin",
+    "openapi",
+    "declarative_agent",
+    "microsoft_365_copilot",
+    "actions",
+    "authentication",
+    "schema"
+  ],
+  "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
+  "author": "Elliot Margot",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.2,
+  "sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
+  "has_card": true,
+  "added_at": "2026-12-02T07:18:43Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__copilot_api_plugin_readiness.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/copilot_api_plugin_readiness_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_api_plugin_readiness.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__copilot_api_plugin_readiness.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/copilot_api_plugin_readiness_agent.py"
+}

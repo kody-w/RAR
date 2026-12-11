@@ -1,0 +1,39 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "kody-w__agent_organizer_agent",
+  "name": "Agent Organizer",
+  "rar_name": "@kody-w/agent_organizer_agent",
+  "rappid": "rappid:@kody-w/agent_organizer_agent:475ee2c4cd7fe1c80d4daf223886399fee996dede6a17ba8a555957facd02607",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "1.0.0",
+  "publisher": "@kody-w",
+  "category": "core",
+  "tags": [
+    "organize",
+    "agents",
+    "folders",
+    "library"
+  ],
+  "description": "Automatically files agents into folders and keeps Brainstem's flat AGENTS_PATH in sync via hardlinks.",
+  "author": "kody-w",
+  "quality_tier": "community",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 714,
+  "size_kb": 32.1,
+  "sha256": "2d7c9277bf6c1d2e2e64e92684dd97743354ddcad53285944bcc91368c019417",
+  "has_card": false,
+  "added_at": null,
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/kody-w__agent_organizer_agent.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/agent_organizer_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__agent_organizer_agent.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__agent_organizer_agent.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@kody-w/agent_organizer_agent.py"
+}

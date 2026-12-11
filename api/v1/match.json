@@ -1,7 +1,7 @@
 {
   "schema": "rar-match/1.0",
   "description": "Precomputed use-case matching. A host application asks the user to describe a use case, tokenizes it, sums the term weights from `index`, and returns the top agents — entirely client-side, with no backend and no GitHub access.",
-  "generated": "2026-12-02T04:15:07Z",
+  "generated": "2026-12-11T14:08:04Z",
   "how_to_query": {
     "canonical": "Look up a use_cases[].id for a curated, ranked list.",
     "free_text": "Lowercase the query, split on non-alphanumerics, drop tokens of 2 characters or fewer, then for each token read index[token] (entries are 'agent_id:weight'). Sum weights per agent_id and sort descending."
@@ -17,84 +17,84 @@
           "name": "@aibast-library/win_probability",
           "display_name": "Win Probability",
           "audience": "business",
-          "score": 140.91
+          "score": 141.06
         },
         {
           "id": "aibast-library__revenue_forecast",
           "name": "@aibast-library/revenue_forecast",
           "display_name": "Revenue Forecast",
           "audience": "business",
-          "score": 137.88
+          "score": 138.03
         },
         {
           "id": "aibast-library__win_loss_analysis",
           "name": "@aibast-library/win_loss_analysis",
           "display_name": "Win Loss Analysis Agent",
           "audience": "business",
-          "score": 95.46
+          "score": 95.57
         },
         {
           "id": "aibast-library__deal_tracking",
           "name": "@aibast-library/deal_tracking",
           "display_name": "Deal Tracking",
           "audience": "business",
-          "score": 82.02
+          "score": 82.1
         },
         {
           "id": "aibast-library__deal_progression",
           "name": "@aibast-library/deal_progression",
           "display_name": "Deal Progression Agent",
           "audience": "business",
-          "score": 76.51
+          "score": 76.59
         },
         {
           "id": "aibast-library__deal_health_score",
           "name": "@aibast-library/deal_health_score",
           "display_name": "Deal Health Score",
           "audience": "business",
-          "score": 63.81
+          "score": 63.88
         },
         {
           "id": "aibast-library__pipeline_velocity",
           "name": "@aibast-library/pipeline_velocity",
           "display_name": "Pipeline Velocity",
           "audience": "business",
-          "score": 62.64
+          "score": 62.7
         },
         {
           "id": "aibast-library__deal_risk_assessment",
           "name": "@aibast-library/deal_risk_assessment",
           "display_name": "Deal Risk Assessment",
           "audience": "business",
-          "score": 62.45
+          "score": 62.52
         },
         {
           "id": "kody-w__deal_desk_agent",
           "name": "@kody-w/deal_desk_agent",
           "display_name": "DealDesk",
           "audience": "business",
-          "score": 60.11
+          "score": 60.18
         },
         {
           "id": "aibast-library__deal_competitor_intel",
           "name": "@aibast-library/deal_competitor_intel",
           "display_name": "Deal Competitor Intelligence",
           "audience": "business",
-          "score": 58.92
+          "score": 58.99
         },
         {
           "id": "aibast-library__stalled_deal_detection",
           "name": "@aibast-library/stalled_deal_detection",
           "display_name": "Stalled Deal Detection",
           "audience": "business",
-          "score": 58.31
+          "score": 58.37
         },
         {
           "id": "aibast-library__activity_gap",
           "name": "@aibast-library/activity_gap",
           "display_name": "Activity Gap Analyzer",
           "audience": "business",
-          "score": 46.06
+          "score": 46.1
         }
       ]
     },
@@ -108,84 +108,84 @@
           "name": "@aibast-library/meeting_prep",
           "display_name": "Meeting Prep",
           "audience": "business",
-          "score": 132.72
+          "score": 132.87
         },
         {
           "id": "aibast-library__account_intelligence",
           "name": "@aibast-library/account_intelligence",
           "display_name": "Account Intelligence Agent",
           "audience": "business",
-          "score": 130.23
+          "score": 130.38
         },
         {
           "id": "aibast-library__account_intelligence_orchestrator",
           "name": "@aibast-library/account_intelligence_orchestrator",
           "display_name": "Account Intelligence Orchestrator",
           "audience": "business",
-          "score": 95.98
+          "score": 96.09
         },
         {
           "id": "aibast-library__stakeholder_intelligence",
           "name": "@aibast-library/stakeholder_intelligence",
           "display_name": "Stakeholder Intelligence",
           "audience": "business",
-          "score": 82.24
+          "score": 82.33
         },
         {
           "id": "aibast-library__deal_stakeholder_engagement",
           "name": "@aibast-library/deal_stakeholder_engagement",
           "display_name": "Stakeholder Engagement",
           "audience": "business",
-          "score": 64.94
+          "score": 65.02
         },
         {
           "id": "howardh__chief_of_staff_agent",
           "name": "@howardh/chief_of_staff_agent",
           "display_name": "ChiefOfStaff",
           "audience": "both",
-          "score": 61.4
+          "score": 61.47
         },
         {
           "id": "kody-w__recon_deck_agent",
           "name": "@kody-w/recon_deck_agent",
           "display_name": "ReconDeck",
           "audience": "both",
-          "score": 51.0
+          "score": 51.06
         },
         {
           "id": "aibast-library__briefing_pack_builder",
           "name": "@aibast-library/briefing_pack_builder",
           "display_name": "Briefing Pack Builder Agent",
           "audience": "both",
-          "score": 50.55
+          "score": 50.61
         },
         {
           "id": "kody-w__deal_desk_agent",
           "name": "@kody-w/deal_desk_agent",
           "display_name": "DealDesk",
           "audience": "business",
-          "score": 41.13
+          "score": 41.18
         },
         {
           "id": "cat-agent-skills__meeting_analyzer",
           "name": "@cat-agent-skills/meeting_analyzer",
           "display_name": "Meeting Analyzer",
           "audience": "both",
-          "score": 40.38
+          "score": 40.43
         },
         {
           "id": "aibast-library__fs_customer_onboarding",
           "name": "@aibast-library/fs_customer_onboarding",
           "display_name": "Customer Onboarding Agent",
           "audience": "business",
-          "score": 38.63
+          "score": 38.67
         },
         {
           "id": "cat-agent-skills__missed_meeting_recovery",
           "name": "@cat-agent-skills/missed_meeting_recovery",
           "display_name": "Missed-Meeting Recovery",
           "audience": "both",
-          "score": 34.62
+          "score": 34.66
         }
       ]
     },
@@ -199,84 +199,84 @@
           "name": "@cat-agent-skills/customer_service_order_support",
           "display_name": "Customer Service & Order Support",
           "audience": "both",
-          "score": 136.67
+          "score": 136.82
         },
         {
           "id": "aibast-library__ai_customer_assistant",
           "name": "@aibast-library/ai_customer_assistant",
           "display_name": "Customer Escalations Agent",
           "audience": "both",
-          "score": 110.13
+          "score": 110.25
         },
         {
           "id": "aibast-library__returns_complaints_resolution",
           "name": "@aibast-library/returns_complaints_resolution",
           "display_name": "Returns and Complaints Resolution Agent",
           "audience": "both",
-          "score": 106.73
+          "score": 106.85
         },
         {
           "id": "aibast-library__first_time_fix",
           "name": "@aibast-library/first_time_fix",
           "display_name": "First-Time Fix Agent",
           "audience": "both",
-          "score": 79.55
+          "score": 79.63
         },
         {
           "id": "cat-agent-skills__inbox_triage",
           "name": "@cat-agent-skills/inbox_triage",
           "display_name": "Inbox Triage",
           "audience": "both",
-          "score": 58.98
+          "score": 59.05
         },
         {
           "id": "cat-agent-skills__service_for_cowork",
           "name": "@cat-agent-skills/service_for_cowork",
           "display_name": "Service",
           "audience": "both",
-          "score": 52.08
+          "score": 52.13
         },
         {
           "id": "aibast-library__field_service_dispatch",
           "name": "@aibast-library/field_service_dispatch",
           "display_name": "Field Service Dispatch Agent",
           "audience": "both",
-          "score": 51.11
+          "score": 51.16
         },
         {
           "id": "cat-agent-skills__maintenance_triage",
           "name": "@cat-agent-skills/maintenance_triage",
           "display_name": "Maintenance Triage",
           "audience": "both",
-          "score": 50.55
+          "score": 50.61
         },
         {
           "id": "aibast-library__tiered_huddle_board",
           "name": "@aibast-library/tiered_huddle_board",
           "display_name": "Tiered Huddle Board Agent",
           "audience": "both",
-          "score": 43.49
+          "score": 43.54
         },
         {
           "id": "aibast-library__order_status_communication",
           "name": "@aibast-library/order_status_communication",
           "display_name": "Order Status Communications Agent",
           "audience": "both",
-          "score": 40.83
+          "score": 40.87
         },
         {
           "id": "aibast-library__ask_hr",
           "name": "@aibast-library/ask_hr",
           "display_name": "Ask HR Agent",
           "audience": "both",
-          "score": 36.47
+          "score": 36.51
         },
         {
           "id": "howardh__chief_of_staff_agent",
           "name": "@howardh/chief_of_staff_agent",
           "display_name": "ChiefOfStaff",
           "audience": "both",
-          "score": 33.7
+          "score": 33.74
         }
       ]
     },
@@ -290,84 +290,84 @@
           "name": "@aibast-library/contract_risk_review",
           "display_name": "Contract Risk Review Agent",
           "audience": "business",
-          "score": 146.9
+          "score": 147.06
         },
         {
           "id": "cat-agent-skills__vendor_contract_risk_review",
           "name": "@cat-agent-skills/vendor_contract_risk_review",
           "display_name": "Vendor Contract Risk Review",
           "audience": "business",
-          "score": 129.91
+          "score": 130.05
         },
         {
           "id": "cat-agent-skills__legal_for_cowork",
           "name": "@cat-agent-skills/legal_for_cowork",
           "display_name": "Legal",
           "audience": "business",
-          "score": 92.43
+          "score": 92.53
         },
         {
           "id": "cat-agent-skills__fsi_risk_and_compliance",
           "name": "@cat-agent-skills/fsi_risk_and_compliance",
           "display_name": "Risk and Compliance",
           "audience": "business",
-          "score": 73.35
+          "score": 73.42
         },
         {
           "id": "discreetRappers__sharepoint_contract_analysis_agent",
           "name": "@discreetRappers/sharepoint_contract_analysis_agent",
           "display_name": "ContractAnalysis",
           "audience": "business",
-          "score": 48.76
+          "score": 48.82
         },
         {
           "id": "aibast-library__account_risk_assessment",
           "name": "@aibast-library/account_risk_assessment",
           "display_name": "Account Risk Assessment",
           "audience": "business",
-          "score": 47.13
+          "score": 47.18
         },
         {
           "id": "aibast-library__fs_regulatory_compliance",
           "name": "@aibast-library/fs_regulatory_compliance",
           "display_name": "Regulatory Compliance Agent",
           "audience": "business",
-          "score": 45.07
+          "score": 45.12
         },
         {
           "id": "aibast-library__deal_risk_assessment",
           "name": "@aibast-library/deal_risk_assessment",
           "display_name": "Deal Risk Assessment",
           "audience": "business",
-          "score": 42.42
+          "score": 42.46
         },
         {
           "id": "aibast-library__supplier_risk_monitoring",
           "name": "@aibast-library/supplier_risk_monitoring",
           "display_name": "Supply Risk Monitoring Agent",
           "audience": "business",
-          "score": 36.92
+          "score": 36.96
         },
         {
           "id": "aibast-library__build_materials_compliance",
           "name": "@aibast-library/build_materials_compliance",
           "display_name": "Build Materials Compliance Agent",
           "audience": "business",
-          "score": 34.59
+          "score": 34.63
         },
         {
           "id": "cat-agent-skills__eu_greenwashing_analysis",
           "name": "@cat-agent-skills/eu_greenwashing_analysis",
           "display_name": "EU Greenwashing Analysis",
           "audience": "both",
-          "score": 33.79
+          "score": 33.83
         },
         {
           "id": "kody-w__legal_helper",
           "name": "@kody-w/legal_helper",
           "display_name": "LegalHelper",
           "audience": "both",
-          "score": 33.7
+          "score": 33.74
         }
       ]
     },
@@ -381,84 +381,84 @@
           "name": "@aibast-library/benefits_enrollment_assistant",
           "display_name": "Benefits Enrollment Agent",
           "audience": "both",
-          "score": 88.11
+          "score": 88.21
         },
         {
           "id": "aibast-library__ask_hr",
           "name": "@aibast-library/ask_hr",
           "display_name": "Ask HR Agent",
           "audience": "both",
-          "score": 69.5
+          "score": 69.58
         },
         {
           "id": "aibast-library__fs_customer_onboarding",
           "name": "@aibast-library/fs_customer_onboarding",
           "display_name": "Customer Onboarding Agent",
           "audience": "business",
-          "score": 63.15
+          "score": 63.22
         },
         {
           "id": "cat-agent-skills__store_associate_assist",
           "name": "@cat-agent-skills/store_associate_assist",
           "display_name": "Store Associate Assist",
           "audience": "both",
-          "score": 42.13
+          "score": 42.18
         },
         {
           "id": "cat-agent-skills__engagement_mobilization_onboarding_pack",
           "name": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
           "display_name": "Engagement Mobilization Pack",
           "audience": "both",
-          "score": 36.08
+          "score": 36.12
         },
         {
           "id": "howardh__training_quest_agent",
           "name": "@howardh/training_quest_agent",
           "display_name": "TrainingQuest",
           "audience": "both",
-          "score": 36.08
+          "score": 36.12
         },
         {
           "id": "howardh__vaultmind_agent",
           "name": "@howardh/vaultmind_agent",
           "display_name": "VaultMind",
           "audience": "both",
-          "score": 27.06
+          "score": 27.09
         },
         {
           "id": "rapp__start_brainstem_agent",
           "name": "@rapp/start_brainstem_agent",
           "display_name": "Start Brainstem",
           "audience": "both",
-          "score": 27.06
+          "score": 27.09
         },
         {
           "id": "cat-agent-skills__returns_refund_case",
           "name": "@cat-agent-skills/returns_refund_case",
           "display_name": "Returns & Refund Case",
           "audience": "both",
-          "score": 16.85
+          "score": 16.87
         },
         {
           "id": "aibast-library__customer_loyalty_rewards",
           "name": "@aibast-library/customer_loyalty_rewards",
           "display_name": "Customer Loyalty and Rewards Agent",
           "audience": "both",
-          "score": 10.82
+          "score": 10.84
         },
         {
           "id": "aibast-library__tiered_huddle_board",
           "name": "@aibast-library/tiered_huddle_board",
           "display_name": "Tiered Huddle Board Agent",
           "audience": "both",
-          "score": 9.79
+          "score": 9.8
         },
         {
           "id": "cat-agent-skills__action_items_todo",
           "name": "@cat-agent-skills/action_items_todo",
           "display_name": "Action Items to To Do",
           "audience": "both",
-          "score": 9.79
+          "score": 9.8
         }
       ]
     },
@@ -472,77 +472,77 @@
           "name": "@cat-agent-skills/accounting_for_cowork",
           "display_name": "Accounting",
           "audience": "both",
-          "score": 103.42
+          "score": 103.54
         },
         {
           "id": "aibast-library__utility_billing_assistance",
           "name": "@aibast-library/utility_billing_assistance",
           "display_name": "Utility Billing and Assistance Agent",
           "audience": "both",
-          "score": 74.46
+          "score": 74.55
         },
         {
           "id": "cat-agent-skills__finance_for_cowork",
           "name": "@cat-agent-skills/finance_for_cowork",
           "display_name": "Finance",
           "audience": "both",
-          "score": 68.5
+          "score": 68.58
         },
         {
           "id": "aibast-library__reporting_package_validation",
           "name": "@aibast-library/reporting_package_validation",
           "display_name": "Reporting Package Validation Agent",
           "audience": "both",
-          "score": 49.97
+          "score": 50.03
         },
         {
           "id": "cat-agent-skills__financial_statement_spreading",
           "name": "@cat-agent-skills/financial_statement_spreading",
           "display_name": "Financial Statement Spreading & Analysis",
           "audience": "business",
-          "score": 41.7
+          "score": 41.75
         },
         {
           "id": "cat-agent-skills__travel_cost_estimator",
           "name": "@cat-agent-skills/travel_cost_estimator",
           "display_name": "Travel Cost Estimator",
           "audience": "both",
-          "score": 41.7
+          "score": 41.75
         },
         {
           "id": "cat-agent-skills__time_expense_narrative_compliance",
           "name": "@cat-agent-skills/time_expense_narrative_compliance",
           "display_name": "Time & Expense Narrative Check",
           "audience": "both",
-          "score": 37.03
+          "score": 37.07
         },
         {
           "id": "aibast-library__asset_maintenance_forecast",
           "name": "@aibast-library/asset_maintenance_forecast",
           "display_name": "Asset Maintenance Forecast Agent",
           "audience": "both",
-          "score": 32.47
+          "score": 32.51
         },
         {
           "id": "aibast-library__briefing_pack_builder",
           "name": "@aibast-library/briefing_pack_builder",
           "display_name": "Briefing Pack Builder Agent",
           "audience": "both",
-          "score": 32.47
+          "score": 32.51
         },
         {
           "id": "aibast-library__payments_operations",
           "name": "@aibast-library/payments_operations",
           "display_name": "Payments Operations Agent",
           "audience": "both",
-          "score": 29.36
+          "score": 29.39
         },
         {
           "id": "cat-agent-skills__discharge_care_transition",
           "name": "@cat-agent-skills/discharge_care_transition",
           "display_name": "Discharge Transition Packet",
           "audience": "both",
-          "score": 29.36
+          "score": 29.39
         }
       ]
     },
@@ -556,84 +556,84 @@
           "name": "@cat-agent-skills/fsi_risk_and_compliance",
           "display_name": "Risk and Compliance",
           "audience": "business",
-          "score": 121.11
+          "score": 121.24
         },
         {
           "id": "aibast-library__energy_regulatory_reporting",
           "name": "@aibast-library/energy_regulatory_reporting",
           "display_name": "Regulatory Reporting Agent",
           "audience": "business",
-          "score": 107.23
+          "score": 107.34
         },
         {
           "id": "aibast-library__fs_regulatory_compliance",
           "name": "@aibast-library/fs_regulatory_compliance",
           "display_name": "Regulatory Compliance Agent",
           "audience": "business",
-          "score": 78.77
+          "score": 78.86
         },
         {
           "id": "cat-agent-skills__copilot_studio_agent_inventory_audit",
           "name": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
           "display_name": "Copilot Studio Agent Inventory Audit",
           "audience": "business",
-          "score": 67.95
+          "score": 68.03
         },
         {
           "id": "aibast-library__permit_license_management",
           "name": "@aibast-library/permit_license_management",
           "display_name": "Permit Management Agent",
           "audience": "business",
-          "score": 53.97
+          "score": 54.03
         },
         {
           "id": "aibast-library__contract_risk_review",
           "name": "@aibast-library/contract_risk_review",
           "display_name": "Contract Risk Review Agent",
           "audience": "business",
-          "score": 50.29
+          "score": 50.34
         },
         {
           "id": "aibast-library__build_materials_compliance",
           "name": "@aibast-library/build_materials_compliance",
           "display_name": "Build Materials Compliance Agent",
           "audience": "business",
-          "score": 49.93
+          "score": 49.98
         },
         {
           "id": "aibast-library__account_risk_assessment",
           "name": "@aibast-library/account_risk_assessment",
           "display_name": "Account Risk Assessment",
           "audience": "business",
-          "score": 47.13
+          "score": 47.18
         },
         {
           "id": "aibast-library__deal_risk_assessment",
           "name": "@aibast-library/deal_risk_assessment",
           "display_name": "Deal Risk Assessment",
           "audience": "business",
-          "score": 42.42
+          "score": 42.46
         },
         {
           "id": "cat-agent-skills__store_associate_assist",
           "name": "@cat-agent-skills/store_associate_assist",
           "display_name": "Store Associate Assist",
           "audience": "both",
-          "score": 42.13
+          "score": 42.18
         },
         {
           "id": "cat-agent-skills__agent_rai_impact_assessment",
           "name": "@cat-agent-skills/agent_rai_impact_assessment",
           "display_name": "Agent RAI Impact Assessment",
           "audience": "both",
-          "score": 37.6
+          "score": 37.64
         },
         {
           "id": "cat-agent-skills__content_quality_auditor",
           "name": "@cat-agent-skills/content_quality_auditor",
           "display_name": "Content Quality Auditor",
           "audience": "business",
-          "score": 35.64
+          "score": 35.68
         }
       ]
     },
@@ -647,84 +647,84 @@
           "name": "@aibast-library/supply_chain_disruption_alert",
           "display_name": "Supply Chain Disruption Alert Agent",
           "audience": "business",
-          "score": 211.13
+          "score": 211.37
         },
         {
           "id": "aibast-library__supplier_risk_monitoring",
           "name": "@aibast-library/supplier_risk_monitoring",
           "display_name": "Supply Risk Monitoring Agent",
           "audience": "business",
-          "score": 173.66
+          "score": 173.85
         },
         {
           "id": "cat-agent-skills__supplier_disruption",
           "name": "@cat-agent-skills/supplier_disruption",
           "display_name": "Supplier Disruption Assist",
           "audience": "business",
-          "score": 128.22
+          "score": 128.36
         },
         {
           "id": "cat-agent-skills__vendor_contract_risk_review",
           "name": "@cat-agent-skills/vendor_contract_risk_review",
           "display_name": "Vendor Contract Risk Review",
           "audience": "business",
-          "score": 124.14
+          "score": 124.28
         },
         {
           "id": "aibast-library__procurement_supplier_collaboration",
           "name": "@aibast-library/procurement_supplier_collaboration",
           "display_name": "Procurement and Supplier Collaboration Agent",
           "audience": "both",
-          "score": 112.7
+          "score": 112.83
         },
         {
           "id": "aibast-library__inventory_rebalancing",
           "name": "@aibast-library/inventory_rebalancing",
           "display_name": "Inventory Rebalancing Agent",
           "audience": "business",
-          "score": 107.41
+          "score": 107.53
         },
         {
           "id": "aibast-library__procurement_agent",
           "name": "@aibast-library/procurement_agent",
           "display_name": "Procurement Agent",
           "audience": "both",
-          "score": 84.44
+          "score": 84.54
         },
         {
           "id": "cat-agent-skills__fsi_risk_and_compliance",
           "name": "@cat-agent-skills/fsi_risk_and_compliance",
           "display_name": "Risk and Compliance",
           "audience": "business",
-          "score": 72.14
+          "score": 72.21
         },
         {
           "id": "aibast-library__supplier_claim_engagement",
           "name": "@aibast-library/supplier_claim_engagement",
           "display_name": "Supplier Claim Engagement Agent",
           "audience": "business",
-          "score": 67.41
+          "score": 67.48
         },
         {
           "id": "kody-w__chain_composer_agent",
           "name": "@kody-w/chain_composer_agent",
           "display_name": "Chain Composer",
           "audience": "both",
-          "score": 52.84
+          "score": 52.9
         },
         {
           "id": "aibast-library__inventory_visibility",
           "name": "@aibast-library/inventory_visibility",
           "display_name": "Inventory Visibility Agent",
           "audience": "both",
-          "score": 50.49
+          "score": 50.55
         },
         {
           "id": "aibast-library__account_risk_assessment",
           "name": "@aibast-library/account_risk_assessment",
           "display_name": "Account Risk Assessment",
           "audience": "business",
-          "score": 47.13
+          "score": 47.18
         }
       ]
     },
@@ -738,84 +738,84 @@
           "name": "@cat-agent-skills/prior_auth_assist",
           "display_name": "Prior Authorization Packet",
           "audience": "both",
-          "score": 155.12
+          "score": 155.3
         },
         {
           "id": "aibast-library__care_gap_closure",
           "name": "@aibast-library/care_gap_closure",
           "display_name": "Care Gap Closure Agent",
           "audience": "both",
-          "score": 113.7
+          "score": 113.83
         },
         {
           "id": "cat-agent-skills__discharge_care_transition",
           "name": "@cat-agent-skills/discharge_care_transition",
           "display_name": "Discharge Transition Packet",
           "audience": "both",
-          "score": 105.31
+          "score": 105.43
         },
         {
           "id": "aibast-library__prior_authorization",
           "name": "@aibast-library/prior_authorization",
           "display_name": "Prior Authorization Agent",
           "audience": "both",
-          "score": 98.8
+          "score": 98.91
         },
         {
           "id": "cat-agent-skills__reg_submission_authoring",
           "name": "@cat-agent-skills/reg_submission_authoring",
           "display_name": "Reg Submission Authoring",
           "audience": "business",
-          "score": 88.16
+          "score": 88.26
         },
         {
           "id": "aibast-library__clinical_notes_summarizer",
           "name": "@aibast-library/clinical_notes_summarizer",
           "display_name": "Clinical Notes Summarizer Agent",
           "audience": "both",
-          "score": 84.76
+          "score": 84.85
         },
         {
           "id": "aibast-library__patient_intake",
           "name": "@aibast-library/patient_intake",
           "display_name": "Patient Intake and Scheduling Agent",
           "audience": "both",
-          "score": 83.17
+          "score": 83.27
         },
         {
           "id": "cat-agent-skills__clinical_documentation_companion",
           "name": "@cat-agent-skills/clinical_documentation_companion",
           "display_name": "Clinical Docs Companion",
           "audience": "both",
-          "score": 67.02
+          "score": 67.1
         },
         {
           "id": "cat-agent-skills__lab_column_mapper",
           "name": "@cat-agent-skills/lab_column_mapper",
           "display_name": "Lab Column Mapper",
           "audience": "both",
-          "score": 67.02
+          "score": 67.1
         },
         {
           "id": "aibast-library__claims_processing",
           "name": "@aibast-library/claims_processing",
           "display_name": "Claims Processing Agent",
           "audience": "both",
-          "score": 52.84
+          "score": 52.9
         },
         {
           "id": "cat-agent-skills__denials_appeals_response",
           "name": "@cat-agent-skills/denials_appeals_response",
           "display_name": "Denials & Appeals Response",
           "audience": "business",
-          "score": 41.99
+          "score": 42.04
         },
         {
           "id": "aibast-library__supplier_claim_engagement",
           "name": "@aibast-library/supplier_claim_engagement",
           "display_name": "Supplier Claim Engagement Agent",
           "audience": "business",
-          "score": 37.74
+          "score": 37.79
         }
       ]
     },
@@ -829,84 +829,84 @@
           "name": "@cat-agent-skills/sharepoint_list_insight_report_generator",
           "display_name": "SharePoint List Insight Report Generator",
           "audience": "business",
-          "score": 94.0
+          "score": 94.1
         },
         {
           "id": "cat-agent-skills__create_copilot_adoption_dashboard",
           "name": "@cat-agent-skills/create_copilot_adoption_dashboard",
           "display_name": "Copilot Adoption Dashboard",
           "audience": "both",
-          "score": 63.31
+          "score": 63.38
         },
         {
           "id": "cat-agent-skills__cowork_consumption_advisor",
           "name": "@cat-agent-skills/cowork_consumption_advisor",
           "display_name": "Cowork & Work IQ Consumption Advisor",
           "audience": "both",
-          "score": 53.2
+          "score": 53.25
         },
         {
           "id": "cat-agent-skills__financial_statement_spreading",
           "name": "@cat-agent-skills/financial_statement_spreading",
           "display_name": "Financial Statement Spreading & Analysis",
           "audience": "business",
-          "score": 48.45
+          "score": 48.5
         },
         {
           "id": "cat-agent-skills__root_cause_analysis",
           "name": "@cat-agent-skills/root_cause_analysis",
           "display_name": "Root Cause Analysis",
           "audience": "both",
-          "score": 38.89
+          "score": 38.93
         },
         {
           "id": "cat-agent-skills__regulation_monitor",
           "name": "@cat-agent-skills/regulation_monitor",
           "display_name": "Regulation Monitor",
           "audience": "business",
-          "score": 37.49
+          "score": 37.53
         },
         {
           "id": "cat-agent-skills__ai_usecase_assessment",
           "name": "@cat-agent-skills/ai_usecase_assessment",
           "display_name": "AI Use Case Assessment",
           "audience": "business",
-          "score": 31.17
+          "score": 31.2
         },
         {
           "id": "cat-agent-skills__scrollytelling_data",
           "name": "@cat-agent-skills/scrollytelling_data",
           "display_name": "Scrollytelling Data",
           "audience": "both",
-          "score": 29.92
+          "score": 29.95
         },
         {
           "id": "cat-agent-skills__clinical_documentation_companion",
           "name": "@cat-agent-skills/clinical_documentation_companion",
           "display_name": "Clinical Docs Companion",
           "audience": "both",
-          "score": 28.85
+          "score": 28.88
         },
         {
           "id": "cat-agent-skills__work_iq_signalboard",
           "name": "@cat-agent-skills/work_iq_signalboard",
           "display_name": "Work IQ Signalboard",
           "audience": "both",
-          "score": 28.85
+          "score": 28.88
         },
         {
           "id": "cat-agent-skills__meeting_analyzer",
           "name": "@cat-agent-skills/meeting_analyzer",
           "display_name": "Meeting Analyzer",
           "audience": "both",
-          "score": 27.24
+          "score": 27.26
         },
         {
           "id": "cat-agent-skills__monte_carlo_analysis",
           "name": "@cat-agent-skills/monte_carlo_analysis",
           "display_name": "Monte Carlo Analysis",
           "audience": "both",
-          "score": 25.93
+          "score": 25.95
         }
       ]
     },
@@ -920,84 +920,84 @@
           "name": "@aibast-library/patient_intake",
           "display_name": "Patient Intake and Scheduling Agent",
           "audience": "both",
-          "score": 78.29
+          "score": 78.38
         },
         {
           "id": "cat-agent-skills__semantic_pdf_image_extractor",
           "name": "@cat-agent-skills/semantic_pdf_image_extractor",
           "display_name": "Semantic PDF Image Extractor",
           "audience": "both",
-          "score": 68.96
+          "score": 69.04
         },
         {
           "id": "cat-agent-skills__pdf_table_data_conversion",
           "name": "@cat-agent-skills/pdf_table_data_conversion",
           "display_name": "PDF Table Data Conversion",
           "audience": "business",
-          "score": 64.35
+          "score": 64.42
         },
         {
           "id": "cat-agent-skills__acroform_writer",
           "name": "@cat-agent-skills/acroform_writer",
           "display_name": "AcroForm Writer",
           "audience": "both",
-          "score": 48.41
+          "score": 48.46
         },
         {
           "id": "cat-agent-skills__doc_format_converter",
           "name": "@cat-agent-skills/doc_format_converter",
           "display_name": "Universal Document Converter",
           "audience": "both",
-          "score": 46.59
+          "score": 46.64
         },
         {
           "id": "kody-w__pdf_reader_agent",
           "name": "@kody-w/pdf_reader_agent",
           "display_name": "PDF Reader",
           "audience": "both",
-          "score": 43.28
+          "score": 43.33
         },
         {
           "id": "cat-agent-skills__linkedin_content_system",
           "name": "@cat-agent-skills/linkedin_content_system",
           "display_name": "LinkedIn Content System",
           "audience": "both",
-          "score": 39.87
+          "score": 39.91
         },
         {
           "id": "cat-agent-skills__ai_usecase_assessment",
           "name": "@cat-agent-skills/ai_usecase_assessment",
           "display_name": "AI Use Case Assessment",
           "audience": "business",
-          "score": 39.15
+          "score": 39.19
         },
         {
           "id": "cat-agent-skills__linkedin_content_writer",
           "name": "@cat-agent-skills/linkedin_content_writer",
           "display_name": "LinkedIn Content Writer",
           "audience": "both",
-          "score": 32.11
+          "score": 32.14
         },
         {
           "id": "aibast-library__content_launch_clearance",
           "name": "@aibast-library/content_launch_clearance",
           "display_name": "Content Launch Clearance Agent",
           "audience": "both",
-          "score": 27.52
+          "score": 27.55
         },
         {
           "id": "cat-agent-skills__blog_content_auditor",
           "name": "@cat-agent-skills/blog_content_auditor",
           "display_name": "Blog Content Auditor",
           "audience": "both",
-          "score": 27.52
+          "score": 27.55
         },
         {
           "id": "cat-agent-skills__content_quality_auditor",
           "name": "@cat-agent-skills/content_quality_auditor",
           "display_name": "Content Quality Auditor",
           "audience": "business",
-          "score": 27.52
+          "score": 27.55
         }
       ]
     },
@@ -1011,84 +1011,84 @@
           "name": "@discreetRappers/dynamics_crud_agent",
           "display_name": "DynamicsCRUD",
           "audience": "business",
-          "score": 68.57
+          "score": 68.65
         },
         {
           "id": "cat-agent-skills__sap_power_platform_integration_architect",
           "name": "@cat-agent-skills/sap_power_platform_integration_architect",
           "display_name": "SAP–Power Platform Integration Architect",
           "audience": "business",
-          "score": 68.5
+          "score": 68.58
         },
         {
           "id": "discreetRappers__sales_assistant_agent",
           "name": "@discreetRappers/sales_assistant_agent",
           "display_name": "SalesAssistant",
           "audience": "business",
-          "score": 44.53
+          "score": 44.58
         },
         {
           "id": "cat-agent-skills__copilot_studio_mcp_readiness",
           "name": "@cat-agent-skills/copilot_studio_mcp_readiness",
           "display_name": "Copilot Studio MCP Readiness",
           "audience": "business",
-          "score": 39.15
+          "score": 39.19
         },
         {
           "id": "cat-agent-skills__lookup_dataverse_table",
           "name": "@cat-agent-skills/lookup_dataverse_table",
           "display_name": "Dataverse Table Lookup",
           "audience": "business",
-          "score": 33.22
+          "score": 33.26
         },
         {
           "id": "kody-w__connected_solution_agent",
           "name": "@kody-w/connected_solution_agent",
           "display_name": "ConnectedSolution",
           "audience": "both",
-          "score": 29.36
+          "score": 29.39
         },
         {
           "id": "kody-w__copilot_studio_probe_agent",
           "name": "@kody-w/copilot_studio_probe_agent",
           "display_name": "CopilotStudioProbe",
           "audience": "both",
-          "score": 29.36
+          "score": 29.39
         },
         {
           "id": "kody-w__deal_desk_agent",
           "name": "@kody-w/deal_desk_agent",
           "display_name": "DealDesk",
           "audience": "business",
-          "score": 25.28
+          "score": 25.31
         },
         {
           "id": "cat-agent-skills__linkedin_content_system",
           "name": "@cat-agent-skills/linkedin_content_system",
           "display_name": "LinkedIn Content System",
           "audience": "both",
-          "score": 23.84
+          "score": 23.87
+        },
+        {
+          "id": "kody-w__agent_organizer_agent",
+          "name": "@kody-w/agent_organizer_agent",
+          "display_name": "Agent Organizer",
+          "audience": "both",
+          "score": 12.36
         },
         {
           "id": "kody-w__matrix_arena_agent",
           "name": "@kody-w/matrix_arena_agent",
           "display_name": "Matrix Arena",
           "audience": "both",
-          "score": 14.89
+          "score": 12.36
         },
         {
           "id": "cat-agent-skills__browser_uat_analyst",
           "name": "@cat-agent-skills/browser_uat_analyst",
           "display_name": "Browser UAT Analyst",
           "audience": "both",
-          "score": 10.82
-        },
-        {
-          "id": "cat-agent-skills__powerpoint_deck_designer",
-          "name": "@cat-agent-skills/powerpoint_deck_designer",
-          "display_name": "PowerPoint Deck Designer",
-          "audience": "both",
-          "score": 9.79
+          "score": 10.84
         }
       ]
     },
@@ -1102,84 +1102,84 @@
           "name": "@aibast-library/account_messaging",
           "display_name": "Account Messaging",
           "audience": "business",
-          "score": 112.47
+          "score": 112.6
         },
         {
           "id": "aibast-library__proposal_generation",
           "name": "@aibast-library/proposal_generation",
           "display_name": "Proposal Generation Agent",
           "audience": "business",
-          "score": 104.25
+          "score": 104.37
         },
         {
           "id": "aibast-library__campaign_delivery_optimizer",
           "name": "@aibast-library/campaign_delivery_optimizer",
           "display_name": "Campaign Delivery Optimizer Agent",
           "audience": "both",
-          "score": 60.39
+          "score": 60.46
         },
         {
           "id": "rapp__pitch_deck_agent",
           "name": "@rapp/pitch_deck_agent",
           "display_name": "PitchDeck",
           "audience": "both",
-          "score": 59.57
+          "score": 59.64
         },
         {
           "id": "cat-agent-skills__campaign_deck_builder",
           "name": "@cat-agent-skills/campaign_deck_builder",
           "display_name": "Campaign Deck Builder",
           "audience": "both",
-          "score": 59.05
+          "score": 59.11
         },
         {
           "id": "cat-agent-skills__linkedin_content_system",
           "name": "@cat-agent-skills/linkedin_content_system",
           "display_name": "LinkedIn Content System",
           "audience": "both",
-          "score": 58.18
+          "score": 58.24
         },
         {
           "id": "aibast-library__personalized_marketing",
           "name": "@aibast-library/personalized_marketing",
           "display_name": "Personalized Marketing Agent",
           "audience": "both",
-          "score": 55.41
+          "score": 55.47
         },
         {
           "id": "cat-agent-skills__b2b_outreach_suite",
           "name": "@cat-agent-skills/b2b_outreach_suite",
           "display_name": "B2B Outreach Suite",
           "audience": "both",
-          "score": 50.97
+          "score": 51.02
         },
         {
           "id": "cat-agent-skills__eu_greenwashing_analysis",
           "name": "@cat-agent-skills/eu_greenwashing_analysis",
           "display_name": "EU Greenwashing Analysis",
           "audience": "both",
-          "score": 37.87
+          "score": 37.91
         },
         {
           "id": "cat-agent-skills__anonymised_case_study_writer",
           "name": "@cat-agent-skills/anonymised_case_study_writer",
           "display_name": "Anonymised Case Study Writer",
           "audience": "both",
-          "score": 35.4
+          "score": 35.44
         },
         {
           "id": "cat-agent-skills__pov_line_generator",
           "name": "@cat-agent-skills/pov_line_generator",
           "display_name": "POV Line Generator",
           "audience": "both",
-          "score": 35.4
+          "score": 35.44
         },
         {
           "id": "cat-agent-skills__linkedin_content_writer",
           "name": "@cat-agent-skills/linkedin_content_writer",
           "display_name": "LinkedIn Content Writer",
           "audience": "both",
-          "score": 32.11
+          "score": 32.14
         }
       ]
     },
@@ -1193,84 +1193,84 @@
           "name": "@cat-agent-skills/safety_incident_assist",
           "display_name": "Safety Incident Assist",
           "audience": "both",
-          "score": 86.4
+          "score": 86.5
         },
         {
           "id": "aibast-library__payments_operations",
           "name": "@aibast-library/payments_operations",
           "display_name": "Payments Operations Agent",
           "audience": "both",
-          "score": 54.58
+          "score": 54.64
         },
         {
           "id": "cat-agent-skills__agent_performance_triage",
           "name": "@cat-agent-skills/agent_performance_triage",
           "display_name": "Agent Performance Triage",
           "audience": "both",
-          "score": 39.52
+          "score": 39.57
         },
         {
           "id": "aibast-library__fraud_detection_alert",
           "name": "@aibast-library/fraud_detection_alert",
           "display_name": "Fraud Detection and Alert Agent",
           "audience": "both",
-          "score": 39.39
+          "score": 39.44
         },
         {
           "id": "aibast-library__supply_chain_disruption_alert",
           "name": "@aibast-library/supply_chain_disruption_alert",
           "display_name": "Supply Chain Disruption Alert Agent",
           "audience": "business",
-          "score": 38.72
+          "score": 38.77
         },
         {
           "id": "aibast-library__tiered_huddle_board",
           "name": "@aibast-library/tiered_huddle_board",
           "display_name": "Tiered Huddle Board Agent",
           "audience": "both",
-          "score": 37.51
+          "score": 37.55
         },
         {
           "id": "kody-w__copilot_studio_parity_deploy",
           "name": "@kody-w/copilot_studio_parity_deploy",
           "display_name": "Copilot Studio Parity Deploy",
           "audience": "both",
-          "score": 29.36
+          "score": 29.39
         },
         {
           "id": "kody-w__factory",
           "name": "@kody-w/factory",
           "display_name": "RAPP to Copilot Studio Factory",
           "audience": "both",
-          "score": 29.36
+          "score": 29.39
         },
         {
           "id": "aibast-library__campaign_delivery_optimizer",
           "name": "@aibast-library/campaign_delivery_optimizer",
           "display_name": "Campaign Delivery Optimizer Agent",
           "audience": "both",
-          "score": 25.0
+          "score": 25.03
         },
         {
           "id": "aibast-library__live_event_launch_planner",
           "name": "@aibast-library/live_event_launch_planner",
           "display_name": "Live Event Launch Planner Agent",
           "audience": "consumer",
-          "score": 25.0
+          "score": 25.03
         },
         {
           "id": "aibast-library__supplier_risk_monitoring",
           "name": "@aibast-library/supplier_risk_monitoring",
           "display_name": "Supply Risk Monitoring Agent",
           "audience": "business",
-          "score": 20.77
+          "score": 20.79
         },
         {
           "id": "cat-agent-skills__regulation_monitor",
           "name": "@cat-agent-skills/regulation_monitor",
           "display_name": "Regulation Monitor",
           "audience": "business",
-          "score": 20.77
+          "score": 20.79
         }
       ]
     },
@@ -1284,84 +1284,84 @@
           "name": "@aibast-library/field_permit_to_work",
           "display_name": "Field Permit to Work Agent",
           "audience": "both",
-          "score": 108.23
+          "score": 108.36
         },
         {
           "id": "aibast-library__building_permit_processing",
           "name": "@aibast-library/building_permit_processing",
           "display_name": "Building Permit Processing Agent",
           "audience": "both",
-          "score": 90.66
+          "score": 90.76
         },
         {
           "id": "aibast-library__public_correspondence_response",
           "name": "@aibast-library/public_correspondence_response",
           "display_name": "Public Correspondence Agent",
           "audience": "both",
-          "score": 69.98
+          "score": 70.05
         },
         {
           "id": "aibast-library__permit_license_management",
           "name": "@aibast-library/permit_license_management",
           "display_name": "Permit Management Agent",
           "audience": "business",
-          "score": 64.94
+          "score": 65.02
         },
         {
           "id": "aibast-library__briefing_pack_builder",
           "name": "@aibast-library/briefing_pack_builder",
           "display_name": "Briefing Pack Builder Agent",
           "audience": "both",
-          "score": 43.29
+          "score": 43.34
         },
         {
           "id": "kody-w__launch_to_public_agent",
           "name": "@kody-w/launch_to_public_agent",
           "display_name": "Launch to Public",
           "audience": "both",
-          "score": 25.0
+          "score": 25.03
         },
         {
           "id": "cat-agent-skills__call_for_speakers_digest",
           "name": "@cat-agent-skills/call_for_speakers_digest",
           "display_name": "Call for Speakers Digest",
           "audience": "both",
-          "score": 6.25
+          "score": 6.26
         },
         {
           "id": "cat-agent-skills__global_greenwashing_claim_auditor",
           "name": "@cat-agent-skills/global_greenwashing_claim_auditor",
           "display_name": "Global Greenwashing Claim Auditor",
           "audience": "business",
-          "score": 6.25
+          "score": 6.26
         },
         {
           "id": "kody-w__full_rapp_leviathan",
           "name": "@kody-w/full_rapp_leviathan",
           "display_name": "FullRappLeviathan",
           "audience": "both",
-          "score": 6.25
+          "score": 6.26
         },
         {
           "id": "kody-w__hologram_dogg",
           "name": "@kody-w/hologram_dogg",
           "display_name": "HologramDOGG",
           "audience": "both",
-          "score": 6.25
+          "score": 6.26
         },
         {
           "id": "kody-w__kody2day_agent",
           "name": "@kody-w/kody2day_agent",
           "display_name": "Kody2day",
           "audience": "both",
-          "score": 6.25
+          "score": 6.26
         },
         {
           "id": "kody-w__plant_seed_agent",
           "name": "@kody-w/plant_seed_agent",
           "display_name": "Plant Seed",
           "audience": "both",
-          "score": 6.25
+          "score": 6.26
         }
       ]
     },
@@ -1375,84 +1375,84 @@
           "name": "@aibast-library/maintenance_scheduling",
           "display_name": "Maintenance Scheduling Agent",
           "audience": "both",
-          "score": 89.61
+          "score": 89.71
         },
         {
           "id": "kody-w__plant_seed_agent",
           "name": "@kody-w/plant_seed_agent",
           "display_name": "Plant Seed",
           "audience": "both",
-          "score": 89.35
+          "score": 89.46
         },
         {
           "id": "aibast-library__asset_maintenance_forecast",
           "name": "@aibast-library/asset_maintenance_forecast",
           "display_name": "Asset Maintenance Forecast Agent",
           "audience": "both",
-          "score": 71.52
+          "score": 71.6
         },
         {
           "id": "aibast-library__production_line_optimization",
           "name": "@aibast-library/production_line_optimization",
           "display_name": "Product Line Optimization Agent",
           "audience": "both",
-          "score": 66.29
+          "score": 66.37
         },
         {
           "id": "kody-w__predictive_asset_maintenance_intelligence",
           "name": "@kody-w/predictive_asset_maintenance_intelligence",
           "display_name": "Predictive Asset Maintenance Intelligence",
           "audience": "business",
-          "score": 55.62
+          "score": 55.69
         },
         {
           "id": "aibast-library__grid_asset_maintenance",
           "name": "@aibast-library/grid_asset_maintenance",
           "display_name": "Predictive Asset Maintenance Intelligence Agent",
           "audience": "both",
-          "score": 47.68
+          "score": 47.73
         },
         {
           "id": "cat-agent-skills__maintenance_triage",
           "name": "@cat-agent-skills/maintenance_triage",
           "display_name": "Maintenance Triage",
           "audience": "both",
-          "score": 47.68
+          "score": 47.73
         },
         {
           "id": "aibast-library__payments_operations",
           "name": "@aibast-library/payments_operations",
           "display_name": "Payments Operations Agent",
           "audience": "both",
-          "score": 43.76
+          "score": 43.8
         },
         {
           "id": "aibast-library__order_entry_validation",
           "name": "@aibast-library/order_entry_validation",
           "display_name": "Order Entry Validation Agent",
           "audience": "business",
-          "score": 40.39
+          "score": 40.44
         },
         {
           "id": "cat-agent-skills__content_quality_auditor",
           "name": "@cat-agent-skills/content_quality_auditor",
           "display_name": "Content Quality Auditor",
           "audience": "business",
-          "score": 38.55
+          "score": 38.59
         },
         {
           "id": "cat-agent-skills__deliverable_review_quality_gate",
           "name": "@cat-agent-skills/deliverable_review_quality_gate",
           "display_name": "Deliverable Quality Gate",
           "audience": "both",
-          "score": 38.55
+          "score": 38.59
         },
         {
           "id": "aibast-library__tiered_huddle_board",
           "name": "@aibast-library/tiered_huddle_board",
           "display_name": "Tiered Huddle Board Agent",
           "audience": "both",
-          "score": 37.51
+          "score": 37.55
         }
       ]
     },
@@ -1466,84 +1466,84 @@
           "name": "@aibast-library/store_associate_copilot",
           "display_name": "Retail Store Associate Copilot",
           "audience": "both",
-          "score": 125.78
+          "score": 125.92
         },
         {
           "id": "cat-agent-skills__store_associate_assist",
           "name": "@cat-agent-skills/store_associate_assist",
           "display_name": "Store Associate Assist",
           "audience": "both",
-          "score": 84.3
+          "score": 84.39
         },
         {
           "id": "aibast-library__returns_complaints_resolution",
           "name": "@aibast-library/returns_complaints_resolution",
           "display_name": "Returns and Complaints Resolution Agent",
           "audience": "both",
-          "score": 78.76
+          "score": 78.85
         },
         {
           "id": "aibast-library__supplier_claim_engagement",
           "name": "@aibast-library/supplier_claim_engagement",
           "display_name": "Supplier Claim Engagement Agent",
           "audience": "business",
-          "score": 78.33
+          "score": 78.42
         },
         {
           "id": "aibast-library__order_entry_validation",
           "name": "@aibast-library/order_entry_validation",
           "display_name": "Order Entry Validation Agent",
           "audience": "business",
-          "score": 77.9
+          "score": 77.98
         },
         {
           "id": "cat-agent-skills__returns_refund_case",
           "name": "@cat-agent-skills/returns_refund_case",
           "display_name": "Returns & Refund Case",
           "audience": "both",
-          "score": 71.16
+          "score": 71.25
         },
         {
           "id": "cat-agent-skills__product_content_catalog_enrichment",
           "name": "@cat-agent-skills/product_content_catalog_enrichment",
           "display_name": "Product Content & Catalog Enrichment",
           "audience": "both",
-          "score": 69.68
+          "score": 69.76
         },
         {
           "id": "cat-agent-skills__customer_service_order_support",
           "name": "@cat-agent-skills/customer_service_order_support",
           "display_name": "Customer Service & Order Support",
           "audience": "both",
-          "score": 61.19
+          "score": 61.26
         },
         {
           "id": "cat-agent-skills__store_task_promotion_execution",
           "name": "@cat-agent-skills/store_task_promotion_execution",
           "display_name": "Store Task & Promotion Execution",
           "audience": "both",
-          "score": 60.39
+          "score": 60.46
         },
         {
           "id": "aibast-library__order_status_communication",
           "name": "@aibast-library/order_status_communication",
           "display_name": "Order Status Communications Agent",
           "audience": "both",
-          "score": 58.0
+          "score": 58.07
         },
         {
           "id": "cat-agent-skills__work_order_assist",
           "name": "@cat-agent-skills/work_order_assist",
           "display_name": "Work Order Assistant",
           "audience": "both",
-          "score": 46.7
+          "score": 46.75
         },
         {
           "id": "aibast-library__product_feedback_synthesizer",
           "name": "@aibast-library/product_feedback_synthesizer",
           "display_name": "Product Feedback Synthesizer Agent",
           "audience": "both",
-          "score": 43.76
+          "score": 43.8
         }
       ]
     },
@@ -1557,84 +1557,84 @@
           "name": "@kody-w/power_apps_code_app_agent",
           "display_name": "PowerAppsCodeApp",
           "audience": "both",
-          "score": 91.73
+          "score": 91.84
         },
         {
           "id": "aibast-library__engineering_standards_advisor",
           "name": "@aibast-library/engineering_standards_advisor",
           "display_name": "Engineering Standards Agent",
           "audience": "both",
-          "score": 72.43
+          "score": 72.52
         },
         {
           "id": "cat-agent-skills__cowork_plugin_engineer",
           "name": "@cat-agent-skills/cowork_plugin_engineer",
           "display_name": "Copilot Cowork Plugin Engineer",
           "audience": "both",
-          "score": 54.46
+          "score": 54.53
         },
         {
           "id": "aibast-library__copilot_studio_deploy",
           "name": "@aibast-library/copilot_studio_deploy",
           "display_name": "Deploy to Copilot Studio",
           "audience": "both",
-          "score": 50.55
+          "score": 50.61
         },
         {
           "id": "cat-agent-skills__qr_code_builder",
           "name": "@cat-agent-skills/qr_code_builder",
           "display_name": "QR Code Builder",
           "audience": "both",
-          "score": 45.29
+          "score": 45.34
         },
         {
           "id": "kody-w__host_compat_agent",
           "name": "@kody-w/host_compat_agent",
           "display_name": "Host Compat",
           "audience": "both",
-          "score": 37.74
+          "score": 37.79
         },
         {
           "id": "cat-agent-skills__copilot_studio_test_planner",
           "name": "@cat-agent-skills/copilot_studio_test_planner",
           "display_name": "Copilot Studio Test Planner",
           "audience": "both",
-          "score": 34.62
+          "score": 34.66
         },
         {
           "id": "cat-agent-skills__enterprise_agent_design_authority",
           "name": "@cat-agent-skills/enterprise_agent_design_authority",
           "display_name": "Enterprise Agent Design Authority (EADA)",
           "audience": "business",
-          "score": 32.69
+          "score": 32.72
         },
         {
           "id": "cat-agent-skills__vendor_contract_risk_review",
           "name": "@cat-agent-skills/vendor_contract_risk_review",
           "display_name": "Vendor Contract Risk Review",
           "audience": "business",
-          "score": 31.43
+          "score": 31.46
         },
         {
           "id": "discreetRappers__rapp_pipeline_agent",
           "name": "@discreetRappers/rapp_pipeline_agent",
           "display_name": "RAPP",
           "audience": "both",
-          "score": 30.2
+          "score": 30.23
         },
         {
           "id": "cat-agent-skills__kql_grounded_queries",
           "name": "@cat-agent-skills/kql_grounded_queries",
           "display_name": "KQL Grounded Queries",
           "audience": "both",
-          "score": 29.36
+          "score": 29.39
         },
         {
           "id": "cat-agent-skills__copilot_studio_agent_test",
           "name": "@cat-agent-skills/copilot_studio_agent_test",
           "display_name": "Copilot Studio Agent Test",
           "audience": "both",
-          "score": 27.7
+          "score": 27.73
         }
       ]
     },
@@ -1648,84 +1648,84 @@
           "name": "@cat-agent-skills/prompt_to_set_agenda",
           "display_name": "Prompt to Set Agenda",
           "audience": "business",
-          "score": 112.88
+          "score": 113.01
         },
         {
           "id": "cat-agent-skills__missed_meeting_recovery",
           "name": "@cat-agent-skills/missed_meeting_recovery",
           "display_name": "Missed-Meeting Recovery",
           "audience": "both",
-          "score": 70.45
+          "score": 70.52
         },
         {
           "id": "aibast-library__clinical_notes_summarizer",
           "name": "@aibast-library/clinical_notes_summarizer",
           "display_name": "Clinical Notes Summarizer Agent",
           "audience": "both",
-          "score": 56.23
+          "score": 56.29
         },
         {
           "id": "aibast-library__meeting_prep",
           "name": "@aibast-library/meeting_prep",
           "display_name": "Meeting Prep",
           "audience": "business",
-          "score": 55.39
+          "score": 55.45
         },
         {
           "id": "cat-agent-skills__action_items_todo",
           "name": "@cat-agent-skills/action_items_todo",
           "display_name": "Action Items to To Do",
           "audience": "both",
-          "score": 44.43
+          "score": 44.48
         },
         {
           "id": "cat-agent-skills__meeting_analyzer",
           "name": "@cat-agent-skills/meeting_analyzer",
           "display_name": "Meeting Analyzer",
           "audience": "both",
-          "score": 40.87
+          "score": 40.91
         },
         {
           "id": "aibast-library__action_prioritization",
           "name": "@aibast-library/action_prioritization",
           "display_name": "Action Prioritization",
           "audience": "business",
-          "score": 37.51
+          "score": 37.55
         },
         {
           "id": "aibast-library__next_best_action",
           "name": "@aibast-library/next_best_action",
           "display_name": "Next Best Action",
           "audience": "business",
-          "score": 37.51
+          "score": 37.55
         },
         {
           "id": "cat-agent-skills__clinical_documentation_companion",
           "name": "@cat-agent-skills/clinical_documentation_companion",
           "display_name": "Clinical Docs Companion",
           "audience": "both",
-          "score": 35.78
+          "score": 35.82
         },
         {
           "id": "cat-agent-skills__discharge_care_transition",
           "name": "@cat-agent-skills/discharge_care_transition",
           "display_name": "Discharge Transition Packet",
           "audience": "both",
-          "score": 34.91
+          "score": 34.95
         },
         {
           "id": "discreetRappers__rapp_pipeline_agent",
           "name": "@discreetRappers/rapp_pipeline_agent",
           "display_name": "RAPP",
           "audience": "both",
-          "score": 32.47
+          "score": 32.51
         },
         {
           "id": "cat-agent-skills__nudge_for_response",
           "name": "@cat-agent-skills/nudge_for_response",
           "display_name": "Nudge for Response",
           "audience": "both",
-          "score": 27.98
+          "score": 28.02
         }
       ]
     },
@@ -1739,84 +1739,84 @@
           "name": "@cat-agent-skills/institutional_knowledge",
           "display_name": "Institutional Knowledge Archivist",
           "audience": "both",
-          "score": 66.05
+          "score": 66.12
         },
         {
           "id": "howardh__vaultmind_agent",
           "name": "@howardh/vaultmind_agent",
           "display_name": "VaultMind",
           "audience": "both",
-          "score": 64.66
+          "score": 64.74
         },
         {
           "id": "cat-agent-skills__semantic_pdf_image_extractor",
           "name": "@cat-agent-skills/semantic_pdf_image_extractor",
           "display_name": "Semantic PDF Image Extractor",
           "audience": "both",
-          "score": 59.97
+          "score": 60.04
         },
         {
           "id": "kody-w__rappterpedia_agent",
           "name": "@kody-w/rappterpedia_agent",
           "display_name": "RappterpediaAgent",
           "audience": "both",
-          "score": 54.47
+          "score": 54.53
         },
         {
           "id": "cat-agent-skills__power_automate_documentation",
           "name": "@cat-agent-skills/power_automate_documentation",
           "display_name": "Power Automate Documentation",
           "audience": "business",
-          "score": 50.55
+          "score": 50.61
         },
         {
           "id": "cat-agent-skills__engagement_closeout_knowledge_harvest",
           "name": "@cat-agent-skills/engagement_closeout_knowledge_harvest",
           "display_name": "Closeout Knowledge Harvest",
           "audience": "both",
-          "score": 40.77
+          "score": 40.82
         },
         {
           "id": "cat-agent-skills__knowledge_source_router",
           "name": "@cat-agent-skills/knowledge_source_router",
           "display_name": "Knowledge Source Router",
           "audience": "business",
-          "score": 37.03
+          "score": 37.07
         },
         {
           "id": "cat-agent-skills__knowledge_corpus_curator",
           "name": "@cat-agent-skills/knowledge_corpus_curator",
           "display_name": "Knowledge Corpus Curator",
           "audience": "business",
-          "score": 35.68
+          "score": 35.71
         },
         {
           "id": "cat-agent-skills__copilot_studio_knowledge_readiness",
           "name": "@cat-agent-skills/copilot_studio_knowledge_readiness",
           "display_name": "Copilot Studio Knowledge Readiness",
           "audience": "business",
-          "score": 30.58
+          "score": 30.61
         },
         {
           "id": "cat-agent-skills__spend_more_time_with_friends_and_family",
           "name": "@cat-agent-skills/spend_more_time_with_friends_and_family",
           "display_name": "Spend More Time With Friends & Family",
           "audience": "business",
-          "score": 28.33
+          "score": 28.36
         },
         {
           "id": "cat-agent-skills__store_associate_assist",
           "name": "@cat-agent-skills/store_associate_assist",
           "display_name": "Store Associate Assist",
           "audience": "both",
-          "score": 28.24
+          "score": 28.27
         },
         {
           "id": "kody-w__source_capture_agent",
           "name": "@kody-w/source_capture_agent",
           "display_name": "Source Capture",
           "audience": "both",
-          "score": 25.8
+          "score": 25.82
         }
       ]
     },
@@ -1830,84 +1830,84 @@
           "name": "@aibast-library/asset_maintenance_forecast",
           "display_name": "Asset Maintenance Forecast Agent",
           "audience": "both",
-          "score": 127.14
+          "score": 127.28
         },
         {
           "id": "aibast-library__grid_asset_maintenance",
           "name": "@aibast-library/grid_asset_maintenance",
           "display_name": "Predictive Asset Maintenance Intelligence Agent",
           "audience": "both",
-          "score": 119.19
+          "score": 119.33
         },
         {
           "id": "kody-w__predictive_asset_maintenance_intelligence",
           "name": "@kody-w/predictive_asset_maintenance_intelligence",
           "display_name": "Predictive Asset Maintenance Intelligence",
           "audience": "business",
-          "score": 103.3
+          "score": 103.42
         },
         {
           "id": "aibast-library__maintenance_scheduling",
           "name": "@aibast-library/maintenance_scheduling",
           "display_name": "Maintenance Scheduling Agent",
           "audience": "both",
-          "score": 67.97
+          "score": 68.04
         },
         {
           "id": "cat-agent-skills__maintenance_triage",
           "name": "@cat-agent-skills/maintenance_triage",
           "display_name": "Maintenance Triage",
           "audience": "both",
-          "score": 63.57
+          "score": 63.64
         },
         {
           "id": "aibast-library__solution_design_review",
           "name": "@aibast-library/solution_design_review",
           "display_name": "Solution Design Review Agent",
           "audience": "both",
-          "score": 61.94
+          "score": 62.0
         },
         {
           "id": "cat-agent-skills__fsi_asset_management",
           "name": "@cat-agent-skills/fsi_asset_management",
           "display_name": "Asset Management",
           "audience": "both",
-          "score": 55.62
+          "score": 55.69
         },
         {
           "id": "cat-agent-skills__enterprise_agent_design_authority",
           "name": "@cat-agent-skills/enterprise_agent_design_authority",
           "display_name": "Enterprise Agent Design Authority (EADA)",
           "audience": "business",
-          "score": 39.42
+          "score": 39.46
         },
         {
           "id": "rapp__twin_agent",
           "name": "@rapp/twin_agent",
           "display_name": "Twin",
           "audience": "both",
-          "score": 39.15
+          "score": 39.19
         },
         {
           "id": "cat-agent-skills__work_order_assist",
           "name": "@cat-agent-skills/work_order_assist",
           "display_name": "Work Order Assistant",
           "audience": "both",
-          "score": 31.78
+          "score": 31.82
         },
         {
           "id": "rapp__egg_hatcher",
           "name": "@rapp/egg_hatcher",
           "display_name": "EggHatcher",
           "audience": "both",
-          "score": 29.36
+          "score": 29.39
         },
         {
           "id": "howardh__tuftelove_agent",
           "name": "@howardh/tuftelove_agent",
           "display_name": "TufteLove",
           "audience": "both",
-          "score": 22.52
+          "score": 22.55
         }
       ]
     },
@@ -1921,84 +1921,84 @@
           "name": "@aibast-library/resource_utilization",
           "display_name": "Resource Utilization Agent",
           "audience": "both",
-          "score": 119.06
+          "score": 119.2
         },
         {
           "id": "aibast-library__time_entry_billing",
           "name": "@aibast-library/time_entry_billing",
           "display_name": "Time and Entry Billing Agent",
           "audience": "business",
-          "score": 75.76
+          "score": 75.85
         },
         {
           "id": "aibast-library__utility_billing_assistance",
           "name": "@aibast-library/utility_billing_assistance",
           "display_name": "Utility Billing and Assistance Agent",
           "audience": "both",
-          "score": 75.76
+          "score": 75.85
         },
         {
           "id": "cat-agent-skills__time_expense_narrative_compliance",
           "name": "@cat-agent-skills/time_expense_narrative_compliance",
           "display_name": "Time & Expense Narrative Check",
           "audience": "both",
-          "score": 75.76
+          "score": 75.85
         },
         {
           "id": "cat-agent-skills__project_planning_cowork",
           "name": "@cat-agent-skills/project_planning_cowork",
           "display_name": "Project Planning",
           "audience": "both",
-          "score": 69.24
+          "score": 69.31
         },
         {
           "id": "kody-w__project_tracker_agent",
           "name": "@kody-w/project_tracker_agent",
           "display_name": "Project Tracker",
           "audience": "both",
-          "score": 48.47
+          "score": 48.52
         },
         {
           "id": "aibast-library__action_prioritization",
           "name": "@aibast-library/action_prioritization",
           "display_name": "Action Prioritization",
           "audience": "business",
-          "score": 43.29
+          "score": 43.34
         },
         {
           "id": "cat-agent-skills__cowork_consumption_advisor",
           "name": "@cat-agent-skills/cowork_consumption_advisor",
           "display_name": "Cowork & Work IQ Consumption Advisor",
           "audience": "both",
-          "score": 36.08
+          "score": 36.12
         },
         {
           "id": "aibast-library__asset_maintenance_forecast",
           "name": "@aibast-library/asset_maintenance_forecast",
           "display_name": "Asset Maintenance Forecast Agent",
           "audience": "both",
-          "score": 32.47
+          "score": 32.51
         },
         {
           "id": "aibast-library__briefing_pack_builder",
           "name": "@aibast-library/briefing_pack_builder",
           "display_name": "Briefing Pack Builder Agent",
           "audience": "both",
-          "score": 32.47
+          "score": 32.51
         },
         {
           "id": "cat-agent-skills__engagement_staffing_bench_match",
           "name": "@cat-agent-skills/engagement_staffing_bench_match",
           "display_name": "Staffing & Bench Match",
           "audience": "both",
-          "score": 32.47
+          "score": 32.51
         },
         {
           "id": "cat-agent-skills__prior_auth_assist",
           "name": "@cat-agent-skills/prior_auth_assist",
           "display_name": "Prior Authorization Packet",
           "audience": "both",
-          "score": 32.47
+          "score": 32.51
         }
       ]
     },
@@ -2012,84 +2012,84 @@
           "name": "@aibast-library/grid_asset_maintenance",
           "display_name": "Predictive Asset Maintenance Intelligence Agent",
           "audience": "both",
-          "score": 71.52
+          "score": 71.6
         },
         {
           "id": "kody-w__predictive_asset_maintenance_intelligence",
           "name": "@kody-w/predictive_asset_maintenance_intelligence",
           "display_name": "Predictive Asset Maintenance Intelligence",
           "audience": "business",
-          "score": 63.86
+          "score": 63.93
         },
         {
           "id": "aibast-library__asset_maintenance_forecast",
           "name": "@aibast-library/asset_maintenance_forecast",
           "display_name": "Asset Maintenance Forecast Agent",
           "audience": "both",
-          "score": 55.62
+          "score": 55.69
         },
         {
           "id": "cat-agent-skills__fsi_asset_management",
           "name": "@cat-agent-skills/fsi_asset_management",
           "display_name": "Asset Management",
           "audience": "both",
-          "score": 55.62
+          "score": 55.69
         },
         {
           "id": "aibast-library__field_service_dispatch",
           "name": "@aibast-library/field_service_dispatch",
           "display_name": "Field Service Dispatch Agent",
           "audience": "both",
-          "score": 37.75
+          "score": 37.79
         },
         {
           "id": "aibast-library__ask_hr",
           "name": "@aibast-library/ask_hr",
           "display_name": "Ask HR Agent",
           "audience": "both",
-          "score": 36.47
+          "score": 36.51
         },
         {
           "id": "aibast-library__first_time_fix",
           "name": "@aibast-library/first_time_fix",
           "display_name": "First-Time Fix Agent",
           "audience": "both",
-          "score": 32.36
+          "score": 32.39
         },
         {
           "id": "cat-agent-skills__customer_service_order_support",
           "name": "@cat-agent-skills/customer_service_order_support",
           "display_name": "Customer Service & Order Support",
           "audience": "both",
-          "score": 32.36
+          "score": 32.39
         },
         {
           "id": "cat-agent-skills__service_for_cowork",
           "name": "@cat-agent-skills/service_for_cowork",
           "display_name": "Service",
           "audience": "both",
-          "score": 32.36
+          "score": 32.39
         },
         {
           "id": "rapp__drift_watcher",
           "name": "@rapp/drift_watcher",
           "display_name": "DriftWatcherAgent",
           "audience": "both",
-          "score": 31.78
+          "score": 31.82
         },
         {
           "id": "aibast-library__ai_customer_assistant",
           "name": "@aibast-library/ai_customer_assistant",
           "display_name": "Customer Escalations Agent",
           "audience": "both",
-          "score": 21.57
+          "score": 21.6
         },
         {
           "id": "aibast-library__grid_outage_response",
           "name": "@aibast-library/grid_outage_response",
           "display_name": "Grid Outage Response Agent",
           "audience": "both",
-          "score": 16.18
+          "score": 16.2
         }
       ]
     }
@@ -5594,6 +5594,7 @@
     ],
     "library": [
       "cat-agent-skills__meeting_moments_library_builder_cowork:7",
+      "kody-w__agent_organizer_agent:3",
       "aibast-library__copilot_studio_deploy:1",
       "aibast-library__recorded_demo:1",
       "cat-agent-skills__blog_content_auditor:1",
@@ -6120,6 +6121,7 @@
       "cat-agent-skills__meeting_moments_library_builder_cowork:1",
       "discreetRappers__demo_script_generator_agent:1",
       "discreetRappers__scripted_demo_agent:1",
+      "kody-w__agent_organizer_agent:1",
       "kody-w__factory:1",
       "kody-w__flight_recorder:1",
       "kody-w__host_compat_agent:1",
@@ -8636,6 +8638,7 @@
       "bill__neuron_agent:1",
       "howardh__cardsmith_agent:1",
       "howardh__training_quest_agent:1",
+      "kody-w__agent_organizer_agent:1",
       "kody-w__context_memory_agent:1",
       "kody-w__estate_factory:1",
       "kody-w__first_hour_agent:1",
@@ -8649,8 +8652,7 @@
       "kody-w__rar_remote_agent:1",
       "kody-w__replay_agent:1",
       "kody-w__self_compact_agent:1",
-      "kody-w__skill_toaster_agent:1",
-      "kody-w__twin_egg_hatcher:1"
+      "kody-w__skill_toaster_agent:1"
     ],
     "chat": [
       "kody-w__replay_agent:4",
@@ -9505,6 +9507,7 @@
       "kody-w__manage_memory_agent:5",
       "kody-w__rar_remote_agent:5",
       "bill__neuron_agent:2",
+      "kody-w__agent_organizer_agent:2",
       "kody-w__copilot_studio_deploy_agent:2",
       "kody-w__first_hour_agent:2",
       "kody-w__flight_recorder:2",
@@ -9522,8 +9525,7 @@
       "rapp__commons_post:2",
       "rapp__drift:2",
       "rapp__drift_watcher:2",
-      "rapp__egg_hatcher:2",
-      "rapp__estate_outbound:2"
+      "rapp__egg_hatcher:2"
     ],
     "injects": [
       "bill__neuron_agent:1",
@@ -12244,6 +12246,7 @@
     ],
     "path": [
       "cat-agent-skills__copilot_studio_test_planner:1",
+      "kody-w__agent_organizer_agent:1",
       "kody-w__twin_egg_hatcher:1",
       "rapp__egg_hatcher:1"
     ],
@@ -13222,6 +13225,7 @@
       "cat-agent-skills__inbox_triage:1"
     ],
     "folders": [
+      "kody-w__agent_organizer_agent:4",
       "cat-agent-skills__inbox_triage:1",
       "cat-agent-skills__sharepoint_site_kit:1"
     ],
@@ -13488,6 +13492,7 @@
       "cat-agent-skills__legal_for_cowork:1"
     ],
     "organize": [
+      "kody-w__agent_organizer_agent:3",
       "cat-agent-skills__legal_for_cowork:1"
     ],
     "led": [
@@ -13997,7 +14002,8 @@
     "automatically": [
       "cat-agent-skills__power_automate_documentation:1",
       "cat-agent-skills__reschedule_declined_1_1:1",
-      "cat-agent-skills__sharepoint_list_insight_report_generator:1"
+      "cat-agent-skills__sharepoint_list_insight_report_generator:1",
+      "kody-w__agent_organizer_agent:1"
     ],
     "dax": [
       "cat-agent-skills__power_bi_model_review:5"
@@ -14276,6 +14282,7 @@
       "kody-w__prompt_extractor:1"
     ],
     "organizer": [
+      "kody-w__agent_organizer_agent:3",
       "cat-agent-skills__prompt_to_set_agenda:1"
     ],
     "code": [
@@ -15577,6 +15584,20 @@
       "howardh__vaultmind_agent:1",
       "kody-w__rapp_projects:1"
     ],
+    "keeps": [
+      "kody-w__agent_organizer_agent:1",
+      "kody-w__keeper_agent:1"
+    ],
+    "flat": [
+      "kody-w__agent_organizer_agent:1"
+    ],
+    "sync": [
+      "kody-w__agent_organizer_agent:1",
+      "kody-w__matrix_arena_agent:1"
+    ],
+    "hardlinks": [
+      "kody-w__agent_organizer_agent:1"
+    ],
     "agentteam": [
       "kody-w__agent_team_agent:3"
     ],
@@ -16521,9 +16542,6 @@
     "handover": [
       "kody-w__keeper_agent:3"
     ],
-    "keeps": [
-      "kody-w__keeper_agent:1"
-    ],
     "outside": [
       "kody-w__keeper_agent:1"
     ],
@@ -16639,9 +16657,6 @@
       "kody-w__matrix_arena_agent:1"
     ],
     "tabs": [
-      "kody-w__matrix_arena_agent:1"
-    ],
-    "sync": [
       "kody-w__matrix_arena_agent:1"
     ],
     "presence": [

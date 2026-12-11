@@ -1,12 +1,12 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-11T00:35:29Z",
+  "generated_at": "2026-12-11T14:08:04Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "stats": {
-    "total_agents": 386,
+    "total_agents": 387,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,
@@ -8040,10 +8040,11 @@
       "_seed": 26949576282942089226,
       "_size_kb": 13.7,
       "_lines": 272,
-      "_has_card": false,
+      "_has_card": true,
       "_added_at": "2026-12-02T07:18:43Z",
       "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_card_sha256": "d11d192a9826b5f147060fabd9b30807b172ebb386d4cae25b5a803891786979",
       "_version": {
         "sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
         "sha8": "c5afccc7f2e9",
@@ -10154,10 +10155,11 @@
       "_seed": 23413316042229689004,
       "_size_kb": 14.2,
       "_lines": 272,
-      "_has_card": false,
+      "_has_card": true,
       "_added_at": "2026-12-02T07:18:43Z",
       "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_card_sha256": "da9bf5720d57c231ceac4f5db88f06a79604e5aafe7fb6d5bc96010f9e8aa0fc",
       "_version": {
         "sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
         "sha8": "9174a9a8d42d",
@@ -14944,10 +14946,11 @@
       "_seed": 31014766105649360329,
       "_size_kb": 13.6,
       "_lines": 272,
-      "_has_card": false,
+      "_has_card": true,
       "_added_at": "2026-12-02T07:18:43Z",
       "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_card_sha256": "bbda4abf326ec29a5afe6d5bde6bcd84858a14c003b0523770ae314ddecf4302",
       "_version": {
         "sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
         "sha8": "63c997896342",
@@ -16757,10 +16760,11 @@
       "_seed": 27888478149581747348,
       "_size_kb": 13.7,
       "_lines": 272,
-      "_has_card": false,
+      "_has_card": true,
       "_added_at": "2026-12-02T07:18:43Z",
       "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_card_sha256": "691f42df8220f72792af89f21619a5eb13c023fa7a9e338cb64071b0e92f070e",
       "_version": {
         "sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
         "sha8": "2bf5842773e9",
@@ -18376,10 +18380,11 @@
       "_seed": 21954389022587366516,
       "_size_kb": 13.5,
       "_lines": 272,
-      "_has_card": false,
+      "_has_card": true,
       "_added_at": "2026-12-02T07:18:43Z",
       "_first_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
       "_latest_commit_sha": "060b4f6fb65a5f7efa0ea8ab78b05bb9c6f6cabf",
+      "_card_sha256": "84a083f2a481ece7656966c64bf5872a840a6c700bc97147fd1778d06021b273",
       "_version": {
         "sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
         "sha8": "a6c782717cf4",
@@ -19558,6 +19563,68 @@
         "sha256": "6e2af2a79f6dcb1ba6fbf2ea9331d5f8a571b9842efa39727f4605333a3a846a",
         "sha8": "6e2af2a79f6d",
         "path": "versions/@howardh/vaultmind_agent/6e2af2a79f6d.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@kody-w/agent_organizer_agent",
+      "version": "1.0.0",
+      "display_name": "Agent Organizer",
+      "description": "Automatically files agents into folders and keeps Brainstem's flat AGENTS_PATH in sync via hardlinks.",
+      "author": "kody-w",
+      "tags": [
+        "organize",
+        "agents",
+        "folders",
+        "library"
+      ],
+      "category": "core",
+      "quality_tier": "community",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "say": [
+        "organize my agents",
+        "move the orders agents to John projects",
+        "disable the battery agent"
+      ],
+      "_file": "agents/@kody-w/agent_organizer_agent.py",
+      "_install_filename": "rar_kody_w_agent_organizer_agent.py",
+      "_sha256": "2d7c9277bf6c1d2e2e64e92684dd97743354ddcad53285944bcc91368c019417",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_9fa4155f150d7c5e251ce99d0ab3c54346747952dbc6de884a7ac45721f46fe1",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": 1868,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "namespace",
+          "content_sha256",
+          "base_precondition",
+          "security_scan",
+          "registry_build",
+          "card_forge",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 14779649109007022699,
+      "_size_kb": 32.1,
+      "_lines": 714,
+      "_has_card": true,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_card_sha256": "47698497aa3e7177c63e77db53ded445ec6dcdd92cd5f2e84f81e889a8f994a2",
+      "_version": {
+        "sha256": "2d7c9277bf6c1d2e2e64e92684dd97743354ddcad53285944bcc91368c019417",
+        "sha8": "2d7c9277bf6c",
+        "path": "versions/@kody-w/agent_organizer_agent/2d7c9277bf6c.py"
       }
     },
     {
@@ -27958,7 +28025,7 @@
     "upstream": null
   },
   "summary": {
-    "total_agents": 386,
+    "total_agents": 387,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,

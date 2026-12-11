@@ -1,6 +1,6 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-02T04:15:07Z",
+  "generated": "2026-12-11T14:08:04Z",
   "categories": [
     {
       "name": "general",
@@ -12,7 +12,7 @@
     },
     {
       "name": "core",
-      "count": 37
+      "count": 38
     },
     {
       "name": "devtools",
@@ -70,7 +70,7 @@
     },
     {
       "name": "@kody-w",
-      "count": 79
+      "count": 80
     },
     {
       "name": "@rapp",
@@ -112,7 +112,7 @@
     },
     {
       "name": "community",
-      "count": 78
+      "count": 79
     },
     {
       "name": "official",
@@ -341,6 +341,10 @@
       "count": 6
     },
     {
+      "name": "agents",
+      "count": 6
+    },
+    {
       "name": "agent",
       "count": 6
     },
@@ -402,10 +406,6 @@
     },
     {
       "name": "pdf",
-      "count": 5
-    },
-    {
-      "name": "agents",
       "count": 5
     },
     {
@@ -1249,6 +1249,10 @@
       "count": 2
     },
     {
+      "name": "library",
+      "count": 2
+    },
+    {
       "name": "csv",
       "count": 2
     },
@@ -1322,10 +1326,6 @@
     },
     {
       "name": "recon",
-      "count": 2
-    },
-    {
-      "name": "wiki",
       "count": 2
     }
   ]

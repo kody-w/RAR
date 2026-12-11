@@ -21966,8 +21966,19 @@
       "status": "active",
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "1.0.2"
+    },
+    "@kody-w/agent_organizer_agent": {
+      "status": "active",
+      "version": "1.0.0",
+      "quality_tier": "community",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "canonical_path": "agents/@kody-w/agent_organizer_agent.py",
+      "sha256": "2d7c9277bf6c1d2e2e64e92684dd97743354ddcad53285944bcc91368c019417",
+      "latest_receipt": "rar_9fa4155f150d7c5e251ce99d0ab3c54346747952dbc6de884a7ac45721f46fe1",
+      "updated_at": "2026-12-11T14:09:48.695243+00:00"
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-02T07:15:26.493958+00:00"
+  "updated_at": "2026-12-11T14:09:48.695243+00:00"
 }

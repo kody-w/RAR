@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__sharepoint_site_kit",
+  "name": "SharePoint Site Kit",
+  "rar_name": "@cat-agent-skills/sharepoint_site_kit",
+  "rappid": "rappid:@cat-agent-skills/sharepoint_site_kit:606e3b79f44843343c77d8a25a632dc946344d530f2d4dd55c94211f99cc313e",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.3.0",
+  "publisher": "@cat-agent-skills",
+  "category": "integrations",
+  "tags": [
+    "sharepoint",
+    "html",
+    "site_pages",
+    "branding",
+    "landing_page",
+    "list_view",
+    "program_management",
+    "design"
+  ],
+  "description": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
+  "author": "Manuela Pichler",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.7,
+  "sha256": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af",
+  "has_card": true,
+  "added_at": "2026-12-02T07:18:43Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__sharepoint_site_kit.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/sharepoint_site_kit_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__sharepoint_site_kit.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__sharepoint_site_kit.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/sharepoint_site_kit_agent.py"
+}

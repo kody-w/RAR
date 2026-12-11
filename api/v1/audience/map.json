@@ -1,7 +1,7 @@
 {
   "schema": "rar-audience-map/1.0",
   "description": "Compact audience verdict per agent, for clients that already have the registry and only need to filter it. b=business, c=consumer, x=both. Absent means both.",
-  "generated": "2026-12-02T04:15:07Z",
+  "generated": "2026-12-11T14:08:04Z",
   "legend": {
     "b": "business",
     "c": "consumer",
@@ -10,9 +10,9 @@
   "counts": {
     "business_only": 80,
     "consumer_only": 4,
-    "both": 302,
-    "in_business_mode": 382,
-    "in_consumer_mode": 306
+    "both": 303,
+    "in_business_mode": 383,
+    "in_consumer_mode": 307
   },
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/map.json",
   "map": {
@@ -291,6 +291,7 @@
     "@howardh/training_quest_agent": "x",
     "@howardh/tuftelove_agent": "x",
     "@howardh/vaultmind_agent": "x",
+    "@kody-w/agent_organizer_agent": "x",
     "@kody-w/agent_team_agent": "x",
     "@kody-w/agent_workbench": "x",
     "@kody-w/arena_compete_agent": "x",
@@ -1503,6 +1504,10 @@
     "@howardh/vaultmind_agent": {
       "b": 3.0,
       "c": 1.5
+    },
+    "@kody-w/agent_organizer_agent": {
+      "b": 0.0,
+      "c": 0.0
     },
     "@kody-w/agent_team_agent": {
       "b": 1.5,
