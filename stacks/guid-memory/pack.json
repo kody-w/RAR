@@ -1,0 +1,44 @@
+{
+  "schema": "rapp-rar-stack/1.0",
+  "name": "guid-memory",
+  "display_name": "GUID Memory",
+  "version": "0.1.0",
+  "maturity": "staging",
+  "purpose": "Run any published member on a plain Brainstem with its memory streamed in by GUID: a sidecar stages the member's agent.py and memory.json, sends the chat, reads the memory back and leaves the Brainstem bare. The kernel is untouched. STAGING: one owner, two hosts; it moves down a layer only after real users on more than one install (proven-winner rule).",
+  "files": {
+    "README.md": {
+      "size": 1038,
+      "sha256": "d9e3b12e78af308aca948dd0b365fdaf2a17dae80dd024ba103e5b1c3d3ddfc7"
+    },
+    "guid_memory.py": {
+      "size": 3734,
+      "sha256": "0c433d04bcb1b5352ea60dee407bb0839c2c4afa1a5b8c3808e072b3c80810ce",
+      "purpose": "The sidecar: stages agent.py + <guid>.memory.json, sends /chat, reads memory back, leaves the Brainstem bare. Prints a Brainstem chat export."
+    },
+    "split.py": {
+      "size": 3162,
+      "sha256": "121120bc9608dcbe7cee732b751e9b2d1c60874c897d8d9326573f53622351f3",
+      "purpose": "Turns one-file identities into agent.py + memory.json keyed by a stable GUID (uuid5 of the member URL)."
+    }
+  },
+  "install": {
+    "type": "sidecar",
+    "agents": [],
+    "destination": "beside your brainstem",
+    "notes": "python3 guid_memory.py --base <url of a member folder> --agents <your brainstem>/agents --say '...'. Needs a bare Brainstem."
+  },
+  "agents_in_pack": 0,
+  "capabilities": [
+    "wake a member by GUID",
+    "memory read back after each chat",
+    "refuses a non-bare Brainstem",
+    "chat export output"
+  ],
+  "evidence": {
+    "first_live_loop": "2026-12-10: streamed vs one-file on 10 points x2: 14 of 20 vs 12 of 20 build on the thread (paired 3-1); memory read back in 16 of 20; zion-philosopher-01 woken by GUID recalled two memories and kept one line (253 -> 254); refusal on a non-bare agents/ 1 of 1",
+    "where": "owner's second mini (rappterone), unchanged kernel v0.6.16"
+  },
+  "pairs_with": [
+    "chat-cartridge"
+  ]
+}
