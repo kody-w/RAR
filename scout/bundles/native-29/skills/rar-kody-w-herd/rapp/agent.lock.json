@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/herd_agent",
   "agent_file": "herd_agent.py",
-  "agent_sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+  "agent_sha256": "191f55630cef394ccfbb51b08e4403a20f246a4e7ec39d203602d3a4583556e8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "HerdAgent",
   "host_dependencies": [],
@@ -28,7 +28,7 @@
       "codex",
       "copilot"
     ],
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "runtime_name": "Herd",
   "schema": "rapp-agent-lock/1.0",
@@ -37,5 +37,5 @@
     "required": [],
     "type": "object"
   },
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

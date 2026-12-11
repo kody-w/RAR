@@ -477,7 +477,7 @@
       ]
     },
     {
-      "bytes": 360967,
+      "bytes": 394252,
       "channel": "native",
       "files": 16,
       "id": "native-29",
@@ -23126,17 +23126,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "5d54dc5584ef994416b2ccb628d5460e435bbf4b886fdec693c81e06bd94a890",
+          "sha256": "fade01710097f6353107adc0e8fb5a14bc1463541322f0d3cc6daa760b5fffb7",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/SKILL.md"
         },
         {
           "path": "herd_agent.py",
-          "sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
+          "sha256": "191f55630cef394ccfbb51b08e4403a20f246a4e7ec39d203602d3a4583556e8",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/herd_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "8a989042b27b4f9148b4e20ec273a130e93a025b28b879da4843b1c850280dd5",
+          "sha256": "2319532b25e12c5015536a304d59e58f460b97ab080da769cdb2a85960fadcc8",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-herd/rapp/agent.lock.json"
         },
         {
@@ -23155,11 +23155,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-herd",
-      "skill_sha256": "5d54dc5584ef994416b2ccb628d5460e435bbf4b886fdec693c81e06bd94a890",
-      "source_commit": "151e7ad566d9780bdaab7c89d998c4d0f064db49",
+      "skill_sha256": "fade01710097f6353107adc0e8fb5a14bc1463541322f0d3cc6daa760b5fffb7",
+      "source_commit": "52fcea9e5c9345a1f8d00dab61fd7a4991988e4a",
       "source_kind": "rar-agent",
-      "source_sha256": "5299a8423abb934e9b1675cb83cb8a6eacbd92a1e0049dcc8bf865d84b9d641d",
-      "version": "1.0.0"
+      "source_sha256": "191f55630cef394ccfbb51b08e4403a20f246a4e7ec39d203602d3a4583556e8",
+      "version": "1.1.0"
     },
     {
       "bundle": "native-08",
