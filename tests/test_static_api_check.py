@@ -19,6 +19,7 @@ OWNED = (
     "api/v1/taxonomy.json",
     "api/v1/match.json",
     "api/v1/marketplaces.json",
+    "api/v1/cards.json",
     "api/v1/audience/business.json",
     "api/v1/audience/consumer.json",
     "api/v1/audience/map.json",
@@ -30,6 +31,7 @@ def checkout(tmp_path):
     for relative in (
         "scripts/build_static_api.py", "scripts/static_api.py",
         "registry.json", "marketplaces.json", "api/v1/skills.json",
+        "cards/rar_card.py", "rapp_sdk.py",
         *OWNED,
     ):
         destination = tmp_path / relative
