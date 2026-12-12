@@ -57,21 +57,25 @@ class BasicFrame:
 
     # deterministic rails -----------------------------------------------------------
     def execute(self, code, test):
+        """Model code lives in its own module; the test prints a secret nonce only after it passes.
+        A model that prints PASS or exits early cannot forge the nonce."""
+        nonce = os.urandom(8).hex()
         with tempfile.TemporaryDirectory() as d:
-            p = os.path.join(d, "t.py")
-            open(p, "w").write(code + "\n\n" + test + "\nprint('PASS')\n")
-            try:
-                r = subprocess.run([sys.executable, "-I", p], cwd=d, capture_output=True,
+            open(os.path.join(d, "solution.py"), "w").write(code)
+            harness = f"import sys; sys.path.insert(0, '.')\nfrom solution import *\n{test}\nprint('OK-{nonce}')\n"
+            try:  # harness goes over stdin, never to disk, so the solution can't read the nonce from a file
+                r = subprocess.run([sys.executable, "-I", "-"], input=harness, cwd=d, capture_output=True,
                                    text=True, timeout=20, env={"PATH": "/usr/bin:/bin"})
                 rc, out = r.returncode, (r.stdout + r.stderr)
             except subprocess.TimeoutExpired:
                 rc, out = 124, "timeout"
-        return {"cmd": "python -I t.py", "exit": rc, "out_sha": sha(out), "excerpt": out[-200:]}
+        ok = rc == 0 and out.rstrip().endswith(f"OK-{nonce}")
+        return {"cmd": "python -I - < harness", "exit": rc, "ok": ok, "out_sha": sha(out), "excerpt": out[-200:]}
 
     def run(self, task):
         code = self.build(task)
         receipt = self.execute(code, task["test"])
-        passed = receipt["exit"] == 0 and "PASS" in receipt["excerpt"]
+        passed = receipt["ok"]
         return {"task": task["id"], "probe": bool(task.get("probe")), "pass": passed,
                 "code_sha": sha(code), "receipt": receipt}
 
