@@ -102,7 +102,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install test deps
-        run: pip install pytest 'cryptography>=42' 'qrcode==8.2'
+        run: pip install pytest 'cryptography>=51' 'qrcode==8.2'  # 51: ML-DSA/ML-KEM (CARDS.md §8.12)
       - name: Card tests
         run: |
           node --version
@@ -161,7 +161,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install test deps
-        run: pip install pytest pyyaml requests  # requests: layer files (providers) import it
+        run: pip install pytest pyyaml requests 'cryptography>=51'  # requests: layer files (providers) import it; cryptography: card signatures (CARDS.md §8.12)
       - name: Prepare trusted pending migrations
         run: |
           result=$(python scripts/apply_maintainer_migrations.py)
