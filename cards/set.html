@@ -13,13 +13,12 @@
   .mut { color: #8b949e; } a { color: #58a6ff; }
   .sets { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
   .sets a { padding: 6px 12px; border: 1px solid #30363d; border-radius: 999px; text-decoration: none; color: #e6edf3; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; margin-top: 14px; }
-  .tile { cursor: pointer; }
-  .tile .face { width: 100%; }
-  .tile .num { font-size: 12px; color: #8b949e; margin-top: 4px; display: flex; justify-content: space-between; gap: 6px; }
-  .pre { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px; text-decoration: none; color: inherit; }
-  .pre .mark { font-size: 30px; } .pre .t { font-weight: 600; } .pre .tier { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #d2a8ff; }
-  .pre.mythic .tier { color: #f0b72f; } .pre.legendary .tier { color: #ff7b72; } .pre.rare .tier { color: #58a6ff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 26px 20px; margin-top: 16px; perspective: 1200px; }
+  .grid.text { grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); }
+  .mode { display: inline-flex; border: 1px solid #30363d; border-radius: 8px; overflow: hidden; margin-left: auto; }
+  .mode button { background: transparent; color: #8b949e; border: 0; padding: 6px 14px; font-weight: 600; cursor: pointer; }
+  .mode button.on { background: #1f6feb; color: #fff; }
+  .top { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px; }
   .bar { height: 6px; background: #21262d; border-radius: 3px; overflow: hidden; margin: 8px 0 2px; max-width: 420px; }
   .bar i { display: block; height: 100%; background: linear-gradient(90deg, #58a6ff, #d2a8ff); }
   .ph { aspect-ratio: 5 / 7; background: #161b22; border-radius: 14px; }
@@ -31,7 +30,9 @@
   <h1>The sets</h1>
   <div class="mut">Every card here proves itself on this page: each 1st Edition seal is checked against RAR's edition key
     (a rapp/1 signature plus its quantum-safe ML-DSA half) before it is drawn.</div>
-  <div class="sets"><a href="#preprint">Set 0 · The Preprint</a><a href="#first-edition">Set 1 · 1st Edition</a></div>
+  <div class="top"><div class="sets" style="margin:0"><a href="#preprint">Set 0 · The Preprint</a><a href="#first-edition">Set 1 · 1st Edition</a></div>
+    <div class="mode" role="group" aria-label="How to show the cards"><button data-m="cards">Cards</button><button data-m="ascii">ASCII</button></div></div>
+  <div class="mut" style="margin-top:8px">Point at a card to read it. Tap it to turn it over.</div>
 </header>
 
 <section id="preprint">
@@ -55,47 +56,75 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return "&#" + c.charCodeAt(0) + ";"; }); }
   function get(u, as) { return fetch(u, { cache: "no-cache", credentials: "omit" }).then(function (r) { if (!r.ok) throw new Error(u + ": " + r.status); return as === "text" ? r.text() : r.json(); }); }
 
+  var mode = (function () { try { return localStorage.getItem("rar.setmode") || "cards"; } catch (e) { return "cards"; } })();
+  var DECK = null, FE = [];
+  function setMode(m) {
+    mode = m; try { localStorage.setItem("rar.setmode", m); } catch (e) {}
+    Array.prototype.forEach.call(document.querySelectorAll(".mode button"), function (b) { b.classList.toggle("on", b.getAttribute("data-m") === m); });
+    drawPre(); drawFE();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".mode button"), function (b) { b.onclick = function () { setMode(b.getAttribute("data-m")); }; });
+  function baseAscii(d, x) {   // a base card as text: the same box as every card
+    var W = R.ASCII_W, rows = [];
+    function row(t) { t = String(t); while (t.length < W) t += " "; rows.push("\u2502 " + t.slice(0, W) + " \u2502"); }
+    function rule() { rows.push("\u251c" + new Array(W + 3).join("\u2500") + "\u2524"); }
+    rows.push("\u256d" + new Array(W + 3).join("\u2500") + "\u256e");
+    var pts = x.points + " pts", t = x.title; if (t.length + 1 + pts.length > W) t = t.slice(0, W - pts.length - 2) + "\u2026";
+    row(t + new Array(Math.max(1, W - t.length - pts.length + 1)).join(" ") + pts);
+    row(((d.series || {})[x.series] || x.series) + " \u2014 " + String(x.tier).toUpperCase());
+    rule(); R.wrapText(x.line, W).forEach(row);
+    if (x.story) { rows.push("\u2502 " + new Array(W + 1).join(" ") + " \u2502"); R.wrapText(x.story, W).forEach(row); }
+    rule(); row((x.serial || "") + " \u00b7 " + d.title);
+    rows.push("\u2570" + new Array(W + 3).join("\u2500") + "\u256f");
+    return rows.join("\n");
+  }
+
   // ── Set 0: the base card. Howard's deck is the Preprint (CARDS.md §0) ───────────────────────────────────
+  function drawPre() {
+    if (!DECK) return;
+    var d = DECK, held = {}; try { held = JSON.parse(localStorage.getItem("rar.held." + d.id) || "{}"); } catch (e) {}
+    var g = $("preGrid"); g.innerHTML = ""; g.classList.toggle("text", mode === "ascii");
+    d.cards.forEach(function (x) {
+      var cell = document.createElement("div"); g.appendChild(cell);
+      var go = function () { location.href = "deck.html?deck=" + encodeURIComponent(d.id) + "#c=" + encodeURIComponent(x.id); };
+      if (mode === "ascii") { cell.innerHTML = "<pre class='ascii'></pre>"; cell.firstChild.textContent = baseAscii(d, x); return; }
+      R.baseCard(cell, d, x, !!(held[x.id] && held[x.id].earned), go);
+    });
+  }
   Promise.all([get("decks/index.json"), get("decks/alaska-card/deck.json")]).then(function (r) {
     var idx = r[0], d = r[1], meta = idx.decks["alaska-card"] || {};
+    DECK = d;
     $("preAbout").innerHTML = esc(d.title) + " by " + esc(d.by) + " · " + esc(d.place) + " · " + d.cards.length + " cards · " +
       esc(meta.featured || "") + ". These are RAR's base cards: every other card is this plus optional extensions. " +
       "<a href='deck.html?deck=alaska-card'>Open the deck</a> to claim, sign and witness them.";
-    $("preGrid").innerHTML = d.cards.map(function (c) {
-      return "<a class='pre " + esc(c.tier) + "' href='deck.html?deck=alaska-card#c=" + encodeURIComponent(c.id) + "'>" +
-        "<div class='mark'>" + esc(c.mark || "") + "</div><div class='tier'>" + esc(c.tier) + " · " + esc(c.points) + " pts · " + esc((d.series || {})[c.series] || c.series) + "</div>" +
-        "<div class='t'>" + esc(c.title) + "</div><div class='mut'>" + esc(c.line) + "</div>" + (c.serial ? "<div class='mut'>" + esc(c.serial) + "</div>" : "") + "</a>";
-    }).join("");
+    drawPre();
   }).catch(function (e) { $("preAbout").textContent = "Couldn't load the Preprint: " + e.message; });
 
   // ── Set 1: the 1st Edition, drawn from its signed faces, in set order ────────────────────────────────────
+  function drawFE() {
+    var g = $("feGrid"); g.innerHTML = ""; g.classList.toggle("text", mode === "ascii");
+    FE.forEach(function (x) {
+      var cell = document.createElement("div"); g.appendChild(cell);
+      if (mode === "ascii") { cell.innerHTML = "<pre class='ascii'></pre>"; cell.firstChild.textContent = R.asciiCard(x.c, x.f); return; }
+      R.drawFace(cell, x.c, x.f, R.publicLink(x.c.seed, undefined, "first-edition"), { grid: true });
+    });
+  }
   Promise.all([get("../rapp_sdk.py", "text"), get("../api/v1/cards.json"), get("../api/v1/faces.json")]).then(function (r) {
     R.setWords(r[0]);
     var cat = r[1], faces = r[2], official = cat.cards.filter(function (c) { return c.verified; });
     var pressed = official.filter(function (c) { return ((faces.cards || {})[c.name] || []).indexOf("first-edition") >= 0; });
     var pack = (faces.packs || {})["first-edition"] || {};
     $("feAbout").textContent = (pack.about || "") + " " + pressed.length + " of " + official.length + " cards pressed so far" +
-      (pressed.length < official.length ? "; the rest are still being painted. Reload to see new ones." : ".");
+      (pressed.length < official.length ? "; the rest are still being painted." : ".");
     $("feBar").style.width = (100 * pressed.length / Math.max(1, official.length)).toFixed(1) + "%";
     return Promise.all(pressed.map(function (c) {
       return get("../api/v1/faces/first-edition/" + R.cardId(c) + ".json").then(function (f) { return { c: c, f: f }; }, function () { return null; });
     })).then(function (list) {
-      list = list.filter(Boolean).sort(function (a, b) { return String(a.f.number || "999").localeCompare(String(b.f.number || "999")); });
-      var grid = $("feGrid");
-      list.forEach(function (x) {
-        var c = x.c, f = x.f, t = document.createElement("div"), box = document.createElement("div");
-        t.className = "tile"; box.className = "face";
-        t.appendChild(box);
-        t.insertAdjacentHTML("beforeend", "<div class='num'><span>" + esc(f.number || "") + "</span><span>" +
-          esc(f.parallel ? f.parallel.name + " " + f.parallel.serial : "") + "</span></div>");
-        grid.appendChild(t);
-        var link = R.publicLink(c.seed, undefined, "first-edition");
-        R.drawFace(box, c, f, link);
-        t.addEventListener("dblclick", function () { location.href = "index.html#" + link.split("#")[1]; });
-        t.title = c.title + " · double-click to open the card (tap turns it over)";
-      });
+      FE = list.filter(Boolean).sort(function (a, b) { return String(a.f.number || "999").localeCompare(String(b.f.number || "999")); });
+      drawFE();
     });
   }).catch(function (e) { $("feAbout").textContent = "Couldn't load the 1st Edition: " + e.message; });
+  setMode(mode);
 })();
 </script>
 </body>

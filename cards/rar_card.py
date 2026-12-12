@@ -502,6 +502,92 @@ def rar_type(genre=None, feeling=None, table=None):
     return hit or t["genre_type"].get(str(genre or "").split("/")[0], "wonder")
 
 
+# ── The card as text (CARDS.md §8.13): for terminals. card.js asciiCard draws the same characters, line for line.
+ASCII_W = 38
+
+
+def wrap_text(t, w):
+    out, line = [], ""
+    for word in str(t or "").split():
+        while len(word) > w:
+            if line:
+                out.append(line); line = ""
+            out.append(word[:w]); word = word[w:]
+        if not word:
+            continue
+        if not line:
+            line = word
+        elif len(line) + 1 + len(word) <= w:
+            line += " " + word
+        else:
+            out.append(line); line = word
+    if line:
+        out.append(line)
+    return out
+
+
+def ascii_card(c, f=None):
+    """A card (its catalog record c, and its face f if it has one) as a box of text, ASCII_W characters inside."""
+    W, rows = ASCII_W, []
+    front = (f or {}).get("front") or {}
+    st = front.get("stats") if isinstance(front.get("stats"), dict) else {}
+    def row(t):
+        rows.append("\u2502 " + str(t).ljust(W)[:W] + " \u2502")
+    def both(l, r):
+        l, r = str(l), str(r or "")
+        if len(l) + 1 + len(r) > W:
+            l = l[:max(0, W - len(r) - 2)] + "\u2026"
+        row(l + " " * max(0, W - len(l) - len(r)) + r)
+    def rule():
+        rows.append("\u251c" + "\u2500" * (W + 2) + "\u2524")
+    rows.append("\u256d" + "\u2500" * (W + 2) + "\u256e")
+    both(c["title"], "HP " + st["hp"] if st.get("hp") else "")
+    if front.get("subtitle"):
+        row(front["subtitle"])
+    if st.get("evolves"):
+        row("Evolves from " + st["evolves"])
+    rule()
+    mid = []
+    if front.get("type_line"):
+        mid.append(front["type_line"])
+    try:
+        if f and f.get("painted"):
+            L = f["painted"]["layers"]
+            r = species(conditions(c["seed"], L["moment"], L["weather"]))
+            mid.append("\u2116" + r["no"] + " " + r["name"] + " \u00b7 " + rar_type(f.get("genre")).upper())
+    except Exception:
+        pass
+    for t in mid:
+        for x in wrap_text(t, W):
+            row(x)
+    if mid:
+        rule()
+    text = front.get("text") if isinstance(front.get("text"), list) else []
+    if not f:
+        text = [{"keyword": "", "text": c.get("what") or ""}]
+    for t in text[:4]:
+        for x in wrap_text(((t.get("keyword") + ": ") if t and t.get("keyword") else "") + ((t or {}).get("text") or ""), W):
+            row(x)
+    if front.get("flavor"):
+        for x in wrap_text("\u201c" + str(front["flavor"]).strip("\"\u201c\u201d") + "\u201d", W):
+            row(x)
+    if isinstance(st.get("needs"), list) and st["needs"]:
+        for x in wrap_text("Needs " + ", ".join(st["needs"][:3]), W):
+            row(x)
+    rule()
+    foot = []
+    if f and isinstance(f.get("number"), str):
+        foot.append(f["number"])
+    if f and isinstance(f.get("parallel"), dict) and f["parallel"].get("serial"):
+        foot.append(f["parallel"]["name"] + " " + f["parallel"]["serial"])
+    foot += (front.get("badges") or [])[:4] if isinstance(front.get("badges"), list) else []
+    if not f:
+        foot.append("#" + format(int(c["seed"]), "x")[:7])
+    both(" \u00b7 ".join(foot), front.get("corner") or "")
+    rows.append("\u2570" + "\u2500" * (W + 2) + "\u256f")
+    return "\n".join(rows)
+
+
 def spec_vectors():
     """The golden values that lock rar-cards/2: every rule, on fixed inputs (cards/spec/vectors.json)."""
     seeds = ["1", "42", "9007199254740993", str(public_seed("stack", "moving-day")), "18446744073709551615"]
@@ -1583,6 +1669,23 @@ def main(argv):
                                            layers, agent, Path(opt("--agent")).name if opt("--agent") else None):
             (out / fname).write_bytes(html)
             print(f"{out / fname}: {card['chant']}")
+    elif cmd == "ascii":                             # a card as text, for a terminal: ascii <name, chant or seed> [face pack]
+        cat = json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))["cards"]
+        q = " ".join(argv[1:2]).strip()
+        try:
+            sd = str(seed_of(q.replace("-", " ")))
+        except Exception:
+            sd = q
+        c = next((x for x in cat if q in (x["name"], x.get("title")) or x["seed"] == sd), None)
+        if not c:
+            print("no such card: " + q); return 1
+        packs = [argv[2]] if len(argv) > 2 else ["first-edition", "holo"]
+        f = None
+        for pk in packs:
+            fp = REPO / "api" / "v1" / "faces" / pk / (card_id(c) + ".json")
+            if fp.exists():
+                f = json.loads(fp.read_text(encoding="utf-8")); break
+        print(ascii_card(c, f))
     elif cmd == "vectors":
         path = REPO / "tests" / "rar_card_vectors.json"
         path.write_text(json.dumps(vectors(), indent=1) + "\n")

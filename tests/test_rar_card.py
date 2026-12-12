@@ -866,3 +866,18 @@ def test_the_set_page_shows_the_preprint_then_the_1st_edition_and_reaches_only_i
     assert '<script src="card.js"></script>' in html and "decks/alaska-card/deck.json" in html
     assert html.index('id="preprint"') < html.index('id="first-edition"')
     assert "api/v1/faces/first-edition/" in html and "R.drawFace(" in html   # every face drawn by card.js, which checks its seal
+
+
+
+def test_the_ascii_card_is_the_same_in_python_and_the_browser_and_fits_a_terminal():
+    cat = {c["name"]: c for c in json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"]}
+    cases = []
+    for p in sorted((ROOT / "api" / "v1" / "faces" / "first-edition").glob("*.json"))[:3] + sorted((ROOT / "api" / "v1" / "faces" / "holo").glob("*.json"))[:3]:
+        f = json.loads(p.read_text()); cases.append((cat[f["card"]], f))
+    cases.append((next(iter(cat.values())), None))                         # a card with no face
+    js = _js_go("function go(a) { return a.map(function (x) { return RarCard.asciiCard(x[0], x[1]); }); }", [[c, f] for c, f in cases])
+    for (c, f), got in zip(cases, js):
+        want = rc.ascii_card(c, f)
+        assert got == want, c["name"]
+        assert all(len(line) == rc.ASCII_W + 4 for line in want.split("\n")), "every line is the same width"
+        assert c["title"][:20] in want
