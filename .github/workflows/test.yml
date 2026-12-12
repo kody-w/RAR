@@ -91,6 +91,23 @@ jobs:
       - name: Agent contract tests
         run: pytest tests/test_agent_contract.py -v --tb=short
 
+  # ─── CARDS (CARDS.md: the Python reference and card.js, same vectors) ───
+  # node gives card.js real WebCrypto, so the browser unlock and the public
+  # proof are checked end to end, not just the key derivation.
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install test deps
+        run: pip install pytest 'cryptography>=42'
+      - name: Card tests
+        run: |
+          node --version
+          pytest tests/test_rar_card.py -v --tb=short
+
   # ─── PUBLISHED CLAIMS (reporting + the release path) ───────────
   # Everything RAR asserts in public: the per-agent numbers, and the release
   # that stamps them. A wrong number is worse than a missing one because

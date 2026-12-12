@@ -1,0 +1,141 @@
+{
+ "card": "rar/2",
+ "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
+ "chants": [
+  {
+   "seed": "0",
+   "chant": "FORGE FORGE FORGE FORGE FORGE FORGE FORGE"
+  },
+  {
+   "seed": "1",
+   "chant": "ANVIL FORGE FORGE FORGE FORGE FORGE FORGE"
+  },
+  {
+   "seed": "1023",
+   "chant": "VERTEX FORGE FORGE FORGE FORGE FORGE FORGE"
+  },
+  {
+   "seed": "1024",
+   "chant": "FORGE ANVIL FORGE FORGE FORGE FORGE FORGE"
+  },
+  {
+   "seed": "1180591620717411303423",
+   "chant": "VERTEX VERTEX VERTEX VERTEX VERTEX VERTEX VERTEX"
+  },
+  {
+   "seed": "1870861920299393024",
+   "chant": "FORGE CHISEL PANTHER SHARD SLED BLISS ANVIL"
+  },
+  {
+   "seed": "36439487470426006862",
+   "chant": "APEX RUSK DISMISS CENTURION PATRIARCH PATCH STOKE"
+  },
+  {
+   "seed": "769405234066800450011",
+   "chant": "PILLAR GROW FROZEN EMPIRE BANE EAGLE DOMAIN"
+  },
+  {
+   "seed": "605242052899877064857",
+   "chant": "MYTH STEAD SHRIEK FOG BROADSWORD DRAWBRIDGE SECT"
+  }
+ ],
+ "read": [
+  {
+   "said": "forge-anvil, blade  rune.shard smelt TEMPER",
+   "chant": "FORGE ANVIL BLADE RUNE SHARD SMELT TEMPER"
+  }
+ ],
+ "bad_chants": [
+  "FORGE ANVIL",
+  "FORGE ANVIL BLADE RUNE SHARD SMELT TEMPERED",
+  "FORGE ANVIL BLADE RUNE SHARD SMELT TEMPER WELD"
+ ],
+ "public_seeds": [
+  {
+   "kind": "agent",
+   "name": "@kody-w/moving_day",
+   "seed": "769405234066800450011"
+  },
+  {
+   "kind": "stack",
+   "name": "moving-day",
+   "seed": "1129858206658460268775"
+  },
+  {
+   "kind": "agent",
+   "name": "@acme/hello",
+   "catalog": "acme/catalog",
+   "seed": "605242052899877064857"
+  }
+ ],
+ "links": [
+  {
+   "link": "https://kody-w.github.io/RAR/c#p/FORGE-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
+   "kind": "public",
+   "seed": "0"
+  },
+  {
+   "link": "https://kody-w.github.io/RAR/c#p/ANVIL-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
+   "kind": "public",
+   "seed": "1"
+  },
+  {
+   "link": "https://kody-w.github.io/RAR/c#p/VERTEX-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
+   "kind": "public",
+   "seed": "1023"
+  },
+  {
+   "link": "https://kody-w.github.io/RAR/c#p/FORGE-ANVIL-FORGE-FORGE-FORGE-FORGE-FORGE",
+   "kind": "public",
+   "seed": "1024"
+  },
+  {
+   "link": "https://kody-w.github.io/RAR/c#t/acme/catalog/MYTH-STEAD-SHRIEK-FOG-BROADSWORD-DRAWBRIDGE-SECT",
+   "kind": "team",
+   "catalog": "acme/catalog",
+   "seed": "605242052899877064857"
+  },
+  {
+   "link": "https://kody-w.github.io/RAR/s.html#1870861920299393024",
+   "kind": "public",
+   "seed": "1870861920299393024",
+   "legacy": true
+  }
+ ],
+ "locks": [
+  {
+   "chant": "SAGE ZAP SENTINEL PIVOT CRUX EXTINGUISH BIND",
+   "secret": "fda4123602d3f35a5e434318016ca3fa3db1524aa1d0bbb9dbd0696d35970a0e",
+   "lock": "OXO3IPXNqiuEjMJvOv1Xy35HrxWOnbVPxeSQKXkxmdyLtt2s4lsji9hgekzoFcH_CPHo4TKx8PHm8Dw3LMRfdQo9ewaCiaoKnmgzsg",
+   "scrypt_key": "b680205f244769ba6070233faf46b39378419e4618ce128327ffd44817b4b48b",
+   "link": "https://kody-w.github.io/RAR/c#s/SAGE-ZAP-SENTINEL-PIVOT-CRUX-EXTINGUISH-BIND/OXO3IPXNqiuEjMJvOv1Xy35HrxWOnbVPxeSQKXkxmdyLtt2s4lsji9hgekzoFcH_CPHo4TKx8PHm8Dw3LMRfdQo9ewaCiaoKnmgzsg/Vector%20card%200",
+   "title": "Vector card 0"
+  },
+  {
+   "chant": "FORGE CHISEL PANTHER SHARD SLED BLISS ANVIL",
+   "secret": "4c246b7fd501c0469c518f77a8ecde71c5b8008ccf796fa58bbcddaf541d1873",
+   "lock": "MmG0qPvlS0fAEJscxxqctWVOLIfXggy-sbW1UEfjQo9c2RBCw3wXeSfZXIpVO_rbsrAnymLkPBcoVTxU5RUpXVPCMjIhDyIQI5V4sA",
+   "scrypt_key": "69481264b28d82dbc20c8fdf7fa789d00369bb88f6937e2ecb597092532bb8cd",
+   "link": "https://kody-w.github.io/RAR/c#s/FORGE-CHISEL-PANTHER-SHARD-SLED-BLISS-ANVIL/MmG0qPvlS0fAEJscxxqctWVOLIfXggy-sbW1UEfjQo9c2RBCw3wXeSfZXIpVO_rbsrAnymLkPBcoVTxU5RUpXVPCMjIhDyIQI5V4sA/Vector%20card%201",
+   "title": "Vector card 1"
+  }
+ ],
+ "sha256": [
+  {
+   "utf8": "",
+   "hex": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "utf8": "abc",
+   "hex": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+  },
+  {
+   "utf8": "rar/2 public\u0000agent\u0000@kody-w/moving_day",
+   "hex": "a6d691ff99b7ac676dec888b2e5a08f57f733d49eff1bffaabe820226c21cd9d"
+  },
+  {
+   "utf8": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+   "hex": "44f8354494a5ba03ba1792a8d3e9c534c47a9181980fde7a3f44b06ef2ae7c7f"
+  }
+ ]
+}
