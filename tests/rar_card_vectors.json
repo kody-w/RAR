@@ -70,27 +70,27 @@
  ],
  "links": [
   {
-   "link": "https://kody-w.github.io/RAR/c#p/FORGE-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
+   "link": "https://kody-w.github.io/RAR/cards/#p/FORGE-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
    "kind": "public",
    "seed": "0"
   },
   {
-   "link": "https://kody-w.github.io/RAR/c#p/ANVIL-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
+   "link": "https://kody-w.github.io/RAR/cards/#p/ANVIL-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
    "kind": "public",
    "seed": "1"
   },
   {
-   "link": "https://kody-w.github.io/RAR/c#p/VERTEX-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
+   "link": "https://kody-w.github.io/RAR/cards/#p/VERTEX-FORGE-FORGE-FORGE-FORGE-FORGE-FORGE",
    "kind": "public",
    "seed": "1023"
   },
   {
-   "link": "https://kody-w.github.io/RAR/c#p/FORGE-ANVIL-FORGE-FORGE-FORGE-FORGE-FORGE",
+   "link": "https://kody-w.github.io/RAR/cards/#p/FORGE-ANVIL-FORGE-FORGE-FORGE-FORGE-FORGE",
    "kind": "public",
    "seed": "1024"
   },
   {
-   "link": "https://kody-w.github.io/RAR/c#t/acme/catalog/MYTH-STEAD-SHRIEK-FOG-BROADSWORD-DRAWBRIDGE-SECT",
+   "link": "https://kody-w.github.io/RAR/cards/#t/acme/catalog/MYTH-STEAD-SHRIEK-FOG-BROADSWORD-DRAWBRIDGE-SECT",
    "kind": "team",
    "catalog": "acme/catalog",
    "seed": "605242052899877064857"
@@ -105,18 +105,18 @@
  "locks": [
   {
    "chant": "SAGE ZAP SENTINEL PIVOT CRUX EXTINGUISH BIND",
-   "secret": "fda4123602d3f35a5e434318016ca3fa3db1524aa1d0bbb9dbd0696d35970a0e",
-   "lock": "OXO3IPXNqiuEjMJvOv1Xy35HrxWOnbVPxeSQKXkxmdyLtt2s4lsji9hgekzoFcH_CPHo4TKx8PHm8Dw3LMRfdQo9ewaCiaoKnmgzsg",
-   "scrypt_key": "b680205f244769ba6070233faf46b39378419e4618ce128327ffd44817b4b48b",
-   "link": "https://kody-w.github.io/RAR/c#s/SAGE-ZAP-SENTINEL-PIVOT-CRUX-EXTINGUISH-BIND/OXO3IPXNqiuEjMJvOv1Xy35HrxWOnbVPxeSQKXkxmdyLtt2s4lsji9hgekzoFcH_CPHo4TKx8PHm8Dw3LMRfdQo9ewaCiaoKnmgzsg/Vector%20card%200",
+   "secret": "1111111111111111111111111111111111111111111111111111111111111111",
+   "lock": "ICAgICAgICAgICAgICAgIDAwMDAwMDAwMDAwMOaFBswa_4Khd5ryjsBmJdPuLUeP1PLFPg6nfZgUFoKJ8c7b2qTlhmGmKRwM9PRRIQ",
+   "scrypt_key": "20635b9a82f3ae7c62fc5816951f46f62c112686f7ebe6f12275b9e7408f159e",
+   "link": "https://kody-w.github.io/RAR/cards/#s/SAGE-ZAP-SENTINEL-PIVOT-CRUX-EXTINGUISH-BIND/ICAgICAgICAgICAgICAgIDAwMDAwMDAwMDAwMOaFBswa_4Khd5ryjsBmJdPuLUeP1PLFPg6nfZgUFoKJ8c7b2qTlhmGmKRwM9PRRIQ/Vector%20card%200",
    "title": "Vector card 0"
   },
   {
    "chant": "FORGE CHISEL PANTHER SHARD SLED BLISS ANVIL",
-   "secret": "4c246b7fd501c0469c518f77a8ecde71c5b8008ccf796fa58bbcddaf541d1873",
-   "lock": "MmG0qPvlS0fAEJscxxqctWVOLIfXggy-sbW1UEfjQo9c2RBCw3wXeSfZXIpVO_rbsrAnymLkPBcoVTxU5RUpXVPCMjIhDyIQI5V4sA",
-   "scrypt_key": "69481264b28d82dbc20c8fdf7fa789d00369bb88f6937e2ecb597092532bb8cd",
-   "link": "https://kody-w.github.io/RAR/c#s/FORGE-CHISEL-PANTHER-SHARD-SLED-BLISS-ANVIL/MmG0qPvlS0fAEJscxxqctWVOLIfXggy-sbW1UEfjQo9c2RBCw3wXeSfZXIpVO_rbsrAnymLkPBcoVTxU5RUpXVPCMjIhDyIQI5V4sA/Vector%20card%201",
+   "secret": "2222222222222222222222222222222222222222222222222222222222222222",
+   "lock": "ISEhISEhISEhISEhISEhITExMTExMTExMTExMSw9wKiF9PtWwGJ6nwm5gkQljaNKVx9j_ZdI6cd6t1NQ4ayYYCcwwexe2GW8MalEIQ",
+   "scrypt_key": "10e385eeec9d7e8ca6c290535d7f3cecaad9308acc135fecc2be2287b3b9dade",
+   "link": "https://kody-w.github.io/RAR/cards/#s/FORGE-CHISEL-PANTHER-SHARD-SLED-BLISS-ANVIL/ISEhISEhISEhISEhISEhITExMTExMTExMTExMSw9wKiF9PtWwGJ6nwm5gkQljaNKVx9j_ZdI6cd6t1NQ4ayYYCcwwexe2GW8MalEIQ/Vector%20card%201",
    "title": "Vector card 1"
   }
  ],

@@ -90,18 +90,22 @@ def test_published_registry_stack_seeds_are_unique():
 
 
 def test_summon_page_is_self_contained_and_never_installs():
-    page = (ROOT / "s.html").read_text()
+    page = (ROOT / "cards" / "index.html").read_text()
     assert not re.search(r"<script[^>]+src=", page), "no external scripts"
     assert "<link" not in page, "no external stylesheets"
     assert "/agents/import" not in page, "the page never talks to a kernel directly"
-    assert "_verified" in page and "notarized" in page, "unverified cards cannot be summoned"
+    assert "c.verified" in page, "unverified cards cannot be summoned"
 
 
-def test_summon_page_never_parses_seeds_as_numbers():
-    """A 64-bit seed loses precision as a JS number; the page must quote seeds before JSON.parse."""
+def test_old_summon_links_reach_the_card_page_with_their_fragment():
     page = (ROOT / "s.html").read_text()
-    assert "r.json()" not in page
-    assert "parseExact" in page and '"_seed"' in page
+    assert 'location.replace("cards/" + location.hash)' in page, "s.html#<seed>, #stack=, #chant=, #pair= keep working"
+
+
+def test_card_catalog_seeds_are_strings():
+    """A 64-bit seed loses precision as a JS number; the v2 catalog carries every seed as a string."""
+    cat = json.loads((ROOT / "api" / "v1" / "cards.json").read_text())
+    assert all(isinstance(c["seed"], str) and all(isinstance(a, str) for a in c["seed_aliases"]) for c in cat["cards"])
 
 
 def test_stack_chant_round_trips_to_its_seed(tmp_path):
@@ -113,9 +117,9 @@ def test_stack_chant_round_trips_to_its_seed(tmp_path):
 
 
 def test_summon_page_decodes_chants_from_the_one_word_list():
-    page = (ROOT / "s.html").read_text()
-    assert 'fetch("rapp_sdk.py"' in page and "MNEMONIC_WORDS" in page, "no second copy of the word list"
-    assert "BigInt" in page, "64-bit seeds must be decoded exactly"
+    page = (ROOT / "cards" / "index.html").read_text()
+    assert 'getText("../rapp_sdk.py")' in page and "MNEMONIC_WORDS" in page, "no second copy of the word list"
+    assert "BigInt" in page, "70-bit seeds must be decoded exactly"
 
 
 def test_distros_page_draws_qr_locally_with_integrity_and_exact_seeds():
@@ -129,7 +133,7 @@ def test_distros_page_draws_qr_locally_with_integrity_and_exact_seeds():
 def test_chant_share_sheet_speaks_then_summons_verified_only():
     page = (ROOT / "chants.html").read_text()
     assert "speechSynthesis" in page and "SpeechSynthesisUtterance" in page, "says the chant out loud"
-    assert 's.html#chant=' in page, "hands off to the summon page with the chant seeded"
+    assert '"cards/#p/" + words.join("-")' in page, "hands off to the card page with the chant"
     assert "_verified === true" in page, "only verified distros are listed"
     assert "setTimeout(finish" in page, "never hangs if the phone skips the speech end event"
     assert "parseExact" in page and "r.json()" not in page

@@ -197,7 +197,7 @@ jobs:
                   state/published_skill_paths.json \
                   state/agent_commit_dates.json \
                   manifest.json api/v1/catalog.json api/v1/taxonomy.json \
-                  api/v1/match.json api/v1/marketplaces.json \
+                  api/v1/match.json api/v1/marketplaces.json api/v1/cards.json \
                   api/v1/skills.json \
                   api/v1/status.json api/v1/badge.json \
                   api/v1/audience api/v1/index.json api/v1/agent api/v1/sprite

@@ -7,8 +7,8 @@ brainstem, a backup archive, or a key. Every card has a **seed**, a seven-word *
 - A **public card** is listed in a catalog (RAR, or a team's private catalog). Anyone can hear, prove and summon it.
 - A **sealed card** is in no catalog. It holds a private key, locked by its chant. Only its holder can open it.
 
-This document is the contract. `rar_card.py` is the reference implementation, `card.js` is the browser
-implementation, and `tests/rar_card_vectors.json` are test vectors both must reproduce byte for byte
+This document is the contract. `cards/rar_card.py` is the reference implementation, `cards/card.js` is the browser
+implementation, `cards/index.html` is the card page, and `tests/rar_card_vectors.json` are test vectors both must reproduce byte for byte
 (`tests/test_rar_card.py`). If the code and this document disagree, the document wins and the code is a bug.
 
 ## 1. Seed and chant
@@ -71,16 +71,17 @@ A catalog lists each public card as one JSON object:
 
 ## 3. Links
 
-A card's QR code is its link. The page is `https://kody-w.github.io/RAR/c` and the card is in the fragment, the
-part after `#`, which browsers never send to a server:
+A card's QR code is its link. The page is `https://kody-w.github.io/RAR/cards/` and the card is in the fragment,
+the part after `#`, which browsers never send to a server:
 
 | link | meaning |
 |---|---|
-| `c#p/FORGE-ANVIL-BLADE-RUNE-SHARD-SMELT-TEMPER` | a public card, by its chant |
-| `c#t/owner/repo/FORGE-...` | a public card in a team catalog (read with the viewer's own GitHub sign-in) |
-| `c#s/FORGE-.../<lock>/<title>` | a sealed card: its chant, its locked key (§5, base64url, no padding), and a percent-encoded title |
+| `cards/#p/FORGE-ANVIL-BLADE-RUNE-SHARD-SMELT-TEMPER` | a public card, by its chant |
+| `cards/#t/owner/repo/FORGE-...` | a public card in a team catalog that is public on GitHub (`api/v1/cards.json` at its root) |
+| `cards/#s/FORGE-.../<lock>/<title>` | a sealed card: its chant, its locked key (§5, base64url, no padding), and a percent-encoded title |
 
-Old links keep working: `s.html#<seed>`, `s.html#stack=<name>` and `s.html#chant=<words>` open the same card.
+Old links keep working: `s.html#<seed>`, `s.html#stack=<name>`, `s.html#chant=<words>` and `s.html#pair=...`
+hand their fragment to the card page.
 
 **A sealed link is the key.** Anyone holding it, or its QR code, can open the card. The page removes the
 fragment from the address bar as soon as it opens, makes no network request for a sealed card, and loads no
@@ -135,10 +136,37 @@ A private catalog is a private git repository with this layout. It holds nothing
 The vault stack (`stacks/vault`) is a timer that seals brainstems (as rapp/1 eggs, never the engine or secrets)
 and Claude Code sessions (as archives) into the owner's private catalog.
 
-## 7. Implementations
+## 7. Cartridges: a card you can hand to someone
 
-- `rar_card.py`: Python. Chants, seeds, links and proofs use only the standard library. Locks and seals need
+A **cartridge** is one `.html` file that *is* the card: the card page, holding the card record, the word list and
+every file the card lists. It opens in any browser, offline, and proves itself with no network at all. It is a
+[rapp-html/1](https://rapp1.si/protocols/rapp-html/1/) container in the **in-place** form (that profile's §13), so
+any rapp-html/1 reader can check it and a host can offer to add what it carries:
+
+- The page outside the region is `cards/index.html` with two changes: `connect-src 'none'` in its
+  Content-Security-Policy, and two data elements before its script, `<script type="application/json"
+  id="rar-card">` (the card record) and `id="rar-words"` (the word list), each `canonical()` JSON with every `<`
+  written `\u003c`.
+- The region (before `</body>`) has one `application` part: `rar_card/manifest.json` (the store label,
+  `rapp-application/1.0`, `ui` `index.html`), `page.json` (the page's fingerprint; `network` empty; `unused`
+  `kody-w.github.io` and `raw.githubusercontent.com`, which the page names but a cartridge never contacts), and
+  each card file at `rar_card/files/<catalog path>`. An agent card also carries its `.py` as an `agent` part, named
+  by the label's `agent`. The orientation part is last, as the profile requires.
+- The page proves the chant against the carried files: each must match both its rapp-html/1 fingerprint and the
+  card's SHA-256. It never fetches, and it offers each carried file to save.
+- `rar_card.py cartridge NAME` and the card page's **Download this card** button make the same bytes (tested).
+  `cards/vendor/rapp-1/` is the rapp-html/1 reference producer and reader, pinned by SHA-256 (`PINS.json`); every
+  cartridge is checked by that reader before it's written.
+
+A cartridge's seed, chant and record are the card's; trading the file trades the card. A sealed card is never
+put in a cartridge in this version: its link is its key.
+
+## 8. Implementations
+
+- `cards/rar_card.py`: Python. Chants, seeds, links and proofs use only the standard library. Locks and seals need
   `cryptography`.
-- `card.js`: the browser. Chants, seeds, links, public proof, and unlocking a sealed card, with no
-  dependencies (scrypt and SHA-256 are in plain JavaScript; AES-GCM is WebCrypto).
-- `tests/rar_card_vectors.json` is generated by `python rar_card.py vectors` and checked against both.
+- `cards/card.js`: the browser. Chants, seeds, links, public proof, unlocking a sealed card (scrypt in slices, so
+  the page keeps responding), and making and reading cartridges, with no dependencies (scrypt and SHA-256 are in
+  plain JavaScript; AES-GCM is WebCrypto). `cards/index.html` inlines it verbatim; `python cards/rar_card.py page`
+  re-inlines it and pins the page's Content-Security-Policy to the exact script and style.
+- `tests/rar_card_vectors.json` is generated by `python cards/rar_card.py vectors` and checked against both.

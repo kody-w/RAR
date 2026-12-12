@@ -7,6 +7,7 @@ is then finished here with the key card.js derived).
 import hashlib
 import json
 import random
+import re
 import shutil
 import subprocess
 import sys
@@ -16,6 +17,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "cards"))
 import rar_card as rc  # noqa: E402
 from rapp_sdk import MNEMONIC_WORDS  # noqa: E402
 
@@ -32,8 +34,8 @@ needs_crypto = pytest.mark.skipif(not HAVE_CRYPTO, reason="needs the cryptograph
 def test_word_list_is_rapp_sdks_and_pinned():
     assert rc.WORDS == MNEMONIC_WORDS and len(set(rc.WORDS)) == 1024
     assert V["wordlist_sha256"] == rc.WORDLIST_SHA256
-    assert rc.WORDLIST_SHA256 in (ROOT / "card.js").read_text()
-    assert rc.WORDLIST_SHA256 in (ROOT / "CARDS.md").read_text()
+    assert rc.WORDLIST_SHA256 in (ROOT / "cards" / "card.js").read_text()
+    assert rc.WORDLIST_SHA256 in (ROOT / "cards" / "CARDS.md").read_text()
 
 
 def test_vectors_chants():
@@ -159,7 +161,7 @@ def test_seal_is_bound_to_its_key_and_its_path():
 
 # ── card.js ───────────────────────────────────────────────────────────────────────────────────────
 def _run_js():
-    lib, check = (ROOT / "card.js").read_text(), (ROOT / "tests" / "rar_card_check.js").read_text()
+    lib, check = (ROOT / "cards" / "card.js").read_text(), (ROOT / "tests" / "rar_card_check.js").read_text()
     sdk = (ROOT / "rapp_sdk.py").read_text()
     if shutil.which("node"):
         prog = lib + "\n" + check + """
@@ -189,3 +191,151 @@ def test_card_js_matches_the_reference():
         for l in V["locks"]:
             blob = rc.unb64url(l["lock"])
             assert AESGCM(bytes.fromhex(l["scrypt_key"])).decrypt(blob[16:28], blob[28:], b"rar/2 lock").hex() == l["secret"]
+
+
+# ── the catalog (api/v1/cards.json) ───────────────────────────────────────────────────────────────
+def test_catalog_is_every_card_and_every_verified_file_is_real():
+    reg = json.loads((ROOT / "registry.json").read_text())
+    cat = rc.catalog_from_registry(reg)
+    assert cat["count"] == len(reg["agents"]) + len(reg.get("stack_packs", []))
+    for c in cat["cards"]:
+        assert c["chant"] == " ".join(rc.chant_of(int(c["seed"])))
+        assert int(c["seed"]) == rc.public_seed(c["kind"], c["name"])
+        if c["verified"]:
+            assert c["files"], c["name"]
+            for path, digest in c["files"].items():
+                assert hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == digest, path
+    assert not any(c["verified"] for c in cat["cards"] if c.get("status") == "retired")
+
+
+def test_served_catalog_matches_the_registry():
+    served = json.loads((ROOT / "api" / "v1" / "cards.json").read_text())
+    built = rc.catalog_from_registry(json.loads((ROOT / "registry.json").read_text()))
+    assert served["cards"] == built["cards"], "run: python scripts/build_static_api.py"
+    assert served["wordlist_sha256"] == rc.WORDLIST_SHA256
+
+
+def test_catalog_refuses_a_seed_that_names_two_cards():
+    reg = {"agents": [{"name": "@a/x", "_file": "f", "_sha256": "0" * 64, "_seed": 5, "_lifecycle": "notarized"},
+                      {"name": "@a/y", "_file": "g", "_sha256": "0" * 64, "_seed": 5, "_lifecycle": "notarized"}]}
+    with pytest.raises(ValueError):
+        rc.catalog_from_registry(reg)
+
+
+# ── the page ──────────────────────────────────────────────────────────────────────────────────────
+PAGE = ROOT / "cards" / "index.html"
+
+
+def test_page_inlines_card_js_verbatim_and_pins_its_csp():
+    page = PAGE.read_text()
+    assert rc.build_page(page, (ROOT / "cards" / "card.js").read_text()) == page, "run: python cards/rar_card.py page"
+    assert not re.search(r"<script[^>]+src=", page) and "<link" not in page, "no outside code or style"
+    assert "'unsafe-inline'" not in page and "default-src 'none'" in page
+
+
+def test_sealed_cards_are_handled_before_anything_is_fetched():
+    app = PAGE.read_text().split("// ── end card.js ──")[1]
+    sealed_at = app.index('frag.indexOf("s/") === 0')
+    assert sealed_at < app.index("fetch(") and sealed_at < app.index("getText(")
+    branch = app[sealed_at:app.index("return;", sealed_at)]
+    assert "history.replaceState" in branch, "the card leaves the address bar at once"
+    body = app[app.index("function sealed("):app.index("// ── Public cards")]
+    assert "fetch(" not in body and "getText(" not in body
+
+
+def test_speech_never_cancels_right_before_speaking():
+    """iPhone Safari drops speech queued right after cancel(): the card page and the chant sheet never do that."""
+    page, sheet = PAGE.read_text(), (ROOT / "chants.html").read_text()
+    for text in (page, sheet):
+        assert not re.search(r"(?<!speaking\) )(speechSynthesis|synth)\.cancel\(\);\s*\n?\s*(var u|(speechSynthesis|synth)\.speak)", text)
+    assert "speechSynthesis.resume(); speechSynthesis.speak(" in page and "synth.resume(); synth.speak(u)" in sheet
+
+
+def test_vendored_rapp_html_reference_is_pinned():
+    pins = json.loads((ROOT / "cards" / "vendor" / "rapp-1" / "PINS.json").read_text())
+    for path, digest in pins["files"].items():
+        assert hashlib.sha256((ROOT / "cards" / "vendor" / "rapp-1" / path).read_bytes()).hexdigest() == digest, path
+
+
+# ── cartridges: one .html that is the card, offline ───────────────────────────────────────────────
+def _cards(*names):
+    cat = json.loads((ROOT / "api" / "v1" / "cards.json").read_text())
+    return [next(c for c in cat["cards"] if c["name"] == n) for n in names]
+
+
+def _files(card):
+    return {p: (ROOT / p).read_bytes() for p in card["files"]}
+
+
+def _samples():
+    cat = json.loads((ROOT / "api" / "v1" / "cards.json").read_text())
+    stack = next(c for c in cat["cards"] if c["kind"] == "stack" and c["verified"] and len(c["files"]) > 1)
+    agent = next(c for c in cat["cards"] if c["kind"] == "agent" and c["verified"])
+    return [stack, agent]
+
+
+def test_cartridge_is_a_conforming_rapp_html_container_that_is_the_card_page():
+    _, H = rc._reference()
+    page = PAGE.read_text()
+    for card in _samples():
+        files = _files(card)
+        out = rc.cartridge(page, card, files)
+        manifest, parts = H.read(out)                          # the reference reader accepts it
+        app = H.application(out)
+        assert app and app["in_place"] and app["network"] == [] and app["undeclared"] == []
+        assert H.strip(out) == rc.offline_page(page, card).encode()
+        kinds = [p["kind"] for p in manifest["parts"]]
+        assert kinds[0] == "application" and kinds[-1] == "orientation"
+        assert ("agent" in kinds) == (card["kind"] == "agent")
+        carried = {p[len("rar_card/files/"):]: b for p, b in parts[0].items() if p.startswith("rar_card/files/")}
+        assert carried == files
+        text = out.decode()
+        csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]*)"', text).group(1)
+        assert "connect-src 'none'" in csp and "'self'" not in csp.split("connect-src")[1].split(";")[0], "never the network"
+        with pytest.raises(ValueError):
+            rc.cartridge(page, card, {**files, next(iter(files)): b"tampered"})
+
+
+def test_a_tampered_cartridge_is_refused_by_the_reference_reader():
+    _, H = rc._reference()
+    card = _samples()[1]
+    out = rc.cartridge(PAGE.read_text(), card, _files(card))
+
+    def accepted(page):
+        try:
+            H.read(page)
+            return H.application(page) is not None
+        except ValueError:
+            return False
+
+    assert accepted(out)
+    assert not accepted(out.replace(b"Prove it", b"Prove It", 1)), "a changed page no longer matches page.json"
+    assert not accepted(out.replace(b'-file-0-0">', b'-file-0-0">AAAA', 1)), "a changed carried file is refused"
+
+
+def test_card_js_makes_the_same_cartridge_byte_for_byte():
+    """The page's "Download this card" button and the reference produce identical files."""
+    page = PAGE.read_text()
+    orientation = (ROOT / "cards" / "vendor" / "rapp-1" / "protocols" / "rapp-html" / "1" / "orientation.txt").read_bytes()
+    lib = (ROOT / "cards" / "card.js").read_text()
+    sdk = (ROOT / "rapp_sdk.py").read_text()
+    for card in _samples():
+        files = {p: list(b) for p, b in _files(card).items()}
+        args = json.dumps({"page": page, "card": card, "files": files, "orientation": list(orientation), "sdk": sdk})
+        body = """
+function make(a) {
+  RarCard.setWords(a.sdk);
+  var f = {}; Object.keys(a.files).forEach(function (p) { f[p] = new Uint8Array(a.files[p]); });
+  return RarCard.cartridge(a.page, a.card, f, new Uint8Array(a.orientation));
+}"""
+        if shutil.which("node"):
+            prog = lib + body + "\nprocess.stdout.write(make(JSON.parse(require('fs').readFileSync(0, 'utf8'))));"
+            r = subprocess.run(["node", "-e", prog], input=args, capture_output=True, text=True, timeout=300)
+        elif sys.platform == "darwin" and shutil.which("osascript"):
+            prog = lib + body + "\nfunction run(argv) { return make(JSON.parse(argv[0])); }"
+            r = subprocess.run(["osascript", "-l", "JavaScript", "-e", prog, args], capture_output=True, text=True, timeout=300)
+        else:
+            pytest.skip("no JavaScript engine (node) here")
+        assert r.returncode == 0, r.stderr[-2000:]
+        want = rc.cartridge(page, card, _files(card)).decode()
+        assert r.stdout.rstrip("\n") == want.rstrip("\n"), card["name"]

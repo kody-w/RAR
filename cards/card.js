@@ -4,7 +4,7 @@
 var RarCard = (function () {
   "use strict";
   var WORDLIST_SHA256 = "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed";
-  var SEED_BITS = 70n, PAGE = "https://kody-w.github.io/RAR/c";
+  var SEED_BITS = 70n, PAGE = "https://kody-w.github.io/RAR/cards/";
   var SCRYPT_N = 131072, SCRYPT_R = 8, SCRYPT_P = 1;
   var WORDS = null, INDEX = null;
 
@@ -111,6 +111,44 @@ var RarCard = (function () {
     }
     return pbkdf2(password, B, dkLen);
   }
+  // The same scrypt, in slices of about 40 ms, so the page keeps painting and can show progress.
+  function deriveAsync(password, salt, N, r, p, dkLen, onProgress) {
+    return new Promise(function (resolve, reject) {
+      var B, n32 = 32 * r, V, X, Y, S, k = 0, phase = 0, i = 0, off = 0, t, q, c;
+      try { B = pbkdf2(password, salt, p * 128 * r); V = new Uint32Array(n32 * N); X = new Uint32Array(n32); Y = new Uint32Array(n32); S = new Uint32Array(16); }
+      catch (e) { reject(e); return; }
+      function step() {
+        try {
+          var until = Date.now() + 40;
+          while (Date.now() < until) {
+            if (k >= p) { resolve(pbkdf2(password, B, dkLen)); return; }
+            if (phase === 0) {
+              off = k * 128 * r;
+              for (i = 0; i < n32; i++) { q = off + 4 * i; X[i] = B[q] | (B[q+1] << 8) | (B[q+2] << 16) | (B[q+3] << 24); }
+              i = 0; phase = 1;
+            } else if (phase === 1) {
+              for (c = 0; c < 1024 && i < N; c++, i++) { V.set(X, i * n32); blockMix(X, Y, S, r); t = X; X = Y; Y = t; }
+              if (i === N) { i = 0; phase = 2; }
+            } else {
+              for (c = 0; c < 1024 && i < N; c++, i++) {
+                var vo = (X[(2 * r - 1) * 16] & (N - 1)) * n32;
+                for (t = 0; t < n32; t++) X[t] ^= V[vo + t];
+                blockMix(X, Y, S, r); t = X; X = Y; Y = t;
+              }
+              if (i === N) {
+                for (i = 0; i < n32; i++) { q = off + 4 * i; B[q] = X[i]; B[q+1] = X[i] >>> 8; B[q+2] = X[i] >>> 16; B[q+3] = X[i] >>> 24; }
+                k++; phase = 0;
+              }
+            }
+          }
+          if (onProgress) onProgress((k + (phase === 1 ? i / (2 * N) : phase === 2 ? 0.5 + i / (2 * N) : 0)) / p);
+          setTimeout(step, 0);
+        } catch (e) { reject(e); }
+      }
+      step();
+    });
+  }
+
   function utf8(s) {   // no TextEncoder needed, so this runs in any JavaScript engine
     var b = unescape(encodeURIComponent(s)), out = new Uint8Array(b.length);
     for (var i = 0; i < b.length; i++) out[i] = b.charCodeAt(i);
@@ -225,16 +263,105 @@ var RarCard = (function () {
   }
   // A sealed card is proven only if the chant unlocks its lock. -> Promise<Uint8Array(32)>, or rejects.
   function unlock(lock, said, onProgress) {
-    var key;
-    try { key = derive(utf8(readChant(said).join(" ")), lock.slice(0, 16), SCRYPT_N, SCRYPT_R, SCRYPT_P, 32, onProgress); }
-    catch (e) { return Promise.reject(e instanceof RangeError ? new Error("not enough memory on this device to check") : e); }
-    return subtle().importKey("raw", key, "AES-GCM", false, ["decrypt"]).then(function (k) {
+    var words;
+    try { words = readChant(said); } catch (e) { return Promise.reject(e); }
+    return deriveAsync(utf8(words.join(" ")), lock.slice(0, 16), SCRYPT_N, SCRYPT_R, SCRYPT_P, 32, onProgress).then(null, function (e) {
+      throw e instanceof RangeError ? new Error("not enough memory on this device to check") : e;
+    }).then(function (key) { return subtle().importKey("raw", key, "AES-GCM", false, ["decrypt"]); }).then(function (k) {
       return subtle().decrypt({ name: "AES-GCM", iv: lock.slice(16, 28), additionalData: utf8("rar/2 lock") }, k, lock.slice(28));
     }).then(function (raw) { return new Uint8Array(raw); }, function () { throw new Error("this chant doesn't open this card"); });
   }
 
+  // ── rapp-html/1 helpers, for exporting a card as an offline cartridge (CARDS.md §7) ───────────────────
+  // canonical(): RFC 8785 JCS for the values a card holds (strings, booleans, null, arrays, objects; no numbers).
+  function canonical(v) {
+    if (v === null || typeof v === "boolean" || typeof v === "string") return JSON.stringify(v);
+    if (Array.isArray(v)) return "[" + v.map(canonical).join(",") + "]";
+    if (typeof v === "object") return "{" + Object.keys(v).sort().map(function (k) { return JSON.stringify(k) + ":" + canonical(v[k]); }).join(",") + "}";
+    throw new Error("a card holds no numbers: carry them as strings");
+  }
+  function b64(bytes) {   // RFC 4648 §4, padded, one line
+    var s = b64url(bytes).replace(/-/g, "+").replace(/_/g, "/");
+    while (s.length % 4) s += "=";
+    return s;
+  }
+  function hb(octets) {   // rapp/1 Hb("rapp/1:egg", octets): SHA-256 over the tag, a line feed, then the octets
+    var tag = utf8("rapp/1:egg\n"), all = new Uint8Array(tag.length + octets.length);
+    all.set(tag); all.set(octets, tag.length);
+    return hex(sha256(all));
+  }
+
+  // The cartridge (CARDS.md §7): byte for byte what rar_card.cartridge() makes. A pure function, so it is tested
+  // against the Python reference. The rapp-html/1 tags and marks are assembled from pieces, because a page that
+  // carries this code must not hold them outside its region, and "</" + "script>" would end the script.
+  var SC = "<" + "script", ESC = "</" + "script>";
+  var T = { manifest: SC + ' type="application/json" id="rapp-html-' + 'manifest">',
+            orientation: SC + ' type="text/plain" id="rapp-html-' + 'orientation">',
+            file: SC + ' type="application/octet-stream" id="rapp-html-' + 'file-',
+            begin: "<" + "!--rapp-html/1 in-place: begin--" + ">", end: "<" + "!--rapp-html/1 in-place: end--" + ">" };
+  var MEDIA = { ".py": "text/x-python", ".md": "text/markdown", ".json": "application/json", ".agentcard": "application/json",
+    ".txt": "text/plain", ".html": "text/html", ".csv": "text/csv", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
+    ".gif": "image/gif", ".webp": "image/webp", ".svg": "image/svg+xml", ".mp4": "video/mp4", ".webm": "video/webm",
+    ".mov": "video/quicktime", ".mp3": "audio/mpeg", ".wav": "audio/wav", ".m4a": "audio/mp4", ".ogg": "audio/ogg" };
+  var CARTRIDGE_UNUSED = ["kody-w.github.io", "raw.githubusercontent.com"];
+  function mediaType(path) { var d = path.lastIndexOf("."); return MEDIA[d >= 0 ? path.slice(d) : ""] || "application/octet-stream"; }
+  function byUtf8(a, b) { var x = utf8(a), y = utf8(b); for (var i = 0; i < x.length && i < y.length; i++) if (x[i] !== y[i]) return x[i] - y[i]; return x.length - y.length; }
+  function dataJson(v) { return canonical(v).replace(/</g, "\\u003c"); }
+  // pageText: the card page's own source. files: {catalog path: Uint8Array}. orientation: rapp-html/1's fixed text.
+  function cartridge(pageText, card, files, orientation) {
+    var online = "connect-src 'self' " + "https://raw.githubusercontent.com", at = SC + ">\n// ── card.js ──";   // in pieces: the page holds each once
+    if (pageText.split(online).length !== 2 || pageText.split(at).length !== 2) throw new Error("not the RAR card page");
+    var paths = Object.keys(card.files);
+    if (Object.keys(files).length !== paths.length) throw new Error("the files don't match the card");
+    paths.forEach(function (p) { if (!files[p] || hex(sha256(files[p])) !== card.files[p]) throw new Error("the files don't match the card's fingerprints"); });
+    if (!card.title || /</.test(card.title)) throw new Error("a card title can't hold '<'");
+    var page = pageText.replace(online, "connect-src 'none'").replace(at,
+      SC + ' type="application/json" id="rar-card">' + dataJson(card) + ESC + "\n" +
+      SC + ' type="application/json" id="rar-words">' + dataJson(WORDS) + ESC + "\n" + at);
+    var pageBytes = utf8(page), label = { schema: "rapp-application/1.0", id: "rar_card", name: card.title, ui: "index.html" }, parts = [];
+    var py = card.kind === "agent" ? paths.filter(function (p) { return /\.py$/.test(p); }) : [];
+    if (py.length === 1) { label.agent = py[0].split("/").pop(); var one = {}; one[label.agent] = files[py[0]]; parts.push(["agent", card.title, one]); }
+    var app = {};
+    app["rar_card/manifest.json"] = utf8(canonical(label));
+    app["page.json"] = utf8(canonical({ hash: hb(pageBytes), network: [], peers: false, unused: CARTRIDGE_UNUSED.slice().sort(byUtf8) }));
+    paths.forEach(function (p) { app["rar_card/files/" + p] = files[p]; });
+    parts.unshift(["application", card.title, app]);
+    var orient = {}; orient["orientation.txt"] = orientation;
+    parts.push(["orientation", "For an AI reading this file", orient]);
+    var entries = [], blocks = [];
+    parts.forEach(function (part, pi) {
+      var rows = Object.keys(part[2]).sort(byUtf8).map(function (path, fi) {
+        blocks.push(T.file + pi + "-" + fi + '">' + b64(part[2][path]) + ESC);
+        return { path: path, hash: hb(part[2][path]), media_type: mediaType(path), encoding: "base64" };
+      });
+      entries.push({ kind: part[0], name: part[1], files: rows });
+    });
+    var otext = ""; for (var i = 0; i < orientation.length; i++) otext += String.fromCharCode(orientation[i]);   // ASCII by rule
+    var region = [T.begin, T.orientation + otext + ESC, T.manifest + canonical({ schema: "rapp-html/1", title: card.title, parts: entries }) + ESC]
+      .concat(blocks, [T.end]).join("\n");
+    var cut = page.lastIndexOf("</body>");
+    return page.slice(0, cut) + region + page.slice(cut);
+  }
+  // In a cartridge: the files it carries, each checked against the manifest's fingerprint. {path: Uint8Array}
+  function carried(doc) {
+    var m = doc.getElementById("rapp-html-" + "manifest");
+    if (!m) return null;
+    var man = JSON.parse(m.textContent), out = {};
+    man.parts.forEach(function (part, pi) {
+      if (part.kind !== "application") return;
+      part.files.forEach(function (f, fi) {
+        if (f.path.indexOf("rar_card/files/") !== 0) return;
+        var el = doc.getElementById("rapp-html-file-" + pi + "-" + fi), bytes = unb64url(el.textContent.replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_"));
+        if (hb(bytes) !== f.hash) throw new Error(f.path + " doesn't match this file's own manifest");
+        out[f.path.slice("rar_card/files/".length)] = bytes;
+      });
+    });
+    return out;
+  }
+
   return { WORDLIST_SHA256: WORDLIST_SHA256, PAGE: PAGE, setWords: setWords, readChant: readChant, chantOf: chantOf,
            seedOf: seedOf, publicSeed: publicSeed, publicLink: publicLink, parseLink: parseLink, b64url: b64url,
-           unb64url: unb64url, provePublic: provePublic, unlock: unlock, sha256: sha256, scrypt: derive, hex: hex };
+           unb64url: unb64url, provePublic: provePublic, unlock: unlock, sha256: sha256, scrypt: derive, scryptAsync: deriveAsync,
+           hex: hex, utf8: utf8, canonical: canonical, b64: b64, hb: hb, cartridge: cartridge, carried: carried };
 })();
 if (typeof module !== "undefined") module.exports = RarCard;
