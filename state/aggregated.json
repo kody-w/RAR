@@ -998,7 +998,7 @@
       "stack": "deal_progression",
       "vertical": "b2b_sales",
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/deal_progression_agent.py",
-      "upstream_sha256": "7ab701819a48cd143e6047afd00f303bbbbc32a42ae1dd6b81c60181379818ce"
+      "upstream_sha256": "60e4a7546dc0712af71ecd4cd1814dae42a82437b4ce5788d7344c14ee1fdccd"
     },
     {
       "ref": "@aibast-library/deal_risk_assessment",
@@ -1604,7 +1604,7 @@
       "stack": "inventory_visibility",
       "vertical": "retail_cpg",
       "upstream_path": "agents/@aibast-agents-library/retail_cpg_stacks/inventory_visibility_stack/inventory_visibility_agent.py",
-      "upstream_sha256": "53543d42a294b5bebe87d7e55bfcaeaf4099937398ee761d90b58462ba44aadb"
+      "upstream_sha256": "155697627bc1117e47b8c529fdccea4843bea32d702031f12f13dd902546adff"
     },
     {
       "ref": "@aibast-library/license_renewal_expansion",
@@ -2538,7 +2538,7 @@
       "stack": "resource_utilization",
       "vertical": "professional_services",
       "upstream_path": "agents/@aibast-agents-library/professional_services_stacks/resource_utilization_stack/resource_utilization_agent.py",
-      "upstream_sha256": "308622fa5077130c0b61475f8a3b51895f099f20d28333232ef4998d10a1b031"
+      "upstream_sha256": "3010f9ffcbaeead13e0567022513bcd763499561b78c9e7cec11170082e47447"
     },
     {
       "ref": "@aibast-library/returns_complaints_resolution",
