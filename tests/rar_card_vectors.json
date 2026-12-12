@@ -100,6 +100,19 @@
    "kind": "public",
    "seed": "1870861920299393024",
    "legacy": true
+  },
+  {
+   "link": "https://kody-w.github.io/RAR/cards/#p/FORGE-ANVIL-FORGE-FORGE-FORGE-FORGE-FORGE/holo",
+   "kind": "public",
+   "seed": "1024",
+   "face": "holo"
+  },
+  {
+   "link": "https://kody-w.github.io/RAR/cards/#t/acme/catalog/MYTH-STEAD-SHRIEK-FOG-BROADSWORD-DRAWBRIDGE-SECT/night-ferry",
+   "kind": "team",
+   "catalog": "acme/catalog",
+   "seed": "605242052899877064857",
+   "face": "night-ferry"
   }
  ],
  "locks": [

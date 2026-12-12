@@ -218,7 +218,13 @@ var RarCard = (function () {
     }
     return out;
   }
-  function publicLink(seed, catalog) { var w = chantOf(seed).join("-"); return catalog ? PAGE + "#t/" + catalog + "/" + w : PAGE + "#p/" + w; }
+  // A link may name a face (CARDS.md §8) after the chant. A reader that doesn't know faces shows the card plainly.
+  function publicLink(seed, catalog, face) {
+    var w = chantOf(seed).join("-") + (face ? "/" + face : "");
+    return catalog ? PAGE + "#t/" + catalog + "/" + w : PAGE + "#p/" + w;
+  }
+  var FACE_ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+  function faceOf(x) { if (x === undefined) return null; if (!FACE_ID.test(x)) throw new Error("not a face name: " + x); return x; }
   // -> {kind: "public"|"team"|"sealed", ...}. Takes a full link or its fragment; old s.html links too.
   function parseLink(link) {
     var at = link.indexOf("#"), page = at < 0 ? "" : link.slice(0, at), frag = at < 0 ? link : link.slice(at + 1);
@@ -228,8 +234,8 @@ var RarCard = (function () {
       if (frag.indexOf("stack=") === 0) return { kind: "public", stack: decodeURIComponent(frag.slice(6)), legacy: true };
     }
     var slash = frag.indexOf("/"), head = frag.slice(0, slash), rest = frag.slice(slash + 1), p = rest.split("/");
-    if (slash > 0 && head === "p") return { kind: "public", seed: seedOf(rest) };
-    if (slash > 0 && head === "t" && p.length === 3) return { kind: "team", catalog: p[0] + "/" + p[1], seed: seedOf(p[2]) };
+    if (slash > 0 && head === "p" && p.length <= 2) return { kind: "public", seed: seedOf(p[0]), face: faceOf(p[1]) };
+    if (slash > 0 && head === "t" && (p.length === 3 || p.length === 4)) return { kind: "team", catalog: p[0] + "/" + p[1], seed: seedOf(p[2]), face: faceOf(p[3]) };
     if (slash > 0 && head === "s" && p.length >= 3) {
       var lock = unb64url(p[1]);
       if (lock.length !== 76) throw new Error("this sealed card's lock is damaged");
@@ -308,7 +314,8 @@ var RarCard = (function () {
   function byUtf8(a, b) { var x = utf8(a), y = utf8(b); for (var i = 0; i < x.length && i < y.length; i++) if (x[i] !== y[i]) return x[i] - y[i]; return x.length - y.length; }
   function dataJson(v) { return canonical(v).replace(/</g, "\\u003c"); }
   // pageText: the card page's own source. files: {catalog path: Uint8Array}. orientation: rapp-html/1's fixed text.
-  function cartridge(pageText, card, files, orientation) {
+  // face: the bytes of one face file (api/v1/faces/<pack>/<card>.json), or nothing: the card travels with its art.
+  function cartridge(pageText, card, files, orientation, face) {
     var online = "connect-src 'self' " + "https://raw.githubusercontent.com", at = SC + ">\n// ── card.js ──";   // in pieces: the page holds each once
     if (pageText.split(online).length !== 2 || pageText.split(at).length !== 2) throw new Error("not the RAR card page");
     var paths = Object.keys(card.files);
@@ -325,6 +332,7 @@ var RarCard = (function () {
     app["rar_card/manifest.json"] = utf8(canonical(label));
     app["page.json"] = utf8(canonical({ hash: hb(pageBytes), network: [], peers: false, unused: CARTRIDGE_UNUSED.slice().sort(byUtf8) }));
     paths.forEach(function (p) { app["rar_card/files/" + p] = files[p]; });
+    if (face) app["rar_card/face.json"] = face;
     parts.unshift(["application", card.title, app]);
     var orient = {}; orient["orientation.txt"] = orientation;
     parts.push(["orientation", "For an AI reading this file", orient]);
@@ -342,26 +350,176 @@ var RarCard = (function () {
     var cut = page.lastIndexOf("</body>");
     return page.slice(0, cut) + region + page.slice(cut);
   }
-  // In a cartridge: the files it carries, each checked against the manifest's fingerprint. {path: Uint8Array}
+  // In a cartridge: the files it carries, each checked against the manifest's fingerprint. {path: Uint8Array};
+  // its face, if it carries one, is under the key "" + "rar_card/face.json" in carried.face.
   function carried(doc) {
     var m = doc.getElementById("rapp-html-" + "manifest");
     if (!m) return null;
-    var man = JSON.parse(m.textContent), out = {};
+    var man = JSON.parse(m.textContent), out = {}, face = null;
     man.parts.forEach(function (part, pi) {
       if (part.kind !== "application") return;
       part.files.forEach(function (f, fi) {
-        if (f.path.indexOf("rar_card/files/") !== 0) return;
+        if (f.path !== "rar_card/face.json" && f.path.indexOf("rar_card/files/") !== 0) return;
         var el = doc.getElementById("rapp-html-file-" + pi + "-" + fi), bytes = unb64url(el.textContent.replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_"));
         if (hb(bytes) !== f.hash) throw new Error(f.path + " doesn't match this file's own manifest");
-        out[f.path.slice("rar_card/files/".length)] = bytes;
+        if (f.path === "rar_card/face.json") face = bytes; else out[f.path.slice("rar_card/files/".length)] = bytes;
       });
     });
+    return { files: out, face: face };
+  }
+
+  // ── QR code (ISO/IEC 18004), byte mode, drawn on this device ──────────────────────────────────────────
+  // A card's link (and a sealed card's key) never goes to a QR service. Checked module for module against
+  // the Python qrcode library in tests/test_rar_card.py.
+  var QR_ECC = { L: [7,10,15,20,26,18,20,24,30,18,20,24,26,30,22,24,28,30,28,28,28,28,30,30,26,28,30,30,30,30,30,30,30,30,30,30,30,30,30,30],
+                 M: [10,16,26,18,24,16,18,22,22,26,30,22,22,24,24,28,28,26,26,26,26,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28,28],
+                 Q: [13,22,18,26,18,24,18,22,20,24,28,26,24,20,30,24,28,28,26,30,28,30,30,30,30,28,30,30,30,30,30,30,30,30,30,30,30,30,30,30],
+                 H: [17,28,22,16,22,28,26,26,24,28,24,28,22,24,24,30,28,28,26,28,30,24,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30,30] };
+  var QR_BLOCKS = { L: [1,1,1,1,1,2,2,2,2,4,4,4,4,4,6,6,6,6,7,8,8,9,9,10,12,12,12,13,14,15,16,17,18,19,19,20,21,22,24,25],
+                    M: [1,1,1,2,2,4,4,4,5,5,5,8,9,9,10,10,11,13,14,16,17,17,18,20,21,23,25,26,28,29,31,33,35,37,38,40,43,45,47,49],
+                    Q: [1,1,2,2,4,4,6,6,8,8,8,10,12,16,12,17,16,18,21,20,23,23,25,27,29,34,34,35,38,40,43,45,48,51,53,56,59,62,65,68],
+                    H: [1,1,2,4,4,4,5,6,8,8,11,11,16,16,18,16,19,21,25,25,25,34,30,32,35,37,40,42,45,48,51,54,57,60,63,66,70,74,77,81] };
+  var QR_FORMAT = { L: 1, M: 0, Q: 3, H: 2 };
+  function qrRawModules(v) {
+    var n = (16 * v + 128) * v + 64;
+    if (v >= 2) { var a = Math.floor(v / 7) + 2; n -= (25 * a - 10) * a - 55; if (v >= 7) n -= 36; }
+    return n;
+  }
+  function qrDataCodewords(v, ecl) { return Math.floor(qrRawModules(v) / 8) - QR_ECC[ecl][v - 1] * QR_BLOCKS[ecl][v - 1]; }
+  function rsMul(x, y) { var z = 0; for (var i = 7; i >= 0; i--) { z = (z << 1) ^ ((z >>> 7) * 0x11D); z ^= ((y >>> i) & 1) * x; } return z & 255; }
+  function rsDivisor(deg) {
+    var r = []; for (var i = 0; i < deg - 1; i++) r.push(0); r.push(1);
+    var root = 1;
+    for (i = 0; i < deg; i++) {
+      for (var j = 0; j < r.length; j++) { r[j] = rsMul(r[j], root); if (j + 1 < r.length) r[j] ^= r[j + 1]; }
+      root = rsMul(root, 2);
+    }
+    return r;
+  }
+  function rsRemainder(data, div) {
+    var r = div.map(function () { return 0; });
+    data.forEach(function (b) {
+      var f = b ^ r.shift(); r.push(0);
+      div.forEach(function (c, i) { r[i] ^= rsMul(c, f); });
+    });
+    return r;
+  }
+  function qrAlign(v) {
+    if (v === 1) return [];
+    var num = Math.floor(v / 7) + 2, step = (v === 32) ? 26 : Math.ceil((v * 4 + 4) / (num * 2 - 2)) * 2, out = [6];
+    for (var pos = v * 4 + 10; out.length < num; pos -= step) out.splice(1, 0, pos);
     return out;
+  }
+  // -> {size, dark(x, y)}. ecl: "L" | "M" | "Q" | "H"; mask: 0-7, or omit to pick the best.
+  function qr(text, ecl, mask) {
+    ecl = ecl || "M";
+    var data = utf8(text), v, cap;
+    for (v = 1; v <= 40; v++) { cap = qrDataCodewords(v, ecl) * 8; if (4 + (v < 10 ? 8 : 16) + data.length * 8 <= cap) break; }
+    if (v > 40) throw new Error("too long for a QR code");
+    var bits = [];
+    function put(val, n) { for (var i = n - 1; i >= 0; i--) bits.push((val >>> i) & 1); }
+    put(4, 4); put(data.length, v < 10 ? 8 : 16); for (var i = 0; i < data.length; i++) put(data[i], 8);
+    put(0, Math.min(4, cap - bits.length)); put(0, (8 - bits.length % 8) % 8);
+    for (var pad = 0xEC; bits.length < cap; pad ^= 0xEC ^ 0x11) put(pad, 8);
+    var bytes = []; for (i = 0; i < bits.length; i += 8) { var b = 0; for (var k = 0; k < 8; k++) b = (b << 1) | bits[i + k]; bytes.push(b); }
+    // blocks, error correction, interleave
+    var nb = QR_BLOCKS[ecl][v - 1], ecLen = QR_ECC[ecl][v - 1], raw = Math.floor(qrRawModules(v) / 8);
+    var nShort = nb - raw % nb, shortLen = Math.floor(raw / nb), div = rsDivisor(ecLen), blocks = [];
+    for (i = 0, k = 0; i < nb; i++) {
+      var d = bytes.slice(k, k + shortLen - ecLen + (i < nShort ? 0 : 1)); k += d.length;
+      var e = rsRemainder(d, div); if (i < nShort) d.push(-1);   // a placeholder keeps the columns aligned
+      blocks.push(d.concat(e));
+    }
+    var words = [];
+    for (i = 0; i < blocks[0].length; i++) blocks.forEach(function (bl, j) { if (i !== shortLen - ecLen || j >= nShort) words.push(bl[i]); });
+    // the grid
+    var size = v * 4 + 17, mod = [], fn = [];
+    for (i = 0; i < size; i++) { mod.push(new Array(size).fill(false)); fn.push(new Array(size).fill(false)); }
+    function set(x, y, dark) { mod[y][x] = dark; fn[y][x] = true; }
+    for (i = 0; i < size; i++) { set(6, i, i % 2 === 0); set(i, 6, i % 2 === 0); }
+    [[3, 3], [size - 4, 3], [3, size - 4]].forEach(function (c) {
+      for (var dy = -4; dy <= 4; dy++) for (var dx = -4; dx <= 4; dx++) {
+        var dist = Math.max(Math.abs(dx), Math.abs(dy)), x = c[0] + dx, y = c[1] + dy;
+        if (x >= 0 && x < size && y >= 0 && y < size) set(x, y, dist !== 2 && dist !== 4);
+      }
+    });
+    var al = qrAlign(v);
+    al.forEach(function (ax, ii) { al.forEach(function (ay, jj) {
+      if ((ii === 0 && jj === 0) || (ii === 0 && jj === al.length - 1) || (ii === al.length - 1 && jj === 0)) return;
+      for (var dy = -2; dy <= 2; dy++) for (var dx = -2; dx <= 2; dx++) set(ax + dx, ay + dy, Math.max(Math.abs(dx), Math.abs(dy)) !== 1);
+    }); });
+    function drawFormat(m) {
+      var data5 = QR_FORMAT[ecl] << 3 | m, rem = data5;
+      for (var i = 0; i < 10; i++) rem = (rem << 1) ^ ((rem >>> 9) * 0x537);
+      var f = (data5 << 10 | rem) ^ 0x5412;
+      function bit(i) { return ((f >>> i) & 1) !== 0; }
+      for (i = 0; i <= 5; i++) set(8, i, bit(i));
+      set(8, 7, bit(6)); set(8, 8, bit(7)); set(7, 8, bit(8));
+      for (i = 9; i < 15; i++) set(14 - i, 8, bit(i));
+      for (i = 0; i < 8; i++) set(size - 1 - i, 8, bit(i));
+      for (i = 8; i < 15; i++) set(8, size - 15 + i, bit(i));
+      set(8, size - 8, true);
+    }
+    drawFormat(0);
+    if (v >= 7) {
+      var rem = v; for (i = 0; i < 12; i++) rem = (rem << 1) ^ ((rem >>> 11) * 0x1F25);
+      var vb = v << 12 | rem;
+      for (i = 0; i < 18; i++) { var dk = ((vb >>> i) & 1) !== 0, a = size - 11 + i % 3, bb = Math.floor(i / 3); set(a, bb, dk); set(bb, a, dk); }
+    }
+    // data, in the zigzag
+    var bi = 0, total = words.length * 8;
+    for (var right = size - 1; right >= 1; right -= 2) {
+      if (right === 6) right = 5;
+      for (var vert = 0; vert < size; vert++) for (var j = 0; j < 2; j++) {
+        var x = right - j, up = ((right + 1) & 2) === 0, y = up ? size - 1 - vert : vert;
+        if (!fn[y][x] && bi < total) { mod[y][x] = ((words[bi >>> 3] >>> (7 - (bi & 7))) & 1) !== 0; bi++; }
+      }
+    }
+    function applyMask(m) {
+      for (var y = 0; y < size; y++) for (var x = 0; x < size; x++) {
+        if (fn[y][x]) continue;
+        var inv = [(x + y) % 2 === 0, y % 2 === 0, x % 3 === 0, (x + y) % 3 === 0, (Math.floor(x / 3) + Math.floor(y / 2)) % 2 === 0,
+                   x * y % 2 + x * y % 3 === 0, (x * y % 2 + x * y % 3) % 2 === 0, ((x + y) % 2 + x * y % 3) % 2 === 0][m];
+        if (inv) mod[y][x] = !mod[y][x];
+      }
+    }
+    function penalty() {   // the standard's four rules, enough to pick a good mask
+      var p = 0, dark = 0, x, y;
+      for (y = 0; y < size; y++) for (x = 0; x < size; x++) {
+        if (mod[y][x]) dark++;
+        if (x < size - 1 && y < size - 1 && mod[y][x] === mod[y][x + 1] && mod[y][x] === mod[y + 1][x] && mod[y][x] === mod[y + 1][x + 1]) p += 3;
+      }
+      for (var pass = 0; pass < 2; pass++) for (y = 0; y < size; y++) {
+        var run = 1, line = [];
+        for (x = 0; x < size; x++) line.push(pass ? mod[x][y] : mod[y][x]);
+        for (x = 1; x <= size; x++) {
+          if (x < size && line[x] === line[x - 1]) run++; else { if (run >= 5) p += run - 2; run = 1; }
+        }
+        var s = line.map(function (q) { return q ? "1" : "0"; }).join("");
+        p += 40 * ((s.match(/(?=10111010000|00001011101)/g) || []).length);
+      }
+      return p + Math.floor(Math.abs(dark * 20 - size * size * 10) / (size * size)) * 10;
+    }
+    if (mask === undefined || mask < 0) {
+      var best = 0, bestP = Infinity;
+      for (var m = 0; m < 8; m++) { applyMask(m); drawFormat(m); var pp = penalty(); if (pp < bestP) { bestP = pp; best = m; } applyMask(m); }
+      mask = best;
+    }
+    applyMask(mask); drawFormat(mask);
+    return { size: size, mask: mask, version: v, dark: function (x, y) { return mod[y][x]; } };
+  }
+  // An SVG of a QR code (quiet zone included) as text, for an <img src="data:image/svg+xml,...">.
+  function qrSvg(text, dark, light) {
+    var q = qr(text, "M"), d = "";
+    for (var y = 0; y < q.size; y++) for (var x = 0; x < q.size; x++) if (q.dark(x, y)) d += "M" + (x + 4) + "," + (y + 4) + "h1v1h-1z";
+    var n = q.size + 8;
+    return "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 " + n + " " + n + "' shape-rendering='crispEdges'>" +
+      "<rect width='" + n + "' height='" + n + "' fill='" + (light || "#fff") + "'/><path d='" + d + "' fill='" + (dark || "#000") + "'/></svg>";
   }
 
   return { WORDLIST_SHA256: WORDLIST_SHA256, PAGE: PAGE, setWords: setWords, readChant: readChant, chantOf: chantOf,
            seedOf: seedOf, publicSeed: publicSeed, publicLink: publicLink, parseLink: parseLink, b64url: b64url,
            unb64url: unb64url, provePublic: provePublic, unlock: unlock, sha256: sha256, scrypt: derive, scryptAsync: deriveAsync,
-           hex: hex, utf8: utf8, canonical: canonical, b64: b64, hb: hb, cartridge: cartridge, carried: carried };
+           hex: hex, utf8: utf8, canonical: canonical, b64: b64, hb: hb, cartridge: cartridge, carried: carried, qr: qr, qrSvg: qrSvg };
 })();
 if (typeof module !== "undefined") module.exports = RarCard;

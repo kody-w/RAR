@@ -8,6 +8,7 @@ Chants, seeds, links and public proofs use only the standard library. Locks and 
     python rar_card.py seed WORD x7          the seed for a chant
     python rar_card.py public KIND NAME      a public card's seed, chant and link (team: --catalog owner/repo)
     python rar_card.py page                  re-inline card.js into cards/index.html and re-pin its CSP
+    python rar_card.py faces [--check]       build (or check) api/v1/faces.json and api/v1/faces/<pack>/<card>.json
     python rar_card.py cartridge NAME|LINK   one .html that holds the card and its files, verifiable and offline
     python rar_card.py vectors               regenerate tests/rar_card_vectors.json (Python and card.js must match)
 """
@@ -131,6 +132,142 @@ def catalog_from_registry(registry, catalog="kody-w/RAR"):
     return {"card": CARD, "catalog": catalog, "wordlist_sha256": WORDLIST_SHA256, "count": len(cards), "cards": cards}
 
 
+# ── faces: art on a card, never the card (CARDS.md §8) ──────────────────────────────────────────────────
+FACE = "rar-face/1"
+FACES_DIR = HERE / "faces"
+FRAMES = ("plain", "gilt", "holo", "ink")
+FOILS = ("none", "holo", "shimmer")
+_COLOR = re.compile(r"#[0-9a-fA-F]{6}")
+_CONTROL = re.compile(r"[\x00-\x1f\x7f]")
+_FACE_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+_SVG_BANNED = re.compile(r"<script|<foreignObject|<iframe|<object|<embed|\bon[a-z]+\s*=|(?:href|src)\s*=\s*[\"']?\s*(?!#)[a-z]+:|url\(\s*[\"']?\s*(?!#)[a-z]+:|@import", re.I)
+TEXT_MAX = {"subtitle": 80, "type_line": 80, "flavor": 200, "corner": 12, "mark": 12, "keyword": 24, "text": 240, "badge": 16}
+ART_MAX = 200_000
+
+
+def card_id(card):
+    """A card's file name in the faces API: kind, then its name with '@' dropped and '/' as '__'."""
+    return card["kind"] + "__" + card["name"].lstrip("@").replace("/", "__")
+
+
+def _text(v, field):
+    if not isinstance(v, str) or len(v) > TEXT_MAX[field] or _CONTROL.search(v):
+        raise ValueError(f"face {field} must be plain text up to {TEXT_MAX[field]} characters (it's always shown as text)")
+    return v
+
+
+def check_art(art):
+    """Art is an SVG (text) or a PNG/JPEG/WebP (base64). It's only ever shown as an <img>, so it can't run or
+    fetch anything; this also refuses anything that would try, so a face is safe wherever it's shown."""
+    if not isinstance(art, dict) or len(art) != 1:
+        raise ValueError("art is exactly one of svg, png, jpeg, webp")
+    (kind, data), = art.items()
+    if kind not in ("svg", "png", "jpeg", "webp") or not isinstance(data, str) or len(data) > ART_MAX:
+        raise ValueError(f"art is svg text or base64 png/jpeg/webp, at most {ART_MAX} characters")
+    if kind == "svg":
+        if not data.lstrip().startswith("<svg") or _SVG_BANNED.search(data):
+            raise ValueError("an SVG face has no scripts, no event handlers, no embedded documents and no outside links")
+    else:
+        base64.b64decode(data, validate=True)
+    return art
+
+
+def check_face(face):
+    """A face, resolved for one card. Returns it, or raises ValueError. Unknown members are refused, so a face
+    means the same thing in every reader."""
+    allowed = {"face", "pack", "card", "title", "artist", "license", "palette", "frame", "foil", "front", "back"}
+    if not isinstance(face, dict) or face.get("face") != FACE or set(face) - allowed:
+        raise ValueError(f"not a {FACE} face")
+    if not _FACE_ID.fullmatch(face.get("pack", "")) or not isinstance(face.get("card"), str):
+        raise ValueError("a face names its pack (lowercase words and hyphens) and its card")
+    for f in ("title", "artist", "license"):
+        if not isinstance(face.get(f), str) or not 0 < len(face[f]) <= 80 or _CONTROL.search(face[f]):
+            raise ValueError(f"a face has a {f}: plain text up to 80 characters")
+    pal = face.get("palette", {})
+    if set(pal) - {"ink", "paper", "accent", "frame"} or not all(isinstance(c, str) and _COLOR.fullmatch(c) for c in pal.values()):
+        raise ValueError("palette colors are ink, paper, accent and frame, each #rrggbb")
+    if face.get("frame", "plain") not in FRAMES or face.get("foil", "none") not in FOILS:
+        raise ValueError(f"frame is one of {FRAMES}; foil is one of {FOILS}")
+    front, back = face.get("front", {}), face.get("back", {})
+    if set(front) - {"subtitle", "type_line", "text", "flavor", "corner", "badges", "art"} or set(back) - {"mark", "art"}:
+        raise ValueError("a face's front and back hold only the documented members")
+    for f in ("subtitle", "type_line", "flavor", "corner"):
+        if f in front:
+            _text(front[f], f)
+    for t in front.get("text", []):
+        if not isinstance(t, dict) or set(t) - {"keyword", "text"}:
+            raise ValueError("front text lines are {keyword, text}")
+        _text(t.get("keyword", ""), "keyword"), _text(t.get("text", ""), "text")
+    if len(front.get("text", [])) > 4 or len(front.get("badges", [])) > 4:
+        raise ValueError("at most four text lines and four badges")
+    for b in front.get("badges", []):
+        _text(b, "badge")
+    if "mark" in back:
+        _text(back["mark"], "mark")
+    for side in (front, back):
+        if "art" in side:
+            check_art(side["art"])
+    return face
+
+
+def _holo_face(pack, card, entry):
+    front = {"subtitle": entry.get("title", ""), "type_line": entry.get("type_line", ""),
+             "text": [{"keyword": a.get("keyword", ""), "text": a.get("text", "")} for a in entry.get("abilities", [])][:4],
+             "flavor": entry.get("flavor_text", ""), "badges": [b for b in ("HOLO", str(entry.get("rarity", "")).upper()) if b],
+             "art": {"svg": entry["avatar_svg"]}}
+    if isinstance(entry.get("power"), int) and isinstance(entry.get("toughness"), int):
+        front["corner"] = f"{entry['power']}/{entry['toughness']}"
+    front = {k: (v[:TEXT_MAX.get(k, 10**6)] if isinstance(v, str) else v) for k, v in front.items() if v not in ("", [])}
+    front["text"] = [{"keyword": t["keyword"][:24], "text": t["text"][:240]} for t in front.get("text", [])]
+    return {"face": FACE, "pack": pack["id"], "card": card["name"], "title": pack["title"],
+            "artist": entry.get("artist") or pack["artist"], "license": pack["license"], "palette": pack.get("palette", {}),
+            "frame": pack.get("frame", "plain"), "foil": pack.get("foil", "none"), "front": front, "back": pack.get("back", {})}
+
+
+def build_faces(catalog, repo=REPO):
+    """Every face of every card, resolved, as {served path: bytes}: api/v1/faces.json (which faces each card has)
+    and api/v1/faces/<pack>/<card id>.json (one face). Sources are cards/faces/<pack>/pack.json."""
+    by_name = {c["name"]: c for c in catalog["cards"]}
+    out, index, packs = {}, {}, {}
+    for pack_file in sorted((repo / "cards" / "faces").glob("*/pack.json")):
+        pack = json.loads(pack_file.read_text(encoding="utf-8"))
+        if pack.get("pack") != "rar-face-pack/1" or pack.get("id") != pack_file.parent.name or not _FACE_ID.fullmatch(pack["id"]):
+            raise ValueError(f"{pack_file}: a pack is rar-face-pack/1 and its id is its folder name")
+        faces = []
+        if pack.get("content") == "holo_cards":       # the catalog's holo cards (cards/holo_cards.json)
+            holo = json.loads((repo / "cards" / "holo_cards.json").read_text(encoding="utf-8"))
+            faces = [_holo_face(pack, by_name[n], e) for n, e in sorted(holo.items()) if n in by_name and e.get("avatar_svg")]
+        for name, spec in sorted(pack.get("cards", {}).items()):
+            if name not in by_name:
+                raise ValueError(f"{pack_file}: no card named {name}")
+            spec = dict(spec)
+            for side in ("front", "back"):
+                part = dict(pack.get(side, {}), **spec.get(side, {}))
+                if isinstance(part.get("art"), str):  # a file in the pack folder
+                    art_path = pack_file.parent / part["art"]
+                    ext = art_path.suffix.lower().lstrip(".").replace("jpg", "jpeg")
+                    data = art_path.read_bytes()
+                    part["art"] = {"svg": data.decode("utf-8")} if ext == "svg" else {ext: base64.b64encode(data).decode()}
+                spec[side] = part
+            faces.append({"face": FACE, "pack": pack["id"], "card": name, "title": pack["title"],
+                          "artist": spec.get("artist", pack["artist"]), "license": pack["license"],
+                          "palette": dict(pack.get("palette", {}), **spec.get("palette", {})),
+                          "frame": spec.get("frame", pack.get("frame", "plain")), "foil": spec.get("foil", pack.get("foil", "none")),
+                          "front": spec["front"], "back": spec["back"]})
+        for f in faces:
+            check_face(f)
+            out[f"api/v1/faces/{pack['id']}/{card_id(by_name[f['card']])}.json"] = (canonical_json(f) + "\n").encode("utf-8")
+            index.setdefault(f["card"], []).append(pack["id"])
+        packs[pack["id"]] = {"title": pack["title"], "artist": pack["artist"], "license": pack["license"], "about": pack.get("about", "")}
+    doc = {"face": FACE, "packs": packs, "cards": {n: sorted(v) for n, v in sorted(index.items())}}
+    out["api/v1/faces.json"] = (canonical_json(doc) + "\n").encode("utf-8")
+    return out
+
+
+def canonical_json(value):
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False)
+
+
 # ── 3. links ─────────────────────────────────────────────────────────────────────────────────────
 def b64url(b):
     return base64.urlsafe_b64encode(b).decode().rstrip("=")
@@ -140,9 +277,15 @@ def unb64url(s):
     return base64.urlsafe_b64decode(s + "=" * (-len(s) % 4))
 
 
-def public_link(seed, catalog=None):
-    words = "-".join(chant_of(seed))
+def public_link(seed, catalog=None, face=None):
+    words = "-".join(chant_of(seed)) + (f"/{_face_name(face)}" if face else "")
     return f"{PAGE}#t/{catalog}/{words}" if catalog else f"{PAGE}#p/{words}"
+
+
+def _face_name(face):
+    if face is not None and not _FACE_ID.fullmatch(face):
+        raise ValueError(f"not a face name: {face}")
+    return face
 
 
 def sealed_link(chant, lock_blob, title):
@@ -162,11 +305,12 @@ def parse_link(link):
         if frag.startswith("stack="):
             return {"kind": "public", "stack": urllib.parse.unquote(frag[6:]), "legacy": True}
     head, _, rest = frag.partition("/")
-    if head == "p":
-        return {"kind": "public", "seed": seed_of(rest)}
-    if head == "t":
-        owner, repo, words = rest.split("/", 2)
-        return {"kind": "team", "catalog": f"{owner}/{repo}", "seed": seed_of(words)}
+    if head == "p" and rest.count("/") <= 1:
+        words, _, face = rest.partition("/")
+        return {"kind": "public", "seed": seed_of(words), "face": _face_name(face or None)}
+    if head == "t" and rest.count("/") in (2, 3):
+        owner, repo, words, *face = rest.split("/")
+        return {"kind": "team", "catalog": f"{owner}/{repo}", "seed": seed_of(words), "face": _face_name(face[0] if face else None)}
     if head == "s":
         words, lock, title = rest.split("/", 2)
         blob = unb64url(lock)
@@ -279,6 +423,9 @@ def vectors():
         out["links"].append({"link": public_link(s), "kind": "public", "seed": str(s)})
     out["links"].append({"link": public_link(seeds[-1], "acme/catalog"), "kind": "team", "catalog": "acme/catalog", "seed": str(seeds[-1])})
     out["links"].append({"link": "https://kody-w.github.io/RAR/s.html#1870861920299393024", "kind": "public", "seed": "1870861920299393024", "legacy": True})
+    out["links"].append({"link": public_link(seeds[3], None, "holo"), "kind": "public", "seed": str(seeds[3]), "face": "holo"})
+    out["links"].append({"link": public_link(seeds[-1], "acme/catalog", "night-ferry"), "kind": "team", "catalog": "acme/catalog",
+                         "seed": str(seeds[-1]), "face": "night-ferry"})
     for i, chant in enumerate(["SAGE ZAP SENTINEL PIVOT CRUX EXTINGUISH BIND", "FORGE CHISEL PANTHER SHARD SLED BLISS ANVIL"]):
         secret = bytes([0x11 * (i + 1)]) * 32          # synthetic, plainly not a key
         salt, nonce = bytes([0x20 + i]) * 16, bytes([0x30 + i]) * 12
@@ -340,7 +487,7 @@ def offline_page(page_html, card):
     return page_html.replace(ONLINE_CONNECT, OFFLINE_CONNECT).replace(DATA_AT, data + DATA_AT)
 
 
-def cartridge(page_html, card, files):
+def cartridge(page_html, card, files, face=None):
     """One self-contained .html: the card page (in-place rapp-html/1 application) carrying the card's files.
 
     Any rapp-html/1 reader can check it; the page itself proves and offers the files with no network."""
@@ -358,6 +505,11 @@ def cartridge(page_html, card, files):
            H.PAGE_PATH: H.page_octets(rapp.Hb("rapp/1:egg", page), (), False, CARTRIDGE_UNUSED)}
     for p, b in files.items():
         app[f"{CARTRIDGE_ID}/files/{p}"] = b
+    if face is not None:                              # the card travels with its art: one face file, as served
+        f = check_face(json.loads(face))
+        if f["card"] != card["name"]:
+            raise ValueError("that face is for another card")
+        app[f"{CARTRIDGE_ID}/face.json"] = face
     facts, why = H._application(app, page)
     if why or facts["undeclared"]:
         raise ValueError(why or "the page names undeclared sites: " + ", ".join(facts["undeclared"]))
@@ -402,10 +554,29 @@ def main(argv):
         if not card:
             print(f"no card {want!r} in RAR")
             return 1
+        face_name = args[args.index("--face") + 1] if "--face" in args else (parse_link(want).get("face") if want_seed else None)
+        face = (REPO / "api" / "v1" / "faces" / face_name / f"{card_id(card)}.json").read_bytes() if face_name else None
         out = Path(args[args.index("-o") + 1]) if "-o" in args else Path(re.sub(r"[^A-Za-z0-9._-]+", "-", card["name"]).strip("-") + ".card.html")
         files = {p: (REPO / p).read_bytes() for p in card["files"]}
-        out.write_bytes(cartridge((HERE / "index.html").read_text(encoding="utf-8"), card, files))
-        print(f"wrote {out}: {card['title']}, {len(files)} file(s), works offline, a rapp-html/1 container")
+        out.write_bytes(cartridge((HERE / "index.html").read_text(encoding="utf-8"), card, files, face))
+        print(f"wrote {out}: {card['title']}{' (' + face_name + ' face)' if face else ''}, {len(files)} file(s), works offline, a rapp-html/1 container")
+    elif cmd == "faces":
+        cat = json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))
+        want = build_faces(cat)
+        have = {p.relative_to(REPO).as_posix(): p.read_bytes() for p in (REPO / "api" / "v1" / "faces").rglob("*.json")}
+        if (REPO / "api" / "v1" / "faces.json").exists():
+            have["api/v1/faces.json"] = (REPO / "api" / "v1" / "faces.json").read_bytes()
+        if "--check" in args:
+            drift = sorted(p for p in set(want) | set(have) if want.get(p) != have.get(p))
+            print(f"faces: {len(want) - 1} faces" + (f"; drift in {len(drift)} files, e.g. {drift[:3]}" if drift else ", in step"))
+            return 1 if drift else 0
+        for p in set(have) - set(want):
+            (REPO / p).unlink()
+        for p, b in want.items():
+            (REPO / p).parent.mkdir(parents=True, exist_ok=True)
+            if have.get(p) != b:
+                (REPO / p).write_bytes(b)
+        print(f"wrote {len(want) - 1} faces and api/v1/faces.json")
     elif cmd == "vectors":
         path = REPO / "tests" / "rar_card_vectors.json"
         path.write_text(json.dumps(vectors(), indent=1) + "\n")

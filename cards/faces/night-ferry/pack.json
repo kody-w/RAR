@@ -1,0 +1,28 @@
+{
+ "pack": "rar-face-pack/1",
+ "id": "night-ferry",
+ "title": "Night Ferry",
+ "artist": "RAR example artist",
+ "license": "CC-BY-4.0",
+ "about": "An example artist pack: hand-made art and words for one card, to show how an artist dresses a card without changing it.",
+ "frame": "ink",
+ "foil": "shimmer",
+ "palette": {"ink": "#efe6cf", "paper": "#0f1630", "accent": "#e08a5a", "frame": "#7a86b8"},
+ "back": {"mark": "RAR"},
+ "cards": {
+  "moving-day": {
+   "front": {
+    "art": "moving-day.svg",
+    "subtitle": "The Night Ferry",
+    "type_line": "Stack — Crossing",
+    "text": [
+     {"keyword": "Pack once", "text": "Everything that makes this Mac yours goes into one verified egg."},
+     {"keyword": "Arrive", "text": "The new Mac wakes up knowing what the old one knew."}
+    ],
+    "flavor": "“The old machine keeps its light on until the ferry docks.”",
+    "badges": ["ARTIST", "FIRST EDITION"],
+    "corner": "3/3"
+   }
+  }
+ }
+}

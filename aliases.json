@@ -17,6 +17,7 @@
  },
  "known_mentions": [
   "api/v1/cards.json",
+  "api/v1/faces/holo/agent__rapp__store_navigator_agent.json",
   "cards/vendor/rapp-1/rapp_html.py",
   ".github/workflows/refresh-ratings.yml",
   ".rapp/member.md",

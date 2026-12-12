@@ -102,7 +102,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install test deps
-        run: pip install pytest 'cryptography>=42'
+        run: pip install pytest 'cryptography>=42' 'qrcode==8.2'
       - name: Card tests
         run: |
           node --version

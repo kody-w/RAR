@@ -94,8 +94,9 @@ def test_links():
     for l in V["links"]:
         r = rc.parse_link(l["link"])
         assert r["kind"] == l["kind"] and str(r["seed"]) == l["seed"]
+        assert r.get("face") == l.get("face")
         if not l.get("legacy"):
-            assert rc.public_link(int(l["seed"]), l.get("catalog")) == l["link"]
+            assert rc.public_link(int(l["seed"]), l.get("catalog"), l.get("face")) == l["link"]
     assert rc.parse_link("s.html#stack=moving-day") == {"kind": "public", "stack": "moving-day", "legacy": True}
     assert rc.parse_link("https://kody-w.github.io/RAR/s.html#chant=FORGE-ANVIL-BLADE-RUNE-SHARD-SMELT-TEMPER")["seed"] == \
         rc.seed_of("FORGE ANVIL BLADE RUNE SHARD SMELT TEMPER")
@@ -339,3 +340,134 @@ function make(a) {
         assert r.returncode == 0, r.stderr[-2000:]
         want = rc.cartridge(page, card, _files(card)).decode()
         assert r.stdout.rstrip("\n") == want.rstrip("\n"), card["name"]
+
+
+# ── faces: art on a card, never the card (CARDS.md §8) ────────────────────────────────────────────
+def _face(**over):
+    f = {"face": "rar-face/1", "pack": "demo", "card": "moving-day", "title": "Demo", "artist": "Someone", "license": "CC0",
+         "palette": {"ink": "#ffffff"}, "frame": "gilt", "foil": "none",
+         "front": {"subtitle": "x", "art": {"svg": "<svg xmlns='http://www.w3.org/2000/svg'><circle r='4'/></svg>"}}, "back": {"mark": "RAR"}}
+    f.update(over)
+    return f
+
+
+def test_published_faces_are_built_from_their_packs_and_all_pass_the_checker():
+    cat = json.loads((ROOT / "api" / "v1" / "cards.json").read_text())
+    built = rc.build_faces(cat)
+    served = {p.relative_to(ROOT).as_posix(): p.read_bytes() for p in (ROOT / "api" / "v1" / "faces").rglob("*.json")}
+    served["api/v1/faces.json"] = (ROOT / "api" / "v1" / "faces.json").read_bytes()
+    assert built == served, "run: python cards/rar_card.py faces"
+    index = json.loads(served["api/v1/faces.json"])
+    names = {c["name"] for c in cat["cards"]}
+    for path, raw in built.items():
+        if path != "api/v1/faces.json":
+            f = rc.check_face(json.loads(raw))
+            assert f["card"] in names and f["pack"] in index["packs"] and f["pack"] in index["cards"][f["card"]]
+    assert "night-ferry" in index["cards"]["moving-day"], "the example artist pack dresses Moving Day"
+
+
+def test_faces_never_change_a_card():
+    """A face lives beside the catalog: the card records, their seeds and their fingerprints are the same with or without art."""
+    reg = json.loads((ROOT / "registry.json").read_text())
+    assert rc.catalog_from_registry(reg)["cards"] == json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"]
+    assert all("face" not in c for c in json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"])
+
+
+@pytest.mark.parametrize("bad", [
+    {"front": {"art": {"svg": "<svg><script>alert(1)</script></svg>"}}},
+    {"front": {"art": {"svg": "<svg onload='x()'></svg>"}}},
+    {"front": {"art": {"svg": "<svg><image href='https://tracker.example/p.png'/></svg>"}}},
+    {"front": {"art": {"svg": "<svg><rect style='fill:url(https://x.example/a)'/></svg>"}}},
+    {"front": {"art": {"svg": "<svg><foreignObject><div/></foreignObject></svg>"}}},
+    {"front": {"art": {"png": "not base64!"}}},
+    {"palette": {"ink": "red"}},
+    {"frame": "neon"},
+    {"foil": "laser"},
+    {"front": {"title": "a face can't rename the card"}},
+    {"qr": "a face can't bring its own QR code"},
+    {"front": {"subtitle": "x" * 81}},
+    {"pack": "Not A Name"},
+])
+def test_face_checker_refuses_anything_that_could_run_fetch_or_impersonate(bad):
+    with pytest.raises(ValueError):
+        rc.check_face(_face(**bad))
+
+
+def test_face_checker_accepts_internal_svg_references():
+    ok = "<svg xmlns='http://www.w3.org/2000/svg'><defs><linearGradient id='g'/></defs><rect fill='url(#g)'/><use href='#g'/></svg>"
+    assert rc.check_face(_face(front={"art": {"svg": ok}}))
+
+
+def test_links_can_name_a_face_and_still_open_the_card():
+    seed = rc.public_seed("stack", "moving-day")
+    link = rc.public_link(seed, face="night-ferry")
+    assert link.endswith("/night-ferry") and rc.parse_link(link) == {"kind": "public", "seed": seed, "face": "night-ferry"}
+    with pytest.raises(ValueError):
+        rc.public_link(seed, face="Bad Face")
+
+
+def test_a_cartridge_carries_its_face_and_stays_a_conforming_container():
+    _, H = rc._reference()
+    card = _cards("moving-day")[0]
+    face = (ROOT / "api" / "v1" / "faces" / "night-ferry" / f"{rc.card_id(card)}.json").read_bytes()
+    out = rc.cartridge(PAGE.read_text(), card, _files(card), face)
+    manifest, parts = H.read(out)
+    assert parts[0]["rar_card/face.json"] == face and H.application(out)["undeclared"] == []
+    other = json.loads(face); other["card"] = "@kody-w/something_else"
+    with pytest.raises(ValueError):
+        rc.cartridge(PAGE.read_text(), card, _files(card), json.dumps(other).encode())
+
+
+def test_card_js_makes_the_same_cartridge_with_a_face():
+    card = _cards("moving-day")[0]
+    face = (ROOT / "api" / "v1" / "faces" / "night-ferry" / f"{rc.card_id(card)}.json").read_bytes()
+    page = PAGE.read_text()
+    orientation = (ROOT / "cards" / "vendor" / "rapp-1" / "protocols" / "rapp-html" / "1" / "orientation.txt").read_bytes()
+    args = json.dumps({"page": page, "card": card, "files": {p: list(b) for p, b in _files(card).items()},
+                       "orientation": list(orientation), "face": list(face), "sdk": (ROOT / "rapp_sdk.py").read_text()})
+    body = """
+function make(a) {
+  RarCard.setWords(a.sdk);
+  var f = {}; Object.keys(a.files).forEach(function (p) { f[p] = new Uint8Array(a.files[p]); });
+  return RarCard.cartridge(a.page, a.card, f, new Uint8Array(a.orientation), new Uint8Array(a.face));
+}"""
+    lib = (ROOT / "cards" / "card.js").read_text()
+    if shutil.which("node"):
+        r = subprocess.run(["node", "-e", lib + body + "\nprocess.stdout.write(make(JSON.parse(require('fs').readFileSync(0, 'utf8'))));"],
+                           input=args, capture_output=True, text=True, timeout=300)
+    elif sys.platform == "darwin" and shutil.which("osascript"):
+        r = subprocess.run(["osascript", "-l", "JavaScript", "-e", lib + body + "\nfunction run(argv) { return make(JSON.parse(argv[0])); }", args],
+                           capture_output=True, text=True, timeout=300)
+    else:
+        pytest.skip("no JavaScript engine (node) here")
+    assert r.returncode == 0, r.stderr[-2000:]
+    assert r.stdout.rstrip("\n") == rc.cartridge(page, card, _files(card), face).decode().rstrip("\n")
+
+
+def test_card_js_qr_matches_the_python_qrcode_library():
+    qrcode = pytest.importorskip("qrcode")
+    from qrcode import constants, util
+    ecl = {"L": constants.ERROR_CORRECT_L, "M": constants.ERROR_CORRECT_M, "Q": constants.ERROR_CORRECT_Q, "H": constants.ERROR_CORRECT_H}
+    rnd = random.Random(3)
+    cases = [("".join(rnd.choice("abcXYZ0129-_/#:.~é") for _ in range(n)), e, rnd.randrange(8))
+             for n in (1, 17, 60, 150, 260, 420) for e in "LMQH"]
+    cases.append((rc.public_link(rc.public_seed("stack", "moving-day"), face="night-ferry"), "M", 2))
+    want = []
+    for text, e, mask in cases:
+        q = qrcode.QRCode(error_correction=ecl[e], mask_pattern=mask, border=0)
+        q.add_data(util.QRData(text.encode("utf-8"), mode=util.MODE_8BIT_BYTE)); q.make(fit=True)
+        want.append(["".join("1" if c else "0" for c in row) for row in q.modules])
+    body = """
+function grids(cs) { return JSON.stringify(cs.map(function (c) { var q = RarCard.qr(c[0], c[1], c[2]), rows = [];
+  for (var y = 0; y < q.size; y++) { var r = ""; for (var x = 0; x < q.size; x++) r += q.dark(x, y) ? "1" : "0"; rows.push(r); } return rows; })); }"""
+    lib = (ROOT / "cards" / "card.js").read_text()
+    if shutil.which("node"):
+        r = subprocess.run(["node", "-e", lib + body + "\nprocess.stdout.write(grids(JSON.parse(require('fs').readFileSync(0, 'utf8'))));"],
+                           input=json.dumps(cases), capture_output=True, text=True, timeout=120)
+    elif sys.platform == "darwin" and shutil.which("osascript"):
+        r = subprocess.run(["osascript", "-l", "JavaScript", "-e", lib + body + "\nfunction run(argv) { return grids(JSON.parse(argv[0])); }",
+                            json.dumps(cases)], capture_output=True, text=True, timeout=120)
+    else:
+        pytest.skip("no JavaScript engine (node) here")
+    assert r.returncode == 0, r.stderr[-2000:]
+    assert json.loads(r.stdout) == want

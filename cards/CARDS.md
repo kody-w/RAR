@@ -158,10 +158,51 @@ any rapp-html/1 reader can check it and a host can offer to add what it carries:
   `cards/vendor/rapp-1/` is the rapp-html/1 reference producer and reader, pinned by SHA-256 (`PINS.json`); every
   cartridge is checked by that reader before it's written.
 
-A cartridge's seed, chant and record are the card's; trading the file trades the card. A sealed card is never
+A cartridge's seed, chant and record are the card's; trading the file trades the card. It may also carry one
+face (§8). A sealed card is never
 put in a cartridge in this version: its link is its key.
 
-## 8. Implementations
+## 8. Faces: artists' art on a card, never the card
+
+A **face** is art and words an artist puts on a card: colors, a frame, a foil, a picture for the front and the
+back, a subtitle, a type line, up to four lines of text, a flavor line, badges and a corner mark. A card can wear
+many faces from many artists, or none. **A face never changes the card**: the card record, its seed, chant, files,
+fingerprints and proof are the same with every face, and a reader that knows nothing about faces still reads the
+card. Faces live beside the catalog, not in it:
+
+    cards/faces/<pack>/pack.json             an artist's pack (source), plus its art files
+    api/v1/faces.json                        which faces each card has, and who made each pack
+    api/v1/faces/<pack>/<kind>__<name>.json  one face, resolved for one card (what a page loads and a cartridge carries)
+
+`<name>` drops a leading `@` and writes `/` as `__`. A link may name a face after the chant
+(`cards/#p/<words>/<pack>`); a reader that doesn't know the face shows the card plainly.
+
+**A face is `rar-face/1`**, a JSON object with exactly these members (`check_face` in `rar_card.py` is the rule):
+`face`, `pack` (lowercase words joined by hyphens), `card` (the card's name), `title`, `artist`, `license`,
+`palette` (`ink`, `paper`, `accent`, `frame`; each `#rrggbb`), `frame` (`plain`, `gilt`, `holo`, `ink`),
+`foil` (`none`, `holo`, `shimmer`), `front` (`subtitle`, `type_line`, `text` [{`keyword`, `text`}], `flavor`,
+`corner`, `badges`, `art`) and `back` (`mark`, `art`). Text is plain text, always shown as text. `art` is exactly
+one of `svg` (text) or `png`, `jpeg`, `webp` (base64), up to 200,000 characters.
+
+**What the page keeps for itself**, so that art can't mislead anyone about which card this is or whether it's real:
+
+- The card's title on the face is the catalog's title. A face adds a subtitle; it can't rename the card.
+- The QR code on the back is drawn by the page, on the device, from the card's own link. A face can't supply one.
+- The chant, the proof, the verified state, Summon and Download are drawn below the face, by the page, never on it.
+- Art is shown only as an image (`<img src="data:...">`), so it can't run code or load anything. The checker also
+  refuses SVG with scripts, event handlers, embedded documents or outside links, so a face is safe anywhere.
+
+**A pack** (`rar-face-pack/1`, folder name = `id`) has `title`, `artist`, `license`, `about`, the face defaults
+(`palette`, `frame`, `foil`, `front`, `back`), and either `cards` (`{card name: {front, back, palette, frame, foil,
+artist}}`, where an `art` member may name an SVG, PNG, JPEG or WebP file in the pack folder) or `"content":
+"holo_cards"`, which dresses every card in `cards/holo_cards.json` with its holo title, abilities, flavor and art.
+`python cards/rar_card.py faces` builds the served files; CI checks them (`faces --check`). How to make a pack:
+`cards/faces/README.md`.
+
+**A cartridge carries its face** as `rar_card/face.json` (the served bytes, unchanged), so a traded card keeps its
+art offline. Trading the file trades the card *and* the dress it wears.
+
+## 9. Implementations
 
 - `cards/rar_card.py`: Python. Chants, seeds, links and proofs use only the standard library. Locks and seals need
   `cryptography`.

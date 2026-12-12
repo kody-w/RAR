@@ -171,6 +171,13 @@ jobs:
       - name: Verify the rebuilt headless static API
         run: python scripts/build_static_api.py --check
 
+      # Card faces (cards/CARDS.md §8): artists' art for cards, resolved per card
+      # from cards/faces/<pack>/pack.json. Built after cards.json, which names the cards.
+      - name: Rebuild card faces
+        run: |
+          python cards/rar_card.py faces
+          python cards/rar_card.py faces --check
+
       # Static commit-dates sidecar: index.html reads this instead of making
       # up to 16 unauthenticated GitHub API calls per visitor. CI has the full
       # clone (fetch-depth: 0); the script refuses shallow history.
@@ -198,6 +205,7 @@ jobs:
                   state/agent_commit_dates.json \
                   manifest.json api/v1/catalog.json api/v1/taxonomy.json \
                   api/v1/match.json api/v1/marketplaces.json api/v1/cards.json \
+                  api/v1/faces.json api/v1/faces \
                   api/v1/skills.json \
                   api/v1/status.json api/v1/badge.json \
                   api/v1/audience api/v1/index.json api/v1/agent api/v1/sprite

@@ -18,8 +18,9 @@ function checkCard(RarCard, V, sdkSource) {
   });
   V.links.forEach(function (l) {
     var r = RarCard.parseLink(l.link);
-    ok("parse " + l.link, r.kind === l.kind && String(r.seed) === l.seed && (!l.catalog || r.catalog === l.catalog), JSON.stringify(r, function (k, v) { return typeof v === "bigint" ? String(v) : v; }));
-    if (!l.legacy) ok("make " + l.link, RarCard.publicLink(l.seed, l.catalog) === l.link);
+    ok("parse " + l.link, r.kind === l.kind && String(r.seed) === l.seed && (!l.catalog || r.catalog === l.catalog) && (r.face || null) === (l.face || null),
+       JSON.stringify(r, function (k, v) { return typeof v === "bigint" ? String(v) : v; }));
+    if (!l.legacy) ok("make " + l.link, RarCard.publicLink(l.seed, l.catalog, l.face) === l.link);
   });
   V.sha256.forEach(function (h) {
     var b = unescape(encodeURIComponent(h.utf8)), u = new Uint8Array(b.length);
@@ -38,6 +39,7 @@ function checkCard(RarCard, V, sdkSource) {
   });
   raises("damaged sealed link", function () { RarCard.parseLink("c#s/SAGE-ZAP-SENTINEL-PIVOT-CRUX-EXTINGUISH-BIND/AAAA/x"); });
   raises("not a card", function () { RarCard.parseLink("https://example.com/#hello"); });
+  raises("a face name is lowercase words", function () { RarCard.parseLink("cards/#p/" + V.chants[3].chant.split(" ").join("-") + "/Not<a>face"); });
   if (!hasCrypto) return out;   // engines without WebCrypto: the caller finishes the AES-GCM step
   var l0 = V.locks[0], lock = RarCard.parseLink(l0.link).lock;
   var card = { seed: V.chants[7].seed, seed_aliases: [], files: { "a.txt": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad" } };
