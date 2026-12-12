@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-R0iHUk/dwb/MGIZtZXpzlU8G/0Sa/I6DSdudMn6U1Ek='; style-src 'sha256-A4GjTvdtmGYFKobtfYoZkUpgTV47tmGHnXKGBd91xE4='; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NS41lXcopjMVUOJzd6QPHaXSUcQOIEzmdUkhc83dRbQ='; style-src 'sha256-QGT0OXxAAfMbVIIlpcGgNAfl9tPjGvOKJ2BBOBmPckU='; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>RAR card</title>
 <!-- The RAR card page (cards/CARDS.md). A card's QR code opens it:
@@ -44,14 +44,18 @@
   input { width: 100%; box-sizing: border-box; padding: 12px; margin-top: 12px; border-radius: 10px; font-size: 16px;
           border: 1px solid #30363d; background: #0d1117; color: #e6edf3; text-transform: uppercase; }
   input.plain { text-transform: none; }
+/* ── card.css ── */
   /* Faces (CARDS.md §8): an artist's dress for a card. Colors come from the face; layout and safety from here. */
   .faces { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin: 0 0 10px; }
   .faces button { width: auto; margin: 0; padding: 6px 12px; font-size: 13px; border-radius: 999px; background: #21262d; border: 1px solid #30363d; }
   .faces button.on { background: #1f6feb; border-color: #58a6ff; }
   .face { --ink: #e6edf3; --paper: #161b22; --accent: #58a6ff; --frame: #30363d;
           width: min(340px, 86vw); aspect-ratio: 5 / 7; margin: 0 auto 6px; perspective: 1200px; cursor: pointer; position: relative; }
-  .face .turn { position: absolute; inset: 0; transition: transform .7s; transform-style: preserve-3d; }
-  .face.flipped .turn { transform: rotateY(180deg); }
+  .face .turn { position: absolute; inset: 0; transition: transform .7s; transform-style: preserve-3d;
+                transform: rotateX(var(--rx, 0deg)) rotateY(calc(var(--flip, 0deg) + var(--ry, 0deg))); }
+  .face.flipped { --flip: 180deg; }
+  .face.lit .turn { transition: transform .12s ease-out; }   /* follow the light closely */
+  .face.turning .turn { transition: transform .7s; }           /* but turn over slowly */
   .face .side { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 16px;
                 background: var(--paper); color: var(--ink); overflow: hidden; display: flex; flex-direction: column; box-sizing: border-box;
                 padding: 12px; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
@@ -60,6 +64,15 @@
   .frame-gilt .side { border: 3px double var(--frame); }
   .frame-holo .side { border: 3px solid var(--frame); outline: 1px solid var(--accent); outline-offset: -8px; }
   .frame-ink .side { border: 6px solid var(--frame); }
+  /* frame "full": the art is the whole card (stamped from one picture, CARDS.md §8.1); words sit on fixed scrims */
+  .frame-full .side { border: 2px solid var(--frame); padding: 0; }
+  .frame-full .front .fbg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .frame-full .front .fhead { position: relative; margin: 0; padding: 12px 14px 26px;
+                               background: linear-gradient(to bottom, rgba(0,0,0,.72), rgba(0,0,0,0)); }
+  .frame-full .front .fart { flex: 1; border: 0; background: transparent; }
+  .frame-full .front .flow { position: relative; padding: 34px 14px 12px;
+                              background: linear-gradient(to top, rgba(0,0,0,.86) 62%, rgba(0,0,0,0)); }
+  .frame-full .front .ftype { border-color: rgba(255,255,255,.25); }
   .fhead { display: flex; flex-direction: column; margin-bottom: 8px; }
   .ftitle { font-weight: 750; font-size: 18px; line-height: 1.15; }
   .fsub { font-style: italic; color: var(--accent); font-size: 13px; }
@@ -72,13 +85,6 @@
   .ffoot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 6px; font-size: 11px; font-weight: 750;
            letter-spacing: .08em; color: var(--accent); }
   .fcorner { border: 1px solid var(--frame); border-radius: 6px; padding: 2px 8px; font-size: 18px; color: var(--ink); letter-spacing: 0; }
-  .bart { position: absolute; inset: 0; }
-  .back > :not(.bart) { position: relative; }
-  .bmark { font-size: 30px; font-weight: 800; letter-spacing: .14em; color: var(--accent); opacity: .85; margin-bottom: 14px; }
-  .bqr { width: 56%; background: #fff; border-radius: 8px; padding: 6px; box-shadow: 0 0 0 2px var(--frame); }
-  .bqr img { width: 100%; display: block; image-rendering: pixelated; }
-  .bscan { font-size: 11px; opacity: .7; margin-top: 10px; }
-  .btitle { font-weight: 650; margin-top: 4px; }
   .foil { position: absolute; inset: 0; border-radius: 16px; pointer-events: none; mix-blend-mode: color-dodge; opacity: 0; }
   .foil-holo .foil { opacity: .22; background: conic-gradient(from 0deg, #ff6ad5, #c774e8, #ad8cff, #8795e8, #94d0ff, #7cffcb, #fffb96, #ff6ad5);
                      background-size: 200% 200%; animation: foil 7s linear infinite; }
@@ -88,6 +94,91 @@
   @keyframes foil { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
   @media (prefers-reduced-motion: reduce) { .face .turn { transition: none; } .foil { animation: none !important; } }
   .credit { text-align: center; margin: 0 0 14px; }
+  /* scratch-off: over the front until scratched away (then remembered) */
+  .scratch { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 14px; touch-action: none; cursor: grab; z-index: 5;
+             transition: opacity .6s; }
+  .scratch.gone { opacity: 0; pointer-events: none; }
+  /* the RAR back: one design on every card, whatever its face (CARDS.md §8) */
+  .face .side.rarback { color: #efe6cf; border: 3px solid #b8975a; outline: 1px solid rgba(184,151,90,.55); outline-offset: -9px; padding: 18px;
+      background: repeating-conic-gradient(from 0deg at 50% 46%, rgba(227,193,90,.07) 0deg 7deg, rgba(0,0,0,0) 7deg 45deg),
+                  radial-gradient(circle at 50% 45%, #3a2f1c 0%, #1b1610 55%, #0f0c08 100%); }
+  .rarback .bmark { font-size: 32px; font-weight: 800; letter-spacing: .18em; color: #e3c15a; margin: 0 0 16px .18em;
+                    text-shadow: 0 1px 0 #6e4c10, 0 0 18px rgba(227,193,90,.35); }
+  .rarback .bqr { width: 58%; background: #fff; border-radius: 10px; padding: 7px; box-shadow: 0 0 0 3px #b8975a, 0 8px 24px rgba(0,0,0,.5); }
+  .rarback .bqr img { width: 100%; display: block; image-rendering: pixelated; }
+  .rarback .bscan { font-size: 11px; color: #c9b98f; margin-top: 12px; letter-spacing: .02em; }
+  .rarback .btitle { font-weight: 700; font-size: 16px; margin-top: 4px; color: #efe6cf; }
+  /* light (after the grail's holo card): see card.js light() */
+  .face .glare, .face .prism, .face .fresnel, .face .lines { position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+      mix-blend-mode: screen; opacity: 0; transition: opacity .35s; z-index: 3; }
+  .face.lit .glare, .face.lit .prism, .face.lit .fresnel, .face.lit .lines { opacity: 1; }
+  .face .glare { background: radial-gradient(ellipse 60% 80% at var(--mx, 50%) var(--my, 50%),
+      rgba(255,255,255,.24) 0%, rgba(255,220,150,.10) 22%, rgba(0,200,255,.05) 40%, transparent 70%); }
+  .face .prism { background: linear-gradient(calc(var(--angle, 0deg) + 90deg), transparent 0%, rgba(255,0,120,.09) 14%,
+      rgba(255,165,0,.07) 24%, rgba(255,255,0,.05) 34%, rgba(0,255,100,.07) 44%, rgba(0,180,255,.09) 54%,
+      rgba(100,0,255,.07) 64%, transparent 80%); }
+  .face .fresnel { background: radial-gradient(ellipse at var(--mx, 50%) var(--my, 50%), transparent 35%,
+      rgba(0,255,255,.08) 65%, rgba(255,0,255,.12) 100%); }
+  .face .lines { mix-blend-mode: overlay; background: repeating-linear-gradient(calc(105deg + var(--angle, 0deg) * .3),
+      transparent 0, rgba(255,255,255,.03) 1px, transparent 3px, rgba(255,255,255,.02) 4px, transparent 6px); }
+  .face .fart img, .face .fbg { transition: transform .12s ease-out; translate: calc((.5 - var(--px, .5)) * 8px) calc((.5 - var(--py, .5)) * 8px); }
+  .face.reveal .front::after { content: ""; position: absolute; inset: 0; z-index: 6; pointer-events: none; border-radius: inherit;
+      background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.65) 48%, rgba(255,240,200,.35) 52%, transparent 70%);
+      background-size: 260% 100%; animation: sweep 1.1s ease-out forwards; mix-blend-mode: screen; }
+  @keyframes sweep { from { background-position: 120% 0; } to { background-position: -40% 0; } }
+  /* the edition stamp: small, in the corner, like a printed card's (CARDS.md §8.3) */
+  .seal { position: absolute; right: 10px; top: 10px; z-index: 4; width: 24px; height: 24px; border-radius: 50%;
+          display: flex; align-items: center; justify-content: center; color: #3b2a07; font-size: 8px; letter-spacing: 0;
+          background: radial-gradient(circle at 35% 30%, #fff3c4, #e2bd55 55%, #9c6f1c);
+          box-shadow: 0 0 0 1px rgba(59,42,7,.6), 0 1px 3px rgba(0,0,0,.5); }
+  .seal b { font-weight: 800; line-height: 1; }
+  @media (prefers-reduced-motion: reduce) { .face .turn { transform: rotateY(var(--flip, 0deg)); } .face.reveal .front::after { animation: none; } }
+  .face { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  /* set number and rarity symbol; agent stats (CARDS.md §8.8) */
+  .rsym { color: var(--accent); font-size: 1.15em; letter-spacing: 0; } .fnum { letter-spacing: .5px; opacity: .85; }
+  .fhp { float: right; font-size: 12px; letter-spacing: .5px; color: var(--accent); margin-left: 8px; } .fhp b { font-size: 18px; }
+  .fevo { font-size: 10px; opacity: .8; font-style: italic; margin-top: 2px; } .fneeds { font-size: 10.5px; opacity: .85; margin-top: 4px; }
+  /* lenticular: the second cut shows as the card tilts one way */
+  .face .lent { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: clamp(0, calc((var(--px, .5) - .5) * 8), 1); transition: opacity .1s; }
+  .face .fart { position: relative; }
+  /* etched foil: holo light only along the art's lines */
+  .face .etch { position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0; transition: opacity .35s; mix-blend-mode: color-dodge;
+      -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
+      background: linear-gradient(calc(var(--angle, 0deg) + 60deg), #ff5ec4, #ffd84a, #5effb1, #4ac8ff, #b05eff, #ff5ec4); background-size: 200% 200%;
+      background-position: var(--mx, 50%) var(--my, 50%); }
+  .face.lit .etch { opacity: .85; }
+  /* UV ink: invisible until UV light */
+  .face .uvink { position: absolute; left: 10%; right: 10%; top: 38%; z-index: 6; pointer-events: none; text-align: center; font: 600 9px/1.6 ui-monospace, Menlo, monospace;
+      letter-spacing: 1px; color: #d6b8ff; opacity: 0; transition: opacity .4s; text-shadow: 0 0 6px #a35cff, 0 0 14px #7a2cff; word-break: break-all; }
+  .face.uv .uvink { opacity: 1; } .face.uv .front > :not(.uvink) { filter: brightness(.4) saturate(.5) hue-rotate(220deg); }
+  /* glyphs on the back: the chant in RAR's script */
+  .rarback .bglyph { width: 54%; margin-top: 10px; opacity: 0; transition: opacity .4s; }   /* UV ink: seen only under UV light */
+  .face.uv .rarback .bglyph { opacity: 1; filter: drop-shadow(0 0 3px #a35cff) drop-shadow(0 0 8px #7a2cff); }
+  /* the slab */
+  .slablabel { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; max-width: 300px; margin: 0 auto 6px; padding: 8px 12px; border-radius: 8px;
+      background: linear-gradient(#f4f1e6, #d9d3bf); color: #1b1813; font: 11px/1.3 system-ui, sans-serif; border: 2px solid #b9b2a0; }
+  .slablabel b { grid-column: 1 / -1; letter-spacing: 2px; font-size: 10px; color: #7a5b16; } .slablabel .g { font-weight: 800; font-size: 13px; text-align: right; }
+  .face.inslab { outline: 10px solid rgba(220,230,240,.18); outline-offset: 6px; border-radius: 18px; box-shadow: 0 0 0 16px rgba(255,255,255,.06); }
+  .appraisal { display: flex; gap: 14px; align-items: flex-start; max-width: 520px; margin: 22px auto 0; font-size: 12px; }
+  .appraisal svg.centering { width: 110px; flex: none; } .appraisal table { border-collapse: collapse; flex: 1; }
+  .appraisal td { padding: 3px 8px; border-bottom: 1px solid rgba(255,255,255,.08); } .appraisal td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+  /* numbered parallels: the serial stamped in the parallel's own ink (§8.9) */
+  .fpar { padding: 0 5px; border-radius: 3px; font-weight: 800; letter-spacing: .5px; }
+  .fpar.par-silver { background: linear-gradient(90deg, #8d97a3, #e8edf2, #8d97a3); color: #1b1f24; }
+  .fpar.par-gold { background: linear-gradient(90deg, #a77b1c, #ffe08a, #a77b1c); color: #2a1d05; }
+  .fpar.par-black { background: #050505; color: #f2f2f2; box-shadow: 0 0 0 1px #c9a84c; }
+  /* Rars (§12): the species line, its type, home on the back, shiny, and verified proofs */
+  .frar { font-size: 10px; letter-spacing: .3px; margin: 2px 0; opacity: .9; }
+  .frar .rtype { margin-left: 4px; padding: 0 4px; border-radius: 3px; font-size: 8px; font-weight: 800; background: rgba(0,0,0,.25); }
+  .rtype.t-awe { color: #c9b6ff } .rtype.t-joy { color: #ffd36b } .rtype.t-calm { color: #8fe3d1 } .rtype.t-courage { color: #ff8a6b }
+  .rtype.t-wonder { color: #7cc7ff } .rtype.t-longing { color: #f0a6d8 } .rtype.t-grief { color: #b8c2cc } .rtype.t-first { color: #ffffff }
+  .rarback .bhome { font-size: 9px; letter-spacing: 1px; opacity: .7; margin-top: 4px; }
+  .face.shiny .front { box-shadow: inset 0 0 0 2px rgba(255,255,255,.55), inset 0 0 24px rgba(180,220,255,.35); }
+  .fshiny { color: #bfe6ff; text-shadow: 0 0 6px #8fd0ff; }
+  .proofs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .proofs .proof { font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; color: #c9a84c; }
+  .proofs .k-auto { color: #e8d7a0 } .proofs .k-game-used { color: #9fd7a0 } .proofs .k-battle { color: #ff9f8a } .proofs .k-moment { color: #9cc9ff }
+/* ── end card.css ── */
   .result { min-height: 1.5em; margin: 12px 0 0; font-weight: 600; }
   details { color: #8b949e; font-size: 14px; } details p { margin: 8px 0; } code { word-break: break-all; }
   a { color: #58a6ff; }
@@ -300,6 +391,38 @@ var RarCard = (function () {
                    : first70(utf8("rar/2 public\0" + kind + "\0" + name));
   }
 
+  // A made card (CARDS.md §9) is anyone's: its seed is a fingerprint of its own record, files included, so its
+  // seven words name exactly that content and anyone can check it with no catalog.
+  var MADE_FIELDS = ["card", "kind", "name", "title", "what", "by", "version", "made", "stamp", "files"];
+  function madeSeed(card) {
+    var core = {};
+    MADE_FIELDS.forEach(function (k) { if (card[k] !== undefined) core[k] = card[k]; });
+    return first70(utf8("rar/2 made\0" + canonical(core)));
+  }
+  function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 48) || "card"; }
+  // fields: {title, what, by, made (YYYY-MM-DD)}; files: {path: Uint8Array}. -> the card record.
+  function mint(fields, files) {
+    var title = String(fields.title || "").trim(), what = String(fields.what || "").trim(), by = String(fields.by || "").trim();
+    if (!title || title.length > 80 || what.length > 300 || !by || by.length > 80) throw new Error("a made card has a title (up to 80 characters), a line about it and a maker");
+    var paths = Object.keys(files).sort();
+    if (!paths.length) throw new Error("a made card holds at least one file");
+    var c = { card: "rar/2", kind: "made", name: slug(title), title: title, what: what, by: by, version: "1",
+              made: String(fields.made || new Date().toISOString().slice(0, 10)), files: {} };
+    if (fields.stamp) {   // where its art was cut from: {sheet, n, of, cut}, all strings
+      var st = fields.stamp;
+      if (!/^[0-9a-f]{64}$/.test(st.sheet) || !/^[1-9]\d{0,3}$/.test(st.n) || !/^[1-9]\d{0,3}$/.test(st.of) || +st.n > +st.of || !/^\d+,\d+,\d+,\d+$/.test(st.cut))
+        throw new Error("not a stamp");
+      c.stamp = { sheet: st.sheet, n: st.n, of: st.of, cut: st.cut };
+    }
+    paths.forEach(function (p) {
+      if (!/^[A-Za-z0-9._-]+(\/[A-Za-z0-9._@-]+)*$/.test(p) || p.indexOf("..") >= 0) throw new Error("not a file name: " + p);
+      c.files[p] = hex(sha256(files[p]));
+    });
+    var seed = madeSeed(c);
+    c.seed = String(seed); c.chant = chantOf(seed).join(" "); c.seed_aliases = []; c.verified = false;
+    return c;
+  }
+
   // ── links ────────────────────────────────────────────────────────────────────────────────────
   var B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
   function b64url(bytes) {
@@ -355,6 +478,7 @@ var RarCard = (function () {
     try { seed = seedOf(said); } catch (e) { return Promise.resolve({ ok: false, why: e.message }); }
     var ids = [card.seed].concat(card.seed_aliases || []).map(function (x) { return BigInt(x); });
     if (!ids.some(function (x) { return x === seed; })) return Promise.resolve({ ok: false, why: "those words are a different card" });
+    if (card.kind === "made" && madeSeed(card) !== BigInt(card.seed)) return Promise.resolve({ ok: false, why: "this card's record was changed after it was made" });
     var paths = Object.keys(card.files || {}), done = 0;
     if (!paths.length) return Promise.resolve({ ok: false, why: "this card lists no files to check" });
     return Promise.all(paths.map(function (p) {
@@ -427,13 +551,13 @@ var RarCard = (function () {
       SC + ' type="application/json" id="rar-card">' + dataJson(card) + ESC + "\n" +
       SC + ' type="application/json" id="rar-words">' + dataJson(WORDS) + ESC + "\n" + at);
     var pageBytes = utf8(page), label = { schema: "rapp-application/1.0", id: "rar_card", name: card.title, ui: "index.html" }, parts = [];
-    var py = card.kind === "agent" ? paths.filter(function (p) { return /\.py$/.test(p); }) : [];
+    var py = card.kind === "agent" || card.kind === "made" ? paths.filter(function (p) { return /\.py$/.test(p); }) : [];
     if (py.length === 1) { label.agent = py[0].split("/").pop(); var one = {}; one[label.agent] = files[py[0]]; parts.push(["agent", card.title, one]); }
     var app = {};
     app["rar_card/manifest.json"] = utf8(canonical(label));
     app["page.json"] = utf8(canonical({ hash: hb(pageBytes), network: [], peers: false, unused: CARTRIDGE_UNUSED.slice().sort(byUtf8) }));
     paths.forEach(function (p) { app["rar_card/files/" + p] = files[p]; });
-    if (face) app["rar_card/face.json"] = face;
+    if (face && !(files["face.json"] && hex(sha256(files["face.json"])) === hex(sha256(face)))) app["rar_card/face.json"] = face;   // a made card's face is already one of its files
     parts.unshift(["application", card.title, app]);
     var orient = {}; orient["orientation.txt"] = orientation;
     parts.push(["orientation", "For an AI reading this file", orient]);
@@ -460,13 +584,19 @@ var RarCard = (function () {
     man.parts.forEach(function (part, pi) {
       if (part.kind !== "application") return;
       part.files.forEach(function (f, fi) {
+        if (f.path === "rar_card/proofs.json") {   // signed proofs ride with the card (§8.11); each is checked before it shows
+          var pb = unb64url(doc.getElementById("rapp-html-file-" + pi + "-" + fi).textContent.replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_"));
+          if (hb(pb) !== f.hash) throw new Error(f.path + " doesn't match this file's own manifest");
+          JSON.parse(new TextDecoder().decode(pb)).forEach(addProof);
+          return;
+        }
         if (f.path !== "rar_card/face.json" && f.path.indexOf("rar_card/files/") !== 0) return;
         var el = doc.getElementById("rapp-html-file-" + pi + "-" + fi), bytes = unb64url(el.textContent.replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_"));
         if (hb(bytes) !== f.hash) throw new Error(f.path + " doesn't match this file's own manifest");
         if (f.path === "rar_card/face.json") face = bytes; else out[f.path.slice("rar_card/files/".length)] = bytes;
       });
     });
-    return { files: out, face: face };
+    return { files: out, face: face || out["face.json"] || null };
   }
 
   // ── QR code (ISO/IEC 18004), byte mode, drawn on this device ──────────────────────────────────────────
@@ -618,7 +748,630 @@ var RarCard = (function () {
       "<rect width='" + n + "' height='" + n + "' fill='" + (light || "#fff") + "'/><path d='" + d + "' fill='" + (dark || "#000") + "'/></svg>";
   }
 
-  return { WORDLIST_SHA256: WORDLIST_SHA256, PAGE: PAGE, setWords: setWords, readChant: readChant, chantOf: chantOf,
+
+  // ── Faces, drawn (CARDS.md §8). This page draws the card's real title, the QR (made here, to this card) and
+  // everything around the card; a face only dresses it. Art is shown only as an <img>.
+  var FRAMES = { plain: 1, gilt: 1, holo: 1, ink: 1, full: 1 }, FOILS = { none: 1, holo: 1, shimmer: 1 }, HEX = /^#[0-9a-fA-F]{6}$/;
+  var SVG_BANNED = /<script|<foreignObject|<iframe|<object|<embed|\bon[a-z]+\s*=|(?:href|src)\s*=\s*["']?\s*(?!#)[a-z]+:|url\(\s*["']?\s*(?!#)[a-z]+:|@import/i;
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (ch) { return "&#" + ch.charCodeAt(0) + ";"; }); }
+  function str(v) { return typeof v === "string" ? v : ""; }
+  function cardId(c) { return c.kind + "__" + c.name.replace(/^@/, "").replace(/\//g, "__"); }
+  function artUrl(art) {
+    if (!art || typeof art !== "object") return null;
+    if (typeof art.svg === "string") return /^\s*<svg/.test(art.svg) && !SVG_BANNED.test(art.svg) ? "data:image/svg+xml;base64," + b64(utf8(art.svg)) : null;
+    var k = ["png", "jpeg", "webp"].filter(function (t) { return typeof art[t] === "string" && /^[A-Za-z0-9+\/=]+$/.test(art[t]); })[0];
+    return k ? "data:image/" + k + ";base64," + art[k] : null;
+  }
+
+  // ── The print (CARDS.md §8.2): like a real printed card, each card has small quirks of its own — a miscut, a
+  // tilt, the ink a touch heavy or light, and rarely a named misprint. They come from the card's seed by fixed
+  // rules, so every copy of a card shows the same ones and nobody can choose them. They change only how it looks.
+  function print(seed) {
+    // Nothing here is ever drawn: a card always looks perfect. These are what an appraisal measures (CARDS.md §8.2).
+    var h = sha256(utf8("rar/2 print\0" + String(seed))), i = 0;
+    function u() { var v = h[i] / 255; i++; return v; }     // one byte, 0..1
+    function pm(max) { return Math.round((u() * 2 - 1) * max * 10) / 10; }
+    function sub(v) { return v < 0.06 ? 8.5 : v < 0.2 ? 9 : v < 0.45 ? 9.5 : 10; }
+    var p = { lr: Math.round((50 + pm(9)) * 10) / 10, tb: Math.round((50 + pm(9)) * 10) / 10,
+              ink: Math.round((0.98 + u() * 0.04) * 1000) / 1000, corners: sub(u()), edges: sub(u()), surface: sub(u()), misprint: null };
+    var roll = h[i++] * 256 + h[i++];                     // 0..65535
+    if (roll < 655) { p.misprint = "miscut"; p.lr = Math.round((50 + (u() < 0.5 ? -1 : 1) * (15 + u() * 12)) * 10) / 10; }   // about 1 in 100
+    else if (roll < 983) { p.misprint = "ink flood"; p.ink = 1.12; }                      // about 1 in 200
+    else if (roll < 1147) { p.misprint = "foil shift"; }                                  // about 1 in 400
+    else if (roll < 1163) { p.misprint = "inverted back"; }                               // about 1 in 4,000: an error card
+    return p;
+  }
+  // ── Appraisal (CARDS.md §8.7): the grade of a card's print, from its seed. Only an appraisal shows it.
+  var GRADES = { 10: "GEM MINT", 9: "MINT", 8: "NM-MT", 7: "NEAR MINT", 6: "EX-MT", 5: "EXCELLENT" };
+  function appraise(seed) {
+    var p = print(seed), worst = Math.max(p.lr, 100 - p.lr, p.tb, 100 - p.tb);
+    var cg = worst <= 55 ? 10 : worst <= 60 ? 9 : worst <= 65 ? 8 : worst <= 70 ? 7 : worst <= 75 ? 6 : 5;
+    var grade = Math.floor(Math.min(cg, p.corners, p.edges, p.surface));
+    if (p.misprint === "ink flood") grade = Math.min(grade, 8);
+    if (p.misprint === "foil shift") grade = Math.min(grade, 9);
+    return { grade: grade, label: GRADES[grade], cert: hex(sha256(utf8("rar/2 appraisal\0" + String(seed)))).slice(0, 10).toUpperCase(),
+             centering: { lr: [p.lr, Math.round((100 - p.lr) * 10) / 10], tb: [p.tb, Math.round((100 - p.tb) * 10) / 10], grade: cg },
+             corners: p.corners, edges: p.edges, surface: p.surface, ink: p.ink, misprint: p.misprint, error: p.misprint === "inverted back" };
+  }
+
+  // ── Editions (CARDS.md §8.3): a face may carry an edition, signed with one of RAR's edition keys. Only the
+  // keys' holder can make one; the page draws the edition's seal itself, and only when the signature checks.
+  var EDITION_KEYS = [{ id: "rar-1st-0ba60433", name: "1st", title: "1st Edition",
+                        rappid: "rappid:@kody-w/rar-1st-edition:3d0bf002a885180b91ed3efc0198734deb74602520149b04ccc668cd758f17a7",
+                        spki: "MCowBQYDK2VwAyEAJd2xcJp8MNy3iVhS1-NUM-awKD05FmQRNTcKeeslNeM",
+                        pq: "OR9cbWdoaSPvUvgP9014W_0svqnngKwb6Wg3LaNK8ZNItwS4AVYLU9pwD_9y8dmAQ-RznEAVHAC7Cw4RII4T57zD5k2eZlsndGKCn30UiuvBHIqN5IigXQl_wjLbXsUheF505I_Yi28_LXOQPLDFi5HGvh_G6QAEUbmJCMxruqW83KyAUaYbnIs-ATaUxHUFmQcYuzqBTszZTGZP8BKSicceyVgA1_X-5olbz9PWFmfcQcVHG-XlEi7jWAa7Ux5jOXYwXSiel-sYIem1IIkMVM39WNJOYNwejE95-pfCl__tfmJPpfF7mgqvdW_ip6SK6-6EbHXvlDBrklLufxDl155-7BHqoiiGmVL9w4p_lcHMxdwFuNgA7yddCEN1CtPp5xvi6fRIC7PxkCPsEzwcGFaXEZV28uNZyG_7ifxNXADgRFT_cIxvM9vj5chOybsxcynF6Jjlnh8RWSFApUNT-1Y2UPRGa7knuVcUVR2rhi0tqG7nJnlD7i_s2pE3oPZ-orQ9Kbl95-gT-GPqD4SZfq0PUNYTRo_YKTO-Tjx8MdzykpUzFhz90Bt2SYsbHPD4CCjLszedsJAGPLfZQ3iLIQXtyY5OR9ZTkt5SrBUCAQ1yQf_rz7yc7i9996tKmZpOe2-aWke175lR15gIlLp_M2Nx2Vomj66GFGIQ-2bUSmR0aDtr7XR93w3jXUCHhSkCKLkrzzapoYKuIvG3N-t7PbwvtqlUc8zpEwNdubQqToggzvb_4KHZ69_bR3MP0Yfom75cbayZQbRzuL97-339ZAh2UUhBtQawrJAz6vSuAP_AnOGCCARqqseYG6nyX_FrBh7jdYUsM84DXxQQLHi5uOQZvbi9B4ZU5vwbyPSHMrPaf5RzzSL6J3tHH-Stu3RKzNgZqp_RvFYCmA1QLbsNYO6Usehq7ib3zGWnCyYyX7FGPU4t6_CgQ5xM63iAUgLISrLmzIF64U57IHlWDQhjhXBmCSDy_b7hvdm7PbbPgmT0D1DcDOOpOawQqUyw4BojCXncRAlw7hHqW2tWR1MmBd9zsCEr0wLZJVTXMvrtCk5C0VCRZbkokdzhN7tLcbTD6kS5JaVFB_I8aFA8Tbpvz2arky5iLGKuLdlkmXW1C29K0PCiGjgLG0IOvM13eQWsXxOJ99INoKbVWgdNrlo-P33sz2Czac-G1dNM2i5Eezbm9BBHPnKLYH0rrBW_PRMYQU5cCJOgUnH56cWYfQPPtI2GVZmJZVPJxOJmnlW-iL4ZPj2sHk0Vq6ipI3fA5mys6pUX1VZPxURdTIawSIbak-vShetumjZZEyINxFyMzDx0jnxPQmZTdgIIABVcrbMfLd6C5mFpIENGqx2MGbjn551et1DdVMaEA4m1ORfgoBkiYrId51AXjzR-aFS6fkhq1wsvyNtk_0X3Pevoor64aaqrLluXWzUlBkR3PAMSL96mTnunrNSBA8o2jBu0PSkCJn_ANYumMWLsILGcy0M19pJRYwfYJZsMp4smcoJBv6CF-RrsrNSOUlpkhvd8AQqCujWmElXznUCkc02muKGhdCOQgV68AI7528FudK5pKpVN6k9C_fz90SSAmcxCSr64pRR_voT3znockwNRaKE-ZilvcOqfPjEn-obw2f_O9z41dda1mg9Yqm44l1JqmvSFM1GXRA3s8G7e2nKMWVj5GJHBD8Wx7mi6FyZ97wp4XG-XZR-vokojHmINeK8-S3u4KCdn-bOJcBZQU95I9IoUjc2vkkkzoNItzCnvR0JuAQ6yRuXvSqxqVVUOO28wmGD5IoZDivwI3-LO0YzjCpCQHPFjUT4Kt89HVWGirS621f6xzn72qDbIyjX3H-A5OOhnku4HTHGL92cJeZWCRUwi0Q4WVDJ_v7-O_-kPxKtEInhMTxQFYge9Tvf8sgMmhC0zwsRAWurE6IUMxWufTYgxUfgIPLvsIzz5cKf2sTtwh3b3cj3xGscD767nPsAjXe5t9T5l7zeA7Uom2aBCGR8U6ljauDjBoU4Kr_xBk1wTuLZkq70y1Z1cPQhfDBI0j8RmxVX07yoOSGiUBHMH8V_D73ru5yWktoDh2dNvDXRkGc6Vob61F9_8p8_s8GAgBvYcIt0_iNqkKTjsIkx6IZzoWzDFtB6fo4iwWLpH450jz-9KVaVSV5qXrWqgYAZ5qEgn6QmgJkLhPy2F53gPGt57o5Zcl-j2T7eqfnomJNW_dE-mXWg8VjGpp4oSECqLExbL3yur2OBgtCSDV2zUW6rt73Fdt4KdLbFLkl04JD7Z3wHGSARmr3Wo73qg_nyckHJqvou6kw4dnAENDjmohAoN-16HNpCUUl9EGTfLmAB6C_QwsmK_vMkXyxnIvmFM6k1MKCFOvRrJCIN2_s94tEHqFCisQc3s0JKaF2ljvzRiVb3MQiEYDTo7c3skaDESgd55oVi9OUc4Tq7KPsbsxYRnPDezCcYGQYqpNvmunv3ItFL5cXeYjPY0fsvx1vzR-XkLSLMfKAHErVeG5nwQylJeStauzjVWlQ3vltsgEN1EqLjm-5_s9V4acH8ucrI4fRcw_1NtOts8pJjE-sdUsvyg4bhzbkJOl0be2x_mvpeSwrM" }];   // = cards/editions.json
+  function editionValue(seed, face) {
+    var body = {}, ed = {};
+    Object.keys(face).forEach(function (k) { if (k !== "edition") body[k] = face[k]; });
+    Object.keys(face.edition).forEach(function (k) { if (k !== "sig" && k !== "pqsig") ed[k] = face.edition[k]; });
+    body.edition = ed;
+    return { seed: String(seed), face: body };
+  }
+  // -> Promise<the key's record (with quantumSafe), or null>. Never rejects.
+  function checkEdition(seed, face) {
+    var ed = face && face.edition, key = ed && EDITION_KEYS.filter(function (k) { return k.id === ed.key && k.name === ed.name; })[0];
+    if (!key || typeof ed.sig !== "string" || (key.pq && typeof ed.pqsig !== "string")) return Promise.resolve(null);
+    try {
+      return verifySigned(editionValue(seed, face), ed.sig, key.spki, key.rappid, key.pq || null, ed.pqsig || null).then(function (ok) {
+        return ok ? Object.assign({}, key, { quantumSafe: ok === true && !!key.pq }) : null;
+      });
+    } catch (e) { return Promise.resolve(null); }
+  }
+
+  // ── Scratch-off (optional, on unless turned off): a silver surface over a card's front, scratched away with a
+  // finger to reveal it. The browser remembers each card once revealed, so it's only ever scratched once.
+  var SCRATCH = "rar.scratch", SCRATCHED = "rar.scratched.";
+  function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
+  function scratchOn() { return ls(SCRATCH) !== "off"; }
+  function scratchSet(on) { ls(SCRATCH, on ? null : "off"); }
+  function scratchCover(el, c, pr, box) {
+    var state = { on: false }, credit = box.querySelector(".credit");
+    if (credit) {
+      credit.insertAdjacentHTML("beforeend", " \u00b7 <a href='#' class='scratchToggle'>scratch-off " + (scratchOn() ? "on" : "off") + "</a>");
+      credit.querySelector(".scratchToggle").onclick = function (e) { e.preventDefault(); scratchSet(!scratchOn()); this.textContent = "scratch-off " + (scratchOn() ? "on" : "off"); };
+    }
+    if (!scratchOn() || ls(SCRATCHED + c.seed) || typeof el.querySelector !== "function") return state;
+    var front = el.querySelector(".front"), cv = el.ownerDocument.createElement("canvas"), g = cv.getContext && cv.getContext("2d");
+    if (!g) return state;
+    state.on = true;
+    cv.className = "scratch"; front.appendChild(cv);
+    var W = 300, H = 420, d = sha256(utf8("rar/2 scratch\0" + c.seed)), drawn = 0;
+    cv.width = W; cv.height = H;
+    var grad = g.createLinearGradient(0, 0, W, H);
+    grad.addColorStop(0, "#9aa1a8"); grad.addColorStop(0.45, "#e4e7ea"); grad.addColorStop(0.55, "#b9bec4"); grad.addColorStop(1, "#7d838a");
+    g.fillStyle = grad; g.fillRect(0, 0, W, H);
+    for (var i = 0; i < 32; i++) {                       // this card's own foil grain, from its seed
+      g.fillStyle = "rgba(255,255,255," + (0.05 + d[i] / 2550) + ")";
+      g.beginPath(); g.arc((d[i] * 37 + i * 61) % W, (d[(i + 7) % 32] * 53 + i * 29) % H, 6 + d[(i + 3) % 32] % 22, 0, 7); g.fill();
+    }
+    g.fillStyle = "#3d434a"; g.textAlign = "center"; g.font = "700 22px -apple-system, sans-serif";
+    g.fillText("SCRATCH TO REVEAL", W / 2, H / 2 - 6);
+    g.font = "600 13px -apple-system, sans-serif"; g.fillText(c.title.slice(0, 34), W / 2, H / 2 + 18);
+    g.globalCompositeOperation = "destination-out";
+    function at(e) { var r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * W / r.width, (e.clientY - r.top) * H / r.height]; }
+    var down = false, last = null;
+    function scratch(e) {
+      if (!down) return;
+      e.preventDefault(); e.stopPropagation();
+      var p = at(e);
+      g.lineWidth = 34; g.lineCap = "round";
+      g.beginPath(); g.moveTo((last || p)[0], (last || p)[1]); g.lineTo(p[0], p[1]); g.stroke();
+      last = p;
+      if (++drawn % 12 === 0) check();
+    }
+    function check() {
+      var px = g.getImageData(0, 0, W, H).data, clear = 0;
+      for (var i = 3; i < px.length; i += 64) if (px[i] === 0) clear++;
+      if (clear / (px.length / 64) < 0.55) return;
+      ls(SCRATCHED + c.seed, "1");
+      cv.classList.add("gone"); state.on = false; state.at = Date.now();
+      if (el._reveal) el._reveal();
+      setTimeout(function () { cv.remove(); }, 700);
+    }
+    cv.addEventListener("pointerdown", function (e) { down = true; last = null; cv.setPointerCapture && cv.setPointerCapture(e.pointerId); scratch(e); });
+    cv.addEventListener("pointermove", scratch);
+    cv.addEventListener("pointerup", function () { down = false; last = null; check(); });
+    cv.addEventListener("click", function (e) { e.stopPropagation(); });
+    return state;
+  }
+
+  // ── Artist art: on unless turned off (kept as `rar.art`). Off, every card's front is RAR's standard one, drawn
+  // from the card's own record, so every card looks alike. The back is RAR's either way.
+  var ART = "rar.art";
+  function artOn() { return ls(ART) !== "off"; }
+  function artSet(on) { ls(ART, on ? null : "off"); }
+  function emblem(seed) {   // a small sigil from the seed, in RAR gold: the standard front's picture
+    var d = sha256(utf8("rar/2 emblem\0" + seed)), cells = "";
+    for (var y = 0; y < 7; y++) for (var x = 0; x < 4; x++) if (d[y * 4 + x] & 1) {
+      cells += "<rect x='" + (x * 10 + 20) + "' y='" + (y * 10 + 15) + "' width='9' height='9' rx='2'/>";
+      if (x) cells += "<rect x='" + (80 - x * 10) + "' y='" + (y * 10 + 15) + "' width='9' height='9' rx='2'/>";
+    }
+    return "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='#14110c'/>" +
+           "<circle cx='50' cy='50' r='46' fill='none' stroke='#b8975a' stroke-width='1.5'/><g fill='#e3c15a'>" + cells + "</g></svg>";
+  }
+  function standardFace(c, f) {
+    return { face: "rar-face/1", pack: "standard", card: c.name, title: "RAR standard", artist: "RAR", license: "MIT",
+             palette: { ink: "#efe6cf", paper: "#1b1813", accent: "#e3c15a", frame: "#b8975a" }, frame: "gilt", foil: "none",
+             front: { subtitle: (c.kind === "made" ? "Made" : c.kind.charAt(0).toUpperCase() + c.kind.slice(1)) + (c.version ? " \u00b7 v" + c.version : ""),
+                      type_line: "by " + c.by, text: [{ keyword: "", text: str(c.what).length > 150 ? str(c.what).slice(0, 147).replace(/\s+\S*$/, "") + "\u2026" : str(c.what) }],
+                      badges: [c.kind === "made" ? "MADE" : "RAR"], art: { svg: emblem(c.seed) } }, edition: f && f.edition };
+  }
+
+  // ── Light: what makes a card look real in the hand (after the grail's holo card). A pointer, a finger or the
+  // phone's tilt sets --mx/--my/--angle; every frame the card eases 18% of the way there, so the light moves like
+  // liquid. Four see-through layers answer it: a glare that follows the light, a prism band that turns with it,
+  // a fresnel glow at the edges and fine diffraction lines; the art slides a few pixels the other way and the
+  // card tips a few degrees, so it has depth. Nothing moves for people who ask for reduced motion.
+  var LIGHT = "<div class='glare'></div><div class='prism'></div><div class='fresnel'></div><div class='lines'></div>";
+  var motion = null;   // the phone's tilt, shared by every card on the page
+  function light(el, covered) {
+    var win = el.ownerDocument.defaultView;
+    if (!win || !win.requestAnimationFrame || (win.matchMedia && win.matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
+    var at = { x: 0.5, y: 0.5 }, to = { x: 0.5, y: 0.5 }, raf = 0, live = false;
+    function paint() {
+      at.x += (to.x - at.x) * 0.18; at.y += (to.y - at.y) * 0.18;
+      var st = el.style;
+      st.setProperty("--mx", (at.x * 100).toFixed(1) + "%"); st.setProperty("--my", (at.y * 100).toFixed(1) + "%");
+      st.setProperty("--px", at.x.toFixed(3)); st.setProperty("--py", at.y.toFixed(3));
+      st.setProperty("--angle", (Math.atan2(at.y - 0.5, at.x - 0.5) * 180 / Math.PI).toFixed(1) + "deg");
+      st.setProperty("--rx", ((0.5 - at.y) * 16).toFixed(2) + "deg"); st.setProperty("--ry", ((at.x - 0.5) * 16).toFixed(2) + "deg");
+      raf = Math.abs(to.x - at.x) + Math.abs(to.y - at.y) > 0.002 ? win.requestAnimationFrame(paint) : 0;
+    }
+    function aim(x, y, on) {
+      to.x = Math.max(0, Math.min(1, x)); to.y = Math.max(0, Math.min(1, y));
+      if (on !== live) { live = on; el.classList.toggle("lit", on); }
+      if (!raf) raf = win.requestAnimationFrame(paint);
+    }
+    el.addEventListener("pointermove", function (e) {
+      if (covered.on) return;
+      var r = el.getBoundingClientRect(); aim((e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height, true);
+    });
+    el.addEventListener("pointerleave", function () { aim(0.5, 0.5, false); });
+    // the phone's tilt: iOS asks once, on the first tap of any card
+    function tilt(e) { if (!covered.on && e.gamma != null) aim(0.5 + e.gamma / 70, 0.5 + (e.beta - 35) / 70, true); }
+    var D = win.DeviceOrientationEvent;
+    if (D) {
+      if (typeof D.requestPermission === "function") {
+        el.addEventListener("click", function () {
+          if (motion) return;
+          motion = "asking";
+          D.requestPermission().then(function (r) { motion = r; if (r === "granted") win.addEventListener("deviceorientation", tilt); }, function () { motion = "no"; });
+        });
+      } else win.addEventListener("deviceorientation", tilt);
+      if (motion === "granted") win.addEventListener("deviceorientation", tilt);
+    }
+    el._reveal = function () {   // the moment a scratch-off comes away: one sweep of light across the card
+      el.classList.remove("reveal"); void el.offsetWidth; el.classList.add("reveal");
+    };
+  }
+
+  // ── Lenticular (§8.6 MIRROR): a second cut, from the far side of the same sheet, shown as the card tilts.
+  function lenticularCut(w, h, cut) {
+    return { x: cut.x >= (w - cut.w) / 2 ? 0 : w - cut.w, y: cut.y, w: cut.w, h: cut.h };
+  }
+  // ── Glyphs (UV ink, seen only under UV light): a card's chant in RAR's own script, one glyph per letter, three strokes on a 3×3 grid.
+  var GLYPHS = {};
+  function glyph(ch) {
+    if (GLYPHS[ch]) return GLYPHS[ch];
+    var d = sha256(utf8("rar/2 glyph\0" + ch)), path = "";
+    for (var k = 0; k < 3; k++) {
+      var a = d[k * 2] % 9, b = d[k * 2 + 1] % 9; if (a === b) b = (b + 4) % 9;
+      path += "M" + (a % 3) * 4 + " " + Math.floor(a / 3) * 4 + "L" + (b % 3) * 4 + " " + Math.floor(b / 3) * 4;
+    }
+    return (GLYPHS[ch] = path);
+  }
+  function glyphSvg(words) {
+    var rows = words.map(function (w, r) {
+      return w.split("").map(function (ch, k) { return "<path transform='translate(" + (k * 12 + 2) + " " + (r * 13 + 2) + ")' d='" + glyph(ch) + "'/>"; }).join("");
+    }).join("");
+    var wide = Math.max.apply(null, words.map(function (w) { return w.length; })) * 12 + 2;
+    return "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 " + wide + " " + (words.length * 13 + 2) + "'><g fill='none' stroke='#d6b8ff' stroke-width='1.3' stroke-linecap='round'>" + rows + "</g></svg>";
+  }
+  // ── Etched foil: the holo shows only along the art's own lines, found by a Sobel pass over the stamped picture.
+  function etch(el, src) {
+    var doc = el.ownerDocument, img = new doc.defaultView.Image();
+    img.onload = function () {
+      var W = 150, H = 210, cv = doc.createElement("canvas"), g = cv.getContext && cv.getContext("2d");
+      if (!g) return;
+      cv.width = W; cv.height = H; g.drawImage(img, 0, 0, W, H);
+      var px = g.getImageData(0, 0, W, H), d = px.data, lum = new Float32Array(W * H), x, y;
+      for (var i = 0; i < W * H; i++) lum[i] = 0.3 * d[i * 4] + 0.59 * d[i * 4 + 1] + 0.11 * d[i * 4 + 2];
+      for (y = 0; y < H; y++) for (x = 0; x < W; x++) {
+        var o = y * W + x, gx = 0, gy = 0;
+        if (x > 0 && y > 0 && x < W - 1 && y < H - 1) {
+          gx = lum[o - W + 1] + 2 * lum[o + 1] + lum[o + W + 1] - lum[o - W - 1] - 2 * lum[o - 1] - lum[o + W - 1];
+          gy = lum[o + W - 1] + 2 * lum[o + W] + lum[o + W + 1] - lum[o - W - 1] - 2 * lum[o - W] - lum[o - W + 1];
+        }
+        var m = Math.min(255, Math.sqrt(gx * gx + gy * gy) * 1.4);
+        d[o * 4] = d[o * 4 + 1] = d[o * 4 + 2] = 255; d[o * 4 + 3] = m > 40 ? m : 0;
+      }
+      g.putImageData(px, 0, 0);
+      var layer = el.querySelector(".etch"), url = cv.toDataURL("image/png");
+      if (layer) { layer.style.webkitMaskImage = layer.style.maskImage = "url(" + url + ")"; }
+    };
+    img.src = src;
+  }
+  // ── The slab: an appraisal's report, with the card in a graded case. Measurements are drawn magnified 40×.
+  function slab(box, el, c) {
+    var a = appraise(c.seed), old = box.querySelector(".appraisal");
+    if (old) { old.remove(); box.querySelector(".slablabel").remove(); el.classList.remove("inslab"); return; }
+    var mag = function (v) { return (v - 50) * 4; };   // 40× of a hair's width, on a 100-wide drawing
+    var diagram = "<svg viewBox='0 0 120 160' class='centering'><rect x='10' y='10' width='100' height='140' rx='6' fill='none' stroke='#9aa' stroke-width='1'/>" +
+      "<rect x='" + (18 + mag(a.centering.lr[0]) / 4) + "' y='" + (18 + mag(a.centering.tb[0]) / 4) + "' width='84' height='124' rx='4' fill='none' stroke='#e3c15a' stroke-width='1.2'/>" +
+      "<text x='60' y='158' font-size='7' fill='#9aa' text-anchor='middle'>border, magnified 40×</text></svg>";
+    box.querySelector(".face").insertAdjacentHTML("beforebegin", "<div class='slablabel'><b>RAR APPRAISAL</b><span>" + esc(c.title) +
+      "</span><span class='g'>" + a.grade + " " + esc(a.label) + (a.error ? " · ERROR" : "") + "</span><span>CERT " + a.cert + "</span><span class='pop'></span></div>");
+    if (typeof fetch === "function") fetch("../api/v1/pop.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (p) {   // the pop report, when online
+      var row = p && p.cards.filter(function (r) { return r.card === c.name; })[0], el2 = box.querySelector(".slablabel .pop");
+      if (row && el2) el2.textContent = "POP " + row.pop + " \u00b7 " + row.tier + (row.parallel ? " " + row.parallel : "");
+    }).catch(function () {});
+    el.classList.add("inslab");
+    var rows = [["Centering, left / right", a.centering.lr.join(" / ")], ["Centering, top / bottom", a.centering.tb.join(" / ")],
+                ["Corners", a.corners], ["Edges", a.edges], ["Surface", a.surface], ["Ink density", a.ink.toFixed(3)],
+                ["Finding", a.misprint ? a.misprint + (a.error ? " (an error card)" : "") : "none"]];
+    box.querySelector(".credit").insertAdjacentHTML("beforebegin", "<div class='appraisal'>" + diagram + "<table>" +
+      rows.map(function (r) { return "<tr><td>" + esc(r[0]) + "</td><td>" + esc(String(r[1])) + "</td></tr>"; }).join("") +
+      "</table><p class='note'>Measured under magnification: none of this shows on the card itself. Cert " + a.cert +
+      " is this card's own; anyone can measure it again and get the same.</p></div>");
+  }
+
+  // ── UV ink: printed on every card, seen only under UV light: what the card is and how it was made.
+  function uvLines(c, f) {
+    var l = ["RAR \u00b7 SEED " + c.seed];
+    if (f.painted && f.painted.layers) l.push("PAINTED " + f.painted.layers.moment + " \u00b7 " + f.painted.layers.weather);
+    if (typeof f.genre === "string") l.push("GENRE " + f.genre.toUpperCase());
+    if (f.edition && typeof f.edition.sig === "string") l.push("SIG " + hex(sha256(utf8(f.edition.sig))).slice(0, 16).toUpperCase());
+    l.push("CERT " + appraise(c.seed).cert);
+    return l;
+  }
+  // ── Proofs (§8.11), checked here with WebCrypto: shape, card, rappid = its key, and the signature.
+  var PROOFS = {}, PROOF_KINDS = { "auto": ["by"], "game-used": ["at", "of", "passed", "run", "source"], "stats": ["at", "judged", "trust"],
+    "battle": ["against", "at", "judge", "task", "won"], "moment": ["at", "feeling", "place"], "visited": ["at", "poi", "world"],
+    "held": ["at", "poi", "world"], "owner": ["at", "from", "to"], "prophecy": ["opens", "sealed"], "discovered": ["at", "species"],
+    "witness": ["at", "deck", "id"], "earned": ["at", "deck", "id"] };
+  function addProof(p) { if (p && typeof p.card === "string") { (PROOFS[p.card] = PROOFS[p.card] || []).push(p); } }
+  function proofsOf(seed) { return (PROOFS[String(seed)] || []).slice(); }
+  // ── rapp/1 identity and signatures (SPEC §6.2, §10) with RAR's quantum-safe half (CARDS.md §8.12) ──────────
+  var RAPPID = /^rappid:@([a-z0-9]+(?:-[a-z0-9]+)*)\/([a-z0-9]+(?:-[a-z0-9]+)*):([0-9a-f]{64})$/, PQ_TAG = utf8("rar-pq/1\n");
+  function cat(a, b) { var o = new Uint8Array(a.length + b.length); o.set(a); o.set(b, a.length); return o; }
+  function rappidTail(spki) { return hex(sha256(cat(utf8("rapp/1:rappid\n"), spki))); }
+  // Mint once (§6.2): the tail is Hb("rapp/1:rappid", SPKI). Store what this returns and reuse it; never mint again.
+  function mintRappid(owner, slug, spki) {
+    var r = "rappid:@" + owner + "/" + slug + ":" + rappidTail(spki);
+    if (!RAPPID.test(r) || owner.length > 39 || slug.length > 100) throw new Error("owner or slug violates the RAPPID grammar");
+    return r;
+  }
+  function rappidIsKey(rappid, spki) { var m = RAPPID.exec(rappid || ""); return !!m && m[1].length <= 39 && m[2].length <= 100 && m[3] === rappidTail(spki); }
+  function unsigned(o) { var v = {}; Object.keys(o).forEach(function (k) { if (k !== "sig" && k !== "pqsig") v[k] = o[k]; }); return v; }
+  function jwsProtected(alg, kid) { return b64u(utf8(canonical({ alg: alg, b64: false, crit: ["b64"], kid: kid }))); }
+  function jwsInput(prot, value) { return utf8(prot + "." + canonical(value)); }
+  function proofMessage(p) { return jwsInput(p.sig.split(".")[0], unsigned(p)); }
+  // A §10 detached JWS over value by kid (whose tail must be Hb(spki)), then the ML-DSA-65 half when pq is given.
+  // -> Promise<true | "ecdsa-only" (this browser can't check ML-DSA) | false>. Never rejects.
+  function verifySigned(value, sig, spkiB64, kid, pqB64, pqsigB64) {
+    try {
+      var parts = String(sig).split("."), spki = unb64url(spkiB64);
+      if (parts.length !== 3 || parts[1] !== "" || !rappidIsKey(kid, spki)) return Promise.resolve(false);
+      var hb = unb64url(parts[0]), htxt = ""; for (var i = 0; i < hb.length; i++) htxt += String.fromCharCode(hb[i]);
+      var h = JSON.parse(htxt), raw = unb64url(parts[2]);
+      if (Object.keys(h).sort().join(",") !== "alg,b64,crit,kid" || h.b64 !== false || JSON.stringify(h.crit) !== '["b64"]' || h.kid !== kid ||
+          htxt !== canonical(h) || (h.alg !== "ES256" && h.alg !== "EdDSA") || raw.length !== 64) return Promise.resolve(false);
+      var sub = subtle(), input = jwsInput(parts[0], value);
+      var algo = h.alg === "ES256" ? { name: "ECDSA", namedCurve: "P-256" } : { name: "Ed25519" };
+      var classic = sub.importKey("spki", spki, algo, false, ["verify"]).then(function (k) {
+        return sub.verify(h.alg === "ES256" ? { name: "ECDSA", hash: "SHA-256" } : { name: "Ed25519" }, k, raw, input);
+      }).catch(function () { return false; });
+      var pq = !pqB64 ? Promise.resolve(true) : !pqsigB64 ? Promise.resolve(false) :
+        sub.importKey("raw-public", unb64url(pqB64), { name: "ML-DSA-65" }, false, ["verify"])
+          .then(function (k) { return sub.verify({ name: "ML-DSA-65" }, k, unb64url(pqsigB64), cat(PQ_TAG, input)); })
+          .catch(function () { return "unchecked"; });   // no ML-DSA in this browser: it says so instead of passing it
+      return Promise.all([classic, pq]).then(function (r) { return r[0] === true && r[1] !== false ? (r[1] === true ? true : "ecdsa-only") : false; });
+    } catch (e) { return Promise.resolve(false); }
+  }
+  function b64u(b) { return b64(b).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+  function shortRappid(r) { var m = RAPPID.exec(r || ""); return m ? m[2] + "\u00b7" + m[3].slice(0, 6) : String(r).slice(0, 12); }
+  function verifyProof(p, seed) {
+    try {
+      var keys = Object.keys(p).sort().join(","), kind = PROOF_KINDS[p.kind];
+      if ((keys !== "body,card,kind,proof,rappid,sig,spki" && keys !== "body,card,kind,pq,pqsig,proof,rappid,sig,spki") || p.proof !== "rar-proof/1" || p.card !== String(seed) || !kind) return Promise.resolve(false);
+      if (Object.keys(p.body).sort().join(",") !== kind.join(",") || kind.some(function (k) { var v = p.body[k]; return typeof v !== "string" || !v || v.length > 300; }))
+        return Promise.resolve(false);
+      return verifySigned(unsigned(p), p.sig, p.spki, p.rappid, p.pq || null, p.pqsig || null);
+    } catch (e) { return Promise.resolve(false); }
+  }
+  var PROOF_BADGE = { "auto": function (b) { return "AUTO \u00b7 " + b.by; }, "game-used": function (b) { return "GAME-USED " + b.passed + "/" + b.of; },
+    "stats": function (b) { return "TRUST " + b.trust + " \u00b7 JUDGED " + b.judged; }, "battle": function (b) { return (b.won === "yes" ? "WON" : b.won === "draw" ? "DREW" : "LOST") + " vs " + b.against; },
+    "moment": function (b) { return "CAUGHT \u00b7 " + b.place; }, "visited": function (b) { return "VISITED " + b.poi; }, "held": function (b) { return "HELD " + b.poi; },
+    "owner": function (b) { return "HAND \u2192 " + shortRappid(b.to); }, "prophecy": function (b) { return "PROPHECY \u00b7 opens " + b.opens; },
+    "discovered": function (b) { return "DISCOVERER \u00b7 " + b.species; },
+    "witness": function (b) { return "WITNESSED \u00b7 " + b.id; }, "earned": function (b) { return "EARNED \u00b7 " + b.id; } };
+  function showProofs(box, el, c) {   // a badge for each proof that checks, and nothing for one that doesn't
+    var pbox = box.querySelector(".proofs");
+    proofsOf(c.seed).forEach(function (p) {
+      verifyProof(p, c.seed).then(function (ok) {
+        if (!ok || !pbox) return;
+        var b = el.ownerDocument.createElement("span"), qs = ok === true && !!p.pq;
+        b.className = "proof k-" + p.kind; b.textContent = PROOF_BADGE[p.kind](p.body) + " \u2713" + (qs ? " \u269b" : "");
+        b.title = "Signed by " + p.rappid + (qs ? " (quantum-safe: ECDSA and ML-DSA-65 both check)" : ok === "ecdsa-only" ? " (this browser can't check its quantum-safe half)" : " (not quantum-safe)");
+        pbox.appendChild(b);
+      });
+    });
+  }
+  function myRappid() { try { return localStorage.getItem("rar.rappid") || ""; } catch (e) { return ""; } }
+  // drawFace(box, card, face or null, link): the card, front and back. Tap turns it over.
+  function drawFace(box, c, f, link) {
+    var artist = f, plain = !!f && !artOn();
+    if (plain) f = standardFace(c, f);
+    var doc = box.ownerDocument, pr = print(c.seed);
+    // The back is RAR's and the same on every card (CARDS.md §8): no face changes it.
+    var backSide = "<div class='side back rarback'><div class='bmark'>RAR</div>" +
+      "<div class='bqr'><img alt='QR code for this card' src='data:image/svg+xml;base64," + b64(utf8(qrSvg(link))) + "'></div>" +
+      "<div class='bscan'>Scan to open &amp; summon \u00b7 " + esc(BigInt(c.seed).toString(16).slice(0, 7)) + "</div>" +
+      "<div class='btitle'>" + esc(c.title) + "</div>" +
+      (function () { var h = home(c.seed); return "<div class='bhome'>HOME \u00b7 " + esc(RARS.worlds[h.world].name) + " \u00b7 " + esc(h.cell) + "</div>"; })() +
+      (c.chant && /^(agent|stack|made)$/.test(c.kind) ? "<img class='bglyph' alt='' src='data:image/svg+xml;base64," + b64(utf8(glyphSvg(String(c.chant).split(" ")))) + "'>" : "") +
+      "</div>";
+    if (!f) {
+      box.innerHTML = "<div class='face frame-plain' role='button' tabindex='0' aria-label='" + esc(c.title) + "'><div class='turn'>" +
+        backSide + "</div></div><div class='proofs'></div>";
+      box.querySelector(".back").style.transform = "none";
+      showProofs(box, box.querySelector(".face"), c);
+      return;
+    }
+    var front = f.front || {}, fa = artUrl(front.art), fa2 = front.art2 ? artUrl(front.art2) : null;
+    var rr = null; try { rr = f.painted ? timeRarity(f.painted.layers.moment, f.painted.layers.weather) : null; } catch (e) { rr = null; }
+    var st = front.stats && typeof front.stats === "object" ? front.stats : null;
+    var mark = (rr ? "<b class='rsym' title='" + esc(rr.tier.toLowerCase()) + "'>" + { COMMON: "\u25cf", UNCOMMON: "\u25c6", RARE: "\u2605", MYTHIC: "\u2726" }[rr.tier] + "</b> " : "") +
+      (typeof f.number === "string" ? "<span class='fnum'>" + esc(f.number) + "</span> " : "") +
+      (f.parallel && typeof f.parallel.serial === "string" ? "<span class='fpar par-" + esc(String(f.parallel.name).toLowerCase()) + "'>" +
+        esc(f.parallel.serial === "1/1" ? "1 OF 1" : f.parallel.serial) + "</span> " : "");
+    var frame = FRAMES[f.frame] ? f.frame : "plain", foil = FOILS[f.foil] ? f.foil : "none", full = frame === "full";
+    var rar = null; try { if (f.painted) { var cn = conditions(c.seed, f.painted.layers.moment, f.painted.layers.weather); rar = species(cn); rar.type = rarType(f.genre); } } catch (e) { rar = null; }
+    var words = (front.type_line ? "<div class='ftype'>" + esc(str(front.type_line)) + "</div>" : "") +
+      (rar ? "<div class='frar'><b>\u2116" + rar.no + "</b> " + esc(rar.name) + " <span class='rtype t-" + rar.type + "'>" + rar.type.toUpperCase() + "</span></div>" : "") +
+      "<div class='ftext'>" + (Array.isArray(front.text) ? front.text.slice(0, 4).map(function (t) {
+        return "<div>" + (t && t.keyword ? "<b>" + esc(str(t.keyword)) + ":</b> " : "") + esc(str(t && t.text)) + "</div>"; }).join("") : "") +
+      (front.flavor ? "<div class='fflavor'>" + esc(str(front.flavor)) + "</div>" : "") + "</div>" +
+      (st && Array.isArray(st.needs) && st.needs.length ? "<div class='fneeds'>Needs " + esc(st.needs.slice(0, 3).map(str).join(", ")) + "</div>" : "") +
+      "<div class='ffoot'><span>" + mark + esc((Array.isArray(front.badges) ? front.badges.slice(0, 4).map(str) : []).join(" • ")) + "</span>" +
+      (front.corner ? "<span class='fcorner'>" + esc(str(front.corner)) + "</span>" : "") + "</div>";
+    box.innerHTML = "<div class='face frame-" + frame + " foil-" + foil + "' role='button' tabindex='0' aria-label='" +
+      esc(c.title) + ". Tap to turn the card over.'><div class='turn'>" +
+      "<div class='side front'>" + (full && fa ? "<img class='fbg' alt='' src='" + fa + "'>" : "") +
+        (full && fa2 ? "<img class='fbg lent' alt='' src='" + fa2 + "'>" : "") + LIGHT +
+        (full && foil === "holo" && fa ? "<div class='etch'></div>" : "") +
+        "<div class='fhead'>" + (st && st.hp ? "<div class='fhp'>HP <b>" + esc(String(st.hp)) + "</b></div>" : "") + "<div class='ftitle'>" + esc(c.title) + "</div>" +
+        (front.subtitle ? "<div class='fsub'>" + esc(str(front.subtitle)) + "</div>" : "") +
+        (st && st.evolves ? "<div class='fevo'>Evolves from " + esc(str(st.evolves)) + "</div>" : "") + "</div>" +
+        "<div class='fart'>" + (!full && fa ? "<img alt='' src='" + fa + "'>" : "") + (!full && fa2 ? "<img class='lent' alt='' src='" + fa2 + "'>" : "") +
+          (!full && foil === "holo" && fa ? "<div class='etch'></div>" : "") + "</div>" +
+        "<div class='uvink' aria-hidden='true'>" + uvLines(c, f).map(function (l) { return "<div>" + esc(l) + "</div>"; }).join("") + "</div>" +
+        (full ? "<div class='flow'>" + words + "</div>" : words) + "</div>" +
+      backSide +
+      "</div><div class='foil'></div></div>" +
+      "<p class='note credit'>Face: <b>" + esc(str(f.title)) + "</b> by " + esc(str(f.artist)) + " · " + esc(str(f.license)) +
+      " · tap the card to turn it over \u00b7 <a href='#' class='uvToggle'>UV light</a> \u00b7 <a href='#' class='appraiseIt'>appraise</a> \u00b7 <a href='#' class='cryIt'>cry</a></p>" +
+      "<div class='proofs'></div>";
+    var el = box.querySelector(".face"), pal = f.palette || {};
+    ["ink", "paper", "accent", "frame"].forEach(function (k) { if (HEX.test(pal[k] || "")) el.style.setProperty("--" + k, pal[k]); });
+    // the print never shows: its quirks are only for an appraisal (slab) to measure
+    box.querySelector(".uvToggle").onclick = function (e) { e.preventDefault(); el.classList.toggle("uv"); };
+    box.querySelector(".appraiseIt").onclick = function (e) { e.preventDefault(); slab(box, el, c); };
+    box.querySelector(".cryIt").onclick = function (e) { e.preventDefault(); playCry(c.seed); };
+    if (rar) el.querySelector(".front").setAttribute("title", rar.lore);
+    var me = myRappid();
+    if (me && shiny(c.seed, me)) { el.classList.add("shiny"); el.querySelector(".ffoot span").insertAdjacentHTML("afterbegin", "<b class='fshiny'>\u2727 SHINY</b> "); }
+    showProofs(box, el, c);
+    if (foil === "holo" && fa) etch(el, fa);
+    var credit0 = box.querySelector(".credit");
+    if (credit0) {
+      if (plain) credit0.innerHTML = "Artist art is off: every card looks alike. ";
+      credit0.insertAdjacentHTML("beforeend", " \u00b7 <a href='#' class='artToggle'>artist art " + (plain ? "off" : "on") + "</a>");
+      credit0.querySelector(".artToggle").onclick = function (e) { e.preventDefault(); artSet(plain); drawFace(box, c, artist, link); };
+    }
+    if (artist && artist.edition) checkEdition(c.seed, artist).then(function (key) {
+      var credit = box.querySelector(".credit");
+      if (!key) { if (credit) credit.insertAdjacentHTML("beforeend", "<br><span class='warn'>Its edition mark isn't signed by RAR, so it isn't shown.</span>"); return; }
+      var fr = el.querySelector(".front"), seal = el.ownerDocument.createElement("div");
+      seal.className = "seal"; seal.title = "Signed by RAR";
+      seal.innerHTML = "<b>" + esc(key.name.toUpperCase()) + "</b>"; seal.setAttribute("aria-label", key.title + ", signed by RAR");
+      fr.insertBefore(seal, fr.querySelector(".scratch"));   // under the scratch-off, if it's still on
+      if (credit) credit.insertAdjacentHTML("afterbegin", "<span class='good'>" + esc(key.title) + ", signed by RAR \u2713" +
+        (key.quantumSafe ? " \u269b quantum-safe" : "") + "</span><br>");
+    });
+    var covered = scratchCover(el, c, pr, box);
+    light(el, covered);
+    function turn() {   // not the scratch's last stroke
+      if (covered.on || covered.at > Date.now() - 900) return;
+      el.classList.add("turning"); el.classList.toggle("flipped");
+      setTimeout(function () { el.classList.remove("turning"); }, 750);
+    }
+    el.onclick = turn; el.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); turn(); } };
+  }
+
+  // ── Stamping cards out of one sheet (CARDS.md §8.1). The image model paints one large sheet; fixed rules do
+  // the rest. Card n of a print run is cut from the sheet at a place and zoom set by the sheet's own fingerprint
+  // and n, so every card of a run is a different cut, and anyone holding the sheet can cut it again and check.
+  // The cut is scaled to 750×1050, saved as JPEG of at most 120 KB, and the card's colors are read from its pixels.
+  var STAMP = { width: 750, height: 1050, ask: "1536x1024", max: 120000, run: 6 };
+  // ── The prompt (CARDS.md §8.5): seven layers in a fixed order, the same as rar_card.py compose_prompt.
+  var PROMPT_ORDER = ["rar", "series", "genre", "subgenre", "card", "moment", "weather"];
+  var PROMPT_LABELS = { series: "Series", genre: "Genre", subgenre: "Sub-genre", card: "This card",
+                        moment: "Painted at", weather: "Weather where it was painted" };
+  var RAR_PROMPT = "A wide, richly detailed illustration for a set of RAR trading cards, full bleed edge to edge, with " +
+    "interesting details spread across the whole picture so any part of it could be a card. No text, no " +
+    "letters, no numbers, no logos, no border, no frame.";
+  function composePrompt(layers) {
+    var ok = layers && Object.keys(layers).length === PROMPT_ORDER.length && PROMPT_ORDER.every(function (k) {
+      return typeof layers[k] === "string" && layers[k].length > 0 && layers[k].length <= 700; });
+    if (!ok) throw new Error("a prompt needs all seven layers: " + PROMPT_ORDER.join(", "));
+    return PROMPT_ORDER.map(function (k) { return k === "rar" ? layers[k] : PROMPT_LABELS[k] + ": " + layers[k]; }).join("\n");
+  }
+  var WMO = [[0, 1, "clear skies"], [2, 3, "clouds"], [45, 48, "fog"], [51, 57, "drizzle"], [61, 67, "rain"], [71, 77, "snow"],
+             [80, 82, "rain showers"], [85, 86, "snow showers"], [95, 99, "a thunderstorm"]];
+  function weatherWords(code, tempC) {
+    code = parseInt(code, 10); if (isNaN(code)) return "unknown";
+    var w = WMO.filter(function (r) { return r[0] <= code && code <= r[1]; })[0];
+    if (!w) return "unknown";
+    return w[2] + (typeof tempC === "number" && isFinite(tempC) ? ", " + pyRound(tempC) + "\u00b0C" : "");
+  }
+  function pyRound(x) {   // Python's round(): halves go to the even neighbour
+    var f = Math.floor(x), d = x - f;
+    return d > 0.5 || (d === 0.5 && f % 2 !== 0) ? f + 1 : f;
+  }
+  // ── Rarity from the moment (CARDS.md §8.6): rar_card.py time_rarity, rule for rule.
+  // ── Rars (§12): rar_card.py home, sky, moon, weather_bucket, conditions, species_key, shiny and cry, the same.
+  function hr(tag, parts) { return sha256(utf8("rar/2 " + tag + "\u0000" + parts.map(String).join("\u0000"))); }
+  function u32(h, i) { return ((h[i] * 16777216) + (h[i + 1] << 16) + (h[i + 2] << 8) + h[i + 3]) / 4294967296; }
+  function pad(x, w) { var t = Math.abs(x).toFixed(2); while (t.length < w) t = "0" + t; return t; }
+  function home(seed) {
+    var h = hr("home", [seed]), lat = Math.asin(2 * u32(h, 0) - 1) * 180 / Math.PI, lng = u32(h, 4) * 360 - 180;
+    var clat = Math.floor(lat * 2) / 2 + 0.25, clng = Math.floor(lng * 2) / 2 + 0.25, n = h[8];
+    var world = n < 205 ? "earth" : n < 235 ? "mars" : "simulation";
+    return { world: world, cell: (clat >= 0 ? "N" : "S") + pad(clat, 5) + " " + (clng >= 0 ? "E" : "W") + pad(clng, 6),
+             lat: clat.toFixed(2), lng: clng.toFixed(2) };
+  }
+  function sky(at, lng) {
+    var m = /^\d{4}-\d\d-\d\dT(\d\d):(\d\d)Z$/.exec(at), x = +m[1] + +m[2] / 60 + parseFloat(lng) / 15, hour = ((x % 24) + 24) % 24;
+    return hour >= 5 && hour < 7 ? "dawn" : hour >= 7 && hour < 17 ? "day" : hour >= 17 && hour < 19 ? "dusk" : "night";
+  }
+  function moon(at) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)Z$/.exec(at), t = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], 0) / 1000;
+    var age = (((t - NEW_MOON) / 86400) % SYNODIC + SYNODIC) % SYNODIC;
+    return age < 1.85 || age > SYNODIC - 1.85 ? "new" : Math.abs(age - SYNODIC / 2) < 1.85 ? "full" : age < SYNODIC / 2 ? "waxing" : "waning";
+  }
+  var BUCKETS = [["storm", ["thunder", "hail"]], ["snow", ["snow"]], ["rain", ["rain", "drizzle", "shower"]], ["fog", ["fog", "mist"]],
+                 ["cloud", ["cloud", "overcast"]], ["clear", ["clear", "sun", "fair"]]];
+  function weatherBucket(words) {
+    var w = String(words).toLowerCase();
+    for (var i = 0; i < BUCKETS.length; i++) if (BUCKETS[i][1].some(function (k) { return w.indexOf(k) >= 0; })) return BUCKETS[i][0];
+    return "unknown";
+  }
+  function conditions(seed, at, weather) {
+    var hm = home(seed);
+    return { world: hm.world, cell: hm.cell, sky: sky(at, hm.lng), moon: moon(at), weather: weatherBucket(weather) };
+  }
+  var RARS = {"rars":"rar-species/1","about":"Every moment leaves something behind, and Rars are what's left. A species is a family (its world and weather) in a form (its sky and moon). CARDS.md section 12.3.","worlds":{"earth":{"name":"Earth","families":[{"weather":"storm","name":"Voltgrub","lore":"Nests in thunderheads; its shell holds the last flash it saw."},{"weather":"snow","name":"Hushfawn","lore":"Walks the first snow so lightly it leaves no prints, only quiet."},{"weather":"rain","name":"Pattermole","lore":"Keeps time on rooftops; every drop it hears becomes a memory."},{"weather":"fog","name":"Murkwisp","lore":"Lives in the inch between seeing and not; remembers what fog hid."},{"weather":"cloud","name":"Greyloft","lore":"Drifts above crowds, collecting the sighs no one heard."},{"weather":"clear","name":"Glintkin","lore":"Hatches in plain light; the brighter the day, the louder it hums."},{"weather":"unknown","name":"Driftling","lore":"Born where no one checked the sky; nobody knows its weather, not even it."}]},"mars":{"name":"Mars","families":[{"weather":"storm","name":"Dustwyrm","lore":"Rides the planet-wide storms; its scales are red grit and static."},{"weather":"snow","name":"Frostmite","lore":"Grows in carbon-dioxide frost and sublimates when it is happy."},{"weather":"rain","name":"Echoseep","lore":"Remembers water Mars has not had for three billion years."},{"weather":"fog","name":"Dawnveil","lore":"Hangs in the thin morning haze of the canyons."},{"weather":"cloud","name":"Iceplume","lore":"Follows the high blue clouds of water ice at sunset."},{"weather":"clear","name":"Rustling","lore":"Basks in the pale sun; rattles when a rover passes."},{"weather":"unknown","name":"Olymbit","lore":"Lives at the top of the tallest mountain, above the weather."}]},"simulation":{"name":"The Simulation","families":[{"weather":"storm","name":"Glitchwing","lore":"Flies through stack traces; leaves a trail of red text."},{"weather":"snow","name":"Noisefleck","lore":"Made of render noise; every one is different, like snow."},{"weather":"rain","name":"Packetfall","lore":"Rains down in bursts; arrives out of order and does not mind."},{"weather":"fog","name":"Blurmote","lore":"Lives in the low-resolution edge of the world, unloaded."},{"weather":"cloud","name":"Cachewisp","lore":"Remembers everything until it is told to forget."},{"weather":"clear","name":"Pixelkit","lore":"Wakes when the frame is clean; one perfect pixel at a time."},{"weather":"unknown","name":"Nullkin","lore":"Undefined. Returns nothing, yet it is somehow here."}]}},"forms":{"dawn/new":"New-moon Dawn","dawn/waxing":"Waxing Dawn","dawn/full":"Full-moon Dawn","dawn/waning":"Waning Dawn","day/new":"New-moon Day","day/waxing":"Waxing Day","day/full":"Full-moon Day","day/waning":"Waning Day","dusk/new":"New-moon Dusk","dusk/waxing":"Waxing Dusk","dusk/full":"Full-moon Dusk","dusk/waning":"Waning Dusk","night/new":"New-moon Night","night/waxing":"Waxing Night","night/full":"Full-moon Night","night/waning":"Waning Night"},"types":["awe","joy","calm","courage","wonder","longing","grief","first"],"genre_type":{"business":"courage","finance":"calm","productivity":"joy","developer-tools":"wonder","graphics-design":"awe","education":"first","books":"longing","news":"awe","utilities":"calm","lifestyle":"joy","entertainment":"wonder"}};   // = cards/rars.json (a test keeps them equal)
+  function species(c) {
+    var worlds = Object.keys(RARS.worlds), fams = [], forms = Object.keys(RARS.forms), fi = -1;
+    worlds.forEach(function (w) { RARS.worlds[w].families.forEach(function (f) { fams.push([w, f]); }); });
+    fams.forEach(function (x, i) { if (fi < 0 && x[0] === c.world && x[1].weather === c.weather) fi = i; });
+    var oi = forms.indexOf(c.sky + "/" + c.moon), n = String(fi * forms.length + oi + 1);
+    while (n.length < 3) n = "0" + n;
+    return { no: n, name: RARS.forms[forms[oi]] + " " + fams[fi][1].name, family: fams[fi][1].name, lore: fams[fi][1].lore };
+  }
+  function rarType(genre, feeling) {
+    var f = String(feeling || "").toLowerCase(), hit = RARS.types.filter(function (x) { return f.indexOf(x) >= 0; })[0];
+    return hit || RARS.genre_type[String(genre || "").split("/")[0]] || "wonder";
+  }
+  function speciesKey(c) { return [c.world, c.sky, c.moon, c.weather].join("/"); }
+  function deckSeed(deckId, id) {   // a deck card's seed (§12.12): rar_card.py deck_seed, the same
+    var h = hr("deck", [deckId, id]), v = BigInt(0);
+    for (var i = 0; i < 8; i++) v = v * BigInt(256) + BigInt(h[i]);
+    return v.toString();
+  }
+  function shiny(seed, rappid) { var h = hr("shiny", [seed, rappid]); return h[0] * 256 + h[1] < 16; }
+  var STEPS = [[1, 1], [9, 8], [5, 4], [4, 3], [3, 2], [5, 3], [15, 8], [2, 1]], WAVES = ["sine", "triangle", "square", "sawtooth"];
+  function cry(seed) {
+    var h = hr("cry", [seed]), base = 180 + h[0] * 2, notes = [];
+    for (var i = 0; i < 5; i++) { var st = STEPS[h[1 + i] % 8]; notes.push({ hz: String(Math.floor(base * st[0] / st[1])), ms: String(60 + h[6 + i] % 120) }); }
+    return { wave: WAVES[h[11] % 4], notes: notes };
+  }
+  function playCry(seed) {   // the page plays a Rar's cry on the rip; quiet, short
+    var A = typeof window !== "undefined" && (window.AudioContext || window.webkitAudioContext); if (!A) return;
+    var c = cry(seed), ctx = new A(), t = ctx.currentTime;
+    c.notes.forEach(function (n) {
+      var o = ctx.createOscillator(), g = ctx.createGain(), d = +n.ms / 1000;
+      o.type = c.wave; o.frequency.value = +n.hz; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.12, t + 0.01);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + d); o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + d + 0.02); t += d;
+    });
+    setTimeout(function () { ctx.close(); }, 1500);
+  }
+  var SYNODIC = 29.530588853, NEW_MOON = 947182440, TIERS = ["COMMON", "UNCOMMON", "RARE", "MYTHIC"];
+  function timeRarity(at, weather) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)Z$/.exec(String(at));
+    if (!m) throw new Error("a moment is YYYY-MM-DDTHH:MMZ");
+    var y = +m[1], mo = +m[2], d = +m[3], hh = +m[4], mm = +m[5], w = String(weather || "unknown");
+    var days = (Date.UTC(y, mo - 1, d, hh, mm, 0) / 1000 - NEW_MOON) / 86400;
+    var phase = (((days % SYNODIC) + SYNODIC) % SYNODIC) / SYNODIC, hhmm = m[4] + m[5];
+    var marks = [["FULL ART", mm % 2 === 1], ["ON THE HOUR", mm === 0], ["MIRROR", hhmm === hhmm.split("").reverse().join("")],
+                 ["MIDNIGHT", hh === 0], ["TWIN DATE", d === mo], ["FULL MOON", Math.abs(phase - 0.5) * SYNODIC <= 0.75],
+                 ["STORM", w.indexOf("thunderstorm") >= 0 || w.indexOf("snow") >= 0]]
+      .filter(function (x) { return x[1]; }).map(function (x) { return x[0]; });
+    var tier = TIERS[Math.min(marks.length, 3)];
+    return { tier: tier, marks: marks, frame: marks.indexOf("FULL ART") >= 0 ? "full" : "gilt",
+             foil: { MYTHIC: "holo", RARE: "holo", UNCOMMON: "shimmer" }[tier] || "none" };
+  }
+  // ── Numbered parallels (§8.9): rar_card.py parallel_of, the same.
+  function parallelOf(at) {
+    var m = +/^\d{4}-\d\d-\d\dT\d\d:(\d\d)Z$/.exec(String(at))[1];
+    return m === 59 ? "BLACK" : m % 15 === 7 ? "GOLD" : m % 10 === 3 ? "SILVER" : null;
+  }
+  function moment(d) { return (d || new Date()).toISOString().slice(0, 16) + "Z"; }
+  // sheetHex: SHA-256 of the sheet's bytes, in hex; n: 1-based place in the run. -> {x, y, w, h} in sheet pixels.
+  function stampCut(w, h, sheetHex, n) {
+    if (!/^[0-9a-f]{64}$/.test(sheetHex) || !(n >= 1)) throw new Error("a cut needs the sheet's fingerprint and the card's number");
+    var d = sha256(utf8("rar/2 stamp\0" + sheetHex + "\0" + n));
+    function u(i) { return (d[i] * 256 + d[i + 1]) / 65536; }
+    var zoom = 1 + u(0) * 0.06;                                     // 1.00 to 1.06: always the heart of the picture
+    var ch = Math.floor(Math.min(h, w * 7 / 5) / zoom), cw = Math.floor(ch * 5 / 7);
+    function at(room, size, v) { return Math.max(0, Math.min(room, Math.floor(room / 2 + (v * 2 - 1) * 0.02 * size))); }
+    return { x: at(w - cw, cw, u(2)), y: at(h - ch, ch, u(4)), w: cw, h: ch };   // centered, give or take 2%
+  }
+  function hex6(r, g, b) { return "#" + [r, g, b].map(function (v) { return ("0" + Math.max(0, Math.min(255, Math.round(v))).toString(16)).slice(-2); }).join(""); }
+  // rgba: the stamped picture's pixels (Uint8ClampedArray, w*h*4). -> {paper, ink, accent, frame}, each #rrggbb.
+  function stampPalette(rgba, w, h) {
+    var low = [0, 0, 0, 0], best = [];
+    for (var y = 0; y < h; y += 4) for (var x = 0; x < w; x += 4) {
+      var i = (y * w + x) * 4, r = rgba[i], g = rgba[i + 1], b = rgba[i + 2];
+      if (y >= h * 2 / 3) { low[0] += r; low[1] += g; low[2] += b; low[3]++; }
+      var mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+      best.push([(mx - mn) * 1000 + mx, r, g, b]);   // most colorful first, then brightest
+    }
+    best.sort(function (a, b) { return b[0] - a[0] || b[1] - a[1] || b[2] - a[2] || b[3] - a[3]; });
+    var top = best.slice(0, Math.max(1, Math.floor(best.length / 20))), acc = [0, 0, 0];
+    top.forEach(function (t) { acc[0] += t[1]; acc[1] += t[2]; acc[2] += t[3]; });
+    var n = top.length, paper = [low[0] / low[3] * 0.45, low[1] / low[3] * 0.45, low[2] / low[3] * 0.45];
+    var accent = [acc[0] / n, acc[1] / n, acc[2] / n];
+    var lum = function (c) { return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
+    if (lum(accent) < 110) accent = accent.map(function (v) { return v + (255 - v) * 0.45; });
+    return { paper: hex6(paper[0], paper[1], paper[2]), ink: lum(paper) < 120 ? "#f4f1ea" : "#16130f",
+             accent: hex6(accent[0], accent[1], accent[2]),
+             frame: hex6((accent[0] + paper[0]) / 2, (accent[1] + paper[1]) / 2, (accent[2] + paper[2]) / 2) };
+  }
+  // In a browser: the sheet (Blob or File) and n of a run -> Promise<{jpeg, palette, stamp: {sheet, n, of, cut}}>.
+  function stamp(blob, n, of, doc, at) {   // at: a cut to use instead of card n's (a lenticular second cut)
+    doc = doc || document;
+    return blob.arrayBuffer().then(function (buf) {
+      var sheet = hex(sha256(new Uint8Array(buf)));
+      return new Promise(function (ok, no) {
+        var img = new Image(), url = URL.createObjectURL(blob);
+        img.onload = function () {
+          URL.revokeObjectURL(url);
+          var cut = at ? at(img.naturalWidth, img.naturalHeight, stampCut(img.naturalWidth, img.naturalHeight, sheet, n)) : stampCut(img.naturalWidth, img.naturalHeight, sheet, n), cv = doc.createElement("canvas");
+          cv.width = STAMP.width; cv.height = STAMP.height;
+          var g = cv.getContext("2d");
+          g.imageSmoothingQuality = "high";
+          g.drawImage(img, cut.x, cut.y, cut.w, cut.h, 0, 0, STAMP.width, STAMP.height);
+          var palette = stampPalette(g.getImageData(0, 0, STAMP.width, STAMP.height).data, STAMP.width, STAMP.height);
+          (function tryAt(q) {
+            cv.toBlob(function (out) {
+              if (!out) return no(new Error("this browser couldn't save the picture"));
+              if (out.size > STAMP.max && q > 0.4) return tryAt(Math.round((q - 0.08) * 100) / 100);
+              out.arrayBuffer().then(function (b) {
+                ok({ jpeg: new Uint8Array(b), palette: palette, cut: cut,
+                     stamp: { sheet: sheet, n: String(n), of: String(of || n), cut: [cut.x, cut.y, cut.w, cut.h].join(",") } });
+              });
+            }, "image/jpeg", q);
+          })(0.82);
+        };
+        img.onerror = function () { URL.revokeObjectURL(url); no(new Error("that isn't a picture this browser can read")); };
+        img.src = url;
+      });
+    });
+  }
+
+  return { artOn: artOn, artSet: artSet, standardFace: standardFace, scratchOn: scratchOn, scratchSet: scratchSet, checkEdition: checkEdition, editionValue: editionValue, verifySigned: verifySigned, mintRappid: mintRappid, rappidIsKey: rappidIsKey, jwsProtected: jwsProtected, jwsInput: jwsInput, unsigned: unsigned, PQ_TAG: PQ_TAG, cat: cat, shortRappid: shortRappid, EDITION_KEYS: EDITION_KEYS, drawFace: drawFace, cardId: cardId, artUrl: artUrl, print: print, appraise: appraise, lenticularCut: lenticularCut, glyphSvg: glyphSvg, STAMP: STAMP, composePrompt: composePrompt, PROMPT_ORDER: PROMPT_ORDER, RAR_PROMPT: RAR_PROMPT, weatherWords: weatherWords, moment: moment, timeRarity: timeRarity, parallelOf: parallelOf, home: home, sky: sky, moon: moon, weatherBucket: weatherBucket, conditions: conditions, speciesKey: speciesKey, deckSeed: deckSeed, hr: hr, verifyProof: verifyProof, addProof: addProof, proofsOf: proofsOf, proofMessage: proofMessage, b64u: b64u, species: species, rarType: rarType, RARS: RARS, shiny: shiny, cry: cry, playCry: playCry, stampCut: stampCut, stampPalette: stampPalette, stamp: stamp, madeSeed: madeSeed, mint: mint, slug: slug, WORDLIST_SHA256: WORDLIST_SHA256, PAGE: PAGE, setWords: setWords, readChant: readChant, chantOf: chantOf,
            seedOf: seedOf, publicSeed: publicSeed, publicLink: publicLink, parseLink: parseLink, b64url: b64url,
            unb64url: unb64url, provePublic: provePublic, unlock: unlock, sha256: sha256, scrypt: derive, scryptAsync: deriveAsync,
            hex: hex, utf8: utf8, canonical: canonical, b64: b64, hb: hb, cartridge: cartridge, carried: carried, qr: qr, qrSvg: qrSvg };
@@ -801,50 +1554,9 @@ if (typeof module !== "undefined") module.exports = RarCard;
   // ── Faces (CARDS.md §8) ─────────────────────────────────────────────────────────────────────────────────
   // A face is art and words an artist puts on a card. This page draws the card's real title, the QR (made here,
   // to this card) and everything below the card; the face only dresses it. Art is shown only as an <img>.
-  var FRAMES = { plain: 1, gilt: 1, holo: 1, ink: 1 }, FOILS = { none: 1, holo: 1, shimmer: 1 }, HEX = /^#[0-9a-fA-F]{6}$/;
-  var SVG_BANNED = /<script|<foreignObject|<iframe|<object|<embed|\bon[a-z]+\s*=|(?:href|src)\s*=\s*["']?\s*(?!#)[a-z]+:|url\(\s*["']?\s*(?!#)[a-z]+:|@import/i;
-  function cardId(c) { return c.kind + "__" + c.name.replace(/^@/, "").replace(/\//g, "__"); }
-  function artUrl(art) {
-    if (!art || typeof art !== "object") return null;
-    if (typeof art.svg === "string") return /^\s*<svg/.test(art.svg) && !SVG_BANNED.test(art.svg) ? "data:image/svg+xml;base64," + R.b64(R.utf8(art.svg)) : null;
-    var k = ["png", "jpeg", "webp"].filter(function (t) { return typeof art[t] === "string" && /^[A-Za-z0-9+\/=]+$/.test(art[t]); })[0];
-    return k ? "data:image/" + k + ";base64," + art[k] : null;
-  }
-  function str(v) { return typeof v === "string" ? v : ""; }
-  function drawFace(box, c, f, link) {
-    var front = f.front || {}, back = f.back || {}, fa = artUrl(front.art), ba = artUrl(back.art);
-    var frame = FRAMES[f.frame] ? f.frame : "plain", foil = FOILS[f.foil] ? f.foil : "none";
-    box.innerHTML = "<div class='face frame-" + frame + " foil-" + foil + "' id='faceCard' role='button' tabindex='0' aria-label='" +
-      esc(c.title) + ". Tap to turn the card over.'><div class='turn'>" +
-      "<div class='side front'><div class='fhead'><div class='ftitle'>" + esc(c.title) + "</div>" +
-        (front.subtitle ? "<div class='fsub'>" + esc(str(front.subtitle)) + "</div>" : "") + "</div>" +
-        "<div class='fart'>" + (fa ? "<img alt='' src='" + fa + "'>" : "") + "</div>" +
-        (front.type_line ? "<div class='ftype'>" + esc(str(front.type_line)) + "</div>" : "") +
-        "<div class='ftext'>" + (Array.isArray(front.text) ? front.text.slice(0, 4).map(function (t) {
-          return "<div>" + (t && t.keyword ? "<b>" + esc(str(t.keyword)) + ":</b> " : "") + esc(str(t && t.text)) + "</div>"; }).join("") : "") +
-        (front.flavor ? "<div class='fflavor'>" + esc(str(front.flavor)) + "</div>" : "") + "</div>" +
-        "<div class='ffoot'><span>" + esc((Array.isArray(front.badges) ? front.badges.slice(0, 4).map(str) : []).join(" \u2022 ")) + "</span>" +
-        (front.corner ? "<span class='fcorner'>" + esc(str(front.corner)) + "</span>" : "") + "</div></div>" +
-      "<div class='side back'>" + (ba ? "<img class='bart' alt='' src='" + ba + "'>" : "") +
-        (back.mark ? "<div class='bmark'>" + esc(str(back.mark)) + "</div>" : "") +
-        "<div class='bqr'><img alt='QR code for this card' src='data:image/svg+xml;base64," + R.b64(R.utf8(R.qrSvg(link))) + "'></div>" +
-        "<div class='bscan'>Scan to open and summon \u00b7 " + esc(BigInt(c.seed).toString(16).slice(0, 7)) + "</div>" +
-        "<div class='btitle'>" + esc(c.title) + "</div></div>" +
-      "</div><div class='foil'></div></div>" +
-      "<p class='note credit'>Face: <b>" + esc(str(f.title)) + "</b> by " + esc(str(f.artist)) + " \u00b7 " + esc(str(f.license)) +
-      " \u00b7 tap the card to turn it over</p>";
-    var el = $("faceCard"), pal = f.palette || {};
-    ["ink", "paper", "accent", "frame"].forEach(function (k) { if (HEX.test(pal[k] || "")) el.style.setProperty("--" + k, pal[k]); });
-    function turn() { el.classList.toggle("flipped"); }
-    el.onclick = turn; el.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); turn(); } };
-  }
-  function drawBase(box, c, link) {   // no face: the plain card, with its QR so it can still be shared
-    box.innerHTML = "<div class='face frame-plain' id='faceCard' role='button' tabindex='0' aria-label='" + esc(c.title) + "'><div class='turn'>" +
-      "<div class='side back'><div class='bqr'><img alt='QR code for this card' src='data:image/svg+xml;base64," +
-      R.b64(R.utf8(R.qrSvg(link))) + "'></div><div class='bscan'>Scan to open \u00b7 " + esc(BigInt(c.seed).toString(16).slice(0, 7)) +
-      "</div><div class='btitle'>" + esc(c.title) + "</div></div></div></div>";
-    $("faceCard").querySelector(".back").style.transform = "none";
-  }
+  function drawFace(box, c, f, link) { R.drawFace(box, c, f, link); }
+  function drawBase(box, c, link) { R.drawFace(box, c, null, link); }
+  function cardId(c) { return R.cardId(c); }
   // faces: {name: {bytes, face}} already in hand (a cartridge), or null to load them from the catalog.
   function faces(c, team, held, start) {
     var box = $("face"), chooser = $("faceChoice"), current = { name: null, bytes: null };
@@ -900,9 +1612,12 @@ if (typeof module !== "undefined") module.exports = RarCard;
       return;
     }
     if (team || !c.verified) return;
-    k.innerHTML = "<button class='quiet' id='export'>Download this card (works offline)</button>";
+    k.innerHTML = "<button class='quiet' id='export'>Download this card (works offline)</button>" +
+      "<button class='quiet' id='keepit'>Keep it with my cards, to trade or share</button>" +
+      "<p class='note'>Or <a href='press.html'>make your own cards</a>.</p>";
+    $("keepit").onclick = function () { $("export").keep = true; $("export").click(); };
     $("export").onclick = function () {
-      var b = this; b.disabled = true; b.textContent = "Packing the card…";
+      var b = this, toCards = b.keep; b.keep = false; b.disabled = true; b.textContent = "Packing the card…";
       var paths = Object.keys(c.files), files = {};
       Promise.all([getText(location.pathname),
                    fetch("vendor/rapp-1/protocols/rapp-html/1/orientation.txt", { cache: "no-cache" }).then(function (r) { return r.arrayBuffer(); })]
@@ -910,9 +1625,18 @@ if (typeof module !== "undefined") module.exports = RarCard;
           return fetch("../" + p.split("/").map(encodeURIComponent).join("/"), { cache: "no-cache" }).then(function (r) {
             if (!r.ok) throw new Error(p); return r.arrayBuffer(); }).then(function (x) { files[p] = new Uint8Array(x); }); })))
         .then(function (r) {
-          var f = face(), name = fileName(c, f.name);
-          save(name, R.cartridge(r[0], c, files, new Uint8Array(r[1]), f.bytes || undefined), "text/html");
-          b.textContent = "Saved " + name;
+          var f = face(), name = fileName(c, f.name), html = R.cartridge(r[0], c, files, new Uint8Array(r[1]), f.bytes || undefined);
+          if (!toCards) { save(name, html, "text/html"); b.textContent = "Saved " + name; return; }
+          return new Promise(function (ok, no) {   // your cards on the press (press.html), in this browser
+            var q = indexedDB.open("rar-cards", 1);
+            q.onupgradeneeded = function () { q.result.createObjectStore("cards", { keyPath: "seed" }); };
+            q.onerror = function () { no(q.error); };
+            q.onsuccess = function () {
+              var t = q.result.transaction("cards", "readwrite");
+              t.objectStore("cards").put({ seed: c.seed, card: c, files: files, face: f.bytes || null, html: html, at: Date.now() });
+              t.oncomplete = ok; t.onerror = function () { no(t.error); };
+            };
+          }).then(function () { location.href = "press.html"; });
         }).catch(function (e) { b.textContent = "Couldn't pack it: " + (e.message || e); })
         .then(function () { b.disabled = false; });
     };

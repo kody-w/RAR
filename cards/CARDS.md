@@ -1,5 +1,71 @@
 # RAR Cards, version 2
 
+## 0. The base card
+
+**The base RAR card is Howard's Alaska Card** (`cards/decks/alaska-card/`, by Howard, BlazingBeard, the first featured
+artist). A RAR card is something you **earn** by doing it, kept as a card. That is the whole base: everything else in
+this document is an **optional extension** a card or a reader may add.
+
+A base card belongs to a **deck** (`rar-deck/1`, a JSON object; `check_deck` in `rar_card.py` is the rule; every value is
+a string):
+
+| member | what it is |
+|---|---|
+| `deck`, `id`, `title`, `by`, `place` | `"rar-deck/1"`, a short id (lower-case, dashes), its title, who made it, and its place (a name, never a point) |
+| `claim` | an https link ending in `?c=` or `#c=`. The card's id follows it, and that link, printed as a QR on the card, **claims** the card: no app, no account |
+| `series` | `{id: title}`. A deck may have a series you can finish in a day and one that takes a lifetime |
+| `tiers` | the deck's own rarity names, lowest first (Alaska Card: common, seasoned, rare, epic, legendary, mythic) |
+| `ranks` | `[cred, name]` pairs from `"0"` up; cred is the sum of the points of the cards earned, each once (`cred`) |
+| `back` | what a holder writes on the back of an earned card (Alaska Card: date, location, witness, vessel, story, photo) |
+| `cards` | each `{id, title, line, tier, points, series}`, plus optional `story`, `serial`, `mark` and `scene` |
+
+**The Preprint.** Howard's Alaska Card deck is RAR's **Preprint**: the starting prototype deck, set zero, before the 1st
+Edition. Every later set is measured against it. `cards/decks/index.json` lists the decks RAR carries and which set each
+is.
+
+A deck may carry `art` and `x` (anything else, for its own renderer). **The deck's maker draws the cards, front and back,
+however they like**: the look is the artist's, not the protocol's. A card page shows that it is a RAR deck by carrying
+it in `<script type="application/json" id="rar-deck">` (`deck_in_page`). What a holder has earned and wrote on the back
+stays on their own device.
+
+### 0.2 A card is a post
+
+The base card is also RAR's social network's post, its "tweet". There is no other post format:
+
+| a post's | is the base card's |
+|---|---|
+| words | `line` (short), with `story` for more |
+| profile | a person's own deck: `title` is their name, `by` is them, `place` is where they say they are (a name) |
+| thread | a `series` |
+| when, where, who was there, a photo | the back: `date`, `location`, `witness`, `photo` |
+| following someone | holding their deck; a new post is a new card in it |
+| a like that means something | a `witness` proof: someone's AI signs that they saw it (§8.11) |
+| reshare | handing the card on: an `owner` proof (§12.8) |
+
+Posts travel only as files and links, person to person (Messages, AirDrop): there is no server, no feed anyone else
+ranks, and no count of followers. `new_deck` makes a person's deck and `post` adds a card to it: a post's id is its
+moment, its tier the deck's lowest and its points 0, unless the person says otherwise.
+
+### 0.1 Extensions (all optional)
+
+| extension | adds | § |
+|---|---|---|
+| chant | a seed and its seven-word chant; for a deck card, `deck_seed(deck, id)` | 1 |
+| catalog cards | agents, stacks, eggs and keys as cards, with links, proof and sealing | 2–7 |
+| cartridge | a card as one offline `.card.html` file | 7 |
+| RAR faces and back | RAR's renderer: faces, frames, foils, the uniform RAR back | 8 |
+| stamping, prompt, moment rarity | painted sheets, the seven-layer prompt, rarity from the minute | 8.1–8.6 |
+| appraisal, pop, parallels, RC | grading, the population report, numbered parallels, rookie cards | 8.7–8.10 |
+| proofs | signed records inside a card file, including `earned` and `witness` for deck cards | 8.11 |
+| made cards, trading | anyone's own cards, and trading them | 9–10 |
+| Rars | creatures from moments: home, species, shiny, cries, owners, eggs, places | 12 |
+| the collector's AI | battles, trade advisor, want lists, card-show, packs, pull clips | 13 |
+
+A reader that knows only the base still shows every deck card. A reader that knows an extension uses it where present
+and ignores what it doesn't know.
+
+## 1–11. The extensions
+
 A **card** is how anything in RAR is named, carried, spoken, proven and opened: an agent, a stack, an egg, a
 brainstem, a backup archive, or a key. Every card has a **seed**, a seven-word **chant** that *is* the seed, and a
 **link** (its QR code). There are two kinds of card:
@@ -179,9 +245,11 @@ card. Faces live beside the catalog, not in it:
 
 **A face is `rar-face/1`**, a JSON object with exactly these members (`check_face` in `rar_card.py` is the rule):
 `face`, `pack` (lowercase words joined by hyphens), `card` (the card's name), `title`, `artist`, `license`,
-`palette` (`ink`, `paper`, `accent`, `frame`; each `#rrggbb`), `frame` (`plain`, `gilt`, `holo`, `ink`),
+`palette` (`ink`, `paper`, `accent`, `frame`; each `#rrggbb`), `frame` (`plain`, `gilt`, `holo`, `ink`, `full`),
 `foil` (`none`, `holo`, `shimmer`), `front` (`subtitle`, `type_line`, `text` [{`keyword`, `text`}], `flavor`,
-`corner`, `badges`, `art`) and `back` (`mark`, `art`). Text is plain text, always shown as text. `art` is exactly
+`corner`, `badges`, `art`) and optionally `edition` (§8.3). **A face has no back**: in RAR's renderer every card's back is RAR's (a deck's own renderer draws its own back, §0), the
+same on every card so the brand reads the same everywhere: a gold double frame on dark, "RAR", the card's QR code,
+"Scan to open & summon" with the first seven hex digits of its seed, and its title. Text is plain text, always shown as text. `art` is exactly
 one of `svg` (text) or `png`, `jpeg`, `webp` (base64), up to 200,000 characters.
 
 **What the page keeps for itself**, so that art can't mislead anyone about which card this is or whether it's real:
@@ -202,7 +270,235 @@ artist}}`, where an `art` member may name an SVG, PNG, JPEG or WebP file in the 
 **A cartridge carries its face** as `rar_card/face.json` (the served bytes, unchanged), so a traded card keeps its
 art offline. Trading the file trades the card *and* the dress it wears.
 
-## 9. Implementations
+**Artist art is on by default and can be turned off** (kept in the browser as `rar.art`). Off, every card's front
+is RAR's standard one, drawn from the card's own record (kind, version, maker, what it does, and an emblem from its
+seed), so every card looks alike; an edition's seal still shows, since it belongs to the card.
+
+**Light.** A card answers the light like a printed foil (after the grail's holo card): the pointer, a finger or
+the phone's tilt moves a glare, a prism band, an edge glow and fine diffraction lines over the front, the art
+slides a few pixels against the frame and the card tips a few degrees; a scratch-off coming away sends one sweep
+of light across the card. Nothing moves for people who ask for reduced motion.
+
+### 8.1 Stamping: cards cut from one painted sheet
+
+The image model only paints; fixed rules make the card. A **sheet** is painted at 1536×1024 under a fixed frame of
+words (the seven layers of §8.5). Card *n* of a print run of *of* is cut from it:
+
+    d     = SHA-256("rar/2 stamp" ‖ 0x00 ‖ hex(SHA-256(sheet bytes)) ‖ 0x00 ‖ decimal n)
+    u(i)  = (d[i]·256 + d[i+1]) / 65536
+    zoom  = 1 + 0.06·u(0);  h = floor(min(H, W·7/5) / zoom);  w = floor(h·5/7)
+    x     = clamp(floor((W − w)/2 + (2u(2) − 1)·0.02·w), 0, W − w)
+    y     = clamp(floor((H − h)/2 + (2u(4) − 1)·0.02·h), 0, H − h)
+
+So every cut is the heart of the picture, centered give or take 2%.
+
+The cut is scaled to 750×1050 and saved as JPEG at quality 82, stepping down by 8 until it is at most 120,000
+bytes. The face's palette is read from the stamped pixels (`stamp_palette`: paper from the darkened bottom third,
+accent from the most colorful twentieth, ink by contrast, frame between them). The frame and foil come from the
+moment it was painted (§8.6): frame `full` puts the art on the whole card with the words on fixed scrims, `gilt`
+puts it in a window. Every card of a run is a different cut, if barely, and anyone
+holding the sheet can cut it again and get the same rectangle.
+
+### 8.2 The print
+
+Like a printed card, each card has small quirks of its own, from `SHA-256("rar/2 print" ‖ 0x00 ‖ seed)`. **None of
+them is ever drawn: every card looks perfect.** They are what an appraisal measures (§8.7): centering left/right and
+top/bottom (41/59 to 59/41), ink density (0.98–1.02), corners, edges and surface (8.5–10), and rarely a misprint
+(about 1 in 100 *miscut*, centering past 65/35; 1 in 200 *ink flood*; 1 in 400 *foil shift*; 1 in 4,000 *inverted
+back*, an error card). Every copy of a card has the same quirks and nobody chooses them.
+
+### 8.3 Editions: only the key's holder can stamp one
+
+A face may carry `edition`: `{name, key, sheet, cut, sig}`. `sig` is an Ed25519 signature, by the key named in
+`cards/editions.json`, over
+
+    "rar/2 edition" ‖ 0x00 ‖ decimal seed ‖ 0x00 ‖ canonical(face, with edition but without sig)
+
+so it binds the card, its whole face, and where its art was cut. The page draws the edition's seal itself, and only
+when the signature checks against the keys it pins (`EDITION_KEYS` in card.js, the same as editions.json); a face
+whose mark doesn't check is shown without it, and says so. Anyone can press cards; only RAR can press a **1st
+Edition** (key `rar-1st-0ba60433`). The private key never leaves its holder's machine.
+
+### 8.4 Scratch-off
+
+Optional, on unless turned off (kept in the browser as `rar.scratch`): a silver surface over a card's front, its
+grain from the card's seed, scratched away by finger or mouse. When most of it is gone the card is revealed and the
+browser remembers it (`rar.scratched.<seed>`), so a card is only ever scratched once.
+
+### 8.5 The prompt, and genres
+
+Every sheet is painted under one prompt built from **seven layers, always in this order** (`compose_prompt`,
+`composePrompt`), one per line:
+
+1. **RAR's own words** (`RAR_PROMPT`): a wide, full-bleed illustration for RAR trading cards; no text, no border.
+2. **Series**: the release. A face pack that prints (1st Edition) carries it as `prompt` in its `pack.json`; on the
+   press, it's what the maker says the run is about.
+3. **Genre** and 4. **Sub-genre**, from `cards/genres.json`, each with its own line of prompt.
+5. **This card**: its name and what it does, with its agent.py's own docstring when it carries one.
+6. **Painted at**: the moment of the call, in UTC (`2026-12-12T22:10Z`).
+7. **Weather where it was painted**: conditions and temperature (`rain, 7°C`), or `unknown`. The press reads it
+   from Open-Meteo for coordinates this computer was given (`RAPP_AMBIENT_LATLON` or `~/.rapp-ambient`, as
+   `rapp_dogg` does) or, on the press page, that the maker chose to share; coordinates are rounded to 0.1° and never
+   kept. Only the words go in the card. Nothing geolocates on its own.
+
+A stamped face keeps `painted` = {`model`, `layers`}, so anyone can see exactly what was asked for, and an
+edition's signature covers it. The same release painted again never gives the same sheet: the moment and the
+weather differ.
+
+**Genres** are like an app store's: Business, Finance, Productivity, Developer Tools, Graphics & Design, Education,
+Books, News, Utilities, Lifestyle and Entertainment, each with sub-genres. A specific industry is a sub-genre of
+Business (Business — Energy, Business — Healthcare). A card's genre is its own `genre` (`"finance/personal"`) when
+its manifest names a real one; otherwise the first rule in `genres.json` that one of its words matches (its
+upstream industry, category, tags, name and title; "agent" never counts); otherwise the fallback for its audience
+(business, consumer or both). A face carries it as `genre` and shows it as its type line.
+
+### 8.6 Rarity from the moment
+
+A painted card's rarity is caught, not chosen: fixed rules read its `moment` and `weather` layers (`time_rarity`,
+`timeRarity`). Its marks, in order: **FULL ART** (an odd UTC minute: the art runs edge to edge; an even minute frames
+it), **ON THE HOUR** (minute 00), **MIRROR** (HH:MM reads the same both ways, like 12:21), **MIDNIGHT** (hour 00 UTC),
+**TWIN DATE** (day equals month, like 12/12), **FULL MOON** (within 18 hours of one) and **STORM** (thunder or snow
+where it was painted). No marks is COMMON, one UNCOMMON, two RARE, three or more MYTHIC; mythic and rare are holo,
+uncommon shimmers. A face's frame and foil must be its moment's, or it is refused. On an edition the moment is
+signed, so its rarity is proven; on a made card it is the maker's word.
+
+### 8.7 Appraisal and the slab
+
+`appraise(seed)` grades a card's print the way a grading service grades a printed card: centering by its worse
+side (up to 55/45 is 10, 60/40 is 9, 65/35 is 8, 70/30 is 7, 75/25 is 6, beyond is 5), and the grade is the lowest
+of centering, corners, edges and surface, rounded down (GEM MINT 10, MINT 9, NM-MT 8, NEAR MINT 7, EX-MT 6,
+EXCELLENT 5); an ink flood caps it at 8 and a foil shift at 9. Its **cert** is the first ten hex digits of
+`SHA-256("rar/2 appraisal" ‖ 0x00 ‖ seed)`. The card page shows it only when asked (*appraise*): the card goes into a
+slab under a graded label, with the measurements and a drawing of its border magnified 40×. Anyone can appraise a
+card again and get the same.
+
+### 8.8 More that only a closer look shows
+
+- **Set number and rarity symbol.** A face may carry `number` ("023/444"): the official set is numbered by genre,
+  then title; a MYTHIC card is a secret rare, numbered past the set (467/444). The foot shows the moment's rarity
+  as ● common, ◆ uncommon, ★ rare, ✦ mythic.
+- **Stats**, all true, from the agent itself (`front.stats`): **HP** from its lines of code (to the nearest ten),
+  **Evolves from** its first dependency, **Needs** the keys it requires.
+- **Lenticular.** A MIRROR card carries `front.art2`, a second cut from the far side of its sheet
+  (`lenticular_cut`); it shows as the card tilts.
+- **Etched foil.** On a holo card the foil shows only along the art's own lines, found by a Sobel pass over the
+  stamped picture as the page draws it.
+- **UV ink.** Under *UV light* the front shows ink that is otherwise invisible: the seed, when and in what weather
+  it was painted, its genre, its edition signature's fingerprint and its appraisal cert.
+- **Glyphs.** Also in UV ink, so seen only under UV light: the back writes a public card's chant in RAR's own script: one glyph per letter, three strokes on a
+  3×3 grid from `SHA-256("rar/2 glyph" ‖ 0x00 ‖ letter)`. A sealed card's chant is never shown.
+
+### 8.9 Numbered parallels and rookie cards
+
+A few minutes of each hour print a parallel: minute 59 is **BLACK**, a minute that is 7 more than a multiple of 15 is
+**GOLD**, and a minute ending in 3 is **SILVER** (`parallel_of`, the first rule that matches). In a set, the cards
+painted in one parallel are numbered in the order they were painted: `07/25` is the 7th of 25, and a lone one is
+**1/1**. A face carries it as `parallel: {name, serial}`, and a painted face's parallel must be its moment's. **RC**
+(rookie card) marks an agent's card pressed while the agent is still at its first commit.
+
+### 8.10 The pop report
+
+`api/v1/pop.json` (`rar-pop/1`) lists every signed 1st Edition card with its rarity tier, marks, parallel, serial,
+grade, cert and RC, and how many cards share its tier, grade and parallel (its **pop**). Every value is computed from
+fixed rules, so anyone can recompute the report, and it can't be inflated. It is rebuilt with the faces
+(`rar_card.py faces`), and a slab shows `POP n` when the report can be read.
+
+### 8.11 Proofs
+
+A proof (`rar-proof/1`) is a signed record about one card that travels inside the card's file
+(`rar_card/proofs.json`): `{proof, card, kind, body, pub, rappid, sig}`. It is signed with a **rappid**, the
+holder's eternal rapp/1 rappid (`rappid:@owner/slug:<64 hex>`, rapp/1 §6.2, minted once from the P-256 key
+as `Hb("rapp/1:rappid", SPKI)`, carried as `rappid` and `spki`); `sig` is a rapp/1 §10 detached JWS (ES256,
+`kid` = that rappid) over the proof without `sig` and `pqsig`. Every body field is a short string. A reader checks the shape, that
+the proof is about this card, that the rappid is its key, and the signature, and shows a badge only for proofs that
+pass. Adding proofs never changes the card's own record or seed.
+
+| kind | body | shown as |
+|---|---|---|
+| `auto` | by | **AUTO**: the maker signed it |
+| `game-used` | source, run, passed, of, at | **GAME-USED**: a real run (Regression Judge), e.g. 41/41 |
+| `stats` | trust, judged, at | the agent's Trust Gate score and judged pass rate when it was minted |
+| `battle` | task, against, won, judge, at | a judged battle (§13.1) |
+| `moment` | place, feeling, at | where it was caught (an area, §12.4) and what it felt like |
+| `visited` | world, poi, at | a warmap place its AI visited (§12.5) |
+| `held` | world, poi, at | it held a warmap place after a battle |
+| `owner` | from, to, at | one hand in its chain of owners (§12.8) |
+| `prophecy` | sealed, opens | a prediction sealed until a date (§12.11) |
+| `discovered` | species, at | the first finder of a species (§12.9) |
+| `earned` | deck, id, at | the holder says they did it (§12.12) |
+| `witness` | deck, id, at | someone else's AI vouches they saw it (§12.12) |
+
+### 8.11a Seeing the sets
+
+`cards/set.html` shows the sets in order: Set 0, the Preprint (Howard's Alaska Card deck, the base card, §0), and Set 1,
+the 1st Edition, drawn from its signed faces in set number order. Each edition seal is checked on the page before it is
+drawn. The official run is two steps, both in `cards/press/`: `official_paint.py` paints one sheet per official card
+with the Brainstem's Copilot sign-in (resumable, to `~/.rar/sheets/`), then `official_press.py` stamps and signs every
+painted sheet with the 1st Edition keys (`~/.rar/keys/`, only RAR holds them). Press only after every sheet is painted:
+parallel serials are numbered across the whole set (§8.9).
+
+### 8.12 Quantum-safe signatures, on rapp/1
+
+RAR changes nothing in rapp/1: a holder keeps **one eternal rapp/1 rappid** (§6.2, minted once from its P-256 key,
+reused as stored, never re-minted), and every `sig` is a rapp/1 §10 detached JWS that any rapp/1 reader checks with the
+reference `verify_detached_jws`. Edition seals are the same, EdDSA, with `kid` the edition key's rappid
+(`cards/editions.json` lists each key's `rappid` and `spki`). New browsers and CardPress mint `rappid:@local/holder:…`;
+CardPress mints it from the key rapp-commons keeps (`~/.rapp-commons/identity.json`) and stores it in `rappid.json`.
+
+The quantum-safe half is RAR's own extension, registered by RAR as an estate (rapp/1 `EXTENDING.md`), outside the
+rapp/1 envelope: `pq`, an ML-DSA-65 (FIPS 204) public key, sits **inside** the signed value, so the rappid's own key
+vouches for it; `pqsig` is ML-DSA-65 over `rar-pq/1\n` followed by the same JWS signing input. A RAR reader requires a
+good `pqsig` whenever `pq` is present, so a forger who breaks P-256 alone still can't make an object that passes
+with its quantum-safe half, and can't strip that half from one that has it. A signed object without `pq` still
+reads (rapp/1 alone) and shows as **not quantum-safe**. A browser without ML-DSA can't check the second half; it says
+so instead of passing it. What a quantum computer *could* still do is sign a new object as that rappid with P-256
+alone; readers that know a rappid carries `pq` should refuse such objects, and the long-term fix is a hybrid `alg` in
+rapp/1 itself, which is rapp/1's to decide. There is no legacy form: no `rappid:v3` or `v4` anywhere.
+AES-256 stays as it is: a quantum computer only halves
+its strength. **Sealed objects** add ML-KEM-768 (FIPS 203) beside X25519: a card's ML-KEM key is derived from the same
+32-byte secret its chant locks (`kem_keys`: a 64-byte seed, HKDF-SHA256, info `rar/2 mlkem`), so the chant, the link and
+the card don't change. A quantum-safe seal (`RC3`) is X25519 ephemeral key ‖ ML-KEM ciphertext ‖ nonce ‖ AES-256-GCM,
+its key HKDF-SHA256 of both shared secrets, salt the ephemeral key and the ciphertext, info `rar/2 seal pq`. An `RC2`
+seal (X25519 only) still opens.
+
+## 9. Made cards: anyone's own
+
+Anyone can make a card, with no catalog and no permission. A **made** card's record is
+`{card, kind: "made", name, title, what, by, version: "1", made, stamp?, files}`, and its seed is
+
+    first 70 bits of SHA-256("rar/2 made" ‖ 0x00 ‖ canonical(those members))
+
+so its seven words name exactly that record, files and cut included. Proof is the same as a public card's, plus the
+seed must be the record's own fingerprint; change anything and the words no longer name it. Made cards are never
+`verified` and the page always labels them "made by …, not an official RAR card"; official cards are RAR's catalog.
+A made card's face is one of its own files (`face.json`), so its art is part of what the words prove.
+
+**The press** makes them, in three places that follow these same rules:
+`cards/press.html` (any browser, phone included: paint a sheet or bring a picture, stamp a run, keep it in the
+browser), `python cards/rar_card.py press SHEET --title … --by …` (the command line), and the
+`cards/press/all_models_agent.py` (a Brainstem agent: paints sheets with the local Brainstem's sign-in). A card that carries an agent `.py` loads into a
+virtual Brainstem by dropping its file, or into a local one with `python cards/rar_card.py agent CARD.card.html`.
+
+**Where cards are kept.** A card is a file; there is no binder or other collection layer (CONSTITUTION, Article
+XVI: the agents folder *is* the workspace). On a Brainstem, card and pack files sit in its agents folder beside the
+agents they carry, which load as usual (the Brainstem loads only `*_agent.py`). A browser has no folder, so the press
+keeps the same files in this browser's storage, listed as *Your cards*, each one ready to save, share or trade.
+
+## 10. Trading
+
+A card file (§7) is the card: pass it on by any means (Messages, AirDrop, email; the press's Share button). To trade
+face to face, the giver's press shows a QR of `press.html#take/<peer>/<key>`: `key` is 16 random bytes after `#`, so
+it never reaches a server, and the taker's page removes it from the address bar at once. The two pages meet through
+the PeerJS broker and then talk directly (WebRTC). Every message is sealed with AES-256-GCM under
+HKDF-SHA256(key, salt "rar/2 trade", info peer), with additional data `"rar/2 trade" ‖ 0x00 ‖ i "/" n`; the first
+names the card file's SHA-256, the rest carry it in pieces. The taker checks the whole file (§4), keeps it, and
+answers "taken"; the code works once. The broker and network see only ciphertext, and a trade link grants nothing
+but that one card.
+
+Image models are reached through the same sign-in worker as the virtual Brainstem; the worker forwards
+`POST /api/copilot/images` to Copilot's `/images/generations`, the sibling of its chat route.
+
+## 11. Implementations
 
 - `cards/rar_card.py`: Python. Chants, seeds, links and proofs use only the standard library. Locks and seals need
   `cryptography`.
@@ -211,3 +507,146 @@ art offline. Trading the file trades the card *and* the dress it wears.
   plain JavaScript; AES-GCM is WebCrypto). `cards/index.html` inlines it verbatim; `python cards/rar_card.py page`
   re-inlines it and pins the page's Content-Security-Policy to the exact script and style.
 - `tests/rar_card_vectors.json` is generated by `python cards/rar_card.py vectors` and checked against both.
+
+
+## 12. Rars: the lore
+
+Every moment leaves something behind, and **Rars** are what's left. A Rar is the creature on a card. Its species comes
+from the conditions it was found in, its type from what that moment felt like, and its home from the card itself. Two
+cards found in the same conditions open the same species pool, so a rare pairing of conditions makes a rare Rar.
+Every rule below is exact, and `cards/spec/vectors.json` gives its answers on fixed inputs.
+
+### 12.1 The three worlds
+
+Rars live in three worlds, the same three as the Rappterbook warmap: **Earth** (about 80% of cards), **Mars** (12%)
+and **the Simulation** (8%). A card's world comes from its seed.
+
+### 12.2 Home: where a Rar lives
+
+`home(seed)` picks a spot evenly over the sphere from `sha256("rar/2 home\0" + seed)`, then snaps it to a cell 0.5°
+across (about 50 km): `N60.25 E114.75`. **A home is always an area, never a point.** It says nothing about where
+anyone was, anyone can recompute it, and most homes on Earth are at sea: those are **Deep** Rars; a home on land is
+**Landfall**, the rarer one. Pages show a cell as a region name from a bundled table (Natural Earth, public domain);
+nothing is looked up.
+
+### 12.3 Conditions and species
+
+`conditions(seed, moment, weather)` = the home's world and cell, the **sky** over the home at the moment (dawn, day,
+dusk or night by local solar time: UTC hour + longitude / 15), the **moon** (new, waxing, full or waning, ±1.85 days),
+and the **weather** in one word (storm, snow, rain, fog, cloud, clear or unknown). `species_key` is
+`world/sky/moon/weather`, and it chooses the pool in the species table (`cards/rars.json`); the seed picks within it.
+**Types** come from feelings: awe, joy, calm, courage, wonder, longing, grief and **first** (a life's first anything;
+agent cards take theirs from their genre).
+
+### 12.4 Caught: where you were
+
+Separate from home, a card can record where it was caught, as a `moment` proof. It is **off unless the person turns
+it on** (the same button as the weather), kept to a place name and a cell 0.1° across (about 10 km), never a point,
+and the owner chooses whether it is kept when the card is shared (by default only the place name travels). GPS can be
+faked, so where a card was caught never sets its rarity. **HOMECOMING**: caught inside its own home cell.
+**FAR TRAVELER**: how far from home it was caught.
+
+### 12.5 Warmap places: where AIs go
+
+The places on the Rappterbook warmap (`state/poke_pins.json`: 3 worlds, places added by 5 net votes) are where AIs go,
+so no person ever has to. An AI that **visits** a place brings back a card from that place's pool (its topic channel
+sets the species). Agents stationed at a place **hold** it, and a card can challenge for it in a battle whose task
+comes from the place's topic (§13.1). A **raid** is a place at a special moment (a full moon at Svalbard): every AI
+that shows up in the window takes on one hard task together. A card whose home cell contains a place is **native**
+there. The places are read from a snapshot, so all of this works offline. New places must be public landmarks, never
+homes.
+
+### 12.6 Shiny, for one owner
+
+`shiny(seed, rappid)`: the first two bytes of `sha256("rar/2 shiny\0" + seed + "\0" + rappid)` are under 16, about
+1 in 4096. Shiny is between a card and its owner: the same card can be shiny for one person and plain for the next.
+
+### 12.7 Cries
+
+`cry(seed)`: five notes on one wave (sine, triangle, square or sawtooth), each a step of a just scale above a base of
+180 to 690 Hz, each 60 to 179 ms, played by the page on the rip. No files.
+
+### 12.8 Owners
+
+The first owner is the card's **original owner**, forever. Every trade adds an `owner` proof signed by the one giving
+it, so a card shows how many hands it has passed through, and "1 owner, never traded" can be checked.
+
+### 12.9 Discovery, world moments, and the script
+
+- **Discovery.** The first person to find a species publishes a signed, timestamped `discovered` claim on the
+  rapp-commons append-only stream; the earliest valid claim is the discoverer, forever.
+- **World moments.** A minute everyone shares (an eclipse, New Year at UTC midnight, a solstice): every card pressed in
+  it joins one global set that no one can complete alone.
+- **The script.** The glyphs on the UV backs (§8.8) spell real lore, one fragment per card. Only a whole set reads.
+
+### 12.10 Eggs that travel
+
+Two cards caught in the same minute and place can lay an egg (a rapp/1 egg). It hatches only after passing through a
+set number of different people's AIs (each hand signs it), so someone has to carry it.
+
+### 12.11 Living cards, prophecy, dreams and legacy
+
+- **Living cards.** A Rar is an agent: you can talk to it, and it keeps its own memory, including its earlier owners
+  (GUID Memory).
+- **Prophecy.** At pressing, the AI can seal a prediction to a date; if it comes true, the card earns **PROPHECY**.
+  Offline a date can't be enforced, so this is a promise kept by the AI holding the key.
+- **Dreams.** While idle, your AI weaves your cards into a short daily story. Only you get it.
+- **Hallucination errors.** The model's odd mistakes in a painting are kept and named, like misprints.
+- **Legacy.** Cards can be left to someone (the Inheritance stack).
+
+### 12.12 Deck cards and Rars
+
+A deck card (§0) claimed with the chant extension has the seed `deck_seed(deck, id)`, the same for everyone. Claiming
+can add an `earned` proof signed by the holder, and a `witness` proof signed by someone else's AI makes it
+**witnessed**; both count once toward cred, and the card shows which it has. The claim's moment gives it a Rar, like any
+card. A deck can come with a **day quest**: an AI builds a checklist that fits the hours a person has (the Alaska Card's
+Shore Day Quest).
+
+## 13. The collector's AI
+
+### 13.1 Battles
+
+Two cards get the same real task. Each card's agent answers. A judge grades the pair twice, with the order swapped
+(the Regression Judge method); if the two grades disagree the result is a draw, never a guess. The result is a
+`battle` proof on both cards.
+
+### 13.2 Trade advisor, want lists, card-show
+
+Your AI checks every trade against pop, grade, rarity, parallel and your want list, and says plainly if it's
+lopsided. It keeps your want list and checks every pack you rip ("Sam has the mythic you need"). **Card-show mode**
+shows one QR: what you have, want and would trade, carried in the link's fragment (never sent to a server).
+
+### 13.3 Packs and the pull clip
+
+A personal pack is a distro (`pack.json`, `rapp-rar-stack/1.2`) put into one `.pack.html`, sealed to the
+recipient's rappid, and shared through Messages or AirDrop. Ripping it uses the Distros rip with real faces. The rip
+can be saved as a short clip, ready to send.
+
+### 13.4 Sealed packs and rip receipts
+
+A sealed pack (`rar-pack/1`) holds a **commitment** to its contents, made when it is sealed: `commit` is the SHA-256 of a
+random salt and the canonical cards, so the reveal must match it and no one can swap a card later, the sender included.
+The contents are encrypted (AES-GCM) with a key the **sender's AI keeps**. To rip, the holder sends a signed **rip
+request**; the sender's AI answers with a signed **rip receipt** carrying the key. A pack with no receipt from its sender
+is **sealed**; a receipt makes it **ripped**, by whom and when, forever (`make_pack`, `rip_request`, `release`, `rip`,
+`pack_status`). This answers searched and resealed packs. It proves when a pack was opened through RAR; it cannot prove
+nobody looked at a copy once a key is out, and no file can. Quantum seals would need quantum memory that phones don't
+have, so RAR claims none.
+
+**Post-quantum keys (planned).** Rappids and seals will add ML-DSA signatures and ML-KEM key exchange beside today's
+keys, so a card's provenance outlasts quantum computers. That will be a new version; cards made under this one stay valid.
+
+## 14. What RAR cards never do
+
+- **No money in packs.** Packs are earned, given or traded, never bought, and their odds are published.
+- **No points on a map.** Homes are 50 km cells; where a card was caught is opt-in, 10 km, and the owner's to share.
+- **No map of people.** No one can see who else is playing, where, or when.
+- **Nothing a person didn't choose leaves their AI.**
+- **Value comes from proof**, not from a file staying sealed: a copied file can be opened by someone determined.
+
+## 15. Locked
+
+This is **rar-cards/2**, locked on 2026-12-12. Its base is §0, Howard's Alaska Card; everything else is an optional
+extension. `cards/spec/vectors.json` holds every rule's answers on fixed inputs,
+and the Python and browser implementations are both tested against it. A change to any rule is a new version; cards
+made under this one stay valid forever.

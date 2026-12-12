@@ -1,0 +1,464 @@
+{
+ "deck": "rar-deck/1",
+ "id": "alaska-card",
+ "title": "Alaska Card",
+ "by": "Howard (BlazingBeard)",
+ "place": "Ketchikan, Alaska",
+ "claim": "https://blazingbeard.github.io/alaskacard/?c=",
+ "series": {
+  "visitor": "Visitor Series",
+  "resident": "Resident Series"
+ },
+ "tiers": [
+  "common",
+  "seasoned",
+  "rare",
+  "epic",
+  "legendary",
+  "mythic"
+ ],
+ "ranks": [
+  [
+   "0",
+   "Cheechako"
+  ],
+  [
+   "80",
+   "Deckhand"
+  ],
+  [
+   "250",
+   "Sourdough"
+  ],
+  [
+   "500",
+   "Salt"
+  ],
+  [
+   "850",
+   "Old Timer"
+  ],
+  [
+   "1250",
+   "Southeast Legend"
+  ]
+ ],
+ "back": [
+  "date",
+  "location",
+  "witness",
+  "vessel",
+  "story",
+  "photo"
+ ],
+ "cards": [
+  {
+   "id": "storm-kayak",
+   "title": "Winter Storm Kayak",
+   "line": "Two-person sea kayak. Winter storm. For fun.",
+   "story": "Nobody made you do this. That is the entire point. Southeast in February, whitecaps in the cockpit, both of you laughing like idiots.",
+   "tier": "mythic",
+   "points": "130",
+   "series": "resident",
+   "serial": "AK-734",
+   "mark": "🛶",
+   "scene": "storm"
+  },
+  {
+   "id": "outhouse-inferno",
+   "title": "Outhouse Inferno",
+   "line": "Survive an outhouse fire.",
+   "story": "There is no dignified version of this story. There is only the version where you lived and the version where you didn't. You lived.",
+   "tier": "mythic",
+   "points": "125",
+   "series": "resident",
+   "serial": "AK-649",
+   "mark": "🔥",
+   "scene": "fire"
+  },
+  {
+   "id": "generator-detonation",
+   "title": "Generator Detonation",
+   "line": "Your generator explodes. You keep the lights on anyway.",
+   "story": "Off-grid means the power company is you. Today you failed spectacularly — then fixed it by headlamp in the rain.",
+   "tier": "legendary",
+   "points": "110",
+   "series": "resident",
+   "serial": "AK-872",
+   "mark": "💥",
+   "scene": "cabin"
+  },
+  {
+   "id": "boat-sinker",
+   "title": "Boat Sinker",
+   "line": "Lose a boat to the sea.",
+   "story": "Not recommended… but definitely memorable. The water always wins eventually. What matters is whether you swim.",
+   "tier": "legendary",
+   "points": "100",
+   "series": "resident",
+   "serial": "AK-422",
+   "mark": "🚢",
+   "scene": "wreck"
+  },
+  {
+   "id": "boat-recoverer",
+   "title": "Boat Recoverer",
+   "line": "Recover your sunken boat.",
+   "story": "Redemption never felt so good. Cost more than the boat. Worth more than the boat.",
+   "tier": "legendary",
+   "points": "100",
+   "series": "resident",
+   "serial": "AK-689",
+   "mark": "⚓",
+   "scene": "wreck"
+  },
+  {
+   "id": "off-grid",
+   "title": "Off-Grid Master",
+   "line": "Generate all your own electricity for a full year.",
+   "story": "Solar in summer, hydro in the rain, diesel when the sky quits. Twelve months, zero meters.",
+   "tier": "legendary",
+   "points": "100",
+   "series": "resident",
+   "serial": "AK-309",
+   "mark": "🔋",
+   "scene": "cabin"
+  },
+  {
+   "id": "island-resident",
+   "title": "Island Resident",
+   "line": "Own or permanently live on an island with no road access.",
+   "story": "Groceries arrive by boat. So does everything else. So do you.",
+   "tier": "legendary",
+   "points": "100",
+   "series": "resident",
+   "serial": "AK-985",
+   "mark": "🏝️",
+   "scene": "cabin"
+  },
+  {
+   "id": "icefield",
+   "title": "Walked the Icefield",
+   "line": "Set foot on a glacier under your own power.",
+   "story": "Blue all the way down, and cold air pouring out of a crack in the world.",
+   "tier": "epic",
+   "points": "75",
+   "series": "resident",
+   "serial": "AK-846",
+   "mark": "🧊",
+   "scene": "ice"
+  },
+  {
+   "id": "northern-lights",
+   "title": "Northern Lights",
+   "line": "Witness the aurora from your own property.",
+   "story": "You didn't drive to see it. You walked outside. That's the difference.",
+   "tier": "epic",
+   "points": "70",
+   "series": "resident",
+   "serial": "AK-589",
+   "mark": "🌌",
+   "scene": "aurora"
+  },
+  {
+   "id": "eagle-eater",
+   "title": "Ate What the Eagle Wanted",
+   "line": "Finish the meal an eagle tried to steal.",
+   "story": "He watched from the piling. You ate every bite. You won that one, and he will remember.",
+   "tier": "epic",
+   "points": "65",
+   "series": "resident",
+   "serial": "AK-325",
+   "mark": "🍗",
+   "scene": "sea"
+  },
+  {
+   "id": "whale",
+   "title": "Bubble Net",
+   "line": "Witness humpbacks bubble-net feeding.",
+   "story": "The water boils, then forty tons of whale come up through it with their mouths wide open.",
+   "tier": "epic",
+   "points": "65",
+   "series": "resident",
+   "serial": "AK-186",
+   "mark": "🐋",
+   "scene": "sea"
+  },
+  {
+   "id": "wind-survivor",
+   "title": "Wind Survivor",
+   "line": "Experience sustained winds over 60 mph.",
+   "story": "The trees bend and the house talks. You learn which sounds are normal and which ones are not.",
+   "tier": "epic",
+   "points": "60",
+   "series": "resident",
+   "serial": "AK-348",
+   "mark": "🌬️",
+   "scene": "forest"
+  },
+  {
+   "id": "bear",
+   "title": "Bear Encounter",
+   "line": "Meet a bear on foot. Remain calm.",
+   "story": "Do not run. Do not scream. Speak low, back away, and understand exactly where you rank.",
+   "tier": "epic",
+   "points": "60",
+   "series": "resident",
+   "serial": "AK-247",
+   "mark": "🐻",
+   "scene": "forest"
+  },
+  {
+   "id": "tongass",
+   "title": "Tongass Narrows",
+   "line": "Cross Tongass Narrows when reasonable people stayed at the dock.",
+   "story": "Strong tides, swirling currents, unpredictable weather. If you made it across, you earned your respect for Southeast Alaska.",
+   "tier": "rare",
+   "points": "50",
+   "series": "resident",
+   "serial": "AK-506",
+   "mark": "🌊",
+   "scene": "storm"
+  },
+  {
+   "id": "deer",
+   "title": "Sitka Blacktail",
+   "line": "Pack a deer out of the muskeg alone.",
+   "story": "Three miles of devil's club and rotten log. You'll taste that meat for a year.",
+   "tier": "rare",
+   "points": "45",
+   "series": "resident",
+   "serial": "AK-553",
+   "mark": "🦌",
+   "scene": "forest"
+  },
+  {
+   "id": "sea-cuke",
+   "title": "Sea Cuke",
+   "line": "Harvest, prepare, and eat sea cucumbers.",
+   "story": "Looks like a nightmare. Tastes like the ocean decided to be generous.",
+   "tier": "seasoned",
+   "points": "45",
+   "series": "resident",
+   "serial": "AK-481",
+   "mark": "🥒",
+   "scene": "sea"
+  },
+  {
+   "id": "halibut",
+   "title": "Barn Door Halibut",
+   "line": "Land a halibut over 100 pounds.",
+   "story": "It comes up like a sheet of plywood with opinions. Everyone on deck has a job now.",
+   "tier": "rare",
+   "points": "40",
+   "series": "resident",
+   "serial": "AK-560",
+   "mark": "🐟",
+   "scene": "sea"
+  },
+  {
+   "id": "over-the-bow",
+   "title": "Took One Over the Bow",
+   "line": "A wave came aboard. Everyone got wet.",
+   "story": "The green water hits the windshield and for one long second nobody on board says anything at all.",
+   "tier": "rare",
+   "points": "35",
+   "series": "resident",
+   "serial": "AK-184",
+   "mark": "💦",
+   "scene": "storm"
+  },
+  {
+   "id": "breakup",
+   "title": "Fixed It, Kept Going",
+   "line": "Field-repair an engine and finish the trip.",
+   "story": "Hose clamp, bailing wire, a screwdriver, and pure refusal.",
+   "tier": "seasoned",
+   "points": "30",
+   "series": "resident",
+   "serial": "AK-193",
+   "mark": "🔧",
+   "scene": "cabin"
+  },
+  {
+   "id": "ferry",
+   "title": "Ferry Solarium Overnighter",
+   "line": "Sleep on the solarium deck of the state ferry.",
+   "story": "Duct tape, a tent, a heat lamp, and the whole Inside Passage sliding past at sixteen knots.",
+   "tier": "seasoned",
+   "points": "20",
+   "series": "resident",
+   "serial": "AK-899",
+   "mark": "⛴️",
+   "scene": "sea"
+  },
+  {
+   "id": "rain",
+   "title": "162 Inches",
+   "line": "Live through a full Ketchikan year of rain.",
+   "story": "Thirteen and a half feet of water fell on your head and you called it Tuesday.",
+   "tier": "common",
+   "points": "12",
+   "series": "resident",
+   "serial": "AK-803",
+   "mark": "🌧️",
+   "scene": "town"
+  },
+  {
+   "id": "xtratuf",
+   "title": "Xtratuf Formal",
+   "line": "Wear brown boots to a formal event.",
+   "story": "They are the Southeast Sneaker. Wedding, funeral, courthouse — the boots come.",
+   "tier": "common",
+   "points": "8",
+   "series": "resident",
+   "serial": "AK-519",
+   "mark": "🥾",
+   "scene": "town"
+  },
+  {
+   "id": "misty",
+   "title": "Misty Fjords",
+   "line": "Fly into Misty Fjords and land on a wilderness lake.",
+   "story": "Granite walls three thousand feet straight up, and then the floats touch water nobody has touched today.",
+   "tier": "legendary",
+   "points": "90",
+   "series": "visitor",
+   "serial": "AK-433",
+   "mark": "🛩️",
+   "scene": "sky"
+  },
+  {
+   "id": "floatplane",
+   "title": "Floatplane Passenger",
+   "line": "Land on the water. The adventure begins the moment you board.",
+   "story": "There is no runway. There is only the channel, and a pilot who knows exactly where the wind lives.",
+   "tier": "rare",
+   "points": "35",
+   "series": "visitor",
+   "serial": "AK-609",
+   "mark": "✈️",
+   "scene": "sky"
+  },
+  {
+   "id": "eagle-theft",
+   "title": "Eagle Theft",
+   "line": "Lose food to a bald eagle.",
+   "story": "A national symbol robbed you in broad daylight and you have no legal recourse whatsoever.",
+   "tier": "seasoned",
+   "points": "25",
+   "series": "visitor",
+   "serial": "AK-995",
+   "mark": "🦅",
+   "scene": "sky"
+  },
+  {
+   "id": "lumberjack",
+   "title": "Lumberjack Show",
+   "line": "Pick a side and scream for it.",
+   "story": "You did not expect to care this much about log rolling. You were wrong.",
+   "tier": "common",
+   "points": "10",
+   "series": "visitor",
+   "serial": "AK-745",
+   "mark": "🪓",
+   "scene": "forest"
+  },
+  {
+   "id": "creek-street",
+   "title": "Creek Street",
+   "line": "Walk the boardwalk over the creek.",
+   "story": "The only red-light district in America where both the fish and the men came upstream to spawn.",
+   "tier": "common",
+   "points": "10",
+   "series": "visitor",
+   "serial": "AK-955",
+   "mark": "🏘️",
+   "scene": "town"
+  },
+  {
+   "id": "totem",
+   "title": "Totem Standing",
+   "line": "Stand at the base of a raised totem pole.",
+   "story": "Ketchikan holds one of the world's great collections. Look up. Then read whose story it is.",
+   "tier": "seasoned",
+   "points": "20",
+   "series": "visitor",
+   "serial": "AK-510",
+   "mark": "🗿",
+   "scene": "forest"
+  },
+  {
+   "id": "salmon-run",
+   "title": "Salmon Ladder",
+   "line": "Watch salmon climb the ladder at the creek.",
+   "story": "They are dying and they know it and they are going anyway. Nobody watches this and stays unmoved.",
+   "tier": "seasoned",
+   "points": "18",
+   "series": "visitor",
+   "serial": "AK-339",
+   "mark": "🐠",
+   "scene": "forest"
+  },
+  {
+   "id": "soaked",
+   "title": "Soaked and Smiling",
+   "line": "Get rained on all day and refuse an umbrella.",
+   "story": "Locals will clock you instantly. That is fine. You earned the look.",
+   "tier": "common",
+   "points": "10",
+   "series": "visitor",
+   "serial": "AK-556",
+   "mark": "☔",
+   "scene": "town"
+  },
+  {
+   "id": "crab",
+   "title": "The Crab Feed",
+   "line": "Eat Dungeness crab within sight of the boat that caught it.",
+   "story": "Butter to the elbow. This is not a meal, it is an event.",
+   "tier": "seasoned",
+   "points": "16",
+   "series": "visitor",
+   "serial": "AK-215",
+   "mark": "🦀",
+   "scene": "sea"
+  },
+  {
+   "id": "tram",
+   "title": "Rode the Tram",
+   "line": "Ride up the hill and look back down at your ship.",
+   "story": "From up there your floating hotel looks like a bathtub toy and the town looks like the point.",
+   "tier": "common",
+   "points": "8",
+   "series": "visitor",
+   "serial": "AK-873",
+   "mark": "🚡",
+   "scene": "town"
+  },
+  {
+   "id": "first-eagle",
+   "title": "First Bald Eagle",
+   "line": "See your first wild bald eagle.",
+   "story": "You will point. Everyone points. In an hour you will stop pointing, and that is the moment Alaska got you.",
+   "tier": "common",
+   "points": "12",
+   "series": "visitor",
+   "serial": "AK-292",
+   "mark": "🦅",
+   "scene": "sky"
+  },
+  {
+   "id": "gangway",
+   "title": "Stepped Ashore",
+   "line": "Set foot in Alaska for the first time.",
+   "story": "Every collection starts with this card. Card one of many, if the state does its job.",
+   "tier": "common",
+   "points": "5",
+   "series": "visitor",
+   "serial": "AK-895",
+   "mark": "⚓",
+   "scene": "town"
+  }
+ ]
+}

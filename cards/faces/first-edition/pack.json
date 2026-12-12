@@ -1,0 +1,10 @@
+{
+ "pack": "rar-face-pack/1",
+ "id": "first-edition",
+ "title": "1st Edition",
+ "artist": "RAR",
+ "license": "MIT",
+ "about": "RAR's first printing: every public card stamped by the press from its own painted sheet, and signed 1st Edition with RAR's edition key (CARDS.md §8.3). Only RAR can sign one.",
+ "content": "signed",
+ "prompt": "RAR's first printing. A sense of a first edition: crisp, luminous, collectible, with a faint gold glow at the edges of the light and a deep, rich range of color, as if printed on the best stock for the first time."
+}

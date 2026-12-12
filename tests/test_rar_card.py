@@ -346,7 +346,7 @@ function make(a) {
 def _face(**over):
     f = {"face": "rar-face/1", "pack": "demo", "card": "moving-day", "title": "Demo", "artist": "Someone", "license": "CC0",
          "palette": {"ink": "#ffffff"}, "frame": "gilt", "foil": "none",
-         "front": {"subtitle": "x", "art": {"svg": "<svg xmlns='http://www.w3.org/2000/svg'><circle r='4'/></svg>"}}, "back": {"mark": "RAR"}}
+         "front": {"subtitle": "x", "art": {"svg": "<svg xmlns='http://www.w3.org/2000/svg'><circle r='4'/></svg>"}}}
     f.update(over)
     return f
 
@@ -356,7 +356,9 @@ def test_published_faces_are_built_from_their_packs_and_all_pass_the_checker():
     built = rc.build_faces(cat)
     served = {p.relative_to(ROOT).as_posix(): p.read_bytes() for p in (ROOT / "api" / "v1" / "faces").rglob("*.json")}
     served["api/v1/faces.json"] = (ROOT / "api" / "v1" / "faces.json").read_bytes()
+    served["api/v1/pop.json"] = (ROOT / "api" / "v1" / "pop.json").read_bytes()
     assert built == served, "run: python cards/rar_card.py faces"
+    built = {k: v for k, v in built.items() if k != "api/v1/pop.json"}
     index = json.loads(served["api/v1/faces.json"])
     names = {c["name"] for c in cat["cards"]}
     for path, raw in built.items():
@@ -385,6 +387,7 @@ def test_faces_never_change_a_card():
     {"foil": "laser"},
     {"front": {"title": "a face can't rename the card"}},
     {"qr": "a face can't bring its own QR code"},
+    {"back": {"mark": "NOT RAR"}},
     {"front": {"subtitle": "x" * 81}},
     {"pack": "Not A Name"},
 ])
@@ -471,3 +474,395 @@ function grids(cs) { return JSON.stringify(cs.map(function (c) { var q = RarCard
         pytest.skip("no JavaScript engine (node) here")
     assert r.returncode == 0, r.stderr[-2000:]
     assert json.loads(r.stdout) == want
+
+
+# ── the press: made cards, stamping, prints, editions (CARDS.md §8.1-8.4, §10) ─────────────────────────
+def _js_go(body, arg):
+    """Run card.js plus `body` (which defines go(arg) -> JSON-able) in node, or JXA on a Mac."""
+    lib = (ROOT / "cards" / "card.js").read_text() + "\nfunction go0(x) { RarCard.setWords(x.sdk); return go(x.arg); }\n"
+    data = json.dumps({"arg": arg, "sdk": (ROOT / "rapp_sdk.py").read_text()})
+    if shutil.which("node"):
+        r = subprocess.run(["node", "-e", lib + body + "\nprocess.stdout.write(JSON.stringify(go0(JSON.parse(require('fs').readFileSync(0, 'utf8')))));"],
+                           input=data, capture_output=True, text=True, timeout=300)
+    elif sys.platform == "darwin" and shutil.which("osascript"):
+        r = subprocess.run(["osascript", "-l", "JavaScript", "-e", lib + body + "\nfunction run(argv) { return JSON.stringify(go0(JSON.parse(argv[0]))); }", data],
+                           capture_output=True, text=True, timeout=300)
+    else:
+        pytest.skip("no JavaScript engine (node) here")
+    assert r.returncode == 0, r.stderr[-2000:]
+    return json.loads(r.stdout)
+
+
+def test_made_cards_prove_themselves_and_match_in_both_implementations():
+    files = {"face.json": b'{"x":"y"}', "night_ferry_agent.py": b"print('hi')\n"}
+    stamp = {"sheet": "ab" * 32, "n": "2", "of": "6", "cut": "10,20,300,420"}
+    card = rc.mint("Night Ferry", "Moves a Mac's life to the next one.", "Someone", files, made="2026-12-12", stamp=stamp)
+    assert card["kind"] == "made" and rc.made_seed(card) == int(card["seed"]) and not card["verified"]
+    assert rc.prove_public(card, card["chant"], lambda p: files[p])
+    forged = dict(card, by="Someone Else")                       # change the record: the words no longer name it
+    assert not rc.prove_public(forged, card["chant"], lambda p: files[p])
+    assert not rc.prove_public(card, card["chant"], lambda p: files[p] + b" ")
+    js = _js_go("""function go(a) { var f = {}; Object.keys(a.files).forEach(function (p) { f[p] = RarCard.utf8(a.files[p]); });
+      return RarCard.mint({ title: a.title, what: a.what, by: a.by, made: a.made, stamp: a.stamp }, f); }""",
+                 {"title": "Night Ferry", "what": "Moves a Mac's life to the next one.", "by": "Someone", "made": "2026-12-12",
+                  "stamp": stamp, "files": {p: b.decode() for p, b in files.items()}})
+    assert js == card
+
+
+def test_stamp_cuts_palettes_and_prints_are_the_same_rules_in_both_implementations():
+    sheet = "5f" * 32
+    cuts = [rc.stamp_cut(1536, 1024, sheet, n) for n in range(1, 13)]
+    assert len({(c["x"], c["y"], c["w"]) for c in cuts}) == 12, "every card of a run is a different cut, if barely"
+    for c in cuts:
+        assert abs(c["w"] / c["h"] - 5 / 7) < 0.01 and c["x"] + c["w"] <= 1536 and c["y"] + c["h"] <= 1024
+    rnd = random.Random(7)
+    w, h = 40, 56
+    px = [rnd.randrange(256) if i % 4 != 3 else 255 for i in range(w * h * 4)]
+    layers = rc.prompt_layers("a ferry \u2014 night crossings", "utilities/backup", "Moving Day. Moves a Mac's whole life.",
+                              at="2026-12-12T22:10Z", weather=rc.weather_words(61, 6.5))
+    js = _js_go("""function go(a) {
+      var cuts = []; for (var n = 1; n <= 12; n++) cuts.push(RarCard.stampCut(1536, 1024, a.sheet, n));
+      return { cuts: cuts, palette: RarCard.stampPalette(a.px, a.w, a.h), prompt: RarCard.composePrompt(a.layers), wx: [RarCard.weatherWords(61, 6.5), RarCard.weatherWords(0, 7.5), RarCard.weatherWords(3), RarCard.weatherWords(42, 1), RarCard.weatherWords("x", 1)],
+               prints: a.seeds.map(function (s) { return RarCard.print(s); }) }; }""",
+                 {"sheet": sheet, "px": px, "w": w, "h": h, "seeds": [str(rc.public_seed("stack", "moving-day")), "1", "12345678901234567890"], "layers": layers})
+    assert js["cuts"] == cuts and js["palette"] == rc.stamp_palette(px, w, h) and js["prompt"] == rc.compose_prompt(layers) and js["wx"] == [rc.weather_words(61, 6.5), rc.weather_words(0, 7.5), rc.weather_words(3, None), rc.weather_words(42, 1), rc.weather_words("x", 1)]
+    assert all(41 <= p["lr"] <= 59 and 41 <= p["tb"] <= 59 or p["misprint"] == "miscut" for p in js["prints"])
+    assert all(abs(c["x"] + c["w"] / 2 - 768) <= 0.03 * c["w"] and abs(c["y"] + c["h"] / 2 - 512) <= 0.03 * c["h"] for c in cuts), "every cut is the sheet's heart"
+
+
+def test_a_stamped_sheet_gives_a_full_card_within_the_size_cap():
+    pytest.importorskip("PIL")
+    from PIL import Image
+    import io
+    img = Image.new("RGB", (1536, 1024))
+    img.putdata([((x * 7) % 256, (y * 3) % 256, (x * y) % 256) for y in range(1024) for x in range(1536)])
+    buf = io.BytesIO(); img.save(buf, "PNG")
+    st = rc.stamp_sheet(buf.getvalue(), 3, 6)
+    out = Image.open(io.BytesIO(st["jpeg"]))
+    assert out.size == (750, 1050) and len(st["jpeg"]) <= rc.STAMP["max"]
+    assert st["stamp"]["n"] == "3" and st["stamp"]["sheet"] == hashlib.sha256(buf.getvalue()).hexdigest()
+
+
+def test_only_the_edition_key_can_stamp_an_edition_and_card_js_agrees():
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+    sk = Ed25519PrivateKey.generate()
+    spki = rc._spki(sk.public_key())
+    rapp, _ = rc._reference()
+    rid = rapp.mint_rappid("test", "edition", spki)
+    keys = [{"id": "test-key", "name": "1st", "title": "1st Edition", "rappid": rid, "spki": rc._b64u(spki)}]
+    seed = str(rc.public_seed("stack", "moving-day"))
+    face = _face(card="moving-day")
+    face["edition"] = {"name": "1st", "key": "test-key", "sheet": "ab" * 32, "cut": "1,2,3,4"}
+    face["edition"]["sig"] = rc._jws(sk, rid, rc.edition_value(seed, face))[0]
+    rc.check_face(face)
+    assert rc.check_edition(face, seed, keys)
+    assert rapp.parse_detached_jws(face["edition"]["sig"])[0] == {"alg": "EdDSA", "b64": False, "crit": ["b64"], "kid": rid}   # rapp/1 §10
+    assert not rc.check_edition(face, str(int(seed) + 1), keys), "an edition can't move to another card"
+    assert not rc.check_edition(dict(face, front={"subtitle": "changed"}), seed, keys), "nor survive a changed face"
+    fake = json.loads(json.dumps(face)); fake["edition"]["sig"] = rc._jws(Ed25519PrivateKey.generate(), rid, rc.edition_value(seed, fake))[0]
+    assert not rc.check_edition(fake, seed, keys), "anyone else's key makes no edition"
+    v = _js_go("function go(a) { return RarCard.canonical(RarCard.editionValue(a.seed, a.face)); }", {"seed": seed, "face": face})
+    assert v == rapp.canonical(rc.edition_value(seed, face))
+
+
+def test_the_page_pins_the_same_edition_keys_as_editions_json_and_every_published_edition_checks():
+    keys = json.loads((ROOT / "cards" / "editions.json").read_text())["keys"]
+    js = _js_go("function go() { return RarCard.EDITION_KEYS; }", None)
+    assert [{k: x[k] for k in ("id", "name", "title", "rappid", "spki", "pq")} for x in keys] == js
+    rapp, _ = rc._reference()
+    assert all(rapp.rappid_parts(k["rappid"])["hash"] == rapp.Hb("rapp/1:rappid", rc.unb64url(k["spki"])) for k in keys), "rapp/1 keyed rappids"
+    assert all(k.get("pq_alg") == "ML-DSA-65" for k in keys), "every edition key is quantum-safe (§8.12)"
+    cards = {c["name"]: c for c in json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"]}
+    for p in (ROOT / "api" / "v1" / "faces" / "first-edition").glob("*.json"):
+        f = json.loads(p.read_text())
+        assert rc.check_edition(f, cards[f["card"]]["seed"]), p.name
+        assert "pqsig" in f["edition"], p.name + ": an edition seal is co-signed with ML-DSA-65"
+        no_pq = dict(f, edition={k: v for k, v in f["edition"].items() if k != "pqsig"})
+        assert not rc.check_edition(no_pq, cards[f["card"]]["seed"]), "a seal can't drop its quantum-safe half"
+
+
+def test_the_press_page_is_built_and_only_reaches_the_sign_in_worker_the_trading_broker_and_the_weather():
+    html = (ROOT / "cards" / "press.html").read_text()
+    lib = (ROOT / "cards" / "card.js").read_text()
+    assert lib in html and (ROOT / "cards" / "card.css").read_text() in html
+    csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]*)"', html).group(1)
+    assert "connect-src 'self' https://rapp-auth.kwildfeuer.workers.dev https://0.peerjs.com wss://0.peerjs.com https://api.open-meteo.com;" in csp
+    assert "unsafe" not in csp and "script-src 'sha256-" in csp
+    assert 'PEERJS_SRI = "sha384-' in html, "the trading library is pinned by its hash"
+    assert "history.replaceState" in html.split("function take(")[1].split("\n")[2], "a trade key leaves the address bar at once"
+
+
+def test_with_artist_art_off_every_card_gets_the_same_valid_standard_front():
+    cards = json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"][:25]
+    faces = _js_go("function go(a) { return a.map(function (c) { return RarCard.standardFace(c, null); }); }", cards)
+    for c, f in zip(cards, faces):
+        f = {k: v for k, v in f.items() if v is not None}
+        rc.check_face(f)
+        assert f["card"] == c["name"] and f["pack"] == "standard" and f["frame"] == "gilt"
+    assert len({json.dumps({k: v for k, v in f.items() if k not in ("card", "front")}, sort_keys=True) for f in faces}) == 1, "one look for all"
+
+
+def test_every_official_card_has_a_real_genre_and_every_prompt_has_all_seven_layers_in_order():
+    g = rc.genres()
+    for r in g["rules"] + [{"to": v} for v in g["fallback"].values()]:
+        a, b = r["to"].split("/")
+        assert b in g["list"][a]["sub"], r["to"]
+    reg = {a["name"]: a for a in json.loads((ROOT / "registry.json").read_text())["agents"]}
+    aud = json.loads((ROOT / "api" / "v1" / "audience" / "map.json").read_text())["map"]
+    for c in json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"]:
+        e = reg.get(c["name"]) or {"name": c["name"], "title": c["title"], "tags": c.get("what", "").lower().split()}
+        gs = rc.genre_of(e, aud.get(c["name"], "x"), g)
+        assert all(rc.genre_title(gs, g))
+    assert rc.genre_of({"genre": "finance/personal", "tags": ["sales"]}, "b", g) == "finance/personal", "an agent may name its own"
+    assert rc.genre_of({"tags": ["agent"], "name": "x/agents"}, "c", g) == "lifestyle/general", "'agent' never decides a genre"
+    L = rc.prompt_layers("s", "business/energy", "c", at="2026-12-12T00:00Z", weather="unknown", g=g)
+    p = rc.compose_prompt(L).split("\n")
+    assert p[0] == rc.RAR_PROMPT and [x.split(":")[0] for x in p[1:]] == ["Series", "Genre", "Sub-genre", "This card", "Painted at", "Weather where it was painted"]
+    for bad in ({k: v for k, v in L.items() if k != "weather"}, dict(L, moment="")):
+        with pytest.raises(ValueError):
+            rc.compose_prompt(bad)
+    r = rc.time_rarity(L["moment"], L["weather"])
+    face = dict(_face(), frame=r["frame"], foil=r["foil"], genre="business/energy", painted={"model": "gpt-image-2.5-flare", "layers": L})
+    rc.check_face(face)
+    for bad in (dict(face, genre="business/nowhere"), dict(face, painted={"model": "m", "layers": dict(L, rar="anything")})):
+        with pytest.raises(ValueError):
+            rc.check_face(bad)
+
+
+def test_rarity_comes_from_the_moment_by_the_same_rules_in_both_implementations():
+    moments = ["2026-12-12T19:18Z", "2026-12-12T19:19Z", "2026-12-12T12:21Z", "2026-12-24T00:00Z", "2027-01-09T05:07Z",
+               "2027-03-03T03:03Z", "2030-06-15T23:59Z", "2026-12-12T10:01Z"]
+    weathers = ["unknown", "a thunderstorm, 20°C", "snow, -3°C", "rain, 6°C"]
+    cases = [[m, w] for m in moments for w in weathers]
+    js = _js_go("function go(a) { return a.map(function (x) { return RarCard.timeRarity(x[0], x[1]); }); }", cases)
+    assert js == [rc.time_rarity(m, w) for m, w in cases]
+    assert rc.time_rarity("2027-01-09T05:07Z")["frame"] == "full" and rc.time_rarity("2027-01-09T05:08Z")["frame"] == "gilt", "odd minutes are full art"
+    assert rc.time_rarity("2026-12-24T00:00Z")["tier"] == "MYTHIC"
+    L = rc.prompt_layers("s", "business/energy", "c", at="2027-01-09T05:08Z", weather="unknown")
+    face = dict(_face(), frame="gilt", foil="none", painted={"model": "m", "layers": L})
+    rc.check_face(face)
+    with pytest.raises(ValueError):
+        rc.check_face(dict(face, frame="full"))   # full art can't be claimed for an even minute
+
+
+
+def test_a_card_always_looks_perfect_and_only_an_appraisal_measures_its_print():
+    seeds = [str(rc.public_seed("stack", "moving-day"))] + [str(i * 7919 + 13) for i in range(700)]
+    a = _js_go("function go(s) { return s.map(function (x) { return RarCard.appraise(x); }); }", seeds)
+    grades = [x["grade"] for x in a]
+    assert set(grades) <= {5, 6, 7, 8, 9, 10} and 0.01 < grades.count(10) / len(grades) < 0.2, "gem mint is uncommon"
+    assert any(x["misprint"] == "miscut" for x in a) and all(x["grade"] <= 8 for x in a if x["misprint"] == "miscut")
+    assert len({x["cert"] for x in a}) == len(a)
+    lib = (ROOT / "cards" / "card.js").read_text()
+    draw = lib[lib.index("  function drawFace("):lib.index("  // ── Stamping cards out of one sheet")]
+    assert "pr.dx" not in draw and "pr.misprint" not in draw and "misprint" not in draw, "nothing of the print is drawn"
+
+
+def test_lenticular_cuts_and_glyphs_are_the_same_rules_in_both_implementations():
+    cuts = [rc.stamp_cut(1536, 1024, "ab" * 32, n) for n in (1, 2, 3)]
+    js = _js_go("function go(a) { return { l: a.map(function (c) { return RarCard.lenticularCut(1536, 1024, c); }), g: RarCard.glyphSvg(['MOSAIC', 'QUASAR']) }; }", cuts)
+    assert js["l"] == [rc.lenticular_cut(1536, 1024, c) for c in cuts]
+    assert all(abs(l["x"] - c["x"]) > 200 for l, c in zip(js["l"], cuts)), "the second cut is a different picture"
+    assert js["g"].count("<path") == 12
+
+
+def test_set_numbers_stats_and_lenticular_art_are_checked():
+    f = dict(_face(), number="023/444")
+    f["front"] = dict(f["front"], stats={"hp": "270", "evolves": "Basic Agent", "needs": ["AZURE_KEY"]})
+    rc.check_face(f)
+    for bad in (dict(f, number="23/444"), dict(f, front=dict(f["front"], stats={"hp": 270})),
+                dict(f, front=dict(f["front"], stats={"evolves": "x\u0007"}))):
+        with pytest.raises(ValueError):
+            rc.check_face(bad)
+
+
+def test_the_card_press_agent_is_pinned_to_these_exact_engine_files_and_presses_by_the_same_rules():
+    src = (ROOT / "cards" / "press" / "card_press_agent.py").read_text()
+    pins = dict(re.findall(r'"([^"]+)": "([0-9a-f]{64})"', src[src.index("# ── engine pins ──"):src.index("# ── end engine pins ──")]))
+    assert set(pins) == set(rc.PRESS_ENGINE), "run: python cards/rar_card.py page"
+    for p, h in pins.items():
+        assert hashlib.sha256((ROOT / p).read_bytes()).hexdigest() == h, f"{p} changed: run python cards/rar_card.py page"
+    pytest.importorskip("PIL")
+    from PIL import Image
+    import io
+    buf = io.BytesIO(); Image.new("RGB", (1536, 1024), (40, 90, 160)).save(buf, "PNG")
+    L = rc.prompt_layers("a harbor", "lifestyle/home", "Harbor Light. Keeps watch.", at="2026-12-12T12:21Z", weather="clear skies, 4°C")
+    out = rc.press_run(buf.getvalue(), "Harbor Light", "Sam", "Keeps watch.", 2, "lifestyle/home", {"model": "m", "layers": L})
+    assert [o[0] for o in out] == ["harbor-light-1-of-2.card.html", "harbor-light-2-of-2.card.html"]
+    for _, html, card in out:
+        got = rc.read_cartridge(html)
+        face = json.loads(got["files"]["face.json"])
+        rc.check_face(face)
+        assert face["frame"] == "full" and face["foil"] == "holo" and "front" in face and "art2" in face["front"], "12:21 on 12/12: full art, mirror, lenticular"
+        assert face["number"] in ("001/002", "002/002") and rc.made_seed(card) == int(card["seed"])
+
+
+
+def test_appraisal_and_parallels_are_the_same_in_both_implementations_and_the_pop_report_is_in_step():
+    seeds = [str(rc.public_seed("stack", "moving-day"))] + [str(i * 104729 + 7) for i in range(300)]
+    js = _js_go("function go(s) { return s.map(function (x) { var a = RarCard.appraise(x); return [a.grade, a.cert, a.misprint]; }); }", seeds)
+    assert js == [[rc.appraise(x)["grade"], rc.appraise(x)["cert"], rc.appraise(x)["misprint"]] for x in seeds]
+    ms = ["2026-12-12T19:%02dZ" % m for m in range(60)]
+    assert _js_go("function go(a) { return a.map(RarCard.parallelOf); }", ms) == [rc.parallel_of(m) for m in ms]
+    assert [rc.parallel_of(m) for m in ("2026-01-01T00:59Z", "2026-01-01T00:07Z", "2026-01-01T00:13Z", "2026-01-01T00:14Z")] == ["BLACK", "GOLD", "SILVER", None]
+    pop = json.loads((ROOT / "api" / "v1" / "pop.json").read_text())
+    assert pop["pop"] == "rar-pop/1" and all(isinstance(v, str) for r in pop["cards"] for k, v in r.items() if k != "marks")
+
+
+
+def test_proofs_ride_inside_a_card_file_and_a_forged_one_is_refused():
+    from cryptography.hazmat.primitives.asymmetric import ec
+    page = (ROOT / "cards" / "index.html").read_text()
+    files = {"moment.txt": b"the first snow, with Sam"}
+    card = rc.mint("First snow", "the first snow this year", "kw", files, made="2026-12-12")
+    out = rc.cartridge(page, card, files)
+    me = rc.new_key()
+    auto = rc.sign_proof(me, card["seed"], "auto", {"by": "kw"})
+    mom = rc.sign_proof(me, card["seed"], "moment", {"place": "Seattle", "feeling": "quiet, happy", "at": "2026-12-12T19:18Z"})
+    out2 = rc.add_proofs(out, page, [auto, mom])
+    got = rc.read_cartridge(out2)
+    assert got["proofs"] == [auto, mom] and rc.read_cartridge(rc.add_proofs(out2, page, [auto]))["proofs"] == [auto, mom]
+    for bad in (dict(auto, body={"by": "someone else"}), dict(auto, card="1"), dict(auto, kind="stats")):
+        with pytest.raises(ValueError):
+            rc.check_proof(bad, card["seed"])
+
+
+
+def test_rar_cards_2_is_locked_by_its_vectors():
+    want = json.loads((ROOT / "cards" / "spec" / "vectors.json").read_text())
+    assert want["spec"] == "rar-cards/2"
+    assert json.loads(json.dumps(rc.spec_vectors(), sort_keys=True)) == want, "a locked rule changed: that is a new version"
+
+
+
+def test_the_browser_gives_the_locked_answers_too():
+    v = json.loads((ROOT / "cards" / "spec" / "vectors.json").read_text())
+    got = _js_go("""function go(v) { var o = {home: {}, cry: {}, shiny: {}, sky: {}, moon: {}, weather: {}, conditions: {}, parallel: {}};
+      Object.keys(v.home).forEach(function (s) { o.home[s] = RarCard.home(s); o.cry[s] = RarCard.cry(s); o.shiny[s] = String(RarCard.shiny(s, "rappid:@local/example:abababababababababababababababababababababababababababababababab")); });
+      Object.keys(v.sky).forEach(function (k) { o.sky[k] = RarCard.sky(k.split(" ")[0], k.split(" ")[1]); });
+      Object.keys(v.moon).forEach(function (m) { o.moon[m] = RarCard.moon(m); o.parallel[m] = RarCard.parallelOf(m) || ""; });
+      Object.keys(v.weather).forEach(function (w) { o.weather[w] = RarCard.weatherBucket(w); });
+      Object.keys(v.conditions).forEach(function (k) { var c = RarCard.conditions(k.split(" ")[0], k.split(" ")[1], "light rain"); c.key = RarCard.speciesKey(c); var sp = RarCard.species(c); c.species = sp.no + " " + sp.name; o.conditions[k] = c; });
+      o.rars = RarCard.RARS; o.deckSeed = RarCard.deckSeed("alaska-card", "eagle-theft");
+      o.firstShiny = String(RarCard.shiny(v.shiny["first shiny seed for the example rappid"], "rappid:@local/example:abababababababababababababababababababababababababababababababab"));
+      return o; }""", v)
+    for k in ("home", "cry", "sky", "moon", "weather", "conditions", "parallel"):
+        assert got[k] == v[k], k
+    assert got["shiny"] == {s: v["shiny"][s] for s in v["home"]} and got["firstShiny"] == "true"
+    assert got["rars"] == rc.rars(), "card.js carries cards/rars.json as it is"
+    assert got["deckSeed"] == v["deck_seed"]["alaska-card eagle-theft"]
+    seen = {rc.species(dict(world=w, sky=a, moon=b, weather=x))["no"] for w in ("earth", "mars", "simulation") for a in ("dawn", "day", "dusk", "night")
+            for b in ("new", "waxing", "full", "waning") for x in ("storm", "snow", "rain", "fog", "cloud", "clear", "unknown")}
+    assert seen == {"%03d" % i for i in range(1, 337)}, "336 species, each once"
+
+
+def test_the_base_card_is_howards_alaska_card_and_his_page_carries_its_deck():
+    from cryptography.hazmat.primitives.asymmetric import ec
+    d = json.loads((ROOT / "cards" / "decks" / "alaska-card" / "deck.json").read_text())
+    assert rc.check_deck(d) is d and len(d["cards"]) == 34
+    idx = json.loads((ROOT / "cards" / "decks" / "index.json").read_text())
+    assert idx["decks"]["alaska-card"]["set"] == "preprint" and idx["sets"][0] == dict(idx["sets"][0], set="preprint", order="0")
+    assert rc.deck_in_page((ROOT / "cards" / "decks" / "alaska-card" / "index.html").read_text()) == d
+    assert rc.claim_link(d, "eagle-theft") == "https://blazingbeard.github.io/alaskacard/?c=eagle-theft"   # his printed QR contract
+    assert rc.cred(d, ["stepped-ashore"])["rank"] == "Cheechako" and rc.cred(d, [c["id"] for c in d["cards"]])["rank"] == "Southeast Legend"
+    bare = {"deck": "rar-deck/1", "id": "x", "title": "X", "by": "me", "place": "here", "claim": "https://e.example/?c=", "series": {"one": "One"},
+            "tiers": ["common"], "ranks": [["0", "New"]], "back": [], "cards": [{"id": "a", "title": "A", "line": "Do it.", "tier": "common", "points": "1", "series": "one"}]}
+    assert rc.check_deck(bare)   # the base needs nothing else
+    for bad in (dict(bare, place=""), dict(bare, claim="http://e.example/?c="), dict(bare, ranks=[["5", "x"]]),
+                dict(bare, cards=[dict(bare["cards"][0], tier="shiny")]), dict(bare, cards=[dict(bare["cards"][0], points=5)])):
+        with pytest.raises(ValueError):
+            rc.check_deck(bad)
+    seed = rc.deck_seed("alaska-card", "storm-kayak")
+    me, friend = rc.new_key(), rc.new_key(pq=False)
+    e = rc.sign_proof(me, seed, "earned", {"deck": "alaska-card", "id": "storm-kayak", "at": "2026-12-12T19:18Z"})
+    w = rc.sign_proof(friend, seed, "witness", {"deck": "alaska-card", "id": "storm-kayak", "at": "2026-12-12T19:18Z"})
+    assert rc.check_proof(e, seed) and rc.check_proof(w, seed) and e["rappid"] != w["rappid"]
+
+
+
+def test_a_post_is_a_base_card_in_a_persons_own_deck():
+    d = rc.new_deck("Sam's cards", "Sam", "Seattle", "https://kody-w.github.io/RAR/cards/deck.html#c=")
+    d = rc.post(d, "First snow of the year, and the dog lost his mind.", at="2026-12-12T19:18Z")
+    d = rc.post(d, "Second take.", at="2026-12-12T19:18Z", series="winter")
+    assert [c["id"] for c in d["cards"]][-2:] == ["2026-12-12t19-18z", "2026-12-12t19-18z-2"] and d["series"]["winter"] == "Winter"
+    assert rc.check_deck(d) and d["cards"][-1]["points"] == "0" and d["cards"][-1]["tier"] == "common"
+    with pytest.raises(ValueError):
+        rc.post(d, "x" * 281)
+
+
+
+def test_a_sealed_pack_proves_its_contents_and_whether_it_was_ripped():
+    from cryptography.hazmat.primitives.asymmetric import ec
+    sender, me, them = (rc.new_key() for _ in range(3))
+    d = json.loads((ROOT / "cards" / "decks" / "alaska-card" / "deck.json").read_text())
+    pk, key = rc.make_pack(sender, "A pack from Ketchikan", d["cards"][:5], to=me["rappid"])
+    assert rc.pack_status(pk) == {"status": "sealed"} and key not in json.dumps(pk)
+    with pytest.raises(ValueError):
+        rc.rip_request(them, pk)                                   # sealed to someone else
+    req = rc.rip_request(me, pk)
+    receipt = rc.release(sender, pk, req, key)
+    assert rc.rip(pk, receipt) == d["cards"][:5]
+    assert rc.pack_status(pk, [receipt])["status"] == "ripped" and rc.pack_status(pk, [receipt])["by"] == me["rappid"]
+    with pytest.raises(ValueError):
+        rc.release(them, pk, req, key)                             # only the sender releases
+    with pytest.raises(ValueError):
+        rc.rip(pk, dict(receipt, key=rc._b64u(bytes(32))))        # a forged receipt doesn't check
+    swapped = dict(pk, count="6")
+    with pytest.raises(ValueError):
+        rc.check_pack(swapped)                                     # changed after sealing
+
+
+
+def test_every_signature_is_rapp1_with_one_eternal_rappid_and_a_quantum_safe_half():
+    rapp, _ = rc._reference()
+    k = rc.new_key()
+    seed = rc.deck_seed("alaska-card", "storm-kayak")
+    body = {"deck": "alaska-card", "id": "storm-kayak", "at": "2026-12-12T19:18Z"}
+    p = rc.sign_proof(k, seed, "earned", body)
+    # rapp/1: a §6.2 keyed rappid, and a §10 detached JWS the reference itself verifies
+    assert rapp.rappid_valid(p["rappid"]) and p["rappid"].startswith("rappid:@local/holder:")
+    assert rapp.verify_detached_jws(rc._unsigned(p), p["sig"], rc.unb64url(p["spki"]), expected_kid=p["rappid"]) == (True, "ok")
+    assert rc.check_proof(p, seed) and rc.quantum_safe(p)
+    # eternal: the same key reuses its stored rappid, and adding the quantum-safe half doesn't change it
+    again = rc.holder(k["ec"], None, rappid=k["rappid"])
+    assert again["rappid"] == k["rappid"] == rc.sign_proof(again, seed, "earned", body)["rappid"]
+    with pytest.raises(ValueError):
+        rc.holder(rc.new_key()["ec"], rappid=k["rappid"])                      # a rappid belongs to one key
+    # both halves must check
+    other = rc.new_key()
+    with pytest.raises(ValueError):
+        rc.check_proof(dict(p, pqsig=rc.sign_proof(dict(k, pq=other["pq"]), seed, "earned", body)["pqsig"]), seed)
+    with pytest.raises(ValueError):
+        rc.check_proof({x: v for x, v in p.items() if x != "pqsig"}, seed)      # can't drop its ML-DSA half
+    with pytest.raises(ValueError):
+        rc.check_proof(dict(p, pq=other["pq"] and rc._identity(other)["pq"]), seed)   # nor swap the ML-DSA key
+    plain = rc.sign_proof(rc.holder(k["ec"], None, rappid=k["rappid"]), seed, "earned", body)
+    assert rc.check_proof(plain, seed) and not rc.quantum_safe(plain)        # rapp/1 alone still reads, not quantum-safe
+    pk, key = rc.make_pack(k, "pq pack", [{"id": "a"}])
+    assert rc.quantum_safe(pk) and rc.rip(pk, rc.release(k, pk, rc.rip_request(other, pk), key)) == [{"id": "a"}]
+    assert not any("rappid:v" in json.dumps(x) for x in (p, pk))              # no legacy form (rapp/1 §11)
+
+
+def test_a_quantum_safe_seal_needs_both_keys_and_old_seals_still_open():
+    priv, pub = rc.keypair()
+    _, kem_pub = rc.kem_keys(priv)
+    path, content = "cards/abc/20261212T000000Z.sealed", b"an egg" * 50
+    blob = rc.seal(pub, path, {"kind": "egg"}, content, kem_pub=kem_pub)
+    assert blob[:3] == b"RC3" and rc.open_sealed(priv, path, blob) == ({"kind": "egg"}, content)
+    other, _ = rc.keypair()
+    for bad in ((other, path, blob), (priv, "cards/abc/moved.sealed", blob), (priv, path, blob[:-1] + bytes([blob[-1] ^ 1]))):
+        with pytest.raises(Exception):
+            rc.open_sealed(*bad)
+    old = rc.seal(pub, path, {"kind": "egg"}, content)
+    assert old[:3] == b"RC2" and rc.open_sealed(priv, path, old)[1] == content
+    assert rc.kem_keys(priv)[1] == kem_pub, "the ML-KEM key comes from the card's secret: nothing new to keep"
+
+
+
+def test_the_set_page_shows_the_preprint_then_the_1st_edition_and_reaches_only_its_own_site():
+    html = (ROOT / "cards" / "set.html").read_text()
+    csp = re.search(r'http-equiv="Content-Security-Policy" content="([^"]*)"', html).group(1)
+    assert "connect-src 'self'" in csp and "https:" not in csp
+    assert '<script src="card.js"></script>' in html and "decks/alaska-card/deck.json" in html
+    assert html.index('id="preprint"') < html.index('id="first-edition"')
+    assert "api/v1/faces/first-edition/" in html and "R.drawFace(" in html   # every face drawn by card.js, which checks its seal

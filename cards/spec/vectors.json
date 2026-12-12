@@ -1,0 +1,458 @@
+{
+ "appraise": {
+  "1": {
+   "cert": "F926AE89BD",
+   "grade": 9,
+   "label": "MINT",
+   "misprint": null
+  },
+  "1129858206658460268775": {
+   "cert": "432664D70D",
+   "grade": 9,
+   "label": "MINT",
+   "misprint": null
+  },
+  "18446744073709551615": {
+   "cert": "BA44567BA4",
+   "grade": 8,
+   "label": "NM-MT",
+   "misprint": null
+  },
+  "42": {
+   "cert": "2BEE9464E5",
+   "grade": 9,
+   "label": "MINT",
+   "misprint": null
+  },
+  "9007199254740993": {
+   "cert": "82D45707A7",
+   "grade": 9,
+   "label": "MINT",
+   "misprint": null
+  }
+ },
+ "chant": {
+  "1": "ANVIL FORGE FORGE FORGE FORGE FORGE FORGE",
+  "1129858206658460268775": "DIVE SPOKE WRENCH AMASS SCHEME FULCRUM DOLMEN",
+  "18446744073709551615": "VERTEX VERTEX VERTEX VERTEX VERTEX VERTEX BIND",
+  "42": "PYRE FORGE FORGE FORGE FORGE FORGE FORGE",
+  "9007199254740993": "ANVIL FORGE FORGE FORGE FORGE CHISEL FORGE"
+ },
+ "conditions": {
+  "1 2026-06-21T00:00Z": {
+   "cell": "N08.25 E000.25",
+   "key": "earth/night/waxing/rain",
+   "moon": "waxing",
+   "sky": "night",
+   "species": "046 Waxing Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "1 2026-12-12T19:18Z": {
+   "cell": "N08.25 E000.25",
+   "key": "earth/night/waxing/rain",
+   "moon": "waxing",
+   "sky": "night",
+   "species": "046 Waxing Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "1 2026-12-24T23:07Z": {
+   "cell": "N08.25 E000.25",
+   "key": "earth/night/full/rain",
+   "moon": "full",
+   "sky": "night",
+   "species": "047 Full-moon Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "1 2027-01-01T11:59Z": {
+   "cell": "N08.25 E000.25",
+   "key": "earth/day/waning/rain",
+   "moon": "waning",
+   "sky": "day",
+   "species": "040 Waning Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "1129858206658460268775 2026-06-21T00:00Z": {
+   "cell": "S10.75 E130.75",
+   "key": "earth/day/waxing/rain",
+   "moon": "waxing",
+   "sky": "day",
+   "species": "038 Waxing Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "1129858206658460268775 2026-12-12T19:18Z": {
+   "cell": "S10.75 E130.75",
+   "key": "earth/night/waxing/rain",
+   "moon": "waxing",
+   "sky": "night",
+   "species": "046 Waxing Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "1129858206658460268775 2026-12-24T23:07Z": {
+   "cell": "S10.75 E130.75",
+   "key": "earth/day/full/rain",
+   "moon": "full",
+   "sky": "day",
+   "species": "039 Full-moon Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "1129858206658460268775 2027-01-01T11:59Z": {
+   "cell": "S10.75 E130.75",
+   "key": "earth/night/waning/rain",
+   "moon": "waning",
+   "sky": "night",
+   "species": "048 Waning Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "18446744073709551615 2026-06-21T00:00Z": {
+   "cell": "S64.25 W128.75",
+   "key": "earth/day/waxing/rain",
+   "moon": "waxing",
+   "sky": "day",
+   "species": "038 Waxing Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "18446744073709551615 2026-12-12T19:18Z": {
+   "cell": "S64.25 W128.75",
+   "key": "earth/day/waxing/rain",
+   "moon": "waxing",
+   "sky": "day",
+   "species": "038 Waxing Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "18446744073709551615 2026-12-24T23:07Z": {
+   "cell": "S64.25 W128.75",
+   "key": "earth/day/full/rain",
+   "moon": "full",
+   "sky": "day",
+   "species": "039 Full-moon Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "18446744073709551615 2027-01-01T11:59Z": {
+   "cell": "S64.25 W128.75",
+   "key": "earth/night/waning/rain",
+   "moon": "waning",
+   "sky": "night",
+   "species": "048 Waning Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "42 2026-06-21T00:00Z": {
+   "cell": "N60.25 E114.75",
+   "key": "earth/day/waxing/rain",
+   "moon": "waxing",
+   "sky": "day",
+   "species": "038 Waxing Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "42 2026-12-12T19:18Z": {
+   "cell": "N60.25 E114.75",
+   "key": "earth/night/waxing/rain",
+   "moon": "waxing",
+   "sky": "night",
+   "species": "046 Waxing Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "42 2026-12-24T23:07Z": {
+   "cell": "N60.25 E114.75",
+   "key": "earth/dawn/full/rain",
+   "moon": "full",
+   "sky": "dawn",
+   "species": "035 Full-moon Dawn Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "42 2027-01-01T11:59Z": {
+   "cell": "N60.25 E114.75",
+   "key": "earth/night/waning/rain",
+   "moon": "waning",
+   "sky": "night",
+   "species": "048 Waning Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "9007199254740993 2026-06-21T00:00Z": {
+   "cell": "S61.75 W130.25",
+   "key": "earth/day/waxing/rain",
+   "moon": "waxing",
+   "sky": "day",
+   "species": "038 Waxing Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "9007199254740993 2026-12-12T19:18Z": {
+   "cell": "S61.75 W130.25",
+   "key": "earth/day/waxing/rain",
+   "moon": "waxing",
+   "sky": "day",
+   "species": "038 Waxing Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "9007199254740993 2026-12-24T23:07Z": {
+   "cell": "S61.75 W130.25",
+   "key": "earth/day/full/rain",
+   "moon": "full",
+   "sky": "day",
+   "species": "039 Full-moon Day Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  },
+  "9007199254740993 2027-01-01T11:59Z": {
+   "cell": "S61.75 W130.25",
+   "key": "earth/night/waning/rain",
+   "moon": "waning",
+   "sky": "night",
+   "species": "048 Waning Night Pattermole",
+   "weather": "rain",
+   "world": "earth"
+  }
+ },
+ "cry": {
+  "1": {
+   "notes": [
+    {
+     "hz": "1060",
+     "ms": "148"
+    },
+    {
+     "hz": "883",
+     "ms": "74"
+    },
+    {
+     "hz": "530",
+     "ms": "140"
+    },
+    {
+     "hz": "1060",
+     "ms": "109"
+    },
+    {
+     "hz": "662",
+     "ms": "120"
+    }
+   ],
+   "wave": "square"
+  },
+  "1129858206658460268775": {
+   "notes": [
+    {
+     "hz": "586",
+     "ms": "70"
+    },
+    {
+     "hz": "704",
+     "ms": "168"
+    },
+    {
+     "hz": "704",
+     "ms": "139"
+    },
+    {
+     "hz": "660",
+     "ms": "133"
+    },
+    {
+     "hz": "660",
+     "ms": "97"
+    }
+   ],
+   "wave": "square"
+  },
+  "18446744073709551615": {
+   "notes": [
+    {
+     "hz": "738",
+     "ms": "129"
+    },
+    {
+     "hz": "394",
+     "ms": "143"
+    },
+    {
+     "hz": "525",
+     "ms": "153"
+    },
+    {
+     "hz": "492",
+     "ms": "66"
+    },
+    {
+     "hz": "591",
+     "ms": "75"
+    }
+   ],
+   "wave": "triangle"
+  },
+  "42": {
+   "notes": [
+    {
+     "hz": "1000",
+     "ms": "125"
+    },
+    {
+     "hz": "666",
+     "ms": "100"
+    },
+    {
+     "hz": "937",
+     "ms": "94"
+    },
+    {
+     "hz": "937",
+     "ms": "120"
+    },
+    {
+     "hz": "1000",
+     "ms": "119"
+    }
+   ],
+   "wave": "triangle"
+  },
+  "9007199254740993": {
+   "notes": [
+    {
+     "hz": "1268",
+     "ms": "76"
+    },
+    {
+     "hz": "1268",
+     "ms": "127"
+    },
+    {
+     "hz": "845",
+     "ms": "76"
+    },
+    {
+     "hz": "1056",
+     "ms": "132"
+    },
+    {
+     "hz": "951",
+     "ms": "107"
+    }
+   ],
+   "wave": "sine"
+  }
+ },
+ "deck_seed": {
+  "alaska-card eagle-theft": "7766351628986421785"
+ },
+ "home": {
+  "1": {
+   "cell": "N08.25 E000.25",
+   "lat": "8.25",
+   "lng": "0.25",
+   "world": "earth"
+  },
+  "1129858206658460268775": {
+   "cell": "S10.75 E130.75",
+   "lat": "-10.75",
+   "lng": "130.75",
+   "world": "earth"
+  },
+  "18446744073709551615": {
+   "cell": "S64.25 W128.75",
+   "lat": "-64.25",
+   "lng": "-128.75",
+   "world": "earth"
+  },
+  "42": {
+   "cell": "N60.25 E114.75",
+   "lat": "60.25",
+   "lng": "114.75",
+   "world": "earth"
+  },
+  "9007199254740993": {
+   "cell": "S61.75 W130.25",
+   "lat": "-61.75",
+   "lng": "-130.25",
+   "world": "earth"
+  }
+ },
+ "moon": {
+  "2026-06-21T00:00Z": "waxing",
+  "2026-12-12T19:18Z": "waxing",
+  "2026-12-24T23:07Z": "full",
+  "2027-01-01T11:59Z": "waning"
+ },
+ "parallel": {
+  "2026-06-21T00:00Z": "",
+  "2026-12-12T19:18Z": "",
+  "2026-12-24T23:07Z": "GOLD",
+  "2027-01-01T11:59Z": "BLACK"
+ },
+ "shiny": {
+  "1": "false",
+  "1129858206658460268775": "false",
+  "18446744073709551615": "false",
+  "42": "false",
+  "9007199254740993": "false",
+  "first shiny seed for the example rappid": "322"
+ },
+ "sky": {
+  "2026-06-21T00:00Z 0": "night",
+  "2026-12-12T19:18Z 0": "night",
+  "2026-12-24T23:07Z 0": "night",
+  "2027-01-01T11:59Z 0": "day"
+ },
+ "spec": "rar-cards/2",
+ "time_rarity": {
+  "2026-06-21T00:00Z": {
+   "foil": "holo",
+   "frame": "gilt",
+   "marks": [
+    "ON THE HOUR",
+    "MIRROR",
+    "MIDNIGHT"
+   ],
+   "tier": "MYTHIC"
+  },
+  "2026-12-12T19:18Z": {
+   "foil": "shimmer",
+   "frame": "gilt",
+   "marks": [
+    "TWIN DATE"
+   ],
+   "tier": "UNCOMMON"
+  },
+  "2026-12-24T23:07Z": {
+   "foil": "shimmer",
+   "frame": "full",
+   "marks": [
+    "FULL ART"
+   ],
+   "tier": "UNCOMMON"
+  },
+  "2027-01-01T11:59Z": {
+   "foil": "holo",
+   "frame": "full",
+   "marks": [
+    "FULL ART",
+    "TWIN DATE"
+   ],
+   "tier": "RARE"
+  }
+ },
+ "weather": {
+  "clear sky": "clear",
+  "drizzle": "rain",
+  "fog": "fog",
+  "heavy snow": "snow",
+  "overcast": "cloud",
+  "thunderstorm, 12 C": "storm",
+  "unknown": "unknown"
+ }
+}

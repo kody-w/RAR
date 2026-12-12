@@ -990,7 +990,7 @@
 
   <!-- Subtle Drop Watermark -->
   <div id="chat-watermark">
-    Drag & Drop .py Agents Here
+    Drag & Drop .py Agents or .card.html Cards Here
     <svg viewBox="0 0 24 24"><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg>
   </div>
 
@@ -6147,7 +6147,9 @@ function handleAgentDrop(event) {
   const files = event.dataTransfer.files;
   for (const file of files) {
     const isHolocard = /\.rappid\.json$/i.test(file.name) || /\.json$/i.test(file.name);
-    if (file.name.endsWith('.py')) {
+    if (/\.html?$/i.test(file.name)) {               // a RAR card file (.card.html): load the agent it carries
+      file.text().then(t => hotLoadCardFile(file.name, t));
+    } else if (file.name.endsWith('.py')) {
       const reader = new FileReader();
       reader.onload = () => hotLoadAgent(file.name, reader.result);
       reader.readAsText(file);
@@ -6271,6 +6273,32 @@ window.addEventListener('load', () => setTimeout(async () => {
     try { history.replaceState(null, '', location.origin + location.pathname + location.search); } catch (e) {}
   }
 }, 1500));
+
+// ── RAR card files (cards/CARDS.md §7): a .card.html carries its agent; every file is checked against the card's
+// own fingerprints before anything loads. Same install path as a dropped .py.
+async function hotLoadCardFile(name, text) {
+  try {
+    const doc = new DOMParser().parseFromString(text, 'text/html');
+    const rec = doc.getElementById('rar-card'), man = doc.getElementById('rapp-html-manifest');
+    if (!rec || !man) { showToast(name + ' is not a RAR card file', true); return 0; }
+    const card = JSON.parse(rec.textContent), manifest = JSON.parse(man.textContent);
+    let loaded = 0;
+    for (const [pi, part] of manifest.parts.entries()) {
+      if (part.kind !== 'application') continue;
+      for (const [fi, f] of part.files.entries()) {
+        if (!f.path.startsWith('rar_card/files/') || !f.path.endsWith('.py')) continue;
+        const path = f.path.slice('rar_card/files/'.length);
+        const bytes = Uint8Array.from(atob(doc.getElementById('rapp-html-file-' + pi + '-' + fi).textContent.trim()), c => c.charCodeAt(0));
+        const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)), b => b.toString(16).padStart(2, '0')).join('');
+        if (!card.files || card.files[path] !== hash) { showToast(path + " doesn't match the card's fingerprint: not loaded", true); continue; }
+        hotLoadAgent(path.split('/').pop(), new TextDecoder().decode(bytes)); loaded++;
+      }
+    }
+    if (!loaded) showToast((card.title || name) + ' carries no agent to load');
+    return loaded;
+  } catch (e) { showToast('Could not read ' + name + ': ' + e.message, true); return 0; }
+}
+window.hotLoadCardFile = hotLoadCardFile;
 
 function hotLoadAgent(filename, source) {
   // Extract docstring (used for description fallback)

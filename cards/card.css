@@ -1,0 +1,133 @@
+  /* Faces (CARDS.md §8): an artist's dress for a card. Colors come from the face; layout and safety from here. */
+  .faces { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin: 0 0 10px; }
+  .faces button { width: auto; margin: 0; padding: 6px 12px; font-size: 13px; border-radius: 999px; background: #21262d; border: 1px solid #30363d; }
+  .faces button.on { background: #1f6feb; border-color: #58a6ff; }
+  .face { --ink: #e6edf3; --paper: #161b22; --accent: #58a6ff; --frame: #30363d;
+          width: min(340px, 86vw); aspect-ratio: 5 / 7; margin: 0 auto 6px; perspective: 1200px; cursor: pointer; position: relative; }
+  .face .turn { position: absolute; inset: 0; transition: transform .7s; transform-style: preserve-3d;
+                transform: rotateX(var(--rx, 0deg)) rotateY(calc(var(--flip, 0deg) + var(--ry, 0deg))); }
+  .face.flipped { --flip: 180deg; }
+  .face.lit .turn { transition: transform .12s ease-out; }   /* follow the light closely */
+  .face.turning .turn { transition: transform .7s; }           /* but turn over slowly */
+  .face .side { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 16px;
+                background: var(--paper); color: var(--ink); overflow: hidden; display: flex; flex-direction: column; box-sizing: border-box;
+                padding: 12px; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
+  .face .back { transform: rotateY(180deg); align-items: center; justify-content: center; text-align: center; }
+  .frame-plain .side { border: 2px solid var(--frame); }
+  .frame-gilt .side { border: 3px double var(--frame); }
+  .frame-holo .side { border: 3px solid var(--frame); outline: 1px solid var(--accent); outline-offset: -8px; }
+  .frame-ink .side { border: 6px solid var(--frame); }
+  /* frame "full": the art is the whole card (stamped from one picture, CARDS.md §8.1); words sit on fixed scrims */
+  .frame-full .side { border: 2px solid var(--frame); padding: 0; }
+  .frame-full .front .fbg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .frame-full .front .fhead { position: relative; margin: 0; padding: 12px 14px 26px;
+                               background: linear-gradient(to bottom, rgba(0,0,0,.72), rgba(0,0,0,0)); }
+  .frame-full .front .fart { flex: 1; border: 0; background: transparent; }
+  .frame-full .front .flow { position: relative; padding: 34px 14px 12px;
+                              background: linear-gradient(to top, rgba(0,0,0,.86) 62%, rgba(0,0,0,0)); }
+  .frame-full .front .ftype { border-color: rgba(255,255,255,.25); }
+  .fhead { display: flex; flex-direction: column; margin-bottom: 8px; }
+  .ftitle { font-weight: 750; font-size: 18px; line-height: 1.15; }
+  .fsub { font-style: italic; color: var(--accent); font-size: 13px; }
+  .fart { flex: 1; min-height: 0; border: 1px solid var(--frame); border-radius: 6px; overflow: hidden; background: #000; }
+  .fart img, .bart { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ftype { font-size: 12px; padding: 6px 2px; border-bottom: 1px solid var(--frame); opacity: .9; }
+  .ftext { font-size: 12px; line-height: 1.35; padding: 6px 2px 0; }
+  .ftext b { color: var(--accent); }
+  .fflavor { font-style: italic; opacity: .75; margin-top: 4px; }
+  .ffoot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 6px; font-size: 11px; font-weight: 750;
+           letter-spacing: .08em; color: var(--accent); }
+  .fcorner { border: 1px solid var(--frame); border-radius: 6px; padding: 2px 8px; font-size: 18px; color: var(--ink); letter-spacing: 0; }
+  .foil { position: absolute; inset: 0; border-radius: 16px; pointer-events: none; mix-blend-mode: color-dodge; opacity: 0; }
+  .foil-holo .foil { opacity: .22; background: conic-gradient(from 0deg, #ff6ad5, #c774e8, #ad8cff, #8795e8, #94d0ff, #7cffcb, #fffb96, #ff6ad5);
+                     background-size: 200% 200%; animation: foil 7s linear infinite; }
+  .foil-shimmer .foil { opacity: .18; background: linear-gradient(115deg, transparent 35%, #fff 50%, transparent 65%); background-size: 250% 100%;
+                        animation: foil 5s ease-in-out infinite; }
+  .flipped .foil { display: none; }
+  @keyframes foil { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+  @media (prefers-reduced-motion: reduce) { .face .turn { transition: none; } .foil { animation: none !important; } }
+  .credit { text-align: center; margin: 0 0 14px; }
+  /* scratch-off: over the front until scratched away (then remembered) */
+  .scratch { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 14px; touch-action: none; cursor: grab; z-index: 5;
+             transition: opacity .6s; }
+  .scratch.gone { opacity: 0; pointer-events: none; }
+  /* the RAR back: one design on every card, whatever its face (CARDS.md §8) */
+  .face .side.rarback { color: #efe6cf; border: 3px solid #b8975a; outline: 1px solid rgba(184,151,90,.55); outline-offset: -9px; padding: 18px;
+      background: repeating-conic-gradient(from 0deg at 50% 46%, rgba(227,193,90,.07) 0deg 7deg, rgba(0,0,0,0) 7deg 45deg),
+                  radial-gradient(circle at 50% 45%, #3a2f1c 0%, #1b1610 55%, #0f0c08 100%); }
+  .rarback .bmark { font-size: 32px; font-weight: 800; letter-spacing: .18em; color: #e3c15a; margin: 0 0 16px .18em;
+                    text-shadow: 0 1px 0 #6e4c10, 0 0 18px rgba(227,193,90,.35); }
+  .rarback .bqr { width: 58%; background: #fff; border-radius: 10px; padding: 7px; box-shadow: 0 0 0 3px #b8975a, 0 8px 24px rgba(0,0,0,.5); }
+  .rarback .bqr img { width: 100%; display: block; image-rendering: pixelated; }
+  .rarback .bscan { font-size: 11px; color: #c9b98f; margin-top: 12px; letter-spacing: .02em; }
+  .rarback .btitle { font-weight: 700; font-size: 16px; margin-top: 4px; color: #efe6cf; }
+  /* light (after the grail's holo card): see card.js light() */
+  .face .glare, .face .prism, .face .fresnel, .face .lines { position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+      mix-blend-mode: screen; opacity: 0; transition: opacity .35s; z-index: 3; }
+  .face.lit .glare, .face.lit .prism, .face.lit .fresnel, .face.lit .lines { opacity: 1; }
+  .face .glare { background: radial-gradient(ellipse 60% 80% at var(--mx, 50%) var(--my, 50%),
+      rgba(255,255,255,.24) 0%, rgba(255,220,150,.10) 22%, rgba(0,200,255,.05) 40%, transparent 70%); }
+  .face .prism { background: linear-gradient(calc(var(--angle, 0deg) + 90deg), transparent 0%, rgba(255,0,120,.09) 14%,
+      rgba(255,165,0,.07) 24%, rgba(255,255,0,.05) 34%, rgba(0,255,100,.07) 44%, rgba(0,180,255,.09) 54%,
+      rgba(100,0,255,.07) 64%, transparent 80%); }
+  .face .fresnel { background: radial-gradient(ellipse at var(--mx, 50%) var(--my, 50%), transparent 35%,
+      rgba(0,255,255,.08) 65%, rgba(255,0,255,.12) 100%); }
+  .face .lines { mix-blend-mode: overlay; background: repeating-linear-gradient(calc(105deg + var(--angle, 0deg) * .3),
+      transparent 0, rgba(255,255,255,.03) 1px, transparent 3px, rgba(255,255,255,.02) 4px, transparent 6px); }
+  .face .fart img, .face .fbg { transition: transform .12s ease-out; translate: calc((.5 - var(--px, .5)) * 8px) calc((.5 - var(--py, .5)) * 8px); }
+  .face.reveal .front::after { content: ""; position: absolute; inset: 0; z-index: 6; pointer-events: none; border-radius: inherit;
+      background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.65) 48%, rgba(255,240,200,.35) 52%, transparent 70%);
+      background-size: 260% 100%; animation: sweep 1.1s ease-out forwards; mix-blend-mode: screen; }
+  @keyframes sweep { from { background-position: 120% 0; } to { background-position: -40% 0; } }
+  /* the edition stamp: small, in the corner, like a printed card's (CARDS.md §8.3) */
+  .seal { position: absolute; right: 10px; top: 10px; z-index: 4; width: 24px; height: 24px; border-radius: 50%;
+          display: flex; align-items: center; justify-content: center; color: #3b2a07; font-size: 8px; letter-spacing: 0;
+          background: radial-gradient(circle at 35% 30%, #fff3c4, #e2bd55 55%, #9c6f1c);
+          box-shadow: 0 0 0 1px rgba(59,42,7,.6), 0 1px 3px rgba(0,0,0,.5); }
+  .seal b { font-weight: 800; line-height: 1; }
+  @media (prefers-reduced-motion: reduce) { .face .turn { transform: rotateY(var(--flip, 0deg)); } .face.reveal .front::after { animation: none; } }
+  .face { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  /* set number and rarity symbol; agent stats (CARDS.md §8.8) */
+  .rsym { color: var(--accent); font-size: 1.15em; letter-spacing: 0; } .fnum { letter-spacing: .5px; opacity: .85; }
+  .fhp { float: right; font-size: 12px; letter-spacing: .5px; color: var(--accent); margin-left: 8px; } .fhp b { font-size: 18px; }
+  .fevo { font-size: 10px; opacity: .8; font-style: italic; margin-top: 2px; } .fneeds { font-size: 10.5px; opacity: .85; margin-top: 4px; }
+  /* lenticular: the second cut shows as the card tilts one way */
+  .face .lent { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: clamp(0, calc((var(--px, .5) - .5) * 8), 1); transition: opacity .1s; }
+  .face .fart { position: relative; }
+  /* etched foil: holo light only along the art's lines */
+  .face .etch { position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0; transition: opacity .35s; mix-blend-mode: color-dodge;
+      -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
+      background: linear-gradient(calc(var(--angle, 0deg) + 60deg), #ff5ec4, #ffd84a, #5effb1, #4ac8ff, #b05eff, #ff5ec4); background-size: 200% 200%;
+      background-position: var(--mx, 50%) var(--my, 50%); }
+  .face.lit .etch { opacity: .85; }
+  /* UV ink: invisible until UV light */
+  .face .uvink { position: absolute; left: 10%; right: 10%; top: 38%; z-index: 6; pointer-events: none; text-align: center; font: 600 9px/1.6 ui-monospace, Menlo, monospace;
+      letter-spacing: 1px; color: #d6b8ff; opacity: 0; transition: opacity .4s; text-shadow: 0 0 6px #a35cff, 0 0 14px #7a2cff; word-break: break-all; }
+  .face.uv .uvink { opacity: 1; } .face.uv .front > :not(.uvink) { filter: brightness(.4) saturate(.5) hue-rotate(220deg); }
+  /* glyphs on the back: the chant in RAR's script */
+  .rarback .bglyph { width: 54%; margin-top: 10px; opacity: 0; transition: opacity .4s; }   /* UV ink: seen only under UV light */
+  .face.uv .rarback .bglyph { opacity: 1; filter: drop-shadow(0 0 3px #a35cff) drop-shadow(0 0 8px #7a2cff); }
+  /* the slab */
+  .slablabel { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; max-width: 300px; margin: 0 auto 6px; padding: 8px 12px; border-radius: 8px;
+      background: linear-gradient(#f4f1e6, #d9d3bf); color: #1b1813; font: 11px/1.3 system-ui, sans-serif; border: 2px solid #b9b2a0; }
+  .slablabel b { grid-column: 1 / -1; letter-spacing: 2px; font-size: 10px; color: #7a5b16; } .slablabel .g { font-weight: 800; font-size: 13px; text-align: right; }
+  .face.inslab { outline: 10px solid rgba(220,230,240,.18); outline-offset: 6px; border-radius: 18px; box-shadow: 0 0 0 16px rgba(255,255,255,.06); }
+  .appraisal { display: flex; gap: 14px; align-items: flex-start; max-width: 520px; margin: 22px auto 0; font-size: 12px; }
+  .appraisal svg.centering { width: 110px; flex: none; } .appraisal table { border-collapse: collapse; flex: 1; }
+  .appraisal td { padding: 3px 8px; border-bottom: 1px solid rgba(255,255,255,.08); } .appraisal td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+  /* numbered parallels: the serial stamped in the parallel's own ink (§8.9) */
+  .fpar { padding: 0 5px; border-radius: 3px; font-weight: 800; letter-spacing: .5px; }
+  .fpar.par-silver { background: linear-gradient(90deg, #8d97a3, #e8edf2, #8d97a3); color: #1b1f24; }
+  .fpar.par-gold { background: linear-gradient(90deg, #a77b1c, #ffe08a, #a77b1c); color: #2a1d05; }
+  .fpar.par-black { background: #050505; color: #f2f2f2; box-shadow: 0 0 0 1px #c9a84c; }
+  /* Rars (§12): the species line, its type, home on the back, shiny, and verified proofs */
+  .frar { font-size: 10px; letter-spacing: .3px; margin: 2px 0; opacity: .9; }
+  .frar .rtype { margin-left: 4px; padding: 0 4px; border-radius: 3px; font-size: 8px; font-weight: 800; background: rgba(0,0,0,.25); }
+  .rtype.t-awe { color: #c9b6ff } .rtype.t-joy { color: #ffd36b } .rtype.t-calm { color: #8fe3d1 } .rtype.t-courage { color: #ff8a6b }
+  .rtype.t-wonder { color: #7cc7ff } .rtype.t-longing { color: #f0a6d8 } .rtype.t-grief { color: #b8c2cc } .rtype.t-first { color: #ffffff }
+  .rarback .bhome { font-size: 9px; letter-spacing: 1px; opacity: .7; margin-top: 4px; }
+  .face.shiny .front { box-shadow: inset 0 0 0 2px rgba(255,255,255,.55), inset 0 0 24px rgba(180,220,255,.35); }
+  .fshiny { color: #bfe6ff; text-shadow: 0 0 6px #8fd0ff; }
+  .proofs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .proofs .proof { font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; color: #c9a84c; }
+  .proofs .k-auto { color: #e8d7a0 } .proofs .k-game-used { color: #9fd7a0 } .proofs .k-battle { color: #ff9f8a } .proofs .k-moment { color: #9cc9ff }

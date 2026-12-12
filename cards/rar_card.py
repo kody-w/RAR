@@ -8,12 +8,15 @@ Chants, seeds, links and public proofs use only the standard library. Locks and 
     python rar_card.py seed WORD x7          the seed for a chant
     python rar_card.py public KIND NAME      a public card's seed, chant and link (team: --catalog owner/repo)
     python rar_card.py page                  re-inline card.js into cards/index.html and re-pin its CSP
+    python rar_card.py press SHEET --title T --by NAME [--what LINE] [--run 6] [--agent F.py] [-o DIR]
+                                             make your own cards: a run stamped from one sheet (needs Pillow)
+    python rar_card.py agent CARD.card.html [-o DIR]   load a card's agent into a Brainstem (checked first)
     python rar_card.py faces [--check]       build (or check) api/v1/faces.json and api/v1/faces/<pack>/<card>.json
     python rar_card.py cartridge NAME|LINK   one .html that holds the card and its files, verifiable and offline
     python rar_card.py vectors               regenerate tests/rar_card_vectors.json (Python and card.js must match)
 """
 import base64
-import hashlib
+import calendar, hashlib, math, time, urllib.request
 import json
 import os
 import re
@@ -35,7 +38,10 @@ SCRYPT_N, SCRYPT_R, SCRYPT_P = 2 ** 17, 8, 1
 LOCK_AAD = b"rar/2 lock"
 SEAL_INFO = b"rar/2 seal"
 SEAL_MAGIC = b"RC2"
+SEAL_MAGIC_PQ = b"RC3"            # hybrid: X25519 and ML-KEM-768 (CARDS.md §5, §8.12)
+SEAL_INFO_PQ = b"rar/2 seal pq"
 KINDS = ("agent", "stack", "egg", "brainstem", "archive", "key")
+MADE_FIELDS = ("card", "kind", "name", "title", "what", "by", "version", "made", "stamp", "files")
 
 
 # ── 1. seeds and chants ──────────────────────────────────────────────────────────────────────────
@@ -83,6 +89,639 @@ def public_seed(kind, name, catalog=None):
     if catalog:
         return _first70(f"rar/2 team\0{catalog}\0{kind}\0{name}".encode())
     return _first70(f"rar/2 public\0{kind}\0{name}".encode())
+
+
+def made_seed(card):
+    """A made card's seed: a fingerprint of its own record (files included), so its words name exactly its content."""
+    core = {k: card[k] for k in MADE_FIELDS if k in card}
+    return _first70(("rar/2 made\0" + canonical_json(core)).encode("utf-8"))
+
+
+def stamp_cut(w, h, sheet_hex, n):
+    """Where card n of a print run is cut from a w×h sheet whose bytes hash to sheet_hex (CARDS.md §8.1)."""
+    if not re.fullmatch(r"[0-9a-f]{64}", sheet_hex) or n < 1:
+        raise ValueError("a cut needs the sheet's fingerprint and the card's number")
+    d = hashlib.sha256(f"rar/2 stamp\0{sheet_hex}\0{n}".encode()).digest()
+    u = lambda i: (d[i] * 256 + d[i + 1]) / 65536
+    zoom = 1 + u(0) * 0.06                     # 1.00 to 1.06: always the heart of the picture
+    ch = int(min(h, w * 7 / 5) / zoom)
+    cw = int(ch * 5 / 7)
+    at = lambda room, size, v: max(0, min(room, math.floor(room / 2 + (v * 2 - 1) * 0.02 * size)))
+    return {"x": at(w - cw, cw, u(2)), "y": at(h - ch, ch, u(4)), "w": cw, "h": ch}   # centered, give or take 2%
+
+
+STAMP = {"width": 750, "height": 1050, "ask": "1536x1024", "max": 120000, "run": 6}
+
+
+# ── The prompt (CARDS.md §8.5). Every sheet is painted under one prompt built from seven layers, always in this
+# order: RAR's own words, the series (the pack or run), the card's genre and sub-genre, the card itself (from its
+# agent.py or record), the moment it was painted (UTC) and the weather where it was painted. The layers are kept in
+# the card's face, so anyone can see exactly what was asked for. card.js composePrompt is the same, word for word.
+PROMPT_ORDER = ("rar", "series", "genre", "subgenre", "card", "moment", "weather")
+PROMPT_LABELS = {"series": "Series", "genre": "Genre", "subgenre": "Sub-genre", "card": "This card",
+                 "moment": "Painted at", "weather": "Weather where it was painted"}
+RAR_PROMPT = ("A wide, richly detailed illustration for a set of RAR trading cards, full bleed edge to edge, with "
+              "interesting details spread across the whole picture so any part of it could be a card. No text, no "
+              "letters, no numbers, no logos, no border, no frame.")
+GENRES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "genres.json")
+
+
+def compose_prompt(layers):
+    """The one prompt a sheet is painted under, from its layers (all seven, each a short string)."""
+    if not isinstance(layers, dict) or set(layers) != set(PROMPT_ORDER) or not all(isinstance(layers[k], str) and 0 < len(layers[k]) <= 700 for k in PROMPT_ORDER):
+        raise ValueError("a prompt needs all seven layers: " + ", ".join(PROMPT_ORDER))
+    return "\n".join(layers[k] if k == "rar" else PROMPT_LABELS[k] + ": " + layers[k] for k in PROMPT_ORDER)
+
+
+def genres():
+    with open(GENRES_PATH, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def genre_of(entry, audience="x", g=None):
+    """'genre/subgenre' for a catalog entry (registry agent or stack): its own `genre` if it names a real one, else the
+    first rule one of its words matches, else the fallback for its audience (b, c or x)."""
+    g = g or genres()
+    own = str(entry.get("genre") or "")
+    if "/" in own and own.split("/")[1] in g["list"].get(own.split("/")[0], {}).get("sub", {}):
+        return own
+    words = set()
+    for t in list(entry.get("tags") or []) + [entry.get("category") or "", entry.get("name") or "", entry.get("display_name") or entry.get("title") or ""]:
+        t = str(t).lower(); words.add(t)
+        words.update(w for w in re.split(r"[^a-z0-9]+", t) if w)
+    up = str((entry.get("industry_context") or {}).get("upstream_path") or "").split("/")
+    if len(up) > 2: words.add(up[2])
+    words -= {"agent", "agents"}
+    for r in g["rules"]:
+        if words & set(r["any"]):
+            return r["to"]
+    return g["fallback"].get(audience, g["fallback"]["x"])
+
+
+def genre_title(gs, g=None):
+    g = g or genres(); a, b = gs.split("/")
+    return g["list"][a]["title"], g["list"][a]["sub"][b]["title"]
+
+
+WMO = ((0, 1, "clear skies"), (2, 3, "clouds"), (45, 48, "fog"), (51, 57, "drizzle"), (61, 67, "rain"), (71, 77, "snow"),
+       (80, 82, "rain showers"), (85, 86, "snow showers"), (95, 99, "a thunderstorm"))
+
+
+def weather_words(code, temp_c):
+    """A weather reading in words (card.js weatherWords, the same): '<conditions>, <n>°C', or 'unknown'."""
+    try:
+        code = int(code)
+    except (TypeError, ValueError):
+        return "unknown"
+    cond = next((w for lo, hi, w in WMO if lo <= code <= hi), None)
+    if cond is None:
+        return "unknown"
+    return cond + (", %d\u00b0C" % round(float(temp_c)) if isinstance(temp_c, (int, float)) else "")
+
+
+def weather_here():
+    """The weather where this press is, as rapp_dogg reads it: the coordinates come only from RAPP_AMBIENT_LATLON or
+    ~/.rapp-ambient on this computer; nothing geolocates. Only the words are kept, never the coordinates."""
+    latlon = os.getenv("RAPP_AMBIENT_LATLON")
+    local = os.path.expanduser("~/.rapp-ambient")
+    if not latlon and os.path.exists(local):
+        latlon = open(local).read().strip()
+    if not latlon:
+        return "unknown"
+    try:
+        lat, lon = [round(float(x), 1) for x in latlon.split(",")[:2]]
+        url = "https://api.open-meteo.com/v1/forecast?latitude=%s&longitude=%s&current=weather_code,temperature_2m" % (lat, lon)
+        with urllib.request.urlopen(url, timeout=10) as r:
+            cur = json.loads(r.read().decode()).get("current", {})
+        return weather_words(cur.get("weather_code"), cur.get("temperature_2m"))
+    except Exception:
+        return "unknown"
+
+
+def moment(t=None):
+    return time.strftime("%Y-%m-%dT%H:%MZ", time.gmtime(t))
+
+
+# ── Rarity from the moment (CARDS.md §8.6). A painted card's look comes from when it was painted (its `moment`
+# layer, UTC) and the weather, by fixed rules, so it can't be chosen, only caught. On an edition the moment is
+# signed, so its rarity is proven; on a made card it is the maker's word. card.js timeRarity is the same.
+SYNODIC = 29.530588853          # days from one new moon to the next
+NEW_MOON = 947182440            # 2000-01-06T18:14Z, a new moon, in Unix seconds
+TIERS = ("COMMON", "UNCOMMON", "RARE", "MYTHIC")
+
+
+def time_rarity(at, weather="unknown"):
+    """-> {tier, marks, frame, foil} for a moment 'YYYY-MM-DDTHH:MMZ'. Marks, in order:
+    FULL ART (an odd minute: the art runs edge to edge), ON THE HOUR (minute 00), MIRROR (HH:MM reads the same both
+    ways), MIDNIGHT (hour 00), TWIN DATE (day = month), FULL MOON (within 18 hours of one), STORM (thunder or snow).
+    Tier: no marks common, one uncommon, two rare, three or more mythic. Foil: mythic and rare holo, uncommon
+    shimmer, common none."""
+    m = re.fullmatch(r"(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)Z", str(at))
+    if not m:
+        raise ValueError("a moment is YYYY-MM-DDTHH:MMZ")
+    y, mo, d, hh, mm = (int(x) for x in m.groups())
+    import calendar
+    days = (calendar.timegm((y, mo, d, hh, mm, 0)) - NEW_MOON) / 86400
+    phase = (days % SYNODIC) / SYNODIC
+    hhmm = "%02d%02d" % (hh, mm)
+    marks = [k for k, on in (("FULL ART", mm % 2 == 1), ("ON THE HOUR", mm == 0), ("MIRROR", hhmm == hhmm[::-1]),
+                             ("MIDNIGHT", hh == 0), ("TWIN DATE", d == mo), ("FULL MOON", abs(phase - 0.5) * SYNODIC <= 0.75),
+                             ("STORM", "thunderstorm" in str(weather) or "snow" in str(weather))) if on]
+    tier = TIERS[min(len(marks), 3)]
+    return {"tier": tier, "marks": marks, "frame": "full" if "FULL ART" in marks else "gilt",
+            "foil": {"MYTHIC": "holo", "RARE": "holo", "UNCOMMON": "shimmer"}.get(tier, "none")}
+
+
+# ── Numbered parallels (CARDS.md §8.9): a few minutes of each hour print a parallel. The set's cards that landed in
+# one are numbered in the order they were painted, so "07/25" means the 7th of 25, and a lone one is 1/1.
+PARALLELS = (("BLACK", lambda m: m == 59), ("GOLD", lambda m: m % 15 == 7), ("SILVER", lambda m: m % 10 == 3))
+
+
+def parallel_of(at):
+    """The parallel a moment prints, or None (card.js parallelOf, the same)."""
+    m = int(re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:(\d\d)Z", str(at)).group(1))
+    return next((n for n, on in PARALLELS if on(m)), None)
+
+
+def _jsround(x):   # JavaScript's Math.round, so the appraisal is the same number in both
+    return math.floor(x + 0.5)
+
+
+def print_quirks(seed):
+    """What an appraisal measures (card.js print, the same). Never drawn."""
+    h = hashlib.sha256(("rar/2 print\0" + str(seed)).encode()).digest(); i = [0]
+    def u():
+        v = h[i[0]] / 255; i[0] += 1; return v
+    pm = lambda mx: _jsround((u() * 2 - 1) * mx * 10) / 10
+    sub = lambda v: 8.5 if v < 0.06 else 9 if v < 0.2 else 9.5 if v < 0.45 else 10
+    p = {"lr": _jsround((50 + pm(9)) * 10) / 10}
+    p["tb"] = _jsround((50 + pm(9)) * 10) / 10
+    p["ink"] = _jsround((0.98 + u() * 0.04) * 1000) / 1000
+    p["corners"], p["edges"], p["surface"], p["misprint"] = sub(u()), sub(u()), sub(u()), None
+    roll = h[i[0]] * 256 + h[i[0] + 1]; i[0] += 2
+    if roll < 655:
+        side = -1 if u() < 0.5 else 1
+        p["misprint"], p["lr"] = "miscut", _jsround((50 + side * (15 + u() * 12)) * 10) / 10
+    elif roll < 983:
+        p["misprint"], p["ink"] = "ink flood", 1.12
+    elif roll < 1147:
+        p["misprint"] = "foil shift"
+    elif roll < 1163:
+        p["misprint"] = "inverted back"
+    return p
+
+
+GRADES = {10: "GEM MINT", 9: "MINT", 8: "NM-MT", 7: "NEAR MINT", 6: "EX-MT", 5: "EXCELLENT"}
+
+
+def appraise(seed):
+    """A card's grade, from its seed (card.js appraise, the same): what a grading service would find (§8.7)."""
+    p = print_quirks(seed)
+    worst = max(p["lr"], 100 - p["lr"], p["tb"], 100 - p["tb"])
+    cg = 10 if worst <= 55 else 9 if worst <= 60 else 8 if worst <= 65 else 7 if worst <= 70 else 6 if worst <= 75 else 5
+    g = math.floor(min(cg, p["corners"], p["edges"], p["surface"]))
+    if p["misprint"] == "ink flood": g = min(g, 8)
+    if p["misprint"] == "foil shift": g = min(g, 9)
+    return {"grade": g, "label": GRADES[g], "cert": hashlib.sha256(("rar/2 appraisal\0" + str(seed)).encode()).hexdigest()[:10].upper(),
+            "misprint": p["misprint"]}
+
+
+def pop_report(faces, by_name):
+    """The population report (§8.10): every signed card's rarity, parallel and grade, and how many share each."""
+    rows = []
+    for f in faces:
+        c = by_name[f["card"]]; L = f["painted"]["layers"]; r = time_rarity(L["moment"], L["weather"]); a = appraise(c["seed"])
+        par = f.get("parallel") or {}
+        rows.append({"card": c["name"], "title": c["title"], "number": f.get("number", ""), "tier": r["tier"], "marks": r["marks"],
+                     "parallel": par.get("name", ""), "serial": par.get("serial", ""), "grade": str(a["grade"]), "label": a["label"],
+                     "cert": a["cert"], "rookie": "RC" if "RC" in (f.get("front") or {}).get("badges", []) else ""})
+    pop = {}
+    for r in rows:
+        k = f'{r["tier"]} {r["label"]} {r["grade"]}' + (f' {r["parallel"]}' if r["parallel"] else "")
+        pop[k] = pop.get(k, 0) + 1
+    for r in rows:
+        r["pop"] = str(pop[f'{r["tier"]} {r["label"]} {r["grade"]}' + (f' {r["parallel"]}' if r["parallel"] else "")])
+    return {"pop": "rar-pop/1", "set": "1st Edition", "cards": sorted(rows, key=lambda r: r["number"]),
+            "totals": {k: str(v) for k, v in sorted(pop.items())}}
+
+
+# ── Rars (CARDS.md §12): what lives on a card. Every rule here is fixed by cards/spec/vectors.json.
+def _h(tag, *parts):
+    return hashlib.sha256(("rar/2 " + tag + "\0" + "\0".join(str(x) for x in parts)).encode()).digest()
+
+
+WORLDS = (("earth", 205), ("mars", 30), ("simulation", 21))          # out of 256: about 80%, 12%, 8%
+
+
+def home(seed):
+    """A card's home: a world and a cell 0.5 degrees across (about 50 km), even over the sphere. Never a point (§12.2)."""
+    h = _h("home", seed)
+    u1, u2 = int.from_bytes(h[0:4], "big") / 2 ** 32, int.from_bytes(h[4:8], "big") / 2 ** 32
+    lat, lng = math.degrees(math.asin(2 * u1 - 1)), u2 * 360 - 180
+    clat, clng = math.floor(lat * 2) / 2 + 0.25, math.floor(lng * 2) / 2 + 0.25
+    world, n = None, h[8]
+    for w, share in WORLDS:
+        if n < share:
+            world = w; break
+        n -= share
+    return {"world": world, "cell": "%s%05.2f %s%06.2f" % ("N" if clat >= 0 else "S", abs(clat), "E" if clng >= 0 else "W", abs(clng)),
+            "lat": "%.2f" % clat, "lng": "%.2f" % clng}
+
+
+def sky(at, lng):
+    """The sky over a place at a moment: dawn, day, dusk or night, by local solar time (§12.3)."""
+    m = re.fullmatch(r"\d{4}-\d\d-\d\dT(\d\d):(\d\d)Z", at)
+    hour = (int(m.group(1)) + int(m.group(2)) / 60 + float(lng) / 15) % 24
+    return "dawn" if 5 <= hour < 7 else "day" if 7 <= hour < 17 else "dusk" if 17 <= hour < 19 else "night"
+
+
+def moon(at):
+    """The moon at a moment: new, waxing, full or waning (§12.3)."""
+    t = calendar.timegm(time.strptime(at, "%Y-%m-%dT%H:%MZ"))
+    age = ((t - NEW_MOON) / 86400) % SYNODIC
+    return "new" if age < 1.85 or age > SYNODIC - 1.85 else "full" if abs(age - SYNODIC / 2) < 1.85 else "waxing" if age < SYNODIC / 2 else "waning"
+
+
+WEATHER_BUCKETS = (("storm", ("thunder", "hail")), ("snow", ("snow",)), ("rain", ("rain", "drizzle", "shower")),
+                   ("fog", ("fog", "mist")), ("cloud", ("cloud", "overcast")), ("clear", ("clear", "sun", "fair")))
+
+
+def weather_bucket(words):
+    w = str(words).lower()
+    return next((b for b, keys in WEATHER_BUCKETS if any(k in w for k in keys)), "unknown")
+
+
+TYPES = ("awe", "joy", "calm", "courage", "wonder", "longing", "grief", "first")
+
+
+def conditions(seed, at, weather):
+    """Everything a Rar's species comes from: its home, and the sky, moon and weather at its moment (§12.3)."""
+    hm = home(seed)
+    return {"world": hm["world"], "cell": hm["cell"], "sky": sky(at, hm["lng"]), "moon": moon(at), "weather": weather_bucket(weather)}
+
+
+def species_key(c):
+    """The species pool a set of conditions opens: the same conditions always open the same pool (§12.3)."""
+    return "/".join((c["world"], c["sky"], c["moon"], c["weather"]))
+
+
+def shiny(seed, rappid):
+    """Shiny for this owner: about 1 in 4096, from the card and the owner's rappid together (§12.6)."""
+    h = _h("shiny", seed, rappid)
+    return int.from_bytes(h[:2], "big") < 16
+
+
+CRY_STEPS = ("1", "9/8", "5/4", "4/3", "3/2", "5/3", "15/8", "2")
+CRY_WAVES = ("sine", "triangle", "square", "sawtooth")
+
+
+def cry(seed):
+    """A Rar's cry: five notes from its seed, played by the page (§12.7). Strings only."""
+    h = _h("cry", seed)
+    base = 180 + h[0] * 2
+    notes = []
+    for i in range(5):
+        a, b = CRY_STEPS[h[1 + i] % 8].split("/") if "/" in CRY_STEPS[h[1 + i] % 8] else (CRY_STEPS[h[1 + i] % 8], "1")
+        notes.append({"hz": str(base * int(a) // int(b)), "ms": str(60 + h[6 + i] % 120)})
+    return {"wave": CRY_WAVES[h[11] % 4], "notes": notes}
+
+
+# ── The base card (CARDS.md §0): a deck of cards you earn, as Howard's Alaska Card made them. Everything else is optional.
+DECK = "rar-deck/1"
+DECK_KEYS = {"deck", "id", "title", "by", "place", "claim", "series", "tiers", "ranks", "back", "cards"}
+CARD_KEYS = {"id", "title", "line", "story", "tier", "points", "series", "serial", "mark", "scene"}
+SLUG = r"[a-z0-9][a-z0-9-]{0,47}"
+
+
+def check_deck(d):
+    """A deck (rar-deck/1), checked. Strings only; a place is a name, never a point; a claim link ends in ?c= or #c=."""
+    if not isinstance(d, dict) or d.get("deck") != DECK or not DECK_KEYS <= set(d) or set(d) - DECK_KEYS - {"art", "x"}:
+        raise ValueError("not a rar-deck/1")
+    if not re.fullmatch(SLUG, str(d["id"])) or not all(isinstance(d[k], str) and d[k].strip() for k in ("title", "by", "place")):
+        raise ValueError("a deck has an id (lower-case, dashes), a title, a maker and a place (a name, never a point)")
+    if not (isinstance(d["claim"], str) and re.fullmatch(r"https://[^\s?#]+[?#]c=", d["claim"])):
+        raise ValueError("a deck's claim link is https and ends in ?c= or #c=: the card's id follows it")
+    if not (isinstance(d["series"], dict) and d["series"] and all(re.fullmatch(SLUG, k) and isinstance(v, str) for k, v in d["series"].items())):
+        raise ValueError("a deck has at least one series")
+    if not (isinstance(d["tiers"], list) and d["tiers"] and all(isinstance(t, str) and re.fullmatch(SLUG, t) for t in d["tiers"]) and len(set(d["tiers"])) == len(d["tiers"])):
+        raise ValueError("a deck's tiers are its own names, lowest first")
+    rk = d["ranks"]
+    if not (isinstance(rk, list) and rk and all(isinstance(r, list) and len(r) == 2 and isinstance(r[0], str) and re.fullmatch(r"\d{1,6}", r[0]) and isinstance(r[1], str) for r in rk)
+            and rk[0][0] == "0" and [int(r[0]) for r in rk] == sorted(int(r[0]) for r in rk)):
+        raise ValueError("ranks are [cred, name] pairs, from 0 up")
+    if not (isinstance(d["back"], list) and all(isinstance(b, str) and re.fullmatch(SLUG, b) for b in d["back"])):
+        raise ValueError("a deck's back is the list of things a holder writes on a card")
+    ids = set()
+    for c in d["cards"]:
+        if not isinstance(c, dict) or not {"id", "title", "line", "tier", "points", "series"} <= set(c) or set(c) - CARD_KEYS:
+            raise ValueError("a card has id, title, line, tier, points and series (story, serial, mark and scene are optional)")
+        if c["id"] in ids or not re.fullmatch(SLUG, c["id"]) or c["tier"] not in d["tiers"] or c["series"] not in d["series"] \
+                or not (isinstance(c["points"], str) and re.fullmatch(r"\d{1,5}", c["points"])) or not all(isinstance(v, str) for v in c.values()):
+            raise ValueError("card " + str(c.get("id")) + " isn't well formed")
+        ids.add(c["id"])
+    if not ids:
+        raise ValueError("a deck has at least one card")
+    return d
+
+
+def deck_in_page(html):
+    """The deck a card page carries in <script type="application/json" id="rar-deck">, checked."""
+    m = re.search(r'<script type="application/json" id="rar-deck">(.*?)</script>', html, re.S)
+    if not m:
+        raise ValueError("that page carries no rar-deck")
+    return check_deck(json.loads(m.group(1)))
+
+
+def new_deck(title, by, place, claim, deck_id=None):
+    """A person's own deck: their profile, which their posts are cards in (§0.2)."""
+    did = deck_id or (re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:40].strip("-") or "deck")
+    return check_deck({"deck": DECK, "id": did, "title": title, "by": by, "place": place, "claim": claim,
+                       "series": {"posts": "Posts"}, "tiers": ["common", "uncommon", "rare", "mythic"], "ranks": [["0", "New"]],
+                       "back": ["date", "location", "witness", "story", "photo"], "cards": [{"id": "hello", "title": "Hello", "line": "My first card.",
+                       "tier": "common", "points": "0", "series": "posts"}]})
+
+
+def post(d, line, title=None, story=None, at=None, series="posts", tier=None, points="0"):
+    """A post: a new card in a person's deck, its id its moment (§0.2). Returns the deck, checked."""
+    at = at or moment()
+    cid = re.sub(r"[^a-z0-9]+", "-", at.lower()).strip("-")
+    n, base = 2, cid
+    while any(c["id"] == cid for c in d["cards"]):
+        cid, n = base + "-" + str(n), n + 1
+    line = " ".join(str(line).split())
+    if not line or len(line) > 280:
+        raise ValueError("a post's line is 1 to 280 characters; more goes in its story")
+    if series not in d["series"]:
+        d = dict(d, series=dict(d["series"], **{series: series.replace("-", " ").title()}))
+    card = {"id": cid, "title": title or line[:40], "line": line, "tier": tier or d["tiers"][0], "points": str(points), "series": series}
+    if story:
+        card["story"] = str(story)
+    return check_deck(dict(d, cards=d["cards"] + [card]))
+
+
+def claim_link(d, card_id):
+    return d["claim"] + card_id
+
+
+def deck_seed(deck_id, card_id):
+    """Optional (the chant extension): a deck card's own seed, the same for everyone."""
+    return int.from_bytes(_h("deck", deck_id, card_id)[:8], "big")
+
+
+def cred(d, earned):
+    """Points and rank from the cards earned (ids); each card counts once."""
+    pts = sum(int(c["points"]) for c in d["cards"] if c["id"] in set(earned))
+    return {"cred": str(pts), "rank": [r[1] for r in d["ranks"] if int(r[0]) <= pts][-1]}
+
+
+RARS_PATH = HERE / "rars.json"
+
+
+def rars():
+    return json.loads(RARS_PATH.read_text(encoding="utf-8"))
+
+
+def species(c, table=None):
+    """A Rar's species from its conditions: the family is its world and weather, the form its sky and moon. Its Rardex
+    number counts families in table order, 16 forms each (§12.3)."""
+    t = table or rars()
+    worlds = list(t["worlds"])
+    fams = [f for w in worlds for f in t["worlds"][w]["families"]]
+    fi = next(i for i, f in enumerate(fams) if worlds[i // 7] == c["world"] and f["weather"] == c["weather"])
+    forms = list(t["forms"])
+    oi = forms.index(c["sky"] + "/" + c["moon"])
+    return {"no": "%03d" % (fi * len(forms) + oi + 1), "name": t["forms"][forms[oi]] + " " + fams[fi]["name"],
+            "family": fams[fi]["name"], "lore": fams[fi]["lore"]}
+
+
+def rar_type(genre=None, feeling=None, table=None):
+    """A Rar's type: from the feeling a person gave its moment, else from the card's genre (§12.3)."""
+    t = table or rars()
+    f = str(feeling or "").lower()
+    hit = next((x for x in t["types"] if x in f), None)
+    return hit or t["genre_type"].get(str(genre or "").split("/")[0], "wonder")
+
+
+def spec_vectors():
+    """The golden values that lock rar-cards/2: every rule, on fixed inputs (cards/spec/vectors.json)."""
+    seeds = ["1", "42", "9007199254740993", str(public_seed("stack", "moving-day")), "18446744073709551615"]
+    moments = ["2026-12-12T19:18Z", "2026-06-21T00:00Z", "2027-01-01T11:59Z", "2026-12-24T23:07Z"]
+    out = {"spec": "rar-cards/2", "home": {}, "sky": {}, "moon": {}, "weather": {}, "shiny": {}, "cry": {},
+           "time_rarity": {}, "parallel": {}, "appraise": {}, "chant": {}, "conditions": {}}
+    for sd in seeds:
+        out["home"][sd] = home(sd)
+        out["cry"][sd] = cry(sd)
+        out["appraise"][sd] = appraise(sd)
+        out["chant"][sd] = " ".join(chant_of(int(sd)))
+        out["shiny"][sd] = str(shiny(sd, "rappid:@local/example:abababababababababababababababababababababababababababababababab")).lower()
+        for m in moments:
+            c = conditions(sd, m, "light rain")
+            out["conditions"][sd + " " + m] = dict(c, key=species_key(c), species=species(c)["no"] + " " + species(c)["name"])
+    for m in moments:
+        out["sky"][m + " 0"] = sky(m, "0")
+        out["moon"][m] = moon(m)
+        out["time_rarity"][m] = time_rarity(m, "clear sky")
+        out["parallel"][m] = parallel_of(m) or ""
+    for w in ("thunderstorm, 12 C", "heavy snow", "drizzle", "fog", "overcast", "clear sky", "unknown"):
+        out["weather"][w] = weather_bucket(w)
+    out["deck_seed"] = {"alaska-card eagle-theft": str(deck_seed("alaska-card", "eagle-theft"))}
+    rare = next(str(i) for i in range(100000) if shiny(str(i), "rappid:@local/example:abababababababababababababababababababababababababababababababab"))
+    out["shiny"]["first shiny seed for the example rappid"] = rare
+    return out
+
+
+def prompt_layers(series, gs, card_words, at=None, weather=None, g=None):
+    """The seven layers for one sheet. series: the pack's or run's prompt; gs: 'genre/subgenre'; card_words: the card."""
+    g = g or genres(); a, b = gs.split("/")
+    ga, gb = g["list"][a], g["list"][a]["sub"][b]
+    return {"rar": RAR_PROMPT, "series": str(series)[:700], "genre": ga["title"] + ". " + ga["prompt"],
+            "subgenre": gb["title"] + ". " + gb["prompt"], "card": str(card_words)[:700],
+            "moment": at or moment(), "weather": weather or "unknown"}
+
+
+def stamp_palette(rgba, w, h):
+    """The card's colors, read from its stamped pixels (card.js stampPalette, rule for rule)."""
+    low, best = [0, 0, 0, 0], []
+    for y in range(0, h, 4):
+        for x in range(0, w, 4):
+            i = (y * w + x) * 4
+            r, g, b = rgba[i], rgba[i + 1], rgba[i + 2]
+            if y >= h * 2 / 3:
+                low[0] += r; low[1] += g; low[2] += b; low[3] += 1
+            mx, mn = max(r, g, b), min(r, g, b)
+            best.append(((mx - mn) * 1000 + mx, r, g, b))
+    best.sort(key=lambda t: (-t[0], -t[1], -t[2], -t[3]))
+    top = best[:max(1, len(best) // 20)]
+    n = len(top)
+    paper = [low[k] / low[3] * 0.45 for k in range(3)]
+    accent = [sum(t[k + 1] for t in top) / n for k in range(3)]
+    lum = lambda c: 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+    if lum(accent) < 110:
+        accent = [v + (255 - v) * 0.45 for v in accent]
+    h6 = lambda c: "#" + "".join(f"{max(0, min(255, int(v + 0.5) if v >= 0 else 0)):02x}" for v in c)
+    return {"paper": h6(paper), "ink": "#f4f1ea" if lum(paper) < 120 else "#16130f", "accent": h6(accent),
+            "frame": h6([(accent[k] + paper[k]) / 2 for k in range(3)])}
+
+
+def lenticular_cut(w, h, cut):
+    """A lenticular card's second cut: the same size, from the far side of the sheet (card.js lenticularCut)."""
+    return {"x": 0 if cut["x"] >= (w - cut["w"]) / 2 else w - cut["w"], "y": cut["y"], "w": cut["w"], "h": cut["h"]}
+
+
+def stamp_sheet(sheet, n, of, at=None):
+    """Card n of a run, stamped out of a sheet (its bytes): {jpeg, palette, stamp}. Needs Pillow."""
+    import io
+    from PIL import Image
+    img = Image.open(io.BytesIO(sheet)).convert("RGB")
+    sheet_hex = hashlib.sha256(sheet).hexdigest()
+    cut = stamp_cut(img.width, img.height, sheet_hex, n)
+    if at:
+        cut = at(img.width, img.height, cut)
+    card = img.crop((cut["x"], cut["y"], cut["x"] + cut["w"], cut["y"] + cut["h"])).resize((STAMP["width"], STAMP["height"]), Image.LANCZOS)
+    rgba = card.convert("RGBA").tobytes()
+    palette = stamp_palette(rgba, STAMP["width"], STAMP["height"])
+    q = 82
+    while True:
+        out = io.BytesIO()
+        card.save(out, "JPEG", quality=q, optimize=True, progressive=True)
+        if out.tell() <= STAMP["max"] or q <= 40:
+            break
+        q -= 8
+    return {"jpeg": out.getvalue(), "palette": palette,
+            "stamp": {"sheet": sheet_hex, "n": str(n), "of": str(of), "cut": f"{cut['x']},{cut['y']},{cut['w']},{cut['h']}"}}
+
+
+PRESS_ENGINE = ("cards/rar_card.py", "cards/index.html", "cards/genres.json", "cards/editions.json", "cards/rars.json", "rapp_sdk.py",
+                "cards/vendor/rapp-1/rapp.py", "cards/vendor/rapp-1/rapp_html.py",
+                "cards/vendor/rapp-1/protocols/rapp-html/1/orientation.txt", "cards/vendor/rapp-1/protocols/rapp-html/1/view.html")
+PRESS_AGENT = HERE / "press" / "card_press_agent.py"
+
+
+def pin_press():
+    """Pin the CardPress agent to these exact engine files (it fetches them and runs nothing else)."""
+    pins = {p: hashlib.sha256((REPO / p).read_bytes()).hexdigest() for p in PRESS_ENGINE}
+    src = PRESS_AGENT.read_text(encoding="utf-8")
+    a, b = src.index("# ── engine pins ──\n"), src.index("# ── end engine pins ──")
+    body = "ENGINE = {\n" + "".join(f'    "{p}": "{h}",\n' for p, h in pins.items()) + "}\n"
+    PRESS_AGENT.write_text(src[:a] + "# ── engine pins ──\n" + body + src[b:], encoding="utf-8")
+    print(f"pinned {PRESS_AGENT.relative_to(REPO)} to {len(pins)} engine files")
+
+
+def press_run(sheet, title, by, what="", run=6, genre="productivity/general", painted=None, agent=None, agent_name=None,
+              page_html=None, words=None, made=None):
+    """Make your own: a numbered run of cards stamped from one sheet (CARDS.md §9), by the same rules as the press page.
+    sheet: the picture's bytes. painted: {model, layers} when the press painted it (then the moment sets the rarity:
+    frame, foil, marks, a lenticular second cut for MIRROR). words: optional {subtitle, type_line, text, flavor, corner}.
+    -> [(file name, .card.html bytes, card)]. Needs Pillow."""
+    if not title or not by:
+        raise ValueError("a card needs a title and a maker")
+    run = max(1, min(12, int(run)))
+    g = genres(); ga, gb = genre_title(genre, g)
+    rr = time_rarity(painted["layers"]["moment"], painted["layers"]["weather"]) if painted else None
+    page = page_html if page_html is not None else (HERE / "index.html").read_text(encoding="utf-8")
+    name = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:48].strip("-") or "card"
+    words = words or {}
+    out = []
+    for n in range(1, run + 1):
+        st = stamp_sheet(sheet, n, run)
+        front = {"art": {"jpeg": base64.b64encode(st["jpeg"]).decode()},
+                 "badges": ["MADE"] + ([m for m in rr["marks"] if m != "FULL ART"][:2] if rr else []),
+                 "type_line": (words.get("type_line") or f"{ga} \u2014 {gb}")[:80]}
+        for k in ("subtitle", "flavor", "corner"):
+            if words.get(k):
+                front[k] = str(words[k])[:TEXT_MAX.get(k, 80)]
+        if words.get("text"):
+            front["text"] = [{"keyword": str(t.get("keyword", ""))[:24], "text": str(t.get("text", ""))[:240]} for t in words["text"]][:4]
+        if rr and "MIRROR" in rr["marks"]:
+            front["art2"] = {"jpeg": base64.b64encode(stamp_sheet(sheet, n, run, at=lenticular_cut)["jpeg"]).decode()}
+        face = {"face": FACE, "pack": "made", "card": name, "title": "Made", "artist": by[:80], "license": "the maker's",
+                "palette": st["palette"], "frame": rr["frame"] if rr else "full",
+                "foil": rr["foil"] if rr else ("holo" if n == 1 else "none"), "front": front,
+                "genre": genre, "number": "%03d/%03d" % (n, run)}
+        if painted:
+            face["painted"] = painted
+        check_face(face)
+        face_bytes = canonical_json(face).encode("utf-8")
+        files = {"face.json": face_bytes}
+        if agent:
+            files[re.sub(r"[^A-Za-z0-9._-]+", "_", agent_name or "agent.py")] = agent
+        card = mint(title, what, by, files, made=made, stamp=st["stamp"])
+        out.append((f"{name}-{n}-of-{run}.card.html", cartridge(page, card, files, face_bytes), card))
+    return out
+
+
+# ── editions: only the key's holder can stamp one (CARDS.md §8.3) ──
+EDITION_KEYS = HERE / "editions.json"
+
+
+def edition_value(seed, face):
+    """What an edition's signatures cover: the card's seed and its whole face, edition included but for its signatures."""
+    ed = {k: v for k, v in face["edition"].items() if k not in ("sig", "pqsig")}
+    body = dict({k: v for k, v in face.items() if k != "edition"}, edition=ed)
+    def no_numbers(v):   # card.js canonical refuses numbers, so a signed face must hold none
+        if isinstance(v, bool) or isinstance(v, (int, float)):
+            raise ValueError("a card holds no numbers: carry them as strings")
+        for x in (v.values() if isinstance(v, dict) else v if isinstance(v, list) else ()):
+            no_numbers(x)
+    no_numbers(body)
+    return {"seed": str(seed), "face": body}
+
+
+def _edition_record(key_id, keys=None):
+    keys = keys if keys is not None else json.loads(EDITION_KEYS.read_text(encoding="utf-8"))["keys"]
+    return next((k for k in keys if k["id"] == key_id), None)
+
+
+def sign_edition(face, seed, key_path, name, key_id, pq_path=None, **extra):
+    """The face with an edition signed by the key at key_path (a §10 JWS, kid = the key's eternal rappid in
+    editions.json), co-signed with the ML-DSA-65 key at pq_path (a 32-byte seed): quantum-safe (§8.12). extra: sheet, cut."""
+    from cryptography.hazmat.primitives import serialization
+    from cryptography.hazmat.primitives.asymmetric import mldsa
+    key = serialization.load_pem_private_key(Path(key_path).read_bytes(), password=None)
+    rec = _edition_record(key_id)
+    if not rec or rec["spki"] != _b64u(_spki(key.public_key())):
+        raise ValueError("that key isn't the edition key " + key_id + " in editions.json")
+    face = dict(face, edition=dict({"name": name, "key": key_id}, **extra))
+    sig, si = _jws(key, rec["rappid"], edition_value(seed, face))
+    face["edition"]["sig"] = sig
+    if pq_path:
+        face["edition"]["pqsig"] = _b64u(mldsa.MLDSA65PrivateKey.from_seed_bytes(Path(pq_path).read_bytes()).sign(PQ_TAG + si))
+    return face
+
+
+def check_edition(face, seed, keys=None):
+    """True only if the face's edition is signed by one of RAR's edition keys (cards/editions.json), both halves when
+    the key has an ML-DSA half."""
+    ed = face.get("edition")
+    if not isinstance(ed, dict):
+        return False
+    rec = _edition_record(ed.get("key"), keys)
+    if not rec or rec.get("name") != ed.get("name"):
+        return False
+    try:
+        return _verify(edition_value(seed, face), ed["sig"], unb64url(rec["spki"]), rec["rappid"],
+                       rec.get("pq"), ed.get("pqsig") if rec.get("pq") else None) and (not rec.get("pq") or "pqsig" in ed)
+    except Exception:
+        return False
+
+
+def mint(title, what, by, files, made=None, stamp=None):
+    """A made card for `files` ({path: bytes}). Anyone can make one; it proves itself (CARDS.md §9)."""
+    title, what, by = title.strip(), what.strip(), by.strip()
+    if not title or len(title) > 80 or len(what) > 300 or not by or len(by) > 80:
+        raise ValueError("a made card has a title (up to 80 characters), a line about it and a maker")
+    if not files or any(not re.fullmatch(r"[A-Za-z0-9._-]+(/[A-Za-z0-9._@-]+)*", p) or ".." in p for p in files):
+        raise ValueError("a made card holds at least one file, with plain names")
+    name = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:48].strip("-") or "card"
+    card = {"card": CARD, "kind": "made", "name": name, "title": title, "what": what, "by": by, "version": "1",
+            "made": made or time.strftime("%Y-%m-%d"), "files": {p: hashlib.sha256(b).hexdigest() for p, b in sorted(files.items())}}
+    if stamp:
+        if not (re.fullmatch(r"[0-9a-f]{64}", stamp["sheet"]) and re.fullmatch(r"[1-9]\d{0,3}", stamp["n"]) and re.fullmatch(r"[1-9]\d{0,3}", stamp["of"])
+                and int(stamp["n"]) <= int(stamp["of"]) and re.fullmatch(r"\d+,\d+,\d+,\d+", stamp["cut"])):
+            raise ValueError("not a stamp")
+        card["stamp"] = {k: stamp[k] for k in ("sheet", "n", "of", "cut")}
+    seed = made_seed(card)
+    return dict(card, seed=str(seed), chant=" ".join(chant_of(seed)), seed_aliases=[], verified=False)
 
 
 def sealed_seed(rand=secrets.randbits):
@@ -135,7 +774,7 @@ def catalog_from_registry(registry, catalog="kody-w/RAR"):
 # ── faces: art on a card, never the card (CARDS.md §8) ──────────────────────────────────────────────────
 FACE = "rar-face/1"
 FACES_DIR = HERE / "faces"
-FRAMES = ("plain", "gilt", "holo", "ink")
+FRAMES = ("plain", "gilt", "holo", "ink", "full")
 FOILS = ("none", "holo", "shimmer")
 _COLOR = re.compile(r"#[0-9a-fA-F]{6}")
 _CONTROL = re.compile(r"[\x00-\x1f\x7f]")
@@ -175,7 +814,8 @@ def check_art(art):
 def check_face(face):
     """A face, resolved for one card. Returns it, or raises ValueError. Unknown members are refused, so a face
     means the same thing in every reader."""
-    allowed = {"face", "pack", "card", "title", "artist", "license", "palette", "frame", "foil", "front", "back"}
+    allowed = {"face", "pack", "card", "title", "artist", "license", "palette", "frame", "foil", "front", "edition",
+               "genre", "painted", "number", "parallel"}   # no back: it's RAR's
     if not isinstance(face, dict) or face.get("face") != FACE or set(face) - allowed:
         raise ValueError(f"not a {FACE} face")
     if not _FACE_ID.fullmatch(face.get("pack", "")) or not isinstance(face.get("card"), str):
@@ -186,11 +826,38 @@ def check_face(face):
     pal = face.get("palette", {})
     if set(pal) - {"ink", "paper", "accent", "frame"} or not all(isinstance(c, str) and _COLOR.fullmatch(c) for c in pal.values()):
         raise ValueError("palette colors are ink, paper, accent and frame, each #rrggbb")
+    ed = face.get("edition")
+    if ed is not None and (not isinstance(ed, dict) or set(ed) - {"name", "key", "sheet", "cut", "sig", "pqsig"} or
+                           not all(isinstance(v, str) and len(v) <= {"pqsig": 4500, "sig": 512}.get(k, 128) for k, v in ed.items())):
+        raise ValueError("an edition is {name, key, sheet, cut, sig, pqsig}, all strings (pqsig: an ML-DSA-65 signature)")
+    if "number" in face and not (isinstance(face["number"], str) and re.fullmatch(r"\d{3}/\d{3}", face["number"])):
+        raise ValueError("a face's set number is like 023/444")
+    if "parallel" in face:
+        par = face["parallel"]
+        if (not isinstance(par, dict) or set(par) != {"name", "serial"} or par["name"] not in [n for n, _ in PARALLELS]
+                or not (isinstance(par["serial"], str) and re.fullmatch(r"[1-9]\d{0,2}/[1-9]\d{0,2}", par["serial"]))):
+            raise ValueError("a parallel is {name: BLACK, GOLD or SILVER, serial: like 07/25}")
+        if "painted" in face and parallel_of(face["painted"]["layers"]["moment"]) != par["name"]:
+            raise ValueError("a painted card's parallel is its moment's")
+    if "genre" in face:
+        g = genres()["list"]; gs = face["genre"]
+        if not isinstance(gs, str) or gs.count("/") != 1 or gs.split("/")[1] not in g.get(gs.split("/")[0], {}).get("sub", {}):
+            raise ValueError("a face's genre is 'genre/sub-genre', one of cards/genres.json")
+    if "painted" in face:   # how its sheet was painted: the model and the prompt's seven layers (§8.5)
+        pt = face["painted"]
+        if not isinstance(pt, dict) or set(pt) != {"model", "layers"} or not isinstance(pt["model"], str) or not 0 < len(pt["model"]) <= 60:
+            raise ValueError("painted is {model, layers}")
+        compose_prompt(pt["layers"])
+        if pt["layers"]["rar"] != RAR_PROMPT:
+            raise ValueError("a painted card's first layer is RAR's own words")
+        r = time_rarity(pt["layers"]["moment"], pt["layers"]["weather"])
+        if face.get("frame") != r["frame"] or face.get("foil") != r["foil"]:
+            raise ValueError("a painted card's frame and foil are its moment's (%s: %s, %s)" % (r["tier"], r["frame"], r["foil"]))
     if face.get("frame", "plain") not in FRAMES or face.get("foil", "none") not in FOILS:
         raise ValueError(f"frame is one of {FRAMES}; foil is one of {FOILS}")
-    front, back = face.get("front", {}), face.get("back", {})
-    if set(front) - {"subtitle", "type_line", "text", "flavor", "corner", "badges", "art"} or set(back) - {"mark", "art"}:
-        raise ValueError("a face's front and back hold only the documented members")
+    front = face.get("front", {})
+    if set(front) - {"subtitle", "type_line", "text", "flavor", "corner", "badges", "art", "art2", "stats"}:
+        raise ValueError("a face's front holds only the documented members")
     for f in ("subtitle", "type_line", "flavor", "corner"):
         if f in front:
             _text(front[f], f)
@@ -202,11 +869,18 @@ def check_face(face):
         raise ValueError("at most four text lines and four badges")
     for b in front.get("badges", []):
         _text(b, "badge")
-    if "mark" in back:
-        _text(back["mark"], "mark")
-    for side in (front, back):
-        if "art" in side:
-            check_art(side["art"])
+    if "art" in front:
+        check_art(front["art"])
+    if "art2" in front:   # a lenticular card's second cut (§8.6 MIRROR)
+        check_art(front["art2"])
+    if "stats" in front:   # true numbers from the agent itself (§8.8)
+        st = front["stats"]
+        if (not isinstance(st, dict) or set(st) - {"hp", "evolves", "needs"} or
+                ("hp" in st and not (isinstance(st["hp"], str) and re.fullmatch(r"[1-9]\d?0", st["hp"]))) or   # a card holds no numbers
+                ("evolves" in st and not (isinstance(st["evolves"], str) and 0 < len(st["evolves"]) <= 60 and not _CONTROL.search(st["evolves"]))) or
+                ("needs" in st and not (isinstance(st["needs"], list) and len(st["needs"]) <= 5 and
+                                        all(isinstance(n, str) and 0 < len(n) <= 60 and not _CONTROL.search(n) for n in st["needs"])))):
+            raise ValueError("stats are {hp: 10-990, evolves: a name, needs: up to five names}")
     return face
 
 
@@ -221,7 +895,7 @@ def _holo_face(pack, card, entry):
     front["text"] = [{"keyword": t["keyword"][:24], "text": t["text"][:240]} for t in front.get("text", [])]
     return {"face": FACE, "pack": pack["id"], "card": card["name"], "title": pack["title"],
             "artist": entry.get("artist") or pack["artist"], "license": pack["license"], "palette": pack.get("palette", {}),
-            "frame": pack.get("frame", "plain"), "foil": pack.get("foil", "none"), "front": front, "back": pack.get("back", {})}
+            "frame": pack.get("frame", "plain"), "foil": pack.get("foil", "none"), "front": front}
 
 
 def build_faces(catalog, repo=REPO):
@@ -237,11 +911,17 @@ def build_faces(catalog, repo=REPO):
         if pack.get("content") == "holo_cards":       # the catalog's holo cards (cards/holo_cards.json)
             holo = json.loads((repo / "cards" / "holo_cards.json").read_text(encoding="utf-8"))
             faces = [_holo_face(pack, by_name[n], e) for n, e in sorted(holo.items()) if n in by_name and e.get("avatar_svg")]
+        if pack.get("content") == "signed":           # faces made and signed by the press: cards/faces/<pack>/cards/*.json
+            for fp in sorted((pack_file.parent / "cards").glob("*.json")):
+                f = json.loads(fp.read_text(encoding="utf-8"))
+                if f.get("card") not in by_name or not check_edition(f, by_name[f["card"]]["seed"]):
+                    raise ValueError(f"{fp}: not a signed face of a card in the catalog")
+                faces.append(f)
         for name, spec in sorted(pack.get("cards", {}).items()):
             if name not in by_name:
                 raise ValueError(f"{pack_file}: no card named {name}")
             spec = dict(spec)
-            for side in ("front", "back"):
+            for side in ("front",):
                 part = dict(pack.get(side, {}), **spec.get(side, {}))
                 if isinstance(part.get("art"), str):  # a file in the pack folder
                     art_path = pack_file.parent / part["art"]
@@ -253,7 +933,7 @@ def build_faces(catalog, repo=REPO):
                           "artist": spec.get("artist", pack["artist"]), "license": pack["license"],
                           "palette": dict(pack.get("palette", {}), **spec.get("palette", {})),
                           "frame": spec.get("frame", pack.get("frame", "plain")), "foil": spec.get("foil", pack.get("foil", "none")),
-                          "front": spec["front"], "back": spec["back"]})
+                          "front": spec["front"]})
         for f in faces:
             check_face(f)
             out[f"api/v1/faces/{pack['id']}/{card_id(by_name[f['card']])}.json"] = (canonical_json(f) + "\n").encode("utf-8")
@@ -261,6 +941,8 @@ def build_faces(catalog, repo=REPO):
         packs[pack["id"]] = {"title": pack["title"], "artist": pack["artist"], "license": pack["license"], "about": pack.get("about", "")}
     doc = {"face": FACE, "packs": packs, "cards": {n: sorted(v) for n, v in sorted(index.items())}}
     out["api/v1/faces.json"] = (canonical_json(doc) + "\n").encode("utf-8")
+    signed = [json.loads(v) for k, v in out.items() if k.startswith("api/v1/faces/first-edition/")]
+    out["api/v1/pop.json"] = (canonical_json(pop_report(signed, by_name)) + "\n").encode("utf-8")
     return out
 
 
@@ -328,6 +1010,8 @@ def prove_public(card, said, fetch):
             return False
     except ValueError:
         return False
+    if card.get("kind") == "made" and made_seed(card) != int(card["seed"]):
+        return False
     files = card.get("files") or {}
     return bool(files) and all(hashlib.sha256(fetch(p)).hexdigest() == h for p, h in files.items())
 
@@ -380,20 +1064,42 @@ def _seal_key(shared, eph_pub):
     return HKDF(hashes.SHA256(), 32, salt=eph_pub, info=SEAL_INFO).derive(shared)
 
 
-def seal(pub, path, header, content, eph=None, nonce=None):
-    """Seal content to a card's public key, bound to its catalog path. Needs no secret."""
-    _, _, X25519PrivateKey, X25519PublicKey, AESGCM, _, _ = _crypto()
+def kem_keys(priv):
+    """The ML-KEM-768 key a card's secret also holds: its 64-byte seed is HKDF(secret, "rar/2 mlkem"). -> (private, public bytes)."""
+    hashes, _, _, _, _, HKDF, _ = _crypto()
+    from cryptography.hazmat.primitives.asymmetric import mlkem
+    k = mlkem.MLKEM768PrivateKey.from_seed_bytes(HKDF(hashes.SHA256(), 64, salt=None, info=b"rar/2 mlkem").derive(priv))
+    return k, k.public_key().public_bytes_raw()
+
+
+def seal(pub, path, header, content, eph=None, nonce=None, kem_pub=None):
+    """Seal content to a card's public key, bound to its catalog path. Needs no secret. With the card's ML-KEM-768 public
+    key (kem_keys) the seal is quantum-safe: the key comes from both X25519 and ML-KEM, so breaking one opens nothing."""
+    hashes, _, X25519PrivateKey, X25519PublicKey, AESGCM, HKDF, _ = _crypto()
     eph_priv, eph_pub = keypair(eph)
     shared = X25519PrivateKey.from_private_bytes(eph_priv).exchange(X25519PublicKey.from_public_bytes(pub))
     nonce = nonce or os.urandom(12)
     payload = json.dumps(header, sort_keys=True, separators=(",", ":")).encode() + b"\0" + zlib.compress(content, 6)
-    ct = AESGCM(_seal_key(shared, eph_pub)).encrypt(nonce, payload, SEAL_INFO + b"\0" + path.encode())
-    return SEAL_MAGIC + eph_pub + nonce + ct
+    if kem_pub is None:
+        ct = AESGCM(_seal_key(shared, eph_pub)).encrypt(nonce, payload, SEAL_INFO + b"\0" + path.encode())
+        return SEAL_MAGIC + eph_pub + nonce + ct
+    from cryptography.hazmat.primitives.asymmetric import mlkem
+    kss, kct = mlkem.MLKEM768PublicKey.from_public_bytes(kem_pub).encapsulate()
+    key = HKDF(hashes.SHA256(), 32, salt=eph_pub + kct, info=SEAL_INFO_PQ).derive(shared + kss)
+    return SEAL_MAGIC_PQ + eph_pub + kct + nonce + AESGCM(key).encrypt(nonce, payload, SEAL_INFO_PQ + b"\0" + path.encode())
 
 
 def open_sealed(priv, path, blob):
-    """-> (header, content). Fails if the key is wrong, the bytes changed, or the object was moved."""
-    _, _, X25519PrivateKey, X25519PublicKey, AESGCM, _, _ = _crypto()
+    """-> (header, content). Fails if the key is wrong, the bytes changed, or the object was moved. Opens both kinds."""
+    hashes, _, X25519PrivateKey, X25519PublicKey, AESGCM, HKDF, _ = _crypto()
+    if blob[:3] == SEAL_MAGIC_PQ:
+        eph_pub, kct, nonce, ct = blob[3:35], blob[35:1123], blob[1123:1135], blob[1135:]
+        shared = X25519PrivateKey.from_private_bytes(priv).exchange(X25519PublicKey.from_public_bytes(eph_pub))
+        kss = kem_keys(priv)[0].decapsulate(kct)
+        key = HKDF(hashes.SHA256(), 32, salt=eph_pub + kct, info=SEAL_INFO_PQ).derive(shared + kss)
+        payload = AESGCM(key).decrypt(nonce, ct, SEAL_INFO_PQ + b"\0" + path.encode())
+        header, content = payload.split(b"\0", 1)
+        return json.loads(header), zlib.decompress(content)
     if blob[:3] != SEAL_MAGIC:
         raise ValueError("not a sealed RAR object")
     eph_pub, nonce, ct = blob[3:35], blob[35:47], blob[47:]
@@ -442,19 +1148,30 @@ def vectors():
 PAGE_CSP = ("default-src 'none'; script-src '{script}'; style-src '{style}'; "
             "connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'")
 JS_BEGIN, JS_END = "// ── card.js ──\n", "// ── end card.js ──\n"
+CSS_BEGIN, CSS_END = "/* ── card.css ── */\n", "/* ── end card.css ── */\n"
 
 
 def _csp_hash(text):
     return "sha256-" + base64.b64encode(hashlib.sha256(text.encode()).digest()).decode()
 
 
-def build_page(html, card_js):
-    """c.html with card.js inlined verbatim and its Content-Security-Policy pinned to the exact script and style."""
+PRESS_CSP = ("default-src 'none'; script-src '{script}' https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js; style-src '{style}'; "
+             "connect-src 'self' https://rapp-auth.kwildfeuer.workers.dev https://0.peerjs.com wss://0.peerjs.com https://api.open-meteo.com; "
+             "img-src 'self' data: blob:; base-uri 'none'; form-action 'none'")
+PAGES = {"index.html": "PAGE_CSP", "press.html": "PRESS_CSP"}   # each page inlines card.js (and card.css) and pins its CSP
+
+
+def build_page(html, card_js, csp_template=None):
+    """A card page with card.js (and card.css) inlined verbatim and its Content-Security-Policy pinned to the
+    exact script and style."""
     a, b = html.index(JS_BEGIN) + len(JS_BEGIN), html.index(JS_END)
     html = html[:a] + card_js + html[b:]
+    if CSS_BEGIN in html:
+        a, b = html.index(CSS_BEGIN) + len(CSS_BEGIN), html.index(CSS_END)
+        html = html[:a] + (HERE / "card.css").read_text(encoding="utf-8") + html[b:]
     script = html[html.index("<script>") + 8:html.index("</script>")]
     style = html[html.index("<style>") + 7:html.index("</style>")]
-    csp = PAGE_CSP.format(script=_csp_hash(script), style=_csp_hash(style))
+    csp = (csp_template or PAGE_CSP).format(script=_csp_hash(script), style=_csp_hash(style))
     return re.sub(r'(<meta http-equiv="Content-Security-Policy" content=")[^"]*(">)', lambda m: m.group(1) + csp + m.group(2), html, count=1)
 
 
@@ -487,7 +1204,234 @@ def offline_page(page_html, card):
     return page_html.replace(ONLINE_CONNECT, OFFLINE_CONNECT).replace(DATA_AT, data + DATA_AT)
 
 
-def cartridge(page_html, card, files, face=None):
+# ── Identity and signatures: rapp/1 (SPEC §6.2, §10), made quantum-safe by RAR's registered extension (CARDS.md §8.12).
+# A holder has ONE eternal rapp/1 rappid, `rappid:@owner/slug:Hb("rapp/1:rappid", SPKI)`, minted once from its P-256
+# key and never re-minted. Every `sig` is a §10 detached JWS (ES256 or EdDSA, kid = that rappid), checked with the
+# vendored rapp/1 reference. The quantum-safe half is RAR's: an ML-DSA-65 key `pq` inside the signed value (so the
+# rappid's own key vouches for it) and `pqsig`, ML-DSA-65 over PQ_TAG + the same JWS signing input. rapp/1 readers
+# check `sig` as always; RAR readers also require `pqsig` whenever `pq` is present.
+HOLDER_OWNER = "local"          # the rapp/1 owner label for an identity minted on one's own device (as brainstems' @local/…)
+PQ_TAG = b"rar-pq/1\n"
+
+
+def _spki(pub):
+    from cryptography.hazmat.primitives import serialization
+    return pub.public_bytes(serialization.Encoding.DER, serialization.PublicFormat.SubjectPublicKeyInfo)
+
+
+def holder(ec_key, pq_key=None, rappid=None, owner=HOLDER_OWNER, slug="holder"):
+    """An identity. Pass the stored rappid to reuse it (rapp/1 canonicalize-on-read); without one it is minted, once."""
+    rapp, _ = _reference()
+    spki = _spki(ec_key.public_key())
+    rid = rappid or rapp.mint_rappid(owner, slug, spki)
+    if not rapp.rappid_valid(rid) or rapp.rappid_parts(rid)["hash"] != rapp.Hb("rapp/1:rappid", spki):
+        raise ValueError("that rappid wasn't minted from this key")
+    return {"ec": ec_key, "pq": pq_key, "rappid": rid}
+
+
+def new_key(owner=HOLDER_OWNER, slug="holder", pq=True):
+    """A fresh holder: a P-256 key, its eternal rappid, and (unless pq=False) its ML-DSA-65 key."""
+    from cryptography.hazmat.primitives.asymmetric import ec, mldsa
+    return holder(ec.generate_private_key(ec.SECP256R1()), mldsa.MLDSA65PrivateKey.generate() if pq else None, owner=owner, slug=slug)
+
+
+def _identity(k):
+    """The public half of a holder: {rappid, spki, pq?}."""
+    out = {"rappid": k["rappid"], "spki": _b64u(_spki(k["ec"].public_key()))}
+    if k.get("pq") is not None:
+        out["pq"] = _b64u(k["pq"].public_key().public_bytes_raw())
+    return out
+
+
+def _jws(key, kid, value):
+    """(sig, signing input): a rapp/1 §10 detached JWS over canonical(value); ES256 (deterministic) or EdDSA by key type."""
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.asymmetric import ec
+    from cryptography.hazmat.primitives.asymmetric.utils import decode_dss_signature
+    rapp, _ = _reference()
+    es = isinstance(key, ec.EllipticCurvePrivateKey)
+    prot = _b64u(rapp.canonical({"alg": "ES256" if es else "EdDSA", "b64": False, "crit": ["b64"], "kid": kid}).encode("utf-8"))
+    si = prot.encode("ascii") + b"." + rapp.canonical(value).encode("utf-8")
+    if es:
+        r, s_ = decode_dss_signature(key.sign(si, ec.ECDSA(hashes.SHA256(), deterministic_signing=True)))
+        raw = r.to_bytes(32, "big") + s_.to_bytes(32, "big")
+    else:
+        raw = key.sign(si)
+    return prot + ".." + _b64u(raw), si
+
+
+def _unsigned(obj):
+    return {k: v for k, v in obj.items() if k not in ("sig", "pqsig")}
+
+
+def _hsign(k, obj):
+    """obj signed by holder k: a §10 `sig`, and with an ML-DSA key, `pqsig` over the same signing input."""
+    value = _unsigned(obj)
+    sig, si = _jws(k["ec"], k["rappid"], value)
+    out = dict(value, sig=sig)
+    if k.get("pq") is not None:
+        out["pqsig"] = _b64u(k["pq"].sign(PQ_TAG + si))
+    return out
+
+
+def _verify(value, sig, spki, kid, pq=None, pqsig=None):
+    """rapp/1 §10 check of sig (kid's tail must be Hb(spki)), then, if pq is given, the ML-DSA-65 half too."""
+    from cryptography.hazmat.primitives.asymmetric import mldsa
+    rapp, _ = _reference()
+    try:
+        ok, _why = rapp.verify_detached_jws(value, sig, spki, expected_kid=kid)
+        if not ok:
+            return False
+        if pq is not None:
+            si = sig.split(".")[0].encode("ascii") + b"." + rapp.canonical(value).encode("utf-8")
+            mldsa.MLDSA65PublicKey.from_public_bytes(unb64url(pq)).verify(unb64url(pqsig), PQ_TAG + si)
+        return True
+    except Exception:
+        return False
+
+
+def _hcheck(obj, who):
+    """Both halves of obj's signature, by the rappid at obj[who]. An object carrying `pq` must carry a good `pqsig`."""
+    if ("pq" in obj) != ("pqsig" in obj) or not isinstance(obj.get("spki"), str):
+        return False
+    try:
+        spki = unb64url(obj["spki"])
+    except Exception:
+        return False
+    return _verify(_unsigned(obj), obj.get("sig"), spki, obj.get(who), obj.get("pq"), obj.get("pqsig"))
+
+
+# ── Proofs (CARDS.md §8.11): signed records that ride inside a card file, each signed by its holder's eternal rapp/1
+# rappid (§10 JWS), so anyone can check who said it, and quantum-safe when it carries pq/pqsig (§8.12).
+PROOF = "rar-proof/1"
+PROOF_KINDS = {"auto": {"by"}, "game-used": {"source", "run", "passed", "of", "at"},
+               "stats": {"trust", "judged", "at"}, "battle": {"task", "against", "won", "judge", "at"},
+               "moment": {"place", "feeling", "at"}, "visited": {"world", "poi", "at"}, "held": {"world", "poi", "at"},
+               "owner": {"from", "to", "at"}, "prophecy": {"sealed", "opens"}, "discovered": {"species", "at"},
+               "witness": {"deck", "id", "at"}, "earned": {"deck", "id", "at"}}
+
+
+def _b64u(b):
+    return base64.urlsafe_b64encode(b).decode().rstrip("=")
+
+
+def proof_message(p):
+    """The JWS signing input of a signed object (what both of its signatures cover, but for PQ_TAG)."""
+    rapp, _ = _reference()
+    return p["sig"].split(".")[0].encode("ascii") + b"." + rapp.canonical(_unsigned(p)).encode("utf-8")
+
+
+def sign_proof(k, seed, kind, body):
+    """A proof about the card `seed`, signed by holder k (new_key / holder). Strings only."""
+    p = dict({"proof": PROOF, "card": str(seed), "kind": kind, "body": body}, **_identity(k))
+    _shape(p, seed)
+    return _hsign(k, p)
+
+
+def _shape(p, seed):
+    rapp, _ = _reference()
+    base = {"proof", "card", "kind", "body", "rappid", "spki"}
+    if not isinstance(p, dict) or set(p) - {"sig", "pqsig"} not in (base, base | {"pq"}) or p["proof"] != PROOF:
+        raise ValueError("not a rar-proof/1")
+    if p["card"] != str(seed):
+        raise ValueError("that proof is about another card")
+    if p["kind"] not in PROOF_KINDS or not isinstance(p["body"], dict) or set(p["body"]) != PROOF_KINDS[p["kind"]]:
+        raise ValueError("a proof is one of " + ", ".join(PROOF_KINDS) + ", with its own fields")
+    if not all(isinstance(v, str) and 0 < len(v) <= 300 for v in p["body"].values()):
+        raise ValueError("a proof's fields are short strings")
+    if not rapp.rappid_valid(p["rappid"]) or rapp.rappid_parts(p["rappid"])["hash"] != rapp.Hb("rapp/1:rappid", unb64url(p["spki"])):
+        raise ValueError("that proof's rappid isn't its key (rapp/1 §6.2)")
+
+
+def check_proof(p, seed, verify=True):
+    """A proof, checked: its shape, that it is about this card, that its rappid is its key, and its signatures."""
+    _shape(p, seed)
+    if set(p) & {"sig", "pqsig"} != ({"sig", "pqsig"} if "pq" in p else {"sig"}):
+        raise ValueError("that proof isn't signed (a proof with pq needs pqsig too)")
+    if verify and not _hcheck(p, "rappid"):
+        raise ValueError("that proof's signature doesn't check")
+    return p
+
+
+def quantum_safe(p):
+    """True for a signed object whose ML-DSA-65 half is present (check it with check_proof / check_pack first)."""
+    return "pq" in p and "pqsig" in p
+
+
+# ── Sealed packs and rip receipts (CARDS.md §13.4). A pack proves what it held from the moment it was sealed, and
+# whether it has been ripped: "sealed" means its key was never released; "ripped" has a signed receipt. It can't prove
+# nobody copied a key once released, and it doesn't pretend to (no file can).
+PACK = "rar-pack/1"
+
+
+def make_pack(priv, title, cards, to="anyone", at=None):
+    """Seal a pack of cards (any JSON list, e.g. base cards). -> (pack, key): the sender's AI keeps `key`, never sends it unasked."""
+    _, _, _, _, AESGCM, _, _ = _crypto()
+    me = _identity(priv)
+    key, nonce, salt = os.urandom(32), os.urandom(12), os.urandom(16)
+    inner = canonical_json({"cards": cards, "salt": _b64u(salt)}).encode("utf-8")
+    body = {"pack": PACK, "title": str(title)[:80], "from": me["rappid"], **{k: v for k, v in me.items() if k != "rappid"}, "to": to, "count": str(len(cards)),
+            "commit": hashlib.sha256(salt + canonical_json(cards).encode("utf-8")).hexdigest(),
+            "nonce": _b64u(nonce), "box": _b64u(AESGCM(key).encrypt(nonce, inner, PACK.encode())), "sealed": at or moment()}
+    body["id"] = hashlib.sha256(canonical_json(body).encode("utf-8")).hexdigest()[:16]
+    return _hsign(priv, body), _b64u(key)
+
+
+def check_pack(pk):
+    if pk.get("pack") != PACK or not _hcheck(pk, "from"):
+        raise ValueError("that pack isn't signed by who it says it's from")
+    if hashlib.sha256(canonical_json({k: v for k, v in pk.items() if k not in ("id", "sig", "pqsig")}).encode("utf-8")).hexdigest()[:16] != pk["id"]:
+        raise ValueError("that pack was changed after it was sealed")
+    return pk
+
+
+def rip_request(priv, pk, at=None):
+    """The holder asks to rip: signed, so the sender knows who ripped it and when."""
+    check_pack(pk)
+    me = _identity(priv)
+    if pk["to"] not in ("anyone", me["rappid"]):
+        raise ValueError("that pack is sealed to someone else")
+    body = dict({"rip": "request", "pack": pk["id"], "commit": pk["commit"], "by": me["rappid"], "at": at or moment()}, **{k: v for k, v in me.items() if k != "rappid"})
+    return _hsign(priv, body)
+
+
+def release(priv, pk, req, key, at=None):
+    """The sender's AI answers a good request with the key, in a signed rip receipt. The receipt is the pack's 'ripped' mark."""
+    check_pack(pk)
+    if req.get("pack") != pk["id"] or req.get("commit") != pk["commit"] or not _hcheck(req, "by"):
+        raise ValueError("that isn't a good rip request for this pack")
+    if pk["to"] not in ("anyone", req["by"]):
+        raise ValueError("that pack is sealed to someone else")
+    me = _identity(priv)
+    if me["rappid"] != pk["from"]:
+        raise ValueError("only the pack's sender can release its key")
+    rb = dict({"rip": "receipt", "pack": pk["id"], "commit": pk["commit"], "ripped_by": req["by"], "asked": req["at"], "at": at or moment(), "key": key},
+              **{k: v for k, v in me.items() if k != "rappid"}, by=me["rappid"])
+    return _hsign(priv, rb)
+
+
+def rip(pk, receipt):
+    """Open a pack with its receipt: checks the receipt is the sender's, and that what's inside is what was sealed."""
+    _, _, _, _, AESGCM, _, _ = _crypto()
+    check_pack(pk)
+    if receipt.get("pack") != pk["id"] or receipt.get("by") != pk["from"] or not _hcheck(receipt, "by"):
+        raise ValueError("that receipt isn't from this pack's sender")
+    inner = json.loads(AESGCM(unb64url(receipt["key"])).decrypt(unb64url(pk["nonce"]), unb64url(pk["box"]), PACK.encode()))
+    if hashlib.sha256(unb64url(inner["salt"]) + canonical_json(inner["cards"]).encode("utf-8")).hexdigest() != pk["commit"]:
+        raise ValueError("what's inside isn't what was sealed")
+    return inner["cards"]
+
+
+def pack_status(pk, receipts=()):
+    """'sealed' (no receipt from its sender), or 'ripped by … at …'."""
+    check_pack(pk)
+    for r in receipts:
+        if r.get("pack") == pk["id"] and r.get("by") == pk["from"] and _hcheck(r, "by"):
+            return {"status": "ripped", "by": r["ripped_by"], "at": r["at"]}
+    return {"status": "sealed"}
+
+
+def cartridge(page_html, card, files, face=None, proofs=None):
     """One self-contained .html: the card page (in-place rapp-html/1 application) carrying the card's files.
 
     Any rapp-html/1 reader can check it; the page itself proves and offers the files with no network."""
@@ -497,7 +1441,7 @@ def cartridge(page_html, card, files, face=None):
     page = offline_page(page_html, card).encode("utf-8")
     label = {"schema": "rapp-application/1.0", "id": CARTRIDGE_ID, "name": card["title"], "ui": "index.html"}
     parts = []
-    agent_py = [p for p in files if p.endswith(".py")] if card["kind"] == "agent" else []
+    agent_py = [p for p in files if p.endswith(".py")] if card["kind"] in ("agent", "made") else []
     if len(agent_py) == 1:   # an agent card also carries its agent as an `agent` part, so a host can offer to add it
         label["agent"] = agent_py[0].rsplit("/", 1)[-1]
         parts.append(("agent", card["title"], {label["agent"]: files[agent_py[0]]}))
@@ -505,11 +1449,17 @@ def cartridge(page_html, card, files, face=None):
            H.PAGE_PATH: H.page_octets(rapp.Hb("rapp/1:egg", page), (), False, CARTRIDGE_UNUSED)}
     for p, b in files.items():
         app[f"{CARTRIDGE_ID}/files/{p}"] = b
+    if face is not None and files.get("face.json") == face:
+        face = None                                   # a made card's face is already one of its files: carry it once
     if face is not None:                              # the card travels with its art: one face file, as served
         f = check_face(json.loads(face))
         if f["card"] != card["name"]:
             raise ValueError("that face is for another card")
         app[f"{CARTRIDGE_ID}/face.json"] = face
+    if proofs:                                        # signed proofs ride with the card (§8.11)
+        for pr in proofs:
+            check_proof(pr, card["seed"])
+        app[f"{CARTRIDGE_ID}/proofs.json"] = (canonical_json(proofs) + "\n").encode("utf-8")
     facts, why = H._application(app, page)
     if why or facts["undeclared"]:
         raise ValueError(why or "the page names undeclared sites: " + ", ".join(facts["undeclared"]))
@@ -523,6 +1473,35 @@ def cartridge(page_html, card, files, face=None):
     if H.strip(out) != page or not H.application(out):
         raise ValueError("the cartridge doesn't give its page back")
     return out
+
+
+def read_cartridge(data):
+    """A .card.html, read and checked: {card, files, face}. Raises ValueError unless every fingerprint matches."""
+    _, H = _reference()
+    text = data.decode("utf-8")
+    m = re.search(r'<script type="application/json" id="rar-card">(.*?)</script>', text, re.S)
+    if not m:
+        raise ValueError("that isn't a RAR card file")
+    card = json.loads(m.group(1))
+    manifest, parts = H.read(data)                    # the rapp-html/1 reader checks every file's own fingerprint
+    app = next((p for p, e in zip(parts, manifest["parts"]) if e["kind"] == "application"), {})
+    files = {p[len("rar_card/files/"):]: b for p, b in app.items() if p.startswith("rar_card/files/")}
+    if set(files) != set(card.get("files", {})) or any(hashlib.sha256(b).hexdigest() != card["files"][p] for p, b in files.items()):
+        raise ValueError("its files don't match its own fingerprints")
+    if card.get("kind") == "made" and made_seed(card) != int(card["seed"]):
+        raise ValueError("its record was changed after it was made")
+    proofs = json.loads(app["rar_card/proofs.json"]) if "rar_card/proofs.json" in app else []
+    for pr in proofs:
+        check_proof(pr, card["seed"])
+    return {"card": card, "files": files, "face": app.get("rar_card/face.json") or files.get("face.json"), "proofs": proofs}
+
+
+def add_proofs(data, page_html, new):
+    """A card file again, carrying its proofs and `new` ones (a proof already there is kept once)."""
+    got = read_cartridge(data)
+    keep = got["proofs"] + [p for p in new if p not in got["proofs"]]
+    face = got["face"] if got["face"] is not None and got["files"].get("face.json") != got["face"] else None
+    return cartridge(page_html, got["card"], got["files"], face, keep)
 
 
 def main(argv):
@@ -539,9 +1518,11 @@ def main(argv):
         s = public_seed(args[0], args[1], cat)
         print(json.dumps({"seed": str(s), "chant": " ".join(chant_of(s)), "link": public_link(s, cat)}, indent=1))
     elif cmd == "page":
-        path = HERE / "index.html"
-        path.write_text(build_page(path.read_text(encoding="utf-8"), (HERE / "card.js").read_text(encoding="utf-8")), encoding="utf-8")
-        print("wrote cards/index.html (card.js inlined, CSP pinned)")
+        for name, csp in PAGES.items():
+            path = HERE / name
+            path.write_text(build_page(path.read_text(encoding="utf-8"), (HERE / "card.js").read_text(encoding="utf-8"), globals()[csp]), encoding="utf-8")
+            print(f"wrote cards/{name} (card.js and card.css inlined, CSP pinned)")
+        pin_press()
     elif cmd == "cartridge":
         cat = json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))
         want = args[0]
@@ -564,11 +1545,12 @@ def main(argv):
         cat = json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))
         want = build_faces(cat)
         have = {p.relative_to(REPO).as_posix(): p.read_bytes() for p in (REPO / "api" / "v1" / "faces").rglob("*.json")}
-        if (REPO / "api" / "v1" / "faces.json").exists():
-            have["api/v1/faces.json"] = (REPO / "api" / "v1" / "faces.json").read_bytes()
+        for extra in ("api/v1/faces.json", "api/v1/pop.json"):
+            if (REPO / extra).exists():
+                have[extra] = (REPO / extra).read_bytes()
         if "--check" in args:
             drift = sorted(p for p in set(want) | set(have) if want.get(p) != have.get(p))
-            print(f"faces: {len(want) - 1} faces" + (f"; drift in {len(drift)} files, e.g. {drift[:3]}" if drift else ", in step"))
+            print(f"faces: {len(want) - 2} faces" + (f"; drift in {len(drift)} files, e.g. {drift[:3]}" if drift else ", in step"))
             return 1 if drift else 0
         for p in set(have) - set(want):
             (REPO / p).unlink()
@@ -576,7 +1558,31 @@ def main(argv):
             (REPO / p).parent.mkdir(parents=True, exist_ok=True)
             if have.get(p) != b:
                 (REPO / p).write_bytes(b)
-        print(f"wrote {len(want) - 1} faces and api/v1/faces.json")
+        print(f"wrote {len(want) - 2} faces, api/v1/faces.json and api/v1/pop.json")
+    elif cmd == "agent":                             # a card file's agent, checked, for a Brainstem's agents folder
+        got = read_cartridge(Path(args[0]).read_bytes())
+        out = Path(args[args.index("-o") + 1]) if "-o" in args else Path.home() / ".brainstem" / "src" / "rapp_brainstem" / "agents"
+        pys = [p for p in got["files"] if p.endswith(".py")]
+        if not pys:
+            print("that card carries no agent")
+            return 1
+        for p in pys:
+            (out / p.rsplit("/", 1)[-1]).write_bytes(got["files"][p])
+            print(f"loaded {p.rsplit('/', 1)[-1]} into {out} (checked against the card's fingerprint); the next chat message can use it")
+    elif cmd == "press":                             # make your own: a run of cards stamped from one sheet
+        sheet = Path(args[0]).read_bytes()
+        opt = lambda k, d=None: args[args.index(k) + 1] if k in args else d
+        run, title, by = int(opt("--run", "6")), opt("--title"), opt("--by")
+        if not title or not by:
+            print("usage: rar_card.py press SHEET --title T --by NAME [--what LINE] [--run 6] [--genre G/SUB] [--layers SHEET.layers.json] [--agent FILE.py] [-o DIR]")
+            return 2
+        agent = Path(opt("--agent")).read_bytes() if opt("--agent") else None
+        out = Path(opt("-o", ".")); out.mkdir(parents=True, exist_ok=True)
+        layers = json.loads(Path(opt("--layers")).read_text()) if opt("--layers") else None   # {model, layers}, from the painter
+        for fname, html, card in press_run(sheet, title, by, opt("--what", ""), run, opt("--genre", "productivity/general"),
+                                           layers, agent, Path(opt("--agent")).name if opt("--agent") else None):
+            (out / fname).write_bytes(html)
+            print(f"{out / fname}: {card['chant']}")
     elif cmd == "vectors":
         path = REPO / "tests" / "rar_card_vectors.json"
         path.write_text(json.dumps(vectors(), indent=1) + "\n")

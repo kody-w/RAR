@@ -1,0 +1,688 @@
+{
+ "genres": "rar-genres/1",
+ "about": "Every RAR card has a genre and a sub-genre, like an app store's. Each carries a line of prompt that the press adds when it paints the card's sheet (CARDS.md §8.5). A card's genre comes from the first rule that matches its catalog entry; an agent can name its own with `genre` in its manifest (\"finance/banking\"). The words \"agent\" and \"agents\" never decide a genre: nearly every card has them.",
+ "list": {
+  "business": {
+   "title": "Business",
+   "prompt": "The world of work at its most capable: offices, trading floors, warehouses and plants seen as grand, orderly architecture, cool steel blues and warm brass.",
+   "sub": {
+    "sales": {
+     "title": "Sales",
+     "prompt": "Deals in motion: handshakes, glowing pipelines, maps of accounts like constellations being charted."
+    },
+    "customer-service": {
+     "title": "Customer Service",
+     "prompt": "Help arriving: a bright service desk, calm conversations, threads of light reaching each waiting person."
+    },
+    "marketing": {
+     "title": "Marketing",
+     "prompt": "Ideas broadcast to a crowd: banners, beacons, colorful signals rising over a city square."
+    },
+    "operations": {
+     "title": "Operations",
+     "prompt": "Machinery of a well-run day: conveyors, schedules, gears and dashboards turning in step."
+    },
+    "people": {
+     "title": "People & HR",
+     "prompt": "A welcoming workplace: new arrivals, mentors, a garden of desks growing together."
+    },
+    "legal-compliance": {
+     "title": "Legal & Compliance",
+     "prompt": "Rules made visible: scales, seals, ledgers, a lantern checking every corner of a vault."
+    },
+    "procurement": {
+     "title": "Procurement & Supply",
+     "prompt": "Goods on the move: ships, docks, crates and routes threading across a world map."
+    },
+    "energy": {
+     "title": "Energy & Utilities",
+     "prompt": "Power from land and sky: turbines, pipelines, substations and grids lit against weather."
+    },
+    "manufacturing": {
+     "title": "Manufacturing",
+     "prompt": "A factory floor in full song: robotic arms, sparks, molten metal, precise assembly lines."
+    },
+    "retail": {
+     "title": "Retail & Consumer Goods",
+     "prompt": "Shelves and storefronts: aisles of colorful goods, carts, a busy high street at dusk."
+    },
+    "healthcare": {
+     "title": "Healthcare",
+     "prompt": "Care at scale: a bright hospital wing, clinicians, monitors and a gentle green-white light."
+    },
+    "financial-services": {
+     "title": "Financial Services",
+     "prompt": "Banks and insurers: marble halls, vaults, flowing charts, protective shields over homes and ships."
+    },
+    "government": {
+     "title": "Government & Public Sector",
+     "prompt": "Civic life: a town hall, permits, public works, citizens and clerks in a clear civic square."
+    },
+    "telecom-media": {
+     "title": "Telecom, Media & Gaming",
+     "prompt": "Signals everywhere: towers, satellites, studios and screens pulsing with streams."
+    },
+    "professional-services": {
+     "title": "Professional Services",
+     "prompt": "Advisers at work: a consulting war room, whiteboards, timelines and briefcases of insight."
+    },
+    "software": {
+     "title": "Software & Digital",
+     "prompt": "Products being built: glowing code panels, release trains, cloud cities of servers."
+    },
+    "general": {
+     "title": "General Business",
+     "prompt": "Teams and plans: a modern office at golden hour, charts and people moving work forward."
+    }
+   }
+  },
+  "finance": {
+   "title": "Finance",
+   "prompt": "Money made legible: coins, ledgers and charts rendered like treasure maps, gold and deep green.",
+   "sub": {
+    "personal": {
+     "title": "Personal Finance",
+     "prompt": "A household's money kept safe: a piggy bank lighthouse, receipts folding into birds."
+    },
+    "general": {
+     "title": "Finance",
+     "prompt": "Numbers balanced: scales of coins, clean ledgers, rising lines."
+    }
+   }
+  },
+  "productivity": {
+   "title": "Productivity",
+   "prompt": "Work flowing easily: a tidy studio desk that expands into a landscape, paper, light and motion.",
+   "sub": {
+    "documents": {
+     "title": "Documents & Writing",
+     "prompt": "Pages taking flight: manuscripts, ink and paper cranes over a writing desk."
+    },
+    "presentations": {
+     "title": "Presentations",
+     "prompt": "A stage of slides: projected panels, a spotlight, an audience in silhouette."
+    },
+    "email-calendar": {
+     "title": "Email & Calendar",
+     "prompt": "Messages and days: envelopes like birds, calendars as stepping stones over water."
+    },
+    "meetings": {
+     "title": "Meetings",
+     "prompt": "A round table of voices: speech as ribbons, notes gathering into a clear plan."
+    },
+    "automation": {
+     "title": "Automation",
+     "prompt": "Clockwork helpers: small machines passing tasks along an endless orderly line."
+    },
+    "microsoft-365": {
+     "title": "Microsoft 365 & Power Platform",
+     "prompt": "Interlocking app tiles forming a city, flows of data like canals between them."
+    },
+    "general": {
+     "title": "Productivity",
+     "prompt": "A clear desk and a long to-do list turning into checkmarks of light."
+    }
+   }
+  },
+  "developer-tools": {
+   "title": "Developer Tools",
+   "prompt": "The workshop of builders: terminals, schematics, blueprints and glowing circuitry, neon on graphite.",
+   "sub": {
+    "agents": {
+     "title": "Agents & Brainstems",
+     "prompt": "A small glowing brain in a workshop, sprouting helper robots, each a different tool."
+    },
+    "testing": {
+     "title": "Testing & Quality",
+     "prompt": "Inspection rigs and magnifiers: bugs caught in light, green checks blooming."
+    },
+    "deploy": {
+     "title": "Build & Deploy",
+     "prompt": "Rockets on launch pads of code, pipelines of light carrying packages to orbit."
+    },
+    "integrations": {
+     "title": "Integrations",
+     "prompt": "Bridges and plugs: many islands joined by cables and glowing connectors."
+    },
+    "data": {
+     "title": "Data & Analysis",
+     "prompt": "Charts as terrain: rivers of data, crystals of insight, a telescope on numbers."
+    },
+    "general": {
+     "title": "Developer Tools",
+     "prompt": "A maker's bench covered in tools, code scrolling across floating panes."
+    }
+   }
+  },
+  "graphics-design": {
+   "title": "Graphics & Design",
+   "prompt": "A studio of color: paint, light and shape colliding, bold and vivid.",
+   "sub": {
+    "video": {
+     "title": "Video & Media",
+     "prompt": "Film reels, cameras and screens, scenes spilling out of frames."
+    },
+    "visuals": {
+     "title": "Charts & Visuals",
+     "prompt": "Shapes and charts as sculpture, bright geometry floating in a gallery."
+    },
+    "general": {
+     "title": "Design",
+     "prompt": "Brushes, palettes and drafting tools in a sunlit studio."
+    }
+   }
+  },
+  "education": {
+   "title": "Education",
+   "prompt": "Learning as adventure: libraries, chalkboards, globes and lamps, warm amber light.",
+   "sub": {
+    "general": {
+     "title": "Learning",
+     "prompt": "Books opening into worlds, a student's lamp lighting the way."
+    }
+   }
+  },
+  "books": {
+   "title": "Books",
+   "prompt": "Stories made physical: towers of books, printing presses, ink and parchment.",
+   "sub": {
+    "general": {
+     "title": "Books & Publishing",
+     "prompt": "A printing press turning out pages that become birds."
+    }
+   }
+  },
+  "news": {
+   "title": "News",
+   "prompt": "The world reporting itself: newspapers, broadcast towers and headlines in the wind.",
+   "sub": {
+    "general": {
+     "title": "News",
+     "prompt": "Morning papers, a newsroom, stories gathering like weather."
+    }
+   }
+  },
+  "utilities": {
+   "title": "Utilities",
+   "prompt": "Quiet useful machinery: toolboxes, keys, gauges and switches, clean and dependable.",
+   "sub": {
+    "backup": {
+     "title": "Backup & Moving",
+     "prompt": "Precious things packed and carried safely: boxes, ferries, vaults and lanterns."
+    },
+    "security": {
+     "title": "Security & Privacy",
+     "prompt": "Locks, shields and keys of light guarding a small warm home."
+    },
+    "system": {
+     "title": "System",
+     "prompt": "The inside of a computer as a city: fans, circuits, a calm control room."
+    },
+    "general": {
+     "title": "Utilities",
+     "prompt": "A well-kept toolbox, every tool in its place, glinting."
+    }
+   }
+  },
+  "lifestyle": {
+   "title": "Lifestyle",
+   "prompt": "Everyday life made warm: homes, neighborhoods, friends and pets, soft daylight.",
+   "sub": {
+    "companion": {
+     "title": "Companions",
+     "prompt": "A friendly glowing companion at someone's side through the day."
+    },
+    "home": {
+     "title": "Home & Neighborhood",
+     "prompt": "A street of homes, lights in windows, neighbors sharing things."
+    },
+    "general": {
+     "title": "Lifestyle",
+     "prompt": "A cozy room, plants, coffee and a window onto a lively town."
+    }
+   }
+  },
+  "entertainment": {
+   "title": "Entertainment",
+   "prompt": "Play and spectacle: arcades, stages, fireworks and saturated color.",
+   "sub": {
+    "games": {
+     "title": "Games",
+     "prompt": "Game boards, dice and arcade light, heroes mid-adventure."
+    },
+    "general": {
+     "title": "Entertainment",
+     "prompt": "A stage, lights and a delighted crowd."
+    }
+   }
+  }
+ },
+ "rules": [
+  {
+   "to": "business/energy",
+   "any": [
+    "energy_stacks",
+    "energy",
+    "utilities_grid",
+    "oil",
+    "gas",
+    "power_plant"
+   ]
+  },
+  {
+   "to": "business/manufacturing",
+   "any": [
+    "manufacturing_stacks",
+    "manufacturing",
+    "factory_floor",
+    "maintenance",
+    "supply_chain_plant"
+   ]
+  },
+  {
+   "to": "business/healthcare",
+   "any": [
+    "healthcare_stacks",
+    "healthcare",
+    "clinical",
+    "patient",
+    "hospital"
+   ]
+  },
+  {
+   "to": "business/financial-services",
+   "any": [
+    "financial_services_stacks",
+    "financial_services",
+    "banking",
+    "insurance",
+    "claims",
+    "underwriting",
+    "lending"
+   ]
+  },
+  {
+   "to": "business/retail",
+   "any": [
+    "retail_cpg_stacks",
+    "retail",
+    "retailer",
+    "cpg",
+    "ecommerce",
+    "b2c_sales_stacks"
+   ]
+  },
+  {
+   "to": "business/government",
+   "any": [
+    "slg_government_stacks",
+    "government",
+    "permit",
+    "public_sector",
+    "citizen"
+   ]
+  },
+  {
+   "to": "business/telecom-media",
+   "any": [
+    "telecom_media_gaming_stacks",
+    "telecom",
+    "broadband"
+   ]
+  },
+  {
+   "to": "business/professional-services",
+   "any": [
+    "professional_services_stacks",
+    "professional_services",
+    "consulting"
+   ]
+  },
+  {
+   "to": "business/software",
+   "any": [
+    "software_dp_stacks",
+    "saas"
+   ]
+  },
+  {
+   "to": "business/people",
+   "any": [
+    "human_resources_stacks",
+    "hr",
+    "onboarding",
+    "benefits",
+    "recruiting",
+    "employee"
+   ]
+  },
+  {
+   "to": "business/sales",
+   "any": [
+    "b2b_sales_stacks",
+    "b2b_sales",
+    "sales",
+    "deal_progression",
+    "crm",
+    "pipeline_sales",
+    "account_intelligence",
+    "selling",
+    "cross_selling",
+    "upsell",
+    "opportunities",
+    "proposal",
+    "quote",
+    "seller",
+    "sellers"
+   ]
+  },
+  {
+   "to": "business/customer-service",
+   "any": [
+    "customer_service",
+    "support",
+    "nps",
+    "churn",
+    "retention",
+    "escalation"
+   ]
+  },
+  {
+   "to": "business/marketing",
+   "any": [
+    "marketing",
+    "campaign",
+    "branding",
+    "seo"
+   ]
+  },
+  {
+   "to": "business/legal-compliance",
+   "any": [
+    "compliance",
+    "legal",
+    "audit",
+    "governance",
+    "regulatory",
+    "contracts",
+    "risk"
+   ]
+  },
+  {
+   "to": "business/procurement",
+   "any": [
+    "procurement",
+    "supply_chain",
+    "inventory",
+    "vendor"
+   ]
+  },
+  {
+   "to": "finance/personal",
+   "any": [
+    "money",
+    "budget",
+    "bank_exports",
+    "personal_finance"
+   ]
+  },
+  {
+   "to": "finance/general",
+   "any": [
+    "finance",
+    "accounting",
+    "invoice"
+   ]
+  },
+  {
+   "to": "utilities/backup",
+   "any": [
+    "backup",
+    "vault",
+    "moving",
+    "egg",
+    "migrate",
+    "brainfreeze"
+   ]
+  },
+  {
+   "to": "utilities/security",
+   "any": [
+    "security",
+    "privacy",
+    "private",
+    "sandbox",
+    "secrets"
+   ]
+  },
+  {
+   "to": "graphics-design/video",
+   "any": [
+    "video",
+    "media",
+    "film"
+   ]
+  },
+  {
+   "to": "graphics-design/visuals",
+   "any": [
+    "charts",
+    "visualization",
+    "dashboard",
+    "diagram"
+   ]
+  },
+  {
+   "to": "graphics-design/general",
+   "any": [
+    "design",
+    "creative",
+    "art",
+    "image"
+   ]
+  },
+  {
+   "to": "books/general",
+   "any": [
+    "book",
+    "books",
+    "publishing",
+    "kindle",
+    "bookfactory"
+   ]
+  },
+  {
+   "to": "news/general",
+   "any": [
+    "news",
+    "briefing",
+    "digest"
+   ]
+  },
+  {
+   "to": "education/general",
+   "any": [
+    "education",
+    "learning",
+    "teach",
+    "tutor",
+    "course"
+   ]
+  },
+  {
+   "to": "entertainment/games",
+   "any": [
+    "game",
+    "games",
+    "gaming",
+    "play",
+    "arena"
+   ]
+  },
+  {
+   "to": "lifestyle/companion",
+   "any": [
+    "companion",
+    "persona",
+    "soul",
+    "friend",
+    "raptr"
+   ]
+  },
+  {
+   "to": "lifestyle/home",
+   "any": [
+    "neighborhood",
+    "home",
+    "family",
+    "commons"
+   ]
+  },
+  {
+   "to": "productivity/presentations",
+   "any": [
+    "powerpoint",
+    "presentations",
+    "slides",
+    "deck"
+   ]
+  },
+  {
+   "to": "productivity/documents",
+   "any": [
+    "documents",
+    "writing",
+    "pdf",
+    "content",
+    "authoring",
+    "knowledge"
+   ]
+  },
+  {
+   "to": "productivity/email-calendar",
+   "any": [
+    "email",
+    "outlook",
+    "calendar",
+    "scheduling"
+   ]
+  },
+  {
+   "to": "productivity/meetings",
+   "any": [
+    "meetings",
+    "teams",
+    "follow_up"
+   ]
+  },
+  {
+   "to": "productivity/microsoft-365",
+   "any": [
+    "copilot_studio",
+    "copilot-studio",
+    "power_platform",
+    "power-platform",
+    "sharepoint",
+    "dataverse",
+    "microsoft_365",
+    "m365"
+   ]
+  },
+  {
+   "to": "developer-tools/testing",
+   "any": [
+    "testing",
+    "quality",
+    "test",
+    "drift",
+    "playwright"
+   ]
+  },
+  {
+   "to": "developer-tools/deploy",
+   "any": [
+    "deploy",
+    "publish",
+    "release",
+    "ci"
+   ]
+  },
+  {
+   "to": "developer-tools/integrations",
+   "any": [
+    "integrations",
+    "integration",
+    "mcp",
+    "interop",
+    "federation",
+    "api"
+   ]
+  },
+  {
+   "to": "developer-tools/data",
+   "any": [
+    "analysis",
+    "analytics",
+    "data",
+    "insights",
+    "forecasting"
+   ]
+  },
+  {
+   "to": "developer-tools/agents",
+   "any": [
+    "brainstem",
+    "rapp",
+    "rapplication",
+    "core",
+    "memory",
+    "scaffolding",
+    "generator",
+    "meta",
+    "platform",
+    "harness",
+    "copilot",
+    "hatch"
+   ]
+  },
+  {
+   "to": "productivity/automation",
+   "any": [
+    "automation",
+    "workflow",
+    "pipeline",
+    "orchestration"
+   ]
+  },
+  {
+   "to": "utilities/system",
+   "any": [
+    "system",
+    "computer",
+    "disk",
+    "mac"
+   ]
+  },
+  {
+   "to": "developer-tools/general",
+   "any": [
+    "devtools",
+    "python",
+    "scripts",
+    "html",
+    "code"
+   ]
+  },
+  {
+   "to": "productivity/general",
+   "any": [
+    "productivity"
+   ]
+  }
+ ],
+ "fallback": {
+  "b": "business/general",
+  "c": "lifestyle/general",
+  "x": "productivity/general"
+ }
+}
