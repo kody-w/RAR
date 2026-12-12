@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-11T16:36:14Z",
+  "generated_at": "2026-12-12T02:38:16Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27405,6 +27405,30 @@
       "shelf": "app",
       "_seed": 11341501868699295744,
       "_incantation": "FORGE CHISEL PANTHER ERADICATE BARK CONJURE BRAND"
+    },
+    {
+      "name": "rapp-frames",
+      "display_name": "RAPP Frames",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/rapp-frames",
+      "purpose": "Base class for freezing, mutating and selecting whole Brainstem frames with execute-grounded receipts.",
+      "files": {
+        "basic_frame.py": {
+          "sha256": "ad1ce74c8182fe0f49b27a0addcb9c3a2b7f04d31ed41d862c8346133f8d38ad",
+          "verified": true
+        },
+        "README.md": {
+          "sha256": "245794ec0d76672c08ded7062425dd9a28669c32fa1fe299a438c39ad519a9db",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 11709335804370223104,
+      "_incantation": "FORGE FORGE PANTHER EMERGE WILLOW HYMN MOLD"
     },
     {
       "name": "rapp-god-forum",
