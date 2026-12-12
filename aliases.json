@@ -16,6 +16,8 @@
   }
  },
  "known_mentions": [
+  "api/v1/cards.json",
+  "cards/vendor/rapp-1/rapp_html.py",
   ".github/workflows/refresh-ratings.yml",
   ".rapp/member.md",
   "CLAUDE.md",
