@@ -1088,7 +1088,7 @@ var RarCard = (function () {
 
   // ── The live face (CARDS.md §8.16, rapp-html/1 §14): the artist's ui.html in a frame sandboxed to scripts alone, so
   // it has an origin of its own and can't reach this site's storage (your keys). Its document is this CSP, then its
-  // own bytes; its files and the card's inputs go in by one message. Nothing it sends is listened to.
+  // own bytes. It talks to its host as an MCP App (faceAnswer, below), and only to read its card and its egg's files.
   var LIVE_CSP = "default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; " +
                  "font-src data:; worker-src blob:; connect-src blob: data:; form-action 'none'; base-uri 'none'";
   var LIVE_FRAME = "<iframe class='live' sandbox='allow-scripts' referrerpolicy='no-referrer' tabindex='-1' title='the artist&#39;s live face'></iframe>";

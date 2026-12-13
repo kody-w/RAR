@@ -1479,6 +1479,19 @@ def test_the_3d_page_fetches_nothing_and_lets_go_of_a_model_that_fails():
     assert "This card's model couldn't be drawn" in page and "e.model ?" in page, "and the fallback blames the model"
 
 
+def test_cards_md_says_what_the_live_face_host_answers():
+    """CARDS.md §8.16 describes card.js faceAnswer as it is: an MCP Apps JSON-RPC host, not one message out."""
+    doc = (ROOT / "cards" / "CARDS.md").read_text()
+    live = doc[doc.index("### 8.16"):doc.index("## 9.")]
+    for word in ("ui/initialize", "ping", "resources/read", "ui/notifications/initialized", "ui/notifications/tool-result",
+                 "rar-egg:///", "-32601", "-32602"):
+        assert word in live, word
+    assert "rapp:face-files" not in doc and "Nothing the face sends is listened to" not in doc
+    assert "Nothing it sends is listened to" not in (ROOT / "cards" / "card.js").read_text()
+    egg = " ".join(doc[doc.index("### 8.14"):doc.index("### 8.15")].split())
+    assert "setURLModifier" in egg and "one JSON chunk" in egg
+
+
 def test_a_card_file_makes_an_apple_wallet_pass_unsigned_or_signed():
     import datetime, io, tempfile, zipfile
     from cryptography import x509

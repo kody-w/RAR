@@ -504,8 +504,14 @@ A face may pin an **egg**: one rapp/1 egg (SPEC §9) of the variant `rapplicatio
   `payload` is `{"rar": {"card": <card name>, "seed": <seed>}}`.
 - **Pinned.** `egg_hash` is the egg's rapp/1 address, `H("rapp/1:egg-manifest", manifest \ {sig})`. A 1st Edition
   signature covers the face, so it covers the egg and every file in it. A reader checks every rapp/1 §9 rule, the
-  address, the card name and the agent before it shows anything (`check_card_egg`, card.js `checkCardEgg`).
-- **Fetches nothing.** A model holds every buffer and image inside it: no `uri` (`check_glb`).
+  address, the card name and the agent before it shows anything (`check_card_egg`, card.js `checkCardEgg`). The two
+  give the same verdict for the same reason, §4's I-JSON included: no surrogate or noncharacter in any string, and
+  every number exactly its binary64 value, in the manifest and in `rappid.json`.
+- **Fetches nothing.** A model holds every buffer and image inside it: no `uri` (`check_glb`, card.js `checkGlb`).
+  The whole GLB is read, not just its start: a 12-byte header (`glTF`, version 2, the file's own length), then one
+  JSON chunk, then at most one BIN chunk, each a multiple of 4 bytes, and nothing after. So no second JSON chunk can
+  name a `uri` that a loader keeping the last one would fetch. `model.html` also gives three.js's loader a
+  `LoadingManager` whose `setURLModifier` fails any URL that isn't `blob:` or `data:`.
 - **Laid the same every time.** `rar_card.py egg <card> <ui.html> <rappid> <by> <license> [model.glb] [--lite]
   [--poster] [--size]` lays one and prints the face's `egg` member. The same inputs make the same bytes.
   `press/make_sample.py` lays RAR's sample, `eggs/sample.egg` (unsigned, under a rappid whose key is public).
@@ -515,7 +521,7 @@ A face may pin an **egg**: one rapp/1 egg (SPEC §9) of the variant `rapplicatio
   (`ar_scene`), so two phones show it the same way. `size_cm` is how tall it stands. Its game-used proofs wear it,
   0 to 3 (`wear`). Places follow §12: an area you chose to share, never a point.
 - **3D.** On the site, `model.html` draws the egg's model with RAR's pinned three.js (`cards/vendor/three/`), parsed
-  from the checked egg's own bytes: drag to turn, the seed's AR scene, wear applied. If Google's `<model-viewer>` is
+  from the checked egg's own bytes: drag to turn, the seed's AR scene, wear applied once to each material. If Google's `<model-viewer>` is
   vendored at `cards/vendor/model-viewer/` (not yet), the page uses it instead, for WebXR, Scene Viewer and Quick
   Look. Offline, a face that draws its models with the three.js in its own egg (`lib/three/`) shows them anywhere
   the file opens.
@@ -539,9 +545,20 @@ never runs as this site. rapp-html/1 §14 (proposed, kody-w/rapp-1 #96) is the r
   the bytes of `ui.html`. `LIVE_CSP` (`rar_card.LIVE_CSP`, card.js `LIVE_CSP`) is:
   `default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:;
   media-src data: blob:; font-src data:; worker-src blob:; connect-src blob: data:; form-action 'none'; base-uri 'none'`.
-- **One message in, none out.** After it loads, the host sends
-  `{type: "rapp:face-files", files: {<path>: <bytes>}, rar: RAR_CARD}`: every file of the egg except `agent.py` and
-  `rappid.json`. Nothing the face sends is listened to.
+- **An MCP App, and its host answers only this** (card.js `faceAnswer`). The host hears messages from this face's
+  own frame only, and only JSON-RPC 2.0 with a string `method`. Anything else gets no answer.
+  - `ui/initialize`: the result is `{protocolVersion, hostInfo: {name: "RAR cards", version: "1"},
+    hostCapabilities: {}, hostContext: {displayMode: "inline", availableDisplayModes: ["inline"], platform: "web"}}`.
+    `protocolVersion` is the face's own, or `2026-01-26`.
+  - `ping`: the result is `{}`.
+  - `resources/read`, with `{uri: "rar-egg:///<path>"}`: the result is `{contents: [{uri, mimeType, blob}]}`, the
+    file's bytes as base64. A path the egg doesn't hold is refused with error `-32602`, and so are `agent.py` and
+    `rappid.json`.
+  - The notification `ui/notifications/initialized`: the host sends the notification
+    `ui/notifications/tool-result`, with `content` the card's title as text and
+    `structuredContent: {rar: RAR_CARD, files: [<path>, …]}`. The paths are sorted: every file of the egg except
+    `agent.py` and `rappid.json`. Every other notification is ignored.
+  - Any other request, `tools/call` included, is refused with error `-32601`. Showing a card never runs its agent.
 - **`RAR_CARD` v1**, what a face may know of its card:
   - `v`: `"1"`;
   - `seed`, `title`;

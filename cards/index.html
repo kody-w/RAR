@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Nv00vnOLF1cTIGuF2PwI5FriMSpKeYQi0z363kI//8M='; style-src 'sha256-UcqchnADWOlrBzh0FH2JtN/+4WtM+wGrM65mPmaY+i4='; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uZmX5+mvbqoVpCRG2sclxhux/iYrXK46ldShtAtdHhw='; style-src 'sha256-UcqchnADWOlrBzh0FH2JtN/+4WtM+wGrM65mPmaY+i4='; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>RAR card</title>
 <!-- The RAR card page (cards/CARDS.md). A card's QR code opens it:
@@ -1349,7 +1349,7 @@ var RarCard = (function () {
 
   // ── The live face (CARDS.md §8.16, rapp-html/1 §14): the artist's ui.html in a frame sandboxed to scripts alone, so
   // it has an origin of its own and can't reach this site's storage (your keys). Its document is this CSP, then its
-  // own bytes; its files and the card's inputs go in by one message. Nothing it sends is listened to.
+  // own bytes. It talks to its host as an MCP App (faceAnswer, below), and only to read its card and its egg's files.
   var LIVE_CSP = "default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; " +
                  "font-src data:; worker-src blob:; connect-src blob: data:; form-action 'none'; base-uri 'none'";
   var LIVE_FRAME = "<iframe class='live' sandbox='allow-scripts' referrerpolicy='no-referrer' tabindex='-1' title='the artist&#39;s live face'></iframe>";

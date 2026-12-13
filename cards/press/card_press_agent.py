@@ -60,7 +60,7 @@ HEADERS = {"Content-Type": "application/json", "Accept": "application/json", "Ed
 # ── engine pins ──
 ENGINE = {
     "cards/rar_card.py": "b06387563b2fd5ee29ffce941235a6fd46aa63befef74de5661a01076011d6ea",
-    "cards/index.html": "c9c6d01db5b8df707b0bba3c846b66ab374b05233267ba5137b9ef381d5b2c71",
+    "cards/index.html": "ef09fa6b7c2258a3f1df8d76e0bb8b577c732f4fc7f9a737487ffa5825e92754",
     "cards/genres.json": "e0ebed147952ab3f56424b49c2264226feed129b8795917ae321caca815484e5",
     "cards/editions.json": "34d61285d754dc582d332572a7d4e63d31c928af594f5b9ad9bf8bc748c1c890",
     "cards/rars.json": "17bc025b326da7da2b19a90b742bb70dff6d23f28f119ee6f6c34a1b1605ecb4",
