@@ -1239,12 +1239,12 @@ var RarCard = (function () {
     return out.slice(0, n == null ? 10 : n);
   }
 
-  // ── Scratch-off (optional, on unless turned off): a silver surface over a card's front, scratched away with a
+  // ── Scratch-off (optional, off unless turned on): a silver surface over a card's front, scratched away with a
   // finger to reveal it. The browser remembers each card once revealed, so it's only ever scratched once.
   var SCRATCH = "rar.scratch", SCRATCHED = "rar.scratched.";
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
-  function scratchOn() { return ls(SCRATCH) !== "off"; }
-  function scratchSet(on) { ls(SCRATCH, on ? null : "off"); }
+  function scratchOn() { return ls(SCRATCH) === "on"; }
+  function scratchSet(on) { ls(SCRATCH, on ? "on" : null); }
   function scratchCover(el, c, pr, box) {
     var state = { on: false }, credit = box.querySelector(".credit");
     if (credit) {

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-/d+OvGNlWoaMU81nxA5GDroNccr2iCpA97Cy7vAmkEA=' https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js; style-src 'sha256-EQ5/md3lBCrA4P/VbaWlsyoPTbgyGKK1ZHFmycYI00s='; connect-src 'self' https://rapp-auth.kwildfeuer.workers.dev https://0.peerjs.com wss://0.peerjs.com https://api.open-meteo.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lkHWE7BsJ3euxqzWOsqoa/DhhLMNxZmk39USLbBP4ns=' https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js; style-src 'sha256-EQ5/md3lBCrA4P/VbaWlsyoPTbgyGKK1ZHFmycYI00s='; connect-src 'self' https://rapp-auth.kwildfeuer.workers.dev https://0.peerjs.com wss://0.peerjs.com https://api.open-meteo.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>RAR card press</title>
 <!-- The RAR card press (cards/CARDS.md §9, §10). Anyone makes their own cards here; RAR's own stay official.
@@ -1539,12 +1539,12 @@ var RarCard = (function () {
     return out.slice(0, n == null ? 10 : n);
   }
 
-  // ── Scratch-off (optional, on unless turned off): a silver surface over a card's front, scratched away with a
+  // ── Scratch-off (optional, off unless turned on): a silver surface over a card's front, scratched away with a
   // finger to reveal it. The browser remembers each card once revealed, so it's only ever scratched once.
   var SCRATCH = "rar.scratch", SCRATCHED = "rar.scratched.";
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
-  function scratchOn() { return ls(SCRATCH) !== "off"; }
-  function scratchSet(on) { ls(SCRATCH, on ? null : "off"); }
+  function scratchOn() { return ls(SCRATCH) === "on"; }
+  function scratchSet(on) { ls(SCRATCH, on ? "on" : null); }
   function scratchCover(el, c, pr, box) {
     var state = { on: false }, credit = box.querySelector(".credit");
     if (credit) {

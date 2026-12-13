@@ -332,7 +332,7 @@ Edition** (key `rar-1st-0ba60433`). The private key never leaves its holder's ma
 
 ### 8.4 Scratch-off
 
-Optional, on unless turned off (kept in the browser as `rar.scratch`): a silver surface over a card's front, its
+Optional, off unless turned on (kept in the browser as `rar.scratch` = `on`): a silver surface over a card's front, its
 grain from the card's seed, scratched away by finger or mouse. When most of it is gone the card is revealed and the
 browser remembers it (`rar.scratched.<seed>`), so a card is only ever scratched once.
 
