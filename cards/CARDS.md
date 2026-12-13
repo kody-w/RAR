@@ -497,6 +497,8 @@ A face may pin an **egg**: one rapp/1 egg (SPEC §9) of the variant `rapplicatio
   - `rappid.json`: the artist's rappid, one per card face, so cards can nest (§7);
   - `ui.html`: the live face (§8.16);
   - `models/*.glb`: its 3D, a `.lite.glb` shown first;
+  - `lib/three/*`: optionally, three.js for a face that draws its models: RAR's whole pinned copy, byte for byte
+    (`cards/vendor/three/PINS.json`, r187, MIT); a changed, missing or extra file there and the egg is refused;
   - `poster.*`, optionally.
 
   `payload` is `{"rar": {"card": <card name>, "seed": <seed>}}`.
@@ -512,9 +514,11 @@ A face may pin an **egg**: one rapp/1 egg (SPEC §9) of the variant `rapplicatio
 - **AR.** How a card stands in AR (turn, camera, exposure, shadow, light, spin) comes from its seed alone
   (`ar_scene`), so two phones show it the same way. `size_cm` is how tall it stands. Its game-used proofs wear it,
   0 to 3 (`wear`). Places follow §12: an area you chose to share, never a point.
-- **3D.** On the site, `model.html` shows the egg's model with Google's `<model-viewer>` (Apache-2.0, vendored at
-  `cards/vendor/model-viewer/`), which opens WebXR, Scene Viewer and Quick Look. Offline, a face that draws its
-  models (three.js bundled into `ui.html`) shows them anywhere the file opens.
+- **3D.** On the site, `model.html` draws the egg's model with RAR's pinned three.js (`cards/vendor/three/`), parsed
+  from the checked egg's own bytes: drag to turn, the seed's AR scene, wear applied. If Google's `<model-viewer>` is
+  vendored at `cards/vendor/model-viewer/` (not yet), the page uses it instead, for WebXR, Scene Viewer and Quick
+  Look. Offline, a face that draws its models with the three.js in its own egg (`lib/three/`) shows them anywhere
+  the file opens.
 - **Optional.** No egg, no viewer, no WebGL: the card is the still card, and the text card, as before.
 
 ### 8.15 Cards like this one
