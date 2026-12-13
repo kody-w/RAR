@@ -976,6 +976,110 @@ def test_a_cards_egg_is_a_rapp1_rapplication_holding_its_own_agent_its_face_and_
     assert out[7:] == ["RAR cards", "model/gltf-binary", True, -32602, -32601, None]
 
 
+def _egg_verdict(blob, card, ref):
+    try:
+        man, _ = rc.check_card_egg(blob, card, ref)
+    except Exception as e:      # noqa: BLE001 - every refusal is a verdict, whatever raised it
+        return str(e)
+    return "ok " + rc._reference()[0].egg_address(man)
+
+
+def _restored_crc(blob, path):
+    """`blob` with the CRC-32 of entry `path` set to what its octets now are, in both headers: a tamper a ZIP reader misses."""
+    import struct
+    import zlib
+    b = bytearray(blob)
+    name = path.encode()
+    at = struct.unpack_from("<I", b, len(b) - 6)[0]                 # the central directory, from the end record
+    while at >= 0:
+        n, x, c = struct.unpack_from("<HHH", b, at + 28)
+        if bytes(b[at + 46:at + 46 + n]) == name:
+            off, size = struct.unpack_from("<I", b, at + 42)[0], struct.unpack_from("<I", b, at + 24)[0]
+            crc = zlib.crc32(bytes(b[off + 30 + n:off + 30 + n + size])) & 0xFFFFFFFF
+            struct.pack_into("<I", b, at + 16, crc)
+            struct.pack_into("<I", b, off + 14, crc)
+            return bytes(b)
+        at = b.find(b"PK\x01\x02", at + 46 + n + x + c)
+    raise KeyError(path)
+
+
+def test_a_cards_egg_is_refused_for_the_same_reasons_in_python_and_the_browser():
+    """card.js checkCardEgg (readEgg under it) walks the stored ZIP itself and gives check_card_egg's verdict, reason
+    for reason: a good egg; a tampered file (caught by its CRC-32, and by its rapp/1 hash when the CRC is patched to
+    match); a wrong pin; another card's egg; an egg without the card's own agent; a model that fetches."""
+    import io
+    import struct
+    import zipfile
+    rapp, _ = rc._reference()
+    card, ref, blob = _sample()
+    man, files = rapp.read_egg(blob)
+    pack = lambda fs, payload=None: rapp.pack_egg("rapplication", man["rappid"], man["created_utc"], fs, payload or man["payload"])  # noqa: E731
+    k = blob.index(b"RAR's sample live face")
+    flipped = bytearray(blob); flipped[k] ^= 1; flipped = bytes(flipped)
+    glb = files["models/shard.glb"]; n = struct.unpack_from("<I", glb, 12)[0]
+    g = json.loads(glb[20:20 + n]); g["images"] = [{"uri": "https://x.example/t.png"}]
+    js = json.dumps(g).encode(); js += b" " * (-len(js) % 4); rest = glb[20 + n:]
+    evil = b"glTF" + struct.pack("<II", 2, 20 + len(js) + len(rest)) + struct.pack("<II", len(js), 0x4E4F534A) + js + rest
+    deflated = io.BytesIO()
+    with zipfile.ZipFile(deflated, "w", zipfile.ZIP_DEFLATED) as z:
+        for name, b in [("manifest.json", rapp.canonical(man).encode())] + list(files.items()):
+            z.writestr(name, b)
+    no_agent = {p: b for p, b in files.items() if p != "agent.py"}
+    bare = dict(man, contents=rapp._egg_contents(no_agent))           # pack_egg won't lay it, so lay it by hand
+    no_agent = rapp._zip_pack([("manifest.json", rapp.canonical(bare).encode())] + [(c["path"], no_agent[c["path"]]) for c in bare["contents"]])
+    cases = [
+        ("good", blob, ref),
+        ("good, no pin", blob, None),
+        ("tampered ui.html", flipped, ref),
+        ("tampered ui.html, CRC patched", _restored_crc(flipped, "ui.html"), ref),
+        ("wrong pin", blob, dict(ref, egg_hash="00" * 32)),
+        ("another card's egg", pack(files, {"rar": {"card": "@kody-w/someone_else", "seed": card["seed"]}}), None),
+        ("not the card's agent", pack(dict(files, **{"agent.py": b"print('not this card')\n"})), None),
+        ("no agent at all", no_agent, None),
+        ("a model that fetches", pack(dict(files, **{"models/evil.glb": evil})), None),
+        ("deflated", deflated.getvalue(), None),
+        ("a byte past the end", blob + b"\0", None),
+        ("not a ZIP's end", b"PK hello", None),
+        ("not JSON", b"hello", None),     # the parser's own words differ (json.loads, JSON.parse): only its step is held
+    ]
+    want = [_egg_verdict(b, card, r) for _, b, r in cases]
+    assert want[0] == want[1] == "ok " + ref["egg_hash"]
+    assert want[2:9] == [
+        "not a rapp/1 egg (parse: ZIP entry CRC-32 mismatch)",
+        "not a rapp/1 egg (§5: content hash mismatch: ui.html)",
+        "not the egg this face signed",
+        "a card's egg is a rapplication egg naming its card",
+        "a card's egg holds the card's own agent, byte for byte",
+        "not a rapp/1 egg (§9.2: rapplication MUST have exactly one root agent.py)",
+        "a card's model holds all its images inside it: no uri"]
+    assert all(not w.startswith("ok") for w in want[2:])
+    got = _js_go("""function go(a) { return a.cases.map(function (c) {
+        try { return "ok " + RarCard.checkCardEgg(RarCard.unb64url(c[0]), a.card, c[1]).eggHash; } catch (x) { return x.message; } }); }""",
+                 {"card": card, "cases": [[_b64u(b), r] for _, b, r in cases]})
+    assert want[-1].startswith("not a rapp/1 egg (parse: ") and got[-1].startswith("not a rapp/1 egg (parse: ")
+    assert dict(zip([c[0] for c in cases[:-1]], got)) == dict(zip([c[0] for c in cases[:-1]], want[:-1]))
+
+
+def test_a_cards_egg_carrying_three_js_is_held_to_the_pinned_copy_the_same_in_python_and_the_browser():
+    rapp, _ = rc._reference()
+    card, _, _ = _sample()
+    ref = json.loads((SAMPLE / "sample.json").read_text())["egg3d"]
+    blob = (SAMPLE / "sample-3d.egg").read_bytes()
+    man, files = rapp.read_egg(blob)
+    assert json.loads((ROOT / "cards" / "vendor" / "three" / "PINS.json").read_text())["files"] == \
+        json.loads(re.search(r"var THREE_PINS = (\{[^}]*\})", (ROOT / "cards" / "card.js").read_text()).group(1)), "card.js pins the same three.js"
+    changed = dict(files, **{"lib/three/LICENSE": files["lib/three/LICENSE"] + b"\n"})
+    short = {p: b for p, b in files.items() if p != "lib/three/LICENSE"}
+    cases = [("good", blob, ref)] + [(name, rapp.pack_egg("rapplication", man["rappid"], man["created_utc"], fs, man["payload"]), None)
+                                     for name, fs in (("three.js changed", changed), ("three.js not whole", short))]
+    want = [_egg_verdict(b, card, r) for _, b, r in cases]
+    assert want == ["ok " + ref["egg_hash"]] + ["a face that carries three.js carries the pinned copy, whole (cards/vendor/three)"] * 2
+    got = _js_go("""function go(a) { return a.cases.map(function (c) {
+        try { return "ok " + RarCard.checkCardEgg(RarCard.unb64url(c[0]), a.card, c[1]).eggHash; } catch (x) { return x.message; } }); }""",
+                 {"card": card, "cases": [[_b64u(b), r] for _, b, r in cases]})
+    assert got == want
+
+
 def test_a_card_file_carries_its_egg_as_an_egg_part_the_same_in_python_and_the_browser():
     _, H = rc._reference()
     card, ref, blob = _sample()

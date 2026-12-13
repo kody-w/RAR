@@ -778,14 +778,17 @@ var RarCard = (function () {
     });
     return n >= 50 ? 3 : n >= 10 ? 2 : n >= 1 ? 1 : 0;
   }
-  function checkGlb(b) {   // -> its glTF JSON, or throws: glTF 2.0, one file, nothing fetched from outside it
-    if (b.length < 20 || b[0] !== 0x67 || b[1] !== 0x6c || b[2] !== 0x54 || b[3] !== 0x46) throw new Error("not a GLB");
+  var MODEL_MAX = 24 * 1024 * 1024, EGG_MAX = 24 * 1024 * 1024, UI_MAX = 4 * 1024 * 1024;
+  function checkGlb(b) {   // rar_card.check_glb, reason for reason -> its glTF JSON: glTF 2.0, one file, nothing fetched from outside it
     function u32(i) { return (b[i] | (b[i + 1] << 8) | (b[i + 2] << 16)) + b[i + 3] * 16777216; }
-    if (u32(4) !== 2 || u32(8) !== b.length || u32(16) !== 0x4E4F534A) throw new Error("not a glTF 2.0 GLB");
-    var n = u32(12), js = "", i;
-    for (i = 20; i < 20 + n; i++) js += String.fromCharCode(b[i]);
-    var g = JSON.parse(decodeURIComponent(escape(js)));
-    ["buffers", "images"].forEach(function (k) { (g[k] || []).forEach(function (x) { if ("uri" in x) throw new Error("a card's model fetches nothing"); }); });
+    if (b.length > MODEL_MAX || b.length < 20 || b[0] !== 0x67 || b[1] !== 0x6c || b[2] !== 0x54 || b[3] !== 0x46) throw new Error("not a GLB (binary glTF)");
+    if (u32(4) !== 2 || u32(8) !== b.length) throw new Error("a GLB is glTF 2.0, and its length is its own");
+    if (u32(16) !== 0x4E4F534A) throw new Error("a GLB starts with its JSON");
+    var g = JSON.parse(utf8dec(b.subarray(20, 20 + u32(12))));
+    if (((g || {}).asset || {}).version !== "2.0") throw new Error("glTF 2.0 only");
+    ["buffers", "images"].forEach(function (k) {
+      (g[k] || []).forEach(function (x) { if (x && typeof x === "object" && "uri" in x) throw new Error("a card's model holds all its " + k + " inside it: no uri"); });
+    });
     return g;
   }
   function checkModelBytes(bytes, sha) {   // the file a face pinned, and a model a card may carry
@@ -793,46 +796,242 @@ var RarCard = (function () {
     return checkGlb(bytes);
   }
 
-  // ── A card's egg (CARDS.md §8.14): rapp/1 §9, read and checked in the browser. rar_card.py check_card_egg is the
-  // reference; the tests hold them to the same answers.
-  function utf8dec(u) {
-    if (typeof TextDecoder !== "undefined") return new TextDecoder("utf-8", { fatal: true }).decode(u);
+  // ── A card's egg (CARDS.md §8.14): rapp/1 §9, read and checked in the browser. readEgg is rapp.py verify_egg_static
+  // with read_egg; checkCardEgg is rar_card.py check_card_egg. Same rules, same order, same reasons; the tests hold them
+  // to it. Of the §9.2 variant rules only those of the eggs a card can hold (rapplication, and organism and session)
+  // are here: an egg of any other variant is never a card's, and checkCardEgg refuses it.
+  function utf8dec(u) {   // strict, and a leading U+FEFF is kept, as Python's bytes.decode("utf-8") keeps it
+    if (typeof TextDecoder !== "undefined") return new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(u);
     var s = ""; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]);
     return decodeURIComponent(escape(s));
   }
-  function readEgg(b) {   // -> {manifest, files: {path: Uint8Array}, eggHash}, or throws
+  function fail(why) { throw new Error(why); }
+  function isObj(v) { return v !== null && typeof v === "object" && !Array.isArray(v); }
+  function hasKeys(o, ks) { var k = Object.keys(o); return k.length === ks.length && ks.every(function (x) { return Object.prototype.hasOwnProperty.call(o, x); }); }
+  function sameBytes(a, b) { if (a.length !== b.length) return false; for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false; return true; }
+  function pyStr(x) { return typeof x === "string" ? x : x === null || x === undefined ? "None" : x === true ? "True" : x === false ? "False" : typeof x === "number" ? String(x) : JSON.stringify(x); }
+  function ijson(v) {   // rapp.py canonical(): RFC 8785 JCS over the §4 domain, numbers included (a manifest may hold them)
+    if (typeof v === "number") { if (!isFinite(v)) fail("NaN and infinities are outside the §4 domain"); return v === 0 ? "0" : String(v); }
+    if (Array.isArray(v)) return "[" + v.map(ijson).join(",") + "]";
+    if (isObj(v)) return "{" + Object.keys(v).sort().map(function (k) { return JSON.stringify(k) + ":" + ijson(v[k]); }).join(",") + "}";
+    return JSON.stringify(v);
+  }
+  function strictJson(u) {   // rapp.py _strict_json: one §4 JSON text, or throws
+    if (u.length > 64 * 1024 * 1024) fail("JSON text exceeds the 64 MiB input guard");
+    if (u[0] === 0xEF && u[1] === 0xBB && u[2] === 0xBF) fail("JSON text starts with a byte-order mark; §4 refuses it (never strips it)");
+    var t; try { t = utf8dec(u); } catch (x) { fail("JSON text is not well-formed UTF-8 (§4)"); }
+    var v = JSON.parse(t), stack = [], deep = 0, dup = null, i, j, o;
+    for (i = 0; i < t.length; i++) {   // JSON.parse keeps the last of two same-named members: §4 refuses them, so look
+      var c = t[i], top = stack[stack.length - 1];
+      if (c === '"') {
+        for (j = i + 1; t[j] !== '"'; j += t[j] === "\\" ? 2 : 1);
+        if (top && top.keys && top.want) { top.keys.push(JSON.parse(t.slice(i, j + 1))); top.want = false; }
+        i = j;
+      } else if (c === "{" || c === "[") { stack.push(c === "{" ? { keys: [], want: true } : {}); deep = Math.max(deep, stack.length); }
+      else if (c === "}" || c === "]") {
+        o = stack.pop();
+        if (o.keys && dup === null) for (j = 0; j < o.keys.length; j++) if (o.keys.indexOf(o.keys[j]) !== j) { dup = o.keys[j]; break; }
+      } else if (c === "," && top && top.keys) top.want = true;
+    }
+    if (dup !== null) fail("duplicate JSON member: " + dup);
+    if (deep > 64) fail("JSON nesting depth exceeds 64 (§4 (d))");
+    if (utf8(ijson(v)).length > 1024 * 1024) fail("canonical JSON exceeds the 1 MiB ceiling (§4 (d))");
+    return v;
+  }
+  var CRC_T = null;
+  function crc32(b) {
+    if (!CRC_T) { CRC_T = []; for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; CRC_T[n] = c >>> 0; } }
+    var r = 0xFFFFFFFF; for (var i = 0; i < b.length; i++) r = CRC_T[(r ^ b[i]) & 255] ^ (r >>> 8);
+    return (r ^ 0xFFFFFFFF) >>> 0;
+  }
+  function zipUnpack(b) {   // rapp.py _zip_unpack: the §9.1 container, read field by field (stored, never deflated) -> [[name, octets]]
     function u16(i) { return b[i] | (b[i + 1] << 8); }
     function u32(i) { return (b[i] | (b[i + 1] << 8) | (b[i + 2] << 16)) + b[i + 3] * 16777216; }
-    var at = 0, names = [], blobs = {};
-    while (at + 30 <= b.length && u32(at) === 0x04034b50) {
-      if (u16(at + 6) !== 0x0800 || u16(at + 8) !== 0 || u16(at + 28) !== 0 || u32(at + 18) !== u32(at + 22))
-        throw new Error("not a rapp/1 egg: every entry is stored, named in UTF-8, with nothing extra");
-      var n = u16(at + 26), size = u32(at + 18), name = utf8dec(b.subarray(at + 30, at + 30 + n));
-      if (Object.prototype.hasOwnProperty.call(blobs, name)) throw new Error("not a rapp/1 egg: a name twice");
-      names.push(name); blobs[name] = b.subarray(at + 30 + n, at + 30 + n + size); at += 30 + n + size;
+    function sig(i, c, d) { return b[i] === 0x50 && b[i + 1] === 0x4b && b[i + 2] === c && b[i + 3] === d; }
+    var end = b.length - 22, i;
+    if (end < 0 || !sig(end, 5, 6)) {
+      for (i = b.length - 4; i >= 0; i--) if (sig(i, 5, 6)) fail("ZIP end record has a comment or octets follow it");
+      fail("ZIP end-of-central-directory record is missing");
     }
-    if (names[0] !== "manifest.json") throw new Error("not a rapp/1 egg: manifest.json comes first");
-    var text = utf8dec(blobs["manifest.json"]), man = JSON.parse(text);
-    if (man.schema !== "rapp/1-egg" || !Array.isArray(man.contents) || canonical(man) !== text)
-      throw new Error("not a rapp/1 egg: its manifest is canonical rapp/1-egg");
-    var paths = man.contents.map(function (x) { return x.path; });
-    if (paths.join("\n") !== names.slice(1).join("\n")) throw new Error("not a rapp/1 egg: its files are its contents, in order");
-    var files = {};
-    man.contents.forEach(function (x) {
-      if (hb(blobs[x.path]) !== x.hash) throw new Error(x.path + " is not the file this egg lists");
-      files[x.path] = blobs[x.path];
-    });
-    var bare = {}; Object.keys(man).forEach(function (k) { if (k !== "sig") bare[k] = man[k]; });
-    return { manifest: man, files: files, eggHash: hex(sha256(utf8("rapp/1:egg-manifest\n" + canonical(bare)))) };
+    var total = u16(end + 10), dsize = u32(end + 12), doff = u32(end + 16);
+    if (u16(end + 20)) fail("ZIP archive comment MUST be empty");
+    if (u16(end + 4) || u16(end + 6)) fail("ZIP end record disk numbers MUST be 0");
+    if (u16(end + 8) !== total) fail("ZIP end record entry counts MUST be equal");
+    if (total === 0xFFFF || dsize === 0xFFFFFFFF || doff === 0xFFFFFFFF) fail("ZIP64 records are not a §9.1 container");
+    if (doff + dsize !== end) {
+      if (end >= 20 && sig(end - 20, 6, 7)) fail("ZIP64 records are not a §9.1 container");
+      fail("ZIP central directory MUST end at the end record");
+    }
+    var out = [], cur = 0, at = doff;
+    for (var e = 0; e < total; e++) {
+      if (at + 46 > end || !sig(at, 1, 2)) fail("ZIP central directory header is malformed");
+      var needed = u16(at + 6), flags = u16(at + 8), method = u16(at + 10), time = u16(at + 12), date = u16(at + 14), crc = u32(at + 16),
+          csize = u32(at + 20), size = u32(at + 24), nl = u16(at + 28), xl = u16(at + 30), cl = u16(at + 32), disk = u16(at + 34), off = u32(at + 42);
+      var nameB = b.subarray(at + 46, at + 46 + nl);
+      at += 46 + nl + xl + cl;
+      if (at > end) fail("ZIP central directory header overruns the directory");
+      if (flags !== 0x0800) fail("ZIP flags MUST be exactly 0x0800 (UTF-8 name; no data descriptor, no encryption)");
+      if (method !== 0) fail("ZIP entries MUST use stored compression (method 0)");
+      if (time !== 0 || date !== 0x0021) fail("ZIP entry timestamp MUST be 1980-01-01 00:00:00 (time 0x0000, date 0x0021)");
+      if (xl) fail("ZIP entry extra fields MUST be empty");
+      if (cl) fail("ZIP file comments MUST be empty");
+      if (disk) fail("ZIP disk number start MUST be 0");
+      if (csize === 0xFFFFFFFF || size === 0xFFFFFFFF || off === 0xFFFFFFFF) fail("ZIP64 records are not a §9.1 container");
+      if (csize !== size) fail("stored ZIP entry sizes differ");
+      if (off !== cur) fail("ZIP local records MUST be contiguous, in entry order, from octet 0");
+      if (cur + 30 > b.length || !sig(cur, 3, 4)) fail("ZIP local file header is malformed");
+      if (u16(cur + 4) !== needed || u16(cur + 6) !== flags || u16(cur + 8) !== method || u16(cur + 10) !== time || u16(cur + 12) !== date ||
+          u32(cur + 14) !== crc || u32(cur + 18) !== csize || u32(cur + 22) !== size || u16(cur + 26) !== nl || u16(cur + 28) !== xl)
+        fail("ZIP local and central headers MUST hold the same values");
+      var start = cur + 30 + nl;
+      if (!sameBytes(b.subarray(cur + 30, start), nameB)) fail("ZIP local and central file names differ");
+      var data = b.subarray(start, start + size);
+      cur = start + size;
+      if (cur > doff) fail("ZIP local record overruns the central directory");
+      if (crc32(data) !== crc) fail("ZIP entry CRC-32 mismatch");
+      var name; try { name = utf8dec(nameB); } catch (x) { fail("ZIP entry name is not UTF-8"); }
+      out.push([name, data]);
+    }
+    if (at !== end) fail("ZIP central directory holds octets beyond its entries");
+    if (cur !== doff) fail("ZIP local records MUST end at the central directory");
+    return out;
   }
-  function checkCardEgg(b, card, ref) {   // a card's own egg: its pin, its card, its agent, its face, its models
-    var e = readEgg(b), m = e.manifest, ps = Object.keys(card.files || {}).filter(function (p) { return /_agent\.py$/.test(p); });
-    if (m.variant !== "rapplication" || !m.payload || !m.payload.rar || m.payload.rar.card !== card.name) throw new Error("not this card's egg");
-    if (ref && e.eggHash !== ref.egg_hash) throw new Error("not the egg this face signed");
-    if (!e.files["rappid.json"] || JSON.parse(utf8dec(e.files["rappid.json"])).rappid !== m.rappid) throw new Error("an egg's rappid.json is its own");
-    if (ps.length !== 1 || !e.files["agent.py"] || hex(sha256(e.files["agent.py"])) !== card.files[ps[0]]) throw new Error("a card's egg holds the card's own agent");
-    if (!e.files["ui.html"]) throw new Error("a card's egg has its live face, ui.html");
-    Object.keys(e.files).forEach(function (p) { if (/\.glb$/.test(p)) checkGlb(e.files[p]); });
+  function eggParts(b) {   // rapp.py read_egg -> [manifest, files]
+    if (b[0] !== 0x50 || b[1] !== 0x4b) {
+      var jm = strictJson(b);
+      if (!sameBytes(b, utf8(ijson(jm)))) fail("JSON egg bytes MUST equal canonical(manifest)");
+      return [jm, Object.create(null)];
+    }
+    var es = zipUnpack(b), names = es.map(function (x) { return x[0]; });
+    if (names.some(function (n, i) { return names.indexOf(n) !== i; })) fail("duplicate ZIP entry");
+    if (!names.length || names[0] !== "manifest.json") fail("manifest.json MUST be the first ZIP entry");
+    var man = strictJson(es[0][1]);
+    if (!sameBytes(es[0][1], utf8(ijson(man)))) fail("manifest.json bytes MUST equal canonical(manifest)");
+    var cs = isObj(man) ? man.contents : null;
+    if (!Array.isArray(cs)) fail("manifest contents MUST be a list");
+    if (!cs.every(function (x) { return isObj(x) && hasKeys(x, ["path", "hash"]) && typeof x.path === "string" && typeof x.hash === "string"; }))
+      fail("manifest content descriptors MUST be {path,hash} strings");
+    if (names.length !== cs.length + 1 || cs.some(function (x, i) { return names[i + 1] !== x.path; })) fail("ZIP entry order/set does not match manifest contents");
+    var files = Object.create(null);
+    es.slice(1).forEach(function (x) { files[x[0]] = x[1]; });
+    return [man, files];
+  }
+  var WIN_RESERVED = /^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/;
+  function pathValid(p) {   // rapp.py _path_valid
+    if (typeof p !== "string" || !p || p[0] === "/" || p.indexOf("\\") >= 0 || p !== p.normalize("NFC") || /^[A-Za-z]:/.test(p)) return false;
+    return p.split("/").every(function (s) {
+      return !(s === "" || s === "." || s === ".." || /[ .]$/.test(s) || s.indexOf(":") >= 0 || /[\x00-\x1f]/.test(s) || WIN_RESERVED.test(s.split(".")[0].toUpperCase()));
+    });
+  }
+  function rappidValid(s) { var m = typeof s === "string" && RAPPID.exec(s); return !!m && m[1].length <= 39 && m[2].length <= 100; }
+  function utcValid(t) {   // rapp.py utc_valid (§7.4)
+    var m = typeof t === "string" && t.length === 24 && /^([0-9]{4})-([0-9]{2})-([0-9]{2})T([0-9]{2}):([0-9]{2}):([0-9]{2})\.[0-9]{3}Z$/.exec(t);
+    if (!m) return false;
+    var y = +m[1], mo = +m[2], d = +m[3], leap = y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0);
+    var days = [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+    return mo >= 1 && mo <= 12 && d >= 1 && d <= days[mo - 1] && +m[4] <= 23 && +m[5] <= 59 && +m[6] <= 59;
+  }
+  function b64uStrict(t) {   // rapp.py _b64url_decode
+    if (typeof t !== "string" || t.indexOf("=") >= 0 || !/^[A-Za-z0-9_-]*$/.test(t) || t.length % 4 === 1) fail("base64url value must be unpadded");
+    var d = unb64url(t);
+    if (b64url(d) !== t) fail("base64url value is not canonical");
+    return d;
+  }
+  function parseDetachedJws(sig) {   // rapp.py parse_detached_jws: its form, never its signature
+    var p = sig.split(".");
+    if (p.length !== 3 || p[1] !== "") fail("JWS must use detached compact serialization");
+    var ho = b64uStrict(p[0]), h = strictJson(ho);
+    if (!isObj(h) || !hasKeys(h, ["alg", "b64", "crit", "kid"])) fail("JWS protected header must have exactly alg,b64,crit,kid");
+    if (h.alg !== "EdDSA" && h.alg !== "ES256") fail("JWS alg must be EdDSA or ES256");
+    if (h.b64 !== false || !Array.isArray(h.crit) || h.crit.length !== 1 || h.crit[0] !== "b64") fail("JWS must use b64=false with crit=['b64']");
+    if (!rappidValid(h.kid)) fail("JWS kid must be a valid keyed RAPPID");
+    if (!sameBytes(ho, utf8(ijson(h)))) fail("JWS protected header is not canonical");
+    if (b64uStrict(p[2]).length !== 64) fail("JWS signature must be exactly 64 octets (§7.5 step 1, §10)");
+  }
+  function eggVariantWhy(v, m, files) {   // rapp.py _egg_variant_ok, for organism, rapplication and session eggs
+    if (v === "organism" || v === "rapplication") {
+      if (v === "organism" && !("rappid.json" in files && "soul.md" in files)) return "organism contents MUST include rappid.json + soul.md";
+      if (v === "rapplication" && !("rappid.json" in files)) return "rapplication MUST include rappid.json";
+      var id; try { id = strictJson(files["rappid.json"]); } catch (x) { return "rappid.json is invalid: " + x.message; }
+      if (!isObj(id)) return "rappid.json MUST be an object";
+      if ("schema" in id && id.schema !== "rapp/1") return "rappid.json schema, when present, MUST be rapp/1";
+      if (id.rappid !== m.rappid) return "rappid.json identity MUST equal manifest.rappid";
+      var root = Object.keys(files).filter(function (n) { return n.indexOf("/") < 0 && /\.py$/.test(n); });
+      if (v === "rapplication" && (root.length !== 1 || root[0] !== "agent.py")) return "rapplication MUST have exactly one root agent.py";
+    } else if (v === "session") {
+      var p = m.payload;
+      if (!hasKeys(p, ["runtime", "transcript"])) return "session payload MUST be {runtime, transcript}";
+      if (typeof p.runtime !== "string" || !Array.isArray(p.transcript)) return "session runtime MUST be text and transcript MUST be an array";
+      if (!p.transcript.every(isObj)) return "session transcript entries MUST be objects";
+    }
+    return null;
+  }
+  var EGG_VARIANTS = ["organism", "rapplication", "session", "invite", "neighborhood", "estate", "sealed"];
+  function readEgg(b) {   // rapp/1 §9.3 steps (0)-(2) -> {manifest, files: {path: Uint8Array}, eggHash}, or throws "not a rapp/1 egg (<step>: <why>)"
+    function no(step, why) { fail("not a rapp/1 egg (" + step + ": " + why + ")"); }
+    var r; try { r = eggParts(b); } catch (x) { no("parse", x.message); }
+    var m = r[0], files = r[1], v, cs, paths, i;
+    if (!isObj(m) || !hasKeys(m, ["schema", "variant", "rappid", "created_utc", "contents", "payload", "sig"])) no("§9.1", "manifest must have exactly the 7 members");
+    if (m.schema !== "rapp/1-egg") no("§9.1", "schema != rapp/1-egg (" + pyStr(m.schema) + ")");
+    v = m.variant;
+    if (typeof v !== "string" || EGG_VARIANTS.indexOf(v) < 0) no("§9.2", "unknown variant " + pyStr(v));
+    if (!rappidValid(m.rappid)) no("§6.1", "bad rappid " + pyStr(m.rappid));
+    if (!utcValid(m.created_utc)) no("§7.4", "created_utc not the fixed millisecond form");
+    if (!isObj(m.payload)) no("§9.1", "payload not an object");
+    if (m.sig !== null) {
+      if (typeof m.sig !== "string") no("§10", "sig MUST be null or detached JWS text");
+      try { parseDetachedJws(m.sig); } catch (x) { no("§10", "sig is not a §10 detached JWS: " + x.message); }
+    }
+    cs = m.contents;
+    if (!Array.isArray(cs)) no("§9.1", "contents not a list");
+    cs.forEach(function (c) {
+      if (!isObj(c) || !hasKeys(c, ["path", "hash"]) || typeof c.path !== "string" || typeof c.hash !== "string" || !/^[0-9a-f]{64}$/.test(c.hash))
+        no("§9.1", "content descriptor MUST be exactly {path,hash}");
+    });
+    paths = cs.map(function (c) { return c.path; });
+    paths.forEach(function (p) { if (!pathValid(p)) no("§9.1", "bad path grammar: " + p); });
+    for (i = 1; i < paths.length; i++) if (byUtf8(paths[i - 1], paths[i]) > 0) no("§9.1", "contents not sorted by path bytes");
+    if (paths.some(function (p, k) { return paths.indexOf(p) !== k; })) no("§9.1", "duplicate path");
+    if (paths.indexOf("manifest.json") >= 0) no("§9.1", "contents MUST NOT list the root path manifest.json");
+    if (v === "session" || v === "invite") {
+      if (cs.length) no("§9.1", "JSON variant contents MUST be []");
+      if (!sameBytes(b, utf8(ijson(m)))) no("§9.1", "JSON egg serialized form != canonical(manifest)");
+    } else {
+      if (b[0] !== 0x50 || b[1] !== 0x4b) no("§9.1", "a " + v + " egg MUST be a ZIP container");
+      var have = Object.keys(files);
+      if (have.length !== paths.length || have.some(function (p) { return paths.indexOf(p) < 0; })) no("§9.1", "archive entry set != contents");
+      cs.forEach(function (c) { if (hb(files[c.path]) !== c.hash) no("§5", "content hash mismatch: " + c.path); });
+    }
+    var why = eggVariantWhy(v, m, files);
+    if (why) no("§9.2", why);
+    var bare = {}; Object.keys(m).forEach(function (k) { if (k !== "sig") bare[k] = m[k]; });
+    return { manifest: m, files: files, eggHash: hex(sha256(utf8("rapp/1:egg-manifest\n" + ijson(bare)))) };
+  }
+  // three.js as a face may carry it (lib/three/*): = cards/vendor/three/PINS.json (a test keeps them equal)
+  var THREE_PINS = {"BufferGeometryUtils.js": "7bda2a8ba836b2bcf67cb938d4b9e1bb5d1b1bc616817103ed858c0b58296ce7",
+                    "GLTFLoader.js": "532ac726e120039acbcd6cf54328c57acbf7b438176afaa6951257126d11bff1",
+                    "LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+                    "SkeletonUtils.js": "b1632a703206c3d830de9fcbe515696770d04b71a15ee6b50afa6d2c3298c86f",
+                    "three.core.js": "613e370f76638fdef83926642bf256dc9615684922de1ce1f63a8583e5d78578",
+                    "three.module.js": "104f56145899722094556490d787aae0617cc2fc3382f31df02d724ea1aee341"};
+  function cardAgentPath(card) {
+    var ps = Object.keys(card.files || {}).filter(function (p) { return /_agent\.py$/.test(p); });
+    if (ps.length !== 1) fail("a card's egg holds its one agent: this card has " + ps.length);
+    return ps[0];
+  }
+  function checkCardEgg(b, card, ref) {   // a card's own egg: rapp/1 §9, its pin, its card, its agent, its face, its models, its three.js
+    if (b.length > EGG_MAX) fail("a card's egg is at most " + EGG_MAX + " bytes");
+    var e = readEgg(b), m = e.manifest, f = e.files;
+    var rar = Object.prototype.hasOwnProperty.call(m.payload, "rar") ? m.payload.rar : {};
+    if (m.variant !== "rapplication" || !isObj(rar) || rar.card !== card.name) fail("a card's egg is a rapplication egg naming its card");
+    if (ref && e.eggHash !== ref.egg_hash) fail("not the egg this face signed");
+    if (hex(sha256(f["agent.py"])) !== card.files[cardAgentPath(card)]) fail("a card's egg holds the card's own agent, byte for byte");
+    if (!("ui.html" in f) || f["ui.html"].length > UI_MAX) fail("a card's egg has its live face, ui.html, at most " + UI_MAX + " bytes");
+    Object.keys(f).forEach(function (p) { if (/\.glb$/.test(p)) checkGlb(f[p]); });
+    var three = Object.keys(f).filter(function (p) { return p.indexOf("lib/three/") === 0; }), pinned = Object.keys(THREE_PINS);
+    if (three.length && (three.length !== pinned.length ||
+        three.some(function (p) { var n = p.slice(10); return !Object.prototype.hasOwnProperty.call(THREE_PINS, n) || hex(sha256(f[p])) !== THREE_PINS[n]; })))
+      fail("a face that carries three.js carries the pinned copy, whole (cards/vendor/three)");
     return e;
   }
 
