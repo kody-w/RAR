@@ -1015,6 +1015,40 @@ def egg_file(face, card, root=None):
     return blob
 
 
+GLB_JSON_DEPTH, GLB_JSON_NUMBER = 64, 100
+
+
+def _glb_json_shape(text):
+    """Before parsing: nesting and number tokens bounded, read the same in every reader (card.js glbJsonShape)."""
+    depth, run, inside, esc = 0, 0, False, False
+    for ch in text:
+        if inside:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == '"':
+                inside = False
+            continue
+        if ch == '"':
+            inside, run = True, 0
+        elif ch in "[{":
+            depth, run = depth + 1, 0
+            if depth > GLB_JSON_DEPTH:
+                break
+        elif ch in "]}":
+            depth, run = depth - 1, 0
+        elif ch in "0123456789+-.eE":
+            run += 1
+            if run > GLB_JSON_NUMBER:
+                break
+        else:
+            run = 0
+    else:
+        return
+    raise ValueError("a GLB's JSON nests at most %d deep, with numbers of at most %d characters" % (GLB_JSON_DEPTH, GLB_JSON_NUMBER))
+
+
 def check_glb(data):
     """A GLB a card may carry: glTF 2.0, one file, nothing outside it. Like art, a model fetches nothing: every buffer
     and image is inside the file, so what was signed is all that's shown. Returns its glTF JSON.
@@ -1045,7 +1079,12 @@ def check_glb(data):
     def constant(token):
         raise ValueError(token)
     try:
-        g = json.loads(chunks[0].decode("utf-8"), parse_constant=constant)
+        text = chunks[0].decode("utf-8")
+    except ValueError:
+        raise ValueError("a GLB's JSON chunk is not JSON") from None
+    _glb_json_shape(text)
+    try:
+        g = json.loads(text, parse_constant=constant)
     except (ValueError, RecursionError):
         raise ValueError("a GLB's JSON chunk is not JSON") from None
     if not isinstance(g, dict) or not isinstance(g.get("asset"), dict) or g["asset"].get("version") != "2.0":

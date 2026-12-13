@@ -506,7 +506,9 @@ A face may pin an **egg**: one rapp/1 egg (SPEC §9) of the variant `rapplicatio
   signature covers the face, so it covers the egg and every file in it. A reader checks every rapp/1 §9 rule, the
   address, the card name and the agent before it shows anything (`check_card_egg`, card.js `checkCardEgg`). The two
   give the same verdict for the same reason, §4's I-JSON included: no surrogate or noncharacter in any string, and
-  every number exactly its binary64 value, in the manifest and in `rappid.json`.
+  every number exactly its binary64 value, in the manifest and in `rappid.json`. A model's glTF JSON is scanned
+  before it is parsed, the same way in both: it nests at most 64 deep and no number token is over 100 characters,
+  so neither reader's parser limits can decide the verdict.
 - **Fetches nothing.** A model holds every buffer and image inside it: no `uri` (`check_glb`, card.js `checkGlb`).
   The whole GLB is read, not just its start: a 12-byte header (`glTF`, version 2, the file's own length), then one
   JSON chunk, then at most one BIN chunk, each a multiple of 4 bytes, and nothing after. So no second JSON chunk can
@@ -554,9 +556,10 @@ never runs as this site. rapp-html/1 §14 (proposed, kody-w/rapp-1 #96) is the r
   - `resources/read`, with `{uri: "rar-egg:///<path>"}`: the result is `{contents: [{uri, mimeType, blob}]}`, the
     file's bytes as base64. A path the egg doesn't hold is refused with error `-32602`, and so are `agent.py` and
     `rappid.json`.
+  - A message with no `id` member is a notification; one with `"id": null` is still a request (JSON-RPC 2.0).
   - The notification `ui/notifications/initialized`: the host sends the notification
     `ui/notifications/tool-result`, with `content` the card's title as text and
-    `structuredContent: {rar: RAR_CARD, files: [<path>, …]}`. The paths are sorted: every file of the egg except
+    `structuredContent: {rar: RAR_CARD, files: [<path>, …]}`. The paths are sorted by UTF-8 bytes, as in the egg: every file of the egg except
     `agent.py` and `rappid.json`. Every other notification is ignored.
   - Any other request, `tools/call` included, is refused with error `-32601`. Showing a card never runs its agent.
 - **`RAR_CARD` v1**, what a face may know of its card:

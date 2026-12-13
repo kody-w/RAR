@@ -993,12 +993,17 @@ def test_a_cards_egg_is_a_rapp1_rapplication_holding_its_own_agent_its_face_and_
         r.push(told.params.structuredContent.files, told.method, told.params.structuredContent.rar, init.result.hostInfo.name,
                glb.result.contents[0].mimeType, glb.result.contents[0].blob === RarCard.b64(e.files["models/shard.lite.glb"]),
                agent.error.code, run.error.code, A({ hello: 1 }));
+        var nul = A({ jsonrpc: "2.0", id: null, method: "tools/call" });   // JSON-RPC 2.0: an id of null is still a request
+        var odd = RarCard.faceAnswer({ files: { "\\ud83d\\ude00.txt": new Uint8Array(1), "\\ufffd.txt": new Uint8Array(1), "agent.py": new Uint8Array(1) } },
+                                     { jsonrpc: "2.0", method: "ui/notifications/initialized" }, a.card, null, o);
+        r.push(nul && nul.error.code, nul && nul.id, odd.params.structuredContent.files);   // the egg's order: UTF-8 bytes
         return r; }""", {"egg": _b64u(blob), "bad": _b64u(bytes(tampered)), "card": card, "ref": ref})
     assert out[0] == ref["egg_hash"] and out[1] == sorted(files) and out[2:4] == ["refused", "refused"]
     # the face is an MCP App: it starts, is told its card, reads its egg's files; never the agent, never a tool call
     assert out[4] == ["models/shard.glb", "models/shard.lite.glb", "ui.html"] and out[5] == "ui/notifications/tool-result"
     assert out[6] == {"v": "1", "seed": card["seed"], "title": card["title"], "wear": 0, "moment": "", "still": True, "neighbors": ["7"]}
-    assert out[7:] == ["RAR cards", "model/gltf-binary", True, -32602, -32601, None]
+    assert out[7:13] == ["RAR cards", "model/gltf-binary", True, -32602, -32601, None]
+    assert out[13:15] == [-32601, None] and out[15] == ["\ufffd.txt", "\U0001F600.txt"]
 
 
 def _egg_verdict(blob, card, ref):
@@ -1242,6 +1247,31 @@ def test_a_malformed_gltf_json_is_refused_the_same_in_python_and_the_browser():
         "a buffer with a uri": "a card's model holds all its buffers inside it: no uri",
         "an image with a uri": "a card's model holds all its images inside it: no uri"})
     assert py["buffers: []"].startswith("ok ") and py["a buffer without"].startswith("ok ")
+    assert js == py
+
+
+def test_a_models_json_is_bounded_before_it_is_parsed_so_python_and_the_browser_agree():
+    """Python's json recurses (about 1000 levels) and refuses integers over 4300 digits; JSON.parse does neither.
+    So both scan first: nesting at most 64, number tokens at most 100 characters, brackets in strings not counted."""
+    card, _, _ = _sample()
+    A = '"asset":{"version":"2.0"}'
+    deep = lambda n: '{%s,"extras":%s1%s}' % (A, "[" * n, "]" * n)
+    rows = {
+        "nested 63 (64 with the root)": deep(63), "nested 64": deep(64), "nested 1200": deep(1200), "nested 3000": deep(3000),
+        "number of 100 characters": '{%s,"extras":%s}' % (A, "1" * 100), "number of 101": '{%s,"extras":%s}' % (A, "1" * 101),
+        "integer of 5000 digits": '{%s,"extras":%s}' % (A, "7" * 5000),
+        "brackets inside a string": '{%s,"extras":"%s"}' % (A, "[{" * 500),
+        "an escaped quote, then brackets in the string": '{%s,"extras":"\\"%s"}' % (A, "[" * 200),
+        "a long string of digits": '{%s,"extras":"%s"}' % (A, "9" * 500),
+    }
+    cases = [(k, _hand_egg(models={"m.glb": _glb([v.encode()])})[1], None) for k, v in rows.items()]
+    py, js = _verdicts(cases, card)
+    bounded = "a GLB's JSON nests at most 64 deep, with numbers of at most 100 characters"
+    for k in ("nested 64", "nested 1200", "nested 3000", "number of 101", "integer of 5000 digits"):
+        assert py[k] == bounded, (k, py[k])
+    for k in ("nested 63 (64 with the root)", "number of 100 characters", "brackets inside a string",
+              "an escaped quote, then brackets in the string", "a long string of digits"):
+        assert py[k].startswith("ok "), (k, py[k])
     assert js == py
 
 

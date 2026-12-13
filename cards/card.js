@@ -782,6 +782,21 @@ var RarCard = (function () {
     return n >= 50 ? 3 : n >= 10 ? 2 : n >= 1 ? 1 : 0;
   }
   var MODEL_MAX = 24 * 1024 * 1024, EGG_MAX = 24 * 1024 * 1024, UI_MAX = 4 * 1024 * 1024;
+  // Before parsing: nesting and number tokens bounded, read the same in every reader (rar_card._glb_json_shape).
+  var GLB_JSON_DEPTH = 64, GLB_JSON_NUMBER = 100;
+  function glbJsonShape(text) {
+    var depth = 0, run = 0, inside = false, esc = false, over = false;
+    for (var i = 0; i < text.length && !over; i++) {
+      var ch = text[i];
+      if (inside) { if (esc) esc = false; else if (ch === "\\") esc = true; else if (ch === '"') inside = false; continue; }
+      if (ch === '"') { inside = true; run = 0; }
+      else if (ch === "[" || ch === "{") { depth++; run = 0; over = depth > GLB_JSON_DEPTH; }
+      else if (ch === "]" || ch === "}") { depth--; run = 0; }
+      else if ("0123456789+-.eE".indexOf(ch) >= 0) { run++; over = run > GLB_JSON_NUMBER; }
+      else run = 0;
+    }
+    if (over) throw new Error("a GLB's JSON nests at most " + GLB_JSON_DEPTH + " deep, with numbers of at most " + GLB_JSON_NUMBER + " characters");
+  }
   function checkGlb(b) {   // rar_card.check_glb, reason for reason -> its glTF JSON: glTF 2.0, one file, nothing fetched from outside it
     function u32(i) { return (b[i] | (b[i + 1] << 8) | (b[i + 2] << 16)) + b[i + 3] * 16777216; }
     if (b.length > MODEL_MAX || b.length < 20 || b[0] !== 0x67 || b[1] !== 0x6c || b[2] !== 0x54 || b[3] !== 0x46) throw new Error("not a GLB (binary glTF)");
@@ -797,7 +812,10 @@ var RarCard = (function () {
       }
       chunks.push(b.subarray(at + 8, at + 8 + n)); at += 8 + n;
     }
-    try { g = JSON.parse(utf8dec(chunks[0])); } catch (x) { throw new Error("a GLB's JSON chunk is not JSON"); }
+    var text;
+    try { text = utf8dec(chunks[0]); } catch (x) { throw new Error("a GLB's JSON chunk is not JSON"); }
+    glbJsonShape(text);
+    try { g = JSON.parse(text); } catch (x) { throw new Error("a GLB's JSON chunk is not JSON"); }
     if (!isObj(g) || !own.call(g, "asset") || !isObj(g.asset) || g.asset.version !== "2.0") throw new Error("glTF 2.0 only");
     ["buffers", "images"].forEach(function (k) {
       if (!own.call(g, k)) return;
@@ -1110,7 +1128,7 @@ var RarCard = (function () {
     return { v: "1", seed: String(card.seed), title: String(card.title || ""), wear: wear(proofsOf(card.seed)),
              moment: f && f.painted ? f.painted.layers.moment : "", still: !!(opts && opts.still), neighbors: (opts && opts.neighbors) || [] };
   }
-  function faceFiles(e) { return Object.keys(e.files).filter(function (p) { return !FACE_HIDDEN[p]; }).sort(); }
+  function faceFiles(e) { return Object.keys(e.files).filter(function (p) { return !FACE_HIDDEN[p]; }).sort(byUtf8); }   // the egg's own order: UTF-8 bytes
   function faceType(p) {
     var x = (p.match(/\.([a-z0-9]+)$/) || [])[1];
     return { glb: "model/gltf-binary", gltf: "model/gltf+json", js: "text/javascript", mjs: "text/javascript", html: "text/html",
@@ -1119,7 +1137,7 @@ var RarCard = (function () {
   function faceAnswer(e, m, card, f, opts) {
     if (!m || typeof m !== "object" || m.jsonrpc !== "2.0" || typeof m.method !== "string") return null;
     var p = m.params && typeof m.params === "object" ? m.params : {};
-    if (m.id === undefined || m.id === null) {   // a notification: once the face is ready, it is told the card
+    if (!Object.prototype.hasOwnProperty.call(m, "id")) {   // a notification (no id member; "id": null is still a request): once the face is ready, it is told the card
       if (m.method !== "ui/notifications/initialized") return null;
       return { jsonrpc: "2.0", method: "ui/notifications/tool-result",
                params: { content: [{ type: "text", text: String(card.title || "") }],
