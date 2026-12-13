@@ -1,0 +1,70 @@
+{
+  "schema": "rapp-rar-stack/1.1",
+  "name": "qqdrill-moonshots",
+  "display_name": "qqdrill moonshots",
+  "version": "1.0.0",
+  "maturity": "staging",
+  "purpose": "Ten frozen brainstems, one per idea the qqdrill climb loop made possible: inject one agent and it holds the starting prompt, the evidence, staged done-checks and guardrails for that idea, and tracks progress only by passing checks.",
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "bench_ratchet_agent.py",
+      "game_used_scenario_cards_agent.py",
+      "issues_to_proven_prs_agent.py",
+      "legacy_rewrite_by_bench_agent.py",
+      "overnight_climb_fleet_agent.py",
+      "private_model_tournament_agent.py",
+      "proof_carrying_prs_agent.py",
+      "qqdrill_self_climb_agent.py",
+      "reviewer_leaderboard_agent.py",
+      "zero_hand_steps_agent.py"
+    ],
+    "destination": "agents/"
+  },
+  "files": {
+    "bench_ratchet_agent.py": {
+      "size": 9834,
+      "sha256": "eee39926af8b222b2ce4fe0d408775c8b54a7037232c72fa176d881632f53eb4"
+    },
+    "game_used_scenario_cards_agent.py": {
+      "size": 9987,
+      "sha256": "698db1214ea601a8b2582bf9795e23e4800e39ab2dfcabe27240dc5af07fdf35"
+    },
+    "issues_to_proven_prs_agent.py": {
+      "size": 10512,
+      "sha256": "261d2dfe41a6c102cbce06c9b4c4f2118e686928fc86fdbacd7e98cf0b9aa266"
+    },
+    "legacy_rewrite_by_bench_agent.py": {
+      "size": 10194,
+      "sha256": "0849875b01b8ea74fe322d7359fb0af1aacf16beb4d97022d33ac442e7411423"
+    },
+    "overnight_climb_fleet_agent.py": {
+      "size": 9872,
+      "sha256": "2571782faf8c5895478be3f7d41f0818ba803d2789ff7ca7a5724a27acb341e2"
+    },
+    "private_model_tournament_agent.py": {
+      "size": 9615,
+      "sha256": "5ee38182fb72d75b6e4d2064577e39ed4d8dfa184af33f9e81ff6ac05984355b"
+    },
+    "proof_carrying_prs_agent.py": {
+      "size": 9602,
+      "sha256": "a1bb99693276a1e5f61d8dfa28d89d757212d1562b9eaa5c40b9c57f6a58356d"
+    },
+    "qqdrill_self_climb_agent.py": {
+      "size": 11084,
+      "sha256": "f11deea7d5ee058d7cfc4dd77f62d336b137c1e6e4be842357e6896fc2469694"
+    },
+    "reviewer_leaderboard_agent.py": {
+      "size": 9970,
+      "sha256": "c0549e1395181b6ceec6f4fa271e478ce747e4a6c3c4b9cee36c1ea67f5f41f7"
+    },
+    "zero_hand_steps_agent.py": {
+      "size": 9928,
+      "sha256": "3251bf82ac115843270d034d38b03cabb5a5ec606ca5d8808d30ece3d93e6c77"
+    },
+    "README.md": {
+      "size": 1310,
+      "sha256": "8866a1406154e94cba0ed4fd191c266e79230d536dcfe51eb1d0c1bedccc6d5a"
+    }
+  }
+}
