@@ -1434,6 +1434,51 @@ def test_the_3d_page_draws_the_checked_egg_with_the_pinned_three_js():
     assert "AR" in page and "isn't installed yet" not in page, "3D works without the viewer; only AR needs it"
 
 
+def _model_page_function(name):
+    """One function of model.html's three.js path, cut out of the page as it ships."""
+    page = (ROOT / "cards" / "model.html").read_text()
+    m = re.search(r"\n( *)(function " + name + r"\(.*?\n\1\})", page, re.S)
+    assert m, name
+    return m.group(2)
+
+
+def test_the_3d_page_wears_a_material_once_however_many_meshes_share_it():
+    """model.html's worn(), as it ships, on meshes sharing one material at wear 2: roughness 0.2 + 0.24, once."""
+    out = _js_go("var wear = 2;\n" + _model_page_function("worn") + """
+        function go(a) {
+          var n = 0, mat = { roughness: 0.2, color: { multiplyScalar: function () { n++; } } };
+          var meshes = [{ isMesh: true, material: mat }, { isMesh: true, material: [mat] }, { isMesh: false, material: mat }];
+          worn({ traverse: function (f) { meshes.forEach(f); } });
+          return [Math.round(mat.roughness * 100), n, meshes[0].castShadow, meshes[1].castShadow]; }""", {})
+    assert out == [44, 1, True, True], "a shared material is worn once"
+
+
+def test_the_3d_page_fetches_nothing_and_lets_go_of_a_model_that_fails():
+    """Behind check_glb, the three.js path's loader refuses any URL that isn't blob: or data:. drop() closes each
+    texture's ImageBitmap. A model that fails, even after the light cut was drawn, stops the drawing, lets go of the
+    renderer and models, and the page blames the model, not the browser."""
+    page = (ROOT / "cards" / "model.html").read_text()
+    m = re.search(r"setURLModifier\((function \(u\) \{.*?\})\);", page)
+    assert m and "new m[1].GLTFLoader(net)" in page, "the GLTFLoader gets a LoadingManager that refuses URLs"
+    out = _js_go("var scene = { remove: function () {} }, modifier = " + m.group(1) + ";\n" + _model_page_function("drop") + """
+        function go(a) {
+          var got = a.urls.map(function (u) { try { return modifier(u) === u ? "ok" : "changed"; } catch (x) { return "refused"; } });
+          var closed = 0, disposed = 0, count = function () { disposed++; };
+          var mat = { map: { isTexture: true, image: { close: function () { closed++; } }, dispose: count },
+                      normalMap: { isTexture: true, image: {}, dispose: count }, dispose: count };
+          drop({ traverse: function (cb) { cb({ geometry: { dispose: count }, material: mat }); } });
+          return got.concat([closed, disposed]); }""",
+        {"urls": ["blob:https://x.example/1", "data:application/octet-stream;base64,AAAA", "probe.bin", "./probe.bin",
+                  "https://x.example/a.bin", "/eggs/a.bin", "javascript:1", "BLOB:x"]})
+    assert out == ["ok", "ok", "refused", "refused", "refused", "refused", "refused", "ok", 1, 4]
+    halt = _model_page_function("halt")
+    for step in ("stopped = true", "cancelAnimationFrame(raf)", "drop(model)", "r.dispose()"):
+        assert step in halt, step
+    assert "if (stopped) return;" in _model_page_function("frame")
+    assert re.search(r"function \(e\) \{ halt\(\); throw e; \}", page), "a model that fails halts the drawing"
+    assert "This card's model couldn't be drawn" in page and "e.model ?" in page, "and the fallback blames the model"
+
+
 def test_a_card_file_makes_an_apple_wallet_pass_unsigned_or_signed():
     import datetime, io, tempfile, zipfile
     from cryptography import x509

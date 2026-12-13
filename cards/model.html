@@ -133,11 +133,14 @@
         key.position.set(rad * 2, rad * 4, rad * 1.5); key.target.position.copy(target); fill.position.set(-rad * 2, rad, -rad * 2);
         sh.left = sh.bottom = -rad * 1.5; sh.right = sh.top = rad * 1.5; sh.near = rad * 0.1; sh.far = rad * 10; sh.updateProjectionMatrix();
       }
-      function worn(obj) {   // the same wear rule as the <model-viewer> path
+      function worn(obj) {   // the same wear rule as the <model-viewer> path: once per material, however many meshes share it
+        var seen = new Set();
         obj.traverse(function (x) {
           if (!x.isMesh) return;
           x.castShadow = true;
           if (wear) [].concat(x.material || []).forEach(function (mat) {
+            if (seen.has(mat)) return;
+            seen.add(mat);
             if (typeof mat.roughness === "number") mat.roughness = Math.min(1, mat.roughness + 0.12 * wear);
             if (mat.color) mat.color.multiplyScalar(1 - 0.07 * wear);
           });
@@ -147,15 +150,24 @@
         scene.remove(obj);
         obj.traverse(function (x) {
           if (x.geometry) x.geometry.dispose();
-          [].concat(x.material || []).forEach(function (mat) { Object.keys(mat).forEach(function (k) { if (mat[k] && mat[k].isTexture) mat[k].dispose(); }); mat.dispose(); });
+          [].concat(x.material || []).forEach(function (mat) {
+            Object.keys(mat).forEach(function (k) {
+              var t = mat[k];
+              if (!t || !t.isTexture) return;
+              if (t.image && typeof t.image.close === "function") t.image.close();   // an ImageBitmap holds its pixels until closed
+              t.dispose();
+            });
+            mat.dispose();
+          });
         });
       }
       function show(path) {   // bytes out of the checked egg, straight to the parser
         var b = w.egg.files[path];
         return loader.parseAsync(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength), "").then(function (g) {
+          if (stopped) { drop(g.scene); return; }
           worn(g.scene); if (model) drop(model);
           model = g.scene; scene.add(model); fit(model);
-        });
+        }, function (e) { throw Object.assign(new Error(e && e.message || String(e)), { model: true }); });
       }
       function resize() {
         var wd = stage.clientWidth || innerWidth, ht = stage.clientHeight || innerHeight;
@@ -175,21 +187,27 @@
         e.preventDefault();
       });
       function frame(t) {   // prefers-reduced-motion: it stays still until it's dragged
+        if (stopped) return;
         var dt = last ? Math.min(0.1, (t - last) / 1000) : 0; last = t;
         if (!drag && !motion.matches && model) yaw += spin * dt;
         cam.position.setFromSpherical(new T.Spherical(radius, pitch, yaw)).add(target); cam.lookAt(target);
-        r.render(scene, cam); requestAnimationFrame(frame);
+        r.render(scene, cam); raf = requestAnimationFrame(frame);
       }
-      requestAnimationFrame(frame);
+      var stopped = false, raf = requestAnimationFrame(frame);
+      function halt() {   // a model that fails, even after the light cut was drawn: stop drawing, and let go of all of it
+        stopped = true; cancelAnimationFrame(raf); removeEventListener("resize", resize);
+        if (model) { drop(model); model = null; }
+        floor.geometry.dispose(); floor.material.dispose(); r.dispose(); cv.remove();
+      }
       var tail = " · drag to turn · AR needs the 3D viewer, not installed here (cards/vendor/model-viewer)";
       if (w.lite) say(who + " · light cut, then the full model");
       return (w.lite ? show(w.lite) : Promise.resolve()).then(function () { return show(w.full); })
-        .then(function () { say(who + " · " + credit(w, wear) + tail); });
+        .then(function () { say(who + " · " + credit(w, wear) + tail); }, function (e) { halt(); throw e; });
     }).catch(function (e) {
       stage.style.display = "none";
       var fb = document.getElementById("fallback"); fb.style.display = "grid";
-      fb.innerHTML = "<div><b>" + esc(w.title) + "</b><br>This browser couldn't draw the model in 3D (" + esc(e.message) +
-        ").<br>AR needs the 3D viewer (cards/vendor/model-viewer). The card itself is unchanged.</div>";
+      fb.innerHTML = "<div><b>" + esc(w.title) + "</b><br>" + (e.model ? "This card's model couldn't be drawn" : "This browser couldn't draw the model in 3D") +
+        " (" + esc(e.message) + ").<br>AR needs the 3D viewer (cards/vendor/model-viewer). The card itself is unchanged.</div>";
       throw e;
     });
   }
