@@ -1188,6 +1188,28 @@ def test_the_3d_and_live_pages_reach_only_their_own_site():
     assert "checkCardEgg" in (ROOT / "cards" / "model.html").read_text() and "checkEdition" in (ROOT / "cards" / "model.html").read_text()
 
 
+def test_the_3d_page_draws_the_checked_egg_with_the_pinned_three_js():
+    """model.html draws a card's model with RAR's own three.js when <model-viewer> isn't installed (CARDS.md §8.14):
+    only the pinned files under cards/vendor/three, the GLB parsed from the checked egg's bytes, never fetched by URL."""
+    page = (ROOT / "cards" / "model.html").read_text()
+    pinned = set(json.loads((ROOT / "cards" / "vendor" / "three" / "PINS.json").read_text())["files"])
+    used = re.findall(r"""["'](?:\./)?vendor/three/([^"']+)["']""", page)
+    assert {"three.module.js", "GLTFLoader.js"} <= set(used), "it draws with the vendored three.js and GLTFLoader"
+    assert set(used) <= pinned, f"only pinned three.js files: {set(used) - pinned}"
+    for spec in re.findall(r"""\bimport\s*\(\s*["']([^"']+)["']""", page):
+        assert re.fullmatch(r"\./vendor/three/[\w.]+\.js", spec) and spec.split("/")[-1] in pinned, spec
+    m = re.search(r'<script type="importmap">(.*?)</script>', page, re.S)
+    assert m, "three.js's own imports ('three', ../utils/*) are mapped onto the vendored files"
+    for target in json.loads(m.group(1))["imports"].values():
+        assert target.startswith("./vendor/three/") and target.split("/")[-1] in pinned, target
+    assert "GLTFLoader" in page and re.search(r"\.parse(Async)?\(", page), "it parses the GLB from bytes"
+    assert not re.search(r"\.load(Async)?\(", page), "it never hands the loader a URL to fetch"
+    assert not re.search(r"""(fetch|get)\([^)]*glb""", page, re.I), "it never fetches a .glb by URL"
+    assert "prefers-reduced-motion" in page and "pointerdown" in page, "drag turns it; reduced motion stops the spin"
+    assert "toneMappingExposure" in page and "0.12 * wear" in page and "0.07 * wear" in page
+    assert "AR" in page and "isn't installed yet" not in page, "3D works without the viewer; only AR needs it"
+
+
 def test_a_card_file_makes_an_apple_wallet_pass_unsigned_or_signed():
     import datetime, io, tempfile, zipfile
     from cryptography import x509
