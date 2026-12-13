@@ -75,6 +75,7 @@ OWNED_PATHS = [
     API_DIR / "taxonomy.json",
     API_DIR / "match.json",
     API_DIR / "marketplaces.json",
+    API_DIR / "cards.json",
     AUDIENCE_DIR / "business.json",
     AUDIENCE_DIR / "consumer.json",
     AUDIENCE_DIR / "map.json",
@@ -672,6 +673,10 @@ def main() -> int:
     catalog = stable_output(API_DIR / "catalog.json", catalog)
     taxonomy = stable_output(API_DIR / "taxonomy.json", taxonomy)
     match = stable_output(API_DIR / "match.json", match)
+    # Cards v2 (CARDS.md): every agent and stack as a card the card page (c.html) proves and summons.
+    sys.path.insert(0, str(REPO_ROOT / "cards"))
+    import rar_card
+    cards = stable_output(API_DIR / "cards.json", rar_card.catalog_from_registry(registry, f"{OWNER}/{REPO}"))
     business_doc = stable_output(AUDIENCE_DIR / "business.json", business_doc)
     consumer_doc = stable_output(AUDIENCE_DIR / "consumer.json", consumer_doc)
     audience_map = stable_output(AUDIENCE_DIR / "map.json", audience_map)
@@ -863,6 +868,7 @@ def main() -> int:
         (API_DIR / "taxonomy.json", taxonomy),
         (API_DIR / "match.json", match),
         (API_DIR / "marketplaces.json", marketplaces),
+        (API_DIR / "cards.json", cards),
         (AUDIENCE_DIR / "business.json", business_doc),
         (AUDIENCE_DIR / "consumer.json", consumer_doc),
         (AUDIENCE_DIR / "map.json", audience_map),

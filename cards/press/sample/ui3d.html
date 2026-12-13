@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- RAR's 3D face (CARDS.md §8.14, §8.16): draws the card's own model, offline, with three.js carried in the same egg.
+     It is an MCP App: it reads its files from the host (resources/read). This page turns lib/three/*.js into modules
+     from those bytes (blob: URLs it makes itself, the only scripts its CSP allows), then shows models/*.glb.
+     No network, ever: everything is in the card. Drag to turn it. -->
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;height:100%;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#243042,#0b0f14 70%);color:#8b949e;font:11px system-ui}
+canvas{display:block;width:100%;height:100%;touch-action:none}#n{position:fixed;left:0;right:0;bottom:6px;text-align:center}
+</style></head><body><div id="n">loading the model…</div><script>
+// The host speaks MCP Apps (JSON-RPC over postMessage): this face starts, is told its card, reads the files it needs.
+var RAR_CARD = { v: "1", seed: "1", title: "", wear: 0, moment: "", still: false, neighbors: [] }, FILES = {}, begun = false;
+var mcp = (function () {
+  var seq = 0, wait = {};
+  addEventListener("message", function (e) {
+    var m = e.data;
+    if (e.source !== parent || !m || m.jsonrpc !== "2.0") return;
+    if (m.id != null && wait[m.id]) { var w = wait[m.id]; delete wait[m.id]; if (m.error) w[1](new Error(m.error.message)); else w[0](m.result); }
+    else if (m.method === "ui/notifications/tool-result") card(m.params && m.params.structuredContent || {});
+  });
+  function call(method, params) {
+    return new Promise(function (ok, no) { var id = ++seq; wait[id] = [ok, no]; parent.postMessage({ jsonrpc: "2.0", id: id, method: method, params: params || {} }, "*"); });
+  }
+  call("ui/initialize", { protocolVersion: "2026-01-26", appInfo: { name: "rar-face", version: "1" }, appCapabilities: {} })
+    .then(function () { parent.postMessage({ jsonrpc: "2.0", method: "ui/notifications/initialized", params: {} }, "*"); }, function () {});
+  function read(path) {
+    return call("resources/read", { uri: "rar-egg:///" + path }).then(function (r) {
+      var s = atob(r.contents[0].blob), u = new Uint8Array(s.length);
+      for (var i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
+      FILES[path] = u;
+    });
+  }
+  return { call: call, read: read };
+})();
+function card(sc) {   // read only what this face draws: three.js and the models
+  RAR_CARD = sc.rar || RAR_CARD;
+  Promise.all((sc.files || []).filter(function (p) { return /^(lib\/three\/|models\/)/.test(p); }).map(mcp.read))
+    .then(go).catch(function (x) { document.getElementById("n").textContent = String(x && x.message || x); });
+}
+// three.js's modules name each other; here each name is the blob URL of the carried file it means.
+var NAMES = { "./three.core.js": "lib/three/three.core.js", "three": "lib/three/three.module.js",
+              "../utils/BufferGeometryUtils.js": "lib/three/BufferGeometryUtils.js", "../utils/SkeletonUtils.js": "lib/three/SkeletonUtils.js" };
+var made = {};
+function mod(path) {
+  if (made[path]) return made[path];
+  if (!FILES[path]) throw new Error("this card's egg is missing " + path);
+  var src = new TextDecoder().decode(FILES[path]).replace(/(\bfrom\s*|\bimport\s*)(['"])([^'"]+)\2/g, function (all, kw, q, name) {
+    return NAMES[name] ? kw + q + mod(NAMES[name]) + q : all;
+  });
+  return (made[path] = URL.createObjectURL(new Blob([src], { type: "text/javascript" })));
+}
+async function go() {
+  var THREE = await import(mod("lib/three/three.module.js")), G = await import(mod("lib/three/GLTFLoader.js"));
+  var glbs = Object.keys(FILES).filter(function (p) { return /^models\/.*\.glb$/.test(p); });
+  var full = glbs.filter(function (p) { return !/\.lite\.glb$/.test(p); })[0] || glbs[0];
+  if (!full) throw new Error("this card has no model");
+  var r = new THREE.WebGLRenderer({ antialias: true, alpha: true }); r.setPixelRatio(devicePixelRatio || 1);
+  r.toneMapping = THREE.ACESFilmicToneMapping; document.body.appendChild(r.domElement);
+  var scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(35, 1, 0.01, 100);
+  scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x202430, 1.4));
+  var key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(2, 3, 2); scene.add(key);
+  var rim = new THREE.DirectionalLight(0x88aaff, 1.2); rim.position.set(-2, 1, -2); scene.add(rim);
+  var gltf = await new G.GLTFLoader().parseAsync(FILES[full].buffer.slice(FILES[full].byteOffset, FILES[full].byteOffset + FILES[full].byteLength), "");
+  var obj = gltf.scene, box = new THREE.Box3().setFromObject(obj), size = box.getSize(new THREE.Vector3()), mid = box.getCenter(new THREE.Vector3());
+  obj.position.sub(mid); scene.add(obj);
+  var w = Math.max(0, Math.min(3, RAR_CARD.wear | 0));   // a worn card looks it
+  obj.traverse(function (o) { if (o.material && w) { o.material.roughness = Math.min(1, o.material.roughness + 0.12 * w); o.material.color.multiplyScalar(1 - 0.07 * w); } });
+  var s = 0; for (var i = 0; i < RAR_CARD.seed.length; i++) s = (s * 31 + RAR_CARD.seed.charCodeAt(i)) >>> 0;
+  var yaw = (s % 360) * Math.PI / 180, pitch = 0.25, dist = Math.max(size.x, size.y, size.z) * 2.6, drag = null;
+  function size_() { r.setSize(innerWidth, innerHeight, false); cam.aspect = innerWidth / Math.max(1, innerHeight); cam.updateProjectionMatrix(); }
+  addEventListener("resize", size_); size_();
+  r.domElement.addEventListener("pointerdown", function (e) { drag = [e.clientX, e.clientY, yaw, pitch]; r.domElement.setPointerCapture(e.pointerId); });
+  r.domElement.addEventListener("pointermove", function (e) { if (drag) { yaw = drag[2] - (e.clientX - drag[0]) / 120; pitch = Math.max(-1.2, Math.min(1.2, drag[3] + (e.clientY - drag[1]) / 160)); if (RAR_CARD.still) draw(); } });
+  r.domElement.addEventListener("pointerup", function () { drag = null; });
+  document.getElementById("n").textContent = (RAR_CARD.title || "") + " · drag to turn";
+  function draw() {
+    cam.position.set(Math.sin(yaw) * Math.cos(pitch) * dist, Math.sin(pitch) * dist, Math.cos(yaw) * Math.cos(pitch) * dist); cam.lookAt(0, 0, 0);
+    r.render(scene, cam);
+  }
+  function frame() { if (!drag) yaw += 0.006; draw(); requestAnimationFrame(frame); }
+  if (RAR_CARD.still) draw(); else frame();
+}
+</script></body></html>

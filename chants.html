@@ -7,7 +7,7 @@
 <title>Summon chants — RAR</title>
 <!-- Share sheet: open on the phone, tap a chant. The phone says the 7 words out loud
      (best English voice the phone offers; iOS does not expose Siri's own voices to web
-     pages), then opens s.html#chant=... which summons into the phone's paired Brainstem.
+     pages), then opens cards/#p/... which summons into the phone's paired Brainstem.
      iOS requires one tap before a page may speak. Only verified distros are listed. -->
 <style>
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -56,10 +56,10 @@
   if (synth) { showVoice(); synth.onvoiceschanged = showVoice; } else { showVoice(); }
 
   function sayThenSummon(words, wordEls, btn) {
-    var go = function () { location.href = "s.html#chant=" + words.join("-"); };
+    var go = function () { location.href = "cards/#p/" + words.join("-"); };
     if (!synth) { go(); return; }
     btn.disabled = true; btn.textContent = "Speaking…";
-    synth.cancel();
+    if (synth.speaking) synth.cancel();   // iPhone drops speech queued right after cancel(): only when needed
     var u = new SpeechSynthesisUtterance(words.join(". ") + ".");  // a beat between words, like a chant
     var v = pickVoice(); if (v) { u.voice = v; u.lang = v.lang; }
     u.rate = 0.82; u.pitch = 1.0;
@@ -69,7 +69,7 @@
     var finish = function () { if (done) return; done = true; light(-1); btn.textContent = "Summoning…"; setTimeout(go, 350); };
     u.onend = finish; u.onerror = finish;
     setTimeout(finish, 9000);  // never hang if the phone skips the end event
-    synth.speak(u);
+    synth.resume(); synth.speak(u);
   }
 
   fetch("registry.json", { cache: "no-cache" }).then(function (r) { return r.text(); }).then(parseExact).then(function (reg) {

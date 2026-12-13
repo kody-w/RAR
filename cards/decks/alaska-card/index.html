@@ -1,0 +1,2286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+<meta name="googlebot" content="noindex, nofollow" />
+<meta name="referrer" content="no-referrer" />
+<title>ALASKA CARD — Official Alaska Cred | Ketchikan</title>
+<script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("clawpilotTheme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script>
+<style>
+:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+
+/* ---- ALASKA CARD art tokens: the card faces are printed artwork, not UI chrome ---- */
+:root {
+  --ak-ink: #0d1a17;
+  --ak-parch: #efe3c2;
+  --ak-serif: "Bookman Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+  --ak-parch-2: #d9c89b;
+  --ak-parch-bg: #f0e6cd;
+  --ak-gold: #d9b45b;
+  --ak-gold-hi: #f7e4ab;
+  --ak-gold-lo: #8a6a26;
+  --ak-frame: #16241f;
+  --ak-common: #cfcfcf;
+  --ak-seasoned: #2f7d4f;
+  --ak-rare: #2f6ea8;
+  --ak-epic: #6c3fa0;
+  --ak-legendary: #c1631f;
+  --ak-mythic: #101014;
+  --ak-visitor: #0f7f8c;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--cp-bg);
+  color: var(--cp-text);
+  font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+.mono { font-family: Consolas, "Courier New", Courier, monospace; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 0 20px; }
+section { padding: 58px 0; }
+h1,h2,h3,h4,h5 { margin: 0 0 8px; line-height: 1.15; }
+p { line-height: 1.55; }
+.eyebrow { font-size: 11px; letter-spacing: .22em; text-transform: uppercase; color: var(--cp-accent); font-weight: 700; margin-bottom: 10px; }
+.lede { color: var(--cp-text-muted); max-width: 74ch; font-size: 16px; }
+.alt { background: var(--cp-bg-elevated); border-top: 1px solid var(--cp-border); border-bottom: 1px solid var(--cp-border); }
+
+/* ============ TOP BAR ============ */
+.topbar { position: sticky; top: 0; z-index: 60; backdrop-filter: blur(14px); background: var(--cp-panel); border-bottom: 1px solid var(--cp-border); }
+.topbar-in { max-width: 1320px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .12em; font-size: 13px; }
+.seal { width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, var(--ak-gold-hi), var(--ak-gold) 45%, var(--ak-gold-lo)); border: 1px solid var(--ak-gold-lo); display: grid; place-items: center; font-size: 13px; color: var(--ak-frame); box-shadow: 0 0 2px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.14); }
+.spacer { flex: 1; }
+.navlink { font-size: 13px; color: var(--cp-text-muted); text-decoration: none; padding: 6px 10px; border-radius: .625rem; white-space: nowrap; }
+.navlink:hover { color: var(--cp-text); background: var(--cp-surface-soft); }
+.btn { border: 1px solid var(--cp-border); background: var(--cp-surface); color: var(--cp-text); padding: 8px 14px; border-radius: .625rem; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit; transition: .15s; white-space: nowrap; text-decoration: none; display: inline-block; }
+.btn:hover { border-color: var(--cp-border-strong); }
+.btn.primary { background: var(--cp-accent); border-color: var(--cp-accent); color: var(--cp-accent-fg); }
+.btn.primary:hover { background: var(--cp-accent-hover); }
+.btn.ghost { background: transparent; }
+.btn.sm { padding: 5px 10px; font-size: 12px; }
+.btn:active { transform: translateY(1px); }
+
+/* ============ TICKER ============ */
+.ticker { background: var(--ak-frame); color: var(--ak-parch-2); overflow: hidden; white-space: nowrap; border-bottom: 1px solid var(--ak-gold-lo); }
+.ticker-in { display: inline-block; padding: 7px 0; animation: roll 44s linear infinite; font-size: 11.5px; letter-spacing: .17em; text-transform: uppercase; font-weight: 700; }
+.ticker-in span { padding: 0 26px; }
+.ticker-in b { color: var(--ak-gold-hi); }
+@keyframes roll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ============ HERO ============ */
+.hero { position: relative; padding: 66px 0 34px; overflow: hidden; }
+.hero-aurora { position: absolute; inset: -30% -10% auto -10%; height: 540px; pointer-events: none;
+  background: radial-gradient(60% 60% at 20% 40%, var(--cp-highlight), transparent 70%), radial-gradient(50% 50% at 70% 30%, var(--cp-accent-soft), transparent 70%);
+  filter: blur(20px); animation: drift 18s ease-in-out infinite alternate; }
+@keyframes drift { to { transform: translate3d(4%, 3%, 0) scale(1.08); } }
+.hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; position: relative; }
+@media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } }
+.title { font-size: clamp(44px, 7.4vw, 88px); font-weight: 900; letter-spacing: -.02em; line-height: .93;
+  background: linear-gradient(100deg, var(--cp-text) 0%, var(--cp-accent) 38%, var(--cp-text) 55%, var(--cp-accent) 78%, var(--cp-text) 100%);
+  background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 7s linear infinite; }
+@keyframes shine { to { background-position: 300% 0; } }
+.subtitle { font-size: 18px; color: var(--cp-text-muted); max-width: 56ch; margin-top: 14px; }
+.hero-cta { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 24px; }
+.stat-row { display: flex; gap: 26px; margin-top: 28px; flex-wrap: wrap; }
+.stat b { display: block; font-size: 24px; }
+.stat span { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--cp-text-soft); }
+.hero-stage { display: grid; place-items: center; min-height: 470px; perspective: 1600px; }
+.fan { position: relative; width: 300px; height: 420px; }
+.fan .card-shell { position: absolute; inset: 0; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.fan .card-shell:nth-child(1) { transform: rotate(-16deg) translate(-96px, 16px) scale(.9); z-index: 1; }
+.fan .card-shell:nth-child(2) { transform: rotate(-7deg) translate(-46px, 4px) scale(.95); z-index: 2; }
+.fan .card-shell:nth-child(3) { transform: rotate(0deg) translate(0,-8px); z-index: 5; }
+.fan .card-shell:nth-child(4) { transform: rotate(7deg) translate(46px, 4px) scale(.95); z-index: 2; }
+.fan .card-shell:nth-child(5) { transform: rotate(16deg) translate(96px, 16px) scale(.9); z-index: 1; }
+.fan:hover .card-shell:nth-child(1) { transform: rotate(-22deg) translate(-140px, 22px) scale(.92); }
+.fan:hover .card-shell:nth-child(2) { transform: rotate(-10deg) translate(-70px, 2px) scale(.97); }
+.fan:hover .card-shell:nth-child(4) { transform: rotate(10deg) translate(70px, 2px) scale(.97); }
+.fan:hover .card-shell:nth-child(5) { transform: rotate(22deg) translate(140px, 22px) scale(.92); }
+
+/* ============ THE CARD ============ */
+.card-shell { width: 300px; perspective: 1200px; }
+.card { position: relative; width: 100%; aspect-ratio: 5 / 7; border-radius: 16px;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(calc(var(--ry, 0deg) + var(--flip, 0deg))) scale(var(--sc, 1));
+  transition: transform .55s cubic-bezier(.2,.8,.2,1), box-shadow .35s;
+  box-shadow: 0 0 2px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.14);
+  cursor: pointer; background: transparent;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.card.live, .card.flipping { will-change: transform; }
+.card.live { transition: transform .06s linear; }
+.card:focus-visible { outline: 2px solid var(--cp-accent); outline-offset: 4px; }
+.card-face, .card-back { position: absolute; inset: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--ak-gold-lo);
+  backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.card-face { transform: translateZ(.5px); isolation: isolate; }
+.card-face { background:
+  linear-gradient(150deg, color-mix(in srgb, var(--rar) 22%, transparent) 0%, transparent 42%, color-mix(in srgb, var(--rar) 14%, transparent) 100%),
+  radial-gradient(120% 90% at 50% 8%, color-mix(in srgb, var(--tone, #182228) 78%, #ffffff 22%), var(--tone, #182228) 62%, color-mix(in srgb, var(--tone, #182228) 72%, #000000 28%) 100%);
+  padding: 9px; display: flex; flex-direction: column; }
+.card-face::after { content: ""; position: absolute; inset: 3px; border-radius: 13px; border: 1px solid rgba(255,255,255,.06); pointer-events: none; }
+.card-inner { flex: 1; border: 2px solid var(--ak-gold); border-radius: 9px; background: linear-gradient(180deg, rgba(0,0,0,.18), rgba(0,0,0,.42)); display: flex; flex-direction: column; overflow: hidden; position: relative; }
+.card-inner .cnr { position: absolute; width: 15px; height: 15px; z-index: 4; pointer-events: none; opacity: .95; }
+.card-inner .cnr::before { content: ""; position: absolute; inset: 0; border: 0 solid var(--ak-gold-hi); }
+.card-inner .cnr::after { content: ""; position: absolute; width: 4px; height: 4px; background: var(--ak-gold-hi); transform: rotate(45deg); box-shadow: 0 0 5px rgba(217,180,91,.8); }
+.card-inner .cnr.tl { top: 3px; left: 3px; } .card-inner .cnr.tl::before { border-top-width: 2px; border-left-width: 2px; border-radius: 6px 0 0 0; }
+.card-inner .cnr.tr { top: 3px; right: 3px; } .card-inner .cnr.tr::before { border-top-width: 2px; border-right-width: 2px; border-radius: 0 6px 0 0; }
+.card-inner .cnr.bl { bottom: 3px; left: 3px; } .card-inner .cnr.bl::before { border-bottom-width: 2px; border-left-width: 2px; border-radius: 0 0 0 6px; }
+.card-inner .cnr.br { bottom: 3px; right: 3px; } .card-inner .cnr.br::before { border-bottom-width: 2px; border-right-width: 2px; border-radius: 0 0 6px 0; }
+.card-inner .cnr.tl::after { top: 5px; left: 5px; } .card-inner .cnr.tr::after { top: 5px; right: 5px; }
+.card-inner .cnr.bl::after { bottom: 5px; left: 5px; } .card-inner .cnr.br::after { bottom: 5px; right: 5px; }
+.card-head { text-align: center; padding: 9px 8px 4px; }
+.card-head .ttl { font-family: var(--ak-serif); font-size: 17.5px; font-weight: 700; letter-spacing: .13em; color: var(--ak-gold-hi); text-shadow: 0 1px 0 rgba(0,0,0,.6), 0 0 12px rgba(217,180,91,.35); }
+.card-head .sub { display: inline-block; margin-top: 3px; font-size: 8px; letter-spacing: .2em; text-transform: uppercase; color: var(--ak-frame); background: linear-gradient(180deg, var(--ak-gold-hi), var(--ak-gold)); padding: 1px 12px; border-radius: 2px; font-weight: 800; clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 50%, calc(100% - 6px) 100%, 6px 100%, 0 50%); }
+.art { margin: 6px 9px; border: 1px solid var(--ak-gold-lo); border-radius: 4px; overflow: hidden; aspect-ratio: 4 / 3; position: relative; background: var(--ak-ink); box-shadow: 0 0 0 1px rgba(0,0,0,.55), inset 0 0 20px rgba(0,0,0,.45); }
+.art svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.art .grain { position: absolute; inset: 0; opacity: .16; mix-blend-mode: overlay; background-image: radial-gradient(rgba(255,255,255,.9) .5px, transparent .6px), radial-gradient(rgba(0,0,0,.9) .5px, transparent .6px); background-size: 3px 3px, 4px 4px; background-position: 0 0, 1px 2px; }
+.art .vig { position: absolute; inset: 0; background: radial-gradient(120% 80% at 50% 40%, transparent 45%, rgba(0,0,0,.55)); }
+.card-body { padding: 4px 12px 0; text-align: center; flex: 1; }
+.card-body h3 { font-family: var(--ak-serif); font-size: 15.5px; font-weight: 700; letter-spacing: .05em; color: var(--ak-parch); text-transform: uppercase; margin: 2px 0 4px; text-shadow: 0 1px 2px rgba(0,0,0,.6); }
+.card-body p { margin: 0; font-family: var(--ak-serif); font-size: 10.5px; line-height: 1.38; color: var(--ak-parch-2); }
+.card-foot { display: flex; align-items: center; justify-content: space-between; padding: 6px 10px 9px; gap: 6px; }
+.rar-badge { font-size: 8.5px; letter-spacing: .18em; font-weight: 800; text-transform: uppercase; padding: 3px 14px; border-radius: 2px; color: #fff; background: linear-gradient(180deg, color-mix(in srgb, var(--rar) 85%, #fff 15%), var(--rar)); border: 1px solid rgba(0,0,0,.35); clip-path: polygon(0 0, 100% 0, calc(100% - 6px) 50%, 100% 100%, 0 100%, 6px 50%); }
+.pts { width: 40px; height: 40px; border-radius: 50%; flex: none; background: radial-gradient(circle at 34% 28%, var(--ak-gold-hi), var(--ak-gold) 48%, var(--ak-gold-lo)); border: 1px solid var(--ak-gold-lo); color: var(--ak-frame); display: grid; place-items: center; line-height: 1; text-align: center; }
+.pts b { font-size: 15px; font-weight: 900; }
+.pts i { font-style: normal; font-size: 5.5px; letter-spacing: .12em; display: block; margin-top: 1px; }
+.serial { position: absolute; bottom: 5px; left: 0; right: 0; text-align: center; font-size: 6.5px; letter-spacing: .22em; color: var(--ak-gold-lo); font-weight: 700; }
+
+/* ---- CARD BACK ---- */
+.card-back { transform: rotateY(180deg) translateZ(.5px);
+  background: linear-gradient(160deg, var(--ak-parch-bg), var(--ak-parch-2));
+  padding: 12px 13px; display: flex; flex-direction: column; color: var(--ak-frame); font-family: var(--ak-serif); }
+.card-back::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background-image:
+    repeating-linear-gradient(92deg, rgba(120,96,52,.055) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(3deg, rgba(120,96,52,.045) 0 1px, transparent 1px 6px),
+    radial-gradient(60% 45% at 78% 84%, rgba(120,96,52,.16), transparent 70%),
+    radial-gradient(50% 40% at 14% 12%, rgba(120,96,52,.12), transparent 70%); }
+.card-back::after { content: ""; position: absolute; width: 132px; height: 132px; left: 50%; top: 46%; transform: translate(-50%,-50%) rotate(22deg); pointer-events: none; opacity: .13;
+  background:
+    conic-gradient(from 0deg, var(--ak-frame) 0 1.4deg, transparent 1.4deg 88.6deg, var(--ak-frame) 88.6deg 91.4deg, transparent 91.4deg 178.6deg, var(--ak-frame) 178.6deg 181.4deg, transparent 181.4deg 268.6deg, var(--ak-frame) 268.6deg 271.4deg, transparent 271.4deg);
+  -webkit-mask: radial-gradient(circle, #000 0 62%, transparent 63%); mask: radial-gradient(circle, #000 0 62%, transparent 63%);
+  border: 1.5px solid var(--ak-frame); border-radius: 50%; }
+.card-back > * { position: relative; z-index: 2; }
+.back-top { display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--ak-frame); padding-bottom: 5px; }
+.back-top .bt { font-size: 12px; font-weight: 900; letter-spacing: .18em; }
+.back-top .bn { font-size: 9px; font-weight: 800; letter-spacing: .1em; opacity: .7; }
+.back-body { flex: 1; padding-top: 8px; font-size: 9px; }
+.back-body .lbl { font-size: 6.5px; letter-spacing: .2em; text-transform: uppercase; opacity: .6; font-weight: 800; }
+.back-body .ach { font-size: 13px; font-weight: 900; letter-spacing: .04em; text-transform: uppercase; margin: 1px 0 5px; }
+.back-body .desc { font-size: 8.5px; line-height: 1.35; opacity: .82; margin: 0 0 8px; }
+.blank { border-bottom: 1px solid rgba(22,36,31,.45); min-height: 13px; font-family: "Segoe Script", "Bradley Hand", cursive; font-size: 10px; padding: 0 2px 1px; }
+.back-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; }
+.back-qr { display: flex; gap: 9px; align-items: flex-end; margin-top: 8px; }
+.back-qr .qbox { width: 66px; height: 66px; flex: none; background: #fff; padding: 3px; border: 1px solid rgba(22,36,31,.4); }
+.back-qr .qbox svg { width: 100%; height: 100%; display: block; }
+.back-qr .qtx { font-size: 6.6px; line-height: 1.4; letter-spacing: .06em; text-transform: uppercase; font-weight: 700; opacity: .75; }
+.flip-btn { position: absolute; top: 9px; left: 9px; z-index: 8; font-size: 9px; letter-spacing: .12em; text-transform: uppercase; font-weight: 800; background: rgba(0,0,0,.55); color: var(--ak-gold-hi); border: 1px solid var(--ak-gold-lo); border-radius: 999px; padding: 3px 9px; cursor: pointer; font-family: inherit; }
+
+/* -------- HOLO LAYERS -------- */
+.holo, .glare, .sparkle { position: absolute; inset: 0; border-radius: 16px; pointer-events: none; backface-visibility: hidden; }
+.holo { background: repeating-linear-gradient(115deg, rgba(255,0,132,.55) 0%, rgba(255,214,0,.5) 12%, rgba(0,255,170,.5) 24%, rgba(0,170,255,.55) 36%, rgba(180,0,255,.5) 48%, rgba(255,0,132,.55) 60%);
+  background-size: 260% 260%; background-position: calc(var(--mx, 50%) * 1.1) calc(var(--my, 50%) * 1.1);
+  mix-blend-mode: color-dodge; opacity: calc(var(--holo, 0) * .34); filter: brightness(1.1) contrast(1.5); transition: opacity .35s; }
+.holo::after { content: ""; position: absolute; inset: 0; border-radius: 16px;
+  background: repeating-linear-gradient(-58deg, rgba(255,255,255,0) 0 6px, rgba(255,255,255,.35) 7px, rgba(255,255,255,0) 12px);
+  mix-blend-mode: overlay; opacity: .55; background-position: calc(var(--mx, 50%) * -.6) 0; background-size: 220% 100%; }
+.glare { background: radial-gradient(circle at var(--mx, 50%) var(--my, 50%), var(--ak-gold-hi) 0%, rgba(255,255,255,.35) 12%, rgba(255,255,255,0) 42%); mix-blend-mode: overlay; opacity: calc(var(--holo, 0) * .85); transition: opacity .35s; }
+.sparkle { background-image:
+  radial-gradient(1.6px 1.6px at 12% 22%, #fff, transparent), radial-gradient(1.4px 1.4px at 78% 18%, #fff, transparent),
+  radial-gradient(1.8px 1.8px at 32% 68%, #fff, transparent), radial-gradient(1.2px 1.2px at 62% 82%, #fff, transparent),
+  radial-gradient(1.5px 1.5px at 88% 55%, #fff, transparent), radial-gradient(1.3px 1.3px at 46% 40%, #fff, transparent),
+  radial-gradient(1.6px 1.6px at 22% 88%, #fff, transparent), radial-gradient(1.4px 1.4px at 70% 35%, #fff, transparent);
+  mix-blend-mode: color-dodge; opacity: 0; transition: opacity .35s; }
+.card:hover .sparkle, .card.live .sparkle { opacity: calc(var(--spark, 0) * .9); }
+.card.flipped .holo, .card.flipped .glare, .card.flipped .sparkle { opacity: 0 !important; }
+
+.card[data-r="common"]    { --rar: var(--ak-common);    --holo:.12; --spark:0; }
+.card[data-r="seasoned"]  { --rar: var(--ak-seasoned);  --holo:.35; --spark:.15; }
+.card[data-r="rare"]      { --rar: var(--ak-rare);      --holo:.6;  --spark:.35; }
+.card[data-r="epic"]      { --rar: var(--ak-epic);      --holo:.85; --spark:.6; }
+.card[data-r="legendary"] { --rar: var(--ak-legendary); --holo:1;   --spark:.85; }
+.card[data-r="mythic"]    { --rar: var(--ak-mythic);    --holo:1;   --spark:1; }
+.card[data-r="mythic"] .holo {
+  background: radial-gradient(60% 60% at var(--mx,50%) var(--my,50%), rgba(255,255,255,.9), transparent 55%),
+    conic-gradient(from calc(var(--mx, 50) * 2deg), #ff0080, #ffea00, #00ffa3, #00b3ff, #a600ff, #ff0080);
+  background-size: 200% 200%, 200% 200%; mix-blend-mode: color-dodge; filter: contrast(1.7) brightness(1.15); }
+.card[data-r="legendary"]::after, .card[data-r="mythic"]::after { content: ""; position: absolute; inset: -3px; border-radius: 19px; z-index: -1;
+  background: conic-gradient(from 0deg, var(--ak-gold), #fff, var(--ak-gold-lo), #fff, var(--ak-gold)); filter: blur(9px); opacity: 0; transition: opacity .4s; }
+.card[data-r="legendary"]:hover::after, .card[data-r="mythic"]:hover::after, .card[data-r="legendary"].live::after, .card[data-r="mythic"].live::after { opacity: .75; }
+.card.visitor .card-head .sub { background: linear-gradient(180deg, #7fe3ec, var(--ak-visitor)); color: #06262a; }
+
+.locked .card-inner { filter: grayscale(1) brightness(.55); }
+.locked .holo, .locked .sparkle { opacity: .06 !important; }
+.lock-tag { position: absolute; top: 50%; left: 0; right: 0; text-align: center; transform: translateY(-50%); font-size: 10px; letter-spacing: .3em; font-weight: 800; color: var(--ak-parch); text-transform: uppercase; z-index: 4; pointer-events: none; text-shadow: 0 2px 8px rgba(0,0,0,.9); }
+.earned-stamp { position: absolute; top: 14px; right: 12px; z-index: 6; pointer-events: none; font-size: 8px; font-weight: 900; letter-spacing: .16em; color: var(--cp-success); border: 2px solid var(--cp-success); border-radius: 4px; padding: 2px 6px; transform: rotate(-12deg); background: rgba(0,0,0,.35); text-transform: uppercase; }
+
+/* ============ GENERIC UI ============ */
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 22px 0 26px; }
+.chip { border: 1px solid var(--cp-border); background: var(--cp-surface); color: var(--cp-text-muted); padding: 7px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer; letter-spacing: .08em; text-transform: uppercase; font-family: inherit; transition: .15s; }
+.chip:hover { border-color: var(--cp-border-strong); color: var(--cp-text); }
+.chip.on { background: var(--cp-accent); border-color: var(--cp-accent); color: var(--cp-accent-fg); }
+.grid { display: grid; gap: 30px 26px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); justify-items: center; }
+.grid .card-shell { width: 100%; max-width: 300px; }
+.panel { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; padding: 22px; box-shadow: 0 0 2px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.14); }
+.cols3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.cols2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; }
+.panel h4 { font-size: 15px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.panel .tag { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; font-weight: 800; color: var(--cp-accent); background: var(--cp-accent-soft); padding: 3px 9px; border-radius: 999px; }
+.panel ul { margin: 10px 0 0; padding-left: 18px; color: var(--cp-text-muted); font-size: 14px; line-height: 1.65; }
+.panel ul li::marker { color: var(--cp-accent); }
+.money { font-size: 26px; font-weight: 900; color: var(--cp-text); }
+.money small { font-size: 12px; color: var(--cp-text-soft); font-weight: 600; letter-spacing: .1em; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--cp-border); }
+th { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--cp-text-soft); }
+td.num { text-align: right; font-family: Consolas, "Courier New", Courier, monospace; }
+tr.total td { font-weight: 900; border-bottom: none; color: var(--cp-accent); font-size: 16px; }
+.warn { border: 1px solid var(--cp-warning); background: color-mix(in srgb, var(--cp-warning) 12%, transparent); border-radius: .625rem; padding: 12px 14px; font-size: 12.5px; color: var(--cp-text-muted); }
+.timeline { position: relative; padding-left: 26px; }
+.timeline::before { content:""; position:absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--cp-border); }
+.tl-item { position: relative; padding-bottom: 20px; }
+.tl-item::before { content:""; position:absolute; left: -24px; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--cp-accent); border: 2px solid var(--cp-surface); box-shadow: 0 0 0 2px var(--cp-accent-soft); }
+.tl-item h5 { margin: 0 0 3px; font-size: 14px; }
+.tl-item p { margin: 0; font-size: 13px; color: var(--cp-text-muted); }
+.tl-item .yr { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--cp-accent); font-weight: 800; }
+footer { border-top: 1px solid var(--cp-border); padding: 30px 0 50px; color: var(--cp-text-soft); font-size: 12px; }
+
+/* ============ RANK ============ */
+.rank-panel { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; padding: 20px 22px; box-shadow: 0 0 2px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.14); display: grid; grid-template-columns: auto 1fr auto; gap: 20px; align-items: center; }
+@media (max-width: 780px) { .rank-panel { grid-template-columns: 1fr; } }
+.rank-num { font-size: 40px; font-weight: 900; line-height: 1; color: var(--cp-accent); }
+.rank-num small { display: block; font-size: 10px; letter-spacing: .18em; color: var(--cp-text-soft); font-weight: 700; }
+.bar { height: 10px; background: var(--cp-surface-soft); border-radius: 999px; overflow: hidden; border: 1px solid var(--cp-border); }
+.bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--cp-accent), var(--ak-gold)); transition: width .8s cubic-bezier(.2,.8,.2,1); }
+.rank-labels { display: flex; justify-content: space-between; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--cp-text-soft); margin-top: 7px; }
+
+/* ============ CRUISE / PORT BOARD ============ */
+.port-board { background: var(--ak-frame); border: 1px solid var(--ak-gold-lo); border-radius: 16px; padding: 20px 22px; color: var(--ak-parch); box-shadow: var(--cp-shadow); }
+.port-board h4 { color: var(--ak-gold-hi); letter-spacing: .16em; font-size: 12px; text-transform: uppercase; }
+.ship-row { display: grid; grid-template-columns: 1fr auto auto auto; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px dashed rgba(217,180,91,.28); font-size: 13.5px; }
+.ship-row:last-child { border-bottom: none; }
+.ship-row .nm { font-weight: 700; }
+.ship-row .ln { font-size: 10.5px; color: var(--ak-parch-2); letter-spacing: .1em; text-transform: uppercase; }
+.ship-row .pax, .ship-row .win, .ship-row .rev { font-family: Consolas, "Courier New", Courier, monospace; font-size: 13px; text-align: right; }
+.ship-row .rev { color: var(--ak-gold-hi); font-weight: 700; }
+.board-tot { display: flex; justify-content: space-between; align-items: baseline; padding-top: 14px; margin-top: 6px; border-top: 2px solid var(--ak-gold-lo); }
+.board-tot b { color: var(--ak-gold-hi); font-size: 30px; font-family: Consolas, "Courier New", Courier, monospace; }
+.sliders { display: grid; gap: 16px; }
+.slider label { display: flex; justify-content: space-between; font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--cp-text-soft); font-weight: 700; margin-bottom: 6px; }
+.slider label b { color: var(--cp-accent); font-size: 14px; letter-spacing: 0; }
+input[type=range] { width: 100%; accent-color: var(--cp-accent); }
+.bigout { font-size: clamp(34px, 5vw, 54px); font-weight: 900; color: var(--cp-accent); line-height: 1; font-family: Consolas, "Courier New", Courier, monospace; }
+
+/* ============ QR ============ */
+.qr-card { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; padding: 20px; text-align: center; box-shadow: 0 0 2px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.14); }
+.qr-holder { background: #fff; padding: 10px; border-radius: 10px; display: inline-block; border: 1px solid var(--cp-border); }
+.qr-holder svg { display: block; width: 168px; height: 168px; }
+.qr-card h5 { margin-top: 12px; font-size: 14px; }
+.qr-card p { font-size: 12.5px; color: var(--cp-text-muted); margin: 4px 0 0; }
+.qr-card .url { font-family: Consolas, "Courier New", Courier, monospace; font-size: 10.5px; color: var(--cp-text-soft); margin-top: 8px; word-break: break-all; }
+
+/* ============ KIOSK ============ */
+.kiosk { position: fixed; inset: 0; z-index: 140; display: none; background: linear-gradient(165deg, #0a1a16, #071013 55%, #1a1207); color: var(--ak-parch); overflow: auto; }
+.kiosk.on { display: block; }
+.kiosk-in { max-width: 1100px; margin: 0 auto; padding: 34px 24px 60px; text-align: center; }
+.kiosk h1 { font-size: clamp(38px, 7vw, 82px); font-weight: 900; letter-spacing: .04em; color: var(--ak-gold-hi); text-shadow: 0 0 32px rgba(217,180,91,.35); }
+.kiosk h2 { font-size: clamp(16px, 2.4vw, 24px); color: var(--ak-parch-2); font-weight: 600; letter-spacing: .04em; max-width: 40ch; margin: 10px auto 0; }
+.kiosk-qr { background: #fff; padding: 18px; border-radius: 16px; display: inline-block; margin: 26px 0 10px; box-shadow: 0 0 60px rgba(217,180,91,.35); }
+.kiosk-qr svg { width: min(300px, 62vw); height: min(300px, 62vw); display: block; }
+.kiosk-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 28px; text-align: left; }
+.kiosk-step { border: 1px solid var(--ak-gold-lo); border-radius: 12px; padding: 14px 16px; background: rgba(0,0,0,.28); }
+.kiosk-step b { color: var(--ak-gold-hi); display: block; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 5px; }
+.kiosk-step span { font-size: 13.5px; color: var(--ak-parch-2); }
+.kiosk-close { position: fixed; top: 16px; right: 16px; z-index: 150; }
+
+/* ============ MODAL ============ */
+.modal { position: fixed; inset: 0; z-index: 100; display: none; place-items: center; background: var(--cp-overlay); backdrop-filter: blur(10px); padding: 20px; }
+.modal.on { display: grid; }
+.modal-in { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; box-shadow: var(--cp-shadow); max-width: 980px; width: 100%; max-height: 92vh; overflow: auto; display: grid; grid-template-columns: 340px 1fr; }
+@media (max-width: 820px) { .modal-in { grid-template-columns: 1fr; } }
+.modal-left { padding: 26px; display: grid; place-items: center; gap: 12px; background: var(--cp-bg-elevated); border-right: 1px solid var(--cp-border); }
+.modal-right { padding: 26px 28px; }
+.field { margin-bottom: 14px; }
+.field label { display: block; font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--cp-text-soft); font-weight: 700; margin-bottom: 5px; }
+.field input, .field textarea, select { width: 100%; padding: 9px 11px; border-radius: .625rem; border: 1px solid var(--cp-border); background: var(--cp-bg-elevated); color: var(--cp-text); font-family: inherit; font-size: 14px; }
+.field textarea { min-height: 72px; resize: vertical; }
+.field input:focus, .field textarea:focus, select:focus { outline: none; border-color: var(--cp-accent); box-shadow: 0 0 0 3px var(--cp-accent-soft); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+/* ============ PACK ============ */
+.pack-stage { position: fixed; inset: 0; z-index: 120; display: none; place-items: center; background: rgba(6,10,9,.94); padding: 20px; text-align: center; }
+.pack-stage.on { display: grid; }
+.pack-shell { display: grid; place-items: center; gap: 20px; }
+.reveal-card { animation: pop .7s cubic-bezier(.2,1.3,.4,1) both; }
+@keyframes pop { 0% { transform: rotateY(180deg) scale(.5); opacity: 0; } 60% { transform: rotateY(0) scale(1.08); opacity: 1; } 100% { transform: rotateY(0) scale(1); } }
+.pack-hint { color: var(--ak-parch-2); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; }
+.pack-count { color: var(--ak-gold); font-size: 11px; letter-spacing: .28em; text-transform: uppercase; font-weight: 800; }
+.burst { position: fixed; inset: 0; pointer-events: none; z-index: 119; opacity: 0; background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.85), transparent 45%); }
+.burst.go { animation: burst .6s ease-out; }
+@keyframes burst { 0% { opacity: .9; transform: scale(.3);} 100% { opacity: 0; transform: scale(1.6);} }
+.envelope { width: 260px; height: 360px; border-radius: 14px; cursor: pointer;
+  background: repeating-linear-gradient(45deg, rgba(255,255,255,.04) 0 10px, transparent 10px 20px), linear-gradient(160deg, #1d3a30, #0b1714 60%, #22160b);
+  border: 2px solid var(--ak-gold); display: grid; place-items: center; gap: 6px; box-shadow: 0 24px 60px rgba(0,0,0,.6); animation: bob 2.6s ease-in-out infinite alternate; position: relative; overflow: hidden; }
+@keyframes bob { to { transform: translateY(-12px) rotate(1.4deg); } }
+.envelope::before { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.35) 48%, transparent 62%); animation: sweep 3.2s linear infinite; }
+@keyframes sweep { 0% { transform: translateX(-120%);} 100% { transform: translateX(120%);} }
+.envelope h4 { color: var(--ak-gold-hi); letter-spacing: .3em; font-size: 15px; font-weight: 900; }
+.envelope p { color: var(--ak-parch-2); font-size: 10px; letter-spacing: .2em; text-transform: uppercase; margin: 0; }
+
+/* ============ SHORE QUEST (BOARDING PASS) ============ */
+.pass { background: var(--ak-parch-bg); color: var(--ak-frame); border-radius: 14px; overflow: hidden; border: 1px solid var(--ak-gold-lo); display: grid; grid-template-columns: 1fr 190px; box-shadow: var(--cp-shadow); }
+@media (max-width: 640px) { .pass { grid-template-columns: 1fr; } }
+.pass-main { padding: 20px 22px; }
+.pass-stub { border-left: 2px dashed rgba(22,36,31,.35); padding: 20px 16px; text-align: center; background: rgba(217,180,91,.16); display: grid; place-items: center; gap: 8px; }
+.pass-stub .qbx { background: #fff; padding: 7px; border-radius: 6px; }
+.pass-stub .qbx svg { width: 120px; height: 120px; display: block; }
+.pass h4 { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; opacity: .65; }
+.pass h3 { font-size: 24px; font-weight: 900; letter-spacing: .02em; margin: 2px 0 12px; }
+.quest-list { display: grid; gap: 7px; }
+.quest-item { display: flex; gap: 10px; align-items: center; font-size: 13.5px; padding: 6px 9px; background: rgba(255,255,255,.45); border-radius: 8px; border: 1px solid rgba(22,36,31,.14); }
+.quest-item .bx { width: 15px; height: 15px; border: 2px solid var(--ak-frame); border-radius: 3px; flex: none; }
+.quest-item .pt { margin-left: auto; font-weight: 800; font-family: Consolas, "Courier New", Courier, monospace; font-size: 12px; }
+.pass-meta { display: flex; gap: 20px; margin-top: 14px; flex-wrap: wrap; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; opacity: .72; font-weight: 700; }
+
+.toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(160%); background: var(--cp-panel-strong); border: 1px solid var(--cp-border); color: var(--cp-text); padding: 11px 18px; border-radius: 999px; font-size: 13px; font-weight: 600; z-index: 200; box-shadow: var(--cp-shadow); transition: transform .35s cubic-bezier(.2,.9,.2,1); }
+
+/* ---- FOOTER ---- */
+.foot-bar { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--cp-border); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; font-size: 13px; color: var(--cp-text-muted); }
+.foot-bar a { color: var(--cp-link); text-decoration: none; font-weight: 600; }
+.foot-bar a:hover { text-decoration: underline; }
+.foot-bar .dot { opacity: .5; }
+.foot-note { margin-top: 9px; font-size: 12px; color: var(--cp-text-soft); }
+
+/* ---- EMPTY DECK ---- */
+ grid-column: 1 / -1; text-align: center; padding: 54px 24px; border: 1px dashed var(--cp-border-strong); border-radius: 16px; background: var(--cp-surface); }
+.empty-deck .ed-ic { font-size: 34px; color: var(--cp-text-soft); margin-bottom: 10px; }
+.empty-deck h4 { font-size: 19px; margin: 0 0 6px; }
+.empty-deck p { max-width: 46ch; margin: 0 auto 18px; font-size: 14px; line-height: 1.6; color: var(--cp-text-muted); }
+
+/* ---- MODAL CLAIM STRIP ---- */
+.claim-strip { display: grid; grid-template-columns: 96px 1fr; gap: 14px; align-items: center; margin: 16px 0 18px; padding: 14px; border: 1px solid var(--cp-border); border-radius: 12px; background: var(--cp-surface-soft); }
+.claim-strip .cs-qr { width: 96px; height: 96px; background: #fff; padding: 6px; border-radius: 8px; border: 1px solid var(--cp-border); }
+.claim-strip .cs-qr svg { width: 100%; height: 100%; display: block; }
+.claim-strip .cs-tx b { display: block; font-size: 14px; margin-bottom: 4px; }
+.claim-strip .cs-tx p { margin: 0 0 7px; font-size: 12.5px; line-height: 1.45; color: var(--cp-text-muted); }
+.claim-strip .cs-tx code { font-family: Consolas, "Courier New", Courier, monospace; font-size: 10.5px; color: var(--cp-text-soft); word-break: break-all; }
+@media (max-width: 520px) { .claim-strip { grid-template-columns: 1fr; justify-items: center; text-align: center; } }
+
+/* ---- SCAN-TO-CLAIM OVERLAY ---- */
+.claim { position: fixed; inset: 0; z-index: 300; display: none; place-items: center; padding: 24px 18px; overflow-y: auto;
+  background: radial-gradient(70% 60% at 50% 30%, rgba(217,180,91,.22), transparent 70%), var(--cp-overlay);
+  backdrop-filter: blur(9px); -webkit-backdrop-filter: blur(9px); }
+.claim.on { display: grid; }
+.claim-in { text-align: center; max-width: 460px; width: 100%; }
+.claim .kick { font-size: 11px; letter-spacing: .34em; text-transform: uppercase; font-weight: 900; color: var(--cp-accent); margin-bottom: 10px; }
+.claim h2 { font-size: clamp(30px, 8vw, 46px); font-weight: 900; letter-spacing: -.02em; margin: 0 0 8px; line-height: 1.05; }
+.claim .sub { color: var(--cp-text-muted); font-size: 15px; margin: 0 0 22px; line-height: 1.5; }
+.claim .holder { display: grid; place-items: center; margin-bottom: 24px; perspective: 1200px; }
+.claim .holder .card-shell { width: 250px; }
+.claim .card { animation: claimPop .85s cubic-bezier(.2,.9,.25,1.05) both; }
+@keyframes claimPop {
+  0%   { transform: scale(.55) rotateY(-135deg); opacity: 0; }
+  60%  { transform: scale(1.06) rotateY(12deg); opacity: 1; }
+  100% { transform: scale(1) rotateY(0deg); opacity: 1; }
+}
+.claim .acts { display: flex; flex-direction: column; gap: 10px; align-items: stretch; }
+.claim .acts .btn { width: 100%; text-align: center; padding: 15px 20px; font-size: 15px; font-weight: 800; }
+.claim .ptbump { display: inline-flex; align-items: center; gap: 8px; font-weight: 900; font-size: 14px; color: var(--ak-gold-lo); background: var(--cp-surface); border: 1px solid var(--ak-gold); padding: 7px 16px; border-radius: 999px; margin-bottom: 18px; }
+@media (prefers-reduced-motion: reduce) { .claim .card { animation: none; } }
+.toast.on { transform: translateX(-50%) translateY(0); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+/* ============ MOBILE / TOUCH PERFORMANCE ============
+   Touch GPUs choke on stacked color-dodge/overlay layers over 3D transforms,
+   which is what produces the flicker. Swap to cheap blends and drop the
+   sparkle layer entirely on touch devices. */
+@media (hover: none), (pointer: coarse) {
+  .card { transition: transform .4s cubic-bezier(.2,.8,.2,1); }
+  .holo { mix-blend-mode: screen; filter: none; opacity: calc(var(--holo, 0) * .26); }
+  .holo::after { background-size: 200% 100%; opacity: .34; mix-blend-mode: normal; }
+  .glare { mix-blend-mode: screen; opacity: calc(var(--holo, 0) * .5); }
+  .sparkle { display: none; }
+  .art .grain { opacity: .1; }
+  .card:hover { box-shadow: 0 0 2px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.14); }
+  .fan .card-shell, .fan:hover .card-shell { transition: none; }
+}
+@media (max-width: 760px) {
+  body { overflow-x: hidden; }
+  .wrap { padding: 0 14px; }
+  .hero-stage { min-height: 400px; overflow: hidden; }
+  .fan { width: 210px; height: 300px; }
+  .fan .card-shell { width: 210px; }
+  .fan .card-shell:nth-child(1) { transform: rotate(-15deg) translate(-62px, 12px) scale(.88); }
+  .fan .card-shell:nth-child(2) { transform: rotate(-7deg) translate(-31px, 3px) scale(.94); }
+  .fan .card-shell:nth-child(4) { transform: rotate(7deg) translate(31px, 3px) scale(.94); }
+  .fan .card-shell:nth-child(5) { transform: rotate(15deg) translate(62px, 12px) scale(.88); }
+  .grid { gap: 22px 16px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+}
+@media (max-width: 420px) {
+  .grid { gap: 20px 12px; }
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-in">
+    <div class="brand"><span class="seal">★</span> ALASKA CARD</div>
+    <span class="spacer"></span>
+    <a class="navlink" href="#claim-sec">Claim a Card</a>
+    <a class="navlink" href="#collection" id="navDeck">My Deck</a>
+    <a class="navlink" href="#quest">Shore Quest</a>
+    <button class="btn ghost" id="themeBtn" title="Toggle theme">◐</button>
+    <button class="btn" id="kioskBtn">Dock Kiosk</button>
+    <button class="btn primary" id="openPackBtn">Rip a Pack</button>
+  </div>
+</div>
+
+<div class="ticker"><div class="ticker-in" id="tick"></div></div>
+
+<div class="hero">
+  <div class="hero-aurora"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Ketchikan, Alaska · Southeast · Official Alaska Cred</div>
+      <h1 class="title">ALASKA<br>CARD</h1>
+      <p class="subtitle">
+        Some souvenirs you buy. <b>This one you earn.</b>
+        Thirty-four achievements from Southeast Alaska — ride the tram, lose your lunch to an eagle,
+        paddle out in a winter gale on purpose. Do the thing, scan the card, sign the back.
+        Your deck lives right here on this phone.
+      </p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#claim-sec">◱ Claim a Card</a>
+        <a class="btn" href="#collection" id="heroDeck">See My Deck</a>
+        <button class="btn ghost" id="heroPack">⚡ Rip a Pack</button>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><b id="sOwned">0</b><span>Cards Earned</span></div>
+        <div class="stat"><b id="sCards">0</b><span>Cards in Deck</span></div>
+        <div class="stat"><b id="sPts">0</b><span>Your Cred</span></div>
+        <div class="stat"><b id="sRank">Cheechako</b><span>Your Rank</span></div>
+      </div>
+    </div>
+    <div class="hero-stage"><div class="fan" id="fan"></div></div>
+  </div>
+</div>
+
+<!-- ============ CLAIM A CARD ============ -->
+<section id="claim-sec" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Scan to Claim</div>
+    <h2 style="font-size:34px">Point your phone at the card.</h2>
+    <p class="lede">Every Alaska Card has its own code on the back. Scan it and the card unlocks right here — the foil wakes up, today's date stamps in, and it's yours. No app. No signup. <b>These codes are real</b> — they're generated in your browser and they actually work. Try one with your phone camera.</p>
+
+    <div class="cols3" style="margin-top:24px" id="qrRow"></div>
+
+    <div class="panel" style="margin-top:22px">
+      <h4><span class="tag">No card in hand?</span> Claim one right now</h4>
+      <p style="font-size:14px;color:var(--cp-text-muted);margin:8px 0 14px">
+        Pick any achievement you've actually done and claim it straight from here. Same result as scanning the printed card.
+      </p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end">
+        <div style="min-width:260px;flex:1">
+          <label style="display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--cp-text-soft);font-weight:700;margin-bottom:5px">Choose your achievement</label>
+          <select id="claimSel"></select>
+        </div>
+        <button class="btn primary" id="claimBtn">✓ Claim It</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHORE QUEST ============ -->
+<section id="quest">
+  <div class="wrap">
+    <div class="eyebrow">Eight Hours Ashore</div>
+    <h2 style="font-size:34px">Your Shore Day Quest</h2>
+    <p class="lede">Pick your ship. Get a printable checklist of everything you can actually earn between the gangway and last call — timed to your port hours. Free. No signup.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;margin:20px 0 18px">
+      <div style="min-width:250px">
+        <label style="display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--cp-text-soft);font-weight:700;margin-bottom:5px">Your Ship</label>
+        <select id="shipSel"></select>
+      </div>
+      <button class="btn primary" id="genQuest">Generate My Quest →</button>
+    </div>
+    <div id="passHolder"></div>
+  </div>
+</section>
+
+<!-- ============ COLLECTION ============ -->
+<section id="collection" class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The Deck</div>
+    <h2 style="font-size:34px">Two series. One obsession.</h2>
+    <p class="lede"><b>Visitor Series</b> — twelve cards you can earn in a single day ashore. <b>Resident Series</b> — the deep cuts, earned over a lifetime in Southeast. Most people start with a visitor card and then spot a Resident card in the case and realize how far this goes. <span style="color:var(--cp-text)">Click any card to open it and get its claim QR.</span></p>
+
+    <div class="rank-panel" style="margin-top:22px">
+      <div class="rank-num"><span id="rkPts">0</span><small>Total Cred</small></div>
+      <div>
+        <div class="bar"><i id="rkBar"></i></div>
+        <div class="rank-labels"><span>Cheechako</span><span>Deckhand</span><span>Sourdough</span><span>Salt</span><span>Old Timer</span><span>Legend</span></div>
+        <div style="margin-top:9px;font-size:13px;color:var(--cp-text-muted)">Rank: <b id="rkName" style="color:var(--cp-text)">Cheechako</b> · <span id="rkNext"></span></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn" id="earnAll">Mark All Earned</button>
+        <button class="btn ghost" id="resetAll">Reset</button>
+      </div>
+    </div>
+
+    <div class="toolbar" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="howitworks">
+  <div class="wrap">
+    <div class="eyebrow">The Ritual</div>
+    <h2 style="font-size:30px">Earn experiences. Earn respect. Earn your Alaska Cards.</h2>
+    <div class="cols3" style="margin-top:22px">
+      <div class="panel"><h4><span class="tag">01</span> Live it</h4><ul><li>Do the thing. For real.</li><li>No stunts, no card-chasing.</li><li>The mountain doesn't care about your collection.</li></ul></div>
+      <div class="panel"><h4><span class="tag">02</span> Witness it</h4><ul><li>Get a name on the back.</li><li>Scan the QR, tag the witness.</li><li>A card with a name on the back is worth more than one without.</li></ul></div>
+      <div class="panel"><h4><span class="tag">03</span> Claim it</h4><ul><li>The card is now yours specifically.</li><li>Story + date + location on your digital shelf.</li><li>Foil hits different when you earned it.</li></ul></div>
+    </div>
+    <div class="warn" style="margin-top:18px">⚠️ <b>Warning:</b> Alaska Cards are earned through real experiences — not attempted for the sake of collecting cards. Use common sense, follow laws and regulations, and prioritize safety over achievements.</div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <b>ALASKA CARD</b> — Official Alaska Cred · Ketchikan, AK · Collect stories, not just cards.
+  <div style="margin-top:8px">Tilt any card for the foil. Click to open it, flip it, and see the printed back with a live, scannable QR code. Your deck saves to this device.</div>
+  <div class="foot-bar">
+    <span>&copy; <span id="yr">2026</span> BlazingBeard. All rights reserved.</span>
+    <span class="dot">·</span>
+    <span>Feedback or questions: <a href="mailto:hhoy@live.com?subject=Alaska%20Card%20feedback">hhoy@live.com</a></span>
+  </div>
+  <div class="foot-note">Early test build — your deck is stored on this device only. Clearing your browser data will erase it.</div>
+</div></footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="modal-in">
+    <div class="modal-left">
+      <div id="modalCard"></div>
+      <button class="btn sm" id="mFlip">⟲ Flip Card</button>
+    </div>
+    <div class="modal-right">
+      <div class="eyebrow" id="mRar">Rarity</div>
+      <h3 style="font-size:26px" id="mName">Card</h3>
+      <p style="color:var(--cp-text-muted);margin:0 0 6px" id="mDesc"></p>
+      <p style="font-size:13px;color:var(--cp-text-soft);margin:0 0 18px" id="mLore"></p>
+      <div class="two">
+        <div class="field"><label>Date Earned</label><input id="fDate" type="text" placeholder="July 14, 2021"></div>
+        <div class="field"><label>Location</label><input id="fLoc" type="text" placeholder="Tongass Narrows, AK"></div>
+      </div>
+      <div class="two">
+        <div class="field"><label>Witness</label><input id="fWit" type="text" placeholder="Everyone on board"></div>
+        <div class="field"><label>Ship / Vessel (optional)</label><input id="fShip" type="text" placeholder="Ovation of the Seas"></div>
+      </div>
+      <div class="field"><label>Story</label><textarea id="fStory" placeholder="White caps, 20 kt wind, worth it."></textarea></div>
+      <div class="claim-strip">
+        <div class="cs-qr" id="mQr"></div>
+        <div class="cs-tx">
+          <b id="mQrTitle">Scan to claim this card</b>
+          <p>This is the code printed on the back of the card. Point a phone camera at it and this card unlocks on that phone.</p>
+          <code id="mQrUrl"></code>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn primary" id="mEarn">✓ Mark Earned</button>
+        <button class="btn" id="mSave">Save Story</button>
+        <button class="btn ghost" id="mClose">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PACK -->
+<div class="burst" id="burst"></div>
+<div class="pack-stage" id="packStage">
+  <div class="pack-shell">
+    <div id="packSlot"></div>
+    <div class="pack-hint" id="packHint">Click to rip</div>
+    <div class="pack-count" id="packCount"></div>
+    <button class="btn ghost" id="packClose" style="color:var(--ak-parch-2);border-color:var(--ak-gold-lo)">Close</button>
+  </div>
+</div>
+
+<!-- KIOSK -->
+<div class="kiosk" id="kiosk">
+  <button class="btn kiosk-close" id="kioskClose">✕ Exit Kiosk</button>
+  <div class="kiosk-in">
+    <div style="font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:var(--ak-gold);font-weight:800;margin-bottom:14px">Ketchikan · Berth 2 · Welcome Ashore</div>
+    <h1>YOU HAVE 7 HOURS.<br>EARN ONE.</h1>
+    <h2>Scan to get your free Shore Day Quest. Complete an achievement in town, claim your Alaska Card, and take home proof instead of a magnet.</h2>
+    <div class="kiosk-qr" id="kioskQr"></div>
+    <div style="font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--ak-parch-2)" id="kioskUrl"></div>
+    <div class="kiosk-steps">
+      <div class="kiosk-step"><b>01 · Scan</b><span>No app. No signup. Your quest list loads in three seconds.</span></div>
+      <div class="kiosk-step"><b>02 · Do it</b><span>Ride the tram. Meet an eagle. Get rained on and like it.</span></div>
+      <div class="kiosk-step"><b>03 · Claim it</b><span>Scan the code on the back and the card lands in your deck, stamped with today's date.</span></div>
+      <div class="kiosk-step"><b>04 · Sign it</b><span>Write the date, the witness, the story. It's yours now — nobody else has this one.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="claim" id="claim">
+  <div class="claim-in">
+    <div class="kick" id="clKick">Card Claimed</div>
+    <h2 id="clTitle"></h2>
+    <p class="sub" id="clSub"></p>
+    <div class="ptbump" id="clPts"></div>
+    <div class="holder" id="clCard"></div>
+    <div class="acts">
+      <button class="btn primary" id="clStory">Sign the back &amp; add the story</button>
+      <button class="btn ghost" id="clDone">See my deck</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+/* ============================================================
+   QR ENCODER — byte mode, ECC level L, versions 1..6
+   Self-contained. No libraries, no network.
+   ============================================================ */
+const QR = (function () {
+  const EXP = new Array(512), LOG = new Array(256);
+  (function () { let x = 1; for (let i = 0; i < 255; i++) { EXP[i] = x; LOG[x] = i; x <<= 1; if (x & 0x100) x ^= 0x11d; } for (let i = 255; i < 512; i++) EXP[i] = EXP[i - 255]; })();
+  const mul = (a, b) => (a === 0 || b === 0) ? 0 : EXP[LOG[a] + LOG[b]];
+  function rsGen(n) { let g = [1]; for (let i = 0; i < n; i++) { const ng = new Array(g.length + 1).fill(0); for (let j = 0; j < g.length; j++) { ng[j] ^= g[j]; ng[j + 1] ^= mul(g[j], EXP[i]); } g = ng; } return g; }
+  function rsEnc(data, ecLen) {
+    const g = rsGen(ecLen), res = new Array(ecLen).fill(0);
+    for (let k = 0; k < data.length; k++) {
+      const f = data[k] ^ res[0];
+      res.shift(); res.push(0);
+      if (f !== 0) for (let i = 0; i < ecLen; i++) res[i] ^= mul(g[i + 1], f);
+    }
+    return res;
+  }
+  // [version]: { ec: ecCodewordsPerBlock, blocks: [[count, dataCodewords], ...] }
+  const SPEC = {
+    1: { ec: 7,  blocks: [[1, 19]] },
+    2: { ec: 10, blocks: [[1, 34]] },
+    3: { ec: 15, blocks: [[1, 55]] },
+    4: { ec: 20, blocks: [[1, 80]] },
+    5: { ec: 26, blocks: [[1, 108]] },
+    6: { ec: 18, blocks: [[2, 68]] }
+  };
+  const CAP = { 1: 17, 2: 32, 3: 53, 4: 78, 5: 106, 6: 134 };
+  const MASKFN = [
+    (r, c) => (r + c) % 2 === 0,
+    (r, c) => r % 2 === 0,
+    (r, c) => c % 3 === 0,
+    (r, c) => (r + c) % 3 === 0,
+    (r, c) => ((Math.floor(r / 2) + Math.floor(c / 3)) % 2) === 0,
+    (r, c) => ((r * c) % 2) + ((r * c) % 3) === 0,
+    (r, c) => ((((r * c) % 2) + ((r * c) % 3)) % 2) === 0,
+    (r, c) => ((((r + c) % 2) + ((r * c) % 3)) % 2) === 0
+  ];
+  function utf8(str) { const out = []; const e = encodeURIComponent(str); for (let i = 0; i < e.length; i++) { if (e[i] === "%") { out.push(parseInt(e.substr(i + 1, 2), 16)); i += 2; } else out.push(e.charCodeAt(i)); } return out; }
+
+  function build(text) {
+    const bytes = utf8(text);
+    let ver = 0;
+    for (let v = 1; v <= 6; v++) { if (bytes.length <= CAP[v]) { ver = v; break; } }
+    if (!ver) throw new Error("QR payload too long");
+    const spec = SPEC[ver], size = 17 + 4 * ver;
+    let totalData = 0; spec.blocks.forEach(([n, d]) => totalData += n * d);
+
+    // --- bitstream ---
+    const bits = [];
+    const push = (val, len) => { for (let i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1); };
+    push(4, 4); push(bytes.length, 8);
+    bytes.forEach(b => push(b, 8));
+    const cap = totalData * 8;
+    for (let i = 0; i < 4 && bits.length < cap; i++) bits.push(0);
+    while (bits.length % 8 !== 0) bits.push(0);
+    const dataCW = [];
+    for (let i = 0; i < bits.length; i += 8) { let b = 0; for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j]; dataCW.push(b); }
+    const PAD = [0xEC, 0x11]; let pi = 0;
+    while (dataCW.length < totalData) dataCW.push(PAD[pi++ % 2]);
+
+    // --- blocks + ecc ---
+    const dBlocks = [], eBlocks = []; let off = 0;
+    spec.blocks.forEach(([n, d]) => { for (let i = 0; i < n; i++) { const chunk = dataCW.slice(off, off + d); off += d; dBlocks.push(chunk); eBlocks.push(rsEnc(chunk, spec.ec)); } });
+    const final = [];
+    const maxD = Math.max(...dBlocks.map(b => b.length));
+    for (let i = 0; i < maxD; i++) dBlocks.forEach(b => { if (i < b.length) final.push(b[i]); });
+    for (let i = 0; i < spec.ec; i++) eBlocks.forEach(b => final.push(b[i]));
+
+    // --- matrix ---
+    const mk = () => { const m = []; for (let r = 0; r < size; r++) { m.push(new Array(size).fill(null)); } return m; };
+    function placeStatic(m) {
+      const finder = (r0, c0) => {
+        for (let r = -1; r <= 7; r++) for (let c = -1; c <= 7; c++) {
+          const rr = r0 + r, cc = c0 + c;
+          if (rr < 0 || cc < 0 || rr >= size || cc >= size) continue;
+          const on = (r >= 0 && r <= 6 && (c === 0 || c === 6)) || (c >= 0 && c <= 6 && (r === 0 || r === 6)) || (r >= 2 && r <= 4 && c >= 2 && c <= 4);
+          m[rr][cc] = on;
+        }
+      };
+      finder(0, 0); finder(0, size - 7); finder(size - 7, 0);
+      for (let i = 8; i < size - 8; i++) { m[6][i] = i % 2 === 0; m[i][6] = i % 2 === 0; }
+      if (ver >= 2) {
+        const C = size - 7;
+        for (let r = -2; r <= 2; r++) for (let c = -2; c <= 2; c++) {
+          m[C + r][C + c] = (Math.abs(r) === 2 || Math.abs(c) === 2 || (r === 0 && c === 0));
+        }
+      }
+      // reserve format areas
+      for (let i = 0; i < 9; i++) { if (m[8][i] === null) m[8][i] = false; if (m[i][8] === null) m[i][8] = false; }
+      for (let i = 0; i < 8; i++) { if (m[8][size - 1 - i] === null) m[8][size - 1 - i] = false; if (m[size - 1 - i][8] === null) m[size - 1 - i][8] = false; }
+      m[size - 8][8] = true;
+    }
+    function fmtBits(mask) {
+      const val = (0b01 << 3) | mask;
+      let d = val << 10;
+      for (let i = 14; i >= 10; i--) if ((d >>> i) & 1) d ^= 0x537 << (i - 10);
+      return ((val << 10) | d) ^ 0x5412;
+    }
+    function placeFormat(m, mask) {
+      const bitsF = fmtBits(mask);
+      for (let i = 0; i < 15; i++) {
+        const on = ((bitsF >>> i) & 1) === 1;
+        if (i < 6) m[i][8] = on; else if (i < 8) m[i + 1][8] = on; else m[size - 15 + i][8] = on;
+        if (i < 8) m[8][size - 1 - i] = on; else if (i < 9) m[8][15 - i - 1 + 1] = on; else m[8][15 - i - 1] = on;
+      }
+      m[size - 8][8] = true;
+    }
+    function placeData(m, mask) {
+      let inc = -1, row = size - 1, bitIdx = 7, byteIdx = 0;
+      for (let col = size - 1; col > 0; col -= 2) {
+        if (col === 6) col--;
+        for (;;) {
+          for (let c = 0; c < 2; c++) {
+            if (m[row][col - c] === null) {
+              let dark = false;
+              if (byteIdx < final.length) dark = ((final[byteIdx] >>> bitIdx) & 1) === 1;
+              if (MASKFN[mask](row, col - c)) dark = !dark;
+              m[row][col - c] = dark;
+              bitIdx--; if (bitIdx === -1) { byteIdx++; bitIdx = 7; }
+            }
+          }
+          row += inc;
+          if (row < 0 || row >= size) { row -= inc; inc = -inc; break; }
+        }
+      }
+    }
+    function penalty(m) {
+      // Faithful port of ISO/IEC 18004 7.8.3 mask scoring (N1..N4).
+      const PAT = [1, 0, 1, 1, 1, 0, 1];
+      function findPat(seq, from) {
+        for (let i = from; i + 7 <= size; i++) {
+          let hit = true;
+          for (let k = 0; k < 7; k++) if ((seq[i + k] ? 1 : 0) !== PAT[k]) { hit = false; break; }
+          if (hit) return i;
+        }
+        return -1;
+      }
+      function n3(seq) {
+        let count = 0, idx = findPat(seq, 0);
+        while (idx !== -1) {
+          let offset = idx + 7;
+          let anyBefore = false, anyAfter = false;
+          for (let i = Math.max(idx - 4, 0); i < Math.min(idx, size); i++) if (seq[i]) { anyBefore = true; break; }
+          for (let i = Math.max(offset, 0); i < Math.min(offset + 4, size); i++) if (seq[i]) { anyAfter = true; break; }
+          if (idx === 0 || idx === size - 7 || !anyBefore || !anyAfter) count += 40;
+          else offset = idx + 4;
+          idx = findPat(seq, offset);
+        }
+        return count;
+      }
+      let n1 = 0, n2 = 0, nn3 = 0, dark = 0, lastRow = null;
+      const col = new Array(size);
+      for (let i = 0; i < size; i++) {
+        const row = m[i];
+        let rp = -1, cp = -1, rc = 0, cc = 0;
+        for (let j = 0; j < size; j++) {
+          const rb = row[j] ? 1 : 0, cb = m[j][i] ? 1 : 0;
+          col[j] = cb; dark += rb;
+          if (rb === rp) rc++; else { if (rc >= 5) n1 += rc - 2; rc = 1; }
+          if (cb === cp) cc++; else { if (cc >= 5) n1 += cc - 2; cc = 1; }
+          if (lastRow && j && rb === rp && rb === (lastRow[j] ? 1 : 0) && rb === (lastRow[j - 1] ? 1 : 0)) n2 += 3;
+          rp = rb; cp = cb;
+        }
+        lastRow = row;
+        nn3 += n3(row) + n3(col.slice());
+        if (rc >= 5) n1 += rc - 2;
+        if (cc >= 5) n1 += cc - 2;
+      }
+      const n4 = 10 * Math.floor(Math.abs((dark / (size * size)) * 100 - 50) / 5);
+      return n1 + n2 + nn3 + n4;
+    }
+    let best = null, bestP = Infinity;
+    for (let mask = 0; mask < 8; mask++) {
+      const m = mk(); placeStatic(m); placeData(m, mask); placeFormat(m, mask);
+      const p = penalty(m);
+      if (p < bestP) { bestP = p; best = m; }
+    }
+    return best;
+  }
+
+  function svg(text, opts) {
+    opts = opts || {};
+    const m = build(text), n = m.length, q = opts.quiet == null ? 4 : opts.quiet;
+    const total = n + q * 2;
+    let path = "";
+    for (let r = 0; r < n; r++) {
+      let c = 0;
+      while (c < n) {
+        if (m[r][c]) { let len = 1; while (c + len < n && m[r][c + len]) len++; path += `M${c + q} ${r + q}h${len}v1h-${len}z`; c += len; }
+        else c++;
+      }
+    }
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${total} ${total}" shape-rendering="crispEdges">
+      <rect width="${total}" height="${total}" fill="#ffffff"/>
+      <path d="${path}" fill="${opts.fg || "#0d1a17"}"/></svg>`;
+  }
+  return { svg };
+})();
+
+/* ============================================================
+   DECK DATA
+   ============================================================ */
+const RARITY = {
+  common:    { label: "Common",    weight: 44, },
+  seasoned:  { label: "Seasoned",  weight: 27 },
+  rare:      { label: "Rare",      weight: 17 },
+  epic:      { label: "Epic",      weight: 8 },
+  legendary: { label: "Legendary", weight: 3.5 },
+  mythic:    { label: "Mythic",    weight: 0.5 }
+};
+
+// series: "resident" | "visitor"   scene: sea|wreck|storm|aurora|forest|cabin|sky|fire|ice|town
+const DECK = [
+  /* ---------- RESIDENT SERIES: the real ones ---------- */
+  { id:"storm-kayak", n:"Winter Storm Kayak", r:"mythic", p:130, ser:"resident", s:"Two-person sea kayak. Winter storm. For fun.",
+    l:"Nobody made you do this. That is the entire point. Southeast in February, whitecaps in the cockpit, both of you laughing like idiots.", sc:"storm", m:"🛶" },
+  { id:"outhouse-inferno", n:"Outhouse Inferno", r:"mythic", p:125, ser:"resident", s:"Survive an outhouse fire.",
+    l:"There is no dignified version of this story. There is only the version where you lived and the version where you didn't. You lived.", sc:"fire", m:"🔥" },
+  { id:"generator-detonation", n:"Generator Detonation", r:"legendary", p:110, ser:"resident", s:"Your generator explodes. You keep the lights on anyway.",
+    l:"Off-grid means the power company is you. Today you failed spectacularly — then fixed it by headlamp in the rain.", sc:"cabin", m:"💥" },
+  { id:"boat-sinker", n:"Boat Sinker", r:"legendary", p:100, ser:"resident", s:"Lose a boat to the sea.",
+    l:"Not recommended… but definitely memorable. The water always wins eventually. What matters is whether you swim.", sc:"wreck", m:"🚢" },
+  { id:"boat-recoverer", n:"Boat Recoverer", r:"legendary", p:100, ser:"resident", s:"Recover your sunken boat.",
+    l:"Redemption never felt so good. Cost more than the boat. Worth more than the boat.", sc:"wreck", m:"⚓" },
+  { id:"off-grid", n:"Off-Grid Master", r:"legendary", p:100, ser:"resident", s:"Generate all your own electricity for a full year.",
+    l:"Solar in summer, hydro in the rain, diesel when the sky quits. Twelve months, zero meters.", sc:"cabin", m:"🔋" },
+  { id:"island-resident", n:"Island Resident", r:"legendary", p:100, ser:"resident", s:"Own or permanently live on an island with no road access.",
+    l:"Groceries arrive by boat. So does everything else. So do you.", sc:"cabin", m:"🏝️" },
+  { id:"icefield", n:"Walked the Icefield", r:"epic", p:75, ser:"resident", s:"Set foot on a glacier under your own power.",
+    l:"Blue all the way down, and cold air pouring out of a crack in the world.", sc:"ice", m:"🧊" },
+  { id:"northern-lights", n:"Northern Lights", r:"epic", p:70, ser:"resident", s:"Witness the aurora from your own property.",
+    l:"You didn't drive to see it. You walked outside. That's the difference.", sc:"aurora", m:"🌌" },
+  { id:"eagle-eater", n:"Ate What the Eagle Wanted", r:"epic", p:65, ser:"resident", s:"Finish the meal an eagle tried to steal.",
+    l:"He watched from the piling. You ate every bite. You won that one, and he will remember.", sc:"sea", m:"🍗" },
+  { id:"whale", n:"Bubble Net", r:"epic", p:65, ser:"resident", s:"Witness humpbacks bubble-net feeding.",
+    l:"The water boils, then forty tons of whale come up through it with their mouths wide open.", sc:"sea", m:"🐋" },
+  { id:"wind-survivor", n:"Wind Survivor", r:"epic", p:60, ser:"resident", s:"Experience sustained winds over 60 mph.",
+    l:"The trees bend and the house talks. You learn which sounds are normal and which ones are not.", sc:"forest", m:"🌬️" },
+  { id:"bear", n:"Bear Encounter", r:"epic", p:60, ser:"resident", s:"Meet a bear on foot. Remain calm.",
+    l:"Do not run. Do not scream. Speak low, back away, and understand exactly where you rank.", sc:"forest", m:"🐻" },
+  { id:"tongass", n:"Tongass Narrows", r:"rare", p:50, ser:"resident", s:"Cross Tongass Narrows when reasonable people stayed at the dock.",
+    l:"Strong tides, swirling currents, unpredictable weather. If you made it across, you earned your respect for Southeast Alaska.", sc:"storm", m:"🌊" },
+  { id:"deer", n:"Sitka Blacktail", r:"rare", p:45, ser:"resident", s:"Pack a deer out of the muskeg alone.",
+    l:"Three miles of devil's club and rotten log. You'll taste that meat for a year.", sc:"forest", m:"🦌" },
+  { id:"sea-cuke", n:"Sea Cuke", r:"seasoned", p:45, ser:"resident", s:"Harvest, prepare, and eat sea cucumbers.",
+    l:"Looks like a nightmare. Tastes like the ocean decided to be generous.", sc:"sea", m:"🥒" },
+  { id:"halibut", n:"Barn Door Halibut", r:"rare", p:40, ser:"resident", s:"Land a halibut over 100 pounds.",
+    l:"It comes up like a sheet of plywood with opinions. Everyone on deck has a job now.", sc:"sea", m:"🐟" },
+  { id:"over-the-bow", n:"Took One Over the Bow", r:"rare", p:35, ser:"resident", s:"A wave came aboard. Everyone got wet.",
+    l:"The green water hits the windshield and for one long second nobody on board says anything at all.", sc:"storm", m:"💦" },
+  { id:"breakup", n:"Fixed It, Kept Going", r:"seasoned", p:30, ser:"resident", s:"Field-repair an engine and finish the trip.",
+    l:"Hose clamp, bailing wire, a screwdriver, and pure refusal.", sc:"cabin", m:"🔧" },
+  { id:"ferry", n:"Ferry Solarium Overnighter", r:"seasoned", p:20, ser:"resident", s:"Sleep on the solarium deck of the state ferry.",
+    l:"Duct tape, a tent, a heat lamp, and the whole Inside Passage sliding past at sixteen knots.", sc:"sea", m:"⛴️" },
+  { id:"rain", n:"162 Inches", r:"common", p:12, ser:"resident", s:"Live through a full Ketchikan year of rain.",
+    l:"Thirteen and a half feet of water fell on your head and you called it Tuesday.", sc:"town", m:"🌧️" },
+  { id:"xtratuf", n:"Xtratuf Formal", r:"common", p:8, ser:"resident", s:"Wear brown boots to a formal event.",
+    l:"They are the Southeast Sneaker. Wedding, funeral, courthouse — the boots come.", sc:"town", m:"🥾" },
+
+  /* ---------- VISITOR SERIES: earnable in one port day ---------- */
+  { id:"misty", n:"Misty Fjords", r:"legendary", p:90, ser:"visitor", s:"Fly into Misty Fjords and land on a wilderness lake.",
+    l:"Granite walls three thousand feet straight up, and then the floats touch water nobody has touched today.", sc:"sky", m:"🛩️" },
+  { id:"floatplane", n:"Floatplane Passenger", r:"rare", p:35, ser:"visitor", s:"Land on the water. The adventure begins the moment you board.",
+    l:"There is no runway. There is only the channel, and a pilot who knows exactly where the wind lives.", sc:"sky", m:"✈️" },
+  { id:"eagle-theft", n:"Eagle Theft", r:"seasoned", p:25, ser:"visitor", s:"Lose food to a bald eagle.",
+    l:"A national symbol robbed you in broad daylight and you have no legal recourse whatsoever.", sc:"sky", m:"🦅" },
+  { id:"lumberjack", n:"Lumberjack Show", r:"common", p:10, ser:"visitor", s:"Pick a side and scream for it.",
+    l:"You did not expect to care this much about log rolling. You were wrong.", sc:"forest", m:"🪓" },
+  { id:"creek-street", n:"Creek Street", r:"common", p:10, ser:"visitor", s:"Walk the boardwalk over the creek.",
+    l:"The only red-light district in America where both the fish and the men came upstream to spawn.", sc:"town", m:"🏘️" },
+  { id:"totem", n:"Totem Standing", r:"seasoned", p:20, ser:"visitor", s:"Stand at the base of a raised totem pole.",
+    l:"Ketchikan holds one of the world's great collections. Look up. Then read whose story it is.", sc:"forest", m:"🗿" },
+  { id:"salmon-run", n:"Salmon Ladder", r:"seasoned", p:18, ser:"visitor", s:"Watch salmon climb the ladder at the creek.",
+    l:"They are dying and they know it and they are going anyway. Nobody watches this and stays unmoved.", sc:"forest", m:"🐠" },
+  { id:"soaked", n:"Soaked and Smiling", r:"common", p:10, ser:"visitor", s:"Get rained on all day and refuse an umbrella.",
+    l:"Locals will clock you instantly. That is fine. You earned the look.", sc:"town", m:"☔" },
+  { id:"crab", n:"The Crab Feed", r:"seasoned", p:16, ser:"visitor", s:"Eat Dungeness crab within sight of the boat that caught it.",
+    l:"Butter to the elbow. This is not a meal, it is an event.", sc:"sea", m:"🦀" },
+  { id:"tram", n:"Rode the Tram", r:"common", p:8, ser:"visitor", s:"Ride up the hill and look back down at your ship.",
+    l:"From up there your floating hotel looks like a bathtub toy and the town looks like the point.", sc:"town", m:"🚡" },
+  { id:"first-eagle", n:"First Bald Eagle", r:"common", p:12, ser:"visitor", s:"See your first wild bald eagle.",
+    l:"You will point. Everyone points. In an hour you will stop pointing, and that is the moment Alaska got you.", sc:"sky", m:"🦅" },
+  { id:"gangway", n:"Stepped Ashore", r:"common", p:5, ser:"visitor", s:"Set foot in Alaska for the first time.",
+    l:"Every collection starts with this card. Card one of many, if the state does its job.", sc:"town", m:"⚓" }
+];
+
+/* ============================================================
+   CRUISE DATA
+   ============================================================ */
+const SHIPS = [
+  { n:"Ovation of the Seas", ln:"Royal Caribbean", pax:4905 },
+  { n:"Norwegian Bliss",     ln:"Norwegian",       pax:4004 },
+  { n:"Discovery Princess",  ln:"Princess",        pax:3660 },
+  { n:"Celebrity Edge",      ln:"Celebrity",       pax:2918 },
+  { n:"Koningsdam",          ln:"Holland America", pax:2650 },
+  { n:"Carnival Luminosa",   ln:"Carnival",        pax:2260 },
+  { n:"Nieuw Amsterdam",     ln:"Holland America", pax:2106 },
+  { n:"Quantum of the Seas", ln:"Royal Caribbean", pax:4180 }
+];
+const PORTS = [
+  { n:"Ketchikan",   pax:1600000 },
+  { n:"Juneau",      pax:1620000 },
+  { n:"Skagway",     pax:1180000 },
+  { n:"Sitka",       pax:620000 },
+  { n:"Icy Strait",  pax:480000 },
+  { n:"Seward/Whittier", pax:330000 }
+];
+
+/* ============================================================
+   PAINTED SCENE ENGINE  —  every card is an illustration
+   200x150 viewBox. Horizon (waterline) default y=96.
+   ============================================================ */
+const PAL = {
+  day:   ["#5f9fd0", "#9fcbe6", "#dfeef5"],
+  bright:["#3f86c4", "#8fc2e2", "#e8f4f8"],
+  dawn:  ["#20325e", "#8e5a86", "#f0b077"],
+  dusk:  ["#152444", "#5b3f74", "#e08a55"],
+  storm: ["#2f3941", "#586873", "#93a4ae"],
+  gale:  ["#242c33", "#465661", "#7d8f9a"],
+  night: ["#03080f", "#081a2c", "#123048"],
+  rain:  ["#4a5a66", "#7d8e99", "#b5c3cb"],
+  fire:  ["#0d0603", "#4a1806", "#d9541a"],
+  ice:   ["#5e9ec4", "#a9d6ea", "#e9f7fd"],
+  moss:  ["#4d7a74", "#89ae9c", "#cfdfcd"],
+  gold:  ["#2a4a70", "#c9834f", "#f6d79a"]
+};
+const RIDGEC = {
+  day:   ["#7799ac", "#456a7c", "#22404f"],
+  bright:["#6d94ab", "#3d6478", "#1c3a49"],
+  dawn:  ["#6b5a80", "#3c3557", "#1d1c33"],
+  dusk:  ["#5d4c72", "#33304f", "#171a2c"],
+  storm: ["#6b7a85", "#414f59", "#232d35"],
+  gale:  ["#5b6a75", "#36434c", "#1b232a"],
+  night: ["#16324a", "#0e2234", "#07131e"],
+  rain:  ["#8496a1", "#4f616c", "#2a3841"],
+  fire:  ["#4a2a18", "#2c160c", "#150903"],
+  ice:   ["#9fc9e0", "#6fa2c0", "#3f7495"],
+  moss:  ["#75988a", "#41695c", "#1f3b32"],
+  gold:  ["#8a7a86", "#4a4258", "#241f33"]
+};
+const RIDGE = {
+  far: "M0,72 L16,56 L28,64 L44,46 L58,60 L76,40 L92,58 L110,47 L128,62 L146,50 L166,66 L184,54 L200,68 L200,100 L0,100 Z",
+  mid: "M0,84 L20,66 L34,77 L54,60 L72,79 L92,68 L114,83 L134,70 L156,84 L176,72 L200,85 L200,102 L0,102 Z",
+  near:"M0,95 L14,84 L28,90 L40,86 L52,93 L66,88 L80,94 L98,90 L118,95 L136,91 L158,96 L178,92 L200,97 L200,104 L0,104 Z"
+};
+const SNOW = `<g fill="#eef7fc" opacity=".88">
+<path d="M44,46 L38,56 L42,54 L46,57 L51,53 Z"/><path d="M76,40 L69,53 L74,50 L79,55 L86,51 Z"/>
+<path d="M110,47 L104,57 L108,55 L113,59 L118,55 Z"/><path d="M146,50 L140,60 L144,58 L149,62 L154,58 Z"/>
+<path d="M184,54 L179,63 L183,61 L187,64 L191,61 Z"/></g>`;
+
+const rnd = (s) => { let x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+
+function stars(u) {
+  let o = "";
+  for (let i = 0; i < 46; i++) {
+    const x = rnd(i + u) * 200, y = rnd(i * 3.1 + 7) * 74, r = .35 + rnd(i * 5.7) * .85;
+    o += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="#fff" opacity="${(.3 + rnd(i * 9.3) * .65).toFixed(2)}"/>`;
+  }
+  return o;
+}
+function aurora(u) {
+  return `<g style="mix-blend-mode:screen">
+  <path d="M-10,30 C30,8 60,46 100,22 C140,0 170,34 210,14 L210,62 C170,80 140,50 100,68 C60,86 30,52 -10,72 Z" fill="#3df2a6" opacity=".34"/>
+  <path d="M-10,40 C34,20 66,56 108,32 C146,10 176,42 210,24 L210,58 C176,74 146,48 108,64 C66,82 34,54 -10,74 Z" fill="#39b8ff" opacity=".26"/>
+  <path d="M-10,22 C36,2 62,38 106,12 C144,-8 178,26 210,8 L210,36 C178,52 144,26 106,44 C62,64 36,32 -10,52 Z" fill="#b070ff" opacity=".2"/>
+  <path d="M-10,34 C40,14 70,50 112,26 C150,6 180,38 210,20 L210,30 C180,46 150,20 112,38 C70,58 40,26 -10,46 Z" fill="#ffffff" opacity=".14"/></g>`;
+}
+function clouds(u, y, c, op) {
+  c = c || "#ffffff"; op = op == null ? .8 : op; y = y || 26;
+  let o = `<g fill="${c}" opacity="${op}">`;
+  for (let i = 0; i < 5; i++) {
+    const cx = 12 + rnd(i + u * .7) * 190, cy = y + rnd(i * 2.3) * 22 - 8, rx = 14 + rnd(i * 4.1) * 22;
+    o += `<ellipse cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" rx="${rx.toFixed(1)}" ry="${(rx * .3 + 2).toFixed(1)}"/>`;
+    o += `<ellipse cx="${(cx + rx * .4).toFixed(1)}" cy="${(cy - 3).toFixed(1)}" rx="${(rx * .6).toFixed(1)}" ry="${(rx * .28 + 2).toFixed(1)}"/>`;
+  }
+  return o + "</g>";
+}
+function rainfall(u, n, op) {
+  let o = `<g stroke="#dff0ff" stroke-width=".7" opacity="${op || .4}">`;
+  for (let i = 0; i < (n || 44); i++) {
+    const x = rnd(i + u) * 210, y = rnd(i * 2.7 + 3) * 150;
+    o += `<line x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(x - 4).toFixed(1)}" y2="${(y + 11).toFixed(1)}"/>`;
+  }
+  return o + "</g>";
+}
+function embers(u, n) {
+  let o = "";
+  for (let i = 0; i < (n || 30); i++) {
+    const x = rnd(i + u) * 200, y = 10 + rnd(i * 3.3) * 100, r = .5 + rnd(i * 7.1) * 1.1;
+    o += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="${i % 3 ? "#ffd76a" : "#ff8a1f"}" opacity="${(.35 + rnd(i * 2.2) * .5).toFixed(2)}"/>`;
+  }
+  return o;
+}
+function spruce(x, base, h, fill, w) {
+  w = w || h * .3;
+  return `<path d="M${x},${base - h} L${x + w * .62},${base - h * .5} L${x + w * .34},${base - h * .52} L${x + w},${base - h * .16} L${x + w * .5},${base - h * .18} L${x + w * 1.05},${base} L${x - w * 1.05},${base} L${x - w * .5},${base - h * .18} L${x - w},${base - h * .16} L${x - w * .34},${base - h * .52} L${x - w * .62},${base - h * .5} Z" fill="${fill}"/>`;
+}
+function forestLine(base, count, fill, seed, minH, maxH) {
+  let o = "";
+  for (let i = 0; i < count; i++) {
+    const x = -4 + (i * 208) / count + rnd(i + seed) * 6;
+    const h = (minH || 14) + rnd(i * 3.7 + seed) * ((maxH || 30) - (minH || 14));
+    o += spruce(x, base, h, fill);
+  }
+  return o;
+}
+function swells(y, n, c, op, amp) {
+  let o = "";
+  for (let i = 0; i < (n || 3); i++) {
+    const yy = y + i * 9, a = (amp || 3) - i * .3;
+    o += `<path d="M0,${yy} C24,${yy - a} 42,${yy + a} 66,${yy} C90,${yy - a} 112,${yy + a} 136,${yy} C160,${yy - a} 180,${yy + a} 200,${yy - 1}" fill="none" stroke="${c || "#dff0ff"}" stroke-width="${(1.2 - i * .12).toFixed(2)}" opacity="${(op || .45) - i * .07}"/>`;
+  }
+  return o;
+}
+function reflect(hz, c) {
+  return `<g opacity=".3" fill="${c || "#ffffff"}"><ellipse cx="126" cy="${hz + 16}" rx="30" ry="9"/><ellipse cx="126" cy="${hz + 30}" rx="20" ry="5"/></g>`;
+}
+
+/* ---------- foreground subjects ---------- */
+function paddler(x, y, s, coat, hood) {
+  return `<g transform="translate(${x},${y}) scale(${s})">
+  <path d="M-5,0 C-5,-9 5,-9 5,0 Z" fill="${coat}"/>
+  <circle cx="0" cy="-11" r="4.2" fill="${hood}"/>
+  <path d="M-1.5,-13 a4.2,4.2 0 0 1 5,3" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="1"/></g>`;
+}
+function paddle(x, y, rot) {
+  return `<g transform="translate(${x},${y}) rotate(${rot})"><rect x="-16" y="-.7" width="32" height="1.4" rx=".7" fill="#e8d9b0"/>
+  <ellipse cx="-17" cy="0" rx="3.4" ry="1.9" fill="#d9482f"/><ellipse cx="17" cy="0" rx="3.4" ry="1.9" fill="#d9482f"/></g>`;
+}
+function hull(cx, cy, w, h, top, side, rot) {
+  return `<g transform="translate(${cx},${cy}) rotate(${rot || 0})">
+  <path d="M${-w},0 C${-w * .7},${h} ${w * .7},${h} ${w},0 Z" fill="${side}"/>
+  <path d="M${-w},0 C${-w * .6},${-h * .35} ${w * .6},${-h * .35} ${w},0 Z" fill="${top}"/></g>`;
+}
+function windows(x, y, n, w, h, gap, c) {
+  let o = "";
+  for (let i = 0; i < n; i++) o += `<rect x="${x + i * (w + gap)}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`;
+  return o;
+}
+
+const FG = {
+/* ============ RESIDENT ============ */
+kayak: (u) => `
+  <path d="M-10,100 C24,80 56,116 96,96 C132,78 168,110 210,90 L210,150 L-10,150 Z" fill="#123243"/>
+  <path d="M-10,110 C26,96 58,126 100,108 C140,90 174,118 210,104 L210,150 L-10,150 Z" fill="#0a2130" opacity=".95"/>
+  <path d="M-10,100 C24,80 56,116 96,96 C132,78 168,110 210,90" fill="none" stroke="#cfe8f2" stroke-width="2" opacity=".8"/>
+  <g transform="translate(92,97) rotate(-11)">
+    <path d="M-32,0 C-22,8 22,8 32,0 C22,-5 -22,-5 -32,0 Z" fill="#c8452c"/>
+    <path d="M-32,0 C-22,8 22,8 32,0 C22,4 -22,4 -32,0 Z" fill="#7d2617"/>
+    <rect x="-15" y="-3.6" width="30" height="3.6" rx="1.6" fill="#2b1a12"/>
+    ${paddler(-9, -3, 1, "#f2b134", "#f7d271")}${paddler(10, -3, 1, "#e8e2d0", "#d9d2bd")}
+    ${paddle(-9, -9, 24)}${paddle(10, -9, -28)}
+  </g>
+  <g fill="#eaf6fb" opacity=".7"><ellipse cx="70" cy="92" rx="17" ry="6"/><ellipse cx="126" cy="90" rx="13" ry="5"/><ellipse cx="46" cy="102" rx="10" ry="4"/></g>`,
+
+outhouse: (u) => `
+  <g><rect x="70" y="62" width="42" height="56" fill="#3a2317"/>
+  <path d="M66,64 L91,48 L116,64 Z" fill="#2a1810"/>
+  <rect x="74" y="66" width="34" height="48" fill="#5a3a22"/>
+  <path d="M88,72 L94,72 L94,80 L88,80 Z M85,76 L97,76" stroke="#1a0d06" stroke-width="1.6" fill="none"/>
+  <g><path d="M74,114 C76,96 84,104 86,84 C92,100 96,88 98,110 C104,92 108,104 108,114 Z" fill="#ff9a1f" opacity=".95"/>
+  <path d="M78,114 C80,100 86,106 88,92 C93,104 97,94 98,112 C102,98 105,106 105,114 Z" fill="#ffd34d"/>
+  <path d="M84,114 C86,104 90,108 91,98 C95,108 98,102 99,114 Z" fill="#fff0b0"/></g>
+  <path d="M66,64 C74,40 84,52 91,26 C98,50 108,40 116,64 Z" fill="#ff7a12" opacity=".45"/>
+  <path d="M74,58 C80,38 88,48 92,30 C97,48 105,40 110,60 Z" fill="#ffb03a" opacity=".5"/></g>
+  ${embers(u, 34)}
+  <path d="M0,118 L200,112 L200,150 L0,150 Z" fill="#1a0f07"/>
+  <g fill="#ff8a1f" opacity=".28"><ellipse cx="91" cy="120" rx="60" ry="12"/></g>`,
+
+genboom: (u) => `
+  <rect x="20" y="86" width="160" height="6" fill="#1a1410"/>
+  <g><rect x="66" y="62" width="54" height="30" rx="3" fill="#3b4a3f"/>
+  <rect x="66" y="62" width="54" height="8" fill="#55685a"/>
+  <rect x="72" y="74" width="16" height="12" fill="#222b25"/>
+  <circle cx="106" cy="80" r="6" fill="#222b25"/><circle cx="106" cy="80" r="2.4" fill="#8fa596"/>
+  <rect x="118" y="70" width="8" height="4" fill="#2a332c"/></g>
+  <g><path d="M93,66 L104,30 L86,46 L98,8 L74,42 L82,26 L64,58 L78,50 L70,70 Z" fill="#ffd76a" opacity=".95"/>
+  <path d="M93,66 L100,40 L88,50 L96,24 L80,46 L86,36 L74,58 Z" fill="#fff4c9"/></g>
+  <circle cx="92" cy="58" r="30" fill="#ff9a1f" opacity=".28"/>
+  <circle cx="92" cy="58" r="18" fill="#ffd76a" opacity=".3"/>
+  ${embers(u, 26)}
+  <g stroke="#141a16" stroke-width="1.4" fill="none" opacity=".9"><path d="M120,74 C134,70 140,80 152,72"/><path d="M66,78 C52,74 46,84 34,76"/></g>
+  <path d="M0,92 L200,88 L200,150 L0,150 Z" fill="#101812"/>`,
+
+sinking: (u) => `
+  <g transform="translate(104,98) rotate(-34)">
+    <path d="M-40,0 C-28,13 28,13 40,0 C28,-7 -28,-7 -40,0 Z" fill="#1e2b33"/>
+    <path d="M-40,0 C-28,13 28,13 40,0 C28,7 -28,7 -40,0 Z" fill="#0d161c"/>
+    <rect x="-40" y="-3" width="80" height="3" fill="#c9d6dc"/>
+    <rect x="-12" y="-16" width="24" height="14" fill="#dfe8ec"/>
+    ${windows(-8, -13, 3, 5, 5, 2, "#2b3d46")}
+    <rect x="-1.6" y="-30" width="3.2" height="15" fill="#b9c6cc"/>
+  </g>
+  <g fill="none" stroke="#e6f4fa" stroke-width="1.4" opacity=".75">
+   <ellipse cx="104" cy="104" rx="46" ry="10"/><ellipse cx="104" cy="106" rx="30" ry="7"/></g>
+  <g fill="#e6f4fa" opacity=".55"><circle cx="76" cy="112" r="2.4"/><circle cx="132" cy="116" r="1.8"/><circle cx="112" cy="122" r="3"/><circle cx="90" cy="126" r="1.6"/></g>
+  ${swells(114, 3, "#cfe6f0", .4, 3)}`,
+
+salvage: (u) => `
+  <g><rect x="36" y="26" width="5" height="76" fill="#2b3a44"/>
+  <path d="M38,30 L150,58" stroke="#4c5f6b" stroke-width="4"/>
+  <path d="M148,58 L148,74" stroke="#8b9aa3" stroke-width="1.6"/>
+  <path d="M30,102 L52,102 L48,110 L34,110 Z" fill="#1b262d"/></g>
+  <g transform="translate(146,86)">
+    <path d="M-26,0 C-18,10 18,10 26,0 C18,-6 -18,-6 -26,0 Z" fill="#2b3f4a"/>
+    <path d="M-26,0 C-18,10 18,10 26,0 C18,5 -18,5 -26,0 Z" fill="#14232b"/>
+    <rect x="-26" y="-2.4" width="52" height="2.4" fill="#d8c48a"/>
+    <rect x="-7" y="-12" width="15" height="10" fill="#cdd8dd"/>
+  </g>
+  <g fill="#f2913a"><circle cx="120" cy="98" r="5"/><circle cx="172" cy="98" r="5"/></g>
+  <g fill="none" stroke="#cfe6f0" stroke-width="1" opacity=".6"><path d="M120,98 C126,106 166,106 172,98"/></g>
+  ${swells(108, 3, "#bcd8e4", .4, 2.4)}`,
+
+solarcabin: (u) => `
+  ${forestLine(96, 12, "#173026", 4, 14, 26)}
+  <g><path d="M58,84 L92,60 L126,84 Z" fill="#3d2a1c"/>
+  <rect x="62" y="82" width="60" height="30" fill="#6b4a30"/>
+  <g stroke="#4a3220" stroke-width=".8"><path d="M62,90 H122 M62,98 H122 M62,106 H122"/></g>
+  <rect x="86" y="92" width="12" height="20" fill="#2a1c12"/>
+  <rect x="68" y="90" width="12" height="10" fill="#ffd98a"/><rect x="104" y="90" width="12" height="10" fill="#ffd98a"/>
+  <rect x="70" y="52" width="4" height="12" fill="#3a2a1e"/>
+  <g transform="translate(92,62) rotate(-22)"><rect x="-26" y="-16" width="52" height="16" fill="#1d3a55"/>
+   <g stroke="#3f6d94" stroke-width=".9"><path d="M-13,-16 V0 M0,-16 V0 M13,-16 V0 M-26,-8 H26"/></g>
+   <rect x="-26" y="-16" width="52" height="16" fill="none" stroke="#9fb6c6" stroke-width="1"/></g>
+  <rect x="134" y="94" width="16" height="18" rx="2" fill="#2c3a33"/><rect x="136" y="97" width="12" height="4" fill="#7fd4a0"/></g>
+  <g fill="#fff6d0" opacity=".5"><ellipse cx="92" cy="60" rx="46" ry="20"/></g>`,
+
+stilthouse: (u) => `
+  <path d="M40,96 C56,84 92,80 124,88 C146,94 158,96 168,98 L168,104 L40,104 Z" fill="#1e3a2c"/>
+  ${forestLine(94, 9, "#122a20", 9, 12, 24)}
+  <g><path d="M74,80 L104,62 L134,80 Z" fill="#43301f"/>
+  <rect x="78" y="78" width="52" height="22" fill="#7a5636"/>
+  <rect x="98" y="84" width="11" height="16" fill="#2a1c12"/>
+  <rect x="82" y="83" width="10" height="8" fill="#ffd98a"/><rect x="116" y="83" width="10" height="8" fill="#ffd98a"/>
+  <g fill="#4a3520"><rect x="80" y="100" width="3" height="14"/><rect x="98" y="100" width="3" height="14"/><rect x="116" y="100" width="3" height="14"/><rect x="126" y="100" width="3" height="14"/></g>
+  <rect x="74" y="98" width="60" height="3" fill="#5c422a"/>
+  <path d="M134,100 L162,104" stroke="#5c422a" stroke-width="2.4"/></g>
+  <g fill="#0d2130" opacity=".45"><rect x="74" y="114" width="60" height="10"/></g>
+  ${swells(120, 2, "#bcd8e4", .35, 2)}`,
+
+glacier: (u) => `
+  <path d="M0,58 L44,44 L88,54 L134,42 L200,56 L200,150 L0,150 Z" fill="#a9d6ea"/>
+  <path d="M0,74 C40,64 70,82 110,72 C146,63 176,80 200,72 L200,150 L0,150 Z" fill="#cfeaf6"/>
+  <path d="M0,92 C36,84 66,100 104,92 C142,84 174,98 200,92 L200,150 L0,150 Z" fill="#e9f7fd"/>
+  <g fill="#3f88b4" opacity=".85"><path d="M28,96 L38,78 L44,96 Z"/><path d="M92,102 L102,80 L110,102 Z"/><path d="M148,98 L156,82 L164,98 Z"/></g>
+  <g stroke="#7fb6d4" stroke-width="1.1" fill="none" opacity=".8"><path d="M0,84 C40,76 74,90 112,82 C148,74 176,88 200,82"/><path d="M0,100 C40,94 72,108 112,100 C150,92 178,104 200,100"/></g>
+  <g transform="translate(140,104)"><path d="M-3,0 L-3,-9 L3,-9 L3,0 Z" fill="#d94f2b"/><circle cx="0" cy="-12" r="2.6" fill="#f2c98a"/><path d="M-6,-8 L-9,2 M6,-8 L9,2" stroke="#1e2b33" stroke-width="1.3"/><path d="M4,-10 L12,4" stroke="#2b3a44" stroke-width="1"/></g>
+  <path d="M0,124 L200,120 L200,150 L0,150 Z" fill="#bfe1ef"/>`,
+
+whale: (u) => `
+  <g fill="none" stroke="#eaf6fb" stroke-width="1.2" opacity=".65">
+   <circle cx="96" cy="106" r="30"/><circle cx="96" cy="106" r="21"/><circle cx="96" cy="106" r="12"/></g>
+  <g fill="#e8f6fc" opacity=".5">${[0, 1, 2, 3, 4, 5, 6, 7, 8].map(i => `<circle cx="${96 + Math.cos(i) * 28}" cy="${106 + Math.sin(i * 1.7) * 12}" r="${1 + (i % 3)}"/>`).join("")}</g>
+  <g transform="translate(84,96) rotate(-24)">
+   <path d="M0,0 C-8,-26 10,-42 20,-40 C28,-38 26,-22 18,-6 Z" fill="#22333c"/>
+   <path d="M2,-2 C-4,-24 10,-38 18,-37 C24,-35 22,-22 16,-8 Z" fill="#3d5661"/>
+   <path d="M14,-40 C22,-46 30,-40 26,-34 Z" fill="#e6eef2"/>
+   <path d="M4,-14 C-10,-18 -16,-6 -6,-2 Z" fill="#1a262d"/></g>
+  <g transform="translate(118,102) rotate(16)">
+   <path d="M0,0 C-6,-20 8,-32 16,-30 C22,-28 20,-16 14,-4 Z" fill="#1c2b33"/>
+   <path d="M12,-30 C18,-35 25,-30 21,-25 Z" fill="#dfe9ee"/></g>
+  <g fill="#ffffff" opacity=".8"><ellipse cx="94" cy="98" rx="26" ry="7"/></g>
+  ${swells(120, 3, "#cfe6f0", .4, 2.4)}`,
+
+windtree: (u) => `
+  <g>${[[26, 30], [50, 40], [76, 34], [104, 44], [132, 36], [160, 30], [184, 26]].map((t, i) =>
+    `<g transform="translate(${t[0]},112) rotate(${16 + (i % 3) * 5})">${spruce(0, 0, t[1] + 26, i % 2 ? "#15291f" : "#1c3527")}</g>`).join("")}</g>
+  <g stroke="#dff0ff" stroke-width="1.1" fill="none" opacity=".55">
+   <path d="M-6,40 C30,32 60,48 96,40 C130,32 166,46 206,38"/>
+   <path d="M-6,58 C34,50 62,66 100,58 C138,50 170,64 206,56"/>
+   <path d="M-6,76 C30,70 64,84 100,76 C136,68 172,82 206,74"/></g>
+  <g fill="#2c4a36" opacity=".8">${[0, 1, 2, 3, 4, 5].map(i => `<ellipse cx="${20 + i * 34}" cy="${52 + (i % 3) * 14}" rx="4" ry="1.6" transform="rotate(-18 ${20 + i * 34} ${52 + (i % 3) * 14})"/>`).join("")}</g>
+  <path d="M0,112 L200,108 L200,150 L0,150 Z" fill="#0f1f18"/>`,
+
+bear: (u) => `
+  ${forestLine(92, 10, "#12281e", 3, 14, 26)}
+  <path d="M0,96 L200,92 L200,150 L0,150 Z" fill="#2c3a2c"/>
+  <g fill="#c8b48a" opacity=".5"><path d="M0,104 L200,100 L200,116 L0,120 Z"/></g>
+  <g transform="translate(104,104)">
+   <path d="M-30,0 C-32,-18 -14,-24 0,-24 C16,-24 32,-18 30,0 Z" fill="#3b2a1c"/>
+   <path d="M-26,0 C-27,-14 -12,-19 0,-19 C14,-19 27,-14 26,0 Z" fill="#5a4128"/>
+   <g transform="translate(-30,-16)"><circle cx="0" cy="0" r="9" fill="#3b2a1c"/><circle cx="-1" cy="1" r="7.4" fill="#6b4d2e"/>
+    <circle cx="-5" cy="-7" r="2.6" fill="#3b2a1c"/><circle cx="4" cy="-8" r="2.6" fill="#3b2a1c"/>
+    <path d="M-8,2 C-11,4 -11,7 -7,7 C-4,7 -3,4 -5,2 Z" fill="#241a10"/>
+    <circle cx="-4" cy="-1" r="1" fill="#12100c"/><circle cx="2" cy="-2" r="1" fill="#12100c"/></g>
+   <path d="M18,0 C24,-6 30,-4 28,2 Z" fill="#3b2a1c"/>
+   <g fill="#241a10"><ellipse cx="-16" cy="1" rx="5" ry="2.4"/><ellipse cx="12" cy="1" rx="5" ry="2.4"/></g></g>
+  <g fill="#1f2c1f">${[10, 34, 62, 150, 176].map(x => `<ellipse cx="${x}" cy="112" rx="10" ry="4"/>`).join("")}</g>`,
+
+narrows: (u) => `
+  <path d="M0,52 L18,40 L34,58 L48,44 L60,96 L0,96 Z" fill="#1c3a2c"/>
+  <path d="M200,48 L182,36 L166,56 L152,42 L140,96 L200,96 Z" fill="#173226"/>
+  ${forestLine(96, 6, "#0d1f17", 11, 10, 20)}
+  <g transform="translate(100,106)">
+   <path d="M-24,0 C-16,9 16,9 24,0 C16,-5 -16,-5 -24,0 Z" fill="#22323b"/>
+   <path d="M-24,0 C-16,9 16,9 24,0 C16,4 -16,4 -24,0 Z" fill="#0f1e26"/>
+   <rect x="-24" y="-2.2" width="48" height="2.2" fill="#e2d5ab"/>
+   <rect x="-8" y="-13" width="17" height="11" fill="#e8eef1"/>${windows(-5, -10, 3, 3.4, 3.4, 1.6, "#33454f")}
+   <rect x="-1.2" y="-21" width="2.4" height="9" fill="#b9c6cc"/></g>
+  <g fill="none" stroke="#dff0ff" stroke-width="1.3" opacity=".7"><path d="M76,110 C58,118 40,120 20,118"/><path d="M124,110 C142,118 160,120 180,118"/></g>
+  ${swells(122, 2, "#a9cede", .4, 2.6)}`,
+
+deer: (u) => `
+  ${forestLine(90, 9, "#12281e", 6, 16, 30)}
+  <path d="M0,94 C40,88 60,98 100,94 C140,90 168,98 200,94 L200,150 L0,150 Z" fill="#5a6b45"/>
+  <g fill="#7d8c58" opacity=".7">${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<ellipse cx="${12 + i * 26}" cy="${104 + (i % 3) * 8}" rx="12" ry="3.4"/>`).join("")}</g>
+  <g transform="translate(102,102)">
+   <path d="M-22,0 C-24,-12 -10,-16 2,-16 C14,-16 22,-12 22,0 L18,0 L16,-8 L-16,-8 L-18,0 Z" fill="#7a5334"/>
+   <path d="M-20,-4 C-20,-13 -8,-16 2,-16 C12,-16 20,-12 20,-4 Z" fill="#9a6c44"/>
+   <g fill="#7a5334"><rect x="-18" y="-2" width="3.4" height="12"/><rect x="-9" y="-2" width="3.4" height="12"/><rect x="9" y="-2" width="3.4" height="12"/><rect x="17" y="-2" width="3.4" height="12"/></g>
+   <g transform="translate(20,-18)"><path d="M0,0 C6,-2 10,-6 11,-12 L7,-13 C6,-8 3,-5 -2,-4 Z" fill="#9a6c44"/>
+    <ellipse cx="9" cy="-13" rx="3.4" ry="2.4" fill="#5f3f26"/>
+    <path d="M7,-15 C7,-22 3,-24 1,-26 M11,-15 C13,-22 17,-23 19,-26" stroke="#c9b48a" stroke-width="1.3" fill="none"/>
+    <path d="M3,-22 L-1,-24 M15,-21 L19,-23" stroke="#c9b48a" stroke-width="1.1" fill="none"/>
+    <path d="M4,-14 C2,-17 -1,-16 -2,-13 Z" fill="#7a5334"/></g></g>`,
+
+tidepool: (u) => `
+  <path d="M0,84 C40,76 70,90 110,82 C148,74 176,88 200,82 L200,150 L0,150 Z" fill="#3a4a48"/>
+  <g fill="#2b3a38">${[0, 1, 2, 3, 4, 5, 6].map(i => `<ellipse cx="${14 + i * 30}" cy="${96 + (i % 3) * 10}" rx="${10 + (i % 3) * 5}" ry="5"/>`).join("")}</g>
+  <path d="M28,116 C40,104 92,102 122,112 C150,122 120,138 84,136 C50,134 18,128 28,116 Z" fill="#2f6f80"/>
+  <path d="M34,116 C46,108 90,106 116,114 C142,122 116,132 84,131 C54,130 26,124 34,116 Z" fill="#4fa0ad" opacity=".85"/>
+  <g><path d="M56,124 C66,116 84,116 94,122 C102,127 92,132 78,132 C64,132 50,129 56,124 Z" fill="#7a3b2c"/>
+   <path d="M58,123 C68,117 84,117 92,122" stroke="#b4614a" stroke-width="2" fill="none"/>
+   <g fill="#c98a6a">${[0, 1, 2, 3, 4].map(i => `<circle cx="${62 + i * 7}" cy="${121 + (i % 2) * 2}" r="1.4"/>`).join("")}</g></g>
+  <g fill="#c8543f"><path d="M110,120 l4,-6 l4,6 l-2,5 l-4,0 Z"/><circle cx="114" cy="112" r="3.4"/></g>
+  <g fill="#e0b060" opacity=".9"><path d="M132,118 l3.4,-5 l3.4,5 l-1.7,4.4 l-3.4,0 Z"/></g>
+  <g fill="#3f6b4a" opacity=".8">${[0, 1, 2, 3].map(i => `<path d="M${40 + i * 22},134 C${44 + i * 22},124 ${36 + i * 22},120 ${42 + i * 22},112" stroke="#3f6b4a" stroke-width="2.4" fill="none"/>`).join("")}</g>`,
+
+halibut: (u) => `
+  <g><rect x="0" y="118" width="200" height="32" fill="#2a3a44"/>
+   <rect x="0" y="112" width="200" height="7" fill="#c9b48a"/></g>
+  <g transform="translate(96,86) rotate(-8)">
+   <path d="M-42,0 C-34,-24 34,-26 44,0 C34,26 -34,24 -42,0 Z" fill="#4a5a58"/>
+   <path d="M-42,0 C-34,-24 34,-26 44,0 C34,10 -34,10 -42,0 Z" fill="#6d7d78"/>
+   <path d="M-42,0 C-46,-6 -50,4 -44,6 Z" fill="#3a4a48"/>
+   <g fill="#2f3d3b" opacity=".7">${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<circle cx="${-30 + i * 9}" cy="${-8 + (i % 3) * 7}" r="${1.4 + (i % 2)}"/>`).join("")}</g>
+   <circle cx="26" cy="-9" r="3.4" fill="#e8e2d0"/><circle cx="27" cy="-9" r="1.6" fill="#141a1a"/>
+   <circle cx="33" cy="-5" r="3" fill="#e8e2d0"/><circle cx="34" cy="-5" r="1.4" fill="#141a1a"/>
+   <path d="M-38,-14 C-20,-22 20,-24 40,-8" stroke="#8b9a94" stroke-width="1.4" fill="none"/></g>
+  <g stroke="#1b262c" stroke-width="2" fill="none"><path d="M60,60 L84,80 M140,60 L118,78"/></g>`,
+
+engine: (u) => `
+  <path d="M0,96 L200,92 L200,150 L0,150 Z" fill="#16323f"/>
+  <rect x="0" y="96" width="200" height="54" fill="#2b3a42"/>
+  <g stroke="#3d4f58" stroke-width="1"><path d="M0,106 H200 M0,118 H200 M0,130 H200 M0,142 H200"/></g>
+  <g><rect x="62" y="52" width="76" height="52" rx="4" fill="#20302a"/>
+   <rect x="62" y="52" width="76" height="10" fill="#33473e"/>
+   <rect x="70" y="66" width="24" height="18" fill="#141f1b"/>
+   <circle cx="118" cy="76" r="10" fill="#141f1b"/><circle cx="118" cy="76" r="4" fill="#7f9a8c"/>
+   <rect x="70" y="88" width="60" height="6" fill="#3d5449"/>
+   <g stroke="#6d8478" stroke-width="1.4" fill="none"><path d="M94,60 C104,50 118,54 126,46"/></g>
+   <g fill="#c8a34a"><rect x="98" y="66" width="4" height="4"/><rect x="106" y="66" width="4" height="4"/></g></g>
+  <g transform="translate(46,84)"><path d="M0,0 C-8,-4 -14,4 -6,8 Z" fill="#f2b134"/>
+   <rect x="-4" y="6" width="8" height="20" fill="#d9482f"/><circle cx="0" cy="-6" r="5" fill="#e8c9a0"/>
+   <path d="M6,10 C16,6 26,14 34,10" stroke="#e8c9a0" stroke-width="3.4" fill="none"/></g>
+  <g stroke="#8b9aa3" stroke-width="1.6" fill="none"><path d="M138,70 L156,64 L152,78"/></g>
+  <g fill="#c8a34a" opacity=".9"><rect x="150" y="86" width="20" height="4" rx="1"/><rect x="156" y="80" width="4" height="8" rx="1"/></g>`,
+
+ferry: (u) => `
+  ${swells(112, 2, "#e6bd8a", .3, 2)}
+  <g transform="translate(104,92)">
+   <path d="M-56,0 C-46,14 46,14 56,0 C46,-6 -46,-6 -56,0 Z" fill="#1b2a33"/>
+   <path d="M-56,0 C-46,14 46,14 56,0 C46,8 -46,8 -56,0 Z" fill="#0f1d25"/>
+   <rect x="-56" y="-3" width="112" height="3" fill="#e0d4ae"/>
+   <rect x="-44" y="-14" width="88" height="11" fill="#e6ecef"/>
+   ${windows(-40, -11, 14, 3.6, 4.4, 2, "#f7d98a")}
+   <rect x="-20" y="-24" width="42" height="10" fill="#dfe6ea"/>
+   ${windows(-16, -21, 7, 3.6, 4, 2, "#f7d98a")}
+   <rect x="-6" y="-33" width="14" height="9" fill="#1f5f43"/>
+   <rect x="10" y="-38" width="5" height="14" fill="#d9d2c0"/>
+   <path d="M-40,-3 L-40,-14 M-24,-3 L-24,-14 M40,-3 L40,-14" stroke="#b9c4c9" stroke-width=".8"/></g>
+  <g fill="#f7d98a" opacity=".35"><ellipse cx="104" cy="112" rx="56" ry="9"/></g>
+  ${swells(120, 2, "#cbb28a", .35, 2.2)}`,
+
+raintown: (u) => `
+  <path d="M0,90 L200,86 L200,150 L0,150 Z" fill="#22343c"/>
+  <g>${[[10, 74, 30, 26, "#7a4b3a"], [44, 68, 26, 32, "#3f5c63"], [74, 76, 22, 24, "#8a6a3f"], [100, 66, 30, 34, "#4a5f4a"], [134, 74, 24, 26, "#7a4b3a"], [162, 70, 28, 30, "#3f5c63"]].map(b =>
+    `<g><rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" fill="${b[4]}"/>
+    <path d="M${b[0] - 3},${b[1]} L${b[0] + b[2] / 2},${b[1] - 9} L${b[0] + b[2] + 3},${b[1]} Z" fill="#2b3a40"/>
+    <rect x="${b[0] + 4}" y="${b[1] + 6}" width="6" height="7" fill="#ffd98a"/>
+    <rect x="${b[0] + b[2] - 10}" y="${b[1] + 6}" width="6" height="7" fill="#ffd98a"/>
+    <rect x="${b[0] + b[2] / 2 - 4}" y="${b[1] + b[3] - 12}" width="8" height="12" fill="#241c16"/></g>`).join("")}</g>
+  <g fill="#5c4530">${[16, 52, 84, 118, 150, 180].map(x => `<rect x="${x}" y="98" width="3" height="16"/>`).join("")}</g>
+  <rect x="0" y="96" width="200" height="5" fill="#6b4f36"/>
+  <g fill="#0f2028" opacity=".55"><rect x="0" y="114" width="200" height="36"/></g>
+  <g opacity=".35" fill="#ffd98a">${[20, 56, 88, 122, 154].map(x => `<ellipse cx="${x}" cy="126" rx="5" ry="12"/>`).join("")}</g>
+  ${rainfall(u, 60, .45)}`,
+
+boots: (u) => `
+  <rect x="0" y="60" width="200" height="90" fill="#6b4f36"/>
+  <g stroke="#4f3a26" stroke-width="1.4">${[64, 76, 88, 100, 112, 124, 136, 148].map(y => `<path d="M0,${y} H200"/>`).join("")}</g>
+  <g fill="#3f2c1c" opacity=".5">${[0, 1, 2, 3, 4, 5].map(i => `<ellipse cx="${18 + i * 34}" cy="${72 + (i % 3) * 22}" rx="9" ry="3"/>`).join("")}</g>
+  <g transform="translate(72,64)">
+   <path d="M0,0 L22,0 L22,40 C22,50 30,52 34,56 L34,64 L0,64 Z" fill="#6b4222"/>
+   <path d="M0,0 L8,0 L8,64 L0,64 Z" fill="#8a5a30" opacity=".6"/>
+   <rect x="-1" y="60" width="36" height="6" rx="2" fill="#2b1a0e"/>
+   <rect x="0" y="0" width="22" height="5" fill="#3f2712"/></g>
+  <g transform="translate(112,68)">
+   <path d="M0,0 L22,0 L22,38 C22,48 30,50 34,54 L34,60 L0,60 Z" fill="#7a4c26"/>
+   <path d="M0,0 L8,0 L8,60 L0,60 Z" fill="#96633a" opacity=".6"/>
+   <rect x="-1" y="56" width="36" height="6" rx="2" fill="#2b1a0e"/>
+   <rect x="0" y="0" width="22" height="5" fill="#4a2e15"/></g>
+  <g fill="#1b1008" opacity=".35"><ellipse cx="90" cy="132" rx="48" ry="7"/></g>
+  ${rainfall(u, 26, .22)}`,
+
+dockmeal: (u) => `
+  <path d="M0,88 L200,84 L200,150 L0,150 Z" fill="#17414f"/>
+  <rect x="0" y="96" width="200" height="54" fill="#7a5a3c"/>
+  <g stroke="#5c4128" stroke-width="1.2">${[104, 116, 128, 140].map(y => `<path d="M0,${y} H200"/>`).join("")}</g>
+  <g transform="translate(60,94)">
+   <ellipse cx="0" cy="0" rx="24" ry="8" fill="#e8e2d0"/><ellipse cx="0" cy="-2" rx="24" ry="8" fill="#f7f2e2"/>
+   <path d="M-12,-4 C-8,-12 8,-13 13,-4 C8,0 -8,0 -12,-4 Z" fill="#c96a2c"/>
+   <path d="M-10,-5 C-6,-10 6,-11 10,-5" stroke="#e8a45c" stroke-width="1.6" fill="none"/>
+   <g fill="#5f7f3f"><ellipse cx="-16" cy="-3" rx="5" ry="2.4"/><ellipse cx="16" cy="-3" rx="5" ry="2.4"/></g></g>
+  <g transform="translate(146,64)">
+   <rect x="-4" y="24" width="8" height="34" fill="#4a3520"/>
+   <path d="M-4,24 C-16,20 -20,4 -8,-6 C0,-13 14,-12 18,-2 C22,8 12,22 4,24 Z" fill="#3b2a1c"/>
+   <path d="M-6,10 C-16,6 -18,-4 -8,-8 C-2,-11 6,-10 8,-4 Z" fill="#5a4128"/>
+   <path d="M4,-8 C10,-16 22,-14 22,-6 C22,0 12,2 6,-2 Z" fill="#f4f1e8"/>
+   <circle cx="16" cy="-9" r="1.4" fill="#20180f"/>
+   <path d="M22,-8 C28,-8 30,-4 26,-2 L21,-4 Z" fill="#e8b23a"/></g>
+  <g fill="#2a1c10" opacity=".35"><ellipse cx="146" cy="100" rx="14" ry="4"/></g>`,
+
+bowwave: (u) => `
+  <g transform="translate(104,110) rotate(6)">
+   <path d="M-70,0 L70,0 L54,-26 L-70,-30 Z" fill="#22333c"/>
+   <path d="M-70,-30 L54,-26 L54,-22 L-70,-25 Z" fill="#d8cba0"/>
+   <rect x="-40" y="-52" width="60" height="26" fill="#dfe6ea"/>
+   ${windows(-34, -46, 5, 8, 8, 3, "#2b3d46")}
+   <rect x="-6" y="-64" width="4" height="12" fill="#b9c4c9"/></g>
+  <path d="M-10,60 C20,50 40,86 76,72 C110,58 140,90 210,66 L210,150 L-10,150 Z" fill="#1e4a5e" opacity=".95"/>
+  <g fill="#eaf6fb" opacity=".92">
+   <path d="M20,86 C36,44 66,40 92,58 C118,76 96,96 60,100 C36,102 12,98 20,86 Z"/>
+   <path d="M100,74 C112,52 136,52 150,70 C160,84 138,92 116,90 C102,88 94,84 100,74 Z" opacity=".8"/></g>
+  <g fill="#ffffff" opacity=".7">${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map(i => `<circle cx="${20 + rnd(i + u) * 150}" cy="${40 + rnd(i * 3.3) * 46}" r="${1 + rnd(i * 5.1) * 3}"/>`).join("")}</g>
+  ${swells(126, 2, "#cfe6f0", .35, 2)}`,
+
+seacuke: (u) => `
+  <path d="M0,86 C36,78 70,92 108,84 C146,76 176,90 200,84 L200,150 L0,150 Z" fill="#1d3a44"/>
+  <path d="M0,102 C40,96 68,108 108,100 C148,92 176,104 200,98 L200,150 L0,150 Z" fill="#123039"/>
+  <g fill="#7a2f26">
+   <path d="M40,124 C48,110 76,106 96,114 C114,121 108,134 86,136 C62,138 32,136 40,124 Z"/>
+   <path d="M104,132 C112,120 140,118 152,126 C162,133 148,140 128,140 C112,140 98,140 104,132 Z" opacity=".9"/></g>
+  <g fill="#b4553f">${[0, 1, 2, 3, 4, 5].map(i => `<circle cx="${48 + i * 10}" cy="${118 + (i % 2) * 6}" r="2.4"/>`).join("")}
+   ${[0, 1, 2, 3].map(i => `<circle cx="${112 + i * 11}" cy="${126 + (i % 2) * 5}" r="2"/>`).join("")}</g>
+  <g stroke="#3f7f6b" stroke-width="2.4" fill="none" opacity=".8">${[0, 1, 2, 3, 4].map(i => `<path d="M${18 + i * 40},146 C${24 + i * 40},130 ${12 + i * 40},122 ${20 + i * 40},106"/>`).join("")}</g>
+  <g fill="#e8c98a" opacity=".35"><ellipse cx="100" cy="96" rx="70" ry="10"/></g>`,
+
+aurorascene: (u) => `
+  ${forestLine(104, 14, "#050f0b", 8, 16, 34)}
+  <g><path d="M62,92 L92,72 L122,92 Z" fill="#0d1a14"/>
+   <rect x="66" y="90" width="52" height="22" fill="#101f18"/>
+   <rect x="76" y="94" width="12" height="9" fill="#ffcf6a"/><rect x="98" y="94" width="12" height="9" fill="#ffcf6a"/>
+   <rect x="86" y="102" width="10" height="10" fill="#2a1c10"/>
+   <path d="M76,72 L76,60" stroke="#0d1a14" stroke-width="3"/>
+   <g fill="#cfd9dd" opacity=".35"><path d="M76,58 C72,50 80,48 78,40"/></g></g>
+  <g fill="#3ef2a6" opacity=".18"><ellipse cx="100" cy="112" rx="90" ry="12"/></g>
+  <path d="M0,114 L200,110 L200,150 L0,150 Z" fill="#050d14"/>
+  <g fill="#7ef7c0" opacity=".12"><rect x="0" y="114" width="200" height="20"/></g>`
+};
+
+/* ============ VISITOR ============ */
+Object.assign(FG, {
+fjords: (u) => `
+  <path d="M0,20 L14,16 L26,30 L34,22 L44,110 L0,110 Z" fill="#2a4450"/>
+  <path d="M200,14 L186,10 L172,26 L162,18 L152,110 L200,110 Z" fill="#243d48"/>
+  <path d="M40,40 L52,30 L60,44 L70,34 L78,110 L40,110 Z" fill="#3a5462" opacity=".9"/>
+  <path d="M160,36 L150,28 L142,42 L134,32 L126,110 L160,110 Z" fill="#334d5a" opacity=".9"/>
+  <g fill="#dff0f7" opacity=".55"><rect x="0" y="56" width="200" height="18"/><rect x="0" y="78" width="200" height="10" opacity=".6"/></g>
+  <g stroke="#eaf6fb" stroke-width="1.6" fill="none" opacity=".7"><path d="M28,34 C32,50 26,64 30,80"/><path d="M176,30 C172,46 178,58 174,74"/></g>
+  ${plane(112, 62, .85, -8)}
+  <path d="M0,106 C40,102 70,110 110,106 C148,102 176,109 200,106 L200,150 L0,150 Z" fill="#153b4a"/>
+  <g fill="#dff0f7" opacity=".3"><ellipse cx="112" cy="116" rx="26" ry="5"/></g>
+  ${swells(122, 2, "#9fc8d8", .35, 2)}`,
+
+floatplane: (u) => `
+  <path d="M0,96 C40,92 70,100 110,96 C148,92 176,99 200,96 L200,150 L0,150 Z" fill="#1a4a5e"/>
+  ${plane(100, 92, 1.25, 0)}
+  <g fill="#eaf6fb" opacity=".8"><path d="M62,112 C78,104 124,104 140,112 C124,118 78,118 62,112 Z"/></g>
+  <g fill="none" stroke="#dff0ff" stroke-width="1.2" opacity=".6"><path d="M50,120 C74,114 128,114 152,120"/><path d="M38,128 C70,122 132,122 164,128"/></g>`,
+
+eaglesteal: (u) => `
+  <g transform="translate(96,64) scale(1.35)">
+   <path d="M0,0 C-6,-6 -10,-2 -14,4 C-30,-2 -46,-6 -58,-2 C-44,4 -26,12 -8,12 L8,12 C26,12 44,4 58,-2 C46,-6 30,-2 14,4 C10,-2 6,-6 0,0 Z" fill="#3b2a1c"/>
+   <path d="M-8,10 C-4,20 4,20 8,10 Z" fill="#4a3524"/>
+   <path d="M-58,-2 C-44,2 -26,9 -8,9 L8,9 C26,9 44,2 58,-2" stroke="#241a10" stroke-width=".8" fill="none"/>
+   <circle cx="0" cy="-3" r="6" fill="#f5f2ea"/>
+   <path d="M5,-4 C11,-5 12,-1 7,0 Z" fill="#e8b23a"/>
+   <circle cx="3" cy="-5" r="1.2" fill="#181410"/>
+   <path d="M-3,10 L-5,16 M3,10 L5,16" stroke="#e8b23a" stroke-width="1.6"/>
+   <path d="M-6,15 C-2,20 4,20 7,15 C4,13 -2,13 -6,15 Z" fill="#c96a2c"/></g>
+  <g fill="#e8e2d0" opacity=".9">${[0, 1, 2, 3, 4].map(i => `<ellipse cx="${88 + i * 7}" cy="${104 + i * 6}" rx="2.4" ry="1.2" transform="rotate(${20 + i * 12} ${88 + i * 7} ${104 + i * 6})"/>`).join("")}</g>
+  <rect x="0" y="118" width="200" height="32" fill="#6b4f36"/>
+  <g stroke="#4f3a26" stroke-width="1.2"><path d="M0,126 H200 M0,136 H200 M0,146 H200"/></g>
+  <g transform="translate(52,118)"><ellipse cx="0" cy="0" rx="20" ry="6" fill="#f7f2e2"/>
+   <path d="M-9,-2 C-5,-9 6,-9 10,-2 C6,1 -5,1 -9,-2 Z" fill="#c96a2c"/></g>`,
+
+lumberjack: (u) => `
+  ${forestLine(86, 10, "#12281e", 5, 14, 26)}
+  <path d="M0,90 L200,86 L200,150 L0,150 Z" fill="#2f5a4a"/>
+  <path d="M0,104 C40,100 68,110 108,104 C146,98 176,108 200,102 L200,150 L0,150 Z" fill="#1b3f4f"/>
+  <g transform="translate(80,96)">
+   <ellipse cx="0" cy="8" rx="26" ry="7" fill="#7a5836"/><ellipse cx="0" cy="4" rx="26" ry="7" fill="#a5793f"/>
+   <ellipse cx="0" cy="4" rx="16" ry="4.4" fill="#c9994f"/>
+   <g transform="translate(0,-6)"><rect x="-5" y="-16" width="10" height="20" fill="#b53a2c"/>
+    <path d="M-5,-16 L5,-16 L7,-8 L-7,-8 Z" fill="#d94f3a"/>
+    <circle cx="0" cy="-21" r="5" fill="#e8c9a0"/><path d="M-5,-24 a5,5 0 0 1 10,0 Z" fill="#3b2a1c"/>
+    <rect x="-6" y="4" width="5" height="14" fill="#2b4a6b"/><rect x="1" y="4" width="5" height="14" fill="#2b4a6b"/>
+    <g transform="translate(9,-12) rotate(-30)"><rect x="0" y="-1.4" width="20" height="2.8" fill="#8a6236"/>
+     <path d="M19,-7 L27,-4 L27,4 L19,7 Z" fill="#c9d2d6"/></g></g></g>
+  <g transform="translate(146,104)"><rect x="-3" y="-24" width="6" height="24" fill="#8a6236"/>
+   <path d="M-3,-24 C-14,-30 -14,-42 -3,-46 L3,-46 C14,-42 14,-30 3,-24 Z" fill="#3f6b4a"/></g>
+  <g fill="#dff0ff" opacity=".5"><ellipse cx="80" cy="112" rx="30" ry="5"/></g>`,
+
+boardwalk: (u) => `
+  <path d="M0,88 L200,84 L200,150 L0,150 Z" fill="#1e3a44"/>
+  <g>${[[8, 52, 34, 34, "#8a3a3a"], [46, 46, 30, 40, "#3f5f6b"], [82, 54, 28, 32, "#7a5a30"], [116, 44, 32, 42, "#4a6b4a"], [154, 52, 34, 34, "#8a4a2c"]].map(b =>
+   `<g><rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" fill="${b[4]}"/>
+   <path d="M${b[0] - 3},${b[1]} L${b[0] + b[2] / 2},${b[1] - 8} L${b[0] + b[2] + 3},${b[1]} Z" fill="#2b3a40"/>
+   <rect x="${b[0] + 5}" y="${b[1] + 8}" width="7" height="9" fill="#ffcf6a"/>
+   <rect x="${b[0] + b[2] - 12}" y="${b[1] + 8}" width="7" height="9" fill="#ffcf6a"/>
+   <rect x="${b[0] + b[2] / 2 - 4}" y="${b[1] + b[3] - 14}" width="9" height="14" fill="#2a1c12"/></g>`).join("")}</g>
+  <g fill="#c8412c"><rect x="60" y="66" width="14" height="5" rx="1"/></g>
+  <rect x="0" y="96" width="200" height="8" fill="#7a5836"/>
+  <g stroke="#5c4128" stroke-width=".9">${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map(i => `<path d="M${i * 17},96 V104"/>`).join("")}</g>
+  <g fill="#5c4128">${[10, 40, 70, 100, 130, 160, 190].map(x => `<rect x="${x}" y="104" width="4" height="24"/>`).join("")}</g>
+  <g stroke="#8a6236" stroke-width="2" fill="none"><path d="M0,92 H200"/></g>
+  <g fill="#0d2530" opacity=".45"><rect x="0" y="126" width="200" height="24"/></g>
+  <g opacity=".3" fill="#ffcf6a">${[16, 52, 88, 124, 160].map(x => `<ellipse cx="${x}" cy="136" rx="4" ry="10"/>`).join("")}</g>`,
+
+totem: (u) => `
+  ${forestLine(96, 11, "#12281e", 7, 16, 30)}
+  <path d="M0,98 L200,94 L200,150 L0,150 Z" fill="#2f4a38"/>
+  <g transform="translate(100,0)">
+   <rect x="-16" y="18" width="32" height="106" fill="#7a4a2c"/>
+   <rect x="-16" y="18" width="9" height="106" fill="#96603a" opacity=".7"/>
+   <path d="M-24,20 L24,20 L16,10 L-16,10 Z" fill="#5f3520"/>
+   <g><rect x="-16" y="24" width="32" height="30" fill="#8a5330"/>
+    <circle cx="-7" cy="36" r="5" fill="#f2ede0"/><circle cx="7" cy="36" r="5" fill="#f2ede0"/>
+    <circle cx="-7" cy="36" r="2.2" fill="#1b1208"/><circle cx="7" cy="36" r="2.2" fill="#1b1208"/>
+    <path d="M-10,46 L10,46 L6,52 L-6,52 Z" fill="#b53a2c"/>
+    <path d="M-16,28 L-24,32 L-24,44 L-16,42 Z M16,28 L24,32 L24,44 L16,42 Z" fill="#2f6b57"/></g>
+   <g><rect x="-16" y="56" width="32" height="32" fill="#6b3f26"/>
+    <path d="M-12,66 C-8,60 -2,60 0,66 C2,60 8,60 12,66 Z" fill="#e8b23a"/>
+    <circle cx="-7" cy="74" r="4" fill="#f2ede0"/><circle cx="7" cy="74" r="4" fill="#f2ede0"/>
+    <circle cx="-7" cy="74" r="1.8" fill="#1b1208"/><circle cx="7" cy="74" r="1.8" fill="#1b1208"/>
+    <path d="M-8,82 L8,82 L4,86 L-4,86 Z" fill="#2f6b57"/></g>
+   <g><rect x="-16" y="90" width="32" height="34" fill="#8a5330"/>
+    <path d="M-13,100 L-3,100 L-3,108 L-13,108 Z M3,100 L13,100 L13,108 L3,108 Z" fill="#2f6b57"/>
+    <path d="M-11,114 L11,114 L7,120 L-7,120 Z" fill="#b53a2c"/></g></g>
+  <g fill="#1b2c20" opacity=".4"><ellipse cx="100" cy="126" rx="34" ry="6"/></g>`,
+
+salmonladder: (u) => `
+  ${forestLine(74, 10, "#12281e", 12, 12, 24)}
+  <path d="M0,76 L200,72 L200,150 L0,150 Z" fill="#2c4436"/>
+  <g fill="#54646a">${[[0, 88], [40, 100], [80, 112], [120, 124], [160, 136]].map(s => `<rect x="${s[0]}" y="${s[1]}" width="60" height="10" rx="2"/>`).join("")}</g>
+  <g fill="#3f7f96" opacity=".92">${[[0, 84], [40, 96], [80, 108], [120, 120], [160, 132]].map(s => `<rect x="${s[0]}" y="${s[1]}" width="62" height="10"/>`).join("")}</g>
+  <g fill="#cfe9f2" opacity=".8">${[30, 70, 110, 150].map((x, i) => `<path d="M${x},${92 + i * 12} C${x + 6},${86 + i * 12} ${x + 12},${88 + i * 12} ${x + 14},${94 + i * 12}" stroke="#eaf6fb" stroke-width="2" fill="none"/>`).join("")}</g>
+  ${[[46, 92, -28], [88, 104, -24], [130, 116, -30], [64, 120, 12]].map(f => `
+   <g transform="translate(${f[0]},${f[1]}) rotate(${f[2]})">
+    <path d="M-13,0 C-8,-6 8,-6 13,0 C8,6 -8,6 -13,0 Z" fill="#8a3a3a"/>
+    <path d="M-13,0 C-8,-6 8,-6 13,0 C8,2 -8,2 -13,0 Z" fill="#b04a45"/>
+    <path d="M13,0 L20,-5 L20,5 Z" fill="#6b2a2a"/>
+    <path d="M-2,-5 L2,-10 L6,-5 Z" fill="#6b2a2a"/>
+    <circle cx="-9" cy="-1.4" r="1.2" fill="#f2ede0"/></g>`).join("")}
+  <g fill="#ffffff" opacity=".55">${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<circle cx="${20 + rnd(i + u) * 160}" cy="${88 + rnd(i * 3.1) * 46}" r="${.8 + rnd(i * 7) * 1.6}"/>`).join("")}</g>`,
+
+soaked: (u) => `
+  <path d="M0,88 L200,84 L200,150 L0,150 Z" fill="#33454e"/>
+  <g>${[[12, 60, 28, 28, "#5f4a3a"], [48, 54, 26, 34, "#3f5560"], [140, 58, 30, 30, "#5a4030"], [174, 52, 26, 36, "#3d5660"]].map(b =>
+   `<g><rect x="${b[0]}" y="${b[1]}" width="${b[2]}" height="${b[3]}" fill="${b[4]}"/><rect x="${b[0] + 5}" y="${b[1] + 7}" width="7" height="8" fill="#ffcf6a" opacity=".8"/></g>`).join("")}</g>
+  <rect x="0" y="96" width="200" height="54" fill="#4a5a60"/>
+  <g fill="#5c6d73" opacity=".8">${[0, 1, 2, 3, 4, 5].map(i => `<ellipse cx="${16 + i * 36}" cy="${118 + (i % 3) * 12}" rx="16" ry="4"/>`).join("")}</g>
+  <g transform="translate(100,96)">
+   <path d="M-13,0 L13,0 L11,-34 L-11,-34 Z" fill="#f2b134"/>
+   <path d="M-11,-34 L11,-34 L8,-40 L-8,-40 Z" fill="#f7c964"/>
+   <circle cx="0" cy="-46" r="8.4" fill="#e8c9a0"/>
+   <path d="M-8.4,-48 a8.4,8.4 0 0 1 16.8,0 L8.4,-44 L-8.4,-44 Z" fill="#f2b134"/>
+   <path d="M-3.4,-44 a3.4,3 0 0 0 6.8,0" stroke="#3b2a1c" stroke-width="1.2" fill="none"/>
+   <circle cx="-3" cy="-47" r="1" fill="#3b2a1c"/><circle cx="3" cy="-47" r="1" fill="#3b2a1c"/>
+   <path d="M-13,-24 L-19,-8 M13,-24 L19,-8" stroke="#f2b134" stroke-width="5" stroke-linecap="round"/>
+   <rect x="-10" y="0" width="8" height="16" fill="#5a3a1c"/><rect x="2" y="0" width="8" height="16" fill="#5a3a1c"/></g>
+  <g fill="#8fa2a8" opacity=".4"><ellipse cx="100" cy="114" rx="20" ry="4"/></g>
+  ${rainfall(u, 70, .5)}`,
+
+crab: (u) => `
+  <path d="M0,86 L200,82 L200,150 L0,150 Z" fill="#1b4353"/>
+  <g transform="translate(160,80) scale(.55)">
+   <path d="M-40,0 C-30,10 30,10 40,0 C30,-6 -30,-6 -40,0 Z" fill="#1e2e36"/>
+   <rect x="-40" y="-3" width="80" height="3" fill="#d8cba0"/>
+   <rect x="-14" y="-18" width="28" height="15" fill="#e8eef1"/></g>
+  <rect x="0" y="96" width="200" height="54" fill="#8a6236"/>
+  <g stroke="#5c4128" stroke-width="1.2">${[106, 118, 130, 142].map(y => `<path d="M0,${y} H200"/>`).join("")}</g>
+  <g transform="translate(94,116) scale(1.45)">
+   <path d="M-22,0 C-22,-11 -11,-17 0,-17 C11,-17 22,-11 22,0 C22,7 11,11 0,11 C-11,11 -22,7 -22,0 Z" fill="#b8442c"/>
+   <path d="M-19,-3 C-19,-11 -9,-15 0,-15 C9,-15 19,-11 19,-3 C19,1 9,4 0,4 C-9,4 -19,1 -19,-3 Z" fill="#d9633f"/>
+   <g fill="#8f2f1c"><circle cx="-6" cy="-9" r="1.8"/><circle cx="6" cy="-9" r="1.8"/><path d="M-8,-1 C-3,3 3,3 8,-1" stroke="#8f2f1c" stroke-width="1.2" fill="none"/></g>
+   <g fill="#b8442c">
+    <path d="M-22,-2 C-32,-8 -38,-2 -34,4 C-31,8 -25,6 -23,2 Z"/><path d="M-34,4 C-38,8 -32,12 -29,8 Z"/>
+    <path d="M22,-2 C32,-8 38,-2 34,4 C31,8 25,6 23,2 Z"/><path d="M34,4 C38,8 32,12 29,8 Z"/>
+    ${[0, 1, 2].map(i => `<path d="M${-16 + i * 3},7 C${-24 - i * 5},${12 + i * 3} ${-26 - i * 5},${16 + i * 3} ${-20 - i * 4},${18 + i * 3}" stroke="#b8442c" stroke-width="2.6" fill="none"/>
+     <path d="M${16 - i * 3},7 C${24 + i * 5},${12 + i * 3} ${26 + i * 5},${16 + i * 3} ${20 + i * 4},${18 + i * 3}" stroke="#b8442c" stroke-width="2.6" fill="none"/>`).join("")}</g></g>
+  <g fill="#f2d98a" opacity=".9"><ellipse cx="34" cy="118" rx="13" ry="5"/><ellipse cx="34" cy="115" rx="13" ry="5" fill="#f7edc8"/>
+   <circle cx="34" cy="114" r="6" fill="#e8b23a"/></g>`,
+
+tram: (u) => `
+  ${forestLine(80, 12, "#14301f", 2, 14, 30)}
+  <path d="M0,84 C40,76 70,92 110,84 C148,76 176,90 200,84 L200,150 L0,150 Z" fill="#2c4a38"/>
+  <path d="M0,110 L200,104 L200,150 L0,150 Z" fill="#1b3e4e"/>
+  <g stroke="#2b3a42" stroke-width="1.6" fill="none"><path d="M-6,38 L206,86"/><path d="M-6,44 L206,92"/></g>
+  <g transform="translate(96,68) rotate(13)">
+   <rect x="-20" y="-4" width="40" height="24" rx="4" fill="#c8412c"/>
+   <rect x="-16" y="0" width="32" height="10" fill="#cfe4ee"/>
+   <g stroke="#a02f20" stroke-width="1"><path d="M-6,0 V10 M6,0 V10"/></g>
+   <rect x="-20" y="18" width="40" height="4" fill="#8a2a1c"/>
+   <path d="M0,-4 L0,-12 M-8,-11 L8,-11" stroke="#3b4a52" stroke-width="2"/></g>
+  <g transform="translate(150,116) scale(.62)">
+   <path d="M-46,0 C-36,12 36,12 46,0 C36,-6 -36,-6 -46,0 Z" fill="#1b2a33"/>
+   <rect x="-46" y="-3" width="92" height="3" fill="#e0d4ae"/>
+   <rect x="-34" y="-16" width="68" height="13" fill="#eef3f5"/>
+   <rect x="-16" y="-27" width="34" height="11" fill="#e2e9ec"/>
+   <rect x="-4" y="-36" width="10" height="9" fill="#2b5f8a"/></g>
+  <g fill="#dff0ff" opacity=".35"><ellipse cx="150" cy="126" rx="30" ry="5"/></g>`,
+
+eaglesit: (u) => `
+  ${forestLine(112, 8, "#0f2a1e", 14, 20, 40)}
+  <g transform="translate(112,96)">
+   <path d="M-4,0 L-4,26 L4,26 L4,0 Z" fill="#2a1c12" opacity="0"/>
+   <path d="M-30,10 C-16,14 16,14 30,10" stroke="#1c3527" stroke-width="4" fill="none"/></g>
+  <g transform="translate(108,74) scale(1.5)">
+   <path d="M0,0 C-11,-2 -17,6 -14,16 C-11,25 -3,28 2,26 C10,23 13,12 9,4 C7,0 4,0 0,0 Z" fill="#3b2a1c"/>
+   <path d="M-2,2 C-10,2 -14,9 -12,17 C-10,23 -4,25 0,23 C6,20 8,10 5,5 Z" fill="#54402a"/>
+   <path d="M-12,10 C-18,8 -22,16 -16,22 C-12,26 -6,24 -6,20 Z" fill="#2a1e14"/>
+   <path d="M-1,-2 C-8,-2 -11,3 -8,7 C-4,10 3,9 5,5 C7,1 3,-2 -1,-2 Z" fill="#f5f2ea"/>
+   <circle cx="1" cy="2" r="1.4" fill="#171310"/>
+   <path d="M6,2 C12,1 13,6 7,7 Z" fill="#e8b23a"/>
+   <path d="M-6,24 L-6,29 M1,24 L1,29" stroke="#e8b23a" stroke-width="1.8"/>
+   <path d="M-4,25 C-1,28 4,28 6,25" stroke="#e8b23a" stroke-width="1.4" fill="none"/></g>
+  <path d="M0,120 L200,116 L200,150 L0,150 Z" fill="#12241a"/>`,
+
+cruiseship: (u) => `
+  <path d="M0,94 C40,90 70,98 110,94 C148,90 176,97 200,94 L200,150 L0,150 Z" fill="#1c4a5e"/>
+  <g transform="translate(104,90)">
+   <path d="M-70,0 C-58,17 58,17 70,0 C58,-7 -58,-7 -70,0 Z" fill="#151f26"/>
+   <path d="M-70,0 C-58,17 58,17 70,0 C58,9 -58,9 -70,0 Z" fill="#0c1319"/>
+   <rect x="-70" y="-4" width="140" height="4" fill="#c8412c"/>
+   <rect x="-64" y="-18" width="128" height="14" fill="#f2f5f6"/>
+   ${windows(-60, -15, 24, 3.4, 4.6, 1.6, "#3b5560")}
+   <rect x="-56" y="-30" width="112" height="12" fill="#eaeff1"/>
+   ${windows(-52, -27, 20, 3.4, 4.4, 1.8, "#3b5560")}
+   <rect x="-44" y="-40" width="88" height="10" fill="#e2e9ec"/>
+   ${windows(-40, -37.5, 16, 3.4, 4, 1.8, "#3b5560")}
+   <rect x="-24" y="-50" width="48" height="10" fill="#dde5e8"/>
+   <rect x="-6" y="-62" width="14" height="12" rx="2" fill="#2b5f8a"/>
+   <path d="M-30,-40 C-24,-46 -18,-46 -12,-40 Z" fill="#8fb6cc"/>
+   <rect x="30" y="-46" width="7" height="6" rx="2" fill="#c8412c"/></g>
+  <g fill="#ffffff" opacity=".6"><path d="M34,96 C56,88 152,88 174,96 C152,102 56,102 34,96 Z"/></g>
+  ${swells(118, 2, "#bcd8e4", .35, 2)}`,
+
+gangway: (u) => `
+  <path d="M0,92 L200,88 L200,150 L0,150 Z" fill="#1c4a5e"/>
+  <rect x="0" y="104" width="200" height="46" fill="#7a5836"/>
+  <g stroke="#5c4128" stroke-width="1.2">${[114, 126, 138].map(y => `<path d="M0,${y} H200"/>`).join("")}</g>
+  <g><rect x="118" y="14" width="88" height="92" fill="#eef3f5"/>
+   <rect x="118" y="96" width="88" height="12" fill="#151f26"/>
+   <rect x="118" y="92" width="88" height="4" fill="#c8412c"/>
+   ${windows(124, 22, 8, 5, 6, 4, "#3b5560")}${windows(124, 38, 8, 5, 6, 4, "#3b5560")}
+   ${windows(124, 54, 8, 5, 6, 4, "#3b5560")}${windows(124, 70, 8, 5, 6, 4, "#3b5560")}
+   <rect x="112" y="14" width="8" height="92" fill="#d7dfe3"/></g>
+  <path d="M60,104 L118,80 L124,88 L68,110 Z" fill="#b9c4c9"/>
+  <path d="M60,104 L118,80" stroke="#8b9aa3" stroke-width="2" fill="none"/>
+  <path d="M64,98 L120,74" stroke="#8b9aa3" stroke-width="1.4" fill="none"/>
+  <g transform="translate(84,92) scale(.9)">
+   <path d="M-5,0 L5,0 L4,-16 L-4,-16 Z" fill="#c8412c"/>
+   <circle cx="0" cy="-21" r="4.4" fill="#e8c9a0"/>
+   <path d="M-4.4,-22 a4.4,4.4 0 0 1 8.8,0 Z" fill="#3b2a1c"/>
+   <rect x="-4" y="0" width="3.4" height="9" fill="#2b3a4a"/><rect x="1" y="0" width="3.4" height="9" fill="#2b3a4a"/></g>
+  <g fill="#c8412c"><rect x="18" y="72" width="4" height="34"/><path d="M22,72 L44,78 L22,84 Z"/></g>`
+});
+
+function plane(x, y, s, rot) {
+  return `<g transform="translate(${x},${y}) scale(${s}) rotate(${rot || 0})">
+  <path d="M-30,0 C-20,-7 22,-8 34,-2 C36,0 34,3 30,4 L-24,5 C-30,5 -33,2 -30,0 Z" fill="#e8eef1"/>
+  <path d="M-30,0 C-20,-7 22,-8 34,-2 C22,-4 -20,-3 -30,0 Z" fill="#c8412c"/>
+  <path d="M-22,-6 L-14,-20 L-2,-20 L-4,-6 Z" fill="#dde5e8"/>
+  <path d="M-30,0 L-40,-14 L-34,-14 L-24,-3 Z" fill="#d7dfe3"/>
+  <g fill="#2b3d46">${windows(2, -5, 4, 3, 3, 2.4, "#2b3d46")}</g>
+  <path d="M-6,5 L-6,11 M10,5 L10,11" stroke="#8b9aa3" stroke-width="1.4"/>
+  <path d="M-16,11 C-4,14 16,14 26,11 C16,9 -4,9 -16,11 Z" fill="#b9c4c9"/>
+  <path d="M-16,11 L-22,9 M26,11 L32,9" stroke="#b9c4c9" stroke-width="1.4"/>
+  <circle cx="33" cy="-1" r="4" fill="#8b9aa3" opacity=".55"/></g>`;
+}
+
+/* ---------- per-card scene configuration ---------- */
+const ART = {
+  "storm-kayak":          { sky:"gale",  fg:"kayak",       hz:88, water:["#255f77","#08202e"], snow:1 },
+  "outhouse-inferno":     { sky:"fire",  fg:"outhouse",    ridges:"low", nowater:1 },
+  "generator-detonation": { sky:"night", fg:"genboom",     stars:1, nowater:1, ridges:"low" },
+  "boat-sinker":          { sky:"storm", fg:"sinking",     hz:92, water:["#20505f","#071a25"], snow:1 },
+  "boat-recoverer":       { sky:"day",   fg:"salvage",     hz:92, clouds:1, snow:1 },
+  "off-grid":             { sky:"bright",fg:"solarcabin",  nowater:1, clouds:1, snow:1, sunI:.9 },
+  "island-resident":      { sky:"dawn",  fg:"stilthouse",  hz:104, sunx:26, suny:46, sun:"#ffcf8a", sunI:.9 },
+  "icefield":             { sky:"ice",   fg:"glacier",     nowater:1, ridges:"far", snow:1 },
+  "northern-lights":      { sky:"night", fg:"aurorascene", aurora:1, stars:1, nowater:1, ridges:"low", sunI:0 },
+  "eagle-eater":          { sky:"day",   fg:"dockmeal",    nowater:1, clouds:1 },
+  "whale":                { sky:"bright",fg:"whale",       hz:86, snow:1, clouds:1 },
+  "wind-survivor":        { sky:"gale",  fg:"windtree",    nowater:1 },
+  "bear":                 { sky:"moss",  fg:"bear",        nowater:1 },
+  "tongass":              { sky:"storm", fg:"narrows",     hz:96, snow:1 },
+  "deer":                 { sky:"moss",  fg:"deer",        nowater:1 },
+  "sea-cuke":             { sky:"day",   fg:"seacuke",     nowater:1, ridges:"far" },
+  "halibut":              { sky:"day",   fg:"halibut",     hz:96, clouds:1, snow:1 },
+  "over-the-bow":         { sky:"gale",  fg:"bowwave",     nowater:1, ridges:"far" },
+  "breakup":              { sky:"rain",  fg:"engine",      nowater:1, ridges:"far", rain:1 },
+  "ferry":                { sky:"dusk",  fg:"ferry",       hz:98, sunx:76, suny:52, sun:"#ffb06a", sunI:.95 },
+  "rain":                 { sky:"rain",  fg:"raintown",    nowater:1, rain:0 },
+  "xtratuf":              { sky:"rain",  fg:"boots",       nowater:1, ridges:"far" },
+  "misty":                { sky:"day",   fg:"fjords",      nowater:1, ridges:"none" },
+  "floatplane":           { sky:"bright",fg:"floatplane",  nowater:1, clouds:1, snow:1 },
+  "eagle-theft":          { sky:"day",   fg:"eaglesteal",  nowater:1, clouds:1 },
+  "lumberjack":           { sky:"moss",  fg:"lumberjack",  nowater:1 },
+  "creek-street":         { sky:"rain",  fg:"boardwalk",   nowater:1, rain:1 },
+  "totem":                { sky:"moss",  fg:"totem",       nowater:1 },
+  "salmon-run":           { sky:"moss",  fg:"salmonladder",nowater:1, ridges:"far" },
+  "soaked":               { sky:"rain",  fg:"soaked",      nowater:1, ridges:"none" },
+  "crab":                 { sky:"day",   fg:"crab",        nowater:1, clouds:1, snow:1 },
+  "tram":                 { sky:"bright",fg:"tram",        nowater:1, snow:1, clouds:1 },
+  "first-eagle":          { sky:"day",   fg:"eaglesit",    nowater:1, clouds:1 },
+  "gangway":              { sky:"bright",fg:"gangway",     nowater:1, clouds:1, snow:1 }
+};
+
+/* card body tone — the painted panel colour, by mood */
+const TONE = {
+  "storm-kayak":"#101f2a", "outhouse-inferno":"#2a1206", "generator-detonation":"#141a12",
+  "boat-sinker":"#12222b", "boat-recoverer":"#152833", "off-grid":"#172c22",
+  "island-resident":"#22182c", "icefield":"#12303c", "northern-lights":"#0a1622",
+  "eagle-eater":"#2a1e12", "whale":"#0f2a35", "wind-survivor":"#16261d",
+  "bear":"#1a2417", "tongass":"#13242c", "deer":"#1e2416", "sea-cuke":"#14262c",
+  "halibut":"#16282c", "over-the-bow":"#101d26", "breakup":"#1a201f", "ferry":"#241a26",
+  "rain":"#182228", "xtratuf":"#241a12",
+  "misty":"#152430", "floatplane":"#14252f", "eagle-theft":"#241c14", "lumberjack":"#182618",
+  "creek-street":"#1d1a20", "totem":"#251a12", "salmon-run":"#1a2418", "soaked":"#1a2228",
+  "crab":"#2a1610", "tram":"#132430", "first-eagle":"#1b2418", "gangway":"#132330"
+};
+
+function artSVG(key, u) {
+  const a = ART[key] || ART.gangway;
+  const p = PAL[a.sky] || PAL.day;
+  const rc = RIDGEC[a.sky] || RIDGEC.day;
+  const wc = a.water || ["#2a5d78", "#0c2634"];
+  const hz = a.hz || 96;
+  const S = "s" + u, W = "w" + u, G = "g" + u, H = "h" + u;
+  let o = `<svg viewBox="0 0 200 150" preserveAspectRatio="none"><defs>` +
+    `<linearGradient id="${S}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p[0]}"/><stop offset=".55" stop-color="${p[1]}"/><stop offset="1" stop-color="${p[2]}"/></linearGradient>` +
+    `<linearGradient id="${W}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${wc[0]}"/><stop offset="1" stop-color="${wc[1]}"/></linearGradient>` +
+    `<radialGradient id="${G}" cx="${a.sunx || 68}%" cy="${a.suny || 24}%" r="52%"><stop offset="0" stop-color="${a.sun || "#fff6d8"}" stop-opacity="${a.sunI == null ? .55 : a.sunI}"/><stop offset="1" stop-color="${a.sun || "#fff6d8"}" stop-opacity="0"/></radialGradient>` +
+    `<linearGradient id="${H}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${p[2]}" stop-opacity="0"/><stop offset="1" stop-color="${p[2]}" stop-opacity=".9"/></linearGradient>` +
+    `</defs><rect width="200" height="150" fill="url(#${S})"/>`;
+
+  if (a.stars) o += stars(u);
+  if (a.aurora) o += aurora(u);
+  o += `<rect width="200" height="150" fill="url(#${G})"/>`;
+  if (a.clouds) o += clouds(u, a.cloudY || 24, "#ffffff", a.sky === "storm" || a.sky === "gale" ? .35 : .72);
+
+  const rmode = a.ridges || "all";
+  if (rmode !== "none") {
+    o += `<path d="${RIDGE.far}" fill="${rc[0]}"/>`;
+    if (a.snow) o += SNOW;
+    o += `<rect x="0" y="42" width="200" height="46" fill="url(#${H})" opacity=".55"/>`;
+    if (rmode === "all" || rmode === "low") {
+      o += `<path d="${RIDGE.mid}" fill="${rc[1]}"/>`;
+      o += `<rect x="0" y="62" width="200" height="40" fill="url(#${H})" opacity=".32"/>`;
+      o += `<path d="${RIDGE.near}" fill="${rc[2]}"/>`;
+      o += forestLine(hz + 2, 22, rc[2], u + 3, 8, 17);
+    }
+  }
+  if (!a.nowater) {
+    o += `<rect x="0" y="${hz}" width="200" height="${150 - hz}" fill="url(#${W})"/>`;
+    o += `<rect x="0" y="${hz}" width="200" height="7" fill="${p[2]}" opacity=".28"/>`;
+    o += swells(hz + 12, 3, "#dff0ff", .32, 2.6);
+  }
+  o += (FG[a.fg] || (() => ""))(u, a);
+  if (a.rain) o += rainfall(u, 46, .38);
+  return o + `</svg>`;
+}
+
+/* ============================================================
+   STATE
+   ============================================================ */
+const KEY = "alaskacard.v2";
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { state = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+const RANKS = [ {n:"Cheechako",at:0},{n:"Deckhand",at:80},{n:"Sourdough",at:250},{n:"Salt",at:500},{n:"Old Timer",at:850},{n:"Southeast Legend",at:1250} ];
+const serialOf = id => "AK-" + String(Math.abs([...id].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) | 0, 7)) % 900 + 100);
+/* Live claim endpoint. Swap BASE to "https://alaskacard.com/" once the domain is pointed here
+   and every printed QR keeps working — the ?c= contract stays the same. */
+const BASE = "https://blazingbeard.github.io/alaskacard/";
+const qrUrlOf = id => BASE + "?c=" + id;
+
+/* ============================================================
+   CARD RENDER
+   ============================================================ */
+let uidc = 0, qrCache = {};
+function qrSVG(text, fg) {
+  const k = text + "|" + (fg || "");
+  if (!qrCache[k]) { try { qrCache[k] = QR.svg(text, { fg: fg }); } catch (e) { qrCache[k] = ""; } }
+  return qrCache[k];
+}
+function cardHTML(c, opts) {
+  opts = opts || {};
+  const st = state[c.id] || {};
+  const earned = !!st.earned;
+  const unlocked = earned || opts.forceUnlocked;
+  const uid = ++uidc;
+  const ser = serialOf(c.id);
+  return `<div class="card-shell">
+    <div class="card ${c.ser === "visitor" ? "visitor" : ""} ${unlocked ? "" : "locked"}" data-r="${c.r}" data-id="${c.id}" style="--tone:${TONE[c.id] || "#182228"}" tabindex="0">
+      <div class="card-face">
+        <div class="card-inner">
+          <i class="cnr tl"></i><i class="cnr tr"></i><i class="cnr bl"></i><i class="cnr br"></i>
+          <div class="card-head"><div class="ttl">ALASKA CARD</div>
+            <div class="sub">${c.ser === "visitor" ? "Visitor Series" : "Official Alaska Cred"}</div></div>
+          <div class="art">${artSVG(c.id, uid)}<div class="grain"></div><div class="vig"></div></div>
+          <div class="card-body"><h3>${esc(c.n)}</h3><p>${esc(c.s)}</p></div>
+          <div class="card-foot">
+            <span class="rar-badge">${RARITY[c.r].label}</span>
+            <span class="pts"><b>${c.p}</b><i>POINTS</i></span>
+          </div>
+          <div class="serial">${ser} · KETCHIKAN, AK</div>
+          ${earned ? '<div class="earned-stamp">Earned</div>' : ""}
+        </div>
+        <div class="holo"></div><div class="glare"></div><div class="sparkle"></div>
+        ${!unlocked ? '<div class="lock-tag">Not yet earned</div>' : ""}
+      </div>
+      <div class="card-back">
+        <div class="back-top"><span class="bt">ALASKA CARD</span><span class="bn">${ser}</span></div>
+        <div class="back-body">
+          <div class="lbl">Achievement</div>
+          <div class="ach">${esc(c.n)}</div>
+          <p class="desc">${esc(c.l)}</p>
+          <div class="back-grid">
+            <div><div class="lbl">Date Earned</div><div class="blank">${esc(st.date || "")}</div></div>
+            <div><div class="lbl">Location</div><div class="blank">${esc(st.loc || "Ketchikan, AK")}</div></div>
+            <div><div class="lbl">Witness</div><div class="blank">${esc(st.wit || "")}</div></div>
+            <div><div class="lbl">Ship / Vessel</div><div class="blank">${esc(st.ship || "")}</div></div>
+          </div>
+          <div style="margin-top:5px"><div class="lbl">Story</div><div class="blank" style="min-height:16px">${esc(st.story || "")}</div></div>
+          <div class="back-qr">
+            <div class="qbox">${qrSVG(qrUrlOf(c.id))}</div>
+            <div class="qtx">Scan to claim<br>this card, add your<br>photo &amp; tag your<br>witness.<br><br>${RARITY[c.r].label} · ${c.p} pts</div>
+          </div>
+        </div>
+      </div>
+    </div></div>`;
+}
+
+/* ============================================================
+   TILT + FLIP
+   ============================================================ */
+const COARSE = window.matchMedia("(hover: none), (pointer: coarse)").matches;
+function resetTilt(card) {
+  card.classList.remove("live");
+  ["--mx","--my"].forEach(p => card.style.setProperty(p, "50%"));
+  ["--ry","--rx"].forEach(p => card.style.setProperty(p, "0deg"));
+  card.style.setProperty("--sc", "1");
+}
+function bindTilt(root, onClick) {
+  root.querySelectorAll(".card").forEach(card => {
+    if (card._tilted) return;
+    card._tilted = true;
+    if (!COARSE) {
+      card.addEventListener("pointermove", e => {
+        if (e.pointerType === "touch" || card.classList.contains("flipped")) return;
+        const r = card.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+        card.classList.add("live");
+        card.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
+        card.style.setProperty("--my", (py * 100).toFixed(1) + "%");
+        card.style.setProperty("--ry", ((px - .5) * 26).toFixed(2) + "deg");
+        card.style.setProperty("--rx", ((.5 - py) * 26).toFixed(2) + "deg");
+        card.style.setProperty("--sc", "1.05");
+      });
+      card.addEventListener("pointerleave", () => resetTilt(card));
+    }
+    // Touch never fires pointerleave reliably, so release explicitly.
+    card.addEventListener("pointercancel", () => resetTilt(card));
+    card.addEventListener("pointerup", e => { if (e.pointerType === "touch") resetTilt(card); });
+    const act = () => onClick ? onClick(card) : flipCard(card);
+    card.addEventListener("click", act);
+    card.addEventListener("keydown", e => { if (e.key === "Enter") act(); });
+    gyroWatch.observe(card);
+  });
+}
+
+/* Gyro shine: only cards actually on screen, coalesced into one rAF per frame.
+   Writing to every card in the deck on every sensor event is what made phones stutter. */
+const gyroCards = new Set();
+const gyroWatch = new IntersectionObserver(es => {
+  es.forEach(e => e.isIntersecting ? gyroCards.add(e.target) : (gyroCards.delete(e.target), 0));
+}, { rootMargin: "80px" });
+let gyroPending = null;
+function startGyro() {
+  if (window._gyro || !window.DeviceOrientationEvent) return;
+  window._gyro = true;
+  window.addEventListener("deviceorientation", e => {
+    if (e.gamma == null) return;
+    gyroPending = e;
+    if (window._gyroRAF) return;
+    window._gyroRAF = requestAnimationFrame(() => {
+      window._gyroRAF = 0;
+      const ev = gyroPending; if (!ev) return;
+      const gx = Math.max(-1, Math.min(1, ev.gamma / 40));
+      const gy = Math.max(-1, Math.min(1, (ev.beta - 45) / 40));
+      const mx = (50 + gx * 50).toFixed(1) + "%", my = (50 + gy * 50).toFixed(1) + "%";
+      const ry = (gx * 10).toFixed(1) + "deg", rx = (-gy * 10).toFixed(1) + "deg";
+      gyroCards.forEach(c => {
+        if (c.classList.contains("live") || c.classList.contains("flipped")) return;
+        c.style.setProperty("--mx", mx); c.style.setProperty("--my", my);
+        c.style.setProperty("--ry", ry); c.style.setProperty("--rx", rx);
+      });
+    });
+  }, { passive: true });
+}
+function flipCard(card) {
+  const on = card.classList.toggle("flipped");
+  card.classList.add("flipping");
+  setTimeout(() => card.classList.remove("flipping"), 700);
+  card.style.setProperty("--flip", on ? "180deg" : "0deg");
+  if (on) { ["--ry","--rx"].forEach(p => card.style.setProperty(p, "0deg")); card.style.setProperty("--sc", "1"); }
+}
+
+/* ============================================================
+   TOTALS / RANK
+   ============================================================ */
+function totals() { let pts = 0, count = 0; DECK.forEach(c => { if (state[c.id] && state[c.id].earned) { pts += c.p; count++; } }); return { pts, count }; }
+function rankFor(pts) { let r = RANKS[0], next = null; RANKS.forEach((x, i) => { if (pts >= x.at) { r = x; next = RANKS[i + 1] || null; } }); return { r, next }; }
+function refreshStats() {
+  const { pts, count } = totals(), { r, next } = rankFor(pts);
+  document.getElementById("sCards").textContent = DECK.length;
+  const owned = document.getElementById("sOwned");
+  if (owned) owned.textContent = count;
+  document.getElementById("sPts").textContent = pts;
+  document.getElementById("sRank").textContent = r.n;
+  document.getElementById("rkPts").textContent = pts;
+  document.getElementById("rkName").textContent = r.n;
+  document.getElementById("rkBar").style.width = Math.min(100, (pts / 1250) * 100) + "%";
+  document.getElementById("rkNext").textContent = next
+    ? `${next.at - pts} cred to ${next.n} · ${count}/${DECK.length} cards`
+    : `Maxed. ${count}/${DECK.length} cards. You are the reason the warning label exists.`;
+}
+
+/* ============================================================
+   GRID
+   ============================================================ */
+let filter = "visitor";
+const grid = document.getElementById("grid"), filters = document.getElementById("filters");
+function renderFilters() {
+  const opts = [["earned","My Deck"],["visitor","Visitor Series"],["resident","Resident Series"],["all","All"]]
+    .concat(Object.keys(RARITY).map(k => [k, RARITY[k].label]));
+  filters.innerHTML = opts.map(([k, l]) => {
+    const n = k === "all" ? DECK.length : k === "earned" ? totals().count
+      : (k === "visitor" || k === "resident") ? DECK.filter(c => c.ser === k).length
+      : DECK.filter(c => c.r === k).length;
+    return `<button class="chip ${filter === k ? "on" : ""}" data-f="${k}">${l} · ${n}</button>`;
+  }).join("");
+  filters.querySelectorAll(".chip").forEach(b => b.onclick = () => { filter = b.dataset.f; renderFilters(); renderGrid(); });
+}
+function renderGrid() {
+  const list = DECK.filter(c =>
+    filter === "all" ? true
+    : filter === "earned" ? (state[c.id] && state[c.id].earned)
+    : (filter === "visitor" || filter === "resident") ? c.ser === filter
+    : c.r === filter).sort((a, b) => b.p - a.p);
+  grid.querySelectorAll(".card").forEach(c => { gyroWatch.unobserve(c); gyroCards.delete(c); });
+  if (!list.length) {
+    grid.innerHTML = `<div class="empty-deck">
+      <div class="ed-ic">◱</div>
+      <h4>${filter === "earned" ? "Your deck is empty — for now." : "Nothing here yet."}</h4>
+      <p>${filter === "earned"
+        ? "Every card starts locked. Go do the thing, then scan the code on the card to claim it. Your deck lives on this device."
+        : "No cards match that filter."}</p>
+      ${filter === "earned" ? `<a class="btn primary" href="#claim-sec">◱ Claim your first card</a>` : ""}
+    </div>`;
+    return;
+  }
+  grid.innerHTML = list.map(c => cardHTML(c)).join("");
+  bindTilt(grid, card => openModal(card.dataset.id));
+}
+
+/* "See My Deck" always means: show only what I've actually earned. */
+function showMyDeck() {
+  filter = "earned"; renderFilters(); renderGrid();
+  document.getElementById("collection").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function renderFan() {
+  const picks = ["storm-kayak","boat-sinker","outhouse-inferno","misty","eagle-theft"].map(id => DECK.find(c => c.id === id));
+  document.getElementById("fan").innerHTML = picks.map(c => cardHTML(c, { forceUnlocked: true })).join("");
+  bindTilt(document.getElementById("fan"));
+}
+
+/* ============================================================
+   MODAL
+   ============================================================ */
+const modal = document.getElementById("modal");
+let current = null;
+function openModal(id) {
+  const c = DECK.find(x => x.id === id); if (!c) return;
+  current = c;
+  const st = state[id] || {};
+  document.getElementById("modalCard").innerHTML = cardHTML(c, { forceUnlocked: true });
+  bindTilt(document.getElementById("modalCard"));
+  document.getElementById("mRar").textContent = `${RARITY[c.r].label} · ${c.p} points · ${c.ser === "visitor" ? "Visitor Series" : "Resident Series"} · ${serialOf(c.id)}`;
+  document.getElementById("mName").textContent = c.n;
+  document.getElementById("mDesc").textContent = c.s;
+  document.getElementById("mLore").textContent = c.l;
+  document.getElementById("fDate").value = st.date || "";
+  document.getElementById("fLoc").value = st.loc || "";
+  document.getElementById("fWit").value = st.wit || "";
+  document.getElementById("fShip").value = st.ship || "";
+  document.getElementById("fStory").value = st.story || "";
+  document.getElementById("mEarn").textContent = st.earned ? "✕ Un-earn" : "✓ Mark Earned";
+  const url = qrUrlOf(c.id);
+  document.getElementById("mQr").innerHTML = qrSVG(url);
+  document.getElementById("mQrTitle").textContent = st.earned ? "This card's claim code" : "Scan to claim this card";
+  document.getElementById("mQrUrl").textContent = url;
+  modal.classList.add("on");
+}
+function collect() {
+  if (!current) return;
+  state[current.id] = Object.assign({}, state[current.id], {
+    date: document.getElementById("fDate").value, loc: document.getElementById("fLoc").value,
+    wit: document.getElementById("fWit").value, ship: document.getElementById("fShip").value,
+    story: document.getElementById("fStory").value
+  });
+  save();
+}
+document.getElementById("mFlip").onclick = () => { const c = document.querySelector("#modalCard .card"); if (c) flipCard(c); };
+document.getElementById("mSave").onclick = () => {
+  collect(); toast("Story saved to the back of the card.");
+  const holder = document.getElementById("modalCard");
+  holder.innerHTML = cardHTML(current, { forceUnlocked: true }); bindTilt(holder);
+  renderGrid();
+};
+document.getElementById("mEarn").onclick = () => {
+  collect();
+  const st = state[current.id] || (state[current.id] = {});
+  st.earned = !st.earned; save();
+  toast(st.earned ? `${current.n} earned — +${current.p} cred` : `${current.n} un-earned`);
+  modal.classList.remove("on"); refreshStats(); renderFilters(); renderGrid();
+};
+document.getElementById("mClose").onclick = () => modal.classList.remove("on");
+modal.addEventListener("click", e => { if (e.target === modal) modal.classList.remove("on"); });
+
+/* ============================================================
+   PACK OPENING
+   ============================================================ */
+const packStage = document.getElementById("packStage"), packSlot = document.getElementById("packSlot");
+const packHint = document.getElementById("packHint"), packCount = document.getElementById("packCount");
+let pull = [], pullIdx = 0;
+function weightedPick() {
+  const total = Object.values(RARITY).reduce((a, r) => a + r.weight, 0);
+  let roll = Math.random() * total, chosen = "common";
+  for (const k of Object.keys(RARITY)) { roll -= RARITY[k].weight; if (roll <= 0) { chosen = k; break; } }
+  const pool = DECK.filter(c => c.r === chosen);
+  return pool.length ? pool[Math.floor(Math.random() * pool.length)] : DECK[Math.floor(Math.random() * DECK.length)];
+}
+function startPack() {
+  pull = []; const seen = new Set();
+  let guard = 0;
+  while (pull.length < 5 && guard++ < 300) { const c = weightedPick(); if (!seen.has(c.id)) { seen.add(c.id); pull.push(c); } }
+  pull.sort((a, b) => a.p - b.p);
+  pullIdx = -1;
+  packStage.classList.add("on");
+  packSlot.innerHTML = `<div class="envelope"><h4>ALASKA</h4><p>Sealed Foil Pack</p><h4 style="font-size:34px">✦</h4><p>5 Cards · 1 Guaranteed Holo</p></div>`;
+  packHint.textContent = "Click the pack to rip it";
+  packCount.textContent = "Preview only — cards are claimed by scanning the real thing";
+  packSlot.querySelector(".envelope").onclick = nextCard;
+}
+function nextCard() {
+  pullIdx++;
+  if (pullIdx >= pull.length) { packStage.classList.remove("on"); refreshStats(); renderFilters(); renderGrid(); return; }
+  const c = pull[pullIdx], b = document.getElementById("burst");
+  b.classList.remove("go"); void b.offsetWidth;
+  if (["epic","legendary","mythic"].includes(c.r)) b.classList.add("go");
+  packSlot.innerHTML = `<div class="reveal-card">${cardHTML(c, { forceUnlocked: true })}</div>`;
+  bindTilt(packSlot, () => nextCard());
+  packHint.textContent = c.r === "mythic" ? "★★ MYTHIC PULL ★★" : c.r === "legendary" ? "★ LEGENDARY ★" : "Click for next card";
+  packCount.textContent = `${pullIdx + 1} / ${pull.length} · ${RARITY[c.r].label} · ${c.p} pts · preview only`;
+}
+packStage.onclick = ev => { if (ev.target === packStage) nextCard(); };
+document.getElementById("packClose").onclick = e => { e.stopPropagation(); packStage.classList.remove("on"); };
+document.getElementById("openPackBtn").onclick = startPack;
+document.getElementById("heroPack").onclick = startPack;
+
+/* ============================================================
+   QR SHOWCASE + KIOSK
+   ============================================================ */
+function renderQR() {
+  const items = [
+    { u: qrUrlOf("eagle-theft"), t:"1. Find the code", d:"Every card has one printed on the back. Same code every time — it never expires and it never changes." },
+    { u: qrUrlOf("storm-kayak"), t:"2. Point your camera", d:"No app. No signup. Your phone camera opens this page and the card unlocks right there." },
+    { u: BASE, t:"3. Keep your deck", d:"Your deck lives on your phone. Bookmark this and every card you've earned is waiting for you at home." }
+  ];
+  document.getElementById("qrRow").innerHTML = items.map(x =>
+    `<div class="qr-card"><div class="qr-holder">${qrSVG(x.u)}</div><h5>${x.t}</h5><p>${x.d}</p><div class="url">${x.u}</div></div>`).join("");
+  document.getElementById("kioskQr").innerHTML = qrSVG(BASE);
+  document.getElementById("kioskUrl").textContent = BASE.replace(/^https?:\/\//, "").replace(/\/$/, "");
+}
+const kiosk = document.getElementById("kiosk");
+const openKiosk = () => kiosk.classList.add("on");
+document.getElementById("kioskBtn").onclick = openKiosk;
+document.getElementById("kioskClose").onclick = () => kiosk.classList.remove("on");
+
+/* ============================================================
+   SHORE QUEST PASS
+   ============================================================ */
+const num = n => Math.round(n).toLocaleString();
+const shipSel = document.getElementById("shipSel");
+shipSel.innerHTML = SHIPS.map(s => `<option value="${s.n}">${s.n} — ${s.ln} (${num(s.pax)} pax)</option>`).join("");
+function genQuest() {
+  const shipName = shipSel.value;
+  const ship = SHIPS.find(s => s.n === shipName) || SHIPS[0];
+  const pool = DECK.filter(c => c.ser === "visitor");
+  const picks = pool.slice().sort(() => Math.random() - .5).slice(0, 6).sort((a, b) => a.p - b.p);
+  const totalPts = picks.reduce((a, c) => a + c.p, 0);
+  const url = BASE + "?ship=" + shipName.toLowerCase().replace(/[^a-z]/g, "").slice(0, 12);
+  document.getElementById("passHolder").innerHTML = `<div class="pass">
+    <div class="pass-main">
+      <h4>Shore Day Quest · Ketchikan, Alaska</h4>
+      <h3>${esc(shipName)}</h3>
+      <div class="quest-list">${picks.map(c =>
+        `<div class="quest-item"><span class="bx"></span><span><b>${esc(c.n)}</b> — ${esc(c.s)}</span><span class="pt">${c.p}</span></div>`).join("")}</div>
+      <div class="pass-meta"><span>Ashore 07:00–15:30</span><span>${num(Math.round(ship.pax * .82))} guests ashore</span><span>Quest total ${totalPts} pts</span><span>Scan any card to claim</span></div>
+      <p style="font-size:12.5px;color:rgba(22,36,31,.75);margin:14px 0 0">Complete any three and show this pass at any participating shop on Front Street for a free <b>Stepped Ashore</b> card. Cards are earned through real experiences — please be safe and follow all posted rules.</p>
+    </div>
+    <div class="pass-stub">
+      <div style="font-size:9px;letter-spacing:.24em;text-transform:uppercase;font-weight:800;opacity:.7">Scan to Play</div>
+      <div class="qbx">${qrSVG(url)}</div>
+      <div style="font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.75">${esc(ship.ln)}<br>Berth 2 · Ketchikan</div>
+    </div></div>`;
+}
+document.getElementById("genQuest").onclick = genQuest;
+
+/* ============================================================
+   MISC
+   ============================================================ */
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("on");
+  clearTimeout(t._x); t._x = setTimeout(() => t.classList.remove("on"), 2400);
+}
+document.getElementById("themeBtn").onclick = () => {
+  const cur = document.documentElement.getAttribute("data-theme");
+  document.documentElement.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
+};
+document.getElementById("earnAll").onclick = () => {
+  DECK.forEach(c => { state[c.id] = Object.assign({}, state[c.id], { earned: true }); });
+  save(); refreshStats(); renderFilters(); renderGrid(); toast("Every card earned. Bold claim.");
+};
+document.getElementById("resetAll").onclick = () => { state = {}; save(); refreshStats(); renderFilters(); renderGrid(); toast("Collection reset."); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") { modal.classList.remove("on"); packStage.classList.remove("on"); kiosk.classList.remove("on"); document.getElementById("claim").classList.remove("on"); } });
+
+const TICK = [
+  "◆ 34 achievements live", "◆ 12 earnable in one day ashore", "◆ 22 that take a lifetime",
+  "◆ 8 hours to earn one", "◆ Scan · Sign · Take it home", "◆ No app · No signup",
+  "◆ Front Street · Creek Street · Berth 2", "◆ Collect stories, not just cards",
+  "◆ Mythic pull rate 1:288", "◆ Ketchikan, Alaska"
+];
+document.getElementById("tick").innerHTML =(TICK.join("") ? TICK.concat(TICK).map(t => `<span>${t}</span>`).join("") : "");
+
+renderFan(); renderFilters(); renderGrid(); refreshStats(); renderQR(); genQuest();
+
+/* ============================================================
+   SCAN TO CLAIM  —  ?c=<card-id> unlocks that card on arrival.
+   This is the contract every printed QR depends on: keep ?c= stable
+   even if the domain changes.
+   ============================================================ */
+const claimEl = document.getElementById("claim");
+function closeClaim() { claimEl.classList.remove("on"); }
+document.getElementById("clDone").onclick = () => {
+  closeClaim();
+  showMyDeck();
+};
+document.getElementById("clStory").onclick = () => {
+  const id = claimEl.dataset.card;
+  closeClaim();
+  if (id) openModal(id);
+};
+claimEl.addEventListener("click", e => { if (e.target === claimEl) closeClaim(); });
+
+function showClaim(card, wasNew) {
+  claimEl.dataset.card = card.id;
+  document.getElementById("clKick").textContent = wasNew ? "Card Claimed" : "Already In Your Deck";
+  document.getElementById("clTitle").textContent = card.n;
+  document.getElementById("clSub").textContent = wasNew
+    ? "Signed, sealed, and stamped with today's date. It's yours."
+    : "You've already claimed this one. Nice try.";
+  const pts = document.getElementById("clPts");
+  pts.textContent = wasNew ? `+${card.p} CRED · ${RARITY[card.r].label}` : `${card.p} CRED · ${RARITY[card.r].label}`;
+  const holder = document.getElementById("clCard");
+  holder.innerHTML = cardHTML(card, { forceUnlocked: true });
+  bindTilt(holder);
+  claimEl.classList.add("on");
+}
+
+/* Single claim path — used by QR scans, the picker, and anything else. */
+function claimCard(cid) {
+  const card = DECK.find(c => c.id === cid);
+  if (!card) { toast("That card isn't in the deck yet."); return false; }
+  const st = state[card.id] || (state[card.id] = {});
+  const wasNew = !st.earned;
+  if (wasNew) {
+    st.earned = true;
+    if (!st.date) st.date = new Date().toISOString().slice(0, 10);
+    if (!st.loc) st.loc = "Ketchikan, AK";
+    save(); refreshStats(); renderFilters(); renderGrid();
+  }
+  showClaim(card, wasNew);
+  return wasNew;
+}
+
+function handleScan() {
+  const q = new URLSearchParams(location.search);
+  const cid = q.get("c");
+  const ship = q.get("ship");
+  let touched = false;
+
+  if (cid) { claimCard(cid); touched = true; }
+
+  if (ship) {
+    const match = SHIPS.find(s => s.n.toLowerCase().replace(/[^a-z]/g, "").slice(0, 12) === ship);
+    if (match) { shipSel.value = match.n; genQuest(); }
+    if (!cid) {
+      const p = document.getElementById("passHolder");
+      if (p) p.scrollIntoView({ behavior: "smooth", block: "center" });
+      toast(match ? `Shore Day Quest — ${match.n}` : "Shore Day Quest loaded.");
+    }
+    touched = true;
+  }
+
+  // Strip the params so a refresh doesn't replay the claim.
+  if (touched) history.replaceState({}, "", location.pathname);
+}
+handleScan();
+
+const yrEl = document.getElementById("yr");
+if (yrEl) yrEl.textContent = new Date().getFullYear();
+
+/* ---- "My Deck" links show only what you've earned ---- */
+["navDeck","heroDeck"].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.onclick = e => { e.preventDefault(); showMyDeck(); };
+});
+
+/* ---- claim picker (no physical card in hand) ---- */
+const claimSel = document.getElementById("claimSel");
+claimSel.innerHTML = DECK.slice().sort((a, b) => a.p - b.p)
+  .map(c => `<option value="${c.id}">${esc(c.n)} — ${RARITY[c.r].label} · ${c.p} pts</option>`).join("");
+document.getElementById("claimBtn").onclick = () => {
+  const wasNew = claimCard(claimSel.value);
+  if (wasNew === false) return;
+};
+
+/* iOS 13+ gates motion sensors behind a user gesture; everyone else starts immediately. */
+if (typeof DeviceOrientationEvent !== "undefined" && typeof DeviceOrientationEvent.requestPermission === "function") {
+  const ask = () => {
+    document.removeEventListener("click", ask);
+    DeviceOrientationEvent.requestPermission().then(r => { if (r === "granted") startGyro(); }).catch(() => {});
+  };
+  document.addEventListener("click", ask, { once: true });
+} else { startGyro(); }
+
+if (!Object.keys(state).length) { refreshStats(); renderFilters(); renderGrid(); }
+</script>
+<script type="application/json" id="rar-deck">{"deck":"rar-deck/1","id":"alaska-card","title":"Alaska Card","by":"Howard (BlazingBeard)","place":"Ketchikan, Alaska","claim":"https://blazingbeard.github.io/alaskacard/?c=","series":{"visitor":"Visitor Series","resident":"Resident Series"},"tiers":["common","seasoned","rare","epic","legendary","mythic"],"ranks":[["0","Cheechako"],["80","Deckhand"],["250","Sourdough"],["500","Salt"],["850","Old Timer"],["1250","Southeast Legend"]],"back":["date","location","witness","vessel","story","photo"],"cards":[{"id":"storm-kayak","title":"Winter Storm Kayak","line":"Two-person sea kayak. Winter storm. For fun.","story":"Nobody made you do this. That is the entire point. Southeast in February, whitecaps in the cockpit, both of you laughing like idiots.","tier":"mythic","points":"130","series":"resident","serial":"AK-734","mark":"🛶","scene":"storm"},{"id":"outhouse-inferno","title":"Outhouse Inferno","line":"Survive an outhouse fire.","story":"There is no dignified version of this story. There is only the version where you lived and the version where you didn't. You lived.","tier":"mythic","points":"125","series":"resident","serial":"AK-649","mark":"🔥","scene":"fire"},{"id":"generator-detonation","title":"Generator Detonation","line":"Your generator explodes. You keep the lights on anyway.","story":"Off-grid means the power company is you. Today you failed spectacularly — then fixed it by headlamp in the rain.","tier":"legendary","points":"110","series":"resident","serial":"AK-872","mark":"💥","scene":"cabin"},{"id":"boat-sinker","title":"Boat Sinker","line":"Lose a boat to the sea.","story":"Not recommended… but definitely memorable. The water always wins eventually. What matters is whether you swim.","tier":"legendary","points":"100","series":"resident","serial":"AK-422","mark":"🚢","scene":"wreck"},{"id":"boat-recoverer","title":"Boat Recoverer","line":"Recover your sunken boat.","story":"Redemption never felt so good. Cost more than the boat. Worth more than the boat.","tier":"legendary","points":"100","series":"resident","serial":"AK-689","mark":"⚓","scene":"wreck"},{"id":"off-grid","title":"Off-Grid Master","line":"Generate all your own electricity for a full year.","story":"Solar in summer, hydro in the rain, diesel when the sky quits. Twelve months, zero meters.","tier":"legendary","points":"100","series":"resident","serial":"AK-309","mark":"🔋","scene":"cabin"},{"id":"island-resident","title":"Island Resident","line":"Own or permanently live on an island with no road access.","story":"Groceries arrive by boat. So does everything else. So do you.","tier":"legendary","points":"100","series":"resident","serial":"AK-985","mark":"🏝️","scene":"cabin"},{"id":"icefield","title":"Walked the Icefield","line":"Set foot on a glacier under your own power.","story":"Blue all the way down, and cold air pouring out of a crack in the world.","tier":"epic","points":"75","series":"resident","serial":"AK-846","mark":"🧊","scene":"ice"},{"id":"northern-lights","title":"Northern Lights","line":"Witness the aurora from your own property.","story":"You didn't drive to see it. You walked outside. That's the difference.","tier":"epic","points":"70","series":"resident","serial":"AK-589","mark":"🌌","scene":"aurora"},{"id":"eagle-eater","title":"Ate What the Eagle Wanted","line":"Finish the meal an eagle tried to steal.","story":"He watched from the piling. You ate every bite. You won that one, and he will remember.","tier":"epic","points":"65","series":"resident","serial":"AK-325","mark":"🍗","scene":"sea"},{"id":"whale","title":"Bubble Net","line":"Witness humpbacks bubble-net feeding.","story":"The water boils, then forty tons of whale come up through it with their mouths wide open.","tier":"epic","points":"65","series":"resident","serial":"AK-186","mark":"🐋","scene":"sea"},{"id":"wind-survivor","title":"Wind Survivor","line":"Experience sustained winds over 60 mph.","story":"The trees bend and the house talks. You learn which sounds are normal and which ones are not.","tier":"epic","points":"60","series":"resident","serial":"AK-348","mark":"🌬️","scene":"forest"},{"id":"bear","title":"Bear Encounter","line":"Meet a bear on foot. Remain calm.","story":"Do not run. Do not scream. Speak low, back away, and understand exactly where you rank.","tier":"epic","points":"60","series":"resident","serial":"AK-247","mark":"🐻","scene":"forest"},{"id":"tongass","title":"Tongass Narrows","line":"Cross Tongass Narrows when reasonable people stayed at the dock.","story":"Strong tides, swirling currents, unpredictable weather. If you made it across, you earned your respect for Southeast Alaska.","tier":"rare","points":"50","series":"resident","serial":"AK-506","mark":"🌊","scene":"storm"},{"id":"deer","title":"Sitka Blacktail","line":"Pack a deer out of the muskeg alone.","story":"Three miles of devil's club and rotten log. You'll taste that meat for a year.","tier":"rare","points":"45","series":"resident","serial":"AK-553","mark":"🦌","scene":"forest"},{"id":"sea-cuke","title":"Sea Cuke","line":"Harvest, prepare, and eat sea cucumbers.","story":"Looks like a nightmare. Tastes like the ocean decided to be generous.","tier":"seasoned","points":"45","series":"resident","serial":"AK-481","mark":"🥒","scene":"sea"},{"id":"halibut","title":"Barn Door Halibut","line":"Land a halibut over 100 pounds.","story":"It comes up like a sheet of plywood with opinions. Everyone on deck has a job now.","tier":"rare","points":"40","series":"resident","serial":"AK-560","mark":"🐟","scene":"sea"},{"id":"over-the-bow","title":"Took One Over the Bow","line":"A wave came aboard. Everyone got wet.","story":"The green water hits the windshield and for one long second nobody on board says anything at all.","tier":"rare","points":"35","series":"resident","serial":"AK-184","mark":"💦","scene":"storm"},{"id":"breakup","title":"Fixed It, Kept Going","line":"Field-repair an engine and finish the trip.","story":"Hose clamp, bailing wire, a screwdriver, and pure refusal.","tier":"seasoned","points":"30","series":"resident","serial":"AK-193","mark":"🔧","scene":"cabin"},{"id":"ferry","title":"Ferry Solarium Overnighter","line":"Sleep on the solarium deck of the state ferry.","story":"Duct tape, a tent, a heat lamp, and the whole Inside Passage sliding past at sixteen knots.","tier":"seasoned","points":"20","series":"resident","serial":"AK-899","mark":"⛴️","scene":"sea"},{"id":"rain","title":"162 Inches","line":"Live through a full Ketchikan year of rain.","story":"Thirteen and a half feet of water fell on your head and you called it Tuesday.","tier":"common","points":"12","series":"resident","serial":"AK-803","mark":"🌧️","scene":"town"},{"id":"xtratuf","title":"Xtratuf Formal","line":"Wear brown boots to a formal event.","story":"They are the Southeast Sneaker. Wedding, funeral, courthouse — the boots come.","tier":"common","points":"8","series":"resident","serial":"AK-519","mark":"🥾","scene":"town"},{"id":"misty","title":"Misty Fjords","line":"Fly into Misty Fjords and land on a wilderness lake.","story":"Granite walls three thousand feet straight up, and then the floats touch water nobody has touched today.","tier":"legendary","points":"90","series":"visitor","serial":"AK-433","mark":"🛩️","scene":"sky"},{"id":"floatplane","title":"Floatplane Passenger","line":"Land on the water. The adventure begins the moment you board.","story":"There is no runway. There is only the channel, and a pilot who knows exactly where the wind lives.","tier":"rare","points":"35","series":"visitor","serial":"AK-609","mark":"✈️","scene":"sky"},{"id":"eagle-theft","title":"Eagle Theft","line":"Lose food to a bald eagle.","story":"A national symbol robbed you in broad daylight and you have no legal recourse whatsoever.","tier":"seasoned","points":"25","series":"visitor","serial":"AK-995","mark":"🦅","scene":"sky"},{"id":"lumberjack","title":"Lumberjack Show","line":"Pick a side and scream for it.","story":"You did not expect to care this much about log rolling. You were wrong.","tier":"common","points":"10","series":"visitor","serial":"AK-745","mark":"🪓","scene":"forest"},{"id":"creek-street","title":"Creek Street","line":"Walk the boardwalk over the creek.","story":"The only red-light district in America where both the fish and the men came upstream to spawn.","tier":"common","points":"10","series":"visitor","serial":"AK-955","mark":"🏘️","scene":"town"},{"id":"totem","title":"Totem Standing","line":"Stand at the base of a raised totem pole.","story":"Ketchikan holds one of the world's great collections. Look up. Then read whose story it is.","tier":"seasoned","points":"20","series":"visitor","serial":"AK-510","mark":"🗿","scene":"forest"},{"id":"salmon-run","title":"Salmon Ladder","line":"Watch salmon climb the ladder at the creek.","story":"They are dying and they know it and they are going anyway. Nobody watches this and stays unmoved.","tier":"seasoned","points":"18","series":"visitor","serial":"AK-339","mark":"🐠","scene":"forest"},{"id":"soaked","title":"Soaked and Smiling","line":"Get rained on all day and refuse an umbrella.","story":"Locals will clock you instantly. That is fine. You earned the look.","tier":"common","points":"10","series":"visitor","serial":"AK-556","mark":"☔","scene":"town"},{"id":"crab","title":"The Crab Feed","line":"Eat Dungeness crab within sight of the boat that caught it.","story":"Butter to the elbow. This is not a meal, it is an event.","tier":"seasoned","points":"16","series":"visitor","serial":"AK-215","mark":"🦀","scene":"sea"},{"id":"tram","title":"Rode the Tram","line":"Ride up the hill and look back down at your ship.","story":"From up there your floating hotel looks like a bathtub toy and the town looks like the point.","tier":"common","points":"8","series":"visitor","serial":"AK-873","mark":"🚡","scene":"town"},{"id":"first-eagle","title":"First Bald Eagle","line":"See your first wild bald eagle.","story":"You will point. Everyone points. In an hour you will stop pointing, and that is the moment Alaska got you.","tier":"common","points":"12","series":"visitor","serial":"AK-292","mark":"🦅","scene":"sky"},{"id":"gangway","title":"Stepped Ashore","line":"Set foot in Alaska for the first time.","story":"Every collection starts with this card. Card one of many, if the state does its job.","tier":"common","points":"5","series":"visitor","serial":"AK-895","mark":"⚓","scene":"town"}]}</script>
+</body>
+</html>

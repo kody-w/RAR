@@ -1,0 +1,27 @@
+{
+ "decks": {
+  "alaska-card": {
+   "set": "preprint",
+   "title": "Alaska Card",
+   "by": "Howard (BlazingBeard)",
+   "featured": "first featured artist",
+   "page": "cards/decks/alaska-card/",
+   "deck": "cards/decks/alaska-card/deck.json",
+   "claims_at": "https://blazingbeard.github.io/alaskacard/?c="
+  }
+ },
+ "sets": [
+  {
+   "set": "preprint",
+   "title": "Preprint",
+   "order": "0",
+   "about": "The starting prototype deck: the base card, as Howard made it."
+  },
+  {
+   "set": "first-edition",
+   "title": "1st Edition",
+   "order": "1",
+   "about": "RAR's agent cards, painted and signed (§8.3)."
+  }
+ ]
+}

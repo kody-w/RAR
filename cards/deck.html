@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAR deck</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'">
+<!-- The base RAR card (CARDS.md §0): any deck, read, claimed and kept on this device. A deck can bring its own page
+     (the Preprint, Howard's Alaska Card, does); this is the plain reader for every other deck, and for people's posts.
+     Nothing leaves this device unless the person shares it. -->
+<style>
+  :root { color-scheme: dark; --bg: #0d1116; --ink: #e9edf2; --mut: #8b97a5; --line: #263140; --acc: #f2b84b; }
+  * { box-sizing: border-box; } body { margin: 0; font: 15px/1.45 system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); }
+  main { max-width: 980px; margin: 0 auto; padding: 18px; } h1 { font-size: 22px; margin: 4px 0; } .mut { color: var(--mut); }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0 16px; }
+  button, .btn { background: #1b2430; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font: inherit; cursor: pointer; }
+  button.go { background: var(--acc); color: #1a1205; border-color: var(--acc); font-weight: 700; }
+  .stats { display: flex; gap: 18px; margin: 6px 0 14px; } .stats b { font-size: 20px; display: block; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+  .bc { border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: linear-gradient(160deg, #17202b, #0f151c); cursor: pointer; min-height: 170px; display: flex; flex-direction: column; gap: 6px; opacity: .55; }
+  .bc.held { opacity: 1; border-color: #3d4c60; } .bc .t { font-weight: 800; letter-spacing: .3px; } .bc .ln { font-size: 13px; color: #c7d0da; flex: 1; }
+  .bc .ft { display: flex; justify-content: space-between; font-size: 11px; color: var(--mut); } .tier { font-size: 10px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; }
+  .tier-0 { color: #b8c2cc } .tier-1 { color: #8fe3a1 } .tier-2 { color: #7cc7ff } .tier-3 { color: #c9a0ff } .tier-4 { color: #ffb347 } .tier-5 { color: #ff6b8a }
+  dialog { background: #121922; color: var(--ink); border: 1px solid var(--line); border-radius: 16px; max-width: 520px; width: 94vw; }
+  dialog label { display: block; font-size: 12px; color: var(--mut); margin-top: 8px; } dialog input, dialog textarea { width: 100%; background: #0b1016; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 7px; font: inherit; }
+  .qr img { width: 120px; height: 120px; background: #fff; border-radius: 6px; } .row { display: flex; gap: 12px; align-items: flex-start; }
+  .badge { display: inline-block; font-size: 11px; border: 1px solid currentColor; border-radius: 999px; padding: 1px 8px; margin: 2px 4px 0 0; color: #9fd7a0; }
+  .note { font-size: 13px; color: var(--mut); } .warn { color: #ff9f8a; } textarea#postline { min-height: 64px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mut" id="setline">RAR · the base card</div>
+  <h1 id="title">Open a deck</h1>
+  <div class="mut" id="by"></div>
+  <div class="stats" id="stats"></div>
+  <div class="bar">
+    <label class="btn">Open a deck file<input type="file" id="file" accept=".json,.html" hidden></label>
+    <button id="mine">My deck</button>
+    <button id="share" hidden>Share this deck</button>
+    <span class="note" id="msg"></span>
+  </div>
+  <section id="poster" hidden>
+    <textarea id="postline" maxlength="280" placeholder="A post is a card: what happened? (280 characters)"></textarea>
+    <div class="bar"><button class="go" id="post">Post it as a card</button><span class="note">It stays on this device until you share your deck.</span></div>
+  </section>
+  <div class="grid" id="grid"></div>
+  <p class="note">Every card here is a RAR base card (CARDS.md §0). What you earned and wrote on the back stays on this device.
+    Signing uses a key this browser makes for you (your rappid); it never leaves this device.</p>
+</main>
+<dialog id="dlg"><div id="dlgbody"></div><div class="bar"><button id="close">Close</button></div></dialog>
+<script src="card.js"></script>
+<script>
+(function () {
+  "use strict";
+  var R = RarCard, $ = function (i) { return document.getElementById(i); }, deck = null, held = {};
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function msg(t, bad) { $("msg").textContent = t; $("msg").className = "note" + (bad ? " warn" : ""); }
+  // ── the deck: rar-deck/1, checked as rar_card.py check_deck does ─────────────────────────────────────────
+  var SLUG = /^[a-z0-9][a-z0-9-]{0,47}$/;
+  function checkDeck(d) {
+    var need = ["deck", "id", "title", "by", "place", "claim", "series", "tiers", "ranks", "back", "cards"];
+    if (!d || d.deck !== "rar-deck/1" || need.some(function (k) { return !(k in d); })) throw new Error("not a rar-deck/1");
+    if (!SLUG.test(d.id) || !/^https:\/\/[^\s?#]+[?#]c=$/.test(d.claim)) throw new Error("a deck needs an id and an https claim link ending in ?c= or #c=");
+    d.cards.forEach(function (c) {
+      if (!SLUG.test(c.id) || d.tiers.indexOf(c.tier) < 0 || !(c.series in d.series) || !/^\d{1,5}$/.test(c.points)) throw new Error("card " + c.id + " isn't well formed");
+    });
+    return d;
+  }
+  function keyOf() { return "rar.held." + deck.id; }
+  function load(d, why) {
+    deck = checkDeck(d);
+    try { held = JSON.parse(localStorage.getItem(keyOf()) || "{}"); } catch (e) { held = {}; }
+    try { localStorage.setItem("rar.deck." + deck.id, JSON.stringify(deck)); } catch (e) {}
+    draw(); if (why) msg(why);
+  }
+  function keep() { try { localStorage.setItem(keyOf(), JSON.stringify(held)); } catch (e) {} }
+  function mine() { try { return localStorage.getItem("rar.mydeck") === (deck && deck.id); } catch (e) { return false; } }
+  // ── cred and rank: each card once ────────────────────────────────────────────────────────────────────────
+  function cred() {
+    var pts = deck.cards.filter(function (c) { return held[c.id] && held[c.id].earned; }).reduce(function (a, c) { return a + (+c.points); }, 0);
+    var rank = deck.ranks.filter(function (r) { return +r[0] <= pts; }).pop()[1];
+    return { cred: pts, rank: rank, n: deck.cards.filter(function (c) { return held[c.id] && held[c.id].earned; }).length };
+  }
+  function draw() {
+    $("title").textContent = deck.title; $("by").textContent = "by " + deck.by + " · " + deck.place;
+    var c = cred(); $("stats").innerHTML = "<div><b>" + c.n + "/" + deck.cards.length + "</b><span class='mut'>cards</span></div><div><b>" + c.cred +
+      "</b><span class='mut'>cred</span></div><div><b>" + esc(c.rank) + "</b><span class='mut'>rank</span></div>";
+    $("share").hidden = false; $("poster").hidden = !mine();
+    $("grid").innerHTML = deck.cards.slice().reverse().map(function (x) {
+      var h = held[x.id] || {}, ti = deck.tiers.indexOf(x.tier);
+      return "<div class='bc" + (h.earned ? " held" : "") + "' data-id='" + esc(x.id) + "'><div class='tier tier-" + Math.min(ti, 5) + "'>" + esc(x.tier) +
+        (x.mark ? " " + esc(x.mark) : "") + "</div><div class='t'>" + esc(x.title) + "</div><div class='ln'>" + esc(x.line) + "</div><div class='ft'><span>" +
+        esc(deck.series[x.series]) + "</span><span>" + esc(x.points) + " pts" + (x.serial ? " · " + esc(x.serial) : "") + "</span></div>" +
+        (h.earned ? "<div class='note'>" + (h.proofs && h.proofs.some(function (p) { return p.kind === "witness"; }) ? "witnessed" : "earned") + (h.date ? " · " + esc(h.date) : "") + "</div>" : "") + "</div>";
+    }).join("");
+    Array.prototype.forEach.call(document.querySelectorAll(".bc"), function (el) { el.onclick = function () { open(el.getAttribute("data-id")); }; });
+  }
+  // ── your rappid: one eternal rapp/1 identity (SPEC §6.2), minted once in this browser from a P-256 key whose private
+  // half can't be exported, with an ML-DSA-65 key beside it when the browser has one (quantum-safe, CARDS.md §8.12) ──
+  function idb() { return new Promise(function (ok, no) { var q = indexedDB.open("rar-id", 1); q.onupgradeneeded = function () { q.result.createObjectStore("k"); }; q.onsuccess = function () { ok(q.result); }; q.onerror = function () { no(q.error); }; }); }
+  function me() {
+    return idb().then(function (db) {
+      return new Promise(function (ok) { var g = db.transaction("k").objectStore("k").get("me"); g.onsuccess = function () { ok(g.result || null); }; g.onerror = function () { ok(null); }; })
+        .then(function (k) {
+          if (k) return k;   // minted already: reused as stored, never minted again
+          var pqGen = crypto.subtle.generateKey({ name: "ML-DSA-65" }, false, ["sign", "verify"])
+            .then(function (q) { return crypto.subtle.exportKey("raw-public", q.publicKey).then(function (r) { return { priv: q.privateKey, pub: new Uint8Array(r) }; }); })
+            .catch(function () { return null; });
+          return Promise.all([crypto.subtle.generateKey({ name: "ECDSA", namedCurve: "P-256" }, false, ["sign", "verify"]), pqGen]).then(function (two) {
+            var pair = two[0], q = two[1];
+            return crypto.subtle.exportKey("spki", pair.publicKey).then(function (spki) {
+              spki = new Uint8Array(spki);
+              var rec = { priv: pair.privateKey, spki: R.b64u(spki), rappid: R.mintRappid("local", "holder", spki) };
+              if (q) { rec.pqpriv = q.priv; rec.pq = R.b64u(q.pub); }
+              return new Promise(function (ok) { var t = db.transaction("k", "readwrite"); t.objectStore("k").put(rec, "me"); t.oncomplete = function () { ok(rec); }; });
+            });
+          });
+        }).then(function (k) { try { localStorage.setItem("rar.rappid", k.rappid); } catch (e) {} return k; });
+    });
+  }
+  function sign(kind, id, body) {
+    return me().then(function (k) {
+      var p = { proof: "rar-proof/1", card: R.deckSeed(deck.id, id), kind: kind, body: body, rappid: k.rappid, spki: k.spki };
+      if (k.pq) p.pq = k.pq;
+      var prot = R.jwsProtected("ES256", k.rappid), input = R.jwsInput(prot, p);
+      return Promise.all([crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, k.priv, input),
+                          k.pqpriv ? crypto.subtle.sign({ name: "ML-DSA-65" }, k.pqpriv, R.cat(R.PQ_TAG, input)) : null]).then(function (sg) {
+        p.sig = prot + ".." + R.b64u(new Uint8Array(sg[0])); if (sg[1]) p.pqsig = R.b64u(new Uint8Array(sg[1])); return p;
+      });
+    });
+  }
+  function now() { return R.moment(new Date()); }
+  // ── one card: claim it, write on its back, sign it, ask a witness ────────────────────────────────────────
+  function open(id) {
+    var x = deck.cards.filter(function (c) { return c.id === id; })[0], h = held[id] || {}, link = deck.claim + encodeURIComponent(id);
+    $("dlgbody").innerHTML = "<div class='row'><div style='flex:1'><div class='tier'>" + esc(x.tier) + " · " + esc(x.points) + " pts</div><h2 style='margin:4px 0'>" +
+      esc(x.title) + "</h2><div>" + esc(x.line) + "</div>" + (x.story ? "<p class='mut'>" + esc(x.story) + "</p>" : "") +
+      "<div id='badges'></div></div><div class='qr'><img alt='Claim link QR' src='data:image/svg+xml;base64," + R.b64(R.utf8(R.qrSvg(link))) + "'></div></div>" +
+      (h.earned ? deck.back.map(function (b) { return "<label>" + esc(b) + "<input data-b='" + esc(b) + "' value='" + esc(h[b] || "") + "'></label>"; }).join("") +
+        "<div class='bar'><button id='savep'>Save the back</button><button id='wit'>Ask someone to witness it</button></div>"
+        : "<div class='bar'><button class='go' id='claim'>I did this: claim it</button></div>");
+    $("dlg").showModal();
+    if ($("claim")) $("claim").onclick = function () { claim(id).then(function () { open(id); }); };
+    if ($("savep")) $("savep").onclick = function () {
+      Array.prototype.forEach.call(document.querySelectorAll("[data-b]"), function (i) { h[i.getAttribute("data-b")] = i.value.slice(0, 300); });
+      held[id] = h; keep(); msg("Saved on this device.");
+    };
+    if ($("wit")) $("wit").onclick = function () {
+      var url = location.origin + location.pathname + "#w=" + encodeURIComponent(deck.id + "/" + id) + "&d=" + encodeURIComponent(packed());
+      share("Witness my card: " + x.title, url);
+    };
+    (h.proofs || []).forEach(function (p) {
+      R.verifyProof(p, R.deckSeed(deck.id, id)).then(function (ok) { if (ok) $("badges").insertAdjacentHTML("beforeend", "<span class='badge'>" + esc(p.kind.toUpperCase()) + " ✓" + (ok === true && p.pq ? " ⚛ quantum-safe" : "") + "</span>"); });
+    });
+  }
+  function claim(id) {
+    var h = held[id] || (held[id] = {});
+    if (h.earned) return Promise.resolve();
+    h.earned = true; h.date = new Date().toISOString().slice(0, 10); keep(); draw();
+    return sign("earned", id, { deck: deck.id, id: id, at: now() }).then(function (p) { (h.proofs = h.proofs || []).push(p); keep(); msg("Claimed and signed."); })
+      .catch(function () { msg("Claimed. (This browser can't sign, so it isn't signed.)", true); });
+  }
+  // ── sharing: the deck rides in the link's fragment, gzip + base64url, never sent to a server ──────────────
+  function packed() { return R.b64url(R.utf8(JSON.stringify(deck))); }
+  function unpack(t) { return JSON.parse(new TextDecoder().decode(R.unb64url(t))); }
+  function share(text, url) {
+    if (navigator.share) { navigator.share({ title: deck.title, text: text, url: url }).catch(function () {}); return; }
+    navigator.clipboard && navigator.clipboard.writeText(url).then(function () { msg("Link copied: send it in Messages or AirDrop."); });
+  }
+  $("share").onclick = function () { share(deck.title + " — a RAR deck", location.origin + location.pathname + "#d=" + encodeURIComponent(packed())); };
+  $("close").onclick = function () { $("dlg").close(); };
+  // ── my own deck: posts are cards ─────────────────────────────────────────────────────────────────────────
+  $("mine").onclick = function () {
+    var id = null; try { id = localStorage.getItem("rar.mydeck"); } catch (e) {}
+    if (id) { try { return load(JSON.parse(localStorage.getItem("rar.deck." + id)), "Your deck."); } catch (e) {} }
+    $("dlgbody").innerHTML = "<h2>Make your deck</h2><p class='note'>Every post you make is a card in it.</p>" +
+      "<label>Your name, as it shows on your deck<input id='mkname' maxlength='40'></label>" +
+      "<label>Where you are: a town or region, never an address<input id='mkplace' maxlength='60'></label>" +
+      "<div class='bar'><button class='go' id='mkgo'>Make it</button></div>";
+    $("dlg").showModal();
+    $("mkgo").onclick = function () {
+      var name = $("mkname").value.trim(), place = $("mkplace").value.trim() || "Somewhere";
+      if (!name) return;
+      $("dlg").close(); makeDeck(name, place);
+    };
+  };
+  function makeDeck(name, place) {
+    var d = { deck: "rar-deck/1", id: (R.slug ? R.slug(name) : name.toLowerCase().replace(/[^a-z0-9]+/g, "-")).slice(0, 40) || "me", title: name + "'s cards", by: name, place: place,
+      claim: (location.origin + location.pathname).replace(/^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?\//, "https://kody-w.github.io/RAR/") + "#c=",
+      series: { posts: "Posts" }, tiers: ["common", "uncommon", "rare", "mythic"], ranks: [["0", "New"]], back: ["date", "location", "witness", "story", "photo"],
+      cards: [{ id: "hello", title: "Hello", line: "My first card.", tier: "common", points: "0", series: "posts" }] };
+    try { localStorage.setItem("rar.mydeck", d.id); } catch (e) {}
+    load(d, "Your deck is made. Every post is a card in it.");
+  }
+  $("post").onclick = function () {
+    var line = $("postline").value.split(/\s+/).join(" ").trim(); if (!line) return;
+    var at = now(), id = at.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""), base = id, n = 2;
+    while (deck.cards.some(function (c) { return c.id === id; })) id = base + "-" + (n++);
+    deck.cards.push({ id: id, title: line.slice(0, 40), line: line, tier: deck.tiers[0], points: "0", series: "posts" });
+    held[id] = { earned: true, date: at.slice(0, 10) }; keep(); load(deck, "Posted. Share your deck to send it."); $("postline").value = "";
+  };
+  $("file").onchange = function (e) {
+    var f = e.target.files[0]; if (!f) return;
+    f.text().then(function (t) {
+      var m = /<script type="application\/json" id="rar-deck">([\s\S]*?)<\/script>/.exec(t);
+      load(JSON.parse(m ? m[1] : t), "Opened " + f.name + ".");
+    }).catch(function (err) { msg(err.message, true); });
+  };
+  // ── the link: #d= a deck, #c= claim a card, #w= witness someone's card; ?deck= a deck RAR carries ─────────
+  function route() {
+    var q = new URLSearchParams(location.hash.slice(1)), want = new URLSearchParams(location.search).get("deck");
+    var ready = Promise.resolve(null);
+    if (q.get("d")) ready = Promise.resolve(unpack(q.get("d")));
+    else if (want && SLUG.test(want)) ready = fetch("decks/" + want + "/deck.json").then(function (r) { return r.json(); });
+    else { try { var last = localStorage.getItem("rar.mydeck"); if (last) ready = Promise.resolve(JSON.parse(localStorage.getItem("rar.deck." + last))); } catch (e) {} }
+    ready.then(function (d) {
+      if (d) load(d);
+      if (q.get("c") && deck) { claim(q.get("c")).then(function () { open(q.get("c")); }); }
+      if (q.get("w") && deck) {
+        var id = q.get("w").split("/")[1];
+        sign("witness", id, { deck: deck.id, id: id, at: now() }).then(function (p) {
+          var back = location.origin + location.pathname + "#p=" + encodeURIComponent(R.b64url(R.utf8(JSON.stringify(p)))) + "&d=" + encodeURIComponent(packed());
+          $("dlgbody").innerHTML = "<h2>You witnessed it</h2><p>Send this back to them, so their card shows it was witnessed:</p>";
+          $("dlg").showModal(); share("I witnessed it", back);
+        });
+      }
+      if (q.get("p") && deck) {
+        var p = JSON.parse(new TextDecoder().decode(R.unb64url(q.get("p")))), id2 = deck.cards.filter(function (c) { return R.deckSeed(deck.id, c.id) === p.card; })[0];
+        if (!id2) return msg("That witness is for a card that isn't in this deck.", true);
+        R.verifyProof(p, p.card).then(function (ok) {
+          if (!ok) return msg("That witness doesn't check, so it wasn't added.", true);
+          var h = held[id2.id] || (held[id2.id] = {}); (h.proofs = h.proofs || []).push(p); keep(); draw(); msg("Witnessed ✓");
+        });
+      }
+      if (q.toString()) history.replaceState(null, "", location.pathname + location.search);
+    }).catch(function (e) { msg(e.message, true); });
+  }
+  route();
+})();
+</script>
+</body>
+</html>

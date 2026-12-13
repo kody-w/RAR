@@ -1,0 +1,12 @@
+{
+ "source": "https://github.com/kody-w/rapp-1",
+ "commit": "f11b56d",
+ "why": "rapp-html/1 reference producer and reader (staging profile), used to make and check card cartridges",
+ "files": {
+  "LICENSE": "3b1952c1f983b4fc60337137cc6c863e9ea617ce551397c80e5b2d74eb1c476b",
+  "protocols/rapp-html/1/orientation.txt": "96c79517deafb89c943ec3561288e7bf8c2a4aff32d0714fda522d40c67d5ab9",
+  "protocols/rapp-html/1/view.html": "52c50952e71f76935bb9141974e3b8ebf9000fce4c4f4fdb53aaeec257ec94ad",
+  "rapp.py": "3c942991759fe2bc8b26ad3fe306040e0572e7847b7ba1e7e1035b15d350cd62",
+  "rapp_html.py": "5b96ccacad1929b2b20a72051c275bdf901b678777afc8049d79348c687bd654"
+ }
+}

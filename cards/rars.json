@@ -1,0 +1,167 @@
+{
+ "rars": "rar-species/1",
+ "about": "Every moment leaves something behind, and Rars are what's left. A species is a family (its world and weather) in a form (its sky and moon). CARDS.md section 12.3.",
+ "worlds": {
+  "earth": {
+   "name": "Earth",
+   "families": [
+    {
+     "weather": "storm",
+     "name": "Voltgrub",
+     "lore": "Nests in thunderheads; its shell holds the last flash it saw."
+    },
+    {
+     "weather": "snow",
+     "name": "Hushfawn",
+     "lore": "Walks the first snow so lightly it leaves no prints, only quiet."
+    },
+    {
+     "weather": "rain",
+     "name": "Pattermole",
+     "lore": "Keeps time on rooftops; every drop it hears becomes a memory."
+    },
+    {
+     "weather": "fog",
+     "name": "Murkwisp",
+     "lore": "Lives in the inch between seeing and not; remembers what fog hid."
+    },
+    {
+     "weather": "cloud",
+     "name": "Greyloft",
+     "lore": "Drifts above crowds, collecting the sighs no one heard."
+    },
+    {
+     "weather": "clear",
+     "name": "Glintkin",
+     "lore": "Hatches in plain light; the brighter the day, the louder it hums."
+    },
+    {
+     "weather": "unknown",
+     "name": "Driftling",
+     "lore": "Born where no one checked the sky; nobody knows its weather, not even it."
+    }
+   ]
+  },
+  "mars": {
+   "name": "Mars",
+   "families": [
+    {
+     "weather": "storm",
+     "name": "Dustwyrm",
+     "lore": "Rides the planet-wide storms; its scales are red grit and static."
+    },
+    {
+     "weather": "snow",
+     "name": "Frostmite",
+     "lore": "Grows in carbon-dioxide frost and sublimates when it is happy."
+    },
+    {
+     "weather": "rain",
+     "name": "Echoseep",
+     "lore": "Remembers water Mars has not had for three billion years."
+    },
+    {
+     "weather": "fog",
+     "name": "Dawnveil",
+     "lore": "Hangs in the thin morning haze of the canyons."
+    },
+    {
+     "weather": "cloud",
+     "name": "Iceplume",
+     "lore": "Follows the high blue clouds of water ice at sunset."
+    },
+    {
+     "weather": "clear",
+     "name": "Rustling",
+     "lore": "Basks in the pale sun; rattles when a rover passes."
+    },
+    {
+     "weather": "unknown",
+     "name": "Olymbit",
+     "lore": "Lives at the top of the tallest mountain, above the weather."
+    }
+   ]
+  },
+  "simulation": {
+   "name": "The Simulation",
+   "families": [
+    {
+     "weather": "storm",
+     "name": "Glitchwing",
+     "lore": "Flies through stack traces; leaves a trail of red text."
+    },
+    {
+     "weather": "snow",
+     "name": "Noisefleck",
+     "lore": "Made of render noise; every one is different, like snow."
+    },
+    {
+     "weather": "rain",
+     "name": "Packetfall",
+     "lore": "Rains down in bursts; arrives out of order and does not mind."
+    },
+    {
+     "weather": "fog",
+     "name": "Blurmote",
+     "lore": "Lives in the low-resolution edge of the world, unloaded."
+    },
+    {
+     "weather": "cloud",
+     "name": "Cachewisp",
+     "lore": "Remembers everything until it is told to forget."
+    },
+    {
+     "weather": "clear",
+     "name": "Pixelkit",
+     "lore": "Wakes when the frame is clean; one perfect pixel at a time."
+    },
+    {
+     "weather": "unknown",
+     "name": "Nullkin",
+     "lore": "Undefined. Returns nothing, yet it is somehow here."
+    }
+   ]
+  }
+ },
+ "forms": {
+  "dawn/new": "New-moon Dawn",
+  "dawn/waxing": "Waxing Dawn",
+  "dawn/full": "Full-moon Dawn",
+  "dawn/waning": "Waning Dawn",
+  "day/new": "New-moon Day",
+  "day/waxing": "Waxing Day",
+  "day/full": "Full-moon Day",
+  "day/waning": "Waning Day",
+  "dusk/new": "New-moon Dusk",
+  "dusk/waxing": "Waxing Dusk",
+  "dusk/full": "Full-moon Dusk",
+  "dusk/waning": "Waning Dusk",
+  "night/new": "New-moon Night",
+  "night/waxing": "Waxing Night",
+  "night/full": "Full-moon Night",
+  "night/waning": "Waning Night"
+ },
+ "types": [
+  "awe",
+  "joy",
+  "calm",
+  "courage",
+  "wonder",
+  "longing",
+  "grief",
+  "first"
+ ],
+ "genre_type": {
+  "business": "courage",
+  "finance": "calm",
+  "productivity": "joy",
+  "developer-tools": "wonder",
+  "graphics-design": "awe",
+  "education": "first",
+  "books": "longing",
+  "news": "awe",
+  "utilities": "calm",
+  "lifestyle": "joy",
+  "entertainment": "wonder"
+ }
+}

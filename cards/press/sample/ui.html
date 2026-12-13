@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- RAR's sample live face (CARDS.md §8.16), and the artist's starting point. One file, no libraries, fetches nothing.
+     It runs in a frame sandboxed to scripts alone, under a CSP with no network (rapp-html/1 §14). It is an MCP App:
+     the card's host answers ui/initialize, then sends ui/notifications/tool-result whose structuredContent is
+     {rar: RAR_CARD, files: [paths]}; RAR_CARD v1 is {v, seed, title, wear 0-3, moment, still, neighbors: [seeds]}.
+     resources/read of rar-egg:///<path> gives a file as a base64 blob. Copy the small client below.
+     Opened on its own it waits a moment, then plays as card "1". -->
+<html><head><meta charset="utf-8"><style>html,body{margin:0;height:100%;overflow:hidden;background:#05080f}canvas{display:block;width:100%;height:100%}</style></head>
+<body><canvas id="c"></canvas><script>
+// The host speaks MCP Apps (JSON-RPC over postMessage): this face starts, is told its card, reads the files it needs.
+var RAR_CARD = { v: "1", seed: "1", title: "", wear: 0, moment: "", still: false, neighbors: [] }, FILES = {}, begun = false;
+var mcp = (function () {
+  var seq = 0, wait = {};
+  addEventListener("message", function (e) {
+    var m = e.data;
+    if (e.source !== parent || !m || m.jsonrpc !== "2.0") return;
+    if (m.id != null && wait[m.id]) { var w = wait[m.id]; delete wait[m.id]; if (m.error) w[1](new Error(m.error.message)); else w[0](m.result); }
+    else if (m.method === "ui/notifications/tool-result") card(m.params && m.params.structuredContent || {});
+  });
+  function call(method, params) {
+    return new Promise(function (ok, no) { var id = ++seq; wait[id] = [ok, no]; parent.postMessage({ jsonrpc: "2.0", id: id, method: method, params: params || {} }, "*"); });
+  }
+  call("ui/initialize", { protocolVersion: "2026-01-26", appInfo: { name: "rar-face", version: "1" }, appCapabilities: {} })
+    .then(function () { parent.postMessage({ jsonrpc: "2.0", method: "ui/notifications/initialized", params: {} }, "*"); }, function () {});
+  function read(path) {
+    return call("resources/read", { uri: "rar-egg:///" + path }).then(function (r) {
+      var s = atob(r.contents[0].blob), u = new Uint8Array(s.length);
+      for (var i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
+      FILES[path] = u;
+    });
+  }
+  return { call: call, read: read };
+})();
+function card(sc) { RAR_CARD = sc.rar || RAR_CARD; begin(); }   // the aurora needs no files, only the card
+setTimeout(begin, 1200);
+function begin() { if (begun) return; begun = true; face(); }
+function face() {
+  var card = RAR_CARD, s = 0;
+  for (var i = 0; i < card.seed.length; i++) s = (s * 31 + card.seed.charCodeAt(i)) >>> 0;
+  function rnd() { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }
+  var hue = 90 + rnd() * 200, hue2 = hue + 40 + rnd() * 80, speed = 0.15 + rnd() * 0.25, bands = 3 + Math.floor(rnd() * 3);
+  var stars = []; for (i = 0; i < 90; i++) stars.push([rnd(), rnd() * 0.7, rnd() * 1.4 + 0.3, rnd() * 6]);
+  var ridge = []; for (i = 0; i <= 24; i++) ridge.push(0.72 + rnd() * 0.16);
+  var c = document.getElementById("c"), g = c.getContext("2d"), dim = 1 - 0.12 * (card.wear || 0);
+  function size() { var d = window.devicePixelRatio || 1; c.width = innerWidth * d; c.height = innerHeight * d; }
+  addEventListener("resize", size); size();
+  function frame(t) {
+    t /= 1000; var W = c.width, H = c.height;
+    g.globalCompositeOperation = "source-over";
+    var sky = g.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, "#03050c"); sky.addColorStop(1, "#0b1424");
+    g.fillStyle = sky; g.fillRect(0, 0, W, H);
+    stars.forEach(function (p) { g.fillStyle = "rgba(255,255,255," + (0.35 + 0.35 * Math.sin(t * 1.5 + p[3])) * dim + ")"; g.fillRect(p[0] * W, p[1] * H, p[2], p[2]); });
+    g.globalCompositeOperation = "lighter";
+    for (var b = 0; b < bands; b++) {
+      var y0 = H * (0.18 + b * 0.09), h = b % 2 ? hue2 : hue;
+      for (var x = 0; x <= W; x += W / 90) {
+        var k = x / W, y = y0 + Math.sin(k * 5 + t * speed * 3 + b) * H * 0.05 + Math.sin(k * 13 - t * speed * 2) * H * 0.015;
+        var len = H * (0.16 + 0.1 * Math.sin(k * 7 + t * speed * 4 + b * 2));
+        var gr = g.createLinearGradient(0, y, 0, y + len);
+        gr.addColorStop(0, "hsla(" + h + ",90%,65%,0)"); gr.addColorStop(0.25, "hsla(" + h + ",90%,60%," + 0.10 * dim + ")"); gr.addColorStop(1, "hsla(" + (h + 30) + ",90%,55%,0)");
+        g.fillStyle = gr; g.fillRect(x, y, W / 90 + 1, len);
+      }
+    }
+    g.globalCompositeOperation = "source-over"; g.fillStyle = "#04070d"; g.beginPath(); g.moveTo(0, H);
+    ridge.forEach(function (r, i) { g.lineTo(i / 24 * W, r * H); }); g.lineTo(W, H); g.fill();
+    if (!card.still) requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+</script></body></html>

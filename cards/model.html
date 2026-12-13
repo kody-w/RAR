@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<title>RAR card · 3D</title>
+<!-- A card in 3D and AR (CARDS.md §8.14). Shown inside a card, or on its own. It reaches only this site: the model is
+     the face's own file, checked against the sha256 the face signed, and it fetches nothing outside itself. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0f14; color: #c9d1d9; font: 13px/1.4 -apple-system, system-ui, sans-serif; }
+  model-viewer { width: 100%; height: 100%; --poster-color: transparent; background: radial-gradient(ellipse at 50% 40%, #243042, #0b0f14 70%); }
+  #note { position: fixed; left: 8px; right: 8px; bottom: 8px; text-align: center; font-size: 11px; color: #8b949e; pointer-events: none; }
+  #note .good { color: #56d364; } #note .bad { color: #ff7b72; }
+  #ar { position: fixed; right: 10px; top: 10px; padding: 6px 12px; border-radius: 999px; border: 1px solid #58a6ff; background: #0d1117cc; color: #e6edf3; font-weight: 600; }
+  #fallback { position: fixed; inset: 0; display: none; place-items: center; text-align: center; padding: 20px; }
+  #stage { position: fixed; inset: 0; display: none; background: radial-gradient(ellipse at 50% 40%, #243042, #0b0f14 70%); }
+  #stage canvas { width: 100%; height: 100%; display: block; touch-action: pan-y; cursor: grab; outline: none; }
+  #stage canvas:active { cursor: grabbing; }
+</style>
+<script src="card.js"></script>
+<!-- Without <model-viewer> the page draws the model itself with RAR's pinned three.js (cards/vendor/three/PINS.json).
+     three.js names its own parts 'three' and '../utils/*'; this maps those names onto the vendored files. -->
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js",
+               "./vendor/utils/BufferGeometryUtils.js": "./vendor/three/BufferGeometryUtils.js",
+               "./vendor/utils/SkeletonUtils.js": "./vendor/three/SkeletonUtils.js" } }
+</script>
+<script type="module" src="vendor/model-viewer/model-viewer.min.js"></script>
+</head>
+<body>
+<model-viewer id="mv" camera-controls touch-action="pan-y" auto-rotate ar ar-modes="webxr scene-viewer quick-look" alt="">
+  <button slot="ar-button" id="ar">View in your space</button>
+</model-viewer>
+<div id="stage"></div>
+<div id="fallback"></div>
+<div id="note">checking the model…</div>
+<script>
+(function () {
+  "use strict";
+  var R = window.RarCard, mv = document.getElementById("mv"), note = document.getElementById("note");
+  var q = {}; location.hash.slice(1).split("&").forEach(function (kv) { var i = kv.indexOf("="); if (i > 0) q[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1)); });
+  function say(html) { note.innerHTML = html; }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (ch) { return "&#" + ch.charCodeAt(0) + ";"; }); }
+  function get(u, kind) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ": " + r.status); return kind === "bytes" ? r.arrayBuffer() : r.json(); }); }
+  // what to show: a card's signed face (#p=<pack>&c=<card id>), or RAR's unsigned sample egg (#demo). Either way the
+  // models come out of the card's egg (CARDS.md §8.14), checked against the address its face pins.
+  var what = Promise.all([get("../api/v1/cards.json"), "demo" in q || !q.c ? get("eggs/sample.json") : null,
+                          "demo" in q || !q.c ? null : get("../api/v1/faces/" + encodeURIComponent(q.p) + "/" + encodeURIComponent(q.c) + ".json")])
+    .then(function (r) {
+      var cards = r[0].cards, demo = r[1], face = r[2];
+      var c = cards.filter(function (x) { return demo ? x.name === demo.card : R.cardId(x) === q.c; })[0];
+      var ref = demo ? demo.egg : face && face.egg;
+      if (!c || !ref) throw new Error("this card has no egg");
+      var signed = demo ? Promise.resolve(null) : R.checkEdition(c.seed, face);
+      return Promise.all([signed, get(ref.file, "bytes")]).then(function (z) {
+        var e = R.checkCardEgg(new Uint8Array(z[1]), c, ref), glbs = Object.keys(e.files).filter(function (p) { return /\.glb$/.test(p); });
+        if (!glbs.length) throw new Error("this card's egg has no model");
+        return { egg: e, ref: ref, title: c.title, seed: c.seed, signed: z[0], sample: !!demo,
+                 lite: glbs.filter(function (p) { return /\.lite\.glb$/.test(p); })[0], full: glbs.filter(function (p) { return !/\.lite\.glb$/.test(p); })[0] || glbs[0] };
+      });
+    });
+  function url(e, p) { return URL.createObjectURL(new Blob([e.files[p]], { type: "model/gltf-binary" })); }
+  function credit(w, wear) { return "by " + esc(w.ref.by) + " · " + esc(w.ref.license) + (wear ? " · wear " + wear + "/3" : ""); }
+  function signedBy(w) {
+    return w.sample ? "RAR's sample egg (not signed)" : w.signed
+      ? "<span class='good'>✓ the egg " + esc(w.signed.title) + " signed" + (w.signed.quantumSafe ? " ⚛" : "") + "</span>"
+      : "<span class='bad'>this face's signature doesn't check</span>";
+  }
+  function viewer() { return !!(window.customElements && customElements.get("model-viewer")); }
+  what.then(function (w) {
+    mv.alt = w.title + " in 3D";
+    var sc = R.arScene(w.seed);
+    mv.setAttribute("camera-orbit", sc.orbit); mv.setAttribute("exposure", sc.exposure);
+    mv.setAttribute("shadow-intensity", sc.shadow); mv.setAttribute("environment-image", sc.light);
+    mv.setAttribute("rotation-per-second", sc.spin + "20deg");
+    if (viewer()) return w;
+    return new Promise(function (ok) { setTimeout(ok, 1500); }).then(function () { w.three = !viewer(); return w; });
+  }).then(function (w) {
+    var wear = Math.max(0, Math.min(3, parseInt(q.w || "0", 10) || 0)), cm = parseInt(w.ref.size_cm || "12", 10);
+    if (w.three) return drawWithThree(w, wear);
+    mv.addEventListener("load", function () {   // wear: a card that's been through many runs looks it (§8.14)
+      var d = mv.getDimensions && mv.getDimensions(), h = d && d.y;
+      if (h) { var k = (cm / 100 / h).toFixed(4); mv.setAttribute("scale", k + " " + k + " " + k); }
+      if (!wear || !mv.model) return;
+      mv.model.materials.forEach(function (mat) {
+        var p = mat.pbrMetallicRoughness, c = p.baseColorFactor.slice();
+        p.setRoughnessFactor(Math.min(1, p.roughnessFactor + 0.12 * wear));
+        p.setBaseColorFactor([c[0] * (1 - 0.07 * wear), c[1] * (1 - 0.07 * wear), c[2] * (1 - 0.07 * wear), c[3]]);
+      });
+    });
+    var who = signedBy(w);
+    if (w.lite) { mv.src = url(w.egg, w.lite); say(who + " · light cut, then the full model"); }
+    setTimeout(function () { mv.src = url(w.egg, w.full); say(who + " · " + credit(w, wear)); }, w.lite ? 400 : 0);
+  }).catch(function (e) { say("<span class='bad'>" + esc(e.message) + "</span>"); });
+
+  // No <model-viewer>: draw the egg's model here with the pinned three.js. The GLB is parsed from the checked egg's own
+  // bytes (never fetched by URL); arScene sets the view as it does for <model-viewer>. AR still needs the viewer.
+  function drawWithThree(w, wear) {
+    var who = signedBy(w), stage = document.getElementById("stage");
+    mv.style.display = "none"; stage.style.display = "block";
+    var motion = window.matchMedia ? matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+    return Promise.all([import("./vendor/three/three.module.js"), import("./vendor/three/GLTFLoader.js")]).then(function (m) {
+      // The checked egg's bytes are all it may read: a URL that isn't blob: or data: (a buffer or image by uri, which
+      // check_glb already refuses) fails the load here too, so nothing is fetched from this site or any other.
+      var T = m[0], net = new T.LoadingManager(), sc = R.arScene(w.seed), DEG = Math.PI / 180;
+      net.setURLModifier(function (u) { if (!/^(blob|data):/i.test(u)) throw new Error("a card's model fetches nothing (" + u + ")"); return u; });
+      var loader = new m[1].GLTFLoader(net), r = new T.WebGLRenderer({ antialias: true, alpha: true });
+      r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
+      r.toneMapping = T.NeutralToneMapping;                      // <model-viewer>'s own tone mapping
+      r.toneMappingExposure = parseFloat(sc.exposure);           // arScene's exposure
+      r.shadowMap.enabled = true; r.shadowMap.type = T.PCFShadowMap;
+      var cv = r.domElement; cv.tabIndex = 0; cv.setAttribute("role", "img"); cv.setAttribute("aria-label", w.title + " in 3D: drag or use the arrow keys to turn it");
+      stage.appendChild(cv);
+      var scene = new T.Scene(), cam = new T.PerspectiveCamera(30, 1, 0.01, 100), target = new T.Vector3();
+      // arScene's light names <model-viewer>'s two built-in environments; here each is a light rig in the same spirit
+      var legacy = sc.light === "legacy";
+      scene.add(new T.HemisphereLight(legacy ? 0xcfdcff : 0xffffff, legacy ? 0x3a3226 : 0x5a5a5a, legacy ? 1.7 : 1.3));
+      var key = new T.DirectionalLight(legacy ? 0xfff2e0 : 0xffffff, legacy ? 2.6 : 2.0); key.castShadow = true;
+      key.shadow.mapSize.set(1024, 1024); scene.add(key, key.target);
+      var fill = new T.DirectionalLight(legacy ? 0x88aaff : 0xffffff, legacy ? 1.0 : 0.7); scene.add(fill);
+      var floor = new T.Mesh(new T.PlaneGeometry(1, 1), new T.ShadowMaterial({ opacity: parseFloat(sc.shadow) }));   // arScene's shadow
+      floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+      var o = sc.orbit.split(" "), yaw = parseFloat(o[0]) * DEG, pitch = parseFloat(o[1]) * DEG, radius = 1;   // arScene's orbit: theta, phi, auto
+      var spin = (sc.spin === "-" ? -1 : 1) * 20 * DEG, model = null, drag = null, last = 0;   // arScene's spin: 20deg a second
+      function fit(obj) {   // stand it on the floor, and set the camera back far enough to see all of it ("auto")
+        var box = new T.Box3().setFromObject(obj), size = box.getSize(new T.Vector3()), mid = box.getCenter(new T.Vector3());
+        obj.position.sub(mid); obj.position.y += size.y / 2; target.set(0, size.y / 2, 0);
+        var rad = Math.max(1e-3, size.length() / 2), sh = key.shadow.camera;
+        radius = rad / Math.sin(cam.fov / 2 * DEG) * 1.05;
+        cam.near = radius / 100; cam.far = radius * 10; cam.updateProjectionMatrix();
+        floor.scale.set(rad * 8, rad * 8, 1);
+        key.position.set(rad * 2, rad * 4, rad * 1.5); key.target.position.copy(target); fill.position.set(-rad * 2, rad, -rad * 2);
+        sh.left = sh.bottom = -rad * 1.5; sh.right = sh.top = rad * 1.5; sh.near = rad * 0.1; sh.far = rad * 10; sh.updateProjectionMatrix();
+      }
+      function worn(obj) {   // the same wear rule as the <model-viewer> path: once per material, however many meshes share it
+        var seen = new Set();
+        obj.traverse(function (x) {
+          if (!x.isMesh) return;
+          x.castShadow = true;
+          if (wear) [].concat(x.material || []).forEach(function (mat) {
+            if (seen.has(mat)) return;
+            seen.add(mat);
+            if (typeof mat.roughness === "number") mat.roughness = Math.min(1, mat.roughness + 0.12 * wear);
+            if (mat.color) mat.color.multiplyScalar(1 - 0.07 * wear);
+          });
+        });
+      }
+      function drop(obj) {
+        scene.remove(obj);
+        obj.traverse(function (x) {
+          if (x.geometry) x.geometry.dispose();
+          [].concat(x.material || []).forEach(function (mat) {
+            Object.keys(mat).forEach(function (k) {
+              var t = mat[k];
+              if (!t || !t.isTexture) return;
+              if (t.image && typeof t.image.close === "function") t.image.close();   // an ImageBitmap holds its pixels until closed
+              t.dispose();
+            });
+            mat.dispose();
+          });
+        });
+      }
+      function show(path) {   // bytes out of the checked egg, straight to the parser
+        var b = w.egg.files[path];
+        return loader.parseAsync(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength), "").then(function (g) {
+          if (stopped) { drop(g.scene); return; }
+          worn(g.scene); if (model) drop(model);
+          model = g.scene; scene.add(model); fit(model);
+        }, function (e) { throw Object.assign(new Error(e && e.message || String(e)), { model: true }); });
+      }
+      function resize() {
+        var wd = stage.clientWidth || innerWidth, ht = stage.clientHeight || innerHeight;
+        r.setSize(wd, ht, false); cam.aspect = wd / Math.max(1, ht); cam.updateProjectionMatrix();
+      }
+      addEventListener("resize", resize); resize();
+      cv.addEventListener("pointerdown", function (e) { drag = [e.clientX, e.clientY, yaw, pitch]; cv.setPointerCapture(e.pointerId); });
+      cv.addEventListener("pointermove", function (e) {
+        if (!drag) return;
+        yaw = drag[2] - (e.clientX - drag[0]) * 0.01;
+        pitch = Math.max(10 * DEG, Math.min(100 * DEG, drag[3] - (e.clientY - drag[1]) * 0.01));
+      });
+      function up() { drag = null; }
+      cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up);
+      cv.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowLeft") yaw += 10 * DEG; else if (e.key === "ArrowRight") yaw -= 10 * DEG; else return;
+        e.preventDefault();
+      });
+      function frame(t) {   // prefers-reduced-motion: it stays still until it's dragged
+        if (stopped) return;
+        var dt = last ? Math.min(0.1, (t - last) / 1000) : 0; last = t;
+        if (!drag && !motion.matches && model) yaw += spin * dt;
+        cam.position.setFromSpherical(new T.Spherical(radius, pitch, yaw)).add(target); cam.lookAt(target);
+        r.render(scene, cam); raf = requestAnimationFrame(frame);
+      }
+      var stopped = false, raf = requestAnimationFrame(frame);
+      function halt() {   // a model that fails, even after the light cut was drawn: stop drawing, and let go of all of it
+        stopped = true; cancelAnimationFrame(raf); removeEventListener("resize", resize);
+        if (model) { drop(model); model = null; }
+        floor.geometry.dispose(); floor.material.dispose(); r.dispose(); cv.remove();
+      }
+      var tail = " · drag to turn · AR needs the 3D viewer, not installed here (cards/vendor/model-viewer)";
+      if (w.lite) say(who + " · light cut, then the full model");
+      return (w.lite ? show(w.lite) : Promise.resolve()).then(function () { return show(w.full); })
+        .then(function () { say(who + " · " + credit(w, wear) + tail); }, function (e) { halt(); throw e; });
+    }).catch(function (e) {
+      stage.style.display = "none";
+      var fb = document.getElementById("fallback"); fb.style.display = "grid";
+      fb.innerHTML = "<div><b>" + esc(w.title) + "</b><br>" + (e.model ? "This card's model couldn't be drawn" : "This browser couldn't draw the model in 3D") +
+        " (" + esc(e.message) + ").<br>AR needs the 3D viewer (cards/vendor/model-viewer). The card itself is unchanged.</div>";
+      throw e;
+    });
+  }
+})();
+</script>
+</body>
+</html>

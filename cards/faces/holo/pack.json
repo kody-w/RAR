@@ -1,0 +1,17 @@
+{
+ "pack": "rar-face-pack/1",
+ "id": "holo",
+ "title": "Holo",
+ "artist": "RAPP",
+ "license": "MIT",
+ "about": "The store's holo trading cards (cards/holo_cards.json): title, abilities, flavor and art, in a gilt frame.",
+ "content": "holo_cards",
+ "frame": "holo",
+ "foil": "holo",
+ "palette": {
+  "ink": "#efe6cf",
+  "paper": "#1b1813",
+  "accent": "#e3c15a",
+  "frame": "#b8975a"
+ }
+}
