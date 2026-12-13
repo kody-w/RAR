@@ -52,15 +52,19 @@
              transition: opacity .6s; }
   .scratch.gone { opacity: 0; pointer-events: none; }
   /* the RAR back: one design on every card, whatever its face (CARDS.md §8) */
-  .face .side.rarback { color: #efe6cf; border: 3px solid #b8975a; outline: 1px solid rgba(184,151,90,.55); outline-offset: -9px; padding: 18px;
-      background: repeating-conic-gradient(from 0deg at 50% 46%, rgba(227,193,90,.07) 0deg 7deg, rgba(0,0,0,0) 7deg 45deg),
-                  radial-gradient(circle at 50% 45%, #3a2f1c 0%, #1b1610 55%, #0f0c08 100%); }
-  .rarback .bmark { font-size: 32px; font-weight: 800; letter-spacing: .18em; color: #e3c15a; margin: 0 0 16px .18em;
-                    text-shadow: 0 1px 0 #6e4c10, 0 0 18px rgba(227,193,90,.35); }
-  .rarback .bqr { width: 58%; background: #fff; border-radius: 10px; padding: 7px; box-shadow: 0 0 0 3px #b8975a, 0 8px 24px rgba(0,0,0,.5); }
-  .rarback .bqr img { width: 100%; display: block; image-rendering: pixelated; }
-  .rarback .bscan { font-size: 11px; color: #c9b98f; margin-top: 12px; letter-spacing: .02em; }
-  .rarback .btitle { font-weight: 700; font-size: 16px; margin-top: 4px; color: #efe6cf; }
+  /* The back: the store's card back (store.html .agent-card-back), as is */
+  .face .side.rarback { color: #c8b89a; border: 2px solid #8b7332; padding: 20px; overflow: hidden;
+      background: linear-gradient(180deg, #1a1510 0%, #2a2418 30%, #1a1510 70%, #0f0c08 100%); }
+  .face .side.rarback::before { content: ''; position: absolute; inset: 8px; border-radius: 8px; border: 1px solid rgba(139,115,50,.4);
+      background: radial-gradient(ellipse at center, rgba(139,115,50,.08) 0%, transparent 70%); pointer-events: none; }
+  .face .side.rarback::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+      background: repeating-conic-gradient(rgba(139,115,50,.03) 0deg 10deg, transparent 10deg 20deg); }
+  .rarback > * { position: relative; z-index: 1; }
+  .rarback .bmark { font-size: 22px; font-weight: 900; letter-spacing: 3px; color: #8b7332; opacity: .6; margin: 0 0 8px; }
+  .rarback .bqr { width: 46%; margin: 10px 0; background: #0d0a06; border-radius: 8px; padding: 4px; border: 2px solid rgba(139,115,50,.4); }
+  .rarback .bqr img { width: 100%; display: block; border-radius: 4px; image-rendering: pixelated; }
+  .rarback .bscan { font-size: 10px; color: #6a5d4a; margin-top: 0; }
+  .rarback .btitle { font-weight: 600; font-size: 13px; margin-top: 6px; color: #c8b89a; }
   /* light (after the grail's holo card): see card.js light() */
   .face .glare, .face .prism, .face .fresnel, .face .lines { position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
       mix-blend-mode: screen; opacity: 0; transition: opacity .35s; z-index: 3; }
@@ -105,7 +109,7 @@
       letter-spacing: 1px; color: #d6b8ff; opacity: 0; transition: opacity .4s; text-shadow: 0 0 6px #a35cff, 0 0 14px #7a2cff; word-break: break-all; }
   .face.uv .uvink { opacity: 1; } .face.uv .front > :not(.uvink) { filter: brightness(.4) saturate(.5) hue-rotate(220deg); }
   /* glyphs on the back: the chant in RAR's script */
-  .rarback .bglyph { width: 54%; margin-top: 10px; opacity: 0; transition: opacity .4s; }   /* UV ink: seen only under UV light */
+  .face .rarback .bglyph { position: absolute; left: 23%; bottom: 7%; width: 54%; opacity: 0; transition: opacity .4s; }   /* UV ink: seen only under UV light */
   .face.uv .rarback .bglyph { opacity: 1; filter: drop-shadow(0 0 3px #a35cff) drop-shadow(0 0 8px #7a2cff); }
   /* the slab */
   .slablabel { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; max-width: 300px; margin: 0 auto 6px; padding: 8px 12px; border-radius: 8px;
@@ -125,7 +129,7 @@
   .frar .rtype { margin-left: 4px; padding: 0 4px; border-radius: 3px; font-size: 8px; font-weight: 800; background: rgba(0,0,0,.25); }
   .rtype.t-awe { color: #c9b6ff } .rtype.t-joy { color: #ffd36b } .rtype.t-calm { color: #8fe3d1 } .rtype.t-courage { color: #ff8a6b }
   .rtype.t-wonder { color: #7cc7ff } .rtype.t-longing { color: #f0a6d8 } .rtype.t-grief { color: #b8c2cc } .rtype.t-first { color: #ffffff }
-  .rarback .bhome { font-size: 9px; letter-spacing: 1px; opacity: .7; margin-top: 4px; }
+  .rarback .bhome { font-size: 9px; letter-spacing: 1px; color: #6a5d4a; margin-top: 4px; }
   .face.shiny .front { box-shadow: inset 0 0 0 2px rgba(255,255,255,.55), inset 0 0 24px rgba(180,220,255,.35); }
   .fshiny { color: #bfe6ff; text-shadow: 0 0 6px #8fd0ff; }
   .proofs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
