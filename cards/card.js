@@ -783,11 +783,26 @@ var RarCard = (function () {
     function u32(i) { return (b[i] | (b[i + 1] << 8) | (b[i + 2] << 16)) + b[i + 3] * 16777216; }
     if (b.length > MODEL_MAX || b.length < 20 || b[0] !== 0x67 || b[1] !== 0x6c || b[2] !== 0x54 || b[3] !== 0x46) throw new Error("not a GLB (binary glTF)");
     if (u32(4) !== 2 || u32(8) !== b.length) throw new Error("a GLB is glTF 2.0, and its length is its own");
-    if (u32(16) !== 0x4E4F534A) throw new Error("a GLB starts with its JSON");
-    var g = JSON.parse(utf8dec(b.subarray(20, 20 + u32(12))));
-    if (((g || {}).asset || {}).version !== "2.0") throw new Error("glTF 2.0 only");
+    var chunks = [], at = 12, n, g, own = Object.prototype.hasOwnProperty;
+    while (at < b.length) {   // the whole file: one JSON chunk, then at most one BIN chunk, each whole, nothing after
+      if (at + 8 > b.length) throw new Error("a GLB is its chunks, whole, and nothing after them");
+      n = u32(at);
+      if (n % 4 || at + 8 + n > b.length) throw new Error("a GLB is its chunks, whole, and nothing after them");
+      if (u32(at + 4) !== [0x4E4F534A, 0x004E4942][Math.min(chunks.length, 1)] || chunks.length > 1) {
+        if (!chunks.length) throw new Error("a GLB starts with its JSON");
+        throw new Error("a GLB is one JSON chunk, then at most one BIN chunk: nothing else");
+      }
+      chunks.push(b.subarray(at + 8, at + 8 + n)); at += 8 + n;
+    }
+    try { g = JSON.parse(utf8dec(chunks[0])); } catch (x) { throw new Error("a GLB's JSON chunk is not JSON"); }
+    if (!isObj(g) || !own.call(g, "asset") || !isObj(g.asset) || g.asset.version !== "2.0") throw new Error("glTF 2.0 only");
     ["buffers", "images"].forEach(function (k) {
-      (g[k] || []).forEach(function (x) { if (x && typeof x === "object" && "uri" in x) throw new Error("a card's model holds all its " + k + " inside it: no uri"); });
+      if (!own.call(g, k)) return;
+      if (!Array.isArray(g[k])) throw new Error("a card's model's " + k + " are a list of objects");
+      g[k].forEach(function (x) {
+        if (!isObj(x)) throw new Error("a card's model's " + k + " are a list of objects");
+        if (own.call(x, "uri")) throw new Error("a card's model holds all its " + k + " inside it: no uri");
+      });
     });
     return g;
   }

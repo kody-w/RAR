@@ -59,8 +59,8 @@ HEADERS = {"Content-Type": "application/json", "Accept": "application/json", "Ed
 # RAR's card engine: every file it reads, with its SHA-256. `python cards/rar_card.py page` keeps these in step.
 # ── engine pins ──
 ENGINE = {
-    "cards/rar_card.py": "9f08951c7c144ea7f5719874388824824d046cb947d9b2304287a2f7cb1bdb66",
-    "cards/index.html": "2d8e9949d80ee42e361cecaa8b770be8a4e679f0d2899757bd6e6744e4e9a3bc",
+    "cards/rar_card.py": "b06387563b2fd5ee29ffce941235a6fd46aa63befef74de5661a01076011d6ea",
+    "cards/index.html": "4e72582d47818f51d519a9b8ecb910d24d746872f51e47609d7760cf9b029751",
     "cards/genres.json": "e0ebed147952ab3f56424b49c2264226feed129b8795917ae321caca815484e5",
     "cards/editions.json": "34d61285d754dc582d332572a7d4e63d31c928af594f5b9ad9bf8bc748c1c890",
     "cards/rars.json": "17bc025b326da7da2b19a90b742bb70dff6d23f28f119ee6f6c34a1b1605ecb4",

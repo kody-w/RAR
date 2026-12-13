@@ -101,8 +101,11 @@
     mv.style.display = "none"; stage.style.display = "block";
     var motion = window.matchMedia ? matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
     return Promise.all([import("./vendor/three/three.module.js"), import("./vendor/three/GLTFLoader.js")]).then(function (m) {
-      var T = m[0], loader = new m[1].GLTFLoader(), sc = R.arScene(w.seed), DEG = Math.PI / 180;
-      var r = new T.WebGLRenderer({ antialias: true, alpha: true });
+      // The checked egg's bytes are all it may read: a URL that isn't blob: or data: (a buffer or image by uri, which
+      // check_glb already refuses) fails the load here too, so nothing is fetched from this site or any other.
+      var T = m[0], net = new T.LoadingManager(), sc = R.arScene(w.seed), DEG = Math.PI / 180;
+      net.setURLModifier(function (u) { if (!/^(blob|data):/i.test(u)) throw new Error("a card's model fetches nothing (" + u + ")"); return u; });
+      var loader = new m[1].GLTFLoader(net), r = new T.WebGLRenderer({ antialias: true, alpha: true });
       r.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
       r.toneMapping = T.NeutralToneMapping;                      // <model-viewer>'s own tone mapping
       r.toneMappingExposure = parseFloat(sc.exposure);           // arScene's exposure

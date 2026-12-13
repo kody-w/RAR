@@ -1017,21 +1017,47 @@ def egg_file(face, card, root=None):
 
 def check_glb(data):
     """A GLB a card may carry: glTF 2.0, one file, nothing outside it. Like art, a model fetches nothing: every buffer
-    and image is inside the file, so what was signed is all that's shown. Returns its glTF JSON."""
+    and image is inside the file, so what was signed is all that's shown. Returns its glTF JSON.
+
+    The whole file is walked, not just its first chunk: a 12-byte header (glTF, version 2, the file's own length),
+    then one JSON chunk, then at most one BIN chunk, each a multiple of 4 bytes, and nothing after. A loader that kept
+    a second JSON chunk (three.js keeps the last) would read a model nobody checked."""
     import struct
     if len(data) > MODEL_MAX or len(data) < 20 or data[:4] != b"glTF":
         raise ValueError("not a GLB (binary glTF)")
     ver, total = struct.unpack_from("<II", data, 4)
     if ver != 2 or total != len(data):
         raise ValueError("a GLB is glTF 2.0, and its length is its own")
-    n, kind = struct.unpack_from("<II", data, 12)
-    if kind != 0x4E4F534A:
-        raise ValueError("a GLB starts with its JSON")
-    g = json.loads(data[20:20 + n].decode("utf-8"))
-    if g.get("asset", {}).get("version") != "2.0":
+    chunks, at = [], 12
+    while at < len(data):
+        if at + 8 > len(data):
+            raise ValueError("a GLB is its chunks, whole, and nothing after them")
+        n, kind = struct.unpack_from("<II", data, at)
+        if n % 4 or at + 8 + n > len(data):
+            raise ValueError("a GLB is its chunks, whole, and nothing after them")
+        if kind != (0x4E4F534A, 0x004E4942)[min(len(chunks), 1)] or len(chunks) > 1:
+            if not chunks:
+                raise ValueError("a GLB starts with its JSON")
+            raise ValueError("a GLB is one JSON chunk, then at most one BIN chunk: nothing else")
+        chunks.append(data[at + 8:at + 8 + n])
+        at += 8 + n
+
+    def constant(token):
+        raise ValueError(token)
+    try:
+        g = json.loads(chunks[0].decode("utf-8"), parse_constant=constant)
+    except (ValueError, RecursionError):
+        raise ValueError("a GLB's JSON chunk is not JSON") from None
+    if not isinstance(g, dict) or not isinstance(g.get("asset"), dict) or g["asset"].get("version") != "2.0":
         raise ValueError("glTF 2.0 only")
     for part in ("buffers", "images"):
-        for x in g.get(part, []):
+        if part not in g:
+            continue
+        if not isinstance(g[part], list):
+            raise ValueError(f"a card's model's {part} are a list of objects")
+        for x in g[part]:
+            if not isinstance(x, dict):
+                raise ValueError(f"a card's model's {part} are a list of objects")
             if "uri" in x:
                 raise ValueError(f"a card's model holds all its {part} inside it: no uri")
     return g

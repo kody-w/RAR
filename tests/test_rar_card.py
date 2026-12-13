@@ -1105,6 +1105,146 @@ def test_a_cards_egg_carrying_three_js_is_held_to_the_pinned_copy_the_same_in_py
     assert got == want
 
 
+# ── Hostile eggs and models, laid by hand (a producer would refuse to lay them), checked the same way in both readers.
+def _zip_stored(entries):
+    """[(name, bytes)] -> a §9.1 stored ZIP, written field by field, with no check of what it holds."""
+    import struct
+    import zlib
+    out, central = b"", b""
+    for name, data in entries:
+        nb = name.encode("utf-8")
+        crc = zlib.crc32(data) & 0xFFFFFFFF
+        off = len(out)
+        out += struct.pack("<IHHHHHIIIHH", 0x04034b50, 20, 0x0800, 0, 0, 0x0021, crc, len(data), len(data), len(nb), 0) + nb + data
+        central += struct.pack("<IHHHHHHIIIHHHHHII", 0x02014b50, 20, 20, 0x0800, 0, 0, 0x0021, crc, len(data), len(data), len(nb),
+                               0, 0, 0, 0, 0, off) + nb
+    return out + central + struct.pack("<IHHHHIIH", 0x06054b50, 0, 0, len(entries), len(entries), len(central), len(out), 0)
+
+
+def _hand_egg(models=None, payload=None, rappid_json=None):
+    """The sample card's egg, laid by hand: these models (in place of its own), payload JSON text, rappid.json bytes."""
+    rapp, _ = rc._reference()
+    card, _, blob = _sample()
+    man, files = rapp.read_egg(blob)
+    fs = {p: b for p, b in files.items() if not p.startswith("models/")} if models is not None else dict(files)
+    fs.update({"models/" + n: b for n, b in (models or {}).items()})
+    if rappid_json is not None:
+        fs["rappid.json"] = rappid_json
+    fs = dict(sorted(fs.items(), key=lambda kv: kv[0].encode()))
+    contents = ",".join('{"hash":"%s","path":%s}' % (rapp.Hb("rapp/1:egg", b), json.dumps(p)) for p, b in fs.items())
+    mb = ('{"contents":[%s],"created_utc":"%s","payload":%s,"rappid":"%s","schema":"rapp/1-egg","sig":null,"variant":"rapplication"}'
+          % (contents, man["created_utc"], payload if payload is not None else rapp.canonical(man["payload"]), man["rappid"])).encode()
+    return card, _zip_stored([("manifest.json", mb)] + list(fs.items()))
+
+
+def _glb(chunks, bin_=b""):
+    """A GLB of these JSON chunks (bytes), in order, then a BIN chunk if any."""
+    import struct
+    body = b""
+    for js in chunks:
+        js += b" " * (-len(js) % 4)
+        body += struct.pack("<II", len(js), 0x4E4F534A) + js
+    if bin_:
+        bin_ += b"\0" * (-len(bin_) % 4)
+        body += struct.pack("<II", len(bin_), 0x004E4942) + bin_
+    return b"glTF" + struct.pack("<II", 2, 12 + len(body)) + body
+
+
+def _verdicts(cases, card):
+    """[(name, egg, ref)] -> ({name: check_card_egg's verdict}, {name: card.js checkCardEgg's}). Python refuses with ValueError only."""
+    py = {}
+    for name, blob, ref in cases:
+        try:
+            man, _ = rc.check_card_egg(blob, card, ref)
+            py[name] = "ok " + rc._reference()[0].egg_address(man)
+        except ValueError as e:
+            py[name] = str(e)
+    js = _js_go("""function go(a) { return a.cases.map(function (c) {
+        try { return "ok " + RarCard.checkCardEgg(RarCard.unb64url(c[0]), a.card, c[1]).eggHash; } catch (x) { return x.message; } }); }""",
+                {"card": card, "cases": [[_b64u(b), r] for _, b, r in cases]})
+    return py, dict(zip([c[0] for c in cases], js))
+
+
+def test_a_cards_model_is_read_whole_so_a_second_json_chunk_is_refused_the_same_in_python_and_the_browser():
+    """three.js's GLTFLoader keeps a GLB's LAST JSON chunk. A reader that checked only the first would pass a model
+    whose second chunk names a buffer by uri, and the page would fetch it. Both readers walk every chunk: one JSON,
+    then at most one BIN, each a multiple of 4 bytes and inside the file, nothing after."""
+    import struct
+    rapp, _ = rc._reference()
+    card, ref, blob = _sample()
+    _, files = rapp.read_egg(blob)
+    full = files["models/shard.glb"]
+    n = struct.unpack_from("<I", full, 12)[0]
+    g = json.loads(full[20:20 + n]); bin_ = full[28 + n:]
+    sneak = json.loads(json.dumps(g)); sneak["buffers"] = [{"uri": "probe.bin", "byteLength": len(bin_)}]
+    one, two = json.dumps(g).encode(), json.dumps(sneak).encode()
+
+    def relen(b):
+        return b[:8] + struct.pack("<I", len(b)) + b[12:]
+    bin_first = b"glTF" + struct.pack("<II", 2, 12 + 8 + len(bin_)) + struct.pack("<II", len(bin_), 0x004E4942) + bin_
+    odd = _glb([one], bin_)
+    odd = odd[:20 + len(one) + (-len(one) % 4)] + struct.pack("<I", len(bin_) + 1) + odd[24 + len(one) + (-len(one) % 4):] + b"\0\0\0"
+    models = {
+        "second JSON chunk": _glb([one, two], bin_),
+        "second JSON chunk, no BIN": _glb([one, two]),
+        "JSON, BIN, then JSON": relen(_glb([one], bin_) + _glb([two])[12:]),
+        "BIN first": bin_first,
+        "a third chunk": relen(_glb([one], bin_) + struct.pack("<II", 4, 0x12345678) + b"\0" * 4),
+        "4 bytes after": relen(_glb([one], bin_) + b"\0" * 4),
+        "a chunk past the end": _glb([one], bin_)[:-4],
+        "a chunk not a multiple of 4": relen(odd),
+    }
+    cases = [("good", blob, ref)] + [(k, _hand_egg(models={"shard.glb": v})[1], None) for k, v in models.items()]
+    py, js = _verdicts(cases, card)
+    assert py["good"] == "ok " + ref["egg_hash"], "the sample's address is unchanged"
+    assert {k: v for k, v in py.items() if k != "good"} == {
+        "second JSON chunk": "a GLB is one JSON chunk, then at most one BIN chunk: nothing else",
+        "second JSON chunk, no BIN": "a GLB is one JSON chunk, then at most one BIN chunk: nothing else",
+        "JSON, BIN, then JSON": "a GLB is one JSON chunk, then at most one BIN chunk: nothing else",
+        "BIN first": "a GLB starts with its JSON",
+        "a third chunk": "a GLB is one JSON chunk, then at most one BIN chunk: nothing else",
+        "4 bytes after": "a GLB is its chunks, whole, and nothing after them",
+        "a chunk past the end": "a GLB is glTF 2.0, and its length is its own",
+        "a chunk not a multiple of 4": "a GLB is its chunks, whole, and nothing after them",
+    }
+    assert js == py
+    with pytest.raises(ValueError, match="a GLB is its chunks"):
+        rc.check_glb(relen(_glb([one], bin_)[:-4]))                         # a BIN chunk that runs past the file's end
+    for name in ("sample.egg", "sample-3d.egg"):                           # the eggs RAR ships still pass, at the same addresses
+        man, _ = rc.check_card_egg((SAMPLE / name).read_bytes(), card)
+        assert rapp.egg_address(man) == json.loads((SAMPLE / "sample.json").read_text())["egg" if name == "sample.egg" else "egg3d"]["egg_hash"]
+
+
+def test_a_malformed_gltf_json_is_refused_the_same_in_python_and_the_browser():
+    """buffers and images, when present, are lists of objects; "has a uri" means the member uri; NaN and the
+    infinities aren't JSON. Python refuses with ValueError, never TypeError, and card.js with the same words."""
+    card, _, _ = _sample()
+    A = '"asset":{"version":"2.0"}'
+    rows = {
+        "buffers: null": '{%s,"buffers":null}' % A, "images: false": '{%s,"images":false}' % A, "buffers: 0": '{%s,"buffers":0}' % A,
+        'images: ["uri"]': '{%s,"images":["uri"]}' % A, 'buffers: [["uri"]]': '{%s,"buffers":[["uri"]]}' % A,
+        'images: ["security"]': '{%s,"images":["security"]}' % A, "buffers: {}": '{%s,"buffers":{}}' % A,
+        'buffers: "abc"': '{%s,"buffers":"abc"}' % A, "images: [null]": '{%s,"images":[null]}' % A,
+        "NaN": '{%s,"extras":NaN}' % A, "Infinity": '{%s,"extras":Infinity}' % A, "-Infinity": '{%s,"extras":-Infinity}' % A,
+        "not JSON": '{%s,' % A, "a list": '[1]', "asset: 2": '{"asset":2}', "asset.version 2": '{"asset":{"version":2}}',
+        "buffers: []": '{%s,"buffers":[]}' % A, "a buffer with a uri": '{%s,"buffers":[{"uri":"x.bin","byteLength":4}]}' % A,
+        "an image with a uri": '{%s,"images":[{"uri":"data:,"}]}' % A, "a buffer without": '{%s,"buffers":[{"byteLength":4}]}' % A,
+    }
+    cases = [(k, _hand_egg(models={"m.glb": _glb([v.encode()])})[1], None) for k, v in rows.items()]
+    py, js = _verdicts(cases, card)
+    listed = "a card's model's %s are a list of objects"
+    assert py == dict(py, **{
+        "buffers: null": listed % "buffers", "images: false": listed % "images", "buffers: 0": listed % "buffers",
+        'images: ["uri"]': listed % "images", 'buffers: [["uri"]]': listed % "buffers", 'images: ["security"]': listed % "images",
+        "buffers: {}": listed % "buffers", 'buffers: "abc"': listed % "buffers", "images: [null]": listed % "images",
+        "NaN": "a GLB's JSON chunk is not JSON", "Infinity": "a GLB's JSON chunk is not JSON", "-Infinity": "a GLB's JSON chunk is not JSON",
+        "not JSON": "a GLB's JSON chunk is not JSON", "a list": "glTF 2.0 only", "asset: 2": "glTF 2.0 only", "asset.version 2": "glTF 2.0 only",
+        "a buffer with a uri": "a card's model holds all its buffers inside it: no uri",
+        "an image with a uri": "a card's model holds all its images inside it: no uri"})
+    assert py["buffers: []"].startswith("ok ") and py["a buffer without"].startswith("ok ")
+    assert js == py
+
+
 def test_a_card_file_carries_its_egg_as_an_egg_part_the_same_in_python_and_the_browser():
     _, H = rc._reference()
     card, ref, blob = _sample()
