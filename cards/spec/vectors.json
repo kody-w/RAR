@@ -31,6 +31,52 @@
    "misprint": null
   }
  },
+ "ar_scene": {
+  "1": {
+   "exposure": "1.16",
+   "light": "legacy",
+   "orbit": "323deg 84deg auto",
+   "shadow": "0.56",
+   "spin": "",
+   "yaw": "323deg"
+  },
+  "1129858206658460268775": {
+   "exposure": "1.08",
+   "light": "legacy",
+   "orbit": "36deg 80deg auto",
+   "shadow": "0.63",
+   "spin": "-",
+   "yaw": "36deg"
+  },
+  "18446744073709551615": {
+   "exposure": "1.04",
+   "light": "legacy",
+   "orbit": "202deg 81deg auto",
+   "shadow": "0.85",
+   "spin": "-",
+   "yaw": "202deg"
+  },
+  "42": {
+   "exposure": "0.84",
+   "light": "neutral",
+   "orbit": "291deg 60deg auto",
+   "shadow": "0.89",
+   "spin": "-",
+   "yaw": "291deg"
+  },
+  "9007199254740993": {
+   "exposure": "1.28",
+   "light": "neutral",
+   "orbit": "167deg 68deg auto",
+   "shadow": "0.78",
+   "spin": "-",
+   "yaw": "167deg"
+  }
+ },
+ "ascii": {
+  "night ferry": "╭────────────────────────────────────────╮\n│ Night Ferry Agent               HP 120 │\n│ The Ferryman                           │\n├────────────────────────────────────────┤\n│ Productivity — Moving                  │\n├────────────────────────────────────────┤\n│ Carry: Moves a Mac's whole life to the │\n│ next one, files and settings and all.  │\n│ “Every Mac has a next one.”            │\n│ Needs Moving Day                       │\n├────────────────────────────────────────┤\n│ 007/444 · 1ST EDITION · RC         3/5 │\n╰────────────────────────────────────────╯",
+  "night ferry, no face": "╭────────────────────────────────────────╮\n│ Night Ferry Agent                      │\n├────────────────────────────────────────┤\n├────────────────────────────────────────┤\n│ #2a                                    │\n╰────────────────────────────────────────╯"
+ },
  "chant": {
   "1": "ANVIL FORGE FORGE FORGE FORGE FORGE FORGE",
   "1129858206658460268775": "DIVE SPOKE WRENCH AMASS SCHEME FULCRUM DOLMEN",
@@ -350,6 +396,114 @@
  "deck_seed": {
   "alaska-card eagle-theft": "7766351628986421785"
  },
+ "fingerprint": {
+  "night ferry": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   6,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   4,
+   0,
+   0,
+   3,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   3,
+   5
+  ],
+  "night ferry, no face": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
  "home": {
   "1": {
    "cell": "N08.25 E000.25",
@@ -382,6 +536,7 @@
    "world": "earth"
   }
  },
+ "live_csp": "default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; font-src data:; worker-src blob:; connect-src blob: data:; form-action 'none'; base-uri 'none'",
  "moon": {
   "2026-06-21T00:00Z": "waxing",
   "2026-12-12T19:18Z": "waxing",
@@ -445,6 +600,14 @@
    ],
    "tier": "RARE"
   }
+ },
+ "wear": {
+  "0": 0,
+  "1": 1,
+  "10": 2,
+  "49": 2,
+  "50": 3,
+  "9": 1
  },
  "weather": {
   "clear sky": "clear",

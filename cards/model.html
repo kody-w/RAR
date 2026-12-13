@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self' blob: data:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<title>RAR card · 3D</title>
+<!-- A card in 3D and AR (CARDS.md §8.14). Shown inside a card, or on its own. It reaches only this site: the model is
+     the face's own file, checked against the sha256 the face signed, and it fetches nothing outside itself. -->
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0f14; color: #c9d1d9; font: 13px/1.4 -apple-system, system-ui, sans-serif; }
+  model-viewer { width: 100%; height: 100%; --poster-color: transparent; background: radial-gradient(ellipse at 50% 40%, #243042, #0b0f14 70%); }
+  #note { position: fixed; left: 8px; right: 8px; bottom: 8px; text-align: center; font-size: 11px; color: #8b949e; pointer-events: none; }
+  #note .good { color: #56d364; } #note .bad { color: #ff7b72; }
+  #ar { position: fixed; right: 10px; top: 10px; padding: 6px 12px; border-radius: 999px; border: 1px solid #58a6ff; background: #0d1117cc; color: #e6edf3; font-weight: 600; }
+  #fallback { position: fixed; inset: 0; display: none; place-items: center; text-align: center; padding: 20px; }
+</style>
+<script src="card.js"></script>
+<script type="module" src="vendor/model-viewer/model-viewer.min.js"></script>
+</head>
+<body>
+<model-viewer id="mv" camera-controls touch-action="pan-y" auto-rotate ar ar-modes="webxr scene-viewer quick-look" alt="">
+  <button slot="ar-button" id="ar">View in your space</button>
+</model-viewer>
+<div id="fallback"></div>
+<div id="note">checking the model…</div>
+<script>
+(function () {
+  "use strict";
+  var R = window.RarCard, mv = document.getElementById("mv"), note = document.getElementById("note");
+  var q = {}; location.hash.slice(1).split("&").forEach(function (kv) { var i = kv.indexOf("="); if (i > 0) q[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1)); });
+  function say(html) { note.innerHTML = html; }
+  function esc(s) { return String(s).replace(/[&<>"']/g, function (ch) { return "&#" + ch.charCodeAt(0) + ";"; }); }
+  function get(u, kind) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ": " + r.status); return kind === "bytes" ? r.arrayBuffer() : r.json(); }); }
+  // what to show: a card's signed face (#p=<pack>&c=<card id>), or RAR's unsigned sample egg (#demo). Either way the
+  // models come out of the card's egg (CARDS.md §8.14), checked against the address its face pins.
+  var what = Promise.all([get("../api/v1/cards.json"), "demo" in q || !q.c ? get("eggs/sample.json") : null,
+                          "demo" in q || !q.c ? null : get("../api/v1/faces/" + encodeURIComponent(q.p) + "/" + encodeURIComponent(q.c) + ".json")])
+    .then(function (r) {
+      var cards = r[0].cards, demo = r[1], face = r[2];
+      var c = cards.filter(function (x) { return demo ? x.name === demo.card : R.cardId(x) === q.c; })[0];
+      var ref = demo ? demo.egg : face && face.egg;
+      if (!c || !ref) throw new Error("this card has no egg");
+      var signed = demo ? Promise.resolve(null) : R.checkEdition(c.seed, face);
+      return Promise.all([signed, get(ref.file, "bytes")]).then(function (z) {
+        var e = R.checkCardEgg(new Uint8Array(z[1]), c, ref), glbs = Object.keys(e.files).filter(function (p) { return /\.glb$/.test(p); });
+        if (!glbs.length) throw new Error("this card's egg has no model");
+        return { egg: e, ref: ref, title: c.title, seed: c.seed, signed: z[0], sample: !!demo,
+                 lite: glbs.filter(function (p) { return /\.lite\.glb$/.test(p); })[0], full: glbs.filter(function (p) { return !/\.lite\.glb$/.test(p); })[0] || glbs[0] };
+      });
+    });
+  function url(e, p) { return URL.createObjectURL(new Blob([e.files[p]], { type: "model/gltf-binary" })); }
+  what.then(function (w) {
+    mv.alt = w.title + " in 3D";
+    var sc = R.arScene(w.seed), wear = Math.max(0, Math.min(3, parseInt(q.w || "0", 10) || 0));
+    mv.setAttribute("camera-orbit", sc.orbit); mv.setAttribute("exposure", sc.exposure);
+    mv.setAttribute("shadow-intensity", sc.shadow); mv.setAttribute("environment-image", sc.light);
+    mv.setAttribute("rotation-per-second", sc.spin + "20deg");
+    if (!window.customElements || !customElements.get("model-viewer")) {
+      return new Promise(function (ok) { setTimeout(ok, 1500); }).then(function () {
+        if (customElements.get("model-viewer")) return w;
+        var fb = document.getElementById("fallback"); fb.style.display = "grid"; mv.style.display = "none";
+        fb.innerHTML = "<div><b>" + esc(w.title) + "</b><br>This site's 3D viewer isn't installed yet (cards/vendor/model-viewer).<br>The card itself is unchanged.</div>";
+        throw new Error("no viewer");
+      });
+    }
+    return w;
+  }).then(function (w) {
+    var wear = Math.max(0, Math.min(3, parseInt(q.w || "0", 10) || 0)), cm = parseInt(w.ref.size_cm || "12", 10);
+    mv.addEventListener("load", function () {   // wear: a card that's been through many runs looks it (§8.14)
+      var d = mv.getDimensions && mv.getDimensions(), h = d && d.y;
+      if (h) { var k = (cm / 100 / h).toFixed(4); mv.setAttribute("scale", k + " " + k + " " + k); }
+      if (!wear || !mv.model) return;
+      mv.model.materials.forEach(function (mat) {
+        var p = mat.pbrMetallicRoughness, c = p.baseColorFactor.slice();
+        p.setRoughnessFactor(Math.min(1, p.roughnessFactor + 0.12 * wear));
+        p.setBaseColorFactor([c[0] * (1 - 0.07 * wear), c[1] * (1 - 0.07 * wear), c[2] * (1 - 0.07 * wear), c[3]]);
+      });
+    });
+    var who = w.sample ? "RAR's sample egg (not signed)" : w.signed
+      ? "<span class='good'>\u2713 the egg " + esc(w.signed.title) + " signed" + (w.signed.quantumSafe ? " \u269b" : "") + "</span>"
+      : "<span class='bad'>this face's signature doesn't check</span>";
+    if (w.lite) { mv.src = url(w.egg, w.lite); say(who + " \u00b7 light cut, then the full model"); }
+    setTimeout(function () { mv.src = url(w.egg, w.full); say(who + " \u00b7 by " + esc(w.ref.by) + " \u00b7 " + esc(w.ref.license) + (wear ? " \u00b7 wear " + wear + "/3" : "")); }, w.lite ? 400 : 0);
+  }).catch(function (e) { if (e.message !== "no viewer") say("<span class='bad'>" + esc(e.message) + "</span>"); });
+})();
+</script>
+</body>
+</html>

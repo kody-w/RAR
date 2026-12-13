@@ -219,3 +219,29 @@ def test_git_never_runs_with_the_brainstems_model_token(sc, monkeypatch):
     monkeypatch.setenv("GH_TOKEN", "x")
     env = sc._own_sign_in()
     assert "GITHUB_TOKEN" not in env and "GH_TOKEN" not in env
+
+
+def test_a_card_file_loads_its_agent_checked_and_asks_first_unless_notarized(sc, tmp_path, monkeypatch):
+    sys.path.insert(0, str(ROOT / "cards"))
+    import rar_card as rc
+    card = next(c for c in json.loads((ROOT / "api/v1/cards.json").read_text())["cards"]
+                if c["kind"] == "agent" and sum(p.endswith(".py") for p in c["files"]) == 1)
+    files = {p: (ROOT / p).read_bytes() for p in card["files"]}
+    page = rc.cartridge((ROOT / "cards/index.html").read_text(), card, files)
+    py = [p for p in card["files"] if p.endswith(".py")][0]
+    f = tmp_path / "x.card.html"
+    f.write_bytes(page)
+    sha = hashlib.sha256(files[py]).hexdigest()
+    monkeypatch.setattr(sc, "in_catalog", lambda kind, key: None)
+    r = sc.from_card_file(str(f))
+    assert not r["ok"] and "Say yes" in r["error"] and sc.landed == []          # not reviewed: it waits for a yes
+    assert sc.from_card_file(str(f), yes=True)["ok"] and sc.landed == [(py.rsplit("/", 1)[-1], sha)]
+    sc.landed.clear()
+    monkeypatch.setattr(sc, "in_catalog", lambda kind, key: {"_lifecycle": "notarized", "_sha256": sha})
+    assert sc.from_card_file(str(f))["ok"] and len(sc.landed) == 1             # the catalog's own file lands at once
+    sc.landed.clear()
+    import base64
+    f.write_bytes(page.replace(base64.b64encode(files[py])[:40], base64.b64encode(b"y" * 30)[:40]))
+    with pytest.raises(ValueError):
+        sc.from_card_file(str(f), yes=True)                                     # a changed agent never lands
+    assert sc.landed == []

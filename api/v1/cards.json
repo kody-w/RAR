@@ -7987,7 +7987,7 @@
       "version": "1.1.0",
       "files": {
         "stacks/summon/summon_agent.py": "a57e473a727ec5407e23f9692e7cc1e4423bd7650b5fdb15ec4670f07b126e64",
-        "stacks/summon/summon_chant_agent.py": "2bd1226d9ea0867e34f3c2fee65e6262eb4616c39909878b4aa1cc28954ae431",
+        "stacks/summon/summon_chant_agent.py": "a93631e3ea44dc257e40c2a78a3dbf7a6c33fc008b964ae53a94bc6ab8438294",
         "stacks/summon/summond.py": "6a138073c2b5dddb8cf742b84f5049437be814e3cb45222c211310b4ddf82d07"
       },
       "seed_aliases": [

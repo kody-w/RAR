@@ -181,3 +181,22 @@
   /* the card as text */
   .ascii { font: 12px/1.25 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre; margin: 0; color: #c9d1d9; background: #0d1117;
     border-radius: 8px; padding: 10px; overflow-x: auto; }
+
+  /* a card in 3D (CARDS.md §8.14): the model takes the art's window; turning over waits until it's closed */
+  .model3d { width: 100%; height: 100%; border: 0; display: block; background: radial-gradient(ellipse at 50% 40%, #243042, #0b0f14 70%); }
+  .face.has3d .fart img { display: none; }
+
+  /* live art (CARDS.md §8.16): the scene sits over the still art and fades in; the still stays as its poster */
+  .face .fart iframe.live { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; z-index: 2; pointer-events: none; animation: livein .4s ease both; }
+  @keyframes livein { from { opacity: 0; } to { opacity: 1; } }
+  .face.grid .fart.living::after { content: "LIVE"; position: absolute; left: 6px; top: 6px; z-index: 3; font: 800 9px/1 system-ui; letter-spacing: .8px;
+    padding: 3px 6px; border-radius: 3px; background: #da3633; color: #fff; }
+  .face.grid.hasLive:hover:not(.read):not(.peek) .finfo { opacity: 0; transform: translateY(14px); pointer-events: none; }
+  .face.grid.hasLive .ffoot::before { content: "\25B4 words"; position: absolute; left: 50%; translate: -50% -18px; font-size: 9px; letter-spacing: .6px; opacity: 0; transition: opacity .2s; }
+  .face.grid.hasLive:hover:not(.read) .ffoot::before { opacity: .7; }
+  .face.grid .ffoot { position: relative; }
+  /* a card file shows itself as text below the card (CARDS.md §7.2): readable with no script, by people and AIs */
+  #rar-card-text { max-width: 760px; margin: 28px auto 40px; padding: 0 16px; color: #8b949e; font: 12px/1.5 -apple-system, system-ui, sans-serif; }
+  #rar-card-text h2, #rar-card-text h3 { color: #c9d1d9; font-size: 13px; margin: 16px 0 6px; }
+  #rar-card-text pre { margin: 0; padding: 10px 12px; max-height: 360px; overflow: auto; background: #0d1117; border: 1px solid #30363d;
+    border-radius: 6px; color: #c9d1d9; font: 11px/1.45 ui-monospace, Menlo, monospace; white-space: pre-wrap; word-break: break-word; }

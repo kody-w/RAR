@@ -1,0 +1,18 @@
+{
+ "card": "@aibast-library/account_intelligence",
+ "about": "RAR's sample card eggs: unsigned, under a rappid whose key is public. A real card's egg is pinned in its signed face. 'egg' is a live face (an aurora); 'egg3d' draws the card's model offline.",
+ "egg": {
+  "file": "eggs/sample.egg",
+  "egg_hash": "6a40234fadebacf6546dc21e896370453ffabfe04559ebf95df943d45aca35a4",
+  "by": "RAR",
+  "license": "CC0-1.0",
+  "size_cm": "12"
+ },
+ "egg3d": {
+  "file": "eggs/sample-3d.egg",
+  "egg_hash": "81770b0701e8a85773b584158f934d3d91e3fda688db35ef466a1d0d2fb99d5e",
+  "by": "RAR",
+  "license": "CC0-1.0",
+  "size_cm": "12"
+ }
+}

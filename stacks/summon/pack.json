@@ -18,8 +18,8 @@
     },
     "summon_chant_agent.py": {
       "purpose": "Drop into a Brainstem's agents/. Say a card's seven-word chant (or sing a verse that brings one) and the agent installs, fingerprint-checked, ready on the next message. No phone, no sidecar.",
-      "size": 13035,
-      "sha256": "2bd1226d9ea0867e34f3c2fee65e6262eb4616c39909878b4aa1cc28954ae431"
+      "size": 28713,
+      "sha256": "a93631e3ea44dc257e40c2a78a3dbf7a6c33fc008b964ae53a94bc6ab8438294"
     }
   },
   "capabilities": [

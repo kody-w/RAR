@@ -5,6 +5,7 @@ skip without it. card.js runs under node (full check) or, on a Mac, JavaScriptCo
 is then finished here with the key card.js derived).
 """
 import hashlib
+import base64
 import json
 import random
 import re
@@ -231,7 +232,8 @@ def test_page_inlines_card_js_verbatim_and_pins_its_csp():
     page = PAGE.read_text()
     assert rc.build_page(page, (ROOT / "cards" / "card.js").read_text()) == page, "run: python cards/rar_card.py page"
     assert not re.search(r"<script[^>]+src=", page) and "<link" not in page, "no outside code or style"
-    assert "'unsafe-inline'" not in page and "default-src 'none'" in page
+    csp = re.search(r'<meta http-equiv="Content-Security-Policy" content="([^"]+)"', page).group(1)
+    assert "'unsafe-inline'" not in csp and "default-src 'none'" in csp, "the page's own CSP (a live face's frame has its own, §8.16)"
 
 
 def test_sealed_cards_are_handled_before_anything_is_fetched():
@@ -284,7 +286,10 @@ def test_cartridge_is_a_conforming_rapp_html_container_that_is_the_card_page():
         manifest, parts = H.read(out)                          # the reference reader accepts it
         app = H.application(out)
         assert app and app["in_place"] and app["network"] == [] and app["undeclared"] == []
-        assert H.strip(out) == rc.offline_page(page, card).encode()
+        assert H.strip(out) == rc.offline_page(page, card, None, rc.card_text(card, files)).encode()
+        rc.check_card_text(out.decode(), card, files)                   # it shows its code, once, exactly as it runs
+        with pytest.raises(ValueError):
+            rc.check_card_text(out.decode().replace("</pre>", " </pre>"), card, files)    # text that isn't the code
         kinds = [p["kind"] for p in manifest["parts"]]
         assert kinds[0] == "application" and kinds[-1] == "orientation"
         assert ("agent" in kinds) == (card["kind"] == "agent")
@@ -485,8 +490,15 @@ def _js_go(body, arg):
         r = subprocess.run(["node", "-e", lib + body + "\nprocess.stdout.write(JSON.stringify(go0(JSON.parse(require('fs').readFileSync(0, 'utf8')))));"],
                            input=data, capture_output=True, text=True, timeout=300)
     elif sys.platform == "darwin" and shutil.which("osascript"):
-        r = subprocess.run(["osascript", "-l", "JavaScript", "-e", lib + body + "\nfunction run(argv) { return JSON.stringify(go0(JSON.parse(argv[0]))); }", data],
-                           capture_output=True, text=True, timeout=300)
+        import os, tempfile
+        with tempfile.TemporaryDirectory() as tmp:     # data and program go by file: argv has a size limit
+            dp, pp = os.path.join(tmp, "data.json"), os.path.join(tmp, "prog.js")
+            with open(dp, "w") as f:
+                f.write(data)
+            with open(pp, "w") as f:
+                f.write(lib + body + "\nfunction run(argv) { var s = $.NSString.stringWithContentsOfFileEncodingError(argv[0], 4, null).js;"
+                        " return JSON.stringify(go0(JSON.parse(s))); }")
+            r = subprocess.run(["osascript", "-l", "JavaScript", pp, dp], capture_output=True, text=True, timeout=300)
     else:
         pytest.skip("no JavaScript engine (node) here")
     assert r.returncode == 0, r.stderr[-2000:]
@@ -751,6 +763,19 @@ def test_the_browser_gives_the_locked_answers_too():
     assert got["shiny"] == {s: v["shiny"][s] for s in v["home"]} and got["firstShiny"] == "true"
     assert got["rars"] == rc.rars(), "card.js carries cards/rars.json as it is"
     assert got["deckSeed"] == v["deck_seed"]["alaska-card eagle-theft"]
+    ex_card = {"kind": "agent", "by": "Example", "name": "@example/night_ferry", "title": "Night Ferry Agent", "seed": "42", "files": {}}
+    ex_face = {"front": {"subtitle": "The Ferryman", "type_line": "Productivity \u2014 Moving", "flavor": "\"Every Mac has a next one.\"",
+                         "text": [{"keyword": "Carry", "text": "Moves a Mac's whole life to the next one, files and settings and all."}],
+                         "corner": "3/5", "badges": ["1ST EDITION", "RC"], "stats": {"hp": "120", "needs": ["Moving Day"]}},
+               "number": "007/444", "frame": "gilt", "foil": "shimmer"}
+    more = _js_go("""function go(a) { var o = {ar: {}, wear: {}};
+      Object.keys(a.v.ar_scene).forEach(function (s) { o.ar[s] = RarCard.arScene(s); });
+      Object.keys(a.v.wear).forEach(function (n) { o.wear[n] = RarCard.wear([{ kind: "game-used", body: { passed: n } }]); });
+      o.ascii = { "night ferry": RarCard.asciiCard(a.c, a.f), "night ferry, no face": RarCard.asciiCard(a.c) };
+      o.fp = { "night ferry": RarCard.fingerprint(a.c, a.f), "night ferry, no face": RarCard.fingerprint(a.c) };
+      o.csp = RarCard.LIVE_CSP; return o; }""", {"v": v, "c": ex_card, "f": ex_face})
+    assert more["ar"] == v["ar_scene"] and more["wear"] == v["wear"] and more["ascii"] == v["ascii"]
+    assert more["fp"] == v["fingerprint"] and more["csp"] == v["live_csp"]
     seen = {rc.species(dict(world=w, sky=a, moon=b, weather=x))["no"] for w in ("earth", "mars", "simulation") for a in ("dawn", "day", "dusk", "night")
             for b in ("new", "waxing", "full", "waning") for x in ("storm", "snow", "rain", "fog", "cloud", "clear", "unknown")}
     assert seen == {"%03d" % i for i in range(1, 337)}, "336 species, each once"
@@ -881,3 +906,191 @@ def test_the_ascii_card_is_the_same_in_python_and_the_browser_and_fits_a_termina
         assert got == want, c["name"]
         assert all(len(line) == rc.ASCII_W + 4 for line in want.split("\n")), "every line is the same width"
         assert c["title"][:20] in want
+
+
+SAMPLE = ROOT / "cards" / "eggs"
+
+
+def _sample():
+    d = json.loads((SAMPLE / "sample.json").read_text())
+    cat = {c["name"]: c for c in json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"]}
+    return cat[d["card"]], d["egg"], (SAMPLE / "sample.egg").read_bytes()
+
+
+def _b64u(b):
+    import base64
+    return base64.urlsafe_b64encode(b).decode().rstrip("=")
+
+
+def test_a_cards_egg_is_a_rapp1_rapplication_holding_its_own_agent_its_face_and_its_models():
+    rapp, _ = rc._reference()
+    card, ref, blob = _sample()
+    assert rapp.verify_egg_static(blob)[0]
+    man, files = rc.check_card_egg(blob, card, ref)
+    assert man["variant"] == "rapplication" and rapp.egg_address(man) == ref["egg_hash"]
+    assert set(files) == {"agent.py", "rappid.json", "ui.html", "models/shard.glb", "models/shard.lite.glb"}
+    assert json.loads(files["rappid.json"])["rappid"] == man["rappid"] and rapp.rappid_valid(man["rappid"])
+    again = rc.card_egg(card, files["ui.html"], man["rappid"], man["created_utc"],
+                        {"shard.glb": files["models/shard.glb"], "shard.lite.glb": files["models/shard.lite.glb"]})
+    assert again == blob, "the same card, face and models lay the same egg, byte for byte"
+    face = json.loads(sorted((ROOT / "api" / "v1" / "faces" / "holo").glob("*.json"))[0].read_text())
+    rc.check_face(dict(face, egg=ref))                                   # a face pins it; an edition signs the face
+    for bad in (dict(ref, file="https://x.example/a.egg"), dict(ref, file="eggs/../a.egg"), dict(ref, size_cm=12),
+                dict(ref, extra="1"), {k: v for k, v in ref.items() if k != "egg_hash"}):
+        with pytest.raises(ValueError):
+            rc.check_egg_ref(bad)
+    with pytest.raises(ValueError):
+        rc.check_card_egg(blob, card, dict(ref, egg_hash="00" * 32))     # not the egg the face pinned
+    with pytest.raises(ValueError):
+        rc.check_card_egg(blob, dict(card, name="@kody-w/someone_else"))  # another card's egg
+    other = rapp.pack_egg("rapplication", man["rappid"], man["created_utc"], dict(files, **{"agent.py": b"print('not this card')\n"}), man["payload"])
+    with pytest.raises(ValueError):
+        rc.check_card_egg(other, card)                                    # it must hold the card's own agent
+    import struct
+    glb = files["models/shard.glb"]; n = struct.unpack_from("<I", glb, 12)[0]
+    g = json.loads(glb[20:20 + n]); g["images"] = [{"uri": "https://x.example/t.png"}]
+    js = json.dumps(g).encode(); js += b" " * (-len(js) % 4); rest = glb[20 + n:]
+    evil = b"glTF" + struct.pack("<II", 2, 20 + len(js) + len(rest)) + struct.pack("<II", len(js), 0x4E4F534A) + js + rest
+    with pytest.raises(ValueError):
+        rc.card_egg(card, files["ui.html"], man["rappid"], man["created_utc"], {"evil.glb": evil})   # a model that would fetch
+    tampered = bytearray(blob); k = blob.index(b"RAR's sample live face"); tampered[k] ^= 1
+    assert not rapp.verify_egg_static(bytes(tampered))[0]
+    out = _js_go("""function go(a) {
+        var b = RarCard.unb64url(a.egg), t = RarCard.unb64url(a.bad), e = RarCard.checkCardEgg(b, a.card, a.ref), r = [e.eggHash, Object.keys(e.files).sort()];
+        try { RarCard.readEgg(t); r.push("took"); } catch (x) { r.push("refused"); }
+        try { RarCard.checkCardEgg(b, a.card, { egg_hash: "00" }); r.push("took"); } catch (x) { r.push("refused"); }
+        var o = { still: true, neighbors: ["7"] }, A = function (m) { return RarCard.faceAnswer(e, m, a.card, null, o); };
+        var init = A({ jsonrpc: "2.0", id: 1, method: "ui/initialize", params: { protocolVersion: "2026-01-26" } });
+        var told = A({ jsonrpc: "2.0", method: "ui/notifications/initialized" });
+        var glb = A({ jsonrpc: "2.0", id: 2, method: "resources/read", params: { uri: "rar-egg:///models/shard.lite.glb" } });
+        var agent = A({ jsonrpc: "2.0", id: 3, method: "resources/read", params: { uri: "rar-egg:///agent.py" } });
+        var run = A({ jsonrpc: "2.0", id: 4, method: "tools/call", params: { name: "x" } });
+        r.push(told.params.structuredContent.files, told.method, told.params.structuredContent.rar, init.result.hostInfo.name,
+               glb.result.contents[0].mimeType, glb.result.contents[0].blob === RarCard.b64(e.files["models/shard.lite.glb"]),
+               agent.error.code, run.error.code, A({ hello: 1 }));
+        return r; }""", {"egg": _b64u(blob), "bad": _b64u(bytes(tampered)), "card": card, "ref": ref})
+    assert out[0] == ref["egg_hash"] and out[1] == sorted(files) and out[2:4] == ["refused", "refused"]
+    # the face is an MCP App: it starts, is told its card, reads its egg's files; never the agent, never a tool call
+    assert out[4] == ["models/shard.glb", "models/shard.lite.glb", "ui.html"] and out[5] == "ui/notifications/tool-result"
+    assert out[6] == {"v": "1", "seed": card["seed"], "title": card["title"], "wear": 0, "moment": "", "still": True, "neighbors": ["7"]}
+    assert out[7:] == ["RAR cards", "model/gltf-binary", True, -32602, -32601, None]
+
+
+def test_a_card_file_carries_its_egg_as_an_egg_part_the_same_in_python_and_the_browser():
+    _, H = rc._reference()
+    card, ref, blob = _sample()
+    face = json.loads((ROOT / "api" / "v1" / "faces" / "holo" / f"{rc.card_id(card)}.json").read_text())
+    fb = rc.canonical_json(dict(face, egg=ref)).encode()
+    page = PAGE.read_text()
+    out = rc.cartridge(page, card, _files(card), fb, egg=blob)
+    manifest, parts = H.read(out)
+    kinds = [p["kind"] for p in manifest["parts"]]
+    assert kinds.count("agent") == 1 and kinds.count("egg") == 1, "a card file is a cartridge: its agent, and its egg beside it"
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:                             # any rapp-html/1 host cuts out the card's own agent
+        H.export(out, d)
+        py = [p for p in card["files"] if p.endswith(".py")][0]
+        assert (Path(d) / "agents" / py.rsplit("/", 1)[-1]).read_bytes() == _files(card)[py]
+        assert [p.name for p in (Path(d) / "agents").iterdir()] == [py.rsplit("/", 1)[-1]]
+        (Path(d) / "brain").mkdir()
+        assert rc.load_cartridge(out, Path(d) / "brain") == [(py.rsplit("/", 1)[-1], "loaded")]
+        assert rc.load_cartridge(out, Path(d) / "brain") == [(py.rsplit("/", 1)[-1], "already there")]
+        (Path(d) / "brain" / py.rsplit("/", 1)[-1]).write_text("# mine\n")
+        with pytest.raises(ValueError):
+            rc.load_cartridge(out, Path(d) / "brain")                    # never written over without asking
+        bad = out.replace(base64.b64encode(_files(card)[py])[:40], base64.b64encode(b"x" * 30)[:40], 1)
+        with pytest.raises(Exception):
+            rc.load_cartridge(bad, Path(d) / "brain", replace=True)      # a changed agent is refused
+    got = rc.read_cartridge(out)
+    assert got["egg"] == blob and json.loads(got["face"])["egg"] == ref
+    with pytest.raises(ValueError):
+        rc.cartridge(page, card, _files(card), fb)                       # a face that pins an egg brings it
+    with pytest.raises(ValueError):
+        rc.cartridge(page, card, _files(card), None, egg=blob)           # and an egg comes only with its face
+    orientation = (ROOT / "cards" / "vendor" / "rapp-1" / "protocols" / "rapp-html" / "1" / "orientation.txt").read_bytes()
+    js = _js_go("""function go(a) { var f = {}; Object.keys(a.files).forEach(function (p) { f[p] = RarCard.unb64url(a.files[p]); });
+        return RarCard.cartridge(a.page, a.card, f, RarCard.unb64url(a.orientation), RarCard.unb64url(a.face), RarCard.unb64url(a.egg)); }""",
+        {"page": page, "card": card, "files": {p: _b64u(b) for p, b in _files(card).items()}, "orientation": _b64u(orientation),
+         "face": _b64u(fb), "egg": _b64u(blob)})
+    assert js.rstrip("\n") == out.decode().rstrip("\n")
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        (Path(d) / "x.card.html").write_bytes(out)
+        r = subprocess.run([sys.executable, str(ROOT / "cards" / "rar_card.py"), "open", str(Path(d) / "x.card.html")], capture_output=True, text=True)
+    assert r.returncode == 0 and rc.ascii_card(card, dict(face, egg=ref)) in r.stdout and "its egg is the one its face pins" in r.stdout
+
+
+def test_a_live_face_runs_only_sandboxed_to_scripts_with_no_network():
+    js = (ROOT / "cards" / "card.js").read_text()
+    assert "allow-same-origin" not in js and "sandbox='allow-scripts'" in js
+    assert "'unsafe-eval'" not in rc.LIVE_CSP and "connect-src blob: data:" in rc.LIVE_CSP and "default-src 'none'" in rc.LIVE_CSP
+    card, ref, blob = _sample()
+    _, files = rc.check_card_egg(blob, card, ref)
+    got = _js_go("function go(a) { return [RarCard.LIVE_CSP, RarCard.liveDoc(RarCard.unb64url(a.ui))]; }", {"ui": _b64u(files["ui.html"])})
+    assert got[0] == rc.LIVE_CSP, "one CSP in Python and the browser"
+    assert got[1] == '<meta http-equiv="Content-Security-Policy" content="' + rc.LIVE_CSP + '">' + files["ui.html"].decode(), \
+        "the frame's document is the CSP, then the face's own bytes (rapp-html/1 §14.2)"
+
+
+def test_the_ar_scene_wear_and_cards_like_this_are_the_same_in_python_and_the_browser():
+    cat = {c["name"]: c for c in json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"]}
+    items = [(cat[f["card"]], f) for f in (json.loads(p.read_text()) for p in
+             sorted((ROOT / "api" / "v1" / "faces" / "holo").glob("*.json"))[:40] + sorted((ROOT / "api" / "v1" / "faces" / "first-edition").glob("*.json")))]
+    items.append((next(iter(cat.values())), None))
+    proofs = [[], [{"kind": "game-used", "body": {"passed": "3"}}], [{"kind": "game-used", "body": {"passed": "40"}}, {"kind": "auto", "body": {}}],
+              [{"kind": "game-used", "body": {"passed": "60"}}]]
+    js = _js_go("""function go(a) { return { scene: a.seeds.map(RarCard.arScene), wear: a.proofs.map(RarCard.wear),
+        fp: a.items.map(function (x) { return RarCard.fingerprint(x[0], x[1]); }), like: RarCard.like(a.items[0], a.items, 8) }; }""",
+                {"seeds": [c["seed"] for c, _ in items[:10]], "proofs": proofs, "items": [[c, f] for c, f in items]})
+    assert js["scene"] == [rc.ar_scene(c["seed"]) for c, _ in items[:10]]
+    assert js["wear"] == [rc.wear(p) for p in proofs] == [0, 1, 2, 3]
+    assert js["fp"] == [rc.fingerprint(c, f) for c, f in items]
+    assert [tuple(x) for x in js["like"]] == rc.like(items[0], items, 8)
+    s = rc.ar_scene("405815682015426480034")
+    assert s == rc.ar_scene("405815682015426480034") and s != rc.ar_scene("1") and s["light"] in ("neutral", "legacy")
+
+
+def test_the_3d_and_live_pages_reach_only_their_own_site():
+    for name in ("model.html", "live.html"):
+        page = (ROOT / "cards" / name).read_text()
+        csp = re.search(r'Content-Security-Policy" content="([^"]+)"', page).group(1)
+        assert "http" not in csp and "*" not in csp and "default-src 'self'" in csp, name
+        assert not re.search(r'(src|href)="(https?:)?//', page), "no outside scripts, styles or models"
+    assert "checkCardEgg" in (ROOT / "cards" / "model.html").read_text() and "checkEdition" in (ROOT / "cards" / "model.html").read_text()
+
+
+def test_a_card_file_makes_an_apple_wallet_pass_unsigned_or_signed():
+    import datetime, io, tempfile, zipfile
+    from cryptography import x509
+    from cryptography.x509.oid import NameOID
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric import ec
+    pytest.importorskip("PIL")
+    card, ref, blob = _sample()
+    face = json.loads((ROOT / "api" / "v1" / "faces" / "first-edition" / f"{rc.card_id(card)}.json").read_text())
+    html = rc.cartridge(PAGE.read_text(), card, _files(card), rc.canonical_json(face).encode())
+    z = zipfile.ZipFile(io.BytesIO(rc.wallet_pass(html)))
+    names = set(z.namelist())
+    assert {"pass.json", "manifest.json", "icon.png", "icon@2x.png", "thumbnail.png"} <= names and "signature" not in names
+    man = json.loads(z.read("manifest.json"))
+    assert set(man) == names - {"manifest.json"} and all(hashlib.sha1(z.read(n)).hexdigest() == h for n, h in man.items())
+    p = json.loads(z.read("pass.json"))
+    assert p["formatVersion"] == 1 and p["barcodes"][0]["format"] == "PKBarcodeFormatQR" and p["description"].endswith(card["title"])
+    assert p["barcodes"][0]["message"] == rc.public_link(int(card["seed"]), face="first-edition")
+    assert any(f["value"] == face["number"] for f in p["generic"]["secondaryFields"])
+    assert any("signed by RAR" in f["value"] for f in p["generic"]["secondaryFields"]), "the seal checks, so the pass says so"
+    k = ec.generate_private_key(ec.SECP256R1()); name = x509.Name([x509.NameAttribute(NameOID.COMMON_NAME, "RAR test pass")])
+    now = datetime.datetime(2026, 1, 1)
+    cert = (x509.CertificateBuilder().subject_name(name).issuer_name(name).public_key(k.public_key()).serial_number(1)
+            .not_valid_before(now).not_valid_after(now + datetime.timedelta(days=3650)).sign(k, hashes.SHA256()))
+    pem = cert.public_bytes(serialization.Encoding.PEM)
+    kp = k.private_bytes(serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8, serialization.NoEncryption())
+    z2 = zipfile.ZipFile(io.BytesIO(rc.wallet_pass(html, "pass.example.test", "ABCDE12345", (pem, kp, pem))))
+    assert "signature" in z2.namelist() and json.loads(z2.read("pass.json"))["teamIdentifier"] == "ABCDE12345"
+    if shutil.which("openssl"):
+        with tempfile.TemporaryDirectory() as d:
+            for n in ("signature", "manifest.json"):
+                (Path(d) / n).write_bytes(z2.read(n))
+            r = subprocess.run(["openssl", "smime", "-verify", "-noverify", "-binary", "-inform", "DER", "-in", str(Path(d) / "signature"),
+                                "-content", str(Path(d) / "manifest.json"), "-out", "/dev/null"], capture_output=True, text=True)
+            assert r.returncode == 0, r.stderr

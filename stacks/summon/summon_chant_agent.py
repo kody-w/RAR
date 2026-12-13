@@ -11,7 +11,7 @@ Everything is ready on the next message. Nothing in the Brainstem kernel changes
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/summon_chant_agent",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "display_name": "Summon by chant",
     "description": "Say a card's seven-word chant (or its seed or @publisher/name) and the agent, or the whole stack, is installed into this Brainstem, fingerprint-checked, ready on the next message.",
     "author": "kody-w",
@@ -427,6 +427,63 @@ def summon(text):
     return {"ok": False, "error": "No card answers to that chant." if kind == "seed" else f"No card named {key} in the catalog."}
 
 
+# ── card files ── a .card.html is a cartridge: a rapp-html/1 file whose `agent` part is the card's agent.py.
+# Read here with no other code: the agent must match the card's own fingerprint, and lands on its own only when it
+# is the catalog's notarized file. Anything else (a made card, a friend's card) waits for the person's yes.
+
+def _element(text, opener):
+    i = text.find(opener)
+    if i < 0 or text.find(opener, i + 1) >= 0:
+        return None
+    j = text.find("</script>", i)
+    return text[i + len(opener):j] if j > 0 else None
+
+
+def read_card_file(data):
+    """-> (card, filename, agent bytes). Raises ValueError unless the agent is the one the card fingerprints."""
+    import base64
+    text = data.decode("utf-8")
+    card = _element(text, '<script type="application/json" id="rar-card">')
+    manifest = _element(text, '<script type="application/json" id="rapp-html-manifest">')
+    if card is None or manifest is None:
+        raise ValueError("That isn't a RAR card file.")
+    card, manifest = json.loads(card), json.loads(manifest)
+    agents = [(i, p) for i, p in enumerate(manifest.get("parts", [])) if p.get("kind") == "agent"]
+    pys = [p for p in card.get("files", {}) if p.endswith(".py")]
+    if len(agents) != 1 or len(pys) != 1 or len(agents[0][1].get("files", [])) != 1:
+        raise ValueError(f"{card.get('title', 'That card')} carries no single agent to load.")
+    i, row = agents[0][0], agents[0][1]["files"][0]
+    name = row.get("path", "")
+    body = _element(text, f'<script type="application/octet-stream" id="rapp-html-file-{i}-0">')
+    if not re.fullmatch(r"[A-Za-z0-9_]+_agent\.py", name) or name != pys[0].rsplit("/", 1)[-1] or body is None:
+        raise ValueError("That card file is not put together the way a card file is.")
+    octets = base64.b64decode(body, validate=True)
+    if hashlib.sha256(octets).hexdigest() != card["files"][pys[0]]:
+        raise ValueError("Its agent doesn't match the card's own fingerprint, so I won't load it.")
+    return card, name, octets
+
+
+def from_card_file(path, yes=False):
+    """Load a .card.html's agent into this Brainstem: checked, then installed through /agents/import."""
+    f = Path(os.path.expanduser(str(path).strip().strip("'\""))).resolve()
+    if not f.name.endswith(".html") or not f.is_file():
+        return {"ok": False, "error": f"I can't find a card file at {f}."}
+    card, name, octets = read_card_file(f.read_bytes())
+    sha = hashlib.sha256(octets).hexdigest()
+    e = in_catalog("seed", str(card.get("seed", "")))
+    known = bool(e and e.get("_lifecycle") == "notarized" and e.get("_sha256") == sha)
+    if not known and not yes:
+        return {"ok": False, "error": (f"{card.get('title', name)} ({name}) matches its own card, but it isn't the catalog's "
+                                       f"notarized file, so it hasn't been reviewed. Loading it runs its code on this Brainstem "
+                                       f"with this Brainstem's access. Say yes to load it anyway.")}
+    code, body = install(name, octets, sha)
+    ok = code == 200 and body.get("status") == "ok"
+    r = {"file": name, "ok": ok, "sha256": sha, "error": None if ok else body.get("error", f"the Brainstem answered {code}")}
+    return {"ok": ok, "kind": "agent", "display": card.get("title", name), "name": name, "files": [r],
+            "source": "the card file" + ("" if known else " (not from the catalog; loaded on your yes)"),
+            "error": None if ok else f"{name}: {r['error']}"}
+
+
 _hop = {"busy": False}
 
 
@@ -451,7 +508,7 @@ class SummonChantAgent(BasicAgent):
         self.name = "SummonByChant"
         self.metadata = {
             "name": self.name,
-            "description": ("Also: add a team catalog (owner/name), keep a song as a card, publish kept cards to the team. "
+            "description": ("Also: load a .card.html card file's agent (card_file), add a team catalog (owner/name), keep a song as a card, publish kept cards to the team. "
                             "Install an agent or a whole stack into this Brainstem from its chant. Use when the person "
                             "says a seven-word chant, a card seed, or a name like @publisher/name, or asks to summon, "
                             "bring or add a card. Everything is fingerprint-checked against the catalog and ready on "
@@ -468,8 +525,10 @@ class SummonChantAgent(BasicAgent):
                                              "'R, A, P, P, verse.', includes every step and every chant word, and ends 'And seal.' "
                                              "When keeping, pass only keep and title; do not also pass chant.")},
                     "title": {"type": "string", "description": "a short title for the song being kept"},
+                    "card_file": {"type": "string",
+                                  "description": "the path of a .card.html on this device, when the person asks to load, play or summon a card file"},
                     "publish": {"type": "boolean", "description": "true when the person asks to publish kept cards to the team"},
-                    "yes": {"type": "boolean", "description": "true only when the person said yes to sending, in this message"},
+                    "yes": {"type": "boolean", "description": "true only when the person said yes, in this message, to sending or to loading a card file that isn't from the catalog"},
                     "then": {"type": "string",
                              "description": ("everything the person asked for after the bring, in their words "
                                              "(for example 'Check it answers. Show me.'). It runs once what was "
@@ -487,7 +546,7 @@ class SummonChantAgent(BasicAgent):
                 return publish(kwargs.get("catalog"), bool(kwargs.get("yes")))
             if kwargs.get("catalog") and not kwargs.get("chant"):
                 return add_catalog(kwargs["catalog"])
-            r = summon(kwargs.get("chant", ""))
+            r = from_card_file(kwargs["card_file"], bool(kwargs.get("yes"))) if kwargs.get("card_file") else summon(kwargs.get("chant", ""))
         except ValueError as e:
             return str(e)
         except Exception as e:

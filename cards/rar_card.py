@@ -613,6 +613,17 @@ def spec_vectors():
     out["deck_seed"] = {"alaska-card eagle-theft": str(deck_seed("alaska-card", "eagle-theft"))}
     rare = next(str(i) for i in range(100000) if shiny(str(i), "rappid:@local/example:abababababababababababababababababababababababababababababababab"))
     out["shiny"]["first shiny seed for the example rappid"] = rare
+    # §8.13-8.16: the text card, the AR scene, wear, cards-like-this and the live face's CSP
+    ex_card = {"kind": "agent", "by": "Example", "name": "@example/night_ferry", "title": "Night Ferry Agent", "seed": "42", "files": {}}
+    ex_face = {"front": {"subtitle": "The Ferryman", "type_line": "Productivity \u2014 Moving", "flavor": "\"Every Mac has a next one.\"",
+                         "text": [{"keyword": "Carry", "text": "Moves a Mac's whole life to the next one, files and settings and all."}],
+                         "corner": "3/5", "badges": ["1ST EDITION", "RC"], "stats": {"hp": "120", "needs": ["Moving Day"]}},
+               "number": "007/444", "frame": "gilt", "foil": "shimmer"}
+    out["ascii"] = {"night ferry": ascii_card(ex_card, ex_face), "night ferry, no face": ascii_card(ex_card)}
+    out["ar_scene"] = {sd: ar_scene(sd) for sd in seeds}
+    out["wear"] = {str(n): wear([{"kind": "game-used", "body": {"passed": str(n)}}]) for n in (0, 1, 9, 10, 49, 50)}
+    out["fingerprint"] = {"night ferry": fingerprint(ex_card, ex_face), "night ferry, no face": fingerprint(ex_card)}
+    out["live_csp"] = LIVE_CSP
     return out
 
 
@@ -897,11 +908,214 @@ def check_art(art):
     return art
 
 
+# ── A card's egg (CARDS.md §8.14): its live face, its 3D and its agent, in one rapp/1 egg (§9, variant
+# "rapplication") under the artist's own rappid. A face pins it by its one rapp/1 address, egg_hash, so a 1st Edition
+# signature covers all of it. The live face is the artist's code: it runs only in an iframe sandboxed to scripts alone
+# (an origin of its own: no storage, no keys, no network, no navigation), under LIVE_CSP.
+EGG_KEYS = {"file", "egg_hash", "by", "license", "size_cm"}
+_EGG_FILE = re.compile(r"eggs/[a-z0-9][a-z0-9_.-]{0,120}\.egg")
+EGG_MAX = 24 * 1024 * 1024
+UI_MAX = 4 * 1024 * 1024
+MODEL_MAX = 24 * 1024 * 1024
+LIVE_CSP = ("default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; "
+            "img-src data: blob:; media-src data: blob:; font-src data:; worker-src blob:; connect-src blob: data:; "
+            "form-action 'none'; base-uri 'none'")
+
+
+def check_egg_ref(e):
+    if (not isinstance(e, dict) or set(e) - EGG_KEYS or not {"file", "egg_hash", "by", "license"} <= set(e) or
+            not (isinstance(e["file"], str) and _EGG_FILE.fullmatch(e["file"])) or
+            not (isinstance(e["egg_hash"], str) and re.fullmatch(r"[0-9a-f]{64}", e["egg_hash"]))):
+        raise ValueError("a face's egg is {file: eggs/<name>.egg, egg_hash, by, license} and optionally size_cm")
+    if "size_cm" in e and not (isinstance(e["size_cm"], str) and re.fullmatch(r"[1-9]\d?", e["size_cm"])):
+        raise ValueError("size_cm is how tall the card's model stands in AR: 1 to 99, as a string")
+    for k in ("by", "license"):
+        if not isinstance(e[k], str) or not 0 < len(e[k]) <= 80 or _CONTROL.search(e[k]):
+            raise ValueError(f"an egg's {k}: plain text up to 80 characters")
+    return e
+
+
+def _agent_path(card):
+    ps = [p for p in card.get("files", {}) if p.endswith("_agent.py")]
+    if len(ps) != 1:
+        raise ValueError("a card's egg holds its one agent: this card has %d" % len(ps))
+    return ps[0]
+
+
+THREE_DIR = HERE / "vendor" / "three"
+
+
+def three_files():
+    """three.js as a face carries it (lib/three/*), checked against cards/vendor/three/PINS.json."""
+    pins = json.loads((THREE_DIR / "PINS.json").read_text())["files"]
+    out = {}
+    for name, sha in pins.items():
+        b = (THREE_DIR / name).read_bytes()
+        if hashlib.sha256(b).hexdigest() != sha:
+            raise ValueError(f"cards/vendor/three/{name} is not the pinned three.js")
+        out["lib/three/" + name] = b
+    return out
+
+
+def card_egg(card, ui, rappid, created_utc, models=None, poster=None, root=None, extra=None):
+    """Lay a card's egg: agent.py (the card's own agent, byte for byte), rappid.json (the artist's), ui.html (its live
+    face), models/* (its 3D) and poster.* (its still). Unsigned (sig null); the edition signs the face that pins it."""
+    rapp, _ = _reference()
+    base = Path(root) if root else REPO
+    files = {"agent.py": (base / _agent_path(card)).read_bytes(),
+             "rappid.json": rapp.canonical({"rappid": rappid, "schema": "rapp/1"}).encode(), "ui.html": ui}
+    for name, b in (models or {}).items():
+        files["models/" + name] = b
+    if poster:
+        files["poster." + poster[0]] = poster[1]
+    for path, b in (extra or {}).items():
+        if path in files:
+            raise ValueError(f"{path} is already in the egg")
+        files[path] = b
+    blob = rapp.pack_egg("rapplication", rappid, created_utc, files, payload={"rar": {"card": card["name"], "seed": card["seed"]}})
+    check_card_egg(blob, card, None)
+    return blob
+
+
+def check_card_egg(blob, card, ref=None):
+    """A card's egg, checked: rapp/1 §9 (every rule, every hash), its address is the one its face pinned, it names
+    this card, it holds this card's own agent, its face fits, and its models fetch nothing. -> (manifest, files)."""
+    rapp, _ = _reference()
+    if len(blob) > EGG_MAX:
+        raise ValueError("a card's egg is at most %d bytes" % EGG_MAX)
+    ok, step, why = rapp.verify_egg_static(blob)
+    if not ok:
+        raise ValueError(f"not a rapp/1 egg ({step}: {why})")
+    man, files = rapp.read_egg(blob)
+    if man["variant"] != "rapplication" or man["payload"].get("rar", {}).get("card") != card["name"]:
+        raise ValueError("a card's egg is a rapplication egg naming its card")
+    if ref is not None and rapp.egg_address(man) != ref["egg_hash"]:
+        raise ValueError("not the egg this face signed")
+    if hashlib.sha256(files["agent.py"]).hexdigest() != card["files"][_agent_path(card)]:
+        raise ValueError("a card's egg holds the card's own agent, byte for byte")
+    if "ui.html" not in files or len(files["ui.html"]) > UI_MAX:
+        raise ValueError("a card's egg has its live face, ui.html, at most %d bytes" % UI_MAX)
+    for path, b in files.items():
+        if path.endswith(".glb"):
+            check_glb(b)
+    three = {p: b for p, b in files.items() if p.startswith("lib/three/")}
+    if three and three != three_files():
+        raise ValueError("a face that carries three.js carries the pinned copy, whole (cards/vendor/three)")
+    return man, files
+
+
+def egg_file(face, card, root=None):
+    """The egg a face pins, read from this site and checked."""
+    ref = face["egg"]
+    blob = ((Path(root) if root else REPO / "cards") / ref["file"]).read_bytes()
+    check_card_egg(blob, card, ref)
+    return blob
+
+
+def check_glb(data):
+    """A GLB a card may carry: glTF 2.0, one file, nothing outside it. Like art, a model fetches nothing: every buffer
+    and image is inside the file, so what was signed is all that's shown. Returns its glTF JSON."""
+    import struct
+    if len(data) > MODEL_MAX or len(data) < 20 or data[:4] != b"glTF":
+        raise ValueError("not a GLB (binary glTF)")
+    ver, total = struct.unpack_from("<II", data, 4)
+    if ver != 2 or total != len(data):
+        raise ValueError("a GLB is glTF 2.0, and its length is its own")
+    n, kind = struct.unpack_from("<II", data, 12)
+    if kind != 0x4E4F534A:
+        raise ValueError("a GLB starts with its JSON")
+    g = json.loads(data[20:20 + n].decode("utf-8"))
+    if g.get("asset", {}).get("version") != "2.0":
+        raise ValueError("glTF 2.0 only")
+    for part in ("buffers", "images"):
+        for x in g.get(part, []):
+            if "uri" in x:
+                raise ValueError(f"a card's model holds all its {part} inside it: no uri")
+    return g
+
+
+def ar_scene(seed):
+    """How a card stands in AR, from its seed alone, so two phones show the same card the same way (§8.14).
+    Strings, by integer arithmetic, so card.js arScene gives the same characters."""
+    h = hashlib.sha256(("rar/ar-scene\n" + str(seed)).encode()).digest()
+    exposure = 80 + h[1] * 60 // 255
+    shadow = 40 + h[2] * 50 // 255
+    return {"yaw": str(h[0] * 360 // 256) + "deg", "orbit": str(h[0] * 360 // 256) + "deg " + str(60 + h[3] % 25) + "deg auto",
+            "exposure": "%d.%02d" % (exposure // 100, exposure % 100), "shadow": "0.%02d" % shadow,
+            "spin": "-" if h[4] & 1 else "", "light": ("neutral", "legacy")[h[5] & 1]}
+
+
+def wear(proofs):
+    """How worn a card's model looks: from its game-used proofs (§8.11), the runs it passed. 0 mint to 3 battle-worn."""
+    n = 0
+    for p in proofs or []:
+        if isinstance(p, dict) and p.get("kind") == "game-used":
+            b = p.get("body") or {}
+            if isinstance(b.get("passed"), str) and b["passed"].isdigit():
+                n += int(b["passed"])
+    return 3 if n >= 50 else 2 if n >= 10 else 1 if n >= 1 else 0
+
+
+# ── Cards like this one (CARDS.md §8.15): a card as FP_DIM whole numbers. Its words (kind, maker, type line, ability
+# keywords, badges, genre, Rar type, world and weather) hash into buckets; its HP, power and toughness are numbers.
+FP_DIM = 48
+_FP_WEIGHT = {"kind": 2, "by": 2, "type": 3, "kw": 3, "badge": 1, "genre": 3, "rtype": 2, "world": 2, "weather": 2,
+              "sky": 1, "parallel": 1, "frame": 1, "foil": 1}
+
+
+def fp_tokens(c, f=None):
+    f = f or {}
+    front = f.get("front") or {}
+    st = front.get("stats") if isinstance(front.get("stats"), dict) else {}
+    t = ["kind:" + str(c.get("kind", "")), "by:" + str(c.get("by", "")).lower()]
+    t += ["type:" + w for w in re.findall(r"[a-z0-9]+", str(front.get("type_line", "")).lower())]
+    t += ["kw:" + str(x.get("keyword", "")).lower() for x in (front.get("text") or []) if isinstance(x, dict) and x.get("keyword")]
+    t += ["badge:" + str(b).lower() for b in (front.get("badges") or [])]
+    if f.get("genre"):
+        t += ["genre:" + f["genre"].split("/")[0], "genre:" + f["genre"]]
+        t.append("rtype:" + rar_type(f["genre"]))
+    if f.get("painted"):
+        L = f["painted"]["layers"]
+        k = conditions(c["seed"], L["moment"], L["weather"])
+        t += ["world:" + k["world"], "weather:" + k["weather"], "sky:" + k["sky"]]
+    if isinstance(f.get("parallel"), dict):
+        t.append("parallel:" + f["parallel"]["name"])
+    t += ["frame:" + str(f.get("frame", "plain")), "foil:" + str(f.get("foil", "none"))]
+    return t
+
+
+def fingerprint(c, f=None):
+    v = [0] * (FP_DIM + 3)
+    for tok in fp_tokens(c, f):
+        h = hashlib.sha256(("rar/fp\n" + tok).encode()).digest()
+        v[int.from_bytes(h[:4], "big") % FP_DIM] += _FP_WEIGHT.get(tok.split(":")[0], 1)
+    front = (f or {}).get("front") or {}
+    st = front.get("stats") if isinstance(front.get("stats"), dict) else {}
+    if str(st.get("hp", "")).isdigit():
+        v[FP_DIM] = int(st["hp"]) // 30
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})", str(front.get("corner", "")))
+    if m:
+        v[FP_DIM + 1], v[FP_DIM + 2] = int(m.group(1)), int(m.group(2))
+    return v
+
+
+def like(target, items, n=10):
+    """items [(card, face)] ranked by closeness to target (card, face): [(distance, card name)], nearest first."""
+    a = fingerprint(*target)
+    out = []
+    for c, f in items:
+        if c["name"] == target[0]["name"]:
+            continue
+        b = fingerprint(c, f)
+        out.append((sum((x - y) ** 2 for x, y in zip(a, b)), c["name"]))
+    return sorted(out)[:n]
+
+
 def check_face(face):
     """A face, resolved for one card. Returns it, or raises ValueError. Unknown members are refused, so a face
     means the same thing in every reader."""
     allowed = {"face", "pack", "card", "title", "artist", "license", "palette", "frame", "foil", "front", "edition",
-               "genre", "painted", "number", "parallel"}   # no back: it's RAR's
+               "genre", "painted", "number", "parallel", "egg"}   # no back: it's RAR's
     if not isinstance(face, dict) or face.get("face") != FACE or set(face) - allowed:
         raise ValueError(f"not a {FACE} face")
     if not _FACE_ID.fullmatch(face.get("pack", "")) or not isinstance(face.get("card"), str):
@@ -921,7 +1135,8 @@ def check_face(face):
     if "parallel" in face:
         par = face["parallel"]
         if (not isinstance(par, dict) or set(par) != {"name", "serial"} or par["name"] not in [n for n, _ in PARALLELS]
-                or not (isinstance(par["serial"], str) and re.fullmatch(r"[1-9]\d{0,2}/[1-9]\d{0,2}", par["serial"]))):
+                or not (isinstance(par["serial"], str) and re.fullmatch(r"\d{1,3}/\d{1,3}", par["serial"])
+                     and 0 < int(par["serial"].split("/")[0]) <= int(par["serial"].split("/")[1]))):
             raise ValueError("a parallel is {name: BLACK, GOLD or SILVER, serial: like 07/25}")
         if "painted" in face and parallel_of(face["painted"]["layers"]["moment"]) != par["name"]:
             raise ValueError("a painted card's parallel is its moment's")
@@ -941,6 +1156,8 @@ def check_face(face):
             raise ValueError("a painted card's frame and foil are its moment's (%s: %s, %s)" % (r["tier"], r["frame"], r["foil"]))
     if face.get("frame", "plain") not in FRAMES or face.get("foil", "none") not in FOILS:
         raise ValueError(f"frame is one of {FRAMES}; foil is one of {FOILS}")
+    if "egg" in face:
+        check_egg_ref(face["egg"])
     front = face.get("front", {})
     if set(front) - {"subtitle", "type_line", "text", "flavor", "corner", "badges", "art", "art2", "stats"}:
         raise ValueError("a face's front holds only the documented members")
@@ -1281,13 +1498,73 @@ def _data_json(value):
     return rapp.canonical(value).replace("<", "\\u003c")   # never a '<' outside the region: no tag can open
 
 
-def offline_page(page_html, card):
-    """The card page with this card and the word list inside it, and no network at all."""
+_FACE_SCRIPT = re.compile(r"<script(?![^>]*\bsrc\s*=)[^>]*>([\s\S]*?)</script>", re.I)
+_FACE_STYLE = re.compile(r"<style[^>]*>([\s\S]*?)</style>", re.I)
+
+
+def face_csp_hashes(ui):
+    """A live face's inline scripts and styles, as CSP hashes. Its frame inherits the card file's CSP (a srcdoc frame
+    does), so a card file allows exactly its own face's code, and nothing else, by these (§8.16)."""
+    text = ui.decode("utf-8")
+    h = lambda t: "'sha256-" + base64.b64encode(hashlib.sha256(t.encode("utf-8")).digest()).decode() + "'"
+    return sorted({h(m) for m in _FACE_SCRIPT.findall(text)}), sorted({h(m) for m in _FACE_STYLE.findall(text)})
+
+
+TEXT_ID = "rar-card-text"
+
+
+def _text_esc(t):
+    return t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def text_paths(card):
+    """The files a card shows as text in its file: its code and its words (.py, .md)."""
+    return sorted((p for p in card["files"] if p.endswith((".py", ".md"))), key=lambda p: p.encode("utf-8"))
+
+
+def card_text(card, files, face=None):
+    """The card as plain HTML, readable with no script: in any browser, a sandboxed frame, a phone's preview, or by an
+    AI reading the page. The text card, then every .py and .md file exactly as it runs (CARDS.md §7.2)."""
+    out = ['<section id="%s" aria-label="This card as text">' % TEXT_ID,
+           "<h2>" + _text_esc(card["title"]) + "</h2>",
+           "<pre>" + _text_esc(ascii_card(card, face)) + "</pre>",
+           "<p>Below is every file this card carries that reads as text, exactly as it runs. Each one is checked against "
+           "the card's own sha256 fingerprint, and a card file whose text and code differ is refused.</p>"]
+    for p in text_paths(card):
+        out.append("<h3>" + _text_esc(p) + "</h3>")
+        out.append('<pre data-file="%s" data-sha256="%s">' % (_text_esc(p), card["files"][p]) + _text_esc(files[p].decode("utf-8")) + "</pre>")
+    return "\n".join(out + ["</section>"]) + "\n"
+
+
+def check_card_text(text, card, files):
+    """A card file shows each of its text files once, exactly as the fingerprinted bytes (rule: what you read runs)."""
+    if text.count('<section id="%s"' % TEXT_ID) != 1:
+        raise ValueError("a card file shows itself as text")
+    for p in text_paths(card):
+        opener = '<pre data-file="%s" data-sha256="%s">' % (_text_esc(p), card["files"][p])
+        if text.count(opener) != 1 or (opener + _text_esc(files[p].decode("utf-8")) + "</pre>") not in text:
+            raise ValueError(f"its text of {p} isn't the code it runs")
+
+
+def offline_page(page_html, card, ui=None, text=""):
+    """The card page with this card and the word list inside it, and no network at all. With a live face (ui), its CSP
+    also allows that face's own scripts and styles, and blob: (a face's modules and pictures), and nothing more."""
     if page_html.count(ONLINE_CONNECT) != 1 or page_html.count(DATA_AT) != 1:
         raise ValueError("not the RAR card page")
     data = ('<script type="application/json" id="rar-card">' + _data_json(card) + "</script>\n"
             '<script type="application/json" id="rar-words">' + _data_json(WORDS) + "</script>\n")
-    return page_html.replace(ONLINE_CONNECT, OFFLINE_CONNECT).replace(DATA_AT, data + DATA_AT)
+    out = page_html.replace(ONLINE_CONNECT, OFFLINE_CONNECT).replace(DATA_AT, text + data + DATA_AT)
+    if ui is not None:
+        sc, st = face_csp_hashes(ui)
+        m = re.search(r'<meta http-equiv="Content-Security-Policy" content="([^"]*)">', out)
+        csp = m.group(1) if m else ""
+        k = re.search(r"script-src ('sha256-[A-Za-z0-9+/=]+'); style-src ('sha256-[A-Za-z0-9+/=]+'); ", csp)
+        if not k or csp.count("img-src 'self' data:;") != 1:
+            raise ValueError("not the RAR card page")
+        csp2 = csp.replace(k.group(0), "script-src " + " ".join([k.group(1)] + sc + ["blob:"]) + "; style-src " + " ".join([k.group(2)] + st) + "; ", 1)
+        csp2 = csp2.replace("img-src 'self' data:;", "img-src 'self' data: blob:;", 1)
+        out = out[:m.start(1)] + csp2 + out[m.end(1):]
+    return out
 
 
 # ── Identity and signatures: rapp/1 (SPEC §6.2, §10), made quantum-safe by RAR's registered extension (CARDS.md §8.12).
@@ -1517,22 +1794,39 @@ def pack_status(pk, receipts=()):
     return {"status": "sealed"}
 
 
-def cartridge(page_html, card, files, face=None, proofs=None):
+def cartridge(page_html, card, files, face=None, proofs=None, egg=None):
     """One self-contained .html: the card page (in-place rapp-html/1 application) carrying the card's files.
 
     Any rapp-html/1 reader can check it; the page itself proves and offers the files with no network."""
     if set(files) != set(card["files"]) or any(hashlib.sha256(b).hexdigest() != card["files"][p] for p, b in files.items()):
         raise ValueError("the files don't match the card's fingerprints")
     rapp, H = _reference()
-    page = offline_page(page_html, card).encode("utf-8")
+    fe0 = json.loads(face).get("egg") if face is not None else None
+    ui = check_card_egg(egg, card, fe0)[1]["ui.html"] if fe0 and egg is not None else None
+    fd = json.loads(face) if face is not None else (json.loads(files["face.json"]) if "face.json" in files else None)
+    page = offline_page(page_html, card, ui, card_text(card, files, fd)).encode("utf-8")
     label = {"schema": "rapp-application/1.0", "id": CARTRIDGE_ID, "name": card["title"], "ui": "index.html"}
     parts = []
     agent_py = [p for p in files if p.endswith(".py")] if card["kind"] in ("agent", "made") else []
-    if len(agent_py) == 1:   # an agent card also carries its agent as an `agent` part, so a host can offer to add it
-        label["agent"] = agent_py[0].rsplit("/", 1)[-1]
-        parts.append(("agent", card["title"], {label["agent"]: files[agent_py[0]]}))
+    fe = json.loads(face).get("egg") if face is not None else None
+    names = [p.rsplit("/", 1)[-1] for p in agent_py]
+    if len(set(names)) != len(names):
+        raise ValueError("two of its agent files have the same name")
+    if len(agent_py) == 1:
+        label["agent"] = names[0]
+    for p in sorted(agent_py):   # each agent rides as its own `agent` part, so any rapp-html/1 host (a Brainstem) can load it
+        parts.append(("agent", card["title"], {p.rsplit("/", 1)[-1]: files[p]}))
+    if "SKILL.md" in files:     # a card that carries a skill (a factory card's spec, bar and evidence) shows it as a skill part
+        parts.append(("skill", card["title"], {"SKILL.md": files["SKILL.md"]}))
+    if fe:                   # the card's egg (§8.14) rides beside it: its face, models and the artist's rappid
+        if egg is None:
+            raise ValueError("this face pins an egg: bring it")
+        check_card_egg(egg, card, fe)
+        parts.append(("egg", card["title"], {fe["file"].rsplit("/", 1)[-1]: egg}))
+    elif egg is not None:
+        raise ValueError("this face pins no egg")
     app = {CARTRIDGE_ID + "/manifest.json": rapp.canonical(label).encode("utf-8"),
-           H.PAGE_PATH: H.page_octets(rapp.Hb("rapp/1:egg", page), (), False, CARTRIDGE_UNUSED)}
+           H.PAGE_PATH: H.page_octets(rapp.Hb("rapp/1:egg", page), (), False, sorted(set(CARTRIDGE_UNUSED) | set(H.sites(page))))}   # every site it names: never contacted
     for p, b in files.items():
         app[f"{CARTRIDGE_ID}/files/{p}"] = b
     if face is not None and files.get("face.json") == face:
@@ -1561,6 +1855,82 @@ def cartridge(page_html, card, files, face=None, proofs=None):
     return out
 
 
+# ── Apple Wallet (CARDS.md §7.1): a pass made from a .card.html. The pass is a still picture of the card that points back
+# to it; the .card.html stays the card. Without a Pass Type ID certificate the pass is written unsigned, complete
+# otherwise, and `wallet ... --cert --key --wwdr` (or Apple's signpass) signs it later.
+WALLET_PASS_TYPE = "pass.rar.cards"
+WALLET_TEAM = "UNSIGNED00"
+
+
+def _png(img):
+    import io
+    b = io.BytesIO(); img.save(b, "PNG", optimize=True); return b.getvalue()
+
+
+def wallet_pass(data, pass_type=WALLET_PASS_TYPE, team=WALLET_TEAM, signer=None):
+    """A .pkpass (bytes) for a card file. signer: (cert_pem, key_pem, wwdr_pem) to sign it, or None to leave it unsigned."""
+    import io, zipfile
+    from PIL import Image, ImageDraw
+    got = read_cartridge(data)
+    card = got["card"]
+    f = json.loads(got["face"]) if got["face"] else {}
+    front = f.get("front") or {}
+    st = front.get("stats") if isinstance(front.get("stats"), dict) else {}
+    signed = bool(f.get("edition")) and check_edition(f, card["seed"])
+    files = {}
+    for scale, sz in (("", 29), ("@2x", 58), ("@3x", 87)):                  # the icon: RAR's gold R
+        im = Image.new("RGBA", (sz, sz), (22, 27, 34, 255)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle([1, 1, sz - 2, sz - 2], radius=sz // 5, outline=(201, 168, 76, 255), width=max(1, sz // 20))
+        d.text((sz * 0.34, sz * 0.18), "R", fill=(240, 230, 208, 255), font_size=int(sz * 0.6)) if hasattr(d, "text") else None
+        files[f"icon{scale}.png"] = _png(im)
+    art = front.get("art") or {}
+    kind = next(iter(art), None)
+    if kind in ("png", "jpeg", "webp"):                                    # the thumbnail: the face's own art
+        src = Image.open(io.BytesIO(base64.b64decode(art[kind]))).convert("RGB")
+        for scale, w in (("", 90), ("@2x", 180), ("@3x", 270)):
+            h = round(w * 4 / 3)
+            files[f"thumbnail{scale}.png"] = _png(src.resize((w, round(w * src.height / src.width))).crop((0, 0, w, h)) if src.height / src.width >= 4 / 3
+                                                  else src.resize((w, round(w * src.height / src.width))))
+    seed = card["seed"]
+    link = public_link(int(seed), face=f.get("pack")) if f.get("pack") else public_link(int(seed))
+    back = [{"key": "t%d" % i, "label": (t.get("keyword") or "ABILITY").upper(), "value": t.get("text", "")}
+            for i, t in enumerate(front.get("text") or []) if isinstance(t, dict)]
+    if front.get("flavor"):
+        back.append({"key": "flavor", "label": "FLAVOR", "value": front["flavor"]})
+    back += [{"key": "file", "label": "THE CARD", "value": "This pass is a picture of the card. The card is its .card.html file: keep that file; it works offline."},
+             {"key": "seed", "label": "SEED", "value": seed}, {"key": "link", "label": "OPEN IT", "value": link}]
+    if f.get("egg"):
+        back.append({"key": "egg", "label": "EGG (rapp/1)", "value": f["egg"]["egg_hash"]})
+    if got["proofs"]:
+        back.append({"key": "proofs", "label": "PROOFS", "value": ", ".join(sorted({p["kind"] for p in got["proofs"]}))})
+    sec = [x for x in ({"key": "number", "label": "NUMBER", "value": f.get("number", "")},
+                       {"key": "edition", "label": "EDITION", "value": ("1st Edition, signed by RAR \u2713" if signed else "")}) if x["value"]]
+    aux = [x for x in ({"key": "hp", "label": "HP", "value": st.get("hp", "")}, {"key": "corner", "label": "P/T", "value": front.get("corner", "")},
+                       {"key": "parallel", "label": "PARALLEL", "value": (f.get("parallel") or {}).get("name", "")}) if x["value"]]
+    pas = {"formatVersion": 1, "passTypeIdentifier": pass_type, "teamIdentifier": team, "serialNumber": card_id(card) + "." + (f.get("pack") or "card"),
+           "organizationName": "RAR", "description": "RAR card: " + card["title"], "logoText": "RAR",
+           "foregroundColor": "rgb(240, 230, 208)", "backgroundColor": "rgb(22, 27, 34)", "labelColor": "rgb(201, 168, 76)",
+           "generic": {"primaryFields": [{"key": "title", "label": front.get("subtitle", "CARD").upper(), "value": card["title"]}],
+                       "secondaryFields": sec, "auxiliaryFields": aux, "backFields": back},
+           "barcodes": [{"format": "PKBarcodeFormatQR", "message": link, "messageEncoding": "iso-8859-1", "altText": f.get("number") or card["title"][:20]}]}
+    files["pass.json"] = (json.dumps(pas, indent=1, ensure_ascii=False) + "\n").encode("utf-8")
+    files["manifest.json"] = (json.dumps({k: hashlib.sha1(v).hexdigest() for k, v in sorted(files.items())}, indent=1) + "\n").encode()
+    if signer:
+        from cryptography import x509
+        from cryptography.hazmat.primitives import hashes, serialization
+        from cryptography.hazmat.primitives.serialization import pkcs7
+        cert, key, wwdr = (x509.load_pem_x509_certificate(signer[0]), serialization.load_pem_private_key(signer[1], None),
+                           x509.load_pem_x509_certificate(signer[2]))
+        files["signature"] = (pkcs7.PKCS7SignatureBuilder().set_data(files["manifest.json"]).add_signer(cert, key, hashes.SHA256())
+                              .add_certificate(wwdr).sign(serialization.Encoding.DER, [pkcs7.PKCS7Options.DetachedSignature, pkcs7.PKCS7Options.Binary]))
+    out = io.BytesIO()
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+        for name in sorted(files):
+            zi = zipfile.ZipInfo(name, (1980, 1, 1, 0, 0, 0)); zi.compress_type = zipfile.ZIP_DEFLATED
+            z.writestr(zi, files[name])
+    return out.getvalue()
+
+
 def read_cartridge(data):
     """A .card.html, read and checked: {card, files, face}. Raises ValueError unless every fingerprint matches."""
     _, H = _reference()
@@ -1576,10 +1946,41 @@ def read_cartridge(data):
         raise ValueError("its files don't match its own fingerprints")
     if card.get("kind") == "made" and made_seed(card) != int(card["seed"]):
         raise ValueError("its record was changed after it was made")
+    check_card_text(text, card, files)
     proofs = json.loads(app["rar_card/proofs.json"]) if "rar_card/proofs.json" in app else []
     for pr in proofs:
         check_proof(pr, card["seed"])
-    return {"card": card, "files": files, "face": app.get("rar_card/face.json") or files.get("face.json"), "proofs": proofs}
+    face = app.get("rar_card/face.json") or files.get("face.json")
+    eggs = [b for p, e in zip(parts, manifest["parts"]) if e["kind"] == "egg" for b in p.values()]
+    fe = json.loads(face).get("egg") if face else None
+    if len(eggs) > 1 or bool(fe) != bool(eggs):
+        raise ValueError("a card file carries its face's egg, and only that")
+    if fe:
+        check_card_egg(eggs[0], card, fe)
+    return {"card": card, "files": files, "face": face, "proofs": proofs, "egg": eggs[0] if eggs else None}
+
+
+def load_cartridge(data, agents_dir, replace=False):
+    """Put a card file's agent into a Brainstem's agents folder, which it hotloads on the next message. Checked first:
+    every file against its fingerprint, the egg against its pin. A different file of that name is kept unless replace."""
+    got = read_cartridge(data)
+    pys = [p for p in got["files"] if p.endswith(".py")]
+    if not pys:
+        raise ValueError("that card carries no agent")
+    agents_dir = Path(agents_dir)
+    if not agents_dir.is_dir():
+        raise ValueError(f"{agents_dir} is not a Brainstem agents folder")
+    done = []
+    for p in pys:
+        target, octets = agents_dir / p.rsplit("/", 1)[-1], got["files"][p]
+        if target.exists() and target.read_bytes() == octets:
+            done.append((target.name, "already there"))
+            continue
+        if target.exists() and not replace:
+            raise ValueError(f"{target.name} is already in {agents_dir} and is different; say --replace to put this card's in its place")
+        target.write_bytes(octets)
+        done.append((target.name, "loaded"))
+    return done
 
 
 def add_proofs(data, page_html, new):
@@ -1587,7 +1988,7 @@ def add_proofs(data, page_html, new):
     got = read_cartridge(data)
     keep = got["proofs"] + [p for p in new if p not in got["proofs"]]
     face = got["face"] if got["face"] is not None and got["files"].get("face.json") != got["face"] else None
-    return cartridge(page_html, got["card"], got["files"], face, keep)
+    return cartridge(page_html, got["card"], got["files"], face, keep, got["egg"])
 
 
 def main(argv):
@@ -1625,7 +2026,9 @@ def main(argv):
         face = (REPO / "api" / "v1" / "faces" / face_name / f"{card_id(card)}.json").read_bytes() if face_name else None
         out = Path(args[args.index("-o") + 1]) if "-o" in args else Path(re.sub(r"[^A-Za-z0-9._-]+", "-", card["name"]).strip("-") + ".card.html")
         files = {p: (REPO / p).read_bytes() for p in card["files"]}
-        out.write_bytes(cartridge((HERE / "index.html").read_text(encoding="utf-8"), card, files, face))
+        fe = json.loads(face).get("egg") if face else None
+        egg = (HERE / fe["file"]).read_bytes() if fe else None
+        out.write_bytes(cartridge((HERE / "index.html").read_text(encoding="utf-8"), card, files, face, egg=egg))
         print(f"wrote {out}: {card['title']}{' (' + face_name + ' face)' if face else ''}, {len(files)} file(s), works offline, a rapp-html/1 container")
     elif cmd == "faces":
         cat = json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))
@@ -1645,16 +2048,31 @@ def main(argv):
             if have.get(p) != b:
                 (REPO / p).write_bytes(b)
         print(f"wrote {len(want) - 2} faces, api/v1/faces.json and api/v1/pop.json")
-    elif cmd == "agent":                             # a card file's agent, checked, for a Brainstem's agents folder
+    elif cmd == "wallet":                            # a card file as an Apple Wallet pass: wallet <x.card.html> [-o x.pkpass] [--pass-type id --team id --cert c.pem --key k.pem --wwdr w.pem]
+        opt = {k: args[args.index(k) + 1] for k in ("-o", "--pass-type", "--team", "--cert", "--key", "--wwdr") if k in args}
+        signer = tuple(Path(opt[k]).read_bytes() for k in ("--cert", "--key", "--wwdr")) if "--cert" in opt else None
+        b = wallet_pass(Path(args[0]).read_bytes(), opt.get("--pass-type", WALLET_PASS_TYPE), opt.get("--team", WALLET_TEAM), signer)
+        out = Path(opt.get("-o") or re.sub(r"\.card\.html$", "", Path(args[0]).name) + ".pkpass")
+        out.write_bytes(b)
+        print(f"wrote {out}: an Apple Wallet pass, " + ("signed" if signer else
+              "unsigned (Wallet adds only signed passes: sign it with a Pass Type ID certificate, --cert --key --wwdr, or Apple's signpass)"))
+    elif cmd == "open":                              # read a .card.html in a terminal: checked, then drawn as text
         got = read_cartridge(Path(args[0]).read_bytes())
+        f = json.loads(got["face"]) if got["face"] else None
+        print(ascii_card(got["card"], f))
+        ok = check_edition(f, got["card"]["seed"]) if f and f.get("edition") else None
+        print("checked: every file matches its fingerprint" + (", its egg is the one its face pins" if got["egg"] else "") +
+              ("; 1st Edition seal " + ("verified" if ok else "NOT verified") if ok is not None else "") +
+              (f"; {len(got['proofs'])} proof(s)" if got["proofs"] else ""))
+    elif cmd in ("load", "agent"):                   # the cartridge: a card file's agent, checked, into a Brainstem's agents folder
         out = Path(args[args.index("-o") + 1]) if "-o" in args else Path.home() / ".brainstem" / "src" / "rapp_brainstem" / "agents"
-        pys = [p for p in got["files"] if p.endswith(".py")]
-        if not pys:
-            print("that card carries no agent")
+        try:
+            done = load_cartridge(Path(args[0]).read_bytes(), out, replace="--replace" in args)
+        except ValueError as e:
+            print(e)
             return 1
-        for p in pys:
-            (out / p.rsplit("/", 1)[-1]).write_bytes(got["files"][p])
-            print(f"loaded {p.rsplit('/', 1)[-1]} into {out} (checked against the card's fingerprint); the next chat message can use it")
+        for name, what in done:
+            print(f"{what}: {name} in {out} (checked against the card's fingerprint); the next chat message can use it")
     elif cmd == "press":                             # make your own: a run of cards stamped from one sheet
         sheet = Path(args[0]).read_bytes()
         opt = lambda k, d=None: args[args.index(k) + 1] if k in args else d
@@ -1669,6 +2087,47 @@ def main(argv):
                                            layers, agent, Path(opt("--agent")).name if opt("--agent") else None):
             (out / fname).write_bytes(html)
             print(f"{out / fname}: {card['chant']}")
+    elif cmd == "egg":                               # the artist's kit: egg <card> <ui.html> <rappid> <by> <license> [model.glb ...] [--lite x.glb] [--poster p.webp] [--size 12] [--three]
+        cat = {c["name"]: c for c in json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))["cards"]}
+        a, opt = list(argv[1:]), {}
+        three = "--three" in a
+        if three:
+            a.remove("--three")
+        for k in ("--lite", "--poster", "--size"):
+            if k in a:
+                i = a.index(k); opt[k] = a[i + 1]; del a[i:i + 2]
+        name, ui, rid, by, lic, *glbs = a
+        c = cat[name]
+        models = {Path(g).name: Path(g).read_bytes() for g in glbs}
+        if "--lite" in opt:
+            models[Path(opt["--lite"]).stem.split(".")[0] + ".lite.glb"] = Path(opt["--lite"]).read_bytes()
+        poster = (Path(opt["--poster"]).suffix[1:], Path(opt["--poster"]).read_bytes()) if "--poster" in opt else None
+        blob = card_egg(c, Path(ui).read_bytes(), rid, time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.gmtime()), models, poster,
+                        extra=three_files() if three else None)
+        out = REPO / "cards" / "eggs" / (card_id(c) + ".egg")
+        out.parent.mkdir(exist_ok=True); out.write_bytes(blob)
+        rapp, _ = _reference()
+        ref = {"file": "eggs/" + out.name, "egg_hash": rapp.egg_address(rapp.read_egg(blob)[0]), "by": by, "license": lic}
+        if "--size" in opt:
+            ref["size_cm"] = opt["--size"]
+        check_egg_ref(ref)
+        print("wrote", out.relative_to(REPO), len(blob), "bytes. Put this in the card's face as \"egg\":")
+        print(json.dumps(ref, indent=1))
+    elif cmd == "like":                              # cards like this one: like <card name> [n]
+        cat = {c["name"]: c for c in json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))["cards"]}
+        items = {}
+        for pk in ("holo", "first-edition"):
+            for fp in sorted((REPO / "api" / "v1" / "faces" / pk).glob("*.json")):
+                f = json.loads(fp.read_text(encoding="utf-8"))
+                if f["card"] in cat:
+                    items[f["card"]] = (cat[f["card"]], f)
+        for c in cat.values():
+            items.setdefault(c["name"], (c, None))
+        q = argv[1] if len(argv) > 1 else ""
+        if q not in items:
+            print("no such card: " + q); return 1
+        for d, name in like(items[q], list(items.values()), int(argv[2]) if len(argv) > 2 else 10):
+            print("%6d  %s" % (d, name))
     elif cmd == "ascii":                             # a card as text, for a terminal: ascii <name, chant or seed> [face pack]
         cat = json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))["cards"]
         q = " ".join(argv[1:2]).strip()

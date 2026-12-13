@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' blob:; connect-src 'self'; frame-src 'self' blob: about:; base-uri 'none'; form-action 'none'">
+<title>RAR cards · live art and 3D</title>
+<link rel="stylesheet" href="card.css">
+<style>
+  body { margin: 0; background: #0d1117; color: #c9d1d9; font: 14px/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 24px 16px 60px; } h1 { font-size: 22px; margin: 0 0 4px; } .mut { color: #8b949e; }
+  .row { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: 24px; margin-top: 18px; }
+  .m3d { aspect-ratio: 5 / 7; border: 0; width: 100%; border-radius: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mut">RAR cards · CARDS.md §8.14 and §8.16</div>
+  <h1>Live art and 3D: the samples</h1>
+  <p class="mut">RAR's two sample eggs (unsigned), on a real card's words. Point at the left card and its art comes alive. The
+    right card's face is a 3D model you can drag to turn, drawn by three.js carried inside the card: it needs no
+    network, so a <code>.card.html</code> shows it offline too. Both run in a sandbox that can't see this site.</p>
+  <div class="row"><div id="liveCard"></div><div id="card3d"></div></div>
+</main>
+<script src="card.js"></script>
+<script>
+(function () {
+  "use strict";
+  var R = window.RarCard;
+  function get(u, k) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ": " + r.status); return k === "text" ? r.text() : r.json(); }); }
+  Promise.all([get("../rapp_sdk.py", "text"), get("../api/v1/cards.json"), get("eggs/sample.json")]).then(function (r) {
+    R.setWords(r[0]);
+    var c = r[1].cards.filter(function (x) { return x.name === r[2].card; })[0];
+    return get("../api/v1/faces/holo/" + R.cardId(c) + ".json").then(function (f) {   // a real face, plus the sample egg (unsigned)
+      R.drawFace(document.getElementById("liveCard"), c, Object.assign({}, f, { egg: r[2].egg }), R.publicLink(c.seed, undefined, "holo"), { grid: true });
+      R.drawFace(document.getElementById("card3d"), c, Object.assign({}, f, { egg: r[2].egg3d }), R.publicLink(c.seed, undefined, "holo"), { grid: true });
+    });
+  }).catch(function (e) { document.getElementById("liveCard").textContent = e.message; });
+})();
+</script>
+</body>
+</html>

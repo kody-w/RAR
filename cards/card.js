@@ -348,22 +348,85 @@ var RarCard = (function () {
   function dataJson(v) { return canonical(v).replace(/</g, "\\u003c"); }
   // pageText: the card page's own source. files: {catalog path: Uint8Array}. orientation: rapp-html/1's fixed text.
   // face: the bytes of one face file (api/v1/faces/<pack>/<card>.json), or nothing: the card travels with its art.
-  function cartridge(pageText, card, files, orientation, face) {
+  // The card as plain HTML, readable with no script (rar_card.card_text, CARDS.md §7.2).
+  function textEsc(t) { return t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+  function textPaths(card) {
+    return Object.keys(card.files).filter(function (p) { return /\.(py|md)$/.test(p); })
+      .sort(function (a, b) { var x = hex(utf8(a)), y = hex(utf8(b)); return x < y ? -1 : x > y ? 1 : 0; });
+  }
+  function cardText(card, files, f) {
+    var out = ["<" + 'section id="rar-card-text" aria-label="This card as text">', "<h2>" + textEsc(card.title) + "</h2>",
+               "<pre>" + textEsc(asciiCard(card, f)) + "</pre>",
+               "<p>Below is every file this card carries that reads as text, exactly as it runs. Each one is checked against " +
+               "the card's own sha256 fingerprint, and a card file whose text and code differ is refused.</p>"];
+    textPaths(card).forEach(function (p) {
+      out.push("<h3>" + textEsc(p) + "</h3>");
+      out.push('<pre data-file="' + textEsc(p) + '" data-sha256="' + card.files[p] + '">' + textEsc(utf8dec(files[p])) + "</pre>");
+    });
+    return out.concat(["</section>"]).join("\n") + "\n";
+  }
+  // rapp_html.sites (rapp-html/1 SPEC §13.3): the sites a page names in its text. The offline card contacts none of them.
+  var NAMED = /(?<![A-Za-z0-9])(?=(?:(?:https?|wss?):\\?\/\\?\/|(?:stuns?|turns?):)([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*)(:[0-9]+)?)/g;
+  var NAMESPACES = ["http://www.w3.org/1998/Math/MathML", "http://www.w3.org/1999/xhtml", "http://www.w3.org/1999/xlink",
+                    "http://www.w3.org/2000/svg", "http://www.w3.org/2000/xmlns/", "http://www.w3.org/XML/1998/namespace"];
+  var SITE = /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]*[a-z0-9])?)*(?::([1-9][0-9]{0,4}))?$/;
+  function pageSites(text) {
+    var found = {}, m;
+    NAMED.lastIndex = 0;
+    while ((m = NAMED.exec(text))) {
+      var at = m.index;
+      NAMED.lastIndex = at + 1;
+      if (NAMESPACES.some(function (plain) {
+        return [plain, plain.replace(/\//g, "\\/")].some(function (name) {
+          return text.substr(at, name.length) === name && !/[A-Za-z0-9\/_.-]/.test(text.charAt(at + name.length));
+        });
+      })) continue;
+      var host = m[1].toLowerCase(), port = m[2] || "", site = host + port, ok = site.length <= 255 && SITE.exec(site);
+      if (ok && (!ok[1] || +ok[1] <= 65535) && (host.indexOf(".") >= 0 || host === "localhost")) found[site] = 1;
+    }
+    return Object.keys(found).sort(byUtf8);
+  }
+  function cartridge(pageText, card, files, orientation, face, egg) {
     var online = "connect-src 'self' " + "https://raw.githubusercontent.com", at = SC + ">\n// ── card.js ──";   // in pieces: the page holds each once
     if (pageText.split(online).length !== 2 || pageText.split(at).length !== 2) throw new Error("not the RAR card page");
     var paths = Object.keys(card.files);
     if (Object.keys(files).length !== paths.length) throw new Error("the files don't match the card");
     paths.forEach(function (p) { if (!files[p] || hex(sha256(files[p])) !== card.files[p]) throw new Error("the files don't match the card's fingerprints"); });
     if (!card.title || /</.test(card.title)) throw new Error("a card title can't hold '<'");
-    var page = pageText.replace(online, "connect-src 'none'").replace(at,
+    var fd = face ? JSON.parse(utf8dec(face)) : (files["face.json"] ? JSON.parse(utf8dec(files["face.json"])) : null);
+    var page = pageText.replace(online, "connect-src 'none'").replace(at, cardText(card, files, fd) +
       SC + ' type="application/json" id="rar-card">' + dataJson(card) + ESC + "\n" +
       SC + ' type="application/json" id="rar-words">' + dataJson(WORDS) + ESC + "\n" + at);
+    var fe0 = face ? JSON.parse(utf8dec(face)).egg : null;
+    if (fe0 && egg) {   // this card's live face may run here: its own scripts and styles, by hash, and blob: (§8.16)
+      var fh = faceCspHashes(checkCardEgg(egg, card, fe0).files["ui.html"]);
+      var mm = /<meta http-equiv="Content-Security-Policy" content="([^"]*)">/.exec(page), csp = mm ? mm[1] : "", img = "img-src 'self' data:;";
+      var k = /script-src ('sha256-[A-Za-z0-9+\/=]+'); style-src ('sha256-[A-Za-z0-9+\/=]+'); /.exec(csp);
+      if (!k || csp.split(img).length !== 2) throw new Error("not the RAR card page");
+      var csp2 = csp.replace(k[0], "script-src " + [k[1]].concat(fh[0], ["blob:"]).join(" ") + "; style-src " + [k[2]].concat(fh[1]).join(" ") + "; ")
+                    .replace(img, "img-src 'self' data: blob:;");
+      var at1 = mm.index + mm[0].indexOf(csp);
+      page = page.slice(0, at1) + csp2 + page.slice(at1 + csp.length);
+    }
     var pageBytes = utf8(page), label = { schema: "rapp-application/1.0", id: "rar_card", name: card.title, ui: "index.html" }, parts = [];
     var py = card.kind === "agent" || card.kind === "made" ? paths.filter(function (p) { return /\.py$/.test(p); }) : [];
-    if (py.length === 1) { label.agent = py[0].split("/").pop(); var one = {}; one[label.agent] = files[py[0]]; parts.push(["agent", card.title, one]); }
+    var fe = face ? JSON.parse(utf8dec(face)).egg : null;
+    var pyNames = py.map(function (p) { return p.split("/").pop(); });
+    if (pyNames.some(function (n, i) { return pyNames.indexOf(n) !== i; })) throw new Error("two of its agent files have the same name");
+    if (py.length === 1) label.agent = pyNames[0];
+    py.slice().sort(function (a, b) { return a < b ? -1 : a > b ? 1 : 0; }).forEach(function (p) {   // each agent, its own `agent` part
+      var one = {}; one[p.split("/").pop()] = files[p]; parts.push(["agent", card.title, one]);
+    });
+    if (files["SKILL.md"]) parts.push(["skill", card.title, { "SKILL.md": files["SKILL.md"] }]);   // a card's skill
+    if (fe) {   // the card's egg (§8.14) rides beside its agent
+      if (!egg) throw new Error("this face pins an egg: bring it");
+      checkCardEgg(egg, card, fe);
+      var eg = {}; eg[fe.file.split("/").pop()] = egg; parts.push(["egg", card.title, eg]);
+    } else if (egg) throw new Error("this face pins no egg");
     var app = {};
     app["rar_card/manifest.json"] = utf8(canonical(label));
-    app["page.json"] = utf8(canonical({ hash: hb(pageBytes), network: [], peers: false, unused: CARTRIDGE_UNUSED.slice().sort(byUtf8) }));
+    var unused = CARTRIDGE_UNUSED.slice(); pageSites(page).forEach(function (x) { if (unused.indexOf(x) < 0) unused.push(x); });
+    app["page.json"] = utf8(canonical({ hash: hb(pageBytes), network: [], peers: false, unused: unused.sort(byUtf8) }));   // every site it names: never contacted
     paths.forEach(function (p) { app["rar_card/files/" + p] = files[p]; });
     if (face && !(files["face.json"] && hex(sha256(files["face.json"])) === hex(sha256(face)))) app["rar_card/face.json"] = face;   // a made card's face is already one of its files
     parts.unshift(["application", card.title, app]);
@@ -390,6 +453,14 @@ var RarCard = (function () {
     if (!m) return null;
     var man = JSON.parse(m.textContent), out = {}, face = null;
     man.parts.forEach(function (part, pi) {
+      if (part.kind === "egg") {   // the card's egg: checked against this file's manifest, then kept by its rapp/1 address
+        part.files.forEach(function (f, fi) {
+          var eb = unb64url(doc.getElementById("rapp-html-file-" + pi + "-" + fi).textContent.replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_"));
+          if (hb(eb) !== f.hash) throw new Error(f.path + " doesn't match this file's own manifest");
+          CARRIED_EGGS[readEgg(eb).eggHash] = eb;
+        });
+        return;
+      }
       if (part.kind !== "application") return;
       part.files.forEach(function (f, fi) {
         if (f.path === "rar_card/proofs.json") {   // signed proofs ride with the card (§8.11); each is checked before it shows
@@ -692,6 +763,214 @@ var RarCard = (function () {
     return rows.join("\n");
   }
 
+  // ── A card in 3D (CARDS.md §8.14). rar_card.py ar_scene, wear, check_glb and fingerprint are the same functions.
+  function arScene(seed) {
+    var h = sha256(utf8("rar/ar-scene\n" + String(seed)));
+    var ex = 80 + Math.floor(h[1] * 60 / 255), sh = 40 + Math.floor(h[2] * 50 / 255), yaw = Math.floor(h[0] * 360 / 256);
+    function two(n) { return ("0" + n).slice(-2); }
+    return { yaw: yaw + "deg", orbit: yaw + "deg " + (60 + h[3] % 25) + "deg auto", exposure: Math.floor(ex / 100) + "." + two(ex % 100),
+             shadow: "0." + two(sh), spin: (h[4] & 1) ? "-" : "", light: (h[5] & 1) ? "legacy" : "neutral" };
+  }
+  function wear(proofs) {
+    var n = 0;
+    (proofs || []).forEach(function (p) {
+      if (p && p.kind === "game-used") { var b = p.body || {}; if (typeof b.passed === "string" && /^\d+$/.test(b.passed)) n += parseInt(b.passed, 10); }
+    });
+    return n >= 50 ? 3 : n >= 10 ? 2 : n >= 1 ? 1 : 0;
+  }
+  function checkGlb(b) {   // -> its glTF JSON, or throws: glTF 2.0, one file, nothing fetched from outside it
+    if (b.length < 20 || b[0] !== 0x67 || b[1] !== 0x6c || b[2] !== 0x54 || b[3] !== 0x46) throw new Error("not a GLB");
+    function u32(i) { return (b[i] | (b[i + 1] << 8) | (b[i + 2] << 16)) + b[i + 3] * 16777216; }
+    if (u32(4) !== 2 || u32(8) !== b.length || u32(16) !== 0x4E4F534A) throw new Error("not a glTF 2.0 GLB");
+    var n = u32(12), js = "", i;
+    for (i = 20; i < 20 + n; i++) js += String.fromCharCode(b[i]);
+    var g = JSON.parse(decodeURIComponent(escape(js)));
+    ["buffers", "images"].forEach(function (k) { (g[k] || []).forEach(function (x) { if ("uri" in x) throw new Error("a card's model fetches nothing"); }); });
+    return g;
+  }
+  function checkModelBytes(bytes, sha) {   // the file a face pinned, and a model a card may carry
+    if (hex(sha256(bytes)) !== sha) throw new Error("not the model this face signed");
+    return checkGlb(bytes);
+  }
+
+  // ── A card's egg (CARDS.md §8.14): rapp/1 §9, read and checked in the browser. rar_card.py check_card_egg is the
+  // reference; the tests hold them to the same answers.
+  function utf8dec(u) {
+    if (typeof TextDecoder !== "undefined") return new TextDecoder("utf-8", { fatal: true }).decode(u);
+    var s = ""; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]);
+    return decodeURIComponent(escape(s));
+  }
+  function readEgg(b) {   // -> {manifest, files: {path: Uint8Array}, eggHash}, or throws
+    function u16(i) { return b[i] | (b[i + 1] << 8); }
+    function u32(i) { return (b[i] | (b[i + 1] << 8) | (b[i + 2] << 16)) + b[i + 3] * 16777216; }
+    var at = 0, names = [], blobs = {};
+    while (at + 30 <= b.length && u32(at) === 0x04034b50) {
+      if (u16(at + 6) !== 0x0800 || u16(at + 8) !== 0 || u16(at + 28) !== 0 || u32(at + 18) !== u32(at + 22))
+        throw new Error("not a rapp/1 egg: every entry is stored, named in UTF-8, with nothing extra");
+      var n = u16(at + 26), size = u32(at + 18), name = utf8dec(b.subarray(at + 30, at + 30 + n));
+      if (Object.prototype.hasOwnProperty.call(blobs, name)) throw new Error("not a rapp/1 egg: a name twice");
+      names.push(name); blobs[name] = b.subarray(at + 30 + n, at + 30 + n + size); at += 30 + n + size;
+    }
+    if (names[0] !== "manifest.json") throw new Error("not a rapp/1 egg: manifest.json comes first");
+    var text = utf8dec(blobs["manifest.json"]), man = JSON.parse(text);
+    if (man.schema !== "rapp/1-egg" || !Array.isArray(man.contents) || canonical(man) !== text)
+      throw new Error("not a rapp/1 egg: its manifest is canonical rapp/1-egg");
+    var paths = man.contents.map(function (x) { return x.path; });
+    if (paths.join("\n") !== names.slice(1).join("\n")) throw new Error("not a rapp/1 egg: its files are its contents, in order");
+    var files = {};
+    man.contents.forEach(function (x) {
+      if (hb(blobs[x.path]) !== x.hash) throw new Error(x.path + " is not the file this egg lists");
+      files[x.path] = blobs[x.path];
+    });
+    var bare = {}; Object.keys(man).forEach(function (k) { if (k !== "sig") bare[k] = man[k]; });
+    return { manifest: man, files: files, eggHash: hex(sha256(utf8("rapp/1:egg-manifest\n" + canonical(bare)))) };
+  }
+  function checkCardEgg(b, card, ref) {   // a card's own egg: its pin, its card, its agent, its face, its models
+    var e = readEgg(b), m = e.manifest, ps = Object.keys(card.files || {}).filter(function (p) { return /_agent\.py$/.test(p); });
+    if (m.variant !== "rapplication" || !m.payload || !m.payload.rar || m.payload.rar.card !== card.name) throw new Error("not this card's egg");
+    if (ref && e.eggHash !== ref.egg_hash) throw new Error("not the egg this face signed");
+    if (!e.files["rappid.json"] || JSON.parse(utf8dec(e.files["rappid.json"])).rappid !== m.rappid) throw new Error("an egg's rappid.json is its own");
+    if (ps.length !== 1 || !e.files["agent.py"] || hex(sha256(e.files["agent.py"])) !== card.files[ps[0]]) throw new Error("a card's egg holds the card's own agent");
+    if (!e.files["ui.html"]) throw new Error("a card's egg has its live face, ui.html");
+    Object.keys(e.files).forEach(function (p) { if (/\.glb$/.test(p)) checkGlb(e.files[p]); });
+    return e;
+  }
+
+  // ── The live face (CARDS.md §8.16, rapp-html/1 §14): the artist's ui.html in a frame sandboxed to scripts alone, so
+  // it has an origin of its own and can't reach this site's storage (your keys). Its document is this CSP, then its
+  // own bytes; its files and the card's inputs go in by one message. Nothing it sends is listened to.
+  var LIVE_CSP = "default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; " +
+                 "font-src data:; worker-src blob:; connect-src blob: data:; form-action 'none'; base-uri 'none'";
+  var LIVE_FRAME = "<iframe class='live' sandbox='allow-scripts' referrerpolicy='no-referrer' tabindex='-1' title='the artist&#39;s live face'></iframe>";
+  function faceCspHashes(ui) {   // rar_card.face_csp_hashes: a face's inline scripts and styles, as CSP hashes
+    var text = utf8dec(ui), sc = {}, st = {}, m;
+    function h(t) { return "'sha256-" + b64(sha256(utf8(t))) + "'"; }
+    var rs = new RegExp("<" + "script(?![^>]*\\bsrc\\s*=)[^>]*>([\\s\\S]*?)<" + "/script>", "gi"), rt = /<style[^>]*>([\s\S]*?)<\/style>/gi;
+    while ((m = rs.exec(text))) sc[h(m[1])] = 1;
+    while ((m = rt.exec(text))) st[h(m[1])] = 1;
+    function sorted(o) { return Object.keys(o).sort(function (a, b) { return a < b ? -1 : a > b ? 1 : 0; }); }
+    return [sorted(sc), sorted(st)];
+  }
+  function liveDoc(ui) { return "<meta http-equiv=\"Content-Security-Policy\" content=\"" + LIVE_CSP + "\">" + utf8dec(ui); }
+  // A card's face is an MCP App (§8.16): the host answers its JSON-RPC over postMessage. It may start (ui/initialize),
+  // is told the card (ui/notifications/tool-result, structuredContent {rar: RAR_CARD v1, files: [paths]}) and reads
+  // its egg's files (resources/read, rar-egg:///<path>, as base64 blobs). Nothing else: showing a card never runs its agent.
+  var FACE_MCP = "2026-01-26", FACE_HIDDEN = { "agent.py": 1, "rappid.json": 1 };
+  function faceCard(e, card, f, opts) {
+    return { v: "1", seed: String(card.seed), title: String(card.title || ""), wear: wear(proofsOf(card.seed)),
+             moment: f && f.painted ? f.painted.layers.moment : "", still: !!(opts && opts.still), neighbors: (opts && opts.neighbors) || [] };
+  }
+  function faceFiles(e) { return Object.keys(e.files).filter(function (p) { return !FACE_HIDDEN[p]; }).sort(); }
+  function faceType(p) {
+    var x = (p.match(/\.([a-z0-9]+)$/) || [])[1];
+    return { glb: "model/gltf-binary", gltf: "model/gltf+json", js: "text/javascript", mjs: "text/javascript", html: "text/html",
+             png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp", json: "application/json" }[x] || "application/octet-stream";
+  }
+  function faceAnswer(e, m, card, f, opts) {
+    if (!m || typeof m !== "object" || m.jsonrpc !== "2.0" || typeof m.method !== "string") return null;
+    var p = m.params && typeof m.params === "object" ? m.params : {};
+    if (m.id === undefined || m.id === null) {   // a notification: once the face is ready, it is told the card
+      if (m.method !== "ui/notifications/initialized") return null;
+      return { jsonrpc: "2.0", method: "ui/notifications/tool-result",
+               params: { content: [{ type: "text", text: String(card.title || "") }],
+                         structuredContent: { rar: faceCard(e, card, f, opts), files: faceFiles(e) } } };
+    }
+    function ok(r) { return { jsonrpc: "2.0", id: m.id, result: r }; }
+    function no(code, why) { return { jsonrpc: "2.0", id: m.id, error: { code: code, message: why } }; }
+    if (m.method === "ui/initialize")
+      return ok({ protocolVersion: typeof p.protocolVersion === "string" ? p.protocolVersion : FACE_MCP,
+                  hostInfo: { name: "RAR cards", version: "1" }, hostCapabilities: {},
+                  hostContext: { displayMode: "inline", availableDisplayModes: ["inline"], platform: "web" } });
+    if (m.method === "ping") return ok({});
+    if (m.method === "resources/read") {
+      var uri = String(p.uri || ""), path = uri.indexOf("rar-egg:///") === 0 ? uri.slice(11) : "";
+      if (!path || FACE_HIDDEN[path] || !Object.prototype.hasOwnProperty.call(e.files, path)) return no(-32602, "no such file in this card's egg");
+      return ok({ contents: [{ uri: uri, mimeType: faceType(path), blob: b64(e.files[path]) }] });
+    }
+    return no(-32601, "a card's face can't do that");
+  }
+  var CARRIED_EGGS = {}, EGGS = {};
+  function eggOf(win, f, c) {   // the egg a face pins: carried in this file, else from this site; checked either way
+    var k = f.egg.egg_hash;
+    if (!EGGS[k]) EGGS[k] = (CARRIED_EGGS[k] ? Promise.resolve(CARRIED_EGGS[k]) :
+      win.fetch(f.egg.file).then(function (r) { if (!r.ok) throw new Error(f.egg.file + ": " + r.status); return r.arrayBuffer(); })
+        .then(function (ab) { return new Uint8Array(ab); })).then(function (b) { return checkCardEgg(b, c, f.egg); });
+    return EGGS[k];
+  }
+  function liveArt(win, f, c, art, grid, link, offline) {
+    var frame = null, hear = null, still = !!(win.matchMedia && win.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    function start() {
+      if (frame) return;
+      eggOf(win, f, c).then(function (e) {
+        if (frame || (grid && !offline && !link.forced && !art.closest(".face").matches(":hover"))) return;
+        art.insertAdjacentHTML("beforeend", LIVE_FRAME); frame = art.lastChild; art.classList.add("living");
+        var o = { still: still && !link.forced, neighbors: link.neighbors };
+        hear = function (ev) {   // only this face's own frame is heard; an opaque origin is checked by its window
+          if (!frame || ev.source !== frame.contentWindow) return;
+          var r = faceAnswer(e, ev.data, c, f, o);
+          if (r) frame.contentWindow.postMessage(r, "*");
+        };
+        win.addEventListener("message", hear);
+        frame.srcdoc = liveDoc(e.files["ui.html"]);
+      }, function () { art.classList.add("liveBad"); });
+    }
+    function stop() {
+      if (hear) { win.removeEventListener("message", hear); hear = null; }
+      if (frame) { frame.remove(); frame = null; art.classList.remove("living"); }
+    }
+    // A host plays it on its own (rapp-html/1 §14.3): in a grid, only the card under the pointer, since browsers run few
+    // WebGL scenes at once. An offline card file is not a host: there it plays only when the person asks (§14.2).
+    if (!offline && !still) {
+      if (grid) {
+        art.closest(".face").addEventListener("pointerenter", start);
+        art.closest(".face").addEventListener("pointerleave", function () { if (!link.forced) stop(); });
+      } else start();
+    }
+    return { start: start, stop: stop };
+  }
+
+  // ── Cards like this one (CARDS.md §8.15)
+  var FP_DIM = 48, FP_WEIGHT = { kind: 2, by: 2, type: 3, kw: 3, badge: 1, genre: 3, rtype: 2, world: 2, weather: 2, sky: 1, parallel: 1, frame: 1, foil: 1 };
+  function fpTokens(c, f) {
+    f = f || {};
+    var front = f.front || {}, t = ["kind:" + String(c.kind == null ? "" : c.kind), "by:" + String(c.by == null ? "" : c.by).toLowerCase()];
+    (String(front.type_line || "").toLowerCase().match(/[a-z0-9]+/g) || []).forEach(function (w) { t.push("type:" + w); });
+    (front.text || []).forEach(function (x) { if (x && typeof x === "object" && x.keyword) t.push("kw:" + String(x.keyword).toLowerCase()); });
+    (front.badges || []).forEach(function (b) { t.push("badge:" + String(b).toLowerCase()); });
+    if (f.genre) { t.push("genre:" + f.genre.split("/")[0], "genre:" + f.genre, "rtype:" + rarType(f.genre)); }
+    if (f.painted) {
+      var L = f.painted.layers, k = conditions(c.seed, L.moment, L.weather);
+      t.push("world:" + k.world, "weather:" + k.weather, "sky:" + k.sky);
+    }
+    if (f.parallel && typeof f.parallel === "object") t.push("parallel:" + f.parallel.name);
+    t.push("frame:" + String(f.frame || "plain"), "foil:" + String(f.foil || "none"));
+    return t;
+  }
+  function fingerprint(c, f) {
+    var v = [], i;
+    for (i = 0; i < FP_DIM + 3; i++) v.push(0);
+    fpTokens(c, f).forEach(function (tok) {
+      var h = sha256(utf8("rar/fp\n" + tok)), w = FP_WEIGHT[tok.split(":")[0]];
+      v[(h[0] * 16777216 + h[1] * 65536 + h[2] * 256 + h[3]) % FP_DIM] += w || 1;
+    });
+    var front = (f && f.front) || {}, st = front.stats && typeof front.stats === "object" ? front.stats : {};
+    if (/^\d+$/.test(String(st.hp == null ? "" : st.hp))) v[FP_DIM] = Math.floor(parseInt(st.hp, 10) / 30);
+    var m = /^(\d{1,2})\/(\d{1,2})$/.exec(String(front.corner == null ? "" : front.corner));
+    if (m) { v[FP_DIM + 1] = parseInt(m[1], 10); v[FP_DIM + 2] = parseInt(m[2], 10); }
+    return v;
+  }
+  function like(target, items, n) {   // items [[card, face]] -> [[distance, name]], nearest first
+    var a = fingerprint(target[0], target[1]), out = [];
+    items.forEach(function (it) {
+      if (it[0].name === target[0].name) return;
+      var b = fingerprint(it[0], it[1]), d = 0;
+      for (var i = 0; i < a.length; i++) d += (a[i] - b[i]) * (a[i] - b[i]);
+      out.push([d, it[0].name]);
+    });
+    out.sort(function (x, y) { return x[0] - y[0] || (x[1] < y[1] ? -1 : x[1] > y[1] ? 1 : 0); });
+    return out.slice(0, n == null ? 10 : n);
+  }
+
   // ── Scratch-off (optional, on unless turned off): a silver surface over a card's front, scratched away with a
   // finger to reveal it. The browser remembers each card once revealed, so it's only ever scratched once.
   var SCRATCH = "rar.scratch", SCRATCHED = "rar.scratched.";
@@ -976,7 +1255,7 @@ var RarCard = (function () {
   // opts.grid: the card in a grid. At a glance it shows its art, title, number and corner; the rest of its words slide
   // up over the art when the pointer rests on it (or on a first tap, on touch), and its links sit in a bar below.
   function drawFace(box, c, f, link, opts) {
-    var grid = !!(opts && opts.grid);
+    var grid = !!(opts && opts.grid), offline = !!box.ownerDocument.getElementById("rapp-html-" + "manifest");   // inside a .card.html
     var artist = f, plain = !!f && !artOn();
     if (plain) f = standardFace(c, f);
     var doc = box.ownerDocument, pr = print(c.seed);
@@ -1030,6 +1309,7 @@ var RarCard = (function () {
       "</div><div class='foil'></div></div>" +
       (grid ? "<p class='note credit gridbar'><a class='openIt' href='index.html#" + esc(String(link).split("#")[1] || "") + "'>open</a> \u00b7 " :
         "<p class='note credit'>Face: <b>" + esc(str(f.title)) + "</b> by " + esc(str(f.artist)) + " · " + esc(str(f.license)) + " · tap the card to turn it over \u00b7 ") +
+      (f.egg && f.egg.size_cm && !offline ? "<a href='#' class='in3d'>3D \u00b7 AR</a> \u00b7 " : "") + (f.egg ? "<a href='#' class='liveIt'>animate</a> \u00b7 " : "") +
       "<a href='#' class='uvToggle'>UV light</a> \u00b7 <a href='#' class='appraiseIt'>appraise</a> \u00b7 <a href='#' class='cryIt'>cry</a></p>" +
       "<div class='proofs'></div>";
     var el = box.querySelector(".face"), pal = f.palette || {};
@@ -1062,6 +1342,26 @@ var RarCard = (function () {
     });
     var covered = scratchCover(el, c, pr, box);
     light(el, covered);
+    var liveArtEl = f && f.egg && box.querySelector(".front .fart");
+    if (liveArtEl) {
+      if (grid) {   // a live card in a grid: its art plays under the pointer; its words come up from the lower part
+        el.classList.add("hasLive");
+        el.addEventListener("pointermove", function (e) { var r = el.getBoundingClientRect(); el.classList.toggle("read", (e.clientY - r.top) / r.height > 0.58); });
+        el.addEventListener("pointerleave", function () { el.classList.remove("read"); });
+      }
+      var liveLink = { forced: false, neighbors: (opts && opts.neighbors) || [] }, lt = box.querySelector(".liveIt"),
+          live = liveArt(el.ownerDocument.defaultView, f, c, liveArtEl, grid, liveLink, offline);
+      if (lt) lt.onclick = function (e) { e.preventDefault(); liveLink.forced = !liveLink.forced; lt.textContent = liveLink.forced ? "still" : "animate"; if (liveLink.forced) live.start(); else live.stop(); };
+    }
+    var in3d = box.querySelector(".in3d");
+    if (in3d) in3d.onclick = function (e) {
+      e.preventDefault();
+      var art = box.querySelector(".front .fart") || box.querySelector(".front");
+      if (art.querySelector("iframe")) return;
+      art.innerHTML = "<iframe class='model3d' title='" + esc(c.title) + " in 3D' allow='xr-spatial-tracking; fullscreen' src='model.html#p=" +
+        encodeURIComponent(f.pack) + "&c=" + encodeURIComponent(cardId(c)) + "&w=" + wear(proofsOf(c.seed)) + "'></iframe>";
+      el.classList.add("has3d");
+    };
     var touch = !!(el.ownerDocument.defaultView && el.ownerDocument.defaultView.matchMedia && el.ownerDocument.defaultView.matchMedia("(hover: none)").matches);
     function turn() {   // not the scratch's last stroke
       if (covered.on || covered.at > Date.now() - 900) return;
@@ -1255,7 +1555,7 @@ var RarCard = (function () {
     });
   }
 
-  return { artOn: artOn, artSet: artSet, standardFace: standardFace, scratchOn: scratchOn, scratchSet: scratchSet, checkEdition: checkEdition, editionValue: editionValue, baseCard: baseCard, asciiCard: asciiCard, wrapText: wrapText, ASCII_W: ASCII_W, light: light, verifySigned: verifySigned, mintRappid: mintRappid, rappidIsKey: rappidIsKey, jwsProtected: jwsProtected, jwsInput: jwsInput, unsigned: unsigned, PQ_TAG: PQ_TAG, cat: cat, shortRappid: shortRappid, EDITION_KEYS: EDITION_KEYS, drawFace: drawFace, cardId: cardId, artUrl: artUrl, print: print, appraise: appraise, lenticularCut: lenticularCut, glyphSvg: glyphSvg, STAMP: STAMP, composePrompt: composePrompt, PROMPT_ORDER: PROMPT_ORDER, RAR_PROMPT: RAR_PROMPT, weatherWords: weatherWords, moment: moment, timeRarity: timeRarity, parallelOf: parallelOf, home: home, sky: sky, moon: moon, weatherBucket: weatherBucket, conditions: conditions, speciesKey: speciesKey, deckSeed: deckSeed, hr: hr, verifyProof: verifyProof, addProof: addProof, proofsOf: proofsOf, proofMessage: proofMessage, b64u: b64u, species: species, rarType: rarType, RARS: RARS, shiny: shiny, cry: cry, playCry: playCry, stampCut: stampCut, stampPalette: stampPalette, stamp: stamp, madeSeed: madeSeed, mint: mint, slug: slug, WORDLIST_SHA256: WORDLIST_SHA256, PAGE: PAGE, setWords: setWords, readChant: readChant, chantOf: chantOf,
+  return { artOn: artOn, artSet: artSet, standardFace: standardFace, scratchOn: scratchOn, scratchSet: scratchSet, checkEdition: checkEdition, editionValue: editionValue, arScene: arScene, liveDoc: liveDoc, LIVE_CSP: LIVE_CSP, LIVE_FRAME: LIVE_FRAME, readEgg: readEgg, checkCardEgg: checkCardEgg, faceCspHashes: faceCspHashes, faceAnswer: faceAnswer, cardText: cardText, utf8dec: utf8dec, wear: wear, checkGlb: checkGlb, checkModelBytes: checkModelBytes, fingerprint: fingerprint, fpTokens: fpTokens, like: like, FP_DIM: FP_DIM, baseCard: baseCard, asciiCard: asciiCard, wrapText: wrapText, ASCII_W: ASCII_W, light: light, verifySigned: verifySigned, mintRappid: mintRappid, rappidIsKey: rappidIsKey, jwsProtected: jwsProtected, jwsInput: jwsInput, unsigned: unsigned, PQ_TAG: PQ_TAG, cat: cat, shortRappid: shortRappid, EDITION_KEYS: EDITION_KEYS, drawFace: drawFace, cardId: cardId, artUrl: artUrl, print: print, appraise: appraise, lenticularCut: lenticularCut, glyphSvg: glyphSvg, STAMP: STAMP, composePrompt: composePrompt, PROMPT_ORDER: PROMPT_ORDER, RAR_PROMPT: RAR_PROMPT, weatherWords: weatherWords, moment: moment, timeRarity: timeRarity, parallelOf: parallelOf, home: home, sky: sky, moon: moon, weatherBucket: weatherBucket, conditions: conditions, speciesKey: speciesKey, deckSeed: deckSeed, hr: hr, verifyProof: verifyProof, addProof: addProof, proofsOf: proofsOf, proofMessage: proofMessage, b64u: b64u, species: species, rarType: rarType, RARS: RARS, shiny: shiny, cry: cry, playCry: playCry, stampCut: stampCut, stampPalette: stampPalette, stamp: stamp, madeSeed: madeSeed, mint: mint, slug: slug, WORDLIST_SHA256: WORDLIST_SHA256, PAGE: PAGE, setWords: setWords, readChant: readChant, chantOf: chantOf,
            seedOf: seedOf, publicSeed: publicSeed, publicLink: publicLink, parseLink: parseLink, b64url: b64url,
            unb64url: unb64url, provePublic: provePublic, unlock: unlock, sha256: sha256, scrypt: derive, scryptAsync: deriveAsync,
            hex: hex, utf8: utf8, canonical: canonical, b64: b64, hb: hb, cartridge: cartridge, carried: carried, qr: qr, qrSvg: qrSvg };

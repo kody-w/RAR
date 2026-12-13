@@ -204,6 +204,11 @@ and Claude Code sessions (as archives) into the owner's private catalog.
 
 ## 7. Cartridges: a card you can hand to someone
 
+**Every RAR card is kept as a `.card.html`.** That file is the card at rest. Everything else is an index or a view
+of it: `cards.json` and `api/v1/faces/` are indexes, the site's pages are hosts, and the text card (§8.13) is a
+reading. Claiming, ripping a pack and trading all hand you the file, and every card page offers it ("Download this
+card"). The site makes each one on request from the same inputs, byte for byte, rather than storing them.
+
 A **cartridge** is one `.html` file that *is* the card: the card page, holding the card record, the word list and
 every file the card lists. It opens in any browser, offline, and proves itself with no network at all. It is a
 [rapp-html/1](https://rapp1.si/protocols/rapp-html/1/) container in the **in-place** form (that profile's §13), so
@@ -217,10 +222,16 @@ any rapp-html/1 reader can check it and a host can offer to add what it carries:
   `rapp-application/1.0`, `ui` `index.html`), `page.json` (the page's fingerprint; `network` empty; `unused`
   `kody-w.github.io` and `raw.githubusercontent.com`, which the page names but a cartridge never contacts), and
   each card file at `rar_card/files/<catalog path>`. An agent card also carries its `.py` as an `agent` part, named
-  by the label's `agent`. The orientation part is last, as the profile requires.
+  by the label's `agent`. A card whose face pins an egg (§8.14) carries that egg as one `egg` part instead: the
+  egg holds the agent, so it rides once. A reader refuses a file whose face pins an egg it doesn't carry, or that
+  carries an egg its face doesn't pin. The orientation part is last, as the profile requires.
 - The page proves the chant against the carried files: each must match both its rapp-html/1 fingerprint and the
   card's SHA-256. It never fetches, and it offers each carried file to save.
 - `rar_card.py cartridge NAME` and the card page's **Download this card** button make the same bytes (tested).
+  `rar_card.py open FILE` checks one and prints it as the text card, for a terminal.
+- Cartridges nest by rapp/1's own eggs, which cap their depth: a pack is a container holding a `sealed` egg, a
+  binder page a `neighborhood` egg whose sub-eggs are its cards (so each card's egg has a rappid of its own), and a
+  collection an `estate` egg.
   `cards/vendor/rapp-1/` is the rapp-html/1 reference producer and reader, pinned by SHA-256 (`PINS.json`); every
   cartridge is checked by that reader before it's written.
 
@@ -460,6 +471,86 @@ its strength. **Sealed objects** add ML-KEM-768 (FIPS 203) beside X25519: a card
 the card don't change. A quantum-safe seal (`RC3`) is X25519 ephemeral key ‖ ML-KEM ciphertext ‖ nonce ‖ AES-256-GCM,
 its key HKDF-SHA256 of both shared secrets, salt the ephemeral key and the ciphertext, info `rar/2 seal pq`. An `RC2`
 seal (X25519 only) still opens.
+
+### 8.13 A card at a glance, and as text
+
+In a grid a card shows what you'd see across a table: its art, title, number and corner. Its words (type line,
+Rar, abilities, flavor, needs) slide up over the art when the pointer rests on it; on a touch screen the first tap
+shows them and the second turns the card over. Its links sit in a bar below the card, never on it. A base card
+(§0) is drawn the same way: title and points on top, its mark as the art, its series and tier, its line, its serial;
+its story waits for the pointer.
+
+Every card can also be drawn as text, a box `ASCII_W` (38) characters wide inside, for terminals and anywhere a
+picture can't go: `rar_card.py ascii <card>` prints it. `card.js asciiCard` and `rar_card.py ascii_card` draw the
+same characters, line for line.
+
+### 8.14 A card's egg: its live face, its 3D and its agent
+
+A face may pin an **egg**: one rapp/1 egg (SPEC §9) of the variant `rapplication`, under the artist's own rappid.
+
+```json
+"egg": {"file": "eggs/<name>.egg", "egg_hash": "<64 hex>", "by": "…", "license": "…", "size_cm": "12"}
+```
+
+- **What it holds.**
+  - `agent.py`: the card's own agent, byte for byte the file the catalog lists;
+  - `rappid.json`: the artist's rappid, one per card face, so cards can nest (§7);
+  - `ui.html`: the live face (§8.16);
+  - `models/*.glb`: its 3D, a `.lite.glb` shown first;
+  - `poster.*`, optionally.
+
+  `payload` is `{"rar": {"card": <card name>, "seed": <seed>}}`.
+- **Pinned.** `egg_hash` is the egg's rapp/1 address, `H("rapp/1:egg-manifest", manifest \ {sig})`. A 1st Edition
+  signature covers the face, so it covers the egg and every file in it. A reader checks every rapp/1 §9 rule, the
+  address, the card name and the agent before it shows anything (`check_card_egg`, card.js `checkCardEgg`).
+- **Fetches nothing.** A model holds every buffer and image inside it: no `uri` (`check_glb`).
+- **Laid the same every time.** `rar_card.py egg <card> <ui.html> <rappid> <by> <license> [model.glb] [--lite]
+  [--poster] [--size]` lays one and prints the face's `egg` member. The same inputs make the same bytes.
+  `press/make_sample.py` lays RAR's sample, `eggs/sample.egg` (unsigned, under a rappid whose key is public).
+- **AR.** How a card stands in AR (turn, camera, exposure, shadow, light, spin) comes from its seed alone
+  (`ar_scene`), so two phones show it the same way. `size_cm` is how tall it stands. Its game-used proofs wear it,
+  0 to 3 (`wear`). Places follow §12: an area you chose to share, never a point.
+- **3D.** On the site, `model.html` shows the egg's model with Google's `<model-viewer>` (Apache-2.0, vendored at
+  `cards/vendor/model-viewer/`), which opens WebXR, Scene Viewer and Quick Look. Offline, a face that draws its
+  models (three.js bundled into `ui.html`) shows them anywhere the file opens.
+- **Optional.** No egg, no viewer, no WebGL: the card is the still card, and the text card, as before.
+
+### 8.15 Cards like this one
+
+A card is `FP_DIM` (48) + 3 whole numbers (`fingerprint`): its words (kind, maker, type line, ability keywords,
+badges, genre, Rar type, world, weather, sky, parallel, frame, foil) hash into buckets with weights, and its HP,
+power and toughness follow. Cards are ranked by squared distance (`like`), nearest first, ties by name.
+`rar_card.py like <card>` lists them. For the trade advisor, want lists and the Rardex.
+
+### 8.16 The live face
+
+A card's `ui.html` is the artist's page: a scene, a shader, a small game, three.js. It is the artist's code, so it
+never runs as this site. rapp-html/1 §14 (proposed, kody-w/rapp-1 #96) is the rule, and RAR follows it exactly:
+
+- **Its own frame.** An iframe whose `sandbox` is exactly `allow-scripts`. Its origin is opaque, so it can't
+  reach this site's storage (your keys), navigate, open windows or submit forms.
+- **No network.** Its document is `<meta http-equiv="Content-Security-Policy" content="LIVE_CSP">` followed by
+  the bytes of `ui.html`. `LIVE_CSP` (`rar_card.LIVE_CSP`, card.js `LIVE_CSP`) is:
+  `default-src 'none'; script-src 'unsafe-inline' blob:; style-src 'unsafe-inline'; img-src data: blob:;
+  media-src data: blob:; font-src data:; worker-src blob:; connect-src blob: data:; form-action 'none'; base-uri 'none'`.
+- **One message in, none out.** After it loads, the host sends
+  `{type: "rapp:face-files", files: {<path>: <bytes>}, rar: RAR_CARD}`: every file of the egg except `agent.py` and
+  `rappid.json`. Nothing the face sends is listened to.
+- **`RAR_CARD` v1**, what a face may know of its card:
+  - `v`: `"1"`;
+  - `seed`, `title`;
+  - `wear`: 0 to 3;
+  - `moment`: its painted moment, or `""`;
+  - `still`: the person prefers reduced motion; draw one frame;
+  - `neighbors`: the seeds of the cards beside it, for binder panoramas.
+
+  New members may be added; a face ignores what it doesn't know.
+- **When it plays.**
+  - RAR's pages are hosts (§14.3): in a grid only the card under the pointer plays, because browsers run few WebGL
+    scenes at once; a single card plays on its own.
+  - A `.card.html` opened offline is not a host: there it plays only when the person asks (§14.2).
+  - With reduced motion it waits to be asked everywhere.
+- **The still stays.** The face's still art is always under it, and it is what the text card and the pop report use.
 
 ## 9. Made cards: anyone's own
 
