@@ -1557,3 +1557,48 @@ def test_a_card_file_makes_an_apple_wallet_pass_unsigned_or_signed():
             r = subprocess.run(["openssl", "smime", "-verify", "-noverify", "-binary", "-inform", "DER", "-in", str(Path(d) / "signature"),
                                 "-content", str(Path(d) / "manifest.json"), "-out", "/dev/null"], capture_output=True, text=True)
             assert r.returncode == 0, r.stderr
+
+
+def test_every_store_holo_card_keeps_all_it_shows_in_the_store():
+    """Parity with store.html: every holo card's face carries everything the store's holo card shows (its own drawn art,
+    mana cost and colours, type, abilities with cost, flavor, rarity, power/toughness, artist, the game numbers) and the
+    agent's catalog category and tags, so a .card.html shows all of it with no store around it."""
+    holo = json.loads((ROOT / "cards" / "holo_cards.json").read_text(encoding="utf-8"))
+    catalog = json.loads((ROOT / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))
+    agents = rc._catalog_agents(ROOT)
+    out = rc.build_faces(catalog)
+    by_name = {c["name"]: c for c in catalog["cards"]}
+    seen = 0
+    for name, e in holo.items():
+        if name not in by_name or not e.get("avatar_svg"):
+            continue
+        f = json.loads(out["api/v1/faces/holo/%s.json" % rc.card_id(by_name[name])])
+        fr, g = f["front"], f["front"].get("game", {})
+        assert fr["art"] == {"svg": e["avatar_svg"]}, name
+        assert fr.get("type_line", "") == e.get("type_line", "")[:80], name
+        assert [t["keyword"] for t in fr.get("text", [])] == [a.get("keyword", "")[:24] for a in e.get("abilities", [])][:4], name
+        assert [t.get("cost", "") for t in fr.get("text", [])] == [str(a.get("cost") or "")[:12] for a in e.get("abilities", [])][:4], name
+        if e.get("flavor_text"):
+            assert fr["flavor"] == e["flavor_text"][:200], name
+        if isinstance(e.get("power"), int) and isinstance(e.get("toughness"), int):
+            assert fr["corner"] == "%d/%d" % (e["power"], e["toughness"]), name
+        if e.get("rarity"):
+            assert str(e["rarity"]).upper() in fr["badges"], name
+        assert f["artist"] == (e.get("artist") or f["artist"]), name
+        for k in ("mana_cost", "set_code", "rarity_tier", "rarity_label", "weakness", "resistance"):
+            assert g.get(k) == (e.get(k) or None), (name, k)
+        assert g.get("colors") == (e.get("colors") or None), name
+        assert g.get("stats") == ({k: str(v) for k, v in e["stats"].items()} if e.get("stats") else None), name
+        if e.get("retreat_cost") is not None:
+            assert g["retreat"] == str(e["retreat_cost"]), name
+        if e.get("evolution"):
+            assert g["evolution"]["label"] == e["evolution"]["label"], name
+        assert f.get("category") == agents[name]["category"], name
+        seen += 1
+    assert seen == 388
+
+
+def test_a_cards_drawn_art_shows_before_the_hologram_and_painted_art_only_when_turned_on():
+    js = (ROOT / "cards" / "card.js").read_text(encoding="utf-8")
+    assert "fa = frontArt(c, f, front.art) || holoUrl(c, f)" in js
+    assert 'function paintedOn() { return ls(PAINTED) === "on"; }' in js

@@ -526,6 +526,31 @@ def wrap_text(t, w):
     return out
 
 
+# The card's robot (store.html genAsciiArt and ASCII_PARTS, copied as is): six lines picked from the agent's name.
+ASCII_PARTS = {
+    "heads":  ["  .---.", "  /===\\", "  {===}", "  <===>", "  [===]", "  (===)", "  |===|", "  #===#"],
+    "eyes":   [" |o  o|", " |*  *|", " |@  @|", " |>  <|", " |^  ^|", " |-  -|", " |.  .|", " |0  0|"],
+    "mouths": [" | -- |", " | \\/ |", " | .. |", " | == |", " | <> |", " | ~~ |", " | :: |", " | ## |"],
+    "bodies": [" |####|", " |/\\/\\|", " |++++|", " |~~~~|", " |::::|", " |<><>|", " |%%%%|", " |xxxx|"],
+    "legs":   ["  /||\\", "  /  \\", "  |  |", "  \\  /", "  _/\\_", "  ][  ", "  {  }", "  \\||/"],
+    "bases":  [" /    \\", " ======", " ------", " ~~~~~~", " ######", " ||||||", " <<<>>>", " ......"],
+}
+
+
+def ascii_robot(name):
+    """The store's genAsciiArt: a 32-bit string hash of the name (UTF-16 code units, as JavaScript reads them)."""
+    acc = 0
+    for ch in str(name):
+        o = ord(ch)
+        u = o if o < 0x10000 else 0xD800 + ((o - 0x10000) >> 10)
+        acc = ((acc << 5) - acc + u) & 0xFFFFFFFF
+        if acc >= 0x80000000:
+            acc -= 0x100000000
+    h = abs(acc)
+    keys = ["heads", "eyes", "mouths", "bodies", "legs", "bases"]
+    return [ASCII_PARTS[k][abs((h * (i + 4)) % len(ASCII_PARTS[k]))] for i, k in enumerate(keys)]
+
+
 def ascii_card(c, f=None):
     """A card (its catalog record c, and its face f if it has one) as a box of text, ASCII_W characters inside."""
     W, rows = ASCII_W, []
@@ -700,11 +725,12 @@ PRESS_AGENT = HERE / "press" / "card_press_agent.py"
 def pin_press():
     """Pin the CardPress agent to these exact engine files (it fetches them and runs nothing else)."""
     pins = {p: hashlib.sha256((REPO / p).read_bytes()).hexdigest() for p in PRESS_ENGINE}
-    src = PRESS_AGENT.read_text(encoding="utf-8")
-    a, b = src.index("# ── engine pins ──\n"), src.index("# ── end engine pins ──")
-    body = "ENGINE = {\n" + "".join(f'    "{p}": "{h}",\n' for p, h in pins.items()) + "}\n"
-    PRESS_AGENT.write_text(src[:a] + "# ── engine pins ──\n" + body + src[b:], encoding="utf-8")
-    print(f"pinned {PRESS_AGENT.relative_to(REPO)} to {len(pins)} engine files")
+    for agent in (PRESS_AGENT, PRESS_AGENT.parent / "card_maker_agent.py"):   # CardPress and CardMaker
+        src = agent.read_text(encoding="utf-8")
+        a, b = src.index("# ── engine pins ──\n"), src.index("# ── end engine pins ──")
+        body = "ENGINE = {\n" + "".join(f'    "{p}": "{h}",\n' for p, h in pins.items()) + "}\n"
+        agent.write_text(src[:a] + "# ── engine pins ──\n" + body + src[b:], encoding="utf-8")
+        print(f"pinned {agent.relative_to(REPO)} to {len(pins)} engine files")
 
 
 def press_run(sheet, title, by, what="", run=6, genre="productivity/general", painted=None, agent=None, agent_name=None,
@@ -1183,7 +1209,7 @@ def check_face(face):
     """A face, resolved for one card. Returns it, or raises ValueError. Unknown members are refused, so a face
     means the same thing in every reader."""
     allowed = {"face", "pack", "card", "title", "artist", "license", "palette", "frame", "foil", "front", "edition",
-               "genre", "painted", "number", "parallel", "egg"}   # no back: it's RAR's
+               "genre", "painted", "number", "parallel", "egg", "category", "tags"}   # no back: it's RAR's
     if not isinstance(face, dict) or face.get("face") != FACE or set(face) - allowed:
         raise ValueError(f"not a {FACE} face")
     if not _FACE_ID.fullmatch(face.get("pack", "")) or not isinstance(face.get("card"), str):
@@ -1226,16 +1252,23 @@ def check_face(face):
         raise ValueError(f"frame is one of {FRAMES}; foil is one of {FOILS}")
     if "egg" in face:
         check_egg_ref(face["egg"])
+    if "category" in face and not (isinstance(face["category"], str) and re.fullmatch(r"[a-z0-9_-]{1,40}", face["category"])):
+        raise ValueError("a face's category is a catalog category: lowercase, up to 40 characters")
+    if "tags" in face and not (isinstance(face["tags"], list) and len(face["tags"]) <= 16 and
+                               all(isinstance(t, str) and 0 < len(t) <= 40 and not _CONTROL.search(t) for t in face["tags"])):
+        raise ValueError("a face's tags are up to 16 short words")
     front = face.get("front", {})
-    if set(front) - {"subtitle", "type_line", "text", "flavor", "corner", "badges", "art", "art2", "stats"}:
+    if set(front) - {"subtitle", "type_line", "text", "flavor", "corner", "badges", "art", "art2", "stats", "game"}:
         raise ValueError("a face's front holds only the documented members")
     for f in ("subtitle", "type_line", "flavor", "corner"):
         if f in front:
             _text(front[f], f)
     for t in front.get("text", []):
-        if not isinstance(t, dict) or set(t) - {"keyword", "text"}:
-            raise ValueError("front text lines are {keyword, text}")
+        if not isinstance(t, dict) or set(t) - {"keyword", "text", "cost"}:
+            raise ValueError("front text lines are {keyword, text, cost}")
         _text(t.get("keyword", ""), "keyword"), _text(t.get("text", ""), "text")
+        if "cost" in t:
+            _text(t["cost"], "mark")
     if len(front.get("text", [])) > 4 or len(front.get("badges", [])) > 4:
         raise ValueError("at most four text lines and four badges")
     for b in front.get("badges", []):
@@ -1252,21 +1285,107 @@ def check_face(face):
                 ("needs" in st and not (isinstance(st["needs"], list) and len(st["needs"]) <= 5 and
                                         all(isinstance(n, str) and 0 < len(n) <= 60 and not _CONTROL.search(n) for n in st["needs"])))):
             raise ValueError("stats are {hp: 10-990, evolves: a name, needs: up to five names}")
+    if "game" in front:
+        check_game(front["game"])
     return face
 
 
-def _holo_face(pack, card, entry):
+# The store's game numbers (store.html holo cards): kept with the card so a .card.html shows all the store shows.
+# Numbers are written as text, like every number on a card.
+_GAME_NUM = re.compile(r"\d{1,4}")
+_GAME_WORD = re.compile(r"[A-Za-z][A-Za-z0-9 _&'-]{0,31}")
+
+
+def check_game(g):
+    def word(v): return isinstance(v, str) and _GAME_WORD.fullmatch(v)
+    def num(v): return isinstance(v, str) and _GAME_NUM.fullmatch(v)
+    ok = isinstance(g, dict) and not set(g) - {"mana_cost", "colors", "set_code", "promo", "rarity_tier", "rarity_label",
+                                               "tier", "stats", "types", "type_colors", "weakness", "weakness_label",
+                                               "resistance", "resistance_label", "retreat", "evolution", "moves"}
+    ok = ok and ("mana_cost" not in g or (isinstance(g["mana_cost"], str) and re.fullmatch(r"(\{[0-9A-Z]{1,2}\}){1,8}", g["mana_cost"])))
+    ok = ok and ("colors" not in g or (isinstance(g["colors"], list) and len(g["colors"]) <= 6 and all(c in ("W", "U", "B", "R", "G", "N") for c in g["colors"])))
+    ok = ok and all(k not in g or word(g[k]) for k in ("set_code", "rarity_tier", "rarity_label", "tier", "weakness",
+                                                         "weakness_label", "resistance", "resistance_label"))
+    ok = ok and ("promo" not in g or g["promo"] == "yes") and ("retreat" not in g or num(g["retreat"]))
+    ok = ok and ("stats" not in g or (isinstance(g["stats"], dict) and not set(g["stats"]) - {"hp", "atk", "def", "spd", "int"}
+                                      and all(num(v) for v in g["stats"].values())))
+    ok = ok and ("types" not in g or (isinstance(g["types"], list) and len(g["types"]) <= 4 and all(word(t) for t in g["types"])))
+    ok = ok and ("type_colors" not in g or (isinstance(g["type_colors"], list) and len(g["type_colors"]) <= 4
+                                            and all(isinstance(c, str) and _COLOR.fullmatch(c) for c in g["type_colors"])))
+    ev = g.get("evolution")
+    ok = ok and (ev is None or (isinstance(ev, dict) and not set(ev) - {"stage", "label", "icon"} and num(ev.get("stage", "0"))
+                                and all(word(ev[k]) for k in ("label", "icon") if k in ev)))
+    mv = g.get("moves")
+    ok = ok and (mv is None or (isinstance(mv, list) and len(mv) <= 4 and all(
+        isinstance(m, dict) and not set(m) - {"name", "text", "cost", "damage"} and word(m.get("name", "x"))
+        and isinstance(m.get("text", ""), str) and len(m.get("text", "")) <= 240 and not _CONTROL.search(m.get("text", ""))
+        and all(num(m[k]) for k in ("cost", "damage") if k in m) for m in mv)))
+    if not ok:
+        raise ValueError("a face's game block holds the store's documented numbers and words only")
+    return g
+
+
+def _game(entry):
+    """The store's game data for one holo card, as a face's front.game (numbers as text)."""
+    n = lambda v: str(int(v)) if isinstance(v, (int, float)) and not isinstance(v, bool) and 0 <= v < 10000 else None
+    g = {}
+    for k in ("mana_cost", "set_code", "rarity_tier", "rarity_label", "tier", "weakness", "weakness_label", "resistance", "resistance_label"):
+        if isinstance(entry.get(k), str) and entry[k]:
+            g[k] = entry[k]
+    for k, src in (("colors", "colors"), ("types", "agent_types"), ("type_colors", "type_colors")):
+        if isinstance(entry.get(src), list) and entry[src]:
+            g[k] = list(entry[src])
+    if entry.get("promo"):
+        g["promo"] = "yes"
+    if n(entry.get("retreat_cost")) is not None:
+        g["retreat"] = n(entry["retreat_cost"])
+    st = {k: n(v) for k, v in (entry.get("stats") or {}).items() if k in ("hp", "atk", "def", "spd", "int") and n(v) is not None}
+    if st:
+        g["stats"] = st
+    ev = entry.get("evolution")
+    if isinstance(ev, dict):
+        g["evolution"] = {k: (n(v) if k == "stage" else v) for k, v in ev.items() if k in ("stage", "label", "icon") and v not in (None, "")}
+    mv = [{k: (n(m[k]) if k in ("cost", "damage") else str(m[k])[:240]) for k in ("name", "text", "cost", "damage")
+           if k in m and m[k] not in (None, "") and (k not in ("cost", "damage") or n(m[k]) is not None)}
+          for m in (entry.get("typed_abilities") or [])[:4] if isinstance(m, dict)]
+    if mv:
+        g["moves"] = mv
+    return g
+
+
+def _catalog_agents(repo=None):
+    p = (repo or REPO) / "api" / "v1" / "catalog.json"
+    try:
+        doc = json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    return {a["name"]: a for a in (doc.get("agents", doc) if isinstance(doc, dict) else doc) if isinstance(a, dict) and a.get("name")}
+
+
+def _holo_face(pack, card, entry, agent=None):
     front = {"subtitle": entry.get("title", ""), "type_line": entry.get("type_line", ""),
-             "text": [{"keyword": a.get("keyword", ""), "text": a.get("text", "")} for a in entry.get("abilities", [])][:4],
+             "text": [dict({"keyword": a.get("keyword", ""), "text": a.get("text", "")}, **({"cost": str(a["cost"])[:12]} if a.get("cost") not in (None, "") else {}))
+                      for a in entry.get("abilities", [])][:4],
              "flavor": entry.get("flavor_text", ""), "badges": [b for b in ("HOLO", str(entry.get("rarity", "")).upper()) if b],
              "art": {"svg": entry["avatar_svg"]}}
     if isinstance(entry.get("power"), int) and isinstance(entry.get("toughness"), int):
         front["corner"] = f"{entry['power']}/{entry['toughness']}"
     front = {k: (v[:TEXT_MAX.get(k, 10**6)] if isinstance(v, str) else v) for k, v in front.items() if v not in ("", [])}
-    front["text"] = [{"keyword": t["keyword"][:24], "text": t["text"][:240]} for t in front.get("text", [])]
-    return {"face": FACE, "pack": pack["id"], "card": card["name"], "title": pack["title"],
+    front["text"] = [dict({"keyword": t["keyword"][:24], "text": t["text"][:240]}, **({"cost": t["cost"]} if "cost" in t else {}))
+                     for t in front.get("text", [])]
+    game = _game(entry)
+    if game:
+        front["game"] = game
+    face = {"face": FACE, "pack": pack["id"], "card": card["name"], "title": pack["title"],
             "artist": entry.get("artist") or pack["artist"], "license": pack["license"], "palette": pack.get("palette", {}),
             "frame": pack.get("frame", "plain"), "foil": pack.get("foil", "none"), "front": front}
+    agent = agent or {}
+    if isinstance(agent.get("category"), str) and re.fullmatch(r"[a-z0-9_-]{1,40}", agent["category"]):
+        face["category"] = agent["category"]
+    tags = [t for t in (agent.get("tags") or []) if isinstance(t, str) and 0 < len(t) <= 40 and not _CONTROL.search(t)][:16]
+    if tags:
+        face["tags"] = tags
+    return face
 
 
 def build_faces(catalog, repo=REPO):
@@ -1281,7 +1400,8 @@ def build_faces(catalog, repo=REPO):
         faces = []
         if pack.get("content") == "holo_cards":       # the catalog's holo cards (cards/holo_cards.json)
             holo = json.loads((repo / "cards" / "holo_cards.json").read_text(encoding="utf-8"))
-            faces = [_holo_face(pack, by_name[n], e) for n, e in sorted(holo.items()) if n in by_name and e.get("avatar_svg")]
+            agents = _catalog_agents(repo)
+            faces = [_holo_face(pack, by_name[n], e, agents.get(n)) for n, e in sorted(holo.items()) if n in by_name and e.get("avatar_svg")]
         if pack.get("content") == "signed":           # faces made and signed by the press: cards/faces/<pack>/cards/*.json
             for fp in sorted((pack_file.parent / "cards").glob("*.json")):
                 f = json.loads(fp.read_text(encoding="utf-8"))
@@ -1595,6 +1715,7 @@ def card_text(card, files, face=None):
     AI reading the page. The text card, then every .py and .md file exactly as it runs (CARDS.md §7.2)."""
     out = ['<section id="%s" aria-label="This card as text">' % TEXT_ID,
            "<h2>" + _text_esc(card["title"]) + "</h2>",
+           '<pre class="robot">' + _text_esc("\n".join(l.rstrip() for l in ascii_robot(card.get("name") or card["title"]))) + "</pre>",
            "<pre>" + _text_esc(ascii_card(card, face)) + "</pre>",
            "<p>Below is every file this card carries that reads as text, exactly as it runs. Each one is checked against "
            "the card's own sha256 fingerprint, and a card file whose text and code differ is refused.</p>"]

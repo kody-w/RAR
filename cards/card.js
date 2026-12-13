@@ -356,6 +356,7 @@ var RarCard = (function () {
   }
   function cardText(card, files, f) {
     var out = ["<" + 'section id="rar-card-text" aria-label="This card as text">', "<h2>" + textEsc(card.title) + "</h2>",
+               '<pre class="robot">' + textEsc(asciiRobot(card.name || card.title).map(function (l) { return l.replace(/\s+$/, ""); }).join("\n")) + "</pre>",
                "<pre>" + textEsc(asciiCard(card, f)) + "</pre>",
                "<p>Below is every file this card carries that reads as text, exactly as it runs. Each one is checked against " +
                "the card's own sha256 fingerprint, and a card file whose text and code differ is refused.</p>"];
@@ -645,6 +646,329 @@ var RarCard = (function () {
     return k ? "data:image/" + k + ";base64," + art[k] : null;
   }
 
+  // ── Hologram art: every card's front picture is the store's hologram (store.html genCreativeArt, copied as is:
+  // category colours, a seeded glow frame and the semantic glyphs for what the agent does). Same name, same picture,
+  // in the store and on the card. Nothing is fetched; it only changes how a card looks.
+  var holoArt = (function () {
+const CAT_COLORS = {
+  core: { border: '#ffd700', bg: '#2a2000', primary: '#ffd700' },
+  integrations: { border: '#42a5f5', bg: '#0a1a2e', primary: '#42a5f5' },
+  productivity: { border: '#4caf50', bg: '#0a1e0a', primary: '#4caf50' },
+  devtools: { border: '#f44336', bg: '#2a0a0a', primary: '#f44336' },
+  pipeline: { border: '#ab47bc', bg: '#1a0a2e', primary: '#ab47bc' },
+  general: { border: '#78909c', bg: '#1a1a1a', primary: '#90a4ae' },
+};
+
+function getCatColor(cat) {
+  return CAT_COLORS[cat] || CAT_COLORS.general;
+}
+function seedHash(str) {
+  let h = 0;
+  for (let i = 0; i < str.length; i++) h = ((h << 5) - h + str.charCodeAt(i)) | 0;
+  return h >>> 0; // unsigned 32-bit
+}
+function mulberry32(seed) {
+  let s = seed | 0;
+  return function() {
+    s = (s + 0x6D2B79F5) | 0;
+    let t = Math.imul(s ^ (s >>> 15), 1 | s);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+// Get the art config for an agent — merges manifest card_art with defaults
+function getArtConfig(agent) {
+  const ca = (agent.card_art || agent.__card_art) || {};
+  const cc = getCatColor(agent.category);
+  const seedStr = ca.seed != null ? String(ca.seed) : agent.name;
+  const rng = mulberry32(seedHash(seedStr));
+  return {
+    rng,
+    seed: seedStr,
+    primary: ca.primary || cc.primary,
+    bg: ca.bg || cc.bg,
+    border: ca.border || cc.border,
+    glyphs: ca.glyphs || null,           // array of glyph names to force
+    positions: ca.positions || null,      // array of [x,y] to force glyph positions
+    background: ca.background || null,    // 'dots' | 'scanlines' | 'corners' | 'none'
+    opacity: ca.opacity != null ? ca.opacity : 1.0,
+    scale: ca.scale != null ? ca.scale : 1.0,
+    svg: ca.svg || null,                  // raw SVG string to inject
+    flowLines: ca.flow_lines !== false,   // connecting lines between glyphs (default true)
+    accentDots: ca.accent_dots !== false,  // accent dots (default true)
+  };
+}
+const SEMANTIC_GLYPHS = {
+  // Data/Storage
+  database: (p, x, y) => `<ellipse cx="${x}" cy="${y-8}" rx="16" ry="6" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.5"/><path d="M${x-16},${y-8} v16 a16,6 0 0,0 32,0 v-16" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><ellipse cx="${x}" cy="${y+8}" rx="16" ry="6" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.3"/>`,
+  memory: (p, x, y) => `<ellipse cx="${x}" cy="${y}" rx="18" ry="14" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/><path d="M${x-8},${y+2} Q${x-4},${y-10} ${x},${y-2} T${x+8},${y+2}" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.5"/><circle cx="${x}" cy="${y}" r="3" fill="${p}" opacity="0.3"/>`,
+  // People/Communication
+  person: (p, x, y) => `<circle cx="${x}" cy="${y-8}" r="5" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><path d="M${x-10},${y+8} Q${x-10},${y-2} ${x},${y-2} Q${x+10},${y-2} ${x+10},${y+8}" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/>`,
+  email: (p, x, y) => `<rect x="${x-14}" y="${y-8}" width="28" height="18" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><polyline points="${x-14},${y-8} ${x},${y+2} ${x+14},${y-8}" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/>`,
+  // Connectivity/API
+  api: (p, x, y) => `<circle cx="${x-12}" cy="${y}" r="6" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><circle cx="${x+12}" cy="${y}" r="6" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><line x1="${x-6}" y1="${y}" x2="${x+6}" y2="${y}" stroke="${p}" stroke-width="2" opacity="0.5"/><circle cx="${x-12}" cy="${y}" r="2" fill="${p}" opacity="0.3"/><circle cx="${x+12}" cy="${y}" r="2" fill="${p}" opacity="0.3"/>`,
+  cloud: (p, x, y) => `<path d="M${x-12},${y+4} a8,8 0 0,1 4,-12 a10,10 0 0,1 16,0 a8,8 0 0,1 4,12 Z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/>`,
+  // Tools/Build
+  gear: (p, x, y) => `<circle cx="${x}" cy="${y}" r="8" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><circle cx="${x}" cy="${y}" r="3" fill="${p}" opacity="0.25"/>${[0,60,120,180,240,300].map(a=>{const r=Math.PI*a/180;return`<line x1="${x+8*Math.cos(r)}" y1="${y+8*Math.sin(r)}" x2="${x+12*Math.cos(r)}" y2="${y+12*Math.sin(r)}" stroke="${p}" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>`}).join('')}`,
+  code: (p, x, y) => `<text x="${x-10}" y="${y+4}" fill="${p}" font-size="14" font-family="monospace" opacity="0.45">&lt;/&gt;</text>`,
+  wrench: (p, x, y) => `<path d="M${x-6},${y+8} L${x+4},${y-2} L${x+8},${y+2} L${x-2},${y+12} Z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><circle cx="${x+6}" cy="${y-6}" r="6" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.3"/>`,
+  // Flow/Pipeline
+  pipeline: (p, x, y) => `<rect x="${x-20}" y="${y-4}" width="12" height="8" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/><rect x="${x-3}" y="${y-4}" width="12" height="8" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><rect x="${x+14}" y="${y-4}" width="12" height="8" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/><line x1="${x-8}" y1="${y}" x2="${x-3}" y2="${y}" stroke="${p}" stroke-width="1" opacity="0.3"/><line x1="${x+9}" y1="${y}" x2="${x+14}" y2="${y}" stroke="${p}" stroke-width="1" opacity="0.3"/>`,
+  arrow: (p, x, y) => `<line x1="${x-14}" y1="${y}" x2="${x+10}" y2="${y}" stroke="${p}" stroke-width="1.5" opacity="0.4"/><polyline points="${x+6},${y-4} ${x+14},${y} ${x+6},${y+4}" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/>`,
+  // Domain specific
+  chart: (p, x, y) => `<polyline points="${x-14},${y+8} ${x-8},${y-2} ${x-2},${y+4} ${x+4},${y-8} ${x+14},${y-4}" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><line x1="${x-16}" y1="${y+10}" x2="${x+16}" y2="${y+10}" stroke="${p}" stroke-width="1" opacity="0.2"/>`,
+  shield: (p, x, y) => `<path d="M${x},${y-12} L${x+14},${y-6} L${x+12},${y+6} L${x},${y+14} L${x-12},${y+6} L${x-14},${y-6} Z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><polyline points="${x-4},${y+2} ${x-1},${y+5} ${x+6},${y-4}" fill="none" stroke="${p}" stroke-width="2" opacity="0.35"/>`,
+  heart: (p, x, y) => `<path d="M${x},${y+8} C${x-16},${y-4} ${x-8},${y-14} ${x},${y-4} C${x+8},${y-14} ${x+16},${y-4} ${x},${y+8} Z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/>`,
+  money: (p, x, y) => `<circle cx="${x}" cy="${y}" r="12" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/><text x="${x-4}" y="${y+5}" fill="${p}" font-size="14" font-weight="700" opacity="0.4">$</text>`,
+  factory: (p, x, y) => `<rect x="${x-16}" y="${y-2}" width="32" height="16" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/><rect x="${x-12}" y="${y-10}" width="6" height="8" fill="none" stroke="${p}" stroke-width="1" opacity="0.3"/><rect x="${x-2}" y="${y-10}" width="6" height="8" fill="none" stroke="${p}" stroke-width="1" opacity="0.3"/><rect x="${x+8}" y="${y-10}" width="6" height="8" fill="none" stroke="${p}" stroke-width="1" opacity="0.3"/>`,
+  lightning: (p, x, y) => `<polyline points="${x-2},${y-14} ${x-6},${y} ${x+2},${y} ${x-2},${y+14}" fill="none" stroke="${p}" stroke-width="2" stroke-linejoin="round" opacity="0.5"/>`,
+  building: (p, x, y) => `<rect x="${x-10}" y="${y-14}" width="20" height="28" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/>${[0,1,2].map(r=>[0,1].map(c=>`<rect x="${x-6+c*8}" y="${y-10+r*8}" width="4" height="4" fill="${p}" opacity="0.2"/>`).join('')).join('')}`,
+  document: (p, x, y) => `<rect x="${x-10}" y="${y-12}" width="20" height="24" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/><line x1="${x-6}" y1="${y-6}" x2="${x+6}" y2="${y-6}" stroke="${p}" stroke-width="1" opacity="0.25"/><line x1="${x-6}" y1="${y-1}" x2="${x+6}" y2="${y-1}" stroke="${p}" stroke-width="1" opacity="0.25"/><line x1="${x-6}" y1="${y+4}" x2="${x+2}" y2="${y+4}" stroke="${p}" stroke-width="1" opacity="0.25"/>`,
+  brain: (p, x, y) => `<ellipse cx="${x}" cy="${y}" rx="16" ry="14" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/><path d="M${x},${y-14} v28" fill="none" stroke="${p}" stroke-width="1" opacity="0.2"/><path d="M${x-8},${y-4} Q${x-2},${y-8} ${x},${y-4} T${x+8},${y-4}" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.3"/><path d="M${x-6},${y+4} Q${x},${y} ${x+6},${y+4}" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.3"/>`,
+};
+
+// ── UI Icon Glyphs — Howard-style SVG art for UI elements (no emojis) ──
+const UI_GLYPHS = {
+  search: (p, x, y) => `<circle cx="${x-3}" cy="${y-3}" r="6" fill="none" stroke="${p}" stroke-width="2" opacity="0.6"/><line x1="${x+1}" y1="${y+1}" x2="${x+7}" y2="${y+7}" stroke="${p}" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>`,
+  cart: (p, x, y) => `<path d="M${x-10},${y-8} l2,0 l3,14 h12 l3,-10 h-15" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.5" stroke-linejoin="round"/><circle cx="${x-3}" cy="${y+9}" r="2" fill="${p}" opacity="0.4"/><circle cx="${x+8}" cy="${y+9}" r="2" fill="${p}" opacity="0.4"/>`,
+  globe: (p, x, y) => `<circle cx="${x}" cy="${y}" r="10" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><ellipse cx="${x}" cy="${y}" rx="5" ry="10" fill="none" stroke="${p}" stroke-width="1" opacity="0.3"/><line x1="${x-10}" y1="${y}" x2="${x+10}" y2="${y}" stroke="${p}" stroke-width="1" opacity="0.25"/>`,
+  pencil: (p, x, y) => `<path d="M${x-6},${y+8} l10,-14 l4,3 l-10,14 z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><line x1="${x-6}" y1="${y+8}" x2="${x-3}" y2="${y+11}" stroke="${p}" stroke-width="1.5" opacity="0.35"/>`,
+  trash: (p, x, y) => `<rect x="${x-7}" y="${y-3}" width="14" height="14" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><line x1="${x-9}" y1="${y-3}" x2="${x+9}" y2="${y-3}" stroke="${p}" stroke-width="1.5" opacity="0.45"/><rect x="${x-3}" y="${y-7}" width="6" height="4" rx="1" fill="none" stroke="${p}" stroke-width="1.2" opacity="0.35"/>`,
+  link: (p, x, y) => `<path d="M${x-4},${y-2} l4,-4 a4,4 0 0,1 6,6 l-4,4" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><path d="M${x+4},${y+2} l-4,4 a4,4 0 0,1 -6,-6 l4,-4" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/>`,
+  trophy: (p, x, y) => `<path d="M${x-6},${y-10} h12 l-2,12 h-8 z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><path d="M${x-6},${y-8} h-4 a4,4 0 0,0 4,8" fill="none" stroke="${p}" stroke-width="1.2" opacity="0.3"/><path d="M${x+6},${y-8} h4 a4,4 0 0,1 -4,8" fill="none" stroke="${p}" stroke-width="1.2" opacity="0.3"/><rect x="${x-3}" y="${y+2}" width="6" height="3" fill="none" stroke="${p}" stroke-width="1" opacity="0.35"/><line x1="${x-5}" y1="${y+5}" x2="${x+5}" y2="${y+5}" stroke="${p}" stroke-width="1.5" opacity="0.4"/>`,
+  confetti: (p, x, y) => `<line x1="${x}" y1="${y-10}" x2="${x+1}" y2="${y-4}" stroke="${p}" stroke-width="2" opacity="0.5"/><line x1="${x-8}" y1="${y-6}" x2="${x-4}" y2="${y-1}" stroke="${p}" stroke-width="1.5" opacity="0.4"/><line x1="${x+8}" y1="${y-6}" x2="${x+4}" y2="${y-1}" stroke="${p}" stroke-width="1.5" opacity="0.4"/><circle cx="${x-6}" cy="${y+4}" r="1.5" fill="${p}" opacity="0.3"/><circle cx="${x+6}" cy="${y+4}" r="1.5" fill="${p}" opacity="0.3"/><circle cx="${x}" cy="${y+8}" r="1.5" fill="${p}" opacity="0.25"/>`,
+  book: (p, x, y) => `<rect x="${x-10}" y="${y-10}" width="20" height="22" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><line x1="${x}" y1="${y-10}" x2="${x}" y2="${y+12}" stroke="${p}" stroke-width="1" opacity="0.25"/><line x1="${x-6}" y1="${y-4}" x2="${x-2}" y2="${y-4}" stroke="${p}" stroke-width="1" opacity="0.25"/><line x1="${x+2}" y1="${y-4}" x2="${x+6}" y2="${y-4}" stroke="${p}" stroke-width="1" opacity="0.25"/>`,
+  crown: (p, x, y) => `<path d="M${x-10},${y+4} l3,-12 l5,6 l5,-8 l5,6 l3,-4 l-2,12 z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/>`,
+  crystal: (p, x, y) => `<circle cx="${x}" cy="${y-2}" r="10" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><ellipse cx="${x}" cy="${y-2}" rx="10" ry="6" fill="none" stroke="${p}" stroke-width="0.8" opacity="0.25"/><path d="M${x-4},${y+8} l-3,5 h14 l-3,-5" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/>`,
+  flask: (p, x, y) => `<path d="M${x-3},${y-10} v6 l-7,12 a2,2 0 0,0 2,2 h16 a2,2 0 0,0 2,-2 l-7,-12 v-6" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><line x1="${x-4}" y1="${y-10}" x2="${x+4}" y2="${y-10}" stroke="${p}" stroke-width="1.5" opacity="0.4"/><circle cx="${x-2}" cy="${y+4}" r="1.5" fill="${p}" opacity="0.3"/><circle cx="${x+2}" cy="${y+2}" r="1" fill="${p}" opacity="0.25"/>`,
+  flame: (p, x, y) => `<path d="M${x},${y-12} C${x+8},${y-4} ${x+10},${y+2} ${x+6},${y+8} C${x+4},${y+12} ${x-4},${y+12} ${x-6},${y+8} C${x-10},${y+2} ${x-8},${y-4} ${x},${y-12} Z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.5"/><path d="M${x},${y-4} C${x+4},${y} ${x+4},${y+4} ${x+2},${y+8} C${x},${y+10} ${x-2},${y+8} ${x-2},${y+6} C${x-4},${y+4} ${x-4},${y} ${x},${y-4} Z" fill="none" stroke="${p}" stroke-width="1" opacity="0.3"/>`,
+  speech: (p, x, y) => `<rect x="${x-12}" y="${y-10}" width="24" height="16" rx="4" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><path d="M${x-4},${y+6} l-2,6 l6,-4" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/>`,
+  memo: (p, x, y) => `<rect x="${x-10}" y="${y-12}" width="20" height="24" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><line x1="${x-6}" y1="${y-6}" x2="${x+6}" y2="${y-6}" stroke="${p}" stroke-width="1" opacity="0.25"/><line x1="${x-6}" y1="${y-1}" x2="${x+6}" y2="${y-1}" stroke="${p}" stroke-width="1" opacity="0.25"/><line x1="${x-6}" y1="${y+4}" x2="${x+6}" y2="${y+4}" stroke="${p}" stroke-width="1" opacity="0.25"/><line x1="${x-6}" y1="${y+9}" x2="${x+2}" y2="${y+9}" stroke="${p}" stroke-width="1" opacity="0.25"/>`,
+  bag: (p, x, y) => `<rect x="${x-8}" y="${y-2}" width="16" height="14" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><path d="M${x-4},${y-2} v-4 a4,4 0 0,1 8,0 v4" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.35"/>`,
+  handshake: (p, x, y) => `<path d="M${x-12},${y} h6 l4,-4 l4,4 h6" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><path d="M${x-12},${y+4} l6,-4" fill="none" stroke="${p}" stroke-width="1.2" opacity="0.3"/><path d="M${x+12},${y+4} l-6,-4" fill="none" stroke="${p}" stroke-width="1.2" opacity="0.3"/>`,
+  desktop: (p, x, y) => `<rect x="${x-14}" y="${y-10}" width="28" height="18" rx="2" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.4"/><line x1="${x-4}" y1="${y+8}" x2="${x+4}" y2="${y+8}" stroke="${p}" stroke-width="1" opacity="0.3"/><line x1="${x}" y1="${y+8}" x2="${x}" y2="${y+12}" stroke="${p}" stroke-width="1.5" opacity="0.35"/><line x1="${x-6}" y1="${y+12}" x2="${x+6}" y2="${y+12}" stroke="${p}" stroke-width="1.5" opacity="0.35"/>`,
+  sparkle: (p, x, y) => `<path d="M${x},${y-10} l2,6 l6,2 l-6,2 l-2,6 l-2,-6 l-6,-2 l6,-2 z" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.5"/><circle cx="${x+8}" cy="${y-6}" r="1.5" fill="${p}" opacity="0.3"/><circle cx="${x-7}" cy="${y+7}" r="1" fill="${p}" opacity="0.25"/>`,
+  lock: (p, x, y) => `<rect x="${x-7}" y="${y-2}" width="14" height="11" rx="2" fill="none" stroke="${p}" stroke-width="1.6" opacity="0.55"/><path d="M${x-4},${y-2} v-4 a4,4 0 0,1 8,0 v4" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.45"/><circle cx="${x}" cy="${y+3}" r="1.5" fill="${p}" opacity="0.5"/><line x1="${x}" y1="${y+3}" x2="${x}" y2="${y+6}" stroke="${p}" stroke-width="1.5" opacity="0.5"/>`,
+};
+
+// Render any glyph as an inline SVG icon — no emojis needed
+function svgIcon(name, color, size) {
+  const fn = UI_GLYPHS[name] || SEMANTIC_GLYPHS[name];
+  if (!fn) return '';
+  const s = size || 20;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${s}" height="${s}" viewBox="0 0 ${s} ${s}" style="display:inline-block;vertical-align:middle">${fn(color || '#fff', s/2, s/2)}</svg>`;
+}
+
+// Category → glyph name mapping (replaces emoji mapping)
+const CAT_TO_GLYPH = {
+  core: 'brain', integrations: 'api', productivity: 'sparkle', devtools: 'code',
+  pipeline: 'pipeline', general: 'gear', b2b_sales: 'handshake', b2c_sales: 'bag',
+  healthcare: 'heart', financial_services: 'money', manufacturing: 'factory',
+  energy: 'lightning', federal_government: 'building', slg_government: 'building',
+  human_resources: 'person', it_management: 'desktop', professional_services: 'document',
+  retail_cpg: 'chart', software_digital_products: 'code',
+};
+
+function catIcon(category, color, size) {
+  return svgIcon(CAT_TO_GLYPH[category] || 'gear', color || '#fff', size || 20);
+}
+
+// Map categories/keywords to glyph compositions
+const SEMANTIC_COMPOSITIONS = {
+  core: ['brain', 'gear', 'arrow'],
+  integrations: ['api', 'cloud', 'arrow'],
+  productivity: ['document', 'gear', 'arrow'],
+  devtools: ['code', 'wrench', 'gear'],
+  pipeline: ['pipeline', 'arrow', 'gear'],
+  general: ['gear', 'arrow', 'code'],
+  b2b_sales: ['person', 'chart', 'money'],
+  b2c_sales: ['person', 'chart', 'money'],
+  healthcare: ['heart', 'shield', 'person'],
+  financial_services: ['money', 'chart', 'shield'],
+  manufacturing: ['factory', 'gear', 'pipeline'],
+  energy: ['lightning', 'chart', 'factory'],
+  federal_government: ['building', 'shield', 'document'],
+  slg_government: ['building', 'shield', 'document'],
+  human_resources: ['person', 'document', 'gear'],
+  it_management: ['gear', 'cloud', 'code'],
+  professional_services: ['person', 'document', 'chart'],
+  retail_cpg: ['money', 'chart', 'person'],
+  software_digital_products: ['code', 'cloud', 'gear'],
+};
+
+// Keyword detection from agent name/description/tags for extra glyphs
+const KEYWORD_GLYPHS = [
+  [/crm|customer|account|contact/i, 'person'],
+  [/database|data|sql|crud/i, 'database'],
+  [/memory|recall|context/i, 'memory'],
+  [/email|mail|outlook/i, 'email'],
+  [/api|endpoint|rest|http/i, 'api'],
+  [/cloud|azure|aws/i, 'cloud'],
+  [/code|script|python|dev/i, 'code'],
+  [/build|compile|deploy/i, 'wrench'],
+  [/pipeline|flow|process/i, 'pipeline'],
+  [/chart|report|analyt/i, 'chart'],
+  [/secur|auth|encrypt/i, 'shield'],
+  [/health|patient|medical/i, 'heart'],
+  [/financ|money|payment|invoice/i, 'money'],
+  [/manufactur|production/i, 'factory'],
+  [/energy|power|grid/i, 'lightning'],
+  [/government|compliance|policy/i, 'building'],
+  [/document|pdf|word|file/i, 'document'],
+];
+
+// ── ASCII Terminal Card Helpers ──
+function genCreativeArt(agent) {
+  const ac = getArtConfig(agent);
+  const rng = ac.rng;
+  const p = ac.primary;
+
+  // If artist injected raw SVG, just wrap it
+  if (ac.svg) return `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect width="200" height="200" fill="${ac.bg}"/>${ac.svg}</svg>`;
+
+  // Derive a unique ID suffix so filter/gradient IDs don't collide
+  const uid = 'g' + seedHash(agent.name).toString(36).slice(0, 6);
+
+  // Pick color palette: primary + derived secondary
+  const hexToRgb = h => { const n = parseInt(h.replace('#',''),16); return [(n>>16)&255,(n>>8)&255,n&255]; };
+  const [r,g,b] = hexToRgb(p);
+  const darken = (r,g,b,f) => '#' + [r,g,b].map(c => Math.round(c*f).toString(16).padStart(2,'0')).join('');
+  const bgDeep = darken(r, g, b, 0.08);
+  const bgMid = darken(r, g, b, 0.15);
+
+  // Pick glyphs
+  let glyphs;
+  if (ac.glyphs && ac.glyphs.length) {
+    glyphs = ac.glyphs.filter(gl => SEMANTIC_GLYPHS[gl]);
+  } else {
+    glyphs = [...(SEMANTIC_COMPOSITIONS[agent.category] || SEMANTIC_COMPOSITIONS.general)];
+    const searchText = `${agent.name} ${agent.description || ''} ${(agent.tags || []).join(' ')}`;
+    for (const [rx, glyph] of KEYWORD_GLYPHS) {
+      if (rx.test(searchText) && !glyphs.includes(glyph)) {
+        glyphs.unshift(glyph);
+        if (glyphs.length > 4) glyphs.pop();
+      }
+    }
+  }
+
+  // ── Build SVG with Howard-quality defs ──
+  let svg = `<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">`;
+  svg += `<defs>`;
+  svg += `<radialGradient id="bg-${uid}"><stop offset="0%" stop-color="${bgMid}"/><stop offset="100%" stop-color="${bgDeep}"/></radialGradient>`;
+  svg += `<filter id="glow-${uid}"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
+  svg += `<filter id="glow2-${uid}"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
+  svg += `</defs>`;
+
+  // Background
+  svg += `<rect width="200" height="200" fill="url(#bg-${uid})"/>`;
+
+  // Ambient glow at center
+  svg += `<ellipse cx="100" cy="95" rx="60" ry="50" fill="${p}" opacity="0.06"/>`;
+
+  // ── Geometric frame: orbital rings/arcs unique per agent ──
+  const frameStyle = Math.floor(rng() * 5);
+  const frameGroup = [];
+  if (frameStyle === 0) {
+    // Concentric circles
+    frameGroup.push(`<circle cx="100" cy="95" r="65" fill="none" stroke="${p}" stroke-width="1" opacity="0.15"/>`);
+    frameGroup.push(`<circle cx="100" cy="95" r="45" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.2"/>`);
+    frameGroup.push(`<circle cx="100" cy="95" r="25" fill="${p}" opacity="0.06"/>`);
+  } else if (frameStyle === 1) {
+    // Diamond frame
+    frameGroup.push(`<polygon points="100,30 170,95 100,160 30,95" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.2"/>`);
+    frameGroup.push(`<polygon points="100,50 150,95 100,140 50,95" fill="none" stroke="${p}" stroke-width="1" opacity="0.12"/>`);
+  } else if (frameStyle === 2) {
+    // Hexagon
+    const hex = (cx,cy,rr) => {
+      const pts = [];
+      for (let i=0;i<6;i++) { const a=Math.PI/3*i-Math.PI/6; pts.push(`${cx+rr*Math.cos(a)},${cy+rr*Math.sin(a)}`); }
+      return pts.join(' ');
+    };
+    frameGroup.push(`<polygon points="${hex(100,95,60)}" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.2"/>`);
+    frameGroup.push(`<polygon points="${hex(100,95,40)}" fill="none" stroke="${p}" stroke-width="1" opacity="0.12"/>`);
+  } else if (frameStyle === 3) {
+    // Orbital ellipses (like ContextMemory)
+    frameGroup.push(`<ellipse cx="100" cy="95" rx="60" ry="30" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.25"/>`);
+    frameGroup.push(`<ellipse cx="100" cy="95" rx="60" ry="30" fill="none" stroke="${p}" stroke-width="1" opacity="0.15" transform="rotate(90 100 95)"/>`);
+    frameGroup.push(`<ellipse cx="100" cy="95" rx="60" ry="30" fill="none" stroke="${p}" stroke-width="0.8" opacity="0.1" transform="rotate(45 100 95)"/>`);
+  } else {
+    // Square/tech frame
+    frameGroup.push(`<rect x="40" y="40" width="120" height="110" rx="6" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.18"/>`);
+    frameGroup.push(`<rect x="55" y="55" width="90" height="80" rx="3" fill="none" stroke="${p}" stroke-width="1" opacity="0.12"/>`);
+    // Crosshair lines
+    frameGroup.push(`<line x1="40" y1="95" x2="160" y2="95" stroke="${p}" stroke-width="0.5" opacity="0.1"/>`);
+    frameGroup.push(`<line x1="100" y1="40" x2="100" y2="150" stroke="${p}" stroke-width="0.5" opacity="0.1"/>`);
+  }
+  svg += `<g filter="url(#glow-${uid})">${frameGroup.join('')}</g>`;
+
+  // ── Hero glyph: large, centered, glowing ──
+  const heroGlyph = glyphs[0];
+  const heroFn = SEMANTIC_GLYPHS[heroGlyph];
+  if (heroFn) {
+    // Render hero glyph at 2.5x scale, centered
+    svg += `<g filter="url(#glow2-${uid})" transform="translate(100,95) scale(2.5) translate(-100,-95)" opacity="0.8">${heroFn(p, 100, 95)}</g>`;
+    // Filled center dot for presence
+    svg += `<circle cx="100" cy="95" r="4" fill="${p}" opacity="0.5"/>`;
+  }
+
+  // ── Supporting glyphs: smaller, positioned around the hero ──
+  const supportPositions = [
+    [45, 45], [155, 45], [45, 145], [155, 145],  // corners
+  ];
+  for (let i = 1; i < glyphs.length && i < 4; i++) {
+    const fn = SEMANTIC_GLYPHS[glyphs[i]];
+    if (!fn) continue;
+    const [sx, sy] = supportPositions[i - 1];
+    const ox = Math.floor(rng() * 12) - 6;
+    const oy = Math.floor(rng() * 12) - 6;
+    svg += `<g opacity="0.35" transform="translate(${sx+ox},${sy+oy}) scale(0.9) translate(${-(sx+ox)},${-(sy+oy)})">${fn(p, sx + ox, sy + oy)}</g>`;
+  }
+
+  // ── Accent dots: small glowing nodes at deterministic positions ──
+  const dotCount = 4 + Math.floor(rng() * 5);
+  for (let i = 0; i < dotCount; i++) {
+    const dx = 20 + Math.floor(rng() * 160);
+    const dy = 20 + Math.floor(rng() * 160);
+    const dr = 1 + rng() * 2;
+    svg += `<circle cx="${dx}" cy="${dy}" r="${dr}" fill="${p}" opacity="${0.15 + rng() * 0.2}"/>`;
+  }
+
+  // ── Connecting lines between hero and supports ──
+  if (ac.flowLines && glyphs.length > 1) {
+    for (let i = 1; i < glyphs.length && i < 4; i++) {
+      const [sx, sy] = supportPositions[i - 1];
+      svg += `<line x1="100" y1="95" x2="${sx}" y2="${sy}" stroke="${p}" stroke-width="0.8" opacity="0.1" stroke-dasharray="3,4"/>`;
+    }
+  }
+
+  // ── Corner tech marks ──
+  svg += `<path d="M8,24 L8,8 L24,8" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.2"/>`;
+  svg += `<path d="M176,8 L192,8 L192,24" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.2"/>`;
+  svg += `<path d="M8,176 L8,192 L24,192" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.2"/>`;
+  svg += `<path d="M176,192 L192,192 L192,176" fill="none" stroke="${p}" stroke-width="1.5" opacity="0.2"/>`;
+
+  svg += `</svg>`;
+  return svg;
+}
+
+    return function (c, f) {   // the face carries the agent's category and tags (catalog.json), as the store has them
+      return genCreativeArt({ name: str(c.name), category: (f && f.category) || c.category, description: str(c.what), tags: (f && f.tags) || c.tags });
+    };
+  })();
+  function holoUrl(c, f) {
+    try { var sv = holoArt(c, f); return artUrl({ svg: sv }); } catch (e) { return null; }
+  }
+  // Painted art (a photo or a generated picture: png, jpeg, webp) is off unless turned on (kept as `rar.painted`).
+  // Drawn art (svg: the store's own avatar art) always shows; with no drawn art the card shows the store's hologram.
+  var PAINTED = "rar.painted";
+  function paintedOn() { return ls(PAINTED) === "on"; }
+  function paintedSet(on) { ls(PAINTED, on ? "on" : null); }
+  function frontArt(c, f, art) {
+    if (art && typeof art.svg === "string") return artUrl(art);
+    if (art && paintedOn()) return artUrl(art);
+    return null;
+  }
+
   // ── The print (CARDS.md §8.2): like a real printed card, each card has small quirks of its own — a miscut, a
   // tilt, the ink a touch heavy or light, and rarely a named misprint. They come from the card's seed by fixed
   // rules, so every copy of a card shows the same ones and nobody can choose them. They change only how it looks.
@@ -733,6 +1057,19 @@ var RarCard = (function () {
     });
     if (line) out.push(line);
     return out;
+  }
+  // The card's robot (store.html genAsciiArt and ASCII_PARTS, copied as is): six lines picked from the agent's name.
+  var ASCII_PARTS = {
+    heads:  ["  .---.", "  /===\\", "  {===}", "  <===>", "  [===]", "  (===)", "  |===|", "  #===#"],
+    eyes:   [" |o  o|", " |*  *|", " |@  @|", " |>  <|", " |^  ^|", " |-  -|", " |.  .|", " |0  0|"],
+    mouths: [" | -- |", " | \\/ |", " | .. |", " | == |", " | <> |", " | ~~ |", " | :: |", " | ## |"],
+    bodies: [" |####|", " |/\\/\\|", " |++++|", " |~~~~|", " |::::|", " |<><>|", " |%%%%|", " |xxxx|"],
+    legs:   ["  /||\\", "  /  \\", "  |  |", "  \\  /", "  _/\\_", "  ][  ", "  {  }", "  \\||/"],
+    bases:  [" /    \\", " ======", " ------", " ~~~~~~", " ######", " ||||||", " <<<>>>", " ......"]
+  };
+  function asciiRobot(name) {
+    var h = Math.abs(Array.from(String(name)).reduce(function (acc, ch) { return ((acc << 5) - acc + ch.charCodeAt(0)) | 0; }, 0));
+    return ["heads", "eyes", "mouths", "bodies", "legs", "bases"].map(function (k, i) { var arr = ASCII_PARTS[k]; return arr[Math.abs((h * (i + 4)) % arr.length)]; });
   }
   function asciiCard(c, f) {
     var W = ASCII_W, rows = [], front = (f && f.front) || {}, st = front.stats && typeof front.stats === "object" ? front.stats : {};
@@ -1239,12 +1576,12 @@ var RarCard = (function () {
     return out.slice(0, n == null ? 10 : n);
   }
 
-  // ── Scratch-off (optional, on unless turned off): a silver surface over a card's front, scratched away with a
+  // ── Scratch-off (optional, off unless turned on): a silver surface over a card's front, scratched away with a
   // finger to reveal it. The browser remembers each card once revealed, so it's only ever scratched once.
   var SCRATCH = "rar.scratch", SCRATCHED = "rar.scratched.";
   function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
-  function scratchOn() { return ls(SCRATCH) !== "off"; }
-  function scratchSet(on) { ls(SCRATCH, on ? null : "off"); }
+  function scratchOn() { return ls(SCRATCH) === "on"; }
+  function scratchSet(on) { ls(SCRATCH, on ? "on" : null); }
   function scratchCover(el, c, pr, box) {
     var state = { on: false }, credit = box.querySelector(".credit");
     if (credit) {
@@ -1542,7 +1879,7 @@ var RarCard = (function () {
       showProofs(box, box.querySelector(".face"), c);
       return;
     }
-    var front = f.front || {}, fa = artUrl(front.art), fa2 = front.art2 ? artUrl(front.art2) : null;
+    var front = f.front || {}, fa = frontArt(c, f, front.art) || holoUrl(c, f), fa2 = front.art2 && paintedOn() ? artUrl(front.art2) : null;
     var rr = null; try { rr = f.painted ? timeRarity(f.painted.layers.moment, f.painted.layers.weather) : null; } catch (e) { rr = null; }
     var st = front.stats && typeof front.stats === "object" ? front.stats : null;
     var mark = (rr ? "<b class='rsym' title='" + esc(rr.tier.toLowerCase()) + "'>" + { COMMON: "\u25cf", UNCOMMON: "\u25c6", RARE: "\u2605", MYTHIC: "\u2726" }[rr.tier] + "</b> " : "") +
@@ -1596,6 +1933,10 @@ var RarCard = (function () {
       if (plain) credit0.innerHTML = "Artist art is off: every card looks alike. ";
       credit0.insertAdjacentHTML("beforeend", " \u00b7 <a href='#' class='artToggle'>artist art " + (plain ? "off" : "on") + "</a>");
       credit0.querySelector(".artToggle").onclick = function (e) { e.preventDefault(); artSet(plain); drawFace(box, c, artist, link); };
+      if (front.art && typeof front.art.svg !== "string") {   // only a card with a painted picture has this switch
+        credit0.insertAdjacentHTML("beforeend", " \u00b7 <a href='#' class='paintedToggle'>painted art " + (paintedOn() ? "on" : "off") + "</a>");
+        credit0.querySelector(".paintedToggle").onclick = function (e) { e.preventDefault(); paintedSet(!paintedOn()); drawFace(box, c, artist, link); };
+      }
     }
     if (artist && artist.edition) checkEdition(c.seed, artist).then(function (key) {
       var credit = box.querySelector(".credit");
