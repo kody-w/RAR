@@ -1245,6 +1245,90 @@ def test_a_malformed_gltf_json_is_refused_the_same_in_python_and_the_browser():
     assert js == py
 
 
+def test_a_cards_egg_holds_to_ijson_strings_and_numbers_the_same_in_python_and_the_browser():
+    """rapp/1 §4 (b) and (c), in the manifest and in rappid.json: no surrogate or noncharacter in any string or member
+    name, escaped or raw, and every number token is exactly its binary64 value. card.js refuses what rapp.py refuses."""
+    rapp, _ = rc._reference()
+    card, _, blob = _sample()
+    man, _ = rapp.read_egg(blob)
+    inner = rapp.canonical(man["payload"])[len('{"rar":{'):-2]
+    rid = man["rappid"]
+    rows = {
+        "payload U+FDD0, raw": dict(payload='{"rar":{%s},"x":"\ufdd0"}' % inner),
+        "payload U+FFFE, raw": dict(payload='{"rar":{%s},"x":"\ufffe"}' % inner),
+        "payload U+1FFFE, escaped": dict(payload='{"rar":{%s},"x":"\\ud83f\\udffe"}' % inner),
+        "payload \\ud800, escaped": dict(payload='{"rar":{%s},"x":"\\ud800"}' % inner),
+        "payload member name U+FDEF": dict(payload='{"rar":{%s},"\ufdef":1}' % inner),
+        "payload a pair (U+1F600), raw": dict(payload='{"rar":{%s},"x":"\U0001F600"}' % inner),
+        "rappid.json 0.10000000000000001": dict(rappid_json=('{"n":0.10000000000000001,"rappid":"%s","schema":"rapp/1"}' % rid).encode()),
+        "rappid.json 9007199254740993": dict(rappid_json=('{"n":9007199254740993,"rappid":"%s","schema":"rapp/1"}' % rid).encode()),
+        "rappid.json 1e400": dict(rappid_json=('{"n":1e400,"rappid":"%s","schema":"rapp/1"}' % rid).encode()),
+        "rappid.json 0.1 and 1E+2": dict(rappid_json=('{"n":[0.1,1E+2,-0,1e-7],"rappid":"%s","schema":"rapp/1"}' % rid).encode()),
+        "rappid.json \\ud800": dict(rappid_json=('{"n":"\\ud800","rappid":"%s","schema":"rapp/1"}' % rid).encode()),
+        "rappid.json U+FDD0": dict(rappid_json=('{"n":"\ufdd0","rappid":"%s","schema":"rapp/1"}' % rid).encode("utf-8")),
+        "rappid.json a member twice": dict(rappid_json=('{"n":1,"n":2,"rappid":"%s","schema":"rapp/1"}' % rid).encode()),
+        "rappid.json a bad number, then a member twice": dict(rappid_json=('{"m":{"n":1,"n":2},"k":0.10000000000000001,"rappid":"%s"}' % rid).encode()),
+        "payload 1e+21": dict(payload='{"n":1e+21,"rar":{%s}}' % inner),
+        "payload 1.0": dict(payload='{"n":1.0,"rar":{%s}}' % inner),
+    }
+    cases = [(k, _hand_egg(**v)[1], None) for k, v in rows.items()]
+    py, js = _verdicts(cases, card)
+    hold = "string holds U+%s, a surrogate or noncharacter outside I-JSON (§4 (b))"
+    assert py == dict(py, **{
+        "payload U+FDD0, raw": "not a rapp/1 egg (parse: " + hold % "FDD0" + ")",
+        "payload U+FFFE, raw": "not a rapp/1 egg (parse: " + hold % "FFFE" + ")",
+        "payload U+1FFFE, escaped": "not a rapp/1 egg (parse: " + hold % "1FFFE" + ")",
+        "payload \\ud800, escaped": "not a rapp/1 egg (parse: " + hold % "D800" + ")",
+        "payload member name U+FDEF": "not a rapp/1 egg (parse: " + hold % "FDEF" + ")",
+        "rappid.json 0.10000000000000001": "not a rapp/1 egg (§9.2: rappid.json is invalid: number token 0.10000000000000001 does not survive the binary64 round trip (§4 (c)))",
+        "rappid.json 9007199254740993": "not a rapp/1 egg (§9.2: rappid.json is invalid: number token 9007199254740993 does not survive the binary64 round trip (§4 (c)))",
+        "rappid.json 1e400": "not a rapp/1 egg (§9.2: rappid.json is invalid: number token 1e400 is not a finite binary64 value (§4 (c)))",
+        "rappid.json \\ud800": "not a rapp/1 egg (§9.2: rappid.json is invalid: " + hold % "D800" + ")",
+        "rappid.json U+FDD0": "not a rapp/1 egg (§9.2: rappid.json is invalid: " + hold % "FDD0" + ")",
+        "rappid.json a member twice": "not a rapp/1 egg (§9.2: rappid.json is invalid: duplicate JSON member: n)",
+        "rappid.json a bad number, then a member twice": "not a rapp/1 egg (§9.2: rappid.json is invalid: duplicate JSON member: n)",
+        "payload 1.0": "not a rapp/1 egg (parse: manifest.json bytes MUST equal canonical(manifest))"})
+    for ok in ("payload a pair (U+1F600), raw", "rappid.json 0.1 and 1E+2", "payload 1e+21"):
+        assert py[ok].startswith("ok "), (ok, py[ok])
+    assert js == py
+
+
+def test_hostile_eggs_take_bounded_time_in_the_browser_and_get_pythons_verdict():
+    """A manifest object with ~325,000 members (a 3.9 MB egg) and a ZIP of 32,000 entries: card.js finds duplicates
+    with sets, not indexOf, so it finishes in seconds with Python's verdict. Every egg read in the browser is held to
+    the egg ceiling before it is parsed, carried ones included."""
+    import time
+    rapp, _ = rc._reference()
+    card, _, blob = _sample()
+    man, _ = rapp.read_egg(blob)
+    inner = rapp.canonical(man["payload"])[len('{"rar":{'):-2]
+    keys = ",".join('"k%06d":0' % i for i in range(325000))
+    _, big = _hand_egg(payload='{"rar":{%s},"x":{%s}}' % (inner, keys))
+    many = _zip_stored([("manifest.json", b"{}")] + [("f%05d" % i, b"") for i in range(32000)])
+    assert len(big) > 3_900_000
+    cases = [("members", big, None), ("entries", many, None)]
+    py = {}
+    for name, b, _r in cases:
+        try:
+            rc.check_card_egg(b, card)
+            py[name] = "ok"
+        except ValueError as e:
+            py[name] = str(e)
+    t = time.time()
+    js = _js_go("""function go(a) {
+        var out = a.cases.map(function (c) { try { RarCard.checkCardEgg(RarCard.unb64url(c[0]), a.card, c[1]); return "ok"; } catch (x) { return x.message; } });
+        var huge = new Uint8Array(24 * 1024 * 1024 + 1); huge[0] = 0x50; huge[1] = 0x4b;
+        try { RarCard.readEgg(huge); out.push("read"); } catch (x) { out.push(x.message); }
+        var text = new Array(Math.ceil(24 * 1024 * 1024 / 3) * 4 + 9).join("A"), man = { parts: [{ kind: "egg", files: [{ path: "x.egg", hash: "00" }] }] };
+        var doc = { getElementById: function (id) { return id === "rapp-html-manifest" ? { textContent: JSON.stringify(man) } : { textContent: text }; } };
+        try { RarCard.carried(doc); out.push("read"); } catch (x) { out.push(x.message); }
+        return out; }""", {"card": card, "cases": [[_b64u(b), r] for _, b, r in cases]})
+    took = time.time() - t
+    assert took < 5, f"card.js took {took:.1f}s on hostile eggs"
+    assert js[:2] == [py["members"], py["entries"]]
+    assert js[2:] == ["a card's egg is at most %d bytes" % rc.EGG_MAX] * 2
+
+
 def test_a_card_file_carries_its_egg_as_an_egg_part_the_same_in_python_and_the_browser():
     _, H = rc._reference()
     card, ref, blob = _sample()

@@ -455,7 +455,10 @@ var RarCard = (function () {
     man.parts.forEach(function (part, pi) {
       if (part.kind === "egg") {   // the card's egg: checked against this file's manifest, then kept by its rapp/1 address
         part.files.forEach(function (f, fi) {
-          var eb = unb64url(doc.getElementById("rapp-html-file-" + pi + "-" + fi).textContent.replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_"));
+          var et = doc.getElementById("rapp-html-file-" + pi + "-" + fi).textContent;   // a card's egg's ceiling, before it's decoded or read
+          if (et.length > Math.ceil(EGG_MAX / 3) * 4 + 4) throw new Error("a card's egg is at most " + EGG_MAX + " bytes");
+          var eb = unb64url(et.replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_"));
+          if (eb.length > EGG_MAX) throw new Error("a card's egg is at most " + EGG_MAX + " bytes");
           if (hb(eb) !== f.hash) throw new Error(f.path + " doesn't match this file's own manifest");
           CARRIED_EGGS[readEgg(eb).eggHash] = eb;
         });
@@ -825,30 +828,61 @@ var RarCard = (function () {
   function hasKeys(o, ks) { var k = Object.keys(o); return k.length === ks.length && ks.every(function (x) { return Object.prototype.hasOwnProperty.call(o, x); }); }
   function sameBytes(a, b) { if (a.length !== b.length) return false; for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false; return true; }
   function pyStr(x) { return typeof x === "string" ? x : x === null || x === undefined ? "None" : x === true ? "True" : x === false ? "False" : typeof x === "number" ? String(x) : JSON.stringify(x); }
+  function istr(s) {   // rapp.py _ijson_string: a §4 string or member name in JCS form; no surrogate, no noncharacter (§4 (b))
+    if (/[\ud800-\udfff﷐-﷯￾￿]/.test(s)) for (var i = 0; i < s.length; i++) {
+      var c = s.charCodeAt(i), d = s.charCodeAt(i + 1);
+      if (c >= 0xD800 && c <= 0xDBFF && d >= 0xDC00 && d <= 0xDFFF) { c = (c - 0xD800) * 1024 + (d - 0xDC00) + 0x10000; i++; }
+      if ((c >= 0xD800 && c <= 0xDFFF) || (c >= 0xFDD0 && c <= 0xFDEF) || (c & 0xFFFE) === 0xFFFE) {
+        var h = c.toString(16).toUpperCase(); while (h.length < 4) h = "0" + h;
+        fail("string holds U+" + h + ", a surrogate or noncharacter outside I-JSON (§4 (b))");
+      }
+    }
+    return JSON.stringify(s);
+  }
   function ijson(v) {   // rapp.py canonical(): RFC 8785 JCS over the §4 domain, numbers included (a manifest may hold them)
     if (typeof v === "number") { if (!isFinite(v)) fail("NaN and infinities are outside the §4 domain"); return v === 0 ? "0" : String(v); }
+    if (typeof v === "string") return istr(v);
     if (Array.isArray(v)) return "[" + v.map(ijson).join(",") + "]";
-    if (isObj(v)) return "{" + Object.keys(v).sort().map(function (k) { return JSON.stringify(k) + ":" + ijson(v[k]); }).join(",") + "}";
+    if (isObj(v)) return "{" + Object.keys(v).sort().map(function (k) { return istr(k) + ":" + ijson(v[k]); }).join(",") + "}";
     return JSON.stringify(v);
+  }
+  function decimalOf(t) {   // a JSON number token, or Number::toString's digits, as its exact value: "<sign><digits>e<exponent>"
+    var m = /^(-?)([0-9]+)(?:\.([0-9]+))?(?:[eE]([+-]?[0-9]+))?$/.exec(t), f = m[3] || "", d = (m[2] + f).replace(/^0+/, ""), e = parseInt(m[4] || "0", 10) - f.length;
+    if (!d) return "0";
+    var z = /0*$/.exec(d)[0].length;
+    return m[1] + d.slice(0, d.length - z) + "e" + (e + z);
+  }
+  function jsonNumber(t) {   // rapp.py _json_number: §4 (c), the token is the value of its nearest binary64, exactly (0.1 yes, 0.10000000000000001 no)
+    var d = Number(t);
+    if (!isFinite(d)) return "number token " + t.slice(0, 40) + " is not a finite binary64 value (§4 (c))";
+    if (decimalOf(t) !== decimalOf(d === 0 ? "0" : String(d))) return "number token " + t.slice(0, 40) + " does not survive the binary64 round trip (§4 (c))";
+    return null;
   }
   function strictJson(u) {   // rapp.py _strict_json: one §4 JSON text, or throws
     if (u.length > 64 * 1024 * 1024) fail("JSON text exceeds the 64 MiB input guard");
     if (u[0] === 0xEF && u[1] === 0xBB && u[2] === 0xBF) fail("JSON text starts with a byte-order mark; §4 refuses it (never strips it)");
     var t; try { t = utf8dec(u); } catch (x) { fail("JSON text is not well-formed UTF-8 (§4)"); }
-    var v = JSON.parse(t), stack = [], deep = 0, dup = null, i, j, o;
-    for (i = 0; i < t.length; i++) {   // JSON.parse keeps the last of two same-named members: §4 refuses them, so look
-      var c = t[i], top = stack[stack.length - 1];
+    var v = JSON.parse(t), stack = [], deep = 0, bad = null, i, j, o, k;
+    for (i = 0; i < t.length; i++) {   // JSON.parse keeps the last of two same-named members, and rounds every number: §4 refuses both, so look
+      var c = t[i], top = stack[stack.length - 1];   // the first fault in the text, as Python's parser meets them
       if (c === '"') {
         for (j = i + 1; t[j] !== '"'; j += t[j] === "\\" ? 2 : 1);
-        if (top && top.keys && top.want) { top.keys.push(JSON.parse(t.slice(i, j + 1))); top.want = false; }
+        if (top && top.keys && top.want) {
+          k = JSON.parse(t.slice(i, j + 1)); top.want = false;
+          if (top.keys.has(k)) { if (top.dup === null) top.dup = k; } else top.keys.add(k);
+        }
         i = j;
-      } else if (c === "{" || c === "[") { stack.push(c === "{" ? { keys: [], want: true } : {}); deep = Math.max(deep, stack.length); }
+      } else if (c === "-" || (c >= "0" && c <= "9")) {
+        for (j = i + 1; j < t.length && /[0-9eE.+-]/.test(t[j]); j++);
+        if (bad === null) bad = jsonNumber(t.slice(i, j));
+        i = j - 1;
+      } else if (c === "{" || c === "[") { stack.push(c === "{" ? { keys: new Set(), want: true, dup: null } : {}); deep = Math.max(deep, stack.length); }
       else if (c === "}" || c === "]") {
         o = stack.pop();
-        if (o.keys && dup === null) for (j = 0; j < o.keys.length; j++) if (o.keys.indexOf(o.keys[j]) !== j) { dup = o.keys[j]; break; }
+        if (o.keys && o.dup !== null && bad === null) bad = "duplicate JSON member: " + o.dup;
       } else if (c === "," && top && top.keys) top.want = true;
     }
-    if (dup !== null) fail("duplicate JSON member: " + dup);
+    if (bad !== null) fail(bad);
     if (deep > 64) fail("JSON nesting depth exceeds 64 (§4 (d))");
     if (utf8(ijson(v)).length > 1024 * 1024) fail("canonical JSON exceeds the 1 MiB ceiling (§4 (d))");
     return v;
@@ -918,7 +952,7 @@ var RarCard = (function () {
       return [jm, Object.create(null)];
     }
     var es = zipUnpack(b), names = es.map(function (x) { return x[0]; });
-    if (names.some(function (n, i) { return names.indexOf(n) !== i; })) fail("duplicate ZIP entry");
+    if (new Set(names).size !== names.length) fail("duplicate ZIP entry");
     if (!names.length || names[0] !== "manifest.json") fail("manifest.json MUST be the first ZIP entry");
     var man = strictJson(es[0][1]);
     if (!sameBytes(es[0][1], utf8(ijson(man)))) fail("manifest.json bytes MUST equal canonical(manifest)");
@@ -984,6 +1018,7 @@ var RarCard = (function () {
   var EGG_VARIANTS = ["organism", "rapplication", "session", "invite", "neighborhood", "estate", "sealed"];
   function readEgg(b) {   // rapp/1 §9.3 steps (0)-(2) -> {manifest, files: {path: Uint8Array}, eggHash}, or throws "not a rapp/1 egg (<step>: <why>)"
     function no(step, why) { fail("not a rapp/1 egg (" + step + ": " + why + ")"); }
+    if (b.length > EGG_MAX) fail("a card's egg is at most " + EGG_MAX + " bytes");   // before any parsing: an egg read here is a card's
     var r; try { r = eggParts(b); } catch (x) { no("parse", x.message); }
     var m = r[0], files = r[1], v, cs, paths, i;
     if (!isObj(m) || !hasKeys(m, ["schema", "variant", "rappid", "created_utc", "contents", "payload", "sig"])) no("§9.1", "manifest must have exactly the 7 members");
@@ -1006,15 +1041,16 @@ var RarCard = (function () {
     paths = cs.map(function (c) { return c.path; });
     paths.forEach(function (p) { if (!pathValid(p)) no("§9.1", "bad path grammar: " + p); });
     for (i = 1; i < paths.length; i++) if (byUtf8(paths[i - 1], paths[i]) > 0) no("§9.1", "contents not sorted by path bytes");
-    if (paths.some(function (p, k) { return paths.indexOf(p) !== k; })) no("§9.1", "duplicate path");
-    if (paths.indexOf("manifest.json") >= 0) no("§9.1", "contents MUST NOT list the root path manifest.json");
+    var pathSet = new Set(paths);
+    if (pathSet.size !== paths.length) no("§9.1", "duplicate path");
+    if (pathSet.has("manifest.json")) no("§9.1", "contents MUST NOT list the root path manifest.json");
     if (v === "session" || v === "invite") {
       if (cs.length) no("§9.1", "JSON variant contents MUST be []");
       if (!sameBytes(b, utf8(ijson(m)))) no("§9.1", "JSON egg serialized form != canonical(manifest)");
     } else {
       if (b[0] !== 0x50 || b[1] !== 0x4b) no("§9.1", "a " + v + " egg MUST be a ZIP container");
       var have = Object.keys(files);
-      if (have.length !== paths.length || have.some(function (p) { return paths.indexOf(p) < 0; })) no("§9.1", "archive entry set != contents");
+      if (have.length !== paths.length || have.some(function (p) { return !pathSet.has(p); })) no("§9.1", "archive entry set != contents");
       cs.forEach(function (c) { if (hb(files[c.path]) !== c.hash) no("§5", "content hash mismatch: " + c.path); });
     }
     var why = eggVariantWhy(v, m, files);
