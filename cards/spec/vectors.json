@@ -396,6 +396,10 @@
  "deck_seed": {
   "alaska-card eagle-theft": "7766351628986421785"
  },
+ "egg": {
+  "sample-3d.egg": "81770b0701e8a85773b584158f934d3d91e3fda688db35ef466a1d0d2fb99d5e",
+  "sample.egg": "6a40234fadebacf6546dc21e896370453ffabfe04559ebf95df943d45aca35a4"
+ },
  "fingerprint": {
   "night ferry": [
    0,

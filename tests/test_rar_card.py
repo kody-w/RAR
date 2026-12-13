@@ -791,6 +791,21 @@ def test_the_browser_gives_the_locked_answers_too():
     assert seen == {"%03d" % i for i in range(1, 337)}, "336 species, each once"
 
 
+def test_the_sample_eggs_are_at_their_locked_addresses_in_python_and_the_browser():
+    """§8.14: an egg's rapp/1 address is what a face pins. Another reader must find the sample eggs at these."""
+    rapp, _ = rc._reference()
+    v = json.loads((ROOT / "cards" / "spec" / "vectors.json").read_text())["egg"]
+    assert sorted(v) == ["sample-3d.egg", "sample.egg"]
+    eggs = {n: (ROOT / "cards" / "eggs" / n).read_bytes() for n in v}
+    assert {n: rapp.egg_address(rapp.read_egg(b)[0]) for n, b in eggs.items()} == v
+    sample = json.loads((ROOT / "cards" / "eggs" / "sample.json").read_text())
+    assert {sample[k]["file"].split("/")[-1]: sample[k]["egg_hash"] for k in ("egg", "egg3d")} == v, "sample.json pins the same eggs"
+    got = _js_go("""function go(a) { var o = {};
+      Object.keys(a).forEach(function (n) { o[n] = RarCard.readEgg(RarCard.unb64url(a[n])).eggHash; });
+      return o; }""", {n: _b64u(b) for n, b in eggs.items()})
+    assert got == v
+
+
 def test_the_base_card_is_howards_alaska_card_and_his_page_carries_its_deck():
     from cryptography.hazmat.primitives.asymmetric import ec
     d = json.loads((ROOT / "cards" / "decks" / "alaska-card" / "deck.json").read_text())

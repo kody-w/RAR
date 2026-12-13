@@ -624,6 +624,9 @@ def spec_vectors():
     out["wear"] = {str(n): wear([{"kind": "game-used", "body": {"passed": str(n)}}]) for n in (0, 1, 9, 10, 49, 50)}
     out["fingerprint"] = {"night ferry": fingerprint(ex_card, ex_face), "night ferry, no face": fingerprint(ex_card)}
     out["live_csp"] = LIVE_CSP
+    # §8.14: an egg's rapp/1 address, on RAR's sample eggs (the bytes a face pins)
+    rapp, _ = _reference()
+    out["egg"] = {n: rapp.egg_address(rapp.read_egg((HERE / "eggs" / n).read_bytes())[0]) for n in ("sample.egg", "sample-3d.egg")}
     return out
 
 

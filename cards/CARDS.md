@@ -507,6 +507,8 @@ A face may pin an **egg**: one rapp/1 egg (SPEC §9) of the variant `rapplicatio
 - **Laid the same every time.** `rar_card.py egg <card> <ui.html> <rappid> <by> <license> [model.glb] [--lite]
   [--poster] [--size]` lays one and prints the face's `egg` member. The same inputs make the same bytes.
   `press/make_sample.py` lays RAR's sample, `eggs/sample.egg` (unsigned, under a rappid whose key is public).
+  `cards/spec/vectors.json` (`egg`) gives the addresses of `eggs/sample.egg` and `eggs/sample-3d.egg`: another
+  reader must find the same.
 - **AR.** How a card stands in AR (turn, camera, exposure, shadow, light, spin) comes from its seed alone
   (`ar_scene`), so two phones show it the same way. `size_cm` is how tall it stands. Its game-used proofs wear it,
   0 to 3 (`wear`). Places follow §12: an area you chose to share, never a point.
