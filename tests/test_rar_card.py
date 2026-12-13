@@ -39,6 +39,16 @@ def test_word_list_is_rapp_sdks_and_pinned():
     assert rc.WORDLIST_SHA256 in (ROOT / "cards" / "CARDS.md").read_text()
 
 
+def _node(prog, **kw):
+    """Run a node program from a file: a whole card.js passed with -e can pass Linux's per-argument limit (128 KiB)."""
+    import os, tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        path = os.path.join(tmp, "prog.js")
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(prog)
+        return subprocess.run(["node", path], **kw)
+
+
 def test_vectors_chants():
     for c in V["chants"]:
         assert " ".join(rc.chant_of(int(c["seed"]))) == c["chant"]
@@ -169,7 +179,7 @@ def _run_js():
         prog = lib + "\n" + check + """
 var fs = require("fs"), a = JSON.parse(fs.readFileSync(0, "utf8"));
 Promise.resolve(checkCard(RarCard, a.V, a.sdk)).then(function (r) { process.stdout.write(JSON.stringify({engine: "node", r: r})); });"""
-        r = subprocess.run(["node", "-e", prog], input=json.dumps({"V": V, "sdk": sdk}), capture_output=True, text=True, timeout=600)
+        r = _node(prog, input=json.dumps({"V": V, "sdk": sdk}), capture_output=True, text=True, timeout=600)
     elif sys.platform == "darwin" and shutil.which("osascript"):
         prog = lib + "\n" + check + """
 function run(argv) { return JSON.stringify({engine: "jsc", r: checkCard(RarCard, JSON.parse(argv[0]), argv[1])}); }"""
@@ -336,7 +346,7 @@ function make(a) {
 }"""
         if shutil.which("node"):
             prog = lib + body + "\nprocess.stdout.write(make(JSON.parse(require('fs').readFileSync(0, 'utf8'))));"
-            r = subprocess.run(["node", "-e", prog], input=args, capture_output=True, text=True, timeout=300)
+            r = _node(prog, input=args, capture_output=True, text=True, timeout=300)
         elif sys.platform == "darwin" and shutil.which("osascript"):
             prog = lib + body + "\nfunction run(argv) { return make(JSON.parse(argv[0])); }"
             r = subprocess.run(["osascript", "-l", "JavaScript", "-e", prog, args], capture_output=True, text=True, timeout=300)
@@ -441,7 +451,7 @@ function make(a) {
 }"""
     lib = (ROOT / "cards" / "card.js").read_text()
     if shutil.which("node"):
-        r = subprocess.run(["node", "-e", lib + body + "\nprocess.stdout.write(make(JSON.parse(require('fs').readFileSync(0, 'utf8'))));"],
+        r = _node(lib + body + "\nprocess.stdout.write(make(JSON.parse(require('fs').readFileSync(0, 'utf8'))));",
                            input=args, capture_output=True, text=True, timeout=300)
     elif sys.platform == "darwin" and shutil.which("osascript"):
         r = subprocess.run(["osascript", "-l", "JavaScript", "-e", lib + body + "\nfunction run(argv) { return make(JSON.parse(argv[0])); }", args],
@@ -470,7 +480,7 @@ function grids(cs) { return JSON.stringify(cs.map(function (c) { var q = RarCard
   for (var y = 0; y < q.size; y++) { var r = ""; for (var x = 0; x < q.size; x++) r += q.dark(x, y) ? "1" : "0"; rows.push(r); } return rows; })); }"""
     lib = (ROOT / "cards" / "card.js").read_text()
     if shutil.which("node"):
-        r = subprocess.run(["node", "-e", lib + body + "\nprocess.stdout.write(grids(JSON.parse(require('fs').readFileSync(0, 'utf8'))));"],
+        r = _node(lib + body + "\nprocess.stdout.write(grids(JSON.parse(require('fs').readFileSync(0, 'utf8'))));",
                            input=json.dumps(cases), capture_output=True, text=True, timeout=120)
     elif sys.platform == "darwin" and shutil.which("osascript"):
         r = subprocess.run(["osascript", "-l", "JavaScript", "-e", lib + body + "\nfunction run(argv) { return grids(JSON.parse(argv[0])); }",
@@ -487,7 +497,7 @@ def _js_go(body, arg):
     lib = (ROOT / "cards" / "card.js").read_text() + "\nfunction go0(x) { RarCard.setWords(x.sdk); return go(x.arg); }\n"
     data = json.dumps({"arg": arg, "sdk": (ROOT / "rapp_sdk.py").read_text()})
     if shutil.which("node"):
-        r = subprocess.run(["node", "-e", lib + body + "\nprocess.stdout.write(JSON.stringify(go0(JSON.parse(require('fs').readFileSync(0, 'utf8')))));"],
+        r = _node(lib + body + "\nprocess.stdout.write(JSON.stringify(go0(JSON.parse(require('fs').readFileSync(0, 'utf8')))));",
                            input=data, capture_output=True, text=True, timeout=300)
     elif sys.platform == "darwin" and shutil.which("osascript"):
         import os, tempfile
