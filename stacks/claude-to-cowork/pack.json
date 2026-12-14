@@ -1,0 +1,39 @@
+{
+  "schema": "rapp-rar-stack/1.1",
+  "name": "claude-to-cowork",
+  "display_name": "Claude to Cowork",
+  "version": "1.0.0",
+  "maturity": "staging",
+  "purpose": "Capture authorized Claude.ai text or read a local export, turn reviewed snapshots into portable Brainstem agents, then package them as Microsoft 365 Copilot Cowork skills. No automatic upload or installation.",
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "claude_extract_agent.py",
+      "claude_to_agents_agent.py",
+      "agents_to_cowork_agent.py"
+    ],
+    "destination": "agents/"
+  },
+  "files": {
+    "claude_extract_agent.py": {
+      "size": 39590,
+      "sha256": "5e0623cf6b5e6c3a28f8dab42535a6479e15a4a2f2f3ca66cfe7b9ca4d606525"
+    },
+    "claude_to_agents_agent.py": {
+      "size": 5605,
+      "sha256": "99c90b314d6222c905dc29f703fb61e09e99b102d0e92f79f2d4bf2850b3872b"
+    },
+    "agents_to_cowork_agent.py": {
+      "size": 4850,
+      "sha256": "67a7406df1cf81049c36df3114437543d5e55a6908227c9a1653e277df655317"
+    },
+    "README.md": {
+      "size": 1489,
+      "sha256": "46124b27ddf6a6a9ae2240e5b0173e3e8d9343d5bb8ea4689afbb5f20519252a"
+    },
+    "skill.md": {
+      "size": 5942,
+      "sha256": "895a00f7165f39df6c216a5b4eccc5cca323e13f4bd226f3ae307c7bf02e40b0"
+    }
+  }
+}
