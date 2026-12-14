@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-12T02:38:16Z",
+  "generated_at": "2026-12-14T22:17:46Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -26684,6 +26684,42 @@
       "shelf": "pack",
       "_seed": 6545101049194757426,
       "_incantation": "DEEP BROKE RAY TYPHOON SPITE THEME SMELT"
+    },
+    {
+      "name": "claude-to-cowork",
+      "display_name": "Claude to Cowork",
+      "version": "1.0.0",
+      "schema": "rapp-rar-stack/1.1",
+      "status": "current",
+      "path": "stacks/claude-to-cowork",
+      "purpose": "Capture authorized Claude.ai text or read a local export, turn reviewed snapshots into portable Brainstem agents, then package them as Microsoft 365 Copilot Cowork skills. No automatic upload or installation.",
+      "files": {
+        "claude_extract_agent.py": {
+          "sha256": "5e0623cf6b5e6c3a28f8dab42535a6479e15a4a2f2f3ca66cfe7b9ca4d606525",
+          "verified": true
+        },
+        "claude_to_agents_agent.py": {
+          "sha256": "99c90b314d6222c905dc29f703fb61e09e99b102d0e92f79f2d4bf2850b3872b",
+          "verified": true
+        },
+        "agents_to_cowork_agent.py": {
+          "sha256": "67a7406df1cf81049c36df3114437543d5e55a6908227c9a1653e277df655317",
+          "verified": true
+        },
+        "README.md": {
+          "sha256": "46124b27ddf6a6a9ae2240e5b0173e3e8d9343d5bb8ea4689afbb5f20519252a",
+          "verified": true
+        },
+        "skill.md": {
+          "sha256": "895a00f7165f39df6c216a5b4eccc5cca323e13f4bd226f3ae307c7bf02e40b0",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 6236403582036369408,
+      "_incantation": "FORGE PRONG PANTHER FUSE BLAZE WILL SMELT"
     },
     {
       "name": "claude-workflows",
