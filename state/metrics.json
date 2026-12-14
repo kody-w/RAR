@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-13T20:03:08Z",
+ "generated_at": "2026-12-14T22:55:16Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,27 +9,27 @@
   "stars": 5,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 40,
-  "size_kb": 189500,
+  "open_issues": 42,
+  "size_kb": 189883,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-13T18:43:43Z",
+  "pushed_at": "2026-12-14T22:19:02Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 22121,
-  "clones": 21470,
+  "downloads": 22607,
+  "clones": 21956,
   "cdn_hits": 602,
   "release_downloads": 49,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 16058,
-  "ci_clone_estimate": 5412,
-  "page_views": 405,
-  "clone_uniques_14d": 434,
-  "view_uniques_14d": 31,
-  "clone_uniques_daily_sum": 3960,
-  "view_uniques_daily_sum": 201,
-  "days_tracked": 123,
+  "clones_excluding_ci_estimate": 16456,
+  "ci_clone_estimate": 5500,
+  "page_views": 423,
+  "clone_uniques_14d": 386,
+  "view_uniques_14d": 34,
+  "clone_uniques_daily_sum": 4059,
+  "view_uniques_daily_sum": 207,
+  "days_tracked": 125,
   "tracking_since": "2026-07-14",
   "agents": 388,
   "swarms": 2,
@@ -48,20 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-13",
-   "clones": 159,
-   "clone_uniques": 33,
-   "views": 3,
-   "cdn": 0
-  },
-  {
-   "date": "2026-09-14",
-   "clones": 108,
-   "clone_uniques": 36,
-   "views": 5,
-   "cdn": 0
-  },
   {
    "date": "2026-09-15",
    "clones": 106,
@@ -677,6 +663,20 @@
    "clone_uniques": 41,
    "views": 4,
    "cdn": 15
+  },
+  {
+   "date": "2026-12-12",
+   "clones": 190,
+   "clone_uniques": 44,
+   "views": 15,
+   "cdn": 0
+  },
+  {
+   "date": "2026-12-13",
+   "clones": 296,
+   "clone_uniques": 55,
+   "views": 3,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,8 +684,8 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 16,
-    "uniques": 6
+    "count": 21,
+    "uniques": 7
    },
    {
     "path": "/kody-w/RAR/issues/1791",
@@ -700,12 +700,6 @@
     "uniques": 2
    },
    {
-    "path": "/kody-w/RAR/blob/main/stacks/two-worlds/two_worlds_agent.py",
-    "title": "/blob/main/stacks/two-worlds/two_worlds_agent.py",
-    "count": 2,
-    "uniques": 1
-   },
-   {
     "path": "/kody-w/RAR/discussions/1781",
     "title": "/discussions/1781",
     "count": 2,
@@ -718,15 +712,27 @@
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/stargazers",
-    "title": "/stargazers",
-    "count": 2,
+    "path": "/kody-w/RAR/blob/main/RAPP.md",
+    "title": "/blob/main/RAPP.md",
+    "count": 1,
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/tree/main/stacks/two-worlds",
-    "title": "/tree/main/stacks/two-worlds",
-    "count": 2,
+    "path": "/kody-w/RAR/blob/main/a/@kody-w/herd_agent/agent.md",
+    "title": "/blob/main/a/@kody-w/herd_agent/agent.md",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/blob/main/agents/@aibast-library/procurement_agent_agent.py",
+    "title": "/blob/main/agents/@aibast-library/procurement_agent_agent.py",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/blob/main/agents/@kody-w/agent_team_agent.py",
+    "title": "/blob/main/agents/@kody-w/agent_team_agent.py",
+    "count": 1,
     "uniques": 1
    },
    {
@@ -734,28 +740,22 @@
     "title": "/blob/main/docs/FIELD-REQUIREMENTS.md",
     "count": 1,
     "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/discussions/1687",
-    "title": "/discussions/1687",
-    "count": 1,
-    "uniques": 1
    }
   ],
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 14,
-    "uniques": 10
+    "count": 16,
+    "uniques": 12
+   },
+   {
+    "referrer": "Bing",
+    "count": 6,
+    "uniques": 2
    },
    {
     "referrer": "kody-w.github.io",
-    "count": 3,
-    "uniques": 1
-   },
-   {
-    "referrer": "teams.public.onecdn.static.microsoft",
-    "count": 2,
+    "count": 4,
     "uniques": 1
    },
    {
@@ -764,15 +764,15 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 2520,
-  "views_14d": 60,
+  "clones_14d": 1981,
+  "views_14d": 69,
   "live": true,
-  "as_of": "2026-12-13T20:03:08Z"
+  "as_of": "2026-12-14T22:55:16Z"
  },
  "cdn": {
   "total_hits": 602,
   "bandwidth": 10588912,
-  "rank": 865750,
+  "rank": 868592,
   "agent_hits": 32,
   "files": [
    {
@@ -1027,6 +1027,11 @@
     "published_at": "2026-10-24T04:44:17Z",
     "downloads": 49,
     "assets": [
+     {
+      "name": "rar-stack-claude-to-cowork.zip",
+      "downloads": 0,
+      "size": 20916
+     },
      {
       "name": "rar_bill_neuron_agent.py",
       "downloads": 0,
