@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-11T16:32:33Z",
+  "generated": "2026-12-15T03:24:27Z",
   "counts": {
     "native": 388,
     "aggregated": 0,
@@ -15494,7 +15494,7 @@
           "id": "cat-agent-skills",
           "display_name": "CAT Agent Skills",
           "downloads": 0,
-          "rating": null,
+          "rating": 1,
           "featured": false,
           "has_bundle": true,
           "author": "raemone",
@@ -25208,7 +25208,7 @@
           "id": "cat-agent-skills",
           "display_name": "CAT Agent Skills",
           "downloads": 142,
-          "rating": 4,
+          "rating": 5,
           "featured": false,
           "has_bundle": true,
           "author": "Henry Jammes",

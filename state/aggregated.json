@@ -6726,7 +6726,7 @@
       "url": "https://microsoft.github.io/cat-agent-skills/#rich-html-presentation",
       "source_signal": {
         "downloads": 142,
-        "rating": 4
+        "rating": 5
       }
     },
     {
@@ -7674,7 +7674,8 @@
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#work-iq-sphere",
       "source_signal": {
-        "downloads": 0
+        "downloads": 0,
+        "rating": 1
       }
     },
     {
