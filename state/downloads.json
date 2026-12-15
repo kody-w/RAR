@@ -889,13 +889,18 @@
       "asset": "rar_wildhaven_penumbra_agent.py"
     }
   },
-  "stacks": {},
+  "stacks": {
+    "claude-to-cowork": {
+      "downloads": 2,
+      "asset": "rar-stack-claude-to-cowork.zip"
+    }
+  },
   "totals": {
-    "downloads": 49,
-    "stack_downloads": 0,
+    "downloads": 51,
+    "stack_downloads": 2,
     "attributed_downloads": 49,
     "unattributed_downloads": 0,
-    "assets_published": 222,
+    "assets_published": 223,
     "agents_with_downloads": 5
   }
 }
