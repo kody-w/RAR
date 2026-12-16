@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-14T22:55:16Z",
+ "generated_at": "2026-12-16T01:21:43Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,18 +9,18 @@
   "stars": 5,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 42,
-  "size_kb": 189883,
+  "open_issues": 43,
+  "size_kb": 190806,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-14T22:19:02Z",
+  "pushed_at": "2026-12-15T21:02:25Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 22607,
+  "downloads": 22609,
   "clones": 21956,
   "cdn_hits": 602,
-  "release_downloads": 49,
+  "release_downloads": 51,
   "agent_file_downloads": 32,
   "clones_excluding_ci_estimate": 16456,
   "ci_clone_estimate": 5500,
@@ -767,12 +767,12 @@
   "clones_14d": 1981,
   "views_14d": 69,
   "live": true,
-  "as_of": "2026-12-14T22:55:16Z"
+  "as_of": "2026-12-16T01:21:43Z"
  },
  "cdn": {
   "total_hits": 602,
   "bandwidth": 10588912,
-  "rank": 868592,
+  "rank": 875099,
   "agent_hits": 32,
   "files": [
    {
@@ -1018,18 +1018,18 @@
   ]
  },
  "releases": {
-  "total_downloads": 49,
+  "total_downloads": 51,
   "count": 2,
   "releases": [
    {
     "tag": "v2.0.0",
     "name": "Autumn 2026 (v2.0.0)",
     "published_at": "2026-10-24T04:44:17Z",
-    "downloads": 49,
+    "downloads": 51,
     "assets": [
      {
       "name": "rar-stack-claude-to-cowork.zip",
-      "downloads": 0,
+      "downloads": 2,
       "size": 20916
      },
      {
