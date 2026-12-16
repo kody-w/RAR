@@ -15,7 +15,7 @@
       "license_url": "",
       "license_verified": false,
       "license_note": "The GitHub repository is behind organization SAML enforcement, so the LICENSE file cannot be read programmatically. The Pages site and skills.json are publicly served. Index-only: metadata and links, never content.",
-      "item_count": 157,
+      "item_count": 158,
       "source_downloads": 1589
     },
     {
@@ -3311,6 +3311,33 @@
       "created_at": "2026-08-19T00:00:00.000Z",
       "has_bundle": false,
       "url": "https://microsoft.github.io/cat-agent-skills/#action-items-todo",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/agent_consolidation_planner",
+      "source_id": "cat-agent-skills",
+      "source_slug": "agent-consolidation-planner",
+      "name": "Agent Consolidation Planner",
+      "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+      "kind": "plugin",
+      "tags": [
+        "agent-inventory",
+        "governance",
+        "consolidation",
+        "agent-discovery",
+        "csv"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Alex Clark",
+      "author_github": "alexc-MSFT",
+      "version": "1.5.5",
+      "created_at": null,
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner",
       "source_signal": {
         "downloads": 0
       }
@@ -7738,7 +7765,7 @@
   ],
   "totals": {
     "sources": 2,
-    "items": 252,
+    "items": 253,
     "source_downloads": 1589
   }
 }
