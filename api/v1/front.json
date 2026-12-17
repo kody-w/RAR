@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-16T01:21:43Z",
+  "generated": "2026-12-17T11:46:19Z",
   "counts": {
     "native": 388,
     "aggregated": 1,
@@ -21083,7 +21083,7 @@
           "id": "cat-agent-skills",
           "display_name": "CAT Agent Skills",
           "downloads": 157,
-          "rating": 3,
+          "rating": 4,
           "featured": false,
           "has_bundle": true,
           "author": "Alicja Gilderdale",

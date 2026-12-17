@@ -4128,6 +4128,21 @@
       "url": "https://github.com/kody-w/RAR/discussions/333",
       "number": 333
     },
+    "@kody-w/agent_organizer_agent": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1871",
+      "number": 1871
+    },
     "@kody-w/agent_team_agent": {
       "upvotes": 0,
       "downloads": 0,
@@ -4577,6 +4592,21 @@
       },
       "url": "https://github.com/kody-w/RAR/discussions/355",
       "number": 355
+    },
+    "@kody-w/herd_agent": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/1872",
+      "number": 1872
     },
     "@kody-w/hologram_dogg": {
       "upvotes": 0,
