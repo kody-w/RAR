@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-18T11:27:29Z",
+ "generated_at": "2026-12-19T10:52:21Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,27 +9,27 @@
   "stars": 5,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 46,
-  "size_kb": 194447,
+  "open_issues": 47,
+  "size_kb": 196116,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-18T07:36:50Z",
+  "pushed_at": "2026-12-19T07:18:48Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 23281,
-  "clones": 22546,
+  "downloads": 23368,
+  "clones": 22633,
   "cdn_hits": 684,
   "release_downloads": 51,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 16870,
-  "ci_clone_estimate": 5676,
-  "page_views": 429,
-  "clone_uniques_14d": 312,
-  "view_uniques_14d": 27,
-  "clone_uniques_daily_sum": 4161,
-  "view_uniques_daily_sum": 212,
-  "days_tracked": 129,
+  "clones_excluding_ci_estimate": 16913,
+  "ci_clone_estimate": 5720,
+  "page_views": 432,
+  "clone_uniques_14d": 310,
+  "view_uniques_14d": 25,
+  "clone_uniques_daily_sum": 4183,
+  "view_uniques_daily_sum": 214,
+  "days_tracked": 130,
   "tracking_since": "2026-07-14",
   "agents": 388,
   "swarms": 2,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-19",
-   "clones": 109,
-   "clone_uniques": 27,
-   "views": 3,
-   "cdn": 0
-  },
   {
    "date": "2026-09-20",
    "clones": 86,
@@ -677,6 +670,13 @@
    "clone_uniques": 18,
    "views": 1,
    "cdn": 0
+  },
+  {
+   "date": "2026-12-18",
+   "clones": 87,
+   "clone_uniques": 22,
+   "views": 3,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,8 +684,8 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 19,
-    "uniques": 7
+    "count": 21,
+    "uniques": 6
    },
    {
     "path": "/kody-w/RAR/discussions/1781",
@@ -750,7 +750,7 @@
    },
    {
     "referrer": "Bing",
-    "count": 6,
+    "count": 7,
     "uniques": 2
    },
    {
@@ -764,15 +764,15 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 1874,
-  "views_14d": 57,
+  "clones_14d": 1883,
+  "views_14d": 58,
   "live": true,
-  "as_of": "2026-12-18T11:27:29Z"
+  "as_of": "2026-12-19T10:52:21Z"
  },
  "cdn": {
   "total_hits": 684,
   "bandwidth": 14779587,
-  "rank": 820679,
+  "rank": 824490,
   "agent_hits": 32,
   "files": [
    {
