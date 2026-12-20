@@ -538,12 +538,16 @@
   "2026-12-18": {
    "count": 87,
    "uniques": 22
+  },
+  "2026-12-19": {
+   "count": 136,
+   "uniques": 39
   }
  },
  "last_known": {
-  "at": "2026-12-19T10:52:21Z",
-  "clone_uniques_14d": 310,
-  "clones_14d": 1883,
+  "at": "2026-12-20T10:55:35Z",
+  "clone_uniques_14d": 330,
+  "clones_14d": 1865,
   "paths": [
    {
     "count": 21,
@@ -608,7 +612,7 @@
   ],
   "referrers": [
    {
-    "count": 15,
+    "count": 16,
     "referrer": "github.com",
     "uniques": 11
    },
@@ -628,8 +632,8 @@
     "uniques": 1
    }
   ],
-  "view_uniques_14d": 25,
-  "views_14d": 58
+  "view_uniques_14d": 23,
+  "views_14d": 57
  },
  "snapshots": [
   {
@@ -2661,6 +2665,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 214,
    "views_all_time": 432
+  },
+  {
+   "at": "2026-12-20T10:55:35Z",
+   "cdn_all_time": 684,
+   "clone_uniques_all_time": 4222,
+   "clones_all_time": 22769,
+   "days_tracked": 131,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 215,
+   "views_all_time": 433
   }
  ],
  "views": {
@@ -3183,6 +3197,10 @@
   "2026-12-18": {
    "count": 3,
    "uniques": 2
+  },
+  "2026-12-19": {
+   "count": 1,
+   "uniques": 1
   }
  }
 }
