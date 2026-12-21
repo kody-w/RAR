@@ -1,0 +1,10 @@
+{
+  "name": "brainstem-buddy",
+  "version": "0.1.0",
+  "description": "Your Brainstem buddy beside Claude Code's prompt: its face, and a line now and then about what just happened. No model calls; nothing leaves the machine.",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": {
+    "name": "Kody Wildfeuer"
+  }
+}
