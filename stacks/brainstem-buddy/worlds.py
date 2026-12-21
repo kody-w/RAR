@@ -195,7 +195,7 @@ def install(hatch_new):
     idx = os.path.join(root, "packs", "buddy-herd.json")
     os.makedirs(os.path.dirname(idx), exist_ok=True)
     with open(idx, "w") as f:
-        json.dump({"pack": m["id"], "rooms": have, "installed": _now_iso()}, f, indent=1)
+        json.dump({"pack": m["id"], "rooms": have, "installed": _now_iso(), "tend": tend()}, f, indent=1)
     _log("pack.installed", pack=m["id"])
     for role, guid in have.items():
         book(guid, "installed", {"pack": m["name"]})
@@ -214,10 +214,8 @@ def arrive(room, h):
         return "no buddy in the Brainstem to carry"
     if os.path.isfile(dst) and open(src, "rb").read() == open(dst, "rb").read():
         return "same"
-    cpath, c, rar, n = card.make()
+    cpath, c, rar, n = card.make(h)                            # the card is made in the room itself
     rid, b, _ = card.hatch(cpath, h)
-    import shutil
-    shutil.copyfile(cpath, os.path.join(h, os.path.basename(cpath)))
     b = dict(b, world=room["role"], color=room.get("color"))   # the room's buddy.json is a plain buddy, like the others
     with open(os.path.join(h, "buddy.json"), "w") as f:
         json.dump(b, f, indent=2, ensure_ascii=False)
@@ -257,6 +255,19 @@ def carry_rars():
         if room.get("arrives") == "card" and have.get(room["role"]):
             out[room["role"]] = arrive(room, os.path.join(or_root(), "homes", have[room["role"]]))
     return out
+
+
+def tend():
+    """The herd's healer, as OpenRappter's homeostasis runs it (Heal, hourly, in its sandbox): the command, what it may
+    read, and what beyond its own rooms it may write (the Synapse log, and the phone's Herd folder)."""
+    home = os.path.expanduser("~")
+    phone = os.path.expanduser(os.environ.get("HERD_PHONE_SYNC") or "~/src/ai-raptr/tools/herd_to_icloud.py")
+    reads = [HERE, os.path.expanduser(os.environ.get("RAR_ROOT") or "~/src/RAR"), _kernel(), os.path.dirname(phone),
+             os.path.join(home, ".two-worlds")]
+    writes = [os.path.join(or_root(), "synapse"),
+              os.path.join(home, "Library/Mobile Documents/iCloud~com~airaptr~raptr/Documents/Herd")]
+    return {"command": [sys.executable, os.path.join(HERE, "herd", "heal.py")],
+            "reads": [p for p in reads if os.path.isdir(p)], "writes": [p for p in writes if os.path.isdir(p)]}
 
 
 def sync_phone():

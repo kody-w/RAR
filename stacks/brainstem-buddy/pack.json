@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "brainstem-buddy",
   "display_name": "Brainstem buddy (any AI)",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "maturity": "staging",
   "purpose": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-written voice. Brings in a Claude Code buddy from its card, and shows beside Claude Code's prompt through a mod.",
   "files": {
@@ -23,8 +23,8 @@
     },
     "README.md": {
       "purpose": "What it is, Claude Code's buddy, and the off switch.",
-      "size": 7623,
-      "sha256": "794f7a9d2f56d8c918aaf1cf3b96df545552f63b8915c03a1026681ac16dae14"
+      "size": 8490,
+      "sha256": "763a4568281594483339bfd6a5cf17a356ecb50c8f18ce8eff240248f32b251e"
     },
     "claude-code-mod/.claude-plugin/plugin.json": {
       "purpose": "The Claude Code mod's manifest.",
@@ -73,8 +73,8 @@
     },
     "worlds.py": {
       "purpose": "The herd: one buddy per world, installed as OpenRappter rooms; the Two Worlds map decides the world.",
-      "size": 19674,
-      "sha256": "b01f6aaa4245c745606ccec8e9101b480181ad209d5efc86c99adb99a15345cd"
+      "size": 20561,
+      "sha256": "ce7645b732c71b384fbabe600df4ac452d0306bb33e67f5ffae856fe4917aebe"
     },
     "herd/pack.json": {
       "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
@@ -125,6 +125,11 @@
       "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
       "size": 812,
       "sha256": "0aa6f8ca675ecfe2a0c18406b94faa0d18d04f757979e8d8af2d9cea64c089d7"
+    },
+    "herd/heal.py": {
+      "purpose": "The herd: one buddy per world, installed as OpenRappter rooms; the Two Worlds map decides the world.",
+      "size": 3341,
+      "sha256": "1c52cfa9bada61cc0416fce147b474cd848b2e8bbbca5ea32f6c8c69968c2745"
     }
   },
   "capabilities": [
