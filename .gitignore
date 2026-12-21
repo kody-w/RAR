@@ -42,3 +42,6 @@ dist/
 # them in. Publish renders as release assets instead.
 videos/
 state/toasted_skills.lock
+
+# A Brainstem's own data, laid beside an agent run from a checkout (Pocket Herd hatches buddies there): never committed
+.brainstem_data/
