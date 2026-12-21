@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 451,
+  "count": 453,
   "cards": [
     {
       "card": "rar/2",
@@ -7113,6 +7113,49 @@
     {
       "card": "rar/2",
       "kind": "stack",
+      "seed": "979443704371640183588",
+      "chant": "REAVER RIFT PROUD CRUMB MONARCH HEFT CATALYST",
+      "name": "brainstem-buddy",
+      "title": "Brainstem buddy (any AI)",
+      "what": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-writ",
+      "by": "RAR",
+      "version": "0.14.0",
+      "files": {
+        "stacks/brainstem-buddy/README.md": "28ace865564e887d9bf5a00178c3481ff615ab968d4bf9d7919dfae004fbccdf",
+        "stacks/brainstem-buddy/SKILL.md": "e002734f77b7f10fb20520b96dcb280701704b24338d1bcd2cb3295e128e3fb2",
+        "stacks/brainstem-buddy/buddy.py": "646b102ba131d7f1956a8becc00d2d7c080e268a8fa301f45dbd5b4a7f20d3f7",
+        "stacks/brainstem-buddy/buddy_agent.py": "ea7f5b77a153607d506bcb55b4d9c56f87792021473d6d9d50ece5483a54912c",
+        "stacks/brainstem-buddy/card.py": "9e9e6912c74511b88243f9413fa10afdcbf1db11a12380c164ec97d2f7503eb9",
+        "stacks/brainstem-buddy/carry.py": "e2c6f5aaaa68993209d8348e7a7bbb915c42cd142b79fe3bcec7926bdad99a3d",
+        "stacks/brainstem-buddy/claude-code-mod/.claude-plugin/plugin.json": "a791d4509ad0bd0f6663f91bf18913d6190addfd55eccb96baf33bcb4d39844e",
+        "stacks/brainstem-buddy/claude-code-mod/README.md": "2b481ba9f5c19a8def30f816501b779d2670f7aa553eeba70098dae3cb4f5539",
+        "stacks/brainstem-buddy/claude-code-mod/hooks/hooks.json": "d842d789476d67282d0f04b7e5fdc68a3d981ccec65dd79cfa2d11eed13fb828",
+        "stacks/brainstem-buddy/claude-code-mod/hooks/register.test.tsx": "a2e1f99bf8d6b469780aefa82f49e812a94463a74ae2a83eb7d0a35f1ea540cc",
+        "stacks/brainstem-buddy/claude-code-mod/hooks/register.tsx": "a7ab7ea7a45256e86c5bea2acad675bc0f949b02e31e9b698820712c96db4d35",
+        "stacks/brainstem-buddy/claude-code-mod/types/index.d.ts": "db2274701ac250d27d1d1a4ebfbf71273fa51f4ffa81d0fc11ea58e070fede95",
+        "stacks/brainstem-buddy/digest.py": "a69f92cf85833bb3073c0affb141c8b6f0bb68d1ff4cba077ca1df84b9b232d7",
+        "stacks/brainstem-buddy/ear/ear.py": "4ca8552673ff9b135bbd9877375025822ebf0cbf7729af8a900f39276eef57a2",
+        "stacks/brainstem-buddy/ear/ocr.swift": "8b3c23f23586f73a10670497a1433e8a27893287396432e6b8b3624d2a0362f1",
+        "stacks/brainstem-buddy/ear/test_ear.py": "bc1cc5430999211cb2f08fb295451cf6cb93f132d893e000b5280ef096b0b5f9",
+        "stacks/brainstem-buddy/frames.py": "f898159f6b0c7bc67928c65d1ffbe805ce5ed2d2e863cbc83683c326224de3a6",
+        "stacks/brainstem-buddy/handson.py": "c173a30d0482709af3626bf521966d750270e015da9c39987ba746afeb32f20e",
+        "stacks/brainstem-buddy/herd/heal.py": "1f679496f7dc1e008d7b3428cfa400f7061aa7b2bf3b7cf0f61e385549126c79",
+        "stacks/brainstem-buddy/herd/pack.json": "daf2add1b20912766e31497dbc5cd4c4dac19ef5d7cd1ae714adf1d0e4d8f50e",
+        "stacks/brainstem-buddy/herd/souls/claude-code.md": "0aa6f8ca675ecfe2a0c18406b94faa0d18d04f757979e8d8af2d9cea64c089d7",
+        "stacks/brainstem-buddy/herd/souls/personal.md": "abe12f081b6e26dec203ec93414919dfe5d5cc0a50a156b1b0cfd37c0dd97631",
+        "stacks/brainstem-buddy/herd/souls/venture.md": "2fc1a2102f02ea7b1c598a10b520040ddc09b44eb92fed2ebd60ee2a8f28650c",
+        "stacks/brainstem-buddy/herd/souls/work.md": "c5ea18bb68148f389c6f11fe788aba50c7d90faa453257cccac724b6e36b00bd",
+        "stacks/brainstem-buddy/herd/test_send_rars.py": "6c7883fd3e90c8eadd8fc3dd71eb38ff31c4ac08c29371f838f92794700e176b",
+        "stacks/brainstem-buddy/worlds.py": "cdc862860fbf6a3166e3911b388ccf9ee1adf1ed8065f1ca8b311bc770247479"
+      },
+      "seed_aliases": [
+        "638322936068319816"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "stack",
       "seed": "236214001357676573604",
       "chant": "ENIGMA WRATH SPREAD WOVEN THRUST SANCTIFY BULWARK",
       "name": "brainstem-skill",
@@ -7641,6 +7684,25 @@
       },
       "seed_aliases": [
         "8835783867647401984"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "stack",
+      "seed": "1021199903848507673383",
+      "chant": "GLADIATOR BUCCANEER SHRIEK ANVIL FROZEN HERALD QUELL",
+      "name": "pocket-herd",
+      "title": "Pocket Herd",
+      "what": "Your buddy herd on any Brainstem, a phone's included: list them, pet one, talk to one, hear what one remembers. Each buddy arrives as its rapp/1 egg from its own RAR card; one agent file, hot-loaded.",
+      "by": "RAR",
+      "version": "1.0.0",
+      "files": {
+        "stacks/pocket-herd/README.md": "dd0460b784dd907085d7fe921a1c26da3108f594ff8de2719af43fe317c5401c",
+        "stacks/pocket-herd/buddy_herd_agent.py": "0449b0ba2da728a5ee1a9f7285f8690c57a8e8bfc4351bfab81df6a6fa748158"
+      },
+      "seed_aliases": [
+        "17028880820279975936"
       ],
       "verified": true
     },
