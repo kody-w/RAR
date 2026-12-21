@@ -3,7 +3,7 @@
  "id": "buddy-herd",
  "name": "Buddy Herd",
  "for": "people who keep their life, their day job and their side business apart",
- "promise": "Three buddies, one per world, each with its own memory: what one world learns never reaches another.",
+ "promise": "One buddy per world, each its own species and its own Rar: its own rappid, its own rapp/1 stream and its own RAR card, so any of them can travel. What one world learns never reaches another.",
  "rooms": [
   {
    "role": "personal",
@@ -37,6 +37,18 @@
     "manage_memory_agent.py"
    ],
    "color": "#F0883E"
+  },
+  {
+   "role": "claude-code",
+   "title": "Ghost (claude-code)",
+   "species": "ghost",
+   "soul": "souls/claude-code.md",
+   "agents": [
+    "context_memory_agent.py",
+    "manage_memory_agent.py"
+   ],
+   "color": "#A371F7",
+   "arrives": "card"
   }
  ],
  "worlds": "Two Worlds map (~/.two-worlds/map.json): a folder belongs to exactly one world; nothing is guessed.",

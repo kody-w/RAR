@@ -65,13 +65,111 @@ def claude_running():
     return bool(r.stdout.strip())
 
 
-def look(shot):
-    """One screenshot, read. -> the twin's candidate lines (top to bottom), or [] when no prompt is on screen."""
-    if subprocess.run(["screencapture", "-x", "-t", "png", shot], capture_output=True).returncode != 0:
+_DISPLAYS = []
+
+
+def displays():
+    """How many screens this Mac shows (counted once)."""
+    if not _DISPLAYS:
+        r = subprocess.run(["system_profiler", "SPDisplaysDataType"], capture_output=True, text=True, timeout=30)
+        _DISPLAYS.append(max(1, r.stdout.count("Resolution:")))
+    return _DISPLAYS[0]
+
+
+def read_screens(shot):
+    """Every screen, read: one capture per display (shot, shot.2.png, ...). -> [rows of display 1, rows of 2, ...].
+    The first file stays at shot (locate reads it); the others are removed once read."""
+    paths = [shot] + ["%s.%d.png" % (shot, i) for i in range(2, displays() + 1)]
+    if subprocess.run(["screencapture", "-x", "-t", "png"] + paths, capture_output=True).returncode != 0:
         return []
-    rows = [json.loads(line) for line in subprocess.run([ocr_bin(), shot], capture_output=True, text=True).stdout.splitlines()
-            if line.strip()]
-    return pick(rows)
+    out = []
+    for p in paths:
+        if os.path.exists(p):
+            out.append([json.loads(line) for line in subprocess.run([ocr_bin(), p], capture_output=True,
+                                                                    text=True).stdout.splitlines() if line.strip()])
+            if p != shot:
+                os.remove(p)
+    return out
+
+
+def names():
+    """The twin's name and species, as its label under the sprite reads (e.g. "ghost")."""
+    sys.path.insert(0, STACK)
+    import buddy
+    b = buddy.load().get("buddy") or {}
+    return {str(b.get(k) or "").lower() for k in ("name", "species")} - {""}
+
+
+def twin_here(rows, who):
+    """Pure: does this screen show the twin itself (its name label low on the right, beside the live prompt)?
+    Other chat boxes (Copilot's, a browser's) also show a prompt, but never the twin."""
+    prompts = [r for r in rows if re.match(r"^[›>❯]\s", r["text"])]
+    if not prompts or not who:
+        return False
+    p = max(prompts, key=lambda r: r["y"])
+    lh = max(p["h"], 1)
+    return any(r["text"].strip().lower() in who and r["x"] > p["x"] and abs(r["y"] - p["y"]) < 8 * lh for r in rows)
+
+
+def look(shot, screens=None, who=None):
+    """The twin's candidate lines (top to bottom) from the first screen where the twin itself is, or []."""
+    who = who if who is not None else names()
+    for rows in (screens if screens is not None else read_screens(shot)):
+        if twin_here(rows, who):
+            return pick(rows)
+    return []
+
+
+# What Claude Code shows when something fails. The herd counts each one as it appears, on every screen.
+INCIDENTS = {
+    "a stop hook failed": re.compile(r"stop hook (problem|blocking error|error|feedback)", re.I),
+    "an action was denied": re.compile(r"(permission for this action was denied|was denied by)", re.I),
+    "a command failed": re.compile(r"(exit code [1-9]|command failed)", re.I),
+    "a Python error": re.compile(r"traceback \(most recent call last\)", re.I),
+}
+
+
+class IncidentWatch:
+    """Counts failures across screens. A failure is counted when more of it shows on a screen than on the last
+    look (so text that only scrolls is not counted again). When one kind reaches 3, 6, 9... within WINDOW seconds,
+    step() returns it for the herd to say aloud."""
+    WINDOW, EVERY_N = 1800, 3
+
+    def __init__(self):
+        self.seen, self.events, self.told = {}, [], {}
+
+    def step(self, screens, now):
+        alerts = []
+        for d, rows in enumerate(screens):
+            for kind, rx in INCIDENTS.items():
+                n = sum(1 for r in rows if rx.search(r["text"]))
+                new = n - self.seen.get((d, kind), n)               # the first look at a screen is only a baseline
+                self.seen[(d, kind)] = n
+                self.events += [(now, kind, d)] * max(0, new)
+        self.events = [e for e in self.events if now - e[0] <= self.WINDOW]
+        for kind in INCIDENTS:
+            hits = [e for e in self.events if e[1] == kind]
+            if len(hits) >= self.EVERY_N and len(hits) // self.EVERY_N > self.told.get(kind, 0):
+                self.told[kind] = len(hits) // self.EVERY_N
+                mins = max(1, int((now - min(e[0] for e in hits)) / 60 + 0.5))
+                alerts.append({"kind": kind, "times": len(hits), "screens": len({e[2] for e in hits}), "minutes": mins})
+            elif not hits:
+                self.told[kind] = 0
+        return alerts
+
+
+def herd_says(a):
+    """The claude-code world's buddy says it aloud: Claude Code's failures are its world."""
+    moment = ("Seen on the person's screens: %s %d times in the last %d minutes, on %d screen%s. "
+              "Say so in one short line, and suggest a look." % (a["kind"], a["times"], a["minutes"], a["screens"],
+                                                                  "" if a["screens"] == 1 else "s"))
+    log("incident: %s x%d in %d min on %d screen(s)" % (a["kind"], a["times"], a["minutes"], a["screens"]))
+    chime()
+    r = subprocess.run([sys.executable, os.path.join(STACK, "buddy.py"), "speak"], input=moment,
+                       capture_output=True, text=True, timeout=60)
+    line = ((r.stdout or "").strip().splitlines() or [""])[-1]
+    log("the herd said: %s" % line[:100])
+    voice(line)
 
 
 def pick(rows):
@@ -261,8 +359,8 @@ def listen():
     sys.path.insert(0, STACK)
     import buddy
     b = buddy.load().get("buddy") or {}
-    names = {str(b.get(k) or "").lower() for k in ("name", "species")} - {""}
-    last, idle, label, pets, next_look = "", 0, None, PetWatch(), 0.0
+    who = names()
+    last, idle, label, pets, next_look, trouble = "", 0, None, PetWatch(), 0.0, IncidentWatch()
     try:
         while True:
             if not claude_running():
@@ -274,12 +372,15 @@ def listen():
             idle = 0
             now = time.time()
             if now >= next_look:                                # every EVERY s: read the screen, find the twin again
-                said = utterance(look(shot))
+                screens = read_screens(shot)
+                for a in trouble.step(screens, now):
+                    herd_says(a)
+                said = utterance(look(shot, screens, who))
                 if said and said == last and not heard_before(said):
                     hear(said)
                 last = said
                 try:
-                    label = locate(shot, names) or label
+                    label = locate(shot, who) or label
                 except Exception:
                     pass
                 next_look = now + EVERY

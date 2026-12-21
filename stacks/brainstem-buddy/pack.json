@@ -2,14 +2,14 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "brainstem-buddy",
   "display_name": "Brainstem buddy (any AI)",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "maturity": "staging",
   "purpose": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-written voice. Brings in a Claude Code buddy from its card, and shows beside Claude Code's prompt through a mod.",
   "files": {
     "buddy.py": {
       "purpose": "The picker, card, status line, say, growth, persona, voice, import-claude, carry and recall.",
-      "size": 45971,
-      "sha256": "8ba5c90c155c0fa4505a2dc6d694a3ec5f7339f4597f8917414af857baa094af"
+      "size": 46690,
+      "sha256": "646b102ba131d7f1956a8becc00d2d7c080e268a8fa301f45dbd5b4a7f20d3f7"
     },
     "buddy_agent.py": {
       "purpose": "The Buddy agent for a Brainstem. Installs with buddy.py into agents/.",
@@ -73,13 +73,13 @@
     },
     "worlds.py": {
       "purpose": "The herd: one buddy per world, installed as OpenRappter rooms; the Two Worlds map decides the world.",
-      "size": 16704,
-      "sha256": "ae993d5d9a9c934348b55ec49c74bb5418a4137cc75f8044560405d535e020d3"
+      "size": 19674,
+      "sha256": "b01f6aaa4245c745606ccec8e9101b480181ad209d5efc86c99adb99a15345cd"
     },
     "herd/pack.json": {
       "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
-      "size": 1189,
-      "sha256": "7880f2c993bdd90798bcd5b40ec519dbded017c956113e8d7b5d37ce8a191166"
+      "size": 1532,
+      "sha256": "daf2add1b20912766e31497dbc5cd4c4dac19ef5d7cd1ae714adf1d0e4d8f50e"
     },
     "herd/souls/personal.md": {
       "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
@@ -108,8 +108,8 @@
     },
     "ear/ear.py": {
       "purpose": "The ear: hears Claude Code's buddy from the screen beside the prompt (macOS screencapture + Vision, local only).",
-      "size": 12508,
-      "sha256": "da62a24a8506735bf2b158a0ce8163f641d8013a59d8111b6eb465b17a30b31e"
+      "size": 17211,
+      "sha256": "4ca8552673ff9b135bbd9877375025822ebf0cbf7729af8a900f39276eef57a2"
     },
     "ear/ocr.swift": {
       "purpose": "The Vision text reader the ear builds once (swiftc) into the buddy's home.",
@@ -118,8 +118,13 @@
     },
     "ear/test_ear.py": {
       "purpose": "The ear on a real screen's text: hears a bubble, never Claude's replies, typing or status.",
-      "size": 3204,
-      "sha256": "08c09eec472f7600da641a07bc11d07fc0325248c3f9d4737cd720728a05f3cc"
+      "size": 5851,
+      "sha256": "bc1cc5430999211cb2f08fb295451cf6cb93f132d893e000b5280ef096b0b5f9"
+    },
+    "herd/souls/claude-code.md": {
+      "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
+      "size": 812,
+      "sha256": "0aa6f8ca675ecfe2a0c18406b94faa0d18d04f757979e8d8af2d9cea64c089d7"
     }
   },
   "capabilities": [

@@ -84,7 +84,10 @@ def path():
 def load():
     try:
         with open(path()) as f:
-            return json.load(f)
+            st = json.load(f)
+        if "buddy" not in st and st.get("species"):                # a herd room keeps the buddy itself, unwrapped
+            st = {"active": True, "buddy": st}
+        return st
     except (OSError, ValueError):
         return {"active": False, "buddy": None}
 
@@ -711,15 +714,17 @@ def main(argv):
             print(worlds.sync_phone())
             if added:
                 print("added the worlds %s to the Two Worlds map (nothing placed in them yet)" % ", ".join(added))
-        r = worlds.rooms()
+        r = worlds.all_rooms()
         if not r:
             print("no herd yet. Run: buddy.py herd install")
         else:
             n = worlds.counts(brainstem)
             for w, g in r.items():
                 hb = worlds.buddy_of(w) or {}
-                print("%-9s %s %-10s %-12s %4d facts  room %s" % (w, face(hb) if hb else "(? ?)", hb.get("name", "?"),
-                                                              hb.get("species", "?"), n.get(w, 0), g))
+                sp = os.path.join(worlds.room_home(w), "buddy-frames.jsonl")
+                what = "%4d facts %4d frames" % (n.get(w, 0), sum(1 for _ in open(sp)) if os.path.isfile(sp) else 0)
+                print("%-11s %s %-10s %-12s %s  room %s" % (w, face(hb) if hb else "(? ?)", hb.get("name", "?"),
+                                                           hb.get("species", "?"), what, g))
             left = worlds.unplaced(brainstem)
             if left:
                 print("%d folders hold facts but sit in no world (buddy.py place <folder> <world>):" % len(left))
@@ -842,6 +847,8 @@ def main(argv):
         import card
         if len(argv) < 2:
             sys.exit("arrive needs a buddy's .card.html (and optionally a home folder)")
+        if any(a.startswith("--") for a in argv[1:]):
+            sys.exit("arrive takes no flags: buddy.py arrive <card.html> [home folder]")
         rid, c, m = card.hatch(argv[1], argv[2] if len(argv) > 2 else home())
         print("%s the %s hatched from its card (%s, egg %s)" % (c["name"], c["species"], rid, m["variant"]))
     elif cmd == "travel":
@@ -855,6 +862,10 @@ def main(argv):
         import frames
         if cmd == "sync":
             r = frames.sync(b)
+            try:
+                r["herd"] = worlds.carry_rars()            # its room in OpenRappter, refreshed from a new card
+            except Exception as e:
+                r["herd"] = {"error": str(e)[:120]}
             print(json.dumps(r) if "--json" in argv else "twins in sync: Claude's record %s, card %s; %s%s"
                   % (r["record"], r["card"], "healthy, " if r["ok"] else "UNHEALTHY, ", r["why"]))
             return 0 if r["ok"] else 1

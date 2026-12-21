@@ -83,7 +83,15 @@ and RAR instead, using only what they already have:
 - **ear**: Claude Code keeps its buddy's lines nowhere but on screen, so `ear/ear.py` reads the screen (macOS
   `screencapture` + Vision, on the Mac only) beside the prompt, and each new line of the twin goes to `hear
   --observed screen`. The mod starts it at session start (one copy, while Claude Code runs); only the twin's words
-  are kept, never a screenshot. Petting counts too: a click on Claude Code's buddy flashes marks above its head, which
+  are kept, never a screenshot. Failures count too, on every screen: when the same failure (a stop hook, a denied action, a failed command,
+  a Python error) newly shows 3 times within 30 minutes, the claude-code world's buddy says so aloud. Failures
+  already on screen when the ear starts are not counted, and text that only scrolls is not counted again. The ear
+  listens for the twin only where the twin itself is (its name label beside the prompt), never another chat box.
+- **The herd in OpenRappter (0.12):** every room is a Rar the same way: its own rappid, its own rapp/1 stream and
+  its own RAR card, so any of them can travel (`buddy.py arrive <card> <folder>`). Claude Code's Ghost is one more
+  species with its own world, claude-code, beside the brontosaurus, triceratops and T. rex; it arrives in its room
+  on its card, and `sync` refreshes the room whenever its stream moves on.
+- Petting counts too: a click on Claude Code's buddy flashes marks above its head, which
   the ear sees in the pixels (every 0.4 s) and puts in the conversation as the twin's turn. For testing it plays a sound when it hears: a chime, then our buddy's answer read aloud
   (`BUDDY_EAR_SOUND=0` silences it). `ear.py --once` shows what it would hear; `ear.py --stop` stops it.
 - **chat**: the twins' conversation is also an ordinary Brainstem chat file (`kept/chats/kept/Twins - <name>.json`),

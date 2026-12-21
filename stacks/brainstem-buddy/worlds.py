@@ -29,6 +29,7 @@ DEFAULT_HERD = {   # world -> (species, what the world is for); the pack's rooms
     "personal": ("brontosaurus", "your life: home, family, the things you build for fun"),
     "work": ("triceratops", "the day job: steady, armored, guards what belongs to the employer"),
     "venture": ("trex", "the side business: hunts, ships, sells"),
+    "claude-code": ("ghost", "Claude Code itself: its buddy and that buddy's twin, how Claude Code is set up and used"),
 }
 
 
@@ -102,7 +103,8 @@ def or_root():
     return os.path.expanduser(os.environ.get("OPENRAPPTER_SYNAPSE") or "~/.openrappter/synapse")
 
 
-def rooms():
+def all_rooms():
+    """Every room of the herd in OpenRappter: the worlds, and any Rar that lives beside them (role -> GUID)."""
     try:
         with open(os.path.join(or_root(), "packs", "buddy-herd.json")) as f:
             return json.load(f).get("rooms") or {}
@@ -110,8 +112,13 @@ def rooms():
         return {}
 
 
+def rooms():
+    """The herd's rooms, one per world (role -> GUID). Every room is a Rar the same way."""
+    return all_rooms()
+
+
 def room_home(world):
-    g = rooms().get(world)
+    g = all_rooms().get(world)
     return os.path.join(or_root(), "homes", g) if g else None
 
 
@@ -154,7 +161,7 @@ def install(hatch_new):
     with open(os.path.join(PACK, "pack.json")) as f:
         m = json.load(f)
     root = or_root()
-    have = rooms()
+    have = all_rooms()
     for room in m["rooms"]:
         guid = have.get(room["role"]) or str(uuid.uuid4())
         have[room["role"]] = guid
@@ -171,6 +178,8 @@ def install(hatch_new):
                 src = os.path.join(_kernel(), "agents", a)
             if os.path.isfile(src):
                 shutil.copyfile(src, os.path.join(h, "agents", a))
+        if room.get("arrives") == "card":          # this room's buddy comes on its RAR card (any Rar can)
+            arrive(room, h)
         bj = os.path.join(h, "buddy.json")
         try:
             with open(bj) as f:
@@ -179,8 +188,10 @@ def install(hatch_new):
             b = hatch_new()
             b.update(species=room["species"], world=room["role"])
         b["color"] = room.get("color", b.get("color"))          # the Pip color the iOS app draws this world in
+        b["world"] = room["role"]
         with open(bj, "w") as f:
-            json.dump(b, f, indent=2)
+            json.dump(b, f, indent=2, ensure_ascii=False)
+        rar(h)
     idx = os.path.join(root, "packs", "buddy-herd.json")
     os.makedirs(os.path.dirname(idx), exist_ok=True)
     with open(idx, "w") as f:
@@ -189,6 +200,63 @@ def install(hatch_new):
     for role, guid in have.items():
         book(guid, "installed", {"pack": m["name"]})
     return have
+
+
+def arrive(room, h):
+    """A Rar room: the buddy that lives in the person's Brainstem rides its own RAR card (travel) and hatches into
+    this room (arrive): same rappid, its stream continuing. The room keeps the card it came on. The Brainstem stays
+    the one place its stream is written; the room is refreshed from a new card whenever that stream moved on."""
+    import card
+    import buddy
+    src = os.path.join(buddy.home(), "buddy-frames.jsonl")
+    dst = os.path.join(h, "buddy-frames.jsonl")
+    if not os.path.isfile(src):
+        return "no buddy in the Brainstem to carry"
+    if os.path.isfile(dst) and open(src, "rb").read() == open(dst, "rb").read():
+        return "same"
+    cpath, c, rar, n = card.make()
+    rid, b, _ = card.hatch(cpath, h)
+    import shutil
+    shutil.copyfile(cpath, os.path.join(h, os.path.basename(cpath)))
+    b = dict(b, world=room["role"], color=room.get("color"))   # the room's buddy.json is a plain buddy, like the others
+    with open(os.path.join(h, "buddy.json"), "w") as f:
+        json.dump(b, f, indent=2, ensure_ascii=False)
+    book(os.path.basename(h), "arrived", {"rappid": rid, "card": os.path.basename(cpath), "chant": c["chant"]})
+    _log("rar.arrived", room=room["role"], rappid=rid)
+    return "arrived"
+
+
+def rar(h):
+    """Every room's buddy is a Rar: its own rappid and rapp/1 stream in the room, and its own RAR card there.
+    Minted once (rapp/1 6.2: never derived), then only read. -> the card's path."""
+    import glob
+    have = sorted(glob.glob(os.path.join(h, "*.card.html")))
+    if have:
+        return have[-1]
+    import card
+    was = os.environ.get("BUDDY_HOME")
+    os.environ["BUDDY_HOME"] = h
+    try:
+        return card.make(h)[0]
+    finally:
+        if was is None:
+            os.environ.pop("BUDDY_HOME", None)
+        else:
+            os.environ["BUDDY_HOME"] = was
+
+
+def carry_rars():
+    """Refreshes every Rar room from its buddy's latest card when its stream moved on. -> {role: same|arrived|why}"""
+    try:
+        with open(os.path.join(PACK, "pack.json")) as f:
+            m = json.load(f)
+    except (OSError, ValueError):
+        return {}
+    out, have = {}, all_rooms()
+    for room in m["rooms"]:
+        if room.get("arrives") == "card" and have.get(room["role"]):
+            out[room["role"]] = arrive(room, os.path.join(or_root(), "homes", have[room["role"]]))
+    return out
 
 
 def sync_phone():
