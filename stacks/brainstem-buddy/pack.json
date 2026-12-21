@@ -8,8 +8,8 @@
   "files": {
     "buddy.py": {
       "purpose": "The picker, card, status line, say, growth, persona, voice, import-claude, carry and recall.",
-      "size": 45784,
-      "sha256": "8ad88751daa9203381851942c3b3ebb0beff7ebe651c3a8ef4de37a0a1ecf1e3"
+      "size": 45971,
+      "sha256": "8ba5c90c155c0fa4505a2dc6d694a3ec5f7339f4597f8917414af857baa094af"
     },
     "buddy_agent.py": {
       "purpose": "The Buddy agent for a Brainstem. Installs with buddy.py into agents/.",
@@ -23,8 +23,8 @@
     },
     "README.md": {
       "purpose": "What it is, Claude Code's buddy, and the off switch.",
-      "size": 7645,
-      "sha256": "0283ffeb8d7f9a328f2715d27c00bbda183e798bb9fbdbde7d9117035a0b59d1"
+      "size": 7623,
+      "sha256": "794f7a9d2f56d8c918aaf1cf3b96df545552f63b8915c03a1026681ac16dae14"
     },
     "claude-code-mod/.claude-plugin/plugin.json": {
       "purpose": "The Claude Code mod's manifest.",
@@ -108,8 +108,8 @@
     },
     "ear/ear.py": {
       "purpose": "The ear: hears Claude Code's buddy from the screen beside the prompt (macOS screencapture + Vision, local only).",
-      "size": 12312,
-      "sha256": "92bfe38d8203c0b6f19da5e18b0a7da58e948e0a386235f54cc2bfadc00d1790"
+      "size": 12508,
+      "sha256": "da62a24a8506735bf2b158a0ce8163f641d8013a59d8111b6eb465b17a30b31e"
     },
     "ear/ocr.swift": {
       "purpose": "The Vision text reader the ear builds once (swiftc) into the buddy's home.",

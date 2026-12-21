@@ -921,7 +921,10 @@ def main(argv):
                                                else ": built-in lines, nothing leaves the machine"))
     elif cmd == "hear":
         observed = flag(argv, "--observed")
-        said = " ".join(a for a in argv[1:] if a not in ("--observed", observed)) or sys.stdin.read().strip()
+        words = [a for a in argv[1:] if a not in ("--observed", observed)]
+        if any(a.startswith("--") for a in words):
+            sys.exit("hear takes only --observed typed|screen, then the twin's line: buddy.py hear <its line>")
+        said = " ".join(words) or sys.stdin.read().strip()
         if not said:
             sys.exit("hear needs what the twin said: buddy.py hear <its line>")
         line = hear(b, said, st.get("voice", "canned"), observed if observed in ("typed", "screen") else "typed")

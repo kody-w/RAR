@@ -84,7 +84,7 @@ and RAR instead, using only what they already have:
   `screencapture` + Vision, on the Mac only) beside the prompt, and each new line of the twin goes to `hear
   --observed screen`. The mod starts it at session start (one copy, while Claude Code runs); only the twin's words
   are kept, never a screenshot. Petting counts too: a click on Claude Code's buddy flashes marks above its head, which
-  the ear sees in the pixels (every 0.4 s) and puts in the conversation as the twin's turn. For testing it plays a sound when it hears: the Hero sound and a spoken "heard" for a line or "pet" for a pet
+  the ear sees in the pixels (every 0.4 s) and puts in the conversation as the twin's turn. For testing it plays a sound when it hears: a chime, then our buddy's answer read aloud
   (`BUDDY_EAR_SOUND=0` silences it). `ear.py --once` shows what it would hear; `ear.py --stop` stops it.
 - **chat**: the twins' conversation is also an ordinary Brainstem chat file (`kept/chats/kept/Twins - <name>.json`),
   rendered from the stream after every line: Claude Code's twin is `user` (it speaks in), ours is `assistant` (the

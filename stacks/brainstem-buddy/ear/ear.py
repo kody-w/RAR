@@ -185,12 +185,11 @@ def utterance(lines):
     return re.sub(r"\s+", " ", " ".join(lines)).strip(" |()<>`'\"-")
 
 
-SOUNDS = {"line": "/System/Library/Sounds/Hero.aiff", "pet": "/System/Library/Sounds/Hero.aiff"}
-SPOKEN = {"line": "heard", "pet": "pet"}
+SOUND = "/System/Library/Sounds/Hero.aiff"
 
 
 def log(msg):
-    """ear.log next to buddy.json: what it heard and whether its sound played (the last 200 lines)."""
+    """ear.log next to buddy.json: what it heard, what ours answered, and how the sound went (the last 200 lines)."""
     p = os.path.join(home(), "ear.log")
     try:
         lines = open(p).read().splitlines()[-199:] if os.path.exists(p) else []
@@ -201,22 +200,33 @@ def log(msg):
         pass
 
 
-def chime(what):
-    """An audible tick when the ear hears something, so it is easy to test (BUDDY_EAR_SOUND=0 silences it).
-    Played in full (about a second) before the turn is written, and its result logged."""
-    if os.environ.get("BUDDY_EAR_SOUND", "1") == "0":
-        return
-    r = subprocess.run(["/usr/bin/afplay", "-v", "1", SOUNDS[what]], capture_output=True, text=True, timeout=10)
-    v = subprocess.run(["/usr/bin/say", "-r", "220", SPOKEN[what]], capture_output=True, text=True, timeout=10)
-    log("sound %s: afplay exit %d, say exit %d %s" % (what, r.returncode, v.returncode,
-                                                      ((r.stderr or "") + (v.stderr or "")).strip()[:120]))
+def sounding():
+    return os.environ.get("BUDDY_EAR_SOUND", "1") != "0"
+
+
+def chime():
+    """A chime the moment the ear hears something (BUDDY_EAR_SOUND=0 silences it)."""
+    if sounding():
+        r = subprocess.run(["/usr/bin/afplay", "-v", "1", SOUND], capture_output=True, text=True, timeout=10)
+        log("chime: exit %d %s" % (r.returncode, (r.stderr or "").strip()[:120]))
+
+
+def voice(line):
+    """Our buddy's answer, read aloud, so the twins' conversation can be heard as well as read."""
+    if sounding() and line:
+        r = subprocess.run(["/usr/bin/say", "-r", "200", line], capture_output=True, text=True, timeout=30)
+        log("said aloud: exit %d %s" % (r.returncode, (r.stderr or "").strip()[:120]))
 
 
 def hear(text, what="line"):
+    """Hand the twin's line (or its petting) to buddy.py hear, which writes both turns; then speak our answer."""
     log("heard %s: %s" % (what, text[:80]))
-    chime(what)
-    subprocess.run([sys.executable, os.path.join(STACK, "buddy.py"), "hear", "--observed", "screen", text],
-                   capture_output=True, timeout=60)
+    chime()
+    r = subprocess.run([sys.executable, os.path.join(STACK, "buddy.py"), "hear", "--observed", "screen", text],
+                       capture_output=True, text=True, timeout=60)
+    answer = ((r.stdout or "").strip().splitlines() or [""])[-1]
+    log("ours answered: %s" % answer[:80])
+    voice(answer)
 
 
 def heard_before(text):
