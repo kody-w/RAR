@@ -36,13 +36,13 @@ YOURS = [
     ("paste-cache", "text you pasted"),
     ("uploads", "files you uploaded"),
     ("file-history", "the versions of your files Claude Code kept"),
-    ("cc-plugin-buddy", "your buddy's record"),
     ("keybindings.json", "your key bindings"),
 ]
 SCRUBBED = ["settings.json", "settings.local.json"]      # yours, copied with secret values taken out
 LEFT_BEHIND = {
     "~/.claude.json and backups/": "holds your login tokens",
     ".credentials.json": "your login token",
+    "cc-plugin-buddy/": "Claude Code's own buddy internals (clean room: never opened)",
     "shell-snapshots/, session-env/": "can hold environment secrets",
     "plugins/": "code other people wrote (the list of what you installed is kept in installed-plugins.json)",
     "the Claude Code program": "Anthropic's, not yours",

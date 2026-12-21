@@ -124,6 +124,20 @@ export const register: Register = on => {
     })().catch(() => undefined)
     // Each session the buddy carries what you put into Claude Code home to your Brainstem (only what changed).
     void buddy($, ['carry', '--quiet'], 600_000).catch(() => undefined)
+    // The twins stay in step: Claude Code's buddy record and our card carried into rapp/1 when they changed, and the
+    // buddy's frame stream checked for health. Only a problem is shown.
+    // The ear: our buddy hears its twin, Claude Code's buddy, from the screen (its lines are kept nowhere else).
+    // One copy runs while Claude Code runs; only the twin's words are kept, never the screenshots.
+    void (async () => {
+      if (!root) root = (await $.process.hookEnv()).CLAUDE_PLUGIN_ROOT ?? ''
+      if (root) await $.process.run(['bash', '-c', `nohup python3 "${root}/ear/ear.py" >/dev/null 2>&1 &`], { timeoutMs: 10_000 })
+    })().catch(() => undefined)
+    void buddy($, ['sync', '--json'], 60_000)
+      .then(out => {
+        const r = JSON.parse(out || '{}') as { ok?: boolean; why?: string }
+        if (r.ok === false) $.ui.toast(`Buddy's rapp/1 stream needs care: ${r.why ?? 'it does not verify'}`)
+      })
+      .catch(() => undefined)
     return started
   })
 
@@ -156,6 +170,19 @@ export const register: Register = on => {
           'The buddy is digesting your past sessions into your Brainstem\'s memory in the background (one opus call per piece, ' +
           'sonnet at worst; folders on the diet\'s exclude list are left out). Its row shows progress.',
       }
+    }
+    if (verb === 'say') {
+      // The Brainstem takes over: your local Brainstem answers as the buddy, and its line goes in the buddy's bubble.
+      const line = (await buddy($, at(['speak']), 30_000, rest.join(' ') || 'the person just said hi')).trim()
+      await refresh($, line || null)
+      return { text: line ? `${line}` : 'The buddy stayed quiet (or the Brainstem is not running).' }
+    }
+    if (verb === 'hear') {
+      // Twins: pass on what Claude Code's buddy said; ours answers. The answer is printed into the session,
+      // where Claude Code's buddy reads recent messages and output, so the twin can hear it back.
+      const line = (await buddy($, at(['hear', ...rest]), 30_000)).trim()
+      await refresh($, line || null)
+      return { text: line ? `→ to its twin: ${line}` : 'Your buddy stayed quiet (or is off).' }
     }
     if (verb === 'queue') {
       const [sub, ...more] = rest
@@ -238,9 +265,15 @@ export const register: Register = on => {
         // With `buddy.py voice model`, the buddy speaks in its own words: this session's model writes the line
         // from its persona. The built-in line above still decides when it speaks, so it stays rare and cheap.
         const p = JSON.parse((await buddy($, at(['persona']))) || '{}') as { voice?: string; prompt?: string }
+        if (p.voice === 'brainstem' && !m[1].startsWith('level ')) {
+          const line = (await buddy($, at(['speak']), 30_000, what)).trim()
+          await refresh($, line || m[1])
+          return
+        }
         if (p.voice === 'model' && p.prompt && !m[1].startsWith('level ')) {
           const r = await complete($, p.prompt, `What just happened: ${what.slice(-300)}`, 40)
           const line = r.isAnswered ? (r.text.trim().split('\n')[0] ?? '').slice(0, 80) : ''
+          if (line) await buddy($, at(['said', '--voice', 'model', line])).catch(() => '')
           await refresh($, line || m[1])
           return
         }

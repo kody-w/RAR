@@ -2,19 +2,19 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "brainstem-buddy",
   "display_name": "Brainstem buddy (any AI)",
-  "version": "0.8.0",
+  "version": "0.11.0",
   "maturity": "staging",
   "purpose": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-written voice. Brings in a Claude Code buddy from its card, and shows beside Claude Code's prompt through a mod.",
   "files": {
     "buddy.py": {
       "purpose": "The picker, card, status line, say, growth, persona, voice, import-claude, carry and recall.",
-      "size": 39198,
-      "sha256": "4e3995804ef2d8c256f4cc0e3aa2d79cb600bac6864f5d601af5706c912cd02c"
+      "size": 45784,
+      "sha256": "8ad88751daa9203381851942c3b3ebb0beff7ebe651c3a8ef4de37a0a1ecf1e3"
     },
     "buddy_agent.py": {
       "purpose": "The Buddy agent for a Brainstem. Installs with buddy.py into agents/.",
-      "size": 9415,
-      "sha256": "4ee27f3d11fd5b01694a1ddf053fb5faa45932cff87265987e0d76d79f7223cb"
+      "size": 12220,
+      "sha256": "ea7f5b77a153607d506bcb55b4d9c56f87792021473d6d9d50ece5483a54912c"
     },
     "SKILL.md": {
       "purpose": "Hand it to any AI so it lets the buddy chime in after a turn, and brings in a Claude Code buddy.",
@@ -23,8 +23,8 @@
     },
     "README.md": {
       "purpose": "What it is, Claude Code's buddy, and the off switch.",
-      "size": 5222,
-      "sha256": "9c5d61aafaf8ff16a220e51a5ff3e8e099b7590d98f03c62f58cebb9e0c6c2d4"
+      "size": 7612,
+      "sha256": "3dac0d727813bfcacefa9f216a890364f5c6c8483033ff8ee7e38665d2cf81e2"
     },
     "claude-code-mod/.claude-plugin/plugin.json": {
       "purpose": "The Claude Code mod's manifest.",
@@ -38,8 +38,8 @@
     },
     "claude-code-mod/hooks/register.tsx": {
       "purpose": "The mod: the buddy above Claude Code's prompt, a line after tool calls, /brainstem-buddy.",
-      "size": 11969,
-      "sha256": "5f34294642f4062588f40fefe845ae40cc83cecc6083e4e77db8f51577883d00"
+      "size": 14084,
+      "sha256": "a7ab7ea7a45256e86c5bea2acad675bc0f949b02e31e9b698820712c96db4d35"
     },
     "claude-code-mod/hooks/register.test.tsx": {
       "purpose": "The mod's tests (claude plugin test).",
@@ -58,8 +58,8 @@
     },
     "carry.py": {
       "purpose": "Carries what you put into Claude Code home to your Brainstem and indexes it for recall.",
-      "size": 12829,
-      "sha256": "aa74cc963ffc441d6cc81ec5e85171d6fd9da0ab900344b59436cf701de24746"
+      "size": 12869,
+      "sha256": "e2c6f5aaaa68993209d8348e7a7bbb915c42cd142b79fe3bcec7926bdad99a3d"
     },
     "digest.py": {
       "purpose": "Swallow, eat, digest, absorb; backfill of past sessions; seen-before for errors; project pages.",
@@ -95,6 +95,31 @@
       "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
       "size": 702,
       "sha256": "2fc1a2102f02ea7b1c598a10b520040ddc09b44eb92fed2ebd60ee2a8f28650c"
+    },
+    "frames.py": {
+      "purpose": "The buddy in rapp/1: its rappid and its frame stream on registered kinds only (memory.save, memory.chat-turn); suck and sync.",
+      "size": 10697,
+      "sha256": "f898159f6b0c7bc67928c65d1ffbe805ce5ed2d2e863cbc83683c326224de3a6"
+    },
+    "card.py": {
+      "purpose": "The buddy on its own RAR card: a rapp/1 organism egg inside a made .card.html, its Rar, and the way back (arrive).",
+      "size": 4793,
+      "sha256": "9e9e6912c74511b88243f9413fa10afdcbf1db11a12380c164ec97d2f7503eb9"
+    },
+    "ear/ear.py": {
+      "purpose": "The ear: hears Claude Code's buddy from the screen beside the prompt (macOS screencapture + Vision, local only).",
+      "size": 11430,
+      "sha256": "e90e5124a9592435929e14e55983040bd09707475b3f51d7a1f21eaf62d48c98"
+    },
+    "ear/ocr.swift": {
+      "purpose": "The Vision text reader the ear builds once (swiftc) into the buddy's home.",
+      "size": 1144,
+      "sha256": "8b3c23f23586f73a10670497a1433e8a27893287396432e6b8b3624d2a0362f1"
+    },
+    "ear/test_ear.py": {
+      "purpose": "The ear on a real screen's text: hears a bubble, never Claude's replies, typing or status.",
+      "size": 3204,
+      "sha256": "08c09eec472f7600da641a07bc11d07fc0325248c3f9d4737cd720728a05f3cc"
     }
   },
   "capabilities": [
@@ -118,6 +143,9 @@
     "also": {
       "agents/brainstem_buddy/": [
         "buddy.py",
+        "card.py",
+        "frames.py",
+        "ear/",
         "carry.py",
         "digest.py",
         "handson.py",
@@ -128,6 +156,7 @@
     "destination": "agents/"
   },
   "requires": [
+    "RAR cards/ (rar_card.py and its vendored rapp-1 rapp.py)",
     "stacks/two-worlds (its map format)"
   ]
 }

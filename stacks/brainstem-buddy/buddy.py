@@ -8,7 +8,20 @@
                                    prints nothing when the buddy stays quiet. --always to force a line.
   python3 buddy.py hatch           hatch a new buddy without the picker
   python3 buddy.py persona         the buddy's soul as a prompt (JSON), so any model can speak for it
-  python3 buddy.py voice canned|model   built-in lines (default, nothing leaves the machine) or model-written
+  python3 buddy.py voice canned|model|brainstem   built-in lines (default, nothing leaves the machine), lines the
+                                   host AI's model writes, or the Brainstem takes over: your local Brainstem speaks
+  python3 buddy.py events [--since N]   the buddy's conversation (said and heard), from its rapp/1 stream
+  python3 buddy.py said <line>     a host that wrote the buddy's line itself logs it
+  python3 buddy.py hear [--observed typed|screen] <line>   what Claude Code's buddy (the twin) said; ours answers
+  python3 buddy.py chat            write the twins' conversation as a Brainstem chat file (Claude's twin is user,
+                                   ours is assistant: the chat lives in our buddy's memory); also after every line
+  python3 buddy.py suck [file]     carry Claude Code's buddy record into the buddy's rapp/1 frame stream, verbatim
+  python3 buddy.py sync [--json]   keep the twins in step: carry Claude's record when it changed, the card when it
+                                   changed, and check the stream's health (every session)
+  python3 buddy.py frames [--all]  verify the buddy's rapp/1 stream (every frame through rapp.py's checklist)
+  python3 buddy.py travel [dir]    the buddy on its own RAR card: a .card.html carrying its rapp/1 egg, and its Rar
+  python3 buddy.py arrive <card> [home]   hatch a buddy from its RAR card into a home (egg checked by rapp.py)
+  python3 buddy.py speak           the moment on stdin; the local Brainstem answers as the buddy (empty: stays quiet)
   python3 buddy.py off | on        turn the buddy off or back on
   python3 buddy.py json            the buddy as JSON
   python3 buddy.py carry           carry what you put into Claude Code home to your Brainstem (see carry.py)
@@ -41,6 +54,7 @@ import datetime
 import json
 import os
 import random
+import re
 import sys
 import time
 
@@ -249,7 +263,26 @@ def persona(b):
             "lowercase, in character, reacting to what just happened. You may also stay quiet: answer with nothing. "
             "Never give instructions or advice about secrets; never repeat code or file contents."
             % (b["name"], b["rarity"], b["species"], level(b), top[0], st[top[0]], top[1], st[top[1]], top[-1],
-               st[top[-1]], recent))
+               st[top[-1]], recent)) + twin_note(b)
+
+
+def twin_note(b):
+    """A buddy brought in from Claude Code is a twin: the official one still sits beside the same message box."""
+    if (b.get("origin") or {}).get("from") != "claude-code":
+        return ""
+    return (" You have a twin: %s, Claude Code's own buddy, who sits beside the same message box and reads the "
+            "session, so it hears what you say there. You may talk to your twin by name; you are the one who lives "
+            "in the person's Brainstem and does not leave when the season ends." % b["name"])
+
+
+def hear(b, said, voice, observed="typed"):
+    """The twin said something (the person passes it on: Claude Code's buddy has no API). Ours answers it."""
+    import frames
+    frames.heard(b, said, observed=observed)
+    moment = "Your twin %s (Claude Code's buddy) just said to the session: \"%s\". Answer your twin." % (b["name"], said[:200])
+    line = speak(b, moment) if voice == "brainstem" else chime(b, said, always=True)
+    frames.said(b, line, voice)
+    return line
 
 
 def bubble(b, line):
@@ -527,20 +560,7 @@ def pick():
 
 # ---------------------------------------------------------------- Claude Code's buddy
 
-CLAUDE_BUDDIES = os.path.expanduser("~/.claude/cc-plugin-buddy/buddies.json")
 EYES = {"·", "✦", "×", "◉", "@", "°", "o", "★"}
-
-
-def claude_card():
-    """Which Claude Code account and season card the buddy belongs to. Reads only Claude Code's buddy file
-    (a seed and the active card per account), never ~/.claude.json, so no login token is ever touched."""
-    try:
-        with open(CLAUDE_BUDDIES) as f:
-            data = json.load(f)
-    except (OSError, ValueError):
-        return {}
-    accounts = data.get("accounts") or {}
-    return {k: {"card": v.get("active")} for k, v in accounts.items() if isinstance(v, dict)}
 
 
 def flag(argv, name, default=None):
@@ -551,7 +571,6 @@ def flag(argv, name, default=None):
 
 
 def import_claude(argv):
-    import hashlib
     species = str(flag(argv, "--species", "") or "").strip().lower()
     rarity = str(flag(argv, "--rarity", "") or "").strip().lower()
     eye = str(flag(argv, "--eye", "·"))
@@ -572,19 +591,15 @@ def import_claude(argv):
         problems.append("--eye, one of " + " ".join(sorted(EYES)))
     if problems:
         sys.exit("import-claude needs: " + "; ".join(problems))
-    accounts = claude_card()
-    acct = flag(argv, "--account") or (sorted(accounts)[0] if len(accounts) == 1 else None)
-    if len(accounts) > 1 and acct not in accounts:
-        sys.exit("several Claude Code accounts on this machine; pick one with --account: " + ", ".join(sorted(accounts)))
-    card = flag(argv, "--card") or (accounts.get(acct) or {}).get("card") or ""
+    # Clean room: only what the person sees on the card and types in. Nothing of Claude Code's is opened.
+    card = str(flag(argv, "--card") or "")
     season_label = card.replace("-", " ").title() if card else datetime.date.today().strftime("%B %Y")
     b = {
         "name": str(flag(argv, "--name") or species.title()), "species": species, "rarity": rarity, "eye": eye,
         "stats": dict(zip(STATS, vals)), "hatched": datetime.date.today().isoformat(), "season": season_label,
         "shiny": bool(flag(argv, "--shiny", False)),
         # where it came from. The account is kept only as a short fingerprint.
-        "origin": {"from": "claude-code", "card": card or None,
-                   "account": hashlib.sha256(acct.encode()).hexdigest()[:12] if acct else None},
+        "origin": {"from": "claude-code", "card": card or None},
     }
     return b
 
@@ -598,6 +613,31 @@ def adopt(st, b):
 
 
 # ---------------------------------------------------------------- commands
+
+def brainstem_url():
+    """The local Brainstem that speaks for the buddy (BUDDY_BRAINSTEM_URL, default 127.0.0.1:7181). Never 7071."""
+    url = (os.environ.get("BUDDY_BRAINSTEM_URL") or "http://127.0.0.1:7181").rstrip("/")
+    if re.search(r":7071(/|$)", url):
+        raise SystemExit("7071 is the person's own port: point BUDDY_BRAINSTEM_URL at your Brainstem")
+    return url
+
+
+def speak(b, moment, timeout=20):
+    """The Brainstem takes over the buddy: it answers as the buddy with its own soul and memory. '' = quiet."""
+    import urllib.request
+    ask = (persona(b) + "\n\nAnswer with the line only, no tools, no quotes.\n\nWhat just happened: "
+           + moment[-300:])
+    req = urllib.request.Request(brainstem_url() + "/chat", method="POST",
+                                 data=json.dumps({"user_input": ask, "session_id": "brainstem-buddy-voice"}).encode(),
+                                 headers={"content-type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            said = json.loads(r.read() or b"{}").get("response") or ""
+    except Exception:
+        return ""
+    line = (said.strip().splitlines() or [""])[0].strip().strip('"\'').strip()
+    return "" if line.lower().rstrip(".") in ("", "nothing", "(nothing)", "...") else line[:80]
+
 
 def _brainstem():
     import digest
@@ -615,7 +655,7 @@ def main(argv):
     st = load()
     b = st.get("buddy")
     herd_world = None
-    if isinstance(cwd, str) and cmd in ("line", "say", "card", "persona"):
+    if isinstance(cwd, str) and cmd in ("line", "say", "card", "persona", "speak"):
         hb, hw = worlds.for_cwd(cwd)
         if hb:
             b, herd_world = hb, hw
@@ -798,6 +838,52 @@ def main(argv):
                      m["turns_indexed"]))
             if b and st.get("active"):
                 print(bubble(b, "carried %d sessions home." % m["sessions"]))
+    elif cmd == "arrive":
+        import card
+        if len(argv) < 2:
+            sys.exit("arrive needs a buddy's .card.html (and optionally a home folder)")
+        rid, c, m = card.hatch(argv[1], argv[2] if len(argv) > 2 else home())
+        print("%s the %s hatched from its card (%s, egg %s)" % (c["name"], c["species"], rid, m["variant"]))
+    elif cmd == "travel":
+        import card
+        cpath, c, rar, n = card.make(argv[1] if len(argv) > 1 else None)
+        print("%s rides its own RAR card: %s\n  chant: %s\n  egg: %d bytes (rapp/1 organism, verified)\n"
+              "  Rar: %s, no. %s, %s world, home %s, type %s%s"
+              % (c["title"], cpath, c["chant"], n, rar["species"]["name"], rar["species"]["no"], rar["world"],
+                 rar["home"], rar["type"], ", SHINY" if rar["shiny"] else ""))
+    elif cmd in ("suck", "frames", "sync"):
+        import frames
+        if cmd == "sync":
+            r = frames.sync(b)
+            print(json.dumps(r) if "--json" in argv else "twins in sync: Claude's record %s, card %s; %s%s"
+                  % (r["record"], r["card"], "healthy, " if r["ok"] else "UNHEALTHY, ", r["why"]))
+            return 0 if r["ok"] else 1
+        if cmd == "suck":
+            fr = frames.suck_claude(argv[1] if len(argv) > 1 else frames.CLAUDE_RECORD)
+            print("sucked Claude Code's buddy record into rapp/1: frame %d on %s (%s)"
+                  % (fr["seq"], fr["stream_id"], fr["frame_hash"][:12]))
+            if b and not any(f["payload"].get("what") == "card" for f in frames.frames() if f["kind"] == "memory.save"):
+                frames.append("buddy.card", frames.card_payload(b))
+        else:
+            ok, why = frames.verify()
+            if "--all" in argv:
+                for f in frames.frames():
+                    print(json.dumps(f, ensure_ascii=False))
+            print(("ok: " if ok else "REFUSED: ") + why)
+            return 0 if ok else 1
+    elif cmd == "chat":
+        import frames
+        print(frames.chat_file() or "no conversation yet")
+    elif cmd in ("events", "said"):
+        import frames
+        if cmd == "events":                          # the buddy's conversation, from its rapp/1 stream
+            since = int(flag(argv, "--since", -1) or -1)
+            for f in frames.turns(since):
+                print(json.dumps({"seq": f["seq"], "utc": f["utc"], **f["payload"]}, ensure_ascii=False))
+        elif b:                                      # a host that wrote the line itself records it
+            voice = flag(argv, "--voice")
+            words = [a for a in argv[1:] if a not in ("--voice", voice)]
+            frames.said(b, " ".join(words) or sys.stdin.read().strip(), voice if isinstance(voice, str) else "host")
     elif cmd == "json":
         print(json.dumps(st, indent=2))
     elif not ((st.get("active") if os.path.exists(path()) else bool(herd_world)) and b):
@@ -815,19 +901,37 @@ def main(argv):
         keep()
         line = leveled or chime(b, text, always="--always" in argv)
         if line:
+            if st.get("voice", "canned") == "canned":
+                import frames
+                frames.said(b, line, "canned")
             print(bubble(b, line))
     elif cmd == "persona":
         print(json.dumps({"voice": st.get("voice", "canned"), "face": face(b), "name": b["name"],
                           "prompt": persona(b)}))
     elif cmd == "voice":
-        if len(argv) < 2 or argv[1] not in ("canned", "model"):
-            print("voice is " + st.get("voice", "canned") + ". Use: buddy.py voice canned | model")
+        if len(argv) < 2 or argv[1] not in ("canned", "model", "brainstem"):
+            print("voice is " + st.get("voice", "canned") + ". Use: buddy.py voice canned | model | brainstem")
         else:
             st["voice"] = argv[1]
             save(st)
             print("voice is now " + argv[1] + (": the host AI's model writes its lines from its persona (that sends "
                                                "a short excerpt of the moment to that model)" if argv[1] == "model"
+                                               else ": your Brainstem takes over the buddy (" + brainstem_url()
+                                               + " speaks for it, with its own memory)" if argv[1] == "brainstem"
                                                else ": built-in lines, nothing leaves the machine"))
+    elif cmd == "hear":
+        observed = flag(argv, "--observed")
+        said = " ".join(a for a in argv[1:] if a not in ("--observed", observed)) or sys.stdin.read().strip()
+        if not said:
+            sys.exit("hear needs what the twin said: buddy.py hear <its line>")
+        line = hear(b, said, st.get("voice", "canned"), observed if observed in ("typed", "screen") else "typed")
+        if line:
+            print(line)
+    elif cmd == "speak":
+        import frames
+        line = speak(b, sys.stdin.read())
+        frames.said(b, line, "brainstem")
+        print(line)
     else:
         print(__doc__)
         return 2

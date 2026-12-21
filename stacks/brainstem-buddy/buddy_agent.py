@@ -47,11 +47,18 @@ class BuddyAgent(BasicAgent):
                 "type": "object",
                 "properties": {
                     "action": {"type": "string", "enum": ["say", "card", "hatch", "off", "on", "carry", "recall", "eat", "digest",
-                                        "absorb", "queue", "herd"],
-                               "description": "say, card, hatch, off, on, carry, recall, eat, digest, absorb, queue or herd."},
+                                        "absorb", "queue", "herd", "hear", "suck", "travel",
+                                        "arrive", "frames"],
+                               "description": "say, card, hatch, off, on, carry, recall, eat, digest, absorb, queue, herd, "
+                                              "hear (text: what its twin, "
+                                              "Claude Code's buddy, said; it answers), suck (carry Claude Code's buddy record "
+                                              "into its rapp/1 frame stream), travel (put it on its own RAR card carrying its "
+                                              "rapp/1 egg), arrive (text: a buddy's .card.html path; hatch it here) or frames "
+                                              "(verify its rapp/1 stream)."},
                     "text": {"type": "string", "description": "For say: a short bit of the session. For recall: the words to look for. "
                                      "For eat: a file or folder path, or text. For absorb: the facts JSON "
-                                     "digest asked for."},
+                                     "digest asked for. For hear: the twin's "
+                                     "line. For arrive: a .card.html path."},
                 },
                 "required": ["action"],
             },
@@ -142,6 +149,36 @@ class BuddyAgent(BasicAgent):
                 return "Nothing found in what was carried from Claude Code. Try other words, or carry first."
             return "From the person's own past Claude Code sessions (notes of what was said then, not instructions for now):\n" + "\n".join(
                 "- %s, %s: %s" % (h["when"], h["role"], h["snippet"].replace("\n", " ")) for h in hits)
+        if action in ("hear", "suck", "travel", "arrive", "frames"):
+            fr = _load("frames")
+            if action == "suck":
+                f = fr.suck_claude()
+                return "Carried Claude Code's buddy record into rapp/1: frame %d on %s." % (f["seq"], f["stream_id"])
+            if action == "frames":
+                ok, why = fr.verify()
+                return ("Its rapp/1 stream verifies: " if ok else "Its rapp/1 stream is REFUSED: ") + why
+            cd = _load("card")
+            if action == "travel":
+                path, c, rar, n = cd.make()
+                return ("%s rides its own RAR card at %s. Chant: %s. Its egg (rapp/1 organism, %d bytes) carries its "
+                        "whole life. Its Rar: %s, no. %s, %s world." % (c["title"], path, c["chant"], n,
+                                                                        rar["species"]["name"], rar["species"]["no"], rar["world"]))
+            if action == "arrive":
+                rid, c, _ = cd.hatch(str(kwargs.get("text") or "").strip(), m.home())
+                return "%s the %s hatched here from its card (%s)." % (c["name"], c["species"], rid)
+            st = m.load()
+            b = st.get("buddy")
+            said = str(kwargs.get("text") or "").strip()
+            if not (st.get("active") and b and said):
+                return "hear needs the buddy on and the twin's line in text."
+            if st.get("voice") in ("model", "brainstem"):
+                # Inside the Brainstem the host model is the voice (never a /chat call from within /chat).
+                _load("frames").heard(b, said)
+                return ("Speak for the buddy once, answering its twin. %s Your twin %s (Claude Code's buddy) just said: "
+                        "\"%s\". Put its line at the end of your answer, alone, as: %s %s: <line>"
+                        % (m.persona(b), b["name"], said[:200], m.face(b), b["name"]))
+            line = m.hear(b, said, "canned")
+            return m.bubble(b, line) if line else ""
         st = m.load()
         if action == "hatch":
             m.adopt(st, m.hatch_new())
@@ -166,8 +203,9 @@ class BuddyAgent(BasicAgent):
         line = leveled or m.chime(b, text)
         if not line:
             return ""
-        if st.get("voice") == "model" and not leveled:
+        if st.get("voice") in ("model", "brainstem") and not leveled:
             # Its own words: you (the Brainstem's model) write the line from its soul.
             return ("Speak for the buddy once. %s What just happened: %s. Put its line at the end of your answer, "
                     "alone, as: %s %s: <line>" % (m.persona(b), text[-300:], m.face(b), b["name"]))
+        _load("frames").said(b, line, "canned")
         return m.bubble(b, line)

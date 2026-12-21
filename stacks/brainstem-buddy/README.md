@@ -33,11 +33,10 @@ five stats (debugging, patience, chaos, wisdom, snark) that decide how often it 
 
 ## Claude Code's own buddy
 
-Claude Code keeps only a seed per account (`~/.claude/cc-plugin-buddy/buddies.json`) and redraws its buddy from
-that seed with code of its own, so there is nothing to copy across. `buddy.py import-claude` brings yours in from
-what its card shows (`--species ghost --rarity common --eye ✦ --stats 25,22,73,8,14`), drawn with our own art,
-and notes which account and season card it came from (the account only as a short fingerprint; login tokens are
-never read). The other way, Claude Code's buddy cannot be replaced; the mod shows ours beside its prompt instead.
+Clean room: nothing of Claude Code's is opened, read or copied (not its program, its files or its art).
+`buddy.py import-claude` brings yours in from what its card shows, typed in by you (`--species ghost --rarity common
+--eye ✦ --stats 25,22,73,8,14 --card april-2026`), drawn with our own art. The other way, Claude Code's buddy cannot be
+replaced; the mod shows ours beside its prompt instead.
 Pick "no buddy" in Claude Code's /buddy if you want just one.
 
 Off switch: `python3 buddy.py off`, or delete `buddy.json`.
@@ -64,3 +63,31 @@ the row shows the dinosaur of the session folder's world; elsewhere your main bu
 **Contract with the AI Raptr iOS app (keep stable; tell the ai-raptr session before changing):** it reads
 `~/.openrappter/synapse/packs/buddy-herd.json` (`rooms`: world -> GUID) and, from each room's `buddy.json`, only
 `name`, `species`, `world` and `color`. It never reads a soul or memory. It shows one colored Pip per world.
+
+## Living in rapp/1 (0.10)
+
+Claude Code's `/buddy` has no API, and you can hatch one only from Dec 15 to Jan 3 UTC. This buddy lives in rapp/1
+and RAR instead, using only what they already have:
+
+- **Its life is a rapp/1 stream** on its own rappid, with registered kinds only: `memory.save` for its card
+  (`what: "card"`) and for another host's record of it (`what: "record"`), `memory.chat-turn` for what it says
+  (`role: assistant`) and what its twin says (`role: user`). Built and checked with the `rapp.py` RAR carries.
+- **suck**: `buddy.py suck` carries Claude Code's buddy record (your own file) into the stream verbatim. Nothing is
+  decoded from it: traits come from the card you see, and the Rar is RAR's own species.
+- **sync**: `buddy.py sync` keeps the twins in step: Claude's record and the card are carried again only when they
+  changed, and the stream's health is checked. The mod runs it at every session start.
+- **travel / arrive**: `buddy.py travel` puts the buddy on its own RAR made card carrying a rapp/1 `organism` egg
+  (its stream, card and soul); `buddy.py arrive <card> [home]` hatches it anywhere, same rappid, stream continuing.
+- **hear**: `buddy.py hear <line>` (or `/brainstem-buddy hear`): its twin said something; ours answers. Both lines
+  land in the stream. `buddy.py events` shows the conversation.
+- **ear**: Claude Code keeps its buddy's lines nowhere but on screen, so `ear/ear.py` reads the screen (macOS
+  `screencapture` + Vision, on the Mac only) beside the prompt, and each new line of the twin goes to `hear
+  --observed screen`. The mod starts it at session start (one copy, while Claude Code runs); only the twin's words
+  are kept, never a screenshot. Petting counts too: a click on Claude Code's buddy flashes marks above its head, which
+  the ear sees in the pixels (every 0.4 s) and puts in the conversation as the twin's turn. For testing it plays a sound when it hears: Glass for a line, Purr for a pet
+  (`BUDDY_EAR_SOUND=0` silences it). `ear.py --once` shows what it would hear; `ear.py --stop` stops it.
+- **chat**: the twins' conversation is also an ordinary Brainstem chat file (`kept/chats/kept/Twins - <name>.json`),
+  rendered from the stream after every line: Claude Code's twin is `user` (it speaks in), ours is `assistant` (the
+  chat lives in our buddy's memory).
+- **The Brainstem takes over**: `buddy.py voice brainstem`; your local Brainstem writes the buddy's lines.
+- **Wire**: no endpoint of its own (rapp/1 §8). The Buddy agent behind the Brainstem's `/chat` does all of it.
