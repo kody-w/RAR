@@ -1,0 +1,44 @@
+{
+ "schema": "openrappter-pack/1.0",
+ "id": "buddy-herd",
+ "name": "Buddy Herd",
+ "for": "people who keep their life, their day job and their side business apart",
+ "promise": "Three buddies, one per world, each with its own memory: what one world learns never reaches another.",
+ "rooms": [
+  {
+   "role": "personal",
+   "title": "Brontosaurus (personal)",
+   "species": "brontosaurus",
+   "soul": "souls/personal.md",
+   "agents": [
+    "context_memory_agent.py",
+    "manage_memory_agent.py"
+   ],
+   "color": "#3FB950"
+  },
+  {
+   "role": "work",
+   "title": "Triceratops (work)",
+   "species": "triceratops",
+   "soul": "souls/work.md",
+   "agents": [
+    "context_memory_agent.py",
+    "manage_memory_agent.py"
+   ],
+   "color": "#2F81F7"
+  },
+  {
+   "role": "venture",
+   "title": "T. rex (venture)",
+   "species": "trex",
+   "soul": "souls/venture.md",
+   "agents": [
+    "context_memory_agent.py",
+    "manage_memory_agent.py"
+   ],
+   "color": "#F0883E"
+  }
+ ],
+ "worlds": "Two Worlds map (~/.two-worlds/map.json): a folder belongs to exactly one world; nothing is guessed.",
+ "ios": "In the AI Raptr iOS app the herd shows as Pips, one color per world (room color), for now."
+}

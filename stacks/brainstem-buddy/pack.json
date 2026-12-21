@@ -1,0 +1,133 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "brainstem-buddy",
+  "display_name": "Brainstem buddy (any AI)",
+  "version": "0.8.0",
+  "maturity": "staging",
+  "purpose": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-written voice. Brings in a Claude Code buddy from its card, and shows beside Claude Code's prompt through a mod.",
+  "files": {
+    "buddy.py": {
+      "purpose": "The picker, card, status line, say, growth, persona, voice, import-claude, carry and recall.",
+      "size": 39198,
+      "sha256": "4e3995804ef2d8c256f4cc0e3aa2d79cb600bac6864f5d601af5706c912cd02c"
+    },
+    "buddy_agent.py": {
+      "purpose": "The Buddy agent for a Brainstem. Installs with buddy.py into agents/.",
+      "size": 9415,
+      "sha256": "4ee27f3d11fd5b01694a1ddf053fb5faa45932cff87265987e0d76d79f7223cb"
+    },
+    "SKILL.md": {
+      "purpose": "Hand it to any AI so it lets the buddy chime in after a turn, and brings in a Claude Code buddy.",
+      "size": 3786,
+      "sha256": "e002734f77b7f10fb20520b96dcb280701704b24338d1bcd2cb3295e128e3fb2"
+    },
+    "README.md": {
+      "purpose": "What it is, Claude Code's buddy, and the off switch.",
+      "size": 5222,
+      "sha256": "9c5d61aafaf8ff16a220e51a5ff3e8e099b7590d98f03c62f58cebb9e0c6c2d4"
+    },
+    "claude-code-mod/.claude-plugin/plugin.json": {
+      "purpose": "The Claude Code mod's manifest.",
+      "size": 328,
+      "sha256": "a791d4509ad0bd0f6663f91bf18913d6190addfd55eccb96baf33bcb4d39844e"
+    },
+    "claude-code-mod/hooks/hooks.json": {
+      "purpose": "Names the mod's hooks module.",
+      "size": 34,
+      "sha256": "d842d789476d67282d0f04b7e5fdc68a3d981ccec65dd79cfa2d11eed13fb828"
+    },
+    "claude-code-mod/hooks/register.tsx": {
+      "purpose": "The mod: the buddy above Claude Code's prompt, a line after tool calls, /brainstem-buddy.",
+      "size": 11969,
+      "sha256": "5f34294642f4062588f40fefe845ae40cc83cecc6083e4e77db8f51577883d00"
+    },
+    "claude-code-mod/hooks/register.test.tsx": {
+      "purpose": "The mod's tests (claude plugin test).",
+      "size": 12008,
+      "sha256": "a2e1f99bf8d6b469780aefa82f49e812a94463a74ae2a83eb7d0a35f1ea540cc"
+    },
+    "claude-code-mod/types/index.d.ts": {
+      "purpose": "The mod's state contract.",
+      "size": 196,
+      "sha256": "db2274701ac250d27d1d1a4ebfbf71273fa51f4ffa81d0fc11ea58e070fede95"
+    },
+    "claude-code-mod/README.md": {
+      "purpose": "What the mod does.",
+      "size": 483,
+      "sha256": "2b481ba9f5c19a8def30f816501b779d2670f7aa553eeba70098dae3cb4f5539"
+    },
+    "carry.py": {
+      "purpose": "Carries what you put into Claude Code home to your Brainstem and indexes it for recall.",
+      "size": 12829,
+      "sha256": "aa74cc963ffc441d6cc81ec5e85171d6fd9da0ab900344b59436cf701de24746"
+    },
+    "digest.py": {
+      "purpose": "Swallow, eat, digest, absorb; backfill of past sessions; seen-before for errors; project pages.",
+      "size": 17094,
+      "sha256": "a69f92cf85833bb3073c0affb141c8b6f0bb68d1ff4cba077ca1df84b9b232d7"
+    },
+    "handson.py": {
+      "purpose": "The hands-on queue (remote first): jobs that wait for the person at a device.",
+      "size": 3527,
+      "sha256": "c173a30d0482709af3626bf521966d750270e015da9c39987ba746afeb32f20e"
+    },
+    "worlds.py": {
+      "purpose": "The herd: one buddy per world, installed as OpenRappter rooms; the Two Worlds map decides the world.",
+      "size": 16704,
+      "sha256": "ae993d5d9a9c934348b55ec49c74bb5418a4137cc75f8044560405d535e020d3"
+    },
+    "herd/pack.json": {
+      "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
+      "size": 1189,
+      "sha256": "7880f2c993bdd90798bcd5b40ec519dbded017c956113e8d7b5d37ce8a191166"
+    },
+    "herd/souls/personal.md": {
+      "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
+      "size": 699,
+      "sha256": "abe12f081b6e26dec203ec93414919dfe5d5cc0a50a156b1b0cfd37c0dd97631"
+    },
+    "herd/souls/work.md": {
+      "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
+      "size": 684,
+      "sha256": "c5ea18bb68148f389c6f11fe788aba50c7d90faa453257cccac724b6e36b00bd"
+    },
+    "herd/souls/venture.md": {
+      "purpose": "The Buddy Herd OpenRappter pack: manifest and the three dinosaurs' souls.",
+      "size": 702,
+      "sha256": "2fc1a2102f02ea7b1c598a10b520040ddc09b44eb92fed2ebd60ee2a8f28650c"
+    }
+  },
+  "capabilities": [
+    "any-ai",
+    "claude-code",
+    "companion",
+    "data-ownership",
+    "herd",
+    "memory",
+    "openrappter-pack",
+    "recall",
+    "remote-first",
+    "skill",
+    "two-worlds"
+  ],
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "buddy_agent.py"
+    ],
+    "also": {
+      "agents/brainstem_buddy/": [
+        "buddy.py",
+        "carry.py",
+        "digest.py",
+        "handson.py",
+        "worlds.py",
+        "herd/"
+      ]
+    },
+    "destination": "agents/"
+  },
+  "requires": [
+    "stacks/two-worlds (its map format)"
+  ]
+}
