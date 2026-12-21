@@ -87,6 +87,10 @@ and RAR instead, using only what they already have:
   a Python error) newly shows 3 times within 30 minutes, the claude-code world's buddy says so aloud. Failures
   already on screen when the ear starts are not counted, and text that only scrolls is not counted again. The ear
   listens for the twin only where the twin itself is (its name label beside the prompt), never another chat box.
+- **The herd on a phone is a RAR agent (0.14):** `buddy.py sync` and the healer send every Rar's card, and the
+  rapp/1 egg inside it, to the AI Raptr app's iCloud folder `Herd/rars/` (`worlds.send_rars`, only bytes that
+  changed; memory stays on the Mac). On the phone, nothing is built in: the person brings in the `pocket-herd`
+  stack's one agent, `buddy_herd_agent.py`, from RAR, and it hatches the eggs it finds there.
 - **Healed in OpenRappter's homeostasis loop (0.13):** the herd's pack index names its healer (`herd/heal.py`).
   OpenRappter's Heal runs it hourly in its sandbox: every Rar's stream must verify and it must have its card (made
   if missing); the Ghost's room is refreshed from a new card when its stream moved on; the phone is re-sent when

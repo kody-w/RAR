@@ -264,10 +264,60 @@ def tend():
     phone = os.path.expanduser(os.environ.get("HERD_PHONE_SYNC") or "~/src/ai-raptr/tools/herd_to_icloud.py")
     reads = [HERE, os.path.expanduser(os.environ.get("RAR_ROOT") or "~/src/RAR"), _kernel(), os.path.dirname(phone),
              os.path.join(home, ".two-worlds")]
-    writes = [os.path.join(or_root(), "synapse"),
+    writes = [or_root(),
               os.path.join(home, "Library/Mobile Documents/iCloud~com~airaptr~raptr/Documents/Herd")]
     return {"command": [sys.executable, os.path.join(HERE, "herd", "heal.py")],
             "reads": [p for p in reads if os.path.isdir(p)], "writes": [p for p in writes if os.path.isdir(p)]}
+
+
+PHONE_RARS = os.path.expanduser("~/Library/Mobile Documents/iCloud~com~airaptr~raptr/Documents/Herd/rars")
+
+
+def send_rars(folder=None):
+    """Every Rar's card, and the rapp/1 egg inside it, to the AI Raptr app's iCloud folder Herd/rars/ (<world>.card.html,
+    <world>.egg), where the Pocket Herd agent (RAR stacks/pocket-herd) hatches them. Kody, 2026-12-21: the cards may go
+    to the phone; each world's memory stays on the Mac (never memory/, never buddy.json). Each egg is taken out by RAR's
+    own reader, which checks every fingerprint. A file is written only when its bytes changed. -> [names written]."""
+    folder = folder or os.environ.get("HERD_RARS") or PHONE_RARS
+    if not os.path.isdir(os.path.dirname(os.path.dirname(folder))):
+        return []                                                # the app's iCloud folder is not on this Mac
+    rar = os.path.expanduser(os.environ.get("RAR_ROOT") or "~/src/RAR")
+    sys.path.insert(0, os.path.join(rar, "cards"))
+    import glob, rar_card
+    rooms = all_rooms()
+    if not rooms:                                                # never read as "no herd": that would clear the phone
+        raise ValueError("no rooms could be read, so nothing was sent and nothing removed")
+    os.makedirs(folder, exist_ok=True)
+    wrote, keep = [], set()
+    for world, guid in sorted(rooms.items()):
+        if not re.match(r"^[a-z0-9][a-z0-9-]{0,39}$", world):
+            continue
+        cards = sorted(glob.glob(os.path.join(or_root(), "homes", guid, "*.card.html")), key=os.path.getmtime)
+        if not cards:
+            continue
+        with open(cards[-1], "rb") as f:
+            raw = f.read()
+        got = rar_card.read_cartridge(raw)                       # raises unless every fingerprint matches
+        eggs = [b for n, b in got["files"].items() if n.endswith(".egg")] or ([got["egg"]] if got.get("egg") else [])
+        if len(eggs) != 1:
+            raise ValueError("%s carries no single buddy egg" % cards[-1])
+        for name, data in ((world + ".card.html", raw), (world + ".egg", eggs[0])):
+            keep.add(name)
+            dest = os.path.join(folder, name)
+            if os.path.isfile(dest) and open(dest, "rb").read() == data:
+                continue
+            tmp = dest + ".tmp"
+            with open(tmp, "wb") as f:
+                f.write(data)
+            os.replace(tmp, dest)
+            wrote.append(name)
+    gone = set(rooms) - {n.rsplit(".", 2)[0] for n in keep}       # a world with no card right now keeps its old files
+    for name in os.listdir(folder):
+        world = name[:-len(".card.html")] if name.endswith(".card.html") else name[:-len(".egg")] if name.endswith(".egg") else None
+        if world and name not in keep and world not in rooms and world not in gone and not name.startswith("."):
+            os.remove(os.path.join(folder, name))
+            wrote.append("-" + name)
+    return wrote
 
 
 def sync_phone():

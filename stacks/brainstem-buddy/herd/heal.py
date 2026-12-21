@@ -48,6 +48,12 @@ def heal(rooms):
                 issues.append("%s: %s" % (role, what))
     except Exception as e:
         issues.append("carrying: %s" % str(e)[:160])
+    try:
+        sent = worlds.send_rars()                                   # the phone's eggs, mended when missing or stale
+        if sent:
+            did.append("phone: sent %s" % ", ".join(sent))
+    except Exception as e:
+        issues.append("phone eggs: %s" % str(e)[:160])
     if did:
         said = worlds.sync_phone()
         if "skipped" in said or "exit" in said:

@@ -1,0 +1,26 @@
+{
+ "schema": "rapp-rar-stack/1.2",
+ "name": "pocket-herd",
+ "display_name": "Pocket Herd",
+ "version": "1.0.0",
+ "maturity": "staging",
+ "purpose": "Your buddy herd on any Brainstem, a phone's included: list them, pet one, talk to one, hear what one remembers. Each buddy arrives as its rapp/1 egg from its own RAR card; one agent file, hot-loaded.",
+ "kind_label": "rapplication",
+ "install": {
+  "type": "agent_pack",
+  "agents": [
+   "buddy_herd_agent.py"
+  ],
+  "destination": "agents/"
+ },
+ "files": {
+  "buddy_herd_agent.py": {
+   "size": 82258,
+   "sha256": "0449b0ba2da728a5ee1a9f7285f8690c57a8e8bfc4351bfab81df6a6fa748158"
+  },
+  "README.md": {
+   "size": 1231,
+   "sha256": "dd0460b784dd907085d7fe921a1c26da3108f594ff8de2719af43fe317c5401c"
+  }
+ }
+}
