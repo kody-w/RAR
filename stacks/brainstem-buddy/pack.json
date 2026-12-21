@@ -23,8 +23,8 @@
     },
     "README.md": {
       "purpose": "What it is, Claude Code's buddy, and the off switch.",
-      "size": 7612,
-      "sha256": "3dac0d727813bfcacefa9f216a890364f5c6c8483033ff8ee7e38665d2cf81e2"
+      "size": 7645,
+      "sha256": "0283ffeb8d7f9a328f2715d27c00bbda183e798bb9fbdbde7d9117035a0b59d1"
     },
     "claude-code-mod/.claude-plugin/plugin.json": {
       "purpose": "The Claude Code mod's manifest.",
@@ -108,8 +108,8 @@
     },
     "ear/ear.py": {
       "purpose": "The ear: hears Claude Code's buddy from the screen beside the prompt (macOS screencapture + Vision, local only).",
-      "size": 11430,
-      "sha256": "e90e5124a9592435929e14e55983040bd09707475b3f51d7a1f21eaf62d48c98"
+      "size": 12312,
+      "sha256": "92bfe38d8203c0b6f19da5e18b0a7da58e948e0a386235f54cc2bfadc00d1790"
     },
     "ear/ocr.swift": {
       "purpose": "The Vision text reader the ear builds once (swiftc) into the buddy's home.",

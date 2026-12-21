@@ -185,16 +185,35 @@ def utterance(lines):
     return re.sub(r"\s+", " ", " ".join(lines)).strip(" |()<>`'\"-")
 
 
-SOUNDS = {"line": "/System/Library/Sounds/Glass.aiff", "pet": "/System/Library/Sounds/Purr.aiff"}
+SOUNDS = {"line": "/System/Library/Sounds/Hero.aiff", "pet": "/System/Library/Sounds/Hero.aiff"}
+SPOKEN = {"line": "heard", "pet": "pet"}
+
+
+def log(msg):
+    """ear.log next to buddy.json: what it heard and whether its sound played (the last 200 lines)."""
+    p = os.path.join(home(), "ear.log")
+    try:
+        lines = open(p).read().splitlines()[-199:] if os.path.exists(p) else []
+        lines.append(time.strftime("%H:%M:%S ") + msg)
+        with open(p, "w") as f:
+            f.write("\n".join(lines) + "\n")
+    except OSError:
+        pass
 
 
 def chime(what):
-    """An audible tick when the ear hears something, so it is easy to test (BUDDY_EAR_SOUND=0 silences it)."""
-    if os.environ.get("BUDDY_EAR_SOUND", "1") != "0" and os.path.exists(SOUNDS[what]):
-        subprocess.Popen(["afplay", SOUNDS[what]], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    """An audible tick when the ear hears something, so it is easy to test (BUDDY_EAR_SOUND=0 silences it).
+    Played in full (about a second) before the turn is written, and its result logged."""
+    if os.environ.get("BUDDY_EAR_SOUND", "1") == "0":
+        return
+    r = subprocess.run(["/usr/bin/afplay", "-v", "1", SOUNDS[what]], capture_output=True, text=True, timeout=10)
+    v = subprocess.run(["/usr/bin/say", "-r", "220", SPOKEN[what]], capture_output=True, text=True, timeout=10)
+    log("sound %s: afplay exit %d, say exit %d %s" % (what, r.returncode, v.returncode,
+                                                      ((r.stderr or "") + (v.stderr or "")).strip()[:120]))
 
 
 def hear(text, what="line"):
+    log("heard %s: %s" % (what, text[:80]))
     chime(what)
     subprocess.run([sys.executable, os.path.join(STACK, "buddy.py"), "hear", "--observed", "screen", text],
                    capture_output=True, timeout=60)
