@@ -28971,6 +28971,11 @@
       "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
     },
     {
+      "aggregate_id": "wild-fonts-showcase",
+      "identity": "@cat-agent-skills/wild_fonts_showcase",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
       "identity": "@kody-w/example_private",
       "reason": "gated stub has no public executable bytes"
     },

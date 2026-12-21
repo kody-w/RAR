@@ -15,7 +15,7 @@
       "license_url": "",
       "license_verified": false,
       "license_note": "The GitHub repository is behind organization SAML enforcement, so the LICENSE file cannot be read programmatically. The Pages site and skills.json are publicly served. Index-only: metadata and links, never content.",
-      "item_count": 158,
+      "item_count": 159,
       "source_downloads": 1589
     },
     {
@@ -7617,6 +7617,32 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/wild_fonts_showcase",
+      "source_id": "cat-agent-skills",
+      "source_slug": "wild-fonts-showcase",
+      "name": "Wild Fonts Showcase",
+      "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+      "kind": "skill",
+      "tags": [
+        "pdf",
+        "typography",
+        "design",
+        "fonts"
+      ],
+      "platforms": [
+        "Copilot Studio"
+      ],
+      "author": "Adi Leibowitz",
+      "author_github": "adilei",
+      "version": "1.0.0",
+      "created_at": null,
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/work_brief",
       "source_id": "cat-agent-skills",
       "source_slug": "work-brief",
@@ -7765,7 +7791,7 @@
   ],
   "totals": {
     "sources": 2,
-    "items": 253,
+    "items": 254,
     "source_downloads": 1589
   }
 }
