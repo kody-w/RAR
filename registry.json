@@ -1,12 +1,12 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-22T02:41:59Z",
+  "generated_at": "2026-12-22T03:07:04Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "stats": {
-    "total_agents": 388,
+    "total_agents": 389,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,
@@ -19082,7 +19082,7 @@
       "_install_filename": "rar_discreetrappers_sharepoint_contract_analysis_agent.py",
       "_sha256": "6bfac36ced9e10e89b7a35b6e3a7464d3cc66e4f8832feedbbde899852aa3893",
       "_agentcard": "stacks/agentcard-bundles/cards/@discreetRappers/sharepoint_contract_analysis_agent.agentcard",
-      "_agentcard_sha256": "52892d02447ef5233485cb58913e3565eaccde14e10a6f3a9af8be7e73bfc67e",
+      "_agentcard_sha256": "dcc06f42fe7f3653b90a33f651f49a3e8e2e864b17a1a773732e57eb061186a3",
       "_lifecycle": "notarized",
       "_receipt": "rar_4b7017d3cc98ed91c57ed861d656e008e6b664c5440ed4b91de0dd3ca0620608",
       "_controller": {
@@ -19867,6 +19867,72 @@
         "sha256": "bc54973a21c902f273d1340391840ab8b1025232dadcd17175d0c1a2a77fd34c",
         "sha8": "bc54973a21c9",
         "path": "versions/@kody-w/art_generator_agent/bc54973a21c9.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@kody-w/articulation_trainer_agent",
+      "version": "1.0.0",
+      "display_name": "Articulation Trainer",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.",
+      "author": "Kody Wildfeuer",
+      "tags": [
+        "articulation",
+        "speech",
+        "pronunciation",
+        "diction",
+        "public-speaking",
+        "rapplication"
+      ],
+      "category": "productivity",
+      "quality_tier": "community",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "example_call": {
+        "args": {
+          "action": "session",
+          "sound": "r",
+          "minutes": 5
+        }
+      },
+      "_file": "agents/@kody-w/articulation_trainer_agent.py",
+      "_install_filename": "rar_kody_w_articulation_trainer_agent.py",
+      "_sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_d0be8eb305235266ed5a2ebb6cbfd1c52c014dbe41538c3e1c5c2fe961d7b3e9",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": 1898,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "namespace",
+          "content_sha256",
+          "base_precondition",
+          "security_scan",
+          "registry_build",
+          "card_forge",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 3048063150177657154,
+      "_size_kb": 40.4,
+      "_lines": 651,
+      "_has_card": true,
+      "_added_at": "2026-12-22T03:04:50Z",
+      "_first_commit_sha": "356f61b2e0220ab1ee04ff031f1b43c589f8f1dc",
+      "_latest_commit_sha": "356f61b2e0220ab1ee04ff031f1b43c589f8f1dc",
+      "_card_sha256": "3c162da142dc82cc10780ee98ca29aa2c51195464ee97bc76628be57382e64ad",
+      "_version": {
+        "sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+        "sha8": "068200c9df4c",
+        "path": "versions/@kody-w/articulation_trainer_agent/068200c9df4c.py"
       }
     },
     {
@@ -22288,7 +22354,7 @@
       "_install_filename": "rar_kody_w_pdf_reader_agent.py",
       "_sha256": "aead7efc9eca21d1fff112ee0657a10a097b88516de1a8b5bc91fa3f69dc3aa4",
       "_agentcard": "stacks/agentcard-bundles/cards/@kody-w/pdf_reader_agent.agentcard",
-      "_agentcard_sha256": "66e54df7da2cbeb91ce01deb4e4cab3cb5d69a1633e467cd69f6a671e09b7715",
+      "_agentcard_sha256": "3ee3d8292dc78b1d57d2014dcb732663f55bab93169c1966806a1e2fda413f24",
       "_lifecycle": "notarized",
       "_receipt": "rar_4fb286e64b14889fbbad401174706c4bc2a144725cfe0243e2e7d86cd0806fd4",
       "_controller": {
@@ -28363,7 +28429,7 @@
     "upstream": null
   },
   "summary": {
-    "total_agents": 388,
+    "total_agents": 389,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,

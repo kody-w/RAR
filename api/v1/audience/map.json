@@ -1,7 +1,7 @@
 {
   "schema": "rar-audience-map/1.0",
   "description": "Compact audience verdict per agent, for clients that already have the registry and only need to filter it. b=business, c=consumer, x=both. Absent means both.",
-  "generated": "2026-12-11T15:55:01Z",
+  "generated": "2026-12-22T02:59:37Z",
   "legend": {
     "b": "business",
     "c": "consumer",
@@ -10,9 +10,9 @@
   "counts": {
     "business_only": 80,
     "consumer_only": 4,
-    "both": 304,
-    "in_business_mode": 384,
-    "in_consumer_mode": 308
+    "both": 305,
+    "in_business_mode": 385,
+    "in_consumer_mode": 309
   },
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/map.json",
   "map": {
@@ -296,6 +296,7 @@
     "@kody-w/agent_workbench": "x",
     "@kody-w/arena_compete_agent": "x",
     "@kody-w/art_generator_agent": "x",
+    "@kody-w/articulation_trainer_agent": "x",
     "@kody-w/bakeoff_factory": "x",
     "@kody-w/bond_rhythm_agent": "x",
     "@kody-w/buzzsaw": "x",
@@ -1525,6 +1526,10 @@
     "@kody-w/art_generator_agent": {
       "b": 0.0,
       "c": 2.0
+    },
+    "@kody-w/articulation_trainer_agent": {
+      "b": 1.5,
+      "c": 1.5
     },
     "@kody-w/bakeoff_factory": {
       "b": 0.0,
