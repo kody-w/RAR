@@ -38,6 +38,23 @@ pinned loopback Brainstem, and install the optional external-AI callback
 drop-in. Generated files under `scout/` must never be edited by hand; change
 the source agent or `scripts/build_scout_exports.py` and regenerate.
 
+### One plugin for every pack
+
+`hotload@rar` is the only plugin an AI needs for all of the packs below:
+
+```bash
+copilot plugin marketplace add kody-w/RAR && copilot plugin install hotload@rar
+claude plugin marketplace add https://github.com/kody-w/RAR.git --sparse .claude-plugin tools/plugins tools/pocket-grail scout/starter
+claude plugin install hotload@rar
+```
+
+In a chat it finds the pack a request needs (`find_pack`), loads it from main with every file checked against its
+fingerprint (`load_pack`), and uses it at once, with no restart. When RAR has none that fits, the chat's own AI writes the
+agent and `learn_new` (RAR's `@rapp/learn_new`, unchanged) keeps it only if its test call passes. Learned agents stay on
+that computer, in `~/.rapp/plugins/learned/agents/`, and are there in later chats; an `agent.py` put there by hand is loaded
+too. Loading a pack or learning an agent runs its code with the person's own rights, so the AI's host asks first.
+Source: `scripts/plugin_hotload.py`.
+
 ### Packs as plugins
 
 Every agent pack that needs only Python is also a plugin, made by `scripts/build_plugins.py`; the registry build rebuilds
