@@ -2,9 +2,9 @@
  "schema": "rapp-rar-stack/1.2",
  "name": "pocket-herd",
  "display_name": "Pocket Herd",
- "version": "1.0.0",
+ "version": "1.1.0",
  "maturity": "staging",
- "purpose": "Your buddy herd on any Brainstem, a phone's included: list them, pet one, talk to one, hear what one remembers. Each buddy arrives as its rapp/1 egg from its own RAR card; one agent file, hot-loaded.",
+ "purpose": "Hatches your own buddy on every device that uses it, a phone's Brainstem included: a new ghost with its own identity, name, stats and memory. Pet it, talk to it, hear what it remembers; your herd from other computers joins as rapp/1 eggs. One agent file, hot-loaded.",
  "kind_label": "rapplication",
  "install": {
   "type": "agent_pack",
@@ -15,12 +15,36 @@
  },
  "files": {
   "buddy_herd_agent.py": {
-   "size": 82258,
-   "sha256": "0449b0ba2da728a5ee1a9f7285f8690c57a8e8bfc4351bfab81df6a6fa748158"
+   "size": 87994,
+   "sha256": "666207e590639f356793e747d6ffa0c2e4ea0cf1d8238352411f14bffce5e0cf"
   },
   "README.md": {
-   "size": 1231,
-   "sha256": "dd0460b784dd907085d7fe921a1c26da3108f594ff8de2719af43fe317c5401c"
+   "size": 2461,
+   "sha256": "f5a81537a9af03818d065f159781ad2d605890dbdd5f4fa47ee9f617bae7a9cd"
+  },
+  "chat.py": {
+   "size": 2507,
+   "sha256": "2c8adcf6f3f8af0a6671f0271b7917d9533c7eeb207d507e4de022b15b793f85"
+  },
+  ".claude-plugin/plugin.json": {
+   "size": 349,
+   "sha256": "b0cc746b30fc408e4fc4521de1da486d681980fcdbaa63cca5cf70c31892e6d5"
+  },
+  "hooks/hooks.json": {
+   "size": 34,
+   "sha256": "d842d789476d67282d0f04b7e5fdc68a3d981ccec65dd79cfa2d11eed13fb828"
+  },
+  "hooks/register.tsx": {
+   "size": 8429,
+   "sha256": "1060fdcb6e216dab91070939881c274aaebe466dc24ec7da041d14688fcadd94"
+  },
+  "hooks/register.test.tsx": {
+   "size": 2826,
+   "sha256": "9d909bd04d747584cf013921cdaa9a290621beb80bc69c3ea158d06cae79fea1"
+  },
+  "types/index.d.ts": {
+   "size": 236,
+   "sha256": "af13f7a6081118f28610f081163df82e899f461890885bdddfd649083c9878cf"
   }
  }
 }
