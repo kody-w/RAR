@@ -402,13 +402,16 @@ def build(state, wid):
         if not why:
             work = fresh_worktree(slug)
             stack, agent = write_stack(work, want, made)
-            rc, out = run_py([str(work / "rapp_sdk.py"), "test", str(agent)], cwd=str(work))
-            m = re.search(r"(\d+)/(\d+) tests passed", out)
-            why = None if m and m.group(1) == m.group(2) else "RAR's rapp_sdk test: " + (m.group(0) if m else out.strip()[-200:])
-        if not why:
+            # its own self-test first: it prints the assertion that failed, which RAR's test cuts short
             with tempfile.TemporaryDirectory() as t:
                 rc, out = run_py([str(agent)], cwd=t, env={env_name: t})
             why = None if rc == 0 and "self-test" in out else "its self-test: " + out.strip()[-300:]
+        if not why:
+            rc, out = run_py([str(work / "rapp_sdk.py"), "test", str(agent)], cwd=str(work))
+            m = re.search(r"(\d+)/(\d+) tests passed", out)
+            if not m or m.group(1) != m.group(2):   # the builder is told which rule, not only how many
+                failed = " / ".join(re.sub(r"\s+", " ", l).strip() for l in out.splitlines() if "[FAIL]" in l)
+                why = "RAR's rapp_sdk test: %s %s" % (m.group(0) if m else out.strip()[-200:], failed[:300])
         if not why:
             top = found_by_library(work, stack, want)
             why = None if top == slug else "Pip's Library finds %r for the wish, not this stack" % top
