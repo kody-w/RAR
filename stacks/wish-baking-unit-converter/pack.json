@@ -1,0 +1,26 @@
+{
+ "schema": "rapp-rar-stack/1.2",
+ "name": "wish-baking-unit-converter",
+ "display_name": "Baking Unit Converter",
+ "version": "1.0.0",
+ "maturity": "staging",
+ "purpose": "Converts baking amounts between cups, spoons, sticks, grams, ounces and milliliters, using the weight of the ingredient. It also converts oven temperatures and pan sizes, and halves or doubles an amount.",
+ "kind_label": "rapplication",
+ "install": {
+  "type": "agent_pack",
+  "agents": [
+   "baking_unit_converter_agent.py"
+  ],
+  "destination": "agents/"
+ },
+ "files": {
+  "baking_unit_converter_agent.py": {
+   "size": 35067,
+   "sha256": "d0c46eebd97df6450af15927135deb1e22c3b08a14adef845710de1b37c15fce"
+  },
+  "README.md": {
+   "size": 395,
+   "sha256": "b92312bd6698c4b42fa7d26633e2d9e44e78959c766faf3b6c5b96183b6c6baa"
+  }
+ }
+}
