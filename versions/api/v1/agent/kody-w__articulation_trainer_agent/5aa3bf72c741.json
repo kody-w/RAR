@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "kody-w__articulation_trainer_agent",
+  "name": "Articulation Trainer",
+  "rar_name": "@kody-w/articulation_trainer_agent",
+  "rappid": "rappid:@kody-w/articulation_trainer_agent:bc31d5e506ef8da25a797025a81c84750d417081192157949a8809b45603ee80",
+  "_migrated_from": "rappid:@kody-w/articulation_trainer_agent:96153e868935d55a65b0d2af9f4ef0060bd09519e3329537de82f4a8f7177429",
+  "_migrated_from_all": [
+    "rappid:@kody-w/articulation_trainer_agent:96153e868935d55a65b0d2af9f4ef0060bd09519e3329537de82f4a8f7177429"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "1.1.0",
+  "publisher": "@kody-w",
+  "category": "productivity",
+  "tags": [
+    "articulation",
+    "speech",
+    "pronunciation",
+    "diction",
+    "public-speaking",
+    "rapplication"
+  ],
+  "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
+  "author": "Kody Wildfeuer",
+  "quality_tier": "community",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 752,
+  "size_kb": 46.4,
+  "sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
+  "has_card": true,
+  "added_at": "2026-12-22T03:04:50Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/kody-w__articulation_trainer_agent.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/articulation_trainer_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__articulation_trainer_agent.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__articulation_trainer_agent.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@kody-w/articulation_trainer_agent.py"
+}

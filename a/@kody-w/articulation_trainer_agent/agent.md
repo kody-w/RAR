@@ -1,6 +1,6 @@
 # Articulation Trainer (@kody-w/articulation_trainer_agent)
 
-Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.
+Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.
 
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:

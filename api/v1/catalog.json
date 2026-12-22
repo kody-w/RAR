@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-22T13:47:58Z",
+  "generated": "2026-12-22T14:46:56Z",
   "count": 389,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -13105,8 +13105,8 @@
       "id": "kody-w__articulation_trainer_agent",
       "name": "@kody-w/articulation_trainer_agent",
       "display_name": "Articulation Trainer",
-      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.",
-      "version": "1.0.0",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
+      "version": "1.1.0",
       "publisher": "@kody-w",
       "author": "Kody Wildfeuer",
       "category": "productivity",
@@ -13128,17 +13128,17 @@
         "path": "agents/@kody-w/articulation_trainer_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/articulation_trainer_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/articulation_trainer_agent.py",
-        "sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+        "sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/articulation_trainer_agent.py",
         "version": {
-          "sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
-          "sha8": "068200c9df4c",
-          "path": "versions/@kody-w/articulation_trainer_agent/068200c9df4c.py"
+          "sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
+          "sha8": "e34b58b6286a",
+          "path": "versions/@kody-w/articulation_trainer_agent/e34b58b6286a.py"
         }
       },
       "stats": {
-        "lines": 651,
-        "size_kb": 40.4,
+        "lines": 752,
+        "size_kb": 46.4,
         "added_at": "2026-12-22T03:04:50Z"
       }
     },

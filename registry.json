@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-22T13:46:35Z",
+  "generated_at": "2026-12-22T14:46:56Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -19872,9 +19872,9 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/articulation_trainer_agent",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "display_name": "Articulation Trainer",
-      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
       "author": "Kody Wildfeuer",
       "tags": [
         "articulation",
@@ -19899,15 +19899,15 @@
       },
       "_file": "agents/@kody-w/articulation_trainer_agent.py",
       "_install_filename": "rar_kody_w_articulation_trainer_agent.py",
-      "_sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+      "_sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
       "_lifecycle": "notarized",
-      "_receipt": "rar_d0be8eb305235266ed5a2ebb6cbfd1c52c014dbe41538c3e1c5c2fe961d7b3e9",
+      "_receipt": "rar_d30fa3d8cc3a5dd8748f73a698d4f67af6317d905aed6f9afb0efe63b7ab6b10",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": 1898,
+        "issue": 1903,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
@@ -19922,17 +19922,17 @@
         ]
       },
       "_seed": 3048063150177657154,
-      "_size_kb": 40.4,
-      "_lines": 651,
+      "_size_kb": 46.4,
+      "_lines": 752,
       "_has_card": true,
       "_added_at": "2026-12-22T03:04:50Z",
       "_first_commit_sha": "356f61b2e0220ab1ee04ff031f1b43c589f8f1dc",
       "_latest_commit_sha": "356f61b2e0220ab1ee04ff031f1b43c589f8f1dc",
-      "_card_sha256": "3c162da142dc82cc10780ee98ca29aa2c51195464ee97bc76628be57382e64ad",
+      "_card_sha256": "c12272dbf03256abe31c93ebafb45b8dba6be8d6384edbff9a61053ac5893224",
       "_version": {
-        "sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
-        "sha8": "068200c9df4c",
-        "path": "versions/@kody-w/articulation_trainer_agent/068200c9df4c.py"
+        "sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
+        "sha8": "e34b58b6286a",
+        "path": "versions/@kody-w/articulation_trainer_agent/e34b58b6286a.py"
       }
     },
     {
