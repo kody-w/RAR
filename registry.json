@@ -1,12 +1,12 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-22T02:41:59Z",
+  "generated_at": "2026-12-22T02:59:37Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "stats": {
-    "total_agents": 388,
+    "total_agents": 389,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,
@@ -19871,6 +19871,72 @@
     },
     {
       "schema": "rapp-agent/1.0",
+      "name": "@kody-w/articulation_trainer_agent",
+      "version": "1.0.0",
+      "display_name": "Articulation Trainer",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.",
+      "author": "Kody Wildfeuer",
+      "tags": [
+        "articulation",
+        "speech",
+        "pronunciation",
+        "diction",
+        "public-speaking",
+        "rapplication"
+      ],
+      "category": "productivity",
+      "quality_tier": "community",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "example_call": {
+        "args": {
+          "action": "session",
+          "sound": "r",
+          "minutes": 5
+        }
+      },
+      "_file": "agents/@kody-w/articulation_trainer_agent.py",
+      "_install_filename": "rar_kody_w_articulation_trainer_agent.py",
+      "_sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_d0be8eb305235266ed5a2ebb6cbfd1c52c014dbe41538c3e1c5c2fe961d7b3e9",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": 1898,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "namespace",
+          "content_sha256",
+          "base_precondition",
+          "security_scan",
+          "registry_build",
+          "card_forge",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 3048063150177657154,
+      "_size_kb": 40.4,
+      "_lines": 651,
+      "_has_card": true,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_card_sha256": "3c162da142dc82cc10780ee98ca29aa2c51195464ee97bc76628be57382e64ad",
+      "_version": {
+        "sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+        "sha8": "068200c9df4c",
+        "path": "versions/@kody-w/articulation_trainer_agent/068200c9df4c.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
       "name": "@kody-w/bakeoff_factory",
       "version": "0.1.1",
       "display_name": "BakeoffFactory",
@@ -28339,7 +28405,7 @@
     "upstream": null
   },
   "summary": {
-    "total_agents": 388,
+    "total_agents": 389,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,

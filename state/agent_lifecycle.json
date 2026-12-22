@@ -21988,8 +21988,19 @@
       "sha256": "191f55630cef394ccfbb51b08e4403a20f246a4e7ec39d203602d3a4583556e8",
       "latest_receipt": "rar_66fe6338f60b236126b2e9e991bd63e5b2a790e24833cd596e76a071f13bb9e8",
       "updated_at": "2026-12-11T16:33:28.106097+00:00"
+    },
+    "@kody-w/articulation_trainer_agent": {
+      "status": "active",
+      "version": "1.0.0",
+      "quality_tier": "community",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "canonical_path": "agents/@kody-w/articulation_trainer_agent.py",
+      "sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+      "latest_receipt": "rar_d0be8eb305235266ed5a2ebb6cbfd1c52c014dbe41538c3e1c5c2fe961d7b3e9",
+      "updated_at": "2026-12-22T03:00:59.225194+00:00"
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-11T16:33:28.106097+00:00"
+  "updated_at": "2026-12-22T03:00:59.225194+00:00"
 }

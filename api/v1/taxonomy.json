@@ -1,6 +1,6 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-11T15:55:01Z",
+  "generated": "2026-12-22T02:59:37Z",
   "categories": [
     {
       "name": "general",
@@ -8,7 +8,7 @@
     },
     {
       "name": "productivity",
-      "count": 59
+      "count": 60
     },
     {
       "name": "core",
@@ -70,7 +70,7 @@
     },
     {
       "name": "@kody-w",
-      "count": 81
+      "count": 82
     },
     {
       "name": "@rapp",
@@ -112,7 +112,7 @@
     },
     {
       "name": "community",
-      "count": 80
+      "count": 81
     },
     {
       "name": "official",
@@ -177,11 +177,11 @@
       "count": 15
     },
     {
-      "name": "compliance",
-      "count": 13
+      "name": "rapplication",
+      "count": 14
     },
     {
-      "name": "rapplication",
+      "name": "compliance",
       "count": 13
     },
     {

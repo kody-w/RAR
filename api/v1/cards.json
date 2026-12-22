@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 455,
+  "count": 456,
   "cards": [
     {
       "card": "rar/2",
@@ -5041,6 +5041,24 @@
       },
       "seed_aliases": [
         "50994286691416024678"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "359421490978795510507",
+      "chant": "ICECAP DUNGEON MARK ARBITER POWER ARBITER SACRED",
+      "name": "@kody-w/articulation_trainer_agent",
+      "title": "Articulation Trainer",
+      "what": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.",
+      "by": "Kody Wildfeuer",
+      "version": "1.0.0",
+      "files": {
+        "agents/@kody-w/articulation_trainer_agent.py": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18"
+      },
+      "seed_aliases": [
+        "3048063150177657154"
       ],
       "verified": true
     },
