@@ -52,10 +52,16 @@ The kernel is fetched from the commit `pocket-grail` pins, checked, and never ed
 `agents/*_agent.py` fresh at every step and runs them. `search_rar` and `add_agent` hot-load any pack below or any single agent
 in `registry.json`, each file checked against its fingerprint. When RAR has none that fits, `LearnNew` (`@rapp/learn_new`,
 unchanged) keeps an agent the AI wrote only if its test call passes. Agents run with the person's own rights, so the AI's host
-asks first. It lives in `~/.rapp/plugins/brainstem/` and never touches `~/.brainstem`.
+asks first. It lives in `~/.rapp/plugins/brainstem/` and leaves `~/.brainstem` alone unless the person asks.
 
-There is one Brainstem, and its memory is segmented by chat: each chat has its own `user_guid`, which the grail's memory agents
-already take. `user_guid` "shared" is for what every chat should know, and a chat woken with an earlier one's guid goes on from it.
+There is one Brainstem with a global memory, which every chat knows, and one memory for each chat, by the grail's own `user_guid`.
+The AI classifies each thing as it saves it (`scope`), and `manage_memory_agent.py` puts it there
+(`scripts/brainstem_agents/`, the grail's two memory agents with that one addition). A chat woken with an earlier one's guid
+goes on from it.
+
+It is interchangeable with any grail Brainstem: `export_chat` writes the grail page's own transcript file (with the memories
+beside the turns, where brainfreeze puts them), `import_from` takes one from any of them, a memory file or a Brainstem's
+folder, and `give_memories` adds these to a Brainstem on that computer. Memories are only ever added.
 
 A Claude chat on a phone or the web cannot start a plugin's server, but it can run code. There the plugin's skill does the
 same steps in the chat's own sandbox and gets every file over git from github.com: GitHub is the whole service, with no server

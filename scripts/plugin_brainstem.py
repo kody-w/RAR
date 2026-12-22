@@ -7,12 +7,16 @@ the calls. What differs is the model: the AI in the chat reads what the kernel w
 so there is no sign-in, no port and no server to host. Any agent or pack in RAR is hot-loaded the grail's way: its file, as
 RAR lists it, goes into agents/ and is there from then on.
 
-It lives in ~/.rapp/plugins/brainstem/ (RAPP_PLUGIN_HOME moves it). A Brainstem in ~/.brainstem is never read or changed.
+It lives in ~/.rapp/plugins/brainstem/ (RAPP_PLUGIN_HOME moves it). A Brainstem in ~/.brainstem is not read or changed
+unless the person asks for its memories, or to give it these.
 Where only github.com can be reached (the sandbox of a Claude chat, on a phone too), files come over git, with the same checks.
 
 There is one Brainstem, and its memory is segmented by chat with the grail's own user_guid: each chat has a GUID, the memory
-agents get it unless told another, and what they keep is in memory/<guid>/. What is for every chat goes in the shared memory
-(user_guid "shared"). A chat woken with an earlier one's GUID goes on from that one's memory.
+agents get it unless told another, and what they keep is in memory/<guid>/. What every chat should know goes in the global
+memory, which is the grail's shared one. The AI classifies each memory as it calls ManageMemory, and that agent.py puts it there. A chat woken with an earlier one's GUID goes on from that one's memory.
+
+It is interchangeable with any grail Brainstem. A chat is exported as the grail page's own transcript file and one from any
+of them is imported; memories are the grail's own files, so they go both ways too, and only ever add to what is there.
 
 Standard library only; what an agent itself imports is installed in that folder, not in the person's Python.
 
@@ -22,6 +26,10 @@ Standard library only; what an agent itself imports is installed in that folder,
   python3 server.py --find 'split a bill'     search RAR
   python3 server.py --add <pack | @publisher/agent>
   python3 server.py --remove <pack | @publisher/agent | Agent>
+  python3 server.py --export FILE.json --chat GUID    this chat as a grail transcript, with its memories. The turns come on stdin:
+                                              [{"role": "user" or "assistant", "content": "...", "agents": ["the ones that ran"]}]
+  python3 server.py --import PATH             a grail transcript, a memory file, or a Brainstem's folder
+  python3 server.py --give FOLDER             add what is remembered here to the Brainstem in that folder
   python3 server.py --carry FILE.zip          this Brainstem in one file: soul, agents and memory
   python3 server.py --from FILE.zip           go on from such a file, in a Brainstem that is still new"""
 import hashlib
@@ -54,10 +62,9 @@ KERNEL = {   # grail 0.6.16, the one pocket-grail pins
 }
 YOURS = {   # laid once, when it hatches; from then on they are the person's to change or remove
     "soul.md": "37d8138afdecebaa0d6216eaa3278637fe4cd2df5b946f402dcff5bc0b011d96",
-    "agents/context_memory_agent.py": "83563b7836cd6c79c78eb70369ccbf0ad7eba02d6adc562b1e9dc41a77617769",
     "agents/hacker_news_agent.py": "314cb08b0dc1167e3fc6799160fd178c54dfb0edc13d83c656b07b56a56620e9",
-    "agents/manage_memory_agent.py": "fe30c952f1ddd0507d05f7a84bc0406c2b5d5c82da5ad28f5380b050acb23f4f",
 }
+BESIDE = ("context_memory_agent.py", "learn_new_agent.py", "manage_memory_agent.py")   # laid once too, from this program's folder
 HERE = """
 
 ## Where you are now
@@ -66,8 +73,9 @@ You are awake inside a chat: the AI in this chat is your model, so where the tex
 /health, a token or restarting, it does not apply here. Agents are added by asking you, not by dragging a file: search RAR
 and add what fits. When RAR has none, write it with LearnNew, always with action 'create' and source 'chat'.
 
-This chat's user_guid is %s. The memory agents use it when you give none, so what is remembered stays with this chat: a plain
-"remember this" means this chat, so give no user_guid. Give user_guid "shared" only when the person says it is for every chat. Never go into another chat's memory unless they ask."""
+This chat's user_guid is %s. There are two memories: global, which every chat knows, and this chat's own.
+ManageMemory asks you to classify each thing as you save it (scope global or chat) and puts it there; say in a few words where it went.
+Never go into another chat's memory unless they ask."""
 FRESH = 300        # seconds a read of RAR's lists is good for
 BIGGEST = 8 << 20  # bytes in one file
 FILLER = set("a an agent and any are as at be by can could do does for from get give have help how i in is it like me my need of on or pack "
@@ -208,9 +216,17 @@ def hatch():
         if to.is_file() and (f in YOURS or sha(to.read_bytes()) == want):
             continue
         write(to, fetch(GRAIL, "rapp_brainstem/" + f, want))
-    if not hatched.exists():
-        write(h / "agents" / "learn_new_agent.py", (Path(__file__).resolve().parent / "learn_new_agent.py").read_bytes())
-        write(hatched, VERSION.encode())
+    try:
+        laid = json.loads(hatched.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        laid = None
+    new = {f: (Path(__file__).resolve().parent / f).read_bytes() for f in BESIDE}
+    if laid != {f: sha(d) for f, d in new.items()}:   # new, or this plugin was updated: what the person changed or removed stays so
+        for f, d in new.items():
+            at = h / "agents" / f
+            if laid is None or (at.is_file() and sha(at.read_bytes()) == laid.get(f)):
+                write(at, d)
+        write(hatched, json.dumps({f: sha(d) for f, d in new.items()}).encode())
 
 
 def came():
@@ -337,12 +353,148 @@ def come_from(path):
     except (OSError, zipfile.BadZipFile) as e:
         raise Said("%s could not be read: %s" % (path, e))
     hatch()
-    for f in YOURS:   # one the person had removed stays removed
+    for f in list(YOURS) + ["agents/" + b for b in BESIDE]:   # one the person had removed stays removed
         if f not in files:
             (home() / f).unlink()
     for f, data in files.items():
         write(home() / f, data)
     return "It is back, with %d files from %s.%s" % (len(files), path, " To go on from the chat it left, wake it with --chat %s" % this_chat(chat) if chat else "")
+
+
+# ---- the same files as any grail Brainstem --------------------------------------------------------------------------
+def now():
+    return time.strftime("%Y-%m-%dT%H:%M:%S.000Z", time.gmtime())
+
+
+def kept(chat, what):
+    """This chat's agent calls, or the turns it was imported with."""
+    try:
+        return json.loads((home() / ".chats" / ("%s.%s.json" % (chat, what))).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+
+
+def keep(chat, what, rows):
+    write(home() / ".chats" / ("%s.%s.json" % (chat, what)), json.dumps(rows, ensure_ascii=False).encode("utf-8"))
+
+
+def memories(folder, chat=None):
+    """{file: what it holds}: a Brainstem's global memory and its chats' (only one chat's, when given)."""
+    data, out = Path(folder) / ".brainstem_data", {}
+    for f in sorted(data.glob("shared_memories/*.json")) + sorted(data.glob("memory/*/*.json")):
+        if f.is_symlink() or (chat and f.parent.parent.name == "memory" and f.parent.name != chat):
+            continue
+        try:
+            held = json.loads(f.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if isinstance(held, dict) and held:
+            out[f.relative_to(data).as_posix()] = held
+    return out
+
+
+def merge(folder, incoming):
+    """Adds memories to a Brainstem. One that is there is never changed or removed, and a file that is touched is copied first.
+    Any .json in its data folder may come along, as in a chat file brainfreeze wrote."""
+    base, added = (Path(folder) / ".brainstem_data").resolve(), 0
+    for rel, held in (incoming if isinstance(incoming, dict) else {}).items():
+        to = (base / rel).resolve()
+        if base not in to.parents or not rel.endswith(".json") or not isinstance(held, dict):
+            continue
+        try:
+            have = json.loads(to.read_text(encoding="utf-8")) if to.is_file() else {}
+        except ValueError:
+            raise Said("%s cannot be read, so nothing was added to it." % to)
+        new = {k: v for k, v in held.items() if isinstance(have, dict) and k not in have}
+        if new:
+            if to.is_file():
+                shutil.copy2(to, to.with_name("%s.before-%s" % (to.name, time.strftime("%Y%m%d-%H%M%S"))))
+            write(to, json.dumps(dict(have, **new), indent=2).encode("utf-8"))
+            added += len(new)
+    return added
+
+
+def turns_of(data):
+    """The turns of a transcript, held to the grail page's own rules."""
+    turns = data.get("turns") if isinstance(data, dict) else data
+    if not isinstance(turns, list) or not turns:
+        raise Said("There are no turns in it.")
+    for n, t in enumerate(turns, 1):
+        if not isinstance(t, dict) or t.get("role") not in ("user", "assistant") or not isinstance(t.get("content"), str) or not isinstance(t.get("agent_logs"), (str, type(None))):
+            raise Said("Turn %d is not a chat turn: it needs a role (user or assistant) and its content as text." % n)
+    if isinstance(data, dict) and not all(isinstance(data.get(k), (str, type(None))) for k in ("session_id", "model")):
+        raise Said("Its session_id and model must be text.")
+    return turns
+
+
+def export(to, turns, chat):
+    if not chat:
+        raise Said("Which chat? Add --chat with the user_guid that --wake gave.")
+    hatch()
+    calls, stamp, out = kept(chat, "calls"), now(), []
+    for t in turns_of(turns):
+        row = {"role": t["role"], "content": t["content"], "timestamp": t.get("timestamp") or stamp}
+        logs = []
+        for name in t.get("agents") or [] if t["role"] == "assistant" else []:   # only what really ran, in its own words
+            at = next((c for c in calls if c["agent"] == name), None)
+            if at:
+                calls.remove(at)
+                logs.append(at["log"])
+                row["timestamp"] = at["at"]
+        if t["role"] == "assistant":
+            row.update(agent_logs="\n".join(logs) or None, session_id=chat)
+        out.append(row)
+    out = kept(chat, "turns") + out
+    payload = {"exported_at": stamp, "session_id": chat, "brainstem_version": (home() / "VERSION").read_text().strip(), "model": "unknown",
+               "turns": out, "memory": memories(home(), chat)}
+    write(Path(to), json.dumps(payload, indent=2, ensure_ascii=False).encode("utf-8"))
+    os.chmod(to, 0o600)
+    return ("%s holds this chat: %d turns, and the memories it could see. Any grail Brainstem's page takes it with its import button; that brings the chat. "
+            "For the memories as well, use --import here, or --give to add them to a Brainstem on that computer." % (Path(to).resolve(), len(out)))
+
+
+def bring_in(path, chat=None):
+    hatch()
+    at = Path(path).expanduser()
+    if at.is_dir():
+        if not (at / "soul.md").is_file():
+            raise Said("There is no Brainstem in %s (no soul.md)." % at)
+        return "%d memories added from the Brainstem in %s, which was only read. Wake again to know them." % (merge(home(), memories(at)), at)
+    try:
+        if at.stat().st_size > 16 << 20:
+            raise Said("%s is larger than a transcript may be." % at)
+        data = json.loads(at.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        raise Said("%s could not be read: %s" % (at, e))
+    if isinstance(data, dict) and data and "turns" not in data and all(isinstance(v, dict) and "message" in v for v in data.values()):
+        where = "shared_memories/memory.json"   # a grail's own memory file: its name says which kind
+        if at.name == "user_memory.json":
+            if not chat:
+                raise Said("That is one chat's memory. Add --chat with the user_guid of the chat it is for.")
+            where = "memory/%s/user_memory.json" % chat
+        return "%d memories added to %s. Wake again to know them." % (merge(home(), {where: data}), "this chat" if chat and at.name == "user_memory.json" else "the global memory")
+    turns = turns_of(data)
+    try:
+        guid = this_chat(data.get("session_id"))
+    except Said:
+        guid = str(uuid.uuid4())
+    if not data.get("session_id"):
+        guid = str(uuid.uuid4())
+    added = merge(home(), data.get("memory"))
+    keep(guid, "turns", turns)
+    shown_ = turns[-40:]   # what the grail's page sends along
+    while len(shown_) > 1 and sum(len(t["content"]) for t in shown_) > 60000:
+        shown_ = shown_[1:]
+    return "Imported %d turns and %d memories. Wake with this chat's user_guid, %s, and go on from here:\n\n%s" % (
+        len(turns), added, guid, "\n\n".join("%s: %s%s" % (t["role"].upper(), t["content"], "\n(agents: %s)" % t["agent_logs"][:600] if t.get("agent_logs") else "") for t in shown_))
+
+
+def give(folder):
+    hatch()
+    to = Path(folder).expanduser()
+    if not (to / "soul.md").is_file():
+        raise Said("There is no Brainstem in %s (no soul.md)." % to)
+    return "%d memories added to the Brainstem in %s. Nothing there was changed or removed." % (merge(to, memories(home())), to)
 
 
 # ---- the kernel, in a process of its own ----------------------------------------------------------------------------
@@ -402,12 +554,10 @@ def step(what):
         if what["agent"] not in agents:
             return {"missing": sorted(agents)}
         if "user_guid" in ((agents[what["agent"]].metadata.get("parameters") or {}).get("properties") or {}):
-            whose = what["arguments"].get("user_guid") or chat
-            if not whose:
-                return {"whose": True}
-            what["arguments"]["user_guid"] = "" if whose == "shared" else whose   # the grail's shared memory is no guid at all
-        results, _ = b.run_tool_calls([{"id": "call_1", "type": "function", "function": {"name": what["agent"], "arguments": json.dumps(what["arguments"])}}], agents)
-        return {"said": results[0]["content"]}
+            if chat and not what["arguments"].get("user_guid"):
+                what["arguments"]["user_guid"] = chat   # which chat this is; what the agent does with it is the agent's own business
+        results, logs = b.run_tool_calls([{"id": "call_1", "type": "function", "function": {"name": what["agent"], "arguments": json.dumps(what["arguments"])}}], agents)
+        return {"said": results[0]["content"], "logs": logs}
     out = {"tools": [], "not_loaded": ["%s: %s" % (Path(f).name, q["reason"]) for f, q in b._quarantined_agents.items()]}
     for a in agents.values():
         t = a.to_tool()["function"]
@@ -424,8 +574,8 @@ def step(what):
             except Exception as e:
                 print("system_context failed for %s: %s" % (a.name, e))
         if "ContextMemory" in agents:   # the same agent's own words for this chat's segment
-            mine = str(agents["ContextMemory"].perform(user_guid=chat, max_messages=50, full_recall=True))
-            if mine.startswith("All memories"):
+            mine = str(agents["ContextMemory"].perform(scope="chat", user_guid=chat, max_messages=50, full_recall=True))
+            if "Memory content" in mine:
                 context += "\n<memory_of_this_chat>\n%s\n</memory_of_this_chat>" % mine[:12000]
         out["system"] = b.load_soul() + HERE % chat + context
     return out
@@ -465,10 +615,10 @@ def use(agent, arguments=None, chat=None):
     if not isinstance(arguments or {}, dict):
         raise Said("The arguments must be a JSON object.")
     r = run({"do": "call", "agent": agent, "arguments": arguments or {}, "chat": chat}, 600)
-    if "whose" in r:
-        raise Said("%s keeps memory by chat. Add --chat with the user_guid that --wake gave." % agent)
     if "missing" in r:
         raise Said("There is no agent called %s here. There are: %s." % (agent, ", ".join(r["missing"])))
+    if chat:
+        keep(chat, "calls", kept(chat, "calls") + [{"agent": agent, "at": now(), "log": "\n".join(r["logs"])}])
     return r["said"]
 
 
@@ -483,6 +633,15 @@ BASE = [
      "here and in later chats. They run on this computer with the person's own rights, so add only what the request needs.", {"name": NAME}, ["name"], {"openWorldHint": True}, lambda name: add(name)),
     ("remove_agent", "Take an agent or pack out of this Brainstem. Only when the person asks.", {"name": dict(NAME, description="The pack, @publisher/name, or the agent's own name.")}, ["name"],
      {"destructiveHint": True}, lambda name: remove(name)),
+    ("export_chat", "Write this chat to a file any grail Brainstem imports, with the memories it could see. Only when the person asks.",
+     {"file": {"type": "string", "description": "Where to write it, ending in .json."},
+      "turns": {"type": "array", "description": "This chat's messages, word for word and in order, without any you imported.", "items": {"type": "object", "required": ["role", "content"], "properties": {
+          "role": {"type": "string", "enum": ["user", "assistant"]}, "content": {"type": "string"},
+          "agents": {"type": "array", "items": {"type": "string"}, "description": "On an assistant message: the agents that ran for it, in order."}}}}}, ["file", "turns"], {}, None),
+    ("import_from", "Bring in a transcript or a memory file from any grail Brainstem, or the memories of the Brainstem in a folder (a local one is usually ~/.brainstem/src/rapp_brainstem). "
+     "Only adds; the source is only read. Only when the person asks.", {"path": {"type": "string"}}, ["path"], {}, None),
+    ("give_memories", "Add what is remembered here to another Brainstem on this computer. Only adds. Only when the person asks, and names it.",
+     {"folder": {"type": "string", "description": "That Brainstem's folder, the one with soul.md."}}, ["folder"], {}, lambda folder: give(folder)),
     ("use_agent", "Run one of this Brainstem's agents when it is not in your own list of tools.", {"agent": {"type": "string"}, "arguments": {"type": "object", "description": "As the agent's own description says."}},
      ["agent"], {}, None),
 ]
@@ -514,7 +673,8 @@ def serve(out):
         chat[0] = this_chat(k.get("chat") or chat[0])
         return wake(chat[0])
 
-    base = dict({b[0]: b[5] for b in BASE}, wake_brainstem=waking, use_agent=lambda agent, arguments=None: use(agent, arguments, chat[0]))
+    base = dict({b[0]: b[5] for b in BASE}, wake_brainstem=waking, use_agent=lambda agent, arguments=None: use(agent, arguments, chat[0]),
+                export_chat=lambda file, turns: export(file, turns, chat[0]), import_from=lambda path: bring_in(path, chat[0]))
     for line in sys.stdin.buffer:
         try:
             m = json.loads(line)
@@ -577,6 +737,12 @@ def main(argv):
         elif do == "--call" and rest:
             given = rest[1] if len(rest) > 1 else "{}"
             said = use(rest[0], json.loads(sys.stdin.read() if given == "-" else given), chat)
+        elif do == "--export" and len(rest) == 1:
+            said = export(rest[0], json.loads(sys.stdin.read()), chat)
+        elif do == "--import" and len(rest) == 1:
+            said = bring_in(rest[0], chat)
+        elif do == "--give" and len(rest) == 1:
+            said = give(rest[0])
         elif do == "--carry" and len(rest) == 1:
             said = carry(rest[0], chat)
         elif do in ("--add", "--remove", "--from") and len(rest) == 1:

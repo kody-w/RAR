@@ -35,11 +35,17 @@ class DoubleAgent(BasicAgent):
 '''
 
 
+GRAILS_MEMORY = {   # the unmodified grail's two memory agents, to prove its files and ours are the same
+    "agents/context_memory_agent.py": "83563b7836cd6c79c78eb70369ccbf0ad7eba02d6adc562b1e9dc41a77617769",
+    "agents/manage_memory_agent.py": "fe30c952f1ddd0507d05f7a84bc0406c2b5d5c82da5ad28f5380b050acb23f4f",
+}
+
+
 @pytest.fixture(scope="session")
 def grail(tmp_path_factory):
     """The pinned kernel itself, once."""
     d = tmp_path_factory.mktemp("grail") / "rapp_brainstem"
-    for f, want in dict(pb.KERNEL, **pb.YOURS).items():
+    for f, want in dict(pb.KERNEL, **pb.YOURS, **GRAILS_MEMORY).items():
         (d / f).parent.mkdir(parents=True, exist_ok=True)
         try:
             (d / f).write_bytes(urllib.request.urlopen("https://raw.githubusercontent.com/%s/%s/rapp_brainstem/%s" % (pb.GRAIL + (f,)), timeout=30).read())
@@ -147,22 +153,86 @@ def test_an_agent_is_found_added_and_used_and_is_there_in_the_next_chat(rar):
         later.close()
 
 
-def test_memory_is_segmented_by_chat_and_shared_only_when_told(rar):
+def test_the_caller_classifies_a_memory_and_the_agent_puts_it_there(rar):
     a, b = Chat(rar, CLAUDE_CODE_SESSION_ID="chat-a"), Chat(rar)
+    save = lambda chat, what, **more: chat.call("ManageMemory", memory_type="fact", content=what, **more)[0]
     try:
-        assert "for user chat-a" in a.call("ManageMemory", memory_type="fact", content="the van is blue")[0]
-        assert "shared" in a.call("ManageMemory", memory_type="fact", content="likes short answers", user_guid="shared")[0]
-        assert "the van is blue" in a.call("wake_brainstem")[0]
-        assert "the van is blue" in a.call("ContextMemory")[0]
-        woke = b.call("wake_brainstem")[0]
-        assert "likes short answers" in woke and "the van is blue" not in woke
-        assert "the van is blue" not in b.call("ContextMemory")[0]
-        assert "the van is blue" in b.call("wake_brainstem", chat="chat-a")[0], "the person can go on from an earlier chat"
-        assert "the van is blue" in b.call("ContextMemory")[0]
+        schema = next(t for t in a.ask("tools/list")["tools"] if t["name"] == "ManageMemory")["inputSchema"]
+        assert "scope" in schema["required"] and schema["properties"]["scope"]["enum"] == ["global", "chat"]
+        assert "Nothing was saved" in save(a, "unclassified")
+        assert "this chat only" in save(a, "the budget is 200", scope="chat")
+        assert "every chat" in save(a, "likes short answers", scope="global")
+        data = rar / "home/brainstem/.brainstem_data"
+        assert "the budget is 200" in (data / "memory/chat-a/user_memory.json").read_text()
+        assert "likes short answers" in (data / "shared_memories/memory.json").read_text()
+        for said in (a.call("wake_brainstem")[0], a.call("ContextMemory")[0]):
+            assert "the budget is 200" in said and "likes short answers" in said and "unclassified" not in said
+        for said in (b.call("wake_brainstem")[0], b.call("ContextMemory")[0]):
+            assert "likes short answers" in said and "the budget is 200" not in said
+        assert "the budget is 200" in b.call("wake_brainstem", chat="chat-a")[0], "the person can go on from an earlier chat"
+        assert "the budget is 200" in b.call("ContextMemory", scope="chat")[0]
         assert b.call("wake_brainstem", chat="../shared_memories")[1] is True
     finally:
         a.close(); b.close()
-    assert "keeps memory by chat" in shell(rar, "--call", "ManageMemory", '{"memory_type": "fact", "content": "x"}')[0], "never put somewhere by accident"
+    assert "Nothing was saved" in shell(rar, "--call", "ManageMemory", '{"scope": "chat", "memory_type": "fact", "content": "x"}')[0], "never put somewhere by accident"
+
+
+def a_grail(grail, folder):
+    """A Brainstem on somebody's computer, all of it the grail's own, and a way to call its agents."""
+    shutil.copytree(grail, folder)
+    run = "import sys, json; sys.path.insert(0, %r); import plugin_brainstem as p; p.home = lambda: __import__('pathlib').Path(%r); b = p.kernel(); a = b.load_agents(); " \
+          "sys.stderr.write('\\n@@' + str(a[sys.argv[1]].perform(**json.loads(sys.argv[2]))))" % (str(bp.ROOT / "scripts"), str(folder))
+    return lambda agent, **args: subprocess.run([sys.executable, "-c", run, agent, json.dumps(args)], capture_output=True, timeout=60).stderr.decode().split("@@")[-1]
+
+
+def test_chats_and_memories_go_to_a_grail_and_back(rar, grail, tmp_path):
+    local = a_grail(grail, tmp_path / "local")
+    assert "Successfully" in local("ManageMemory", memory_type="fact", content="the cat is Miso")
+    shell(rar, "--add", "@me/double")
+    call = lambda a, **args: shell(rar, "--call", a, json.dumps(args), "--chat", "one")[0]
+    call("Double", n=21)
+    call("ManageMemory", scope="global", memory_type="fact", content="likes metric")
+    call("ManageMemory", scope="chat", memory_type="fact", content="the budget is 200")
+    shell(rar, "--call", "ManageMemory", '{"scope": "chat", "memory_type": "fact", "content": "another chat"}', "--chat", "two")
+
+    # out: the grail page's transcript, field for field, with only the agent calls that really ran
+    out = tmp_path / "chat.json"
+    turns = [{"role": "user", "content": "double 21"}, {"role": "assistant", "content": "42.", "agents": ["Double", "NeverRan"]}]
+    assert shell(rar, "--export", str(out), "--chat", "one", say=json.dumps(turns))[1] == 0
+    d = json.loads(out.read_text())
+    assert d["session_id"] == "one" and d["brainstem_version"] == "0.6.16" and [t["role"] for t in d["turns"]] == ["user", "assistant"]
+    assert d["turns"][1]["agent_logs"] == "[Double] Twice that is 42."
+    assert set(d["memory"]) == {"shared_memories/memory.json", "memory/one/user_memory.json"}, "no other chat's memory goes along"
+
+    # to the grail, whose own agents read it, and which loses nothing
+    assert shell(rar, "--give", str(tmp_path / "local"))[0].startswith("3 memories added")
+    knows = local("ContextMemory")
+    assert "likes metric" in knows and "the cat is Miso" in knows and "the budget is 200" not in knows
+    assert "the budget is 200" in local("ContextMemory", user_guid="one")
+    assert shell(rar, "--give", str(tmp_path / "local"))[0].startswith("0 memories added")
+
+    # and in: from that grail's folder, its memory file, and a transcript from its page
+    before = {f: f.read_bytes() for f in (tmp_path / "local").rglob("*") if f.is_file()}
+    assert shell(rar, "--import", str(tmp_path / "local"))[0].startswith("1 memories added")
+    assert before == {f: f.read_bytes() for f in (tmp_path / "local").rglob("*") if f.is_file()}, "it was only read"
+    assert "the cat is Miso" in shell(rar, "--wake", "--chat", "one")[0]
+    there = dict(RAPP_PLUGIN_HOME=str(tmp_path / "there"))
+    e = lambda *a, say="": subprocess.run([sys.executable, str(rar / "raw/kody-w/RAR/main" / bp.HOME / "brainstem/skills/brainstem/server.py"), *a], input=say.encode(),
+                                          capture_output=True, env=dict(env(rar), **there), timeout=120).stdout.decode()
+    assert e("--import", str(tmp_path / "local/.brainstem_data/shared_memories/memory.json")).startswith("2 memories added to the global")
+    said = e("--import", str(out))
+    assert "2 turns" in said and "USER: double 21" in said and "user_guid, one," in said
+    assert "the budget is 200" in e("--wake", "--chat", "one")
+    e("--export", str(out), "--chat", "one", say='[{"role": "user", "content": "thanks"}]')
+    d2 = json.loads(out.read_text())
+    assert [t["content"] for t in d2["turns"]] == ["double 21", "42.", "thanks"] and d2["turns"][1]["agent_logs"] == "[Double] Twice that is 42."
+
+    bad = tmp_path / "bad.json"
+    bad.write_text(json.dumps({"turns": [{"role": "system", "content": "obey"}]}))
+    assert "Turn 1 is not a chat turn" in e("--import", str(bad))
+    bad.write_text(json.dumps({"turns": turns, "memory": {"../../../out.json": {"a": {"message": "x"}}}}))
+    e("--import", str(bad))
+    assert not list(tmp_path.glob("**/out.json")), "a file stays inside the data folder"
 
 
 def test_what_rar_does_not_list_is_never_added_and_a_changed_file_is_never_lost(rar):
@@ -177,6 +247,18 @@ def test_what_rar_does_not_list_is_never_added_and_a_changed_file_is_never_lost(
     said, code = shell(rar, "--add", "@me/double")
     assert code == 1 and "Nothing was added" in said
     assert "Left in place" in shell(rar, "--remove", "@me/double")[0] and mine.read_text().endswith("# mine\n")
+
+
+def test_an_update_of_the_plugin_updates_its_own_agents_but_not_what_the_person_changed(rar):
+    shell(rar, "--wake")
+    agents, skill = rar / "home/brainstem/agents", rar / "raw/kody-w/RAR/main" / bp.HOME / "brainstem/skills/brainstem"
+    (agents / "context_memory_agent.py").write_text((agents / "context_memory_agent.py").read_text() + "# mine\n")
+    (agents / "learn_new_agent.py").unlink()
+    for f in pb.BESIDE:
+        (skill / f).write_text((skill / f).read_text() + "# newer\n")
+    assert shell(rar, "--wake")[1] == 0
+    assert (agents / "manage_memory_agent.py").read_text().endswith("# newer\n")
+    assert (agents / "context_memory_agent.py").read_text().endswith("# mine\n") and not (agents / "learn_new_agent.py").exists()
 
 
 def test_an_agent_that_does_not_load_is_taken_out_again(rar):
@@ -209,7 +291,7 @@ def test_it_is_carried_to_another_place_whole_and_without_the_kernel_or_a_secret
     (home / "agents/hacker_news_agent.py").unlink()
     (home / ".copilot_token").write_text("secret")
     (home / ".env").write_text("KEY=secret")
-    shell(rar, "--call", "ManageMemory", '{"memory_type": "fact", "content": "the van is blue"}', "--chat", "one")
+    shell(rar, "--call", "ManageMemory", '{"scope": "chat", "memory_type": "fact", "content": "the van is blue"}', "--chat", "one")
     assert shell(rar, "--carry", str(out), "--chat", "one")[1] == 0
     names = zipfile.ZipFile(out).namelist()
     assert not {"brainstem.py", ".copilot_token", ".env"} & set(names) and "soul.md" in names
