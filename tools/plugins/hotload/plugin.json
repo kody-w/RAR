@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hotload",
+  "version": "1.0.0",
+  "description": "One plugin for all of RAR: finds the agent pack a request needs, loads it into the running chat, and uses it at once. When RAR has none, the chat's AI writes the agent, tests it and keeps it. Nothing else to install, no restart.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": [
+    "rapp",
+    "rar"
+  ]
+}
