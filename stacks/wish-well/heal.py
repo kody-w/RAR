@@ -40,6 +40,7 @@ def watch(well, now):
     try:
         wishes = json.loads((well / "state.json").read_text(encoding="utf-8"))["wishes"]
         issues += [("wish #%s waits for a person: %s" % (w.get("issue"), w["want"]))[:200] for w in wishes.values() if w.get("status") == "stuck"]
+        issues += [("wish #%s is broken in RAR: %s" % (w.get("issue"), w["want"]))[:200] for w in wishes.values() if w.get("status") == "broken"]
     except (OSError, ValueError, KeyError):
         pass
     return issues[:20]
