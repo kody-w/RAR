@@ -44,9 +44,16 @@ Every agent pack that needs only Python is also a plugin, made by `scripts/build
 them on main, so a new pack needs nothing more. One folder serves each AI:
 
 ```bash
-copilot plugin marketplace add kody-w/RAR && copilot plugin install pocket-herd@rar
-claude plugin marketplace add kody-w/RAR && claude plugin install pocket-herd@rar
-codex plugin marketplace add kody-w/RAR          # then install it in Codex
+# GitHub Copilot CLI
+copilot plugin marketplace add kody-w/RAR
+copilot plugin install pocket-herd@rar
+
+# Claude Code: the plugin folders only (12 MB, not the whole registry's 700 MB)
+claude plugin marketplace add https://github.com/kody-w/RAR.git --sparse .claude-plugin tools/plugins tools/pocket-grail scout/starter
+claude plugin install pocket-herd@rar
+
+# Codex, then install it in the app
+codex plugin marketplace add kody-w/RAR --sparse .claude-plugin --sparse tools/plugins
 ```
 
 Any other client of Agent Plugins 1.0 reads `tools/plugins/<name>/plugin.json`; any MCP client can run
