@@ -7836,6 +7836,10 @@
    "added": "2026-06-20T18:41:00-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
   },
+  "agents/@kody-w/self_building_agent.py": {
+   "added": "2026-12-22T20:00:52Z",
+   "updated": "2026-12-22T20:00:52Z"
+  },
   "agents/@kody-w/self_compact_agent.py": {
    "added": "2026-10-24T04:02:39Z",
    "updated": "2026-11-04T15:05:48-05:00"
