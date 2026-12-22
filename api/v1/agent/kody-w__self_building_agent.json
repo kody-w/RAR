@@ -28,7 +28,7 @@
   "size_kb": 42.1,
   "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
   "has_card": true,
-  "added_at": null,
+  "added_at": "2026-12-22T20:00:52Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/kody-w__self_building_agent.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/self_building_agent.py",

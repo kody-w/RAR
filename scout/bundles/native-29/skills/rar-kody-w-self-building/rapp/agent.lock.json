@@ -1,0 +1,68 @@
+{
+  "agent": "@kody-w/self_building_agent",
+  "agent_file": "self_building_agent.py",
+  "agent_sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "SelfBuildingAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Kody Wildfeuer",
+    "category": "core",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Starts self-building from any RAPP frame: checks it, says what that life knew and what comes next, and writes the next frame.",
+    "display_name": "SelfBuilding",
+    "name": "@kody-w/self_building_agent",
+    "quality_tier": "community",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "self-building",
+      "rapp-frame",
+      "dream-catcher",
+      "handoff",
+      "openrappter"
+    ],
+    "version": "1.0.0"
+  },
+  "runtime_name": "SelfBuilding",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "action": {
+        "description": "What to do. Default: start.",
+        "enum": [
+          "start",
+          "write",
+          "check",
+          "rebuild",
+          "hand"
+        ],
+        "type": "string"
+      },
+      "card": {
+        "description": "For rebuild and hand: the card's file, if it is not beside this agent or in Downloads.",
+        "type": "string"
+      },
+      "folder": {
+        "description": "For rebuild: a new folder to put the organism in.",
+        "type": "string"
+      },
+      "frames": {
+        "description": "The frames to start from: files, https links or the frames' own JSON text. Several are read side by side. Without any, this instance's last frame, else the enclosed one.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "payload": {
+        "description": "For write: a JSON object that says what was done, what was seen, what failed and what comes next.",
+        "type": "string"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "version": "1.0.0"
+}

@@ -477,9 +477,9 @@
       ]
     },
     {
-      "bytes": 528448,
+      "bytes": 654015,
       "channel": "native",
-      "files": 20,
+      "files": 24,
       "id": "native-29",
       "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
       "skills": [
@@ -487,6 +487,7 @@
         "rar-kody-w-articulation-trainer",
         "rar-kody-w-herd",
         "rar-kody-w-keeper",
+        "rar-kody-w-self-building",
         "rar-kody-w-turn-limit"
       ]
     },
@@ -25889,6 +25890,80 @@
       "source_kind": "rar-agent",
       "source_sha256": "e67740d2ab1a489c29b4b274e2d20cb9df720603ba7963a10b0fde207f6c8aa1",
       "version": "1.0.1"
+    },
+    {
+      "bundle": "native-29",
+      "channel": "native",
+      "description": "Start or go on with self-building from any RAPP frame. Use 'start' when the person hands over a frame or says to start or continue self-building: it checks the frames and says what to do. Use 'write' at the end of the work to leave the next frame. Use 'rebuild' to bring the whole organism onto a blank device from the card, with no network. Use 'hand' to pass the card to a device nearby without internet. Use 'check' to only check frames.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "4b6712f2f45e718ad892b7e3886eebf852695e4b8d0da1a164cc2a922f8b612e",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "6228ae598c5e9ccdec7fa6945cbde5aeb19638286a06c1c659c7aff56e25a14e",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/scripts/run_agent.py"
+        },
+        {
+          "path": "self_building_agent.py",
+          "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/self_building_agent.py"
+        }
+      ],
+      "identity": "@kody-w/self_building_agent",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+      "linked_agent": "self_building_agent.py",
+      "parameters": {
+        "properties": {
+          "action": {
+            "description": "What to do. Default: start.",
+            "enum": [
+              "start",
+              "write",
+              "check",
+              "rebuild",
+              "hand"
+            ],
+            "type": "string"
+          },
+          "card": {
+            "description": "For rebuild and hand: the card's file, if it is not beside this agent or in Downloads.",
+            "type": "string"
+          },
+          "folder": {
+            "description": "For rebuild: a new folder to put the organism in.",
+            "type": "string"
+          },
+          "frames": {
+            "description": "The frames to start from: files, https links or the frames' own JSON text. Several are read side by side. Without any, this instance's last frame, else the enclosed one.",
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "payload": {
+            "description": "For write: a JSON object that says what was done, what was seen, what failed and what comes next.",
+            "type": "string"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-kody-w-self-building",
+      "skill_sha256": "4b6712f2f45e718ad892b7e3886eebf852695e4b8d0da1a164cc2a922f8b612e",
+      "source_commit": "9a5b4beff2db551119c3e6cfc11d6e43424735a5",
+      "source_kind": "rar-agent",
+      "source_sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+      "version": "1.0.0"
     },
     {
       "bundle": "native-12",

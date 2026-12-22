@@ -1,9 +1,9 @@
 {
   "artifact_type": "skill-catalog",
   "counts": {
-    "generated_projections": 407,
+    "generated_projections": 408,
     "reviewed_submissions": 2,
-    "total": 409
+    "total": 410
   },
   "description": "Static catalog of reviewed portable skills and generated Scout projections. Skill artifact kind is independent from protocol conformance; catalog admission never implies runtime or authenticated RAPP/1 compliance.",
   "hashing": {
@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "8bb96c39e125dda224485a7ac619c786fba74ebd2fa845c143198b689e339083",
+    "scout_catalog": "b060dee3d1fb496b149380d9895bacfdb8e4665e5010a0c39df854d8a07d665d",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -38159,6 +38159,116 @@
         "scout"
       ],
       "version": "1.0.1"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
+      "description": "Start or go on with self-building from any RAPP frame. Use 'start' when the person hands over a frame or says to start or continue self-building: it checks the frames and says what to do. Use 'write' at the end of the work to leave the next frame. Use 'rebuild' to bring the whole organism onto a blank device from the card, with no network. Use 'hand' to pass the card to a device nearby without internet. Use 'check' to only check frames.",
+      "display_name": "rar-kody-w-self-building",
+      "install": {
+        "bundle": "native-29",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+        "skill_name": "rar-kody-w-self-building",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-kody-w-self-building",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@kody-w/self_building_agent",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "kody",
+        "self",
+        "building",
+        "agent",
+        "start",
+        "or",
+        "go",
+        "on",
+        "any",
+        "rapp",
+        "frame",
+        "use",
+        "when",
+        "person",
+        "hands",
+        "over",
+        "says",
+        "to",
+        "continue",
+        "it",
+        "checks",
+        "frames",
+        "what",
+        "do",
+        "write",
+        "at",
+        "end",
+        "of",
+        "work",
+        "leave",
+        "next"
+      ],
+      "slug": "rar-kody-w-self-building",
+      "source": {
+        "artifact_sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+        "entrypoint": "scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md",
+            "sha256": "4b6712f2f45e718ad892b7e3886eebf852695e4b8d0da1a164cc2a922f8b612e",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-self-building/rapp/agent.lock.json",
+            "sha256": "6228ae598c5e9ccdec7fa6945cbde5aeb19638286a06c1c659c7aff56e25a14e",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-self-building/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/scripts/run_agent.py"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-self-building/self_building_agent.py",
+            "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/self_building_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "9a5b4beff2db551119c3e6cfc11d6e43424735a5",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "native",
+        "projection",
+        "scout"
+      ],
+      "version": "1.0.0"
     },
     {
       "artifact_type": "skill",
