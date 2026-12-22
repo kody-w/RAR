@@ -221,7 +221,7 @@ jobs:
                   api/v1/status.json api/v1/badge.json \
                   api/v1/audience api/v1/index.json api/v1/agent api/v1/sprite
           git add versions api/v1/front.json
-          git add -A plugins .claude-plugin/marketplace.json .agents/plugins/marketplace.json
+          git add -A tools/plugins .claude-plugin/marketplace.json
           python scripts/tombstone.py --list | while IFS= read -r stub; do git add -- "$stub"; done
           git diff --cached --quiet || git commit -m "Auto-build registry.json [skip ci]"
           git push

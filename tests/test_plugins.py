@@ -109,14 +109,14 @@ def test_names_are_never_a_vendors_and_fit_every_host():
 
 @pytest.fixture(scope="module")
 def built(tmp_path_factory):
-    """RAR's plugins as this tree would build them: a pull request changes a pack, and main rebuilds plugins/ after."""
+    """RAR's plugins as this tree would build them: a pull request changes a pack, and main rebuilds tools/plugins/ after."""
     out = tmp_path_factory.mktemp("built")
     bp.build(ROOT, out)
     return out
 
 
 def test_every_plugin_is_its_pack_byte_for_byte(built):
-    paths = sorted((built / "plugins").glob("*/rar.json"))
+    paths = sorted((built / bp.HOME).glob("*/rar.json"))
     assert len(paths) >= 40
     for path in paths:
         same_bytes(path)
@@ -139,10 +139,12 @@ def same_bytes(path):
 
 def test_the_marketplaces_name_every_plugin_and_keep_rapp_first(built):
     market = json.loads((built / ".claude-plugin/marketplace.json").read_text())
-    codex = json.loads((built / ".agents/plugins/marketplace.json").read_text())
-    index = json.loads((built / "plugins/index.json").read_text())
+    index = json.loads((built / bp.HOME / "index.json").read_text())
     assert (market["name"], market["plugins"][0]["name"], market["plugins"][0]["source"]) == ("rar", "rapp", "./scout/starter")
-    names = [p["name"] for p in market["plugins"][1:]]
-    assert names == [p["name"] for p in codex["plugins"]] == list(index["plugins"]) and len(set(names)) == len(names)
-    for p in market["plugins"][1:]:
+    before = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text())["plugins"]
+    ours = [p for p in market["plugins"] if p["source"].startswith("./" + bp.HOME + "/")]
+    assert [p for p in market["plugins"] if p not in ours] == [p for p in before if not p["source"].startswith("./" + bp.HOME + "/")]   # others' rows stand
+    assert [p["name"] for p in ours] == [bp.plugin_name(n) for n in index["plugins"]] or [p["name"] for p in ours] == list(index["plugins"])
+    assert len({p["name"] for p in market["plugins"]}) == len(market["plugins"])
+    for p in ours:
         assert (built / p["source"] / ".claude-plugin/plugin.json").is_file()

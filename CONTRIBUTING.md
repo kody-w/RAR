@@ -49,9 +49,9 @@ claude plugin marketplace add kody-w/RAR && claude plugin install pocket-herd@ra
 codex plugin marketplace add kody-w/RAR          # then install it in Codex
 ```
 
-Any other client of Agent Plugins 1.0 reads `plugins/<name>/plugin.json`; any MCP client can run
-`python3 plugins/<name>/server.py`. A plugin is the pack's own files, unchanged, and refuses to run a file whose
-fingerprint is not the one RAR lists. `plugins/index.json` says which packs are left out and why. Never edit `plugins/`
+Any other client of Agent Plugins 1.0 reads `tools/plugins/<name>/plugin.json`; any MCP client can run
+`python3 tools/plugins/<name>/server.py`. A plugin is the pack's own files, unchanged, and refuses to run a file whose
+fingerprint is not the one RAR lists. `tools/plugins/index.json` says which packs are left out and why. Never edit `tools/plugins/`
 by hand.
 
 For marketplace changes, run:

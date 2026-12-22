@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Every RAR pack that can stand alone, as a plugin any AI that takes plugins can pull down.
 
-  python scripts/build_plugins.py            write plugins/, .claude-plugin/marketplace.json, .agents/plugins/marketplace.json
+  python scripts/build_plugins.py            write tools/plugins/ and their rows in .claude-plugin/marketplace.json
   python scripts/build_plugins.py --check    say whether they are current; write nothing
 
 A plugin is a projection of a pack, never its authority (Constitution, Article XXV): the pack's files byte for byte, their
@@ -12,7 +12,7 @@ run here: whether it can stand alone is read from its imports. One folder holds 
   .claude-plugin/plugin.json         Claude Code
 
 A pack that brings its own .claude-plugin/ (a mod with hooks of its own) keeps it, unchanged. `rapp@rar` stays first in
-the marketplace, as it was."""
+the marketplace, and every row this script did not write is left as it is. Codex reads the same marketplace file."""
 import argparse
 import ast
 import hashlib
@@ -27,6 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = "https://agent-plugins.org/schemas/1.0.0/"
 REPO = "https://github.com/kody-w/RAR"
+HOME = "tools/plugins"                                          # RAR may not gain a top-level folder (scripts/ratchet.json)
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
@@ -179,7 +180,7 @@ def write_plugin(folder, pack, agents, out):
         dump(out / ".claude-plugin/plugin.json", {"name": called, "version": pack["version"], "description": short, "author": {"name": "RAPP Agent Registry"},
                                                   "homepage": "https://kody-w.github.io/RAR/", "repository": REPO, "license": "MIT",
                                                   "mcpServers": {key: {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"]}}})
-    return {"name": called, "description": short, "source": "./plugins/" + called, "version": pack["version"], "repository": REPO,
+    return {"name": called, "description": short, "source": "./%s/%s" % (HOME, called), "version": pack["version"], "repository": REPO,
             "license": "MIT", "category": "agents", "tags": ["rapp", "rar"]}
 
 
@@ -193,19 +194,16 @@ def build(root, out):
         if why:
             left[name] = why
             continue
-        entries.append(write_plugin(p.parent, pack, agents, out / "plugins" / plugin_name(name)))
+        entries.append(write_plugin(p.parent, pack, agents, out / HOME / plugin_name(name)))
     market = json.loads((root / ".claude-plugin/marketplace.json").read_text(encoding="utf-8"))
-    market["plugins"] = [e for e in market["plugins"] if e["name"] == "rapp"] + entries
+    market["plugins"] = [e for e in market["plugins"] if not str(e.get("source")).startswith("./%s/" % HOME)] + entries
     dump(out / ".claude-plugin/marketplace.json", market)
-    dump(out / ".agents/plugins/marketplace.json", {"name": market["name"], "plugins": [
-        {"name": e["name"], "source": {"source": "local", "path": e["source"]},
-         "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"}, "category": "Productivity"} for e in entries]})
-    dump(out / "plugins/index.json", {"schema": "rar-plugins/1.0", "count": len(entries), "plugins": {e["name"]: e["version"] for e in entries}, "left_out": left})
+    dump(out / HOME / "index.json", {"schema": "rar-plugins/1.0", "count": len(entries), "plugins": {e["name"]: e["version"] for e in entries}, "left_out": left})
     return entries, left
 
 
 def tree(base):
-    return {str(f.relative_to(base)): f.read_bytes() for top in ("plugins", ".claude-plugin", ".agents/plugins")
+    return {str(f.relative_to(base)): f.read_bytes() for top in (HOME, ".claude-plugin")
             for f in (base / top).rglob("*") if f.is_file() and "__pycache__" not in f.parts and f.name != ".DS_Store"}
 
 
@@ -221,11 +219,9 @@ def main():
             off = sorted(k for k in set(a) | set(b) if a.get(k) != b.get(k))
             print("PLUGINS %s: %d" % ("current" if not off else "stale (%s)" % ", ".join(off[:5]), len(entries)))
             return 1 if off else 0
-        shutil.rmtree(ROOT / "plugins", ignore_errors=True)
-        shutil.copytree(t / "plugins", ROOT / "plugins")
-        for f in (".claude-plugin/marketplace.json", ".agents/plugins/marketplace.json"):
-            (ROOT / f).parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(t / f, ROOT / f)
+        shutil.rmtree(ROOT / HOME, ignore_errors=True)
+        shutil.copytree(t / HOME, ROOT / HOME)
+        shutil.copyfile(t / ".claude-plugin/marketplace.json", ROOT / ".claude-plugin/marketplace.json")
     print("PLUGINS written: %d, left out: %d" % (len(entries), len(left)))
     return 0
 
