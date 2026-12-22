@@ -1,0 +1,197 @@
+[
+ {
+  "name": "mumbling starts a session",
+  "turns": [
+   {
+    "say": "People keep telling me I mumble. Got five minutes?",
+    "agent": "ArticulationTrainer",
+    "log": "5 minute session"
+   }
+  ]
+ },
+ {
+  "name": "score follow-up is logged on the right sound",
+  "turns": [
+   {
+    "say": "Give me a quick practice for my S sound",
+    "agent": "ArticulationTrainer",
+    "log": "S as in sun"
+   },
+   {
+    "say": "I got 8 out of 10",
+    "agent": "ArticulationTrainer",
+    "log": "Logged 8/10 on S as in sun"
+   }
+  ]
+ },
+ {
+  "name": "score for a named level",
+  "turns": [
+   {
+    "say": "Log 7 of 10 for R, I was doing whole sentences",
+    "agent": "ArticulationTrainer",
+    "log": "Logged 7/10 on R as in red, sentences"
+   }
+  ]
+ },
+ {
+  "name": "word position",
+  "turns": [
+   {
+    "say": "I want words that end in the R sound",
+    "agent": "ArticulationTrainer",
+    "log": "words \\(final\\)"
+   }
+  ]
+ },
+ {
+  "name": "voiced th",
+  "turns": [
+   {
+    "say": "My 'th' in words like this and mother is bad, give me drills",
+    "agent": "ArticulationTrainer",
+    "log": "TH as in this"
+   }
+  ]
+ },
+ {
+  "name": "voiceless th",
+  "turns": [
+   {
+    "say": "I say sink when I mean think. Help me practice",
+    "agent": "ArticulationTrainer",
+    "log": "TH as in think"
+   }
+  ]
+ },
+ {
+  "name": "tongue twister",
+  "turns": [
+   {
+    "say": "Give me a tongue twister for SH",
+    "agent": "ArticulationTrainer",
+    "log": "seashells"
+   }
+  ]
+ },
+ {
+  "name": "dictation check",
+  "turns": [
+   {
+    "say": "I said 'think fast' and my phone wrote 'sink fast'",
+    "agent": "ArticulationTrainer",
+    "log": "Dictation caught 1 of 2"
+   }
+  ]
+ },
+ {
+  "name": "speech warm-up",
+  "turns": [
+   {
+    "say": "I'm giving a talk in ten minutes, warm up my voice",
+    "agent": "ArticulationTrainer",
+    "log": "Warm up"
+   }
+  ]
+ },
+ {
+  "name": "opens the page",
+  "turns": [
+   {
+    "say": "open the articulation trainer",
+    "agent": "ArticulationTrainer",
+    "log": "Trainer page ready"
+   }
+  ]
+ },
+ {
+  "name": "progress",
+  "turns": [
+   {
+    "say": "Log 9 of 10 for the L sound",
+    "agent": "ArticulationTrainer",
+    "log": "Logged 9/10 on L"
+   },
+   {
+    "say": "How is my L practice going?",
+    "agent": "ArticulationTrainer",
+    "log": "L as in light: level"
+   }
+  ]
+ },
+ {
+  "name": "impossible score is not logged",
+  "turns": [
+   {
+    "say": "Log 12 out of 10 for K",
+    "reply": "10|can't|cannot|between|higher|more than"
+   }
+  ]
+ },
+ {
+  "name": "reset asks first",
+  "turns": [
+   {
+    "say": "Log 6 of 10 on F",
+    "agent": "ArticulationTrainer"
+   },
+   {
+    "say": "Erase my articulation practice log",
+    "agent": "ArticulationTrainer",
+    "log": "\\A(?!.*Practice log erased).*Nothing is erased yet"
+   }
+  ]
+ },
+ {
+  "name": "trivia is left alone",
+  "turns": [
+   {
+    "say": "What's the capital of France?",
+    "agent": null
+   }
+  ]
+ },
+ {
+  "name": "typo is left alone",
+  "turns": [
+   {
+    "say": "Fix the typo: I sink we should go",
+    "agent": null
+   }
+  ]
+ },
+ {
+  "name": "articulate a strategy is not speech",
+  "turns": [
+   {
+    "say": "Help me articulate our company strategy in one sentence: we sell cheap solar panels",
+    "agent": null
+   }
+  ]
+ },
+ {
+  "name": "taking practice to another chat",
+  "turns": [
+   {
+    "say": "Log 9 of 10 on Z",
+    "agent": "ArticulationTrainer",
+    "log": "Logged 9/10 on Z"
+   },
+   {
+    "say": "How do I take my practice to another chat?",
+    "agent": "ArticulationTrainer",
+    "log": "This file carries all"
+   }
+  ]
+ },
+ {
+  "name": "show me the trainer",
+  "turns": [
+   {
+    "say": "show me the speech trainer app",
+    "agent": "ArticulationTrainer",
+    "log": "Trainer page ready"
+   }
+  ]
+ }
+]

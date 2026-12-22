@@ -4,6 +4,10 @@
     pocket.py hatch [--fresh] [--model haiku] [--port 7171]
     pocket.py add my_agent.py            (or @publisher/slug from the RAR catalog)
     pocket.py ask "what someone would say" [--chat NAME] [--new] [--json]
+    pocket.py take my_agent.py FOLDER    (copy an agent out, with any state it carries)
+    pocket.py export FOLDER [--chat NAME] (the chat as the grail's own transcript file, plus agents and memory)
+    pocket.py import FILE [--chat NAME]   (carry on from a transcript exported by any grail Brainstem)
+    pocket.py test scenarios.json [--repeat 3]
     pocket.py status | log | stop
 
 Every kernel file is fetched from a pinned commit and checked by sha256. The brain is the
@@ -12,6 +16,7 @@ Everything lives in one folder (POCKET_GRAIL_HOME, default ~/.pocket-grail). A B
 ~/.brainstem is never read or changed. Standard library only.
 """
 import argparse
+import concurrent.futures
 import hashlib
 import json
 import os
@@ -26,6 +31,7 @@ import time
 import urllib.error
 import urllib.request
 import uuid
+from datetime import datetime, timezone
 from pathlib import Path
 
 NEST = Path(os.environ.get("POCKET_GRAIL_HOME") or Path.home() / ".pocket-grail").expanduser().absolute()
@@ -228,23 +234,196 @@ def add(args):
     status(args)
 
 
-def ask(args):
-    if not re.fullmatch(r"[A-Za-z0-9_-]{1,40}", args.chat):
+def now():
+    return datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")
+
+
+def chat_file(name):
+    if not re.fullmatch(r"[A-Za-z0-9_-]{1,40}", name):
         raise Stop("A chat name uses letters, numbers, - and _ only.")
-    path = NEST / "chats" / (args.chat + ".json")
-    chat = {"session_id": str(uuid.uuid4()), "history": []}
+    return NEST / "chats" / (name + ".json")
+
+
+def transcript(data):
+    """A chat in the shape the grail page exports, held to the same rules as its import."""
+    turns = data.get("turns") if isinstance(data, dict) else None
+    if not isinstance(turns, list) or not turns:
+        raise Stop("No turns found in that transcript.")
+    for number, turn in enumerate(turns, 1):
+        if not isinstance(turn, dict) or turn.get("role") not in ("user", "assistant") or not isinstance(turn.get("content"), str) \
+                or not isinstance(turn.get("agent_logs"), (str, type(None))):
+            raise Stop(f"Turn {number} of that transcript is not a valid chat turn.")
+    if not all(isinstance(data.get(key), (str, type(None))) for key in ("session_id", "model")):
+        raise Stop("That transcript's session_id and model must be text.")
+    return data
+
+
+def history(turns):
+    """What the grail page would send along: the last 40 messages, within 60,000 characters."""
+    sent = [{"role": t["role"], "content": t["content"]} for t in turns][-40:]
+    while len(sent) > 1 and sum(len(m["content"]) for m in sent) > 60000:
+        sent = sent[1:]
+    return sent
+
+
+def ask(args):
+    path = chat_file(args.chat)
+    chat = {"session_id": str(uuid.uuid4()), "turns": []}
     if path.exists() and not args.new:
         chat = json.loads(path.read_text(encoding="utf-8"))
-    began = time.time()
-    reply = call("/chat", {"user_input": args.text, "session_id": chat["session_id"], "conversation_history": chat["history"]})
+        # Chats from version 1.0.0 kept bare messages.
+        chat.setdefault("turns", chat.pop("history", []))
+    began, asked = time.time(), now()
+    session = chat.get("session_id") or str(uuid.uuid4())
+    reply = call("/chat", {"user_input": args.text, "session_id": session, "conversation_history": history(chat["turns"])})
     if args.json:
         print(json.dumps(reply, indent=1, ensure_ascii=False))
     if reply.get("error"):
         raise Stop(f"The Brainstem reported an error: {reply['error']} {reply.get('detail', '')}")
-    chat["history"] += [{"role": "user", "content": args.text}, {"role": "assistant", "content": reply["response"]}]
-    path.write_text(json.dumps(chat), encoding="utf-8")
+    chat.update(session_id=reply["session_id"], model=reply["model"])
+    chat["turns"] += [
+        {"role": "user", "content": args.text, "timestamp": asked},
+        {"role": "assistant", "content": reply["response"], "agent_logs": reply.get("agent_logs") or None,
+         "voice_response": reply.get("voice_response"), "model": reply["model"], "session_id": reply["session_id"],
+         "timestamp": now()}]
+    path.write_text(json.dumps(chat, ensure_ascii=False), encoding="utf-8")
     if not args.json:
         print(f"BRAINSTEM: {reply['response']}\n\nAGENT CALLS: {reply.get('agent_logs') or 'none'}\n({time.time() - began:.1f}s)")
+
+
+def export(args):
+    path = chat_file(args.chat)
+    if not path.exists():
+        have = sorted(p.stem for p in (NEST / "chats").glob("*.json"))
+        raise Stop(f"No chat named '{args.chat}'. There is: {', '.join(have) or 'none yet'}.")
+    chat = json.loads(path.read_text(encoding="utf-8"))
+    chat.setdefault("turns", chat.pop("history", []))
+    folder = Path(args.folder).expanduser()
+    folder.mkdir(parents=True, exist_ok=True)
+    stamp = now()
+    # Field for field what the page's Export button writes.
+    out = transcript({"exported_at": stamp, "session_id": chat.get("session_id"),
+                      "brainstem_version": (NEST / "grail" / "VERSION").read_text().strip(),
+                      "model": chat.get("model") or "unknown", "turns": chat["turns"]})
+    target = folder / f"brainstem-chat-{stamp[:19].replace(':', '-')}.json"
+    target.write_text(json.dumps(out, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"Transcript, {len(out['turns'])} turns: {target}\n  In the Brainstem's page, choose it with the import button.")
+    added = [p for p in sorted((NEST / "grail" / "agents").glob("*_agent.py")) if "agents/" + p.name not in FILES]
+    for agent in added:
+        (folder / "agents").mkdir(exist_ok=True)
+        shutil.copy(agent, folder / "agents" / agent.name)
+    if added:
+        print(f"Agents: {', '.join(p.name for p in added)} in {folder / 'agents'}\n"
+              "  Drop them on the Brainstem's page, or copy them into its agents folder.")
+    memory = NEST / "grail" / ".brainstem_data"
+    if memory.is_dir() and any(p.is_file() for p in memory.rglob("*")):
+        shutil.copytree(memory, folder / "brainstem_data", dirs_exist_ok=True)
+        print(f"Memories: {folder / 'brainstem_data'}\n  For a Brainstem that has none yet: put it beside brainstem.py, "
+              "renamed .brainstem_data. Do not copy it over existing memories.")
+
+
+def bring(args):
+    source, path = Path(args.file).expanduser(), chat_file(args.chat)
+    try:
+        data = transcript(json.loads(source.read_text(encoding="utf-8")))
+    except (OSError, ValueError) as exc:
+        raise Stop(f"Could not read {source}: {exc}") from None
+    if not MARK.exists():
+        raise Stop("No pocket grail here yet. Run: pocket.py hatch")
+    if path.exists() and not args.new:
+        raise Stop(f"There is already a chat named '{args.chat}'. Give another --chat name, or --new to replace it.")
+    path.write_text(json.dumps({k: data.get(k) for k in ("session_id", "model", "turns")}, ensure_ascii=False), encoding="utf-8")
+    print(f"Imported {len(data['turns'])} turns. Carry on with: ask --chat {args.chat} \"...\"")
+
+
+def take(args):
+    source = NEST / "grail" / "agents" / Path(args.agent).name
+    if not source.is_file():
+        have = sorted(p.name for p in source.parent.glob("*_agent.py"))
+        raise Stop(f"No {source.name} in the nest. It holds: {', '.join(have) or 'nothing yet'}.")
+    folder = Path(args.folder).expanduser()
+    folder.mkdir(parents=True, exist_ok=True)
+    target = folder / source.name
+    if target.exists() and target.samefile(source):
+        raise Stop("That is the nest's own copy.")
+    partial = folder / (source.name + ".part")
+    shutil.copy(source, partial)
+    os.replace(partial, target)
+    print(f"Copied to {target}")
+
+
+def called(reply):
+    """The agents that ran, in order, from the kernel's own log lines."""
+    return re.findall(r"^\[([A-Za-z0-9_-]+)\]", reply.get("agent_logs") or "", re.M)
+
+
+def judge(turn, reply):
+    """What this turn got wrong, or an empty list."""
+    ran, wrong = called(reply), []
+    if reply.get("error"):
+        return [f"error: {reply['error']}"]
+    if "agent" in turn:
+        want = turn["agent"]
+        if want is None and ran:
+            wrong.append(f"no agent should run, but {', '.join(ran)} did")
+        elif want is not None and want not in ran:
+            wrong.append(f"{want} should run, but {', '.join(ran) or 'no agent'} did")
+    for key, text in (("reply", reply.get("response") or ""), ("log", reply.get("agent_logs") or "")):
+        if key in turn and not re.search(turn[key], text, re.I | re.S):
+            wrong.append(f"{key} does not match /{turn[key]}/: {text[:160]!r}")
+    return wrong
+
+
+def scenarios(path):
+    try:
+        found = json.loads(Path(path).expanduser().read_text(encoding="utf-8"))
+        for one in found:
+            assert one["name"] and one["turns"]
+            for turn in one["turns"]:
+                assert isinstance(turn["say"], str) and set(turn) & {"agent", "reply", "log"}
+                assert set(turn) <= {"say", "agent", "reply", "log"}
+                for key in {"reply", "log"} & set(turn):
+                    re.compile(turn[key])
+        assert found
+        return found
+    except (OSError, ValueError, KeyError, TypeError, AssertionError, re.error) as exc:
+        raise Stop(f"{path} is not a scenario list ({type(exc).__name__}: {exc}). It needs "
+                   '[{"name": "...", "turns": [{"say": "...", "agent": "Name" or null, "reply": "regex", "log": "regex"}]}] '
+                   "with at least one check on every turn.") from None
+
+
+def play(one):
+    session, said = str(uuid.uuid4()), []
+    for number, turn in enumerate(one["turns"], 1):
+        try:
+            reply = call("/chat", {"user_input": turn["say"], "session_id": session, "conversation_history": said})
+        except Stop as exc:
+            reply = {"error": str(exc)}
+        wrong = judge(turn, reply)
+        if wrong:
+            return [f"turn {number}, {turn['say']!r}: {w}" for w in wrong]
+        said = said + [{"role": "user", "content": turn["say"]}, {"role": "assistant", "content": reply["response"]}]
+    return []
+
+
+def test(args):
+    """Models vary, so a scenario can be repeated; it passes only when every repeat does."""
+    found = scenarios(args.file)
+    if not health():
+        raise Stop("No pocket grail is running. Run: pocket.py hatch")
+    jobs = [one for one in found for _ in range(args.repeat)]
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+        results = list(pool.map(play, jobs))
+    failed = 0
+    for n, one in enumerate(found):
+        runs = results[n * args.repeat:(n + 1) * args.repeat]
+        good = sum(not wrong for wrong in runs)
+        failed += good < args.repeat
+        print(f"{'PASS' if good == args.repeat else 'FAIL'} {good}/{args.repeat}  {one['name']}")
+        for wrong in dict.fromkeys(w for run in runs for w in run):
+            print(f"       {wrong}")
+    print(f"{len(found) - failed} of {len(found)} scenarios passed.")
+    return 1 if failed else 0
 
 
 def status(args):
@@ -279,6 +458,19 @@ def main():
     p.add_argument("--chat", default="main")
     p.add_argument("--new", action="store_true", help="start this chat over")
     p.add_argument("--json", action="store_true")
+    p = subs.add_parser("export")
+    p.add_argument("folder", help="where to put the transcript, added agents and memories")
+    p.add_argument("--chat", default="main")
+    p = subs.add_parser("import")
+    p.add_argument("file", help="a transcript exported by a grail Brainstem")
+    p.add_argument("--chat", default="main")
+    p.add_argument("--new", action="store_true", help="replace the chat of that name")
+    p = subs.add_parser("take")
+    p.add_argument("agent", help="the agent's file name")
+    p.add_argument("folder", help="where to put the copy")
+    p = subs.add_parser("test")
+    p.add_argument("file", help="a JSON list of scenarios")
+    p.add_argument("--repeat", type=int, choices=range(1, 11), default=1, metavar="1-10")
     for name in ("status", "log", "stop"):
         subs.add_parser(name)
     args = parser.parse_args()
@@ -287,8 +479,10 @@ def main():
             print("Stopped." if stop() else "It was not running.")
         elif args.cmd == "log":
             print(tail(80))
+        elif args.cmd == "test":
+            return test(args)
         else:
-            {"hatch": hatch, "add": add, "ask": ask, "status": status}[args.cmd](args)
+            {"hatch": hatch, "add": add, "ask": ask, "take": take, "export": export, "import": bring, "status": status}[args.cmd](args)
     except Stop as exc:
         print(exc, file=sys.stderr)
         return 1
