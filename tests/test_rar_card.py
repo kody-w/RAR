@@ -1595,7 +1595,8 @@ def test_every_store_holo_card_keeps_all_it_shows_in_the_store():
             assert g["evolution"]["label"] == e["evolution"]["label"], name
         assert f.get("category") == agents[name]["category"], name
         seen += 1
-    assert seen == 388
+    # Counted from the catalog, not a fixed number, so approving a new agent does not fail here.
+    assert seen and seen == sum(name in by_name for name in holo)
 
 
 def test_a_cards_drawn_art_shows_before_the_hologram_and_painted_art_only_when_turned_on():

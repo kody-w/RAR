@@ -29,5 +29,6 @@
   "slug": "articulation_trainer_agent",
   "source_body_sha256": "2fc8d595179050621ffd36aa4d732655b1f9328ec7a14793498c954068c01a76",
   "source_url": "",
-  "status": "pending_review"
+  "status": "cancelled",
+  "cancelled_at": "2026-12-22T02:52:10.249265+00:00"
 }

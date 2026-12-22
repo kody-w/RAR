@@ -365,8 +365,9 @@ class ArticulationTrainerAgent(BasicAgent):
             "description": (
                 "Speech articulation coach for clear English. Use when someone wants to speak more clearly, stop "
                 "mumbling, warm up their voice before talking, or practice a sound (R, S, TH...), pronunciation or "
-                "tongue twisters. session = timed plan; lesson = drills for one sound; check = compare a target line "
-                "with what dictation heard; log = save a score; progress = history and next step; app = write the "
+                "tongue twisters. Also use it, with action check, whenever someone says what they meant to say and what "
+                "their phone, dictation or a listener heard instead; do not work that out yourself. "
+                "session = timed plan; lesson = drills for one sound; check = compare those two lines; log = save a score; progress = history and next step; app = write the "
                 "offline trainer page; import = load results copied from that page; sounds = list. "
                 "Never diagnose. Show drills word for word."
             ),
