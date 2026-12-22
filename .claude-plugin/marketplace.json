@@ -43,10 +43,10 @@
       ]
     },
     {
-      "name": "hotload",
-      "description": "One plugin for all of RAR: finds the agent pack a request needs, loads it into the running chat, and uses it at once. When RAR has none, the chat's AI writes the agent, tests it and keeps it. Nothing else to install, no restart.",
-      "source": "./tools/plugins/hotload",
-      "version": "1.1.0",
+      "name": "brainstem",
+      "description": "Your Brainstem inside the chat: the unchanged grail kernel, with the chat's own AI as its model. It has a soul and a memory, and hot-loads any RAR agent or pack while you talk. When RAR has none, it writes the agent, tests it and keeps it.",
+      "source": "./tools/plugins/brainstem",
+      "version": "2.0.0",
       "repository": "https://github.com/kody-w/RAR",
       "license": "MIT",
       "category": "agents",
