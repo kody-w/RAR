@@ -8341,14 +8341,14 @@
       "title": "Wish Well",
       "what": "Pip's abilities build themselves: a wish from someone's phone becomes an agent a strong model writes, proves against a test it has not seen, and lands in RAR once every check is green.",
       "by": "RAR",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "files": {
-        "stacks/wish-well/README.md": "e6cccb78128550215312cec61980cc8a9a9f0cafc5443e9216c40ba6b9d5744e",
+        "stacks/wish-well/README.md": "cc345d8b92af937f1f54a61e66c1c0e8c2c967d642481bac8ca5b54e7a755150",
         "stacks/wish-well/asks_prompt.md": "82514eb858691f2222713597fe56579037b8590c062a6dee252758cb61f0ae51",
         "stacks/wish-well/build_prompt.md": "53be14f186981515ea9e493699386578700304e6764339446d02af040032df20",
-        "stacks/wish-well/heal.py": "d2da8ad9b1bb2563769d7a4c85422d1ee962ba9e0341690bbeb628d8e86eaf32",
-        "stacks/wish-well/test_well.py": "d920ce62437a1fafae9793efe50e4ae3c424d6fc0703a092c099966677168c88",
-        "stacks/wish-well/well.py": "837238bc4282259cd931ee414ec58b5933c363ad6d7eb3993af3d7033595078c"
+        "stacks/wish-well/heal.py": "e5ae8359457d8a26bdf5ebd8fa6014132ae80b6f765421671911d6e262473d26",
+        "stacks/wish-well/test_well.py": "92cd976bb3ab5baea878c6ca391e33344af4b232ec879dd9c06318ab249dac6c",
+        "stacks/wish-well/well.py": "ea72e3b3abe960cdd0e7dadcf56f5b19da5497f552f52038bdf747a5666da2eb"
       },
       "seed_aliases": [
         "18039392951675000025"

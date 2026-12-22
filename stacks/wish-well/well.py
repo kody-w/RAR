@@ -15,8 +15,11 @@ wish, rapp-wish/1) go to the app's iCloud folder, Wishes/. OpenRappter's homeost
   land     a wish PR whose checks are all green is squash-merged (Kody, 2026-12-21: "Yes build until it can build
            itself"). RAR's CI then rebuilds its list, every phone reads it within a day, and Pip tells the person
            their wish is there.
+  live     the wish is done only when what people get works: the plugin on RAR's main holds the very file that was
+           proven, loads, and answers a real ask. Looked at again every day. Broken twice in a row: the issue opens
+           again, and if the agent itself fails, a PR that undoes the merge waits for a person.
 
-  well.py tick | intake | build | land | status | install | uninstall
+  well.py tick | intake | build | land | live | status | install | uninstall
 
 State, logs and the ghost's runs live in ~/.wish-well/ (never in a repo). One tick runs at a time."""
 import ast
@@ -44,6 +47,9 @@ AIRAPTR = Path(os.environ.get("WISH_WELL_AIRAPTR") or Path.home() / "src/ai-rapt
 CLAUDE = os.environ.get("WISH_WELL_CLAUDE") or shutil.which("claude") or str(Path.home() / ".local/bin/claude")
 MODEL = os.environ.get("WISH_WELL_MODEL", "opus")
 TRIES = 5
+DAY = 24 * 3600
+ANSWER = 60   # seconds a landed agent may take
+CI_TIME = 2 * 3600   # RAR's CI writes the plugin a few minutes after a merge; after this long it is missing
 LABEL = "wish"
 FORBIDDEN = re.compile(r"(?<![\w.])(?:exec|eval|compile|__import__)\s*\(|\bsubprocess\b|\bos\.system\b|\bos\.popen\b|\bctypes\b|\bpickle\b")
 OK_CHECKS = {"SUCCESS", "SKIPPED", "NEUTRAL"}
@@ -466,7 +472,7 @@ def land(state):
             continue
         pr = json.loads(gh("pr", "view", str(w["pr"]), "-R", REPO, "--json", "state,headRefOid,statusCheckRollup,mergeable"))
         if pr["state"] == "MERGED":
-            w["status"] = "done"; log("DONE", w["want"]); continue
+            w["status"] = "landed"; w["landed"] = int(time.time()); log("LANDED", w["want"]); continue
         if pr["state"] == "CLOSED":
             w["status"] = "stuck"; w["reasons"].append("its PR was closed by a person"); continue
         if pr["headRefOid"] != w.get("head"):
@@ -484,8 +490,90 @@ def land(state):
         if pr.get("mergeable") != "MERGEABLE":
             continue
         gh("pr", "merge", str(w["pr"]), "-R", REPO, "--squash", "--match-head-commit", pr["headRefOid"])
-        w["status"] = "done"
+        w["status"] = "landed"; w["landed"] = int(time.time())
         log("MERGED", w["want"], "PR #%d" % w["pr"])
+
+
+# ---- live: what people get ------------------------------------------------------------------------------------------
+def published(slug, into):
+    """RAR main's plugin for this stack, laid in a folder as an AI's plugin host lays it. None when it is not there."""
+    names_ = git(RAR, "ls-tree", "--name-only", "origin/main", "tools/plugins/%s/" % slug).split()
+    if not names_:
+        return None
+    for name in names_:
+        if name.endswith((".py", ".json")):
+            (into / Path(name).name).write_text(git(RAR, "show", "origin/main:" + name), encoding="utf-8")
+    return into
+
+
+def live_fault(wid, w, now):
+    """(whose, why) when what RAR serves for this wish is broken, "" when it works, None when it is too soon to say.
+    whose is "agent" when the proven file itself fails, else "plugin"."""
+    slug, snake, _ = names(w["want"])
+    proven = hashlib.sha256((HOME / "tries" / (wid + ".py")).read_bytes()).hexdigest()
+    with tempfile.TemporaryDirectory() as t:
+        box, home = Path(t) / "plugin", Path(t) / "home"
+        box.mkdir(); home.mkdir()
+        if not published(slug, box):
+            return None if now - w.get("landed", 0) < CI_TIME else ("plugin", "RAR's main has no plugin for it")
+        agents = json.loads((box / "rar.json").read_text(encoding="utf-8"))["agents"]
+        if proven not in agents.values():
+            return ""   # a person has changed the agent since: theirs to look after, and never run here
+        env = {"HOME": str(home)}   # throwaway: nothing it remembers lands in this Mac's own ~/.rapp
+        rc, out = run_py([str(box / "server.py"), "--list"], cwd=str(home), env=env)
+        try:
+            tools = [x["name"] for x in json.loads(out.strip().splitlines()[-1])["tools"]]
+        except (ValueError, KeyError, IndexError):
+            tools = []
+        if rc != 0 or not tools:
+            return "plugin", "the plugin does not load: " + out.strip()[-300:]
+        for a in w.get("asks") or []:
+            try:
+                rc, out = run_py([str(box / "server.py"), "--call", tools[0], json.dumps({"ask": a["say"]})], cwd=str(home), env=env, timeout=ANSWER)
+            except subprocess.TimeoutExpired:
+                return "agent", "no answer to \"%s\" in %d seconds" % (a["say"], ANSWER)
+            if rc != 0 or not out.strip():
+                return "agent", "it fails on \"%s\": %s" % (a["say"], out.strip()[-300:] or "no answer")
+    return ""
+
+
+def live(state, now=None):
+    """Whether each landed wish works as people get it. One bad look may be this Mac or a half-written main, so a fault
+    counts the second time in a row."""
+    now = now or time.time()
+    due = [(k, w) for k, w in state["wishes"].items()
+           if w["status"] == "landed" or w.get("faults") or (w["status"] in ("done", "broken") and now - w.get("looked", 0) >= DAY)]
+    due = [(k, w) for k, w in due if w["status"] in ("landed", "done", "broken")]
+    if not due:
+        return
+    git(RAR, "fetch", "-q", "origin", "main")
+    for wid, w in due:
+        fault = live_fault(wid, w, now)
+        if fault is None:
+            continue
+        w["looked"] = int(now)
+        if not fault:
+            if w["status"] != "done":
+                log("LIVE", w["want"], "- the plugin on RAR's main answers")
+                if w["status"] == "broken":
+                    gh("issue", "close", str(w["issue"]), "-R", REPO, "--comment", "It works again as RAR serves it.", check=False)
+            w["status"], w["faults"] = "done", 0
+            continue
+        whose, why = fault
+        if w["status"] == "broken":
+            continue   # already said; looked at again tomorrow
+        w["faults"] = w.get("faults", 0) + 1
+        log("FAULT", w["want"], "-", why)
+        if w["faults"] < 2:
+            continue
+        w["status"], w["faults"] = "broken", 0
+        w["reasons"].append("live: " + why)
+        said = "What RAR serves for this wish is broken: " + why
+        gh("issue", "reopen", str(w["issue"]), "-R", REPO, "--comment", said, check=False)
+        if whose == "agent" and not w.get("undo"):   # written, and left: taking something out of RAR is a person's call
+            w["undo"] = gh("pr", "revert", str(w["pr"]), "-R", REPO, "--title", "Undo stacks: %s" % names(w["want"])[0],
+                           "--body", said + "\n\nWritten by the Wish Well. It does not merge itself.").strip()
+            log("UNDO", w["want"], w["undo"])
 
 
 # ---- the tick -------------------------------------------------------------------------------------------------------
@@ -520,6 +608,7 @@ def turn(state):
         save(state)
     part("intake", lambda: intake(state))
     part("land", lambda: land(state))
+    part("live", lambda: live(state))
     wid = next_wish(state)
     if wid:   # one build a tick: each is minutes of a strong model
         part("build", lambda: build(state, wid))
@@ -592,6 +681,7 @@ if __name__ == "__main__":
     if cmd == "tick": tick()
     elif cmd == "intake": alone(intake)
     elif cmd == "land": alone(land)
+    elif cmd == "live": alone(live)
     elif cmd == "build": alone(lambda st: build(st, next_wish(st)) if next_wish(st) else print("nothing to build"))
     elif cmd == "install": install()
     elif cmd == "uninstall": uninstall()
