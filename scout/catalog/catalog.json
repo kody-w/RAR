@@ -477,13 +477,14 @@
       ]
     },
     {
-      "bytes": 394252,
+      "bytes": 512577,
       "channel": "native",
-      "files": 16,
+      "files": 20,
       "id": "native-29",
       "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
       "skills": [
         "rar-kody-w-agent-organizer",
+        "rar-kody-w-articulation-trainer",
         "rar-kody-w-herd",
         "rar-kody-w-keeper",
         "rar-kody-w-turn-limit"
@@ -21100,6 +21101,53 @@
       "version": "1.0.0"
     },
     {
+      "bundle": "native-29",
+      "channel": "native",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.",
+      "example_args": {
+        "action": "session",
+        "minutes": 5,
+        "sound": "r"
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "e7b060c92b945e20488756b9985d09a66d261227273893e42586570fe8ea945f",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/SKILL.md"
+        },
+        {
+          "path": "articulation_trainer_agent.py",
+          "sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/articulation_trainer_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "54633ae0e2c88db567c64597bff8e894a1cb61809ce55ea87b39123000a9857e",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@kody-w/articulation_trainer_agent",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+      "linked_agent": "articulation_trainer_agent.py",
+      "parameters": {
+        "properties": {},
+        "required": [],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-kody-w-articulation-trainer",
+      "skill_sha256": "e7b060c92b945e20488756b9985d09a66d261227273893e42586570fe8ea945f",
+      "source_commit": "356f61b2e0220ab1ee04ff031f1b43c589f8f1dc",
+      "source_kind": "rar-agent",
+      "source_sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+      "version": "1.0.0"
+    },
+    {
       "bundle": "native-04",
       "channel": "native",
       "description": "Run a generic content-improvement bakeoff. Variants compete on a task; a judge scores every output on a rubric; the worst variant evolves by grafting techniques from the best.\n\nActions:\n - spawn:  initialize a bakeoff with task + variants + rubric\n - round:  run one round on demand (returns scores)\n - report: render a meta-review of the last N rounds\n - status: snapshot of one bakeoff (rounds, mutations, gap)\n - stop:   halt the background pump for a bakeoff\n - list:   every bakeoff on this machine\n - pump:   start a background pump loop (forever)\n\nStorage lives under ~/.rapp/bakeoffs/<name>/. LLM dispatch tries the local brainstem first (so model choice is yours) and falls back to Azure/OpenAI.",
@@ -29149,6 +29197,13 @@
       "identity": "@kody-w/agent_team_agent",
       "import_url": "https://github.com/kody-w/RAR/tree/main/scout/workflows/rar-kody-w-agent-team",
       "skill_name": "rar-kody-w-agent-team"
+    },
+    {
+      "file": "workflow--rar-kody-w-articulation-trainer.json",
+      "id": "f424651d772c7eaf",
+      "identity": "@kody-w/articulation_trainer_agent",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/workflows/rar-kody-w-articulation-trainer",
+      "skill_name": "rar-kody-w-articulation-trainer"
     },
     {
       "file": "workflow--rar-kody-w-bakeoff-factory.json",

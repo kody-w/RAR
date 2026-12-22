@@ -1,0 +1,38 @@
+{
+  "createdAt": "2026-12-22T03:04:50.000Z",
+  "description": "Disabled Scout workflow projected from @kody-w/articulation_trainer_agent (1.0.0). Edit inputs or schedule before enabling.",
+  "enabled": false,
+  "id": "f424651d772c7eaf",
+  "lastExecutedAt": null,
+  "name": "Articulation Trainer",
+  "schedule": {
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "hour": 9,
+    "kind": "single",
+    "minute": 0,
+    "naturalLanguage": "every weekday at 9am",
+    "time": {
+      "hour": 9,
+      "minute": 0
+    }
+  },
+  "skillNames": [
+    "rar-kody-w-articulation-trainer"
+  ],
+  "steps": [
+    {
+      "id": "1",
+      "label": "Run rar-kody-w-articulation-trainer",
+      "prompt": "Use the imported Scout skill `rar-kody-w-articulation-trainer`. It is the reversible Toasted projection of `@kody-w/articulation_trainer_agent`.\n\nRun its checksum-verified `scripts/run_agent.py`; do not recreate or paraphrase the Python behavior. Use these starting arguments:\n\n```json\n{\n  \"action\": \"session\",\n  \"minutes\": 5,\n  \"sound\": \"r\"\n}\n```\n\nIf a value is still a placeholder or a required input is missing, stop and report the exact missing field instead of inventing data. Return only the canonical agent result."
+    }
+  ],
+  "teamsNotify": "auto",
+  "triggerType": "schedule",
+  "updatedAt": "2026-12-22T03:04:50.000Z"
+}
