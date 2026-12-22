@@ -123,6 +123,16 @@ class WellTest(unittest.TestCase):
         self.assertNotIn("s0", prompts[1], "the builder does not see the test")
         self.assertIn("import subprocess  # {braces}", prompts[2]); self.assertIn("RAR refuses", prompts[2])
 
+    def test_a_moment_offline_does_not_cost_a_try(self):
+        def away(prompt, timeout=0): raise RuntimeError("model: offline")
+        real, well.ask_model, well.gh = well.ask_model, away, FakeGH([])
+        self.addCleanup(setattr, well, "ask_model", real)
+        state = {"wishes": {"a": {"want": "days until", "issue": 1, "status": "filed", "tries": 0, "reasons": []}}}
+        for _ in range(9): well.build(state, "a")
+        w = state["wishes"]["a"]
+        self.assertEqual((w["tries"], w["status"], w["reasons"]), (0, "retry", []))
+        well.build(state, "a"); self.assertEqual(w["status"], "stuck")
+
     def test_the_builder_hears_exactly_what_failed(self):
         d = well.HOME / "ghost/x"; d.mkdir(parents=True)
         (d / "talk-02.json").write_text(json.dumps({"case": {"say": "cups?", "must": "240"}, "answer": "about 9", "turns": [{}, {"calls": [{"result": "9"}]}]}))

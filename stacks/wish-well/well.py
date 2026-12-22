@@ -423,8 +423,17 @@ def build(state, wid):
             why = ghost(label, batch, agent) or judge(label)
     except Refused as e:
         why, w["detail"] = str(e), e.detail
+    except (RuntimeError, OSError, subprocess.SubprocessError) as e:
+        # Not the agent's fault: the network, GitHub, the model or this Mac's sleep. The try is given back; ten in a row
+        # mean something needs a person.
+        w["tries"] -= 1
+        w["hiccups"] = w.get("hiccups", 0) + 1
+        w["status"] = "stuck" if w["hiccups"] >= 10 else "retry"
+        log("HICCUP", want, "-", type(e).__name__, str(e)[:200])
+        return False
     except Exception as e:   # a step that broke is a refusal like any other: said, kept, and tried again
         why = "%s: %s" % (type(e).__name__, str(e)[:300])
+    w["hiccups"] = 0
     if why:
         w["reasons"].append(why)
         w["status"] = "stuck" if w["tries"] >= TRIES else "retry"
@@ -545,7 +554,8 @@ PLIST = Path.home() / "Library/LaunchAgents/com.kody-w.wish-well.plist"
 
 
 def install(every=900):
-    """Copies the well to ~/.wish-well/bin and has launchd tick it every 15 minutes."""
+    """Copies the well to ~/.wish-well/bin and has launchd tick it every 15 minutes. caffeinate keeps the Mac from
+    idling to sleep in the middle of a tick, and only then; while the Mac sleeps the well waits, and goes on after."""
     b = HOME / "bin"
     b.mkdir(parents=True, exist_ok=True)
     for f in ("well.py", "build_prompt.md", "asks_prompt.md", "heal.py"):
@@ -555,7 +565,7 @@ def install(every=900):
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0"><dict>
  <key>Label</key><string>com.kody-w.wish-well</string>
- <key>ProgramArguments</key><array><string>/usr/bin/python3</string><string>%s</string><string>tick</string></array>
+ <key>ProgramArguments</key><array><string>/usr/bin/caffeinate</string><string>-i</string><string>/usr/bin/python3</string><string>%s</string><string>tick</string></array>
  <key>StartInterval</key><integer>%d</integer>
  <key>RunAtLoad</key><true/>
  <key>EnvironmentVariables</key><dict><key>PATH</key><string>%s</string></dict>

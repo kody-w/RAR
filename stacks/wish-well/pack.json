@@ -33,12 +33,12 @@
    "sha256": "d2da8ad9b1bb2563769d7a4c85422d1ee962ba9e0341690bbeb628d8e86eaf32"
   },
   "test_well.py": {
-   "size": 11086,
-   "sha256": "3d2056997b50755e912f000483e07f5bab164bbfcc7c94857a57d8801393c52a"
+   "size": 11703,
+   "sha256": "d920ce62437a1fafae9793efe50e4ae3c424d6fc0703a092c099966677168c88"
   },
   "well.py": {
-   "size": 30551,
-   "sha256": "f6598171c2940c833a9cca11b80d6048ce0615eddb3768c94f32ce19d3cab7f8"
+   "size": 31226,
+   "sha256": "837238bc4282259cd931ee414ec58b5933c363ad6d7eb3993af3d7033595078c"
   }
  }
 }
