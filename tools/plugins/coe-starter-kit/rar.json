@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "coe-starter-kit",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/coe-starter-kit",
+  "agents": {
+    "coe_starter_kit_agent.py": "50a04db67238b2bedd3817fa3ab4225032fb050531671b5dde126881efac4fbe"
+  },
+  "also": {}
+}

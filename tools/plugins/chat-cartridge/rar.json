@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "chat-cartridge",
+  "version": "0.2.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/chat-cartridge",
+  "agents": {
+    "read_page_agent.py": "5a36597b1d418517326015955e300da2c6905cbfba9fb39cc3aca4d9fd128248"
+  },
+  "also": {}
+}

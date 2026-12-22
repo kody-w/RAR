@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "two-worlds",
+  "version": "0.1.0",
+  "description": "Keeps a person's worlds apart inside one Brainstem (personal, a side business, a day job). Every thing is placed in one world; before anything is moved, sent or published the Brainstem asks may_go and gets yes, no or ask-the-person from the person's own map, never from a guess. A crossing happens only on the person's own yes, is written down, and can be undone. One agent file, standard library...",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": [
+    "rapp",
+    "rar"
+  ]
+}

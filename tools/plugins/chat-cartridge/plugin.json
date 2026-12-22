@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "chat-cartridge",
+  "version": "0.2.0",
+  "description": "Take your chat with you. One SKILL.md any AI can read: 'wrap up' writes the chat as one plain file you own (the Brainstem chat export shape, with three next jobs after |||NEXT|||), and 'carry on' starts from that file in any other AI. An AI that carries on writes only its new turns; a small tool joins the files so nothing said earlier can change. STAGING: one relay across three vendors on one...",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": [
+    "rapp",
+    "rar"
+  ]
+}

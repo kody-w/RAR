@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "rapp-commons",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-commons",
+  "agents": {
+    "commons_agent.py": "039a2cb71500ed29a0d765c0bed1fdf18f97a4147f18b81e488ca759ab99f063"
+  },
+  "also": {}
+}

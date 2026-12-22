@@ -38,6 +38,29 @@ pinned loopback Brainstem, and install the optional external-AI callback
 drop-in. Generated files under `scout/` must never be edited by hand; change
 the source agent or `scripts/build_scout_exports.py` and regenerate.
 
+### Packs as plugins
+
+Every agent pack that needs only Python is also a plugin, made by `scripts/build_plugins.py`; the registry build rebuilds
+them on main, so a new pack needs nothing more. One folder serves each AI:
+
+```bash
+# GitHub Copilot CLI
+copilot plugin marketplace add kody-w/RAR
+copilot plugin install pocket-herd@rar
+
+# Claude Code: the plugin folders only (12 MB, not the whole registry's 700 MB)
+claude plugin marketplace add https://github.com/kody-w/RAR.git --sparse .claude-plugin tools/plugins tools/pocket-grail scout/starter
+claude plugin install pocket-herd@rar
+
+# Codex, then install it in the app
+codex plugin marketplace add kody-w/RAR --sparse .claude-plugin --sparse tools/plugins
+```
+
+Any other client of Agent Plugins 1.0 reads `tools/plugins/<name>/plugin.json`; any MCP client can run
+`python3 tools/plugins/<name>/server.py`. A plugin is the pack's own files, unchanged, and refuses to run a file whose
+fingerprint is not the one RAR lists. `tools/plugins/index.json` says which packs are left out and why. Never edit `tools/plugins/`
+by hand.
+
 For marketplace changes, run:
 
 ```bash

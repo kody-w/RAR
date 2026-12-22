@@ -1,0 +1,8 @@
+{
+  "name": "pocket-herd",
+  "version": "1.1.0",
+  "description": "Hatches a buddy for each chat: a ghost with its own identity, name, stats and memory, that belongs to that chat alone and is there again when you resume it. It lives on this computer.",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": { "name": "Kody Wildfeuer" }
+}

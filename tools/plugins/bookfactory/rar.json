@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "bookfactory",
+  "version": "0.3.1",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/bookfactory",
+  "agents": {
+    "bookfactory_agent.py": "2678db00b7586e5946996bb8689f48ffd50b07fb9788b0442228cdd2767c0c0f"
+  },
+  "also": {}
+}

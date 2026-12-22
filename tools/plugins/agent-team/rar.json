@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "agent-team",
+  "version": "0.1.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/agent-team",
+  "agents": {
+    "agent_team_agent.py": "c950b295557f7d25471aeff87b5caac9b51cf49633d9f71108c6e80d24db947f"
+  },
+  "also": {}
+}

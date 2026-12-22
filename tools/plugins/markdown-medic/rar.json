@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "markdown-medic",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/markdown-medic",
+  "agents": {
+    "markdown_medic_agent.py": "68c349d82161b59278bb31dbbafad199f23d1cabba2487c9d0d79f0dfc68882f"
+  },
+  "also": {}
+}

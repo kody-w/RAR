@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "money-watch",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/money-watch",
+  "agents": {
+    "money_watch_agent.py": "b0d722471a508a83448911da7cccdfc5cdb85fbe204ebcdeda2f8de5e07b2657"
+  },
+  "also": {}
+}

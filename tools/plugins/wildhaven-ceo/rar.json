@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "wildhaven-ceo",
+  "version": "0.1.1",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/wildhaven-ceo",
+  "agents": {
+    "wildhaven_ceo_agent.py": "f8417b78c6fa35caff4b9484611aff2818f2b31b67733a6854a56e4bab3c8362"
+  },
+  "also": {}
+}

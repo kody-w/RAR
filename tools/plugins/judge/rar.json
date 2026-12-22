@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "judge",
+  "version": "1.2.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/judge",
+  "agents": {
+    "regression_judge_agent.py": "bd66af0633b21b789e4c9281aff1a10113a7e06dd6ae885f92a7ac41987d96de"
+  },
+  "also": {}
+}

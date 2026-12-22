@@ -1,0 +1,19 @@
+{
+  "name": "brainstem-buddy",
+  "version": "0.14.0",
+  "description": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-written voice. Brings in a Claude Code buddy from its card, and shows beside Claude Code's prompt...",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "mcpServers": {
+    "rar-brainstem-buddy": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server.py"
+      ]
+    }
+  }
+}

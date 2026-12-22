@@ -1,0 +1,11 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "organism-lifecycle",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/organism-lifecycle",
+  "agents": {
+    "egg_hatcher_agent.py": "c4b31f7bb445324c13b54bac009d2bb4f34de8212a3c6ca60757602254b348cf",
+    "twin_agent.py": "ca59d24cc598580225532ed9cbe5932dcc37957f77325d2dfccbe78a92826460"
+  },
+  "also": {}
+}

@@ -1,0 +1,19 @@
+{
+  "name": "brain",
+  "version": "0.1.1",
+  "description": "Four agents that let a Brainstem sense itself: which agents fire together, learned reflexes you arm yourself, which agents keep failing, and your coding before and after the Brainstem. Includes a skill so any AI can host the agents itself.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "mcpServers": {
+    "rar-brain": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server.py"
+      ]
+    }
+  }
+}

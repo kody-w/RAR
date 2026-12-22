@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "private-mode",
+  "version": "1.0.3",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/private-mode",
+  "agents": {
+    "private_mode_agent.py": "66ad79114bf1f3426826bba084c5257df3cbcf10df0460069e46212fbd5ce0c7"
+  },
+  "also": {}
+}

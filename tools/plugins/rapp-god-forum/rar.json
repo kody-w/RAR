@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "rapp-god-forum",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-god-forum",
+  "agents": {
+    "forum_agent.py": "b5a98826f4698b0082dc1c5164af0ed4441f64be9bd2571b505f859ce8a08f04"
+  },
+  "also": {}
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "brainstem-buddy",
+  "version": "0.14.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/brainstem-buddy",
+  "agents": {
+    "buddy_agent.py": "ea7f5b77a153607d506bcb55b4d9c56f87792021473d6d9d50ece5483a54912c"
+  },
+  "also": {
+    "agents/brainstem_buddy/buddy.py": {
+      "file": "buddy.py",
+      "sha256": "646b102ba131d7f1956a8becc00d2d7c080e268a8fa301f45dbd5b4a7f20d3f7"
+    },
+    "agents/brainstem_buddy/card.py": {
+      "file": "card.py",
+      "sha256": "9e9e6912c74511b88243f9413fa10afdcbf1db11a12380c164ec97d2f7503eb9"
+    },
+    "agents/brainstem_buddy/carry.py": {
+      "file": "carry.py",
+      "sha256": "e2c6f5aaaa68993209d8348e7a7bbb915c42cd142b79fe3bcec7926bdad99a3d"
+    },
+    "agents/brainstem_buddy/digest.py": {
+      "file": "digest.py",
+      "sha256": "a69f92cf85833bb3073c0affb141c8b6f0bb68d1ff4cba077ca1df84b9b232d7"
+    },
+    "agents/brainstem_buddy/ear/ear.py": {
+      "file": "ear/ear.py",
+      "sha256": "4ca8552673ff9b135bbd9877375025822ebf0cbf7729af8a900f39276eef57a2"
+    },
+    "agents/brainstem_buddy/ear/ocr.swift": {
+      "file": "ear/ocr.swift",
+      "sha256": "8b3c23f23586f73a10670497a1433e8a27893287396432e6b8b3624d2a0362f1"
+    },
+    "agents/brainstem_buddy/ear/test_ear.py": {
+      "file": "ear/test_ear.py",
+      "sha256": "bc1cc5430999211cb2f08fb295451cf6cb93f132d893e000b5280ef096b0b5f9"
+    },
+    "agents/brainstem_buddy/frames.py": {
+      "file": "frames.py",
+      "sha256": "f898159f6b0c7bc67928c65d1ffbe805ce5ed2d2e863cbc83683c326224de3a6"
+    },
+    "agents/brainstem_buddy/handson.py": {
+      "file": "handson.py",
+      "sha256": "c173a30d0482709af3626bf521966d750270e015da9c39987ba746afeb32f20e"
+    },
+    "agents/brainstem_buddy/herd/heal.py": {
+      "file": "herd/heal.py",
+      "sha256": "1f679496f7dc1e008d7b3428cfa400f7061aa7b2bf3b7cf0f61e385549126c79"
+    },
+    "agents/brainstem_buddy/herd/pack.json": {
+      "file": "herd/pack.json",
+      "sha256": "daf2add1b20912766e31497dbc5cd4c4dac19ef5d7cd1ae714adf1d0e4d8f50e"
+    },
+    "agents/brainstem_buddy/herd/souls/claude-code.md": {
+      "file": "herd/souls/claude-code.md",
+      "sha256": "0aa6f8ca675ecfe2a0c18406b94faa0d18d04f757979e8d8af2d9cea64c089d7"
+    },
+    "agents/brainstem_buddy/herd/souls/personal.md": {
+      "file": "herd/souls/personal.md",
+      "sha256": "abe12f081b6e26dec203ec93414919dfe5d5cc0a50a156b1b0cfd37c0dd97631"
+    },
+    "agents/brainstem_buddy/herd/souls/venture.md": {
+      "file": "herd/souls/venture.md",
+      "sha256": "2fc1a2102f02ea7b1c598a10b520040ddc09b44eb92fed2ebd60ee2a8f28650c"
+    },
+    "agents/brainstem_buddy/herd/souls/work.md": {
+      "file": "herd/souls/work.md",
+      "sha256": "c5ea18bb68148f389c6f11fe788aba50c7d90faa453257cccac724b6e36b00bd"
+    },
+    "agents/brainstem_buddy/herd/test_send_rars.py": {
+      "file": "herd/test_send_rars.py",
+      "sha256": "6c7883fd3e90c8eadd8fc3dd71eb38ff31c4ac08c29371f838f92794700e176b"
+    },
+    "agents/brainstem_buddy/worlds.py": {
+      "file": "worlds.py",
+      "sha256": "cdc862860fbf6a3166e3911b388ccf9ee1adf1ed8065f1ca8b311bc770247479"
+    }
+  }
+}

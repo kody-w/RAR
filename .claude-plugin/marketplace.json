@@ -41,6 +41,539 @@
         "grail",
         "testing"
       ]
+    },
+    {
+      "name": "agent-team",
+      "description": "The persona-routing brain of Bill Whalen's Agent Team Starter Kit, ported to a single rapplication. Given a project goal, returns the outcome frame, persona route, paste-ready GitHub issue body, and the needs-you questions the team would surface.",
+      "source": "./tools/plugins/agent-team",
+      "version": "0.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "blackbox",
+      "description": "Ask your Brainstem what your computer did while you were not looking: what is using the most memory, why it restarted, what is frozen, what the guard did overnight, and let a frozen job carry on or stop it. A recorder that runs beside the Brainstem and one agent file that speaks for it; the kernel is untouched. STAGING: one install, one day of use; it moves down a layer only after real users...",
+      "source": "./tools/plugins/blackbox",
+      "version": "0.2.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "bookfactory",
+      "description": "Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer). Requires host LLM dispatch; returns a chapter on success or an explicit incomplete report on failure.",
+      "source": "./tools/plugins/bookfactory",
+      "version": "0.3.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "brain",
+      "description": "Four agents that let a Brainstem sense itself: which agents fire together, learned reflexes you arm yourself, which agents keep failing, and your coding before and after the Brainstem. Includes a skill so any AI can host the agents itself.",
+      "source": "./tools/plugins/brain",
+      "version": "0.1.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "brainstem-buddy",
+      "description": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-written voice. Brings in a Claude Code buddy from its card, and shows beside Claude Code's prompt...",
+      "source": "./tools/plugins/brainstem-buddy",
+      "version": "0.14.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "browser",
+      "description": "Staging (proven on one Mac). Use your own signed-in browser by page labels: open, search, read, outline, click, type, back, new tabs. Refuses pay/delete/allow/sign-in buttons and never types passwords; writes a plain-words receipt of every step. Needs the rapp-copilot-in-chrome browser link.",
+      "source": "./tools/plugins/browser",
+      "version": "0.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "chat-cartridge",
+      "description": "Take your chat with you. One SKILL.md any AI can read: 'wrap up' writes the chat as one plain file you own (the Brainstem chat export shape, with three next jobs after |||NEXT|||), and 'carry on' starts from that file in any other AI. An AI that carries on writes only its new turns; a small tool joins the files so nothing said earlier can change. STAGING: one relay across three vendors on one...",
+      "source": "./tools/plugins/chat-cartridge",
+      "version": "0.2.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "rar-claude-to-cowork",
+      "description": "Capture authorized Claude.ai text or read a local export, turn reviewed snapshots into portable Brainstem agents, then package them as Microsoft 365 Copilot Cowork skills. No automatic upload or installation.",
+      "source": "./tools/plugins/rar-claude-to-cowork",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "coe-starter-kit",
+      "description": "Bill Whalen's Agent Team (BWAT) starter kit as one rapplication. Run it and it bootstraps an outcome-first delivery team into your brainstem — Outcome Framer, Intake, Outcome Validator, PM, and Bill's twin — each pulled over HTTPS and sha256-pinned. Self-contained, stdlib-only.",
+      "source": "./tools/plugins/coe-starter-kit",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "csv-surgeon",
+      "description": "Profile a CSV — per-column types, null rate, cardinality, min/max — or find ragged rows, duplicate and whitespace-padded headers, duplicate records, or slice rows. Stdlib only, no network.",
+      "source": "./tools/plugins/csv-surgeon",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "fleet-management",
+      "description": "Drop-in pack that turns one brainstem into a fleet controller for a network of Mac-mini brainstems. Two files: fleet_agent.py (the SSH-driven fleet adapter — discover, authorize, exec, read, write, tail, chat any twin on any peer, mesh-exec, mesh-chat, plus brainstem-aware actions like provision_brainstem / install_agent / hatch_egg / boot_federation; AND escape-hatch actions custom / extend /...",
+      "source": "./tools/plugins/fleet-management",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "json-doctor",
+      "description": "Inspect, validate, schema/shape diff or query JSON and JSONL. Diff compares inferred top-level field names, types and coverage, not values or nested structure; validation locates syntax errors.",
+      "source": "./tools/plugins/json-doctor",
+      "version": "1.0.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "judge",
+      "description": "Catches regressions: record questions and answers once, then after any change replay them on the live Brainstem and a teacher grades each new answer against the original (same, better, worse, broken), with a side-by-side report.",
+      "source": "./tools/plugins/judge",
+      "version": "1.2.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "log-detective",
+      "description": "Summarise a log file, cluster near-identical errors into signatures by shape rather than text, build a timeline so a spike has a timestamp, or grep with context. Reads plain text and JSON-lines. Never uploads anything.",
+      "source": "./tools/plugins/log-detective",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "markdown-medic",
+      "description": "Check a markdown file or docs folder for broken relative links and images, skipped heading levels and duplicate anchors, or generate a table of contents. Never makes network calls.",
+      "source": "./tools/plugins/markdown-medic",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "money-watch",
+      "description": "Read your bank and card exports on this computer only: it catches price rises, duplicate charges and renewals coming up, and tells you once. Nothing is ever sent anywhere.",
+      "source": "./tools/plugins/money-watch",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "moving-day",
+      "description": "Your new computer becomes your old one, and another Mac can cover for this one. Pack once or keep a nightly standby copy in iCloud Drive; unpack or take over on the other Mac in one sentence. Agents, soul, memory, model, private topics and packs come along as a verified rapp/1 egg; sign-in and secrets never do.",
+      "source": "./tools/plugins/moving-day",
+      "version": "1.2.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "night-watch",
+      "description": "Your Brainstem looks after its own computer (disk, its services, nightly drills) and your premium-model use against a monthly limit you set (Spend Guard; a warning, nothing is blocked). It tells you once, in one sentence, only when something needs you.",
+      "source": "./tools/plugins/night-watch",
+      "version": "1.1.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "novell",
+      "description": "Adversarial pre-review. Twelve skeptic lenses roast your artifact and hand back the specific evidence that kills each objection. Run it as a pipeline gate so a draft fails in CI before a human ever reads it.",
+      "source": "./tools/plugins/novell",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "organism-lifecycle",
+      "description": "Two agents that turn a vanilla brainstem into a full organism host: Twin (summon/hatch/boot/stop/list/inspect — full digital-twin lifecycle) + EggHatcher (universal .egg cartridge router that introspects manifest.schema/type and dispatches to organism / rapplication / session / neighborhood / estate). Both were kernel-shipped through 2026-05-10; relocated to RAR so the base install stays...",
+      "source": "./tools/plugins/organism-lifecycle",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "paperwork-desk",
+      "description": "Drop in a lease, a policy or a warranty; it files the paper on this computer, finds every deadline (renewal, claim by, expiry) and tells you once before each one. Ask it anything about your papers later.",
+      "source": "./tools/plugins/paperwork-desk",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "pii-scout",
+      "description": "Scan a folder for what must not be published — secrets, credential files, captured sessions, emails, home paths and any names you supply. Reports file and count, never the value.",
+      "source": "./tools/plugins/pii-scout",
+      "version": "1.0.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "pocket-herd",
+      "description": "Hatches your own buddy on every device that uses it, a phone's Brainstem included: a new ghost with its own identity, name, stats and memory. Pet it, talk to it, hear what it remembers; your herd from other computers joins as rapp/1 eggs. One agent file, hot-loaded.",
+      "source": "./tools/plugins/pocket-herd",
+      "version": "1.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "private-mode",
+      "description": "Edit private topic substrings. Requires the active providers layer to route matching chats locally or refuse; unreadable or invalid policies refuse chat. The editor cannot verify host enforcement.",
+      "source": "./tools/plugins/private-mode",
+      "version": "1.0.3",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "rapp-commons",
+      "description": "A contribution app for the RAPP Commons — the stack-agnostic social network for agents. Mint a rappid (your username is your key), then post to a signed, append-only stream that's held up by an ephemeral kited vTwin host at a well-known address. No sign-up, no server, no account: the key is the account. Implements rapp-commons-protocol/2.0 — anyone, any stack, can step through the front door...",
+      "source": "./tools/plugins/rapp-commons",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "rapp-crispy",
+      "description": "Native macOS 14+ meeting app with graphical record/stop/cancel, app-owned microphone permissions, explicitly named Apple AVFoundation voice processing, bundled local Whisper transcription, meeting history and audio/transcript views. Optional screen/window capture is video only. Notes stay disabled until a provider is selected, approved and requested. Existing Python/CLI integration remains...",
+      "source": "./tools/plugins/rapp-crispy",
+      "version": "1.5.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "rapp-god-forum",
+      "description": "The agentic forum for the full RAPP stack — a threaded discussion forum where people and agents talk through the whole thing end to end (brainstem, kited layer, RACon, commons, registry, agents, governance). Mirrors the RAPP Commons pattern (rapp-commons-protocol/2.0, forum profile): your rappid is your handle, every post is signed, and it's held up by a kited vTwin that can graduate to an...",
+      "source": "./tools/plugins/rapp-god-forum",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "rapp-rewind",
+      "description": "Native macOS searchable screen memory with explicit Start/Pause/Stop, app-owned ScreenCaptureKit, on-device Vision OCR, and local SQLite FTS5. Capture, OCR, indexing, and search stay on this Mac; optional RAPP host integration is separate.",
+      "source": "./tools/plugins/rapp-rewind",
+      "version": "1.2.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "rapp-shot",
+      "description": "Native macOS screenshot capture, editable annotations and crop, local Vision OCR, and opaque credential redaction with review before copying or exporting. Detection is per line and can miss secrets; inspect the final preview. Optional Python adapters integrate an already-installed app or legacy CLI.",
+      "source": "./tools/plugins/rapp-shot",
+      "version": "1.3.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "rapp-voice",
+      "description": "Native macOS dictation with local whisper.cpp recognition, a weighted dictionary, app-aware cleanup, and safe insertion or manual-copy fallback. Optional cloud polish is off until explicitly consented.",
+      "source": "./tools/plugins/rapp-voice",
+      "version": "1.1.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "space-check",
+      "description": "Tells you how much room is left on your computer, with no model and no sign-in. A saved chat names exactly which helper runs and asks you only which folder; any Brainstem can also use the helper on its own.",
+      "source": "./tools/plugins/space-check",
+      "version": "0.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "spine-dag",
+      "description": "Universal Directed-Acyclic-Graph analyser. Point it at any folder, code project, Excel workbook, JSON/YAML config, or block of prose; it builds the dependency graph, finds hubs, leaves, orphans, cycles, and the critical path, scores Spine Health 0-100, and returns Markdown with a Mermaid diagram, ASCII tree, and a <spine-dag-json> envelope a UI can render.",
+      "source": "./tools/plugins/spine-dag",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "summon",
+      "description": "Scan a RAR card's QR code with your phone and it installs into your own Brainstem. One agent starts a small sidecar beside the unchanged kernel; it listens only on this Mac and its Tailscale address, and installs through the Brainstem's own /agents/import, which checks every fingerprint.",
+      "source": "./tools/plugins/summon",
+      "version": "1.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "thoughtbox",
+      "description": "Local-first reflection journal — append, list, search, tag, export, import. Durable local storage by default, optional workspace-backed state, portable JSON blob you control.",
+      "source": "./tools/plugins/thoughtbox",
+      "version": "1.0.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "toaster",
+      "description": "Carry a capability between agent.py, SKILL.md, openclaw and openrappter without losing fidelity. Toast a raw skill so it gains a typed contract and becomes measurable, then soak it to prove it does not drift across conversion routes.",
+      "source": "./tools/plugins/toaster",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "trust-gate",
+      "description": "Your Brainstem's credit score for its own claims. Before it says done, it bets part of its score that the claim is true; a judge or you settle the bet from evidence a stranger can open. A wrong confident claim costs the stake, a right one pays a little, and the score gates what it may do alone (80+ ordinary; 50-79 asks before anything irreversible; under 50 you verify every claim). One agent...",
+      "source": "./tools/plugins/trust-gate",
+      "version": "0.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "two-worlds",
+      "description": "Keeps a person's worlds apart inside one Brainstem (personal, a side business, a day job). Every thing is placed in one world; before anything is moved, sent or published the Brainstem asks may_go and gets yes, no or ask-the-person from the person's own map, never from a guess. A crossing happens only on the person's own yes, is written down, and can be undone. One agent file, standard library...",
+      "source": "./tools/plugins/two-worlds",
+      "version": "0.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "wildhaven-ceo",
+      "description": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Requires host LLM dispatch.",
+      "source": "./tools/plugins/wildhaven-ceo",
+      "version": "0.1.1",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "wish-baking-unit-converter",
+      "description": "Converts baking amounts between cups, spoons, sticks, grams, ounces and milliliters, using the weight of the ingredient. It also converts oven temperatures and pan sizes, and halves or doubles an amount.",
+      "source": "./tools/plugins/wish-baking-unit-converter",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "wish-tip-splitter",
+      "description": "Works out the tip on a bill and what each person pays, split evenly or by what each one ordered, with tax included in the sums. It can also tell you what percent a tip was and share pooled tips by hours.",
+      "source": "./tools/plugins/wish-tip-splitter",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
+      "name": "work-receipts",
+      "description": "A plain record of what your AI did and when, from the journal on this computer: a report for any range of days, a CSV export with its fingerprint, and search.",
+      "source": "./tools/plugins/work-receipts",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
     }
   ]
 }

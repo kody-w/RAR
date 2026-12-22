@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "moving-day",
+  "version": "1.2.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/moving-day",
+  "agents": {
+    "moving_day_agent.py": "41c60f298b0fad8b73a935463ab78786606e6b068ec63fed97c550d148b15a3b"
+  },
+  "also": {}
+}

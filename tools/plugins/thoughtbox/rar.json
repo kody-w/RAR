@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "thoughtbox",
+  "version": "1.0.1",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/thoughtbox",
+  "agents": {
+    "thoughtbox_agent.py": "c2fba98adfdd3eeede27a1dbf1103dfae4f7a3655901de03ef68f06597e1d73f"
+  },
+  "also": {}
+}

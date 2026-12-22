@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "json-doctor",
+  "version": "1.0.1",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/json-doctor",
+  "agents": {
+    "json_doctor_agent.py": "05b7aa1d4325ba038b890c0747889b7f942e7830facf0527909cd8dac127739f"
+  },
+  "also": {}
+}

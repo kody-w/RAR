@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "novell",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/novell",
+  "agents": {
+    "novell_agent.py": "3c49a6cb033ecdc343190e57d36476840b11af4eb7500eb5638df5f9d5fccf91"
+  },
+  "also": {}
+}

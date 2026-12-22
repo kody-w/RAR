@@ -26,6 +26,8 @@ on:
       - 'scripts/static_api.py'
       - 'scripts/build_static_api.py'
       - 'scripts/build_front_page.py'
+      - 'scripts/build_plugins.py'
+      - 'scripts/plugin_server.py'
       - 'tools/stamp_ticket.py'
       - 'tools/build_agent_pages.py'
       - 'tools/sync_layers.py'
@@ -171,6 +173,12 @@ jobs:
       - name: Verify the rebuilt headless static API
         run: python scripts/build_static_api.py --check
 
+      # Every pack that can stand alone, as a plugin for any AI that takes plugins. Reads the packs; runs none of them.
+      - name: Rebuild plugins
+        run: |
+          python scripts/build_plugins.py
+          python scripts/build_plugins.py --check
+
       # Card faces (cards/CARDS.md §8): artists' art for cards, resolved per card
       # from cards/faces/<pack>/pack.json. Built after cards.json, which names the cards.
       - name: Install the card signature checker
@@ -213,6 +221,7 @@ jobs:
                   api/v1/status.json api/v1/badge.json \
                   api/v1/audience api/v1/index.json api/v1/agent api/v1/sprite
           git add versions api/v1/front.json
+          git add -A tools/plugins .claude-plugin/marketplace.json
           python scripts/tombstone.py --list | while IFS= read -r stub; do git add -- "$stub"; done
           git diff --cached --quiet || git commit -m "Auto-build registry.json [skip ci]"
           git push

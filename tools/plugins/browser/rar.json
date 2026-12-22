@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "browser",
+  "version": "0.1.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/browser",
+  "agents": {
+    "browser_agent.py": "474930b219e4649634a466b33108b7d837ef762cac3a5dee7a282a3c9ce090b2"
+  },
+  "also": {}
+}

@@ -1,13 +1,14 @@
-"""Buddy Herd: your buddies (one per world, each its own species and its own RAR card) on any Brainstem, a phone's
-included: list them, pet one, talk to one, hear what one remembers. Every buddy arrives as its rapp/1 organism egg
-and everything done with it is kept as rapp/1 frames in its own stream for this device."""
+"""Buddy Herd: this file is a buddy species. The first time a device uses it, a new ghost hatches there: one of a kind,
+with its own rapp/1 identity, name, stats and memory, and it stays that device's buddy from then on. Buddies you keep
+elsewhere join it as their rapp/1 organism eggs. List them, pet one, talk to one, hear what one remembers. Everything
+done with a buddy is kept as rapp/1 frames in its own stream for this device."""
 
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/buddy_herd",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "display_name": "Buddy Herd",
-    "description": "Your buddy herd on this Brainstem: list them, pet one, talk to one, or hear what one remembers. Each buddy arrives as its rapp/1 egg.",
+    "description": "Hatches your own buddy on every device that uses it: a new ghost with its own name, stats and memory. Pet it, talk to it, or hear what it remembers; buddies from your other computers join as rapp/1 eggs.",
     "author": "Kody Wildfeuer",
     "tags": ["buddy", "herd", "rapp1", "ai-raptr", "pip"],
     "category": "general",
@@ -35,13 +36,19 @@ except ImportError:
             def __init__(self, name=None, metadata=None):
                 self.name, self.metadata = name, metadata or {}
 
-# How it works. Each buddy's egg is taken out of its own RAR card on the person's Mac (brainstem-buddy) and arrives
+# How it works. This file is the species; a buddy is one of its kind. hatch_here() runs on the first use, never when the
+# file is only loaded: it mints a new rappid (random, once), rolls a name, a rarity and stats, and writes the newborn's
+# room, "here". An update of this file, or the same one brought in again, finds it there and leaves it alone. Moving a
+# whole Brainstem moves its buddy; copying only this file hatches another.
+# Buddies from elsewhere: each one's egg is taken out of its own RAR card on the person's Mac (brainstem-buddy) and arrives
 # here; nothing of the Mac's memory comes with it (Kody, 2026-12-21: cards may go to the phone, each world's memory
 # facts stay on the Mac). Hatching checks the egg with rapp/1 and keeps, per world: its soul, its card, and the stream
 # it came with (read only). What happens here (a pet, a word, its answer) goes into the buddy's OWN stream for this
 # device: the same rappid, instance "pip", so it never forks the Mac's. Only registered kinds are written:
 # memory.save (its card) and memory.chat-turn. One file, like every agent: rapp/1 is RAPP's own rapp.py, pasted in
 # unchanged between the two markers below; the self-test checks its fingerprint.
+SPECIES = "ghost"
+HERE = "here"                                                    # the world of the buddy born on this device
 RAPP_SHA256 = "3c942991759fe2bc8b26ad3fe306040e0572e7847b7ba1e7e1035b15d350cd62"
 
 # ===== rapp/1: RAPP's rapp.py, unchanged (github.com/kody-w/rapp-1) =====
@@ -1517,7 +1524,7 @@ def hatch_arrived():
     refused = []
     for egg in sorted(e for d in _drops() for e in d.glob("*.egg")):
         world = _word(egg.stem)
-        if not world:
+        if not world or world == HERE:                           # no egg may take the place of the one born here
             continue
         room = home() / world
         blob = egg.read_bytes()
@@ -1558,6 +1565,52 @@ def hatch(world, blob):
     return rid, card
 
 
+def place():
+    """Where a newborn says it was born: a device, unless its host names something smaller (a chat: HERD_PLACE)."""
+    return os.environ.get("HERD_PLACE") or "on this device"
+
+
+RARITIES = (("common", 60), ("uncommon", 25), ("rare", 10), ("epic", 4), ("legendary", 1))
+NAMES = ("Wisp", "Mote", "Fennel", "Juno", "Biscuit", "Quill", "Nib", "Sable", "Tansy", "Ozzie", "Pockets", "Lumen",
+         "Ziggy", "Bramble", "Clove", "Dot", "Rook", "Nimbus", "Taro", "Fig", "Hush", "Lantern", "Murmur", "Sprig")
+
+
+def hatch_here():
+    """The first use on a device hatches a new individual there. -> its card when it was born just now, else None."""
+    room = home() / HERE
+    if (room / "card.json").is_file():
+        return None
+    test = os.environ.get("RAPPLEOS_BIRTH")                      # a rappid, only for tests: the same birth every time
+    rng = random.Random(test) if test else random.SystemRandom()
+    rid = test or mint_rappid("local", SPECIES)
+    if not rappid_valid(rid):
+        raise ValueError("its rappid is not valid")
+    rarity = rng.choices([r for r, _ in RARITIES], weights=[w for _, w in RARITIES])[0]
+    low = [r for r, _ in RARITIES].index(rarity) * 6             # a rarer buddy is a little more of everything
+    stats = {k: rng.randint(low + 3, low + 60) for k in STATS}
+    stats[rng.choice(STATS)] = rng.randint(70, 99)               # and each has one thing it is very much
+    taken = {b["name"] for b in herd()}
+    card = {"name": rng.choice([n for n in NAMES if n not in taken] or NAMES), "species": SPECIES, "rarity": rarity,
+            "stats": stats, "hatched": _now()[:10]}
+    home().mkdir(parents=True, exist_ok=True)
+    tmp = home() / ("%s.%d.hatching" % (HERE, os.getpid()))
+    shutil.rmtree(tmp, ignore_errors=True)
+    tmp.mkdir()
+    (tmp / "rappid.txt").write_text(rid + "\n")
+    (tmp / "soul.md").write_text("# %s\n\nA %s, born %s.\n" % (card["name"], SPECIES, place()), encoding="utf-8")
+    (tmp / "card.json").write_text(json.dumps(card, ensure_ascii=False, indent=1), encoding="utf-8")
+    first = _next("memory.save", rid + ":" + INSTANCE, [], {"what": "card", "card": card})
+    (tmp / "pip-stream.jsonl").write_text(json.dumps(first, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    try:
+        os.rename(tmp, room)                                     # whole or not at all; if another call hatched first, its buddy stays
+    except OSError:
+        shutil.rmtree(tmp, ignore_errors=True)
+        if not (room / "card.json").is_file():
+            raise
+        return None
+    return card
+
+
 def _check_stream(lines, sid=None):
     head = None
     for i, line in enumerate(l for l in lines if l.strip()):
@@ -1591,7 +1644,7 @@ def find(words, buddies=None):
     s = " " + " ".join(re.sub(r"[^a-z0-9-]+", " ", str(words or "").lower()).split()) + " "
     for key in ("name", "world", "species"):
         for b in buddies:
-            if b[key] and " %s " % b[key].lower() in s:
+            if b[key] and b[key] != HERE and " %s " % b[key].lower() in s:   # "here" is a word people say, not a name
                 return b
     return None
 
@@ -1676,14 +1729,26 @@ def line_for(b, mood, rng=None):
 
 def run(ask="", buddy="", say="", rng=None):
     refused = hatch_arrived()
+    born = hatch_here()
+    out = _do(ask, buddy, say, rng) + "".join(" (%s could not hatch: %s)" % (w, why) for w, _, why in refused)
+    if born:
+        out = "A new %s just hatched %s: %s, %s, the only one like it. " % (SPECIES, place(), born["name"], born["rarity"]) + out
+    return out
+
+
+OURS = r"(?:my|our|the) (?:\w+ )?(?:buddy|ghost|pet)"
+
+
+def _do(ask, buddy, say, rng):
     buddies = herd()
-    note = "".join(" (%s could not hatch: %s)" % (w, why) for w, _, why in refused)
-    if not buddies:
-        return "No herd on this phone yet. Its buddies come from your Mac." + note
+    note = ""
     low = str(ask or "").lower()
-    b = find(buddy, buddies) if str(buddy).strip() else find(ask, buddies)
+    b = find(buddy, buddies) if str(buddy).strip() else None
+    b = b or find(ask, buddies)
+    if b is None and re.search(r"\b%s\b" % OURS, low):          # "my buddy", unnamed: the one born here
+        b = next((x for x in buddies if x["world"] == HERE), None)
     if b is None:
-        return "Your herd: " + "; ".join("%s the %s (%s)" % (x["name"], x["species"], x["world"]) for x in buddies) + "." + note
+        return "Your herd: " + "; ".join("%s the %s (%s)" % (x["name"], x["species"], "born here" if x["world"] == HERE else x["world"]) for x in buddies) + "." + note
     if re.search(r"\b(pet|pat|stroke|scratch|cuddle|hug)\b", low):
         a = line_for(b, "pet", rng)
         append(b, {"role": "user", "content": "*pets %s*" % b["name"], "speaker": "person", "on": "pip"})
@@ -1693,8 +1758,8 @@ def run(ask="", buddy="", say="", rng=None):
         got = turns(b)
         if not got:
             return "%s has no talk to remember yet." % b["name"]
-        return "%s remembers: " % b["name"] + " | ".join("%s: %s" % (who, c[:120]) for _, who, c in got)
-    told = re.match(r"(?i)^.*?\b(tell|ask|say to|talk to)\s+\S+\s*:?\s*(.+)$", str(ask))   # "tell Bolt the release went out"
+        return "%s remembers: " % b["name"] + " | ".join("%s: %s" % (who, c[:400]) for _, who, c in got)
+    told = re.match(r"(?i)^.*?\b(tell|ask|say to|talk to)\s+(?:%s|\S+)\s*:?\s*(.+)$" % OURS, str(ask))   # "tell Bolt the release went out"
     words = str(say or "").strip() or (told.group(2).strip() if told else "")
     if words:
         a = line_for(b, "any", rng)
@@ -1702,7 +1767,8 @@ def run(ask="", buddy="", say="", rng=None):
         append(b, {"role": "assistant", "content": a, "speaker": b["name"], "voice": "canned"})
         return "%s: %s" % (b["name"], a)
     st = b["card"].get("stats") or {}
-    return "%s the %s, %s world, %s. %s" % (b["name"], b["species"], b["world"], b["card"].get("rarity", "common"),
+    where = "born " + place() if b["world"] == HERE else b["world"] + " world"
+    return "%s the %s, %s, %s. %s" % (b["name"], b["species"], where, b["card"].get("rarity", "common"),
                                             ", ".join("%s %s" % (k, st[k]) for k in STATS if k in st))
 
 
@@ -1712,7 +1778,7 @@ class BuddyHerd(BasicAgent):
         self.answers_to = ["herd", "buddies", "buddy", "my buddies"] + [x["name"].lower() for x in herd()]
         self.metadata = {
             "name": self.name,
-            "description": "The person's buddy herd: list them, pet one, talk to one, or hear what one remembers.",
+            "description": "The person's own buddy, a ghost that hatches on this device the first time it is used, and the rest of their buddy herd: hatch it, list them, pet one, talk to one, or hear what one remembers.",
             "parameters": {"type": "object", "properties": {
                 "ask": {"type": "string", "description": "The person's own words, like 'pet Ghost' or 'what does Juno remember'"},
                 "buddy": {"type": "string", "description": "The buddy's name or world, when the person named one"},
@@ -1738,6 +1804,8 @@ if __name__ == "__main__":  # self-test: a made-up buddy's egg, hatched and live
     with tempfile.TemporaryDirectory() as d:
         os.environ["RAPPLEOS_HERD"] = d
         os.environ["RAPPLEOS_NOW"] = "1797868800"
+        os.environ.pop("RAPPLEOS_BIRTH", None)
+        os.environ.pop("HERD_PLACE", None)
         rid = mint_rappid("test", "wisp")
         sid = rid + ":mac"
         card = {"name": "Wisp", "species": "ghost", "rarity": "common", "stats": {"debugging": 5, "patience": 50, "chaos": 80, "wisdom": 20, "snark": 30}}
@@ -1753,7 +1821,7 @@ if __name__ == "__main__":  # self-test: a made-up buddy's egg, hatched and live
         rng = random.Random(1)
         checks = 0
         assert _carried_rapp_sha() == RAPP_SHA256; checks += 1   # the rapp/1 code above is RAPP's rapp.py, unchanged
-        out = run("who's in my herd", rng=rng); assert "Wisp the ghost (testing)" in out, out; checks += 1
+        out = run("who's in my herd", rng=rng); assert out.startswith("A new ghost just hatched") and "Wisp the ghost (testing)" in out, out; checks += 1
         out = run("pet Wisp", rng=rng); assert out.startswith("Wisp: "), out; checks += 1
         out = run("tell wisp: the build is green", rng=rng); assert out.startswith("Wisp: "), out; checks += 1
         assert run("how's my buddy from testing doing").startswith("Wisp the ghost, testing world"); checks += 1
@@ -1769,5 +1837,23 @@ if __name__ == "__main__":  # self-test: a made-up buddy's egg, hatched and live
         bad = bytearray(egg); bad[-10] ^= 1
         (Path(d) / "arrived" / "broken.egg").write_bytes(bytes(bad))
         out = run("herd", rng=rng); assert "broken could not hatch" in out and not (Path(d) / "broken").exists(), out; checks += 1
-        assert "No herd" in (lambda: (os.environ.__setitem__("RAPPLEOS_HERD", d + "/none"), run("herd"))[1])(); checks += 1
-        print("Herd self-test: %d of 12" % checks)
+        # Every device gets its own: the same file on empty devices hatches different buddies, and each one stays.
+        seen = {}
+        for device in ("phone", "laptop", "old-mac"):
+            os.environ["RAPPLEOS_HERD"] = d + "/" + device
+            assert not (Path(d) / device).exists()                           # loading the file hatches nothing
+            out = run("do I have a buddy?"); assert out.startswith("A new ghost just hatched on this device: "), out
+            room = Path(d) / device / HERE
+            rid = (room / "rappid.txt").read_text().strip()
+            assert rappid_valid(rid) and rid.startswith("rappid:@local/ghost:")
+            out = run("tell my buddy the tests pass on the " + device); assert "hatched" not in out, out
+            assert run("is anyone here?").startswith("Your herd: ")
+            assert ("the tests pass on the " + device) in run("what does my buddy remember")
+            assert (room / "rappid.txt").read_text().strip() == rid and [b["world"] for b in herd()] == [HERE]
+            _check_stream((room / "pip-stream.jsonl").read_text(encoding="utf-8").splitlines(), rid + ":" + INSTANCE)
+            seen[rid] = json.dumps(herd()[0]["card"])
+        assert len(seen) == 3 and len(set(seen.values())) == 3, seen; checks += 1
+        (Path(d) / "phone" / "arrived").mkdir(); (Path(d) / "phone" / "arrived" / "here.egg").write_bytes(egg)
+        os.environ["RAPPLEOS_HERD"] = d + "/phone"; run("herd")
+        assert (Path(d) / "phone" / HERE / "rappid.txt").read_text().strip() == list(seen)[0]; checks += 1   # no egg replaces it
+        print("Herd self-test: %d of 13" % checks)

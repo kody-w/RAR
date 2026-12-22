@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "blackbox",
+  "version": "0.2.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/blackbox",
+  "agents": {
+    "blackbox_agent.py": "434caff7bd41a24ab22053a42a6e0d89d7f7ea657c37b29815365c34bd987eb7"
+  },
+  "also": {}
+}
