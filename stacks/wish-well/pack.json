@@ -1,0 +1,44 @@
+{
+ "schema": "rapp-rar-stack/1.2",
+ "name": "wish-well",
+ "display_name": "Wish Well",
+ "version": "1.0.0",
+ "maturity": "staging",
+ "purpose": "Pip's abilities build themselves: a wish from someone's phone becomes an agent a strong model writes, proves against a test it has not seen, and lands in RAR once every check is green.",
+ "kind_label": "rapplication",
+ "capabilities": [
+  "ai-raptr",
+  "openrappter-pack",
+  "self-building"
+ ],
+ "install": {
+  "type": "local",
+  "notes": "python3 well.py install (macOS, stdlib only): a launchd job every 15 minutes, and heal.py in OpenRappter's homeostasis. Needs gh, the claude CLI, a clone of RAR and AI Raptr's ghost."
+ },
+ "files": {
+  "README.md": {
+   "size": 2734,
+   "sha256": "e6cccb78128550215312cec61980cc8a9a9f0cafc5443e9216c40ba6b9d5744e"
+  },
+  "asks_prompt.md": {
+   "size": 1029,
+   "sha256": "82514eb858691f2222713597fe56579037b8590c062a6dee252758cb61f0ae51"
+  },
+  "build_prompt.md": {
+   "size": 3217,
+   "sha256": "53be14f186981515ea9e493699386578700304e6764339446d02af040032df20"
+  },
+  "heal.py": {
+   "size": 2551,
+   "sha256": "d2da8ad9b1bb2563769d7a4c85422d1ee962ba9e0341690bbeb628d8e86eaf32"
+  },
+  "test_well.py": {
+   "size": 11086,
+   "sha256": "3d2056997b50755e912f000483e07f5bab164bbfcc7c94857a57d8801393c52a"
+  },
+  "well.py": {
+   "size": 30253,
+   "sha256": "c91c34fb4254889b0d42b2e91e57108b5fc996a9d09d9338a376ccbd9db3d7da"
+  }
+ }
+}
