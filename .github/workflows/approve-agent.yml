@@ -44,7 +44,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install admission test dependencies
-        run: pip install pytest pyyaml requests  # requests: layer files (providers) import it, as in test.yml
+        run: pip install pytest pyyaml requests 'cryptography>=51'  # requests: layer files (providers) import it, as in test.yml
 
       - name: Synchronize main
         run: git pull --ff-only origin main
@@ -103,6 +103,7 @@ jobs:
           python scripts/build_pokedex_api.py
           python scripts/build_skills_catalog.py
           python scripts/build_static_api.py
+          python cards/rar_card.py faces  # built from cards.json, which the line above writes
           python scripts/build_front_page.py
           python -m pytest -q --ignore=tests/test_scout_rapp_skill.py
 
@@ -171,6 +172,7 @@ jobs:
           python scripts/build_scout_exports.py
           python scripts/build_skills_catalog.py
           python scripts/build_static_api.py
+          python cards/rar_card.py faces  # built from cards.json, which the line above writes
           # The front page reads api/v1/audience/map.json, which build_static_api.py
           # writes and build_pokedex_api.py blanks. Same order as the admission step
           # above; building the front page earlier committed a page with every
