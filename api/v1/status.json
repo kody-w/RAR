@@ -1,6 +1,6 @@
 {
   "schema": "rar-static-api-status/1.0",
-  "generated": "2026-12-21T23:48:48Z",
+  "generated": "2026-12-22T01:30:31Z",
   "summary": {
     "agents": 388,
     "publishers": 11,
@@ -14,8 +14,8 @@
     {
       "name": "catalog",
       "count": 388,
-      "sha8": "5d8f06fbc986",
-      "version_path": "versions/api/v1/catalog/5d8f06fbc986.json",
+      "sha8": "8b4f3fd344f7",
+      "version_path": "versions/api/v1/catalog/8b4f3fd344f7.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/catalog.json"
     },
     {

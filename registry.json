@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-21T23:48:48Z",
+  "generated_at": "2026-12-22T01:30:31Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -28238,6 +28238,30 @@
       "shelf": "starter",
       "_seed": 3055186258679562240,
       "_incantation": "FORGE FORGE PANTHER GOLDEN FONT TRAIN BLADE"
+    },
+    {
+      "name": "wish-baking-unit-converter",
+      "display_name": "Baking Unit Converter",
+      "version": "1.0.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/wish-baking-unit-converter",
+      "purpose": "Converts baking amounts between cups, spoons, sticks, grams, ounces and milliliters, using the weight of the ingredient. It also converts oven temperatures and pan sizes, and halves or doubles an amount.",
+      "files": {
+        "baking_unit_converter_agent.py": {
+          "sha256": "d0c46eebd97df6450af15927135deb1e22c3b08a14adef845710de1b37c15fce",
+          "verified": true
+        },
+        "README.md": {
+          "sha256": "b92312bd6698c4b42fa7d26633e2d9e44e78959c766faf3b6c5b96183b6c6baa",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "app",
+      "_seed": 6085312714236764160,
+      "_incantation": "FORGE CHISEL PANTHER STREAM NEGATE BELLOW SMELT"
     },
     {
       "name": "work-receipts",

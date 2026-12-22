@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 453,
+  "count": 454,
   "cards": [
     {
       "card": "rar/2",
@@ -8269,6 +8269,25 @@
       ],
       "verified": false,
       "status": "retired"
+    },
+    {
+      "card": "rar/2",
+      "kind": "stack",
+      "seed": "763516274005164354941",
+      "chant": "RAM LANCE ELDER SABRE THEME LOOP PLAIN",
+      "name": "wish-baking-unit-converter",
+      "title": "Baking Unit Converter",
+      "what": "Converts baking amounts between cups, spoons, sticks, grams, ounces and milliliters, using the weight of the ingredient. It also converts oven temperatures and pan sizes, and halves or doubles an amount.",
+      "by": "RAR",
+      "version": "1.0.0",
+      "files": {
+        "stacks/wish-baking-unit-converter/README.md": "b92312bd6698c4b42fa7d26633e2d9e44e78959c766faf3b6c5b96183b6c6baa",
+        "stacks/wish-baking-unit-converter/baking_unit_converter_agent.py": "d0c46eebd97df6450af15927135deb1e22c3b08a14adef845710de1b37c15fce"
+      },
+      "seed_aliases": [
+        "6085312714236764160"
+      ],
+      "verified": true
     },
     {
       "card": "rar/2",
