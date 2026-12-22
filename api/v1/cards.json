@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 454,
+  "count": 455,
   "cards": [
     {
       "card": "rar/2",
@@ -8286,6 +8286,25 @@
       },
       "seed_aliases": [
         "6085312714236764160"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "stack",
+      "seed": "1038400322811981069366",
+      "chant": "FLUX MARE PRESAGE CHALICE KNIGHT ROAST WIELD",
+      "name": "wish-tip-splitter",
+      "title": "Tip Splitter",
+      "what": "Works out the tip on a bill and what each person pays, split evenly or by what each one ordered, with tax included in the sums. It can also tell you what percent a tip was and share pooled tips by hours.",
+      "by": "RAR",
+      "version": "1.0.0",
+      "files": {
+        "stacks/wish-tip-splitter/README.md": "fa1eaeaa209b073919ec075eeaddf1355e79249f8612d5f2eb4b9bf248b05c50",
+        "stacks/wish-tip-splitter/tip_splitter_agent.py": "bef7a9be72ab3489ecd28952eb62100464664189f73f57d272947cd15e36fb51"
+      },
+      "seed_aliases": [
+        "2172530776673886208"
       ],
       "verified": true
     },
