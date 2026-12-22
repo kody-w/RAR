@@ -46,7 +46,7 @@
       "name": "brainstem",
       "description": "Your Brainstem inside the chat: the unchanged grail kernel, with the chat's own AI as its model. It has a soul and a memory, and hot-loads any RAR agent or pack while you talk. When RAR has none, it writes the agent, tests it and keeps it.",
       "source": "./tools/plugins/brainstem",
-      "version": "2.0.1",
+      "version": "2.1.0",
       "repository": "https://github.com/kody-w/RAR",
       "license": "MIT",
       "category": "agents",
