@@ -1,0 +1,26 @@
+{
+ "schema": "rapp-rar-stack/1.2",
+ "name": "wish-tip-splitter",
+ "display_name": "Tip Splitter",
+ "version": "1.0.0",
+ "maturity": "staging",
+ "purpose": "Works out the tip on a bill and what each person pays, split evenly or by what each one ordered, with tax included in the sums. It can also tell you what percent a tip was and share pooled tips by hours.",
+ "kind_label": "rapplication",
+ "install": {
+  "type": "agent_pack",
+  "agents": [
+   "tip_splitter_agent.py"
+  ],
+  "destination": "agents/"
+ },
+ "files": {
+  "tip_splitter_agent.py": {
+   "size": 38717,
+   "sha256": "bef7a9be72ab3489ecd28952eb62100464664189f73f57d272947cd15e36fb51"
+  },
+  "README.md": {
+   "size": 377,
+   "sha256": "fa1eaeaa209b073919ec075eeaddf1355e79249f8612d5f2eb4b9bf248b05c50"
+  }
+ }
+}
