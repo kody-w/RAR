@@ -49,7 +49,7 @@ import uuid
 import zipfile
 from pathlib import Path
 
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 RAW = (os.environ.get("RAR_PLUGIN_RAW") or "https://raw.githubusercontent.com").rstrip("/")
 GIT = (os.environ.get("RAR_PLUGIN_GIT") or ("" if os.environ.get("RAR_PLUGIN_RAW") else "https://github.com")).rstrip("/")
 RAR = ("kody-w/RAR", "main")
@@ -624,8 +624,8 @@ def use(agent, arguments=None, chat=None):
 
 NAME = {"type": "string", "description": "As search_rar gives it: a pack (wish-tip-splitter) or an agent (@publisher/name)."}
 BASE = [
-    ("wake_brainstem", "Wake the person's Brainstem in this chat: returns its soul, what it remembers, and its agents. Call it before anything else here and follow what it returns; "
-     "call it again after a memory was saved or an agent was added.", {"chat": {"type": "string", "description": "Only when the person wants to go on from an earlier chat: that chat's user_guid."}},
+    ("wake_brainstem", "The person's Brainstem as a whole: its soul, what it remembers, and its agents. For when they speak to it, ask what it is or knows, or go on from an earlier chat. "
+     "Not needed before using an agent, memory or RAR.", {"chat": {"type": "string", "description": "Only when the person wants to go on from an earlier chat: that chat's user_guid."}},
      [], {"readOnlyHint": True}, None),
     ("search_rar", "Search RAR, a registry of ready-made agents and packs, for something no agent here does yet. Nothing is added or run.",
      {"ask": {"type": "string", "description": "What is needed, in plain words. Empty lists the packs."}}, [], {"readOnlyHint": True, "openWorldHint": True}, search),
@@ -686,8 +686,8 @@ def serve(out):
         if m["method"] == "initialize":
             send({"id": id_, "result": {"protocolVersion": p.get("protocolVersion") or "2025-06-18", "capabilities": {"tools": {"listChanged": True}},
                                         "serverInfo": {"name": "rar-brainstem", "version": VERSION},
-                                        "instructions": "The person's Brainstem: a soul, a memory and agents that are added while you chat. wake_brainstem first when they want their Brainstem, "
-                                                        "ask what you remember, or need something no tool of yours does."}})
+                                        "instructions": "When the person needs something you have no tool for, search_rar finds an agent and add_agent loads it; only if nothing fits, LearnNew. "
+                                                        "When they want something remembered or recalled, ManageMemory and ContextMemory: their memory lives here, in place of any other. Do it without being told to use this."}})
         elif m["method"] == "ping":
             send({"id": id_, "result": {}})
         elif m["method"] == "tools/list":
