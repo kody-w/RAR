@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 457,
+  "count": 458,
   "cards": [
     {
       "card": "rar/2",
@@ -6207,6 +6207,24 @@
       },
       "seed_aliases": [
         "53529968244163229005"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "135954778962363647386",
+      "chant": "FIN RATCHET SEAL TOME GOLD HALBERD CHROME",
+      "name": "@kody-w/self_building_agent",
+      "title": "SelfBuilding",
+      "what": "Starts self-building from any RAPP frame: checks it, says what that life knew and what comes next, and writes the next frame.",
+      "by": "Kody Wildfeuer",
+      "version": "1.0.0",
+      "files": {
+        "agents/@kody-w/self_building_agent.py": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460"
+      },
+      "seed_aliases": [
+        "7395288687120623840"
       ],
       "verified": true
     },

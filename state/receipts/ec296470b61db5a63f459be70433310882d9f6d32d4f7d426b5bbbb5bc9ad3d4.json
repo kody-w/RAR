@@ -1,0 +1,50 @@
+{
+  "acceptance": {
+    "checks": [
+      "manifest",
+      "namespace",
+      "content_sha256",
+      "base_precondition",
+      "security_scan",
+      "registry_build",
+      "card_forge",
+      "full_test_suite"
+    ],
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "policy": "rar-notary/1.0",
+    "workflow_run": "51154883734"
+  },
+  "action": "agent.create",
+  "agent": "@kody-w/self_building_agent",
+  "artifact": {
+    "algorithm": "sha256-lf-v1",
+    "digest": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460"
+  },
+  "canonical_path": "agents/@kody-w/self_building_agent.py",
+  "controller": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
+  "created_at": "2026-12-22T19:55:47.501565+00:00",
+  "id": "rar_ec296470b61db5a63f459be70433310882d9f6d32d4f7d426b5bbbb5bc9ad3d4",
+  "issuer": "github:kody-w/RAR",
+  "previous": {
+    "digest": "",
+    "receipt": "",
+    "version": ""
+  },
+  "quality_tier": "community",
+  "request_id": "req_17b8ae9c1829f4c465446ae5",
+  "revision_id": "ec296470b61db5a63f459be70433310882d9f6d32d4f7d426b5bbbb5bc9ad3d4",
+  "schema": "rar-receipt/1.0",
+  "status": "notarized",
+  "submission": {
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "issue_node_id": "I_kwDOR48twc8AAAABrOFsRw",
+    "issue_number": 1910,
+    "source_body_sha256": "9693d1afa089db939053bb00c7ff48af0b5501b253c30629a1d49d36276c45d6"
+  },
+  "version": "1.0.0"
+}

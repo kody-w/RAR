@@ -1,6 +1,6 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-22T02:59:37Z",
+  "generated": "2026-12-22T19:54:59Z",
   "categories": [
     {
       "name": "general",
@@ -12,7 +12,7 @@
     },
     {
       "name": "core",
-      "count": 39
+      "count": 40
     },
     {
       "name": "devtools",
@@ -70,7 +70,7 @@
     },
     {
       "name": "@kody-w",
-      "count": 82
+      "count": 83
     },
     {
       "name": "@rapp",
@@ -112,7 +112,7 @@
     },
     {
       "name": "community",
-      "count": 81
+      "count": 82
     },
     {
       "name": "official",
@@ -581,6 +581,10 @@
       "count": 4
     },
     {
+      "name": "handoff",
+      "count": 4
+    },
+    {
       "name": "crm",
       "count": 4
     },
@@ -782,10 +786,6 @@
     },
     {
       "name": "triage",
-      "count": 3
-    },
-    {
-      "name": "handoff",
       "count": 3
     },
     {

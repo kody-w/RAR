@@ -2,8 +2,8 @@
   "schema": "rar-catalog/1.0",
   "audience": "consumer",
   "description": "Agents appropriate for an individual audience. Enterprise-only agents are excluded.",
-  "generated": "2026-12-22T14:46:56Z",
-  "count": 309,
+  "generated": "2026-12-22T19:54:59Z",
+  "count": 310,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/consumer.json",
   "agents": [
     {
@@ -12507,6 +12507,52 @@
         "lines": 129,
         "size_kb": 6.7,
         "added_at": "2026-06-20T18:41:00-04:00"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "kody-w__self_building_agent",
+      "name": "@kody-w/self_building_agent",
+      "display_name": "SelfBuilding",
+      "description": "Starts self-building from any RAPP frame: checks it, says what that life knew and what comes next, and writes the next frame.",
+      "version": "1.0.0",
+      "publisher": "@kody-w",
+      "author": "Kody Wildfeuer",
+      "category": "core",
+      "tags": [
+        "self-building",
+        "rapp-frame",
+        "dream-catcher",
+        "handoff",
+        "openrappter"
+      ],
+      "quality_tier": "community",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@kody-w/self_building_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/self_building_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/self_building_agent.py",
+        "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+        "pages": "https://kody-w.github.io/RAR/agents/@kody-w/self_building_agent.py",
+        "version": {
+          "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+          "sha8": "48b2842c20f5",
+          "path": "versions/@kody-w/self_building_agent/48b2842c20f5.py"
+        }
+      },
+      "stats": {
+        "lines": 708,
+        "size_kb": 42.1,
+        "added_at": null
       }
     },
     {
