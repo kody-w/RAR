@@ -1,0 +1,13 @@
+{
+  "name": "pocket-grail",
+  "version": "1.0.0",
+  "description": "Hatches a throwaway, unchanged grail Brainstem inside this Claude session, with Claude as its model, so you can test RAPP agents through a real /chat.",
+  "author": {
+    "name": "RAPP Agent Registry",
+    "url": "https://github.com/kody-w/RAR"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": ["rapp", "rar", "brainstem", "grail", "testing", "agents"]
+}

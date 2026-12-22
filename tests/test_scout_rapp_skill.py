@@ -125,7 +125,7 @@ def test_copilot_plugin_marketplace_installs_the_unified_rapp_plugin():
     marketplace = json.loads(
         (ROOT / ".claude-plugin" / "marketplace.json").read_text()
     )
-    [plugin] = marketplace["plugins"]
+    [plugin] = [p for p in marketplace["plugins"] if p["name"] == "rapp"]
     starter_manifest = json.loads(
         (
             SCOUT

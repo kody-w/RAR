@@ -25,6 +25,22 @@
         "agent skills",
         "external ai collaboration"
       ]
+    },
+    {
+      "name": "pocket-grail",
+      "description": "Hatch a throwaway, unchanged grail Brainstem inside a Claude Code session, with Claude as its model, to test RAPP agents through a real /chat.",
+      "source": "./tools/pocket-grail",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "development",
+      "tags": [
+        "rapp",
+        "rar",
+        "brainstem",
+        "grail",
+        "testing"
+      ]
     }
   ]
 }
