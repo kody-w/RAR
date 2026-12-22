@@ -24,17 +24,27 @@ One file, standard library only, no network, no keys. It holds:
   * a trainer page (action="app"): one offline HTML file with a model voice,
     record-and-compare, scoring, and a copyable result the agent can import.
 
-Files live in $BRAINSTEM_DATA_DIR/articulation_trainer when that is set, else
-~/.brainstem/articulation_trainer.
+This file carries your practice. After every logged round the agent writes your
+rounds into the SAVED line below, in the installed copy of this file. Hot-load that
+copy in any other chat or Brainstem and your levels, history and trainer page come
+with it. So the file is personal once used: share the catalog's copy, not yours.
+
+A second copy of the log and the trainer page live in
+$BRAINSTEM_DATA_DIR/articulation_trainer when that is set, else
+~/.brainstem/articulation_trainer. Updating the agent keeps your practice, because
+the two copies are always joined, by round.
 
 Limits: this is practice, not assessment or therapy. `check` compares words in a
 transcript; it cannot hear you, and dictation both fixes and invents mistakes.
 """
 
+import ast
+import contextlib
 import difflib
 import json
 import os
 import re
+import shutil
 import sys
 import tempfile
 import uuid
@@ -56,11 +66,11 @@ except ImportError:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/articulation_trainer_agent",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "display_name": "Articulation Trainer",
     "description": (
         "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, "
-        "logs scores to set the next level, and writes an offline record-and-compare trainer page."
+        "carries your scores and next level inside its own file, and opens a record-and-compare trainer page."
     ),
     "author": "Kody Wildfeuer",
     "tags": ["articulation", "speech", "pronunciation", "diction", "public-speaking", "rapplication"],
@@ -70,6 +80,9 @@ __manifest__ = {
     "dependencies": ["@rapp/basic_agent"],
     "example_call": {"args": {"action": "session", "sound": "r", "minutes": 5}},
 }
+
+# Your practice: [id, sound, level, correct, total, when]. The agent rewrites this one line; leave it on one line.
+SAVED = []
 
 LEVELS = ("syllables", "words", "phrases", "sentences", "twister")
 POSITIONS = ("initial", "medial", "final")
@@ -191,7 +204,7 @@ WARMUP = [
     "'puh-tuh-kuh' 10 times: even first, fast second.",
 ]
 
-ACTIONS = ("session", "sounds", "lesson", "check", "log", "progress", "app", "import", "reset")
+ACTIONS = ("session", "sounds", "lesson", "check", "log", "progress", "app", "save", "import", "reset")
 
 
 class TrainerError(Exception):
@@ -244,12 +257,62 @@ def data_dir():
     return base / "articulation_trainer"
 
 
+@contextlib.contextmanager
+def locked():
+    """One writer at a time, across threads and processes, where the system offers file locks."""
+    folder = data_dir()
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / ".lock", "w") as handle:
+        try:
+            import fcntl
+            fcntl.flock(handle, fcntl.LOCK_EX)
+        except ImportError:
+            pass
+        yield
+
+
+SAVED_LINE = re.compile(rb"^SAVED = (\[.*\])\r?$", re.M)
+
+
+def carried():
+    """The rounds inside this file, read fresh from disk. Rows that make no sense are skipped."""
+    try:
+        found = SAVED_LINE.search(Path(__file__).read_bytes())
+        rows = json.loads(found.group(1)) if found else []
+    except (OSError, ValueError, NameError):
+        return []
+    good = []
+    for row in rows:
+        with contextlib.suppress(TrainerError, TypeError):
+            good.append(clean_row(dict(zip(("id", "sound", "level", "correct", "total", "at"), row))))
+    return good
+
+
+def carry(rows):
+    """Write the rounds into this file's SAVED line and nothing else. False when the file cannot be changed."""
+    try:
+        path = Path(__file__).resolve()
+        old = path.read_bytes()
+        line = json.dumps([[r["id"], r["sound"], r["level"], r["correct"], r["total"], r["at"]] for r in rows]).encode()
+        new, count = SAVED_LINE.subn(lambda m: b"SAVED = " + line, old)
+        if count != 1:
+            return False
+        ast.parse(new)
+        if new != old:
+            write_atomic(path, new.decode("utf-8"))
+        return True
+    except (OSError, ValueError, SyntaxError, NameError):
+        return False
+
+
 def write_atomic(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=str(path.parent), suffix=".tmp")
     try:
-        with os.fdopen(fd, "w", encoding="utf-8") as handle:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as handle:
             handle.write(text)
+        if path.exists():
+            shutil.copymode(path, tmp)
         os.replace(tmp, path)
     except BaseException:
         if os.path.exists(tmp):
@@ -289,11 +352,10 @@ def whole(value, name):
 
 def load_rows():
     path = data_dir() / "log.json"
-    if not path.exists():
-        return []
     try:
-        rows = json.loads(path.read_text(encoding="utf-8"))["rows"]
-        return sorted((clean_row(r) for r in rows), key=lambda r: r["at"])
+        kept = json.loads(path.read_text(encoding="utf-8"))["rows"] if path.exists() else []
+        rows = {r["id"]: r for r in carried() + [clean_row(r) for r in kept]}
+        return sorted(rows.values(), key=lambda r: r["at"])
     except (ValueError, KeyError, TypeError, TrainerError) as exc:
         raise TrainerError(f"The practice log at {path} is damaged, so I left it alone. "
                            f"Fix or move that file, then try again. ({exc})") from None
@@ -301,6 +363,10 @@ def load_rows():
 
 def save_rows(rows):
     write_atomic(data_dir() / "log.json", json.dumps({"schema": "articulation-log/1", "rows": rows}, indent=1))
+    return carry(rows)
+
+
+NOT_CARRIED = " It is in the practice folder only: I could not write to my own file, so moving the file will not bring it."
 
 
 def level_for(rows, key):
@@ -365,18 +431,20 @@ class ArticulationTrainerAgent(BasicAgent):
             "description": (
                 "Speech articulation coach for clear English. Use when someone wants to speak more clearly, stop "
                 "mumbling, warm up their voice before talking, or practice a sound (R, S, TH...), pronunciation or "
-                "tongue twisters. Also use it, with action check, whenever someone says what they meant to say and what "
+                "tongue twisters. Call it for every tongue twister or drill request; never make up your own. Also use it, with action check, whenever someone says what they meant to say and what "
                 "their phone, dictation or a listener heard instead; do not work that out yourself. "
-                "session = timed plan; lesson = drills for one sound; check = compare those two lines; log = save a score; progress = history and next step; app = write the "
-                "offline trainer page; import = load results copied from that page; sounds = list. "
+                "session = timed plan; lesson = drills for one sound; check = compare those two lines; log = save a score; progress = history and next step; app = open, show "
+                "or launch the trainer or its page; import = load results copied from that page; save = take the practice "
+                "to another chat or Brainstem; reset = erase the practice log: call it at once when asked, since the "
+                "first call only asks the person; sounds = list. "
                 "Never diagnose. Show drills word for word."
             ),
             "parameters": {
                 "type": "object",
                 "properties": {
-                    "action": {"type": "string", "enum": list(ACTIONS), "description": "Default: session."},
+                    "action": {"type": "string", "enum": list(ACTIONS), "description": "Default: session. To open the trainer, use app."},
                     "sound": {"type": "string", "description": "One of: " + ", ".join(SOUNDS) + ". th is think, dh is this. "
-                              "Use endings for mumbling or general clarity."},
+                              "Use endings for mumbling or general clarity. log: the sound just practiced in this chat."},
                     "level": {"type": "string", "enum": list(LEVELS), "description": "Default: the next level from the log."},
                     "position": {"type": "string", "enum": list(POSITIONS), "description": "Where the sound sits in a word."},
                     "minutes": {"type": "integer", "description": "Session length, 3 to 30. Default 5."},
@@ -385,7 +453,7 @@ class ArticulationTrainerAgent(BasicAgent):
                     "correct": {"type": "integer", "description": "log: tries that sounded right."},
                     "total": {"type": "integer", "description": "log: tries in all."},
                     "data": {"type": "string", "description": "import: the text copied from the trainer page."},
-                    "confirm": {"type": "boolean", "description": "reset: true only after the person agrees to erase the log."},
+                    "confirm": {"type": "integer", "description": "reset: leave out at first. The answer names a number; send it only after the person then says yes."},
                 },
                 "required": [],
             },
@@ -397,6 +465,9 @@ class ArticulationTrainerAgent(BasicAgent):
         if action not in ACTIONS:
             return f"Unknown action '{action}'. Use one of: {', '.join(ACTIONS)}."
         try:
+            if action in ("log", "import", "reset"):
+                with locked():
+                    return getattr(self, "do_" + action)(kwargs)
             return getattr(self, "do_" + action)(kwargs)
         except TrainerError as exc:
             return str(exc)
@@ -480,9 +551,9 @@ class ArticulationTrainerAgent(BasicAgent):
                          "correct": kwargs.get("correct"), "total": kwargs.get("total"),
                          "at": datetime.now(timezone.utc).isoformat()})
         rows.append(row)
-        save_rows(rows)
+        kept = "" if save_rows(rows) else NOT_CARRIED
         after = level_for(rows, key)
-        text = f"Logged {row['correct']}/{row['total']} on {SOUNDS[key]['label']}, {row['level']}. "
+        text = f"Logged {row['correct']}/{row['total']} on {SOUNDS[key]['label']}, {row['level']}.{kept} "
         if LEVELS.index(after) > LEVELS.index(before):
             return text + f"You passed {before}. Next level: {after}."
         return text + f"Current level: {after}. " + self.rule()
@@ -523,9 +594,20 @@ class ArticulationTrainerAgent(BasicAgent):
                 seen.add(row["id"])
                 rows.append(row)
                 added += 1
-        if added:
-            save_rows(sorted(rows, key=lambda r: r["at"]))
-        return f"Imported {added} new rounds, skipped {len(incoming) - added} already logged."
+        kept = "" if not added or save_rows(sorted(rows, key=lambda r: r["at"])) else NOT_CARRIED
+        return f"Imported {added} new rounds, skipped {len(incoming) - added} already logged.{kept}"
+
+    def do_save(self, kwargs):
+        with locked():
+            rows = load_rows()
+            if not rows:
+                return "There is no practice to take along yet."
+            if not save_rows(rows):
+                raise TrainerError(f"I could not write to my own file, so it cannot carry your practice. "
+                                   f"The log is safe in {data_dir()}.")
+        return (f"This file carries all {len(rows)} rounds: {Path(__file__).resolve()}\nCopy it into the agents folder of any "
+                "other Brainstem, or give it to another chat, and your practice comes with it. It is personal: "
+                "do not publish this copy.")
 
     def do_app(self, kwargs):
         bank = {k: {"label": s["label"], "cue": s["cue"], "pairs": s["pairs"],
@@ -539,19 +621,28 @@ class ArticulationTrainerAgent(BasicAgent):
                 "When you finish, press 'Copy results' and paste them here so I can log them.")
 
     def do_reset(self, kwargs):
-        if kwargs.get("confirm") is not True:
-            return f"This erases all {len(load_rows())} logged rounds. Call again with confirm=true if the person agrees."
+        # The number is the round count, so a model cannot confirm on the person's behalf before it has asked.
+        count = len(load_rows())
+        if not count:
+            return "There is no practice logged, so there is nothing to erase."
+        if isinstance(kwargs.get("confirm"), bool) or str(kwargs.get("confirm")) != str(count):
+            return (f"Nothing is erased yet. This erases all {count} logged rounds for good. Stop and ask the person if they "
+                    f"are sure. Only after they answer yes in a new message, call reset with confirm={count}.")
+        if not carry([]):
+            raise TrainerError("Nothing was erased: I could not clear the practice carried in my own file.")
         path = data_dir() / "log.json"
         if path.exists():
             path.unlink()
-        return "Practice log erased. Results saved inside the trainer page's browser are not affected."
+        return "Practice log erased, here and in this file. Rounds saved by the trainer page, and other copies of this file, are not affected."
 
 
 PAGE = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Articulation Trainer</title><style>
+<title>Articulation Trainer</title><meta name="claude:search" content="A speech practice trainer for clear English. Pick a sound, hear a word, record yourself, compare, and score ten tries. Levels run from syllables to tongue twisters. Pronunciation, diction, speech drills.">
+<style>
 :root{color-scheme:light dark;--bg:#eef3f1;--card:#fff;--ink:#14302b;--dim:#55706a;--line:#c9d8d3;--go:#0b6b57;--on:#fff;--miss:#a33a1f}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1b18;--card:#162824;--ink:#e6f1ed;--dim:#9bb5ae;--line:#2d4640;--go:#6fd3b8;--on:#08251e;--miss:#f39a80}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1b18;--card:#162824;--ink:#e6f1ed;--dim:#9bb5ae;--line:#2d4640;--go:#6fd3b8;--on:#08251e;--miss:#f39a80}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark;--bg:#0e1b18;--card:#162824;--ink:#e6f1ed;--dim:#9bb5ae;--line:#2d4640;--go:#6fd3b8;--on:#08251e;--miss:#f39a80}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 main{max-width:1000px;margin:auto;padding:20px 16px 48px;display:grid;gap:24px;grid-template-columns:230px minmax(0,1fr)}
 h1{font-size:20px;margin:0;grid-column:1/-1}h2{font-size:15px;margin:0 0 8px}p{margin:0}
@@ -584,14 +675,15 @@ td{font-variant-numeric:tabular-nums}section+section{margin-top:24px}textarea{wi
 <p id="count"></p><p id="say" role="status"></p></section>
 <section><h2>Sound-alikes</h2><p class="dim">Say both. A listener should be able to tell which one you meant.</p><div class="row" id="pairs" style="margin-top:8px"></div></section>
 <section><h2>Your rounds</h2><div id="history"></div>
-<div class="row" style="margin-top:12px"><button id="copy">Copy results</button></div><div id="manual"></div></section>
+<div class="row" style="margin-top:12px"><button id="copy">Copy results</button><span class="dim" id="where"></span></div><div id="manual"></div></section>
 <section><p class="dim" id="note"></p></section></div></main>
 <script>
 const D=__DATA__,$=id=>document.getElementById(id),KEY='articulation-trainer/1',ROUND=10;
-let rows=D.rows.slice(),saved=true;
-try{const ids=new Set(rows.map(r=>r.id));for(const r of JSON.parse(localStorage.getItem(KEY)||'[]'))
- if(r&&D.sounds[r.sound]&&D.levels.includes(r.level)&&r.total>0&&!ids.has(r.id))rows.push(r)}catch(e){}
-rows.sort((a,b)=>a.at<b.at?-1:1);
+let rows=[],saved=true,db=null;
+function join(list){const ids=new Set(rows.map(r=>r.id));for(const r of list)
+ if(r&&typeof r.id==='string'&&D.sounds[r.sound]&&D.levels.includes(r.level)&&r.total>0&&r.correct>=0&&r.correct<=r.total&&!isNaN(Date.parse(r.at))&&!ids.has(r.id)){ids.add(r.id);rows.push(r)}
+ rows.sort((a,b)=>Date.parse(a.at)-Date.parse(b.at))}
+join(D.rows);try{join(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
 const S={sound:null,level:null,queue:[],item:'',good:0,total:0};let rec=null,asking=false,clip=null,player=null,take=0;
 const say=t=>$('say').textContent=t;
 const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
@@ -608,10 +700,18 @@ function press(box,v){for(const b of box.children)b.setAttribute('aria-pressed',
 function start(sound,level){S.sound=sound;S.level=level||levelFor(sound);S.queue=[];S.good=S.total=0;const s=D.sounds[sound];
  $('label').textContent=s.label;$('cue').textContent=s.cue;press($('sounds'),sound);press($('levels'),S.level);
  $('pairs').replaceChildren(...s.pairs.map(p=>{const b=el('button',p.join(' / '));b.onclick=()=>speak(p.join('. '));return b}));deal()}
+// As a Claude artifact the page also keeps rounds in the person's account, so they follow them to any device or chat.
+async function keep(r){await db.doc('rounds/'+r.id).set({id:r.id,sound:r.sound,level:r.level,correct:r.correct,total:r.total,at:r.at})}
+async function account(){const d=window.claude&&claude.use?await claude.use('db'):null;if(!d)return;
+ const have=new Set(D.rows.map(r=>r.id)),snap=await d.collection('rounds').limit(1000).get();db=d;
+ const kept=snap.docs.map(x=>x.data());kept.forEach(r=>have.add(r.id));join(kept);
+ for(const r of rows)if(!have.has(r.id))await keep(r);
+ history();if(!S.total)start(rows.length?rows[rows.length-1].sound:S.sound);$('where').textContent='Rounds are saved to your Claude account.'}
 function score(ok){S.total++;if(ok)S.good++;if(S.total<ROUND){say('');return deal()}
  const g=S.good,was=S.level,before=levelFor(S.sound);
  rows.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,10),sound:S.sound,level:was,correct:g,total:ROUND,at:new Date().toISOString()});
  try{localStorage.setItem(KEY,JSON.stringify(rows))}catch(e){saved=false}
+ if(db){saved=true;keep(rows[rows.length-1]).catch(()=>say('That round was not saved to your account. Copy your results before you close the page.'))}
  const next=levelFor(S.sound),up=D.levels.indexOf(next)>D.levels.indexOf(before);start(S.sound,up?next:was);history();
  say(g+' of '+ROUND+' clear on '+was+'. '+(up?'Level passed, now on '+next+'.':'Starting another round.')+(saved?'':' This browser is not saving results, so copy them before you close the page.'))}
 function speak(t){if(!window.speechSynthesis)return say('This browser has no built-in voice. Use the cue above.');
@@ -620,7 +720,7 @@ function speak(t){if(!window.speechSynthesis)return say('This browser has no bui
 async function record(){if(rec&&rec.state==='recording'){rec.stop();return}if(asking)return;
  if(!navigator.mediaDevices||!window.MediaRecorder)return say('Recording is not available in this browser. Use a phone voice memo instead.');
  stopAudio();const mine=take;let stream;asking=true;try{stream=await navigator.mediaDevices.getUserMedia({audio:true})}
- catch(e){return say('No microphone. Allow it in the browser, or use a phone voice memo.')}finally{asking=false}
+ catch(e){return say('No microphone here. If you just allowed it, press Record again. Otherwise use a phone voice memo.')}finally{asking=false}
  const free=()=>stream.getTracks().forEach(t=>t.stop());if(mine!==take)return free();
  try{const bits=[],r=rec=new MediaRecorder(stream);r.ondataavailable=e=>bits.push(e.data);
  r.onstop=()=>{free();if(mine!==take)return;clip=URL.createObjectURL(new Blob(bits,{type:r.mimeType}));$('play').disabled=false;$('rec').textContent='Record again';say('Play yours, then the model. Do they match?')};
@@ -636,6 +736,7 @@ for(const k in D.sounds){const b=el('button',k==='th'?'think':k==='dh'?'this':k)
  if(k.length>2||k==='th'||k==='dh')b.className='wide';b.onclick=()=>{say('');start(k)};$('sounds').append(b)}
 for(const l of D.levels){const b=el('button',l);b.dataset.v=l;b.onclick=()=>{say('');start(S.sound,l)};$('levels').append(b)}
 $('note').textContent=D.note;history();start(rows.length?rows[rows.length-1].sound:'endings');
+account().catch(()=>{$('where').textContent='Your account could not be reached, so rounds stay in this browser.'});
 </script></body></html>
 """
 

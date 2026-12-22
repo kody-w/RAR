@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/articulation_trainer_agent",
   "agent_file": "articulation_trainer_agent.py",
-  "agent_sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+  "agent_sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ArticulationTrainerAgent",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.",
+    "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
     "display_name": "Articulation Trainer",
     "example_call": {
       "args": {
@@ -32,7 +32,7 @@
       "public-speaking",
       "rapplication"
     ],
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "runtime_name": "ArticulationTrainer",
   "schema": "rapp-agent-lock/1.0",
@@ -41,5 +41,5 @@
     "required": [],
     "type": "object"
   },
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

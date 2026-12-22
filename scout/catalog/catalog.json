@@ -477,7 +477,7 @@
       ]
     },
     {
-      "bytes": 512577,
+      "bytes": 528448,
       "channel": "native",
       "files": 20,
       "id": "native-29",
@@ -21103,7 +21103,7 @@
     {
       "bundle": "native-29",
       "channel": "native",
-      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page.",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
       "example_args": {
         "action": "session",
         "minutes": 5,
@@ -21112,17 +21112,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "e7b060c92b945e20488756b9985d09a66d261227273893e42586570fe8ea945f",
+          "sha256": "6cef771c75d50abbb7f8f683a08adc850feac11496b43b147452d582a22ddc7c",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/SKILL.md"
         },
         {
           "path": "articulation_trainer_agent.py",
-          "sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
+          "sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/articulation_trainer_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "54633ae0e2c88db567c64597bff8e894a1cb61809ce55ea87b39123000a9857e",
+          "sha256": "4c230eedb5fa4fd724d3adb18e029fb90e72504110abc9775f60396d8a335d51",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/rapp/agent.lock.json"
         },
         {
@@ -21141,11 +21141,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-articulation-trainer",
-      "skill_sha256": "e7b060c92b945e20488756b9985d09a66d261227273893e42586570fe8ea945f",
-      "source_commit": "356f61b2e0220ab1ee04ff031f1b43c589f8f1dc",
+      "skill_sha256": "6cef771c75d50abbb7f8f683a08adc850feac11496b43b147452d582a22ddc7c",
+      "source_commit": "bd9eba12772a5bb98267993e781f07f726fe668e",
       "source_kind": "rar-agent",
-      "source_sha256": "068200c9df4cb746c69e570a0183039952be2c4b49753f36b9f1ab069599bd18",
-      "version": "1.0.0"
+      "source_sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
+      "version": "1.1.0"
     },
     {
       "bundle": "native-04",

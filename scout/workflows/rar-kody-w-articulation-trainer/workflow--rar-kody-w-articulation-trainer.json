@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-12-22T03:04:50.000Z",
-  "description": "Disabled Scout workflow projected from @kody-w/articulation_trainer_agent (1.0.0). Edit inputs or schedule before enabling.",
+  "description": "Disabled Scout workflow projected from @kody-w/articulation_trainer_agent (1.1.0). Edit inputs or schedule before enabling.",
   "enabled": false,
   "id": "f424651d772c7eaf",
   "lastExecutedAt": null,
