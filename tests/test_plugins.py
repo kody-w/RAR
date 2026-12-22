@@ -143,8 +143,10 @@ def test_the_marketplaces_name_every_plugin_and_keep_rapp_first(built):
     assert (market["name"], market["plugins"][0]["name"], market["plugins"][0]["source"]) == ("rar", "rapp", "./scout/starter")
     before = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text())["plugins"]
     ours = [p for p in market["plugins"] if p["source"].startswith("./" + bp.HOME + "/")]
-    assert [p for p in market["plugins"] if p not in ours] == [p for p in before if not p["source"].startswith("./" + bp.HOME + "/")]   # others' rows stand
+    everything = list(ours)
+    assert ours.pop(0)["name"] == bp.BASE
+    assert [p for p in market["plugins"] if p not in everything] == [p for p in before if not p["source"].startswith("./" + bp.HOME + "/")]   # others' rows stand
     assert [p["name"] for p in ours] == [bp.plugin_name(n) for n in index["plugins"]] or [p["name"] for p in ours] == list(index["plugins"])
     assert len({p["name"] for p in market["plugins"]}) == len(market["plugins"])
-    for p in ours:
+    for p in everything:
         assert (built / p["source"] / ".claude-plugin/plugin.json").is_file()

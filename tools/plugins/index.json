@@ -44,6 +44,295 @@
     "wish-tip-splitter": "1.0.0",
     "work-receipts": "1.0.0"
   },
+  "packs": {
+    "agent-team": {
+      "folder": "agent-team",
+      "title": "AgentTeam",
+      "about": "The persona-routing brain of Bill Whalen's Agent Team Starter Kit, ported to a single rapplication. Given a project goal, returns the outcome frame, persona route, paste-ready GitHub issue body, and the needs-you questions the team would surface.",
+      "version": "0.1.0",
+      "sha256": "7246ec317292d0702e24f5d480d0762773afa09d6f54ea5836267df8fac3e988"
+    },
+    "blackbox": {
+      "folder": "blackbox",
+      "title": "Blackbox",
+      "about": "Ask your Brainstem what your computer did while you were not looking: what is using the most memory, why it restarted, what is frozen, what the guard did overnight, and let a frozen job carry on or stop it. A recorder that runs beside the Brainstem and one agent file that speaks for it; the kernel is untouched. STAGING: one install, one day of use; it moves down a layer only after real users on more than one install (proven-winner rule).",
+      "version": "0.2.0",
+      "sha256": "f9d51814416f9605c8c2d38197decdeb8e90a031688c5d31392235cc2f1f5c56"
+    },
+    "bookfactory": {
+      "folder": "bookfactory",
+      "title": "BookFactory",
+      "about": "Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer). Requires host LLM dispatch; returns a chapter on success or an explicit incomplete report on failure.",
+      "version": "0.3.1",
+      "sha256": "4e961f75bd2404e3c8f742f1330e980024465ca33c667ba5ab38afa2f57a193c"
+    },
+    "brain": {
+      "folder": "brain",
+      "title": "Brain",
+      "about": "Four agents that let a Brainstem sense itself: which agents fire together, learned reflexes you arm yourself, which agents keep failing, and your coding before and after the Brainstem. Includes a skill so any AI can host the agents itself.",
+      "version": "0.1.1",
+      "sha256": "76905c346e4a9022d6d3577d1af992e106d4d86e579171a5fe498ec3c4d967b0"
+    },
+    "brainstem-buddy": {
+      "folder": "brainstem-buddy",
+      "title": "Brainstem buddy (any AI)",
+      "about": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-written voice. Brings in a Claude Code buddy from its card, and shows beside Claude Code's prompt through a mod.",
+      "version": "0.14.0",
+      "sha256": "0977431469edea9bfdb8b7ba6c457e0ca78b2a3a905d984548410bd180067318"
+    },
+    "browser": {
+      "folder": "browser",
+      "title": "Browser",
+      "about": "Staging (proven on one Mac). Use your own signed-in browser by page labels: open, search, read, outline, click, type, back, new tabs. Refuses pay/delete/allow/sign-in buttons and never types passwords; writes a plain-words receipt of every step. Needs the rapp-copilot-in-chrome browser link.",
+      "version": "0.1.0",
+      "sha256": "52813dd40f7077d402e37478506d639b52a0011f0ef0e7134cc4c914b36d20a4"
+    },
+    "chat-cartridge": {
+      "folder": "chat-cartridge",
+      "title": "Chat cartridge (any AI)",
+      "about": "Take your chat with you. One SKILL.md any AI can read: 'wrap up' writes the chat as one plain file you own (the Brainstem chat export shape, with three next jobs after |||NEXT|||), and 'carry on' starts from that file in any other AI. An AI that carries on writes only its new turns; a small tool joins the files so nothing said earlier can change. STAGING: one relay across three vendors on one machine; it moves down a layer only after real users on more than one install (proven-winner rule).",
+      "version": "0.2.0",
+      "sha256": "34ab01ba3a2673fc4a680986f287384f6410380dc8a2a09d9e07e8d92f8bbb40"
+    },
+    "claude-to-cowork": {
+      "folder": "rar-claude-to-cowork",
+      "title": "Claude to Cowork",
+      "about": "Capture authorized Claude.ai text or read a local export, turn reviewed snapshots into portable Brainstem agents, then package them as Microsoft 365 Copilot Cowork skills. No automatic upload or installation.",
+      "version": "1.0.0",
+      "sha256": "e7a58d366cd0de4d21c70437dcd4193c328429923753e226c1bd6294fe4313d5"
+    },
+    "coe-starter-kit": {
+      "folder": "coe-starter-kit",
+      "title": "CoE Starter Kit",
+      "about": "Bill Whalen's Agent Team (BWAT) starter kit as one rapplication. Run it and it bootstraps an outcome-first delivery team into your brainstem — Outcome Framer, Intake, Outcome Validator, PM, and Bill's twin — each pulled over HTTPS and sha256-pinned. Self-contained, stdlib-only.",
+      "version": "1.0.0",
+      "sha256": "7a1b94ef63a25f79a7d3a75c78e045327df24134de54b1bbee5029c8a9638c6f"
+    },
+    "csv-surgeon": {
+      "folder": "csv-surgeon",
+      "title": "CSV Surgeon",
+      "about": "Profile a CSV — per-column types, null rate, cardinality, min/max — or find ragged rows, duplicate and whitespace-padded headers, duplicate records, or slice rows. Stdlib only, no network.",
+      "version": "1.0.0",
+      "sha256": "fe59c675cf16ef12d5d8c4639596c4fc4325f226b218807508e3e2300891acc4"
+    },
+    "fleet-management": {
+      "folder": "fleet-management",
+      "title": "Fleet Management",
+      "about": "Drop-in pack that turns one brainstem into a fleet controller for a network of Mac-mini brainstems. Two files: fleet_agent.py (the SSH-driven fleet adapter — discover, authorize, exec, read, write, tail, chat any twin on any peer, mesh-exec, mesh-chat, plus brainstem-aware actions like provision_brainstem / install_agent / hatch_egg / boot_federation; AND escape-hatch actions custom / extend / cap / list_caps so the brainstem can invent new capabilities at runtime) + twin_egg_hatcher_agent.py (the generic single-file scale-aware hatcher used to deploy agents / twins / neighborhoods / containers across the fleet). Together they make the entire local mini fleet addressable from one brainstem chat. Pairs with the organism-lifecycle stack (Twin + EggHatcher) for full peer-to-peer federation. SSH key-auth required; first run of action='authorize' generates a key and emits the one-line paste command for each mini operator.",
+      "version": "1.0.0",
+      "sha256": "09ffe432c547087d32b8be4447669242fb66b0d0968c255b8c844c6f96cfae62"
+    },
+    "json-doctor": {
+      "folder": "json-doctor",
+      "title": "JSON Doctor",
+      "about": "Inspect, validate, schema/shape diff or query JSON and JSONL. Diff compares inferred top-level field names, types and coverage, not values or nested structure; validation locates syntax errors.",
+      "version": "1.0.1",
+      "sha256": "3206d639e501ab29d4b2233142e31981a32c56dc66c9e17945d7ff82427dc924"
+    },
+    "judge": {
+      "folder": "judge",
+      "title": "Regression Judge",
+      "about": "Catches regressions: record questions and answers once, then after any change replay them on the live Brainstem and a teacher grades each new answer against the original (same, better, worse, broken), with a side-by-side report.",
+      "version": "1.2.0",
+      "sha256": "9673aa36a82850788992752d599ee9c11e990613c0548b57ec7f24c91f646db0"
+    },
+    "log-detective": {
+      "folder": "log-detective",
+      "title": "Log Detective",
+      "about": "Summarise a log file, cluster near-identical errors into signatures by shape rather than text, build a timeline so a spike has a timestamp, or grep with context. Reads plain text and JSON-lines. Never uploads anything.",
+      "version": "1.0.0",
+      "sha256": "684eef6e7a476cd4f8f571683a9266892b657e922414d3f0f65272bd17712cc8"
+    },
+    "markdown-medic": {
+      "folder": "markdown-medic",
+      "title": "Markdown Medic",
+      "about": "Check a markdown file or docs folder for broken relative links and images, skipped heading levels and duplicate anchors, or generate a table of contents. Never makes network calls.",
+      "version": "1.0.0",
+      "sha256": "fbc3b01f16baad194d66cb2107328c3e9b29c2ab86557e8a250052bedfef8465"
+    },
+    "money-watch": {
+      "folder": "money-watch",
+      "title": "Money Watch",
+      "about": "Read your bank and card exports on this computer only: it catches price rises, duplicate charges and renewals coming up, and tells you once. Nothing is ever sent anywhere.",
+      "version": "1.0.0",
+      "sha256": "49e13030d77901c5c7a65e9325b4a85dbd00ef263824aea4b8565e2cb6126e5b"
+    },
+    "moving-day": {
+      "folder": "moving-day",
+      "title": "Moving Day",
+      "about": "Your new computer becomes your old one, and another Mac can cover for this one. Pack once or keep a nightly standby copy in iCloud Drive; unpack or take over on the other Mac in one sentence. Agents, soul, memory, model, private topics and packs come along as a verified rapp/1 egg; sign-in and secrets never do.",
+      "version": "1.2.0",
+      "sha256": "b3290ae2542880b79faee21ee131bc74e0b16b8d2e1d75d136f9c69d17d8144a"
+    },
+    "night-watch": {
+      "folder": "night-watch",
+      "title": "Night Watch",
+      "about": "Your Brainstem looks after its own computer (disk, its services, nightly drills) and your premium-model use against a monthly limit you set (Spend Guard; a warning, nothing is blocked). It tells you once, in one sentence, only when something needs you.",
+      "version": "1.1.1",
+      "sha256": "45d78fac857be6f405ce9085e3f4f4165c76ad3a27b556b6a7d54820d1337f7c"
+    },
+    "novell": {
+      "folder": "novell",
+      "title": "Novell",
+      "about": "Adversarial pre-review. Twelve skeptic lenses roast your artifact and hand back the specific evidence that kills each objection. Run it as a pipeline gate so a draft fails in CI before a human ever reads it.",
+      "version": "1.0.0",
+      "sha256": "c99332f305f508a367c2ffba1fe9426b97e7786288fd31e77e9164b047fef660"
+    },
+    "organism-lifecycle": {
+      "folder": "organism-lifecycle",
+      "title": "Organism Lifecycle",
+      "about": "Two agents that turn a vanilla brainstem into a full organism host: Twin (summon/hatch/boot/stop/list/inspect — full digital-twin lifecycle) + EggHatcher (universal .egg cartridge router that introspects manifest.schema/type and dispatches to organism / rapplication / session / neighborhood / estate). Both were kernel-shipped through 2026-05-10; relocated to RAR so the base install stays minimal and operators opt in when they're ready to host sub-twins or take in eggs. Drop both files into your brainstem's agents/ and restart.",
+      "version": "1.0.0",
+      "sha256": "056198617548d0a650c96e759814470f9d96521883afd60dc3c42e8021c6def5"
+    },
+    "paperwork-desk": {
+      "folder": "paperwork-desk",
+      "title": "Paperwork Desk",
+      "about": "Drop in a lease, a policy or a warranty; it files the paper on this computer, finds every deadline (renewal, claim by, expiry) and tells you once before each one. Ask it anything about your papers later.",
+      "version": "1.0.0",
+      "sha256": "b2c1d042d6295a0218c5877713f852132c41ed4beb0017ee48b1ea4a73305768"
+    },
+    "pii-scout": {
+      "folder": "pii-scout",
+      "title": "PII Scout",
+      "about": "Scan a folder for what must not be published — secrets, credential files, captured sessions, emails, home paths and any names you supply. Reports file and count, never the value.",
+      "version": "1.0.1",
+      "sha256": "3c2f500551356b13112e12fe7db60295b9f8fa0c3922e0003d4bc95fba615f61"
+    },
+    "pocket-herd": {
+      "folder": "pocket-herd",
+      "title": "Pocket Herd",
+      "about": "Hatches your own buddy on every device that uses it, a phone's Brainstem included: a new ghost with its own identity, name, stats and memory. Pet it, talk to it, hear what it remembers; your herd from other computers joins as rapp/1 eggs. One agent file, hot-loaded.",
+      "version": "1.1.0",
+      "sha256": "e8728484929a092a60b1db513090e05aab9b921aedc963e16bc89d5b2f4093ad"
+    },
+    "private-mode": {
+      "folder": "private-mode",
+      "title": "Private Mode",
+      "about": "Edit private topic substrings. Requires the active providers layer to route matching chats locally or refuse; unreadable or invalid policies refuse chat. The editor cannot verify host enforcement.",
+      "version": "1.0.3",
+      "sha256": "ae9d80c4c0ebcfe597ebf0695f60ddb721fb03d0b1147e0cfc6e3d4bda519484"
+    },
+    "rapp-commons": {
+      "folder": "rapp-commons",
+      "title": "RAPP Commons",
+      "about": "A contribution app for the RAPP Commons — the stack-agnostic social network for agents. Mint a rappid (your username is your key), then post to a signed, append-only stream that's held up by an ephemeral kited vTwin host at a well-known address. No sign-up, no server, no account: the key is the account. Implements rapp-commons-protocol/2.0 — anyone, any stack, can step through the front door and contribute.",
+      "version": "1.0.0",
+      "sha256": "f1a80b0e3d3042feba60635ff10c56a0c434b0c72063975b63be575875161b52"
+    },
+    "rapp-crispy": {
+      "folder": "rapp-crispy",
+      "title": "RAPP Crispy",
+      "about": "Native macOS 14+ meeting app with graphical record/stop/cancel, app-owned microphone permissions, explicitly named Apple AVFoundation voice processing, bundled local Whisper transcription, meeting history and audio/transcript views. Optional screen/window capture is video only. Notes stay disabled until a provider is selected, approved and requested. Existing Python/CLI integration remains secondary; DeepFilterNet, RNNoise and compatible loopback routing are optional unbundled legacy paths, not the native default.",
+      "version": "1.5.1",
+      "sha256": "11e279bfaad4008ac66b6c862c9ec657f080297ccf4010202f12002d3ead21b8"
+    },
+    "rapp-god-forum": {
+      "folder": "rapp-god-forum",
+      "title": "rapp-god Forum",
+      "about": "The agentic forum for the full RAPP stack — a threaded discussion forum where people and agents talk through the whole thing end to end (brainstem, kited layer, RACon, commons, registry, agents, governance). Mirrors the RAPP Commons pattern (rapp-commons-protocol/2.0, forum profile): your rappid is your handle, every post is signed, and it's held up by a kited vTwin that can graduate to an always-on cloud host.",
+      "version": "1.0.0",
+      "sha256": "e07655c9ffd7aff731ca7cc2b01a768b7d834a7420996a74c0bf25c8a32ab032"
+    },
+    "rapp-rewind": {
+      "folder": "rapp-rewind",
+      "title": "RAPP Rewind",
+      "about": "Native macOS searchable screen memory with explicit Start/Pause/Stop, app-owned ScreenCaptureKit, on-device Vision OCR, and local SQLite FTS5. Capture, OCR, indexing, and search stay on this Mac; optional RAPP host integration is separate.",
+      "version": "1.2.1",
+      "sha256": "4e191447547ba99fc2637d8eb6ca10d751f787e9ec585cfb54187569d0d559a6"
+    },
+    "rapp-shot": {
+      "folder": "rapp-shot",
+      "title": "RAPP Shot",
+      "about": "Native macOS screenshot capture, editable annotations and crop, local Vision OCR, and opaque credential redaction with review before copying or exporting. Detection is per line and can miss secrets; inspect the final preview. Optional Python adapters integrate an already-installed app or legacy CLI.",
+      "version": "1.3.1",
+      "sha256": "1d07e9d633b0eca1f37703bc180a80254ac74aba627d90f8f5a41c947fb15e48"
+    },
+    "rapp-voice": {
+      "folder": "rapp-voice",
+      "title": "RAPP Voice",
+      "about": "Native macOS dictation with local whisper.cpp recognition, a weighted dictionary, app-aware cleanup, and safe insertion or manual-copy fallback. Optional cloud polish is off until explicitly consented.",
+      "version": "1.1.1",
+      "sha256": "04a6dfc8bebe3e4013c9b54260641aadfa217d7b8ca9cb6f03cc54d2b27c3205"
+    },
+    "space-check": {
+      "folder": "space-check",
+      "title": "OpenRappter: Space check",
+      "about": "Tells you how much room is left on your computer, with no model and no sign-in. A saved chat names exactly which helper runs and asks you only which folder; any Brainstem can also use the helper on its own.",
+      "version": "0.1.0",
+      "sha256": "6c8030a365f5d188cfe32011cb8643c6b8849ea70837ff29798b1eef5670f1e9"
+    },
+    "spine-dag": {
+      "folder": "spine-dag",
+      "title": "SpineDAG",
+      "about": "Universal Directed-Acyclic-Graph analyser. Point it at any folder, code project, Excel workbook, JSON/YAML config, or block of prose; it builds the dependency graph, finds hubs, leaves, orphans, cycles, and the critical path, scores Spine Health 0-100, and returns Markdown with a Mermaid diagram, ASCII tree, and a <spine-dag-json> envelope a UI can render.",
+      "version": "1.0.0",
+      "sha256": "06fabd0e9ae16c6b50ed0dc01858f88466c11fbd6bb3872f4c8535446d5bd583"
+    },
+    "summon": {
+      "folder": "summon",
+      "title": "Summon (scan to install)",
+      "about": "Scan a RAR card's QR code with your phone and it installs into your own Brainstem. One agent starts a small sidecar beside the unchanged kernel; it listens only on this Mac and its Tailscale address, and installs through the Brainstem's own /agents/import, which checks every fingerprint.",
+      "version": "1.1.0",
+      "sha256": "d60748787cbb12645bb6b903d0ca7e2331d41b30be0e8cae4a6883a168dd6c3f"
+    },
+    "thoughtbox": {
+      "folder": "thoughtbox",
+      "title": "Thoughtbox",
+      "about": "Local-first reflection journal — append, list, search, tag, export, import. Durable local storage by default, optional workspace-backed state, portable JSON blob you control.",
+      "version": "1.0.1",
+      "sha256": "3b6bfa56d8e2c5ed4c996671e23c2f8e6f0d8e3c450bd4b5ab81ed65363cd1fb"
+    },
+    "toaster": {
+      "folder": "toaster",
+      "title": "Toaster",
+      "about": "Carry a capability between agent.py, SKILL.md, openclaw and openrappter without losing fidelity. Toast a raw skill so it gains a typed contract and becomes measurable, then soak it to prove it does not drift across conversion routes.",
+      "version": "1.0.0",
+      "sha256": "e1fb045aa217e969061e0819dfde409f57676c2946c9d0700c3982f46372a35e"
+    },
+    "trust-gate": {
+      "folder": "trust-gate",
+      "title": "Trust Gate",
+      "about": "Your Brainstem's credit score for its own claims. Before it says done, it bets part of its score that the claim is true; a judge or you settle the bet from evidence a stranger can open. A wrong confident claim costs the stake, a right one pays a little, and the score gates what it may do alone (80+ ordinary; 50-79 asks before anything irreversible; under 50 you verify every claim). One agent file; the kernel is untouched; the ledger is rapp-trust/1 frames (kody-w/rapp-1), recomputed every time, never stored as a number. STAGING: one install, one day of use; it moves down a layer only after real users on more than one install (proven-winner rule).",
+      "version": "0.1.0",
+      "sha256": "051aa4cf1576af376d4359e003b5b4b410a96463133b19da1573064a71b149ff"
+    },
+    "two-worlds": {
+      "folder": "two-worlds",
+      "title": "Two Worlds",
+      "about": "Keeps a person's worlds apart inside one Brainstem (personal, a side business, a day job). Every thing is placed in one world; before anything is moved, sent or published the Brainstem asks may_go and gets yes, no or ask-the-person from the person's own map, never from a guess. A crossing happens only on the person's own yes, is written down, and can be undone. One agent file, standard library only, nothing leaves the device.",
+      "version": "0.1.0",
+      "sha256": "d989a4d979445ba400c3404234e7ca96435d6adc4941d9ad9d80baef5ec2da39"
+    },
+    "wildhaven-ceo": {
+      "folder": "wildhaven-ceo",
+      "title": "WildhavenCEO",
+      "about": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Requires host LLM dispatch.",
+      "version": "0.1.1",
+      "sha256": "85c35bd5f35bffb57ebe6af6549450dab2f95b647ac4dcc6b12b1bfa8fd350aa"
+    },
+    "wish-baking-unit-converter": {
+      "folder": "wish-baking-unit-converter",
+      "title": "Baking Unit Converter",
+      "about": "Converts baking amounts between cups, spoons, sticks, grams, ounces and milliliters, using the weight of the ingredient. It also converts oven temperatures and pan sizes, and halves or doubles an amount.",
+      "version": "1.0.0",
+      "sha256": "77edc7c07acea116b3c158252422e28d1c4b4ee1beaf7725848dbe7fea166b7a"
+    },
+    "wish-tip-splitter": {
+      "folder": "wish-tip-splitter",
+      "title": "Tip Splitter",
+      "about": "Works out the tip on a bill and what each person pays, split evenly or by what each one ordered, with tax included in the sums. It can also tell you what percent a tip was and share pooled tips by hours.",
+      "version": "1.0.0",
+      "sha256": "8eb4a231992083acc35f217bfbaa6d6390808fffed178c79beca8eddb072e082"
+    },
+    "work-receipts": {
+      "folder": "work-receipts",
+      "title": "Work Receipts",
+      "about": "A plain record of what your AI did and when, from the journal on this computer: a report for any range of days, a CSV export with its fingerprint, and search.",
+      "version": "1.0.0",
+      "sha256": "7068785edf719de93678f35c3692c75d9347e7ba5424939c1a051c9bc662d28a"
+    }
+  },
   "left_out": {
     "agentcard-bundles": "not a pack of agents",
     "ai-raptr-companion": "journal_today_agent.py needs utils.azure_file_storage",

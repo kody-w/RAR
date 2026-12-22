@@ -11,6 +11,9 @@ run here: whether it can stand alone is read from its imports. One folder holds 
   plugin.json, mcp.json, skills/     Agent Plugins 1.0 (agent-plugins.org): GitHub Copilot CLI, Codex and others
   .claude-plugin/plugin.json         Claude Code
 
+`hotload` is the one plugin that is no pack: it loads any of the others into a running chat (scripts/plugin_hotload.py),
+from the list and fingerprints in index.json.
+
 A pack that brings its own .claude-plugin/ (a mod with hooks of its own) keeps it, unchanged. `rapp@rar` stays first in
 the marketplace, and every row this script did not write is left as it is. Codex reads the same marketplace file."""
 import argparse
@@ -28,6 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = "https://agent-plugins.org/schemas/1.0.0/"
 REPO = "https://github.com/kody-w/RAR"
 HOME = "tools/plugins"                                          # RAR may not gain a top-level folder (scripts/ratchet.json)
+BASE = "hotload"                                                 # the plugin that loads the others
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
 
@@ -102,7 +106,7 @@ def usable(folder, pack):
     if how.get("type") != "agent_pack":
         return None, "not a pack of agents"
     agents = [f for f in how.get("agents") or [] if isinstance(f, str) and f.endswith("_agent.py")]
-    if not agents or not NAME.fullmatch(pack.get("name") or "") or pack["name"] == "rapp":
+    if not agents or not NAME.fullmatch(pack.get("name") or "") or pack["name"] in ("rapp", BASE, "learned"):
         return None, "names no agent file" if not agents else "its name cannot be a plugin's"
     for dest, f in helpers(pack).items():
         if not dest.startswith("agents/") or ".." in dest or listed_file(folder, pack, f) is None:
@@ -184,9 +188,57 @@ def write_plugin(folder, pack, agents, out):
             "license": "MIT", "category": "agents", "tags": ["rapp", "rar"]}
 
 
+def write_base(out):
+    """The plugin that hot-loads the others: the loader, and the server it runs each pack behind."""
+    about = "One plugin for all of RAR: finds the agent pack a request needs, loads it into the running chat, and uses it at once. When RAR has none, the chat's AI writes the agent, tests it and keeps it. Nothing else to install, no restart."
+    version = re.search(r'^VERSION = "([^"]+)"', (ROOT / "scripts/plugin_hotload.py").read_text(encoding="utf-8"), re.M).group(1)
+    key = server_key(BASE)
+    out.mkdir(parents=True)
+    shutil.copyfile(ROOT / "scripts/plugin_hotload.py", out / "server.py")
+    shutil.copyfile(ROOT / "scripts/plugin_server.py", out / "pack_server.py")
+    shutil.copyfile(ROOT / "agents/@rapp/learn_new_agent.py", out / "learn_new_agent.py")
+    common = {"name": BASE, "version": version, "description": about, "author": {"name": "RAPP Agent Registry"},
+              "homepage": "https://kody-w.github.io/RAR/", "repository": REPO, "license": "MIT"}
+    dump(out / "plugin.json", dict({"$schema": SCHEMA + "plugin.schema.json"}, **common, keywords=["rapp", "rar"]))
+    dump(out / "mcp.json", {"$schema": SCHEMA + "mcp.schema.json",
+                            "mcpServers": {key: {"type": "stdio", "command": "python3", "args": ["${PLUGIN_ROOT}/server.py"]}}})
+    dump(out / ".claude-plugin/plugin.json", dict(common, mcpServers={key: {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"]}}))
+    (out / "skills" / BASE).mkdir(parents=True)
+    (out / "skills" / BASE / "SKILL.md").write_text("""---
+name: hotload
+description: Get an ability you do not have yet from RAR and use it in this chat. Use when the person asks for something no current tool does, asks what RAR has, or names a RAR pack.
+---
+
+# Hot-load a RAR pack
+
+1. `find_pack` with what the person needs, in plain words.
+2. `load_pack` with the one that fits. It runs that pack's agents on this computer, so load only what the request needs.
+3. Call the pack's tool. If it is not in your list of tools, call `use_pack_tool` with the pack, the tool and its arguments.
+
+4. Only if nothing loaded and nothing in RAR does it: `learn_new`. Tell the person what you are adding, write the whole
+   agent file, and give one test call with the answer you worked out yourself. It is saved only if that test passes, and
+   then it is there in every later chat. `forget_learned` removes one.
+
+Give the person what the tool returns. Do not load something merely near what they asked for.
+
+With a shell but no MCP tools, from this plugin's folder:
+
+```
+python3 server.py --find 'split a restaurant bill'
+python3 server.py --list <pack>
+python3 server.py --call <pack> <Tool> '{"ask": "..."}'      # a learned one: --call learned <Tool>
+python3 server.py --learn '{"name": "...", "description": "...", "code": "...", "test_args": {}, "expect": "..."}'
+```
+
+What a pack remembers stays on this computer, in `~/.rapp/plugins/<pack>/`.
+""", encoding="utf-8")
+    return {"name": BASE, "description": about, "source": "./%s/%s" % (HOME, BASE), "version": version, "repository": REPO,
+            "license": "MIT", "category": "agents", "tags": ["rapp", "rar"]}
+
+
 def build(root, out):
     """Writes the whole projection under `out`. -> (plugins, left out)"""
-    entries, left = [], {}
+    entries, left, packs = [], {}, {}
     for p in sorted((root / "stacks").glob("*/pack.json")):
         pack = json.loads(p.read_text(encoding="utf-8"))
         name = pack.get("name") or p.parent.name
@@ -194,11 +246,15 @@ def build(root, out):
         if why:
             left[name] = why
             continue
-        entries.append(write_plugin(p.parent, pack, agents, out / HOME / plugin_name(name)))
+        called = plugin_name(name)
+        entries.append(write_plugin(p.parent, pack, agents, out / HOME / called))
+        packs[name] = {"folder": called, "title": pack.get("display_name") or name, "about": " ".join((pack.get("purpose") or name).split()), "version": pack["version"],
+                       "sha256": hashlib.sha256((out / HOME / called / "rar.json").read_bytes()).hexdigest()}
     market = json.loads((root / ".claude-plugin/marketplace.json").read_text(encoding="utf-8"))
-    market["plugins"] = [e for e in market["plugins"] if not str(e.get("source")).startswith("./%s/" % HOME)] + entries
+    market["plugins"] = [e for e in market["plugins"] if not str(e.get("source")).startswith("./%s/" % HOME)] + [write_base(out / HOME / BASE)] + entries
     dump(out / ".claude-plugin/marketplace.json", market)
-    dump(out / HOME / "index.json", {"schema": "rar-plugins/1.0", "count": len(entries), "plugins": {e["name"]: e["version"] for e in entries}, "left_out": left})
+    dump(out / HOME / "index.json", {"schema": "rar-plugins/1.0", "count": len(entries), "plugins": {e["name"]: e["version"] for e in entries},
+                                     "packs": packs, "left_out": left})
     return entries, left
 
 
