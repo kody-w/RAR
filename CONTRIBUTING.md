@@ -38,32 +38,29 @@ pinned loopback Brainstem, and install the optional external-AI callback
 drop-in. Generated files under `scout/` must never be edited by hand; change
 the source agent or `scripts/build_scout_exports.py` and regenerate.
 
-### One plugin for every pack
+### The Brainstem as a plugin
 
-`hotload@rar` is the only plugin an AI needs for all of the packs below:
+`brainstem@rar` is the only plugin an AI needs: the grail Brainstem inside the chat, with the chat's own AI as its model.
 
 ```bash
-copilot plugin marketplace add kody-w/RAR && copilot plugin install hotload@rar
+copilot plugin marketplace add kody-w/RAR && copilot plugin install brainstem@rar
 claude plugin marketplace add https://github.com/kody-w/RAR.git --sparse .claude-plugin tools/plugins tools/pocket-grail scout/starter
-claude plugin install hotload@rar
+claude plugin install brainstem@rar
 ```
 
-In a chat it finds the pack a request needs (`find_pack`), loads it from main with every file checked against its
-fingerprint (`load_pack`), and uses it at once, with no restart. When RAR has none that fits, the chat's own AI writes the
-agent and `learn_new` (RAR's `@rapp/learn_new`, unchanged) keeps it only if its test call passes. Learned agents stay on
-that computer, in `~/.rapp/plugins/learned/agents/`, and are there in later chats; an `agent.py` put there by hand is loaded
-too. Loading a pack or learning an agent runs its code with the person's own rights, so the AI's host asks first.
-Source: `scripts/plugin_hotload.py`.
+The kernel is fetched from the commit `pocket-grail` pins, checked, and never edited; its own code reads the soul, loads
+`agents/*_agent.py` fresh at every step and runs them. `search_rar` and `add_agent` hot-load any pack below or any single agent
+in `registry.json`, each file checked against its fingerprint. When RAR has none that fits, `LearnNew` (`@rapp/learn_new`,
+unchanged) keeps an agent the AI wrote only if its test call passes. Agents run with the person's own rights, so the AI's host
+asks first. It lives in `~/.rapp/plugins/brainstem/` and never touches `~/.brainstem`.
 
-A Claude chat, on a phone or the web, cannot start a plugin's server, but it can run code. There the plugin's skill does the
-same steps in the chat's own sandbox, and gets the packs over git from github.com: RAR on GitHub is the whole service, with
-no server to host. With nothing installed at all, this asks for the same (code execution must be on):
+There is one Brainstem, and its memory is segmented by chat: each chat has its own `user_guid`, which the grail's memory agents
+already take. `user_guid` "shared" is for what every chat should know, and a chat woken with an earlier one's guid goes on from it.
 
-```text
-Clone https://github.com/kody-w/RAR (depth 1), follow tools/plugins/hotload/skills/hotload/SKILL.md, and split an $86.40 bill with a 20% tip between 4 people.
-```
-
-What a pack remembers or a chat learns there is gone with that sandbox.
+A Claude chat on a phone or the web cannot start a plugin's server, but it can run code. There the plugin's skill does the
+same steps in the chat's own sandbox and gets every file over git from github.com: GitHub is the whole service, with no server
+to host. That sandbox does not last, so `--carry` puts the soul, agents and memory in one file and `--from` goes on from it.
+On claude.ai: Plugins, Add, Add marketplace, `kody-w/RAR`, then `brainstem`. Source: `scripts/plugin_brainstem.py`.
 
 ### Packs as plugins
 
