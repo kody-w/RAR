@@ -55,6 +55,16 @@ that computer, in `~/.rapp/plugins/learned/agents/`, and are there in later chat
 too. Loading a pack or learning an agent runs its code with the person's own rights, so the AI's host asks first.
 Source: `scripts/plugin_hotload.py`.
 
+A Claude chat, on a phone or the web, cannot start a plugin's server, but it can run code. There the plugin's skill does the
+same steps in the chat's own sandbox, and gets the packs over git from github.com: RAR on GitHub is the whole service, with
+no server to host. With nothing installed at all, this asks for the same (code execution must be on):
+
+```text
+Clone https://github.com/kody-w/RAR (depth 1), follow tools/plugins/hotload/skills/hotload/SKILL.md, and split an $86.40 bill with a 20% tip between 4 people.
+```
+
+What a pack remembers or a chat learns there is gone with that sandbox.
+
 ### Packs as plugins
 
 Every agent pack that needs only Python is also a plugin, made by `scripts/build_plugins.py`; the registry build rebuilds

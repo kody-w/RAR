@@ -10,6 +10,9 @@ its tools changed (notifications/tools/list_changed); for one that does not list
 What a pack remembers is in ~/.rapp/plugins/<pack>/, the same place as when it is installed as a plugin of its own.
 No pack is loaded until load_pack is called, and none stays loaded after the chat.
 
+Where only github.com can be reached (the sandbox of a Claude chat, on a phone too), the same files come over git: RAR on
+GitHub is the whole service, and there is no server to run. The checks are the same.
+
 learn_new is RAR's own LearnNew (@rapp/learn_new, unchanged beside this file): the AI hands over the whole agent.py, one
 test call and what its answer must contain, and the file is kept only when that call, run in a process of its own,
 passes. Learned agents live in ~/.rapp/plugins/learned/agents/ and are there in every later chat. An agent.py a person
@@ -38,6 +41,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 FROM = (os.environ.get("RAR_HOTLOAD_FROM") or "https://raw.githubusercontent.com/kody-w/RAR/main/tools/plugins").rstrip("/")
+GIT = os.environ.get("RAR_HOTLOAD_GIT") or ("" if os.environ.get("RAR_HOTLOAD_FROM") else "https://github.com/kody-w/RAR.git")
 NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 FRESH = 300        # seconds a read of RAR's list is good for; GitHub serves a copy that old anyway
 ANSWER = 600       # seconds a pack's tool may take
@@ -45,7 +49,7 @@ BIGGEST = 8 << 20  # bytes in one file
 SURE = 0.6         # how much of what is asked for a pack's own words must cover before it is called the same thing
 LEARNED = "learned"
 OURS = ("learn_new_agent.py", "basic_agent.py")   # in the learned folder, and not learned
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 FILLER = set("a an and any are as at be by can could do does for from get give have help how i in is it like me my need of on or pack "
              "please rar some something that the there thing this to tool up us use want what which will with would you your".split())
 
@@ -55,7 +59,41 @@ class Said(Exception):
 
 
 # ---- RAR ------------------------------------------------------------------------------------------------------------
+_copy = [None]
+
+
+def over_git(path):
+    """The same file out of a shallow copy of RAR that holds only tools/plugins. Reading the list takes a new copy."""
+    if path == "index.json" and _copy[0]:
+        _copy.pop().cleanup()
+        _copy.append(None)
+    if not _copy[0]:
+        d = tempfile.TemporaryDirectory(prefix="rar-git-")
+        for args in (["clone", "-q", "--depth", "1", "--filter=blob:none", "--no-checkout", GIT, d.name],
+                     ["-C", d.name, "sparse-checkout", "set", "--no-cone", "/tools/plugins/"], ["-C", d.name, "checkout", "-q"]):
+            p = subprocess.run(["git"] + args, capture_output=True, stdin=subprocess.DEVNULL, timeout=120, env=dict(os.environ, GIT_TERMINAL_PROMPT="0"))
+            if p.returncode != 0:
+                d.cleanup()
+                raise Said("RAR could not be reached over git either: %s" % p.stderr.decode("utf-8", "replace").strip()[-300:])
+        _copy[0] = d
+    f = Path(_copy[0].name) / "tools" / "plugins" / path
+    if f.is_symlink() or not f.is_file() or f.stat().st_size > BIGGEST:
+        raise Said("RAR has no file %s a pack may have." % path)
+    return f.read_bytes()
+
+
 def fetch(path):
+    if _copy[0]:
+        return over_git(path)
+    try:
+        return over_https(path)
+    except Said:
+        if not GIT or not shutil.which("git"):
+            raise
+        return over_git(path)
+
+
+def over_https(path):
     url = FROM + "/" + path
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "rar-hotload"}), timeout=20) as r:
