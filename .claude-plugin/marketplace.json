@@ -46,7 +46,7 @@
       "name": "hotload",
       "description": "One plugin for all of RAR: finds the agent pack a request needs, loads it into the running chat, and uses it at once. When RAR has none, the chat's AI writes the agent, tests it and keeps it. Nothing else to install, no restart.",
       "source": "./tools/plugins/hotload",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "repository": "https://github.com/kody-w/RAR",
       "license": "MIT",
       "category": "agents",

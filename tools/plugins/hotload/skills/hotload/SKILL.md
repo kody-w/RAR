@@ -15,7 +15,8 @@ description: Get an ability you do not have yet from RAR and use it in this chat
 
 Give the person what the tool returns. Do not load something merely near what they asked for.
 
-With a shell but no MCP tools, from this plugin's folder:
+No such tools here, as in a Claude chat on a phone or the web? Run the same steps with code execution, from this skill's folder.
+`--list` gives a pack's tools and the arguments each takes:
 
 ```
 python3 server.py --find 'split a restaurant bill'
@@ -24,4 +25,5 @@ python3 server.py --call <pack> <Tool> '{"ask": "..."}'      # a learned one: --
 python3 server.py --learn '{"name": "...", "description": "...", "code": "...", "test_args": {}, "expect": "..."}'
 ```
 
-What a pack remembers stays on this computer, in `~/.rapp/plugins/<pack>/`.
+What a pack remembers stays on the computer it ran on, in `~/.rapp/plugins/<pack>/`. In a chat's own sandbox that, and what was
+learned, is gone when the sandbox is: say so if the person expects it to be kept.
