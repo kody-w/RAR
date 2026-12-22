@@ -49,8 +49,8 @@ claude plugin install brainstem@rar
 ```
 
 The kernel is fetched from the commit `pocket-grail` pins, checked, and never edited; its own code reads the soul, loads
-`agents/*_agent.py` fresh at every step and runs them. `search_rar` and `add_agent` hot-load any pack below or any single agent
-in `registry.json`, each file checked against its fingerprint. When RAR has none that fits, `LearnNew` (`@rapp/learn_new`,
+`agents/*_agent.py` fresh at every step and runs them. `find_pack` and `load_pack` hot-load any pack below or any single agent
+in `registry.json`, each file checked against its fingerprint. When RAR has none that fits, `learn_new` (`@rapp/learn_new`,
 unchanged) keeps an agent the AI wrote only if its test call passes. Agents run with the person's own rights, so the AI's host
 asks first. It lives in `~/.rapp/plugins/brainstem/` and leaves `~/.brainstem` alone unless the person asks.
 
