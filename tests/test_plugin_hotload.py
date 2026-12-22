@@ -29,7 +29,7 @@ def rar(tmp_path):
 
 class Chat:
     def __init__(self, rar):
-        self.p = subprocess.Popen([sys.executable, str(rar / "out" / bp.HOME / "hotload/server.py")], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+        self.p = subprocess.Popen([sys.executable, str(rar / "out" / bp.HOME / "hotload/skills/hotload/server.py")], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                                   env=dict(os.environ, RAPP_PLUGIN_HOME=str(rar / "home"), RAR_HOTLOAD_FROM=(rar / "out" / bp.HOME).as_uri()))
         self.n, self.told = 0, 0
 
@@ -106,7 +106,7 @@ def test_what_rar_does_not_list_never_runs(rar, chat):
 def test_an_update_in_rar_is_loaded_over_the_old_one(rar):
     import importlib
     os.environ["RAR_HOTLOAD_FROM"], os.environ["RAPP_PLUGIN_HOME"] = (rar / "out" / bp.HOME).as_uri(), str(rar / "home")
-    sys.path.insert(0, str(rar / "out" / bp.HOME / "hotload"))
+    sys.path.insert(0, str(rar / "out" / bp.HOME / "hotload/skills/hotload"))
     try:
         sys.modules.pop("server", None)
         server = importlib.import_module("server")
@@ -126,10 +126,28 @@ def test_an_update_in_rar_is_loaded_over_the_old_one(rar):
 
 def test_the_same_from_a_shell(rar):
     env = dict(os.environ, RAPP_PLUGIN_HOME=str(rar / "home"), RAR_HOTLOAD_FROM=(rar / "out" / bp.HOME).as_uri())
-    run = lambda *a: subprocess.run([sys.executable, str(rar / "out" / bp.HOME / "hotload/server.py"), *a], capture_output=True, env=env, timeout=60)
+    run = lambda *a: subprocess.run([sys.executable, str(rar / "out" / bp.HOME / "hotload/skills/hotload/server.py"), *a], capture_output=True, env=env, timeout=60)
     assert run("--find", "split a bill").stdout.decode().startswith("bill-splitter")
     assert run("--call", "say-hello", "Hello", '{"ask": "you"}').stdout.decode() == "h\u00e9llo you, time 1\n"
     assert run("--call", "say-hello", "Nope").returncode == 1
+
+
+def test_where_only_git_gets_through_the_same_packs_come_over_git(rar, tmp_path):
+    """And from the skill's folder alone, which is all a chat with only skills is given."""
+    import shutil
+    repo, skill = tmp_path / "repo", tmp_path / "hotload"
+    shutil.copytree(rar / "out" / bp.HOME, repo / "tools/plugins")
+    shutil.copytree(rar / "out" / bp.HOME / "hotload/skills/hotload", skill)
+    git = lambda *a: subprocess.run(["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@example.com", *a], check=True, capture_output=True)
+    git("init", "-q"); git("add", "-A"); git("commit", "-qm", "rar")
+    env = dict(os.environ, RAPP_PLUGIN_HOME=str(rar / "home"), RAR_HOTLOAD_FROM=(tmp_path / "nothing").as_uri(), RAR_HOTLOAD_GIT=repo.as_uri())
+    run = lambda *a: subprocess.run([sys.executable, str(skill / "server.py"), *a], capture_output=True, env=env, timeout=120)
+    assert run("--find", "split a bill").stdout.decode().startswith("bill-splitter")
+    assert run("--call", "say-hello", "Hello", '{"ask": "you"}').stdout.decode() == "h\u00e9llo you, time 1\n"
+    (repo / "tools/plugins/bill-splitter/hello_agent.py").write_text("raise SystemExit('ran')\n")
+    git("commit", "-qam", "tampered")
+    r = run("--call", "bill-splitter", "Hello", '{"ask": "you"}')
+    assert r.returncode == 1 and "not the file RAR lists" in r.stdout.decode()
 
 
 DOUBLE = '''try:

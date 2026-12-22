@@ -194,17 +194,18 @@ def write_base(out):
     version = re.search(r'^VERSION = "([^"]+)"', (ROOT / "scripts/plugin_hotload.py").read_text(encoding="utf-8"), re.M).group(1)
     key = server_key(BASE)
     out.mkdir(parents=True)
-    shutil.copyfile(ROOT / "scripts/plugin_hotload.py", out / "server.py")
-    shutil.copyfile(ROOT / "scripts/plugin_server.py", out / "pack_server.py")
-    shutil.copyfile(ROOT / "agents/@rapp/learn_new_agent.py", out / "learn_new_agent.py")
+    skill = out / "skills" / BASE   # the loader is in the skill's folder, so a chat that takes only skills has it too
+    skill.mkdir(parents=True)
+    shutil.copyfile(ROOT / "scripts/plugin_hotload.py", skill / "server.py")
+    shutil.copyfile(ROOT / "scripts/plugin_server.py", skill / "pack_server.py")
+    shutil.copyfile(ROOT / "agents/@rapp/learn_new_agent.py", skill / "learn_new_agent.py")
     common = {"name": BASE, "version": version, "description": about, "author": {"name": "RAPP Agent Registry"},
               "homepage": "https://kody-w.github.io/RAR/", "repository": REPO, "license": "MIT"}
     dump(out / "plugin.json", dict({"$schema": SCHEMA + "plugin.schema.json"}, **common, keywords=["rapp", "rar"]))
     dump(out / "mcp.json", {"$schema": SCHEMA + "mcp.schema.json",
-                            "mcpServers": {key: {"type": "stdio", "command": "python3", "args": ["${PLUGIN_ROOT}/server.py"]}}})
-    dump(out / ".claude-plugin/plugin.json", dict(common, mcpServers={key: {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"]}}))
-    (out / "skills" / BASE).mkdir(parents=True)
-    (out / "skills" / BASE / "SKILL.md").write_text("""---
+                            "mcpServers": {key: {"type": "stdio", "command": "python3", "args": ["${PLUGIN_ROOT}/skills/%s/server.py" % BASE]}}})
+    dump(out / ".claude-plugin/plugin.json", dict(common, mcpServers={key: {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/%s/server.py" % BASE]}}))
+    (skill / "SKILL.md").write_text("""---
 name: hotload
 description: Get an ability you do not have yet from RAR and use it in this chat. Use when the person asks for something no current tool does, asks what RAR has, or names a RAR pack.
 ---
@@ -221,7 +222,8 @@ description: Get an ability you do not have yet from RAR and use it in this chat
 
 Give the person what the tool returns. Do not load something merely near what they asked for.
 
-With a shell but no MCP tools, from this plugin's folder:
+No such tools here, as in a Claude chat on a phone or the web? Run the same steps with code execution, from this skill's folder.
+`--list` gives a pack's tools and the arguments each takes:
 
 ```
 python3 server.py --find 'split a restaurant bill'
@@ -230,7 +232,8 @@ python3 server.py --call <pack> <Tool> '{"ask": "..."}'      # a learned one: --
 python3 server.py --learn '{"name": "...", "description": "...", "code": "...", "test_args": {}, "expect": "..."}'
 ```
 
-What a pack remembers stays on this computer, in `~/.rapp/plugins/<pack>/`.
+What a pack remembers stays on the computer it ran on, in `~/.rapp/plugins/<pack>/`. In a chat's own sandbox that, and what was
+learned, is gone when the sandbox is: say so if the person expects it to be kept.
 """, encoding="utf-8")
     return {"name": BASE, "description": about, "source": "./%s/%s" % (HOME, BASE), "version": version, "repository": REPO,
             "license": "MIT", "category": "agents", "tags": ["rapp", "rar"]}
