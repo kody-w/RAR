@@ -1,0 +1,234 @@
+#!/usr/bin/env python3
+"""Every RAR pack that can stand alone, as a plugin any AI that takes plugins can pull down.
+
+  python scripts/build_plugins.py            write plugins/, .claude-plugin/marketplace.json, .agents/plugins/marketplace.json
+  python scripts/build_plugins.py --check    say whether they are current; write nothing
+
+A plugin is a projection of a pack, never its authority (Constitution, Article XXV): the pack's files byte for byte, their
+fingerprints in rar.json, and scripts/plugin_server.py, which serves its agents as MCP tools. Nothing from a pack is ever
+run here: whether it can stand alone is read from its imports. One folder holds both layouts:
+
+  plugin.json, mcp.json, skills/     Agent Plugins 1.0 (agent-plugins.org): GitHub Copilot CLI, Codex and others
+  .claude-plugin/plugin.json         Claude Code
+
+A pack that brings its own .claude-plugin/ (a mod with hooks of its own) keeps it, unchanged. `rapp@rar` stays first in
+the marketplace, as it was."""
+import argparse
+import ast
+import hashlib
+import json
+import re
+import shutil
+import sys
+import sysconfig
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SCHEMA = "https://agent-plugins.org/schemas/1.0.0/"
+REPO = "https://github.com/kody-w/RAR"
+NAME = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+
+
+RESERVED = re.compile(r"(?:claude|anthropic|anthropics|cc-plugin)(?:-|$)|(?:.*(?:claude|anthropic).*official|.*official.*(?:claude|anthropic)).*")
+
+
+def plugin_name(pack):
+    """The pack's own name; `rar-` before one that would pass as a vendor's, which Claude Code refuses."""
+    return "rar-" + pack if RESERVED.match(pack) else pack
+
+
+def server_key(pack):
+    """What an AI files its tools under. Always RAR's own: a server called `browser` took down a whole Copilot chat, the
+    name being reserved there. Short, as some AIs stop at 64 letters for server and tool together."""
+    if len(pack) <= 24:
+        return "rar-" + pack
+    return "rar-" + pack[:17].rstrip("-") + "-" + hashlib.sha256(pack.encode()).hexdigest()[:6]
+
+
+def is_std(top):
+    names = getattr(sys, "stdlib_module_names", None)
+    if names is not None:
+        return top in names
+    std = Path(sysconfig.get_paths()["stdlib"])
+    return top in sys.builtin_module_names or (std / (top + ".py")).exists() or (std / top).is_dir() or any((std / "lib-dynload").glob(top + ".*"))
+
+
+def needs(source):
+    """Modules a file must have to load and that a computer with only Python lacks. Imports inside a function or a
+    try are its own affair: it says itself what it does without them."""
+    out = set()
+
+    def walk(body):
+        for n in body:
+            if isinstance(n, ast.Import):
+                out.update(a.name for a in n.names)
+            elif isinstance(n, ast.ImportFrom):
+                out.add("." * n.level + (n.module or ""))
+            elif isinstance(n, (ast.If, ast.With)):
+                walk(n.body); walk(getattr(n, "orelse", []))
+    walk(ast.parse(source).body)
+    return sorted(m for m in out if m not in ("basic_agent", "agents.basic_agent") and (m.startswith(".") or not is_std(m.split(".")[0])))
+
+
+def listed_file(folder, pack, name):
+    """The bytes RAR lists for a file, wherever the pack says it is (its own folder, or a path from the repo's root).
+    None when no copy has the fingerprint in pack.json."""
+    files = pack.get("files") or {}
+    want = (files.get(name) or files.get(Path(name).name) or {}).get("sha256")
+    for p in (folder / name, folder / Path(name).name, ROOT / name):
+        if want and ".." not in name and p.is_file() and not p.is_symlink() and hashlib.sha256(p.read_bytes()).hexdigest() == want:
+            return p
+    return None
+
+
+def helpers(pack):
+    """{where it goes beside agents/: the pack's file}, for a pack whose agents bring files of their own (install.also)."""
+    out = {}
+    for dest, names in ((pack.get("install") or {}).get("also") or {}).items():
+        for n in names:
+            for f in sorted(pack.get("files") or {}):
+                if f == n or (n.endswith("/") and f.startswith(n)):
+                    out[dest.rstrip("/") + "/" + f] = f
+    return out
+
+
+def usable(folder, pack):
+    """-> (agent files, None) or (None, why not)"""
+    how = pack.get("install") or {}
+    if pack.get("status") == "retired" or "retired" in pack:
+        return None, "retired"
+    if how.get("type") != "agent_pack":
+        return None, "not a pack of agents"
+    agents = [f for f in how.get("agents") or [] if isinstance(f, str) and f.endswith("_agent.py")]
+    if not agents or not NAME.fullmatch(pack.get("name") or "") or pack["name"] == "rapp":
+        return None, "names no agent file" if not agents else "its name cannot be a plugin's"
+    for dest, f in helpers(pack).items():
+        if not dest.startswith("agents/") or ".." in dest or listed_file(folder, pack, f) is None:
+            return None, "%s is not a file it may bring" % f
+    for f in agents:
+        p = listed_file(folder, pack, f)
+        if p is None:
+            return None, "%s is not the file its pack.json lists" % f
+        try:
+            lacks = needs(p.read_text(encoding="utf-8"))
+        except SyntaxError:
+            return None, "%s does not parse" % f
+        if lacks:
+            return None, "%s needs %s" % (f, ", ".join(lacks))
+    return agents, None
+
+
+def dump(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def skill(name, key, title, about, notes):
+    return """---
+name: %s
+description: %s
+---
+
+# %s
+
+%s
+
+This plugin is the RAR pack `%s`, unchanged. Its tools come from the `%s` MCP server: use them for what they say they do,
+and give the person what they return.
+
+If you have a shell but no MCP tools, run the same thing from this plugin's folder:
+
+```
+python3 server.py --list
+python3 server.py --call <Tool> '{"ask": "..."}'
+```
+%s
+What it remembers stays on this computer, in `~/.rapp/plugins/%s/`. Source: %s/tree/main/stacks/%s
+""" % (name, json.dumps(about, ensure_ascii=False), title, about, name, key, "\nIts maker's notes (for a Brainstem; here the agents are already in place): %s\n" % notes if notes else "", name, REPO, name)
+
+
+def write_plugin(folder, pack, agents, out):
+    name, title, key = pack["name"], pack.get("display_name") or pack["name"], server_key(pack["name"])
+    called = plugin_name(name)
+    about = " ".join((pack.get("purpose") or title).split())
+    short = about if len(about) <= 400 else about[:397].rsplit(" ", 1)[0] + "..."
+    out.mkdir(parents=True)
+    own = (folder / ".claude-plugin/plugin.json").is_file()
+    agents = {Path(f).name: f for f in agents}
+    extra = helpers(pack)
+    bring = {f: f for f in pack["files"]} if own else dict(agents, **{f: f for f in extra.values()})   # a mod brings all its files
+    for to, f in sorted(bring.items()):
+        src = listed_file(folder, pack, f)
+        if src is None:
+            raise SystemExit("%s lists %s, which is not that file" % (name, f))
+        (out / to).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, out / to)
+    sha = lambda f: hashlib.sha256((out / f).read_bytes()).hexdigest()
+    shutil.copyfile(ROOT / "scripts/plugin_server.py", out / "server.py")
+    dump(out / "rar.json", {"schema": "rar-plugin/1.0", "name": name, "version": pack["version"], "source": "%s/tree/main/stacks/%s" % (REPO, folder.name),
+                            "agents": {f: sha(f) for f in sorted(agents)}, "also": {to: {"file": f, "sha256": sha(f)} for to, f in sorted(extra.items())}})
+    dump(out / "plugin.json", {"$schema": SCHEMA + "plugin.schema.json", "name": called, "version": pack["version"], "description": short,
+                               "author": {"name": "RAPP Agent Registry"}, "homepage": "https://kody-w.github.io/RAR/", "repository": REPO, "license": "MIT",
+                               "keywords": ["rapp", "rar"]})
+    dump(out / "mcp.json", {"$schema": SCHEMA + "mcp.schema.json",
+                            "mcpServers": {key: {"type": "stdio", "command": "python3", "args": ["${PLUGIN_ROOT}/server.py"]}}})
+    (out / "skills" / name).mkdir(parents=True)
+    (out / "skills" / name / "SKILL.md").write_text(skill(name, key, title, short, " ".join(str((pack.get("install") or {}).get("notes") or "").split())), encoding="utf-8")
+    if not own:
+        dump(out / ".claude-plugin/plugin.json", {"name": called, "version": pack["version"], "description": short, "author": {"name": "RAPP Agent Registry"},
+                                                  "homepage": "https://kody-w.github.io/RAR/", "repository": REPO, "license": "MIT",
+                                                  "mcpServers": {key: {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/server.py"]}}})
+    return {"name": called, "description": short, "source": "./plugins/" + called, "version": pack["version"], "repository": REPO,
+            "license": "MIT", "category": "agents", "tags": ["rapp", "rar"]}
+
+
+def build(root, out):
+    """Writes the whole projection under `out`. -> (plugins, left out)"""
+    entries, left = [], {}
+    for p in sorted((root / "stacks").glob("*/pack.json")):
+        pack = json.loads(p.read_text(encoding="utf-8"))
+        name = pack.get("name") or p.parent.name
+        agents, why = usable(p.parent, pack)
+        if why:
+            left[name] = why
+            continue
+        entries.append(write_plugin(p.parent, pack, agents, out / "plugins" / plugin_name(name)))
+    market = json.loads((root / ".claude-plugin/marketplace.json").read_text(encoding="utf-8"))
+    market["plugins"] = [e for e in market["plugins"] if e["name"] == "rapp"] + entries
+    dump(out / ".claude-plugin/marketplace.json", market)
+    dump(out / ".agents/plugins/marketplace.json", {"name": market["name"], "plugins": [
+        {"name": e["name"], "source": {"source": "local", "path": e["source"]},
+         "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"}, "category": "Productivity"} for e in entries]})
+    dump(out / "plugins/index.json", {"schema": "rar-plugins/1.0", "count": len(entries), "plugins": {e["name"]: e["version"] for e in entries}, "left_out": left})
+    return entries, left
+
+
+def tree(base):
+    return {str(f.relative_to(base)): f.read_bytes() for top in ("plugins", ".claude-plugin", ".agents/plugins")
+            for f in (base / top).rglob("*") if f.is_file() and "__pycache__" not in f.parts and f.name != ".DS_Store"}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true")
+    args = ap.parse_args()
+    with tempfile.TemporaryDirectory() as t:
+        t = Path(t)
+        entries, left = build(ROOT, t)
+        if args.check:
+            a, b = tree(t), tree(ROOT)
+            off = sorted(k for k in set(a) | set(b) if a.get(k) != b.get(k))
+            print("PLUGINS %s: %d" % ("current" if not off else "stale (%s)" % ", ".join(off[:5]), len(entries)))
+            return 1 if off else 0
+        shutil.rmtree(ROOT / "plugins", ignore_errors=True)
+        shutil.copytree(t / "plugins", ROOT / "plugins")
+        for f in (".claude-plugin/marketplace.json", ".agents/plugins/marketplace.json"):
+            (ROOT / f).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(t / f, ROOT / f)
+    print("PLUGINS written: %d, left out: %d" % (len(entries), len(left)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

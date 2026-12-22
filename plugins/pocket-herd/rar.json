@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "pocket-herd",
+  "version": "1.1.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/pocket-herd",
+  "agents": {
+    "buddy_herd_agent.py": "666207e590639f356793e747d6ffa0c2e4ea0cf1d8238352411f14bffce5e0cf"
+  },
+  "also": {}
+}

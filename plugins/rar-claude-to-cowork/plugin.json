@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rar-claude-to-cowork",
+  "version": "1.0.0",
+  "description": "Capture authorized Claude.ai text or read a local export, turn reviewed snapshots into portable Brainstem agents, then package them as Microsoft 365 Copilot Cowork skills. No automatic upload or installation.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": [
+    "rapp",
+    "rar"
+  ]
+}

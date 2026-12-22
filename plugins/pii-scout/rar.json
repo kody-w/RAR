@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "pii-scout",
+  "version": "1.0.1",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/pii-scout",
+  "agents": {
+    "pii_scout_agent.py": "9f0292b1bd30239c6bd56f36e9ec6c7a4edafcb0411c7f1a9ca7969135e67def"
+  },
+  "also": {}
+}

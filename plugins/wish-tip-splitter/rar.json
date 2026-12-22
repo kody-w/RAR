@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "wish-tip-splitter",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/wish-tip-splitter",
+  "agents": {
+    "tip_splitter_agent.py": "bef7a9be72ab3489ecd28952eb62100464664189f73f57d272947cd15e36fb51"
+  },
+  "also": {}
+}

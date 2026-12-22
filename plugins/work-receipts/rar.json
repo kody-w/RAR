@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "work-receipts",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/work-receipts",
+  "agents": {
+    "work_receipts_agent.py": "77efa5881b83c67133acac2cdf0d81d116b1be72c47f2c0e89e5b379ae192f73"
+  },
+  "also": {}
+}

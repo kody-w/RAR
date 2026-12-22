@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pocket-herd",
+  "version": "1.1.0",
+  "description": "Hatches your own buddy on every device that uses it, a phone's Brainstem included: a new ghost with its own identity, name, stats and memory. Pet it, talk to it, hear what it remembers; your herd from other computers joins as rapp/1 eggs. One agent file, hot-loaded.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": [
+    "rapp",
+    "rar"
+  ]
+}

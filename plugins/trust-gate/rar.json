@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "trust-gate",
+  "version": "0.1.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/trust-gate",
+  "agents": {
+    "trust_gate_agent.py": "8dd7a87f07e557139351a6b08a6b53fb94d99279c7ba3fb7c3db86371efb77f5"
+  },
+  "also": {}
+}

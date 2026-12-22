@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "paperwork-desk",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/paperwork-desk",
+  "agents": {
+    "paperwork_desk_agent.py": "71cff5fad899ac769dd166ea550ea608af320a2d0c036c91704239a3296a4630"
+  },
+  "also": {}
+}

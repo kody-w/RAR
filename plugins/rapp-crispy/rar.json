@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "rapp-crispy",
+  "version": "1.5.1",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-crispy",
+  "agents": {
+    "rapp_crispy_agent.py": "d3133031a2e4ffc3be0ed282c2df7b73ca49e46e07b259dc704539904aaefe74"
+  },
+  "also": {}
+}

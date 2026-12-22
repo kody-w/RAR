@@ -1,0 +1,12 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "claude-to-cowork",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/claude-to-cowork",
+  "agents": {
+    "agents_to_cowork_agent.py": "67a7406df1cf81049c36df3114437543d5e55a6908227c9a1653e277df655317",
+    "claude_extract_agent.py": "5e0623cf6b5e6c3a28f8dab42535a6479e15a4a2f2f3ca66cfe7b9ca4d606525",
+    "claude_to_agents_agent.py": "99c90b314d6222c905dc29f703fb61e09e99b102d0e92f79f2d4bf2850b3872b"
+  },
+  "also": {}
+}

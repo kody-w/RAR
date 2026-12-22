@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "toaster",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/toaster",
+  "agents": {
+    "toaster_agent.py": "d4d540104c288152b2761b7890aaf263e58af286acaf702d09422b6f3f198e16"
+  },
+  "also": {}
+}

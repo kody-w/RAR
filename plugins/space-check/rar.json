@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "space-check",
+  "version": "0.1.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/space-check",
+  "agents": {
+    "space_check_agent.py": "124a64640e3a9b89e4de11d814866e01fb375861abf260886fa3589e1c72422f"
+  },
+  "also": {}
+}

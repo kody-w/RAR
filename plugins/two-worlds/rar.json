@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "two-worlds",
+  "version": "0.1.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/two-worlds",
+  "agents": {
+    "two_worlds_agent.py": "a365b6b3c8a5416e98f485f9cb24eb5ea1a11a686c77145e6ce43f2605319758"
+  },
+  "also": {}
+}

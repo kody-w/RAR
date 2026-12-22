@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "night-watch",
+  "version": "1.1.1",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/night-watch",
+  "agents": {
+    "night_watch_agent.py": "bf5f7e8cde561ccd9164e256f94c213cf048d515561f561c3aaaeb34e371e9bb"
+  },
+  "also": {}
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "csv-surgeon",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/csv-surgeon",
+  "agents": {
+    "csv_surgeon_agent.py": "4d500fd77ebdc677d2860167748f06d1280bfd10de365f759e3b0e9a682b4076"
+  },
+  "also": {}
+}

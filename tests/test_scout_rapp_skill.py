@@ -125,7 +125,7 @@ def test_copilot_plugin_marketplace_installs_the_unified_rapp_plugin():
     marketplace = json.loads(
         (ROOT / ".claude-plugin" / "marketplace.json").read_text()
     )
-    [plugin] = marketplace["plugins"]
+    plugin = marketplace["plugins"][0]   # rapp@rar stays first; RAR's packs follow (tests/test_plugins.py)
     starter_manifest = json.loads(
         (
             SCOUT

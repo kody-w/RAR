@@ -38,6 +38,22 @@ pinned loopback Brainstem, and install the optional external-AI callback
 drop-in. Generated files under `scout/` must never be edited by hand; change
 the source agent or `scripts/build_scout_exports.py` and regenerate.
 
+### Packs as plugins
+
+Every agent pack that needs only Python is also a plugin, made by `scripts/build_plugins.py`; the registry build rebuilds
+them on main, so a new pack needs nothing more. One folder serves each AI:
+
+```bash
+copilot plugin marketplace add kody-w/RAR && copilot plugin install pocket-herd@rar
+claude plugin marketplace add kody-w/RAR && claude plugin install pocket-herd@rar
+codex plugin marketplace add kody-w/RAR          # then install it in Codex
+```
+
+Any other client of Agent Plugins 1.0 reads `plugins/<name>/plugin.json`; any MCP client can run
+`python3 plugins/<name>/server.py`. A plugin is the pack's own files, unchanged, and refuses to run a file whose
+fingerprint is not the one RAR lists. `plugins/index.json` says which packs are left out and why. Never edit `plugins/`
+by hand.
+
 For marketplace changes, run:
 
 ```bash
