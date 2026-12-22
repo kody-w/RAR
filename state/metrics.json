@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-21T13:13:08Z",
+ "generated_at": "2026-12-22T12:48:56Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,34 +9,34 @@
   "stars": 5,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 50,
-  "size_kb": 200300,
+  "open_issues": 52,
+  "size_kb": 194137,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-21T11:26:27Z",
+  "pushed_at": "2026-12-22T10:57:37Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 24533,
-  "clones": 23719,
-  "cdn_hits": 763,
+  "downloads": 24837,
+  "clones": 23882,
+  "cdn_hits": 904,
   "release_downloads": 51,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 17911,
-  "ci_clone_estimate": 5808,
-  "page_views": 435,
-  "clone_uniques_14d": 342,
-  "view_uniques_14d": 20,
-  "clone_uniques_daily_sum": 4248,
-  "view_uniques_daily_sum": 217,
-  "days_tracked": 132,
+  "clones_excluding_ci_estimate": 18030,
+  "ci_clone_estimate": 5852,
+  "page_views": 436,
+  "clone_uniques_14d": 344,
+  "view_uniques_14d": 17,
+  "clone_uniques_daily_sum": 4269,
+  "view_uniques_daily_sum": 218,
+  "days_tracked": 133,
   "tracking_since": "2026-07-14",
-  "agents": 388,
+  "agents": 389,
   "swarms": 2,
   "publishers": 11,
   "categories": 14,
-  "total_lines": 187838,
-  "total_kb": 9083.5,
+  "total_lines": 188489,
+  "total_kb": 9123.9,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-22",
-   "clones": 96,
-   "clone_uniques": 21,
-   "views": 0,
-   "cdn": 0
-  },
   {
    "date": "2026-09-23",
    "clones": 130,
@@ -676,6 +669,13 @@
    "clones": 950,
    "clone_uniques": 26,
    "views": 2,
+   "cdn": 141
+  },
+  {
+   "date": "2026-12-21",
+   "clones": 163,
+   "clone_uniques": 21,
+   "views": 1,
    "cdn": 0
   }
  ],
@@ -684,20 +684,14 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 21,
-    "uniques": 6
+    "count": 18,
+    "uniques": 5
    },
    {
     "path": "/kody-w/RAR/blob/main/docs/FIELD-REQUIREMENTS.md",
     "title": "/blob/main/docs/FIELD-REQUIREMENTS.md",
     "count": 2,
     "uniques": 2
-   },
-   {
-    "path": "/kody-w/RAR/discussions/1781",
-    "title": "/discussions/1781",
-    "count": 2,
-    "uniques": 1
    },
    {
     "path": "/kody-w/RAR/blob/main/RAPP.md",
@@ -740,13 +734,19 @@
     "title": "/discussions/1754",
     "count": 1,
     "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/discussions/1756",
+    "title": "/discussions/1756",
+    "count": 1,
+    "uniques": 1
    }
   ],
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 11,
-    "uniques": 9
+    "count": 8,
+    "uniques": 7
    },
    {
     "referrer": "Bing",
@@ -764,15 +764,15 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 2718,
-  "views_14d": 51,
+  "clones_14d": 2835,
+  "views_14d": 43,
   "live": true,
-  "as_of": "2026-12-21T13:13:08Z"
+  "as_of": "2026-12-22T12:48:56Z"
  },
  "cdn": {
-  "total_hits": 763,
-  "bandwidth": 18757533,
-  "rank": 778214,
+  "total_hits": 904,
+  "bandwidth": 25185625,
+  "rank": 697971,
   "agent_hits": 32,
   "files": [
    {
@@ -2549,6 +2549,23 @@
   ],
   "newest": [
    {
+    "name": "@kody-w/articulation_trainer_agent",
+    "display_name": "Articulation Trainer",
+    "publisher": "@kody-w",
+    "category": "productivity",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 651,
+    "size_kb": 40.4,
+    "added_at": "2026-12-22T03:04:50Z",
+    "file": "agents/@kody-w/articulation_trainer_agent.py",
+    "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page."
+   },
+   {
     "name": "@kody-w/herd_agent",
     "display_name": "Herd",
     "publisher": "@kody-w",
@@ -2785,23 +2802,6 @@
     "added_at": "2026-11-29T17:15:08Z",
     "file": "agents/@aibast-library/action_prioritization_agent.py",
     "description": "Prioritizes sales actions, generates daily plans, and optimizes resource allocation across deals."
-   },
-   {
-    "name": "@aibast-library/activity_gap",
-    "display_name": "Activity Gap Analyzer",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 13.9,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/activity_gap_agent.py",
-    "description": "Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact."
    }
   ],
   "publishers": [
@@ -2825,11 +2825,11 @@
    },
    {
     "name": "@kody-w",
-    "agents": 81,
+    "agents": 82,
     "downloads": 4,
     "score": 1,
     "reviews": 1,
-    "lines": 72188,
+    "lines": 72839,
     "rating": 5.0
    },
    {
@@ -2915,7 +2915,7 @@
    },
    {
     "name": "productivity",
-    "agents": 59,
+    "agents": 60,
     "downloads": 4,
     "score": 0,
     "reviews": 0
@@ -3007,7 +3007,7 @@
   ],
   "tiers": {
    "frontier": 252,
-   "community": 80,
+   "community": 81,
    "official": 46,
    "verified": 8,
    "private": 2
