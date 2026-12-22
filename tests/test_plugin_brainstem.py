@@ -117,7 +117,7 @@ class Chat:
         self.p.stdin.close(); self.p.wait(timeout=20); self.p.stdout.close()
 
 
-FIRST = ["ContextMemory", "HackerNews", "LearnNew", "ManageMemory"]
+FIRST = ["ContextMemory", "HackerNews", "ManageMemory"]
 
 
 def test_it_is_the_grail_pinned_as_pocket_grail_pins_it():
@@ -134,20 +134,20 @@ def test_an_agent_is_found_added_and_used_and_is_there_in_the_next_chat(rar):
         assert chat.tools() == FIRST
         woke = chat.call("wake_brainstem")[0]
         assert "You are the RAPP Brainstem" in woke and '"agent": "ManageMemory"' in woke
-        assert chat.call("search_rar", ask="can you split the bill for us?")[0].startswith("bill-splitter: Splits")
-        said, bad = chat.call("add_agent", name="bill-splitter")
+        assert chat.call("find_pack", ask="can you split the bill for us?")[0].startswith("bill-splitter: Splits")
+        said, bad = chat.call("load_pack", pack="bill-splitter")
         assert not bad and chat.told == 1 and chat.tools() == FIRST + ["Splitter"], said
         assert chat.call("Splitter", ask="you") == ("h\u00e9llo you, time 1", False)
-        assert chat.call("use_agent", agent="Splitter", arguments={"ask": "again"})[0] == "h\u00e9llo again, time 2"
-        assert chat.call("add_agent", name="@me/double")[1] is False
+        assert chat.call("use_pack_tool", pack="bill-splitter", tool="Splitter", arguments={"ask": "again"})[0] == "h\u00e9llo again, time 2"
+        assert chat.call("load_pack", pack="@me/double")[1] is False
         assert chat.call("Double", n=21)[0] == "Twice that is 42."
-        assert "nothing called" in chat.call("add_agent", name="@me/hidden")[0]
+        assert "nothing called" in chat.call("load_pack", pack="@me/hidden")[0]
     finally:
         chat.close()
     later = Chat(rar)
     try:
         assert set(later.tools()) == set(FIRST + ["Double", "Splitter"])
-        assert later.call("remove_agent", name="bill-splitter")[1] is False and "Splitter" not in later.tools()
+        assert later.call("unload_pack", pack="bill-splitter")[1] is False and "Splitter" not in later.tools()
         assert later.call("Splitter", ask="you")[1] is True
     finally:
         later.close()
@@ -274,9 +274,13 @@ def test_an_agent_that_does_not_load_is_taken_out_again(rar):
 
 
 def test_what_rar_lacks_is_learned_and_a_dropped_in_file_is_loaded(rar):
-    learn = dict(action="create", source="chat", name="Double", description="double a number", code=DOUBLE, test_args={"n": 21}, expect="42")
-    assert "NOT SAVED" in shell(rar, "--call", "LearnNew", "-", say=json.dumps(dict(learn, expect="43")))[0]
-    assert '"success"' in shell(rar, "--call", "LearnNew", "-", say=json.dumps(learn))[0]
+    learn = dict(name="Double", description="turn a value into two of it", code=DOUBLE, test_args={"n": 21}, expect="42")
+    assert "class {Name}Agent(BasicAgent)" in shell(rar, "--learn")[0]
+    assert "NOT SAVED" in shell(rar, "--learn", json.dumps(dict(learn, expect="43")))[0]
+    assert "RAR already has" in shell(rar, "--learn", json.dumps(dict(learn, description="doubles a number")))[0]
+    assert shell(rar, "--learn", "-", say=json.dumps(learn))[0].startswith("Learned Double")
+    assert shell(rar, "--call", "learned", "Double", '{"n": 5}')[0] == "Twice that is 10."
+    assert shell(rar, "--call", "say-hello", "Hello", '{"ask": "you"}')[0] == "h\u00e9llo you, time 1", "in one step, as hotload did"
     assert shell(rar, "--call", "Double", '{"n": 4}')[0] == "Twice that is 8."
     (rar / "home/brainstem/agents/triple_agent.py").write_text(DOUBLE.replace("Double", "Triple").replace("* 2", "* 3"))
     (rar / "home/brainstem/agents/broken_agent.py").write_text("raise ValueError('no')\n")

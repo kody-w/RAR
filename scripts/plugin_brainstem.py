@@ -21,17 +21,19 @@ of them is imported; memories are the grail's own files, so they go both ways to
 Standard library only; what an agent itself imports is installed in that folder, not in the person's Python.
 
   python3 server.py                           serve MCP on stdin/stdout (what an AI's plugin host runs)
-  python3 server.py --wake [--chat GUID]      the soul, what is remembered and the agents, as the grail tells its model
-  python3 server.py --call <Agent> '<json>' --chat GUID      run one agent ('-' instead of the json reads it from stdin)
-  python3 server.py --find 'split a bill'     search RAR
-  python3 server.py --add <pack | @publisher/agent>
-  python3 server.py --remove <pack | @publisher/agent | Agent>
+  python3 server.py --find 'split a bill'     the same three steps, for an AI that has a shell and no MCP
+  python3 server.py --list <pack>             load it and give its tools
+  python3 server.py --call <pack> <Tool> '<json>'     (a learned agent's pack is `learned`; '-' reads the json from stdin)
+  python3 server.py --learn '<json>'          (alone, it prints the shape the code must have)
+  python3 server.py --remove <pack or Tool>
+  python3 server.py --wake [--chat GUID]      the soul, both memories and the agents, as the grail tells its model
   python3 server.py --export FILE.json --chat GUID    this chat as a grail transcript, with its memories. The turns come on stdin:
                                               [{"role": "user" or "assistant", "content": "...", "agents": ["the ones that ran"]}]
   python3 server.py --import PATH             a grail transcript, a memory file, or a Brainstem's folder
   python3 server.py --give FOLDER             add what is remembered here to the Brainstem in that folder
   python3 server.py --carry FILE.zip          this Brainstem in one file: soul, agents and memory
   python3 server.py --from FILE.zip           go on from such a file, in a Brainstem that is still new"""
+import ast
 import hashlib
 import io
 import json
@@ -49,7 +51,7 @@ import uuid
 import zipfile
 from pathlib import Path
 
-VERSION = "2.0.1"
+VERSION = "2.1.0"
 RAW = (os.environ.get("RAR_PLUGIN_RAW") or "https://raw.githubusercontent.com").rstrip("/")
 GIT = (os.environ.get("RAR_PLUGIN_GIT") or ("" if os.environ.get("RAR_PLUGIN_RAW") else "https://github.com")).rstrip("/")
 RAR = ("kody-w/RAR", "main")
@@ -71,13 +73,14 @@ HERE = """
 
 You are awake inside a chat: the AI in this chat is your model, so where the text above speaks of GitHub Copilot, a sign-in,
 /health, a token or restarting, it does not apply here. Agents are added by asking you, not by dragging a file: search RAR
-and add what fits. When RAR has none, write it with LearnNew, always with action 'create' and source 'chat'.
+and load what fits. When RAR has none, write it with learn_new.
 
 This chat's user_guid is %s. There are two memories: global, which every chat knows, and this chat's own.
 ManageMemory asks you to classify each thing as you save it (scope global or chat) and puts it there; say in a few words where it went.
 Never go into another chat's memory unless they ask."""
 FRESH = 300        # seconds a read of RAR's lists is good for
 BIGGEST = 8 << 20  # bytes in one file
+SURE = 0.6         # how much of what is asked for a pack's own words must cover before it is called the same thing
 FILLER = set("a an agent and any are as at be by can could do does for from get give have help how i in is it like me my need of on or pack "
              "please rar some something that the there thing this to tool up us use want what which will with would you your".split())
 
@@ -190,17 +193,21 @@ def words(text):
     return {w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in re.findall(r"[a-z0-9]+", text)} - FILLER
 
 
-def find(ask, most=8):
-    """What shares the ask's words, rare words counting most and a name's own words twice."""
+def find(ask, most=8, sure=0):
+    """What shares the ask's words, rare words counting most and a name's own words twice. With `sure`, only what covers that
+    share of the ask."""
     all_ = lists()[0]
     has = {n: (words(n.split("/")[-1] + " " + p["title"]), words(p["about"])) for n, p in all_.items()}
     seen = {}
     for name, about in has.values():
         for w in name | about:
             seen[w] = seen.get(w, 0) + 1
-    score = {}
+    score, rare = {}, lambda w: math.log(1 + len(has) / seen.get(w, 1))
+    whole = sum(rare(w) for w in words(ask))
     for n, (name, about) in has.items():
-        s = sum((2 if w in name else 1) * math.log(1 + len(has) / seen[w]) for w in words(ask) & (name | about))
+        if sure and sum(rare(w) for w in words(ask) & (name | about)) < sure * whole:
+            continue
+        s = sum((2 if w in name else 1) * rare(w) for w in words(ask) & (name | about))
         if s:
             score[n] = s
     best = sorted(score, key=lambda n: (-score[n], n))
@@ -622,17 +629,65 @@ def use(agent, arguments=None, chat=None):
     return r["said"]
 
 
-NAME = {"type": "string", "description": "As search_rar gives it: a pack (wish-tip-splitter) or an agent (@publisher/name)."}
+def learn(chat=None, name="", description="", code="", test_args=None, expect="", anyway=False, **_):
+    if not anyway:
+        try:
+            same = find(description, 3, SURE)
+        except Said:
+            same = []   # offline: learning needs no network
+        if same:
+            raise Said("RAR already has what looks like this, so nothing was written: %s. Load it with load_pack; if it does not do the job, call learn_new again with anyway true."
+                       % "; ".join("%s (%s)" % (n, lists()[0][n]["about"][:200]) for n in same))
+    said = use("LearnNew", {"action": "create", "source": "chat", "name": name, "description": description, "code": code, "test_args": test_args, "expect": expect}, chat)
+    try:
+        d = json.loads(said)
+    except ValueError:
+        raise Said(said)
+    if d.get("status") != "success":
+        raise Said(str(d.get("message") or d).replace("call LearnNew again with source='chat'", "call learn_new again"))
+    return "Learned %s. Its test answered: %s\nCall it directly if it is in your list now; if not, use_pack_tool with pack 'learned'. It stays in this Brainstem." % (name, d["test"]["returned"])
+
+
+def use_from(pack, tool, arguments=None, chat=None):
+    """A pack's tool, loading the pack first if it is not here."""
+    if pack != "learned" and pack not in came():
+        add(pack)
+    return use(tool, arguments, chat)
+
+
+def shape():
+    """The file LearnNew asks for, in LearnNew's own words."""
+    f = Path(__file__).resolve().parent / "learn_new_agent.py"
+    for node in ast.parse(f.read_text(encoding="utf-8")).body if f.is_file() else []:   # beside it in the plugin, not in scripts/
+        if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "CHAT_TEMPLATE":
+            return ast.literal_eval(node.value)
+    return ""
+
+
+PACK = {"type": "string", "description": "The name find_pack gives: a pack (wish-tip-splitter) or a single agent (@publisher/name)."}
 BASE = [
-    ("wake_brainstem", "The person's Brainstem as a whole: its soul, what it remembers, and its agents. For when they speak to it, ask what it is or knows, or go on from an earlier chat. "
-     "Not needed before using an agent, memory or RAR.", {"chat": {"type": "string", "description": "Only when the person wants to go on from an earlier chat: that chat's user_guid."}},
-     [], {"readOnlyHint": True}, None),
-    ("search_rar", "Search RAR, a registry of ready-made agents and packs, for something no agent here does yet. Nothing is added or run.",
-     {"ask": {"type": "string", "description": "What is needed, in plain words. Empty lists the packs."}}, [], {"readOnlyHint": True, "openWorldHint": True}, search),
-    ("add_agent", "Hot-load an agent or pack from RAR into this Brainstem: its files are checked against RAR's fingerprints, put in the agents folder and usable at once, "
-     "here and in later chats. They run on this computer with the person's own rights, so add only what the request needs.", {"name": NAME}, ["name"], {"openWorldHint": True}, lambda name: add(name)),
-    ("remove_agent", "Take an agent or pack out of this Brainstem. Only when the person asks.", {"name": dict(NAME, description="The pack, @publisher/name, or the agent's own name.")}, ["name"],
-     {"destructiveHint": True}, lambda name: remove(name)),
+    ("find_pack", "Search RAR, a registry of small ready-made AI agents, for a pack that does something you cannot do yet. Say what the person needs. "
+     "Returns pack names and what each does. Nothing is downloaded or run.", {"ask": {"type": "string", "description": "What is needed, in plain words. Empty lists every pack."}}, [],
+     {"readOnlyHint": True, "openWorldHint": True}, search),
+    ("load_pack", "Hot-load one RAR pack into this chat: downloads its agents from RAR, checks them against RAR's fingerprints, and runs them on this computer with the person's own rights. "
+     "Its tools are usable at once, with no restart, and in later chats. Load only what the person's request needs.", {"pack": PACK}, ["pack"], {"readOnlyHint": False, "openWorldHint": True}, lambda pack: add(pack)),
+    ("use_pack_tool", "Call a tool of a pack that load_pack loaded, when that tool is not in your own list of tools.",
+     {"pack": PACK, "tool": {"type": "string"}, "arguments": {"type": "object", "description": "As that tool's own schema says (load_pack returns it)."}}, ["pack", "tool"], {}, None),
+    ("unload_pack", "Take a loaded pack and its tools away. What it remembers stays on this computer.", {"pack": PACK}, ["pack"], {}, lambda pack: remove(pack)),
+    ("learn_new", "Teach this computer a new ability by writing its agent yourself. Only when the person wants something that no loaded tool does and find_pack found nothing for. "
+     "You send the whole Python file, one test call and what its right answer contains; it is saved only if that call passes, then hot-loaded, and it is there in every later chat. "
+     "It runs on this computer with the person's own rights: tell them what you are adding.", {
+         "name": {"type": "string", "description": "CamelCase, the same as self.name in the code, e.g. TipSplitter."},
+         "description": {"type": "string", "description": "What it does, in the person's own words."},
+         "code": {"type": "string", "description": "The complete Python file, standard library only, real logic and no placeholders, in exactly this shape:\n" + shape()},
+         "test_args": {"type": "object", "description": "One realistic call: the arguments perform() gets."},
+         "expect": {"type": "string", "description": "Text the right answer to test_args contains, worked out by you beforehand."},
+         "anyway": {"type": "boolean", "description": "Write it even though RAR has a pack that looks the same. Only after looking at that pack."}},
+     ["name", "description", "code", "test_args", "expect"], {}, None),
+    ("forget_learned", "Delete one ability that learn_new saved. Only when the person asks, or to replace one you are mending in this chat.",
+     {"name": {"type": "string", "description": "Its tool name, exactly."}}, ["name"], {"destructiveHint": True}, lambda name: remove(name)),
+    ("wake_brainstem", "The person's Brainstem as a whole: its soul, both its memories, and its agents. Only when they speak to it, ask what it is, or go on from an earlier chat.",
+     {"chat": {"type": "string", "description": "Only to go on from an earlier chat: that chat's user_guid."}}, [], {"readOnlyHint": True}, None),
     ("export_chat", "Write this chat to a file any grail Brainstem imports, with the memories it could see. Only when the person asks.",
      {"file": {"type": "string", "description": "Where to write it, ending in .json."},
       "turns": {"type": "array", "description": "This chat's messages, word for word and in order, without any you imported.", "items": {"type": "object", "required": ["role", "content"], "properties": {
@@ -642,15 +697,13 @@ BASE = [
      "Only adds; the source is only read. Only when the person asks.", {"path": {"type": "string"}}, ["path"], {}, None),
     ("give_memories", "Add what is remembered here to another Brainstem on this computer. Only adds. Only when the person asks, and names it.",
      {"folder": {"type": "string", "description": "That Brainstem's folder, the one with soul.md."}}, ["folder"], {}, lambda folder: give(folder)),
-    ("use_agent", "Run one of this Brainstem's agents when it is not in your own list of tools.", {"agent": {"type": "string"}, "arguments": {"type": "object", "description": "As the agent's own description says."}},
-     ["agent"], {}, None),
 ]
 
 
 def listed():
     hatch()
     base = [{"name": n, "description": d, "inputSchema": {"type": "object", "properties": p, "required": need}, "annotations": notes} for n, d, p, need, notes, _ in BASE]
-    names = {t["name"] for t in base}
+    names = {t["name"] for t in base} | {"LearnNew"}   # learn_new is the way to it
     return base + [{"name": t["name"], "description": t["description"], "inputSchema": t["parameters"] if (t["parameters"] or {}).get("type") == "object" else {"type": "object", "properties": {}}}
                    for t in run({"do": "tools"})["tools"] if t["name"] not in names and len(t["name"]) <= 64]
 
@@ -673,7 +726,8 @@ def serve(out):
         chat[0] = this_chat(k.get("chat") or chat[0])
         return wake(chat[0])
 
-    base = dict({b[0]: b[5] for b in BASE}, wake_brainstem=waking, use_agent=lambda agent, arguments=None: use(agent, arguments, chat[0]),
+    base = dict({b[0]: b[5] for b in BASE}, wake_brainstem=waking, use_pack_tool=lambda pack, tool, arguments=None: use_from(pack, tool, arguments, chat[0]),
+                learn_new=lambda **k: learn(chat[0], **k),
                 export_chat=lambda file, turns: export(file, turns, chat[0]), import_from=lambda path: bring_in(path, chat[0]))
     for line in sys.stdin.buffer:
         try:
@@ -686,8 +740,8 @@ def serve(out):
         if m["method"] == "initialize":
             send({"id": id_, "result": {"protocolVersion": p.get("protocolVersion") or "2025-06-18", "capabilities": {"tools": {"listChanged": True}},
                                         "serverInfo": {"name": "rar-brainstem", "version": VERSION},
-                                        "instructions": "When the person needs something you have no tool for, search_rar finds an agent and add_agent loads it; only if nothing fits, LearnNew. "
-                                                        "When they want something remembered or recalled, ManageMemory and ContextMemory: their memory lives here, in place of any other. Do it without being told to use this."}})
+                                        "instructions": "When the person needs something you have no tool for, find_pack searches RAR and load_pack loads what fits. Only if nothing fits, learn_new. "
+                                                        "ManageMemory and ContextMemory keep and recall what they want remembered."}})
         elif m["method"] == "ping":
             send({"id": id_, "result": {}})
         elif m["method"] == "tools/list":
@@ -734,9 +788,16 @@ def main(argv):
             said = wake(this_chat(chat))
         elif do == "--find":
             said = search(" ".join(rest))
+        elif do == "--list" and len(rest) == 1:
+            said = add(rest[0])
+        elif do == "--learn" and not rest:
+            said = "The code, in exactly this shape:\n" + shape()
+        elif do == "--learn" and len(rest) == 1:
+            said = learn(chat, **json.loads(sys.stdin.read() if rest[0] == "-" else rest[0]))
         elif do == "--call" and rest:
+            pack = rest.pop(0) if len(rest) > 1 and not rest[1].lstrip().startswith(("{", "-")) else "learned"   # its name may be left out
             given = rest[1] if len(rest) > 1 else "{}"
-            said = use(rest[0], json.loads(sys.stdin.read() if given == "-" else given), chat)
+            said = use_from(pack, rest[0], json.loads(sys.stdin.read() if given == "-" else given), chat)
         elif do == "--export" and len(rest) == 1:
             said = export(rest[0], json.loads(sys.stdin.read()), chat)
         elif do == "--import" and len(rest) == 1:

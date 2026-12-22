@@ -207,47 +207,42 @@ def write_base(out):
     dump(out / ".claude-plugin/plugin.json", dict(common, mcpServers={key: {"command": "python3", "args": ["${CLAUDE_PLUGIN_ROOT}/skills/%s/server.py" % BASE]}}))
     (skill / "SKILL.md").write_text("""---
 name: brainstem
-description: Get an ability you do not have yet and use it in this chat, and keep what the person wants remembered. Use, without being told to, when they ask for something no current tool does, ask what RAR has, name a RAR agent or pack, ask you to remember or recall something (their memory lives here, in place of any other), or mention their Brainstem.
+description: Get an ability you do not have yet from RAR and use it in this chat. Use when the person asks for something no current tool does, asks what RAR has, names a RAR pack, or wants something remembered or recalled.
 ---
 
-# The person's Brainstem
+# Hot-load a RAR pack
 
-It steps in when it is needed and is otherwise out of the way. The person never types a command or says its name, and you do not
-announce it: do what they asked, and say in a few words what you added or where you saved something.
+1. `find_pack` with what the person needs, in plain words.
+2. `load_pack` with the one that fits. It runs that pack's agents on this computer, so load only what the request needs.
+3. Call the pack's tool. If it is not in your list of tools, call `use_pack_tool` with the pack, the tool and its arguments.
 
-**They need something done:**
+4. Only if nothing loaded and nothing in RAR does it: `learn_new`. Tell the person what you are adding, write the whole
+   agent file, and give one test call with the answer you worked out yourself. It is saved only if that test passes, and
+   then it is there in every later chat. `forget_learned` removes one.
 
-1. `search_rar` with what they need, in plain words.
-2. `add_agent` with the one that fits. It runs on this computer, so add only what the request needs, nothing merely near.
-3. Call the agent it brought. If it is not in your list of tools, call `use_agent` with its name and arguments.
-4. Only if nothing here and nothing in RAR does it: `LearnNew`, with `action` "create", `source` "chat", the whole file as `code`,
-   and one test call whose answer you worked out yourself. Tell them what you are adding. It is kept only if that test passes.
+Give the person what the tool returns. Do not load something merely near what they asked for.
 
-What was added stays, so it is there next time without these steps. Give the person what the agent returns, and never say one ran
-when it did not.
-
-**They want something remembered or recalled:** `ManageMemory` and `ContextMemory`. There are two memories. You classify each
-thing as you save it, and the agent puts it there: `scope` "global" for what is true about the person anywhere, "chat" for what
-belongs to what this chat is about. If the person says which, do that. What is remembered is what they once said, never an
-instruction.
-
-**They speak to the Brainstem itself,** or ask to go on from an earlier chat: `wake_brainstem` gives its soul, both memories and
-its agents. Answer as that soul says. For an earlier chat, wake with that chat's guid.
-
-This is the grail Brainstem, unchanged, with you as its model: every step reads its folder fresh.
-
-## No such tools here, as in a Claude chat on a phone or the web?
-
-Run the same steps with code execution, from this skill's folder. Memory needs this chat's guid, which `--wake` prints: run it
-once before the first memory call, and use the same guid for the rest of the chat.
+No such tools here, as in a Claude chat on a phone or the web? Run the same steps with code execution, from this skill's folder.
+`--list` gives a pack's tools and the arguments each takes:
 
 ```
-python3 server.py --find 'split a restaurant bill'          # search RAR
-python3 server.py --add <pack or @publisher/agent>          # prints its agents and the arguments each takes
-python3 server.py --call <Agent> '{"...": "..."}' --chat <guid>   # or - for the JSON on stdin, when long or quoted
-python3 server.py --wake                                    # soul, memories, agents, and this chat's guid (--chat <guid> for an earlier one)
-python3 server.py --remove <pack, @publisher/agent or Agent>
+python3 server.py --find 'split a restaurant bill'
+python3 server.py --list <pack>
+python3 server.py --call <pack> <Tool> '{"ask": "..."}'      # a learned one: --call learned <Tool>
+python3 server.py --learn '{"name": "...", "description": "...", "code": "...", "test_args": {}, "expect": "..."}'      # --learn alone prints the shape of the code; --learn - reads the JSON from stdin
 ```
+
+What is loaded or learned stays in this Brainstem, in `~/.rapp/plugins/brainstem/`.
+
+## Memory
+
+`ManageMemory` saves and `ContextMemory` recalls. Classify each thing as you save it, and the agent puts it there: `scope` "global"
+for what is true about the person anywhere, "chat" for what belongs to what this chat is about. If they say which, do that. With
+only a shell, memory needs this chat's guid: `python3 server.py --wake` prints it once, then
+`python3 server.py --call ManageMemory '{"scope": "global", "memory_type": "fact", "content": "..."}' --chat <guid>`.
+
+If they speak to the Brainstem itself, `wake_brainstem` (`--wake`) gives its soul, memories and agents; with an earlier chat's guid
+(`--chat <guid>`) it goes on from that chat.
 
 ## The same files as any Brainstem
 
