@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/self_building_agent",
   "agent_file": "self_building_agent.py",
-  "agent_sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+  "agent_sha256": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SelfBuildingAgent",
   "host_dependencies": [],
@@ -24,7 +24,7 @@
       "handoff",
       "openrappter"
     ],
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "runtime_name": "SelfBuilding",
   "schema": "rapp-agent-lock/1.0",
@@ -59,10 +59,14 @@
       "payload": {
         "description": "For write: a JSON object that says what was done, what was seen, what failed and what comes next.",
         "type": "string"
+      },
+      "yes": {
+        "description": "For hand: true only when the person has said yes to offering the card on their network.",
+        "type": "boolean"
       }
     },
     "required": [],
     "type": "object"
   },
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

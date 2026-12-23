@@ -477,7 +477,7 @@
       ]
     },
     {
-      "bytes": 654015,
+      "bytes": 655725,
       "channel": "native",
       "files": 24,
       "id": "native-29",
@@ -25899,12 +25899,12 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "4b6712f2f45e718ad892b7e3886eebf852695e4b8d0da1a164cc2a922f8b612e",
+          "sha256": "ca491f655077ef9f8b57df271d489081ddba4eebda1f75eef5731cd8411dae9b",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "6228ae598c5e9ccdec7fa6945cbde5aeb19638286a06c1c659c7aff56e25a14e",
+          "sha256": "106dd2598940cc7c7c945b234da19701878751e6556fed54b1411400d27c917f",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/rapp/agent.lock.json"
         },
         {
@@ -25914,7 +25914,7 @@
         },
         {
           "path": "self_building_agent.py",
-          "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+          "sha256": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/self_building_agent.py"
         }
       ],
@@ -25952,6 +25952,10 @@
           "payload": {
             "description": "For write: a JSON object that says what was done, what was seen, what failed and what comes next.",
             "type": "string"
+          },
+          "yes": {
+            "description": "For hand: true only when the person has said yes to offering the card on their network.",
+            "type": "boolean"
           }
         },
         "required": [],
@@ -25959,11 +25963,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-self-building",
-      "skill_sha256": "4b6712f2f45e718ad892b7e3886eebf852695e4b8d0da1a164cc2a922f8b612e",
-      "source_commit": "9a5b4beff2db551119c3e6cfc11d6e43424735a5",
+      "skill_sha256": "ca491f655077ef9f8b57df271d489081ddba4eebda1f75eef5731cd8411dae9b",
+      "source_commit": "cc588a36be472203f371730f0a1af33c9756e6e9",
       "source_kind": "rar-agent",
-      "source_sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
-      "version": "1.0.0"
+      "source_sha256": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce",
+      "version": "1.0.1"
     },
     {
       "bundle": "native-12",

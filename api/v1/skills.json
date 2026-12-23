@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "b060dee3d1fb496b149380d9895bacfdb8e4665e5010a0c39df854d8a07d665d",
+    "scout_catalog": "a89d1a80e760d88337bcd241be6e37033d438d47a6fc0cfc6d95240e26330244",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -38228,18 +38228,18 @@
       ],
       "slug": "rar-kody-w-self-building",
       "source": {
-        "artifact_sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+        "artifact_sha256": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce",
         "entrypoint": "scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md",
-            "sha256": "4b6712f2f45e718ad892b7e3886eebf852695e4b8d0da1a164cc2a922f8b612e",
+            "sha256": "ca491f655077ef9f8b57df271d489081ddba4eebda1f75eef5731cd8411dae9b",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/SKILL.md"
           },
           {
             "path": "scout/bundles/native-29/skills/rar-kody-w-self-building/rapp/agent.lock.json",
-            "sha256": "6228ae598c5e9ccdec7fa6945cbde5aeb19638286a06c1c659c7aff56e25a14e",
+            "sha256": "106dd2598940cc7c7c945b234da19701878751e6556fed54b1411400d27c917f",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/rapp/agent.lock.json"
           },
           {
@@ -38249,12 +38249,12 @@
           },
           {
             "path": "scout/bundles/native-29/skills/rar-kody-w-self-building/self_building_agent.py",
-            "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+            "sha256": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-self-building/self_building_agent.py"
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "9a5b4beff2db551119c3e6cfc11d6e43424735a5",
+        "input_revision": "cc588a36be472203f371730f0a1af33c9756e6e9",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -38268,7 +38268,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "artifact_type": "skill",
