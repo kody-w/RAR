@@ -1603,3 +1603,71 @@ def test_a_cards_drawn_art_shows_before_the_hologram_and_painted_art_only_when_t
     js = (ROOT / "cards" / "card.js").read_text(encoding="utf-8")
     assert "fa = frontArt(c, f, front.art) || holoUrl(c, f)" in js
     assert 'function paintedOn() { return ls(PAINTED) === "on"; }' in js
+
+
+# ── pressed into a gist (CARDS.md §7.1) ───────────────────────────────────────────────────────────
+
+class _GitHub:
+    """GitHub's gists as rar_card.py uses them: a new one for each pressing, served back as raw bytes."""
+    def __init__(self): self.gists = {}
+
+    def gh(self, args, data=None):
+        assert args == ["api", "gists", "--input", "-"]  # It only ever makes a new one.
+        made = json.loads(data)
+        ident = f"{len(self.gists) + 1:032x}"
+        (name, body), = made["files"].items()
+        raw = f"https://gist.githubusercontent.com/kw/{ident}/raw/{name}"
+        self.gists[ident] = {"id": ident, "html_url": f"https://gist.github.com/kw/{ident}", "public": made["public"],
+                             "files": {name: {"raw_url": raw, "body": body["content"].encode("utf-8")}}}
+        return json.dumps(self.gists[ident], default=lambda b: "").encode()
+
+    def get(self, url):
+        ident = url.split("/")[4]
+        if url.startswith("https://api.github.com/gists/"):
+            return json.dumps(self.gists[ident], default=lambda b: "").encode()
+        (f,), = [self.gists[ident]["files"].values()]
+        return f["body"]
+
+
+@needs_crypto
+def test_a_whole_team_signs_one_card_one_pressing_after_the_other():
+    page = (ROOT / "cards" / "index.html").read_text()
+    files = {"moment.txt": b"a card for the whole team"}
+    card = rc.mint("Team card", "signed one after the other", "kw", files, made="2026-12-23")
+    hub, pressed = _GitHub(), []
+    data = rc.cartridge(page, card, files)
+    for who in (None, "ann", "bo", "cy"):
+        if who:  # The next artist takes the last pressing out of its gist, signs on top and presses again.
+            data = rc.from_gist(pressed[-1]["view"], get=hub.get)
+            data = rc.add_proofs(data, page, [rc.sign_proof(rc.new_key(), card["seed"], "auto", {"by": who})])
+        pressed.append(rc.press_gist(data, "Team card.card.html", gh=hub.gh, get=hub.get))
+    assert len({p["id"] for p in pressed}) == len({p["sha256"] for p in pressed}) == 4
+    for n, p in enumerate(pressed):  # Every step is still there, with the signatures that it had then.
+        got = rc.read_cartridge(rc.from_gist(p["gist"], get=hub.get))
+        assert got["card"] == card
+        assert [x["body"]["by"] for x in got["proofs"]] == ["ann", "bo", "cy"][:n]
+
+
+def test_a_gist_that_holds_no_whole_card_is_refused():
+    hub = _GitHub()
+    page = (ROOT / "cards" / "index.html").read_text()
+    files = {"moment.txt": b"mine"}
+    data = rc.cartridge(page, rc.mint("Mine", "a card", "kw", files, made="2026-12-23"), files)
+    p = rc.press_gist(data, "mine", gh=hub.gh, get=hub.get)
+    (f,) = hub.gists[p["id"]]["files"].values()
+    f["body"] = f["body"].replace(b"Mine", b"Your")
+    with pytest.raises(Exception):
+        rc.from_gist(p["id"], get=hub.get)
+
+
+def test_a_gist_is_named_by_its_link_or_its_id():
+    ident = "0028a41fd5cca5656ece3342a83c876b"
+    for said in (ident, f"https://gist.github.com/kody-w/{ident}", f"https://gisthost.github.io/?{ident}",
+                 f"https://gistpreview.github.io/?{ident}"):
+        assert rc.gist_id(said) == ident
+    for wrong in ("cards/index.html", "https://example.com/?" + ident, ""):
+        assert not rc.gist_id(wrong)
+
+
+def test_a_card_page_opens_in_a_viewer_that_never_ends_its_document():
+    assert "allHere" in (ROOT / "cards" / "index.html").read_text()

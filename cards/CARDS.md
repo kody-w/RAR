@@ -239,6 +239,25 @@ A cartridge's seed, chant and record are the card's; trading the file trades the
 face (§8). A sealed card is never
 put in a cartridge in this version: its link is its key.
 
+### 7.1 Pressed into a gist
+
+A cartridge can be **pressed into a gist**: a GitHub gist that holds the one `.card.html`, byte for byte, and nothing
+else. GitHub keeps and serves it, a gist viewer shows it (`https://gisthost.github.io/?<gist id>`, or
+`https://gistpreview.github.io/?<gist id>`), and any reader takes the card back out of it.
+
+- **A pressing is a snapshot.** It is never edited. When the public card changes, or something is added to a card, that is
+  pressed again into a gist of its own, and the earlier pressing stays as it was.
+- **Signatures accumulate.** An artist signs a card (an `auto` proof, §8.11) and presses it; the next takes that pressing,
+  signs on top and presses the result. Adding a proof keeps all the ones before it and never changes the card's record or
+  seed, so a whole team can sign one card, one after the other, and every step remains to be seen.
+- **Read it like any card file.** What comes out of a gist is checked as §7 says before it is shown, kept or loaded. A gist's
+  owner proves nothing about who made the card; the proofs in it do.
+- A gist viewer writes the page into its own and never closes it, so a card page opens when its container is there to the
+  end, not only when the browser says that loading is over.
+- `rar_card.py gist NAME|LINK|FILE` presses (`--secret` for one that only its link opens) and reads it back before it says
+  so; `open`, `agent` and `gist` take a gist's link where they take a file. CardMaker does both in a chat (`press_gist`,
+  `from_gist`).
+
 ## 8. Faces: artists' art on a card, never the card
 
 A **face** is art and words an artist puts on a card: colors, a frame, a foil, a picture for the front and the

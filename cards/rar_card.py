@@ -13,6 +13,8 @@ Chants, seeds, links and public proofs use only the standard library. Locks and 
     python rar_card.py agent CARD.card.html [-o DIR]   load a card's agent into a Brainstem (checked first)
     python rar_card.py faces [--check]       build (or check) api/v1/faces.json and api/v1/faces/<pack>/<card>.json
     python rar_card.py cartridge NAME|LINK   one .html that holds the card and its files, verifiable and offline
+    python rar_card.py gist NAME|LINK|CARD.card.html [--secret]   press a card into a gist of its own (needs gh, signed in)
+                                             open, agent and gist also take a gist's link instead of a file
     python rar_card.py vectors               regenerate tests/rar_card_vectors.json (Python and card.js must match)
 """
 import base64
@@ -2180,6 +2182,66 @@ def add_proofs(data, page_html, new):
     return cartridge(page_html, got["card"], got["files"], face, keep, got["egg"])
 
 
+# ── Pressed into a gist (CARDS.md §7.1) ──────────────────────────────────────────────────────────────────
+
+GIST_VIEW = "https://gisthost.github.io/?"
+_GIST = re.compile(r"(?:https://(?:gist\.github\.com/(?:[A-Za-z0-9-]+/)?|gisthost\.github\.io/\?|gistpreview\.github\.io/\?))?([0-9a-f]{20,40})(?:[/=&#?].*)?")
+
+
+def gist_id(ref):
+    """The gist a link or a bare id names, or None."""
+    m = _GIST.fullmatch(str(ref).strip())
+    return m.group(1) if m else None
+
+
+def _get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "rar-card"}), timeout=30) as r:
+        return r.read()
+
+
+def from_gist(ref, get=_get):
+    """The card pressed into a gist: the very bytes, read as a card and checked before anyone uses them."""
+    gid = gist_id(ref)
+    if not gid:
+        raise ValueError("that isn't a gist's link or id")
+    files = json.loads(get("https://api.github.com/gists/" + gid))["files"]
+    f = next((f for n, f in sorted(files.items()) if n.endswith(".card.html")), None)
+    if not f:
+        raise ValueError("that gist holds no .card.html")
+    raw = f["raw_url"]
+    if not raw.startswith("https://gist.githubusercontent.com/"):
+        raise ValueError("that gist's file isn't on GitHub")
+    data = get(raw)
+    read_cartridge(data)
+    return data
+
+
+def _gh(args, data=None):
+    import subprocess
+    r = subprocess.run(["gh", *args], input=data, capture_output=True, timeout=120)
+    if r.returncode:
+        raise RuntimeError("GitHub said: " + r.stderr.decode("utf-8", "replace").strip()[:300])
+    return r.stdout
+
+
+def press_gist(data, name, public=True, gh=_gh, get=_get):
+    """Press a card file into a new gist. Always a new one: a pressing is a snapshot, so a card that changed, or that one
+    more artist signed, is pressed again and the earlier pressing stays as it was. -> {id, gist, view, sha256}"""
+    got = read_cartridge(data)                       # only a card that checks is pressed
+    name = re.sub(r"[^A-Za-z0-9._-]+", "-", re.sub(r"\.card\.html$", "", name)).strip("-.") + ".card.html"
+    made = json.loads(gh(["api", "gists", "--input", "-"], json.dumps({
+        "description": f"{got['card']['title']}: a RAR card", "public": bool(public),
+        "files": {name: {"content": data.decode("utf-8")}}}).encode("utf-8")))
+    if get(made["files"][name]["raw_url"]) != data:
+        raise RuntimeError(f"what GitHub gives back isn't the card that was pressed: {made['html_url']}")
+    return {"id": made["id"], "gist": made["html_url"], "view": GIST_VIEW + made["id"], "sha256": hashlib.sha256(data).hexdigest()}
+
+
+def card_bytes(ref):
+    """A card file's bytes, from a file or from the gist it was pressed into."""
+    return Path(ref).read_bytes() if Path(ref).exists() else from_gist(ref) if gist_id(ref) else Path(ref).read_bytes()
+
+
 def main(argv):
     if not argv:
         print(__doc__)
@@ -2199,7 +2261,7 @@ def main(argv):
             path.write_text(build_page(path.read_text(encoding="utf-8"), (HERE / "card.js").read_text(encoding="utf-8"), globals()[csp]), encoding="utf-8")
             print(f"wrote cards/{name} (card.js and card.css inlined, CSP pinned)")
         pin_press()
-    elif cmd == "cartridge":
+    elif cmd in ("cartridge", "gist") and not (cmd == "gist" and args and (args[0].endswith(".html") or gist_id(args[0]))):
         cat = json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))
         want = args[0]
         try:
@@ -2217,8 +2279,16 @@ def main(argv):
         files = {p: (REPO / p).read_bytes() for p in card["files"]}
         fe = json.loads(face).get("egg") if face else None
         egg = (HERE / fe["file"]).read_bytes() if fe else None
-        out.write_bytes(cartridge((HERE / "index.html").read_text(encoding="utf-8"), card, files, face, egg=egg))
+        html = cartridge((HERE / "index.html").read_text(encoding="utf-8"), card, files, face, egg=egg)
+        if cmd == "gist":
+            print(json.dumps(press_gist(html, out.name, "--secret" not in args), indent=1))
+            return 0
+        out.write_bytes(html)
         print(f"wrote {out}: {card['title']}{' (' + face_name + ' face)' if face else ''}, {len(files)} file(s), works offline, a rapp-html/1 container")
+    elif cmd == "gist":                              # a card file, or a card pressed before, into a gist of its own
+        data = card_bytes(args[0])
+        name = Path(args[0]).name if args[0].endswith(".html") else re.sub(r"[^a-z0-9]+", "-", read_cartridge(data)["card"]["title"].lower())
+        print(json.dumps(press_gist(data, name, "--secret" not in args), indent=1))
     elif cmd == "faces":
         cat = json.loads((REPO / "api" / "v1" / "cards.json").read_text(encoding="utf-8"))
         want = build_faces(cat)
@@ -2246,7 +2316,7 @@ def main(argv):
         print(f"wrote {out}: an Apple Wallet pass, " + ("signed" if signer else
               "unsigned (Wallet adds only signed passes: sign it with a Pass Type ID certificate, --cert --key --wwdr, or Apple's signpass)"))
     elif cmd == "open":                              # read a .card.html in a terminal: checked, then drawn as text
-        got = read_cartridge(Path(args[0]).read_bytes())
+        got = read_cartridge(card_bytes(args[0]))
         f = json.loads(got["face"]) if got["face"] else None
         print(ascii_card(got["card"], f))
         ok = check_edition(f, got["card"]["seed"]) if f and f.get("edition") else None
@@ -2256,7 +2326,7 @@ def main(argv):
     elif cmd in ("load", "agent"):                   # the cartridge: a card file's agent, checked, into a Brainstem's agents folder
         out = Path(args[args.index("-o") + 1]) if "-o" in args else Path.home() / ".brainstem" / "src" / "rapp_brainstem" / "agents"
         try:
-            done = load_cartridge(Path(args[0]).read_bytes(), out, replace="--replace" in args)
+            done = load_cartridge(card_bytes(args[0]), out, replace="--replace" in args)
         except ValueError as e:
             print(e)
             return 1

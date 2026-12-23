@@ -24,7 +24,7 @@ stay official.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/card_maker_agent",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "display_name": "CardMaker",
     "description": "Make a brand-new modern RAR card as one offline .card.html (store hologram art, store card back, chant, the agent.py it carries) to share as a single file.",
     "author": "Wildhaven Homes LLC (Airaptr)",
@@ -55,8 +55,8 @@ HOME = os.path.join(os.path.expanduser("~"), ".brainstem", "rar-press")
 # RAR's card engine: every file it reads, with its SHA-256. `python cards/rar_card.py page` keeps these in step.
 # ── engine pins ──
 ENGINE = {
-    "cards/rar_card.py": "b386e5a17d4813ec003af7b6af61ae483abdf985758785e1d057361b3c1a70e5",
-    "cards/index.html": "9b16937cca5e7333b6c6d343cb6ae2a1cd0d2ef2e8555394339999379ef6c625",
+    "cards/rar_card.py": "10191c4efea9e1398cd209344bd8add4b09b90ce01a0d76279e42182ce415925",
+    "cards/index.html": "bce39831e0f3ebd593816378c96a754a16819f5f50227dd27f1a0d26c66a3e6c",
     "cards/genres.json": "e0ebed147952ab3f56424b49c2264226feed129b8795917ae321caca815484e5",
     "cards/editions.json": "34d61285d754dc582d332572a7d4e63d31c928af594f5b9ad9bf8bc748c1c890",
     "cards/rars.json": "17bc025b326da7da2b19a90b742bb70dff6d23f28f119ee6f6c34a1b1605ecb4",
@@ -163,6 +163,28 @@ def make(title, what, by, agent_path=None, abilities=None, flavor="", subtitle="
                     "email. Not an official RAR card: it says who made it."}
 
 
+def press_gist(file, public=True):
+    """Press a finished card file into a GitHub gist of its own: a snapshot that anyone can open, and take the card back from."""
+    path = os.path.expanduser(str(file or ""))
+    with open(path, "rb") as f:
+        return _engine().press_gist(f.read(), os.path.basename(path), public)
+
+
+def from_gist(gist, out=None):
+    """The card pressed into a gist, checked, saved as its .card.html again."""
+    rc = _engine()
+    data = rc.from_gist(gist)
+    card = rc.read_cartridge(data)["card"]
+    out = os.path.expanduser(out or _agents_folder())
+    os.makedirs(out, exist_ok=True)
+    path = os.path.join(out, (re.sub(r"[^a-z0-9]+", "-", card["title"].lower()).strip("-") or "card") + ".card.html")
+    if os.path.exists(path) and open(path, "rb").read() != data:
+        raise ValueError(f"{path} is another pressing of that card: move it first, or give another folder (out)")
+    with open(path, "wb") as f:
+        f.write(data)
+    return {"file": path, "title": card["title"], "chant": card["chant"]}
+
+
 class CardMakerAgent(BasicAgent):
     def __init__(self):
         self.name = "CardMaker"
@@ -171,9 +193,14 @@ class CardMakerAgent(BasicAgent):
             "description": "Make a brand-new modern RAR card as one offline .card.html file to share. Use when someone "
                            "asks for a RAR card of something or of one of their agents. action 'make' needs title, what "
                            "(one line) and by (who made it); optional agent_path (an agent.py the card carries), "
-                           "abilities (up to 4 {keyword, text}), flavor, subtitle, type_line, out (folder).",
+                           "abilities (up to 4 {keyword, text}), flavor, subtitle, type_line, out (folder). action 'press_gist' "
+                           "puts a finished card file (file) into a GitHub gist of its own, which publishes it: only when "
+                           "the person asked for exactly that; public false makes one only its link opens. action "
+                           "'from_gist' takes a card back out of a gist's link (gist), checked.",
             "parameters": {"type": "object", "properties": {
-                "action": {"type": "string", "enum": ["make"]},
+                "action": {"type": "string", "enum": ["make", "press_gist", "from_gist"]},
+                "file": {"type": "string", "description": "press_gist: the .card.html"}, "gist": {"type": "string", "description": "from_gist: its link or id"},
+                "public": {"type": "boolean", "description": "press_gist: false for a secret gist"},
                 "title": {"type": "string"}, "what": {"type": "string"}, "by": {"type": "string"},
                 "agent_path": {"type": "string"}, "flavor": {"type": "string"}, "subtitle": {"type": "string"},
                 "type_line": {"type": "string"}, "out": {"type": "string"},
@@ -186,8 +213,13 @@ class CardMakerAgent(BasicAgent):
 
     def perform(self, **kwargs):
         try:
-            if kwargs.get("action", "make") != "make":
-                return json.dumps({"error": "action must be 'make'"})
+            action = kwargs.get("action", "make")
+            if action == "press_gist":
+                return json.dumps(press_gist(kwargs.get("file"), kwargs.get("public") is not False))
+            if action == "from_gist":
+                return json.dumps(from_gist(kwargs.get("gist"), kwargs.get("out")))
+            if action != "make":
+                return json.dumps({"error": "action must be make, press_gist or from_gist"})
             args = {k: kwargs.get(k) for k in ("title", "what", "by", "agent_path", "abilities", "flavor", "subtitle", "type_line", "out", "category")}
             return json.dumps(make(**{k: v for k, v in args.items() if v not in (None, "")}))
         except Exception as e:
