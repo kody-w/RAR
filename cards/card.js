@@ -447,6 +447,15 @@ var RarCard = (function () {
     var cut = page.lastIndexOf("</body>");
     return page.slice(0, cut) + region + page.slice(cut);
   }
+  // Whether a cartridge is read to its end: every file its manifest names is there, and something after the last one.
+  function allHere(doc) {
+    var m = doc.getElementById("rapp-html-" + "manifest"), man;
+    try { man = JSON.parse(m.textContent); } catch (e) { return false; }
+    var last = null, all = man.parts.every(function (part, pi) {
+      return part.files.every(function (f, fi) { last = doc.getElementById("rapp-html-file-" + pi + "-" + fi); return !!last; });
+    });
+    return all && !!last && !!last.nextSibling;
+  }
   // In a cartridge: the files it carries, each checked against the manifest's fingerprint. {path: Uint8Array};
   // its face, if it carries one, is under the key "" + "rar_card/face.json" in carried.face.
   function carried(doc) {
@@ -2167,6 +2176,6 @@ function genCreativeArt(agent) {
   return { artOn: artOn, artSet: artSet, standardFace: standardFace, scratchOn: scratchOn, scratchSet: scratchSet, checkEdition: checkEdition, editionValue: editionValue, arScene: arScene, liveDoc: liveDoc, LIVE_CSP: LIVE_CSP, LIVE_FRAME: LIVE_FRAME, readEgg: readEgg, checkCardEgg: checkCardEgg, faceCspHashes: faceCspHashes, faceAnswer: faceAnswer, cardText: cardText, utf8dec: utf8dec, wear: wear, checkGlb: checkGlb, checkModelBytes: checkModelBytes, fingerprint: fingerprint, fpTokens: fpTokens, like: like, FP_DIM: FP_DIM, baseCard: baseCard, asciiCard: asciiCard, wrapText: wrapText, ASCII_W: ASCII_W, light: light, verifySigned: verifySigned, mintRappid: mintRappid, rappidIsKey: rappidIsKey, jwsProtected: jwsProtected, jwsInput: jwsInput, unsigned: unsigned, PQ_TAG: PQ_TAG, cat: cat, shortRappid: shortRappid, EDITION_KEYS: EDITION_KEYS, drawFace: drawFace, cardId: cardId, artUrl: artUrl, print: print, appraise: appraise, lenticularCut: lenticularCut, glyphSvg: glyphSvg, STAMP: STAMP, composePrompt: composePrompt, PROMPT_ORDER: PROMPT_ORDER, RAR_PROMPT: RAR_PROMPT, weatherWords: weatherWords, moment: moment, timeRarity: timeRarity, parallelOf: parallelOf, home: home, sky: sky, moon: moon, weatherBucket: weatherBucket, conditions: conditions, speciesKey: speciesKey, deckSeed: deckSeed, hr: hr, verifyProof: verifyProof, addProof: addProof, proofsOf: proofsOf, proofMessage: proofMessage, b64u: b64u, species: species, rarType: rarType, RARS: RARS, shiny: shiny, cry: cry, playCry: playCry, stampCut: stampCut, stampPalette: stampPalette, stamp: stamp, madeSeed: madeSeed, mint: mint, slug: slug, WORDLIST_SHA256: WORDLIST_SHA256, PAGE: PAGE, setWords: setWords, readChant: readChant, chantOf: chantOf,
            seedOf: seedOf, publicSeed: publicSeed, publicLink: publicLink, parseLink: parseLink, b64url: b64url,
            unb64url: unb64url, provePublic: provePublic, unlock: unlock, sha256: sha256, scrypt: derive, scryptAsync: deriveAsync,
-           hex: hex, utf8: utf8, canonical: canonical, b64: b64, hb: hb, cartridge: cartridge, carried: carried, qr: qr, qrSvg: qrSvg };
+           hex: hex, utf8: utf8, canonical: canonical, b64: b64, hb: hb, cartridge: cartridge, allHere: allHere, carried: carried, qr: qr, qrSvg: qrSvg };
 })();
 if (typeof module !== "undefined") module.exports = RarCard;
