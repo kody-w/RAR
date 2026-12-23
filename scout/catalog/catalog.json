@@ -29098,6 +29098,46 @@
       "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
     },
     {
+      "aggregate_id": "agentic-company-verification",
+      "identity": "@cat-agent-skills/agentic_company_verification",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
+      "aggregate_id": "bc-dimensions-policy-designer",
+      "identity": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
+      "aggregate_id": "bc-posting-setup-troubleshooter",
+      "identity": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
+      "aggregate_id": "bc-user-story-discovery",
+      "identity": "@cat-agent-skills/bc_user_story_discovery",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
+      "aggregate_id": "d365-fo-batch-job-health",
+      "identity": "@cat-agent-skills/d365_fo_batch_job_health",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
+      "aggregate_id": "dataverse-schema-reviewer",
+      "identity": "@cat-agent-skills/dataverse_schema_reviewer",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
+      "aggregate_id": "hebrew-english-bidi",
+      "identity": "@cat-agent-skills/hebrew_english_bidi",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
+      "aggregate_id": "video-analysis-studio",
+      "identity": "@cat-agent-skills/video_analysis_studio",
+      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
+    },
+    {
       "aggregate_id": "wild-fonts-showcase",
       "identity": "@cat-agent-skills/wild_fonts_showcase",
       "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"

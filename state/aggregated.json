@@ -15,7 +15,7 @@
       "license_url": "",
       "license_verified": false,
       "license_note": "The GitHub repository is behind organization SAML enforcement, so the LICENSE file cannot be read programmatically. The Pages site and skills.json are publicly served. Index-only: metadata and links, never content.",
-      "item_count": 159,
+      "item_count": 167,
       "source_downloads": 1589
     },
     {
@@ -3491,6 +3491,37 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/agentic_company_verification",
+      "source_id": "cat-agent-skills",
+      "source_slug": "agentic-company-verification",
+      "name": "agentic-company-verification",
+      "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+      "kind": "skill",
+      "tags": [
+        "companies-house",
+        "uk",
+        "company-verification",
+        "kyc",
+        "due-diligence",
+        "sic-code",
+        "dataverse",
+        "dynamics-365",
+        "account"
+      ],
+      "platforms": [
+        "Copilot Studio"
+      ],
+      "author": "Suneetha Akula",
+      "author_github": null,
+      "version": "1.1.0",
+      "created_at": "2026-11-15T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#agentic-company-verification",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/agentic_transformation_advisor",
       "source_id": "cat-agent-skills",
       "source_slug": "agentic-transformation-advisor",
@@ -3691,6 +3722,83 @@
       "created_at": null,
       "has_bundle": true,
       "url": "https://microsoft.github.io/cat-agent-skills/#b2b-outreach-suite",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "source_id": "cat-agent-skills",
+      "source_slug": "bc-dimensions-policy-designer",
+      "name": "BC Dimensions Policy Designer",
+      "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+      "kind": "skill",
+      "tags": [
+        "business-central",
+        "finance",
+        "dimensions",
+        "configuration"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Fernando Artigas",
+      "author_github": "fernandoartalf",
+      "version": "0.1.0",
+      "created_at": null,
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#bc-dimensions-policy-designer",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "source_id": "cat-agent-skills",
+      "source_slug": "bc-posting-setup-troubleshooter",
+      "name": "BC Posting Setup Troubleshooter",
+      "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+      "kind": "skill",
+      "tags": [
+        "business-central",
+        "finance",
+        "posting-groups",
+        "troubleshooting"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Fernando Artigas",
+      "author_github": "fernandoartalf",
+      "version": "0.1.0",
+      "created_at": null,
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#bc-posting-setup-troubleshooter",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/bc_user_story_discovery",
+      "source_id": "cat-agent-skills",
+      "source_slug": "bc-user-story-discovery",
+      "name": "Business Central User Story Discovery",
+      "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+      "kind": "skill",
+      "tags": [
+        "business-central",
+        "requirements",
+        "productivity"
+      ],
+      "platforms": [
+        "Copilot Studio"
+      ],
+      "author": "Fernando Artigas Alfonso",
+      "author_github": "fernandoartalf",
+      "version": "1.0.0",
+      "created_at": "2026-11-04T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery",
       "source_signal": {
         "downloads": 0
       }
@@ -4765,6 +4873,68 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/d365_fo_batch_job_health",
+      "source_id": "cat-agent-skills",
+      "source_slug": "d365-fo-batch-job-health",
+      "name": "D365 F&O Batch Job Health",
+      "description": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
+      "kind": "skill",
+      "tags": [
+        "dynamics-365",
+        "finance-and-operations",
+        "erp",
+        "batch-jobs",
+        "performance",
+        "monitoring",
+        "diagnostics",
+        "operations",
+        "python",
+        "scripts"
+      ],
+      "platforms": [
+        "Copilot Studio",
+        "Cowork",
+        "Scout"
+      ],
+      "author": "Brandon Ward",
+      "author_github": "bwardhitachi",
+      "version": "1.0.0",
+      "created_at": "2026-12-04T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#d365-fo-batch-job-health",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/dataverse_schema_reviewer",
+      "source_id": "cat-agent-skills",
+      "source_slug": "dataverse-schema-reviewer",
+      "name": "Dataverse Schema Reviewer",
+      "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+      "kind": "skill",
+      "tags": [
+        "dataverse",
+        "power-platform",
+        "schema",
+        "data-modeling",
+        "architecture"
+      ],
+      "platforms": [
+        "Copilot Studio",
+        "Cowork"
+      ],
+      "author": "sapanpatel1230",
+      "author_github": "sapanpatel1230",
+      "version": "1.0.0",
+      "created_at": "2026-12-03T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#dataverse-schema-reviewer",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/deliverable_review_quality_gate",
       "source_id": "cat-agent-skills",
       "source_slug": "deliverable-review-quality-gate",
@@ -5355,6 +5525,35 @@
       "created_at": "2026-07-24T00:00:00.000Z",
       "has_bundle": false,
       "url": "https://microsoft.github.io/cat-agent-skills/#grab-my-files",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
+      "ref": "@cat-agent-skills/hebrew_english_bidi",
+      "source_id": "cat-agent-skills",
+      "source_slug": "hebrew-english-bidi",
+      "name": "Hebrew-English Bidi",
+      "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+      "kind": "skill",
+      "tags": [
+        "hebrew",
+        "english",
+        "rtl",
+        "bidi",
+        "documents",
+        "productivity"
+      ],
+      "platforms": [
+        "Cowork",
+        "Copilot Studio"
+      ],
+      "author": "Ofir Gavish",
+      "author_github": "OfirGavish",
+      "version": "1.0.1",
+      "created_at": "2026-10-26T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#hebrew-english-bidi",
       "source_signal": {
         "downloads": 0
       }
@@ -7498,6 +7697,35 @@
       }
     },
     {
+      "ref": "@cat-agent-skills/video_analysis_studio",
+      "source_id": "cat-agent-skills",
+      "source_slug": "video-analysis-studio",
+      "name": "Video Analysis Studio",
+      "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+      "kind": "skill",
+      "tags": [
+        "video",
+        "demo",
+        "talk-track",
+        "narration",
+        "dubbing",
+        "editing",
+        "ffmpeg"
+      ],
+      "platforms": [
+        "Cowork"
+      ],
+      "author": "Rocky Quach",
+      "author_github": "rkquach",
+      "version": "1.0.0",
+      "created_at": "2026-12-22T00:00:00.000Z",
+      "has_bundle": true,
+      "url": "https://microsoft.github.io/cat-agent-skills/#video-analysis-studio",
+      "source_signal": {
+        "downloads": 0
+      }
+    },
+    {
       "ref": "@cat-agent-skills/wcag_power_platform",
       "source_id": "cat-agent-skills",
       "source_slug": "wcag-power-platform",
@@ -7791,7 +8019,7 @@
   ],
   "totals": {
     "sources": 2,
-    "items": 254,
+    "items": 262,
     "source_downloads": 1589
   }
 }

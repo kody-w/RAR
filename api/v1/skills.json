@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "a89d1a80e760d88337bcd241be6e37033d438d47a6fc0cfc6d95240e26330244",
+    "scout_catalog": "01dad89e33ad6983fd76ec38805f510934a1d35dd49ab8d472baf011626bec70",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"

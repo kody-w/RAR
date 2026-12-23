@@ -1,11 +1,11 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-23T02:19:36Z",
+  "generated": "2026-12-23T12:27:59Z",
   "counts": {
     "native": 390,
-    "aggregated": 2,
+    "aggregated": 10,
     "with_source_provenance": 252,
-    "ranked": 392,
+    "ranked": 400,
     "sources": 2
   },
   "policy": "index-only for aggregated entries: catalog metadata and a link home, never a copy of the content",
@@ -55,7 +55,7 @@
     "medians": {
       "community": 0.2958,
       "depth": 0.704,
-      "freshness": 0.4807,
+      "freshness": 0.4821,
       "reach": 0.0,
       "tier": 0.3
     }
@@ -120,20 +120,25 @@
     },
     {
       "rank": 2,
-      "ref": "@cat-agent-skills/agent_consolidation_planner",
-      "title": "Agent Consolidation Planner",
-      "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+      "ref": "@cat-agent-skills/d365_fo_batch_job_health",
+      "title": "D365 F&O Batch Job Health",
+      "description": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
       "origin": "aggregated",
-      "category": "plugin",
+      "category": "skill",
       "tags": [
-        "agent-inventory",
-        "governance",
-        "consolidation",
-        "agent-discovery",
-        "csv"
+        "dynamics-365",
+        "finance-and-operations",
+        "erp",
+        "batch-jobs",
+        "performance",
+        "monitoring",
+        "diagnostics",
+        "operations",
+        "python",
+        "scripts"
       ],
       "audience": null,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner",
+      "url": "https://microsoft.github.io/cat-agent-skills/#d365-fo-batch-job-health",
       "install": null,
       "source": {
         "id": "cat-agent-skills",
@@ -141,12 +146,12 @@
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified"
       },
-      "score": 31.4,
+      "score": 46.6,
       "origin_rank": 1,
-      "origin_size": 2,
+      "origin_size": 10,
       "components": {
-        "depth": 0.6704,
-        "freshness": 0.4807,
+        "depth": 0.8121,
+        "freshness": 0.8969,
         "reach": 0.0
       },
       "scores_on": [
@@ -154,9 +159,7 @@
         "freshness",
         "reach"
       ],
-      "scored_at_median": [
-        "freshness"
-      ],
+      "scored_at_median": [],
       "signals": {
         "rar": {
           "upvotes": 0,
@@ -174,16 +177,16 @@
           "rating": null,
           "featured": false,
           "has_bundle": true,
-          "author": "Alex Clark",
-          "entry_chars": 151,
-          "published_age_days": null
+          "author": "Brandon Ward",
+          "entry_chars": 258,
+          "published_age_days": 19
         }
       },
       "why": [
         "no downloads reported at the source",
-        "no publish date at the source - scored at the population median",
+        "published 19 days ago",
         "ships a bundle at the source",
-        "151 characters of catalog description"
+        "258 characters of catalog description"
       ]
     },
     {
@@ -2465,6 +2468,74 @@
     },
     {
       "rank": 42,
+      "ref": "@cat-agent-skills/video_analysis_studio",
+      "title": "Video Analysis Studio",
+      "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+      "origin": "aggregated",
+      "category": "skill",
+      "tags": [
+        "video",
+        "demo",
+        "talk-track",
+        "narration",
+        "dubbing",
+        "editing",
+        "ffmpeg"
+      ],
+      "audience": null,
+      "url": "https://microsoft.github.io/cat-agent-skills/#video-analysis-studio",
+      "install": null,
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified"
+      },
+      "score": 45.7,
+      "origin_rank": 2,
+      "origin_size": 10,
+      "components": {
+        "depth": 0.6797,
+        "freshness": 0.9952,
+        "reach": 0.0
+      },
+      "scores_on": [
+        "depth",
+        "freshness",
+        "reach"
+      ],
+      "scored_at_median": [],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": null,
+          "age_days": null,
+          "lines": null,
+          "has_card": false
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "Rocky Quach",
+          "entry_chars": 158,
+          "published_age_days": 1
+        }
+      },
+      "why": [
+        "no downloads reported at the source",
+        "published 1 day ago",
+        "ships a bundle at the source",
+        "158 characters of catalog description"
+      ]
+    },
+    {
+      "rank": 43,
       "ref": "@rapp/store_navigator_agent",
       "title": "StoreNavigator",
       "description": "Lists, searches, compares, and recommends rapplications from the RAPP_Store catalog over HTTP, with keyword scoring when no LLM is available.",
@@ -2521,7 +2592,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 44,
       "ref": "@rapter/hive_shape_agent",
       "title": "Hive Shape",
       "description": "Look at every cubby in a hive at once and report its SHAPE — divergence (who disagrees about what the world is), silence (who did not answer, always named), mass (where the population actually lives), and spread (how unlike each other the members are). Private by construction: publishes nothing, writes no frame, and leaves the picture on the operator's machine.",
@@ -2581,7 +2652,7 @@
       ]
     },
     {
-      "rank": 44,
+      "rank": 45,
       "ref": "@kody-w/launch_to_public_agent",
       "title": "Launch to Public",
       "description": "Snapshots the local brainstem via bond.py and plants it onto a public GitHub repo with a continuation manifest and launch fingerprint.",
@@ -2639,7 +2710,7 @@
       ]
     },
     {
-      "rank": 45,
+      "rank": 46,
       "ref": "@kody-w/plant_seed_agent",
       "title": "Plant Seed",
       "description": "Creates a grail-complete public seed repo (neighborhood or twin) via the gh CLI, showing the full file plan first with dry-run on by default.",
@@ -2698,7 +2769,7 @@
       ]
     },
     {
-      "rank": 46,
+      "rank": 47,
       "ref": "@kody-w/pdf_reader_agent",
       "title": "PDF Reader",
       "description": "Lists the PDFs handed to this Brainstem and reads the text of one, a page range at a time; read-only, no network.",
@@ -2755,7 +2826,7 @@
       ]
     },
     {
-      "rank": 47,
+      "rank": 48,
       "ref": "@kody-w/host_compat_agent",
       "title": "Host Compat",
       "description": "Makes a Brainstem speak every agent-host dialect from one file: Claude Code, GitHub Copilot CLI and open Agent Skills — skills, plugins, slash commands/prompts, subagent personas, hooks, MCP servers, instruction files — plus cross-host search of your local Claude Code and Copilot CLI session transcripts.",
@@ -2817,7 +2888,7 @@
       ]
     },
     {
-      "rank": 48,
+      "rank": 49,
       "ref": "@kody-w/rar_installer_troubleshooter_agent",
       "title": "RAPP Roadside",
       "description": "Diagnoses RAPP setup from sanitized local observations, emits exactly one bounded next action, optionally applies an allow-listed repair to a sanitized copy, and retests canonical verified assertions without collecting credentials or changing the Grail. Routes maintainer work to RAPP Pit Crew, treats reporting-AI text/logs as hostile data, binds exact replay and supply-chain bytes, quarantines unsafe reports, uses bounded sharded cells with measured backpressure, and verifies the RAPP Roadside Closed Loop through customer confirmation.",
@@ -2875,7 +2946,7 @@
       ]
     },
     {
-      "rank": 49,
+      "rank": 50,
       "ref": "@borg/borg_agent",
       "title": "Borg",
       "description": "Assimilates knowledge from GitHub repos and web URLs into structured reports.",
@@ -2930,7 +3001,7 @@
       ]
     },
     {
-      "rank": 50,
+      "rank": 51,
       "ref": "@kody-w/rapp_projects",
       "title": "RappProjects",
       "description": "Coordinates local-first projects through strict RAPP/1 work chains, verified derived boards, artifact receipts, and deterministic eggs.",
@@ -2987,7 +3058,7 @@
       ]
     },
     {
-      "rank": 51,
+      "rank": 52,
       "ref": "@kody-w/windows_vm_install_lab_agent",
       "title": "Windows VM Install Lab",
       "description": "Runs an allowlisted Hyper-V Windows 11 lab for repeatable RAPP installer release testing with an embedded, hash-verified toolkit.",
@@ -3044,7 +3115,7 @@
       ]
     },
     {
-      "rank": 52,
+      "rank": 53,
       "ref": "@kody-w/chain_composer_agent",
       "title": "Chain Composer",
       "description": "Composes multi-primitive RAPP chain plans from a natural-language prompt via the claude CLI, writing a plan envelope and reviewable bash script.",
@@ -3102,7 +3173,7 @@
       ]
     },
     {
-      "rank": 53,
+      "rank": 54,
       "ref": "@kody-w/copilot_studio_parity_deploy",
       "title": "Copilot Studio Parity Deploy",
       "description": "Compiles caller-selected local RAPP agents into a provisioned, functionally parity-tested Copilot Studio Draft.",
@@ -3159,7 +3230,7 @@
       ]
     },
     {
-      "rank": 54,
+      "rank": 55,
       "ref": "@kody-w/factory",
       "title": "RAPP to Copilot Studio Factory",
       "description": "Turns any caller-selected group of local RAPP agent.py files into one provisioned, functionally parity-tested Copilot Studio Draft.",
@@ -3216,7 +3287,7 @@
       ]
     },
     {
-      "rank": 55,
+      "rank": 56,
       "ref": "@kody-w/full_rapp_leviathan",
       "title": "FullRappLeviathan",
       "description": "Compiles and assesses public-safe Full RAPP Leviathan blueprints across identity, intelligence, production, truth, and commerce.",
@@ -3276,7 +3347,7 @@
       ]
     },
     {
-      "rank": 56,
+      "rank": 57,
       "ref": "@wildhaven/penumbra_agent",
       "title": "Penumbra",
       "description": "Returns any input as twin lines — the surface text plus a whispered heuristic read of what was almost said; no LLM or network calls.",
@@ -3335,7 +3406,7 @@
       ]
     },
     {
-      "rank": 57,
+      "rank": 58,
       "ref": "@kody-w/prototype_lock_factory_agent",
       "title": "Prototype Lock Factory",
       "description": "Locks an accepted prototype into a canonical project, enforces local-before-cloud causal evidence, prevents post-acceptance scope drift, and exports a hash-verified no-PII handoff.",
@@ -3393,7 +3464,7 @@
       ]
     },
     {
-      "rank": 58,
+      "rank": 59,
       "ref": "@kody-w/self_compact_agent",
       "title": "SelfCompact",
       "description": "The brainstem compacts its own context: a gauge on every chat, hints as it fills, and at the cutoff every other tool waits until the model writes a note to itself that survives when old turns drop out.",
@@ -3451,7 +3522,7 @@
       ]
     },
     {
-      "rank": 59,
+      "rank": 60,
       "ref": "@rapter/hive_census_agent",
       "title": "Hive Census",
       "description": "Emit this box's census as deterministic static JSON — protocol revision, anchor hash, resident populations, posture, trust — computed from local filesystem and git facts with NO language-model call. Byte-stable for the same inputs, sorted and string-valued so it drops straight into a rapp/1 frame payload and two boxes computing the same census produce the same hash. Counts things, never names them.",
@@ -3510,7 +3581,7 @@
       ]
     },
     {
-      "rank": 60,
+      "rank": 61,
       "ref": "@wildhaven/ceo_agent",
       "title": "CEO Agent",
       "description": "Answers as the Wildhaven CEO digital twin from a built-in playbook of company facts, portfolio stats, and the Three Rules.",
@@ -3569,7 +3640,7 @@
       ]
     },
     {
-      "rank": 61,
+      "rank": 62,
       "ref": "@kody-w/turn_limit_agent",
       "title": "TurnLimit",
       "description": "Shows or raises how many agent calls this Brainstem allows in one turn (it starts at three) by changing that one number in the device's own Brainstem file, with a one-step undo.",
@@ -3625,7 +3696,7 @@
       ]
     },
     {
-      "rank": 62,
+      "rank": 63,
       "ref": "@kody-w/prompt_extractor",
       "title": "Prompt Extractor",
       "description": "Extract the prompts shown on screen in a video by OCRing it frame by frame, merging scrolled and repeated views into one entry each, so prompts demoed in a screen recording do not have to be transcribed by hand.",
@@ -3682,7 +3753,7 @@
       ]
     },
     {
-      "rank": 63,
+      "rank": 64,
       "ref": "@kody-w/manage_memory_agent",
       "title": "ManageMemory",
       "description": "Stores facts, preferences, insights, and tasks to persistent memory.",
@@ -3738,7 +3809,7 @@
       ]
     },
     {
-      "rank": 64,
+      "rank": 65,
       "ref": "@rapp/start_brainstem_agent",
       "title": "Start Brainstem",
       "description": "Starts the person's Brainstem for them: says if one is already up, starts an installed one, or (after a yes) installs and starts one. Never stops another program.",
@@ -3794,7 +3865,7 @@
       ]
     },
     {
-      "rank": 65,
+      "rank": 66,
       "ref": "@kody-w/deal_desk_agent",
       "title": "DealDesk",
       "description": "Produces templated deal briefings, health scores, and competitive analyses for a named company, listing sales agents from the live RAR registry.",
@@ -3854,7 +3925,7 @@
       ]
     },
     {
-      "rank": 66,
+      "rank": 67,
       "ref": "@kody-w/project_tracker_agent",
       "title": "Project Tracker",
       "description": "Local-first tracker for a portfolio of AI-agent projects and their MVP statements. Speaks the aibast-agents-library project-tracker web tool's native JSON (projectTrackerData) so data round-trips via its JSON import/export. Add/update projects, set the MVP use case/description/timeline, register agents, and export a file ready to merge-import into the web tool. Data stays on this device — never in a repo or egg.",
@@ -3913,7 +3984,7 @@
       ]
     },
     {
-      "rank": 67,
+      "rank": 68,
       "ref": "@kody-w/rapp_skill_bridge_agent",
       "title": "RAPP Skill Bridge",
       "description": "Converts a RAPP agent.py into an installable Claude plugin (SKILL.md + pinned runner that executes the agent verbatim) and back again byte-for-byte, with drift detection and safety gates for importing foreign skills.",
@@ -3973,7 +4044,7 @@
       ]
     },
     {
-      "rank": 68,
+      "rank": 69,
       "ref": "@kody-w/thread_tracker_agent",
       "title": "Thread Tracker",
       "description": "Routes remarks into durable local topic threads, lists open work, and parks or closes threads without deleting their history.",
@@ -4030,7 +4101,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 70,
       "ref": "@kody-w/bond_rhythm_agent",
       "title": "Bond Pulse",
       "description": "Audits local-versus-global RAPP repo drift, classifies push/pull direction, suggests operator actions, and records rhythm bond events.",
@@ -4088,7 +4159,7 @@
       ]
     },
     {
-      "rank": 70,
+      "rank": 71,
       "ref": "@kody-w/power_apps_code_app_agent",
       "title": "PowerAppsCodeApp",
       "description": "Generates a complete Power Apps code app (vite + React + @microsoft/power-apps) from a structured spec, deploys it via the PAC CLI (pac code init / npm build / pac code push), and packages it for team sharing - a portable source zip with one-command deploy scripts, plus an ALM solution zip where the environment supports code-app solution components.",
@@ -4148,7 +4219,7 @@
       ]
     },
     {
-      "rank": 71,
+      "rank": 72,
       "ref": "@kody-w/parallel_dimensions_agent",
       "title": "Parallel Dimensions",
       "description": "Tracks independent what-if branches, detects conflicting assertions, and merges only compatible dimensions using an append-only local record.",
@@ -4205,7 +4276,7 @@
       ]
     },
     {
-      "rank": 72,
+      "rank": 73,
       "ref": "@rapp/commons_post",
       "title": "CommonsPost",
       "description": "Composes a canonical rapp-commons-event/1.0 signing intent for the RAPP Commons stream; the host environment signs and posts it.",
@@ -4262,7 +4333,7 @@
       ]
     },
     {
-      "rank": 73,
+      "rank": 74,
       "ref": "@kody-w/copilot_studio_forge_agent",
       "title": "CopilotStudioForge",
       "description": "Authors Copilot Studio, M365, and Foundry artifacts from RAPP agents through four embedded engines — bundles, topics, solutions, and exports.",
@@ -4322,7 +4393,7 @@
       ]
     },
     {
-      "rank": 74,
+      "rank": 75,
       "ref": "@kody-w/microsoft_deck_studio_agent",
       "title": "Microsoft Deck Studio",
       "description": "Generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx) deck from a JSON spec of slides and layouts.",
@@ -4383,7 +4454,7 @@
       ]
     },
     {
-      "rank": 75,
+      "rank": 76,
       "ref": "@kody-w/flight_recorder",
       "title": "FlightRecorder",
       "description": "Records both sides of every brainstem /chat conversation to append-only local JSONL files, with search, export, pause, and wipe controls.",
@@ -4444,7 +4515,7 @@
       ]
     },
     {
-      "rank": 76,
+      "rank": 77,
       "ref": "@cat-agent-skills/agentic_transformation_advisor",
       "title": "Agentic Transformation Advisor",
       "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
@@ -4519,7 +4590,7 @@
       ]
     },
     {
-      "rank": 77,
+      "rank": 78,
       "ref": "@cat-agent-skills/copilot_api_plugin_readiness",
       "title": "Copilot API Plugin Readiness",
       "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
@@ -4594,7 +4665,7 @@
       ]
     },
     {
-      "rank": 78,
+      "rank": 79,
       "ref": "@cat-agent-skills/pptx_template_applier",
       "title": "PowerPoint Template Applier",
       "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
@@ -4669,7 +4740,7 @@
       ]
     },
     {
-      "rank": 79,
+      "rank": 80,
       "ref": "@cat-agent-skills/sharepoint_site_kit",
       "title": "SharePoint Site Kit",
       "description": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
@@ -4745,7 +4816,7 @@
       ]
     },
     {
-      "rank": 80,
+      "rank": 81,
       "ref": "@cat-agent-skills/workshop_pack_builder",
       "title": "Workshop Pack Builder",
       "description": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
@@ -4820,7 +4891,73 @@
       ]
     },
     {
-      "rank": 81,
+      "rank": 82,
+      "ref": "@cat-agent-skills/dataverse_schema_reviewer",
+      "title": "Dataverse Schema Reviewer",
+      "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+      "origin": "aggregated",
+      "category": "skill",
+      "tags": [
+        "dataverse",
+        "power-platform",
+        "schema",
+        "data-modeling",
+        "architecture"
+      ],
+      "audience": null,
+      "url": "https://microsoft.github.io/cat-agent-skills/#dataverse-schema-reviewer",
+      "install": null,
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified"
+      },
+      "score": 41.9,
+      "origin_rank": 3,
+      "origin_size": 10,
+      "components": {
+        "depth": 0.644,
+        "freshness": 0.8918,
+        "reach": 0.0
+      },
+      "scores_on": [
+        "depth",
+        "freshness",
+        "reach"
+      ],
+      "scored_at_median": [],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": null,
+          "age_days": null,
+          "lines": null,
+          "has_card": false
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "sapanpatel1230",
+          "entry_chars": 131,
+          "published_age_days": 20
+        }
+      },
+      "why": [
+        "no downloads reported at the source",
+        "published 20 days ago",
+        "ships a bundle at the source",
+        "131 characters of catalog description"
+      ]
+    },
+    {
+      "rank": 83,
       "ref": "@kody-w/context_memory_agent",
       "title": "ContextMemory",
       "description": "Recalls stored memories and conversation context from the brainstem's JSON memory store, per-user or shared.",
@@ -4876,7 +5013,7 @@
       ]
     },
     {
-      "rank": 82,
+      "rank": 84,
       "ref": "@kody-w/recon_deck_agent",
       "title": "ReconDeck",
       "description": "Builds a recon briefing on a topic by querying Hacker News top stories and Rappterbook agent profiles over HTTP.",
@@ -4936,7 +5073,7 @@
       ]
     },
     {
-      "rank": 83,
+      "rank": 85,
       "ref": "@kody-w/replay_agent",
       "title": "Replay",
       "description": "Make a shared chat file run on this Brainstem: loads the exact agent versions the file points to, checked by fingerprint, and unloads them again.",
@@ -4993,7 +5130,7 @@
       ]
     },
     {
-      "rank": 84,
+      "rank": 86,
       "ref": "@aibast-library/account_intelligence",
       "title": "Account Intelligence Agent",
       "description": "Automate account research and strategy planning to help sellers prepare faster, win more, and elevate deal quality.",
@@ -5066,7 +5203,7 @@
       ]
     },
     {
-      "rank": 85,
+      "rank": 87,
       "ref": "@aibast-library/account_intelligence_orchestrator",
       "title": "Account Intelligence Orchestrator",
       "description": "Coordinates multi-agent pipelines for 360-degree account intelligence briefings.",
@@ -5139,7 +5276,7 @@
       ]
     },
     {
-      "rank": 86,
+      "rank": 88,
       "ref": "@aibast-library/account_messaging",
       "title": "Account Messaging",
       "description": "Generates personalized outreach, follow-ups, and campaign sequences for enterprise accounts.",
@@ -5212,7 +5349,7 @@
       ]
     },
     {
-      "rank": 87,
+      "rank": 89,
       "ref": "@aibast-library/account_risk_assessment",
       "title": "Account Risk Assessment",
       "description": "Assesses deal risk, churn probability, and financial health with mitigation recommendations.",
@@ -5285,7 +5422,7 @@
       ]
     },
     {
-      "rank": 88,
+      "rank": 90,
       "ref": "@aibast-library/action_prioritization",
       "title": "Action Prioritization",
       "description": "Prioritizes sales actions, generates daily plans, and optimizes resource allocation across deals.",
@@ -5358,7 +5495,7 @@
       ]
     },
     {
-      "rank": 89,
+      "rank": 91,
       "ref": "@aibast-library/activity_gap",
       "title": "Activity Gap Analyzer",
       "description": "Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact.",
@@ -5431,7 +5568,7 @@
       ]
     },
     {
-      "rank": 90,
+      "rank": 92,
       "ref": "@aibast-library/ai_customer_assistant",
       "title": "Customer Escalations Agent",
       "description": "Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.",
@@ -5504,7 +5641,7 @@
       ]
     },
     {
-      "rank": 91,
+      "rank": 93,
       "ref": "@aibast-library/ask_hr",
       "title": "Ask HR Agent",
       "description": "Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.",
@@ -5577,7 +5714,7 @@
       ]
     },
     {
-      "rank": 92,
+      "rank": 94,
       "ref": "@aibast-library/asset_maintenance_forecast",
       "title": "Asset Maintenance Forecast Agent",
       "description": "Analyze a synthetic wind-farm telemetry snapshot for turbine risk, failure forecasting, maintenance budgets, and a draft bundled maintenance plan. Use for reliability and maintenance-planning questions only. The agent never creates work orders, schedules crews, or directs field work; a qualified asset owner must approve any action through future authenticated tools.",
@@ -5652,7 +5789,7 @@
       ]
     },
     {
-      "rank": 93,
+      "rank": 95,
       "ref": "@aibast-library/benefits_enrollment_assistant",
       "title": "Benefits Enrollment Agent",
       "description": "Guide employees through open enrollment and life-event benefit changes by explaining the enrollment window and change rules, comparing plan costs for their coverage tier, checking whether their providers are in network, tracking required documents, and preparing a draft election, while eligibility decisions and submissions stay with the employee and benefits staff.",
@@ -5725,7 +5862,7 @@
       ]
     },
     {
-      "rank": 94,
+      "rank": 96,
       "ref": "@aibast-library/briefing_pack_builder",
       "title": "Briefing Pack Builder Agent",
       "description": "Turn a government team's source documents into cited, template-ready briefs in minutes, with conflicting figures flagged and missing content named, so specialists verify instead of rebuild.",
@@ -5798,7 +5935,7 @@
       ]
     },
     {
-      "rank": 95,
+      "rank": 97,
       "ref": "@aibast-library/build_materials_compliance",
       "title": "Build Materials Compliance Agent",
       "description": "Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready.",
@@ -5872,7 +6009,7 @@
       ]
     },
     {
-      "rank": 96,
+      "rank": 98,
       "ref": "@aibast-library/building_permit_processing",
       "title": "Building Permit Processing Agent",
       "description": "Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction.",
@@ -5946,7 +6083,7 @@
       ]
     },
     {
-      "rank": 97,
+      "rank": 99,
       "ref": "@aibast-library/campaign_delivery_optimizer",
       "title": "Campaign Delivery Optimizer Agent",
       "description": "Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti…",
@@ -6019,7 +6156,7 @@
       ]
     },
     {
-      "rank": 98,
+      "rank": 100,
       "ref": "@aibast-library/care_gap_closure",
       "title": "Care Gap Closure Agent",
       "description": "Prioritizes synthetic Medicare Advantage care gaps before the HEDIS deadline: panel status, top gaps by revenue and reachability, diabetes risk tiers and barriers, a barrier-specific outreach strategy, campaign projection, and monitoring alerts, plus source-evidence views (gap_analysis, cohort_review, outreach_draft, quality_dashboard). Human clinical and quality review is required; it never dete…",
@@ -6092,7 +6229,7 @@
       ]
     },
     {
-      "rank": 99,
+      "rank": 101,
       "ref": "@aibast-library/cart_abandonment_recovery",
       "title": "Cart Abandonment Recovery Agent",
       "description": "Draft privacy-safe abandoned-cart analysis, recovery concepts, incentive scenarios, and aggregate conversion reporting for human review.",
@@ -6166,7 +6303,7 @@
       ]
     },
     {
-      "rank": 100,
+      "rank": 102,
       "ref": "@aibast-library/claims_processing",
       "title": "Claims Processing Agent",
       "description": "Automate claims processing workflows to deliver faster, consistent, and more compliant claim outcomes.",
@@ -6240,7 +6377,7 @@
       ]
     },
     {
-      "rank": 101,
+      "rank": 103,
       "ref": "@aibast-library/client_health_score",
       "title": "Client Health Score Agent",
       "description": "Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.",
@@ -6313,7 +6450,7 @@
       ]
     },
     {
-      "rank": 102,
+      "rank": 104,
       "ref": "@aibast-library/clinical_notes_summarizer",
       "title": "Clinical Notes Summarizer Agent",
       "description": "Handles synthetic clinical-note review: summarize encounters, list source-recorded medications, extract source-coded problem lists without confirming diagnoses, and summarize referral context; for pre-op clearance it assembles a patient snapshot, cardiopulmonary findings, a perioperative medication review, protocol-matched anesthesia considerations, ASA risk factors, re-evaluation criteria and a…",
@@ -6386,7 +6523,7 @@
       ]
     },
     {
-      "rank": 103,
+      "rank": 105,
       "ref": "@aibast-library/competitive_intelligence",
       "title": "Competitive Intelligence",
       "description": "Analyzes competitive landscapes, win/loss patterns, and generates battlecards for enterprise deals.",
@@ -6459,7 +6596,7 @@
       ]
     },
     {
-      "rank": 104,
+      "rank": 106,
       "ref": "@aibast-library/content_launch_clearance",
       "title": "Content Launch Clearance Agent",
       "description": "Help programming, distribution and rights teams confirm where, when and on which platform a title can launch from a synthetic rights snapshot: the launch clearance by territory and platform with the exact contract clause cited, the distribution window and any holdback that blocks an earlier date, and whether the request is ready for rights-team approval. The agent never schedules or publishes a t…",
@@ -6532,7 +6669,7 @@
       ]
     },
     {
-      "rank": 105,
+      "rank": 107,
       "ref": "@aibast-library/contract_risk_review",
       "title": "Contract Risk Review Agent",
       "description": "Automate contract review processes to enable faster, lower-risk, and more successful negotiations.",
@@ -6605,7 +6742,7 @@
       ]
     },
     {
-      "rank": 106,
+      "rank": 108,
       "ref": "@aibast-library/copilot_studio_deploy",
       "title": "Deploy to Copilot Studio",
       "description": "Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.",
@@ -6676,7 +6813,7 @@
       ]
     },
     {
-      "rank": 107,
+      "rank": 109,
       "ref": "@aibast-library/cross_selling",
       "title": "Cross Selling Opportunities Agent",
       "description": "Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.",
@@ -6749,7 +6886,7 @@
       ]
     },
     {
-      "rank": 108,
+      "rank": 110,
       "ref": "@aibast-library/customer_loyalty_rewards",
       "title": "Customer Loyalty and Rewards Agent",
       "description": "Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.",
@@ -6825,7 +6962,7 @@
       ]
     },
     {
-      "rank": 109,
+      "rank": 111,
       "ref": "@aibast-library/customer_sentiment_churn",
       "title": "Customer Sentiment and Churn Prediction Agent",
       "description": "Deliver AI-powered sentiment intelligence that detects churn risk early and enables proactive retention strategies.",
@@ -6899,7 +7036,7 @@
       ]
     },
     {
-      "rank": 110,
+      "rank": 112,
       "ref": "@aibast-library/deal_competitor_intel",
       "title": "Deal Competitor Intelligence",
       "description": "Competitive snapshots, threat scoring, counter-strategies, and win/loss pattern analysis per deal.",
@@ -6972,7 +7109,7 @@
       ]
     },
     {
-      "rank": 111,
+      "rank": 113,
       "ref": "@aibast-library/deal_health_score",
       "title": "Deal Health Score",
       "description": "Calculates deal health scores, trend analysis, benchmark comparison, and health alerts.",
@@ -7045,7 +7182,7 @@
       ]
     },
     {
-      "rank": 112,
+      "rank": 114,
       "ref": "@aibast-library/deal_progression",
       "title": "Deal Progression Agent",
       "description": "Automate sales pipeline management to keep deals moving, increase forecast confidence, and improve team productivity.",
@@ -7118,7 +7255,7 @@
       ]
     },
     {
-      "rank": 113,
+      "rank": 115,
       "ref": "@aibast-library/deal_risk_assessment",
       "title": "Deal Risk Assessment",
       "description": "Multi-factor risk scoring, risk matrices, mitigation planning, and risk trend tracking for pipeline deals.",
@@ -7191,7 +7328,7 @@
       ]
     },
     {
-      "rank": 114,
+      "rank": 116,
       "ref": "@aibast-library/deal_stakeholder_engagement",
       "title": "Stakeholder Engagement",
       "description": "Engagement scoring, relationship mapping, engagement planning, and sentiment analysis for deal stakeholders.",
@@ -7264,7 +7401,7 @@
       ]
     },
     {
-      "rank": 115,
+      "rank": 117,
       "ref": "@aibast-library/deal_tracking",
       "title": "Deal Tracking",
       "description": "Tracks pipeline, deal movement, stage velocity, and forecast accuracy for enterprise sales.",
@@ -7337,7 +7474,7 @@
       ]
     },
     {
-      "rank": 116,
+      "rank": 118,
       "ref": "@aibast-library/emission_tracking",
       "title": "Emissions Tracking Agent",
       "description": "Analyze a synthetic facility emissions inventory for scope dashboards, threshold screening, reduction scenarios, and carbon-offset due diligence. Use for sustainability and emissions-planning questions. The agent never verifies an emissions claim, declares legal compliance, purchases credits, or files disclosures; qualified reviewers must approve source-backed conclusions through future authentic…",
@@ -7411,7 +7548,7 @@
       ]
     },
     {
-      "rank": 117,
+      "rank": 119,
       "ref": "@aibast-library/energy_regulatory_reporting",
       "title": "Regulatory Reporting Agent",
       "description": "Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.",
@@ -7486,7 +7623,7 @@
       ]
     },
     {
-      "rank": 118,
+      "rank": 120,
       "ref": "@aibast-library/engineering_standards_advisor",
       "title": "Engineering Standards Agent",
       "description": "Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.",
@@ -7560,7 +7697,7 @@
       ]
     },
     {
-      "rank": 119,
+      "rank": 121,
       "ref": "@aibast-library/field_permit_to_work",
       "title": "Field Permit to Work Agent",
       "description": "Keep every field permit safe and on time: check the work request before a permit is raised, draft the risk assessment, check the isolation plan against the live switching state, record the control room's isolation confirmation with a crew notification draft, track sign-offs, crew briefings and permit acceptance, verify close-out, and show each permit's audit trail, so no crew starts work on an un…",
@@ -7634,7 +7771,77 @@
       ]
     },
     {
-      "rank": 120,
+      "rank": 122,
+      "ref": "@cat-agent-skills/agentic_company_verification",
+      "title": "agentic-company-verification",
+      "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+      "origin": "aggregated",
+      "category": "skill",
+      "tags": [
+        "companies-house",
+        "uk",
+        "company-verification",
+        "kyc",
+        "due-diligence",
+        "sic-code",
+        "dataverse",
+        "dynamics-365",
+        "account"
+      ],
+      "audience": null,
+      "url": "https://microsoft.github.io/cat-agent-skills/#agentic-company-verification",
+      "install": null,
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified"
+      },
+      "score": 40.4,
+      "origin_rank": 4,
+      "origin_size": 10,
+      "components": {
+        "depth": 0.6784,
+        "freshness": 0.8037,
+        "reach": 0.0
+      },
+      "scores_on": [
+        "depth",
+        "freshness",
+        "reach"
+      ],
+      "scored_at_median": [],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": null,
+          "age_days": null,
+          "lines": null,
+          "has_card": false
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "Suneetha Akula",
+          "entry_chars": 157,
+          "published_age_days": 38
+        }
+      },
+      "why": [
+        "no downloads reported at the source",
+        "published 38 days ago",
+        "ships a bundle at the source",
+        "157 characters of catalog description"
+      ]
+    },
+    {
+      "rank": 123,
       "ref": "@aibast-library/field_service_dispatch",
       "title": "Field Service Dispatch Agent",
       "description": "Provide read-only field-service decision support from a synthetic metro-utility snapshot: tomorrow's job dashboard, schedule optimization with travel savings, skill-matched crew routes, an emergency outage response draft, live outage status with customer impact, the post-incident review, and prevention work orders with the monthly operations report. The agent never dispatches or reroutes a crew,…",
@@ -7708,7 +7915,7 @@
       ]
     },
     {
-      "rank": 121,
+      "rank": 124,
       "ref": "@aibast-library/financial_advisor_copilot",
       "title": "Financial Advisor Agent",
       "description": "Automate branch banking and advisory workflows to streamline customer interactions, strengthen compliance, and improve financial guidance.",
@@ -7781,7 +7988,7 @@
       ]
     },
     {
-      "rank": 122,
+      "rank": 125,
       "ref": "@aibast-library/first_time_fix",
       "title": "First-Time Fix Agent",
       "description": "Help contact center and field service agents resolve a customer's connection issue on the first call from a synthetic broadband snapshot: the service status with the guided connection fix, local network work that could be affecting the service, previous visit outcomes with technician notes, and the recommended technician with the job preparation when a visit is needed. The agent never books, chan…",
@@ -7854,7 +8061,7 @@
       ]
     },
     {
-      "rank": 123,
+      "rank": 126,
       "ref": "@aibast-library/fraud_detection_alert",
       "title": "Fraud Detection and Alert Agent",
       "description": "Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.",
@@ -7928,7 +8135,7 @@
       ]
     },
     {
-      "rank": 124,
+      "rank": 127,
       "ref": "@aibast-library/fs_customer_onboarding",
       "title": "Customer Onboarding Agent",
       "description": "Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk.",
@@ -8001,7 +8208,7 @@
       ]
     },
     {
-      "rank": 125,
+      "rank": 128,
       "ref": "@aibast-library/fs_regulatory_compliance",
       "title": "Regulatory Compliance Agent",
       "description": "Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.",
@@ -8076,7 +8283,7 @@
       ]
     },
     {
-      "rank": 126,
+      "rank": 129,
       "ref": "@aibast-library/grid_asset_maintenance",
       "title": "Predictive Asset Maintenance Intelligence Agent",
       "description": "Rank a distribution company's grid assets (power transformers, switchgear, underground cables and overhead lines) by failure probability over 30, 90 and 180 days from a synthetic condition-monitoring snapshot, draft the preventive work order with asset history, materials, long-lead parts and crew pre-assignment, check a completed job's field record before the asset register and fixed asset regist…",
@@ -8150,7 +8357,7 @@
       ]
     },
     {
-      "rank": 127,
+      "rank": 130,
       "ref": "@aibast-library/grid_outage_response",
       "title": "Grid Outage Response Agent",
       "description": "Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance.",
@@ -8225,7 +8432,7 @@
       ]
     },
     {
-      "rank": 128,
+      "rank": 131,
       "ref": "@aibast-library/industry_agent_generator",
       "title": "Industry Agent Generator",
       "description": "Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases.",
@@ -8298,7 +8505,7 @@
       ]
     },
     {
-      "rank": 129,
+      "rank": 132,
       "ref": "@aibast-library/inventory_rebalancing",
       "title": "Inventory Rebalancing Agent",
       "description": "Analyze a fixed synthetic inventory snapshot and recommend review-ready rebalancing options. Never claim that inventory was moved, reordered, returned, or liquidated.",
@@ -8371,7 +8578,7 @@
       ]
     },
     {
-      "rank": 130,
+      "rank": 133,
       "ref": "@aibast-library/inventory_visibility",
       "title": "Inventory Visibility Agent",
       "description": "Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.",
@@ -8444,7 +8651,7 @@
       ]
     },
     {
-      "rank": 131,
+      "rank": 134,
       "ref": "@aibast-library/license_renewal_expansion",
       "title": "License Renewal and Expansion Agent",
       "description": "Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.",
@@ -8518,7 +8725,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 135,
       "ref": "@aibast-library/live_event_launch_planner",
       "title": "Live Event Launch Planner Agent",
       "description": "Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ…",
@@ -8591,7 +8798,7 @@
       ]
     },
     {
-      "rank": 133,
+      "rank": 136,
       "ref": "@aibast-library/loan_origination_assistant",
       "title": "Loan Origination Assistant",
       "description": "Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions.",
@@ -8665,7 +8872,7 @@
       ]
     },
     {
-      "rank": 134,
+      "rank": 137,
       "ref": "@aibast-library/ma_target_sourcing",
       "title": "M&A Target Sourcing Agent",
       "description": "Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment…",
@@ -8738,7 +8945,7 @@
       ]
     },
     {
-      "rank": 135,
+      "rank": 138,
       "ref": "@aibast-library/maintenance_scheduling",
       "title": "Maintenance Scheduling Agent",
       "description": "Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts.",
@@ -8811,7 +9018,7 @@
       ]
     },
     {
-      "rank": 136,
+      "rank": 139,
       "ref": "@aibast-library/meeting_prep",
       "title": "Meeting Prep",
       "description": "Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.",
@@ -8884,7 +9091,7 @@
       ]
     },
     {
-      "rank": 137,
+      "rank": 140,
       "ref": "@aibast-library/next_best_action",
       "title": "Next Best Action",
       "description": "Recommends prioritized actions, sequences tasks, forecasts impact, and optimizes rep assignments.",
@@ -8957,7 +9164,7 @@
       ]
     },
     {
-      "rank": 138,
+      "rank": 141,
       "ref": "@aibast-library/omnichannel_engagement",
       "title": "Omnichannel Engagement Agent",
       "description": "Unify one customer's interactions across channels so service and sales teams pick up where the customer left off: journey, unresolved questions, best channel and timing, proactive engagement drafts, and handoff context; plus aggregate channel analytics.",
@@ -9031,7 +9238,7 @@
       ]
     },
     {
-      "rank": 139,
+      "rank": 142,
       "ref": "@aibast-library/order_entry_validation",
       "title": "Order Entry Validation Agent",
       "description": "Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry.",
@@ -9105,7 +9312,7 @@
       ]
     },
     {
-      "rank": 140,
+      "rank": 143,
       "ref": "@aibast-library/order_status_communication",
       "title": "Order Status Communications Agent",
       "description": "Analyze a fixed synthetic order snapshot and prepare review-ready status, delay, recovery, and customer-message drafts. Never send a customer update or change an order, shipment, or production schedule.",
@@ -9178,7 +9385,7 @@
       ]
     },
     {
-      "rank": 141,
+      "rank": 144,
       "ref": "@aibast-library/patient_intake",
       "title": "Patient Intake and Scheduling Agent",
       "description": "Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records.",
@@ -9252,7 +9459,7 @@
       ]
     },
     {
-      "rank": 142,
+      "rank": 145,
       "ref": "@aibast-library/payments_operations",
       "title": "Payments Operations Agent",
       "description": "Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while…",
@@ -9325,7 +9532,7 @@
       ]
     },
     {
-      "rank": 143,
+      "rank": 146,
       "ref": "@aibast-library/permit_license_management",
       "title": "Permit Management Agent",
       "description": "Review a synthetic renewables permit portfolio: status, permits expiring soon, renewal calendar, the emergency renewal package, compliance gaps, and application status. Use for permit and license tracking or audit-readiness questions. The agent never submits, renews, amends, or represents approval of a permit, and never sends notices; authorized staff must review and use future authenticated fili…",
@@ -9399,7 +9606,7 @@
       ]
     },
     {
-      "rank": 144,
+      "rank": 147,
       "ref": "@aibast-library/personalized_marketing",
       "title": "Personalized Marketing Agent",
       "description": "Draft privacy-safe customer segment insights, multi-wave campaign plans, personalized content with A/B variants, automation workflows, revenue projections, and executive briefs for human review.",
@@ -9472,7 +9679,7 @@
       ]
     },
     {
-      "rank": 145,
+      "rank": 148,
       "ref": "@aibast-library/personalized_shopping_assistant",
       "title": "Personalized Shopping Agent",
       "description": "Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review.",
@@ -9546,7 +9753,7 @@
       ]
     },
     {
-      "rank": 146,
+      "rank": 149,
       "ref": "@aibast-library/pipeline_velocity",
       "title": "Pipeline Velocity",
       "description": "Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline.",
@@ -9619,7 +9826,7 @@
       ]
     },
     {
-      "rank": 147,
+      "rank": 150,
       "ref": "@aibast-library/portfolio_rebalancing",
       "title": "Portfolio Rebalancing Agent",
       "description": "Provide intelligent, automated portfolio rebalancing that streamlines manual reviews and improves wealth management outcomes.",
@@ -9693,7 +9900,7 @@
       ]
     },
     {
-      "rank": 148,
+      "rank": 151,
       "ref": "@aibast-library/prior_authorization",
       "title": "Prior Authorization Agent",
       "description": "Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.",
@@ -9766,7 +9973,7 @@
       ]
     },
     {
-      "rank": 149,
+      "rank": 152,
       "ref": "@aibast-library/procurement_agent",
       "title": "Procurement Agent",
       "description": "Automate purchase order management and vendor selection to enable faster and more cost-effective purchasing.",
@@ -9839,7 +10046,7 @@
       ]
     },
     {
-      "rank": 150,
+      "rank": 153,
       "ref": "@aibast-library/procurement_supplier_collaboration",
       "title": "Procurement and Supplier Collaboration Agent",
       "description": "Run a utility's source-to-pay cycle for network materials from a synthetic snapshot: requisitions from the maintenance plan, capital projects and stock replenishment with the recommended route (framework direct award, mini-competition or open tender) and eligible supplier shortlist, answers to supplier questions from the published RFQ pack, weighted bid scoring with a ranked recommendation, purch…",
@@ -9914,7 +10121,7 @@
       ]
     },
     {
-      "rank": 151,
+      "rank": 154,
       "ref": "@aibast-library/procurement_support",
       "title": "Discount Finder Agent",
       "description": "Identify and optimize savings opportunities across vendors, contracts, and purchasing cycles to reduce costs and increase procurement efficiency.",
@@ -9987,7 +10194,7 @@
       ]
     },
     {
-      "rank": 152,
+      "rank": 155,
       "ref": "@aibast-library/product_feedback_synthesizer",
       "title": "Product Feedback Synthesizer Agent",
       "description": "Turn fragmented feedback into actionable insights that accelerate product improvements, prevent churn, and optimize engineering priorities.",
@@ -10061,7 +10268,7 @@
       ]
     },
     {
-      "rank": 153,
+      "rank": 156,
       "ref": "@aibast-library/production_line_optimization",
       "title": "Product Line Optimization Agent",
       "description": "Provide intelligent production capacity analysis and optimization planning to boost throughput and efficiency while maintaining quality.",
@@ -10134,7 +10341,7 @@
       ]
     },
     {
-      "rank": 154,
+      "rank": 157,
       "ref": "@aibast-library/proposal_generation",
       "title": "Proposal Generation Agent",
       "description": "Automate proposal creation to accelerate deal cycles, improve win rates, and deliver consistent, high-quality responses.",
@@ -10208,7 +10415,7 @@
       ]
     },
     {
-      "rank": 155,
+      "rank": 158,
       "ref": "@aibast-library/public_correspondence_response",
       "title": "Public Correspondence Agent",
       "description": "Answer every part of every resident enquiry from approved precedent: triage the correspondence queue, break multi-part letters into separate questions, cite approved past responses, route unanswered points to the owning team, and prepare a reviewable draft reply.",
@@ -10282,7 +10489,7 @@
       ]
     },
     {
-      "rank": 156,
+      "rank": 159,
       "ref": "@aibast-library/recorded_demo",
       "title": "Recorded demo",
       "description": "Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in.",
@@ -10353,7 +10560,7 @@
       ]
     },
     {
-      "rank": 157,
+      "rank": 160,
       "ref": "@aibast-library/reporting_package_validation",
       "title": "Reporting Package Validation Agent",
       "description": "Validate a month-end reporting package before anyone builds the executive pack: file intake with source lineage, integrity checks that separate missing data from a reported zero, division variance against budget with explanation thresholds, driver bridge reconciliation, an owner-routed exception queue, and a draft executive summary. The agent is read-only; it never posts a journal, edits a submis…",
@@ -10426,7 +10633,7 @@
       ]
     },
     {
-      "rank": 158,
+      "rank": 161,
       "ref": "@aibast-library/resource_utilization",
       "title": "Resource Utilization Agent",
       "description": "Provide intelligent resource analysis and recommendations to maximize billable utilization and reduce costs.",
@@ -10499,7 +10706,74 @@
       ]
     },
     {
-      "rank": 159,
+      "rank": 162,
+      "ref": "@cat-agent-skills/hebrew_english_bidi",
+      "title": "Hebrew-English Bidi",
+      "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+      "origin": "aggregated",
+      "category": "skill",
+      "tags": [
+        "hebrew",
+        "english",
+        "rtl",
+        "bidi",
+        "documents",
+        "productivity"
+      ],
+      "audience": null,
+      "url": "https://microsoft.github.io/cat-agent-skills/#hebrew-english-bidi",
+      "install": null,
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified"
+      },
+      "score": 39.0,
+      "origin_rank": 5,
+      "origin_size": 10,
+      "components": {
+        "depth": 0.7128,
+        "freshness": 0.716,
+        "reach": 0.0
+      },
+      "scores_on": [
+        "depth",
+        "freshness",
+        "reach"
+      ],
+      "scored_at_median": [],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": null,
+          "age_days": null,
+          "lines": null,
+          "has_card": false
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "Ofir Gavish",
+          "entry_chars": 183,
+          "published_age_days": 58
+        }
+      },
+      "why": [
+        "no downloads reported at the source",
+        "published 58 days ago",
+        "ships a bundle at the source",
+        "183 characters of catalog description"
+      ]
+    },
+    {
+      "rank": 163,
       "ref": "@aibast-library/returns_complaints_resolution",
       "title": "Returns and Complaints Resolution Agent",
       "description": "Draft privacy-safe return reviews, complaint classifications, resolution options, and aggregate trend analysis for authorized human decision-makers.",
@@ -10572,7 +10846,7 @@
       ]
     },
     {
-      "rank": 160,
+      "rank": 164,
       "ref": "@aibast-library/revenue_forecast",
       "title": "Revenue Forecast",
       "description": "Quarterly forecasting, scenario analysis, commit vs best-case modeling, and forecast accuracy tracking.",
@@ -10645,7 +10919,7 @@
       ]
     },
     {
-      "rank": 161,
+      "rank": 165,
       "ref": "@aibast-library/sales_qualification",
       "title": "Sales Qualification Agent",
       "description": "Automate lead scoring and qualification to accelerate pipeline generation, improve conversion rates, and drive proactive sales.",
@@ -10719,7 +10993,7 @@
       ]
     },
     {
-      "rank": 162,
+      "rank": 166,
       "ref": "@aibast-library/solution_design_review",
       "title": "Solution Design Review Agent",
       "description": "Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The…",
@@ -10792,7 +11066,7 @@
       ]
     },
     {
-      "rank": 163,
+      "rank": 167,
       "ref": "@aibast-library/staffing_territory_planning",
       "title": "Staffing Territory Planning Agent",
       "description": "Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.",
@@ -10865,7 +11139,7 @@
       ]
     },
     {
-      "rank": 164,
+      "rank": 168,
       "ref": "@aibast-library/stakeholder_intelligence",
       "title": "Stakeholder Intelligence",
       "description": "Maps org charts, analyzes buying committees, and scores relationship strength for enterprise accounts.",
@@ -10938,7 +11212,7 @@
       ]
     },
     {
-      "rank": 165,
+      "rank": 169,
       "ref": "@aibast-library/stalled_deal_detection",
       "title": "Stalled Deal Detection",
       "description": "Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention.",
@@ -11011,7 +11285,7 @@
       ]
     },
     {
-      "rank": 166,
+      "rank": 170,
       "ref": "@aibast-library/store_associate_copilot",
       "title": "Retail Store Associate Copilot",
       "description": "Provide synthetic product intelligence, customer-assistance drafts, task planning, and aggregate coaching insights for associate review.",
@@ -11084,7 +11358,7 @@
       ]
     },
     {
-      "rank": 167,
+      "rank": 171,
       "ref": "@aibast-library/supplier_claim_engagement",
       "title": "Supplier Claim Engagement Agent",
       "description": "Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator.",
@@ -11158,7 +11432,7 @@
       ]
     },
     {
-      "rank": 168,
+      "rank": 172,
       "ref": "@aibast-library/supplier_risk_monitoring",
       "title": "Supply Risk Monitoring Agent",
       "description": "Analyze a fixed synthetic supplier-risk snapshot and recommend review-ready mitigation options. Never contact suppliers, change sourcing, place orders, or approve procurement action.",
@@ -11231,7 +11505,7 @@
       ]
     },
     {
-      "rank": 169,
+      "rank": 173,
       "ref": "@aibast-library/supply_chain_disruption_alert",
       "title": "Supply Chain Disruption Alert Agent",
       "description": "Analyze a synthetic supply-chain snapshot for disruptions, route risk, mitigation scenarios, and alternative-supplier due diligence. Use for planning and continuity questions. The agent never changes a purchase order, activates a supplier, reroutes a shipment, or moves inventory; procurement and operations owners must approve actions through future authenticated tools.",
@@ -11304,7 +11578,7 @@
       ]
     },
     {
-      "rank": 170,
+      "rank": 174,
       "ref": "@aibast-library/tiered_huddle_board",
       "title": "Tiered Huddle Board Agent",
       "description": "Run a hospital's daily tiered huddles from one live board built on a synthetic snapshot: every lane from Tier 1 through the Executive tier with each issue's clock against its tier's target, what is past target and what is waiting on the person asking, an escalation draft that restarts the clock at the next tier's target with the reason the next tier reads first and the people to page by name, the…",
@@ -11377,7 +11651,7 @@
       ]
     },
     {
-      "rank": 171,
+      "rank": 175,
       "ref": "@aibast-library/time_entry_billing",
       "title": "Time and Entry Billing Agent",
       "description": "Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance.",
@@ -11450,7 +11724,7 @@
       ]
     },
     {
-      "rank": 172,
+      "rank": 176,
       "ref": "@aibast-library/underwriting_support",
       "title": "Underwriting Support Agent",
       "description": "Automate commercial underwriting analysis to accelerate evaluations, improve pricing accuracy, and maintain full compliance.",
@@ -11524,7 +11798,7 @@
       ]
     },
     {
-      "rank": 173,
+      "rank": 177,
       "ref": "@aibast-library/utility_billing_assistance",
       "title": "Utility Billing and Assistance Agent",
       "description": "Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools.",
@@ -11598,7 +11872,7 @@
       ]
     },
     {
-      "rank": 174,
+      "rank": 178,
       "ref": "@aibast-library/warranty_registration",
       "title": "Warranty and Registration Agent",
       "description": "Give equipment dealers one place to check warranty coverage, pre-check claims, validate serials and prepare product registrations, so covered repairs move faster and no unit misses its registration window.",
@@ -11671,7 +11945,7 @@
       ]
     },
     {
-      "rank": 175,
+      "rank": 179,
       "ref": "@aibast-library/wealth_insights_generator",
       "title": "Wealth Insights Generator Agent",
       "description": "Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.",
@@ -11745,7 +12019,7 @@
       ]
     },
     {
-      "rank": 176,
+      "rank": 180,
       "ref": "@aibast-library/win_loss_analysis",
       "title": "Win Loss Analysis Agent",
       "description": "Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement.",
@@ -11818,7 +12092,7 @@
       ]
     },
     {
-      "rank": 177,
+      "rank": 181,
       "ref": "@aibast-library/win_probability",
       "title": "Win Probability",
       "description": "Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals.",
@@ -11891,7 +12165,7 @@
       ]
     },
     {
-      "rank": 178,
+      "rank": 182,
       "ref": "@aibast-library/workshop",
       "title": "AIBAST Workshop Engine",
       "description": "Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence.",
@@ -11964,7 +12238,7 @@
       ]
     },
     {
-      "rank": 179,
+      "rank": 183,
       "ref": "@cat-agent-skills/accounting_for_cowork",
       "title": "Accounting",
       "description": "Reconcile accounts, prepare journal entries, analyze variances, and report.",
@@ -12035,7 +12309,7 @@
       ]
     },
     {
-      "rank": 180,
+      "rank": 184,
       "ref": "@cat-agent-skills/agent_rai_impact_assessment",
       "title": "Agent RAI Impact Assessment",
       "description": "Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.",
@@ -12108,7 +12382,7 @@
       ]
     },
     {
-      "rank": 181,
+      "rank": 185,
       "ref": "@cat-agent-skills/capital_markets_for_cowork",
       "title": "Capital Markets",
       "description": "Analyst work for banking, research and private equity.",
@@ -12180,7 +12454,7 @@
       ]
     },
     {
-      "rank": 182,
+      "rank": 186,
       "ref": "@cat-agent-skills/clinical_documentation_companion",
       "title": "Clinical Docs Companion",
       "description": "The documents that follow a signed visit note: draft the referral letter, after-visit summary and clinician handoff, build the coding rationale for codes already on the claim and check quality measures, each cited to a line of the note.",
@@ -12254,7 +12528,7 @@
       ]
     },
     {
-      "rank": 183,
+      "rank": 187,
       "ref": "@cat-agent-skills/copilot_studio_adaptive_card_builder",
       "title": "Copilot Studio Adaptive Card Builder",
       "description": "Build a validated, paste-ready Adaptive Card package for Copilot Studio standard-harness agents, with wiring, mappings, accessibility guidance, sample data, and a text fallback.",
@@ -12328,7 +12602,7 @@
       ]
     },
     {
-      "rank": 184,
+      "rank": 188,
       "ref": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
       "title": "Copilot Studio Agent Inventory Audit",
       "description": "Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.",
@@ -12404,7 +12678,7 @@
       ]
     },
     {
-      "rank": 185,
+      "rank": 189,
       "ref": "@cat-agent-skills/copilot_studio_mcp_readiness",
       "title": "Copilot Studio MCP Readiness",
       "description": "Check an MCP server against the constraints Microsoft documents for Copilot Studio before you wire it up: transport, tool schema shapes that silently drop a tool, supported authentication, orchestration fit, and connector data policy. Returns a per-check verdict with the fix on the server side.",
@@ -12479,7 +12753,7 @@
       ]
     },
     {
-      "rank": 186,
+      "rank": 190,
       "ref": "@cat-agent-skills/cowork_consumption_advisor",
       "title": "Cowork & Work IQ Consumption Advisor",
       "description": "Turn Microsoft 365 Cost Management exports into an interactive Cowork and Work IQ consumption report, with service breakdowns, spending-limit analysis, forecasts, and evidence-backed recommendations.",
@@ -12555,7 +12829,7 @@
       ]
     },
     {
-      "rank": 187,
+      "rank": 191,
       "ref": "@cat-agent-skills/cowork_plugin_engineer",
       "title": "Copilot Cowork Plugin Engineer",
       "description": "Create, import, validate, authenticate, package, evaluate, and troubleshoot Microsoft Copilot Cowork plugins with repeatable engineering guardrails.",
@@ -12631,7 +12905,7 @@
       ]
     },
     {
-      "rank": 188,
+      "rank": 192,
       "ref": "@cat-agent-skills/create_copilot_adoption_dashboard",
       "title": "Copilot Adoption Dashboard",
       "description": "Using exported files from MAC usage reports, build html Copilot Adoption Dashboard with integrated framework that suggest next steps",
@@ -12705,7 +12979,7 @@
       ]
     },
     {
-      "rank": 189,
+      "rank": 193,
       "ref": "@cat-agent-skills/customer_service_order_support",
       "title": "Customer Service & Order Support",
       "description": "A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone.",
@@ -12779,7 +13053,7 @@
       ]
     },
     {
-      "rank": 190,
+      "rank": 194,
       "ref": "@cat-agent-skills/deliverable_review_quality_gate",
       "title": "Deliverable Quality Gate",
       "description": "A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.",
@@ -12853,7 +13127,7 @@
       ]
     },
     {
-      "rank": 191,
+      "rank": 195,
       "ref": "@cat-agent-skills/denials_appeals_response",
       "title": "Denials & Appeals Response",
       "description": "A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.",
@@ -12927,7 +13201,7 @@
       ]
     },
     {
-      "rank": 192,
+      "rank": 196,
       "ref": "@cat-agent-skills/discharge_care_transition",
       "title": "Discharge Transition Packet",
       "description": "The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
@@ -13001,7 +13275,7 @@
       ]
     },
     {
-      "rank": 193,
+      "rank": 197,
       "ref": "@cat-agent-skills/education_for_cowork",
       "title": "Education",
       "description": "Helps education teams with teaching, governance, and institution workflows.",
@@ -13072,7 +13346,7 @@
       ]
     },
     {
-      "rank": 194,
+      "rank": 198,
       "ref": "@cat-agent-skills/engagement_closeout_knowledge_harvest",
       "title": "Closeout Knowledge Harvest",
       "description": "Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice review.",
@@ -13146,7 +13420,7 @@
       ]
     },
     {
-      "rank": 195,
+      "rank": 199,
       "ref": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
       "title": "Engagement Mobilization Pack",
       "description": "A cited onboarding pack for a new engagement joiner: digest the SOW scope, separate confirmed from proposed staff, match only released prior knowledge, apply the ethical-wall register and draft least-privilege access requests and a first-week plan.",
@@ -13220,7 +13494,7 @@
       ]
     },
     {
-      "rank": 196,
+      "rank": 200,
       "ref": "@cat-agent-skills/engagement_staffing_bench_match",
       "title": "Staffing & Bench Match",
       "description": "A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.",
@@ -13294,7 +13568,7 @@
       ]
     },
     {
-      "rank": 197,
+      "rank": 201,
       "ref": "@cat-agent-skills/finance_for_cowork",
       "title": "Finance",
       "description": "Finance close, review prep, audits, and three-statement, DCF and LBO models.",
@@ -13365,20 +13639,19 @@
       ]
     },
     {
-      "rank": 198,
-      "ref": "@cat-agent-skills/wild_fonts_showcase",
-      "title": "Wild Fonts Showcase",
-      "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+      "rank": 202,
+      "ref": "@cat-agent-skills/bc_user_story_discovery",
+      "title": "Business Central User Story Discovery",
+      "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
       "origin": "aggregated",
       "category": "skill",
       "tags": [
-        "pdf",
-        "typography",
-        "design",
-        "fonts"
+        "business-central",
+        "requirements",
+        "productivity"
       ],
       "audience": null,
-      "url": "https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase",
+      "url": "https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery",
       "install": null,
       "source": {
         "id": "cat-agent-skills",
@@ -13386,12 +13659,12 @@
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified"
       },
-      "score": 30.5,
-      "origin_rank": 2,
-      "origin_size": 2,
+      "score": 37.0,
+      "origin_rank": 6,
+      "origin_size": 10,
       "components": {
-        "depth": 0.6374,
-        "freshness": 0.4807,
+        "depth": 0.6029,
+        "freshness": 0.7542,
         "reach": 0.0
       },
       "scores_on": [
@@ -13399,9 +13672,7 @@
         "freshness",
         "reach"
       ],
-      "scored_at_median": [
-        "freshness"
-      ],
+      "scored_at_median": [],
       "signals": {
         "rar": {
           "upvotes": 0,
@@ -13419,20 +13690,20 @@
           "rating": null,
           "featured": false,
           "has_bundle": true,
-          "author": "Adi Leibowitz",
-          "entry_chars": 126,
-          "published_age_days": null
+          "author": "Fernando Artigas Alfonso",
+          "entry_chars": 100,
+          "published_age_days": 49
         }
       },
       "why": [
         "no downloads reported at the source",
-        "no publish date at the source - scored at the population median",
+        "published 49 days ago",
         "ships a bundle at the source",
-        "126 characters of catalog description"
+        "100 characters of catalog description"
       ]
     },
     {
-      "rank": 199,
+      "rank": 203,
       "ref": "@cat-agent-skills/financial_statement_spreading",
       "title": "Financial Statement Spreading & Analysis",
       "description": "Spread and analyse published annual or interim financial statements (PDF, OCR text, XLSX or CSV) for any entity type, including banks and insurers: map the three statements into a standard spread, run accounting tie-outs, compute auditable ratios and trends, and deliver a formula-driven Excel workbook and HTML report with source page citations.",
@@ -13508,7 +13779,7 @@
       ]
     },
     {
-      "rank": 200,
+      "rank": 204,
       "ref": "@cat-agent-skills/fsi_asset_management",
       "title": "Asset Management",
       "description": "RFP and DDQ drafting, investment commentary, research briefs, peer product comparisons, client review prep, and consultant database refreshes for institutional asset managers.",
@@ -13581,7 +13852,7 @@
       ]
     },
     {
-      "rank": 201,
+      "rank": 205,
       "ref": "@cat-agent-skills/fsi_commercial_banking",
       "title": "Commercial Banking",
       "description": "Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
@@ -13654,7 +13925,7 @@
       ]
     },
     {
-      "rank": 202,
+      "rank": 206,
       "ref": "@cat-agent-skills/fsi_risk_and_compliance",
       "title": "Risk and Compliance",
       "description": "Cited working papers for compliance, risk, and audit teams: regulatory change triage, policy gap tables, exam request trackers, enforcement read-across, vendor SOC 2 reviews, and KYC research records.",
@@ -13727,7 +13998,7 @@
       ]
     },
     {
-      "rank": 203,
+      "rank": 207,
       "ref": "@cat-agent-skills/inbox_triage",
       "title": "Inbox Triage",
       "description": "Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from.",
@@ -13801,7 +14072,7 @@
       ]
     },
     {
-      "rank": 204,
+      "rank": 208,
       "ref": "@cat-agent-skills/kql_grounded_queries",
       "title": "KQL Grounded Queries",
       "description": "Writes KQL for Sentinel, Log Analytics and Defender XDR without inventing table or column names — checks every identifier against its real source, Microsoft documentation or your own tenant's schema, and stops instead of guessing.",
@@ -13877,7 +14148,7 @@
       ]
     },
     {
-      "rank": 205,
+      "rank": 209,
       "ref": "@cat-agent-skills/legal_for_cowork",
       "title": "Legal",
       "description": "Understand, organize, review, and prepare legal documents.",
@@ -13948,7 +14219,7 @@
       ]
     },
     {
-      "rank": 206,
+      "rank": 210,
       "ref": "@cat-agent-skills/maintenance_triage",
       "title": "Maintenance Triage",
       "description": "Move a fault forward: read the fault note, alarm codes and asset history, rank the likely failure modes against OEM manuals and past work orders, prioritise by asset criticality and downtime cost, and draft the work-order update with a recommended action.",
@@ -14022,7 +14293,7 @@
       ]
     },
     {
-      "rank": 207,
+      "rank": 211,
       "ref": "@cat-agent-skills/meeting_moments_library_builder_cowork",
       "title": "Meeting Moments Library Builder for Cowork",
       "description": "Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
@@ -14096,7 +14367,7 @@
       ]
     },
     {
-      "rank": 208,
+      "rank": 212,
       "ref": "@cat-agent-skills/missed_meeting_recovery",
       "title": "Missed-Meeting Recovery",
       "description": "When you miss or decline a calendar meeting, pulls the transcript, meeting chat, or event details and produces a recap with the decisions made and the action items assigned to you, then sends it to you by email and Teams chat.",
@@ -14171,7 +14442,7 @@
       ]
     },
     {
-      "rank": 209,
+      "rank": 213,
       "ref": "@cat-agent-skills/nudge_for_response",
       "title": "Nudge for Response",
       "description": "Every weekday at 9:00 AM, finds sent emails with an ask that has gone unanswered for 3+ business days, saves brief polite nudge replies as drafts for manual review, and posts a Teams summary. Never sends mail.",
@@ -14246,7 +14517,7 @@
       ]
     },
     {
-      "rank": 210,
+      "rank": 214,
       "ref": "@cat-agent-skills/power_platform_solution_compare",
       "title": "Power Platform Solution Compare",
       "description": "Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.",
@@ -14321,7 +14592,7 @@
       ]
     },
     {
-      "rank": 211,
+      "rank": 215,
       "ref": "@cat-agent-skills/prior_auth_assist",
       "title": "Prior Authorization Packet",
       "description": "A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.",
@@ -14395,7 +14666,7 @@
       ]
     },
     {
-      "rank": 212,
+      "rank": 216,
       "ref": "@cat-agent-skills/project_planning_cowork",
       "title": "Project Planning",
       "description": "Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.",
@@ -14468,7 +14739,7 @@
       ]
     },
     {
-      "rank": 213,
+      "rank": 217,
       "ref": "@cat-agent-skills/prompt_to_set_agenda",
       "title": "Prompt to Set Agenda",
       "description": "Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.",
@@ -14543,7 +14814,7 @@
       ]
     },
     {
-      "rank": 214,
+      "rank": 218,
       "ref": "@cat-agent-skills/qr_code_builder",
       "title": "QR Code Builder",
       "description": "Make branded, scannable QR codes (PNG, SVG, PDF, JPG, WEBP) for a link, Wi-Fi, contact card, email, SMS, phone, map, or event, with optional shapes, colors, logo, caption, and outer frame.",
@@ -14615,7 +14886,7 @@
       ]
     },
     {
-      "rank": 215,
+      "rank": 219,
       "ref": "@cat-agent-skills/quality_inspection",
       "title": "Quality Inspection & Nonconformance",
       "description": "Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
@@ -14689,7 +14960,7 @@
       ]
     },
     {
-      "rank": 216,
+      "rank": 220,
       "ref": "@cat-agent-skills/reg_submission_authoring",
       "title": "Reg Submission Authoring",
       "description": "A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.",
@@ -14763,7 +15034,7 @@
       ]
     },
     {
-      "rank": 217,
+      "rank": 221,
       "ref": "@cat-agent-skills/reschedule_declined_1_1",
       "title": "Reschedule Declined 1:1",
       "description": "When a one-on-one meeting is declined — by you or by the other person — finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
@@ -14839,7 +15110,7 @@
       ]
     },
     {
-      "rank": 218,
+      "rank": 222,
       "ref": "@cat-agent-skills/returns_refund_case",
       "title": "Returns & Refund Case",
       "description": "Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
@@ -14913,7 +15184,7 @@
       ]
     },
     {
-      "rank": 219,
+      "rank": 223,
       "ref": "@cat-agent-skills/root_cause_analysis",
       "title": "Root Cause Analysis",
       "description": "Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.",
@@ -14986,7 +15257,7 @@
       ]
     },
     {
-      "rank": 220,
+      "rank": 224,
       "ref": "@cat-agent-skills/safety_incident_assist",
       "title": "Safety Incident Assist",
       "description": "Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
@@ -15059,7 +15330,7 @@
       ]
     },
     {
-      "rank": 221,
+      "rank": 225,
       "ref": "@cat-agent-skills/sales_for_cowork",
       "title": "Sales",
       "description": "Delegate sales work and turn customer context into action with Copilot Cowork.",
@@ -15131,7 +15402,7 @@
       ]
     },
     {
-      "rank": 222,
+      "rank": 226,
       "ref": "@cat-agent-skills/sap_power_platform_integration_architect",
       "title": "SAP–Power Platform Integration Architect",
       "description": "Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform — connector, gateway, API layer, single sign-on — with a shareable HTML architecture report.",
@@ -15207,7 +15478,7 @@
       ]
     },
     {
-      "rank": 223,
+      "rank": 227,
       "ref": "@cat-agent-skills/semantic_pdf_image_extractor",
       "title": "Semantic PDF Image Extractor",
       "description": "Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.",
@@ -15280,7 +15551,7 @@
       ]
     },
     {
-      "rank": 224,
+      "rank": 228,
       "ref": "@cat-agent-skills/service_for_cowork",
       "title": "Service",
       "description": "Investigate, respond, and resolve customer needs faster.",
@@ -15351,7 +15622,7 @@
       ]
     },
     {
-      "rank": 225,
+      "rank": 229,
       "ref": "@cat-agent-skills/sharepoint_file_creation",
       "title": "SharePoint File Creation",
       "description": "Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.",
@@ -15423,7 +15694,7 @@
       ]
     },
     {
-      "rank": 226,
+      "rank": 230,
       "ref": "@cat-agent-skills/store_associate_assist",
       "title": "Store Associate Assist",
       "description": "The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
@@ -15497,7 +15768,7 @@
       ]
     },
     {
-      "rank": 227,
+      "rank": 231,
       "ref": "@cat-agent-skills/store_task_promotion_execution",
       "title": "Store Task & Promotion Execution",
       "description": "Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief.",
@@ -15571,7 +15842,7 @@
       ]
     },
     {
-      "rank": 228,
+      "rank": 232,
       "ref": "@cat-agent-skills/study_flashcards",
       "title": "Study Flashcards",
       "description": "Turn your notes, slides, PDFs, or pasted text into source-grounded flashcards and a practice quiz — delivered as a self-contained interactive HTML study app with spaced repetition.",
@@ -15643,7 +15914,7 @@
       ]
     },
     {
-      "rank": 229,
+      "rank": 233,
       "ref": "@cat-agent-skills/supplier_disruption",
       "title": "Supplier Disruption Assist",
       "description": "Get ahead of a supply problem: take a late PO, shipment delay or supplier notice, map the shortage through BOM where-used to the affected products, lines, open orders and at-risk dates, recommend expedite / substitute / reschedule, and draft both the supplier follow-up and the internal escalation brief.",
@@ -15717,7 +15988,7 @@
       ]
     },
     {
-      "rank": 230,
+      "rank": 234,
       "ref": "@cat-agent-skills/template_based_document_generation",
       "title": "Template-Based Document Generation",
       "description": "Populate an existing Word template from supplied data while preserving branding, repeating table rows, and reporting missing values and changes for review.",
@@ -15791,7 +16062,7 @@
       ]
     },
     {
-      "rank": 231,
+      "rank": 235,
       "ref": "@cat-agent-skills/time_expense_narrative_compliance",
       "title": "Time & Expense Narrative Check",
       "description": "Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only.",
@@ -15865,7 +16136,7 @@
       ]
     },
     {
-      "rank": 232,
+      "rank": 236,
       "ref": "@cat-agent-skills/work_iq_sphere",
       "title": "Work IQ Sphere",
       "description": "Turn your Microsoft 365 work into an interactive 3D Work IQ sphere, a customer-safe view, and a matching PowerPoint slide.",
@@ -15938,7 +16209,7 @@
       ]
     },
     {
-      "rank": 233,
+      "rank": 237,
       "ref": "@cat-agent-skills/work_order_assist",
       "title": "Work Order Assistant",
       "description": "Everything a technician or planner needs for a work order in one place: asset context, the relevant SOPs and OEM manuals, the most similar past jobs ranked, a parts-readiness check against the storeroom and supersession table, and clean drafted notes with the next best action.",
@@ -16012,7 +16283,7 @@
       ]
     },
     {
-      "rank": 234,
+      "rank": 238,
       "ref": "@kody-w/art_generator_agent",
       "title": "Art Generator",
       "description": "Generates original PNG artwork with Azure GPT Image 2, falls back to GPT Image 1.5 on failure, saves it locally, and optionally opens it.",
@@ -16068,7 +16339,7 @@
       ]
     },
     {
-      "rank": 235,
+      "rank": 239,
       "ref": "@kody-w/copilot_studio_deploy_agent",
       "title": "CopilotStudioDeploy",
       "description": "Deploys Copilot Studio agents into Dataverse four ways: REST ImportSolutionAsync, the pac CLI pipeline, the quality-gated FACTORY chain, or the NEW-experience MCP shape (BlastBox two-solution: inline-MCP connector + new-generation connected agents, channel-less parents, publish-verified).",
@@ -16136,7 +16407,7 @@
       ]
     },
     {
-      "rank": 236,
+      "rank": 240,
       "ref": "@kody-w/twin_me",
       "title": "TwinMe",
       "description": "Packs a PII-stripped .egg of the current brainstem's persona, custom agents, and calibration baseline, refusing if its content scan finds leaks.",
@@ -16196,7 +16467,7 @@
       ]
     },
     {
-      "rank": 237,
+      "rank": 241,
       "ref": "@kody-w/rappterbook_agent",
       "title": "Rappterbook",
       "description": "Fetches Rappterbook agent profiles, trending posts, stats, and channels read-only from the project's GitHub state files.",
@@ -16254,7 +16525,75 @@
       ]
     },
     {
-      "rank": 238,
+      "rank": 242,
+      "ref": "@cat-agent-skills/agent_consolidation_planner",
+      "title": "Agent Consolidation Planner",
+      "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+      "origin": "aggregated",
+      "category": "plugin",
+      "tags": [
+        "agent-inventory",
+        "governance",
+        "consolidation",
+        "agent-discovery",
+        "csv"
+      ],
+      "audience": null,
+      "url": "https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner",
+      "install": null,
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified"
+      },
+      "score": 31.4,
+      "origin_rank": 7,
+      "origin_size": 10,
+      "components": {
+        "depth": 0.6704,
+        "freshness": 0.4821,
+        "reach": 0.0
+      },
+      "scores_on": [
+        "depth",
+        "freshness",
+        "reach"
+      ],
+      "scored_at_median": [
+        "freshness"
+      ],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": null,
+          "age_days": null,
+          "lines": null,
+          "has_card": false
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "Alex Clark",
+          "entry_chars": 151,
+          "published_age_days": null
+        }
+      },
+      "why": [
+        "no downloads reported at the source",
+        "no publish date at the source - scored at the population median",
+        "ships a bundle at the source",
+        "151 characters of catalog description"
+      ]
+    },
+    {
+      "rank": 243,
       "ref": "@rapp/estate_outbound",
       "title": "EstateOutbound",
       "description": "Writes an already-signed neighborhood event into ~/.brainstem/outbound/ for federation roll-up; pushing to the estate repo stays manual.",
@@ -16311,7 +16650,7 @@
       ]
     },
     {
-      "rank": 239,
+      "rank": 244,
       "ref": "@howardh/prompt_to_video_agent",
       "title": "PromptToVideo",
       "description": "Renders videos from structured scene descriptions using Remotion — title, content, quote, and list scenes with style presets.",
@@ -16370,7 +16709,7 @@
       ]
     },
     {
-      "rank": 240,
+      "rank": 245,
       "ref": "@howardh/recon_agent",
       "title": "Recon",
       "description": "Scans any URL and produces an auto-opening HTML recon report covering tech stack, security headers, SSL, performance, and API schema.",
@@ -16430,7 +16769,7 @@
       ]
     },
     {
-      "rank": 241,
+      "rank": 246,
       "ref": "@howardh/training_quest_agent",
       "title": "TrainingQuest",
       "description": "Generates a gamified HTML onboarding quest from the brainstem's loaded agents, with checkpoints, progress tracking, and copyable prompts.",
@@ -16488,7 +16827,7 @@
       ]
     },
     {
-      "rank": 242,
+      "rank": 247,
       "ref": "@howardh/tuftelove_agent",
       "title": "TufteLove",
       "description": "Advises on and reviews agent UI design using Tufte principles and Microsoft's Agent Oversight pattern taxonomy.",
@@ -16548,7 +16887,7 @@
       ]
     },
     {
-      "rank": 243,
+      "rank": 248,
       "ref": "@howardh/vaultmind_agent",
       "title": "VaultMind",
       "description": "Manages an Obsidian vault through 28 actions — 30-60-90 plans, OKRs, Kanban boards, dashboards, briefs, wiki ingestion, and health checks.",
@@ -16609,7 +16948,7 @@
       ]
     },
     {
-      "rank": 244,
+      "rank": 249,
       "ref": "@kody-w/predictive_asset_maintenance_intelligence",
       "title": "Predictive Asset Maintenance Intelligence",
       "description": "Simulates a grid predictive-maintenance pipeline — telemetry scoring, failure ranking, work-order and capex drafts — from seeded synthetic demo data.",
@@ -16666,7 +17005,7 @@
       ]
     },
     {
-      "rank": 245,
+      "rank": 250,
       "ref": "@kody-w/twin_egg_hatcher",
       "title": "HatchTwinEgg",
       "description": "Generic single-file hatcher for any RAPP digital-organism twin. Loads identity from cwd auto-detect, --source REPO (raw GitHub), or --egg PATH (zip), then materializes ~/.rapp/twins/<hash>/. The global brainstem's built-in Twin agent boots/chats with it immediately.",
@@ -16725,7 +17064,7 @@
       ]
     },
     {
-      "rank": 246,
+      "rank": 251,
       "ref": "@kody-w/fragments_agent",
       "title": "Fragments",
       "description": "Paste a document once and address it by a short hash forever: store, get, pin into every chat, unpin, forget, list. Fragment text stays untrusted data on the device.",
@@ -16782,7 +17121,7 @@
       ]
     },
     {
-      "rank": 247,
+      "rank": 252,
       "ref": "@kody-w/bakeoff_factory",
       "title": "BakeoffFactory",
       "description": "Runs a persistent tournament where prompt variants compete on a text task, an LLM judge scores outputs, and the worst variant mutates toward the best.",
@@ -16841,7 +17180,7 @@
       ]
     },
     {
-      "rank": 248,
+      "rank": 253,
       "ref": "@kody-w/estate_factory",
       "title": "EstateFactory",
       "description": "Generates a complete digital estate from an intent — org tree, factory agent stubs, souls, HTML dashboard — via brainstem or LLM APIs when available.",
@@ -16899,7 +17238,7 @@
       ]
     },
     {
-      "rank": 249,
+      "rank": 254,
       "ref": "@kody-w/perpetual_loop_factory",
       "title": "PerpetualLoopFactory",
       "description": "Spawns a self-running loop of local twin brainstems that take turns appending frames to a git-tracked artifact, with audit and dashboard daemons.",
@@ -16958,7 +17297,7 @@
       ]
     },
     {
-      "rank": 250,
+      "rank": 255,
       "ref": "@howardh/chief_of_staff_agent",
       "title": "ChiefOfStaff",
       "description": "Generates M365-grounded briefs, inbox triage, meeting prep, commitment tracking, and drafts via the WorkIQ CLI, plus HN/DDG signal scans.",
@@ -17017,7 +17356,7 @@
       ]
     },
     {
-      "rank": 251,
+      "rank": 256,
       "ref": "@kody-w/journal_recall_agent",
       "title": "Journal Recall",
       "description": "Finds earlier conversations in the owner's Brainstem Journal (what did I ask about X, what did we say last Tuesday) and pauses or resumes the journal's recording from chat.",
@@ -17074,7 +17413,7 @@
       ]
     },
     {
-      "rank": 252,
+      "rank": 257,
       "ref": "@kody-w/ez_sharpen_agent",
       "title": "EZSharpen",
       "description": "Grows in-between detail for recorded commons frames by bounded interpolation, keeping only candidates consistent with signed neighbor frames.",
@@ -17131,7 +17470,7 @@
       ]
     },
     {
-      "rank": 253,
+      "rank": 258,
       "ref": "@rarbookworld/bookfactory",
       "title": "BookFactory (converged singleton)",
       "description": "Writes, edits, gates, and publishes a chapter through five inlined LLM personas over Azure OpenAI, with structured verdicts that halt on hold.",
@@ -17188,7 +17527,7 @@
       ]
     },
     {
-      "rank": 254,
+      "rank": 259,
       "ref": "@rarbookworld/momentfactory",
       "title": "MomentFactory (converged singleton)",
       "description": "Converts a moment (commit, message, idea) into a publishable Drop through seven inlined LLM personas, calling Azure OpenAI.",
@@ -17245,7 +17584,7 @@
       ]
     },
     {
-      "rank": 255,
+      "rank": 260,
       "ref": "@discreetRappers/agent_generator_agent",
       "title": "AgentGenerator",
       "description": "Generates new RAPP agent JSON configs, Python code, and Copilot Studio assets from natural-language descriptions.",
@@ -17301,7 +17640,7 @@
       ]
     },
     {
-      "rank": 256,
+      "rank": 261,
       "ref": "@discreetRappers/agent_transpiler_agent",
       "title": "AgentTranspiler",
       "description": "Converts RAPP agent definitions into M365 declarative, Copilot Studio, and Azure AI Foundry formats, with optional Foundry deployment.",
@@ -17358,7 +17697,7 @@
       ]
     },
     {
-      "rank": 257,
+      "rank": 262,
       "ref": "@discreetRappers/architecture_diagram_agent",
       "title": "ArchitectureDiagramAgent",
       "description": "Generates architecture diagrams as PNG, SVG, PDF, Mermaid, or Draw.io XML from node/connection configs via the diagrams+graphviz library.",
@@ -17415,7 +17754,7 @@
       ]
     },
     {
-      "rank": 258,
+      "rank": 263,
       "ref": "@discreetRappers/copilot_studio_transpiler_agent",
       "title": "CopilotStudioTranspiler",
       "description": "Transpiles RAPP Python agents to fully native Copilot Studio solutions without Azure Function dependency.",
@@ -17472,7 +17811,7 @@
       ]
     },
     {
-      "rank": 259,
+      "rank": 264,
       "ref": "@discreetRappers/demo_script_generator_agent",
       "title": "DemoScriptGenerator",
       "description": "Generates 60-second persona-driven demo script JSON files for ScriptedDemoAgent, via Azure OpenAI or built-in templates.",
@@ -17529,7 +17868,7 @@
       ]
     },
     {
-      "rank": 260,
+      "rank": 265,
       "ref": "@discreetRappers/powerpoint_generator_agent",
       "title": "PowerPointGeneratorV2",
       "description": "Generates PowerPoint decks from slide specs with python-pptx, using Microsoft templates and smart layout selection.",
@@ -17586,7 +17925,7 @@
       ]
     },
     {
-      "rank": 261,
+      "rank": 266,
       "ref": "@discreetRappers/project_tracker_agent",
       "title": "ProjectTracker",
       "description": "Creates, updates, lists, imports, and exports RAPP project tracking records stored as JSON in Azure File Storage.",
@@ -17641,7 +17980,7 @@
       ]
     },
     {
-      "rank": 262,
+      "rank": 267,
       "ref": "@discreetRappers/rapp_pipeline_agent",
       "title": "RAPP",
       "description": "Runs the full RAPP pipeline — discovery, MVP, code gen, quality gates QG1-QG6, PDF reports — using Azure OpenAI and Azure File Storage.",
@@ -17698,7 +18037,7 @@
       ]
     },
     {
-      "rank": 263,
+      "rank": 268,
       "ref": "@discreetRappers/sales_assistant_agent",
       "title": "SalesAssistant",
       "description": "Routes natural-language CRM requests about accounts, contacts, and opportunities to the Dynamics CRUD agent, which serves built-in demo data.",
@@ -17754,7 +18093,7 @@
       ]
     },
     {
-      "rank": 264,
+      "rank": 269,
       "ref": "@discreetRappers/scripted_demo_agent",
       "title": "ScriptedDemo",
       "description": "Plays back scripted demo conversations from JSON files in storage, simulating agent responses for live demonstrations.",
@@ -17811,7 +18150,7 @@
       ]
     },
     {
-      "rank": 265,
+      "rank": 270,
       "ref": "@discreetRappers/sharepoint_contract_analysis_agent",
       "title": "ContractAnalysis",
       "description": "Analyzes contract documents in Azure File Storage with Azure OpenAI — clause extraction, risk flagging, and comparison.",
@@ -17868,7 +18207,7 @@
       ]
     },
     {
-      "rank": 266,
+      "rank": 271,
       "ref": "@rapp/hacker_news",
       "title": "Hacker News",
       "description": "Fetches the top N stories from Hacker News.",
@@ -17923,7 +18262,7 @@
       ]
     },
     {
-      "rank": 267,
+      "rank": 272,
       "ref": "@kody-w/buzzsaw",
       "title": "Buzzsaw",
       "description": "Set up an adversarial build-and-verify loop: seed prompt, disjoint region split for parallel builders, harsh read-only critic brief, and an acceptance gate that defines when to stop.",
@@ -17981,7 +18320,7 @@
       ]
     },
     {
-      "rank": 268,
+      "rank": 273,
       "ref": "@kody-w/neuron_swarm",
       "title": "NeuronSwarm",
       "description": "Fans a task out across parallel expert 'neuron' prompts using the host brainstem's own LLM call, then reconciles them into one converged answer.",
@@ -18040,7 +18379,7 @@
       ]
     },
     {
-      "rank": 269,
+      "rank": 274,
       "ref": "@kody-w/wp_publish_agent",
       "title": "WordPress Publish",
       "description": "Publish or update a post on a self-hosted WordPress site via the REST API. Idempotent by slug, so re-running updates instead of duplicating. Credentials are read from the environment and never stored.",
@@ -18097,7 +18436,7 @@
       ]
     },
     {
-      "rank": 270,
+      "rank": 275,
       "ref": "@kody-w/hologram_dogg",
       "title": "HologramDOGG",
       "description": "Lists the public RAR hologram DOGG channel and asks a local RAPP Zoo to summon a named, hash-verified character or data projection. Downloads data only; the zoo owns the sandboxed renderer.",
@@ -18155,7 +18494,7 @@
       ]
     },
     {
-      "rank": 271,
+      "rank": 276,
       "ref": "@kody-w/first_hour_agent",
       "title": "FirstHour",
       "description": "Walks you through your first hour with your Brainstem, one step at a time.",
@@ -18210,7 +18549,7 @@
       ]
     },
     {
-      "rank": 272,
+      "rank": 277,
       "ref": "@kody-w/commons_show_agent",
       "title": "Commons Show",
       "description": "Captures staged shows in the live RAPP Commons via Playwright and renders narrated MP4 episodes with TTS, rsvg-convert, and ffmpeg.",
@@ -18267,7 +18606,7 @@
       ]
     },
     {
-      "rank": 273,
+      "rank": 278,
       "ref": "@rapp/ping_agent",
       "title": "Ping",
       "description": "Returns 'pong'. The smallest possible agent — useful as a smoke test that the brainstem can discover, load, and dispatch a tool call end-to-end.",
@@ -18322,7 +18661,7 @@
       ]
     },
     {
-      "rank": 274,
+      "rank": 279,
       "ref": "@cat-agent-skills/product_content_catalog_enrichment",
       "title": "Product Content & Catalog Enrichment",
       "description": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
@@ -18394,7 +18733,7 @@
       ]
     },
     {
-      "rank": 275,
+      "rank": 280,
       "ref": "@bill/neuron_agent",
       "title": "Neuron",
       "description": "Injects a compact Knowledge Base block of hardcoded Copilot Studio and Dataverse lessons into the brainstem prompt at session start.",
@@ -18455,7 +18794,7 @@
       ]
     },
     {
-      "rank": 276,
+      "rank": 281,
       "ref": "@kody-w/agent_team_agent",
       "title": "AgentTeam",
       "description": "Turns a project goal into an outcome frame, persona route, and paste-ready GitHub issue body for the Agent Team Starter Kit in one LLM call.",
@@ -18514,7 +18853,74 @@
       ]
     },
     {
-      "rank": 277,
+      "rank": 282,
+      "ref": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "title": "BC Dimensions Policy Designer",
+      "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+      "origin": "aggregated",
+      "category": "skill",
+      "tags": [
+        "business-central",
+        "finance",
+        "dimensions",
+        "configuration"
+      ],
+      "audience": null,
+      "url": "https://microsoft.github.io/cat-agent-skills/#bc-dimensions-policy-designer",
+      "install": null,
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified"
+      },
+      "score": 30.9,
+      "origin_rank": 8,
+      "origin_size": 10,
+      "components": {
+        "depth": 0.6493,
+        "freshness": 0.4821,
+        "reach": 0.0
+      },
+      "scores_on": [
+        "depth",
+        "freshness",
+        "reach"
+      ],
+      "scored_at_median": [
+        "freshness"
+      ],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": null,
+          "age_days": null,
+          "lines": null,
+          "has_card": false
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "Fernando Artigas",
+          "entry_chars": 135,
+          "published_age_days": null
+        }
+      },
+      "why": [
+        "no downloads reported at the source",
+        "no publish date at the source - scored at the population median",
+        "ships a bundle at the source",
+        "135 characters of catalog description"
+      ]
+    },
+    {
+      "rank": 283,
       "ref": "@discreetRappers/dynamics_crud_agent",
       "title": "DynamicsCRUD",
       "description": "Simulates Dynamics 365 CRUD on accounts, contacts, opportunities, and leads with disambiguation, using built-in demo data.",
@@ -18571,7 +18977,7 @@
       ]
     },
     {
-      "rank": 278,
+      "rank": 284,
       "ref": "@kody-w/commons_life_agent",
       "title": "Commons Life",
       "description": "Records the live commons as signed frames via Playwright, grows in-between fidelity with EZsharpen, and emits an HTML LifePlayer scrubber.",
@@ -18628,7 +19034,7 @@
       ]
     },
     {
-      "rank": 279,
+      "rank": 285,
       "ref": "@rapp/basic_agent",
       "title": "BasicAgent",
       "description": "Provides the base class every RAPP agent inherits from; stores the agent's name and metadata, with no behavior of its own.",
@@ -18681,7 +19087,7 @@
       ]
     },
     {
-      "rank": 280,
+      "rank": 286,
       "ref": "@kody-w/vibe_coding_loop",
       "title": "Vibe Coding Demo Loop",
       "description": "Returns prompt and shell-command templates for shipping batches of single-file HTML demos to a Jekyll site; makes no LLM or network calls itself.",
@@ -18738,7 +19144,7 @@
       ]
     },
     {
-      "rank": 281,
+      "rank": 287,
       "ref": "@howardh/cardsmith_agent",
       "title": "CardSmith",
       "description": "Forges MTG-style trading cards for brainstem agents from a built-in card database, with forge-all and gallery-link actions.",
@@ -18795,7 +19201,7 @@
       ]
     },
     {
-      "rank": 282,
+      "rank": 288,
       "ref": "@kody-w/matrix_arena_agent",
       "title": "Matrix Arena",
       "description": "Drives multiple headless RAPP Commons browser tabs via a local Playwright harness to sync-test host-led presence, signed actions, and succession.",
@@ -18852,7 +19258,7 @@
       ]
     },
     {
-      "rank": 283,
+      "rank": 289,
       "ref": "@kody-w/play_youtube_video_agent",
       "title": "Play YouTube Video",
       "description": "Opens official YouTube URLs or title searches in the local default browser without downloading or extracting media.",
@@ -18908,7 +19314,7 @@
       ]
     },
     {
-      "rank": 284,
+      "rank": 290,
       "ref": "@kody-w/arena_compete_agent",
       "title": "Arena Compete",
       "description": "Runs a learning competition of player-agents where the bottom performer adopts the leader's strategy each round; defaults to a deterministic simulation.",
@@ -18965,7 +19371,7 @@
       ]
     },
     {
-      "rank": 285,
+      "rank": 291,
       "ref": "@cat-agent-skills/breathing_room",
       "title": "Breathing Room",
       "description": "Shows where your own week has room to breathe and where it does not, from your calendar and what you send: meeting density, back-to-back runs, deep-work blocks, evenings and weekends, and the load already building three to ten days out. When a day or a coming week is overloaded it points to the most movable meetings, and it recognises time off rather than reading it as a quiet week. Reports on yo…",
@@ -19040,7 +19446,7 @@
       ]
     },
     {
-      "rank": 286,
+      "rank": 292,
       "ref": "@cat-agent-skills/holiday_recap",
       "title": "Holiday Recap",
       "description": "Catch up after annual leave in one pass — a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions.",
@@ -19116,7 +19522,7 @@
       ]
     },
     {
-      "rank": 287,
+      "rank": 293,
       "ref": "@kody-w/double_jump_agent",
       "title": "Double Jump",
       "description": "Improves any draft by competing it against the local brainstem's /chat output round over round, keeping each round's winner; defaults to offline demo.",
@@ -19173,7 +19579,7 @@
       ]
     },
     {
-      "rank": 288,
+      "rank": 294,
       "ref": "@kody-w/git_warehouse_agent",
       "title": "Git Warehouse",
       "description": "Builds a queryable git-tracked warehouse from any repo's data by running a shaper script, committing on change, and emitting the Datasette command.",
@@ -19230,7 +19636,7 @@
       ]
     },
     {
-      "rank": 289,
+      "rank": 295,
       "ref": "@howardh/markdown_to_slides_agent",
       "title": "MarkdownToSlides",
       "description": "Converts markdown documents into structured JSON slide decks for presentations or video rendering.",
@@ -19288,7 +19694,7 @@
       ]
     },
     {
-      "rank": 290,
+      "rank": 296,
       "ref": "@cat-agent-skills/agent_performance_triage",
       "title": "Agent Performance Triage",
       "description": "Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.",
@@ -19364,7 +19770,7 @@
       ]
     },
     {
-      "rank": 291,
+      "rank": 297,
       "ref": "@cat-agent-skills/agent_red_team",
       "title": "Agent Red Team",
       "description": "Adversarial assurance review for agents you own: prompt injection, oversharing, leakage and tool misuse, mapped to fixes.",
@@ -19440,7 +19846,7 @@
       ]
     },
     {
-      "rank": 292,
+      "rank": 298,
       "ref": "@cat-agent-skills/action_items_todo",
       "title": "Action Items to To Do",
       "description": "Watches your Teams chats, meeting transcripts, and Outlook mail for things people actually asked you to do, and files each one as a Microsoft To Do task with a due date, priority, and source link.",
@@ -19516,7 +19922,7 @@
       ]
     },
     {
-      "rank": 293,
+      "rank": 299,
       "ref": "@cat-agent-skills/clipchamp_video",
       "title": "Clipchamp Narrated Demo Video",
       "description": "Produce a polished, narrated demo video of a live web app or Copilot Studio agent — real screen-flow footage under an AI (Ava neural) voiceover — either fully headless (ffmpeg + edge-tts) or assembled in the Clipchamp web UI as an editable project.",
@@ -19592,7 +19998,7 @@
       ]
     },
     {
-      "rank": 294,
+      "rank": 300,
       "ref": "@cat-agent-skills/explainer_video",
       "title": "Explainer Video",
       "description": "Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.",
@@ -19664,7 +20070,7 @@
       ]
     },
     {
-      "rank": 295,
+      "rank": 301,
       "ref": "@cat-agent-skills/copilot_agent_advisor",
       "title": "Copilot Agent Advisor",
       "description": "Tells you which Microsoft 365 / Copilot Studio agent option fits your scenario — use M365 Copilot as-is, build a standard (declarative) agent, or build a custom (custom engine) agent — and which Copilot Studio harness (GitHub Copilot, standard, or Copilot chat) to build on.",
@@ -19737,7 +20143,7 @@
       ]
     },
     {
-      "rank": 296,
+      "rank": 302,
       "ref": "@kody-w/copilot_studio_probe_agent",
       "title": "CopilotStudioProbe",
       "description": "Sends a message to a deployed Copilot Studio agent over Direct Line and returns the bot's reply for runtime verification.",
@@ -19795,7 +20201,7 @@
       ]
     },
     {
-      "rank": 297,
+      "rank": 303,
       "ref": "@cat-agent-skills/cowork_use_case_one_pager",
       "title": "Cowork Use Case One-Pager",
       "description": "Turn a Cowork conversation, into a one-page HTML use case write-up — narrative, impact figures, workflow steps, and outputs.",
@@ -19869,7 +20275,7 @@
       ]
     },
     {
-      "rank": 298,
+      "rank": 304,
       "ref": "@cat-agent-skills/route_map_visualizer",
       "title": "Route Map Visualizer",
       "description": "Visualize routes and locations on a map. Accepts pre-ordered stops with coordinates from upstream connectors (Azure Maps, Bing Maps, Dataverse, CRM) plus optional road geometry, leg distances, and durations. Produces PNG, interactive HTML (Leaflet/OSM), GeoJSON, KML, deep links, and QR codes. Fully offline Python engine — road geometry rendered directly when provided, or OSRM used browser-side as…",
@@ -19945,7 +20351,7 @@
       ]
     },
     {
-      "rank": 299,
+      "rank": 305,
       "ref": "@cat-agent-skills/wcag_power_platform",
       "title": "WCAG 2.1 for Web Apps & Power Platform",
       "description": "Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.",
@@ -20021,7 +20427,7 @@
       ]
     },
     {
-      "rank": 300,
+      "rank": 306,
       "ref": "@cat-agent-skills/work_iq_signalboard",
       "title": "Work IQ Signalboard",
       "description": "Turn four weeks of Calendar, Mail, and Teams chat activity into a colorful dashboard of reconciled Work IQ counts.",
@@ -20095,7 +20501,7 @@
       ]
     },
     {
-      "rank": 301,
+      "rank": 307,
       "ref": "@cat-agent-skills/booth_loop_video",
       "title": "Booth Loop Video",
       "description": "Generate a silent, looping 1920x1080 MP4 for a conference booth, kiosk, or lobby screen — rendered frame-by-frame in Python (Pillow + ffmpeg), with previews before the full render.",
@@ -20170,7 +20576,7 @@
       ]
     },
     {
-      "rank": 302,
+      "rank": 308,
       "ref": "@cat-agent-skills/browser_uat_analyst",
       "title": "Browser UAT Analyst",
       "description": "Run evidence-driven UAT on any browser-based app — Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app — with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config.",
@@ -20245,7 +20651,7 @@
       ]
     },
     {
-      "rank": 303,
+      "rank": 309,
       "ref": "@cat-agent-skills/copilot_studio_agent_test",
       "title": "Copilot Studio Agent Test",
       "description": "Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.",
@@ -20319,7 +20725,7 @@
       ]
     },
     {
-      "rank": 304,
+      "rank": 310,
       "ref": "@cat-agent-skills/copilot_studio_harness_picker",
       "title": "Copilot Studio Harness Picker",
       "description": "Choose the right Copilot Studio harness and build shape; in Cowork, use GPT-5.6 with High effort for Detailed mode, Claude Opus 5 as fallback, or Auto for Quick mode.",
@@ -20393,7 +20799,7 @@
       ]
     },
     {
-      "rank": 305,
+      "rank": 311,
       "ref": "@cat-agent-skills/copilot_studio_knowledge_readiness",
       "title": "Copilot Studio Knowledge Readiness",
       "description": "Assess whether an uploaded or exported document set is ready to power a Copilot Studio agent. Produces a corpus-based readiness score, prioritized cleanup backlog, chunking and metadata guidance, and a test-prompt suite, while calling out any evidence gaps that require live system review.",
@@ -20469,7 +20875,7 @@
       ]
     },
     {
-      "rank": 306,
+      "rank": 312,
       "ref": "@cat-agent-skills/monte_carlo_analysis",
       "title": "Monte Carlo Analysis",
       "description": "Run Monte Carlo simulations from natural-language risk inputs — triangular, normal, uniform, or log-normal — and return percentiles, a histogram PNG, optional interactive HTML, and a downloadable results spreadsheet.",
@@ -20545,7 +20951,7 @@
       ]
     },
     {
-      "rank": 307,
+      "rank": 313,
       "ref": "@cat-agent-skills/stoic_negotiator",
       "title": "Stoic Negotiator",
       "description": "A principled negotiation intelligence skill that combines Stoic decision disciplines with evidence-backed research to help individuals, executives, and analyst agents prepare, analyze, and execute high-quality negotiations. Supports interactive scoping workflows, Deep Research sourcing (citations and source URLs), and audit-ready outputs.",
@@ -20621,7 +21027,7 @@
       ]
     },
     {
-      "rank": 308,
+      "rank": 314,
       "ref": "@cat-agent-skills/travel_cost_estimator",
       "title": "Travel Cost Estimator",
       "description": "Price a business trip from live fares in your corporate booking tool, benchmark the non-bookable lines against your own approved expense reports, and produce an estimate a manager can approve — with a hard guardrail that never enters the booking funnel.",
@@ -20695,7 +21101,7 @@
       ]
     },
     {
-      "rank": 309,
+      "rank": 315,
       "ref": "@cat-agent-skills/what_to_use_when",
       "title": "What to Use When",
       "description": "Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work.",
@@ -20767,7 +21173,7 @@
       ]
     },
     {
-      "rank": 310,
+      "rank": 316,
       "ref": "@cat-agent-skills/accessibility_pass",
       "title": "Accessibility Pass",
       "description": "Check a PowerPoint deck, Word document, HTML page, or Markdown file against Microsoft's Accessibility Checker rules (missing alt text, untitled slides, headerless tables, low contrast, illogical reading order) and fix what it finds.",
@@ -20841,7 +21247,7 @@
       ]
     },
     {
-      "rank": 311,
+      "rank": 317,
       "ref": "@cat-agent-skills/acroform_writer",
       "title": "AcroForm Writer",
       "description": "Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF",
@@ -20914,7 +21320,7 @@
       ]
     },
     {
-      "rank": 312,
+      "rank": 318,
       "ref": "@cat-agent-skills/agent_evaluation_designer",
       "title": "Agent Evaluation Designer",
       "description": "Design a rigorous, platform-aware evaluation for an AI agent - define what good looks like, pick the right grading method, build a test set, and turn results into a defensible go/no-go decision.",
@@ -20987,7 +21393,7 @@
       ]
     },
     {
-      "rank": 313,
+      "rank": 319,
       "ref": "@cat-agent-skills/agent_harness_explorer",
       "title": "Agent Harness Explorer",
       "description": "Discover, document, and monitor what the agent harness can do — Python libraries, tools, MCP servers, and runtime capabilities — with repeatable, comparable snapshots.",
@@ -21061,7 +21467,7 @@
       ]
     },
     {
-      "rank": 314,
+      "rank": 320,
       "ref": "@cat-agent-skills/ai_demo_assistant",
       "title": "AI Demo Assistant",
       "description": "Turns a customer name, line of business, and personas into a ready-to-seed Microsoft 365 Copilot demo — fictional Word/PowerPoint/Excel example files plus a full delivery and provisioning plan, with optional one-click seeding to OneDrive and Teams.",
@@ -21135,7 +21541,7 @@
       ]
     },
     {
-      "rank": 315,
+      "rank": 321,
       "ref": "@cat-agent-skills/ai_first_process_redesign",
       "title": "AI-First Process Redesign",
       "description": "Redesign your existing processes with AI-first thinking",
@@ -21206,7 +21612,74 @@
       ]
     },
     {
-      "rank": 316,
+      "rank": 322,
+      "ref": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "title": "BC Posting Setup Troubleshooter",
+      "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+      "origin": "aggregated",
+      "category": "skill",
+      "tags": [
+        "business-central",
+        "finance",
+        "posting-groups",
+        "troubleshooting"
+      ],
+      "audience": null,
+      "url": "https://microsoft.github.io/cat-agent-skills/#bc-posting-setup-troubleshooter",
+      "install": null,
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified"
+      },
+      "score": 30.5,
+      "origin_rank": 9,
+      "origin_size": 10,
+      "components": {
+        "depth": 0.6347,
+        "freshness": 0.4821,
+        "reach": 0.0
+      },
+      "scores_on": [
+        "depth",
+        "freshness",
+        "reach"
+      ],
+      "scored_at_median": [
+        "freshness"
+      ],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": null,
+          "age_days": null,
+          "lines": null,
+          "has_card": false
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "Fernando Artigas",
+          "entry_chars": 124,
+          "published_age_days": null
+        }
+      },
+      "why": [
+        "no downloads reported at the source",
+        "no publish date at the source - scored at the population median",
+        "ships a bundle at the source",
+        "124 characters of catalog description"
+      ]
+    },
+    {
+      "rank": 323,
       "ref": "@cat-agent-skills/ai_usecase_assessment",
       "title": "AI Use Case Assessment",
       "description": "Turn any AI/agentic use case idea (chat, uploaded doc, or attached file) into an evidence-grounded, rubric-scored assessment with a customer-branded HTML report. Guides the user question-by-question through intake, categorisation, strengthening, scoring, and reporting — grounded in the Agentic Use Case Assessment Rubric v2. Runs in Microsoft Scout and Microsoft 365 Copilot Cowork.",
@@ -21282,7 +21755,7 @@
       ]
     },
     {
-      "rank": 317,
+      "rank": 324,
       "ref": "@cat-agent-skills/anonymised_case_study_writer",
       "title": "Anonymised Case Study Writer",
       "description": "Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.",
@@ -21356,7 +21829,7 @@
       ]
     },
     {
-      "rank": 318,
+      "rank": 325,
       "ref": "@cat-agent-skills/awaiting_reply",
       "title": "Awaiting Reply",
       "description": "A weekday-morning Scout automation that finds emails you sent that asked for something and never got an answer, reports how many are waiting, and prepares follow-up drafts in each thread's own language that it never sends.",
@@ -21431,7 +21904,7 @@
       ]
     },
     {
-      "rank": 319,
+      "rank": 326,
       "ref": "@cat-agent-skills/b2b_outreach_suite",
       "title": "B2B Outreach Suite",
       "description": "A six-playbook toolkit for agentic B2B sales outreach: prospect research briefings, cold emails, LinkedIn/social DMs, follow-up cadences, ad copywriting, and objection handling. Configurable via a company profile template, works for any industry, market, and language.",
@@ -21505,7 +21978,7 @@
       ]
     },
     {
-      "rank": 320,
+      "rank": 327,
       "ref": "@cat-agent-skills/blog_content_auditor",
       "title": "Blog Content Auditor",
       "description": "Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.",
@@ -21579,7 +22052,7 @@
       ]
     },
     {
-      "rank": 321,
+      "rank": 328,
       "ref": "@cat-agent-skills/blog_post_structure_pass",
       "title": "Blog Post Structure Pass",
       "description": "Restructure draft or existing blog posts into a stronger narrative without inventing new claims.",
@@ -21653,7 +22126,7 @@
       ]
     },
     {
-      "rank": 322,
+      "rank": 329,
       "ref": "@cat-agent-skills/brand_template_enforcer",
       "title": "Brand Template Enforcer",
       "description": "Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.",
@@ -21727,7 +22200,7 @@
       ]
     },
     {
-      "rank": 323,
+      "rank": 330,
       "ref": "@cat-agent-skills/brand_voice_pass",
       "title": "Brand Voice Pass",
       "description": "Rewrite drafts into a configurable house style, preserving meaning while removing generic AI phrasing.",
@@ -21800,7 +22273,7 @@
       ]
     },
     {
-      "rank": 324,
+      "rank": 331,
       "ref": "@cat-agent-skills/business_os",
       "title": "Business OS",
       "description": "A practical operating system for Copilot Studio that gives agents a consistent way to clarify outcomes, choose the right approach, solve problems, make decisions, plan projects, improve processes, handle incidents, and turn repeatable work into reusable skills. Unlike a standard Copilot experience that relies mainly on the prompt and available context, Business OS adds a structured way of working…",
@@ -21875,7 +22348,7 @@
       ]
     },
     {
-      "rank": 325,
+      "rank": 332,
       "ref": "@cat-agent-skills/call_for_speakers_digest",
       "title": "Call for Speakers Digest",
       "description": "Weekly HTML email digest of open conference Call for Speakers (CFP) opportunities matching your topics of interest. Pulls from confs.tech, Papercall, AdatoSystems' CFP tracker, CFP Radar, Sessionize's public user-groups directory, community-specific hubs (like communitydays.org for the Microsoft ecosystem), targeted search of standalone Sessionize conferences and run.events, and general web searc…",
@@ -21947,7 +22420,7 @@
       ]
     },
     {
-      "rank": 326,
+      "rank": 333,
       "ref": "@cat-agent-skills/campaign_deck_builder",
       "title": "Campaign Deck Builder",
       "description": "Turn a short interview into a charming, vibrant 3-slide marketing-campaign deck by filling a bundled PowerPoint template.",
@@ -22020,7 +22493,7 @@
       ]
     },
     {
-      "rank": 327,
+      "rank": 334,
       "ref": "@cat-agent-skills/chart_builder",
       "title": "Chart Builder",
       "description": "Generate clean, consistently-styled matplotlib charts (bar, line, scatter, histogram, pie) from a DataFrame or CSV with one call.",
@@ -22092,7 +22565,7 @@
       ]
     },
     {
-      "rank": 328,
+      "rank": 335,
       "ref": "@cat-agent-skills/classic_text_adventure",
       "title": "Classic Text Adventure",
       "description": "Play a deterministic, resumable Colossal Cave adventure with exact game output and built-in diagnostics.",
@@ -22163,7 +22636,7 @@
       ]
     },
     {
-      "rank": 329,
+      "rank": 336,
       "ref": "@cat-agent-skills/clt_hr_assistant",
       "title": "Assistente CLT para RH",
       "description": "Assistente de legislação trabalhista brasileira (CLT) para equipes de RH e Departamento Pessoal. Responde dúvidas sobre férias, 13º salário, aviso prévio, jornada e tipos de rescisão, e calcula verbas rescisórias com memória de cálculo completa usando as tabelas oficiais vigentes de 2026 (salário mínimo, INSS e IRRF, incluindo a Lei 15.270/2025).",
@@ -22239,7 +22712,7 @@
       ]
     },
     {
-      "rank": 330,
+      "rank": 337,
       "ref": "@cat-agent-skills/commenting_content",
       "title": "Commenting Content",
       "description": "Comments Word or PowerPoint files with Comments.",
@@ -22309,7 +22782,7 @@
       ]
     },
     {
-      "rank": 331,
+      "rank": 338,
       "ref": "@cat-agent-skills/competitive_battlecard_builder",
       "title": "Competitive Battlecard Builder",
       "description": "Build an interactive comparison app, either a sales battlecard advocating for your product against named competitors, or a neutral, unbiased comparison across two or more peer items with no side taken. Filterable by item and category, with live search, a compact scorecard, and copy-to-clipboard talking points. Every claim is tagged verified or unverified so nothing invented ends up in front of a…",
@@ -22380,7 +22853,7 @@
       ]
     },
     {
-      "rank": 332,
+      "rank": 339,
       "ref": "@cat-agent-skills/conditional_chat_reminder",
       "title": "Conditional Chat Reminder",
       "description": "Schedule a Teams reminder that sends only when the expected person has not already posted a relevant update.",
@@ -22453,7 +22926,7 @@
       ]
     },
     {
-      "rank": 333,
+      "rank": 340,
       "ref": "@cat-agent-skills/conference_session_abstract_pack",
       "title": "Conference Session Abstract Pack",
       "description": "Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.",
@@ -22527,7 +23000,7 @@
       ]
     },
     {
-      "rank": 334,
+      "rank": 341,
       "ref": "@cat-agent-skills/content_quality_auditor",
       "title": "Content Quality Auditor",
       "description": "Score documents, pages, posts, or artefact libraries against a configurable quality rubric and recommend fixes.",
@@ -22601,7 +23074,7 @@
       ]
     },
     {
-      "rank": 335,
+      "rank": 342,
       "ref": "@cat-agent-skills/copilot_agents_news_scout",
       "title": "Copilot & Agents News Scout",
       "description": "A Monday-morning Scout automation that scans authoritative Microsoft sources for the past week's Copilot, Copilot Studio, and agent news and posts a concise, linked digest to Teams.",
@@ -22676,7 +23149,7 @@
       ]
     },
     {
-      "rank": 336,
+      "rank": 343,
       "ref": "@cat-agent-skills/copilot_studio_test_planner",
       "title": "Copilot Studio Test Planner",
       "description": "Reads an exported Copilot Studio agent and generates a graded, runnable test suite (happy-path, paraphrase, disambiguation, negative, knowledge-grounding, multilingual, and safety cases) plus a regression set, ready to run in the free Copilot Studio test panel.",
@@ -22748,7 +23221,7 @@
       ]
     },
     {
-      "rank": 337,
+      "rank": 344,
       "ref": "@cat-agent-skills/copilot_studio_topic_blueprint",
       "title": "Copilot Studio Topic Blueprint",
       "description": "Turn a one-line use case into a build-ready Microsoft Copilot Studio agent blueprint: recommended agent type and orchestration, topics, tools, knowledge, variables, a welcome Adaptive Card, security and Copilot Credits notes, and a first test plan.",
@@ -22823,7 +23296,7 @@
       ]
     },
     {
-      "rank": 338,
+      "rank": 345,
       "ref": "@cat-agent-skills/doc_format_converter",
       "title": "Universal Document Converter",
       "description": "Convert documents between Markdown, HTML, PDF, Word, PowerPoint, Excel/CSV and text — fully offline, using only the libraries already in the agent sandbox.",
@@ -22897,7 +23370,7 @@
       ]
     },
     {
-      "rank": 339,
+      "rank": 346,
       "ref": "@cat-agent-skills/enterprise_agent_design_authority",
       "title": "Enterprise Agent Design Authority (EADA)",
       "description": "An enterprise design review framework that helps architects build secure, scalable, governable, and production-ready Microsoft Copilot Studio agents.",
@@ -22971,7 +23444,7 @@
       ]
     },
     {
-      "rank": 340,
+      "rank": 347,
       "ref": "@cat-agent-skills/eu_greenwashing_analysis",
       "title": "EU Greenwashing Analysis",
       "description": "Detect greenwashing in product descriptions, marketing copy, and catalog entries against EU Directive 2024/825 and the Green Claims Directive. Returns a structured per-claim findings report with risk levels, regulation references, and recommended corrections.",
@@ -23045,7 +23518,7 @@
       ]
     },
     {
-      "rank": 341,
+      "rank": 348,
       "ref": "@cat-agent-skills/exam_prep_learning_plan_builder",
       "title": "Exam Prep Learning Plan Builder",
       "description": "Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time.",
@@ -23116,7 +23589,7 @@
       ]
     },
     {
-      "rank": 342,
+      "rank": 349,
       "ref": "@cat-agent-skills/gantt_chart_generator",
       "title": "Gantt Chart Builder",
       "description": "Generate clean, consistently-styled matplotlib Gantt charts from a schedule CSV or DataFrame — with group colours, completion overlays, and a today line.",
@@ -23190,7 +23663,7 @@
       ]
     },
     {
-      "rank": 343,
+      "rank": 350,
       "ref": "@cat-agent-skills/generating_podcast_script",
       "title": "Podcast Script Generator",
       "description": "Turn a topic or a pile of source material — a newsletter, news digest, or set of articles — into a two-host, NotebookLM-style podcast episode, with multi-voice SSML and optional Azure Text-to-Speech audio.",
@@ -23264,7 +23737,7 @@
       ]
     },
     {
-      "rank": 344,
+      "rank": 351,
       "ref": "@cat-agent-skills/global_greenwashing_claim_auditor",
       "title": "Global Greenwashing Claim Auditor",
       "description": "Audit environmental claims in CSV, XLSX, DOCX, PPTX, conversational text, and public websites with separate ANY, CA, EU, and UK findings.",
@@ -23340,7 +23813,7 @@
       ]
     },
     {
-      "rank": 345,
+      "rank": 352,
       "ref": "@cat-agent-skills/grab_my_files",
       "title": "Grab My Files",
       "description": "One-tap way to bundle every file your Copilot Studio agent produced in a session into a single timestamped .zip and hand it back as a download.",
@@ -23413,7 +23886,7 @@
       ]
     },
     {
-      "rank": 346,
+      "rank": 353,
       "ref": "@cat-agent-skills/idea_refiner",
       "title": "Idea Refiner",
       "description": "Refines an existing plan, decision, or draft through relentless, branch-by-branch questioning. Grouped in batches of 2-5 with recommended answers, pulling facts from Work IQ where possible, until every part has been fully thought through.",
@@ -23486,7 +23959,7 @@
       ]
     },
     {
-      "rank": 347,
+      "rank": 354,
       "ref": "@cat-agent-skills/institutional_knowledge",
       "title": "Institutional Knowledge Archivist",
       "description": "Preserve a departing senior leader's institutional knowledge — decisions, rationale, relationships, and tribal knowledge — by mining their M365 signals into a structured, multi-phase archive a successor can ground on.",
@@ -23561,7 +24034,7 @@
       ]
     },
     {
-      "rank": 348,
+      "rank": 355,
       "ref": "@cat-agent-skills/iterative_file_editing",
       "title": "Iterative File Editing",
       "description": "In Copilot Studio, re-sending an edited file under the same name fails to deliver it — the change is made but never reaches the user. This skill gives each iteration a new version-numbered filename (report_v1.docx, report_v2.docx…) so every update actually lands in the chat as its own attachment.",
@@ -23634,7 +24107,7 @@
       ]
     },
     {
-      "rank": 349,
+      "rank": 356,
       "ref": "@cat-agent-skills/knowledge_corpus_curator",
       "title": "Knowledge Corpus Curator",
       "description": "Review uploaded knowledge-source files for duplication, redundancy, staleness, overlap, and potentially conflicting guidance, then produce an evidence-based curation backlog.",
@@ -23709,7 +24182,7 @@
       ]
     },
     {
-      "rank": 350,
+      "rank": 357,
       "ref": "@cat-agent-skills/knowledge_source_router",
       "title": "Knowledge Source Router",
       "description": "Route country-specific SharePoint questions through Country metadata first, then search only the complete set of matching documents.",
@@ -23782,7 +24255,7 @@
       ]
     },
     {
-      "rank": 351,
+      "rank": 358,
       "ref": "@cat-agent-skills/lab_column_mapper",
       "title": "Lab Column Mapper",
       "description": "When a health system's lab results ingestion pipeline hits an unknown column header, this skill semantically matches the source column against the canonical clinical schema (LOINC-anchored), scoped by lab and clinical domain, and writes a suggested mapping to a Dataverse review queue for a clinical informatics steward to approve.",
@@ -23858,7 +24331,7 @@
       ]
     },
     {
-      "rank": 352,
+      "rank": 359,
       "ref": "@cat-agent-skills/linkedin_content_system",
       "title": "LinkedIn Content System",
       "description": "Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts.",
@@ -23931,7 +24404,7 @@
       ]
     },
     {
-      "rank": 353,
+      "rank": 360,
       "ref": "@cat-agent-skills/linkedin_content_writer",
       "title": "LinkedIn Content Writer",
       "description": "Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence.",
@@ -24003,7 +24476,7 @@
       ]
     },
     {
-      "rank": 354,
+      "rank": 361,
       "ref": "@cat-agent-skills/lookup_dataverse_table",
       "title": "Dataverse Table Lookup",
       "description": "Search any Microsoft Dataverse table, browse matching records, and drill into full record details — sourced live via the Dataverse MCP Server.",
@@ -24076,7 +24549,74 @@
       ]
     },
     {
-      "rank": 355,
+      "rank": 362,
+      "ref": "@cat-agent-skills/wild_fonts_showcase",
+      "title": "Wild Fonts Showcase",
+      "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+      "origin": "aggregated",
+      "category": "skill",
+      "tags": [
+        "pdf",
+        "typography",
+        "design",
+        "fonts"
+      ],
+      "audience": null,
+      "url": "https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase",
+      "install": null,
+      "source": {
+        "id": "cat-agent-skills",
+        "display_name": "CAT Agent Skills",
+        "home_url": "https://microsoft.github.io/cat-agent-skills/",
+        "license": "unverified"
+      },
+      "score": 30.5,
+      "origin_rank": 10,
+      "origin_size": 10,
+      "components": {
+        "depth": 0.6374,
+        "freshness": 0.4821,
+        "reach": 0.0
+      },
+      "scores_on": [
+        "depth",
+        "freshness",
+        "reach"
+      ],
+      "scored_at_median": [
+        "freshness"
+      ],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": null,
+          "age_days": null,
+          "lines": null,
+          "has_card": false
+        },
+        "source": {
+          "id": "cat-agent-skills",
+          "downloads": 0,
+          "rating": null,
+          "featured": false,
+          "has_bundle": true,
+          "author": "Adi Leibowitz",
+          "entry_chars": 126,
+          "published_age_days": null
+        }
+      },
+      "why": [
+        "no downloads reported at the source",
+        "no publish date at the source - scored at the population median",
+        "ships a bundle at the source",
+        "126 characters of catalog description"
+      ]
+    },
+    {
+      "rank": 363,
       "ref": "@cat-agent-skills/mct_excellence_iq",
       "title": "MCT Excellence IQ",
       "description": "An AI-powered Instructional Intelligence Skill that helps Microsoft Certified Trainers design, deliver, assess, localize, and continuously improve world-class Microsoft learning experiences across Azure, Business Applications, Data & AI, Modern Work, and Security.",
@@ -24152,7 +24692,7 @@
       ]
     },
     {
-      "rank": 356,
+      "rank": 364,
       "ref": "@cat-agent-skills/meeting_analyzer",
       "title": "Meeting Analyzer",
       "description": "Analyzes meeting content pasted as text or provided as audio/video transcripts. Delivers a structured intelligence report: explicit decisions and action items, participant persona profiles, and — most importantly — hidden insights: unspoken tensions, implicit risks, unresolved topics, and signals that were not made explicit during the meeting but are critical to the context.",
@@ -24227,7 +24767,7 @@
       ]
     },
     {
-      "rank": 357,
+      "rank": 365,
       "ref": "@cat-agent-skills/microsoft_ai_platform_advisor",
       "title": "Microsoft AI Platform Advisor",
       "description": "Guides a customer through a discovery interview, recommends the right Microsoft AI platform (M365 Copilot, Agent Builder, Copilot Studio, Foundry, Foundry Agent Service, Windows AI Foundry, or Agent 365 as the governance layer), scores technical complexity and risk, and plots them on a 2x2 quadrant chart with planning guidance.",
@@ -24303,7 +24843,7 @@
       ]
     },
     {
-      "rank": 358,
+      "rank": 366,
       "ref": "@cat-agent-skills/own_voice_builder",
       "title": "Own Voice Builder",
       "description": "Mines your sent emails to extract your real writing voice — languages, tone modes, structure, vocabulary, taboo phrases — and generates a personal voice skill that makes every email and Teams draft sound like you.",
@@ -24377,7 +24917,7 @@
       ]
     },
     {
-      "rank": 359,
+      "rank": 367,
       "ref": "@cat-agent-skills/pattern_radar",
       "title": "Pattern Radar",
       "description": "Scans your recent Microsoft 365 signals to surface recurring patterns worth productizing — things you keep explaining (blog candidates) or multi-step tasks you keep doing by hand (automation candidates).",
@@ -24451,7 +24991,7 @@
       ]
     },
     {
-      "rank": 360,
+      "rank": 368,
       "ref": "@cat-agent-skills/pattern_radar_automation",
       "title": "Pattern Radar (Scheduled)",
       "description": "Twice a week, scans your recent Microsoft 365 signals and posts a Teams summary of recurring patterns worth productizing — things you keep explaining (blog candidates) and multi-step tasks you keep doing by hand (automation candidates). Read-only and privacy-aware.",
@@ -24525,7 +25065,7 @@
       ]
     },
     {
-      "rank": 361,
+      "rank": 369,
       "ref": "@cat-agent-skills/pdf_table_data_conversion",
       "title": "PDF Table Data Conversion",
       "description": "Extract tables from a PDF document (e.g. contract rebate or pricing schedules) and convert them into a clean, workable Excel spreadsheet or CSV.",
@@ -24600,7 +25140,7 @@
       ]
     },
     {
-      "rank": 362,
+      "rank": 370,
       "ref": "@cat-agent-skills/persona_reaction_panel",
       "title": "Persona Reaction Panel",
       "description": "Pre-test an internal launch, comms, or enablement artefact against your own role-based personas before it ships — surfaces blackspots, domain gaps, credible-detractor risks, and concrete edits. Bring your own personas file.",
@@ -24673,7 +25213,7 @@
       ]
     },
     {
-      "rank": 363,
+      "rank": 371,
       "ref": "@cat-agent-skills/phi_deidentifier",
       "title": "PHI De-identifier",
       "description": "Redact the 18 HIPAA Safe Harbor identifiers from clinical text (or produce a Limited Data Set) with consistent pseudonym tokens and an audit manifest of what was removed.",
@@ -24749,7 +25289,7 @@
       ]
     },
     {
-      "rank": 364,
+      "rank": 372,
       "ref": "@cat-agent-skills/pov_line_generator",
       "title": "POV Line Generator",
       "description": "Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.",
@@ -24822,7 +25362,7 @@
       ]
     },
     {
-      "rank": 365,
+      "rank": 373,
       "ref": "@cat-agent-skills/power_automate_desktop_assessment",
       "title": "Power Automate Desktop Assessment",
       "description": "Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance.",
@@ -24895,7 +25435,7 @@
       ]
     },
     {
-      "rank": 366,
+      "rank": 374,
       "ref": "@cat-agent-skills/power_automate_documentation",
       "title": "Power Automate Documentation",
       "description": "Turns a Power Automate solution .zip into a clean markdown reference for every flow inside it: trigger, plain-English process, connection references, and a read/write/delete table for everything it touches. Maps which flows call each other and unresolved connections automatically.",
@@ -24967,7 +25507,7 @@
       ]
     },
     {
-      "rank": 367,
+      "rank": 375,
       "ref": "@cat-agent-skills/power_bi_model_review",
       "title": "Power BI Model Review",
       "description": "Review a Power BI or Analysis Services semantic model (TMDL, BIM/JSON, or a pasted table/measure list) for relationship, DAX, date-handling, and naming issues, with corrected DAX for anything flagged.",
@@ -25041,7 +25581,7 @@
       ]
     },
     {
-      "rank": 368,
+      "rank": 376,
       "ref": "@cat-agent-skills/powerpoint_deck_designer",
       "title": "PowerPoint Deck Designer",
       "description": "Creates polished PowerPoint decks from a JSON specification using python-pptx. Designed as a Copilot Studio Skill that runs natively inside the agent's Python container (no Azure Function or custom connector required). Supports 8 layouts plus native charts (bar, column, line, pie, donut with stacked / 100% stacked variants).",
@@ -25113,7 +25653,7 @@
       ]
     },
     {
-      "rank": 369,
+      "rank": 377,
       "ref": "@cat-agent-skills/presentation_talk_track_builder",
       "title": "Presentation Talk Track Builder",
       "description": "Writes natural, first-person spoken presenter scripts for the slides in a deck. Treats existing speaker notes as authoritative when they contradict slide text. Calibrates length to a target duration and speaking pace and returns a timing table. Never modifies visible slide content.",
@@ -25186,7 +25726,7 @@
       ]
     },
     {
-      "rank": 370,
+      "rank": 378,
       "ref": "@cat-agent-skills/process_sop_architect",
       "title": "Process & SOP Architect",
       "description": "Turn process notes and transcripts into an editable SOP, process map, RACI, control register, improvement backlog, and polished PowerPoint briefing.",
@@ -25259,7 +25799,7 @@
       ]
     },
     {
-      "rank": 371,
+      "rank": 379,
       "ref": "@cat-agent-skills/redlining_content",
       "title": "Redlining Content",
       "description": "Redlines a document based on changes from a template with Track Changes.",
@@ -25329,7 +25869,7 @@
       ]
     },
     {
-      "rank": 372,
+      "rank": 380,
       "ref": "@cat-agent-skills/regulation_monitor",
       "title": "Regulation Monitor",
       "description": "Configure once, then on a schedule sweeps a locked list of authoritative sources (auto-discovered at setup, confirmed by the user) plus any user-supplied seeds. Classifies each item, flags items relevant to the user's team using a light WorkIQ-derived profile, and renders a self-contained HTML dashboard. A tightly-bounded fallback web search is used only when a locked source is silent in the wind…",
@@ -25402,7 +25942,7 @@
       ]
     },
     {
-      "rank": 373,
+      "rank": 381,
       "ref": "@cat-agent-skills/rich_html_presentation",
       "title": "Rich HTML Presentation",
       "description": "Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components.",
@@ -25475,7 +26015,7 @@
       ]
     },
     {
-      "rank": 374,
+      "rank": 382,
       "ref": "@cat-agent-skills/scrollytelling_data",
       "title": "Scrollytelling Data",
       "description": "Turns data into a scroll-driven HTML story.",
@@ -25547,7 +26087,7 @@
       ]
     },
     {
-      "rank": 375,
+      "rank": 383,
       "ref": "@cat-agent-skills/sharepoint_list_formatter",
       "title": "SharePoint List Formatter",
       "description": "Turns any SharePoint list data into a clean, consistent markdown table. Dynamic columns based on list type and query, plus a one-click Open link for every row.",
@@ -25620,7 +26160,7 @@
       ]
     },
     {
-      "rank": 376,
+      "rank": 384,
       "ref": "@cat-agent-skills/sharepoint_list_insight_report_generator",
       "title": "SharePoint List Insight Report Generator",
       "description": "Automatically discovers and validates a SharePoint list within a connected knowledge source, analyzes its structure and data, identifies key business insights, and generates a downloadable interactive HTML report. The report includes dynamic filters, interactive charts, sortable and searchable tables with pagination, detailed record drill-down through modal popups, and direct links to open items…",
@@ -25693,7 +26233,7 @@
       ]
     },
     {
-      "rank": 377,
+      "rank": 385,
       "ref": "@cat-agent-skills/skill_authoring_coach",
       "title": "Skill Authoring Coach",
       "description": "Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.",
@@ -25766,7 +26306,7 @@
       ]
     },
     {
-      "rank": 378,
+      "rank": 386,
       "ref": "@cat-agent-skills/spend_more_time_with_friends_and_family",
       "title": "Spend More Time With Friends & Family",
       "description": "While you're out of office, watches a group chat and answers questions from your local knowledge docs (clearly marked AI-generated), logs anything it can't answer for later, and pings you on Teams if its setup is incomplete.",
@@ -25838,7 +26378,7 @@
       ]
     },
     {
-      "rank": 379,
+      "rank": 387,
       "ref": "@cat-agent-skills/style_analyzer",
       "title": "Communication Style Analyzer",
       "description": "Analyzes your Teams chats and emails to build a reusable profile of your writing voice — greetings, tone, length, punctuation, sign-offs, common phrases, and quirks — and saves it to memory for other assistants to use.",
@@ -25912,7 +26452,7 @@
       ]
     },
     {
-      "rank": 380,
+      "rank": 388,
       "ref": "@cat-agent-skills/tool_tracer",
       "title": "Tool Tracer",
       "description": "On-demand tool/action trace for Copilot Studio runs (`/special-debug tool-trace` → `tool_trace.json`).",
@@ -25987,7 +26527,7 @@
       ]
     },
     {
-      "rank": 381,
+      "rank": 389,
       "ref": "@cat-agent-skills/vacation_urgent_forwarder",
       "title": "Vacation Urgent Forwarder",
       "description": "A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.",
@@ -26059,7 +26599,7 @@
       ]
     },
     {
-      "rank": 382,
+      "rank": 390,
       "ref": "@cat-agent-skills/vendor_contract_risk_review",
       "title": "Vendor Contract Risk Review",
       "description": "First-pass review of a vendor contract or SOW for the clauses that commonly cause problems (auto-renewal, liability caps, termination, IP ownership), flagged by risk level to prepare for legal review, not replace it.",
@@ -26133,7 +26673,7 @@
       ]
     },
     {
-      "rank": 383,
+      "rank": 391,
       "ref": "@cat-agent-skills/whiteboard_to_infographic",
       "title": "Whiteboard to Infographic",
       "description": "Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container.",
@@ -26208,7 +26748,7 @@
       ]
     },
     {
-      "rank": 384,
+      "rank": 392,
       "ref": "@cat-agent-skills/wikipedia_human_style_writing",
       "title": "Wikipedia Human Style Writing",
       "description": "Rewrite or draft prose so it avoids the tell-tale signs of AI writing, using Wikipedia's 'Signs of AI writing' field guide.",
@@ -26283,7 +26823,7 @@
       ]
     },
     {
-      "rank": 385,
+      "rank": 393,
       "ref": "@cat-agent-skills/work_brief",
       "title": "Work Brief",
       "description": "A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.",
@@ -26358,7 +26898,7 @@
       ]
     },
     {
-      "rank": 386,
+      "rank": 394,
       "ref": "@kody-w/rapp_x_notary_canary_agent",
       "title": "RAPP X Notary Canary",
       "description": "Validates the Issues-backed RAR notarization lifecycle.",
@@ -26413,7 +26953,7 @@
       ]
     },
     {
-      "rank": 387,
+      "rank": 395,
       "ref": "@kody-w/second_life_agent",
       "title": "Second Life",
       "description": "Drives a headless Playwright browser tab into the live RAPP Commons to join as an avatar, post signed messages, read the stream, and screenshot.",
@@ -26470,7 +27010,7 @@
       ]
     },
     {
-      "rank": 388,
+      "rank": 396,
       "ref": "@discreetRappers/email_drafting_agent",
       "title": "EmailDrafting",
       "description": "Drafts professional emails and sends via Microsoft Power Automate flow endpoint.",
@@ -26526,7 +27066,7 @@
       ]
     },
     {
-      "rank": 389,
+      "rank": 397,
       "ref": "@kody-w/rapp_leviathan_factory",
       "title": "RappLeviathanFactory",
       "description": "Retired compatibility adapter. Use @kody-w/full_rapp_leviathan for the clean-room Full RAPP Leviathan protocol.",
@@ -26581,7 +27121,7 @@
       ]
     },
     {
-      "rank": 390,
+      "rank": 398,
       "ref": "@kody-w/hello_world_agent",
       "title": "Hello World",
       "description": "Greets the user by name with a canned hello message; a starter example touching no external systems.",
@@ -26636,7 +27176,7 @@
       ]
     },
     {
-      "rank": 391,
+      "rank": 399,
       "ref": "@kody-w/example_private",
       "title": "ExamplePrivate",
       "description": "Demonstrates the RAR private-agent stub layer — metadata only, with source resolved from a private GitHub repo at install time.",
@@ -26691,7 +27231,7 @@
       ]
     },
     {
-      "rank": 392,
+      "rank": 400,
       "ref": "@kody-w/legal_helper",
       "title": "LegalHelper",
       "description": "Organizes an operator's own notes and open questions to raise with a qualified attorney, never legal advice; gated stub for a private agent.",
