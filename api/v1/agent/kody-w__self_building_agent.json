@@ -3,11 +3,13 @@
   "id": "kody-w__self_building_agent",
   "name": "SelfBuilding",
   "rar_name": "@kody-w/self_building_agent",
-  "rappid": "rappid:@kody-w/self_building_agent:3d3b2ca035cc2f32f7aadc139a9fbf617a557f789626af4791b336ff7b1f6104",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "1.0.0",
+  "rappid": "rappid:@kody-w/self_building_agent:6b885fb81c1ce258742857fcae541ae00b54916ab3dca5044ef3865a644f10da",
+  "_migrated_from": "rappid:@kody-w/self_building_agent:3d3b2ca035cc2f32f7aadc139a9fbf617a557f789626af4791b336ff7b1f6104",
+  "_migrated_from_all": [
+    "rappid:@kody-w/self_building_agent:3d3b2ca035cc2f32f7aadc139a9fbf617a557f789626af4791b336ff7b1f6104"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "1.0.1",
   "publisher": "@kody-w",
   "category": "core",
   "tags": [
@@ -24,9 +26,9 @@
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 708,
-  "size_kb": 42.1,
-  "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
+  "lines": 712,
+  "size_kb": 42.6,
+  "sha256": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce",
   "has_card": true,
   "added_at": "2026-12-22T20:00:52Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

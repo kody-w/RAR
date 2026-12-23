@@ -6219,9 +6219,9 @@
       "title": "SelfBuilding",
       "what": "Starts self-building from any RAPP frame: checks it, says what that life knew and what comes next, and writes the next frame.",
       "by": "Kody Wildfeuer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "files": {
-        "agents/@kody-w/self_building_agent.py": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460"
+        "agents/@kody-w/self_building_agent.py": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce"
       },
       "seed_aliases": [
         "7395288687120623840"

@@ -22002,16 +22002,16 @@
     },
     "@kody-w/self_building_agent": {
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
       "canonical_path": "agents/@kody-w/self_building_agent.py",
-      "sha256": "48b2842c20f59437d26f84ba62218864b34c5dc65855bcdea2e7c57b39027460",
-      "latest_receipt": "rar_ec296470b61db5a63f459be70433310882d9f6d32d4f7d426b5bbbb5bc9ad3d4",
-      "updated_at": "2026-12-22T19:55:47.501565+00:00"
+      "sha256": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce",
+      "latest_receipt": "rar_c9d90604c9f6fe0e8d169ea25da2ea53437e56395f07d6559bedac6e61f02126",
+      "updated_at": "2026-12-23T02:20:57.762437+00:00"
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-22T19:55:47.501565+00:00"
+  "updated_at": "2026-12-23T02:20:57.762437+00:00"
 }
