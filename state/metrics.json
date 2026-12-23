@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-22T12:48:56Z",
+ "generated_at": "2026-12-23T12:27:58Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,34 +9,34 @@
   "stars": 5,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 52,
-  "size_kb": 194137,
+  "open_issues": 51,
+  "size_kb": 195506,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-22T10:57:37Z",
+  "pushed_at": "2026-12-23T08:09:37Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 24837,
-  "clones": 23882,
-  "cdn_hits": 904,
+  "downloads": 25556,
+  "clones": 24585,
+  "cdn_hits": 920,
   "release_downloads": 51,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 18030,
-  "ci_clone_estimate": 5852,
-  "page_views": 436,
-  "clone_uniques_14d": 344,
+  "clones_excluding_ci_estimate": 18689,
+  "ci_clone_estimate": 5896,
+  "page_views": 437,
+  "clone_uniques_14d": 440,
   "view_uniques_14d": 17,
-  "clone_uniques_daily_sum": 4269,
-  "view_uniques_daily_sum": 218,
-  "days_tracked": 133,
+  "clone_uniques_daily_sum": 4392,
+  "view_uniques_daily_sum": 219,
+  "days_tracked": 134,
   "tracking_since": "2026-07-14",
-  "agents": 389,
+  "agents": 390,
   "swarms": 2,
   "publishers": 11,
   "categories": 14,
-  "total_lines": 188489,
-  "total_kb": 9123.9,
+  "total_lines": 189302,
+  "total_kb": 9172.5,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-23",
-   "clones": 130,
-   "clone_uniques": 31,
-   "views": 4,
-   "cdn": 0
-  },
   {
    "date": "2026-09-24",
    "clones": 90,
@@ -676,6 +669,13 @@
    "clones": 163,
    "clone_uniques": 21,
    "views": 1,
+   "cdn": 16
+  },
+  {
+   "date": "2026-12-22",
+   "clones": 703,
+   "clone_uniques": 123,
+   "views": 1,
    "cdn": 0
   }
  ],
@@ -684,14 +684,14 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 18,
+    "count": 17,
     "uniques": 5
    },
    {
     "path": "/kody-w/RAR/blob/main/docs/FIELD-REQUIREMENTS.md",
     "title": "/blob/main/docs/FIELD-REQUIREMENTS.md",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
    },
    {
     "path": "/kody-w/RAR/blob/main/RAPP.md",
@@ -754,25 +754,25 @@
     "uniques": 2
    },
    {
-    "referrer": "kody-w.github.io",
-    "count": 3,
-    "uniques": 1
+    "referrer": "Google",
+    "count": 2,
+    "uniques": 2
    },
    {
-    "referrer": "Google",
+    "referrer": "kody-w.github.io",
     "count": 1,
     "uniques": 1
    }
   ],
-  "clones_14d": 2835,
-  "views_14d": 43,
+  "clones_14d": 3453,
+  "views_14d": 40,
   "live": true,
-  "as_of": "2026-12-22T12:48:56Z"
+  "as_of": "2026-12-23T12:27:58Z"
  },
  "cdn": {
-  "total_hits": 904,
-  "bandwidth": 25185625,
-  "rank": 697971,
+  "total_hits": 920,
+  "bandwidth": 26229305,
+  "rank": 692627,
   "agent_hits": 32,
   "files": [
    {
@@ -2549,6 +2549,23 @@
   ],
   "newest": [
    {
+    "name": "@kody-w/self_building_agent",
+    "display_name": "SelfBuilding",
+    "publisher": "@kody-w",
+    "category": "core",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 712,
+    "size_kb": 42.6,
+    "added_at": "2026-12-22T20:00:52Z",
+    "file": "agents/@kody-w/self_building_agent.py",
+    "description": "Starts self-building from any RAPP frame: checks it, says what that life knew and what comes next, and writes the next frame."
+   },
+   {
     "name": "@kody-w/articulation_trainer_agent",
     "display_name": "Articulation Trainer",
     "publisher": "@kody-w",
@@ -2559,11 +2576,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 651,
-    "size_kb": 40.4,
+    "lines": 752,
+    "size_kb": 46.4,
     "added_at": "2026-12-22T03:04:50Z",
     "file": "agents/@kody-w/articulation_trainer_agent.py",
-    "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, logs scores to set the next level, and writes an offline record-and-compare trainer page."
+    "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page."
    },
    {
     "name": "@kody-w/herd_agent",
@@ -2785,23 +2802,6 @@
     "added_at": "2026-11-29T17:15:08Z",
     "file": "agents/@aibast-library/account_risk_assessment_agent.py",
     "description": "Assesses deal risk, churn probability, and financial health with mitigation recommendations."
-   },
-   {
-    "name": "@aibast-library/action_prioritization",
-    "display_name": "Action Prioritization",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 13.9,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/action_prioritization_agent.py",
-    "description": "Prioritizes sales actions, generates daily plans, and optimizes resource allocation across deals."
    }
   ],
   "publishers": [
@@ -2825,11 +2825,11 @@
    },
    {
     "name": "@kody-w",
-    "agents": 82,
+    "agents": 83,
     "downloads": 4,
     "score": 1,
     "reviews": 1,
-    "lines": 72839,
+    "lines": 73652,
     "rating": 5.0
    },
    {
@@ -2922,7 +2922,7 @@
    },
    {
     "name": "core",
-    "agents": 39,
+    "agents": 40,
     "downloads": 8,
     "score": 1,
     "reviews": 0
@@ -3007,7 +3007,7 @@
   ],
   "tiers": {
    "frontier": 252,
-   "community": 81,
+   "community": 82,
    "official": 46,
    "verified": 8,
    "private": 2
