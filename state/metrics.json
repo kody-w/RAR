@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-23T12:27:58Z",
+ "generated_at": "2026-12-24T12:36:40Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,17 +9,17 @@
   "stars": 5,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 51,
-  "size_kb": 195506,
+  "open_issues": 52,
+  "size_kb": 196768,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-23T08:09:37Z",
+  "pushed_at": "2026-12-24T04:27:49Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 25556,
+  "downloads": 25558,
   "clones": 24585,
-  "cdn_hits": 920,
+  "cdn_hits": 922,
   "release_downloads": 51,
   "agent_file_downloads": 32,
   "clones_excluding_ci_estimate": 18689,
@@ -676,7 +676,7 @@
    "clones": 703,
    "clone_uniques": 123,
    "views": 1,
-   "cdn": 0
+   "cdn": 2
   }
  ],
  "traffic": {
@@ -767,12 +767,12 @@
   "clones_14d": 3453,
   "views_14d": 40,
   "live": true,
-  "as_of": "2026-12-23T12:27:58Z"
+  "as_of": "2026-12-24T12:36:40Z"
  },
  "cdn": {
-  "total_hits": 920,
-  "bandwidth": 26229305,
-  "rank": 692627,
+  "total_hits": 922,
+  "bandwidth": 26327774,
+  "rank": 694885,
   "agent_hits": 32,
   "files": [
    {
