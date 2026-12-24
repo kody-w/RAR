@@ -1,9 +1,9 @@
 {
   "artifact_type": "skill-catalog",
   "counts": {
-    "generated_projections": 408,
+    "generated_projections": 409,
     "reviewed_submissions": 2,
-    "total": 410
+    "total": 411
   },
   "description": "Static catalog of reviewed portable skills and generated Scout projections. Skill artifact kind is independent from protocol conformance; catalog admission never implies runtime or authenticated RAPP/1 compliance.",
   "hashing": {
@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "01dad89e33ad6983fd76ec38805f510934a1d35dd49ab8d472baf011626bec70",
+    "scout_catalog": "a65beb6850ff8c4338c14deed479beb281a822cd1d713bfc802efffd8ba1e0fc",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -38599,6 +38599,116 @@
         "scout"
       ],
       "version": "0.1.0"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
+      "description": "Sets up Blender on this computer and makes 'The Lantern', a 10 second horror film with sound. Use it when someone asks to make, set up, check, stop, or watch the lantern film. 'make' starts everything in the background and returns at once; it also continues an unfinished film. Then use 'status' when asked how it is going; do not call it repeatedly in one reply.",
+      "display_name": "rar-kody-w-the-lantern",
+      "install": {
+        "bundle": "native-29",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+        "skill_name": "rar-kody-w-the-lantern",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-kody-w-the-lantern",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@kody-w/the_lantern_agent",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "kody",
+        "lantern",
+        "agent",
+        "sets",
+        "up",
+        "blender",
+        "on",
+        "computer",
+        "makes",
+        "10",
+        "second",
+        "horror",
+        "film",
+        "sound",
+        "use",
+        "it",
+        "when",
+        "someone",
+        "asks",
+        "to",
+        "make",
+        "set",
+        "check",
+        "stop",
+        "or",
+        "watch",
+        "starts",
+        "everything",
+        "in",
+        "background",
+        "returns"
+      ],
+      "slug": "rar-kody-w-the-lantern",
+      "source": {
+        "artifact_sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
+        "entrypoint": "scout/bundles/native-29/skills/rar-kody-w-the-lantern/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-the-lantern/SKILL.md",
+            "sha256": "a461c3d06bf62e744d6c735a36ddfe840730cf3d077945a8464b0621bcb8e4c5",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-the-lantern/rapp/agent.lock.json",
+            "sha256": "730562f4d04735dc9ac3f9530e306364b66048192470a30eabd875b15860dc53",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-the-lantern/scripts/run_agent.py",
+            "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/scripts/run_agent.py"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-the-lantern/the_lantern_agent.py",
+            "sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/the_lantern_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "1602df10be514b05ba9ca8744ded297c6cb5da81",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "native",
+        "projection",
+        "scout"
+      ],
+      "version": "1.0.0"
     },
     {
       "artifact_type": "skill",

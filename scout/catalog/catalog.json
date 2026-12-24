@@ -477,9 +477,9 @@
       ]
     },
     {
-      "bytes": 655725,
+      "bytes": 810002,
       "channel": "native",
-      "files": 24,
+      "files": 28,
       "id": "native-29",
       "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
       "skills": [
@@ -488,6 +488,7 @@
         "rar-kody-w-herd",
         "rar-kody-w-keeper",
         "rar-kody-w-self-building",
+        "rar-kody-w-the-lantern",
         "rar-kody-w-turn-limit"
       ]
     },
@@ -26216,6 +26217,71 @@
       "source_kind": "rar-agent",
       "source_sha256": "89d785bcb732d5d8cfb685873d539272f9fccdaeb5c4d556c9f3b39ba2830986",
       "version": "0.1.0"
+    },
+    {
+      "bundle": "native-29",
+      "channel": "native",
+      "description": "Sets up Blender on this computer and makes 'The Lantern', a 10 second horror film with sound. Use it when someone asks to make, set up, check, stop, or watch the lantern film. 'make' starts everything in the background and returns at once; it also continues an unfinished film. Then use 'status' when asked how it is going; do not call it repeatedly in one reply.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "a461c3d06bf62e744d6c735a36ddfe840730cf3d077945a8464b0621bcb8e4c5",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/SKILL.md"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "730562f4d04735dc9ac3f9530e306364b66048192470a30eabd875b15860dc53",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/scripts/run_agent.py"
+        },
+        {
+          "path": "the_lantern_agent.py",
+          "sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-the-lantern/the_lantern_agent.py"
+        }
+      ],
+      "identity": "@kody-w/the_lantern_agent",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+      "linked_agent": "the_lantern_agent.py",
+      "parameters": {
+        "properties": {
+          "action": {
+            "description": "make: set up what is missing and make the film. status: progress. check: what this computer has and needs, without changing anything. stop: pause the work. open: play the finished film.",
+            "enum": [
+              "make",
+              "status",
+              "check",
+              "stop",
+              "open"
+            ],
+            "type": "string"
+          },
+          "quality": {
+            "description": "Leave out unless the person asks. final is full size; preview is small and much faster.",
+            "enum": [
+              "final",
+              "preview"
+            ],
+            "type": "string"
+          }
+        },
+        "required": [
+          "action"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-kody-w-the-lantern",
+      "skill_sha256": "a461c3d06bf62e744d6c735a36ddfe840730cf3d077945a8464b0621bcb8e4c5",
+      "source_commit": "1602df10be514b05ba9ca8744ded297c6cb5da81",
+      "source_kind": "rar-agent",
+      "source_sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
+      "version": "1.0.0"
     },
     {
       "bundle": "native-12",

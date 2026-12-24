@@ -1,0 +1,59 @@
+{
+  "agent": "@kody-w/the_lantern_agent",
+  "agent_file": "the_lantern_agent.py",
+  "agent_sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "TheLantern",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Kody Wildfeuer",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Sets up Blender on this computer and makes a 10 second horror film with sound.",
+    "display_name": "The Lantern",
+    "name": "@kody-w/the_lantern_agent",
+    "quality_tier": "community",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "blender",
+      "film",
+      "3d",
+      "render",
+      "bootstrap"
+    ],
+    "version": "1.0.0"
+  },
+  "runtime_name": "TheLantern",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "action": {
+        "description": "make: set up what is missing and make the film. status: progress. check: what this computer has and needs, without changing anything. stop: pause the work. open: play the finished film.",
+        "enum": [
+          "make",
+          "status",
+          "check",
+          "stop",
+          "open"
+        ],
+        "type": "string"
+      },
+      "quality": {
+        "description": "Leave out unless the person asks. final is full size; preview is small and much faster.",
+        "enum": [
+          "final",
+          "preview"
+        ],
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
+    "type": "object"
+  },
+  "version": "1.0.0"
+}
