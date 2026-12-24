@@ -1,10 +1,10 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-22T19:54:59Z",
+  "generated": "2026-12-24T23:09:12Z",
   "categories": [
     {
       "name": "general",
-      "count": 174
+      "count": 175
     },
     {
       "name": "productivity",
@@ -70,7 +70,7 @@
     },
     {
       "name": "@kody-w",
-      "count": 83
+      "count": 84
     },
     {
       "name": "@rapp",
@@ -112,7 +112,7 @@
     },
     {
       "name": "community",
-      "count": 82
+      "count": 83
     },
     {
       "name": "official",
@@ -397,6 +397,10 @@
       "count": 5
     },
     {
+      "name": "bootstrap",
+      "count": 5
+    },
+    {
       "name": "dataverse",
       "count": 5
     },
@@ -514,10 +518,6 @@
     },
     {
       "name": "knowledge-base",
-      "count": 4
-    },
-    {
-      "name": "bootstrap",
       "count": 4
     },
     {
@@ -1325,7 +1325,7 @@
       "count": 2
     },
     {
-      "name": "recon",
+      "name": "render",
       "count": 2
     }
   ]

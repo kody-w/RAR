@@ -1,0 +1,50 @@
+{
+  "acceptance": {
+    "checks": [
+      "manifest",
+      "namespace",
+      "content_sha256",
+      "base_precondition",
+      "security_scan",
+      "registry_build",
+      "card_forge",
+      "full_test_suite"
+    ],
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "policy": "rar-notary/1.0",
+    "workflow_run": "51684039622"
+  },
+  "action": "agent.create",
+  "agent": "@kody-w/the_lantern_agent",
+  "artifact": {
+    "algorithm": "sha256-lf-v1",
+    "digest": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd"
+  },
+  "canonical_path": "agents/@kody-w/the_lantern_agent.py",
+  "controller": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
+  "created_at": "2026-12-24T23:11:16.980143+00:00",
+  "id": "rar_c5a22c41ec4415015d0e9eb317f068e4e94b2122a1d62b4fcba4081233d7c1dc",
+  "issuer": "github:kody-w/RAR",
+  "previous": {
+    "digest": "",
+    "receipt": "",
+    "version": ""
+  },
+  "quality_tier": "community",
+  "request_id": "req_04c52fc37ae254a063e445d3",
+  "revision_id": "c5a22c41ec4415015d0e9eb317f068e4e94b2122a1d62b4fcba4081233d7c1dc",
+  "schema": "rar-receipt/1.0",
+  "status": "notarized",
+  "submission": {
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "issue_node_id": "I_kwDOR48twc8AAAABsJ16Ug",
+    "issue_number": 1916,
+    "source_body_sha256": "0cd57045558e877d6ff769229535336e880a1005f18fbe7845e66827ce2e4f13"
+  },
+  "version": "1.0.0"
+}

@@ -22010,8 +22010,19 @@
       "sha256": "d10314ea7e0e5519eaef9063e247163797de6251edd350cd6c2134622c9ba9ce",
       "latest_receipt": "rar_c9d90604c9f6fe0e8d169ea25da2ea53437e56395f07d6559bedac6e61f02126",
       "updated_at": "2026-12-23T02:20:57.762437+00:00"
+    },
+    "@kody-w/the_lantern_agent": {
+      "status": "active",
+      "version": "1.0.0",
+      "quality_tier": "community",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "canonical_path": "agents/@kody-w/the_lantern_agent.py",
+      "sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
+      "latest_receipt": "rar_c5a22c41ec4415015d0e9eb317f068e4e94b2122a1d62b4fcba4081233d7c1dc",
+      "updated_at": "2026-12-24T23:11:16.980143+00:00"
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-23T02:20:57.762437+00:00"
+  "updated_at": "2026-12-24T23:11:16.980143+00:00"
 }

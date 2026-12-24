@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@kody-w/the_lantern_agent",
+  "applied_at": "2026-12-24T23:11:16.980143+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "",
   "base_lifecycle_sha256": "",
   "base_lifecycle_version": "",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-24T23:08:28Z",
   "publisher": "@kody-w",
   "reason": "",
+  "receipt": "rar_c5a22c41ec4415015d0e9eb317f068e4e94b2122a1d62b4fcba4081233d7c1dc",
   "repository_id": 1200565697,
   "request_id": "req_04c52fc37ae254a063e445d3",
   "revision_id": "c5a22c41ec4415015d0e9eb317f068e4e94b2122a1d62b4fcba4081233d7c1dc",
@@ -29,5 +35,5 @@
   "slug": "the_lantern_agent",
   "source_body_sha256": "0cd57045558e877d6ff769229535336e880a1005f18fbe7845e66827ce2e4f13",
   "source_url": "https://gist.githubusercontent.com/kody-w/511f01a9f6a7e40d4748cbfdbd95de94/raw/fc70a22faa50b8d7272c172093373f7ed3c58e56/the_lantern_agent.py",
-  "status": "pending_review"
+  "status": "applied"
 }

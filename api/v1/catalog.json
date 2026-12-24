@@ -1,8 +1,8 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-23T02:19:36Z",
-  "count": 390,
+  "generated": "2026-12-24T23:09:12Z",
+  "count": 391,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
     {
@@ -16344,6 +16344,52 @@
         "lines": 633,
         "size_kb": 32.0,
         "added_at": "2026-11-04T14:16:00Z"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "kody-w__the_lantern_agent",
+      "name": "@kody-w/the_lantern_agent",
+      "display_name": "The Lantern",
+      "description": "Sets up Blender on this computer and makes a 10 second horror film with sound.",
+      "version": "1.0.0",
+      "publisher": "@kody-w",
+      "author": "Kody Wildfeuer",
+      "category": "general",
+      "tags": [
+        "blender",
+        "film",
+        "3d",
+        "render",
+        "bootstrap"
+      ],
+      "quality_tier": "community",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@kody-w/the_lantern_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/the_lantern_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/the_lantern_agent.py",
+        "sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
+        "pages": "https://kody-w.github.io/RAR/agents/@kody-w/the_lantern_agent.py",
+        "version": {
+          "sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
+          "sha8": "612f00d5242d",
+          "path": "versions/@kody-w/the_lantern_agent/612f00d5242d.py"
+        }
+      },
+      "stats": {
+        "lines": 1288,
+        "size_kb": 55.0,
+        "added_at": null
       }
     },
     {

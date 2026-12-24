@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 458,
+  "count": 459,
   "cards": [
     {
       "card": "rar/2",
@@ -6279,6 +6279,24 @@
       },
       "seed_aliases": [
         "11417488533448439686"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "913566846097251540954",
+      "chant": "DRAWBRIDGE PRISM HUSK ORBIT FALCON JAG WANDERER",
+      "name": "@kody-w/the_lantern_agent",
+      "title": "The Lantern",
+      "what": "Sets up Blender on this computer and makes a 10 second horror film with sound.",
+      "by": "Kody Wildfeuer",
+      "version": "1.0.0",
+      "files": {
+        "agents/@kody-w/the_lantern_agent.py": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd"
+      },
+      "seed_aliases": [
+        "4847510999723027097"
       ],
       "verified": true
     },
