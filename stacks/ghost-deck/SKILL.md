@@ -14,6 +14,10 @@ AI, or you tomorrow, can pick up exactly where this stopped.
 `decks/flatmates-ledger/` (making something better) or `decks/missing-order/` (finding a bug). `before/` and `after/` hold the
 code so that you can compare; in your own job there is one folder that changes. Copy how the cards work, not their words.
 
+**Working on the Brainstem, the RAPP Trinity, an agent.py or OpenRappter?** Read its product deck first: `decks/brainstem/`,
+`decks/rapp-trinity/`, `decks/agent-py/` or `decks/openrappter/`. Name the promise your idea makes truer. If there is none, say so and leave the
+idea out. A promise that is broken today comes before anything new.
+
 **Look, doubt, build, prove.** There is also a game, for a person who would like to play or watch. You don't need it.
 
 **Is this job big enough?** If you can read all of the code in one go, do the job without a deck. In our trials on tools of

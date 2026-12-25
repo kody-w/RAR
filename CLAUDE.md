@@ -6,6 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 RAR (RAPP Agent Registry) is the open agent registry for the [CommunityRAPP](https://github.com/kody-w/CommunityRAPP) ecosystem. It stores single-file Python agents under publisher namespaces and auto-generates a machine-readable `registry.json` index. It also ships a zero-dependency web store (`index.html`) that works offline from `file://`.
 
+## Before You Propose a Feature
+
+Four product decks say what each product promises: `stacks/ghost-deck/decks/brainstem/`, `rapp-trinity/`, `agent-py/` and `openrappter/` (each a `deck.json`; [as pages](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html)). Name the promise your idea makes truer. If there is none, leave the idea out. Promises broken today come first.
+
 ## Build & Test Commands
 
 ```bash

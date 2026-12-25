@@ -1,0 +1,595 @@
+{
+ "deck": "ghost-deck/1",
+ "by": "Rappter",
+ "license": "MIT",
+ "made": "2026-12-25",
+ "hand_name": "Before you add anything",
+ "hand_line": "Take an idea through these, early to late. Most ideas should end at an early one.",
+ "title": "The RAPP Trinity",
+ "mark": "🔱",
+ "product": {
+  "line": "An engine, a standard and a catalog. Three things only.",
+  "who": "People whose AI has to work with an AI they've never met, and everybody who builds for them.",
+  "promise": "Two strangers' AIs can work together, and nobody is in charge."
+ },
+ "about": "Three parts that make many separate AIs into something that works together: the Brainstem runs an AI, rapp/1 says how AIs talk and prove what they are, and RAR is the catalog where their skills are shared. This deck is about the three together. The Brainstem alone has its own.",
+ "head": "What the RAPP Trinity promises",
+ "final": "Nobody in Charge",
+ "lead": "Each card here is a promise to a person, not a feature. An idea belongs in this product when it makes one of these promises truer. If it touches none of them, leave it out. Here the product is what happens between the parts, so a card about one part alone belongs in another deck.",
+ "groups": [
+  {
+   "id": "breaks",
+   "name": "Promises it breaks today",
+   "line": "Mend these before anything new."
+  },
+  {
+   "id": "open",
+   "name": "Promises nobody has proven",
+   "line": "They may well be true. Somebody has to go and see."
+  },
+  {
+   "id": "keeps",
+   "name": "Promises it keeps",
+   "line": "Tried on the real thing, with the proof beside each. New work must not cost one of these."
+  }
+ ],
+ "left_out": [
+  "A fourth part. The standard's own decision log says three things only, and everything else is built on top.",
+  "A boss. Nobody approves who may take part.",
+  "A central computer that must be running, or an account with us.",
+  "Changing the engine for one use. The change goes beside it.",
+  "Deciding which AI is best."
+ ],
+ "parts": [
+  {
+   "id": "engine",
+   "name": "The Engine",
+   "mark": "⚙️",
+   "size": 3,
+   "what": "Is it the same one everywhere?"
+  },
+  {
+   "id": "standard",
+   "name": "The Standard",
+   "mark": "📐",
+   "size": 4,
+   "what": "Can somebody follow it without asking you?"
+  },
+  {
+   "id": "catalog",
+   "name": "The Catalog",
+   "mark": "🗂️",
+   "size": 4,
+   "what": "Is what it lists what you get?"
+  },
+  {
+   "id": "between",
+   "name": "In Between",
+   "mark": "🪢",
+   "size": 5,
+   "what": "Each part works. Do they work with each other?"
+  }
+ ],
+ "missing": [
+  [
+   "Does an address that somebody saved in November still lead to the right skill?",
+   "Yes. The bundles were moved back the same day, and An Old Link Still Works is now a card of its own."
+  ],
+  [
+   "How does a harmful skill leave, when an address must never go?",
+   "Its address stays, and it is taken out of the list, so nobody finds it by looking. What the old address then hands out has not been tried."
+  ],
+  [
+   "With one engine everywhere, a fault in it is in every copy. How would a repair get there?",
+   "Only by an update that each owner chooses. That is a card in the Brainstem's deck, “An Update Costs You Nothing”."
+  ]
+ ],
+ "improve": [
+  {
+   "id": "clean-machine",
+   "name": "Checked on a Clean Computer",
+   "mark": "🧼",
+   "part": "standard",
+   "who": "breaks",
+   "size": 2,
+   "harm": 3,
+   "wrong": "The standard says its check needs Python and nothing else. On a clean computer it stops with an error, because one of its tests wants an extra package.",
+   "better": "Anybody can check the standard for themselves in a minute.",
+   "fix": "The test that needs the package says it was skipped, and why, and the rest still counts. Don't add an install step.",
+   "test": "On a computer with only Python, the check ends without an error and says what it skipped. In the project's own check, which has the package, nothing is skipped.",
+   "place": "rapp-1: conformance.py, line 507, and test_rapp_succession.py",
+   "ghost": [
+    [
+     "If the test is skipped everywhere, who would know that it's broken?",
+     "It has to run somewhere, so the project's own check keeps the package and must not skip."
+    ]
+   ]
+  },
+  {
+   "id": "weekly-check",
+   "name": "The Weekly Look Is Green",
+   "mark": "📆",
+   "part": "standard",
+   "who": "breaks",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Every week the standard is held against what is really published. It has been red since 7 December 2026: that package is missing there too, so for three weeks nothing was compared.",
+   "better": "If the parts drift apart, somebody knows within a week.",
+   "fix": "Mend the start of the check first, and only then read what it says.",
+   "test": "Two weeks in a row it runs to the end and says how many files it compared, out of how many. A file changed on purpose says “differs”, a missing package says “couldn't look”, and the one person named on the card answers either within a day.",
+   "place": "rapp-1: Estate watch, issue 88",
+   "ghost": [
+    [
+     "Who is told, and can they see whether it means “something differs” or “I couldn't look”?",
+     "It opens one report with the same title for both, and nobody acted on it for three weeks. The two now need different words."
+    ],
+    [
+     "If it could fetch only some of the files, does it go green?",
+     "The card didn't say. It now has to give both numbers."
+    ]
+   ]
+  },
+  {
+   "id": "true-count",
+   "name": "The Catalog Counts Itself Right",
+   "mark": "🔢",
+   "part": "catalog",
+   "who": "breaks",
+   "size": 1,
+   "harm": 2,
+   "wrong": "The catalog's front page says 1,798 agents, 12 publishers and 24 categories. Its own list says 391, 11 and 14.",
+   "better": "The first number a stranger reads is true.",
+   "fix": "Take the numbers off the page, or let the list write them. One place, not two.",
+   "test": "Add two agents seconds apart. The page, the list and the files themselves give one number, or say plainly what each counts.",
+   "place": "RAR: README.md, line 12, beside registry.json",
+   "ghost": [
+    [
+     "If a build is lost, both could be wrong together.",
+     "True. The test now counts the files themselves too."
+    ],
+    [
+     "The lost build came from two changes seconds apart. Why test a minute apart?",
+     "No good reason. Seconds it is."
+    ]
+   ]
+  },
+  {
+   "id": "tells-broken",
+   "name": "It Can Tell a Broken Engine",
+   "mark": "🔬",
+   "part": "between",
+   "who": "open",
+   "size": 4,
+   "harm": 2,
+   "wrong": "The standard has a test for engines. When 16 engines were broken on purpose, it caught 13. One it let through ignored who the owner said the AI was.",
+   "better": "“It follows the standard” means something.",
+   "fix": "Let the test look at the three things it missed. Don't add rules to the standard.",
+   "test": "All 16 broken engines are caught, and so are three of four new ones broken by somebody who hasn't seen the test. The real one still passes everything.",
+   "place": "rapp-1: conformance/grail/README.md, “Does the suite have teeth?”",
+   "ghost": [
+    [
+     "Would it catch a 17th engine, broken in a new way?",
+     "Not known. Somebody who hasn't seen the test now breaks four more."
+    ]
+   ]
+  },
+  {
+   "id": "second-maker",
+   "name": "Somebody Else Builds One",
+   "mark": "🧑‍🔧",
+   "part": "standard",
+   "who": "open",
+   "size": 5,
+   "harm": 3,
+   "wrong": "The one other engine known to pass was made by an AI that worked for the people who wrote the standard.",
+   "better": "A stranger can build one that fits, and never needs to talk to us.",
+   "fix": "Do It Can Tell a Broken Engine first. Then give the page to somebody and answer nothing. Each question they would have asked is a hole in the page.",
+   "test": "Somebody outside builds an engine from the page alone, and it answers all 25 cases as the real one does.",
+   "place": "rapp-1: SPEC.md, the part called The Wire",
+   "ghost": [
+    [
+     "If an engine that ignores its owner can pass, what does 25 of 25 prove?",
+     "Less than it says. It Can Tell a Broken Engine has to be done first."
+    ]
+   ]
+  },
+  {
+   "id": "hand-to-hand",
+   "name": "From My Hands to Yours",
+   "mark": "🤲",
+   "part": "between",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Making a skill, listing it, finding it and using it cross all three parts. Nobody has timed two real people doing it.",
+   "better": "What one person makes in the morning, a stranger uses that afternoon.",
+   "fix": "Take out a step before you explain a step, but never the look at who made it and its fingerprint.",
+   "test": "One person publishes a skill, another who doesn't know them, and is told only of a need, finds and uses it the same day. Neither asks for help.",
+   "place": "RAR's submit page to another person's Brainstem",
+   "ghost": [
+    [
+     "Will the second person be told that the skill exists?",
+     "No. That is the point of the test now: they start from what they need."
+    ],
+    [
+     "Which step may not be taken out?",
+     "The one where you see who made it and whether the fingerprint matches."
+    ]
+   ]
+  },
+  {
+   "id": "one-breath",
+   "name": "Three Names in One Breath",
+   "mark": "🌬️",
+   "part": "between",
+   "who": "open",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Brainstem, rapp/1, RAR, grail: a new person meets four names before one use.",
+   "better": "Anybody can say what the three are for.",
+   "fix": "One sentence on all three front pages, the same one, and “grail” stays in the back rooms. No new name, ever.",
+   "test": "Five people read the sentence once. Four can say what each of the three does, and none asks what a fourth name means.",
+   "place": "The first screen of all three repositories",
+   "ghost": [
+    [
+     "What happens to “grail”? The test only asks about three.",
+     "It is a second name for the Brainstem's engine. On the front pages it now goes, and the test asks."
+    ]
+   ]
+  },
+  {
+   "id": "strangers",
+   "name": "Strangers Can Work Together",
+   "mark": "🤝",
+   "part": "between",
+   "who": "keeps",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Without this there are three projects, not one product.",
+   "better": "An AI can ask another it has never met, and get an answer.",
+   "fix": "One way to talk, for everybody. A second way needs to be impossible to do in the first.",
+   "test": "Start two separate Brainstems. One asks the other, which uses a skill from the catalog that the first doesn't have.",
+   "place": "Two Brainstems, talking through /chat",
+   "done": {
+    "proof": "Two separate copies on one computer: the first asked, the second used a file fresh from the catalog, and the answer came back. The AI's words were stand-ins. Two people's computers haven't been tried.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "fingerprints",
+   "name": "You Get What Was Listed",
+   "mark": "🫆",
+   "part": "catalog",
+   "who": "keeps",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Without this, a skill from a stranger is a gamble.",
+   "better": "Every listed file has a fingerprint, and it matches.",
+   "fix": "Anything new in the catalog gets a fingerprint before it gets a picture.",
+   "test": "Work out the fingerprint of every listed file, and compare.",
+   "place": "RAR: registry.json beside the agents folder",
+   "done": {
+    "proof": "389 of 389 files matched. Two more entries are placeholders for private agents, with no file to compare.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "old-links",
+   "name": "An Old Link Still Works",
+   "mark": "🔗",
+   "part": "catalog",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, whatever people built on the catalog breaks behind their backs.",
+   "better": "Once an address is published, it opens for good.",
+   "fix": "Add, never move. A better place for a file is not worth one broken link.",
+   "test": "Open every address the catalog ever published.",
+   "place": "RAR: state/published_paths.json beside the agents folder",
+   "done": {
+    "proof": "All 2,020 agent addresses ever published are still there, the oldest from April 2026. The check looks for a file, not for what the file says.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "one-engine",
+   "name": "One Engine, Everywhere",
+   "mark": "⚙️",
+   "part": "engine",
+   "who": "keeps",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Without this, “works on mine” means nothing.",
+   "better": "The engine you install is the one the standard names, byte for byte.",
+   "fix": "Improve around it. A changed engine is a different engine, and has to say so.",
+   "test": "Compare the public engine with the one the standard names.",
+   "place": "rapp-1: conformance/grail/kernel.json",
+   "done": {
+    "proof": "The two are the same, byte for byte. So is the one inside the Brainstem that runs in a browser tab.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "stands-alone",
+   "name": "Leave Any One Out",
+   "mark": "🧍",
+   "part": "between",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, one part going away takes the others with it.",
+   "better": "Each part is whole without the other two.",
+   "fix": "A part may use the one below it. It never needs the one above.",
+   "test": "Use each one with the other two out of reach.",
+   "place": "All three",
+   "done": {
+    "proof": "The Brainstem started, chatted and used a skill without looking for either of the others. The standard's first example ran with Python alone. The catalog is plain files.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "day-old-idea",
+   "name": "One Day Old, and Already Law",
+   "mark": "🐣",
+   "size": 6,
+   "effect": "drop",
+   "what": "An experiment becomes part of the standard before anybody has used it.",
+   "seen": "5 November 2026: a day-old experiment had been written into the standard and had to be pulled back out. The rule “three things only” comes from that day."
+  },
+  {
+   "id": "empty-shelves",
+   "name": "Ninety-Five Empty Shelves",
+   "mark": "🪹",
+   "size": 5,
+   "effect": "grow",
+   "what": "The list is longer than the shop.",
+   "seen": "29 November 2026: the catalog's first real run listed 95 entries whose files had never been saved. The rehearsal had passed, because it skipped that step."
+  },
+  {
+   "id": "moved-overnight",
+   "name": "Everybody Moved House",
+   "mark": "📦",
+   "size": 6,
+   "effect": "ask3",
+   "what": "One more thing on the shelf, and every address after it changes.",
+   "seen": "29 November 2026: adding 150 skills moved 202 of 247 published bundles, and their addresses broke. They were moved back the same day."
+  },
+  {
+   "id": "same-second",
+   "name": "Two at the Same Time",
+   "mark": "🚦",
+   "size": 3,
+   "effect": "nap",
+   "what": "Both were right, and one of them vanished.",
+   "seen": "29 November 2026: two changes went in seconds apart. Each started the catalog's build, and the second one's was lost."
+  },
+  {
+   "id": "says-both",
+   "name": "It Said Both",
+   "mark": "🪞",
+   "size": 3,
+   "effect": "ask",
+   "what": "Two builders read the same page and build two different things.",
+   "seen": "4 August 2026: one chapter of the standard said an identity is worked out from its content. Another chapter forbade exactly that."
+  },
+  {
+   "id": "cannot-leave",
+   "name": "Nothing Could Leave",
+   "mark": "🚪",
+   "size": 4,
+   "effect": "tired",
+   "what": "Two rules, each sensible, that can't both be followed.",
+   "seen": "28 August 2026: one rule said how to remove an agent, another that a published address must never go. Every removal was refused."
+  },
+  {
+   "id": "red-for-weeks",
+   "name": "Red for Three Weeks",
+   "mark": "🚨",
+   "size": 4,
+   "effect": "focus",
+   "what": "An alarm everybody has learned to walk past.",
+   "seen": "7, 15 and 21 December 2026: the weekly look failed each time, for the same missing package, and stayed that way."
+  }
+ ],
+ "hand": [
+  {
+   "in": "m-goal-card",
+   "id": "tr-two-strangers",
+   "name": "Picture Two Strangers",
+   "mark": "👥",
+   "what": "Every idea starts with two people who've never met.",
+   "play": "say what each of them does, and what neither has to know"
+  },
+  {
+   "in": "m-look-up",
+   "id": "tr-three-only",
+   "name": "Three Things Only",
+   "mark": "🔱",
+   "what": "Is this the engine, the standard or the catalog?",
+   "play": "name the one part it belongs to; if none, it goes on top"
+  },
+  {
+   "in": "s-tracker",
+   "id": "tr-already-can",
+   "name": "It's Already in There",
+   "mark": "📗",
+   "what": "The standard has been here before you.",
+   "play": "search SPEC.md for the need, not for your word for it"
+  },
+  {
+   "in": "s-drift",
+   "id": "tr-who-asks",
+   "name": "Who Has to Ask Whom?",
+   "mark": "🙋",
+   "what": "The best number of people to ask is none.",
+   "play": "count the yeses somebody needs before they can start"
+  },
+  {
+   "in": "m-person-can",
+   "id": "tr-both-can",
+   "name": "“Now We Can…”",
+   "mark": "🗯️",
+   "what": "Progress here takes two.",
+   "play": "finish it for both: “since today, the two of us can…”"
+  },
+  {
+   "in": "s-threads",
+   "id": "tr-old-name",
+   "name": "Use the Old Word",
+   "mark": "🏷️",
+   "what": "A new name is a cost that everybody pays.",
+   "play": "say it with the words already on the three front pages"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "tr-same-to-both",
+   "name": "Same Question, Both Ends",
+   "mark": "🔁",
+   "what": "Ask it of the one who sends and the one who receives.",
+   "play": "ask both ends the same thing, and compare"
+  },
+  {
+   "in": "m-fence",
+   "id": "tr-who-sees",
+   "name": "Who Else Would See?",
+   "mark": "🫣",
+   "what": "The catalog and the standard are read by everybody.",
+   "play": "read the change as a stranger, looking for names and secrets"
+  },
+  {
+   "in": "m-contract",
+   "id": "tr-smallest",
+   "name": "The Smallest Rule",
+   "mark": "📏",
+   "what": "Every rule is work for people you'll never meet.",
+   "play": "cut the rule in half, and see who still gets it wrong"
+  },
+  {
+   "in": "s-scout",
+   "id": "tr-old-addresses",
+   "name": "Who Kept the Old Link?",
+   "mark": "🔗",
+   "what": "Somebody did.",
+   "play": "open ten addresses from last year"
+  },
+  {
+   "in": "s-look",
+   "id": "tr-go-between",
+   "name": "Look at the Gap",
+   "mark": "🔭",
+   "what": "Trouble lives between the parts.",
+   "play": "follow one file from its maker to somebody else's answer"
+  },
+  {
+   "in": "m-read-all",
+   "id": "tr-read-three",
+   "name": "Read All Three Fronts",
+   "mark": "📚",
+   "what": "A new person will, in some order.",
+   "play": "read the three front pages as if they were one"
+  },
+  {
+   "in": "s-workbench",
+   "id": "tr-on-top",
+   "name": "Build It on Top",
+   "mark": "🏗️",
+   "what": "On top, it can be wrong without hurting anybody.",
+   "play": "make it work outside the three first"
+  },
+  {
+   "in": "m-one-stays",
+   "id": "tr-one-place",
+   "name": "Say It Once",
+   "mark": "☝️",
+   "what": "Two places that say the same will one day differ.",
+   "play": "delete the copy, and point at the other"
+  },
+  {
+   "in": "s-judge",
+   "id": "tr-second-engine",
+   "name": "Try the Other Engine",
+   "mark": "🔧",
+   "what": "If only ours can do it, it isn't a standard.",
+   "play": "python3 conformance/grail/run.py --candidate …"
+  },
+  {
+   "in": "s-parallel",
+   "id": "tr-pull-one",
+   "name": "Pull One Out",
+   "mark": "🧍",
+   "what": "Take each part away in turn. What stops?",
+   "play": "try it with the catalog gone, then with the standard gone"
+  },
+  {
+   "in": "s-learn",
+   "id": "tr-let-it-age",
+   "name": "Let It Get Old First",
+   "mark": "🍷",
+   "what": "A day-old idea isn't a rule.",
+   "play": "use it for a month outside the standard, by two people"
+  },
+  {
+   "in": "s-gate",
+   "id": "tr-broken-on-purpose",
+   "name": "Break One on Purpose",
+   "mark": "🔨",
+   "what": "A check that never fails checks nothing.",
+   "play": "change one byte, and see who notices"
+  },
+  {
+   "in": "s-receipts",
+   "id": "tr-fingerprint",
+   "name": "Show the Fingerprint",
+   "mark": "🫆",
+   "what": "Don't trust; compare.",
+   "play": "python3 prove.py"
+  },
+  {
+   "in": "m-again",
+   "id": "tr-everyone-again",
+   "name": "Everybody Again",
+   "mark": "♻️",
+   "what": "One change, three parts, all their checks.",
+   "play": "run the checks of all three, not only of the one you touched"
+  },
+  {
+   "in": "s-swarm",
+   "id": "tr-no-questions",
+   "name": "Answer No Questions",
+   "mark": "🤐",
+   "what": "You won't be there when they read it.",
+   "play": "give somebody the page and write down what they ask"
+  },
+  {
+   "in": "m-show",
+   "id": "tr-afternoon",
+   "name": "By This Afternoon",
+   "mark": "🌇",
+   "what": "Maker in the morning, user after lunch.",
+   "play": "time two real people, from “made it” to “used it”"
+  },
+  {
+   "in": "s-lock",
+   "id": "tr-freeze",
+   "name": "Now It Can't Change",
+   "mark": "🧊",
+   "what": "Others have built on it.",
+   "play": "name the version, and never edit it again"
+  },
+  {
+   "in": "m-used",
+   "id": "tr-without-us",
+   "name": "It Works Without Us",
+   "mark": "🌍",
+   "what": "The day nobody asks us anything.",
+   "play": "find one use of it that we had no part in"
+  }
+ ]
+}
