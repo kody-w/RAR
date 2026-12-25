@@ -48,9 +48,15 @@ early to late. An idea that makes no promise truer is left out.
 it are stand-ins, and promises that need people aren't tried. In the matches, one AI spoke for the product from what is on
 the cards, and another was Ghost.
 
-**Another, written as promises:** `match.html?deck=ai-raptr-product` holds the ten promises of [AI Raptr](https://airaptr.com/), one of them
-locked. It isn't a list of work. Every new idea is held up to it, and an idea that keeps no promise waits. The one page to read is
-[PRODUCT.md](decks/ai-raptr-product/PRODUCT.md). All ten cards are still open: each needs its test passed on a real phone.
+**From the person down:** [AI Raptr](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=ai-raptr-product) is ten promises, one of them
+locked. All are still open: each needs its test passed on a real phone. The page to read is [PRODUCT.md](decks/ai-raptr-product/PRODUCT.md).
+[The full stack](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=full-stack) goes from AI Raptr through OpenRappter, the Brainstem and
+agent.py to RAPP, and holds only what happens between them. [STACK.md](decks/full-stack/STACK.md) says which one an idea belongs in.
+
+**Play against another product:** in `match.html?deck=tolan-rival` Ghost holds what Tolan, another app, does well, each card with its public page
+and the day it was read. They stand in the place of the deck's own mistakes. For your own, make a folder with a `rival.json`: `rival` is its name, `against` is
+the path to your deck, and `strengths` are the cards. Then `check`, `attack`, `deal`, `day` and `page` as always. Your deck is only read. Write
+what the rival does *well*: its weak places teach you nothing. Never copy its pictures or words.
 
 ## Make your own by hand
 

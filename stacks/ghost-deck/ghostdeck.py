@@ -29,7 +29,15 @@ EFFECT = {"nap": "One of your helpers sits out next turn.", "ask": "One thing to
           "tired": "All your helpers lose a day.", "focus": "You have 2 less Focus next turn.", "send": "Your strongest helper goes back to your hand.", "napall": "All your helpers sit out next turn.", "trust": "You lose 3 Trust at once."}
 PRIVATE = [(r"/Users/\w+|/home/\w+|C:\\\\Users", "a folder with somebody's name"), (r"[\w.+-]+@[\w-]+\.\w{2,}", "an email address"), (r"\b(gh[opusr]_\w{8,}|sk-[\w-]{12,}|AKIA\w{12,}|xox[bp]-\w+)|Bearer \w+|-----BEGIN", "a key"), (r"\b(localhost|127\.0\.0\.1|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+)\b", "an address inside a home or office")]
 def put(p, x): t = p.with_suffix(p.suffix + ".part"); t.write_text(x if isinstance(x, str) else json.dumps(x, ensure_ascii=False, indent=1), encoding="utf-8"); os.replace(t, p)
-def read(d): return read_(json.loads((d / "deck.json").read_text(encoding="utf-8")))
+def read(d): return against(d) if (d / "rival.json").is_file() else read_(json.loads((d / "deck.json").read_text(encoding="utf-8")))
+def against(d):
+    """Another product's strengths, played by Ghost against the deck named in "against". The deck itself is only read, never changed."""
+    r = json.loads((d / "rival.json").read_text(encoding="utf-8")); k = read_(json.loads(((d / r["against"]).resolve() / "deck.json").read_text(encoding="utf-8"))); it = r["rival"]
+    for c in r["strengths"]:
+        if not str(c.get("source", "")).startswith("https://") or not re.fullmatch(r"\d{4}-\d\d-\d\d", str(c.get("read", ""))): raise SystemExit(f"{c.get('name')}: a rival's card needs a public source (https) and the day it was read")
+    for c in k["improve"]: c["ghost"] = r.get("asked", {}).get(c["id"], [])   # what this rival made us look at, not what was asked before
+    k.pop("made", None); return {**k, "title": f"{k['title'].split(',')[0]} against {it}", "foe": it, "about": r["about"], "cap": r.get("cap", ""), "head": r.get("head", ""), "lead": r.get("lead", ""), "left_out": r.get("left_out", []), "missing": r.get("missing", []),
+            "mistakes": [{**c, "seen": f"{c['seen']} Read {c['read']}: {c['source']}"} for c in r["strengths"]]}
 def read_(k):   # parts and effects are only for the game, so a deck may leave them out
     k["parts"] = k.get("parts") or [{"id": "all", "name": "The whole thing", "size": 3, "what": k.get("about") or "Everything here."}]
     for c in k.get("improve", []): c.setdefault("part", k["parts"][0]["id"])
@@ -58,7 +66,7 @@ def wrong(k):
         ids.add(c.get("id")); bad += [f"{who}: say its {m}." for m in ("name", "what") if not str(c.get(m, "")).strip()]
     if sum(slots[i]["copies"] for i in taken if i in slots) > 30: bad.append("your hand: at least 10 of the 40 cards stay starter cards")
     return bad
-def private(d): t = "\n".join(p.read_text(encoding="utf-8", errors="replace") for p in sorted(d.glob("*.json")) if p.name in ("deck.json", "match.json")); return [f"{w}: {m.group(0)[:40]}" for r, w in PRIVATE for m in re.finditer(r, t)][:12]
+def private(d): t = "\n".join(p.read_text(encoding="utf-8", errors="replace") for p in sorted(d.glob("*.json")) if p.name in ("deck.json", "match.json", "rival.json")); return [f"{w}: {m.group(0)[:40]}" for r, w in PRIVATE for m in re.finditer(r, t)][:12]
 def node(*a): return json.loads(subprocess.run(["node", str(H / "table.js"), *map(str, a)], capture_output=True, text=True, check=True).stdout)
 def hand(k):
     """Forty cards. A card of the deck's own takes over the numbers of the starter card it names, so no deck gets stronger by wishing."""
@@ -94,9 +102,9 @@ def attack(d, k):
     todo = [c for c in k["improve"] if not c.get("done") and not c.get("cleared")]
     shut = [c for c in k["improve"] if c not in todo]
     if not os.environ.get("GHOST_CMD"): print("Ghost has no voice yet. Set GHOST_CMD, or do this part by hand: see SKILL.md."); return 1
-    out = ask(f"""You are Ghost. Somebody wants to improve a project and wrote these cards. Your job is to doubt, not to help. For each card, ask the one question most likely to show that the fix is wrong or incomplete, or that the test could pass while the thing is still broken. Look for what they have not looked at: other places with the same fault, what is already saved, two things at once, what happens halfway. Never repeat a question that was answered. Never make up facts: you only know what is written here. If a card is sound, say so.
+    foe = k.get("foe"); out = ask((f"Today you speak for a rival product, {foe}. For each card, ask the one question that somebody who already has {foe} would ask, and that this card can't answer yet. Be fair to both, and claim nothing about either that is not written here.\n" if foe else "") + f"""You are Ghost. Somebody wants to improve a project and wrote these cards. Your job is to doubt, not to help. For each card, ask the one question most likely to show that the fix is wrong or incomplete, or that the test could pass while the thing is still broken. Look for what they have not looked at: other places with the same fault, what is already saved, two things at once, what happens halfway. Never repeat a question that was answered. Never make up facts: you only know what is written here. If a card is sound, say so.
 The project: {k['title']}. {k.get('about', '')}
-Mistakes that really happened: """ + " ".join(f"{m['name']}: {m['seen']}" for m in k["mistakes"]) + "\nLeft out on purpose: " + " ".join(k.get("left_out", [])) + "\n\n" + "\n".join(f"[{c['id']}] {c['name']}. Wrong: {c['wrong']} Fix: {c['fix']} Place: {c['place']} Done when: {c['test']}{known(c)}" for c in todo) + ("\n\nClosed already. Look for what these changes could have broken, together or alone:\n" + "\n".join(f"{c['name']}. " + (f"Not guilty: {c['cleared']}" if c.get("cleared") else f"Changed: {c['fix']} Proof: {(c.get('done') or {}).get('proof', '')}{known(c)}") for c in shut) if shut else "") + "".join(f"\n[missing] You asked: {q} They looked and found: {a}" for q, a in k.get("missing", [])) + "\n\nAnswer with one line for each open card (not the closed ones), starting with its id in square brackets. Then one last line, [missing], naming what no card looks at, or what the closed changes may have broken.")
+""" + (f"What {foe} does well: " if foe else "Mistakes that really happened: ") + " ".join(f"{m['name']}: {m['seen']}" for m in k["mistakes"]) + "\nLeft out on purpose: " + " ".join(k.get("left_out", [])) + "\n\n" + "\n".join(f"[{c['id']}] {c['name']}. Wrong: {c['wrong']} Fix: {c['fix']} Place: {c['place']} Done when: {c['test']}{known(c)}" for c in todo) + ("\n\nClosed already. Look for what these changes could have broken, together or alone:\n" + "\n".join(f"{c['name']}. " + (f"Not guilty: {c['cleared']}" if c.get("cleared") else f"Changed: {c['fix']} Proof: {(c.get('done') or {}).get('proof', '')}{known(c)}") for c in shut) if shut else "") + "".join(f"\n[missing] You asked: {q} They looked and found: {a}" for q, a in k.get("missing", [])) + "\n\nAnswer with one line for each open card (not the closed ones), starting with its id in square brackets. Then one last line, [missing], naming what no card looks at, or what the closed changes may have broken.")
     (d / "play").mkdir(exist_ok=True); n = 1 + len(list((d / "play").glob("attack-*.txt"))); put(d / "play" / f"attack-{n}.txt", out); print(out); lost = [c["id"] for c in todo if f"[{c['id']}]" not in out]; print("\nNow look at each one yourself, and keep what you found with doubt." + (" He said nothing about: " + ", ".join(lost) if lost else "")); return 0
 def ghost(k, D, now, ev, words, talk):
     if not os.environ.get("GHOST_CMD"): return "", None
@@ -104,6 +112,7 @@ def ghost(k, D, now, ev, words, talk):
     did = "\n".join(f"They answered “{nm(e['card'])}”. The trouble: {I[e['card']]['wrong']} Their fix: {I[e['card']]['fix']} Done when: {I[e['card']]['test']}{known(I[e['card']])}" for e in ev if e["t"] == "answered" and e["card"] in I) or "They only prepared today."
     hand = "\n".join(f"- {nm(i)} (costs {C[i]['cost']}): {C[i]['what']} {C[i].get('seen', '')}" for i in now["foe"]) or "nothing"
     say = f"{RULES}\n\nThe project: {k['title']}. {k.get('about', '')}\nDay {now['d']} of {D['days']}. Your focus today: {now['ghostFocus']}. Room on the table: {now['room']}. Their Trust: {now['t']} of {D['trust']}.\n\nYour hand:\n{hand}\n\nSaid before:\n" + "\n".join(f"{t['who']}: {t['text']}" for t in talk[-5:-1]) + f"\n\nWhat they did today:\n{did}\n\nThey say: {words}"
+    if k.get("foe"): say = say.replace("You hold the parts nobody has cleared up and the mistakes that really happened.", f"Today you play for a rival, {k['foe']}. You hold the parts nobody has cleared up and what {k['foe']} does well, from public pages. Ask why somebody would not simply choose {k['foe']}. Be fair to both. Claim nothing about either that is not written here.")
     said, _, line = ask(say).rpartition("PLAY:"); said = said or line; left, picks = now["ghostFocus"], []
     for i in dict.fromkeys(now["foe"]):   # only what he holds, can pay for and has room for
         if nm(i).lower() in line.lower() and C[i]["cost"] <= left and len(picks) < now["room"]: picks.append(i); left -= C[i]["cost"]
@@ -131,6 +140,7 @@ def main(a):
     if do == "build": return build(d, a[2:])
     k = read(d); p = d / "play"; bad = [] if do == "slip" else wrong(k)
     if bad: print("Not ready to play:\n- " + "\n- ".join(bad)); return 1
+    if k.get("foe") and do not in ("check", "fair", "attack", "deal", "day", "page"): print("A rival's folder is only for playing. Change the deck it plays against, or its rival.json."); return 1
     if do == "check":
         leak = private(d) if "--public" in a else []
         if leak: print("Not ready to share. It holds:\n- " + "\n- ".join(leak)); return 1
@@ -216,12 +226,13 @@ def page(d, k, D, talk, S):
             elif t == "drain": st = {**st, "t": st["t"] - e["hit"]}; add("drain", hit=e["hit"])
             elif t == "fx": add("fx", card=e["card"], text=e["text"])
             elif t == "over": st = s; add("over")
-    X = {"need": "To improve", "variant": "Part", "pitfall": "Mistake", "build": "The project", "move": "Way of working", "basic": "Helper"}; o = S[-1]["over"] or {}
+    X = {"need": "To improve", "variant": "Part", "pitfall": f"What {k['foe']} does well" if k.get("foe") else "Mistake", "build": "The project", "move": "Way of working", "basic": "Helper"}; o = S[-1]["over"] or {}
     out = {"match": "ghost-deck-match/1", "id": d.name, "title": k["title"], "by": k.get("by", ""), "cap": k.get("cap") or f"{len(k['improve'])} things to improve", "intro": k.get("about", ""), "trust": D["trust"], "won": bool(o.get("won")), "end": f"Day {S[-1]['d']}, {S[-1]['t']} Trust left", "head": k.get("head") or f"{len(k['improve'])} things to improve", "lead": k.get("lead", ""),
            "how": "The game chose which helper card hit what. The fixes and the words are the player's. Ghost's words are his own.", "groups": k.get("groups") or [{"id": w, "name": w.capitalize(), "line": ""} for w in dict.fromkeys(c["who"] for c in k["improve"])], "out": k.get("left_out", []),
            "cards": {i: {"n": c["name"], "m": c["mark"], "k": c["kind"], "w": c.get("weight"), "r": c.get("drain"), "p": c.get("power"), "t": c.get("seen") or c["what"], "x": X[c["kind"]]} for i, c in C.items()}, "states": states, "beats": beats, "needs": [{q: c.get(q) for q in ("id", "name", "mark", "who", "wrong", "better", "fix", "test", "place", "ghost", "done", "cleared")} for c in k["improve"]], "talk": talk}
     if k.get("made"): out["card"] = card_file(d)   # pressed and offered as a download, see deck-downloads.yml
-    if k.get("hand"): out["hand"] = {"name": k.get("hand_name") or "The hand", "line": k.get("hand_line") or "The cards this deck brings itself.", "cards": [{q: c.get(q, "") for q in ("name", "mark", "what", "play")} for c in k["hand"]]}
+    if k.get("foe"): out["hand"] = {"name": f"What {k['foe']} does well", "line": "The cards Ghost played, each from a public page.", "cards": [{"name": c["name"], "mark": c.get("mark", ""), "what": c["what"], "play": c["seen"]} for c in k["mistakes"]]}
+    elif k.get("hand"): out["hand"] = {"name": k.get("hand_name") or "The hand", "line": k.get("hand_line") or "The cards this deck brings itself.", "cards": [{q: c.get(q, "") for q in ("name", "mark", "what", "play")} for c in k["hand"]]}
     (d / "match.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"); print(f"{len(beats)} moments in {d.name}/match.json"); return 0
 AGENT = '''"""{name}: one thing to improve in {title}. It only tells; it changes nothing. Any Brainstem can load it."""
 import json

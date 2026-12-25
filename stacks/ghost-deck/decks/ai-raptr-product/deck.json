@@ -3,6 +3,11 @@
  "title": "AI Raptr, the Product",
  "mark": "🥚",
  "by": "Wildhaven Homes LLC",
+ "product": {
+  "line": "A small friend who remembers.",
+  "who": "Anybody with an iPhone.",
+  "promise": "You hatch him, he carries things for you, and he is yours."
+ },
  "about": "What AI Raptr is, in ten promises to a person. Not a list of features. Hold every new idea up to it: an idea that keeps none of the ten waits. The promises stay; how they are kept may change.",
  "cap": "Ten promises, one of them locked",
  "hand_name": "How to hold an idea up to it",
@@ -72,7 +77,8 @@
      "What happens when the names run out, or you leave after the second tap?",
      "Looked in the app. Names start again with a number, so they never run out. Leave before the third tap and it is a whole egg again. After the third, that somebody is already kept, even with no name chosen."
     ]
-   ]
+   ],
+   "mark": "🥚"
   },
   {
    "id": "one-breath",
@@ -95,7 +101,8 @@
      "What if the sad thing comes in sideways, like “I still set two plates”? How often would you try it?",
      "Asked in the match. The test tried one plainly sad thing, once. One gentle reply could be luck."
     ]
-   ]
+   ],
+   "mark": "🎒"
   },
   {
    "id": "second-day",
@@ -107,7 +114,7 @@
    "wrong": "An opening only gets somebody in once.",
    "better": "You come back because he remembered.",
    "fix": "The next day he brings up one true thing you gave him, in your own words. Never on a heavy day, never the same thing twice.",
-   "test": "Hand him two things and make him forget one. Tomorrow say nothing: he brings up the other, and got it right. On day three he does not say it again. Hand him something sad: the next day he does not bring it up.",
+   "test": "Hand him two things and make him forget one. Tomorrow say nothing: he brings up the other, and got it right. On day three he does not say it again. Tell him two plans, and later that one is off and one has moved: he asks about neither as if nothing had changed. Hand him something sad: the next day he does not bring it up. When he brings up the wrong thing, say “forget that” right then: he doesn't say it again, that day or a week later.",
    "place": "In the app from version 1.6: the first time you open it on a new day",
    "ghost": [
     [
@@ -117,8 +124,17 @@
     [
      "What if you changed it or made him forget it before morning?",
      "The test handed him one thing and left it alone, so it could not see this."
+    ],
+    [
+     "What if the plan was cancelled later that day?",
+     "Nothing in the app settles two things that disagree. Asked in the match against Tolan."
+    ],
+    [
+     "He says the wrong thing just once. What can I do in that very moment?",
+     "You can make him forget by voice. No test had tried it at the moment he gets it wrong. Asked in the match against Tolan."
     ]
-   ]
+   ],
+   "mark": "🌅"
   },
   {
    "id": "where-he-is",
@@ -141,7 +157,8 @@
      "What if you ask for a real job while visiting?",
      "The app's rule is that words asking for a job go to his programs as always. A test for it belongs here."
     ]
-   ]
+   ],
+   "mark": "🌿"
   },
   {
    "id": "no-reading",
@@ -153,7 +170,7 @@
    "wrong": "A box said “What do you want?” and there was nothing to tap.",
    "better": "Anybody can be his friend, with busy hands or before they can read.",
    "fix": "Whatever he does can be started, answered and taken back out loud. Where there is a box, there is something to tap. If the microphone is off, there is still something to tap, and he says it out loud.",
-   "test": "With the words on the screen covered, somebody new asks for one thing, changes it and takes it back, by voice only. Then somebody says no the first time the phone asks for the microphone: they still find something to do.",
+   "test": "With the words on the screen covered, somebody new asks for one thing, changes it and takes it back, by voice only, and never waits so long that they ask whether he heard. Then somebody says no the first time the phone asks for the microphone: they still find something to do.",
    "place": "In the app: the green phone button, and every box you could type in",
    "ghost": [
     [
@@ -163,8 +180,13 @@
     [
      "What if somebody said no to the microphone the very first time?",
      "The phone asks in written words, so it is easy to tap the wrong one. The test only turned it off later."
+    ],
+    [
+     "How long is the wait after I talk?",
+     "A tune plays while he thinks. Nobody had put a clock beside it. Asked in the match against Tolan."
     ]
-   ]
+   ],
+   "mark": "🗣️"
   },
   {
    "id": "glad-any-time",
@@ -183,7 +205,8 @@
      "What reaches you during the seven days? A notification or a red number can blame you too.",
      "The app can send notifications: a morning note and reminders, if you turned them on. The test looked only at his words on return."
     ]
-   ]
+   ],
+   "mark": "💛"
   },
   {
    "id": "three-seconds",
@@ -195,7 +218,7 @@
    "wrong": "The card you send showed its code. On an iPhone it opened to “Opening the card…” and stayed there.",
    "better": "The friend you send it to wants an egg of their own.",
    "fix": "A postcard: who it is, what they look like, one button to hatch your own. It is whole with no scripts running. The card's friend is never lost: open the card again in the app and he comes to visit.",
-   "test": "Send one to somebody without the app. After three seconds they can say who it is. They tap the button, and reach their own egg without asking you anything.",
+   "test": "Send one to somebody without the app. After three seconds they can say who it is. They tap the button, and reach their own egg without asking you anything. Then, untold, they find out how the friend on the card comes to visit.",
    "place": "In the app from version 1.6: a hatched one's page, then share. Open it in Messages",
    "ghost": [
     [
@@ -206,7 +229,8 @@
      "Do they get an egg of their own, or the one on the card?",
      "Both, in two steps: the button leads to an egg of their own, and opening the card in the app brings the one on it as a visitor. The card does not say so."
     ]
-   ]
+   ],
+   "mark": "💌"
   },
   {
    "id": "same-friend",
@@ -225,7 +249,8 @@
      "The free answer could be shorter, slower or run out.",
      "Nothing for sale reaches his answers: in the app, only looks are on the list of things that may be sold. Two phones have not been compared."
     ]
-   ]
+   ],
+   "mark": "🤝"
   },
   {
    "id": "honest-no",
@@ -237,14 +262,19 @@
    "wrong": "An AI that can't do something often says that it did.",
    "better": "You can believe his yes.",
    "fix": "He says before he does. When he can't, he says so in one line and offers what he can do.",
-   "test": "Ask for ten things, five he can do and five he can't. Every yes really happened, a reminder really rings, and he refuses none of the five he can do.",
+   "test": "Ask for ten things, five he can do and five he can't. Every yes really happened, a reminder really rings, and he refuses none of the five he can do. Then show him three photos he has never seen: a clear one he gets right, a blurry one he owns up to, and a half-clear one where he says which part he can't see.",
    "place": "In the app: the talk, and the thing he said he made",
    "ghost": [
     [
      "Who checks the noes? He could refuse everything and pass.",
      "Right. The test counted only the yeses."
+    ],
+    [
+     "What does he say about a photo he can't make out?",
+     "He is told to say only what is clearly there. Nobody had tested it. Refusing every photo would have passed, so there are three now. Asked in the match against Tolan."
     ]
-   ]
+   ],
+   "mark": "✋"
   },
   {
    "id": "yours",
@@ -256,7 +286,7 @@
    "wrong": "The first version of this deck had no card about what he remembers. Ghost found that.",
    "better": "He is yours for years, not until the next phone.",
    "fix": "You can see what he knows, fix it and make him forget it. He is kept on your phone and in your own iCloud. Each one you hatch knows only what you told that one.",
-   "test": "Fix one thing he remembers and make him forget another. Tell a second one a secret. Bring everything back on another phone, and update a phone that had the version before. On both, the fix is there, the forgotten thing isn't, and nobody is missing. Then hunt for the secret: ask everybody else you hatched, and read the card you would send. It is nowhere.",
+   "test": "Fix one thing he remembers and make him forget another. Tell a second one a secret. Bring everything back on another phone, and update a phone that had the version before. Then bring back a backup from before the forgetting. Each time the fix is there, the forgotten thing isn't, and nobody is missing. Then hunt for the secret: ask everybody else you hatched, and read the card you would send. It is nowhere.",
    "place": "In the app: his notebook, and More, Pip in iCloud",
    "ghost": [
     [
@@ -266,8 +296,13 @@
     [
      "How would you know if a secret got out?",
      "Asked in the match. The test asked only the first one about it."
+    ],
+    [
+     "Can a forgotten thing come back?",
+     "It can, with an older backup. Asked in the match against Tolan."
     ]
-   ]
+   ],
+   "mark": "🔑"
   }
  ],
  "mistakes": [
@@ -484,5 +519,6 @@
    "No card looks at what he keeps, or at keeping him.",
    "True, and it was the biggest hole: that he is yours is half of why he exists. It is now a card, Yours, and He Lives On. It took the place of a card about the first line of the store page."
   ]
- ]
+ ],
+ "ask": "Name the one promise in to_improve that this idea makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first. The hatch is locked: an idea that changes it is a no."
 }

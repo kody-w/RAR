@@ -33,6 +33,9 @@ A feature is how a promise is kept. It can be swapped for a better one, or taken
 **An example.** "Make the calculator nicer" keeps none of the ten, so it waits. "When you ask about the weeds, he talks about the weeds"
 keeps *He Knows Where He Is*.
 
+**Bigger than one app?** [The full stack](../full-stack/STACK.md) says which floor an idea belongs on, from AI Raptr down to RAPP.
+**Somebody already has another friend?** [The match against Tolan](../tolan-rival/rival.json) holds what Tolan does well. Some of the tests here are harder because of it.
+
 ## What this deck does not say
 - **It does not say that all ten hold today.** Each card stays open until its own test has been passed on a real phone. Some speak of version 1.6.
 - Every mistake in it happened while the app was being made, on the day it says.

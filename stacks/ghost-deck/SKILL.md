@@ -18,6 +18,11 @@ code so that you can compare; in your own job there is one folder that changes. 
 `decks/rapp-trinity/`, `decks/agent-py/` or `decks/openrappter/`. Name the promise your idea makes truer. If there is none, say so and leave the
 idea out. A promise that is broken today comes before anything new.
 
+**Working on AI Raptr, or unsure which layer an idea belongs in?** Read `decks/ai-raptr-product/PRODUCT.md`, or `decks/full-stack/STACK.md` for all five layers.
+
+**Is somebody already using another product?** Put what it does well in a `rival.json` (see `decks/tolan-rival/`), every card with a public page and the
+day you read it, and run `attack` on that folder. Look up each answer in the real thing, then put what you learned into your own deck's tests.
+
 **Look, doubt, build, prove.** There is also a game, for a person who would like to play or watch. You don't need it.
 
 **Is this job big enough?** If you can read all of the code in one go, do the job without a deck. In our trials on tools of
