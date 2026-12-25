@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -28,23 +28,23 @@
     },
     "decks/agent-py/deck.json": {
       "purpose": "The product deck of agent.py files: its promises, its limits, its past mistakes and 24 questions.",
-      "size": 20532,
-      "sha256": "150736e800f26b5ad3e7851dc0da6f2e70adbf64d4b5ce8b6cfb5d72a5d4d872"
+      "size": 20857,
+      "sha256": "76f0d38f221e8cc0971cada8c5d8644cedfeae428b3e0db13ddc8f0f17655605"
     },
     "decks/agent-py/match.json": {
       "purpose": "A match with the product deck of agent.py files, to watch.",
       "size": 76689,
-      "sha256": "98fba2d6d06d623ef2a5e59288269d1677237f8caab9730629d06adad0137cf2"
+      "sha256": "80fd27297e9735410965df9e270c21317ecc188d13c1bfd9caddb2b849ed935e"
     },
     "decks/brainstem/deck.json": {
       "purpose": "The product deck of the Brainstem: its promises, its limits, its past mistakes and 24 questions.",
-      "size": 22744,
-      "sha256": "a804df4266009dc9d17c05533db86bbbe3a2dbb0eb6189d52c95e191ea616c7f"
+      "size": 23069,
+      "sha256": "6081be74ee56e4b77220bb852e70d002c152874f916eda0c3d1058c2ca4ea24d"
     },
     "decks/brainstem/match.json": {
       "purpose": "A match with the product deck of the Brainstem, to watch.",
       "size": 91415,
-      "sha256": "e1d3aa0b3d05b47a4ffa05d93615eaba80bc1efc4d1ddb737ce252a8e6687247"
+      "sha256": "e5a9d107677628bdb22c2f0c584faf9d0433b61f9ffec451291f050151c437b8"
     },
     "decks/deck-builder/deck.json": {
       "purpose": "For new users: a playable deck whose cards are the steps of building your own.",
@@ -148,13 +148,13 @@
     },
     "decks/rapp-trinity/deck.json": {
       "purpose": "The product deck of the RAPP Trinity: its promises, its limits, its past mistakes and 24 questions.",
-      "size": 21502,
-      "sha256": "3391b28920a9add4766f61b7e4fb6c35642d01002b24167259fded9294f9a529"
+      "size": 21827,
+      "sha256": "29e353491a86b052098acf3f0f71968a89d52ff3469b914507ab7144826e6ae2"
     },
     "decks/rapp-trinity/match.json": {
       "purpose": "A match with the product deck of the RAPP Trinity, to watch.",
       "size": 64924,
-      "sha256": "b925021faa635dfb9b4683c2b757c69ea193d064a62cd74110bd19a93e4bbbf3"
+      "sha256": "43b3e17b69245653324e9d7012af1e4d6f1c5606c07934b0f664842c40930293"
     },
     "decks/ten-second-shorts/deck.json": {
       "purpose": "A real deck, still being played: ten-second videos, in early, mid and late game.",
@@ -178,8 +178,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 35992,
-      "sha256": "12c4379f50de2c170e685310ce5688efebdd2ba1cce36c5b5a65abff83727e59"
+      "size": 36219,
+      "sha256": "77d720f55688d8248ad47af8eee5eea6e04ea88fd92957a795f6dc3198604fbb"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -208,8 +208,8 @@
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 11960,
-      "sha256": "08e7dd32b76693612d01e8920b5772ac3770a2a000fd663349051a74dee4ea40"
+      "size": 13049,
+      "sha256": "c625dc9eb16077c9cf00a2f3c4218bcf13c3a8f2112e8f5a86f1b466ed0d782e"
     }
   },
   "capabilities": [

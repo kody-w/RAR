@@ -5,6 +5,7 @@
  "made": "2026-12-25",
  "hand_name": "Before you add anything",
  "hand_line": "Take an idea through these, early to late. Most ideas should end at an early one.",
+ "ask": "If the idea is on the left-out list, say that first. Then name the one promise in to_improve that it makes truer, and what a person would see. If there is none, say so: the idea waits. A promise broken today comes before anything new. If there is one, ask the first question in the hand that hasn't been answered.",
  "title": "agent.py",
  "mark": "📄",
  "product": {
