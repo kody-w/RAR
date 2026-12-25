@@ -15,12 +15,13 @@
   ghostdeck.py clear DECK CARD "what you ran and saw"   in a bug hunt: this suspect did not do it
   ghostdeck.py slip DECK ID "Name" "what goes wrong" "what really happened" [effect]   a new mistake card
   ghostdeck.py press DECK [CARD ...]   RAR cards, one per thing to improve, each with an agent.py that holds the work
+  ghostdeck.py whole DECK              the whole deck as one RAR card: every card to read, and an agent.py that knows them
   ghostdeck.py page DECK               match.json, for match.html
 
 DECK is a folder with a deck.json. Ghost's voice is any command that reads words and answers with words:
   export GHOST_CMD='claude -p'         without it he plays by his own stats and says nothing.
 Python 3.9+, nothing to install. Only the game needs Node. It starts node, your GHOST_CMD and a command you type after --, never one written in a deck."""
-import json, os, re, secrets, shlex, subprocess, sys, tempfile
+import hashlib, json, os, re, secrets, shlex, subprocess, sys, tempfile
 from datetime import date
 from pathlib import Path
 H = Path(__file__).resolve().parent; HELP, GHOST = (json.loads((H / f).read_text(encoding="utf-8")) for f in ("helpers.json", "ghost.json"))
@@ -178,6 +179,7 @@ def main(a):
         if bad: print("Not kept:\n- " + "\n- ".join(bad)); return 1
         put(d / "deck.json", k); print("Kept. Every card after this one is shown it."); return 0
     if do == "press": return press(d, k, a[2:])
+    if do == "whole": return whole(d, k)
     if not (p / "state.json").exists(): print("Deal first."); return 1
     D = json.loads((p / "cards.json").read_text(encoding="utf-8")); talk = json.loads((p / "talk.json").read_text(encoding="utf-8")); nm = lambda i: D["cards"][i]["name"]
     if do == "day":
@@ -217,7 +219,9 @@ def page(d, k, D, talk, S):
     X = {"need": "To improve", "variant": "Part", "pitfall": "Mistake", "build": "The project", "move": "Way of working", "basic": "Helper"}; o = S[-1]["over"] or {}
     out = {"match": "ghost-deck-match/1", "id": d.name, "title": k["title"], "by": k.get("by", ""), "cap": k.get("cap") or f"{len(k['improve'])} things to improve", "intro": k.get("about", ""), "trust": D["trust"], "won": bool(o.get("won")), "end": f"Day {S[-1]['d']}, {S[-1]['t']} Trust left", "head": k.get("head") or f"{len(k['improve'])} things to improve", "lead": k.get("lead", ""),
            "how": "The game chose which helper card hit what. The fixes and the words are the player's. Ghost's words are his own.", "groups": k.get("groups") or [{"id": w, "name": w.capitalize(), "line": ""} for w in dict.fromkeys(c["who"] for c in k["improve"])], "out": k.get("left_out", []),
-           "cards": {**{c["id"]: {"n": c["name"], "m": "🔧", "k": "need", "t": c["wrong"], "x": X["need"]} for c in k["improve"]}, **{i: {"n": c["name"], "m": c["mark"], "k": c["kind"], "w": c.get("weight"), "r": c.get("drain"), "p": c.get("power"), "t": c.get("seen") or c["what"], "x": X[c["kind"]]} for i, c in C.items()}}, "states": states, "beats": beats, "needs": [{q: c.get(q) for q in ("id", "who", "wrong", "better", "fix", "test", "place", "ghost", "done", "cleared")} for c in k["improve"]], "talk": talk}
+           "cards": {i: {"n": c["name"], "m": c["mark"], "k": c["kind"], "w": c.get("weight"), "r": c.get("drain"), "p": c.get("power"), "t": c.get("seen") or c["what"], "x": X[c["kind"]]} for i, c in C.items()}, "states": states, "beats": beats, "needs": [{q: c.get(q) for q in ("id", "name", "mark", "who", "wrong", "better", "fix", "test", "place", "ghost", "done", "cleared")} for c in k["improve"]], "talk": talk}
+    if k.get("made"): out["card"] = card_file(d)   # pressed and offered as a download, see deck-downloads.yml
+    if k.get("hand"): out["hand"] = {"name": k.get("hand_name") or "The hand", "line": k.get("hand_line") or "The cards this deck brings itself.", "cards": [{q: c.get(q, "") for q in ("name", "mark", "what", "play")} for c in k["hand"]]}
     (d / "match.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"); print(f"{len(beats)} moments in {d.name}/match.json"); return 0
 AGENT = '''"""{name}: one thing to improve in {title}. It only tells; it changes nothing. Any Brainstem can load it."""
 import json
@@ -256,4 +260,51 @@ def press(d, k, only):
         R.check_face(face); fb = R.canonical_json(face).encode(); files["face.json"] = fb; html = R.cartridge((R.HERE / "index.html").read_text(encoding="utf-8"), R.mint(c["name"], c["wrong"][:300], by, files), files, fb)
         assert all(R.read_cartridge(html)["files"][f] == files[f] for f in files); (out / f"{c['id']}.card.html").write_bytes(html); n += 1
     print(f"{n} cards pressed and read back, in {d.name}/cards"); return 0
+WHOLE = '''"""{name}: the deck {title}, to look at before you build. It only tells; it changes nothing. Any Brainstem can load it."""
+import json
+try:
+    from agents.basic_agent import BasicAgent
+except ImportError:
+    try:
+        from basic_agent import BasicAgent
+    except ImportError:
+        class BasicAgent:
+            def __init__(self, name=None, metadata=None): self.name, self.metadata = name, metadata
+DECK = json.loads({deck!r})
+
+
+class {cls}(BasicAgent):
+    def __init__(self):
+        self.name = {cls!r}
+        self.metadata = {{"name": self.name, "description": {desc!r}, "parameters": {{"type": "object", "properties": {{"idea": {{"type": "string", "description": "The idea to hold against the deck, in the person's words."}}}}, "required": []}}}}
+        super().__init__(self.name, self.metadata)
+
+    def perform(self, **kwargs):
+        idea = str(kwargs.get("idea") or "").strip()
+        ask = "Name the one card of the hand that this idea makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first."
+        return json.dumps({{"idea": idea, "ask": ask, **DECK}} if idea else DECK, ensure_ascii=False)
+'''
+def card_file(d):
+    """The name of the deck's own card. It changes when the deck does: a release counts the downloads of a name, and starts again at zero when a file is replaced."""
+    return f"{d.name}-{hashlib.sha256((d / 'deck.json').read_bytes()).hexdigest()[:8]}.card.html"
+def whole(d, k):
+    """One .card.html for the whole deck. CardMaker presses it; `made` in the deck keeps its words the same each time."""
+    rar = next((p for p in (Path(os.environ.get("RAR", "/none")), H.parents[1]) if (p / "cards/press/card_maker_agent.py").is_file()), None)
+    if not rar: print("This uses RAR's own card maker. Run it inside a copy of RAR, or set RAR to its folder."); return 1
+    os.environ["RAR_HOME"] = str(rar); sys.path.insert(0, str(rar / "cards/press")); import card_maker_agent as M
+    own, todo, title = k.get("hand") or [], k["improve"], k["title"]; name = k.get("hand_name") or "The hand"; G = {g["id"]: g["name"] for g in k.get("groups", [])}
+    state = lambda c: " Closed: " + c["done"]["proof"] if c.get("done") else " Cleared: " + c["cleared"] if c.get("cleared") else ""
+    md = [f"# {title}", k.get("about", "")] + ([f"## {name}", k.get("hand_line", "")] + [f"- **{c['name']}.** {c['what']}" + (f" *See it: {c['play']}*" if c.get("play") else "") for c in own] if own else [])
+    md += [f"## {k.get('head') or 'To improve'}", k.get("lead", "")] + [f"### {c['name']}\n\n{G.get(c['who'], c['who'])}. {c['wrong']}\n\n**Why.** {c['better']}\n\n**The change.** {c['fix']}\n\n**Done when.** {c['test']}{state(c)}\n\n**Place.** {c['place']}" for c in todo]
+    md += ["## Mistakes that happened"] + [f"- **{m['name']}.** {m['what']} {m['seen']}" for m in k["mistakes"]] + (["## Left out on purpose"] + ["- " + x for x in k["left_out"]] if k.get("left_out") else [])
+    cls = "".join(w[:1].upper() + w[1:] for w in re.findall(r"[A-Za-z0-9]+", title)) + "Deck"; cls = cls if cls[:1].isalpha() else "The" + cls
+    deck = {"deck": title, "about": k.get("about", ""), "hand": [{q: c.get(q, "") for q in ("name", "what", "play")} for c in own], "to_improve": [{"name": c["name"], "wrong": c["wrong"], "done_when": c["test"], "state": state(c).strip() or "open"} for c in todo],
+            "mistakes": [{"name": m["name"], "seen": m["seen"]} for m in k["mistakes"]], "left_out": k.get("left_out", [])}
+    desc = f"The deck {title}: what is in its hand, what is still to improve, the mistakes that happened and what is left out on purpose. Use it before building or suggesting anything for {title}, and give the idea to hold it against the deck."
+    text = ([{"keyword": name, "text": f"{len(own)} cards."}] if own else []) + [{"keyword": "Still open", "text": f"{sum(1 for c in todo if not state(c))} cards, each with a place and a test."}, {"keyword": "Mistakes", "text": f"{len(k['mistakes'])}, and all of them happened."}]
+    with tempfile.TemporaryDirectory() as t:
+        f = Path(t) / (re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_") + "_deck_agent.py"); f.write_text(WHOLE.format(name=cls, title=title, cls=cls, deck=json.dumps(deck, ensure_ascii=False), desc=desc), encoding="utf-8")
+        r = M.make(title, k.get("about") or title, k.get("by") or "Someone", str(f), text, type_line=f"Deck — {len(own) + len(todo) + len(k['mistakes'])} cards", out=t, made=k.get("made"), picture=str(d / Path(k["picture"]).name) if k.get("picture") else None, files={"CARD.md": "\n\n".join(x for x in md if x).encode() + b"\n"})
+        out = d / "cards" / card_file(d); out.parent.mkdir(exist_ok=True); out.write_bytes(Path(r["file"]).read_bytes())
+    print(f"{out.name}: the whole deck in one card, {out.stat().st_size // 1000} KB. Its words: {r['chant']}"); return 0
 if __name__ == "__main__": sys.exit(main(sys.argv[1:]))

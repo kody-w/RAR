@@ -251,6 +251,10 @@ footer { border-top: 1px solid var(--border); margin-top: 46px; padding-top: 20p
       <div class="section-head"><h2>Releases</h2></div>
       <div class="card" id="releases"></div>
     </div>
+    <div>
+      <div class="section-head"><h2>Decks taken</h2><div class="hint">all versions of a deck together</div></div>
+      <div class="card" id="decks"></div>
+    </div>
   </div>
 
   <div class="section">
@@ -374,6 +378,7 @@ function render() {
   renderPaths();
   renderReferrers();
   renderReleases();
+  renderDecks();
   renderSources();
 }
 
@@ -514,6 +519,17 @@ function renderCDNFiles() {
       <div class="bar-num">${num(f.hits)}</div>
     </div>`).join('') +
     `<p class="note" style="margin-top:12px">Total CDN traffic: ${num(M.cdn.total_hits)} hits · ${bytes(M.cdn.bandwidth)} served${M.cdn.rank ? ` · jsDelivr rank #${num(M.cdn.rank)}` : ''}</p>`;
+}
+
+function renderDecks() {
+  const rows = (M.releases && M.releases.decks) || [];
+  if (!rows.length) { $('decks').innerHTML = '<div class="empty">No deck is out yet</div>'; return; }
+  const max = Math.max(...rows.map(d => d.downloads), 1);
+  $('decks').innerHTML = rows.slice(0, 12).map(d => `<div class="bar-row">
+      <div class="bar-label"><a href="stacks/ghost-deck/match.html?deck=${encodeURIComponent(d.deck)}">${esc(d.deck)}</a></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${(d.downloads / max) * 100}%"></div></div>
+      <div class="bar-num">${num(d.downloads)}</div>
+    </div>`).join('');
 }
 
 function renderPaths() {

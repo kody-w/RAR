@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,13 +13,13 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 6502,
-      "sha256": "848f7bf7b6c54ea13c3f5c1f1ab4045264fe4b455d2c290339b565dbeb525788"
+      "size": 7440,
+      "sha256": "d4ce7d3ecad8c750e25acce7994d78511711acd001fae8b2cfc5a7cd0d3c6904"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 12316,
-      "sha256": "6ba05804b5cc3687bc35f05a0a30a1d5f81ee900e0c75bd03256ed079fde925e"
+      "size": 12623,
+      "sha256": "d38183ddf4e4f0585c96485f8c3e15f927efb0e6b00bf3310d3cbc6564a5a9ad"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -33,8 +33,8 @@
     },
     "decks/deck-builder/match.json": {
       "purpose": "One real match of it.",
-      "size": 46331,
-      "sha256": "25ea97ad702b14b22f3e7d8bb3f0df2a2c9f0126ca03ea86ddd377f4dfc75ca3"
+      "size": 46133,
+      "sha256": "93a65666a51edad21f97500822e694d1c7a6a7a8094a82f09b862104baff753c"
     },
     "decks/flatmates-ledger/after/ledger.py": {
       "purpose": "Part of a finished example deck: a tool made better.",
@@ -123,8 +123,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 30685,
-      "sha256": "d79c1dc012fe35dacaa22e9b491da3ac0cdf11e756e2c8294cd6e6b2aa13cf29"
+      "size": 36008,
+      "sha256": "e4bde6e418bc235a07b36d9f7b6e10ca97ed05b7787b46cd4d7bdcd1ce715b29"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -133,8 +133,8 @@
     },
     "match.html": {
       "purpose": "The page that shows a match and the list it left.",
-      "size": 26527,
-      "sha256": "67692b6dd9b12d6229259d6f6ed2d80088de78f1c34a1974a34aa958420e8946"
+      "size": 27589,
+      "sha256": "6b7d2f9f59d796dcd4a5d372955a7b3edfc8d6e5e69e7c15e5af015426845d8b"
     },
     "table.js": {
       "purpose": "One match, played again from its seed on every call.",
@@ -153,18 +153,33 @@
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 10556,
-      "sha256": "5f8647a8f9c23f575ec7ac511d7eb13518af47d9ab7de9b2a91c59389d3a6949"
+      "size": 12189,
+      "sha256": "f13df4f9476287c6f0e35d15f14182e96293cb1715372bae023b2dbb66b92555"
+    },
+    "decks/openrappter/deck.json": {
+      "purpose": "A product deck: what is locked about OpenRappter, which promises aren't true yet, and what went wrong.",
+      "size": 26780,
+      "sha256": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80"
+    },
+    "decks/openrappter/match.json": {
+      "purpose": "Its match. Ghost's words came from a model.",
+      "size": 71814,
+      "sha256": "cca390112da4fe2317af45df5a6d950c84ffee1ca8c56c971ea73e7523786a09"
+    },
+    "decks/openrappter/picture.jpg": {
+      "purpose": "OpenRappter's own icon, for the card.",
+      "size": 22643,
+      "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9"
     },
     "decks/ai-raptr-product/deck.json": {
       "purpose": "What AI Raptr is for: ten promises, the mistakes that got in front of one, and the cards to play them with.",
-      "size": 18926,
-      "sha256": "209619264122e93837e9500da446818147dbd7b55434f6fc940350137fbfdf5d"
+      "size": 19048,
+      "sha256": "6457d94fe0814b3bdc2807965797e43d9ad954d7d7fc349ca4736849ee4cec00"
     },
     "decks/ai-raptr-product/match.json": {
       "purpose": "The product deck's match. Ghost's words came from a model.",
-      "size": 56230,
-      "sha256": "b36101d17685d25069c008bba91bdeb063dce2f31544bf66872f469e6d2f8236"
+      "size": 58699,
+      "sha256": "66d81174afff62c6da6bb6ca3bf584784dc14a828c9ac321040e276ee46dfef8"
     },
     "decks/ai-raptr-product/PRODUCT.md": {
       "purpose": "The one page to hold a new idea up to: ten promises and five questions.",
@@ -179,7 +194,8 @@
     "proof before done",
     "any-ai",
     "standard-play",
-    "deck-builder"
+    "deck-builder",
+    "product-deck"
   ],
   "install": {
     "type": "local",

@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-25T14:26:54Z",
+  "generated": "2026-12-25T05:11:24Z",
   "count": 391,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -18843,14 +18843,14 @@
     {
       "name": "deck-builder",
       "display_name": "Deck Builder",
-      "version": "0.1.1",
+      "version": "0.1.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/deck-builder",
       "purpose": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
       "files": {
         "README.md": {
-          "sha256": "442c23215adde1f77a48e420b39f13786d9305a035ae2c4ed793310ad46380ec",
+          "sha256": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8",
           "verified": true
         },
         "builder.html": {
@@ -18954,11 +18954,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "848f7bf7b6c54ea13c3f5c1f1ab4045264fe4b455d2c290339b565dbeb525788",
+          "sha256": "4b02cd56ed88e0cef1d006768c4ae920fac77df2cbc24b6275dceb5bd0744fd3",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "6ba05804b5cc3687bc35f05a0a30a1d5f81ee900e0c75bd03256ed079fde925e",
+          "sha256": "33bacaa6d35663cb3146ee4ab0436e17391772e37eebbe914e3b700dc79ab9b2",
           "verified": true
         },
         "check.js": {
@@ -18970,7 +18970,7 @@
           "verified": true
         },
         "decks/deck-builder/match.json": {
-          "sha256": "25ea97ad702b14b22f3e7d8bb3f0df2a2c9f0126ca03ea86ddd377f4dfc75ca3",
+          "sha256": "93a65666a51edad21f97500822e694d1c7a6a7a8094a82f09b862104baff753c",
           "verified": true
         },
         "decks/flatmates-ledger/after/ledger.py": {
@@ -19042,7 +19042,7 @@
           "verified": true
         },
         "ghostdeck.py": {
-          "sha256": "d79c1dc012fe35dacaa22e9b491da3ac0cdf11e756e2c8294cd6e6b2aa13cf29",
+          "sha256": "12c4379f50de2c170e685310ce5688efebdd2ba1cce36c5b5a65abff83727e59",
           "verified": true
         },
         "helpers.json": {
@@ -19050,7 +19050,7 @@
           "verified": true
         },
         "match.html": {
-          "sha256": "67692b6dd9b12d6229259d6f6ed2d80088de78f1c34a1974a34aa958420e8946",
+          "sha256": "6b7d2f9f59d796dcd4a5d372955a7b3edfc8d6e5e69e7c15e5af015426845d8b",
           "verified": true
         },
         "table.js": {
@@ -19066,27 +19066,27 @@
           "verified": true
         },
         "test_ghostdeck.py": {
-          "sha256": "5f8647a8f9c23f575ec7ac511d7eb13518af47d9ab7de9b2a91c59389d3a6949",
+          "sha256": "08e7dd32b76693612d01e8920b5772ac3770a2a000fd663349051a74dee4ea40",
           "verified": true
         },
-        "decks/ai-raptr-product/deck.json": {
-          "sha256": "209619264122e93837e9500da446818147dbd7b55434f6fc940350137fbfdf5d",
+        "decks/openrappter/deck.json": {
+          "sha256": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80",
           "verified": true
         },
-        "decks/ai-raptr-product/match.json": {
-          "sha256": "b36101d17685d25069c008bba91bdeb063dce2f31544bf66872f469e6d2f8236",
+        "decks/openrappter/match.json": {
+          "sha256": "cca390112da4fe2317af45df5a6d950c84ffee1ca8c56c971ea73e7523786a09",
           "verified": true
         },
-        "decks/ai-raptr-product/PRODUCT.md": {
-          "sha256": "200f214ef37dc0f6bce0f30f93b7c4cdb33c030dc01e51f07dfce736587d8195",
+        "decks/openrappter/picture.jpg": {
+          "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9",
           "verified": true
         }
       },
       "_verified": true,
       "maturity": "staging",
       "shelf": "pack",
-      "_seed": 10617744693171979715,
-      "_incantation": "MOOR MANIFEST RAY DROIT CHANNEL FLANK BRAND"
+      "_seed": 10617744693172112900,
+      "_incantation": "BADGE RUNE HALO DROIT CHANNEL FLANK BRAND"
     },
     {
       "name": "grail-layers",

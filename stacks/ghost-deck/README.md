@@ -26,7 +26,16 @@ To play it first, `deal decks/deck-builder`: a deck whose cards are the steps of
 **See one at work:** `match.html?deck=ten-second-shorts` is a real, unfinished deck for making short videos, in an early, a mid and a late game.
 Its closed cards rest on blind votes by two AIs, not on code, so nothing here can run them again. It changes as more shorts are made.
 
-**A deck that says what a product is for:** `match.html?deck=ai-raptr-product` holds the ten promises of [AI Raptr](https://airaptr.com/), one of them
+**A product deck:** `match.html?deck=openrappter` holds a whole product. Its hand is what is locked about OpenRappter, its open cards are promises that
+aren't quite true yet, and its mistakes happened. Hold a new idea against the hand first: if it makes no locked card truer, it waits.
+Its page also gives the whole deck as one file, with an agent.py inside that any Brainstem can load and ask. To make a deck
+like it, fill the `hand` with what must stay, give it a `hand_name` and a `hand_line`, and run `whole DECK`.
+
+**Deck files are downloads, not files of this repository.** A deck with a `made` date is pressed into one card and put on the release
+[`deck-downloads`](https://github.com/kody-w/RAR/releases/tag/deck-downloads). It takes no room on the site, and GitHub counts each download.
+A changed deck gets a new file name, so the old count stays, and RAR's [metrics](https://kody-w.github.io/RAR/metrics.html) add them up for each deck.
+
+**Another, written as promises:** `match.html?deck=ai-raptr-product` holds the ten promises of [AI Raptr](https://airaptr.com/), one of them
 locked. It isn't a list of work. Every new idea is held up to it, and an idea that keeps no promise waits. The one page to read is
 [PRODUCT.md](decks/ai-raptr-product/PRODUCT.md). All ten cards are still open: each needs its test passed on a real phone.
 
