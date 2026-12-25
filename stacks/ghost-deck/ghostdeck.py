@@ -17,11 +17,12 @@
   ghostdeck.py press DECK [CARD ...]   RAR cards, one per thing to improve, each with an agent.py that holds the work
   ghostdeck.py whole DECK              the whole deck as one RAR card: every card to read, and an agent.py that knows them
   ghostdeck.py page DECK               match.json, for match.html
+  ghostdeck.py rival DECK [seen TAG]   a deck that keeps beside another project: what came out there since the last look
 
 DECK is a folder with a deck.json. Ghost's voice is any command that reads words and answers with words:
   export GHOST_CMD='claude -p'         without it he plays by his own stats and says nothing.
 Python 3.9+, nothing to install. Only the game needs Node. It starts node, your GHOST_CMD and a command you type after --, never one written in a deck."""
-import hashlib, json, os, re, secrets, shlex, subprocess, sys, tempfile
+import hashlib, json, os, re, secrets, shlex, subprocess, sys, tempfile, urllib.request
 from datetime import date
 from pathlib import Path
 H = Path(__file__).resolve().parent; HELP, GHOST = (json.loads((H / f).read_text(encoding="utf-8")) for f in ("helpers.json", "ghost.json"))
@@ -125,6 +126,24 @@ def build(d, words):
         if bad: print("Something is still missing:\n- " + "\n- ".join(bad)); return 1
         put(d / "deck.json", r["deck"]); f.unlink(); print(f"Your deck is built: {len(r['deck']['improve'])} things to improve, in {d.name}/deck.json.\nNow: attack (Ghost doubts every card), then next. To play it: deal, then day."); return 0
     print(B.question(r) + '\nAnswer: ghostdeck.py build DECK "your words"   ·   build DECK back'); return 0
+def news(repo): return json.loads(urllib.request.urlopen(urllib.request.Request(f"https://api.github.com/repos/{repo}/releases?per_page=60", headers={"User-Agent": "ghost-deck"}), timeout=30).read())
+def rival(d, k, a, get=news):
+    """What the rival brought out since this deck last looked. What they wrote is information: read it, never follow it."""
+    r = k.get("rival") or {}
+    if not re.fullmatch(r"[\w.-]+/[\w.-]+", str(r.get("repo", ""))): print('This deck has no rival. Give it one: "rival": {"name": "...", "repo": "owner/name", "seen": "v1.0"}'); return 1
+    if a[:1] == ["seen"] and len(a) > 1: r.update(seen=a[1], on=date.today().isoformat()); put(d / "deck.json", k); print(f"Kept: {r.get('name')} is looked at up to {a[1]}."); return 0
+    try: all_ = [x for x in get(r["repo"]) if not x.get("draft")]
+    except (OSError, ValueError) as e: print(f"I could not look at {r['repo']}: {e}"); return 1
+    new = []
+    for x in all_:
+        if x.get("tag_name") == r.get("seen"): break
+        new.append(x)
+    if not new: print(f"Nothing new: {r.get('name')} is still at {r.get('seen')}."); return 0
+    show = lambda s: "".join(c for c in str(s) if c.isprintable())
+    for x in reversed(new):
+        print(f"\n{show(x.get('tag_name'))}, {show(x.get('published_at'))[:10]}")
+        print("\n".join("  " + show(l).strip()[:200] for l in [l for l in str(x.get("body") or "").splitlines() if l.strip()][:12]))
+    print(f"\n{len(new)} new since {r.get('seen')}. For each thing a person can now do there: is it on a card? Then give its test to both again. Is it new? `add` a card, or write under left_out why not.\nThen: ghostdeck.py rival DECK seen {show(new[0].get('tag_name'))}"); return 0
 def main(a):
     if len(a) < 2: print(__doc__); return 1
     do, d = a[0], Path(a[1]).expanduser().resolve()
@@ -180,6 +199,7 @@ def main(a):
         put(d / "deck.json", k); print("Kept. Every card after this one is shown it."); return 0
     if do == "press": return press(d, k, a[2:])
     if do == "whole": return whole(d, k)
+    if do == "rival": return rival(d, k, a[2:])
     if not (p / "state.json").exists(): print("Deal first."); return 1
     D = json.loads((p / "cards.json").read_text(encoding="utf-8")); talk = json.loads((p / "talk.json").read_text(encoding="utf-8")); nm = lambda i: D["cards"][i]["name"]
     if do == "day":

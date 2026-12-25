@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,13 +13,13 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 8003,
-      "sha256": "937d61ce028e183496287116f6bf9ec6c974936e3dbb8dd06e81f4c67c3ec77b"
+      "size": 8439,
+      "sha256": "6d605be8e56fb3c255d4e2a26cc4b412769ecd3b8a8c520056772167f37041c6"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 12842,
-      "sha256": "4452ef9c0c71c33c29e219bdc23e2d4fc95274b82992dc51ec11696b90eac96f"
+      "size": 13286,
+      "sha256": "9ace378ec696a97bc897e8935a6fa7728062e6f9672cec67d34be4601e4b15b8"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -146,6 +146,16 @@
       "size": 22643,
       "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9"
     },
+    "decks/openrappter-rival/deck.json": {
+      "purpose": "A rival deck: OpenRappter beside Opensky, what both can do and which gaps are worth closing.",
+      "size": 25359,
+      "sha256": "953f600240e5f2fbd0306c7222a61b28d7a8dea4b6d0b8731fa62bd6b359a36c"
+    },
+    "decks/openrappter-rival/match.json": {
+      "purpose": "The rival deck's match against Ghost, for match.html.",
+      "size": 65356,
+      "sha256": "b77f7bb78b52d1ef165b81b691e9b6e0ab9df41204915ec97af40eeeea8adf1e"
+    },
     "decks/rapp-trinity/deck.json": {
       "purpose": "The product deck of the RAPP Trinity: its promises, its limits, its past mistakes and 24 questions.",
       "size": 21827,
@@ -178,8 +188,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 36219,
-      "sha256": "77d720f55688d8248ad47af8eee5eea6e04ea88fd92957a795f6dc3198604fbb"
+      "size": 38115,
+      "sha256": "773909a08b2674487e09557c0789a546b98e6771bfa2d4e99aed3d3c1c229917"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -208,8 +218,8 @@
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 13049,
-      "sha256": "c625dc9eb16077c9cf00a2f3c4218bcf13c3a8f2112e8f5a86f1b466ed0d782e"
+      "size": 14299,
+      "sha256": "4fec43a6694213cfedb2d1ba8b0e5d1cbeccb040f0ba6125a135f17b8ec33c64"
     }
   },
   "capabilities": [
@@ -221,7 +231,8 @@
     "standard-play",
     "deck-builder",
     "product-deck",
-    "product-decks"
+    "product-decks",
+    "rival-deck"
   ],
   "install": {
     "type": "local",

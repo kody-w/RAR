@@ -18943,7 +18943,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -18954,11 +18954,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "937d61ce028e183496287116f6bf9ec6c974936e3dbb8dd06e81f4c67c3ec77b",
+          "sha256": "6d605be8e56fb3c255d4e2a26cc4b412769ecd3b8a8c520056772167f37041c6",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "4452ef9c0c71c33c29e219bdc23e2d4fc95274b82992dc51ec11696b90eac96f",
+          "sha256": "9ace378ec696a97bc897e8935a6fa7728062e6f9672cec67d34be4601e4b15b8",
           "verified": true
         },
         "check.js": {
@@ -19061,6 +19061,14 @@
           "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9",
           "verified": true
         },
+        "decks/openrappter-rival/deck.json": {
+          "sha256": "953f600240e5f2fbd0306c7222a61b28d7a8dea4b6d0b8731fa62bd6b359a36c",
+          "verified": true
+        },
+        "decks/openrappter-rival/match.json": {
+          "sha256": "b77f7bb78b52d1ef165b81b691e9b6e0ab9df41204915ec97af40eeeea8adf1e",
+          "verified": true
+        },
         "decks/rapp-trinity/deck.json": {
           "sha256": "29e353491a86b052098acf3f0f71968a89d52ff3469b914507ab7144826e6ae2",
           "verified": true
@@ -19086,7 +19094,7 @@
           "verified": true
         },
         "ghostdeck.py": {
-          "sha256": "77d720f55688d8248ad47af8eee5eea6e04ea88fd92957a795f6dc3198604fbb",
+          "sha256": "773909a08b2674487e09557c0789a546b98e6771bfa2d4e99aed3d3c1c229917",
           "verified": true
         },
         "helpers.json": {
@@ -19110,15 +19118,15 @@
           "verified": true
         },
         "test_ghostdeck.py": {
-          "sha256": "c625dc9eb16077c9cf00a2f3c4218bcf13c3a8f2112e8f5a86f1b466ed0d782e",
+          "sha256": "4fec43a6694213cfedb2d1ba8b0e5d1cbeccb040f0ba6125a135f17b8ec33c64",
           "verified": true
         }
       },
       "_verified": true,
       "maturity": "staging",
       "shelf": "pack",
-      "_seed": 10617744693172245872,
-      "_incantation": "BEAR SEER HALO DROIT CHANNEL FLANK BRAND"
+      "_seed": 10617744693172373436,
+      "_incantation": "BALLISTA GLOW HALO DROIT CHANNEL FLANK BRAND"
     },
     {
       "name": "grail-layers",
