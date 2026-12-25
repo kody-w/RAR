@@ -8,13 +8,13 @@
   "files": {
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 11262,
-      "sha256": "f2b03b14f103e043b33170d12126700f27d106bff9fb92d5939244a24caa6902"
+      "size": 11617,
+      "sha256": "f7148ed11e7ac2b565728631ec6997985a9f8fec8fefb1f44c09ff8f1bc1da73"
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 4345,
-      "sha256": "53d5b691204cc7279b668fd178f73b75b276758d7cb9a6bebb8b78ab84a51dab"
+      "size": 5207,
+      "sha256": "f881da4434d38872eb53b77894ecc2a5014fb0b494f37e92f3b0bae748bab1d4"
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",

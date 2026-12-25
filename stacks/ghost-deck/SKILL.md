@@ -34,6 +34,10 @@ Make a folder for the deck where the person wants it. Ask before putting it insi
 
 ## 1. Look before you write
 
+**First see what already exists.** Search the project itself, then RAR's list for the words of the job, and read what comes up:
+`curl -s https://raw.githubusercontent.com/kody-w/RAR/main/registry.json` (each entry in `agents` and `stack_packs` has a name; most
+have a description). A card that would build what is already there becomes a card to use it.
+
 Read the code, notes, logs, past failures and what the person has said. Then write `deck.json`:
 
 ```json

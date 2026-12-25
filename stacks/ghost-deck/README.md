@@ -56,6 +56,20 @@ favour the deck. What the decks did find beyond the plain runs: entries lost whe
 also cleared two innocent suspects by experiment, and left a record of why. The skill was changed after each trial, so its
 newest words haven't been tried.
 
+## What RAR already has near this
+
+Use these when they fit better:
+
+- **Novell** (`stacks/novell`) puts twelve fixed doubts to a pitch or a proposal, and can stop a pipeline. Ghost asks one
+  question about each card, for work on a project.
+- **Buzzsaw** (`@kody-w/buzzsaw`) writes the prompts for several builders and one harsh critic, to reach a level you name. A deck
+  goes one card at a time and remembers where it was.
+- **Root Cause Analysis** (`@cat-agent-skills/root_cause_analysis`) gives a general procedure. The bug hunt here keeps the
+  suspects, the experiments and what cleared them.
+- **Keeper** (`@kody-w/keeper_agent`) keeps what a person asked for until there is evidence. It doesn't plan or doubt.
+- **CardMaker** (`cards/press/card_maker_agent.py`) keeps any finished work as one card file. `press` here uses the same card
+  code from RAR.
+
 ## Share a deck here
 
 Put it in `decks/<name>/` with its `deck.json` and `match.json`, and open a pull request. Your real deck may hold private
