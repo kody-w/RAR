@@ -1,0 +1,72 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "ghost-deck",
+  "display_name": "Ghost Deck",
+  "version": "0.1.0",
+  "maturity": "staging",
+  "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
+  "files": {
+    "SKILL.md": {
+      "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
+      "size": 9190,
+      "sha256": "0b3dd1f3bc7b137a86caf62d4a4a18f7f29966e547684c8e3bd41d404568dc66"
+    },
+    "README.md": {
+      "purpose": "For a person: what it is, how to make a deck, how to share one.",
+      "size": 3633,
+      "sha256": "04d4878be697ab5bd8b20dff65968b8af983cb1c251b92532b7090f3f63e8526"
+    },
+    "ghostdeck.py": {
+      "purpose": "The commands: check, attack, doubt, next, red, done, slip, press, and the game.",
+      "size": 23999,
+      "sha256": "20933189e3ca70c53846853f1fbe133cc1148ca91141a6fa76bd1d2c88742d6b"
+    },
+    "engine.js": {
+      "purpose": "The rules of the game.",
+      "size": 12260,
+      "sha256": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295"
+    },
+    "table.js": {
+      "purpose": "One match, played again from its seed on every call.",
+      "size": 2540,
+      "sha256": "2c985e0c4eebc45f82c86ec1ef100942030f56eddff1d05753ec0dc932d781e9"
+    },
+    "helpers.json": {
+      "purpose": "The helper cards every player holds.",
+      "size": 6104,
+      "sha256": "dee4c8d109945e84574f7bec4421b0864e14f1140c4614a163dcefd4c2a97766"
+    },
+    "match.html": {
+      "purpose": "The page that shows a match and the list it left.",
+      "size": 26374,
+      "sha256": "ef10a940ee2fd3d6100a9dd1a8430da3faf1336b9449d6ff290156cfa17e58ba"
+    },
+    "decks/lemonade-stand/deck.json": {
+      "purpose": "An invented starter deck.",
+      "size": 5223,
+      "sha256": "c023b086048fbded38fe2071710830ad2fa2341cc4c61c1a023ce8485330feb0"
+    },
+    "decks/lemonade-stand/match.json": {
+      "purpose": "The starter deck's match. Ghost's words came from a model.",
+      "size": 29953,
+      "sha256": "e3b874b93757fa3ff28111f0e93bc2f25ad10526294444af0448120619d80801"
+    },
+    "test_ghostdeck.py": {
+      "purpose": "The whole way round, on a copy of the starter deck.",
+      "size": 5898,
+      "sha256": "28d1a9c170ffa79c37d0ec9698a088331ec0a83bd0af2568129b75ce54d57c6d"
+    }
+  },
+  "capabilities": [
+    "improvement-deck",
+    "second-mind review",
+    "resumable work",
+    "proof before done",
+    "any-ai"
+  ],
+  "install": {
+    "type": "local",
+    "notes": "Give an AI SKILL.md. Python 3.9+, and Node for the game. Nothing to install."
+  },
+  "share": "decks/<name>/deck.json and match.json, by pull request"
+}

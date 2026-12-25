@@ -1,0 +1,63 @@
+"""python3 test_ghostdeck.py: the whole way round on a copy of the starter deck. Needs node; pressing is checked inside a copy of RAR."""
+import json, os, shutil, subprocess, sys, tempfile, unittest
+from pathlib import Path
+H = Path(__file__).resolve().parent; T = [sys.executable, "-B", str(H / "ghostdeck.py")]
+
+
+class Round(unittest.TestCase):
+    def setUp(self):
+        self.t = tempfile.TemporaryDirectory(); self.d = Path(self.t.name) / "deck"; self.d.mkdir()
+        shutil.copy(H / "decks/lemonade-stand/deck.json", self.d); self.env = {k: v for k, v in os.environ.items() if k != "GHOST_CMD"}
+
+    def tearDown(self): self.t.cleanup()
+    def run_(self, do, *a, code=0, **env):
+        r = subprocess.run([*T, do, str(self.d), *a], capture_output=True, text=True, env={**self.env, **env}); self.assertEqual(r.returncode, code, r.stdout + r.stderr); return r.stdout + r.stderr
+    def deck(self, f): k = json.loads((self.d / "deck.json").read_text()); f(k); (self.d / "deck.json").write_text(json.dumps(k))
+
+    def test_a_card_without_a_place_is_refused(self):
+        self.deck(lambda k: k["improve"][0].pop("place")); self.assertIn("A fix without a place is a guess", self.run_("check", code=1))
+
+    def test_private_things_are_found_before_sharing(self):
+        self.deck(lambda k: k["improve"][0].update(place="/Users/" + "somebody/notes.txt")); self.run_("check"); self.assertIn("somebody's name", self.run_("check", "--public", code=1))
+
+    def test_a_match_is_played_to_the_end_and_drawn(self):
+        self.run_("deal"); self.run_("check")  # checking in the middle must not spoil the match
+        for _ in range(60):
+            if any(w in self.run_("day", "one more") for w in ("You win", "Ghost wins", "is over")): break
+        else: self.fail("the match never ended")
+        self.run_("page"); m = json.loads((self.d / "match.json").read_text()); self.assertEqual(m["beats"][-1]["k"], "over"); self.assertTrue(all(b["s"] < len(m["states"]) for b in m["beats"]))
+
+    def test_ghost_plays_only_what_he_holds_and_can_pay_for(self):
+        g = Path(self.t.name) / "g.py"; g.write_text("import sys; sys.stdin.read(); print('is that so?\\nPLAY: The Street, The Easy Test, Three Wishes')")
+        self.run_("deal"); self.assertIn("is that so?", self.run_("day", "hello", GHOST_CMD=f"{sys.executable} {g}")); talk = json.loads((self.d / "play/talk.json").read_text()); self.assertLessEqual(set(talk[1]["played"]), {"street"})
+
+    def test_a_silent_ghost_costs_no_day(self):
+        self.run_("deal"); before = (self.d / "play/state.json").read_text(); self.assertIn("nothing was kept", self.run_("day", "hello", code=1, GHOST_CMD="false")); self.assertEqual(before, (self.d / "play/state.json").read_text())
+
+    def test_a_doubt_changes_the_fix(self):
+        self.run_("doubt", "sign", "and at night?", "it is dark by six", "Hang a lamp over it."); c = json.loads((self.d / "deck.json").read_text())["improve"][0]; self.assertTrue(c["fix"].endswith("Hang a lamp over it.")); self.assertEqual(c["ghost"][0][0], "and at night?")
+        self.run_("doubt", "sign", "who reads it?", "only I did", "", "A stranger reads it aloud."); c = json.loads((self.d / "deck.json").read_text())["improve"][0]; self.assertEqual(len(c["ghost"]), 2); self.assertEqual(c["test"], "A stranger reads it aloud."); self.assertTrue(c["fix"].endswith("lamp over it."))
+
+    def test_a_card_closes_only_with_proof(self):
+        self.assertIn("NEXT: A Sign You Can Read", self.run_("next")); self.run_("done", "sign", "ok", code=1); no = [sys.executable, "-c", "raise SystemExit(3)"]
+        f = Path(self.t.name) / "made"; test = ["--", sys.executable, "-c", f"import os; raise SystemExit(0 if os.path.exists({str(f)!r}) else 3)"]; say = "read aloud from across the street"
+        self.assertIn("never seen failing", self.run_("done", "sign", say, *test, code=1)); self.assertIn("Red, and kept", self.run_("red", "sign", *test)); self.assertIn("Work in: " + str(Path.cwd().resolve()), self.run_("next")); self.assertIn("Still open", self.run_("done", "sign", say, *test, code=1))
+        f.write_text(""); self.assertIn("5 left", self.run_("done", "sign", say, *test)); self.assertNotIn("NEXT: A Sign", self.run_("next")); self.assertIn("passes already", self.run_("red", "ice", *test, code=1))
+
+    def test_what_hurts_most_comes_first(self):
+        self.deck(lambda k: k["improve"][4].update(harm=3)); self.assertIn("NEXT: The Same Taste", self.run_("next"))
+
+    def test_ghost_attacks_every_open_card_and_hears_the_answers(self):
+        g = Path(self.t.name) / "g.py"; g.write_text("import sys, os; t = sys.stdin.read(); print('[sign] files here:', len(os.listdir('.')), 'heard:', 'it is dark by six' in t)")
+        self.run_("doubt", "sign", "and at night?", "it is dark by six"); self.run_("doubt", "missing", "and rain?", "we stay home"); o = self.run_("attack", GHOST_CMD=f"{sys.executable} {g}"); self.assertIn("files here: 0 heard: True", o); self.assertIn("said nothing about: ice", o); self.assertTrue((self.d / "play/attack-1.txt").exists()); self.run_("attack", code=1)
+
+    def test_a_new_mistake_joins_the_deck(self):
+        self.run_("slip", "wet-paint", "Wet Paint", "It was opened too soon.", "The price ran down the sign."); self.assertIn("The price ran down", self.run_("next")); self.run_("slip", "wet-paint", "Again", "x", "y", code=1)
+
+    @unittest.skipUnless((H.parents[1] / "cards/rar_card.py").is_file(), "not inside RAR")
+    def test_cards_are_pressed_and_their_agent_runs(self):
+        self.assertIn("6 cards", self.run_("press")); sys.path[:0] = [str(H.parents[1] / "cards"), str(H.parents[1])]; import rar_card as R
+        f = R.read_cartridge((self.d / "cards/sign.card.html").read_bytes())["files"]; ns = {}; exec(f["sign_agent.py"], ns); self.assertIn("across the street", ns["ASignYouCanRead"]().perform())
+
+
+if __name__ == "__main__": unittest.main()
