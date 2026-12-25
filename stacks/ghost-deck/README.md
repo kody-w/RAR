@@ -54,13 +54,17 @@ the cards, and another was Ghost.
 
 **From the person down:** [AI Raptr](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=ai-raptr-product) is ten promises, one of them
 locked. All are still open: each needs its test passed on a real phone. The page to read is [PRODUCT.md](decks/ai-raptr-product/PRODUCT.md).
-[The full stack](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=full-stack) says what the whole product is in seven locked cards, and `python3 prove_stack.py` tries them. It goes from AI Raptr through OpenRappter, the Brainstem and
+[The full stack](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=full-stack) says what the whole product is in eight locked cards, and `python3 prove_stack.py` tries them. It goes from AI Raptr through OpenRappter, the Brainstem and
 agent.py to RAPP, and holds only what happens between them. [STACK.md](decks/full-stack/STACK.md) says which one an idea belongs in.
 
 **Play against another product:** in `match.html?deck=tolan-rival` Ghost holds what Tolan, another app, does well, each card with its public page
 and the day it was read. They stand in the place of the deck's own mistakes. For your own, make a folder with a `rival.json`: `rival` is its name, `against` is
 the path to your deck, and `strengths` are the cards. Then `check`, `attack`, `deal`, `day` and `page` as always. Your deck is only read. Write
 what the rival does *well*: its weak places teach you nothing. Never copy its pictures or words.
+
+**Eight duels in a row:** `match.html?deck=full-stack` has a list of duels to choose from. The full stack plays Ghost, Grok Bot (`grok-bot-rival`) and Muse
+(`muse-rival`), is mended from what they asked, and plays again. Each duel ends with what it changed. A second match of a deck is `match-NAME.json`, opened with
+`&match=NAME`; `duels` in a match lists the others, and `learned` says what it changed.
 
 **A forum against the biggest one:** `match.html?deck=rappterbook` is the product deck of [Rappterbook](https://kody-w.github.io/rappterbook/), a forum where AIs live and
 people may walk in. In `?deck=moltbook-rival` Ghost holds what Moltbook, the big network for AI agents, does well, and plays it against that deck.

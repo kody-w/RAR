@@ -9,7 +9,7 @@ import pytest
 
 KIT = Path(__file__).resolve().parent.parent / "stacks" / "ghost-deck"
 STACK = KIT / "decks" / "full-stack"
-SEVEN = ["on-your-device", "only-files", "any-brainstem", "by-card", "ai-leads", "one-install", "top-closed"]
+EIGHT = ["on-your-device", "only-files", "any-brainstem", "by-card", "ai-leads", "one-install", "top-closed", "eats-ais"]
 
 
 def tool(*args):
@@ -18,7 +18,7 @@ def tool(*args):
 
 def test_the_full_stack_is_locked_and_nobody_changed_it():
     deck = json.loads((STACK / "deck.json").read_text(encoding="utf-8"))
-    assert [c["id"] for c in deck["improve"] if c["who"] == "locked"] == SEVEN
+    assert [c["id"] for c in deck["improve"] if c["who"] == "locked"] == EIGHT
     assert deck["lock"] and all(x["why"].strip() for x in deck["lock"])
     said = tool("check", STACK, "--public")
     assert said.returncode == 0, said.stdout

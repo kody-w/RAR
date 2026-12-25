@@ -1,0 +1,239 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "Muse",
+ "against": "../full-stack",
+ "by": "Wildhaven Homes LLC",
+ "about": "Muse is Meta's personal AI agent. Each person's runs on a computer of its own in the cloud. Here Ghost plays what it does well, against the locked full stack: AI Raptr, OpenRappter, the Brainstem, agent.py and RAPP. It is a way to find our own weak places, not a review. Meta has no part in it.",
+ "cap": "Eight locks, twelve strengths",
+ "head": "The locked stack, beside Muse",
+ "lead": "Muse is made of files a person can open, too. So “it is only files” is no answer by itself. What is ours: he lives on your own device, he can come to life anywhere there is a Brainstem, and he needs no company to get there. This is what each promise has to answer when somebody already has Muse.",
+ "strengths": [
+  {
+   "id": "m-million",
+   "name": "More Than a Million Ratings",
+   "mark": "⭐",
+   "size": 8,
+   "effect": "trust",
+   "what": "A great many people have it, and like it.",
+   "seen": "The US App Store counted 1,292,249 ratings, 4.8 stars on average.",
+   "source": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
+   "read": "2026-12-25",
+   "eat": "never",
+   "how": "This one isn't eaten. It is earned.",
+   "now": "People have to like it."
+  },
+  {
+   "id": "m-key",
+   "name": "A Cloud Its Owners Can't Look Into",
+   "mark": "🔐",
+   "size": 7,
+   "effect": "ask3",
+   "what": "You can choose a cloud computer that Meta can't see into.",
+   "seen": "Meta's help page says that with a Confidential VM it can't see your conversations, Muse's memories or your files. It also lists what it still sees, and which features don't work there yet.",
+   "source": "https://www.meta.com/help/superintelligence/947796291517569/",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "No cloud to look into. Your AI is on your own device, and a card that travels is sealed.",
+   "now": "AI Raptr thinks on the phone unless you choose otherwise. What you connect yourself, like another AI account, still gets your words."
+  },
+  {
+   "id": "m-files",
+   "name": "It Is Files There, Too",
+   "mark": "📁",
+   "size": 7,
+   "effect": "ask3",
+   "what": "Who it is and what it remembers are files you can open and change.",
+   "seen": "Meta's help page says you can edit Memory.md, Soul.md and Identity.md yourself, and download your Muse data.",
+   "source": "https://www.meta.com/help/superintelligence/2225571704857152/",
+   "read": "2026-12-25",
+   "eat": "today",
+   "how": "Nothing to eat. It is the same idea, and ours also run on an engine anybody can have.",
+   "now": "Two fresh Brainstems came to life from the files of one AI, with the internet off."
+  },
+  {
+   "id": "m-own",
+   "name": "A Computer for Every Person",
+   "mark": "☁️",
+   "size": 6,
+   "effect": "grow",
+   "what": "Each Muse has its own computer, and goes on after you close the app.",
+   "seen": "The launch page says Muse runs on its own dedicated computer in the cloud, which no one else's agent can reach.",
+   "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "One computer of yours that stays on is enough. With every device off, nobody is awake, and we say so.",
+   "now": "OpenRappter works on long jobs by itself while its computer is on."
+  },
+  {
+   "id": "m-guard",
+   "name": "A Second One Stands Guard",
+   "mark": "🛡️",
+   "size": 6,
+   "effect": "send",
+   "what": "Another agent checks what goes out, before it goes.",
+   "seen": "The launch page says nothing Muse does reaches the internet unless a separate Sentinel agent approves it.",
+   "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "read": "2026-12-25",
+   "eat": "notyet",
+   "how": "A second look at whatever leaves, by something that isn't the AI that wrote it.",
+   "now": "OpenRappter asks first. We didn't find out whether anything separate stands between it and the internet."
+  },
+  {
+   "id": "m-chat",
+   "name": "It Is Where You Already Talk",
+   "mark": "💬",
+   "size": 5,
+   "effect": "ask",
+   "what": "No new habit: you write to it in WhatsApp.",
+   "seen": "The launch page says you can message Muse in its app or directly in WhatsApp.",
+   "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "read": "2026-12-25",
+   "eat": "notyet",
+   "how": "A skill that answers where you already write.",
+   "now": "Not checked for this deck."
+  },
+  {
+   "id": "m-pays",
+   "name": "It Can Pay for You",
+   "mark": "💳",
+   "size": 5,
+   "effect": "ask",
+   "what": "It buys the thing, with a card number made for that one time.",
+   "seen": "The launch page says it checks out with Link, and that Link's purchase protections cover it.",
+   "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "read": "2026-12-25",
+   "eat": "notyet",
+   "how": "Last of all. It needs a way to pay that protects the person, and a yes for each time.",
+   "now": "Not built, and nobody should be in a hurry."
+  },
+  {
+   "id": "m-theirs",
+   "name": "Yours Talks to Theirs",
+   "mark": "🤝",
+   "size": 5,
+   "effect": "drop",
+   "what": "Your partner's Muse and yours plan the week between them.",
+   "seen": "A page from 21 December 2026 says Muses can work together over an encrypted channel, while you follow along.",
+   "source": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "RAPP is how any two of them talk.",
+   "now": "Two Brainstems talked in our own test. Two friends' AIs planning a week was never tried."
+  },
+  {
+   "id": "m-free",
+   "name": "Free for Most of It",
+   "mark": "🎁",
+   "size": 4,
+   "effect": "focus",
+   "what": "Most people don't pay.",
+   "seen": "The launch page says it is free for most of what people need, with plans for those who want more.",
+   "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "read": "2026-12-25",
+   "eat": "today",
+   "how": "Everything under the top is open and free, and it uses the accounts you already have.",
+   "now": "OpenRappter has no bill of its own."
+  },
+  {
+   "id": "m-shape",
+   "name": "Say It, and the App Changes",
+   "mark": "🧱",
+   "size": 4,
+   "effect": "nap",
+   "what": "Ask for a tracker or a planner, and it is there in the app.",
+   "seen": "The App Store text says you describe what you want and Muse builds it.",
+   "source": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "Ask, and it draws it.",
+   "now": "OpenRappter draws charts, tables, timers and forms. It doesn't rebuild its own window around you."
+  },
+  {
+   "id": "m-log",
+   "name": "It Shows All It Did",
+   "mark": "🧾",
+   "size": 4,
+   "effect": "ask",
+   "what": "You can read back everything it did, and what it plans.",
+   "seen": "The launch page says Muse shows people a complete audit trail.",
+   "source": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "Nothing to eat. It says what it did.",
+   "now": "OpenRappter shows what it filed and can undo it. That isn't a list of what left your devices, and nobody has shown a person one yet: see You Can See What Left."
+  },
+  {
+   "id": "m-face",
+   "name": "It Talks Back, With a Face",
+   "mark": "🎭",
+   "size": 3,
+   "effect": "tired",
+   "what": "You talk with it out loud, and it can look back at you.",
+   "seen": "The App Store text describes voice only, or a live animated avatar.",
+   "source": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "A dinosaur you talk with, out loud.",
+   "now": "AI Raptr listens and talks back, and has a body and a face. A person's face that you describe isn't ours to copy."
+  }
+ ],
+ "left_out": [
+  "What it does less well, and what Meta does with what it learns. This deck holds only strengths. Meta's own page about Muse data says what is shared, and how to turn it off.",
+  "Copying. Our stack learns to do what is useful, in its own way. It takes no code, no words, no name and no looks.",
+  "Prices. They change.",
+  "Other people's reviews, news and rumours. Only Meta's own pages and the App Store.",
+  "Anything seen by using it. Nobody tried it for this deck. These are its makers' words.",
+  "Its name and pictures as decoration, and anything copied from it.",
+  "A winner. A match finds questions. It proves nothing about either."
+ ],
+ "asked": {
+  "on-your-device": [
+   [
+    "My phone goes in a lake tonight. What of my friend comes back?",
+    "What was saved to your own iCloud or on a card. What came after that is gone. The stack's own test loses the phone now."
+   ]
+  ],
+  "only-files": [
+   [
+    "I can edit Muse's Memory.md and Soul.md myself. What is different about yours?",
+    "Not that it is files. That his files are on your own device, and that any Brainstem can bring him to life without asking us."
+   ]
+  ],
+  "by-card": [
+   [
+    "If I put a week-old card on a computer where he has learned more, does it add, refuse or write over?",
+    "Nothing on the card said. An old card may only add. The stack's own test tries it now."
+   ]
+  ],
+  "ai-leads": [
+   [
+    "If I say yes and the connection drops, does the job stop, finish or run twice?",
+    "It isn't built, so nobody knows. The stack's own test tries it now."
+   ]
+  ],
+  "before-you-let-it-in": [
+   [
+    "Muse has a separate agent at the door. What stops your skill when its one line says less than its code does?",
+    "Today, nothing we can show. The card wants the file stopped when it does something its line doesn't name."
+   ]
+  ],
+  "arrives-whole": [
+   [
+    "When I send your card by mail, who else can open it and read what is inside?",
+    "A card for showing somebody holds nothing private. A card with all of him on it is sealed, and opens only with its own words. They must not travel in the same mail."
+   ]
+  ],
+  "eats-ais": [
+   [
+    "Could somebody bring their Muse along, instead of starting over?",
+    "Nobody has tried. Meta lets people download their Muse data, and says who it is and what it remembers are text files. It would be the best meal of all, and it needs one honest test first."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "Somebody downloads their Muse data. Could a Brainstem bring it to life?",
+   "Nobody has tried. Meta's page says Soul and Memory are plain text files, so it may be possible. If it were, somebody could move in without starting over. It is worth one honest test before anybody promises it."
+  ]
+ ]
+}
