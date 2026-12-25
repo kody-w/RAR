@@ -158,13 +158,13 @@
     },
     "decks/openrappter/deck.json": {
       "purpose": "A product deck: what is locked about OpenRappter, which promises aren't true yet, and what went wrong.",
-      "size": 26718,
-      "sha256": "61212e540ebbdc4e4193b964601eac204ac246985587ee3ba9248c7ef94d6443"
+      "size": 26780,
+      "sha256": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80"
     },
     "decks/openrappter/match.json": {
       "purpose": "Its match. Ghost's words came from a model.",
-      "size": 71712,
-      "sha256": "b24090d8129ec4a23ec836bf73b5a70b881546199b8bdc18a90893999b1158e8"
+      "size": 71774,
+      "sha256": "f62117225d1743994a866fc0871632580bc214892c725a15e1948c541271270d"
     },
     "decks/openrappter/picture.jpg": {
       "purpose": "OpenRappter's own icon, for the card.",
@@ -173,8 +173,8 @@
     },
     "decks/openrappter/openrappter.card.html": {
       "purpose": "The whole product deck in one card, with an agent.py that knows it.",
-      "size": 425314,
-      "sha256": "58c260259d336fe9a374bc69568f2893b545c7e23d6ce7ad4bcf25edcec75c61"
+      "size": 425495,
+      "sha256": "76599263b1c5842106091df45bfeb897ca0298f891ae3c70a495035a62c9e3ab"
     }
   },
   "capabilities": [

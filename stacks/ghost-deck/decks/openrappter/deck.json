@@ -188,15 +188,15 @@
    "who": "mid",
    "size": 4,
    "harm": 1,
-   "wrong": "There are three looks, and the clock picks one for a newborn. The first one you hatch can already look just like Rex.",
+   "wrong": "There are three kinds, and the clock picks one for a newborn. A second T. rex beside Rex differs only in its color.",
    "better": "You know who is who at a glance.",
-   "fix": "Draw more kinds, and give a newborn one that nobody in the herd has yet. One that looks like another gets an offer to change. When all looks are taken, the color differs.",
-   "test": "Hatch until there are six: six different looks in the row, and each keeps its own after a restart.",
-   "place": "branch one of kody-w/openrappter: src/herd.rs line 51",
+   "fix": "Draw more kinds, and give a newborn one that nobody in the herd has yet. When all kinds are taken, the color tells them apart, as today.",
+   "test": "Hatch until there are six: six different kinds in the row, told apart also in black and white, and each keeps its own after a restart.",
+   "place": "branch one of kody-w/openrappter: src/herd.rs line 51; ui/chat.html line 792",
    "ghost": [
     [
      "And the one hatched before, that already looks like Rex? And when all looks are taken?",
-     "Both can happen. The look is kept with the dino, so nothing changes by itself."
+     "Looked again: it has another color, but the same shape. The kind is kept with the dino, so nothing changes by itself."
     ]
    ]
   },
