@@ -339,6 +339,7 @@
     "brainstem-skill": "not a pack of agents",
     "claude-workflows": "claude_workflow_agent.py needs anthropic",
     "egg-hatch": "not a pack of agents",
+    "ghost-deck": "not a pack of agents",
     "grail-layers": "not a pack of agents",
     "guid-memory": "not a pack of agents",
     "hive-release-rehearsal": "not a pack of agents",

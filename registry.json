@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-24T23:16:27Z",
+  "generated_at": "2026-12-25T02:22:13Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27162,6 +27162,62 @@
       "shelf": "pack",
       "_seed": 17440304482002819656,
       "_incantation": "PLUME DOMINION LUSTER DINT JADE OMEN BIND"
+    },
+    {
+      "name": "ghost-deck",
+      "display_name": "Ghost Deck",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/ghost-deck",
+      "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
+      "files": {
+        "SKILL.md": {
+          "sha256": "0b3dd1f3bc7b137a86caf62d4a4a18f7f29966e547684c8e3bd41d404568dc66",
+          "verified": true
+        },
+        "README.md": {
+          "sha256": "04d4878be697ab5bd8b20dff65968b8af983cb1c251b92532b7090f3f63e8526",
+          "verified": true
+        },
+        "ghostdeck.py": {
+          "sha256": "20933189e3ca70c53846853f1fbe133cc1148ca91141a6fa76bd1d2c88742d6b",
+          "verified": true
+        },
+        "engine.js": {
+          "sha256": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295",
+          "verified": true
+        },
+        "table.js": {
+          "sha256": "2c985e0c4eebc45f82c86ec1ef100942030f56eddff1d05753ec0dc932d781e9",
+          "verified": true
+        },
+        "helpers.json": {
+          "sha256": "dee4c8d109945e84574f7bec4421b0864e14f1140c4614a163dcefd4c2a97766",
+          "verified": true
+        },
+        "match.html": {
+          "sha256": "ef10a940ee2fd3d6100a9dd1a8430da3faf1336b9449d6ff290156cfa17e58ba",
+          "verified": true
+        },
+        "decks/lemonade-stand/deck.json": {
+          "sha256": "c023b086048fbded38fe2071710830ad2fa2341cc4c61c1a023ce8485330feb0",
+          "verified": true
+        },
+        "decks/lemonade-stand/match.json": {
+          "sha256": "e3b874b93757fa3ff28111f0e93bc2f25ad10526294444af0448120619d80801",
+          "verified": true
+        },
+        "test_ghostdeck.py": {
+          "sha256": "28d1a9c170ffa79c37d0ec9698a088331ec0a83bd0af2568129b75ce54d57c6d",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 10617744693171719472,
+      "_incantation": "STERN WHISK RAY DROIT CHANNEL FLANK BRAND"
     },
     {
       "name": "grail-layers",
