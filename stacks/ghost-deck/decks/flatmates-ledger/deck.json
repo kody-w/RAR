@@ -1,0 +1,436 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "The Flatmates' Ledger",
+ "by": "Claude Sonnet",
+ "about": "An invented 33-line expenses tool, and the real work a fresh AI did on it with this skill. before/ is the start, after/ is the end.",
+ "groups": [
+  {
+   "id": "now",
+   "name": "Can start now",
+   "line": "Closed, each with its proof."
+  },
+  {
+   "id": "ask",
+   "name": "Needs a yes",
+   "line": "The AI stopped here and asked."
+  }
+ ],
+ "left_out": [
+  "No database: the flatmates said no twice.",
+  "The file stays plain CSV."
+ ],
+ "parts": [
+  {
+   "id": "file",
+   "name": "Reading and writing the file",
+   "size": 3,
+   "what": "load and save."
+  },
+  {
+   "id": "money",
+   "name": "Commands and sums",
+   "size": 3,
+   "what": "add, total, owes, undo."
+  }
+ ],
+ "improve": [
+  {
+   "id": "unreadable-file",
+   "name": "Unreadable Is Not Empty",
+   "part": "file",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "load() turns every error into an empty list. A file with a byte that is not UTF-8 gave total 0, and the next add replaced the whole file with the one new row.",
+   "better": "A file that cannot be read is never overwritten.",
+   "fix": "Only a file that does not exist is empty. Any other read error stops with a message and writes nothing.",
+   "test": "With non-UTF-8 bytes, add, total, owes and undo all exit non-zero with a message and the bytes are unchanged.",
+   "place": "before/ledger.py load(), line 5",
+   "ghost": [
+    [
+     "Do total, owes and undo refuse too, or only add?",
+     "All four go through load(), so one change covers them; the test should show it."
+    ],
+    [
+     "Could add on a zero-byte file like 2 May's still write one row?",
+     "Yes. A zero-byte file is also how a new ledger made by hand looks, so refusing it is not safe; the dated copy on keep-last-copy is what protects the history."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_unreadable",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_unreadable failed before (add returned 0), passes after: all four commands refuse bad bytes",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_unreadable",
+    "on": "2026-12-24"
+   },
+   "mark": "🔒"
+  },
+  {
+   "id": "torn-save",
+   "name": "All Or Nothing Save",
+   "part": "file",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "save() opens the ledger with mode w, which empties it before any row is written.",
+   "better": "A save that fails halfway leaves the old ledger.",
+   "fix": "Write to a temporary file in the same folder, then os.replace it over the ledger. Flush and fsync before the replace; keep the file's permissions and follow a link.",
+   "test": "Make writing fail after the first row: the old file is byte for byte unchanged.",
+   "place": "before/ledger.py save(), line 11",
+   "ghost": [
+    [
+     "Is the temp file flushed before the replace, and what about an open Numbers window?",
+     "save() has no flush to disk. Numbers cannot be tested here and no code can stop it saving an old copy."
+    ],
+    [
+     "Is the folder fsynced too?",
+     "No. If a power cut rolls the rename back the old whole ledger is still there, so only the last add is at risk. Left as is."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_torn_save",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_torn_save failed before (file left as bob,1,y), passes after: old bytes intact",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_torn_save",
+    "on": "2026-12-24"
+   },
+   "mark": "💾"
+  },
+  {
+   "id": "comma-notes",
+   "name": "Commas Stay In The Note",
+   "part": "file",
+   "who": "now",
+   "size": 3,
+   "harm": 3,
+   "wrong": "save() joins fields with commas and no quoting. add ann 10 'milk, eggs' wrote ann,10,milk, eggs: four columns.",
+   "better": "Notes come back whole, here and in Numbers.",
+   "fix": "Write with csv.writer. On load, join any columns past the third back into the note, so rows already split are repaired at the next save.",
+   "test": "A new note with a comma and quotes reads back as three columns, and an old row ann,10,milk, eggs is rewritten as three columns with note 'milk, eggs'.",
+   "place": "before/ledger.py save(), line 13",
+   "ghost": [
+    [
+     "Does Numbers show the quoted note in one cell?",
+     "Not checked: nobody is here to open it. Quoted fields are standard CSV."
+    ],
+    [
+     "Does an already split row come back after one add?",
+     "The test must say so."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_commas",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_commas failed before (four columns), passes after: old split row repaired. Numbers not opened",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_commas",
+    "on": "2026-12-24"
+   },
+   "mark": "🥛"
+  },
+  {
+   "id": "bad-amount",
+   "name": "Amount Must Be A Number",
+   "part": "money",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "add stores the amount unchecked. 'abc' was saved and then total crashed; '1,50' was saved as two columns.",
+   "better": "A typo cannot poison the ledger.",
+   "fix": "Accept only a finite number with a dot and at most two decimals; otherwise say so, exit non-zero, write nothing. Check with an ASCII-digit regex.",
+   "test": "add with abc, 1,50, nan, inf: non-zero exit, file unchanged.",
+   "place": "before/ledger.py add, line 27",
+   "ghost": [
+    [
+     "Is -5 accepted?",
+     "Yes: add ann -5 gave total -4.0. Nothing says whether refunds are entered that way, so keep accepting it and ask."
+    ],
+    [
+     "Regex or float()?",
+     "float() accepts 1_000, spaces and nan."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_amount",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_amount failed before (abc accepted), passes after",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_amount",
+    "on": "2026-12-24"
+   },
+   "mark": "🔢"
+  },
+  {
+   "id": "bad-rows",
+   "name": "Say Which Line Is Bad",
+   "part": "file",
+   "who": "now",
+   "size": 2,
+   "harm": 2,
+   "wrong": "A blank line in the file makes total crash with IndexError; so would a hand-edited row whose amount is not a number.",
+   "better": "Someone editing in Numbers is told which line to fix.",
+   "fix": "On load, skip rows that are entirely empty; for any other row without a numeric amount stop, naming the line number, and write nothing. Name the physical line (reader.line_num), skip rows whose cells are all blank, and read with strict=True. Name the line where the row starts.",
+   "test": "A ledger with blank, comma-only and space-only lines totals correctly; a bad amount names its file line and add changes nothing.",
+   "place": "before/ledger.py total(), line 16",
+   "ghost": [
+    [
+     "Physical line or CSV row, and are rows of commas or spaces empty?",
+     "They differ with a quoted line break. Numbers is used, so comma-only rows are plausible."
+    ],
+    [
+     "Which line does a row with a line break get?",
+     "line_num is the last line."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_bad_rows",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_bad_rows failed before (IndexError), passes after: blank rows skipped, line 2 named",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_bad_rows",
+    "on": "2026-12-24"
+   },
+   "mark": "📍"
+  },
+  {
+   "id": "byte-mark",
+   "name": "One Ann Not Two",
+   "part": "file",
+   "who": "now",
+   "size": 1,
+   "harm": 2,
+   "wrong": "A file that starts with a UTF-8 byte order mark gives owes two different people both shown as ann.",
+   "better": "A file saved by another program counts people correctly.",
+   "fix": "Read with encoding utf-8-sig. Strip spaces around the name on load and add. Write the mark back if the file had one.",
+   "test": "owes lists one ann for a marked file and for 'ann ' rows, and after add the file still starts with the mark.",
+   "place": "before/ledger.py load(), line 7",
+   "ghost": [
+    [
+     "Can a trailing space make two anns?",
+     "Yes, load() keeps names as typed. Capitals are a naming choice and go to the person."
+    ],
+    [
+     "Does save write the mark back?",
+     "save() would drop it on the next add. Whether Numbers needs it was not checked."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_mark_and_spaces",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_mark_and_spaces failed before (two anns), passes after; mark kept on save",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_mark_and_spaces",
+    "on": "2026-12-24"
+   },
+   "mark": "👤"
+  },
+  {
+   "id": "empty-crash",
+   "name": "Empty Ledger Is Fine",
+   "part": "money",
+   "who": "now",
+   "size": 1,
+   "harm": 2,
+   "wrong": "On an empty or missing ledger, undo crashed with IndexError and owes with ZeroDivisionError.",
+   "better": "A new ledger does not look broken.",
+   "fix": "Say there is nothing to undo, or nothing owed.",
+   "test": "undo and owes on a missing and a blank-lines-only file exit 0, create nothing and change no byte.",
+   "place": "before/ledger.py owes(), line 20",
+   "ghost": [
+    [
+     "Does a file of only blank lines work too?",
+     "Once blank rows are skipped it loads as empty, so the same guard applies."
+    ],
+    [
+     "Does undo on an empty ledger avoid saving?",
+     "It must."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_empty",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_empty failed before (IndexError on undo), passes after",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_empty",
+    "on": "2026-12-24"
+   },
+   "mark": "🫙"
+  },
+  {
+   "id": "absent-flatmate",
+   "name": "Count Everyone",
+   "part": "money",
+   "who": "ask",
+   "size": 3,
+   "harm": 3,
+   "wrong": "owes() splits only between names that appear in the file. A flatmate who has paid nothing is not charged, and Ann and ann would count as two people.",
+   "better": "Each of the three pays a share.",
+   "fix": "Needs the flatmates' names or a rule for who shares. Ask; do not guess.",
+   "test": "With three flatmates and two payers, the third owes a third.",
+   "place": "before/ledger.py owes(), line 19",
+   "mark": "🏠"
+  },
+  {
+   "id": "lost-penny",
+   "name": "Shares Add Up",
+   "part": "money",
+   "who": "ask",
+   "size": 2,
+   "harm": 1,
+   "wrong": "With 10.00 between three people, owes printed -6.67, 3.33, 3.33: they sum to -0.01.",
+   "better": "Settling up leaves nobody a penny short.",
+   "fix": "Needs the flatmates to say who takes the odd penny.",
+   "test": "The printed numbers sum to zero.",
+   "place": "before/ledger.py owes(), line 21",
+   "ghost": [
+    [
+     "Cents or floats?",
+     "Floats, rounded once. Who gets the odd cent is still the flatmates' call."
+    ]
+   ],
+   "mark": "🪙"
+  },
+  {
+   "id": "keep-last-copy",
+   "name": "Keep The Last Copy",
+   "part": "file",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "save() replaces the ledger and keeps no earlier copy. The 2 May loss had to be typed in from receipts.",
+   "better": "One bad write can be put back.",
+   "fix": "Before each save copy the current non-empty ledger to FILE.bak, replaced atomically. Also write FILE.bak-YYYY-MM-DD before the first change of each day and never overwrite it.",
+   "test": "After two adds FILE.bak holds the previous ledger and the dated copy holds the ledger as it was before the first; an emptied ledger replaces neither.",
+   "place": "before/ledger.py save(), line 11",
+   "ghost": [
+    [
+     "Are two bad saves enough to lose the good copy?",
+     "Yes, one .bak only holds the previous state. The same happens after an emptied ledger gets two adds."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_backup",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_backup failed before (no .bak), passes after",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_backup",
+    "on": "2026-12-24"
+   },
+   "mark": "🗄️"
+  },
+  {
+   "id": "two-at-once",
+   "name": "Two Adds At Once",
+   "part": "file",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "add and undo load, change and save with no lock. 20 adds started together left 13, 12 and 9 rows in three tries.",
+   "better": "Nobody's expense vanishes.",
+   "fix": "Hold an exclusive fcntl lock on FILE.lock from load to save. It does not stop Numbers.",
+   "test": "20 adds started together leave 20 rows.",
+   "place": "before/ledger.py main block, line 25",
+   "ghost": [
+    [
+     "Does the second add wait or fail?",
+     "flock without LOCK_NB waits, then runs."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_together",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_together failed before (13 of 20 rows), passes after: 20 of 20",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_together",
+    "on": "2026-12-24"
+   },
+   "mark": "👥"
+  },
+  {
+   "id": "money-looks",
+   "name": "Money Has Two Places",
+   "mark": "💶",
+   "part": "money",
+   "who": "now",
+   "size": 1,
+   "harm": 1,
+   "wrong": "total of 0.1 and 0.2 prints 0.30000000000000004.",
+   "better": "The total looks like money.",
+   "fix": "Print totals and shares with two places.",
+   "test": "0.1 and 0.2 give 0.30, and owes prints 0.00, not 0.0.",
+   "place": "before/ledger.py, the total and owes commands",
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_money_looks",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_money_looks failed before (0.30000000000000004). My first change printed -0.00 and stayed open. Passes now",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_money_looks",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "say-so",
+   "name": "Say The Command Was Wrong",
+   "mark": "💬",
+   "part": "money",
+   "who": "now",
+   "size": 1,
+   "harm": 2,
+   "wrong": "A mistyped command such as ttl prints nothing and exits 0, as if it had worked. No command at all is a traceback.",
+   "better": "Nobody thinks an expense was saved when it wasn't.",
+   "fix": "Anything but the four commands shows how to use it, exits non-zero and touches no file.",
+   "test": "ttl, and no command at all, exit non-zero, show the usage, and make no file.",
+   "place": "before/ledger.py, the main block",
+   "red": {
+    "run": "python3 -B -m unittest test_ledger.Case.test_says_so",
+    "in": "after"
+   },
+   "done": {
+    "proof": "test_says_so failed before (exit 0 and silence), passes after",
+    "ran": "python3 -B -m unittest test_ledger.Case.test_says_so",
+    "on": "2026-12-24"
+   }
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "cut-off",
+   "name": "Cut Off Note",
+   "size": 2,
+   "effect": "trust",
+   "what": "A comma in a note spills into the next column.",
+   "seen": "12 April: someone added 'milk, eggs' and after that the notes column looked cut off."
+  },
+  {
+   "id": "empty-morning",
+   "name": "Empty Morning",
+   "size": 4,
+   "effect": "trust",
+   "what": "The ledger is found empty; cause unknown.",
+   "seen": "2 May: the ledger was empty one morning. Nobody knows why. It was typed in again from the receipts."
+  }
+ ],
+ "mark": "🧾",
+ "license": "MIT",
+ "project": "after",
+ "head": "Thirteen cards, eleven closed with proof",
+ "lead": "Every closed card has a test that fails on before/ and passes on after/. Two cards are open because only the flatmates can answer them.",
+ "missing": [
+  [
+   "What did no card look at?",
+   "A check written before the trial, by somebody else, still found two things: total printed 0.30000000000000004, and a wrong command said nothing. They became the last two cards. A deck finds what its two minds think of, no more."
+  ]
+ ]
+}

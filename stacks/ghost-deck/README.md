@@ -9,7 +9,11 @@ What is left at the end is a list you can start on.
 
 **For an AI:** give it [SKILL.md](SKILL.md). It carries the whole way of working, from the first look to the last proof.
 
-**See one:** serve this folder (`python3 -m http.server`) and open `match.html?deck=lemonade-stand`. The stand is invented.
+**See one:** serve this folder (`python3 -m http.server`) and open `match.html?deck=lemonade-stand`. The stand is invented, and shows only the planning.
+
+**See the work too:** `match.html?deck=flatmates-ledger` is a small tool made better, and `?deck=missing-order` is a bug hunt.
+Both projects are invented, but the work on them is real: `before/` and `after/` hold the code, and `test_ghostdeck.py`
+checks that the test of every closed card fails on the first and passes on the second.
 
 ## Make your own
 
@@ -37,18 +41,34 @@ and it is done only when its test says so.
 
 ## Does it help?
 
-Too early to say for big jobs. For a small one, no. On 24 December 2026 the same model got the same 33-line Python tool,
-with ten checks written beforehand:
+On small jobs, hardly. Nobody has measured it on big ones yet. On 24 December 2026 fresh AIs, all the same model, got the
+same job with and without this skill, one run each:
 
-| | Checks passed | 30 people adding at once |
-|---|---|---|
-| The tool as it was | 2 of 10 | 9 entries kept |
-| Plain "make this better", one run | 10 of 10, in 1 minute | 6 kept (its report named the risk and left it) |
-| With a deck, first version of this skill | 9 of 10, in 6 minutes | 30 kept |
-| With a deck, this version | 8 of 10, in 4 minutes | 30 kept |
+| The job | At the start | Plain request | With a deck |
+|---|---|---|---|
+| Make a 33-line expenses tool better | 2 of 10 | 10 of 10 in 1 minute | 9 of 10 in 6 minutes, then 8 of 10 in 4 |
+| Find three causes of one bug, 48 lines | 4 of 10 | 10 of 10 in 29 seconds | 10 of 10 in 3 minutes |
+| Make a real 270-line CSV tool better | 4 of 13 | 12 of 13 in 2 minutes | 13 of 13 in 6 minutes |
 
-The last column was not one of the ten: it was added after Ghost's question led the first deck run to that fault, so it
-favours the decks. In both deck runs one of the missed checks was a cent left for a person to decide.
+The checks for the first two were written before any run. Those for the third came from what the deck had found, so they
+favour the deck. What the decks did find beyond the plain runs: entries lost when 30 people add at once (6 of 30 kept without,
+30 with), shifts that vanish when a line is cut short, and two different names called duplicates. In the bug hunt the deck
+also cleared two innocent suspects by experiment, and left a record of why. The skill was changed after each trial, so its
+newest words haven't been tried.
+
+## What RAR already has near this
+
+Use these when they fit better:
+
+- **Novell** (`stacks/novell`) puts twelve fixed doubts to a pitch or a proposal, and can stop a pipeline. Ghost asks one
+  question about each card, for work on a project.
+- **Buzzsaw** (`@kody-w/buzzsaw`) writes the prompts for several builders and one harsh critic, to reach a level you name. A deck
+  goes one card at a time and remembers where it was.
+- **Root Cause Analysis** (`@cat-agent-skills/root_cause_analysis`) gives a general procedure. The bug hunt here keeps the
+  suspects, the experiments and what cleared them.
+- **Keeper** (`@kody-w/keeper_agent`) keeps what a person asked for until there is evidence. It doesn't plan or doubt.
+- **CardMaker** (`cards/press/card_maker_agent.py`) keeps any finished work as one card file. `press` here uses the same card
+  code from RAR.
 
 ## Share a deck here
 

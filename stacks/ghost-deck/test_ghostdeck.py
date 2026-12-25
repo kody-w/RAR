@@ -54,6 +54,30 @@ class Round(unittest.TestCase):
     def test_a_new_mistake_joins_the_deck(self):
         self.run_("slip", "wet-paint", "Wet Paint", "It was opened too soon.", "The price ran down the sign."); self.assertIn("The price ran down", self.run_("next")); self.run_("slip", "wet-paint", "Again", "x", "y", code=1)
 
+    def test_a_cleared_suspect_is_out_of_the_way(self):
+        self.run_("clear", "sign", "no", code=1); self.assertIn("5 left", self.run_("clear", "sign", "read aloud from across the street")); self.assertNotIn("NEXT: A Sign", self.run_("next"))
+
+    def test_ghost_sees_what_was_changed(self):
+        g = Path(self.t.name) / "g.py"; g.write_text("import sys; print(sys.stdin.read())"); self.run_("done", "sign", "read aloud from across the street"); self.run_("clear", "ice", "there was ice at closing")
+        o = self.run_("attack", GHOST_CMD=f"{sys.executable} {g}"); self.assertIn("Proof: read aloud from across the street", o); self.assertIn("Not guilty: there was ice", o); self.assertNotIn("[sign]", o)
+
+    def test_a_card_is_added_only_when_it_is_whole(self):
+        c = {"id": "napkins", "name": "Napkins", "who": "now", "wrong": "There are none.", "better": "Clean hands.", "fix": "Bring some.", "test": "One is left at closing."}
+        self.assertIn("say its place", self.run_("add", json.dumps(c), code=1)); self.run_("add", json.dumps({**c, "place": "the table"})); self.assertEqual(json.loads((self.d / "deck.json").read_text())["improve"][-1]["id"], "napkins")
+
+    def test_the_game_fields_can_be_left_out(self):
+        self.deck(lambda k: (k.pop("parts"), [c.pop("part") for c in k["improve"]], [m.pop("effect") for m in k["mistakes"]])); self.run_("check"); self.run_("deal")
+
+    def test_the_finished_decks_prove_what_they_say(self):
+        import shlex; from concurrent.futures import ThreadPoolExecutor; jobs = []
+        for name in ("flatmates-ledger", "missing-order"):
+            src = H / "decks" / name; k = json.loads((src / "deck.json").read_text())
+            old, new = Path(self.t.name) / (name + "-old"), Path(self.t.name) / (name + "-new"); shutil.copytree(src / "after", old); shutil.copytree(src / "after", new); [shutil.copy(p, old) for p in (src / "before").glob("*.py")]
+            jobs += [(c["name"], f, w, good) for c in k["improve"] if c.get("done") for f in [shlex.split(c["done"]["ran"])] for w, good in ((old, False), (new, True))]
+        run = lambda j: (j[0], j[3], subprocess.run([sys.executable, *j[1][1:]], cwd=j[2], capture_output=True).returncode == 0)
+        with ThreadPoolExecutor(4) as pool: seen = list(pool.map(run, jobs))
+        self.assertEqual(len(seen), 30); self.assertEqual([s for s in seen if s[1] != s[2]], [])
+
     @unittest.skipUnless((H.parents[1] / "cards/rar_card.py").is_file(), "not inside RAR")
     def test_cards_are_pressed_and_their_agent_runs(self):
         self.assertIn("6 cards", self.run_("press")); sys.path[:0] = [str(H.parents[1] / "cards"), str(H.parents[1])]; import rar_card as R
