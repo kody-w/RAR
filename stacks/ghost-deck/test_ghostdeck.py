@@ -4,6 +4,8 @@ from pathlib import Path
 H = Path(__file__).resolve().parent; T = [sys.executable, "-B", str(H / "ghostdeck.py")]
 
 
+D_ALL = sorted(p.name for p in (H / "decks").iterdir() if (p / "deck.json").is_file())
+
 class Round(unittest.TestCase):
     def setUp(self):
         self.t = tempfile.TemporaryDirectory(); self.d = Path(self.t.name) / "deck"; self.d.mkdir()
@@ -67,6 +69,22 @@ class Round(unittest.TestCase):
 
     def test_the_game_fields_can_be_left_out(self):
         self.deck(lambda k: (k.pop("parts"), [c.pop("part") for c in k["improve"]], [m.pop("effect") for m in k["mistakes"]])); self.run_("check"); self.run_("deal")
+
+    @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_every_example_is_standard_play(self):
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(4) as pool:
+            for name, r in zip(D_ALL, pool.map(lambda n: subprocess.run([sys.executable, "-B", str(H / "ghostdeck.py"), "fair", str(H / "decks" / n)], capture_output=True, text=True), D_ALL)): self.assertIn("Standard play, version 1.", r.stdout, name + r.stdout + r.stderr)
+
+    def test_a_hand_takes_a_real_place_once(self):
+        c = {"in": "s-look", "id": "rosa", "name": "Rosa", "what": "Reads it like a stranger."}; self.deck(lambda k: k.update(hand=[c])); self.run_("check"); self.run_("deal")
+        self.deck(lambda k: k.update(hand=[{**c, "in": "s-nowhere"}])); self.run_("check", code=1); self.deck(lambda k: k.update(hand=[c, {**c, "id": "ben"}])); self.run_("check", code=1)
+
+    def test_the_builder_writes_a_deck_that_goes_on(self):
+        d = Path(self.t.name) / "mine"; say = lambda *w: subprocess.run([sys.executable, "-B", str(H / "ghostdeck.py"), "build", str(d), *w], capture_output=True, text=True, env={k: v for k, v in os.environ.items() if k != "GHOST_CMD"}).stdout
+        self.assertIn("What Is It For?", say()); say("Our garden"); self.assertIn("What Is It For?", say("back")); say("Our garden"); say("We grow food for four people")
+        for i in range(3): [say(w) for w in ("Bed %d gets no water" % i, "Bed %d" % i, "Run the hose there first", "The leaves stand up after a dry week", "2", "I can start now")]
+        [say(w) for w in ("done", "In July every bean died", "done", "Nothing")]; self.assertIn("Your deck is built", say("done")); self.assertFalse((d / "building.json").exists()); self.assertTrue((d / "deck.json").exists())
 
     def test_the_finished_decks_prove_what_they_say(self):
         import shlex; from concurrent.futures import ThreadPoolExecutor; jobs = []

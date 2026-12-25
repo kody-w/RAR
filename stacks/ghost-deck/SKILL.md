@@ -24,8 +24,8 @@ see why. Those are the jobs it was made for, and they haven't been measured yet.
 ## 0. Get the kit
 
 All of it is in one folder. If you can run code, copy these files next to each other:
-`ghostdeck.py engine.js table.js helpers.json match.html`, from
-`https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ghost-deck/`. The examples are in `decks/` in the
+`ghostdeck.py engine.js table.js check.js helpers.json ghost.json match.html`, from
+`https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ghost-deck/`, and `deck_builder_agent.py` from `stacks/deck-builder/`. The examples are in `decks/` in the
 same place. It needs Python 3.9+, and Node only for the game. The commands below say `ghostdeck.py`; use its full path, because
 you'll often run it from the project's folder.
 **If you can't run code or fetch files,** you can still do all of this by hand. See "By hand" below.
@@ -37,6 +37,9 @@ Make a folder for the deck where the person wants it. Ask before putting it insi
 **First see what already exists.** Search the project itself, then RAR's list for the words of the job, and read what comes up:
 `curl -s https://raw.githubusercontent.com/kody-w/RAR/main/registry.json` (each entry in `agents` and `stack_packs` has a name; most
 have a description). A card that would build what is already there becomes a card to use it.
+
+**Building it with a person?** `ghostdeck.py build DECK` asks one question at a time and writes the deck. Show them each question
+with its examples, and pass on their words as they said them: `build DECK "their words"`. Never answer for them.
 
 Read the code, notes, logs, past failures and what the person has said. Then write `deck.json`:
 
@@ -99,6 +102,9 @@ python3 ghostdeck.py doubt DECK CARD "what he asked" "what you found when you lo
 Run `attack` once more when most cards are closed. He is shown what you changed and hears your answers, so ask yourself what
 the changes broke. Stop after two. He
 always finds something, and it gets smaller. What he said is kept in `DECK/play/attack-1.txt` and so on.
+
+**The hand is optional.** `"hand": [{"in": "s-look", "id": "rosa", "name": "Rosa", "what": "Reads it like a stranger."}]` puts the
+tools and people of this project in the starter cards' places. `ghostdeck.py fair DECK` checks it against [PLAY.md](PLAY.md).
 
 **The game** is the same doubting, one day at a time, with cards on a table: `deal DECK`, `day DECK "your words"` until it
 ends, then `page DECK` and `match.html` to watch it. The game decides which card is played, so an answered card means only

@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-25T02:49:07Z",
+  "generated_at": "2026-12-25T04:06:26Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27100,6 +27100,42 @@
       "_incantation": "FORGE CHISEL PANTHER SANCTIFY THROW STOKE BIND"
     },
     {
+      "name": "deck-builder",
+      "display_name": "Deck Builder",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/deck-builder",
+      "purpose": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
+      "files": {
+        "README.md": {
+          "sha256": "bdc061a02521e7d86009e30be0c662d82c2ea63d9dd8ce4214207b6b4558d85e",
+          "verified": true
+        },
+        "builder.html": {
+          "sha256": "6381c0edbcfe68a29008800a070925ced61dc56ce580adea1a72263e7f9bb35b",
+          "verified": true
+        },
+        "builder.js": {
+          "sha256": "500cdd3b1400857a70ad81039b08f039f53edea2d1aad27b761b3d67c0802780",
+          "verified": true
+        },
+        "deck_builder_agent.py": {
+          "sha256": "3e233915be009c7aaa91e2f43e0847b93f075f0ca5bf35a5bb06f06672b2a091",
+          "verified": true
+        },
+        "test_deck_builder.py": {
+          "sha256": "0441e78810d54341d1d873506f7cda2617662c547dab967f6d42e46081efb2d5",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 8808520643613699054,
+      "_incantation": "MAGNOLIA HUSK PANTHER RAVAGE GRAFT BROKE WELD"
+    },
+    {
       "name": "egg-hatch",
       "display_name": "Egg hatch (your Brainstem, anywhere)",
       "version": "0.1.0",
@@ -27166,62 +27202,34 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
       "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "files": {
-        "SKILL.md": {
-          "sha256": "f7148ed11e7ac2b565728631ec6997985a9f8fec8fefb1f44c09ff8f1bc1da73",
+        "PLAY.md": {
+          "sha256": "428e4140ceef720d0101cc26663f9e26bcb9869f4b7178da1e29e54354e677ad",
           "verified": true
         },
         "README.md": {
-          "sha256": "f881da4434d38872eb53b77894ecc2a5014fb0b494f37e92f3b0bae748bab1d4",
+          "sha256": "0ad3f674e29f6c3016117579f43d9c48f4cfb4a8f553d736abd4434f3040f761",
           "verified": true
         },
-        "ghostdeck.py": {
-          "sha256": "46316521aa0b127d9f0f1de2f3e6df1eb87c89340c1c0e701bed3a052a198c86",
+        "SKILL.md": {
+          "sha256": "f521fa7fa13962aceeca8eeafd29d39affb9a33eb2768de7dbed7f999595a5a6",
           "verified": true
         },
-        "engine.js": {
-          "sha256": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295",
+        "check.js": {
+          "sha256": "09300b6265bbe5a4ccd28cc9391048dd0d5acc392746055c2fec14373519d7f8",
           "verified": true
         },
-        "table.js": {
-          "sha256": "2c985e0c4eebc45f82c86ec1ef100942030f56eddff1d05753ec0dc932d781e9",
+        "decks/deck-builder/deck.json": {
+          "sha256": "9c15d9198431e9515ec6df1ac19998db8a779cfaa534db96e4c446f713b75862",
           "verified": true
         },
-        "helpers.json": {
-          "sha256": "dee4c8d109945e84574f7bec4421b0864e14f1140c4614a163dcefd4c2a97766",
-          "verified": true
-        },
-        "match.html": {
-          "sha256": "67692b6dd9b12d6229259d6f6ed2d80088de78f1c34a1974a34aa958420e8946",
-          "verified": true
-        },
-        "decks/lemonade-stand/deck.json": {
-          "sha256": "c023b086048fbded38fe2071710830ad2fa2341cc4c61c1a023ce8485330feb0",
-          "verified": true
-        },
-        "decks/lemonade-stand/match.json": {
-          "sha256": "e3b874b93757fa3ff28111f0e93bc2f25ad10526294444af0448120619d80801",
-          "verified": true
-        },
-        "decks/flatmates-ledger/deck.json": {
-          "sha256": "dc7cdf77a270e787b5b7bcb276d6e070889d096b02bdcd86a3395ed8f39e815c",
-          "verified": true
-        },
-        "decks/flatmates-ledger/match.json": {
-          "sha256": "6c7c9fca468386678a80f514dc4541cc133dfb7be1508b96263b572a60883950",
-          "verified": true
-        },
-        "decks/flatmates-ledger/before/ledger.py": {
-          "sha256": "cef512aefe35fadb59581af09f578e964c48db6ca2f23b95e67b3052892349de",
-          "verified": true
-        },
-        "decks/flatmates-ledger/before/NOTES.md": {
-          "sha256": "6f71faa2413ac7986532fc37d9eb581f40b0fcee6078d21e963f6b4b822a6a74",
+        "decks/deck-builder/match.json": {
+          "sha256": "15a0f07ca713e50b742bc35d9932167db86ceb00a75a82c1d769776a06aa1022",
           "verified": true
         },
         "decks/flatmates-ledger/after/ledger.py": {
@@ -27232,24 +27240,28 @@
           "sha256": "eec09c99e98c7800ea33141b7431e762cf43b2c300ce7c46c3959b734ca77e50",
           "verified": true
         },
-        "decks/missing-order/deck.json": {
-          "sha256": "5ac6954ca91a22aaaafdc287a0f8cac7b8ef9e5cc0a215229d5030892315c340",
+        "decks/flatmates-ledger/before/NOTES.md": {
+          "sha256": "6f71faa2413ac7986532fc37d9eb581f40b0fcee6078d21e963f6b4b822a6a74",
           "verified": true
         },
-        "decks/missing-order/match.json": {
-          "sha256": "547ac9bdaec276925042c40e334861f1f652155e6a53d86b11f9a7579d3798f8",
+        "decks/flatmates-ledger/before/ledger.py": {
+          "sha256": "cef512aefe35fadb59581af09f578e964c48db6ca2f23b95e67b3052892349de",
           "verified": true
         },
-        "decks/missing-order/clues.py": {
-          "sha256": "5f5b5757a99ed0cdc8ef3858af108b6b5f4a39335d1e8205b35593aedb122b97",
+        "decks/flatmates-ledger/deck.json": {
+          "sha256": "dc7cdf77a270e787b5b7bcb276d6e070889d096b02bdcd86a3395ed8f39e815c",
           "verified": true
         },
-        "decks/missing-order/before/orders.py": {
-          "sha256": "fed82bfb61e9f26d4130f939f893376f119b68a791262104f99692bbb4eb663e",
+        "decks/flatmates-ledger/match.json": {
+          "sha256": "6c7c9fca468386678a80f514dc4541cc133dfb7be1508b96263b572a60883950",
           "verified": true
         },
-        "decks/missing-order/before/NOTES.md": {
-          "sha256": "977fec5c0d924001e03ac945df067bade3c5a9922c19d1ca65eb5b9d4f64ef63",
+        "decks/lemonade-stand/deck.json": {
+          "sha256": "c023b086048fbded38fe2071710830ad2fa2341cc4c61c1a023ce8485330feb0",
+          "verified": true
+        },
+        "decks/lemonade-stand/match.json": {
+          "sha256": "e3b874b93757fa3ff28111f0e93bc2f25ad10526294444af0448120619d80801",
           "verified": true
         },
         "decks/missing-order/after/orders.py": {
@@ -27260,16 +27272,60 @@
           "sha256": "a1960adde619244256a859193ca9ac17a268a3aa25ee2d21df53e65ce99f41df",
           "verified": true
         },
+        "decks/missing-order/before/NOTES.md": {
+          "sha256": "977fec5c0d924001e03ac945df067bade3c5a9922c19d1ca65eb5b9d4f64ef63",
+          "verified": true
+        },
+        "decks/missing-order/before/orders.py": {
+          "sha256": "fed82bfb61e9f26d4130f939f893376f119b68a791262104f99692bbb4eb663e",
+          "verified": true
+        },
+        "decks/missing-order/clues.py": {
+          "sha256": "5f5b5757a99ed0cdc8ef3858af108b6b5f4a39335d1e8205b35593aedb122b97",
+          "verified": true
+        },
+        "decks/missing-order/deck.json": {
+          "sha256": "5ac6954ca91a22aaaafdc287a0f8cac7b8ef9e5cc0a215229d5030892315c340",
+          "verified": true
+        },
+        "decks/missing-order/match.json": {
+          "sha256": "547ac9bdaec276925042c40e334861f1f652155e6a53d86b11f9a7579d3798f8",
+          "verified": true
+        },
+        "engine.js": {
+          "sha256": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295",
+          "verified": true
+        },
+        "ghost.json": {
+          "sha256": "a5c0b4e553674cfc19d6362a2a337b788b3ec3abebd58e3581854b84c20b61d2",
+          "verified": true
+        },
+        "ghostdeck.py": {
+          "sha256": "3a0924088059a4a6f30d551530678a2bb41b015d8367318717b6e887c18d382d",
+          "verified": true
+        },
+        "helpers.json": {
+          "sha256": "dc332566ac7bdf3490d5eb5e7c3cecfad8f284921447fad4da0cd88c2950a3b3",
+          "verified": true
+        },
+        "match.html": {
+          "sha256": "67692b6dd9b12d6229259d6f6ed2d80088de78f1c34a1974a34aa958420e8946",
+          "verified": true
+        },
+        "table.js": {
+          "sha256": "afb60f67396f36159dbf5515176584f39c41fe8b84a494c1f4d734f2f2015292",
+          "verified": true
+        },
         "test_ghostdeck.py": {
-          "sha256": "1d55d5e2b3f452324e767e977711caa4f3b162ee469269db68b540dc53995c0d",
+          "sha256": "29c2f8a5f8127f58a687d3000b8170dab5ea6d06188423ebf819e4e9478997d2",
           "verified": true
         }
       },
       "_verified": true,
       "maturity": "staging",
       "shelf": "pack",
-      "_seed": 10617744693171719472,
-      "_incantation": "STERN WHISK RAY DROIT CHANNEL FLANK BRAND"
+      "_seed": 10617744693171979715,
+      "_incantation": "MOOR MANIFEST RAY DROIT CHANNEL FLANK BRAND"
     },
     {
       "name": "grail-layers",
