@@ -1,0 +1,588 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "Ten-Second Shorts",
+ "mark": "⚡",
+ "by": "Rappter",
+ "license": "MIT",
+ "about": "Making ten-second vertical videos that people don't swipe away: several AIs get the same prompt, and the short shows what each one built. A blind vote here is eight votes, once twelve, by two different AIs that see both videos as stills, in both orders, without knowing whose is whose. Votes are not views. In the match, Opus 5.6 spoke for the makers from what is on the cards, and Astra 6.3 was Ghost.",
+ "head": "The cards behind a ten-second short",
+ "lead": "Early game is what you film, mid game is the cut, late game is the payoff. A closed card shows the vote that closed it, and lost votes became Ghost's mistakes. The deck changes as more shorts are made.",
+ "final": "One People Finish",
+ "groups": [
+  {
+   "id": "early",
+   "name": "Early game",
+   "line": "Before the first frame: the idea, the prompt and the footage."
+  },
+  {
+   "id": "mid",
+   "name": "Mid game",
+   "line": "The cut: what is on screen, how big and for how long."
+  },
+  {
+   "id": "late",
+   "name": "Late game",
+   "line": "The payoff, the ending and what happens after."
+  },
+  {
+   "id": "ask",
+   "name": "Needs a yes",
+   "line": "A person has to do it or allow it."
+  }
+ ],
+ "left_out": [
+  "Naming a winner. The viewer decides.",
+  "Reusing other people's clips. They were only watched and voted against.",
+  "A narrator's voice."
+ ],
+ "parts": [
+  {
+   "id": "first",
+   "name": "The First Second",
+   "mark": "👁️",
+   "size": 4,
+   "what": "Nobody can say why they would stop for this."
+  },
+  {
+   "id": "middle",
+   "name": "The Middle",
+   "mark": "✂️",
+   "size": 3,
+   "what": "It moves, but does it build?"
+  },
+  {
+   "id": "last",
+   "name": "The Last Shot",
+   "mark": "💥",
+   "size": 4,
+   "what": "Is it worth having waited for?"
+  }
+ ],
+ "improve": [
+  {
+   "id": "something-happens",
+   "name": "Something Has to Happen",
+   "mark": "🎯",
+   "part": "first",
+   "who": "early",
+   "size": 3,
+   "harm": 3,
+   "wrong": "A race between robots has no one moment. Its best two cuts each split 4 to 4 with a clip that had 827,000 views, and voters said they couldn't tell who was winning.",
+   "better": "There is one thing to wait for, and everybody knows when it came.",
+   "fix": "Pick prompts where one thing happens, once, in every version: a crash, a burst, a collapse, a landing. Watch every version to the end first. If one never delivers, say so or don't make the short.",
+   "test": "Every version shows the promised moment, and the short gets at least 6 of 8 blind votes against that same clip.",
+   "place": "A robot race on a train roof, all 10 seconds of both cuts (not published)",
+   "ghost": [
+    [
+     "Could the short win 6 of 8 even if one version never delivers the promised moment?",
+     "Yes, so the pages have to be looked at first. In the elephant short (three new pages: an elephant bounces until its trampoline gives way) all three trampolines give way."
+    ]
+   ],
+   "done": {
+    "proof": "The elephant short: all three trampolines give way, and it won 8 to 0 against the same clip that the robot race had split 4 to 4 with. It also won 8 to 0 against a second one with 653,000 views.",
+    "ran": "",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "tall-prompt",
+   "name": "Made for a Tall Screen",
+   "mark": "📱",
+   "part": "first",
+   "who": "early",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Pages made for a laptop come out small on a phone, with titles and buttons in the way, and the big moment can take 20 seconds to arrive.",
+   "better": "The footage is already close, quick and clean before anyone cuts it.",
+   "fix": "Say it in the prompt: a tall phone screen, no text or buttons, the subject fills most of it, a big moment within 3 seconds, a bigger one by 8, the biggest by 15.",
+   "test": "In stills taken at 3, 8 and 15 seconds of every version, the subject is at least half as wide as the screen and something bigger is happening each time.",
+   "place": "Three pages of a tornado prompt, first 20 seconds (Prompt Lab EP 265)",
+   "ghost": [
+    [
+     "How will the biggest moment make it into an 8-to-14-second short if it arrives at second 15?",
+     "The cut is not one take. It picks moments from 30 seconds of footage, so second 15 can open the short."
+    ]
+   ]
+  },
+  {
+   "id": "same-words",
+   "name": "Same Words, One Try",
+   "mark": "🤝",
+   "part": "first",
+   "who": "early",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Viewers can't tell whether every AI got the same chance, and an old race shows models that are no longer the newest.",
+   "better": "It is fair, and it can be checked.",
+   "fix": "Give every AI the same words once, on its newest model and its highest setting, and write the line-up down before the start. A failed page is not raced again in secret. Before filming, compare each page with the SHA-256 in the record.",
+   "test": "The line-up is dated before the first run ended, there is one run for each AI, and each filmed page has the SHA-256 in the record.",
+   "place": "Prompt Lab EP 108 record (https://airaptr.com/prompt-lab/api/v1/episodes/ep108.json)",
+   "ghost": [
+    [
+     "What ties each page on screen to the recorded run, so an older page under the newest model's name can't pass?",
+     "Nothing on this card did. The record holds the SHA-256 of each page."
+    ]
+   ],
+   "done": {
+    "proof": "Elephant race, 24 December 2026: line-up written at 22:15:23 before any page existed, one run each (60, 35 and 17 minutes), and all three filmed pages have the SHA-256 in the record.",
+    "ran": "",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "buttons-away",
+   "name": "Put the Buttons Away",
+   "mark": "🧹",
+   "part": "first",
+   "who": "early",
+   "size": 1,
+   "harm": 2,
+   "wrong": "Titles and buttons of the page end up half cut off at the edge of the phone. Voters named it again and again, for the robots, the airliner and the tornado.",
+   "better": "It looks made on purpose.",
+   "fix": "Hide the page's own words while filming when one picture draws the whole scene. The page people can play keeps them. Hide anything of the page's own that lies over the event too.",
+   "test": "No sampled frame has a cut-off word at an edge or a sign over the event, and no voter mentions either.",
+   "place": "A tornado short, seconds 4 to 6 (not published)",
+   "ghost": [
+    [
+     "Would a fully visible SPLAT sign covering the crash pass both checks?",
+     "It would. The Sticker lost for that reason."
+    ]
+   ]
+  },
+  {
+   "id": "film-it-again",
+   "name": "Film It Again, Don't Crop",
+   "mark": "🎥",
+   "part": "first",
+   "who": "early",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Zooming into a wide page left the lower half of the phone empty.",
+   "better": "The subject fills the phone.",
+   "fix": "Film the drawing itself for a tall screen, turned so that it runs from corner to corner. Fill the background as well: sky, ground or weather.",
+   "test": "The new cut beats the cropped one in a blind vote.",
+   "place": "A short about an airliner, all 10 seconds (not published)",
+   "ghost": [
+    [
+     "Could the new cut win while still leaving the lower half of the phone empty?",
+     "It did, in part. It won 8 to 0 against the cropped cut, and later voters still found the pale background empty."
+    ]
+   ],
+   "done": {
+    "proof": "The airliner filmed again for a tall screen won 8 to 0 against the cropped cut, and went from 0 to 8 to 5 to 3 against the same clip. The question from One Question came in with the same cut.",
+    "ran": "",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "crash-first",
+   "name": "Crash First",
+   "mark": "💥",
+   "part": "first",
+   "who": "mid",
+   "size": 1,
+   "harm": 3,
+   "wrong": "Opening on a calm approach saves the surprise for people who have already left.",
+   "better": "The first frame is a reason to stop.",
+   "fix": "Start in the middle of the crash.",
+   "test": "Two cuts that differ only in the first shot: the one that opens in the crash wins the blind vote.",
+   "place": "The unlucky goat short on RAPP Vision (https://kody-w.github.io/rapp-vision/#/watch/rappter-shorts%2Funlucky-goat), second 0",
+   "ghost": [
+    [
+     "Will both cuts have the same ending so removing the replays can't get credit for changing the opening?",
+     "They didn't. So it was played again with the elephant short (three new pages: an elephant bounces until its trampoline gives way): two cuts, the same but for the first 1.4 seconds."
+    ]
+   ],
+   "done": {
+    "proof": "Two cuts of the elephant short that differ only in the first shot: the crash won 8 to 0 against a calm bounce. In the calm cut the title also lay across the elephant's face, which voters named too.",
+    "ran": "",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "seven-words",
+   "name": "Seven Words",
+   "mark": "💬",
+   "part": "first",
+   "who": "mid",
+   "size": 1,
+   "harm": 2,
+   "wrong": "Two older shorts used their first seconds to explain rules. A lone hook without the idea is no better: voters asked what the prompt was.",
+   "better": "You know what you are looking at before you can look away.",
+   "fix": "Three to seven words on the first shot that name the idea. They leave at the first cut. Keep the words off faces and off the event.",
+   "test": "Somebody who sees only the first second can say what the versions have in common, and no voter says the words cover something.",
+   "place": "The unlucky goat short on RAPP Vision (https://kody-w.github.io/rapp-vision/#/watch/rappter-shorts%2Funlucky-goat), first second",
+   "ghost": [
+    [
+     "Could someone name the idea from the words alone while those words hide the crash?",
+     "Yes. In the calm cut of the elephant short all eight voters said that the title sat on its face."
+    ]
+   ]
+  },
+  {
+   "id": "whole-phone",
+   "name": "One Picture at a Time",
+   "mark": "🖼️",
+   "part": "middle",
+   "who": "mid",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Three small panels side by side make every version tiny.",
+   "better": "Each version gets the whole phone.",
+   "fix": "Show the versions one after another, full screen, each with its name.",
+   "test": "The full-screen cut wins blind votes that the panel version lost.",
+   "place": "Two side-by-side shorts of the same kind (never published)",
+   "ghost": [
+    [
+     "Does the full-screen cut beat the panel cut head-to-head when the shots, timing and words are the same?",
+     "It had never been tried. Now it has, with the same three crashes, words, length and music. The panels also cut off heads, which taller panels might not."
+    ]
+   ],
+   "done": {
+    "proof": "Same crashes, words, length and music: one version at a time won 8 to 0 against three panels at once.",
+    "ran": "",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "quick-set-up",
+   "name": "A Quick Set-Up",
+   "mark": "⏱️",
+   "part": "middle",
+   "who": "mid",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Two beats of approach for each version, and then a second round of teasers, is five seconds without a crash.",
+   "better": "You are back in the action within two seconds.",
+   "fix": "One beat for each version, close to the crash, then the crashes.",
+   "test": "The shorter cut beats the longer one in a blind vote.",
+   "place": "The unlucky goat short on RAPP Vision (https://kody-w.github.io/rapp-vision/#/watch/rappter-shorts%2Funlucky-goat), seconds 1 to 2.4",
+   "ghost": [
+    [
+     "What replaces the seconds saved, and could that be what wins the vote?",
+     "Nothing replaces them: the cut went from 14 to 10 seconds, and a second round of teasers went too. The vote can't say which of the two did it."
+    ]
+   ],
+   "done": {
+    "proof": "The goat short at 10 seconds with one beat for each version won 12 to 0 against the 14-second cut with two.",
+    "ran": "",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "stay-close",
+   "name": "Stay Close",
+   "mark": "🔍",
+   "part": "middle",
+   "who": "mid",
+   "size": 2,
+   "harm": 2,
+   "wrong": "In a wide picture the subject is small or walks out of the frame.",
+   "better": "You never have to look for it.",
+   "fix": "Zoom until the subject fills most of the width, and move the camera with it. Keep what the event needs in the picture too, not only the subject.",
+   "test": "In every sampled frame of the action the subject is whole and at least half as wide as the screen.",
+   "place": "A robot race on a train roof, the middle version (not published)",
+   "ghost": [
+    [
+     "Could the camera keep the robot whole and large while cutting out the rival or finish line needed to tell who's ahead?",
+     "Yes, and that is part of why the race never read."
+    ]
+   ]
+  },
+  {
+   "id": "weakest-first",
+   "name": "Weakest First",
+   "mark": "📈",
+   "part": "middle",
+   "who": "mid",
+   "size": 1,
+   "harm": 2,
+   "wrong": "After a strong version a murky one feels like a step down. Five of eight voters said so about the tornado.",
+   "better": "It climbs.",
+   "fix": "Order the versions from least to most striking. The order is not a ranking and nobody is called the winner. The order starts after the opening shot. Give the plainest version the least time.",
+   "test": "The plainest version has the shortest time on screen, and fewer than half of the voters name it as the worst part.",
+   "place": "A tornado short, seconds 2 to 6 (not published)",
+   "ghost": [
+    [
+     "Could opening with the weakest version lose viewers before they see the stronger ones?",
+     "Yes. The first shot should be a strong one. In the elephant short most voters named the plainest version as the worst part, wherever it came."
+    ]
+   ]
+  },
+  {
+   "id": "one-question",
+   "name": "One Question",
+   "mark": "❓",
+   "part": "middle",
+   "who": "mid",
+   "size": 2,
+   "harm": 3,
+   "wrong": "The airliner short began with a battery fire and jumped to carbon fibre, so the opening was never answered.",
+   "better": "There is a reason to stay to the end.",
+   "fix": "Ask one thing at the start, rule out two wrong answers, then show the right one.",
+   "test": "Two cuts of the same footage, with and without the question: the one that asks and answers wins.",
+   "place": "A short about an airliner, the first cut (not published)",
+   "ghost": [
+    [
+     "Could the new cut win more votes while still answering a different question from the one it asks?",
+     "It asks what grounded the airliner and answers it. But that cut was also filmed again, so the vote, 0 to 8 before and 5 to 3 after, can't say how much the question did."
+    ]
+   ]
+  },
+  {
+   "id": "best-for-last",
+   "name": "Save the Best One",
+   "mark": "🏆",
+   "part": "last",
+   "who": "late",
+   "size": 2,
+   "harm": 3,
+   "wrong": "The tornado short came back to its opening shot. It won 8 to 0 against one clip and still nearly every voter named that as its worst moment.",
+   "better": "The end is worth the wait.",
+   "fix": "Open on the second-best moment. Keep the very best one, never shown before, for the last shot.",
+   "test": "Two cuts that differ only in the last shot: the one with a new and biggest moment wins the blind vote.",
+   "place": "A tornado short, last 1.5 seconds (not published)",
+   "ghost": [
+    [
+     "Would an unseen but weaker last shot pass both checks?",
+     "Yes, so the check has to be a vote. Played with the elephant short: two cuts, the same but for the last shot."
+    ]
+   ],
+   "done": {
+    "proof": "Two cuts of the elephant short that differ only in the last shot: a new moment won 8 to 0 against coming back to the opening. All eight called the return a repeat.",
+    "ran": "",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "payoff-then-ask",
+   "name": "Payoff, Then Ask",
+   "mark": "🙋",
+   "part": "last",
+   "who": "late",
+   "size": 1,
+   "harm": 2,
+   "wrong": "Voters called an ending \"a question instead of a payoff\".",
+   "better": "People answer, because they have seen something.",
+   "fix": "Put the question over the last big moment, not after it, in words anybody can answer in one. At most five words.",
+   "test": "A person who watches once at normal speed can repeat the question and say what happened.",
+   "place": "A robot race on a train roof, the finish line (not published)",
+   "ghost": [
+    [
+     "Can someone watching at normal speed read the question and still see what happens at the finish line?",
+     "Nobody has checked with a person. The two judges see stills, which stand still for as long as they like."
+    ]
+   ]
+  },
+  {
+   "id": "then-stop",
+   "name": "Then Stop",
+   "mark": "🛑",
+   "part": "last",
+   "who": "late",
+   "size": 1,
+   "harm": 2,
+   "wrong": "Seven older films in this series ran from 74 to 89 seconds.",
+   "better": "It ends before anyone is bored, and starts again.",
+   "fix": "8 to 14 seconds. No replays, no still picture for longer than a second. The plan may not use the same second of footage twice.",
+   "test": "A machine finds no second without movement and no footage used twice, and the length is 8 to 14 seconds.",
+   "place": "The Rappter Plays Double Jump channel (https://kody-w.github.io/rappvision-double-jump/channel.json)",
+   "ghost": [
+    [
+     "What stops a replay full of movement from passing the machine's check?",
+     "Nothing did."
+    ]
+   ]
+  },
+  {
+   "id": "works-twice",
+   "name": "Works Twice",
+   "mark": "⚖️",
+   "part": "last",
+   "who": "late",
+   "size": 3,
+   "harm": 3,
+   "wrong": "A rule learned from one goat may only be true for goats.",
+   "better": "The recipe is for shorts, not for one short.",
+   "fix": "Before a rule is kept, try it on two very different subjects. A rule that fails on the second subject is kept only for the first kind.",
+   "test": "For each rule that is kept, the card names two different subjects it won on. The others say which kind they are for.",
+   "place": "This deck",
+   "ghost": [
+    [
+     "Could a rule lose on the second subject and still be kept for every subject just because the loss was written down?",
+     "Yes, as it was written."
+    ]
+   ]
+  },
+  {
+   "id": "take-it-home",
+   "name": "Take It Home",
+   "mark": "🎁",
+   "part": "last",
+   "who": "late",
+   "size": 2,
+   "harm": 1,
+   "wrong": "You see a page you like, and all you can do is watch it.",
+   "better": "You leave with it.",
+   "fix": "Under the short, let people play each version and save the one they like as one file. Say next to the button that the page needs the internet.",
+   "test": "The saved file is the same, byte for byte, as the page the AI made, and the button says what it needs.",
+   "place": "The goat's live page (https://kody-w.github.io/rappvision-double-jump/shorts/apps/unlucky-goat/)",
+   "ghost": [
+    [
+     "Will the byte-for-byte copy still play if it needs files that weren't saved with it?",
+     "Not without a connection. All three goat pages load their 3D library from the web."
+    ]
+   ]
+  },
+  {
+   "id": "keep-the-plan",
+   "name": "Keep the Plan, Not the Footage",
+   "mark": "🧳",
+   "part": "last",
+   "who": "late",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Footage fills the disk. One run left a computer with 9 GB free.",
+   "better": "There is always room for the next one.",
+   "fix": "Publish, download the public copy again, compare it, and only then delete the footage. The pages and the cutting plan stay, and make it again. Fix the page's chance to one seed while filming, so that the same page gives the same footage.",
+   "test": "Film a page twice: the frames are the same. Every public file matches before anything is deleted.",
+   "place": "The folder where shorts are made",
+   "ghost": [
+    [
+     "Before deleting the footage, has anyone rebuilt the short from just the saved pages and cutting plan and matched the published cut?",
+     "No. Two of the three goat pages use chance, so filming them again gives a similar crash, not the same one. The published film is the only exact copy."
+    ]
+   ]
+  },
+  {
+   "id": "listen-to-it",
+   "name": "Somebody Has to Listen",
+   "mark": "👂",
+   "part": "last",
+   "who": "ask",
+   "size": 1,
+   "harm": 2,
+   "wrong": "The two judging AIs see still pictures. Nobody has judged the music or whether the drop lands on the crash.",
+   "better": "It works with the sound on.",
+   "fix": "A person plays it once, with sound, before it is posted. A wrong second goes back to the cut, and the same person hears it again. Ask somebody who has never seen it.",
+   "test": "The person who listened says yes to the cut that is posted, not to an earlier one.",
+   "place": "The unlucky goat short on RAPP Vision (https://kody-w.github.io/rapp-vision/#/watch/rappter-shorts%2Funlucky-goat), second 2.4",
+   "ghost": [
+    [
+     "If the listener names a second that's wrong, what stops that cut from being posted unchanged?",
+     "Nothing."
+    ],
+    [
+     "If your listener knows what's coming, will they notice a joke that makes no sense on first hearing?",
+     "Probably not. The maker is the worst listener there is."
+    ]
+   ]
+  },
+  {
+   "id": "ask-real-people",
+   "name": "Ask Real People",
+   "mark": "🌍",
+   "part": "last",
+   "who": "ask",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Every vote so far is from two AIs. The 192 older shorts have a median of 3 views, so nothing here is proven with people.",
+   "better": "You know instead of guessing.",
+   "fix": "Post one short to one real account, and write down after two days how many stayed to the end. Write down how many left in the first second as well.",
+   "test": "There are three real numbers on this card, good or bad: how many people were shown it, how many left in the first second, and how many watched to the end.",
+   "place": "Prompt Lab's public numbers (https://airaptr.com/prompt-lab/api/v1/stats.json)",
+   "ghost": [
+    [
+     "Out of how many people shown the short did that many stay to the end?",
+     "The number alone would say little."
+    ],
+    [
+     "Who counts the people who fled in the first second?",
+     "Neither of the two numbers does."
+    ]
+   ]
+  },
+  {
+   "id": "dont-spoil-it",
+   "name": "Don't Spoil the End",
+   "mark": "🤐",
+   "part": "first",
+   "who": "mid",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Opening in the crash wins, but it has a price: all eight voters who compared it with a calm opening also said that it gives the ending away.",
+   "better": "You stop at once, and still don't know how it ends.",
+   "fix": "Open on a crash that is not the last one: a smaller break, or the moment just after it starts. Change only the first shot.",
+   "test": "Two cuts that differ only in the first shot: the smaller break wins a blind vote against the full crash, and fewer than half of the voters say that the ending was given away.",
+   "place": "The elephant short, first 1.4 seconds",
+   "ghost": [
+    [
+     "Will you try both openings with the same ending, and no sign in the way?",
+     "Fair. The first try of an opening changed the ending too, and nobody could say what lost."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "it-looked-good-to-me",
+   "name": "It Looked Good to Me",
+   "mark": "🪞",
+   "size": 3,
+   "effect": "trust",
+   "what": "The maker liked it, so it was called good.",
+   "seen": "On 24 December 2026 a three-panel layout was praised by the AI that made it. In blind votes it lost 24 to 0 against real clips."
+  },
+  {
+   "id": "the-secret-crash",
+   "name": "The Secret Crash",
+   "mark": "🤫",
+   "size": 3,
+   "effect": "ask",
+   "what": "The best moment is kept back until people have gone.",
+   "seen": "A cut of the goat short that opened just before the crash lost 8 to 0 to the cut that opened in it. It also ended on replays, so both may share the blame."
+  },
+  {
+   "id": "the-sticker",
+   "name": "The Sticker",
+   "mark": "🏷️",
+   "size": 2,
+   "effect": "ask",
+   "what": "Something is put on top of the thing people came for.",
+   "seen": "A cut that opened on a frame where the page's own SPLAT sign covers the crash, and ended on replays, lost 8 to 0."
+  },
+  {
+   "id": "yesterdays-models",
+   "name": "Yesterday's Models",
+   "mark": "📆",
+   "size": 2,
+   "effect": "nap",
+   "what": "Good work goes into something already out of date.",
+   "seen": "Ten shorts were started from pages that older models had made. A person noticed, and they were stopped."
+  },
+  {
+   "id": "nobody-watched",
+   "name": "Nobody Watched",
+   "mark": "🦗",
+   "size": 4,
+   "effect": "grow",
+   "what": "More is made of something nobody finishes.",
+   "seen": "192 shorts in the older style have a median of 3 views, and the most seen has 372."
+  },
+  {
+   "id": "full-disk",
+   "name": "Full Disk",
+   "mark": "💽",
+   "size": 2,
+   "effect": "tired",
+   "what": "The work stops because there is no room for it.",
+   "seen": "Copying a whole project to read a few pages of it took 9.5 GB and left 9 GB free."
+  }
+ ],
+ "missing": [
+  [
+   "What stops another 9.5 GB project copy from filling the disk before there's even a short to publish and clean up?",
+   "Filming and cutting now stop when less than 14 GB is free, a project's size is looked up before it is copied, and one page is read without copying the rest."
+  ]
+ ]
+}
