@@ -52,7 +52,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install validation dependencies
-        run: python -m pip install --disable-pip-version-check pytest pyyaml requests
+        run: python -m pip install --disable-pip-version-check pytest pyyaml requests 'cryptography>=51'  # cryptography: card signatures, as in test.yml (CARDS.md §8.12)
 
       - name: Apply pinned maintainer migrations
         id: legacy

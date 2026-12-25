@@ -28,7 +28,7 @@ jobs:
           python-version: '3.11'
 
       - name: Install test deps
-        run: pip install pytest pyyaml requests  # requests: the admission checks the rehearsal runs need it, as in approve-agent.yml
+        run: pip install pytest pyyaml requests 'cryptography>=51'  # requests: the admission checks the rehearsal runs need it, as in approve-agent.yml; cryptography: card signatures (CARDS.md §8.12)
 
       # Snapshot BEFORE anything can rewrite it. The test suite itself runs
       # build_registry.py, so from the next step onward registry.json is a

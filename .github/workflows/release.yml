@@ -45,7 +45,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install test deps
-        run: pip install pytest pyyaml
+        run: pip install pytest pyyaml requests 'cryptography>=51'  # as the full job in test.yml
 
       - name: Full test suite
         run: pytest -v --tb=short
