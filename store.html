@@ -3917,7 +3917,6 @@ function bumpGhRatings(name, field, delta) {
 }
 
 // Every agent.py is a file on a GitHub release (scripts/counted_files.py), and this list says which are there.
-const RELEASE_BASE = `https://github.com/${REPO}/releases/download/`;
 let countedFiles = {};
 fetch('api/v1/stats/downloads.json').then(r => r.json()).then(d => { countedFiles = d.agents || {}; }).catch(() => {});
 
@@ -3938,7 +3937,7 @@ function downloadAgentPy(name) {
   const file = countedFiles[name]?.file || '';
   if (a._sha256 && file.endsWith(`__${a._sha256.slice(0, 12)}_agent.py`)) {
     const link = document.createElement('a');
-    link.href = RELEASE_BASE + file;
+    link.href = `https://github.com/${REPO}/releases/download/${file}`;   // REPO: a RAR of your own has its own files
     // The download attribute is ignored cross-origin; Content-Disposition
     // on the asset is what forces the save. Kept for the same-origin case.
     link.download = file.split('/').pop();
