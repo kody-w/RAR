@@ -27202,7 +27202,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27309,11 +27309,11 @@
           "verified": true
         },
         "decks/openrappter/deck.json": {
-          "sha256": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80",
+          "sha256": "0c5f87275c17f7680c2f9b4168ea753e28d779709fd27706d04c0252de99e081",
           "verified": true
         },
         "decks/openrappter/match.json": {
-          "sha256": "cca390112da4fe2317af45df5a6d950c84ffee1ca8c56c971ea73e7523786a09",
+          "sha256": "02e6b4ed31083702bf6635e7aba7b41bb168eb561c452e85f5ae07b9a9e4ec27",
           "verified": true
         },
         "decks/openrappter/picture.jpg": {
