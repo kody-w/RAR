@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -48,8 +48,8 @@
     },
     "decks/ai-raptr-product/deck.json": {
       "purpose": "What AI Raptr is for: ten promises, the mistakes that got in front of one, and the cards to play them with.",
-      "size": 21470,
-      "sha256": "50ccd45da8a9d0172fce676e9b3cc73ff5a3829de82d03758e7a84f827f363b8"
+      "size": 22284,
+      "sha256": "f822ef6ae7e4d9cc11e95ab8fcfcbe079cfe9ab394d51a78e252ec71e3876a03"
     },
     "decks/ai-raptr-product/match.json": {
       "purpose": "The product deck's match. Ghost's words came from a model.",
@@ -373,8 +373,8 @@
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 18359,
-      "sha256": "ff1134e2e79de59f36a24db9040eeea3dbc8ba2e282bc645b3e879d38f0d0a44"
+      "size": 18490,
+      "sha256": "484fef614368d5c7a7c3d225dfacf74aeca9018019d522cb358efad083faf831"
     }
   },
   "capabilities": [
