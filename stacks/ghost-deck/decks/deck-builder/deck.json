@@ -1,0 +1,272 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "Your First Deck",
+ "by": "",
+ "about": "Play this one to build one. Each card is a step of making a deck for something of your own. The newsletter in its match is invented.",
+ "groups": [
+  {
+   "id": "now",
+   "name": "Your steps",
+   "line": "Do them for your own project, in this order or any other."
+  }
+ ],
+ "left_out": [
+  "Your project itself. This deck makes the list; the work comes after."
+ ],
+ "parts": [
+  {
+   "id": "aim",
+   "name": "What It Is For",
+   "size": 3,
+   "what": "One thing, in one line."
+  },
+  {
+   "id": "cards",
+   "name": "The Cards",
+   "size": 5,
+   "what": "What you saw, where, the one change, and the test."
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost's Side",
+   "size": 4,
+   "what": "What really went wrong before, and who doubts you."
+  },
+  {
+   "id": "hand",
+   "name": "Your Hand",
+   "size": 3,
+   "what": "Who and what helps you."
+  }
+ ],
+ "improve": [
+  {
+   "id": "one-thing",
+   "name": "Name One Thing",
+   "part": "aim",
+   "who": "now",
+   "size": 1,
+   "harm": 3,
+   "wrong": "“Make everything better” gives nobody a place to start.",
+   "better": "The first card is easy to write.",
+   "fix": "Say what the deck is for in five words, and who it is for in one line.",
+   "test": "Somebody who hears only those two lines can say what is not in the deck.",
+   "place": "Deck Builder, the first two questions"
+  },
+  {
+   "id": "go-look",
+   "name": "Go And Look",
+   "part": "cards",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Cards written from memory are often about things already fixed.",
+   "better": "Every card is true today.",
+   "fix": "Open the real thing, and write down what you see there before you write what you think.",
+   "test": "Each card's place can be opened, and what the card says is there.",
+   "place": "Deck Builder, What Did You See?"
+  },
+  {
+   "id": "three-cards",
+   "name": "Three Cards First",
+   "part": "cards",
+   "who": "now",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Twenty empty cards are not a deck.",
+   "better": "You have a whole, small deck.",
+   "fix": "Write three cards all the way through: wrong, where, the one change, the test.",
+   "test": "ghostdeck.py check says 3 things to improve and names no gaps.",
+   "place": "Deck Builder, thing 1 to thing 3"
+  },
+  {
+   "id": "able-to-fail",
+   "name": "Make It Able To Fail",
+   "part": "cards",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "“It works better” is always true, so it proves nothing.",
+   "better": "Done means done.",
+   "fix": "Write what somebody else would do, and what they would see.",
+   "test": "For each test, you can say what you would see if it failed.",
+   "place": "Deck Builder, How Would Anybody Know?"
+  },
+  {
+   "id": "worst-first",
+   "name": "What Hurts Most",
+   "part": "cards",
+   "who": "now",
+   "size": 1,
+   "harm": 2,
+   "wrong": "The easy card gets done and the bad one waits.",
+   "better": "The next card is the right one.",
+   "fix": "Give each card a 3, a 2 or a 1, and say who must say yes.",
+   "test": "ghostdeck.py next hands you the card you would be sorry to have left.",
+   "place": "Deck Builder, What If You Leave It?"
+  },
+  {
+   "id": "true-mistake",
+   "name": "One True Mistake",
+   "part": "ghost",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "An invented danger warns you about nothing.",
+   "better": "The same thing doesn't go wrong twice.",
+   "fix": "Ask somebody who was there, or read the history. Write what happened, and when.",
+   "test": "The card has a when, and somebody else remembers it.",
+   "place": "Deck Builder, What Went Wrong Before?"
+  },
+  {
+   "id": "let-him-doubt",
+   "name": "Let Him Doubt",
+   "part": "ghost",
+   "who": "now",
+   "size": 3,
+   "harm": 3,
+   "wrong": "You already believe your own fixes.",
+   "better": "The holes show before the work, not after.",
+   "fix": "Run ghostdeck.py attack with another mind as Ghost, and go and look at each question.",
+   "test": "Each open card has a doubt with an answer you went and saw.",
+   "place": "ghostdeck.py attack, then doubt"
+  },
+  {
+   "id": "your-hand",
+   "name": "Fill Your Hand",
+   "part": "hand",
+   "who": "now",
+   "size": 2,
+   "harm": 1,
+   "wrong": "A plan that forgets who helps gets done alone.",
+   "better": "You use what you already have.",
+   "fix": "Name the tools and people that really help. Each takes over one starter card.",
+   "test": "ghostdeck.py fair says: Standard play, version 1.",
+   "place": "Deck Builder, Who Or What Helps You?"
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "better-got-in",
+   "name": "“It Works Better” Got In",
+   "mark": "🫥",
+   "size": 4,
+   "effect": "grow",
+   "what": "The check for empty tests let an empty test through.",
+   "seen": "24 December 2026: the first Deck Builder refused “works better” but took “it works better”. A test with somebody answering badly found it."
+  },
+  {
+   "id": "one-stage-won",
+   "name": "One Trick Won Them All",
+   "mark": "🃏",
+   "size": 5,
+   "effect": "drop",
+   "what": "A deck that wins half its matches can still be broken.",
+   "seen": "24 December 2026: with only its early cards the flatmates deck won 91 matches in 100. It failed 10 of the 18 rules, and nobody had looked."
+  },
+  {
+   "id": "one-run-each",
+   "name": "It Said One Run Each",
+   "mark": "📏",
+   "size": 3,
+   "effect": "ask",
+   "what": "A line about the proof is wrong, and everybody reads past it.",
+   "seen": "24 December 2026: this kit's own page said one run each. One of the jobs had been run twice with a deck."
+  },
+  {
+   "id": "two-copies",
+   "name": "Two Copies, One Broken",
+   "mark": "👯",
+   "size": 4,
+   "effect": "nap",
+   "what": "The same thing lives in two places, and only one of them is mended.",
+   "seen": "24 December 2026: an edit to the Deck Builder left its page unable to start while the agent was fine. The test that compares the two found it."
+  }
+ ],
+ "hand": [
+  {
+   "in": "s-look",
+   "id": "b-open",
+   "name": "Open The Real Thing",
+   "what": "See it before you write about it.",
+   "play": "open it now, and write down what is there"
+  },
+  {
+   "in": "s-threads",
+   "id": "b-ask-who",
+   "name": "Ask Who Was There",
+   "what": "Mistakes live in people's heads.",
+   "play": "ask one person: what went wrong last time?"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "b-build",
+   "name": "The Next Question",
+   "what": "One question at a time.",
+   "play": "ghostdeck.py build DECK \"your words\""
+  },
+  {
+   "in": "s-learn",
+   "id": "b-read-one",
+   "name": "Read A Finished Deck",
+   "what": "See how a whole one looks.",
+   "play": "open decks/flatmates-ledger/deck.json"
+  },
+  {
+   "in": "m-red",
+   "id": "b-red",
+   "name": "See It Fail",
+   "what": "A test that never failed proves nothing.",
+   "play": "ghostdeck.py red DECK CARD -- the test"
+  },
+  {
+   "in": "m-one-slice",
+   "id": "b-one-change",
+   "name": "One Change",
+   "what": "A second idea is a second card.",
+   "play": "split the card at the word and"
+  },
+  {
+   "in": "s-gate",
+   "id": "b-check",
+   "name": "The Check",
+   "what": "It refuses a card with a gap.",
+   "play": "ghostdeck.py check DECK"
+  },
+  {
+   "in": "s-judge",
+   "id": "b-fair",
+   "name": "Is It Fair?",
+   "what": "Eighteen rules, thousands of matches.",
+   "play": "ghostdeck.py fair DECK"
+  },
+  {
+   "in": "s-parallel",
+   "id": "b-attack",
+   "name": "Ask Ghost Everything",
+   "what": "One hard question for each card.",
+   "play": "ghostdeck.py attack DECK"
+  },
+  {
+   "in": "m-show",
+   "id": "b-back",
+   "name": "Take It Back",
+   "what": "A wrong answer is not for ever.",
+   "play": "ghostdeck.py build DECK back"
+  },
+  {
+   "in": "s-swarm",
+   "id": "b-stranger",
+   "name": "The Stranger",
+   "what": "Somebody who knows nothing reads it.",
+   "play": "give a friend one card: could you do this?"
+  },
+  {
+   "in": "m-used",
+   "id": "b-next",
+   "name": "The Next Card",
+   "what": "One card, and all you need for it.",
+   "play": "ghostdeck.py next DECK"
+  }
+ ]
+}

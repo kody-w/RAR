@@ -1,0 +1,50 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "deck-builder",
+  "display_name": "Deck Builder",
+  "version": "0.1.0",
+  "maturity": "staging",
+  "purpose": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
+  "capabilities": [
+    "deck-builder",
+    "ghost-deck",
+    "standard-play",
+    "one-question-at-a-time",
+    "raptr-opt-in"
+  ],
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "deck_builder_agent.py"
+    ],
+    "destination": "agents/",
+    "notes": "One agent file, Python's own library only. Or open builder.html in a browser."
+  },
+  "files": {
+    "README.md": {
+      "purpose": "For a person: what it is and the three ways in.",
+      "size": 2389,
+      "sha256": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8"
+    },
+    "builder.html": {
+      "purpose": "The same builder in a browser. Answers stay there.",
+      "size": 8835,
+      "sha256": "6381c0edbcfe68a29008800a070925ced61dc56ce580adea1a72263e7f9bb35b"
+    },
+    "builder.js": {
+      "purpose": "The page's copy of the questions, held to the agent by the test.",
+      "size": 11013,
+      "sha256": "28c8a292682f7fd5d08d7d0b580030ed2b6b130e2b86516cd0fed7859c880212"
+    },
+    "deck_builder_agent.py": {
+      "purpose": "The whole builder as one agent: asks, writes the deck, hands out the next card, closes it with proof.",
+      "size": 22715,
+      "sha256": "98cc4061affc0da3b94284a015fff54950f13f8b2f58c4d44e288ced9de9aaa0"
+    },
+    "test_deck_builder.py": {
+      "purpose": "The agent, the page against the agent, and every deck against the Ghost Deck.",
+      "size": 9583,
+      "sha256": "acca2afcc32f24f4d40649179870996f240d341d4f6192872ddf56ff58415714"
+    }
+  }
+}

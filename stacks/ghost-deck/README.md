@@ -15,10 +15,18 @@ What is left at the end is a list you can start on.
 Both projects are invented, but the work on them is real: `before/` and `after/` hold the code, and `test_ghostdeck.py`
 checks that the test of every closed card fails on the first and passes on the second.
 
+## New here? Let it ask you
+
+[Open the Deck Builder](https://kody-w.github.io/RAR/stacks/deck-builder/builder.html). It asks one question at a time and you leave
+with a whole deck. The same questions without a browser: `python3 ghostdeck.py build DECK "your words"`. For a Brainstem or
+a hatched AI Raptr it is one agent: [Deck Builder](../deck-builder/README.md).
+
+To play it first, `deal decks/deck-builder`: a deck whose cards are the steps of building your own.
+
 **See one at work:** `match.html?deck=ten-second-shorts` is a real, unfinished deck for making short videos, in an early, a mid and a late game.
 Its closed cards rest on blind votes by two AIs, not on code, so nothing here can run them again. It changes as more shorts are made.
 
-## Make your own
+## Make your own by hand
 
 You need Python 3.9 or later, and Node if you want to play. Nothing is installed.
 
@@ -29,7 +37,7 @@ You need Python 3.9 or later, and Node if you want to play. Nothing is installed
    `ghostdeck.py doubt DECK CARD "what he asked" "what you found" "what changes in the fix" "the better test"`.
 4. `ghostdeck.py next DECK` gives one card at a time. `red DECK CARD -- command` shows its test failing before the change,
    and `done DECK CARD "proof" -- command` closes it when the same test passes. `slip` keeps a new mistake.
-5. Want to play it? `deal DECK`, then `day DECK "your words"` until it ends. `page DECK` makes the match to watch.
+5. Want to play it? `fair DECK` checks it against the rules of [standard play](PLAY.md), then `deal DECK`, then `day DECK "your words"` until it ends. `page DECK` makes the match to watch.
 6. `press DECK` makes one RAR card for each thing to improve, with a small agent.py inside that tells any Brainstem the
    fix, the place and the test.
 
@@ -45,7 +53,7 @@ and it is done only when its test says so.
 ## Does it help?
 
 On small jobs, hardly. Nobody has measured it on big ones yet. On 24 December 2026 fresh AIs, all the same model, got the
-same job with and without this skill, one run each:
+same job with and without this skill. Each was run once, except the first job with a deck, which was run twice:
 
 | The job | At the start | Plain request | With a deck |
 |---|---|---|---|

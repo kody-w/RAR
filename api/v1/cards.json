@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 460,
+  "count": 461,
   "cards": [
     {
       "card": "rar/2",
@@ -7350,6 +7350,28 @@
     {
       "card": "rar/2",
       "kind": "stack",
+      "seed": "706195851645365958070",
+      "chant": "SNARE TRIDENT DRUID QUEST CAULDRON SLIT BIRCH",
+      "name": "deck-builder",
+      "title": "Deck Builder",
+      "what": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
+      "by": "RAR",
+      "version": "0.1.0",
+      "files": {
+        "stacks/deck-builder/README.md": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8",
+        "stacks/deck-builder/builder.html": "6381c0edbcfe68a29008800a070925ced61dc56ce580adea1a72263e7f9bb35b",
+        "stacks/deck-builder/builder.js": "28c8a292682f7fd5d08d7d0b580030ed2b6b130e2b86516cd0fed7859c880212",
+        "stacks/deck-builder/deck_builder_agent.py": "98cc4061affc0da3b94284a015fff54950f13f8b2f58c4d44e288ced9de9aaa0",
+        "stacks/deck-builder/test_deck_builder.py": "acca2afcc32f24f4d40649179870996f240d341d4f6192872ddf56ff58415714"
+      },
+      "seed_aliases": [
+        "8808520643613699054"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "stack",
       "seed": "643103857071290534243",
       "chant": "CORONA FORTRESS VAGRANT BELOW CONDUIT EPIPHANY BRUNT",
       "name": "egg-hatch",
@@ -7398,10 +7420,14 @@
       "title": "Ghost Deck",
       "what": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "by": "RAR",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "files": {
-        "stacks/ghost-deck/README.md": "66a8def60cddc4bcedc11317ebc15d20d282b05c9d69c03e0ca35f772e52f687",
-        "stacks/ghost-deck/SKILL.md": "f7148ed11e7ac2b565728631ec6997985a9f8fec8fefb1f44c09ff8f1bc1da73",
+        "stacks/ghost-deck/PLAY.md": "428e4140ceef720d0101cc26663f9e26bcb9869f4b7178da1e29e54354e677ad",
+        "stacks/ghost-deck/README.md": "c242967b40cb3b4807f48cafbdc80e0add9fa7532cb010424cf9d52ee4e9fd52",
+        "stacks/ghost-deck/SKILL.md": "f521fa7fa13962aceeca8eeafd29d39affb9a33eb2768de7dbed7f999595a5a6",
+        "stacks/ghost-deck/check.js": "09300b6265bbe5a4ccd28cc9391048dd0d5acc392746055c2fec14373519d7f8",
+        "stacks/ghost-deck/decks/deck-builder/deck.json": "9c15d9198431e9515ec6df1ac19998db8a779cfaa534db96e4c446f713b75862",
+        "stacks/ghost-deck/decks/deck-builder/match.json": "15a0f07ca713e50b742bc35d9932167db86ceb00a75a82c1d769776a06aa1022",
         "stacks/ghost-deck/decks/flatmates-ledger/after/ledger.py": "47fdf98429b24073bcf75eb93616a51f84213f71e88e1b3c4bf355dfb168d9d2",
         "stacks/ghost-deck/decks/flatmates-ledger/after/test_ledger.py": "eec09c99e98c7800ea33141b7431e762cf43b2c300ce7c46c3959b734ca77e50",
         "stacks/ghost-deck/decks/flatmates-ledger/before/NOTES.md": "6f71faa2413ac7986532fc37d9eb581f40b0fcee6078d21e963f6b4b822a6a74",
@@ -7420,14 +7446,15 @@
         "stacks/ghost-deck/decks/ten-second-shorts/deck.json": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56",
         "stacks/ghost-deck/decks/ten-second-shorts/match.json": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991",
         "stacks/ghost-deck/engine.js": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295",
-        "stacks/ghost-deck/ghostdeck.py": "46316521aa0b127d9f0f1de2f3e6df1eb87c89340c1c0e701bed3a052a198c86",
-        "stacks/ghost-deck/helpers.json": "dee4c8d109945e84574f7bec4421b0864e14f1140c4614a163dcefd4c2a97766",
+        "stacks/ghost-deck/ghost.json": "a5c0b4e553674cfc19d6362a2a337b788b3ec3abebd58e3581854b84c20b61d2",
+        "stacks/ghost-deck/ghostdeck.py": "3a0924088059a4a6f30d551530678a2bb41b015d8367318717b6e887c18d382d",
+        "stacks/ghost-deck/helpers.json": "dc332566ac7bdf3490d5eb5e7c3cecfad8f284921447fad4da0cd88c2950a3b3",
         "stacks/ghost-deck/match.html": "67692b6dd9b12d6229259d6f6ed2d80088de78f1c34a1974a34aa958420e8946",
-        "stacks/ghost-deck/table.js": "2c985e0c4eebc45f82c86ec1ef100942030f56eddff1d05753ec0dc932d781e9",
-        "stacks/ghost-deck/test_ghostdeck.py": "1d55d5e2b3f452324e767e977711caa4f3b162ee469269db68b540dc53995c0d"
+        "stacks/ghost-deck/table.js": "afb60f67396f36159dbf5515176584f39c41fe8b84a494c1f4d734f2f2015292",
+        "stacks/ghost-deck/test_ghostdeck.py": "29c2f8a5f8127f58a687d3000b8170dab5ea6d06188423ebf819e4e9478997d2"
       },
       "seed_aliases": [
-        "10617744693171719472"
+        "10617744693171979715"
       ],
       "verified": true
     },
