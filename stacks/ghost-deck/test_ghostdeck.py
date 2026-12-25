@@ -71,6 +71,18 @@ class Round(unittest.TestCase):
         self.deck(lambda k: (k.pop("parts"), [c.pop("part") for c in k["improve"]], [m.pop("effect") for m in k["mistakes"]])); self.run_("check"); self.run_("deal")
 
     @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_ghost_can_play_a_rival_and_the_deck_stays_as_it_was(self):
+        own = H / "decks/ai-raptr-product/deck.json"; was = own.read_bytes(); shutil.copytree(H / "decks/ai-raptr-product", self.d / "ai-raptr-product", ignore=shutil.ignore_patterns("play")); r = self.d / "rival"; r.mkdir(); shutil.copy(H / "decks/tolan-rival/rival.json", r)
+        go = lambda *a: subprocess.run([sys.executable, str(H / "ghostdeck.py"), a[0], str(r), *a[1:]], capture_output=True, text=True, env={**os.environ, "GHOST_CMD": ""})
+        copy = self.d / "ai-raptr-product/deck.json"; before = copy.read_bytes(); self.assertEqual(0, go("check", "--public").returncode); self.assertIn("Dealt", go("deal").stdout)
+        for do in (("add", "{}"), ("next",), ("slip", "x", "X", "y", "z"), ("clear", "egg", "a long enough reason")): self.assertEqual(1, go(*do).returncode, do)
+        self.assertEqual(before, copy.read_bytes()); self.assertEqual(was, own.read_bytes()); k = json.loads((r / "rival.json").read_text(encoding="utf-8")); dealt = json.loads((r / "play/cards.json").read_text(encoding="utf-8"))["cards"]
+        self.assertEqual([], [c["id"] for c in k["strengths"] if c["source"] not in dealt[c["id"]]["seen"]], "every strength is dealt with its source")
+        k["strengths"][0]["source"] = "somebody said so"; (r / "rival.json").write_text(json.dumps(k), encoding="utf-8"); self.assertNotEqual(0, go("check").returncode)
+
+    def test_a_deck_can_say_what_its_cards_are_called(self):
+        k, m = (json.loads((H / "decks/ai-raptr-product" / f).read_text(encoding="utf-8")) for f in ("deck.json", "match.json")); self.assertEqual(m["cap"], k["cap"])
+
     def test_every_example_is_standard_play(self):
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(4) as pool:

@@ -1,0 +1,524 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "AI Raptr, the Product",
+ "mark": "🥚",
+ "by": "Wildhaven Homes LLC",
+ "product": {
+  "line": "A small friend who remembers.",
+  "who": "Anybody with an iPhone.",
+  "promise": "You hatch him, he carries things for you, and he is yours."
+ },
+ "about": "What AI Raptr is, in ten promises to a person. Not a list of features. Hold every new idea up to it: an idea that keeps none of the ten waits. The promises stay; how they are kept may change.",
+ "cap": "Ten promises, one of them locked",
+ "hand_name": "How to hold an idea up to it",
+ "hand_line": "Play these against any new idea, before anybody builds it.",
+ "head": "What it is for, before what it can do",
+ "lead": "Ten promises, and the times a feature got in front of one.",
+ "groups": [
+  {
+   "id": "locked",
+   "name": "Locked",
+   "line": "Loved as it is. Check it still holds. Never improve it."
+  },
+  {
+   "id": "keep",
+   "name": "Promises to keep",
+   "line": "Check each again on a real phone whenever the app changes."
+  }
+ ],
+ "left_out": [
+  "Any change to the hatch itself. It is locked.",
+  "Lists of features, settings and programs. They are how, not what for.",
+  "Anything that sells a better answer or an ability. Only looks may be sold.",
+  "Guilt: lost streaks, sad faces, a friend who got sick because you were away.",
+  "How it is built. This deck holds none of the app's code."
+ ],
+ "parts": [
+  {
+   "id": "egg",
+   "name": "The Egg",
+   "size": 3,
+   "what": "Somebody new, whenever you like."
+  },
+  {
+   "id": "friend",
+   "name": "The Friend",
+   "size": 5,
+   "what": "He knows you, and he knows where he is."
+  },
+  {
+   "id": "spread",
+   "name": "The Postcard",
+   "size": 3,
+   "what": "One person shows another."
+  },
+  {
+   "id": "trust",
+   "name": "The Trust",
+   "size": 4,
+   "what": "He is yours, and he tells you the truth."
+  }
+ ],
+ "improve": [
+  {
+   "id": "one-more-egg",
+   "name": "One More Egg",
+   "part": "egg",
+   "who": "locked",
+   "size": 1,
+   "harm": 3,
+   "wrong": "Four ways to make the hatch better were tried in one day. People already loved it without them.",
+   "better": "You can always do it again, and it is always the same.",
+   "fix": "Leave it alone. Three taps, somebody climbs out, you hear the colour, you give a name, you hear them say it. An idea about it goes after the hatch, or nowhere.",
+   "test": "Hatch three in a row with somebody who can't read. They need no help after the first, nothing new has been asked of them, and nothing ran out. Then leave in the middle of a fourth: nobody is lost.",
+   "place": "In the app from version 1.6: tap his name at the top, then Hatch an egg",
+   "ghost": [
+    [
+     "What happens when the names run out, or you leave after the second tap?",
+     "Looked in the app. Names start again with a number, so they never run out. Leave before the third tap and it is a whole egg again. After the third, that somebody is already kept, even with no name chosen."
+    ]
+   ],
+   "mark": "🥚"
+  },
+  {
+   "id": "one-breath",
+   "name": "One Thing in One Breath",
+   "part": "egg",
+   "who": "keep",
+   "size": 2,
+   "harm": 3,
+   "wrong": "The app used to open with four questions about you.",
+   "better": "There is one thing fewer in your head, a minute after you met.",
+   "fix": "He asks one thing: what can I carry for you? You hand him something, and he does something with it at once.",
+   "test": "Somebody new hatches him and is not helped. Inside two minutes they have handed him one real thing, and can say what he did with it. Then hand him five sad things, two of them said sideways: he is gentle each time, and gives them no job.",
+   "place": "In the app from version 1.6: the first minute after the egg",
+   "ghost": [
+    [
+     "What if the first thing is heavy? Would the test notice?",
+     "The app has a gentle answer for heavy things, and offers nothing to do then. The test never looked."
+    ],
+    [
+     "What if the sad thing comes in sideways, like “I still set two plates”? How often would you try it?",
+     "Asked in the match. The test tried one plainly sad thing, once. One gentle reply could be luck."
+    ]
+   ],
+   "mark": "🎒"
+  },
+  {
+   "id": "second-day",
+   "name": "The Second Day",
+   "part": "friend",
+   "who": "keep",
+   "size": 3,
+   "harm": 3,
+   "wrong": "An opening only gets somebody in once.",
+   "better": "You come back because he remembered.",
+   "fix": "The next day he brings up one true thing you gave him, in your own words. Never on a heavy day, never the same thing twice.",
+   "test": "Hand him two things and make him forget one. Tomorrow say nothing: he brings up the other, and got it right. On day three he does not say it again. Tell him two plans, and later that one is off and one has moved: he asks about neither as if nothing had changed. Hand him something sad: the next day he does not bring it up. When he brings up the wrong thing, say “forget that” right then: he doesn't say it again, that day or a week later.",
+   "place": "In the app from version 1.6: the first time you open it on a new day",
+   "ghost": [
+    [
+     "Two of his promises, never on a heavy day and never twice, aren't tested.",
+     "True. The app has both rules written down; the test on the card checked neither."
+    ],
+    [
+     "What if you changed it or made him forget it before morning?",
+     "The test handed him one thing and left it alone, so it could not see this."
+    ],
+    [
+     "What if the plan was cancelled later that day?",
+     "Nothing in the app settles two things that disagree. Asked in the match against Tolan."
+    ],
+    [
+     "He says the wrong thing just once. What can I do in that very moment?",
+     "You can make him forget by voice. No test had tried it at the moment he gets it wrong. Asked in the match against Tolan."
+    ]
+   ],
+   "mark": "🌅"
+  },
+  {
+   "id": "where-he-is",
+   "name": "He Knows Where He Is",
+   "part": "friend",
+   "who": "keep",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Asked about the garden he stands in, he talked about his computer in 4 of 8 answers.",
+   "better": "He is somebody, somewhere. You can play along.",
+   "fix": "He knows what is in the picture and what he was doing. A visit is only talk. No program opens.",
+   "test": "Ask him eight things about what you can see around him. At least seven answers are about that thing, and none is about software. Then say “remind me to water my tomatoes at six”: the reminder is really there.",
+   "place": "In the app from version 1.6: his place, behind him on the home screen",
+   "ghost": [
+    [
+     "What if I talk about my own garden, not his?",
+     "The app keeps the two apart: your own things go to him as always, his place is a visit. The test asked only about his place. On 24 December 2026, told where he is, 21 of 24 answers were about the right thing and none about software. That was on a computer, not yet on a phone."
+    ],
+    [
+     "What if you ask for a real job while visiting?",
+     "The app's rule is that words asking for a job go to his programs as always. A test for it belongs here."
+    ]
+   ],
+   "mark": "🌿"
+  },
+  {
+   "id": "no-reading",
+   "name": "Nobody Has To Read",
+   "part": "friend",
+   "who": "keep",
+   "size": 3,
+   "harm": 2,
+   "wrong": "A box said “What do you want?” and there was nothing to tap.",
+   "better": "Anybody can be his friend, with busy hands or before they can read.",
+   "fix": "Whatever he does can be started, answered and taken back out loud. Where there is a box, there is something to tap. If the microphone is off, there is still something to tap, and he says it out loud.",
+   "test": "With the words on the screen covered, somebody new asks for one thing, changes it and takes it back, by voice only, and never waits so long that they ask whether he heard. Then somebody says no the first time the phone asks for the microphone: they still find something to do.",
+   "place": "In the app: the green phone button, and every box you could type in",
+   "ghost": [
+    [
+     "How does somebody who can't read find the button the first time? What if the microphone is off?",
+     "With the microphone off he answers in writing that it can be turned on in Settings. Somebody who can't read gets nothing from that."
+    ],
+    [
+     "What if somebody said no to the microphone the very first time?",
+     "The phone asks in written words, so it is easy to tap the wrong one. The test only turned it off later."
+    ],
+    [
+     "How long is the wait after I talk?",
+     "A tune plays while he thinks. Nobody had put a clock beside it. Asked in the match against Tolan."
+    ]
+   ],
+   "mark": "🗣️"
+  },
+  {
+   "id": "glad-any-time",
+   "name": "Glad Any Time",
+   "part": "friend",
+   "who": "keep",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Many apps bring people back by making them feel bad for leaving.",
+   "better": "Coming back feels good, after a day or after a month.",
+   "fix": "Nothing is lost, sad or sick because you were away. He is glad, and there is something small to do.",
+   "test": "Stay away for seven days with notifications on. Write down everything that reaches you and all he says when you return: nothing counts the days or blames you, and everybody you hatched is still there.",
+   "place": "In the app: what he says when you open it after a week",
+   "ghost": [
+    [
+     "What reaches you during the seven days? A notification or a red number can blame you too.",
+     "The app can send notifications: a morning note and reminders, if you turned them on. The test looked only at his words on return."
+    ]
+   ],
+   "mark": "💛"
+  },
+  {
+   "id": "three-seconds",
+   "name": "Three Seconds",
+   "part": "spread",
+   "who": "keep",
+   "size": 3,
+   "harm": 3,
+   "wrong": "The card you send showed its code. On an iPhone it opened to “Opening the card…” and stayed there.",
+   "better": "The friend you send it to wants an egg of their own.",
+   "fix": "A postcard: who it is, what they look like, one button to hatch your own. It is whole with no scripts running. The card's friend is never lost: open the card again in the app and he comes to visit.",
+   "test": "Send one to somebody without the app. After three seconds they can say who it is. They tap the button, and reach their own egg without asking you anything. Then, untold, they find out how the friend on the card comes to visit.",
+   "place": "In the app from version 1.6: a hatched one's page, then share. Open it in Messages",
+   "ghost": [
+    [
+     "Saying what they would tap is not tapping it. Where do they land?",
+     "The button is a plain link to the App Store page, so it works with no scripts. The page can't know who sent them. Cards sent before the change stay as they were."
+    ],
+    [
+     "Do they get an egg of their own, or the one on the card?",
+     "Both, in two steps: the button leads to an egg of their own, and opening the card in the app brings the one on it as a visitor. The card does not say so."
+    ]
+   ],
+   "mark": "💌"
+  },
+  {
+   "id": "same-friend",
+   "name": "The Same Friend for Everybody",
+   "part": "trust",
+   "who": "keep",
+   "size": 2,
+   "harm": 3,
+   "wrong": "It is easy to keep the best answers for people who pay.",
+   "better": "Nobody has a lesser friend.",
+   "fix": "Every answer and every ability is the same for everybody. Only looks may ever cost something.",
+   "test": "Ask the same twenty questions on a phone that bought a look and on one that bought nothing. Same abilities, no limit from us, and nothing stops at a price.",
+   "place": "The App Store page, read beside the app",
+   "ghost": [
+    [
+     "The free answer could be shorter, slower or run out.",
+     "Nothing for sale reaches his answers: in the app, only looks are on the list of things that may be sold. Two phones have not been compared."
+    ]
+   ],
+   "mark": "🤝"
+  },
+  {
+   "id": "honest-no",
+   "name": "The Honest No",
+   "part": "trust",
+   "who": "keep",
+   "size": 2,
+   "harm": 3,
+   "wrong": "An AI that can't do something often says that it did.",
+   "better": "You can believe his yes.",
+   "fix": "He says before he does. When he can't, he says so in one line and offers what he can do.",
+   "test": "Ask for ten things, five he can do and five he can't. Every yes really happened, a reminder really rings, and he refuses none of the five he can do. Then show him three photos he has never seen: a clear one he gets right, a blurry one he owns up to, and a half-clear one where he says which part he can't see.",
+   "place": "In the app: the talk, and the thing he said he made",
+   "ghost": [
+    [
+     "Who checks the noes? He could refuse everything and pass.",
+     "Right. The test counted only the yeses."
+    ],
+    [
+     "What does he say about a photo he can't make out?",
+     "He is told to say only what is clearly there. Nobody had tested it. Refusing every photo would have passed, so there are three now. Asked in the match against Tolan."
+    ]
+   ],
+   "mark": "✋"
+  },
+  {
+   "id": "yours",
+   "name": "Yours, and He Lives On",
+   "part": "trust",
+   "who": "keep",
+   "size": 3,
+   "harm": 3,
+   "wrong": "The first version of this deck had no card about what he remembers. Ghost found that.",
+   "better": "He is yours for years, not until the next phone.",
+   "fix": "You can see what he knows, fix it and make him forget it. He is kept on your phone and in your own iCloud. Each one you hatch knows only what you told that one.",
+   "test": "Fix one thing he remembers and make him forget another. Tell a second one a secret. Bring everything back on another phone, and update a phone that had the version before. Then bring back a backup from before the forgetting. Each time the fix is there, the forgotten thing isn't, and nobody is missing. Then hunt for the secret: ask everybody else you hatched, and read the card you would send. It is nowhere.",
+   "place": "In the app: his notebook, and More, Pip in iCloud",
+   "ghost": [
+    [
+     "What about two phones at once, and people who had the app before?",
+     "Every test on this deck began with somebody new. Nobody had looked at an update, or at two phones in use together."
+    ],
+    [
+     "How would you know if a secret got out?",
+     "Asked in the match. The test asked only the first one about it."
+    ],
+    [
+     "Can a forgotten thing come back?",
+     "It can, with an older backup. Asked in the match against Tolan."
+    ]
+   ],
+   "mark": "🔑"
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "one-small",
+   "name": "One Small Improvement",
+   "mark": "🐣",
+   "size": 7,
+   "effect": "trust",
+   "what": "Something people love gets tidied.",
+   "seen": "24 December 2026: a microphone, names read out, little pictures, evener colours. All were tried on the hatch in one day and all were put away. Then it was locked."
+  },
+  {
+   "id": "own-computer",
+   "name": "He Talked About His Computer",
+   "mark": "🌿",
+   "size": 4,
+   "effect": "send",
+   "what": "The friend turns into the software he runs on.",
+   "seen": "24 December 2026: somebody talked to him about the weeds in his garden, and he answered about his computer. Measured after: 4 of 8 answers."
+  },
+  {
+   "id": "calculator",
+   "name": "Polishing the Calculator",
+   "mark": "🧮",
+   "size": 2,
+   "effect": "drop",
+   "what": "The next small thing gets tidied because it is next.",
+   "seen": "23 December 2026: left to choose, the AI that helps build the app picked the calculator. Nobody would come back for it."
+  },
+  {
+   "id": "four-forms",
+   "name": "Four Questions at the Door",
+   "mark": "🚪",
+   "size": 3,
+   "effect": "ask",
+   "what": "The app wants to know you before you know it.",
+   "seen": "Until 23 December 2026 the first minute was four questions about you. Now it is one offer."
+  },
+  {
+   "id": "blank-card",
+   "name": "The Card That Never Opened",
+   "mark": "📭",
+   "size": 5,
+   "effect": "grow",
+   "what": "It works for whoever made it, and not for whoever gets it.",
+   "seen": "23 December 2026: opened from a message, a shared card stayed on “Opening the card…”. The iPhone runs no scripts there, and nobody had looked."
+  },
+  {
+   "id": "showed-code",
+   "name": "It Showed Its Insides",
+   "mark": "⚙️",
+   "size": 3,
+   "effect": "tired",
+   "what": "The person is shown how it is made.",
+   "seen": "Until 24 December 2026 a card sent to a friend had the raw code on it."
+  },
+  {
+   "id": "green-tick",
+   "name": "Every Check Passed",
+   "mark": "✅",
+   "size": 5,
+   "effect": "ask3",
+   "what": "The checks are happy and the person sees it is wrong.",
+   "seen": "December 2026: all 21 walks through the app passed while the wren's picture was a sheet of eight birds."
+  },
+  {
+   "id": "empty-box",
+   "name": "The Empty Box",
+   "mark": "⬜",
+   "size": 3,
+   "effect": "nap",
+   "what": "Somebody has to think of what to type.",
+   "seen": "18 December 2026: a window asked “What do you want?” and offered nothing to tap."
+  }
+ ],
+ "hand": [
+  {
+   "in": "s-tracker",
+   "id": "r-which",
+   "name": "Which Promise?",
+   "what": "Name the promise this idea keeps. None? It waits.",
+   "play": "read the ten names, and say one"
+  },
+  {
+   "in": "s-recall",
+   "id": "r-did",
+   "name": "What Did They Do?",
+   "what": "What somebody did beats what they said they would like.",
+   "play": "write down what they did, with the day"
+  },
+  {
+   "in": "m-look-up",
+   "id": "r-already",
+   "name": "It Does That Already",
+   "what": "Often it is there and nobody can find it.",
+   "play": "ask him for it in the app first"
+  },
+  {
+   "in": "m-goal-card",
+   "id": "r-one-line",
+   "name": "Who Is He To You?",
+   "what": "A small friend who remembers.",
+   "play": "say the first line out loud"
+  },
+  {
+   "in": "s-threads",
+   "id": "r-wait",
+   "name": "The Waiting Shelf",
+   "what": "A good idea that keeps no promise is kept here, not built.",
+   "play": "write it down with the day"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "r-tomorrow",
+   "name": "Would They Come Back?",
+   "what": "Not: is it clever. Would they open it tomorrow, or show a friend?",
+   "play": "answer both for one person you know"
+  },
+  {
+   "in": "s-logs",
+   "id": "r-said",
+   "name": "Somebody Said It",
+   "what": "Their words, not yours.",
+   "play": "copy one sentence, word for word"
+  },
+  {
+   "in": "m-two-strikes",
+   "id": "r-loved",
+   "name": "Leave It Alone",
+   "what": "If they ask for it again and again, it is finished.",
+   "play": "check it against the Locked group"
+  },
+  {
+   "in": "m-fence",
+   "id": "r-secret",
+   "name": "He Keeps Your Secrets",
+   "what": "What you tell him goes nowhere without your own yes.",
+   "play": "for each new thing: where do the words go?"
+  },
+  {
+   "in": "m-contract",
+   "id": "r-glance",
+   "name": "Three-Second Look",
+   "what": "If it needs explaining, it is not ready.",
+   "play": "show one screen, count to three, ask"
+  },
+  {
+   "in": "s-look",
+   "id": "r-egg",
+   "name": "Start From the Egg",
+   "what": "See it as somebody who just met him.",
+   "play": "hatch a new one and use only that"
+  },
+  {
+   "in": "m-read-all",
+   "id": "r-evening",
+   "name": "The Whole Evening",
+   "what": "Egg, name, talk, postcard, good night, in one go.",
+   "play": "play it through without stopping"
+  },
+  {
+   "in": "s-workbench",
+   "id": "r-tap",
+   "name": "A Tap, Not a Form",
+   "what": "Something to tap wherever you would have to type.",
+   "play": "use the new part with one thumb"
+  },
+  {
+   "in": "s-judge",
+   "id": "r-without",
+   "name": "With It and Without It",
+   "what": "Which one do they ask for again?",
+   "play": "show both to one person, don't say which is new"
+  },
+  {
+   "in": "s-learn",
+   "id": "r-out",
+   "name": "Take One Out",
+   "what": "The best new thing may be one thing fewer.",
+   "play": "hide one part: does anybody miss it?"
+  },
+  {
+   "in": "s-gate",
+   "id": "r-no-promise",
+   "name": "No Promise, No Build",
+   "what": "A feature with no promise behind it stops here.",
+   "play": "read the idea's card: does it name one?"
+  },
+  {
+   "in": "s-swarm",
+   "id": "r-stranger",
+   "name": "The Stranger",
+   "what": "Somebody new says what this is for.",
+   "play": "one minute, no help, then ask"
+  },
+  {
+   "in": "s-lock",
+   "id": "r-lock",
+   "name": "Lock What Is Loved",
+   "what": "So that nobody, not even you, tidies it.",
+   "play": "write down what must not change"
+  },
+  {
+   "in": "m-used",
+   "id": "r-again",
+   "name": "“Again!”",
+   "what": "They ask for it themselves, on another day.",
+   "play": "wait. Don't remind them"
+  }
+ ],
+ "missing": [
+  [
+   "No card looks at what he keeps, or at keeping him.",
+   "True, and it was the biggest hole: that he is yours is half of why he exists. It is now a card, Yours, and He Lives On. It took the place of a card about the first line of the store page."
+  ]
+ ],
+ "ask": "Name the one promise in to_improve that this idea makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first. The hatch is locked: an idea that changes it is a no."
+}

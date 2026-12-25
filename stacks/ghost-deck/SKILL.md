@@ -18,6 +18,11 @@ code so that you can compare; in your own job there is one folder that changes. 
 `decks/rapp-trinity/`, `decks/agent-py/` or `decks/openrappter/`. Name the promise your idea makes truer. If there is none, say so and leave the
 idea out. A promise that is broken today comes before anything new.
 
+**Working on AI Raptr, or unsure which layer an idea belongs in?** Read `decks/ai-raptr-product/PRODUCT.md`, or `decks/full-stack/STACK.md` for all five layers.
+
+**Is somebody already using another product?** Put what it does well in a `rival.json` (see `decks/tolan-rival/`), every card with a public page and the
+day you read it, and run `attack` on that folder. Look up each answer in the real thing, then put what you learned into your own deck's tests.
+
 **Look, doubt, build, prove.** There is also a game, for a person who would like to play or watch. You don't need it.
 
 **Is this job big enough?** If you can read all of the code in one go, do the job without a deck. In our trials on tools of
@@ -71,6 +76,7 @@ Every field shown is needed, except `project` (the way from the deck to the work
 - `size` is the work, 1 to 8. Split a card bigger than 5. 5 to 20 cards is a good deck.
 - `harm` is what it costs to leave it: 3 loses data, money or trust, 2 gets in the way, 1 is untidy. Without one it counts
   as 2. `next` goes by group in your order, then the worst harm, then the smallest work.
+- `cap` is only for the page: the line under the title, when "things to improve" is the wrong thing to call your cards.
 - `effect` is only for the game. `trust` costs the player at once, `ask` makes one card harder, `grow` makes all of them
   harder, `nap` rests a helper. Any will do.
 

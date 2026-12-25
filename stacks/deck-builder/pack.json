@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "deck-builder",
   "display_name": "Deck Builder",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "maturity": "staging",
   "purpose": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
   "capabilities": [
@@ -23,8 +23,8 @@
   "files": {
     "README.md": {
       "purpose": "For a person: what it is and the three ways in.",
-      "size": 2389,
-      "sha256": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8"
+      "size": 2538,
+      "sha256": "442c23215adde1f77a48e420b39f13786d9305a035ae2c4ed793310ad46380ec"
     },
     "builder.html": {
       "purpose": "The same builder in a browser. Answers stay there.",
