@@ -67,6 +67,13 @@ people may walk in. In `?deck=moltbook-rival` Ghost holds what Moltbook, the big
 `?deck=rappterbook-rival` is the work that leaves: eight gaps, each looked up in both places. Their busiest threads and ours were read without names by two AIs: they
 would rather come back to ours, 64 votes of 64, and found Moltbook's more use at work, 45 of 64. No person has judged yet. Not made or approved by Moltbook.
 
+## Play it
+
+[**Play against Ghost**](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html): choose a deck and how you like to play, then tap a glowing card.
+Forty cards each, first to six. "Help me" makes a sensible move for you, and you can stop at any time: the match is kept on your device.
+There are five styles, one for each kind of companionship: every day, getting things done, being there, learning together, making and playing.
+A plain player's win rate, deck by style, is part of the check, so none of them is a trap. The rules fit in five lines: [PLAY.md](PLAY.md).
+
 ## Make your own by hand
 
 You need Python 3.9 or later, and Node if you want to play. Nothing is installed.
@@ -78,7 +85,7 @@ You need Python 3.9 or later, and Node if you want to play. Nothing is installed
    `ghostdeck.py doubt DECK CARD "what he asked" "what you found" "what changes in the fix" "the better test"`.
 4. `ghostdeck.py next DECK` gives one card at a time. `red DECK CARD -- command` shows its test failing before the change,
    and `done DECK CARD "proof" -- command` closes it when the same test passes. `slip` keeps a new mistake.
-5. Want to play it? `fair DECK` checks it against the rules of [standard play](PLAY.md), then `deal DECK`, then `day DECK "your words"` until it ends. `page DECK` makes the match to watch.
+5. Want to play it? `fair DECK` checks it against the rules of [standard play](PLAY.md), then `table DECK` makes it ready for `play.html`: play by tapping, or watch. `versus DECK OTHER` plays two decks against each other. To play with Ghost's voice: `deal DECK`, then `day DECK "your words"` until it ends, and `page DECK` for the match to watch.
 6. `press DECK` makes one RAR card for each thing to improve, with a small agent.py inside that tells any Brainstem the
    fix, the place and the test.
 
