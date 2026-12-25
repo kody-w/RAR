@@ -1,6 +1,6 @@
 {
   "schema": "rar-plugins/1.0",
-  "count": 41,
+  "count": 42,
   "plugins": {
     "agent-team": "0.1.0",
     "blackbox": "0.2.0",
@@ -12,6 +12,7 @@
     "rar-claude-to-cowork": "1.0.0",
     "coe-starter-kit": "1.0.0",
     "csv-surgeon": "1.0.0",
+    "deck-builder": "0.1.0",
     "fleet-management": "1.0.0",
     "json-doctor": "1.0.1",
     "judge": "1.2.0",
@@ -114,6 +115,13 @@
       "about": "Profile a CSV — per-column types, null rate, cardinality, min/max — or find ragged rows, duplicate and whitespace-padded headers, duplicate records, or slice rows. Stdlib only, no network.",
       "version": "1.0.0",
       "sha256": "fe59c675cf16ef12d5d8c4639596c4fc4325f226b218807508e3e2300891acc4"
+    },
+    "deck-builder": {
+      "folder": "deck-builder",
+      "title": "Deck Builder",
+      "about": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
+      "version": "0.1.0",
+      "sha256": "894bf30911a410e40711f72eb26c7a4f3df96af63d1ee44e9b5d3df85359f3d7"
     },
     "fleet-management": {
       "folder": "fleet-management",

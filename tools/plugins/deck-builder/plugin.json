@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "deck-builder",
+  "version": "0.1.0",
+  "description": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": [
+    "rapp",
+    "rar"
+  ]
+}

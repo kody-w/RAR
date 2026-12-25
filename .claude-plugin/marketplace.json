@@ -186,6 +186,19 @@
       ]
     },
     {
+      "name": "deck-builder",
+      "description": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
+      "source": "./tools/plugins/deck-builder",
+      "version": "0.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
       "name": "fleet-management",
       "description": "Drop-in pack that turns one brainstem into a fleet controller for a network of Mac-mini brainstems. Two files: fleet_agent.py (the SSH-driven fleet adapter — discover, authorize, exec, read, write, tail, chat any twin on any peer, mesh-exec, mesh-chat, plus brainstem-aware actions like provision_brainstem / install_agent / hatch_egg / boot_federation; AND escape-hatch actions custom / extend /...",
       "source": "./tools/plugins/fleet-management",
