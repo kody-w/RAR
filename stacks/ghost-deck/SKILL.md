@@ -18,7 +18,7 @@ code so that you can compare; in your own job there is one folder that changes. 
 `decks/rapp-trinity/`, `decks/agent-py/` `decks/openrappter/` or `decks/rappterbook/`. Name the promise your idea makes truer. If there is none, say so and leave the
 idea out. A promise that is broken today comes before anything new.
 
-**Working on AI Raptr, or unsure which layer an idea belongs in?** Read `decks/ai-raptr-product/PRODUCT.md`, or `decks/full-stack/STACK.md` for all five layers.
+**Working on any of the five layers?** Read the seven locked cards in `decks/full-stack/STACK.md` first. They say what the whole product is, and an idea that bends one stops there. **On AI Raptr, or unsure which layer an idea belongs in?** Read `decks/ai-raptr-product/PRODUCT.md`, or `decks/full-stack/STACK.md` for all five layers.
 
 **Is somebody already using another product?** Put what it does well in a `rival.json` (see `decks/tolan-rival/`), every card with a public page and the
 day you read it, and run `attack` on that folder. Look up each answer in the real thing, then put what you learned into your own deck's tests.

@@ -54,7 +54,7 @@ the cards, and another was Ghost.
 
 **From the person down:** [AI Raptr](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=ai-raptr-product) is ten promises, one of them
 locked. All are still open: each needs its test passed on a real phone. The page to read is [PRODUCT.md](decks/ai-raptr-product/PRODUCT.md).
-[The full stack](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=full-stack) goes from AI Raptr through OpenRappter, the Brainstem and
+[The full stack](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=full-stack) says what the whole product is in seven locked cards, and `python3 prove_stack.py` tries them. It goes from AI Raptr through OpenRappter, the Brainstem and
 agent.py to RAPP, and holds only what happens between them. [STACK.md](decks/full-stack/STACK.md) says which one an idea belongs in.
 
 **Play against another product:** in `match.html?deck=tolan-rival` Ghost holds what Tolan, another app, does well, each card with its public page

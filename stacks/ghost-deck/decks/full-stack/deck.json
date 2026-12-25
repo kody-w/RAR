@@ -4,18 +4,23 @@
  "mark": "🏗️",
  "by": "Wildhaven Homes LLC",
  "product": {
-  "line": "A friend at the top, a promise all the way down.",
-  "who": "Whoever builds any part of it, person or AI, and has to know which floor an idea belongs on.",
-  "promise": "Each floor is whole by itself, and each one makes the floor above it possible."
+  "line": "Your AI lives on your device, and follows you to every other.",
+  "who": "Whoever builds any part of it, person or AI, and has to know what the whole is and which floor an idea belongs on.",
+  "promise": "One AI made of files you own. It lives on your phone, lights up wherever there is a Brainstem, and needs no cloud to get there."
  },
- "cap": "Five floors, one friend",
- "about": "AI Raptr, OpenRappter, the Brainstem, agent.py and RAPP, from the person down to the standard. Each floor has a deck of its own. This one holds only what happens between the floors.",
+ "cap": "One AI, five floors, locked",
+ "about": "What AI Raptr, OpenRappter, the Brainstem, agent.py and RAPP are together: one AI that lives on your phone, is only files, and can come to life on any of your devices. Seven cards are locked. The others are what no floor can keep alone.",
  "hand_name": "Take an idea down the stairs",
  "hand_line": "Start at the top, with a person. Then go down only as far as you must.",
- "head": "What the five promise together",
- "lead": "No floor can keep one of these alone. An idea that makes none of them truer belongs in one floor's own deck, or nowhere.",
+ "head": "What it is, and what the five promise together",
+ "lead": "The locked cards say what this product is. Each one also says how far it is true today. An idea that bends one of them is a no, however good it is.",
  "final": "One Whole Day, Top to Bottom",
  "groups": [
+  {
+   "id": "locked",
+   "name": "Locked, what the stack is",
+   "line": "Decided by the owner on 25 December 2026. Build towards these. They don't change because an idea would like them to."
+  },
   {
    "id": "breaks",
    "name": "Promises it breaks today",
@@ -33,6 +38,11 @@
   }
  ],
  "left_out": [
+  "An AI that lives in our cloud, with the phone as its window.",
+  "Calling AI Raptr a remote control.",
+  "A second AI on each device.",
+  "RarKeeper as a floor or a product of its own.",
+  "Any step that works only with the internet, when a card could carry it.",
   "A sixth floor.",
   "One big program that is all five. Each floor stays whole without the ones above it.",
   "Changing the engine because one floor above would like it. Put it in a file, or on top.",
@@ -45,21 +55,21 @@
    "name": "AI Raptr",
    "mark": "🥚",
    "size": 3,
-   "what": "The friend on your phone."
+   "what": "Where your AI hatches and lives: the friend on your phone. Closed, and the only floor that is."
   },
   {
    "id": "rappter",
    "name": "OpenRappter",
    "mark": "🦖",
    "size": 4,
-   "what": "The dinosaur on your computer that does the work, and asks first."
+   "what": "The node on your other devices. It keeps your RAR, does the work and asks first."
   },
   {
    "id": "brainstem",
    "name": "The Brainstem",
    "mark": "🧠",
    "size": 4,
-   "what": "The engine that runs an AI made of files you own."
+   "what": "The engine that brings an AI made of files to life."
   },
   {
    "id": "agent",
@@ -73,10 +83,115 @@
    "name": "RAPP",
    "mark": "📜",
    "size": 3,
-   "what": "How any two of them talk, and prove what they are."
+   "what": "How any two of them talk, prove what they are, and travel on a card."
   }
  ],
  "improve": [
+  {
+   "id": "on-your-device",
+   "name": "Your AI Lives on Your Device",
+   "mark": "📱",
+   "part": "raptr",
+   "who": "locked",
+   "size": 3,
+   "harm": 3,
+   "wrong": "The usual way is the other way round: the AI lives in a company's cloud, and your phone is a window to it. Today: AI Raptr thinks with the phone's own model unless you choose another, and keeps what he remembers on the phone and in your own iCloud. What you connect yourself, like another AI account, still gets your words.",
+   "better": "He hatches on your phone and lives there. The cloud is something he may use, never where he is.",
+   "fix": "Phone first, local first. Nothing may need a server of ours for your friend to be himself. AI Raptr is where he lives, and never a remote control for an AI somewhere else.",
+   "test": "Put the phone in airplane mode and start it again. He answers, remembers yesterday and keeps something new. Then list every address he talked to in a week: each one is something the person turned on.",
+   "place": "AI Raptr, on a real phone",
+   "ghost": []
+  },
+  {
+   "id": "only-files",
+   "name": "One AI, and It Is Only Files",
+   "mark": "📁",
+   "part": "agent",
+   "who": "locked",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Your RAR is your AI: who it is, what it can do and what it remembers, in open files. It starts as an AI Raptr named Pip. Today: the files are real, but OpenRappter still hatches one of its own on each computer, so somebody with both has two.",
+   "better": "There is one of him, however many devices you have.",
+   "fix": "A new device meets the AI you have. It hatches one only when you have none. Others may hatch beside him, as company and not as copies. “Your RAR” is your own AI; “the RAR catalog” is the public list of skills. Say which one you mean.",
+   "test": "Somebody with a Pip on the phone puts OpenRappter on a new computer. No new egg. The one who says hello has the same name and the same number, and knows the word that was told to the phone.",
+   "place": "openrappter, branch one: src/rappter.rs, the first run",
+   "ghost": []
+  },
+  {
+   "id": "any-brainstem",
+   "name": "He Lights Up on Any Brainstem",
+   "mark": "💡",
+   "part": "brainstem",
+   "who": "locked",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Today: it works by hand. On 25 December 2026 a made-up AI's files were put into two fresh Brainstems, and both had its personality, its fact and its skill, with the engine unchanged. No product does the putting-in for you yet, and it hasn't been tried on Windows or Linux.",
+   "better": "Any device that runs a Brainstem can bring him to life.",
+   "fix": "This is what the stack is for. All that makes him himself stays in files that a plain Brainstem reads. Nothing that matters lives only inside one app.",
+   "test": "Bring the same AI to a phone, a Mac, a Windows PC and a Linux computer, each with a Brainstem and nothing else of ours. On each one: the same name, fact, note and skill, and the engine's fingerprint is the same before and after.",
+   "place": "python3 prove_stack.py",
+   "ghost": []
+  },
+  {
+   "id": "by-card",
+   "name": "He Travels on a Card, Without the Internet",
+   "mark": "👟",
+   "part": "rapp",
+   "who": "locked",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Today: the card works, the buttons don't meet. On 25 December 2026, with the network off, a whole AI went over on one sealed RAR card and came out byte for byte the same. AI Raptr can lock all of Pip in such a file. We found nothing in OpenRappter that opens one.",
+   "better": "A stick or a hand-over is enough for him to follow you.",
+   "fix": "A RAR card is how all of this moves, from hand to hand. The internet may make it easier and is never the only road. A card with somebody's life on it is sealed, and only its own words open it.",
+   "test": "Turn off every network. Carry him from a phone to a computer that never met him, on a stick, by buttons only. He remembers, and works. One byte changed: refused. The wrong words: nothing opens.",
+   "place": "python3 prove_stack.py; RAR: cards/CARDS.md, sealed cards",
+   "ghost": []
+  },
+  {
+   "id": "ai-leads",
+   "name": "Your AI Leads, Every Device Helps",
+   "mark": "🕸️",
+   "part": "rappter",
+   "who": "locked",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Today: not built. We found nothing that lets the friend on the phone hand work to OpenRappter. Among computers, the one you ask leads.",
+   "better": "Ask on your phone, and the computer at home does the work.",
+   "fix": "OpenRappter is the node. On each of your devices it gives your AI a place to be kept and hands to work with, packs included. With no phone it works by itself. When your AI arrives, it leads.",
+   "test": "Ask on the phone for something only the computer can do. A pack does it there, the answer comes back to the phone, and nothing ran without your yes. With the computer off, the phone says so. Then the same with the internet off and both on one network.",
+   "place": "AI Raptr and openrappter, branch one",
+   "ghost": []
+  },
+  {
+   "id": "one-install",
+   "name": "One Thing to Install",
+   "mark": "🗝️",
+   "part": "rappter",
+   "who": "locked",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Today: half done. RarKeeper, which keeps your RAR, has been in OpenRappter's public source since 20 December 2026. The newest Mac app people can download, 4.27.0, comes without it, and RarKeeper's own pages still show it as a product beside OpenRappter.",
+   "better": "Put OpenRappter on a device, and your AI has a home there.",
+   "fix": "RarKeeper is a part of OpenRappter, not a floor and not a product of its own. Keeping your AI and being its node are the same job. The other AIs you connected to it keep working.",
+   "test": "On a computer that never had any of this, install OpenRappter from its public page and nothing else. Your RAR is there and backed up, the Brainstem runs, and undo works. Nobody had to hear the word RarKeeper.",
+   "place": "openrappter: keeper/ on main, bundle.lock on branch one",
+   "ghost": []
+  },
+  {
+   "id": "top-closed",
+   "name": "The Top Is Closed, Your AI Is Not",
+   "mark": "🔓",
+   "part": "raptr",
+   "who": "locked",
+   "size": 3,
+   "harm": 3,
+   "wrong": "AI Raptr is a closed product of Wildhaven Homes LLC. All the floors under it are open. A closed top could turn into a lock on somebody's friend. Today: a whole AI made for the test came off its card with nothing but the open code in RAR. Nobody has done it yet with a card from a real phone.",
+   "better": "You can leave with everything, and he lives on.",
+   "fix": "We earn the top by being the best home for him, never by holding him. Who he is, what he can do and what he remembers stay in open formats. A lower floor never needs AI Raptr, and never names it in its code.",
+   "test": "Lock all of a real Pip in a file and delete AI Raptr. With open programs only, his notes, memory, skills and personality are there, counted and compared.",
+   "place": "RAR: cards/rar_card.py and stacks/egg-hatch/rapp1.py; python3 prove_stack.py",
+   "ghost": []
+  },
   {
    "id": "only-a-friend",
    "name": "You Only Meet a Friend",
@@ -109,9 +224,9 @@
    "who": "breaks",
    "size": 3,
    "harm": 3,
-   "wrong": "OpenRappter's roadmap says your Mac, your laptop and your phone share one memory and one name. That stage isn't built: today what you tell the friend on your phone stays with that one. We found no page that tells a person so.",
+   "wrong": "It is meant to be one friend (see One AI, and It Is Only Files). That isn't built: today what you tell the friend on your phone stays with that one, and the computer has another. We found no page that tells a person so.",
    "better": "You always know who knows what you said.",
-   "fix": "Say it where people meet the second one: this is somebody else, or this is the same one. Then keep it true. Nothing is carried over without your own yes.",
+   "fix": "Until there is one, say it where people meet the second: this is somebody else. When there is one, keep it true. Nothing is carried over without your own yes.",
    "test": "Somebody who has both tells one of them a thing. Before asking the other, they say whether it will know. Five of five are right. One says yes to carrying it over: it is there, and nothing else with it. Next day they correct it on one side: the other has the correction, or says that it kept the old one. Then again with a deletion, and once with the other one switched off.",
    "place": "openrappter: docs/ROADMAP.md, Stage 4; the first meeting on each side",
    "ghost": [
@@ -444,6 +559,14 @@
  ],
  "hand": [
   {
+   "in": "s-remember",
+   "id": "f-lock",
+   "name": "Does It Bend a Lock?",
+   "mark": "🔐",
+   "what": "Seven cards say what this is. An idea that bends one stops here.",
+   "play": "read the seven locked cards out loud, then the idea"
+  },
+  {
    "in": "m-goal-card",
    "id": "f-person",
    "name": "Start With a Person",
@@ -624,7 +747,19 @@
   [
    "What happens to files and cards while some floors have the new version of the standard and some the old?",
    "Nobody has looked. Today all four copies are the same version, so it hasn't come up. It belongs on a card the day the standard changes."
+  ],
+  [
+   "What if somebody meets the computer first and gets AI Raptr later? Which of the two is their AI?",
+   "Not decided. The locked card says there is one, and that a new device meets the AI you have. It doesn't say how two that already exist become one. That is the owner's to say."
   ]
  ],
- "ask": "Name the one promise in to_improve that this idea makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first. Then name the highest floor that can hold it."
+ "ask": "First read the locked cards in to_improve: if this idea bends one, say which, and the answer is no. Then name the one promise it makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first. Then name the highest floor that can hold it.",
+ "made": "2026-12-25",
+ "lock": [
+  {
+   "on": "2026-12-25",
+   "why": "The owner's definition of the whole product: the AI lives on the person's own phone and is only files. OpenRappter is its node on every other device, with RarKeeper inside. It lights up on any Brainstem, and travels on RAR cards without the internet.",
+   "cards": "100a7b774fee58356a04cd89257e05c37d2adaefe8b738cd09e6578a95a8ceb6"
+  }
+ ]
 }

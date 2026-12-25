@@ -20,6 +20,7 @@
   ghostdeck.py press DECK [CARD ...]   RAR cards, one per thing to improve, each with an agent.py that holds the work
   ghostdeck.py whole DECK              the whole deck as one RAR card: every card to read, and an agent.py that knows them
   ghostdeck.py page DECK               match.json, for match.html
+  ghostdeck.py lock DECK "why"          lock what the cards of the group "locked" say, or say why it changed. check refuses a silent change
   ghostdeck.py rival DECK [seen TAG]   a deck that keeps beside another project: what came out there since the last look
 
 DECK is a folder with a deck.json. Ghost's voice is any command that reads words and answers with words:
@@ -48,8 +49,10 @@ def read_(k):   # parts and effects are only for the game, so a deck may leave t
     for m in k.get("mistakes", []): m.setdefault("effect", "ask")
     return k
 STYLES = {"everyday": "Every Day", "done": "Getting It Done", "there": "Being There", "learn": "Learning Together", "play": "Making and Playing"}
+def locked(k): return hashlib.sha256(json.dumps([[c.get(q, "") for q in ("id", "name", "better", "fix")] for c in k.get("improve", []) if c.get("who") == "locked"], ensure_ascii=False).encode()).hexdigest()   # what is promised. How far it is true, and its test, may change
 def wrong(k):
     bad, ids = [], set()
+    if k.get("lock") and k["lock"][-1].get("cards") != locked(k): bad.append('a locked card was changed, added or taken out. Put it back. If the owner decided it, say why: ghostdeck.py lock DECK "why"')
     if k.get("style", "everyday") not in STYLES: bad.append("the style is one of " + ", ".join(STYLES))
     if k.get("deck") != "ghost-deck/1": bad.append('deck.json must say "deck": "ghost-deck/1"')
     for part, must in (("improve", ("name", "wrong", "better", "fix", "test", "place", "part", "who")), ("parts", ("name", "what")), ("mistakes", ("name", "what", "seen", "effect"))):
@@ -167,13 +170,17 @@ def main(a):
     if len(a) < 2: print(__doc__); return 1
     do, d = a[0], Path(a[1]).expanduser().resolve()
     if do == "build": return build(d, a[2:])
-    k = read(d); p = d / "play"; bad = [] if do == "slip" else wrong(k)
+    k = read(d); p = d / "play"; bad = [] if do in ("slip", "lock") else wrong(k)
     if bad: print("Not ready to play:\n- " + "\n- ".join(bad)); return 1
     if k.get("foe") and do not in ("check", "fair", "attack", "deal", "day", "page", "table", "versus"): print("A rival's folder is only for playing. Change the deck it plays against, or its rival.json."); return 1
     if do == "check":
         leak = private(d) if "--public" in a else []
         if leak: print("Not ready to share. It holds:\n- " + "\n- ".join(leak)); return 1
         print(f"{len(k['improve'])} things to improve, {len(k['parts'])} parts, {len(k['mistakes'])} mistakes. Every card has a place and a test. {sum(1 for c in k['improve'] + k['mistakes'] if c.get('real'))} of {len(k['improve']) + len(k['mistakes'])} numbers were counted, the others are guesses." + (" Nothing private was found by pattern. Read it once yourself too." if "--public" in a else "")); return 0
+    if do == "lock":
+        n = sum(c.get("who") == "locked" for c in k["improve"])
+        if k.get("foe") or not n or not " ".join(a[2:]).strip(): print('lock DECK "why". It locks the cards whose who is "locked", and there must be one.'); return 1
+        k.setdefault("lock", []).append({"on": date.today().isoformat(), "why": " ".join(a[2:]).strip(), "cards": locked(k)}); put(d / "deck.json", k); print(f"Locked: {n} cards. Whoever changes what they say has to give a reason, and it stays in the deck."); return 0
     if do == "fair":
         D, _ = fair(d); f = p / "fair.json"; put(f, D); r = subprocess.run(["node", str(H / "check.js"), str(f)]); f.unlink(); return r.returncode
     if do == "deal": D, w = fair(d); put(p / "cards.json", D); put(p / "state.json", {"seed": secrets.randbelow(2**31), "moves": []}); put(p / "talk.json", []); print(f"Dealt: forty cards each, first to six. You play {STYLES[D['style']]}. A plain player wins about {w:.0%}."); return 0
