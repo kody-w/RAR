@@ -8,7 +8,7 @@ RAR (RAPP Agent Registry) is the open agent registry for the [CommunityRAPP](htt
 
 ## Before You Propose a Feature
 
-Four product decks say what each product promises: `stacks/ghost-deck/decks/brainstem/`, `rapp-trinity/`, `agent-py/` and `openrappter/` (each a `deck.json`; [as pages](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html)). Name the promise your idea makes truer. If there is none, leave the idea out. Promises broken today come first.
+What the whole product is, is locked: read the seven locked cards in `stacks/ghost-deck/decks/full-stack/STACK.md` first, and never change one unless the owner says so. Four product decks say what each product promises: `stacks/ghost-deck/decks/brainstem/`, `rapp-trinity/`, `agent-py/` and `openrappter/` (each a `deck.json`; [as pages](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html)). Name the promise your idea makes truer. If there is none, leave the idea out. Promises broken today come first.
 
 ## Build & Test Commands
 

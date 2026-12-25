@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,13 +13,13 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 10945,
-      "sha256": "fb8a9cae1a31e9f5ecf9aad4dc718bc657e9381956e055062f514b3f73ac0911"
+      "size": 11043,
+      "sha256": "0693c36c4f6ef1b4f856c69e19a9bbb0db908ba91350094c313e5046277319eb"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 14284,
-      "sha256": "b882ff60175d51894f28c76d222e3bcaef91cd3b7fe466c1f89a1006348f01b2"
+      "size": 14457,
+      "sha256": "3c46b0f6ea47409fc6701fbe9b0c277a6192983350ba5e017c03b5b157c6cc72"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -128,23 +128,23 @@
     },
     "decks/full-stack/STACK.md": {
       "purpose": "One page: which of the five an idea belongs in",
-      "size": 2386,
-      "sha256": "5b97cca885f82a0b39c4137eacdfec336c27e02ca6b0b0a661c51696f25d4e13"
+      "size": 4230,
+      "sha256": "e53fe412e3c40d3973c12a86802892159e90eefd42ac37e95aaa355b4b5f9ecc"
     },
     "decks/full-stack/deck.json": {
       "purpose": "The full stack, from AI Raptr down to RAPP: what happens between the five",
-      "size": 25580,
-      "sha256": "3471c92f6bad8e01418024580f20c1888f2a94b39b8530c3ddbb67f47eb38618"
+      "size": 34454,
+      "sha256": "93734d3d4064580349aed0f73047271259ebab1f30b850ee48ca5f83ebd30f5f"
     },
     "decks/full-stack/match.json": {
       "purpose": "The match played with it",
-      "size": 72164,
-      "sha256": "31add3e1cb4955e20fd6f5da17cbc4c4c9a02b218338eb9b9f49ab3342140345"
+      "size": 72267,
+      "sha256": "6ee4065dfc98c424d70f1010465bbcba3f2f87c92ceb50d62bdb84e7535d527a"
     },
     "decks/full-stack/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 18996,
-      "sha256": "cbc0e9a9cd5cfd000cf8d9cd1af018267eec7c5c68615be03dfb0ce186d46933"
+      "size": 19548,
+      "sha256": "c810b05ef02f3aac60ae8f3952bdde944631031741b1e006ac77d9a50211d7a0"
     },
     "decks/lemonade-stand/deck.json": {
       "purpose": "An invented starter deck.",
@@ -233,13 +233,13 @@
     },
     "decks/openrappter/deck.json": {
       "purpose": "A product deck: what is locked about OpenRappter, which promises aren't true yet, and what went wrong.",
-      "size": 33560,
-      "sha256": "0c5f87275c17f7680c2f9b4168ea753e28d779709fd27706d04c0252de99e081"
+      "size": 33600,
+      "sha256": "e1cbdbaeae07f0f88e34fe20f9ac36b821f67a713b7710f512a05810636e1ebf"
     },
     "decks/openrappter/match.json": {
       "purpose": "Its match. Ghost's words came from a model.",
-      "size": 69209,
-      "sha256": "02e6b4ed31083702bf6635e7aba7b41bb168eb561c452e85f5ae07b9a9e4ec27"
+      "size": 69289,
+      "sha256": "56fe1fe524ae586d65e3fe812ee41f8d5f5d3abde478ace02d62906ae2f14b0e"
     },
     "decks/openrappter/picture.jpg": {
       "purpose": "OpenRappter's own icon, for the card.",
@@ -248,8 +248,8 @@
     },
     "decks/openrappter/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19442,
-      "sha256": "70393cfd7570ff35ed765e0e439088cd83a9a686715a95fa04127f1c4e60e01d"
+      "size": 19482,
+      "sha256": "deb8aa589d759611886e5f3a826beeebcc50c7aac6c5822fc9a0a068cab5ebc1"
     },
     "decks/rapp-trinity/deck.json": {
       "purpose": "The product deck of the RAPP Trinity: its promises, its limits, its past mistakes and 24 questions.",
@@ -338,8 +338,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 44338,
-      "sha256": "da5c0581f67157058f796384b8f65b3294bc35a557859e70deece669ab28b2f8"
+      "size": 45485,
+      "sha256": "5928754f802dfce126ea5cdebf8b5ebd1b449076738fee1c60f0052e842ea2f9"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -365,6 +365,11 @@
       "purpose": "Tries the promises of three product decks on throwaway copies, and says where a deck is out of date.",
       "size": 14144,
       "sha256": "67fbff0470aad95c2642f9306c79cdc4dc3f9370761ea0877ec18c7ee8d67e12"
+    },
+    "prove_stack.py": {
+      "purpose": "Tries the full stack's claims on one computer: an AI goes over on a sealed card, without the internet, and comes to life in two Brainstems.",
+      "size": 5690,
+      "sha256": "55c99c135d931ae7c52d65f9105fb26d7dbb96774ce490a868531aa2e9e2b504"
     },
     "table.js": {
       "purpose": "One match, played again from its seed on every call.",

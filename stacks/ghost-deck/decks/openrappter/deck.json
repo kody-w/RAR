@@ -798,9 +798,9 @@
   {
    "in": "s-swarm",
    "id": "p-any-can-lead",
-   "name": "Any of Them Can Lead",
+   "name": "Your AI Leads, Every Device Helps",
    "mark": "🐾",
-   "what": "Each computer runs the same program. Whoever gives the order leads, and a yes counts from anywhere.",
+   "what": "Your AI gives the order, and each device with OpenRappter helps. Today the computer you ask leads. A yes counts from anywhere.",
    "play": "openrappter --lead swarm \"...\""
   },
   {
