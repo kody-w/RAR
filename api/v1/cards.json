@@ -7420,7 +7420,7 @@
       "title": "Ghost Deck",
       "what": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "by": "RAR",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "files": {
         "stacks/ghost-deck/PLAY.md": "5d43dd56f438cf3c8f60ef0814d04ebe5eaf8962875769f60c7b9982e7336a21",
         "stacks/ghost-deck/README.md": "fb8a9cae1a31e9f5ecf9aad4dc718bc657e9381956e055062f514b3f73ac0911",
@@ -7430,7 +7430,7 @@
         "stacks/ghost-deck/decks/agent-py/match.json": "80fd27297e9735410965df9e270c21317ecc188d13c1bfd9caddb2b849ed935e",
         "stacks/ghost-deck/decks/agent-py/table.json": "00928273610d8e0e6c84642461e7935c5c0b22b206f968c93643c57dc0d22b2f",
         "stacks/ghost-deck/decks/ai-raptr-product/PRODUCT.md": "5b281fc00da07832ff961a41af1549073bb74ca338ad6464a41e8ecbfe7a1edf",
-        "stacks/ghost-deck/decks/ai-raptr-product/deck.json": "50ccd45da8a9d0172fce676e9b3cc73ff5a3829de82d03758e7a84f827f363b8",
+        "stacks/ghost-deck/decks/ai-raptr-product/deck.json": "f822ef6ae7e4d9cc11e95ab8fcfcbe079cfe9ab394d51a78e252ec71e3876a03",
         "stacks/ghost-deck/decks/ai-raptr-product/match.json": "2493499a83c6876520d130e38e52847cbd597b20fbb8b1df84836b3dd13f18da",
         "stacks/ghost-deck/decks/ai-raptr-product/table.json": "d5b76a26eb556cb934cad41a7b03131b21bd1f6c5248cfb4f8dba62f5d98b15b",
         "stacks/ghost-deck/decks/brainstem/deck.json": "6081be74ee56e4b77220bb852e70d002c152874f916eda0c3d1058c2ca4ea24d",
@@ -7495,7 +7495,7 @@
         "stacks/ghost-deck/product.html": "1d5c97d4969c2f21c989be1bb2688625131425c7935b48a3338ef61a1a06a890",
         "stacks/ghost-deck/prove.py": "67fbff0470aad95c2642f9306c79cdc4dc3f9370761ea0877ec18c7ee8d67e12",
         "stacks/ghost-deck/table.js": "9cb06e644170342715d6b5d4ba7237099efae3e61b7b8e492e1ab84a45e65f28",
-        "stacks/ghost-deck/test_ghostdeck.py": "ff1134e2e79de59f36a24db9040eeea3dbc8ba2e282bc645b3e879d38f0d0a44"
+        "stacks/ghost-deck/test_ghostdeck.py": "484fef614368d5c7a7c3d225dfacf74aeca9018019d522cb358efad083faf831"
       },
       "seed_aliases": [
         "10617744693172769046"

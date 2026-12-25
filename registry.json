@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-25T20:44:22Z",
+  "generated_at": "2026-12-25T21:18:14Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27202,7 +27202,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27241,7 +27241,7 @@
           "verified": true
         },
         "decks/ai-raptr-product/deck.json": {
-          "sha256": "50ccd45da8a9d0172fce676e9b3cc73ff5a3829de82d03758e7a84f827f363b8",
+          "sha256": "f822ef6ae7e4d9cc11e95ab8fcfcbe079cfe9ab394d51a78e252ec71e3876a03",
           "verified": true
         },
         "decks/ai-raptr-product/match.json": {
@@ -27501,7 +27501,7 @@
           "verified": true
         },
         "test_ghostdeck.py": {
-          "sha256": "ff1134e2e79de59f36a24db9040eeea3dbc8ba2e282bc645b3e879d38f0d0a44",
+          "sha256": "484fef614368d5c7a7c3d225dfacf74aeca9018019d522cb358efad083faf831",
           "verified": true
         }
       },
