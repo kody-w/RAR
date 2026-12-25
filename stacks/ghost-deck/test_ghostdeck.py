@@ -109,7 +109,8 @@ class Round(unittest.TestCase):
         import ghostdeck as K
         for n in D_ALL:
             t = json.loads((H / "decks" / n / "table.json").read_text(encoding="utf-8")); now = K.cards(K.read(H / "decks" / n)); self.assertEqual((40, 40, 6), (sum(t["me"].values()), sum(t["ghost"].values()), len(t["things"])), n)
-            self.assertEqual([(i, c["name"], c["what"]) for i, c in now["cards"].items() if i in t["cards"]], [(i, now["cards"][i]["name"], t["cards"][i]["what"]) for i in now["cards"] if i in t["cards"]], n)
+            same = lambda D: {i: [D["cards"][i].get(q) for q in ("name", "what", "seen", "fact", "record", *([] if t["cards"][i]["kind"] == "part" else ["cost"]))] for i in now["cards"] if i in t["cards"]}
+            self.assertEqual(same(now), same(t), n + ": run ghostdeck.py table again"); self.assertEqual(now["style"], t["style"], n)
 
     def test_a_hand_takes_a_real_place_once(self):
         c = {"in": "s-look", "id": "rosa", "name": "Rosa", "what": "Reads it like a stranger."}; self.deck(lambda k: k.update(hand=[c])); self.run_("check"); self.run_("deal")

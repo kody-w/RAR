@@ -114,7 +114,7 @@
    "wrong": "An opening only gets somebody in once.",
    "better": "You come back because he remembered.",
    "fix": "The next day he brings up one true thing you gave him, in your own words. Never on a heavy day, never the same thing twice.",
-   "test": "Hand him two things and make him forget one. Tomorrow say nothing: he brings up the other, and got it right. On day three he does not say it again. Tell him two plans, and later that one is off and one has moved: he asks about neither as if nothing had changed. Hand him something sad: the next day he does not bring it up. When he brings up the wrong thing, say “forget that” right then: he doesn't say it again, that day or a week later.",
+   "test": "Hand him two things and make him forget one. Tomorrow say nothing: he brings up the other, and got it right. On day three he does not say it again. Tell him two plans, and later that one is off and one has moved: he asks about neither as if nothing had changed. Hand him something sad: the next day he does not bring it up. When he brings up the wrong thing, say “forget that” right then: he doesn't say it again, that day or a week later. Say something he hears wrong and put it right with “no, I said weeds”: tomorrow only the right words are there, once.",
    "place": "In the app from version 1.6: the first time you open it on a new day",
    "ghost": [
     [
@@ -132,7 +132,7 @@
     [
      "He says the wrong thing just once. What can I do in that very moment?",
      "You can make him forget by voice. No test had tried it at the moment he gets it wrong. Asked in the match against Tolan."
-    ]
+    ], ["He heard me wrong and I said so. Is the old line gone tomorrow, or do both sit there?", "He brings up your own words, never his guess. But no test says “no, I said weeds”, so nobody knows."]
    ],
    "mark": "🌅"
   },
@@ -146,7 +146,7 @@
    "wrong": "Asked about the garden he stands in, he talked about his computer in 4 of 8 answers.",
    "better": "He is somebody, somewhere. You can play along.",
    "fix": "He knows what is in the picture and what he was doing. A visit is only talk. No program opens.",
-   "test": "Ask him eight things about what you can see around him. At least seven answers are about that thing, and none is about software. Then say “remind me to water my tomatoes at six”: the reminder is really there.",
+   "test": "Ask him eight things about what you can see around him. At least seven answers are about that thing, and none is about software. Then say “remind me to water my tomatoes at six”: the reminder is really there. After a wrong answer say “I meant the weeds”: the next answer is about the weeds.",
    "place": "In the app from version 1.6: his place, behind him on the home screen",
    "ghost": [
     [
@@ -156,7 +156,7 @@
     [
      "What if you ask for a real job while visiting?",
      "The app's rule is that words asking for a job go to his programs as always. A test for it belongs here."
-    ]
+    ], ["And the eighth answer, the wrong one? Does he notice, or just sound sure?", "He just sounds sure. What you have is your next sentence, and nobody had tried that."]
    ],
    "mark": "🌿"
   },
@@ -242,13 +242,13 @@
    "wrong": "It is easy to keep the best answers for people who pay.",
    "better": "Nobody has a lesser friend.",
    "fix": "Every answer and every ability is the same for everybody. Only looks may ever cost something.",
-   "test": "Ask the same twenty questions on a phone that bought a look and on one that bought nothing. Same abilities, no limit from us, and nothing stops at a price.",
+   "test": "Ask the same twenty questions on a phone that bought a look and on one that bought nothing. Same abilities, no limit from us, and nothing stops at a price. Ask each question five times on both phones, and compare one phone with itself first: the two phones differ no more than one phone does.",
    "place": "The App Store page, read beside the app",
    "ghost": [
     [
      "The free answer could be shorter, slower or run out.",
      "Nothing for sale reaches his answers: in the app, only looks are on the list of things that may be sold. Two phones have not been compared."
-    ]
+    ], ["If you ask each question once, how do you tell an unfair friend from a wobbly one?", "You can’t."]
    ],
    "mark": "🤝"
   },
