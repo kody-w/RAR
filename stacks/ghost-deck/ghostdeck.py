@@ -21,7 +21,7 @@
 DECK is a folder with a deck.json. Ghost's voice is any command that reads words and answers with words:
   export GHOST_CMD='claude -p'         without it he plays by his own stats and says nothing.
 Python 3.9+, nothing to install. Only the game needs Node. It starts node, your GHOST_CMD and a command you type after --, never one written in a deck."""
-import json, os, re, secrets, shlex, subprocess, sys, tempfile
+import hashlib, json, os, re, secrets, shlex, subprocess, sys, tempfile
 from datetime import date
 from pathlib import Path
 H = Path(__file__).resolve().parent; HELP, GHOST = (json.loads((H / f).read_text(encoding="utf-8")) for f in ("helpers.json", "ghost.json"))
@@ -220,6 +220,7 @@ def page(d, k, D, talk, S):
     out = {"match": "ghost-deck-match/1", "id": d.name, "title": k["title"], "by": k.get("by", ""), "cap": f"{len(k['improve'])} things to improve", "intro": k.get("about", ""), "trust": D["trust"], "won": bool(o.get("won")), "end": f"Day {S[-1]['d']}, {S[-1]['t']} Trust left", "head": k.get("head") or f"{len(k['improve'])} things to improve", "lead": k.get("lead", ""),
            "how": "The game chose which helper card hit what. The fixes and the words are the player's. Ghost's words are his own.", "groups": k.get("groups") or [{"id": w, "name": w.capitalize(), "line": ""} for w in dict.fromkeys(c["who"] for c in k["improve"])], "out": k.get("left_out", []),
            "cards": {i: {"n": c["name"], "m": c["mark"], "k": c["kind"], "w": c.get("weight"), "r": c.get("drain"), "p": c.get("power"), "t": c.get("seen") or c["what"], "x": X[c["kind"]]} for i, c in C.items()}, "states": states, "beats": beats, "needs": [{q: c.get(q) for q in ("id", "name", "mark", "who", "wrong", "better", "fix", "test", "place", "ghost", "done", "cleared")} for c in k["improve"]], "talk": talk}
+    if k.get("made"): out["card"] = card_file(d)   # pressed and offered as a download, see deck-downloads.yml
     if k.get("hand"): out["hand"] = {"name": k.get("hand_name") or "The hand", "line": k.get("hand_line") or "The cards this deck brings itself.", "cards": [{q: c.get(q, "") for q in ("name", "mark", "what", "play")} for c in k["hand"]]}
     (d / "match.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"); print(f"{len(beats)} moments in {d.name}/match.json"); return 0
 AGENT = '''"""{name}: one thing to improve in {title}. It only tells; it changes nothing. Any Brainstem can load it."""
@@ -283,6 +284,9 @@ class {cls}(BasicAgent):
         ask = "Name the one card of the hand that this idea makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first."
         return json.dumps({{"idea": idea, "ask": ask, **DECK}} if idea else DECK, ensure_ascii=False)
 '''
+def card_file(d):
+    """The name of the deck's own card. It changes when the deck does: a release counts the downloads of a name, and starts again at zero when a file is replaced."""
+    return f"{d.name}-{hashlib.sha256((d / 'deck.json').read_bytes()).hexdigest()[:8]}.card.html"
 def whole(d, k):
     """One .card.html for the whole deck. CardMaker presses it; `made` in the deck keeps its words the same each time."""
     rar = next((p for p in (Path(os.environ.get("RAR", "/none")), H.parents[1]) if (p / "cards/press/card_maker_agent.py").is_file()), None)
@@ -301,6 +305,6 @@ def whole(d, k):
     with tempfile.TemporaryDirectory() as t:
         f = Path(t) / (re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_") + "_deck_agent.py"); f.write_text(WHOLE.format(name=cls, title=title, cls=cls, deck=json.dumps(deck, ensure_ascii=False), desc=desc), encoding="utf-8")
         r = M.make(title, k.get("about") or title, k.get("by") or "Someone", str(f), text, type_line=f"Deck — {len(own) + len(todo) + len(k['mistakes'])} cards", out=t, made=k.get("made"), picture=str(d / Path(k["picture"]).name) if k.get("picture") else None, files={"CARD.md": "\n\n".join(x for x in md if x).encode() + b"\n"})
-        out = d / (d.name + ".card.html"); out.write_bytes(Path(r["file"]).read_bytes())
+        out = d / "cards" / card_file(d); out.parent.mkdir(exist_ok=True); out.write_bytes(Path(r["file"]).read_bytes())
     print(f"{out.name}: the whole deck in one card, {out.stat().st_size // 1000} KB. Its words: {r['chant']}"); return 0
 if __name__ == "__main__": sys.exit(main(sys.argv[1:]))

@@ -18943,7 +18943,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -18954,11 +18954,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "c242967b40cb3b4807f48cafbdc80e0add9fa7532cb010424cf9d52ee4e9fd52",
+          "sha256": "4b02cd56ed88e0cef1d006768c4ae920fac77df2cbc24b6275dceb5bd0744fd3",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "f521fa7fa13962aceeca8eeafd29d39affb9a33eb2768de7dbed7f999595a5a6",
+          "sha256": "33bacaa6d35663cb3146ee4ab0436e17391772e37eebbe914e3b700dc79ab9b2",
           "verified": true
         },
         "check.js": {
@@ -18970,7 +18970,7 @@
           "verified": true
         },
         "decks/deck-builder/match.json": {
-          "sha256": "15a0f07ca713e50b742bc35d9932167db86ceb00a75a82c1d769776a06aa1022",
+          "sha256": "93a65666a51edad21f97500822e694d1c7a6a7a8094a82f09b862104baff753c",
           "verified": true
         },
         "decks/flatmates-ledger/after/ledger.py": {
@@ -19042,7 +19042,7 @@
           "verified": true
         },
         "ghostdeck.py": {
-          "sha256": "3a0924088059a4a6f30d551530678a2bb41b015d8367318717b6e887c18d382d",
+          "sha256": "12c4379f50de2c170e685310ce5688efebdd2ba1cce36c5b5a65abff83727e59",
           "verified": true
         },
         "helpers.json": {
@@ -19050,7 +19050,7 @@
           "verified": true
         },
         "match.html": {
-          "sha256": "67692b6dd9b12d6229259d6f6ed2d80088de78f1c34a1974a34aa958420e8946",
+          "sha256": "6b7d2f9f59d796dcd4a5d372955a7b3edfc8d6e5e69e7c15e5af015426845d8b",
           "verified": true
         },
         "table.js": {
@@ -19066,15 +19066,27 @@
           "verified": true
         },
         "test_ghostdeck.py": {
-          "sha256": "29c2f8a5f8127f58a687d3000b8170dab5ea6d06188423ebf819e4e9478997d2",
+          "sha256": "08e7dd32b76693612d01e8920b5772ac3770a2a000fd663349051a74dee4ea40",
+          "verified": true
+        },
+        "decks/openrappter/deck.json": {
+          "sha256": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80",
+          "verified": true
+        },
+        "decks/openrappter/match.json": {
+          "sha256": "cca390112da4fe2317af45df5a6d950c84ffee1ca8c56c971ea73e7523786a09",
+          "verified": true
+        },
+        "decks/openrappter/picture.jpg": {
+          "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9",
           "verified": true
         }
       },
       "_verified": true,
       "maturity": "staging",
       "shelf": "pack",
-      "_seed": 10617744693171979715,
-      "_incantation": "MOOR MANIFEST RAY DROIT CHANNEL FLANK BRAND"
+      "_seed": 10617744693172112900,
+      "_incantation": "BADGE RUNE HALO DROIT CHANNEL FLANK BRAND"
     },
     {
       "name": "grail-layers",

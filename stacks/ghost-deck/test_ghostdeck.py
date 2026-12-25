@@ -105,10 +105,11 @@ class Round(unittest.TestCase):
         o = H / "decks/openrappter"; d = json.loads((o / "deck.json").read_text(encoding="utf-8")); m = json.loads((o / "match.json").read_text(encoding="utf-8"))
         self.assertEqual([c["name"] for c in m["hand"]["cards"]], [c["name"] for c in d["hand"]]); self.assertEqual([c["name"] for c in m["needs"]], [c["name"] for c in d["improve"]])
         sys.path[:0] = [str(H.parents[1] / "cards")]; import rar_card as R
+        self.assertEqual([], list(o.glob("*.card.html")), "a deck file is a download, not a file of the repository")
         new = self.d / "new" / "openrappter"; new.mkdir(parents=True); [shutil.copy(o / f, new) for f in ("deck.json", "picture.jpg")]
         self.assertEqual(0, subprocess.run([sys.executable, str(H / "ghostdeck.py"), "whole", str(new)], capture_output=True).returncode)
-        for card in (o, new):   # the one in the folder says what the deck says today
-            files = R.read_cartridge((card / "openrappter.card.html").read_bytes())["files"]; space = {}; exec(files["openrappter_deck_agent.py"].decode(), space)
+        for card in [new / "cards" / m["card"]]:   # the page links to the file of the deck as it is today
+            files = R.read_cartridge(card.read_bytes())["files"]; space = {}; exec(files["openrappter_deck_agent.py"].decode(), space)
             got = json.loads(space["OpenRappterDeck"]().perform(idea="subtitles for films")); self.assertEqual([c["name"] for c in got["hand"]], [c["name"] for c in d["hand"]]); self.assertEqual(got["left_out"], d["left_out"])
             self.assertEqual([c["done_when"] for c in got["to_improve"]], [c["test"] for c in d["improve"]]); self.assertIn("the idea waits", got["ask"])
 

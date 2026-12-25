@@ -13,8 +13,8 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 6638,
-      "sha256": "4ea3997232af528c579936b169b5fd1509ca45a7447218e96c19ff3fbe5c8fe7"
+      "size": 7044,
+      "sha256": "4b02cd56ed88e0cef1d006768c4ae920fac77df2cbc24b6275dceb5bd0744fd3"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
@@ -123,8 +123,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 35558,
-      "sha256": "d92e8a01413e6ce8681fe3127567461b1cb9a0a63d9de55a08a9721b01bef190"
+      "size": 35992,
+      "sha256": "12c4379f50de2c170e685310ce5688efebdd2ba1cce36c5b5a65abff83727e59"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -133,8 +133,8 @@
     },
     "match.html": {
       "purpose": "The page that shows a match and the list it left.",
-      "size": 27157,
-      "sha256": "8c770319eb46668d1556db483d707347f56dadd32b116e1716fa798835068831"
+      "size": 27589,
+      "sha256": "6b7d2f9f59d796dcd4a5d372955a7b3edfc8d6e5e69e7c15e5af015426845d8b"
     },
     "table.js": {
       "purpose": "One match, played again from its seed on every call.",
@@ -153,8 +153,8 @@
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 11850,
-      "sha256": "576de9771248b8e728cd559094555ea3525a91118b92d3b527a6157f7c8cd32f"
+      "size": 11960,
+      "sha256": "08e7dd32b76693612d01e8920b5772ac3770a2a000fd663349051a74dee4ea40"
     },
     "decks/openrappter/deck.json": {
       "purpose": "A product deck: what is locked about OpenRappter, which promises aren't true yet, and what went wrong.",
@@ -163,18 +163,13 @@
     },
     "decks/openrappter/match.json": {
       "purpose": "Its match. Ghost's words came from a model.",
-      "size": 71774,
-      "sha256": "f62117225d1743994a866fc0871632580bc214892c725a15e1948c541271270d"
+      "size": 71814,
+      "sha256": "cca390112da4fe2317af45df5a6d950c84ffee1ca8c56c971ea73e7523786a09"
     },
     "decks/openrappter/picture.jpg": {
       "purpose": "OpenRappter's own icon, for the card.",
       "size": 22643,
       "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9"
-    },
-    "decks/openrappter/openrappter.card.html": {
-      "purpose": "The whole product deck in one card, with an agent.py that knows it.",
-      "size": 425495,
-      "sha256": "76599263b1c5842106091df45bfeb897ca0298f891ae3c70a495035a62c9e3ab"
     }
   },
   "capabilities": [

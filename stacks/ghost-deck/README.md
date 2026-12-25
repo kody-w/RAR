@@ -28,8 +28,12 @@ Its closed cards rest on blind votes by two AIs, not on code, so nothing here ca
 
 **A product deck:** `match.html?deck=openrappter` holds a whole product. Its hand is what is locked about OpenRappter, its open cards are promises that
 aren't quite true yet, and its mistakes happened. Hold a new idea against the hand first: if it makes no locked card truer, it waits.
-The same deck is one file, `decks/openrappter/openrappter.card.html`, with an agent.py inside that any Brainstem can load and ask. To make a deck
+Its page also gives the whole deck as one file, with an agent.py inside that any Brainstem can load and ask. To make a deck
 like it, fill the `hand` with what must stay, give it a `hand_name` and a `hand_line`, and run `whole DECK`.
+
+**Deck files are downloads, not files of this repository.** A deck with a `made` date is pressed into one card and put on the release
+[`deck-downloads`](https://github.com/kody-w/RAR/releases/tag/deck-downloads). It takes no room on the site, and GitHub counts each download.
+A changed deck gets a new file name, so the old count stays, and RAR's [metrics](https://kody-w.github.io/RAR/metrics.html) add them up for each deck.
 
 ## Make your own by hand
 
