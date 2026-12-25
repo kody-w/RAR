@@ -620,6 +620,24 @@ XVI: the agents folder *is* the workspace). On a Brainstem, card and pack files 
 agents they carry, which load as usual (the Brainstem loads only `*_agent.py`). A browser has no folder, so the press
 keeps the same files in this browser's storage, listed as *Your cards*, each one ready to save, share or trade.
 
+**Pictures.** A made card shows the pictures it carries (`.png`, `.jpg`, `.jpeg`, `.webp`, up to 400,000 bytes each) at the
+top of its text, so they are seen with no script and whatever the reader chose for painted art. A shown picture is the
+fingerprinted file itself; a card file that shows another one is refused. Cards made before this show none and stay valid.
+
+**A deck that keeps work.** Findings, screens, a piece of code, what is left to do: anything worth not losing can be
+made cards, one for each thing. The deck is then one more made card that carries the others as its files, whole, so
+one `.card.html` is the entire deck. It adds no rule and no format: `cards/<n>-<name>.card.html` are ordinary card files,
+`cards.json` lists each with its words and SHA-256, and `DECK.md` says the same for a reader. (The decks of §0 are for
+cards you earn, and need a public claim link. These are for work you keep, and need none.)
+
+- CardMaker presses it from a `deck.json`: `python cards/press/card_maker_agent.py keep deck.json`. `check FILE` proves the
+  deck and every card in it. `unpack FILE -o FOLDER` gives the cards and all their files back, byte for byte.
+- Text files that aren't an agent or Markdown ride in `CODE.md`, each announced with its length: a card shows it as text,
+  and nothing of it is hotloaded.
+- A deck is private unless its `deck.json` says `"private": false`. Its cards say PRIVATE, and CardMaker won't put one into a
+  gist. That is a label and a guard, not a lock: whoever has the file can read it.
+- A file that looks like it holds a key or a token is refused.
+
 ## 10. Trading
 
 A card file (§7) is the card: pass it on by any means (Messages, AirDrop, email; the press's Share button). To trade

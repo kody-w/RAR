@@ -1712,11 +1712,26 @@ def text_paths(card):
     return sorted((p for p in card["files"] if p.endswith((".py", ".md"))), key=lambda p: p.encode("utf-8"))
 
 
+PICTURES = {"png": "image/png", "jpg": "image/jpeg", "jpeg": "image/jpeg", "webp": "image/webp"}
+PICTURE_MAX = 400_000          # bytes; a bigger one is only offered to save
+
+
+def card_pictures(card, files):
+    """The pictures a made card shows in its text: [(path, <img> tag)]. What is shown is the fingerprinted file itself."""
+    out = []
+    for p in sorted(card["files"], key=lambda p: p.encode("utf-8")) if card.get("kind") == "made" else ():
+        mime = PICTURES.get(p.rsplit(".", 1)[-1]) if "." in p else None
+        if mime and len(files[p]) <= PICTURE_MAX:
+            out.append((p, '<img data-file="%s" data-sha256="%s" alt="%s" src="data:%s;base64,%s">' % (
+                _text_esc(p), card["files"][p], _text_esc(p), mime, base64.b64encode(files[p]).decode())))
+    return out
+
+
 def card_text(card, files, face=None):
     """The card as plain HTML, readable with no script: in any browser, a sandboxed frame, a phone's preview, or by an
     AI reading the page. The text card, then every .py and .md file exactly as it runs (CARDS.md §7.2)."""
     out = ['<section id="%s" aria-label="This card as text">' % TEXT_ID,
-           "<h2>" + _text_esc(card["title"]) + "</h2>",
+           "<h2>" + _text_esc(card["title"]) + "</h2>", *[tag for _, tag in card_pictures(card, files)],
            '<pre class="robot">' + _text_esc("\n".join(l.rstrip() for l in ascii_robot(card.get("name") or card["title"]))) + "</pre>",
            "<pre>" + _text_esc(ascii_card(card, face)) + "</pre>",
            "<p>Below is every file this card carries that reads as text, exactly as it runs. Each one is checked against "
@@ -1735,6 +1750,9 @@ def check_card_text(text, card, files):
         opener = '<pre data-file="%s" data-sha256="%s">' % (_text_esc(p), card["files"][p])
         if text.count(opener) != 1 or (opener + _text_esc(files[p].decode("utf-8")) + "</pre>") not in text:
             raise ValueError(f"its text of {p} isn't the code it runs")
+    shown = re.findall(r'<img data-file="[^>]*>', text)
+    if shown and shown != [tag for _, tag in card_pictures(card, files)]:      # a card made before pictures were shown has none
+        raise ValueError("a picture it shows isn't the file it carries")
 
 
 def offline_page(page_html, card, ui=None, text=""):
