@@ -1,0 +1,55 @@
+name: Deck Downloads
+
+# A deck's one-file card is a release asset, not a file of the repository: it
+# takes no room on GitHub Pages, and GitHub counts each download. The name holds
+# the deck's fingerprint, so a changed deck is a new asset and no count is lost.
+# scripts/build_metrics.py adds the versions of each deck together.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'stacks/ghost-deck/**'
+      - '.github/workflows/deck-downloads.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deck-downloads
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Press every deck that is offered as a file
+        run: |
+          mkdir -p dist/decks
+          for deck in stacks/ghost-deck/decks/*/; do
+            card=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('card') or '')" "$deck/match.json" 2>/dev/null || true)
+            [ -n "$card" ] || continue
+            python stacks/ghost-deck/ghostdeck.py check "$deck" --public
+            python stacks/ghost-deck/ghostdeck.py whole "$deck"
+            cp "$deck/cards/$card" dist/decks/   # fails when the page names another version than the deck
+          done
+          ls -l dist/decks
+
+      - name: Put new ones on the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Never "latest": clients fetch agents from releases/latest/download.
+          gh release view deck-downloads >/dev/null 2>&1 || gh release create deck-downloads --latest=false \
+            --title "Decks" --notes "Whole decks, each one file that opens offline. GitHub counts each download."
+          gh release view deck-downloads --json assets --jq '.assets[].name' > "$RUNNER_TEMP/there.txt"
+          for card in dist/decks/*.card.html; do
+            [ -e "$card" ] || continue
+            grep -Fxq "$(basename "$card")" "$RUNNER_TEMP/there.txt" || gh release upload deck-downloads "$card"
+          done

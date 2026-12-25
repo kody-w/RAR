@@ -199,6 +199,25 @@ def fetch_repo(token):
     }
 
 
+# A deck's file name carries the first 8 letters of its fingerprint, so each version keeps its own count.
+DECK_FILE = re.compile(r"^([a-z0-9][a-z0-9-]*)-[0-9a-f]{8}\.card\.html$")
+
+
+def deck_downloads(releases):
+    """Downloads of each deck over all its versions, most first. Only the `deck-downloads` release counts."""
+    got = {}
+    for r in releases:
+        if r.get("tag_name") != "deck-downloads":
+            continue
+        for a in r.get("assets", []):
+            m = DECK_FILE.match(a.get("name", ""))
+            if m:
+                d = got.setdefault(m.group(1), {"deck": m.group(1), "downloads": 0, "versions": 0})
+                d["downloads"] += a.get("download_count", 0)
+                d["versions"] += 1
+    return sorted(got.values(), key=lambda d: (-d["downloads"], d["deck"]))
+
+
 def fetch_releases(token):
     rels = fetch_json(f"{GH_API}/repos/{OWNER}/{REPO}/releases?per_page=100", token) or []
     out, total = [], 0
@@ -213,7 +232,7 @@ def fetch_releases(token):
             "assets": [{"name": a["name"], "downloads": a.get("download_count", 0), "size": a.get("size", 0)}
                        for a in r.get("assets", [])],
         })
-    return {"total_downloads": total, "count": len(out), "releases": out[:10]}
+    return {"total_downloads": total, "count": len(out), "releases": out[:10], "decks": deck_downloads(rels)}
 
 
 def fetch_traffic(token):

@@ -97,6 +97,22 @@ class Round(unittest.TestCase):
         self.assertEqual(len(seen), 30); self.assertEqual([s for s in seen if s[1] != s[2]], [])
 
     @unittest.skipUnless((H.parents[1] / "cards/rar_card.py").is_file(), "not inside RAR")
+    def test_every_card_on_the_page_has_its_name(self):
+        for f in sorted((H / "decks").glob("*/match.json")):
+            m = json.loads(f.read_text(encoding="utf-8")); self.assertEqual([], [n["id"] for n in m["needs"] if not n.get("name") and n["id"] not in m["cards"]], f.parent.name)
+
+    def test_the_whole_deck_is_one_card_that_knows_it(self):
+        o = H / "decks/openrappter"; d = json.loads((o / "deck.json").read_text(encoding="utf-8")); m = json.loads((o / "match.json").read_text(encoding="utf-8"))
+        self.assertEqual([c["name"] for c in m["hand"]["cards"]], [c["name"] for c in d["hand"]]); self.assertEqual([c["name"] for c in m["needs"]], [c["name"] for c in d["improve"]])
+        sys.path[:0] = [str(H.parents[1] / "cards")]; import rar_card as R
+        self.assertEqual([], list(o.glob("*.card.html")), "a deck file is a download, not a file of the repository")
+        new = self.d / "new" / "openrappter"; new.mkdir(parents=True); [shutil.copy(o / f, new) for f in ("deck.json", "picture.jpg")]
+        self.assertEqual(0, subprocess.run([sys.executable, str(H / "ghostdeck.py"), "whole", str(new)], capture_output=True).returncode)
+        for card in [new / "cards" / m["card"]]:   # the page links to the file of the deck as it is today
+            files = R.read_cartridge(card.read_bytes())["files"]; space = {}; exec(files["openrappter_deck_agent.py"].decode(), space)
+            got = json.loads(space["OpenRappterDeck"]().perform(idea="subtitles for films")); self.assertEqual([c["name"] for c in got["hand"]], [c["name"] for c in d["hand"]]); self.assertEqual(got["left_out"], d["left_out"])
+            self.assertEqual([c["done_when"] for c in got["to_improve"]], [c["test"] for c in d["improve"]]); self.assertIn("the idea waits", got["ask"])
+
     def test_cards_are_pressed_and_their_agent_runs(self):
         self.assertIn("6 cards", self.run_("press")); sys.path[:0] = [str(H.parents[1] / "cards"), str(H.parents[1])]; import rar_card as R
         f = R.read_cartridge((self.d / "cards/sign.card.html").read_bytes())["files"]; ns = {}; exec(f["sign_agent.py"], ns); self.assertIn("across the street", ns["ASignYouCanRead"]().perform())

@@ -186,3 +186,19 @@ def test_aggregated_card_links_home(reports):
     )
     assert "cat-agent-skills" in card and "https://example.invalid/x" in card
     assert "never copied" in card, "the index-only posture must be stated on the card"
+
+
+def test_deck_downloads_add_up_over_versions_and_ignore_everything_else():
+    m = _load("build_metrics")
+    asset = lambda name, n: {"name": name, "download_count": n}
+    rels = [{"tag_name": "deck-downloads", "assets": [asset("openrappter-0a1b2c3d.card.html", 4), asset("openrappter-ffffffff.card.html", 3),
+                                                       asset("ten-second-shorts-12345678.card.html", 9), asset("notes.txt", 50)]},
+            {"tag_name": "v2.0.0", "assets": [asset("openrappter-0a1b2c3d.card.html", 100)]}]
+    assert m.deck_downloads(rels) == [{"deck": "ten-second-shorts", "downloads": 9, "versions": 1}, {"deck": "openrappter", "downloads": 7, "versions": 2}]
+    assert m.deck_downloads([]) == []
+
+
+def test_the_deck_release_never_becomes_the_latest_one():
+    """Clients fetch agents from releases/latest/download: a deck release marked latest would break every one of them."""
+    text = (Path(__file__).resolve().parent.parent / ".github" / "workflows" / "deck-downloads.yml").read_text()
+    assert "--latest=false" in text and "--clobber" not in text
