@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-25T21:29:37Z",
+  "generated_at": "2026-12-25T22:16:48Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27202,22 +27202,22 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
       "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "files": {
         "PLAY.md": {
-          "sha256": "5d43dd56f438cf3c8f60ef0814d04ebe5eaf8962875769f60c7b9982e7336a21",
+          "sha256": "5f71000f5bdd35162469b986c6c3ef405671600b681ac1c1590e58004de628f6",
           "verified": true
         },
         "README.md": {
-          "sha256": "0693c36c4f6ef1b4f856c69e19a9bbb0db908ba91350094c313e5046277319eb",
+          "sha256": "d493c7efe87495bc297d3e6bcee7a50d846790d46c05de2452b0d8aa4e2cd489",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "3c46b0f6ea47409fc6701fbe9b0c277a6192983350ba5e017c03b5b157c6cc72",
+          "sha256": "d5c65c20044c2fd47820a27e1bc34f8e9d7346c2cac78724e9ff5955d48e6ebf",
           "verified": true
         },
         "check.js": {
@@ -27465,7 +27465,7 @@
           "verified": true
         },
         "engine.js": {
-          "sha256": "3ef966dd50cd3d3a51035a75a9628e8bcda6fd0c4d84ca4ea641f1114bbbe8c4",
+          "sha256": "632467d1140ab9dce715551df0fbfaf61082441d5bbba304fb8fa82fadbf16c7",
           "verified": true
         },
         "ghost.json": {
@@ -27473,7 +27473,7 @@
           "verified": true
         },
         "ghostdeck.py": {
-          "sha256": "5928754f802dfce126ea5cdebf8b5ebd1b449076738fee1c60f0052e842ea2f9",
+          "sha256": "0c0a8c94e2e99c5e07db6fbb8a0cd7ab12349ff7839df41092649247f9d48c3d",
           "verified": true
         },
         "helpers.json": {
@@ -27501,11 +27501,11 @@
           "verified": true
         },
         "table.js": {
-          "sha256": "9cb06e644170342715d6b5d4ba7237099efae3e61b7b8e492e1ab84a45e65f28",
+          "sha256": "c136ca92d8b38aac7f0cdbff86fa96c4b791ef589f3b9160984d512bba3cdb4b",
           "verified": true
         },
         "test_ghostdeck.py": {
-          "sha256": "484fef614368d5c7a7c3d225dfacf74aeca9018019d522cb358efad083faf831",
+          "sha256": "6ddeaa7de1e016bf76a46c331282383db50edea065f4546c30b5f8b6d10b3048",
           "verified": true
         }
       },

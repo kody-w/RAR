@@ -30,7 +30,8 @@ var Match = (function () {
   // What stands in the way of a thing: a part of the project that is still unclear.
   function wall(g, t) { return g.C[t.id].part && g.gh.bench.find(function (b) { return g.C[b.id].kind === "part" && g.C[b.id].part === g.C[t.id].part; }); }
   function open(g, t) { return !t.done && !wall(g, t) && (t !== g.things[g.things.length - 1] || g.things.every(function (x) { return x.done || x === t; })); }
-  function targets(g) { return g.gh.bench.concat(g.things.filter(function (t) { return open(g, t); })); }
+  // g.aim: the one thing I say I am working on. Then no other thing can be answered this round; what stands in the way still can be hit.
+  function targets(g) { return g.gh.bench.concat(g.things.filter(function (t) { return open(g, t) && (!g.aim || t.id === g.aim); })); }
 
   function strike(g, by, t, n, from) {   // I hit one of Ghost's cards, or one of the things
     var thing = g.things.indexOf(t) >= 0; t.left -= n; var e = say(g, { t: "hit", card: by, on: t.id, hit: n, left: Math.max(0, t.left), thing: thing, from: from, to: t.uid }); if (t.left > 0) return;
@@ -139,7 +140,7 @@ var Match = (function () {
     var can = g.gh.hand.filter(function (h) { return g.C[h.id].cost <= g.gh.focus; }); if (!can.length || g.gh.bench.length >= R.field) return null;
     return can.map(function (h) { var c = g.C[h.id]; return [c.cost * 1.5 + (c.kind === "part" ? (g.things.some(function (t) { return !t.done && g.C[t.id].part === c.part; }) ? g.me.score + 1 : -9) : 0) + (/nap|send|tired/.test(c.effect || "") ? g.me.bench.length : 0) + g.r() * 3, h]; }).sort(function (a, b) { return b[0] - a[0]; })[0][1].uid;
   }
-  function day(g) { g.round++; say(g, { t: "round" }); wake(g, g.me); if (g.over) return; for (var k = 0; k < 60 && !g.over; k++) { var m = mine(g); if (!m || m.f()) break; } }
+  function day(g, aim) { g.aim = aim || null; g.round++; say(g, { t: "round" }); wake(g, g.me); if (g.over) return; for (var k = 0; k < 60 && !g.over; k++) { var m = mine(g); if (!m || m.f()) break; } }
   function dusk(g) {               // Ghost wakes and attacks with one card, so everybody can follow it
     if (g.over) return null; say(g, { t: "ghost" }); wake(g, g.gh); if (g.over) return null; var a = chooseAttack(g); if (a) say(g, { t: "attack", card: a.id, from: a.uid }); return a || null;
   }
@@ -159,6 +160,6 @@ var Match = (function () {
   }
   function round(g) { day(g); night(g); }
   function auto(g) { while (!g.over && g.round < 60) round(g); return g; }
-  return { R: R, start: start, round: round, day: day, night: night, dusk: dusk, after: after, dawn: function (g) { g.round++; say(g, { t: "round" }); wake(g, g.me); }, mine: mine, chooseGuard: chooseGuard, price: price, stands: stands, next: next, auto: auto, deck: deck, style: style, STYLES: STYLES, play: play, work: work, guard: guard, land: land, targets: targets, open: open, wall: wall, rng: rng };
+  return { R: R, wall: function (g, t) { return !t.done && wall(g, t) || null; }, start: start, round: round, day: day, night: night, dusk: dusk, after: after, dawn: function (g) { g.round++; say(g, { t: "round" }); wake(g, g.me); }, mine: mine, chooseGuard: chooseGuard, price: price, stands: stands, next: next, auto: auto, deck: deck, style: style, STYLES: STYLES, play: play, work: work, guard: guard, land: land, targets: targets, open: open, wall: wall, rng: rng };
 })();
 if (typeof module !== "undefined") module.exports = Match;
