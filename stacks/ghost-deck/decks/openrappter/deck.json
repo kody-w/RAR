@@ -1,0 +1,709 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "OpenRappter",
+ "mark": "🦖",
+ "by": "OpenRappter",
+ "license": "MIT",
+ "made": "2026-12-25",
+ "picture": "picture.jpg",
+ "hand_name": "What is locked",
+ "hand_line": "This is OpenRappter. Hold every new idea against these cards first.",
+ "about": "A small dinosaur at the top of your screen that does your work and asks first. The hand holds what is locked about it. Look here before you build: an idea that makes none of these cards truer is a feature, and it waits.",
+ "head": "What makes OpenRappter truer",
+ "lead": "Not a list of features. Each card is a promise the product already makes, and the place where it isn't quite true yet.",
+ "final": "A Real Day With It",
+ "groups": [
+  {
+   "id": "early",
+   "name": "Early game",
+   "line": "See what is true, and say it the same everywhere."
+  },
+  {
+   "id": "mid",
+   "name": "Mid game",
+   "line": "Make the dino itself better."
+  },
+  {
+   "id": "late",
+   "name": "Late game",
+   "line": "Prove it on somebody new."
+  },
+  {
+   "id": "ask",
+   "name": "Needs a yes",
+   "line": "A person has to do it or allow it."
+  }
+ ],
+ "left_out": [
+  "A dashboard, a control panel or a settings page up front.",
+  "An AI model or a bill of its own.",
+  "A second app, or a server beside the one program.",
+  "Marks, counts and pings beside the dino.",
+  "A sign-in of its own as the normal way in.",
+  "More kinds of files and more film tricks, until a person asks for one."
+ ],
+ "parts": [
+  {
+   "id": "dino",
+   "name": "The Dino",
+   "mark": "🦖",
+   "size": 3,
+   "what": "Is it calm, and does every click do something?"
+  },
+  {
+   "id": "door",
+   "name": "The One Door",
+   "mark": "🚪",
+   "size": 4,
+   "what": "Is it quick, and can you just talk?"
+  },
+  {
+   "id": "herd",
+   "name": "The Herd",
+   "mark": "🦕",
+   "size": 3,
+   "what": "Do you know who is who?"
+  },
+  {
+   "id": "word",
+   "name": "Its Word",
+   "mark": "🤝",
+   "size": 4,
+   "what": "Is what it says about itself true?"
+  },
+  {
+   "id": "start",
+   "name": "The First Five Minutes",
+   "mark": "🥚",
+   "size": 4,
+   "what": "Has anybody new ever done it?"
+  }
+ ],
+ "improve": [
+  {
+   "id": "which-card",
+   "name": "Which Card Is It For?",
+   "mark": "🧭",
+   "part": "word",
+   "who": "early",
+   "size": 1,
+   "harm": 3,
+   "wrong": "Versions 4.37 to 4.50 list printed calendars, photo cards, slides, tables, films and subtitles. Not one names what it makes truer about OpenRappter.",
+   "better": "Every version makes the dino better, not only its list longer.",
+   "fix": "Each new version in the change list begins with the locked card it serves. No card: the idea waits. The line also says how somebody sees it.",
+   "test": "A check reads the newest version in CHANGELOG.md and fails unless it names a card of this deck and one thing to try. Somebody who didn't build it tries that thing. The check fails on 4.50.0.",
+   "place": "branch one of kody-w/openrappter: CHANGELOG.md, 4.37.0 to 4.50.0",
+   "ghost": [
+    [
+     "Could it pass with a card's name pasted on top, and who says the card really got truer?",
+     "Yes to both. A name alone proves nothing."
+    ]
+   ]
+  },
+  {
+   "id": "same-story",
+   "name": "The Same Story Everywhere",
+   "mark": "📖",
+   "part": "word",
+   "who": "early",
+   "size": 2,
+   "harm": 2,
+   "wrong": "PRODUCT.md says holding a key to talk is not built in this app. README.md says hold Option and Space. TRAY.md says there is never a full window, and docs/opening.md describes one.",
+   "better": "Whoever builds next, person or AI, starts from what is true.",
+   "fix": "Make PRODUCT.md and TRAY.md say what the installed app does today. The installed app is right, and every page follows it.",
+   "test": "A fresh AI reads all pages in docs/ and the four named here, and is asked for two lines that disagree. It names those today and finds none after.",
+   "place": "branch one of kody-w/openrappter: PRODUCT.md line 29, README.md line 17, TRAY.md part 1, docs/opening.md",
+   "ghost": [
+    [
+     "What about the quickstart, the roadmap and the claims? They tell the same story.",
+     "Looked: the roadmap says there is no web view, and the window is one."
+    ]
+   ]
+  },
+  {
+   "id": "under-two-seconds",
+   "name": "Under Two Seconds",
+   "mark": "⏱️",
+   "part": "door",
+   "who": "early",
+   "size": 2,
+   "harm": 2,
+   "wrong": "The product page promises an answer in under two seconds. No page says how long it takes. On 25 December 2026 one short question, asked three times on one Mac, took 3.5, 1.4 and 1.6 seconds.",
+   "better": "The promise is a number somebody can check.",
+   "fix": "Time 20 short questions for each release, the first one after a rest apart, and write them down. Give the first question a number of its own, and name the computer and the account.",
+   "test": "docs/claims.md holds both numbers for this version. The middle one of 20 is under two seconds, and the first after a rest is under four.",
+   "place": "branch one of kody-w/openrappter: PRODUCT.md, Product Purpose; docs/claims.md",
+   "ghost": [
+    [
+     "Is the slow first question left out of the middle number? Which Mac, which account?",
+     "It would hide there. The first of the three took 3.5 seconds."
+    ]
+   ]
+  },
+  {
+   "id": "speaks-first",
+   "name": "How Often Does It Speak First?",
+   "mark": "🤫",
+   "part": "dino",
+   "who": "early",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Interrupting as rarely as possible is half of what the product page calls success. Nobody counts it.",
+   "better": "Quiet is measured, so it can't get lost.",
+   "fix": "Count, only on the person's own computer, each time it opened, spoke or showed a card that nobody asked for. Write each one into the Record.",
+   "test": "\"How often did you interrupt me this week?\" gives the number that a hand count of that week gives.",
+   "place": "branch one of kody-w/openrappter: PRODUCT.md, Product Purpose and Product Principles 2",
+   "ghost": [
+    [
+     "Does a reminder I set myself count? Does the count survive an update?",
+     "A reminder the person set was asked for, so it doesn't. The Record is a file for each day, so it can hold the count."
+    ]
+   ]
+  },
+  {
+   "id": "dinos-not-raptrs",
+   "name": "Dinos of Every Kind",
+   "mark": "🦕",
+   "part": "dino",
+   "who": "early",
+   "size": 2,
+   "harm": 2,
+   "wrong": "The window says \"New raptr\" and \"Every raptr here has these\", under a T. rex, a brontosaurus and a triceratops.",
+   "better": "The words fit what people see: a herd of dinos.",
+   "fix": "Say dino in every sentence a person reads. File names and codes inside stay as they are. Change what the abilities tell it as well.",
+   "test": "A check reads every sentence the window and the app can show and finds no \"raptr\"; it finds them today. Asked \"what are you, and who else is here?\" five times, it says dino each time.",
+   "place": "branch one of kody-w/openrappter: ui/chat.html lines 853 and 987; src/herd.rs line 238",
+   "ghost": [
+    [
+     "The dino itself can say the word in chat, and that stands in no file.",
+     "Right. The page that tells it who it is isn't the only place it hears the word: its abilities say it too."
+    ]
+   ]
+  },
+  {
+   "id": "fourth-dino",
+   "name": "The Fourth Dino",
+   "mark": "🥚",
+   "part": "herd",
+   "who": "mid",
+   "size": 4,
+   "harm": 1,
+   "wrong": "There are three looks, and the clock picks one for a newborn. The first one you hatch can already look just like Rex.",
+   "better": "You know who is who at a glance.",
+   "fix": "Draw more kinds, and give a newborn one that nobody in the herd has yet. One that looks like another gets an offer to change. When all looks are taken, the color differs.",
+   "test": "Hatch until there are six: six different looks in the row, and each keeps its own after a restart.",
+   "place": "branch one of kody-w/openrappter: src/herd.rs line 51",
+   "ghost": [
+    [
+     "And the one hatched before, that already looks like Rex? And when all looks are taken?",
+     "Both can happen. The look is kept with the dino, so nothing changes by itself."
+    ]
+   ]
+  },
+  {
+   "id": "it-can-see",
+   "name": "It Can See, and Says It Can't",
+   "mark": "🙈",
+   "part": "word",
+   "who": "mid",
+   "size": 3,
+   "harm": 3,
+   "wrong": "When an AI account sends back nothing for a few pictures, the dino is told that this account takes only words, and tells the person so. The same account had just described pictures.",
+   "better": "It never says something untrue about itself.",
+   "fix": "Ask again with fewer pictures. If that fails too, say that it didn't get through just now. Tell it which pictures it did not get, so that it says so. The third time in a day, it says that something is wrong and offers a report.",
+   "test": "A stand-in that sends nothing for three pictures and an answer for two: the person gets the answer, and hears which picture was not looked at. One that always sends nothing: \"takes only words\" is never said. Broken three times in a day: it says that something is wrong.",
+   "place": "branch one of kody-w/openrappter: synapse/worker.py line 848",
+   "ghost": [
+    [
+     "Does asking with fewer pictures quietly drop the rest?",
+     "It would, unless it is told which ones are missing."
+    ],
+    [
+     "If it stays broken all week, does it say \"just now\" for ever?",
+     "It would."
+    ]
+   ]
+  },
+  {
+   "id": "menu-does-it",
+   "name": "Every Button Does It",
+   "mark": "🔘",
+   "part": "dino",
+   "who": "mid",
+   "size": 3,
+   "harm": 3,
+   "wrong": "A script presses seven lines of the menu. It is run by hand: no release check runs it, and no page says it exists.",
+   "better": "Nobody clicks and wonders.",
+   "fix": "Make it part of every release, and let it find the lines by itself, so a new one is pressed too. Each line says what it must show. A release waits until the script has run to its end.",
+   "test": "Break one line in a copy: the release stops and names it. Let one open the wrong card: it stops too. Add a line: it is pressed without a change to the script. With somebody at the mouse the whole time, no release goes out.",
+   "place": "branch one of kody-w/openrappter: scripts/try-menu.sh",
+   "ghost": [
+    [
+     "Is pressed the same as works? A line that opens the wrong thing would pass.",
+     "Partly. The script tells the chat from a card, but not one card from another."
+    ],
+    [
+     "If it only runs after a quiet minute, can a release go out before it ever got one?",
+     "Yes, if nobody looks. No quiet minute means no release."
+    ]
+   ]
+  },
+  {
+   "id": "keeps-your-keyboard",
+   "name": "It Keeps Its Hands Off",
+   "mark": "⌨️",
+   "part": "dino",
+   "who": "mid",
+   "size": 3,
+   "harm": 3,
+   "wrong": "The dino promises never to take the keyboard. No test types in another program while a card or an answer comes in.",
+   "better": "You can work beside it all day.",
+   "fix": "Put a small program in front, type into it, and let a card, an answer and an update arrive.",
+   "test": "Every letter lands in that program. In a copy that takes the front on purpose, the test fails.",
+   "place": "branch one of kody-w/openrappter: TRAY.md part 4; src/mac_face.rs lines 350 and 1263",
+   "ghost": [
+    [
+     "It Took the Keyboard really happened. Which card looks at it?",
+     "None did. This one was added because of that question."
+    ]
+   ]
+  },
+  {
+   "id": "still-signed-in",
+   "name": "One Sign-In Is Enough",
+   "mark": "🔑",
+   "part": "door",
+   "who": "mid",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Once it said it was signed out beside a Brainstem that was signed in. That was mended in 4.4.0. A search of the tests finds none that looks for it.",
+   "better": "Nobody signs in twice on one computer.",
+   "fix": "Try it at every release: an empty home beside a signed-in Brainstem answers at once. Try a stale one too.",
+   "test": "It answers with no question asked. Take the Brainstem's sign-in away: it asks, and doesn't pretend. With a stale one it says so and asks.",
+   "place": "branch one of kody-w/openrappter: src/brainstem.rs line 113; the folder tests",
+   "ghost": [
+    [
+     "Signed Out, Beside a Sign-In was mended in 4.4.0. Does it still hold?",
+     "No card asked. This one was added because of that question."
+    ],
+    [
+     "What if the sign-in isn't gone, but stale or turned down?",
+     "It could find something there and fail where nobody sees it."
+    ]
+   ]
+  },
+  {
+   "id": "windows-voice",
+   "name": "Talk to It on Windows",
+   "mark": "🪟",
+   "part": "door",
+   "who": "mid",
+   "size": 8,
+   "harm": 2,
+   "wrong": "\"Talk over it\" is marked Mac only. On Windows one types.",
+   "better": "The same dino on every computer.",
+   "fix": "Hold the same keys on Windows: it listens, answers, and stops when you speak. Do the same there, and say plainly when the microphone is refused.",
+   "test": "On a Windows PC: hold the keys, ask for the time, hear it, and cut it off halfway.",
+   "place": "branch one of kody-w/openrappter: README.md, What it does, line 42",
+   "ghost": [
+    [
+     "Do other programs on Windows have those keys already? What if the microphone is refused?",
+     "Not looked at on a Windows computer yet. On a Mac it shows the menu bar instead when the keys are taken."
+    ]
+   ]
+  },
+  {
+   "id": "interview-command",
+   "name": "The Interview, in One Command",
+   "mark": "🎤",
+   "part": "start",
+   "who": "late",
+   "size": 4,
+   "harm": 3,
+   "wrong": "README.md says a fresh copy must pass the Brainstem's five-minute interview. No file here asks its questions.",
+   "better": "\"It works\" means the same on every computer.",
+   "fix": "One command asks them through /chat in an empty home and says what passed. Tell it one thing in another home first, and ask for it here.",
+   "test": "It passes on this version, does not know the thing from the other home, and fails when memory is taken away.",
+   "place": "branch one of kody-w/openrappter: README.md line 48",
+   "ghost": [
+    [
+     "Is the empty home really empty, or does it pass on what was there before?",
+     "The sign-in may come from the computer; memory must not."
+    ]
+   ]
+  },
+  {
+   "id": "would-they-keep-it",
+   "name": "Would They Keep It?",
+   "mark": "🪞",
+   "part": "start",
+   "who": "late",
+   "size": 5,
+   "harm": 3,
+   "wrong": "The last number for how easy it is to use is 50 out of 100, from version 3.10, given by eight people played by an AI. 68 is usual.",
+   "better": "It is easy, and not only full of things.",
+   "fix": "Give the same eight the newest version, and mend what stopped them, not what is missing. Keep four of the eight aside, and look at them only at the end.",
+   "test": "All eight reach their goal and the score is 68 or more, also for the four kept aside, in docs/claims.md.",
+   "place": "branch one of kody-w/openrappter: docs/claims.md, 3.10.0 candidate",
+   "ghost": [
+    [
+     "You could mend it for just those eight.",
+     "True, and it is a small group."
+    ]
+   ]
+  },
+  {
+   "id": "stranger",
+   "name": "A Stranger, Two Minutes",
+   "mark": "🧍",
+   "part": "start",
+   "who": "ask",
+   "size": 5,
+   "harm": 3,
+   "wrong": "The roadmap asks for a stranger who goes from the download to a dino that answers in under two minutes. No page shows that anybody did.",
+   "better": "The first five minutes work for somebody who didn't build it.",
+   "fix": "Sit beside one person with a Mac that never had it. Say nothing. Write down where they stop. Ask three, and write down all three.",
+   "test": "A page with all three times and each place they stopped. Two of three are under two minutes.",
+   "place": "branch one of kody-w/openrappter: docs/ROADMAP.md, Stage 1, Proof",
+   "ghost": [
+    [
+     "Is one stranger enough, if others tried and didn't make it?",
+     "No. Then the one is luck."
+    ]
+   ]
+  },
+  {
+   "id": "real-lists",
+   "name": "The Opening, for Real",
+   "mark": "🌋",
+   "part": "start",
+   "who": "ask",
+   "size": 3,
+   "harm": 2,
+   "wrong": "The opening is tested with pretend answers, so the test asks macOS for nothing. No page shows a walk through the real lists.",
+   "better": "The one time everybody sees it, it works.",
+   "fix": "A person walks it once on a Mac that never had it: microphone, screen, clicking. Walk it again for each new macOS, and note which one.",
+   "test": "All switches on at the end, and three things tried, by hand.",
+   "place": "branch one of kody-w/openrappter: docs/opening.md, For builders",
+   "ghost": [
+    [
+     "What keeps it working in the next macOS?",
+     "Nothing but another walk."
+    ]
+   ]
+  },
+  {
+   "id": "apples-check",
+   "name": "Opens Without a Warning",
+   "mark": "🍎",
+   "part": "start",
+   "who": "ask",
+   "size": 4,
+   "harm": 3,
+   "wrong": "The Mac file isn't checked by Apple. A person has to find a switch in System Settings before it opens.",
+   "better": "Nobody is asked to trust it against their computer's advice.",
+   "fix": "Have Apple check the file. That needs the owner's account with Apple. Check both ways in.",
+   "test": "Download it in a browser on another Mac and double-click: it opens. Let that copy update itself: it opens again.",
+   "place": "branch one of kody-w/openrappter: docs/quickstart.md, part 1",
+   "ghost": [
+    [
+     "Does the file from an update pass too, or only the first?",
+     "The update is a different way in, so it needs its own try."
+    ]
+   ]
+  },
+  {
+   "id": "front-page",
+   "name": "The Right Front Page",
+   "mark": "🏠",
+   "part": "start",
+   "who": "ask",
+   "size": 2,
+   "harm": 2,
+   "wrong": "The first lines of the project on GitHub speak to builders: Python, Node, a Copilot subscription. This app is on the branch called one, and the page does not say so.",
+   "better": "People who look for OpenRappter find it.",
+   "fix": "Put the dino, one sentence and one way to get it first. The older version gets a line below. Use that one link.",
+   "test": "Somebody who opens the page says in one sentence what it is, and gets the app from there.",
+   "place": "branch main of kody-w/openrappter: README.md, first screen",
+   "ghost": [
+    [
+     "Will the link go stale with the next release?",
+     "No. The Mac file has one name that always points to the newest release."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "next-in-line",
+   "name": "Next in the List",
+   "mark": "🎞️",
+   "size": 4,
+   "effect": "grow",
+   "what": "It was next, so it was built.",
+   "seen": "On 24 and 25 December 2026, nearly everything in 14 versions, 4.37 to 4.50, was about files, photos and films. None was held against the product first."
+  },
+  {
+   "id": "final-unopened",
+   "name": "Final, and Never Opened",
+   "mark": "🚪",
+   "size": 5,
+   "effect": "trust",
+   "what": "It passed its tests and was called done.",
+   "seen": "On 24 December 2026 version 4.0 was called final. In the installed app no line of the menu did anything."
+  },
+  {
+   "id": "one-more-part",
+   "name": "One More Part",
+   "mark": "🧩",
+   "size": 4,
+   "effect": "focus",
+   "what": "The whole was asked for, and a piece was made.",
+   "seen": "On 23 December 2026 the whole product was asked for. The AI built one more part into one of its older versions, without reading the others."
+  },
+  {
+   "id": "default-rule",
+   "name": "The Default Became a Rule",
+   "mark": "📏",
+   "size": 3,
+   "effect": "ask",
+   "what": "A setting nobody chose holds everything up.",
+   "seen": "On 23 December 2026 \"ready\" waited for one AI model that was only a default."
+  },
+  {
+   "id": "took-the-keyboard",
+   "name": "It Took the Keyboard",
+   "mark": "⌨️",
+   "size": 3,
+   "effect": "nap",
+   "what": "A test jumps in front of the person.",
+   "seen": "On 24 December 2026 test copies and test clicks came to the front while somebody was typing."
+  },
+  {
+   "id": "signed-out",
+   "name": "Signed Out, Beside a Sign-In",
+   "mark": "🔑",
+   "size": 3,
+   "effect": "ask",
+   "what": "It asks for what is already there.",
+   "seen": "On 24 December 2026 it said it was signed out while the Brainstem on the same computer was signed in. Mended in 4.4.0."
+  },
+  {
+   "id": "guessed-itself",
+   "name": "It Guessed About Itself",
+   "mark": "🙊",
+   "size": 4,
+   "effect": "trust",
+   "what": "It explains a hiccup with something untrue.",
+   "seen": "On 25 December 2026 an empty reply from an AI account became \"I can't look at pictures\"."
+  }
+ ],
+ "hand": [
+  {
+   "in": "s-tracker",
+   "id": "p-three-moves",
+   "name": "Three Moves",
+   "mark": "☝️",
+   "what": "You call it, it needs you, or you glance at it. There is no fourth.",
+   "play": "name the move a new idea belongs to"
+  },
+  {
+   "in": "s-drift",
+   "id": "p-product-or-feature",
+   "name": "Product or Feature?",
+   "mark": "🧭",
+   "what": "Which locked card gets truer? None: the idea waits.",
+   "play": "write the card's name before the first change"
+  },
+  {
+   "in": "m-look-up",
+   "id": "p-who-for",
+   "name": "Who Is It For?",
+   "mark": "🧑‍🍳",
+   "what": "Everyday people in the middle of other work. Not builders.",
+   "play": "say who does what with it, without a computer word"
+  },
+  {
+   "in": "m-goal-card",
+   "id": "p-one-line",
+   "name": "The One Line",
+   "mark": "🦖",
+   "what": "A small dinosaur at the top of your screen that does your work and asks first.",
+   "play": "read the new screen: is it still that?"
+  },
+  {
+   "in": "m-person-can",
+   "id": "p-one-program",
+   "name": "One App, One Program",
+   "mark": "📦",
+   "what": "Open the app and OpenRappter is on. Close it and it is off. Nothing else to start.",
+   "play": "quit it, then press its keys: nothing answers"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "p-one-door",
+   "name": "One Door",
+   "mark": "🚪",
+   "what": "Everything goes through /chat, exactly as with a Brainstem. A caller can't tell them apart.",
+   "play": "ask both the same thing through /chat"
+  },
+  {
+   "in": "m-fence",
+   "id": "p-private-home",
+   "name": "Private Stays Home",
+   "mark": "🔒",
+   "what": "A password or a bank number goes to no AI account.",
+   "play": "openrappter --say \"my password is ...\" with a made-up one"
+  },
+  {
+   "in": "s-scout",
+   "id": "p-plain-words",
+   "name": "Plain Words",
+   "mark": "💬",
+   "what": "No codes, no jargon, one main button.",
+   "play": "show the screen to somebody who never saw it"
+  },
+  {
+   "in": "m-contract",
+   "id": "p-no-promise",
+   "name": "No Promise It Can't Keep",
+   "mark": "🤝",
+   "what": "A button or a key is on the screen only when it works.",
+   "play": "press every button of the installed app"
+  },
+  {
+   "in": "s-look",
+   "id": "p-just-the-dino",
+   "name": "Just the Dino",
+   "mark": "👀",
+   "what": "One color and one word tell how it is. No counts, no marks, no pings.",
+   "play": "look at the menu bar for one minute"
+  },
+  {
+   "in": "m-read-all",
+   "id": "p-first-herd",
+   "name": "The First Herd",
+   "mark": "🦕",
+   "what": "A T. rex for business, a brontosaurus for you, a triceratops for the side venture. Never an empty room.",
+   "play": "open it on a computer that never had it"
+  },
+  {
+   "in": "s-workbench",
+   "id": "p-egg-asks",
+   "name": "The Egg Asks",
+   "mark": "🥚",
+   "what": "A new dino hatches and asks what it is for, in the chat. Never a form.",
+   "play": "hatch one and answer it in your own words"
+  },
+  {
+   "in": "m-one-stays",
+   "id": "p-one-calm-window",
+   "name": "One Calm Window",
+   "mark": "🪟",
+   "what": "One face with a name, one talk, one box. Machinery stays behind More.",
+   "play": "count the buttons before anything is asked"
+  },
+  {
+   "in": "s-parallel",
+   "id": "p-any-dino",
+   "name": "Any Dino, Its Own Home",
+   "mark": "🏠",
+   "what": "Each has its own memory and cards. One never hears what another was told.",
+   "play": "tell one a secret word, ask the other"
+  },
+  {
+   "in": "m-decide-undo",
+   "id": "p-undo",
+   "name": "Undo Everything",
+   "mark": "↩️",
+   "what": "What it learned, moved or updated can be taken back.",
+   "play": "undo the last thing it did"
+  },
+  {
+   "in": "s-judge",
+   "id": "p-talk-over",
+   "name": "Talk Over It",
+   "mark": "🗣️",
+   "what": "Start talking and it stops. It knows how far you heard.",
+   "play": "cut it off in the middle of a sentence"
+  },
+  {
+   "in": "m-one-slice",
+   "id": "p-card-asks",
+   "name": "The Card That Asks",
+   "mark": "🃏",
+   "what": "One line, one reason, the answers. It waits, and never takes your keyboard.",
+   "play": "keep typing while a card comes in"
+  },
+  {
+   "in": "s-learn",
+   "id": "p-teach",
+   "name": "Teach It, Take It Back",
+   "mark": "🎓",
+   "what": "A new ability is tried before it stays, and leaves when you say so.",
+   "play": "learn to ..., then undo what you learned"
+  },
+  {
+   "in": "s-gate",
+   "id": "p-ai-you-have",
+   "name": "The AI You Already Have",
+   "mark": "🔌",
+   "what": "No model and no bill of its own. When one account is full, the next one answers.",
+   "play": "sign one account out and ask again"
+  },
+  {
+   "in": "s-receipts",
+   "id": "p-what-it-did",
+   "name": "It Says What It Did",
+   "mark": "🧾",
+   "what": "Only what really ran counts as done.",
+   "play": "ask what it did today, then look for the files"
+  },
+  {
+   "in": "m-again",
+   "id": "p-interview",
+   "name": "The Five-Minute Interview",
+   "mark": "🎤",
+   "what": "A fresh copy must pass a Brainstem's own first questions.",
+   "play": "ask them through /chat in an empty home"
+  },
+  {
+   "in": "s-swarm",
+   "id": "p-any-can-lead",
+   "name": "Any of Them Can Lead",
+   "mark": "🐾",
+   "what": "Each computer runs the same program. Whoever gives the order leads, and a yes counts from anywhere.",
+   "play": "openrappter --lead swarm \"...\""
+  },
+  {
+   "in": "m-show",
+   "id": "p-mends-itself",
+   "name": "It Mends Itself",
+   "mark": "🩹",
+   "what": "What breaks is mended in a copy, tried, read by a second AI, and only then put in place.",
+   "play": "openrappter --grow"
+  },
+  {
+   "in": "s-lock",
+   "id": "p-locked",
+   "name": "The Lock",
+   "mark": "🔐",
+   "what": "Everything in this hand stays. To change one, change this deck first and say why.",
+   "play": "read the hand before a release"
+  },
+  {
+   "in": "m-used",
+   "id": "p-real-day",
+   "name": "A Real Day",
+   "mark": "🏁",
+   "what": "Somebody who didn't build it used it for their own work, and opened it again the next day.",
+   "play": "ask them, don't guess"
+  }
+ ],
+ "missing": [
+  [
+   "Two mistakes really happened and no card looks at them: the keyboard and the sign-in.",
+   "Right. Two cards were added."
+  ]
+ ]
+}

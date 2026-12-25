@@ -105,6 +105,8 @@ always finds something, and it gets smaller. What he said is kept in `DECK/play/
 
 **The hand is optional.** `"hand": [{"in": "s-look", "id": "rosa", "name": "Rosa", "what": "Reads it like a stranger."}]` puts the
 tools and people of this project in the starter cards' places. `ghostdeck.py fair DECK` checks it against [PLAY.md](PLAY.md).
+For a **product deck**, the hand is what is locked about the product, `improve` is only promises that aren't true yet, and `left_out` is what it will never be.
+See `decks/openrappter/`. Before building anything new, name the locked card it makes truer. `ghostdeck.py whole DECK` puts all of it in one card.
 
 **The game** is the same doubting, one day at a time, with cards on a table: `deal DECK`, `day DECK "your words"` until it
 ends, then `page DECK` and `match.html` to watch it. The game decides which card is played, so an answered card means only
