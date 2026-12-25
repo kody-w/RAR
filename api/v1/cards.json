@@ -7420,11 +7420,11 @@
       "title": "Ghost Deck",
       "what": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "by": "RAR",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "files": {
         "stacks/ghost-deck/PLAY.md": "428e4140ceef720d0101cc26663f9e26bcb9869f4b7178da1e29e54354e677ad",
-        "stacks/ghost-deck/README.md": "4b02cd56ed88e0cef1d006768c4ae920fac77df2cbc24b6275dceb5bd0744fd3",
-        "stacks/ghost-deck/SKILL.md": "33bacaa6d35663cb3146ee4ab0436e17391772e37eebbe914e3b700dc79ab9b2",
+        "stacks/ghost-deck/README.md": "9cc0d546bcdb5dead021e4177a5c35ed5804824597e7712a637ee7c7cf8ae865",
+        "stacks/ghost-deck/SKILL.md": "0069e22561279f21d8f59e0e6b2e87a3c0b52214613812d6b5c0f868aed101aa",
         "stacks/ghost-deck/check.js": "09300b6265bbe5a4ccd28cc9391048dd0d5acc392746055c2fec14373519d7f8",
         "stacks/ghost-deck/decks/deck-builder/deck.json": "9c15d9198431e9515ec6df1ac19998db8a779cfaa534db96e4c446f713b75862",
         "stacks/ghost-deck/decks/deck-builder/match.json": "93a65666a51edad21f97500822e694d1c7a6a7a8094a82f09b862104baff753c",
@@ -7443,6 +7443,8 @@
         "stacks/ghost-deck/decks/missing-order/clues.py": "5f5b5757a99ed0cdc8ef3858af108b6b5f4a39335d1e8205b35593aedb122b97",
         "stacks/ghost-deck/decks/missing-order/deck.json": "5ac6954ca91a22aaaafdc287a0f8cac7b8ef9e5cc0a215229d5030892315c340",
         "stacks/ghost-deck/decks/missing-order/match.json": "547ac9bdaec276925042c40e334861f1f652155e6a53d86b11f9a7579d3798f8",
+        "stacks/ghost-deck/decks/openrappter-rival/deck.json": "c211571d1b8915eb2104fff011743c154407517ec36b5a250dbec0c6bf70f8ad",
+        "stacks/ghost-deck/decks/openrappter-rival/match.json": "4e8083b071daa0293e3e88bb726beebe9e75a7a7da7c64137fee8a9d9a030fc1",
         "stacks/ghost-deck/decks/openrappter/deck.json": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80",
         "stacks/ghost-deck/decks/openrappter/match.json": "cca390112da4fe2317af45df5a6d950c84ffee1ca8c56c971ea73e7523786a09",
         "stacks/ghost-deck/decks/openrappter/picture.jpg": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9",
@@ -7450,14 +7452,14 @@
         "stacks/ghost-deck/decks/ten-second-shorts/match.json": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991",
         "stacks/ghost-deck/engine.js": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295",
         "stacks/ghost-deck/ghost.json": "a5c0b4e553674cfc19d6362a2a337b788b3ec3abebd58e3581854b84c20b61d2",
-        "stacks/ghost-deck/ghostdeck.py": "12c4379f50de2c170e685310ce5688efebdd2ba1cce36c5b5a65abff83727e59",
+        "stacks/ghost-deck/ghostdeck.py": "585a7b7fe6455afb60a8b28756c354dd3792ecb98ff59ffeaa20a5e54bcbd524",
         "stacks/ghost-deck/helpers.json": "dc332566ac7bdf3490d5eb5e7c3cecfad8f284921447fad4da0cd88c2950a3b3",
         "stacks/ghost-deck/match.html": "6b7d2f9f59d796dcd4a5d372955a7b3edfc8d6e5e69e7c15e5af015426845d8b",
         "stacks/ghost-deck/table.js": "afb60f67396f36159dbf5515176584f39c41fe8b84a494c1f4d734f2f2015292",
-        "stacks/ghost-deck/test_ghostdeck.py": "08e7dd32b76693612d01e8920b5772ac3770a2a000fd663349051a74dee4ea40"
+        "stacks/ghost-deck/test_ghostdeck.py": "fc5b8d64a0c458cdb60257057993175f88b2bfdf6a1bb27a68b02acef83d5e5d"
       },
       "seed_aliases": [
-        "10617744693172112900"
+        "10617744693172243112"
       ],
       "verified": true
     },
