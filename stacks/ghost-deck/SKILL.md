@@ -67,6 +67,7 @@ Every field shown is needed, except `project` (the way from the deck to the work
 - `size` is the work, 1 to 8. Split a card bigger than 5. 5 to 20 cards is a good deck.
 - `harm` is what it costs to leave it: 3 loses data, money or trust, 2 gets in the way, 1 is untidy. Without one it counts
   as 2. `next` goes by group in your order, then the worst harm, then the smallest work.
+- `cap` is only for the page: the line under the title, when "things to improve" is the wrong thing to call your cards.
 - `effect` is only for the game. `trust` costs the player at once, `ask` makes one card harder, `grow` makes all of them
   harder, `nap` rests a helper. Any will do.
 

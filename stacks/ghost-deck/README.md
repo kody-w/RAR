@@ -26,6 +26,10 @@ To play it first, `deal decks/deck-builder`: a deck whose cards are the steps of
 **See one at work:** `match.html?deck=ten-second-shorts` is a real, unfinished deck for making short videos, in an early, a mid and a late game.
 Its closed cards rest on blind votes by two AIs, not on code, so nothing here can run them again. It changes as more shorts are made.
 
+**A deck that says what a product is for:** `match.html?deck=ai-raptr-product` holds the ten promises of [AI Raptr](https://airaptr.com/), one of them
+locked. It isn't a list of work. Every new idea is held up to it, and an idea that keeps no promise waits. The one page to read is
+[PRODUCT.md](decks/ai-raptr-product/PRODUCT.md). All ten cards are still open: each needs its test passed on a real phone.
+
 ## Make your own by hand
 
 You need Python 3.9 or later, and Node if you want to play. Nothing is installed.

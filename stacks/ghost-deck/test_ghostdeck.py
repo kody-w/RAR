@@ -71,6 +71,11 @@ class Round(unittest.TestCase):
         self.deck(lambda k: (k.pop("parts"), [c.pop("part") for c in k["improve"]], [m.pop("effect") for m in k["mistakes"]])); self.run_("check"); self.run_("deal")
 
     @unittest.skipUnless(shutil.which("node"), "needs node")
+    def test_a_card_that_was_not_dealt_still_has_its_name(self):
+        for n in D_ALL:
+            k, m = (json.loads((H / "decks" / n / f).read_text()) for f in ("deck.json", "match.json"))
+            self.assertEqual([c["name"] for c in k["improve"]], [m["cards"].get(c["id"], {}).get("n") for c in k["improve"]], n)
+            if k.get("cap"): self.assertEqual(m["cap"], k["cap"])
     def test_every_example_is_standard_play(self):
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(4) as pool:
