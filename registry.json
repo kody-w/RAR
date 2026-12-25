@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-25T05:11:24Z",
+  "generated_at": "2026-12-25T14:26:54Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27102,14 +27102,14 @@
     {
       "name": "deck-builder",
       "display_name": "Deck Builder",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/deck-builder",
       "purpose": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
       "files": {
         "README.md": {
-          "sha256": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8",
+          "sha256": "442c23215adde1f77a48e420b39f13786d9305a035ae2c4ed793310ad46380ec",
           "verified": true
         },
         "builder.html": {
@@ -27202,7 +27202,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27213,11 +27213,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "c242967b40cb3b4807f48cafbdc80e0add9fa7532cb010424cf9d52ee4e9fd52",
+          "sha256": "848f7bf7b6c54ea13c3f5c1f1ab4045264fe4b455d2c290339b565dbeb525788",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "f521fa7fa13962aceeca8eeafd29d39affb9a33eb2768de7dbed7f999595a5a6",
+          "sha256": "6ba05804b5cc3687bc35f05a0a30a1d5f81ee900e0c75bd03256ed079fde925e",
           "verified": true
         },
         "check.js": {
@@ -27229,7 +27229,7 @@
           "verified": true
         },
         "decks/deck-builder/match.json": {
-          "sha256": "15a0f07ca713e50b742bc35d9932167db86ceb00a75a82c1d769776a06aa1022",
+          "sha256": "25ea97ad702b14b22f3e7d8bb3f0df2a2c9f0126ca03ea86ddd377f4dfc75ca3",
           "verified": true
         },
         "decks/flatmates-ledger/after/ledger.py": {
@@ -27301,7 +27301,7 @@
           "verified": true
         },
         "ghostdeck.py": {
-          "sha256": "3a0924088059a4a6f30d551530678a2bb41b015d8367318717b6e887c18d382d",
+          "sha256": "d79c1dc012fe35dacaa22e9b491da3ac0cdf11e756e2c8294cd6e6b2aa13cf29",
           "verified": true
         },
         "helpers.json": {
@@ -27325,7 +27325,19 @@
           "verified": true
         },
         "test_ghostdeck.py": {
-          "sha256": "29c2f8a5f8127f58a687d3000b8170dab5ea6d06188423ebf819e4e9478997d2",
+          "sha256": "5f8647a8f9c23f575ec7ac511d7eb13518af47d9ab7de9b2a91c59389d3a6949",
+          "verified": true
+        },
+        "decks/ai-raptr-product/deck.json": {
+          "sha256": "209619264122e93837e9500da446818147dbd7b55434f6fc940350137fbfdf5d",
+          "verified": true
+        },
+        "decks/ai-raptr-product/match.json": {
+          "sha256": "b36101d17685d25069c008bba91bdeb063dce2f31544bf66872f469e6d2f8236",
+          "verified": true
+        },
+        "decks/ai-raptr-product/PRODUCT.md": {
+          "sha256": "200f214ef37dc0f6bce0f30f93b7c4cdb33c030dc01e51f07dfce736587d8195",
           "verified": true
         }
       },
