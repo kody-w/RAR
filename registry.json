@@ -27166,7 +27166,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27177,7 +27177,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "f881da4434d38872eb53b77894ecc2a5014fb0b494f37e92f3b0bae748bab1d4",
+          "sha256": "66a8def60cddc4bcedc11317ebc15d20d282b05c9d69c03e0ca35f772e52f687",
           "verified": true
         },
         "ghostdeck.py": {
@@ -27258,6 +27258,14 @@
         },
         "decks/missing-order/after/test_orders.py": {
           "sha256": "a1960adde619244256a859193ca9ac17a268a3aa25ee2d21df53e65ce99f41df",
+          "verified": true
+        },
+        "decks/ten-second-shorts/deck.json": {
+          "sha256": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56",
+          "verified": true
+        },
+        "decks/ten-second-shorts/match.json": {
+          "sha256": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991",
           "verified": true
         },
         "test_ghostdeck.py": {
