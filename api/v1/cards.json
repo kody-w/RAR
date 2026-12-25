@@ -7423,7 +7423,7 @@
       "version": "0.3.0",
       "files": {
         "stacks/ghost-deck/PLAY.md": "428e4140ceef720d0101cc26663f9e26bcb9869f4b7178da1e29e54354e677ad",
-        "stacks/ghost-deck/README.md": "0ad3f674e29f6c3016117579f43d9c48f4cfb4a8f553d736abd4434f3040f761",
+        "stacks/ghost-deck/README.md": "c242967b40cb3b4807f48cafbdc80e0add9fa7532cb010424cf9d52ee4e9fd52",
         "stacks/ghost-deck/SKILL.md": "f521fa7fa13962aceeca8eeafd29d39affb9a33eb2768de7dbed7f999595a5a6",
         "stacks/ghost-deck/check.js": "09300b6265bbe5a4ccd28cc9391048dd0d5acc392746055c2fec14373519d7f8",
         "stacks/ghost-deck/decks/deck-builder/deck.json": "9c15d9198431e9515ec6df1ac19998db8a779cfaa534db96e4c446f713b75862",
@@ -7443,6 +7443,8 @@
         "stacks/ghost-deck/decks/missing-order/clues.py": "5f5b5757a99ed0cdc8ef3858af108b6b5f4a39335d1e8205b35593aedb122b97",
         "stacks/ghost-deck/decks/missing-order/deck.json": "5ac6954ca91a22aaaafdc287a0f8cac7b8ef9e5cc0a215229d5030892315c340",
         "stacks/ghost-deck/decks/missing-order/match.json": "547ac9bdaec276925042c40e334861f1f652155e6a53d86b11f9a7579d3798f8",
+        "stacks/ghost-deck/decks/ten-second-shorts/deck.json": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56",
+        "stacks/ghost-deck/decks/ten-second-shorts/match.json": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991",
         "stacks/ghost-deck/engine.js": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295",
         "stacks/ghost-deck/ghost.json": "a5c0b4e553674cfc19d6362a2a337b788b3ec3abebd58e3581854b84c20b61d2",
         "stacks/ghost-deck/ghostdeck.py": "3a0924088059a4a6f30d551530678a2bb41b015d8367318717b6e887c18d382d",

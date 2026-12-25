@@ -13,8 +13,8 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 5816,
-      "sha256": "0ad3f674e29f6c3016117579f43d9c48f4cfb4a8f553d736abd4434f3040f761"
+      "size": 6096,
+      "sha256": "c242967b40cb3b4807f48cafbdc80e0add9fa7532cb010424cf9d52ee4e9fd52"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
@@ -140,6 +140,16 @@
       "purpose": "One match, played again from its seed on every call.",
       "size": 2693,
       "sha256": "afb60f67396f36159dbf5515176584f39c41fe8b84a494c1f4d734f2f2015292"
+    },
+    "decks/ten-second-shorts/deck.json": {
+      "purpose": "A real deck, still being played: ten-second videos, in early, mid and late game.",
+      "size": 25265,
+      "sha256": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56"
+    },
+    "decks/ten-second-shorts/match.json": {
+      "purpose": "Its match. Both players' words came from models.",
+      "size": 105429,
+      "sha256": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991"
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",

@@ -23,6 +23,9 @@ a hatched AI Raptr it is one agent: [Deck Builder](../deck-builder/README.md).
 
 To play it first, `deal decks/deck-builder`: a deck whose cards are the steps of building your own.
 
+**See one at work:** `match.html?deck=ten-second-shorts` is a real, unfinished deck for making short videos, in an early, a mid and a late game.
+Its closed cards rest on blind votes by two AIs, not on code, so nothing here can run them again. It changes as more shorts are made.
+
 ## Make your own by hand
 
 You need Python 3.9 or later, and Node if you want to play. Nothing is installed.

@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-25T04:51:24Z",
+  "generated": "2026-12-25T05:11:24Z",
   "count": 391,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -18954,7 +18954,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "0ad3f674e29f6c3016117579f43d9c48f4cfb4a8f553d736abd4434f3040f761",
+          "sha256": "c242967b40cb3b4807f48cafbdc80e0add9fa7532cb010424cf9d52ee4e9fd52",
           "verified": true
         },
         "SKILL.md": {
@@ -19055,6 +19055,14 @@
         },
         "table.js": {
           "sha256": "afb60f67396f36159dbf5515176584f39c41fe8b84a494c1f4d734f2f2015292",
+          "verified": true
+        },
+        "decks/ten-second-shorts/deck.json": {
+          "sha256": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56",
+          "verified": true
+        },
+        "decks/ten-second-shorts/match.json": {
+          "sha256": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991",
           "verified": true
         },
         "test_ghostdeck.py": {
