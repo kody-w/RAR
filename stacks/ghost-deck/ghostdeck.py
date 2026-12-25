@@ -15,6 +15,7 @@
   ghostdeck.py red DECK CARD -- command              run the card's test before the change. It must fail
   ghostdeck.py done DECK CARD "proof" [-- command]   close a card. The command that was red must pass now
   ghostdeck.py built DECK CARD "what was built"   made, and nobody has looked at it yet. It is still open, and half as heavy
+  ghostdeck.py looked DECK CARD yes|no "what I saw"   yes closes it. No puts it back at its full weight, with what was seen
   ghostdeck.py add DECK '{"id": ..., "name": ..., ...}'   one more card, checked before it is kept
   ghostdeck.py clear DECK CARD "what you ran and saw"   in a bug hunt: this suspect did not do it
   ghostdeck.py slip DECK ID "Name" "what goes wrong" "what really happened" [effect]   a new mistake card
@@ -84,16 +85,17 @@ def hand(k):
     own = {c["in"]: c for c in k.get("hand") or []}
     return [{**c, **({q: own[c["id"]][q] for q in ("id", "name", "what", "mark", "play", "record") if own[c["id"]].get(q)} | {"base": False, "slot": c["id"]} if c["id"] in own else {})} for c in HELP]
 def table_for(k, first=()):
-    """What is on the table in one match (PLAY.md): at most six open things, five parts and sixteen mistakes. The deck's own mistakes push out Ghost's basics."""
+    """What is on the table in one match (PLAY.md): at most six open things, five parts and sixteen mistakes. The deck's own mistakes push out Ghost's basics, one of the same name first."""
     todo = [c for c in k["improve"] if not c.get("done") and not c.get("cleared")] or list(k["improve"]); pick, mist = [c for i in first for c in todo if c["id"] == i][:6], {g["id"]: g for g in GHOST}; todo = [c for c in todo if c not in pick]
     while todo and len(pick) < 6: c = min(todo, key=lambda c: (sum(x["part"] == c["part"] for x in pick), -c.get("harm", 2))); todo.remove(c); pick.append(c)
     for m in k["mistakes"][-len(GHOST):]:
-        near = min((g for g in mist.values() if g.get("base")), key=lambda g: abs(g["size"] - size(m))); mist[near["id"]] = {**near, **{q: m[q] for q in ("id", "name", "what", "seen", "effect")}, "mark": m.get("mark", "💥"), "base": False, "size": size(m), "weight": near["weight"], "real": m.get("real")}
+        near = min((g for g in mist.values() if g.get("base")), key=lambda g: (g["name"] != m["name"], abs(g["size"] - size(m)))); mist[near["id"]] = {**near, **{q: m[q] for q in ("id", "name", "what", "seen", "effect")}, "mark": m.get("mark", "💥"), "base": False, "size": size(m), "weight": near["weight"], "real": m.get("real")}
     return pick, sorted(k["parts"], key=lambda p: not any(c["part"] == p["id"] for c in pick))[:5], list(mist.values())
 def size(c, was=3):
     """A card's number, from what was counted: 1 of anything is 3, and each doubling is one more. Without a count it is a guess, and the card says so."""
     r = c.get("real"); return max(1, min(8, 3 + round(math.log2(float(r["n"]))))) if r else int(c.get("size", was))
-def pile(k): return f"In the real work: {sum(1 for c in k['improve'] if c.get('done'))} closed, {sum(1 for c in k['improve'] if c.get('built') and not c.get('done'))} built and not looked at, of {len(k['improve'])}. A match closes nothing."
+def sent(c): return not c.get("built") and not c.get("done") and (c.get("looks") or [{}])[-1].get("right") is False
+def pile(k): return f"In the real work: {sum(1 for c in k['improve'] if c.get('done'))} closed, {sum(1 for c in k['improve'] if c.get('built') and not c.get('done'))} built and not looked at, {sum(map(sent, k['improve']))} looked at and sent back, of {len(k['improve'])}. A match closes nothing."
 def fact(c): r = c.get("real"); return f"Counted: {r['n']:g} {r['unit']}." if r else "Its number is a guess so far."
 def cards(k, first=()):
     mine = hand(k); C = {c["id"]: dict(c) for c in mine}; pick, parts, mist = table_for(k, first); heavy = [(4 + size(c)) / (2 if c.get("built") else 1) for c in pick]
@@ -109,7 +111,7 @@ def fair(d, first=(), *how):
 RULES = """You are Ghost: playful, a little spooky, short, never cruel. Lower case. You play a card game against somebody who wants to make their project better.
 You hold the parts nobody has cleared up and the mistakes that really happened. Your job is to doubt. When they name a fix, look for the hole: what could still go wrong, what they have not looked at, how their test could pass while the thing is still broken. If a fix or an answer is good, admit it. Do not repeat a question that was answered. Never make up facts about the project: you only know what is written here.
 Answer with two or three short sentences to them. Then a last line that starts with PLAY: and names the cards you put down, separated by commas, or PLAY: nothing."""
-def known(c): return "".join(f" You asked: {q} They looked and found: {a}" for q, a in c.get("ghost") or [])
+def known(c): return "".join(f" You asked: {q} They looked and found: {a}" for q, a in c.get("ghost") or []) + "".join(f" It was built ({x['built']}) and somebody looked: {x['saw']}" for x in c.get("looks") or [] if not x["right"])
 def ask(say):
     with tempfile.TemporaryDirectory() as t: r = subprocess.run(shlex.split(os.environ["GHOST_CMD"]), input=say, capture_output=True, text=True, timeout=300, cwd=t)   # an empty folder: he reads cards, not your files
     if r.returncode or not r.stdout.strip(): raise SystemExit("Ghost did not answer, and nothing was kept: " + (r.stderr or r.stdout)[-300:])
@@ -184,7 +186,10 @@ def main(a):
         if k.get("foe") or not n or not " ".join(a[2:]).strip(): print('lock DECK "why". It locks the cards whose who is "locked", and there must be one.'); return 1
         k.setdefault("lock", []).append({"on": date.today().isoformat(), "why": " ".join(a[2:]).strip(), "cards": locked(k)}); put(d / "deck.json", k); print(f"Locked: {n} cards. Whoever changes what they say has to give a reason, and it stays in the deck."); return 0
     if do == "fair":
-        D, _ = fair(d); f = p / "fair.json"; put(f, D); r = subprocess.run(["node", str(H / "check.js"), str(f)]); f.unlink(); return r.returncode
+        with tempfile.TemporaryDirectory() as t:   # the two ways it is played: with any card (play.html), and on the one card you name (deal, day)
+            T, f = Path(t) / "cards.json", [Path(t) / "any.json", Path(t) / "one.json"]; put(T, cards(k))
+            for x, r in zip(f, [subprocess.Popen(["node", str(H / "table.js"), "tune", str(T), *how], stdout=subprocess.PIPE, text=True) for how in ((), ("aim",))]): put(x, r.communicate()[0]); assert not r.returncode, "tuning failed"
+            return subprocess.run(["node", str(H / "check.js"), str(f[0]), "1000", str(f[1])]).returncode
     if do == "deal":
         no = [i for i in a[2:] if i not in {c["id"] for c in k["improve"] if not c.get("done") and not c.get("cleared")}]
         if no: print("Not an open card: " + ", ".join(no)); return 1
@@ -213,7 +218,7 @@ def main(a):
         todo = [c for c in k["improve"] if not c.get("done") and not c.get("cleared")]; order = [g["id"] for g in k.get("groups", [])]; todo.sort(key=lambda c: (bool(c.get("built")), order.index(c["who"]) if c["who"] in order else 99, -c.get("harm", 2), int(c.get("size", 3))))
         if not todo: print("Every card is closed."); return 0
         c = todo[0]; g = next((g for g in k.get("groups", []) if g["id"] == c["who"]), {"name": c["who"], "line": ""})
-        print(f"{len(k['improve']) - len(todo)} of {len(k['improve'])} closed.\nNEXT: {c['name']} ({c['id']}), {g['name']}. {g['line']}" + (f"\nBuilt already, on {c['built']['on']}: {c['built']['what']} Look at it, then close it with done." if c.get("built") else "") + f"\nWrong: {c['wrong']}\nWhy: {c['better']}\nFix: {c['fix']}\nPlace: {c['place']}\nDone when: {c['test']}" + "".join(f"\nGhost asked: {q} Found: {x}" for q, x in c.get("ghost") or []) + (f"\nIts test, seen failing: {c['red']['run']}" if c.get("red") else "") + "".join(f"\nWork in: {(d / w).resolve()}" for w in [(c.get("red") or next((x["red"] for x in k["improve"] if x.get("red")), {})).get("in") or k.get("project")] if w) + "\nKeep in mind, this happened: " + " ".join(f"{m['name']}: {m['seen']}" for m in k["mistakes"]) + ("\nLeave alone: " + " ".join(k["left_out"]) if k.get("left_out") else "")); return 0
+        print(f"{len(k['improve']) - len(todo)} of {len(k['improve'])} closed.\nNEXT: {c['name']} ({c['id']}), {g['name']}. {g['line']}" + (f"\nBuilt already, on {c['built']['on']}: {c['built']['what']} Look at it, then: looked DECK {c['id']} yes|no \"what you saw\"." if c.get("built") else f"\nIt was built once, and sent back on {c['looks'][-1]['on']}: {c['looks'][-1]['saw']}" if sent(c) else "") + f"\nWrong: {c['wrong']}\nWhy: {c['better']}\nFix: {c['fix']}\nPlace: {c['place']}\nDone when: {c['test']}" + "".join(f"\nGhost asked: {q} Found: {x}" for q, x in c.get("ghost") or []) + (f"\nIts test, seen failing: {c['red']['run']}" if c.get("red") else "") + "".join(f"\nWork in: {(d / w).resolve()}" for w in [(c.get("red") or next((x["red"] for x in k["improve"] if x.get("red")), {})).get("in") or k.get("project")] if w) + "\nKeep in mind, this happened: " + " ".join(f"{m['name']}: {m['seen']}" for m in k["mistakes"]) + ("\nLeave alone: " + " ".join(k["left_out"]) if k.get("left_out") else "")); return 0
     if do == "red":
         c = next((c for c in k["improve"] if len(a) > 2 and c["id"] == a[2]), None); cmd = a[a.index("--") + 1:] if "--" in a else []
         if not c or not cmd: print("red DECK CARD -- the test command"); return 1
@@ -232,6 +237,15 @@ def main(a):
         c = next((c for c in k["improve"] if len(a) > 2 and c["id"] == a[2] and not c.get("done") and not c.get("cleared")), None)
         if not c or len(a) < 4 or len(a[3].strip()) < 12: print("built DECK CARD and what was built, for an open card."); return 1
         c["built"] = {"what": a[3].strip(), "on": date.today().isoformat()}; put(d / "deck.json", k); print("Kept as built. It stays open until somebody has looked at it. " + pile(k)); return 0
+    if do == "looked":
+        c = next((c for c in k["improve"] if len(a) > 2 and c["id"] == a[2] and c.get("built") and not c.get("done") and not c.get("cleared")), None)
+        if not c: print("Only a card that is built can be looked at: " + (", ".join(c["id"] for c in k["improve"] if c.get("built") and not c.get("done")) or "there is none") + "."); return 1
+        if len(a) < 5 or a[3] not in ("yes", "no") or len(a[4].strip()) < 12: print("looked DECK CARD yes|no, and what you saw. It should do this: " + c["test"]); return 1
+        yes, saw = a[3] == "yes", a[4].strip()
+        if yes and c.get("red"): print("This card has a command that was seen failing. Close it with done and that command: " + c["red"]["run"]); return 1
+        c.setdefault("looks", []).append({"on": date.today().isoformat(), "right": yes, "saw": saw, "built": c.pop("built")["what"]})
+        if yes: c["done"] = {"proof": saw, "ran": "", "on": date.today().isoformat()}
+        put(d / "deck.json", k); print(("Closed. " if yes else "Sent back, at its full weight. What you saw stays on the card. ") + pile(k)); return 0
     if do == "add":
         try: c = json.loads(a[2])
         except (IndexError, ValueError): print("add DECK and one card as JSON"); return 1

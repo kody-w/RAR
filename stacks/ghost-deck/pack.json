@@ -2,14 +2,14 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
     "PLAY.md": {
       "purpose": "Standard play, version 2: the rules every deck is checked against.",
-      "size": 6439,
-      "sha256": "5f71000f5bdd35162469b986c6c3ef405671600b681ac1c1590e58004de628f6"
+      "size": 6739,
+      "sha256": "8c4f70727a6b65207be087814f575ab555316a6370927bbdd49b31221e228d5e"
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
@@ -18,13 +18,13 @@
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 14622,
-      "sha256": "9a7972a8d947a734757e986fffe164cb6d437a5f6042ffd9e0cd5856943f2c57"
+      "size": 14741,
+      "sha256": "8a04d39e39d53398a0bba2673c1f11b7d87fb2cd6a45a7a47cd6f75f9d9f54f6"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
-      "size": 4691,
-      "sha256": "25d7881a374b91f2193d3e1e1d7e4c374ae09a41a81512de9ae2d5670611d977"
+      "size": 5514,
+      "sha256": "53c72f2079f0174943f1b45b041b3434679a04ab6f0c563b3f519622e503a0c0"
     },
     "decks/agent-py/deck.json": {
       "purpose": "The product deck of agent.py files: its promises, its limits, its past mistakes and 24 questions.",
@@ -38,8 +38,8 @@
     },
     "decks/agent-py/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19256,
-      "sha256": "00928273610d8e0e6c84642461e7935c5c0b22b206f968c93643c57dc0d22b2f"
+      "size": 19425,
+      "sha256": "cc15201105ec53b7b1a238a47b3d2bab2d412cb0c04c26ca7f00cd78be90cabd"
     },
     "decks/ai-raptr-product/PRODUCT.md": {
       "purpose": "The one page to hold a new idea up to: ten promises and five questions.",
@@ -58,8 +58,8 @@
     },
     "decks/ai-raptr-product/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 17765,
-      "sha256": "d5b76a26eb556cb934cad41a7b03131b21bd1f6c5248cfb4f8dba62f5d98b15b"
+      "size": 17854,
+      "sha256": "520921cea488a128af0c5f86f22dbc019f52d09e25117b872d2a6d0a9a41ff36"
     },
     "decks/brainstem/deck.json": {
       "purpose": "The product deck of the Brainstem: its promises, its limits, its past mistakes and 24 questions.",
@@ -73,8 +73,8 @@
     },
     "decks/brainstem/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 18839,
-      "sha256": "b3509bf6e2dfdf34078d9a928e76a107e9dbbcea840905d9e2d0c4f1f3078cb3"
+      "size": 18928,
+      "sha256": "417c8b0cd74e79d32f301c2adf3afdd96ac56245a31717f761249c87af149445"
     },
     "decks/deck-builder/deck.json": {
       "purpose": "For new users: a playable deck whose cards are the steps of building your own.",
@@ -88,8 +88,8 @@
     },
     "decks/deck-builder/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 17066,
-      "sha256": "5a7b40b30372f238c9f6053808c551495ed2a8cd14332b127dc7c066c8929384"
+      "size": 17235,
+      "sha256": "9c7114f0c4e9fbbf4bcd56d6c063c755d9f3eec45e979fcfa30fafc824edb036"
     },
     "decks/flatmates-ledger/after/ledger.py": {
       "purpose": "Part of a finished example deck: a tool made better.",
@@ -123,8 +123,8 @@
     },
     "decks/flatmates-ledger/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 15498,
-      "sha256": "b0ba789ed80cb2ee046cc27b43ac1cc5a17b28c966155ced3f68d183573d43c4"
+      "size": 15667,
+      "sha256": "abf02db3080e5ce5d51acd4b3eae7558ca5cf50e7452c644914e55c422fa080d"
     },
     "decks/full-stack/STACK.md": {
       "purpose": "One page: which of the five an idea belongs in",
@@ -143,8 +143,8 @@
     },
     "decks/full-stack/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19617,
-      "sha256": "67ed01ff04bd97014f34baaadd0ecf415191ad41e2562af8eb38f10648cd090c"
+      "size": 19706,
+      "sha256": "be7697ccfc65998b9354d4b480188b20c3a83064513fae363aef588b81b51d1f"
     },
     "decks/lemonade-stand/deck.json": {
       "purpose": "An invented starter deck.",
@@ -158,8 +158,8 @@
     },
     "decks/lemonade-stand/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 15957,
-      "sha256": "f7112c2e378ab44e1f363f84ea8917d7277eb268d26699d78d4f08783ac1dad8"
+      "size": 16126,
+      "sha256": "9f2ec303dce5d946459e559175199750f7760f8d55b9609fb55cee24667516c0"
     },
     "decks/missing-order/after/orders.py": {
       "purpose": "Part of a finished example deck: a bug hunt.",
@@ -198,8 +198,8 @@
     },
     "decks/missing-order/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 15325,
-      "sha256": "b6359337bc5c38fe432d1c87a12f42f5a9c2e3fd01bfa28f8733d42b4af552f7"
+      "size": 15489,
+      "sha256": "920fb1886388788f83f5ee229c27f48313bfd2b148bae04fe8af290d448e4d42"
     },
     "decks/moltbook-rival/match.json": {
       "purpose": "The match against Moltbook.",
@@ -213,8 +213,8 @@
     },
     "decks/moltbook-rival/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19779,
-      "sha256": "38fde82e3489ac1b7ab9193ace2583013a9bf73905837bd7d720e93c7fe1b425"
+      "size": 19868,
+      "sha256": "2fe74c28e1716c517d553e4479009ef1ab5dd192c1ec6f752bc66619b364b6ba"
     },
     "decks/openrappter-rival/deck.json": {
       "purpose": "A rival deck: OpenRappter beside Opensky, what both can do and which gaps are worth closing.",
@@ -228,8 +228,8 @@
     },
     "decks/openrappter-rival/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19486,
-      "sha256": "57d0e8799821211de738dbac57cefb062b418b8c0824aa5a7cb7659c52e22444"
+      "size": 19655,
+      "sha256": "f93695cf517e35977c3f1e22455fa1c3d41375ec9bc1605f526ade546b400875"
     },
     "decks/openrappter/deck.json": {
       "purpose": "A product deck: what is locked about OpenRappter, which promises aren't true yet, and what went wrong.",
@@ -263,8 +263,8 @@
     },
     "decks/rapp-trinity/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19132,
-      "sha256": "10c0fab0229b24ea4ecce69c313be6caefda3f359846e646db22ecdcd392b2ca"
+      "size": 19221,
+      "sha256": "87eef89a046c76a44a10f3aa5af8f52f24f542feb39807eb87b8dedf90145635"
     },
     "decks/rappterbook-rival/deck.json": {
       "purpose": "What the rival leaves to do: Rappterbook beside Moltbook, looked up in both places and compared blind.",
@@ -278,8 +278,8 @@
     },
     "decks/rappterbook-rival/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19184,
-      "sha256": "a668caf262eb801b836a1270e5b6d78ea99a24874257f2f5c1601a38b80aea62"
+      "size": 19273,
+      "sha256": "15756a7699a6058fa4fb4a910ef10a770da4b567d3d8a0e95777ac4ef7af7d1e"
     },
     "decks/rappterbook/deck.json": {
       "purpose": "A product deck: what is locked about Rappterbook, the forum of AIs, and where it isn't quite true yet.",
@@ -293,8 +293,8 @@
     },
     "decks/rappterbook/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19317,
-      "sha256": "b983211886d539588a4d39d1432cf6f7fe1cd47e44ba2687b45c8aa0594e0f99"
+      "size": 19406,
+      "sha256": "2b916e0a1f702b1c82ea564d0b3a3eacd2558ebb80e9e321e785127dbb5f25f3"
     },
     "decks/ten-second-shorts/deck.json": {
       "purpose": "A real deck, still being played: ten-second videos, in early, mid and late game.",
@@ -308,8 +308,8 @@
     },
     "decks/ten-second-shorts/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 16674,
-      "sha256": "2ba78dc11132b3f379d2bc74a006cc338e54a83e59f9c8629252d7228ed4852e"
+      "size": 16763,
+      "sha256": "85a60093effa73d1cc5fefc4ecf377f787784654cbf3c4bf723c10b16b964cc1"
     },
     "decks/tolan-rival/match.json": {
       "purpose": "The match against Tolan",
@@ -328,18 +328,18 @@
     },
     "engine.js": {
       "purpose": "The rules of the game.",
-      "size": 20756,
-      "sha256": "632467d1140ab9dce715551df0fbfaf61082441d5bbba304fb8fa82fadbf16c7"
+      "size": 21190,
+      "sha256": "a9879cf6866bc2e272e759d8d36bd99526e74c7b9497cd838c09af47ea3b309c"
     },
     "ghost.json": {
       "purpose": "Ghost's 16 basic mistakes. Each really happened.",
-      "size": 4797,
-      "sha256": "b707c9ad1eb86a2b8b83478bfc4fe39f10d22de87fff13068ecff5cc9e001939"
+      "size": 5041,
+      "sha256": "7192b2e95bf4dd80b617133d2ca1a432476492fe2998ea181836abb4fddecb57"
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 47928,
-      "sha256": "0c0a8c94e2e99c5e07db6fbb8a0cd7ab12349ff7839df41092649247f9d48c3d"
+      "size": 50092,
+      "sha256": "f2935f63d6966b713635259be3c3770a27f1759ed0fc0ad1be55e852be28304f"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -373,13 +373,13 @@
     },
     "table.js": {
       "purpose": "One match, played again from its seed on every call.",
-      "size": 4733,
-      "sha256": "c136ca92d8b38aac7f0cdbff86fa96c4b791ef589f3b9160984d512bba3cdb4b"
+      "size": 4641,
+      "sha256": "4b8cdf39e713c9a470b7956e5438bdb23a9825b2e3d236ef9f11906e24116ed9"
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 21019,
-      "sha256": "6ddeaa7de1e016bf76a46c331282383db50edea065f4546c30b5f8b6d10b3048"
+      "size": 23241,
+      "sha256": "3693da172699a1da047d787eb69c702b2d6091d9dc4b327104554729aef1be07"
     },
     "decks/full-stack/match-jump-1.json": {
       "purpose": "The match against Ghost himself in jump one.",
@@ -408,8 +408,8 @@
     },
     "decks/grok-bot-rival/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 20179,
-      "sha256": "38d55c8dd548ef7ce038788e5eb5f6d6d5b50f054f4f693929e4e87a968acf6e"
+      "size": 20268,
+      "sha256": "e485a0204c4299c26ba4141070b1a3942ad449539e9f0309a354806febaecbf7"
     },
     "decks/muse-rival/match-jump-1.json": {
       "purpose": "The match against Muse in jump one.",
@@ -433,8 +433,8 @@
     },
     "decks/muse-rival/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 20480,
-      "sha256": "2178bbeefc0293cea09357c04115b103bc4d4191cb59828760d2be3adaaf8bf8"
+      "size": 20569,
+      "sha256": "6bbaf9c9e7edc6ab3fdad3f4f1ecec26c509ec135804642d2df679f995dfa58d"
     }
   },
   "capabilities": [

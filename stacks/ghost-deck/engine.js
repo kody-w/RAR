@@ -160,6 +160,8 @@ var Match = (function () {
   }
   function round(g) { day(g); night(g); }
   function auto(g) { while (!g.over && g.round < 60) round(g); return g; }
-  return { R: R, wall: function (g, t) { return !t.done && wall(g, t) || null; }, start: start, round: round, day: day, night: night, dusk: dusk, after: after, dawn: function (g) { g.round++; say(g, { t: "round" }); wake(g, g.me); }, mine: mine, chooseGuard: chooseGuard, price: price, stands: stands, next: next, auto: auto, deck: deck, style: style, STYLES: STYLES, play: play, work: work, guard: guard, land: land, targets: targets, open: open, wall: wall, rng: rng };
+  // somebody who names one card and stays on it until it is answered, as `ghostdeck.py day` asks
+  function stay(g) { var on = null; while (!g.over && g.round < 60) { var o = g.things.filter(function (t, i) { return !t.done && (i < g.things.length - 1 || g.things.every(function (x) { return x.done || x === t; })); }); if (!o.some(function (t) { return t.id === on; })) on = o[0].id; day(g, on); night(g); } return g; }
+  return { R: R, stay: stay, wall: function (g, t) { return !t.done && wall(g, t) || null; }, start: start, round: round, day: day, night: night, dusk: dusk, after: after, dawn: function (g) { g.round++; say(g, { t: "round" }); wake(g, g.me); }, mine: mine, chooseGuard: chooseGuard, price: price, stands: stands, next: next, auto: auto, deck: deck, style: style, STYLES: STYLES, play: play, work: work, guard: guard, land: land, targets: targets, open: open, wall: wall, rng: rng };
 })();
 if (typeof module !== "undefined") module.exports = Match;
