@@ -1,0 +1,225 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "Grok Bot",
+ "against": "../full-stack",
+ "by": "Wildhaven Homes LLC",
+ "about": "Grok Bot is a team of always-on AI helpers that work on a computer in the cloud, by the makers of Grok. Here Ghost plays what it does well, against the locked full stack: AI Raptr, OpenRappter, the Brainstem, agent.py and RAPP. It is a way to find our own weak places, not a review. Its makers have no part in it.",
+ "cap": "Eight locks, eleven strengths",
+ "head": "The locked stack, beside Grok Bot",
+ "lead": "Grok Bot's helpers live in the cloud, on one computer per person. Ours is meant to live on your phone. This is what each of our promises has to answer when somebody already has Grok Bot.",
+ "strengths": [
+  {
+   "id": "g-closed",
+   "name": "It Works While Everything You Own Is Off",
+   "mark": "🌙",
+   "size": 8,
+   "effect": "grow",
+   "what": "Close the laptop and the phone. The job goes on.",
+   "seen": "Its FAQ says closing the app, laptop or phone doesn't stop work in the background, or a routine.",
+   "source": "https://docs.grok.com/grok-bot/faq",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "One computer of yours that stays on is enough: an old laptop will do. With every device off, nobody is awake, and we say so.",
+   "now": "OpenRappter works on long jobs by itself while its computer is on."
+  },
+  {
+   "id": "g-ends",
+   "name": "It Finishes the Job",
+   "mark": "🏁",
+   "size": 7,
+   "effect": "ask3",
+   "what": "It does the whole job in the real tool, not a draft for you to paste.",
+   "seen": "The launch page says Bots finish jobs end to end, and come back when something needs your approval.",
+   "source": "https://x.ai/news/introducing-grok-bot",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "Each job it can't finish becomes a skill in one file. It says what really ran, and nothing else.",
+   "now": "It finishes files, tables, forms and papers. Its own page says it can't send anything itself: you press send."
+  },
+  {
+   "id": "g-any-site",
+   "name": "It Works Where a Person Would",
+   "mark": "🖱️",
+   "size": 6,
+   "effect": "ask3",
+   "what": "It signs in and clicks through websites that have no door for programs.",
+   "seen": "The launch page says Bots work across websites, including ones with no clean API.",
+   "source": "https://x.ai/news/introducing-grok-bot",
+   "read": "2026-12-25",
+   "eat": "notyet",
+   "how": "Hands on the screen, on your own computer, with your own sign-in.",
+   "now": "OpenRappter's deck has this as The First Press, and it isn't proven. We haven't compared it on websites."
+  },
+  {
+   "id": "g-screens",
+   "name": "The Same One on Every Screen",
+   "mark": "🖥️",
+   "size": 6,
+   "effect": "trust",
+   "what": "Start on the phone, go on at the desk. It is the same one, today.",
+   "seen": "Its FAQ says the same Bots and conversations sync across your signed-in devices: macOS, Windows, Linux, iOS and Android.",
+   "source": "https://docs.grok.com/grok-bot/faq",
+   "read": "2026-12-25",
+   "eat": "notyet",
+   "how": "One AI made of files, and OpenRappter on each device. Three of the locked cards.",
+   "now": "Not built. This is the first one to eat."
+  },
+  {
+   "id": "g-desk",
+   "name": "It Reaches Your Own Computer Too",
+   "mark": "🔌",
+   "size": 5,
+   "effect": "send",
+   "what": "It can run something on your desktop, and asks first.",
+   "seen": "Its FAQ says a Bot runs a command on your desktop only if you allow it, and asks each time unless you change that.",
+   "source": "https://docs.grok.com/grok-bot/faq",
+   "read": "2026-12-25",
+   "eat": "today",
+   "how": "Nothing to eat. OpenRappter lives on your computer.",
+   "now": "It runs there, and asks first."
+  },
+  {
+   "id": "g-team",
+   "name": "Many at Once",
+   "mark": "👥",
+   "size": 5,
+   "effect": "drop",
+   "what": "Several work side by side, and pass work to each other.",
+   "seen": "The launch page says Bots can message each other, share context in threads and work in a group chat.",
+   "source": "https://x.ai/news/introducing-grok-bot",
+   "read": "2026-12-25",
+   "eat": "today",
+   "how": "A herd, each with its own job and memory.",
+   "now": "Several jobs run side by side, and you can tell each one something on the way. Passing work between them wasn't compared."
+  },
+  {
+   "id": "g-show",
+   "name": "Show It Once",
+   "mark": "👀",
+   "size": 5,
+   "effect": "ask",
+   "what": "Do the job once while it watches. It keeps the steps, and does it next time.",
+   "seen": "The launch page says a Bot follows along, saves your workflow as a routine and takes your corrections.",
+   "source": "https://x.ai/news/introducing-grok-bot",
+   "read": "2026-12-25",
+   "eat": "notyet",
+   "how": "Watch once, write the steps as one agent.py, try it on a copy, keep it when it works.",
+   "now": "It learns from what you say. We found nothing that learns by watching."
+  },
+  {
+   "id": "g-stars",
+   "name": "Tens of Thousands of Ratings",
+   "mark": "⭐",
+   "size": 5,
+   "effect": "nap",
+   "what": "Many people like it, four months after it came out.",
+   "seen": "The US App Store counted 38,531 ratings, 4.9 stars on average.",
+   "source": "https://apps.apple.com/us/app/grok-bot/id6794501026",
+   "read": "2026-12-25",
+   "eat": "never",
+   "how": "This one isn't eaten. It is earned.",
+   "now": "People have to like it."
+  },
+  {
+   "id": "g-vault",
+   "name": "It Signs In Without Seeing the Password",
+   "mark": "🔑",
+   "size": 4,
+   "effect": "focus",
+   "what": "It uses your login, and the helper never sees it.",
+   "seen": "Its FAQ says Bots sign in from a vault or a password manager without seeing the values.",
+   "source": "https://docs.grok.com/grok-bot/faq",
+   "read": "2026-12-25",
+   "eat": "notyet",
+   "how": "A place on your own device for sign-ins, which the AI can use and never read.",
+   "now": "Not looked at closely. OpenRappter's locked card says a password goes to no AI account."
+  },
+  {
+   "id": "g-model",
+   "name": "It Picks the Model for You",
+   "mark": "🧠",
+   "size": 4,
+   "effect": "ask",
+   "what": "You don't choose a model. It takes the one it finds best for each task.",
+   "seen": "Its FAQ says there is no model picker, and that the choice can differ from one request to the next.",
+   "source": "https://docs.grok.com/grok-bot/faq",
+   "read": "2026-12-25",
+   "eat": "half",
+   "how": "It uses every AI account you have, so each new model is food.",
+   "now": "When one account is full, the next one answers. We didn't check whether it picks the best one for each task."
+  },
+  {
+   "id": "g-health",
+   "name": "It Can Read How You Slept",
+   "mark": "❤️",
+   "size": 3,
+   "effect": "tired",
+   "what": "Turn it on, and it can talk about your steps and your sleep.",
+   "seen": "The App Store text says a Bot can read the Apple Health data you choose to share.",
+   "source": "https://apps.apple.com/us/app/grok-bot/id6794501026",
+   "read": "2026-12-25",
+   "eat": "notyet",
+   "how": "AI Raptr is on the phone, where those numbers already are. They needn't leave it.",
+   "now": "Not checked for this deck."
+  }
+ ],
+ "left_out": [
+  "What it does less well. This deck holds only strengths. What happens to somebody's words over there is for its makers to say: their own page about data does.",
+  "Copying. Our stack learns to do what is useful, in its own way. It takes no code, no words, no name and no looks.",
+  "Prices and plans. They change, and depend on the account.",
+  "Other people's reviews, and sites that aren't its makers' own. Only the launch page, the help pages and the App Store.",
+  "Anything seen by using it. Nobody tried it for this deck. These are its makers' words.",
+  "Its name and pictures as decoration, and anything copied from it.",
+  "A winner. A match finds questions. It proves nothing about either."
+ ],
+ "asked": {
+  "on-your-device": [
+   [
+    "My Bot's routines carry on with the app closed. If I ask yours for something slow and lock the phone, does it finish, stop or half-save?",
+    "Not known. The test never interrupted him. A phone also lets an app work only for a while when it is closed, so slow jobs belong on a computer that is on. That needs Your AI Leads, which isn't built."
+   ]
+  ],
+  "only-files": [
+   [
+    "My conversations are on every device I sign in on. When Pip is on two of yours, does something told to one reach the other an hour later?",
+    "Not today. One AI on two devices needs a way to meet itself again, and only the card is there so far."
+   ]
+  ],
+  "by-card": [
+   [
+    "What stops me opening an old card over a newer Pip, and losing everything since?",
+    "Nothing on the card said. An old card may only add. The stack's own test tries it now."
+   ]
+  ],
+  "ai-leads": [
+   [
+    "Can a yes that was given while the computer was off run later, or twice?",
+    "It isn't built, so nobody knows. A yes counts for one job, once. The stack's own test tries it now."
+   ]
+  ],
+  "one-install": [
+   [
+    "After your one install and a restart, with no window opened, are the backup and the engine still running?",
+    "The card's test says they run, and never restarts the computer. A good question for whoever finishes the install."
+   ]
+  ],
+  "take-a-floor-away": [
+   [
+    "Where are the sign-ins to my other accounts, if you take the top away?",
+    "Not on any card. A sealed card should carry none, and somebody has to look."
+   ]
+  ],
+  "eats-ais": [
+   [
+    "You ate my routines. What of mine can you never eat?",
+    "A computer that is awake when all of yours are off. We can use one, and then it is somebody's cloud again. That has to be your choice, and said out loud."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "What if every device you own is off or lost?",
+   "Grok Bot goes on, in the cloud. Ours can't: nobody is awake. That is the price of living on your own device, and we should say so. A sealed card or a backup brings him back, and until then he waits."
+  ]
+ ]
+}
