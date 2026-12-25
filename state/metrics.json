@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-24T12:36:40Z",
+ "generated_at": "2026-12-25T12:22:37Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,34 +9,34 @@
   "stars": 5,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 52,
-  "size_kb": 196768,
+  "open_issues": 55,
+  "size_kb": 195694,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-24T04:27:49Z",
+  "pushed_at": "2026-12-25T05:26:59Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 25558,
-  "clones": 24585,
-  "cdn_hits": 922,
+  "downloads": 25898,
+  "clones": 24922,
+  "cdn_hits": 925,
   "release_downloads": 51,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 18689,
-  "ci_clone_estimate": 5896,
-  "page_views": 437,
-  "clone_uniques_14d": 440,
-  "view_uniques_14d": 17,
-  "clone_uniques_daily_sum": 4392,
-  "view_uniques_daily_sum": 219,
-  "days_tracked": 134,
+  "clones_excluding_ci_estimate": 18938,
+  "ci_clone_estimate": 5984,
+  "page_views": 443,
+  "clone_uniques_14d": 478,
+  "view_uniques_14d": 21,
+  "clone_uniques_daily_sum": 4481,
+  "view_uniques_daily_sum": 225,
+  "days_tracked": 136,
   "tracking_since": "2026-07-14",
-  "agents": 390,
+  "agents": 391,
   "swarms": 2,
   "publishers": 11,
   "categories": 14,
-  "total_lines": 189302,
-  "total_kb": 9172.5,
+  "total_lines": 190590,
+  "total_kb": 9227.5,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,20 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-24",
-   "clones": 90,
-   "clone_uniques": 22,
-   "views": 2,
-   "cdn": 0
-  },
-  {
-   "date": "2026-09-25",
-   "clones": 661,
-   "clone_uniques": 29,
-   "views": 1,
-   "cdn": 0
-  },
   {
    "date": "2026-09-26",
    "clones": 1381,
@@ -677,6 +663,20 @@
    "clone_uniques": 123,
    "views": 1,
    "cdn": 2
+  },
+  {
+   "date": "2026-12-23",
+   "clones": 193,
+   "clone_uniques": 53,
+   "views": 1,
+   "cdn": 3
+  },
+  {
+   "date": "2026-12-24",
+   "clones": 144,
+   "clone_uniques": 36,
+   "views": 5,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,8 +684,8 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 17,
-    "uniques": 5
+    "count": 14,
+    "uniques": 4
    },
    {
     "path": "/kody-w/RAR/blob/main/docs/FIELD-REQUIREMENTS.md",
@@ -745,8 +745,8 @@
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 8,
-    "uniques": 7
+    "count": 7,
+    "uniques": 6
    },
    {
     "referrer": "Bing",
@@ -760,19 +760,19 @@
    },
    {
     "referrer": "kody-w.github.io",
-    "count": 1,
-    "uniques": 1
+    "count": 2,
+    "uniques": 2
    }
   ],
-  "clones_14d": 3453,
-  "views_14d": 40,
+  "clones_14d": 3628,
+  "views_14d": 42,
   "live": true,
-  "as_of": "2026-12-24T12:36:40Z"
+  "as_of": "2026-12-25T12:22:37Z"
  },
  "cdn": {
-  "total_hits": 922,
-  "bandwidth": 26327774,
-  "rank": 694885,
+  "total_hits": 925,
+  "bandwidth": 26474865,
+  "rank": 696063,
   "agent_hits": 32,
   "files": [
    {
@@ -2549,6 +2549,23 @@
   ],
   "newest": [
    {
+    "name": "@kody-w/the_lantern_agent",
+    "display_name": "The Lantern",
+    "publisher": "@kody-w",
+    "category": "general",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 1288,
+    "size_kb": 55.0,
+    "added_at": "2026-12-24T23:16:27Z",
+    "file": "agents/@kody-w/the_lantern_agent.py",
+    "description": "Sets up Blender on this computer and makes a 10 second horror film with sound."
+   },
+   {
     "name": "@kody-w/self_building_agent",
     "display_name": "SelfBuilding",
     "publisher": "@kody-w",
@@ -2785,23 +2802,6 @@
     "added_at": "2026-11-29T17:15:08Z",
     "file": "agents/@aibast-library/account_messaging_agent.py",
     "description": "Generates personalized outreach, follow-ups, and campaign sequences for enterprise accounts."
-   },
-   {
-    "name": "@aibast-library/account_risk_assessment",
-    "display_name": "Account Risk Assessment",
-    "publisher": "@aibast-library",
-    "category": "general",
-    "tier": "frontier",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 274,
-    "size_kb": 13.3,
-    "added_at": "2026-11-29T17:15:08Z",
-    "file": "agents/@aibast-library/account_risk_assessment_agent.py",
-    "description": "Assesses deal risk, churn probability, and financial health with mitigation recommendations."
    }
   ],
   "publishers": [
@@ -2825,11 +2825,11 @@
    },
    {
     "name": "@kody-w",
-    "agents": 83,
+    "agents": 84,
     "downloads": 4,
     "score": 1,
     "reviews": 1,
-    "lines": 73652,
+    "lines": 74940,
     "rating": 5.0
    },
    {
@@ -2908,7 +2908,7 @@
   "categories": [
    {
     "name": "general",
-    "agents": 174,
+    "agents": 175,
     "downloads": 20,
     "score": 0,
     "reviews": 0
@@ -3007,7 +3007,7 @@
   ],
   "tiers": {
    "frontier": 252,
-   "community": 82,
+   "community": 83,
    "official": 46,
    "verified": 8,
    "private": 2
