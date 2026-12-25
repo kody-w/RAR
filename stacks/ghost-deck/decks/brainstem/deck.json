@@ -1,0 +1,618 @@
+{
+ "deck": "ghost-deck/1",
+ "by": "Rappter",
+ "license": "MIT",
+ "made": "2026-12-25",
+ "hand_name": "Before you add anything",
+ "hand_line": "Take an idea through these, early to late. Most ideas should end at an early one.",
+ "title": "The Brainstem",
+ "mark": "🧠",
+ "product": {
+  "line": "Your own AI, on your own computer.",
+  "who": "Anybody who wants an AI that is theirs, and the people who build on one.",
+  "promise": "Put a file in, and it can do something new. Take your files, and it comes with you."
+ },
+ "about": "An AI that runs on your own computer and is made of files you own: who it is, what it can do and what it remembers. Put a file in its folder and it can do something new. This deck holds what the product promises, so new ideas can be held against it.",
+ "head": "What the Brainstem promises",
+ "final": "Still Yours",
+ "lead": "Each card here is a promise to a person, not a feature. An idea belongs in this product when it makes one of these promises truer. If it touches none of them, leave it out. The engine itself stays as it is: almost every good idea is a file beside it, not a change in it.",
+ "groups": [
+  {
+   "id": "breaks",
+   "name": "Promises it breaks today",
+   "line": "Mend these before anything new."
+  },
+  {
+   "id": "open",
+   "name": "Promises nobody has proven",
+   "line": "They may well be true. Somebody has to go and see."
+  },
+  {
+   "id": "keeps",
+   "name": "Promises it keeps",
+   "line": "Tried on the real thing, with the proof beside each. New work must not cost one of these."
+  }
+ ],
+ "left_out": [
+  "An app for one job. That is a file you put in.",
+  "A face or a character of its own. Who it is, is yours to write.",
+  "Counting who uses it, or how. It would have to phone somebody.",
+  "Knowing about the things built on top of it. They know about it.",
+  "Any account besides the GitHub one that brings the AI."
+ ],
+ "parts": [
+  {
+   "id": "start",
+   "name": "The First Ten Minutes",
+   "mark": "⏱️",
+   "size": 4,
+   "what": "Does somebody new get to something useful, or to an error?"
+  },
+  {
+   "id": "able",
+   "name": "What It Can Do",
+   "mark": "🧩",
+   "size": 3,
+   "what": "Is a new skill still only a file?"
+  },
+  {
+   "id": "yours",
+   "name": "What Is Yours",
+   "mark": "🔑",
+   "size": 4,
+   "what": "Can it be lost, taken or changed without you?"
+  },
+  {
+   "id": "word",
+   "name": "Its Word",
+   "mark": "🗣️",
+   "size": 3,
+   "what": "Is what it says about itself true?"
+  }
+ ],
+ "missing": [
+  [
+   "What may a file I put in do? Could it read the soul and send it out?",
+   "Yes. An agent can do whatever you can do. That promise is a card in the agent.py deck, “You Know What It Touches”, because the file has to say it. It Phones Nobody is about the plain engine only."
+  ],
+  [
+   "It asks GitHub for the AI, so it does need an account.",
+   "It does, one, and the list of what is left out now says so."
+  ]
+ ],
+ "improve": [
+  {
+   "id": "page-is-true",
+   "name": "It Does What Its Page Says",
+   "mark": "📄",
+   "part": "word",
+   "who": "breaks",
+   "size": 2,
+   "harm": 3,
+   "wrong": "The front page tells people to use a Sources panel that loads agents from any repository. This version has no such panel.",
+   "better": "Whatever the page promises, a new person finds.",
+   "fix": "The owner decides: take the line off the page, or give people that one thing as a file they put in. Never both a promise and nothing.",
+   "test": "Somebody new follows the front page and the guide from top to bottom. Everything they name is there, and works.",
+   "place": "README.md, “The chat UI has a Sources panel”; index.html has none",
+   "ghost": [
+    [
+     "Who checks the other pages? The false promise in July was in the guide.",
+     "Nobody does. The test now takes in the guide too, and asks that each thing works, not only that it's there."
+    ]
+   ]
+  },
+  {
+   "id": "one-line",
+   "name": "One Line and You're In",
+   "mark": "🚪",
+   "part": "start",
+   "who": "open",
+   "size": 3,
+   "harm": 3,
+   "wrong": "The start is one line you paste. On one real Windows computer it said OK and then failed, in August 2026, and that report is still open.",
+   "better": "One line, any computer, and it answers.",
+   "fix": "Mend the start before adding anything after it. No new question, choice or account on the way in.",
+   "test": "On a Mac, a Linux computer and two Windows ones that never had it, one of them with only the Store's Python and one left half done, one pasted line ends in a first answer. “OK” is never said about something that isn't.",
+   "place": "The one-line install on the front page; rapp-installer issue 43",
+   "ghost": [
+    [
+     "Do you know why it said OK? Another clean Windows computer can pass while the false OK is still there.",
+     "Yes: the report found that it picked the Python from Microsoft's Store, which can't finish the job. The test now needs one computer like that."
+    ],
+    [
+     "What if somebody whose install died halfway pastes the line again?",
+     "That is where the people from that report still are. The test now starts one of the four from there."
+    ]
+   ]
+  },
+  {
+   "id": "ten-minutes",
+   "name": "A Real Win in Ten Minutes",
+   "mark": "🏆",
+   "part": "start",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "A first chat only shows that it runs. Nobody has watched new people get something they needed.",
+   "better": "Ten minutes in, it has done one thing you wanted done.",
+   "fix": "Watch, don't build. Sit beside five people and write down where each one stops.",
+   "test": "Four of five people who never saw it, two of them without a GitHub account, finish a job of their own in ten minutes, and nobody helps them.",
+   "place": "From the pasted line to the first useful answer",
+   "ghost": [
+    [
+     "What if only two of five finish? Those five can't be used again.",
+     "Then the place where most stopped is the next thing to mend, and five new people try. The clock now starts at the pasted line."
+    ],
+    [
+     "Do the five already have a GitHub account that brings the AI?",
+     "At least two must not. It is the one account this needs, so it's part of the ten minutes."
+    ]
+   ]
+  },
+  {
+   "id": "back-again",
+   "name": "They Come Back",
+   "mark": "🔁",
+   "part": "start",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Nobody knows whether people use it a week later, and it rightly doesn't tell anybody.",
+   "better": "It is worth opening again.",
+   "fix": "Ask the same five people a week later, without having said you would. Don't add counting.",
+   "test": "Three of the five used it again without being reminded, and can show the last thing they did.",
+   "place": "The same five people, on day eight",
+   "ghost": [
+    [
+     "Do the five know you're coming back? Then the visit is itself a reminder.",
+     "They would. So they aren't told, and they are asked to show the last thing they did with it, not to say that they did."
+    ]
+   ]
+  },
+  {
+   "id": "plain-trouble",
+   "name": "It Says What's Wrong",
+   "mark": "🩺",
+   "part": "word",
+   "who": "open",
+   "size": 3,
+   "harm": 2,
+   "wrong": "In July 2026 a bad file made every answer come back empty, and nothing on the page said why.",
+   "better": "When it can't answer, you know what to do next.",
+   "fix": "Say the trouble and the next step in one sentence, where the answer is or would have been. No new screen.",
+   "test": "Sign it out, cut the network, use up the AI allowance, put in a bad file, and do one thing nobody planned for. Each time a new person can say what to do next.",
+   "place": "The chat page, in the place of the answer",
+   "ghost": [
+    [
+     "Why does the test leave out the fault that started this card?",
+     "It shouldn't. A bad file and one trouble nobody planned for are in the test now."
+    ],
+    [
+     "If a bad file no longer stops the answer, where does the trouble get said?",
+     "Today nowhere on the page: the good answer comes and the skipped file isn't mentioned. That is now part of the card."
+    ]
+   ]
+  },
+  {
+   "id": "safe-update",
+   "name": "An Update Costs You Nothing",
+   "mark": "🔄",
+   "part": "yours",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "A release was taken back on the day it came out. Nobody has published a before and after of one person's own files.",
+   "better": "After an update everything you made is still there, and still works.",
+   "fix": "Fewer releases. Before each one, update a copy that somebody really uses and compare.",
+   "test": "A copy with its own soul, memory and three agents is updated. It says the new version, those files are byte for byte the same, and all three agents still answer. Tell it a fact, then go back to the old version: all the same again, and it knows that fact. Stop an update halfway: it still starts.",
+   "place": "The installer, run over an existing Brainstem",
+   "ghost": [
+    [
+     "Would this pass if the update did nothing at all?",
+     "It would have. It now asks for the new version, and for an update that is stopped halfway."
+    ],
+    [
+     "What happens to your files when a release is taken back?",
+     "That did happen in December. The test now goes forward and back again."
+    ]
+   ]
+  },
+  {
+   "id": "small-enough",
+   "name": "Small Enough to Read",
+   "mark": "🔎",
+   "part": "word",
+   "who": "open",
+   "size": 3,
+   "harm": 1,
+   "wrong": "You can only trust what you can read. The engine is one file of 3,465 lines, and nobody has checked that this is still small enough.",
+   "better": "You, or an AI you trust, can read all of it and say what it does.",
+   "fix": "Keep the next good idea out of the file. Growing is a cost, even when each line is good.",
+   "test": "An AI that never saw it reads everything that runs, and answers ten questions about what it sends, keeps and runs, written by somebody else. All ten are right. A person finds the part that sends things out within ten minutes. The next version is no longer than this one.",
+   "place": "rapp_brainstem/brainstem.py",
+   "ghost": [
+    [
+     "What stops the growth from going into other files?",
+     "Nothing did. The card now counts everything that runs, and the questions are written by somebody who didn't write the engine."
+    ],
+    [
+     "Would this fail if the engine were three times as long?",
+     "The questions wouldn't. The second half of the test would, and it needs a person as well."
+    ]
+   ]
+  },
+  {
+   "id": "next-message",
+   "name": "A File Is a New Skill",
+   "mark": "📥",
+   "part": "able",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, teaching it something means settings, restarts and waiting.",
+   "better": "Put a file in the folder, and the very next message can use it. Take it out, and it's gone.",
+   "fix": "Keep the folder the only way to teach it. A new ability is a file, never a button.",
+   "test": "Add an agent file to a running Brainstem and send a message: it is used, and nothing was restarted. Take it out: gone.",
+   "place": "The agents folder",
+   "done": {
+    "proof": "A small agent worked on the next message and was gone on the next after it was taken out, and the same process kept running. prove.py tries it again.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "one-bad-file",
+   "name": "One Bad File Stops Nothing",
+   "mark": "🧯",
+   "part": "able",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, one mistake in one file takes away everything else.",
+   "better": "A broken skill is only itself broken.",
+   "fix": "Test new ideas with a broken neighbour in the folder.",
+   "test": "Beside a good agent put one that can't be read and one with a space in its name. The good one still answers.",
+   "place": "The agents folder",
+   "done": {
+    "proof": "With both bad files beside it, the good one still worked. This failed in July 2026, so prove.py tries it every time.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "remembers",
+   "name": "It Remembers You",
+   "mark": "💭",
+   "part": "yours",
+   "who": "keeps",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Without this, every morning starts from nothing.",
+   "better": "What you told it is still there after a restart.",
+   "fix": "Remembering stays a file you can open, not a service.",
+   "test": "Tell it a fact, stop it, start it, and look at what the AI is given. Then tell it ten facts at the same moment, and count.",
+   "place": "The memory file in .brainstem_data",
+   "done": {
+    "proof": "A fact told before a restart was in what the AI was given after it. Ten facts told at the same moment were all kept, too.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "soul",
+   "name": "It Is Who You Say It Is",
+   "mark": "✍️",
+   "part": "yours",
+   "who": "keeps",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Without this, it is somebody else's assistant.",
+   "better": "One page of plain words decides who it is, and changes count at once.",
+   "fix": "A setting about how it speaks belongs in that page, in words.",
+   "test": "Change the page, send a message, and look at what the AI is given.",
+   "place": "soul.md",
+   "done": {
+    "proof": "The new words were there on the next message. In July 2026 the instructions said this and it wasn't so. It is now.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "moves",
+   "name": "Your AI Lives On",
+   "mark": "🎒",
+   "part": "yours",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, a new computer or a dead project takes your AI with it.",
+   "better": "Copy your files to another Brainstem, and it is the same AI.",
+   "fix": "Everything that makes it yours is an ordinary file. Say no to any idea that keeps a piece elsewhere.",
+   "test": "Copy the soul, the memory and an agent by hand into a fresh copy. All three work.",
+   "place": "soul.md, the agents folder, the memory file",
+   "done": {
+    "proof": "Copied by hand into a fresh Brainstem, all three worked. No export, no tool.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "phones-nobody",
+   "name": "It Phones Nobody",
+   "mark": "🤫",
+   "part": "yours",
+   "who": "keeps",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Without this, nothing else here can be believed.",
+   "better": "It talks to your AI and to nobody else, unless a file you added does.",
+   "fix": "An idea that needs to know how many people use it is an idea for something else.",
+   "test": "Write down every address it looks for while it starts, chats, remembers and uses an agent.",
+   "place": "The whole engine, while running",
+   "done": {
+    "proof": "On a Linux copy where all traffic was watched, it asked two addresses, both GitHub's: one for signing in and one for the AI. prove.py watches again. Only the plain engine was tried, not every agent.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "empty-answers",
+   "name": "One Bad File, No Answers",
+   "mark": "🕳️",
+   "size": 5,
+   "effect": "grow",
+   "what": "One file with a space in its name silenced every chat, and nobody was told.",
+   "seen": "8 July 2026: version 0.6.7 sent back empty answers to every message until one agent file was taken out. Issue 33."
+  },
+  {
+   "id": "took-it-back",
+   "name": "The Release We Took Back",
+   "mark": "↩️",
+   "size": 6,
+   "effect": "drop",
+   "what": "A great deal of good work, and the product was worse.",
+   "seen": "13 December 2026: version 0.6.20 added 9,371 lines across 38 files. The owner called it a failed release, and it was undone the same day."
+  },
+  {
+   "id": "ok-then-failed",
+   "name": "“OK”, Then It Failed",
+   "mark": "✅",
+   "size": 4,
+   "effect": "nap",
+   "what": "A green tick two steps before the crash.",
+   "seen": "21 August 2026: on a new Windows computer the installer said the environment was ready. It wasn't, and the install died two steps later. Issue 43."
+  },
+  {
+   "id": "no-restart",
+   "name": "“No Restart Needed”",
+   "mark": "📢",
+   "size": 4,
+   "effect": "ask",
+   "what": "The instructions promise what the thing doesn't do.",
+   "seen": "9 July 2026: the guide said changes to the soul count at once. They didn't, and three comparisons were thrown away before anybody noticed. Issue 39."
+  },
+  {
+   "id": "false-alarm",
+   "name": "The Alarm Was Broken",
+   "mark": "🎢",
+   "size": 5,
+   "effect": "send",
+   "what": "Something good is taken away, because the test beside it was wrong.",
+   "seen": "7 July 2026: versions 0.6.5 and 0.6.6 were both rolled back, and both put back the same day. The faults were in the test, not in the releases."
+  },
+  {
+   "id": "nobody-got-it",
+   "name": "Better, and Nobody Got It",
+   "mark": "📭",
+   "size": 3,
+   "effect": "tired",
+   "what": "It was mended, but only for people who hadn't started yet.",
+   "seen": "9 July 2026: a better starting soul had shipped twice, and the computer it was made on still ran the old one. Issue 40."
+  },
+  {
+   "id": "page-only",
+   "name": "Only on the Page",
+   "mark": "🎭",
+   "size": 3,
+   "effect": "ask3",
+   "what": "The words describe a thing that isn't there.",
+   "seen": "25 December 2026: while this deck was made, the front page's Sources panel was looked for and not found."
+  }
+ ],
+ "hand": [
+  {
+   "in": "m-goal-card",
+   "id": "br-own-words",
+   "name": "In Their Own Words",
+   "mark": "💬",
+   "what": "What did the person say they wanted?",
+   "play": "write down the sentence they said, not the feature you heard"
+  },
+  {
+   "in": "m-look-up",
+   "id": "br-is-it-there",
+   "name": "It's Already There",
+   "mark": "👀",
+   "what": "Half of what is asked for can be done today.",
+   "play": "ask the Brainstem to do it, before you build it"
+  },
+  {
+   "in": "s-tracker",
+   "id": "br-one-person",
+   "name": "One Real Person",
+   "mark": "🙋",
+   "what": "An idea needs a name attached.",
+   "play": "say who needs this, by first name, and what for"
+  },
+  {
+   "in": "s-drift",
+   "id": "br-which-promise",
+   "name": "Which Promise?",
+   "mark": "🤝",
+   "what": "It makes one of them truer, or it stays out.",
+   "play": "point at the card it helps; no card, no work"
+  },
+  {
+   "in": "m-person-can",
+   "id": "br-can-now",
+   "name": "“Now I Can…”",
+   "mark": "🗯️",
+   "what": "Finish the sentence as the person would.",
+   "play": "finish it: “since today, my AI can…”"
+  },
+  {
+   "in": "s-threads",
+   "id": "br-park-it",
+   "name": "Park the Clever Part",
+   "mark": "🅿️",
+   "what": "The clever half is seldom the needed half.",
+   "play": "write the clever part down, and build the other one"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "br-three-machines",
+   "name": "Three Computers",
+   "mark": "💻",
+   "what": "Mac, Windows and Linux are three products until you've looked.",
+   "play": "try the same step on all three"
+  },
+  {
+   "in": "m-fence",
+   "id": "br-stays-home",
+   "name": "What Leaves the House?",
+   "mark": "🏠",
+   "what": "Anything new that goes out needs a yes.",
+   "play": "list every address the idea would talk to"
+  },
+  {
+   "in": "m-contract",
+   "id": "br-wont",
+   "name": "What We Won't Build",
+   "mark": "🚫",
+   "what": "Say the no before the yes.",
+   "play": "write one thing this idea will not do"
+  },
+  {
+   "in": "s-scout",
+   "id": "br-whats-lost",
+   "name": "What Would They Lose?",
+   "mark": "🧳",
+   "what": "Think of the day it breaks.",
+   "play": "name the file of theirs that this could spoil"
+  },
+  {
+   "in": "s-look",
+   "id": "br-watch-hands",
+   "name": "Watch Their Hands",
+   "mark": "✋",
+   "what": "Where somebody stops is the next thing to mend.",
+   "play": "sit beside one person, say nothing, and write down each stop"
+  },
+  {
+   "in": "m-read-all",
+   "id": "br-read-engine",
+   "name": "Read It All First",
+   "mark": "📖",
+   "what": "One file. Read it before you say what it can't do.",
+   "play": "read brainstem.py from top to bottom"
+  },
+  {
+   "in": "s-workbench",
+   "id": "br-make-a-file",
+   "name": "Make It a File",
+   "mark": "📄",
+   "what": "The engine doesn't change; the folder does.",
+   "play": "build the idea as one agent file, and stop there"
+  },
+  {
+   "in": "m-one-stays",
+   "id": "br-take-away",
+   "name": "Take One Away",
+   "mark": "➖",
+   "what": "A thing in, a thing out.",
+   "play": "name what a person no longer has to do or see"
+  },
+  {
+   "in": "s-judge",
+   "id": "br-with-without",
+   "name": "With It, Without It",
+   "mark": "⚖️",
+   "what": "Better is something you can see side by side.",
+   "play": "do the same job with the file and without it, and compare"
+  },
+  {
+   "in": "s-parallel",
+   "id": "br-around",
+   "name": "Around It, Never in It",
+   "mark": "🛡️",
+   "what": "Three places to put it, and none is the engine.",
+   "play": "try it as a file, as a page beside it, or as words in the soul"
+  },
+  {
+   "in": "s-learn",
+   "id": "br-teach-it",
+   "name": "Let It Learn It",
+   "mark": "🌱",
+   "what": "Its owner can ask for the skill in plain words.",
+   "play": "ask the Brainstem to make the agent itself"
+  },
+  {
+   "in": "s-gate",
+   "id": "br-clean-machine",
+   "name": "A Clean Computer",
+   "mark": "🧼",
+   "what": "Yours has everything already. Theirs doesn't.",
+   "play": "start from the one line, on a computer that never had it"
+  },
+  {
+   "in": "s-receipts",
+   "id": "br-prove",
+   "name": "Prove It Again",
+   "mark": "🧾",
+   "what": "A promise kept last month is only a memory.",
+   "play": "python3 prove.py"
+  },
+  {
+   "in": "m-again",
+   "id": "br-all-promises",
+   "name": "All the Promises",
+   "mark": "📋",
+   "what": "The new one works. Do the old ones?",
+   "play": "go through every card under “keeps”, not only yours"
+  },
+  {
+   "in": "s-swarm",
+   "id": "br-five",
+   "name": "Five Strangers",
+   "mark": "🧑‍🤝‍🧑",
+   "what": "Your friends are too kind.",
+   "play": "five people who owe you nothing, ten minutes each"
+  },
+  {
+   "in": "m-show",
+   "id": "br-say-back",
+   "name": "Say It Back to Me",
+   "mark": "🪞",
+   "what": "If they can't say what it's for, it isn't clear.",
+   "play": "ask: what would you tell a friend this is?"
+  },
+  {
+   "in": "s-lock",
+   "id": "br-leave-it",
+   "name": "It's Good. Leave It.",
+   "mark": "🔒",
+   "what": "Finished is a decision.",
+   "play": "write down the version people should stay on, and why"
+  },
+  {
+   "in": "m-used",
+   "id": "br-monday",
+   "name": "Still There on Monday",
+   "mark": "📅",
+   "what": "The only vote that counts.",
+   "play": "ask a week later: did you open it again, and for what?"
+  }
+ ]
+}

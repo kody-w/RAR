@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,18 +13,38 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 7480,
-      "sha256": "9cc0d546bcdb5dead021e4177a5c35ed5804824597e7712a637ee7c7cf8ae865"
+      "size": 8439,
+      "sha256": "6d605be8e56fb3c255d4e2a26cc4b412769ecd3b8a8c520056772167f37041c6"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 12947,
-      "sha256": "0069e22561279f21d8f59e0e6b2e87a3c0b52214613812d6b5c0f868aed101aa"
+      "size": 13286,
+      "sha256": "9ace378ec696a97bc897e8935a6fa7728062e6f9672cec67d34be4601e4b15b8"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
       "size": 4755,
       "sha256": "09300b6265bbe5a4ccd28cc9391048dd0d5acc392746055c2fec14373519d7f8"
+    },
+    "decks/agent-py/deck.json": {
+      "purpose": "The product deck of agent.py files: its promises, its limits, its past mistakes and 24 questions.",
+      "size": 20532,
+      "sha256": "150736e800f26b5ad3e7851dc0da6f2e70adbf64d4b5ce8b6cfb5d72a5d4d872"
+    },
+    "decks/agent-py/match.json": {
+      "purpose": "A match with the product deck of agent.py files, to watch.",
+      "size": 76689,
+      "sha256": "98fba2d6d06d623ef2a5e59288269d1677237f8caab9730629d06adad0137cf2"
+    },
+    "decks/brainstem/deck.json": {
+      "purpose": "The product deck of the Brainstem: its promises, its limits, its past mistakes and 24 questions.",
+      "size": 22744,
+      "sha256": "a804df4266009dc9d17c05533db86bbbe3a2dbb0eb6189d52c95e191ea616c7f"
+    },
+    "decks/brainstem/match.json": {
+      "purpose": "A match with the product deck of the Brainstem, to watch.",
+      "size": 91415,
+      "sha256": "e1d3aa0b3d05b47a4ffa05d93615eaba80bc1efc4d1ddb737ce252a8e6687247"
     },
     "decks/deck-builder/deck.json": {
       "purpose": "For new users: a playable deck whose cards are the steps of building your own.",
@@ -111,6 +131,51 @@
       "size": 31745,
       "sha256": "547ac9bdaec276925042c40e334861f1f652155e6a53d86b11f9a7579d3798f8"
     },
+    "decks/openrappter/deck.json": {
+      "purpose": "A product deck: what is locked about OpenRappter, which promises aren't true yet, and what went wrong.",
+      "size": 26780,
+      "sha256": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80"
+    },
+    "decks/openrappter/match.json": {
+      "purpose": "Its match. Ghost's words came from a model.",
+      "size": 71814,
+      "sha256": "cca390112da4fe2317af45df5a6d950c84ffee1ca8c56c971ea73e7523786a09"
+    },
+    "decks/openrappter/picture.jpg": {
+      "purpose": "OpenRappter's own icon, for the card.",
+      "size": 22643,
+      "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9"
+    },
+    "decks/openrappter-rival/deck.json": {
+      "purpose": "A rival deck: OpenRappter beside Opensky, what both can do and which gaps are worth closing.",
+      "size": 25091,
+      "sha256": "c211571d1b8915eb2104fff011743c154407517ec36b5a250dbec0c6bf70f8ad"
+    },
+    "decks/openrappter-rival/match.json": {
+      "purpose": "The rival deck's match against Ghost, for match.html.",
+      "size": 65356,
+      "sha256": "4e8083b071daa0293e3e88bb726beebe9e75a7a7da7c64137fee8a9d9a030fc1"
+    },
+    "decks/rapp-trinity/deck.json": {
+      "purpose": "The product deck of the RAPP Trinity: its promises, its limits, its past mistakes and 24 questions.",
+      "size": 21502,
+      "sha256": "3391b28920a9add4766f61b7e4fb6c35642d01002b24167259fded9294f9a529"
+    },
+    "decks/rapp-trinity/match.json": {
+      "purpose": "A match with the product deck of the RAPP Trinity, to watch.",
+      "size": 64924,
+      "sha256": "b925021faa635dfb9b4683c2b757c69ea193d064a62cd74110bd19a93e4bbbf3"
+    },
+    "decks/ten-second-shorts/deck.json": {
+      "purpose": "A real deck, still being played: ten-second videos, in early, mid and late game.",
+      "size": 25265,
+      "sha256": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56"
+    },
+    "decks/ten-second-shorts/match.json": {
+      "purpose": "Its match. Both players' words came from models.",
+      "size": 105429,
+      "sha256": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991"
+    },
     "engine.js": {
       "purpose": "The rules of the game.",
       "size": 12260,
@@ -136,50 +201,25 @@
       "size": 27589,
       "sha256": "6b7d2f9f59d796dcd4a5d372955a7b3edfc8d6e5e69e7c15e5af015426845d8b"
     },
+    "product.html": {
+      "purpose": "A product deck as a page: what is promised, what it isn't, and the questions to ask before adding anything.",
+      "size": 8888,
+      "sha256": "d133e1c8cfea24062da76c361a4b33ac6c9b443e3356583d1f8f15f8aadd7d91"
+    },
+    "prove.py": {
+      "purpose": "Tries the promises of three product decks on throwaway copies, and says where a deck is out of date.",
+      "size": 14144,
+      "sha256": "67fbff0470aad95c2642f9306c79cdc4dc3f9370761ea0877ec18c7ee8d67e12"
+    },
     "table.js": {
       "purpose": "One match, played again from its seed on every call.",
       "size": 2693,
       "sha256": "afb60f67396f36159dbf5515176584f39c41fe8b84a494c1f4d734f2f2015292"
     },
-    "decks/ten-second-shorts/deck.json": {
-      "purpose": "A real deck, still being played: ten-second videos, in early, mid and late game.",
-      "size": 25265,
-      "sha256": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56"
-    },
-    "decks/ten-second-shorts/match.json": {
-      "purpose": "Its match. Both players' words came from models.",
-      "size": 105429,
-      "sha256": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991"
-    },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
       "size": 13210,
       "sha256": "fc5b8d64a0c458cdb60257057993175f88b2bfdf6a1bb27a68b02acef83d5e5d"
-    },
-    "decks/openrappter/deck.json": {
-      "purpose": "A product deck: what is locked about OpenRappter, which promises aren't true yet, and what went wrong.",
-      "size": 26780,
-      "sha256": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80"
-    },
-    "decks/openrappter/match.json": {
-      "purpose": "Its match. Ghost's words came from a model.",
-      "size": 71814,
-      "sha256": "cca390112da4fe2317af45df5a6d950c84ffee1ca8c56c971ea73e7523786a09"
-    },
-    "decks/openrappter/picture.jpg": {
-      "purpose": "OpenRappter's own icon, for the card.",
-      "size": 22643,
-      "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9"
-    },
-    "decks/openrappter-rival/deck.json": {
-      "purpose": "A rival deck: OpenRappter beside Opensky, what both can do and which gaps are worth closing.",
-      "size": 25091,
-      "sha256": "c211571d1b8915eb2104fff011743c154407517ec36b5a250dbec0c6bf70f8ad"
-    },
-    "decks/openrappter-rival/match.json": {
-      "purpose": "The rival deck's match against Ghost, for match.html.",
-      "size": 65356,
-      "sha256": "4e8083b071daa0293e3e88bb726beebe9e75a7a7da7c64137fee8a9d9a030fc1"
     }
   },
   "capabilities": [
@@ -191,6 +231,7 @@
     "standard-play",
     "deck-builder",
     "product-deck",
+    "product-decks",
     "rival-deck"
   ],
   "install": {

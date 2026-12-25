@@ -39,6 +39,19 @@ last look: play again, add what is new, or write down why it stays out. For your
 [`deck-downloads`](https://github.com/kody-w/RAR/releases/tag/deck-downloads). It takes no room on the site, and GitHub counts each download.
 A changed deck gets a new file name, so the old count stays, and RAR's [metrics](https://kody-w.github.io/RAR/metrics.html) add them up for each deck.
 
+## Product decks: is it a promise, or only a feature?
+
+OpenRappter's deck above has three neighbours. Each says what its product promises, so an idea can be held against it before anybody builds:
+[the Brainstem](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=brainstem),
+[the RAPP Trinity](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=rapp-trinity) and
+[agent.py](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=agent-py).
+In these three each card is a promise to a person: kept, not proven, or broken today. The hand is 24 questions to take an idea through,
+early to late. An idea that makes no promise truer is left out.
+
+`python3 prove.py` tries 19 of the promises on throwaway copies and says where a deck is out of date. The AI's replies in
+it are stand-ins, and promises that need people aren't tried. In the matches, one AI spoke for the product from what is on
+the cards, and another was Ghost.
+
 ## Make your own by hand
 
 You need Python 3.9 or later, and Node if you want to play. Nothing is installed.
