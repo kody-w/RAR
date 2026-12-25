@@ -3916,8 +3916,10 @@ function bumpGhRatings(name, field, delta) {
   e.score = 2 * (e.upvotes || 0) + (e.downloads || 0);
 }
 
-// Stable alias that always 302s to the newest release's copy of an asset.
-const RELEASE_BASE = `https://github.com/${REPO}/releases/latest/download/`;
+// Every agent.py is a file on a GitHub release (scripts/counted_files.py), and this list says which are there.
+const RELEASE_BASE = `https://github.com/${REPO}/releases/download/`;
+let countedFiles = {};
+fetch('api/v1/stats/downloads.json').then(r => r.json()).then(d => { countedFiles = d.agents || {}; }).catch(() => {});
 
 // Download agent.py by NAVIGATING to the release asset.
 //
@@ -3928,17 +3930,18 @@ const RELEASE_BASE = `https://github.com/${REPO}/releases/latest/download/`;
 // without us ever reading the bytes. GitHub increments download_count
 // server-side, anonymously, and that is the number in state/downloads.json.
 //
-// Falls back to the old fetch+blob over raw for agents the current release
-// doesn't carry yet. A metric must never block a download.
+// Only a file that is listed as published, and that holds the version shown here:
+// anything else comes from raw, uncounted. A metric must never block a download.
 function downloadAgentPy(name) {
   const a = allAgents.find(x => x.name === name);
   if (!a?._file) return;
-  if (a._install_filename) {
+  const file = countedFiles[name]?.file || '';
+  if (a._sha256 && file.endsWith(`__${a._sha256.slice(0, 12)}_agent.py`)) {
     const link = document.createElement('a');
-    link.href = RELEASE_BASE + a._install_filename;
+    link.href = RELEASE_BASE + file;
     // The download attribute is ignored cross-origin; Content-Disposition
     // on the asset is what forces the save. Kept for the same-origin case.
-    link.download = a._install_filename;
+    link.download = file.split('/').pop();
     link.rel = 'noopener';
     link.click();
     return;
@@ -3955,7 +3958,7 @@ async function downloadAgentPyViaRaw(a) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = a._file.split('/').pop() || `${a.name.split('/')[1]}.py`;
+    link.download = a._install_filename || a._file.split('/').pop();
     link.click();
     URL.revokeObjectURL(url);
     trackDownload(a.name);

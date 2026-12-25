@@ -48,9 +48,9 @@ FRONTIER_PUBLISHERS = {"@cat-agent-skills"}
 
 REPO = "kody-w/RAR"
 RAW_BASE = f"https://raw.githubusercontent.com/{REPO}/main"
-# Stable alias: always 302s to the newest release's copy of an asset, so
-# no client pins a tag. This is the download path GitHub actually counts.
-RELEASE_BASE = f"https://github.com/{REPO}/releases/latest/download"
+# Every agent.py is a file on a GitHub release (scripts/counted_files.py). This is
+# the download path GitHub counts; api/v1/stats/downloads.json says which are there.
+RELEASE_BASE = f"https://github.com/{REPO}/releases/download"
 API_BASE = f"https://api.github.com/repos/{REPO}"
 INLINE_ISSUE_COMMAND_LIMIT = 50 * 1024
 
@@ -509,8 +509,9 @@ def install_agent(name: str, output_dir: str = "agents") -> str:
     # fetch is invisible to us, which is why track_download() below (a
     # reaction, and therefore token-gated) reads ~0 across the catalog.
     #
-    # Falls back to raw for agents published since the last release. The
-    # fallback is silent: a metric must never block an install.
+    # Falls back to raw for a file that isn't published yet, or that isn't the
+    # version the registry lists. The fallback is silent: a metric must never
+    # block an install, and must never install something else.
     token = _get_token()
 
     def _fetch(url: str, *, auth: bool) -> str:
@@ -521,12 +522,17 @@ def install_agent(name: str, output_dir: str = "agents") -> str:
             return resp.read().decode()
 
     content = None
-    asset = agent.get("_install_filename")
-    if asset:
+    sha = agent.get("_sha256") or ""
+    if sha:
         try:
             # No auth header: the counted path is the anonymous one, and
             # a public release asset needs no credential.
-            content = _fetch(f"{RELEASE_BASE}/{asset}", auth=False)
+            listed = json.loads(_fetch(f"{RAW_BASE}/api/v1/stats/downloads.json", auth=False))
+            file = listed["agents"][name]["file"]
+            if file.endswith(f"__{sha[:12]}_agent.py"):
+                content = _fetch(f"{RELEASE_BASE}/{file}", auth=False)
+                if hashlib.sha256(content.encode()).hexdigest() != sha:
+                    content = None
         except Exception:
             content = None
 
