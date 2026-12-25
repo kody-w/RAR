@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ld4Ccg7MEn0khYUJsAtcPXwqmd0s6kys87oaBXTLHUE=' https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js; style-src 'sha256-acfiNo/El4IEjiTa/khmYrY/EUhaSb6w9QVwYt9NH6I='; connect-src 'self' https://rapp-auth.kwildfeuer.workers.dev https://0.peerjs.com wss://0.peerjs.com https://api.open-meteo.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-00LQVonMPkRzo5HOE+w/pjal0gVEd/gaDH1h18wrr9I=' https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js; style-src 'sha256-cIE3GBmrzDgI88GJsoyZ2MIvvEepx/8vrZ+CRaTZTsE='; connect-src 'self' https://rapp-auth.kwildfeuer.workers.dev https://0.peerjs.com wss://0.peerjs.com https://api.open-meteo.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>RAR card press</title>
 <!-- The RAR card press (cards/CARDS.md §9, §10). Anyone makes their own cards here; RAR's own stay official.
@@ -248,6 +248,7 @@
   /* a card file shows itself as text below the card (CARDS.md §7.2): readable with no script, by people and AIs */
   #rar-card-text { max-width: 760px; margin: 28px auto 40px; padding: 0 16px; color: #8b949e; font: 12px/1.5 -apple-system, system-ui, sans-serif; }
   #rar-card-text h2, #rar-card-text h3 { color: #c9d1d9; font-size: 13px; margin: 16px 0 6px; }
+  #rar-card-text img { display: block; max-width: 100%; margin: 0 0 12px; border-radius: 6px; }
   #rar-card-text pre { margin: 0; padding: 10px 12px; max-height: 360px; overflow: auto; background: #0d1117; border: 1px solid #30363d;
     border-radius: 6px; color: #c9d1d9; font: 11px/1.45 ui-monospace, Menlo, monospace; white-space: pre-wrap; word-break: break-word; }
 /* ── end card.css ── */
@@ -658,12 +659,23 @@ var RarCard = (function () {
     return Object.keys(card.files).filter(function (p) { return /\.(py|md)$/.test(p); })
       .sort(function (a, b) { var x = hex(utf8(a)), y = hex(utf8(b)); return x < y ? -1 : x > y ? 1 : 0; });
   }
+  // The pictures a made card shows in its text: the fingerprinted files themselves (rar_card.card_pictures, the same).
+  var PICTURES = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp" }, PICTURE_MAX = 400000;
+  function cardPictures(card, files) {
+    if (card.kind !== "made") return [];
+    return Object.keys(card.files).filter(function (p) { var m = /\.([^.]*)$/.exec(p); return m && Object.prototype.hasOwnProperty.call(PICTURES, m[1]) && files[p].length <= PICTURE_MAX; })
+      .sort(function (a, b) { var x = hex(utf8(a)), y = hex(utf8(b)); return x < y ? -1 : x > y ? 1 : 0; })
+      .map(function (p) {
+        return "<" + 'img data-file="' + textEsc(p) + '" data-sha256="' + card.files[p] + '" alt="' + textEsc(p) + '" src="data:' +
+          PICTURES[/\.([^.]*)$/.exec(p)[1]] + ";base64," + b64(files[p]) + '">';
+      });
+  }
   function cardText(card, files, f) {
-    var out = ["<" + 'section id="rar-card-text" aria-label="This card as text">', "<h2>" + textEsc(card.title) + "</h2>",
+    var out = ["<" + 'section id="rar-card-text" aria-label="This card as text">', "<h2>" + textEsc(card.title) + "</h2>"].concat(cardPictures(card, files), [
                '<pre class="robot">' + textEsc(asciiRobot(card.name || card.title).map(function (l) { return l.replace(/\s+$/, ""); }).join("\n")) + "</pre>",
                "<pre>" + textEsc(asciiCard(card, f)) + "</pre>",
                "<p>Below is every file this card carries that reads as text, exactly as it runs. Each one is checked against " +
-               "the card's own sha256 fingerprint, and a card file whose text and code differ is refused.</p>"];
+               "the card's own sha256 fingerprint, and a card file whose text and code differ is refused.</p>"]);
     textPaths(card).forEach(function (p) {
       out.push("<h3>" + textEsc(p) + "</h3>");
       out.push('<pre data-file="' + textEsc(p) + '" data-sha256="' + card.files[p] + '">' + textEsc(utf8dec(files[p])) + "</pre>");
