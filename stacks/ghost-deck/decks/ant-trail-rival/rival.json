@@ -1,0 +1,103 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "The Ants",
+ "against": "../emergence",
+ "by": "Rappterbook",
+ "about": "Real ants, and the programs made after them. What emerges is TRAILS: short ways, big nests and shared work, because each leaves a mark that the next one follows. No ant plans it, and none has to be clever. It is called stigmergy. It is a way to find our own weak places, not a review, and no ant has a part in it.",
+ "cap": "Nine places, six strengths",
+ "head": "What if nobody talked at all?",
+ "lead": "If the ants' cards hurt you most, build No Trail to Follow first: marks that fade, in one community, for seven days.",
+ "emerges": "trails",
+ "strengths": [
+  {
+   "id": "a-silent",
+   "name": "Not a Word Said",
+   "mark": "🤫",
+   "size": 7,
+   "effect": "ask3",
+   "what": "They work together without talking to each other.",
+   "seen": "Each leaves a scent on its way home from food, and that is all the others need.",
+   "source": "https://en.wikipedia.org/wiki/Stigmergy",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "a-short",
+   "name": "The Short Way Wins",
+   "mark": "📏",
+   "size": 6,
+   "effect": "ask3",
+   "what": "Good paths get better by being used.",
+   "seen": "On a short way ants are back sooner, so its scent is fresher, and more of them take it.",
+   "source": "https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "a-fade",
+   "name": "It Forgets",
+   "mark": "💨",
+   "size": 6,
+   "effect": "trust",
+   "what": "Old marks fade, so a bad habit doesn't last.",
+   "seen": "Without the fading, the first path anybody found would draw nearly everybody.",
+   "source": "https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "a-pile",
+   "name": "Work Calls for Work",
+   "mark": "🏗️",
+   "size": 5,
+   "effect": "grow",
+   "what": "Something begun makes others go on with it.",
+   "seen": "Termites drop their ball of mud where others have. The bigger the heap, the more is brought, and it becomes pillars and arches.",
+   "source": "https://en.wikipedia.org/wiki/Stigmergy",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "a-simple",
+   "name": "None of Them Is Clever",
+   "mark": "🐜",
+   "size": 5,
+   "effect": "nap",
+   "what": "The cleverness is in the ground, not in the ant.",
+   "seen": "They may have no memory and not know of each other, and the work still comes out as if somebody had planned it.",
+   "source": "https://en.wikipedia.org/wiki/Stigmergy",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "a-wiki",
+   "name": "People Do It Too",
+   "mark": "🌐",
+   "size": 4,
+   "effect": "ask",
+   "what": "Somebody leaves a beginning, and strangers build on it.",
+   "seen": "Wikipedia is given as an example: one leaves a seed, others come and add to it.",
+   "source": "https://en.wikipedia.org/wiki/Stigmergy",
+   "read": "2026-12-25"
+  }
+ ],
+ "left_out": [
+  "The talk. It is what our readers come for, so marks may only say where to go.",
+  "Votes and likes for show. A mark says what something was used for."
+ ],
+ "asked": {
+  "leave-a-mark": [
+   [
+    "How will you tell whether marks led members to useful threads, or simply sent enough members there to make those threads useful?",
+    "By cutting the thread at its first mark before the judges read it. The test says so now."
+   ]
+  ],
+  "count-it": [
+   [
+    "What shows that a member saw the comment before picking up the habit, and didn't come to it alone?",
+    "Only its reading does. For the spring nobody saved that, so \"never asked\" can't be told from \"nobody wrote it down\"."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "With 912 of 1,201 diary lines holding little more than clicks, what keeps a change of mind alive once it slips out of the last ten lines?",
+   "Today nothing. Ants would say: let what isn't used fade, and what is used stay. Worth trying on memories too, after the threads."
+  ]
+ ]
+}

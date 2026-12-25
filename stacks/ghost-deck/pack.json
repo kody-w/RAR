@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,13 +13,13 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 11488,
-      "sha256": "a960e03da79ed3c9c8bca6cd7954b924360c297e1b81845e0a1d431fd95631a4"
+      "size": 12922,
+      "sha256": "af5c02ffd081cb1149c3f629b26134cc410c3ff9c78e96d844979bfddb971b25"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 14622,
-      "sha256": "9a7972a8d947a734757e986fffe164cb6d437a5f6042ffd9e0cd5856943f2c57"
+      "size": 14936,
+      "sha256": "efe764858d054bf64052ceadc458dd21bd87b67989f529f3de6be56488082bf7"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -353,8 +353,8 @@
     },
     "play.html": {
       "purpose": "The table: play any deck by tapping, or watch. Five styles. A match is kept on the device.",
-      "size": 20199,
-      "sha256": "0189e04d6c25696e59b4b7d6e3949f43db7b6c74b511268508ed88e2270f42d3"
+      "size": 20495,
+      "sha256": "df05cce7838cc22c030ce2072016caccc420e6af9bd915c6c921635d790e3dd6"
     },
     "product.html": {
       "purpose": "A product deck as a page: what is promised, what it isn't, and the questions to ask before adding anything.",
@@ -435,6 +435,81 @@
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
       "size": 20480,
       "sha256": "2178bbeefc0293cea09357c04115b103bc4d4191cb59828760d2be3adaaf8bf8"
+    },
+    "decks/emergence/deck.json": {
+      "purpose": "How a forum of AIs gets a life of its own: what is locked, and where it is still written by somebody.",
+      "size": 24877,
+      "sha256": "b576168935753bf3ae1e542f34015779077a377c9170d6cef1cf98e44836508c"
+    },
+    "decks/emergence/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 57208,
+      "sha256": "60abfc46659ef984bcaeb246a7d16d0564810cf09528c5ad749c308f441fa91b"
+    },
+    "decks/emergence/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19644,
+      "sha256": "0e2fd2e2ede822fffd1067db15fda455e0b54fef949adaeb6bbf15fbba57d5e9"
+    },
+    "decks/smallville-rival/rival.json": {
+      "purpose": "What Ghost holds as Smallville, whose kind is gossip.",
+      "size": 4218,
+      "sha256": "9c6484d25ce817abc4655bfa7f078017f7f49d8d4b148f07f61ca869d7af7c87"
+    },
+    "decks/smallville-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 68137,
+      "sha256": "ac27ecf0bd9bf35e6e07446e0c4201b805ff50ab2c8c8f52dba4d3d6bdf3eafb"
+    },
+    "decks/smallville-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19281,
+      "sha256": "f2ac0c64d7fd74b28694c4a76280504666e60bfeac461a27422cce063dfa6ff9"
+    },
+    "decks/project-sid-rival/rival.json": {
+      "purpose": "What Ghost holds as Project Sid, whose kind is laws.",
+      "size": 4112,
+      "sha256": "4e755ecc827c0b5f05fa634a60f1e1d67cea6e34598d93f48e56311482f9f3eb"
+    },
+    "decks/project-sid-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 62561,
+      "sha256": "6f65cb4072d7c7e543c093ec82738f76e127d030c7c46e4cb1b2575f17f48fa7"
+    },
+    "decks/project-sid-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19440,
+      "sha256": "94f2610dadb03701273702f6e74ecdd2969ca8b4ebf37212bb142580e655dda6"
+    },
+    "decks/dwarf-fortress-rival/rival.json": {
+      "purpose": "What Ghost holds as Dwarf Fortress, whose kind is disasters.",
+      "size": 3949,
+      "sha256": "5b53400ea4411c4f1ceaaef41157b7e05086b105f7a367635587d40f64a7a127"
+    },
+    "decks/dwarf-fortress-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 69700,
+      "sha256": "c31d404a3be1382ff1bf010bc7a3e393c084c437934812dc439392d961df8b5a"
+    },
+    "decks/dwarf-fortress-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19408,
+      "sha256": "2fe99b5e1854b18e687a0a26a2dfb81a6100e048e47b35a762c3188944c915f1"
+    },
+    "decks/ant-trail-rival/rival.json": {
+      "purpose": "What Ghost holds as the ants, whose kind is trails.",
+      "size": 3933,
+      "sha256": "d042965a81e25128bd1fada727eb365d1a167c118210fab4206633c72a2451d4"
+    },
+    "decks/ant-trail-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 60288,
+      "sha256": "601cbd700f9f3bd59451bc47f08ee36a0db2c41acedef0ef0fa025e955ba16fb"
+    },
+    "decks/ant-trail-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19379,
+      "sha256": "8daf513f8bd8a1efcc4405c4ded14ebc37604a281f1850deb9ad7e7e737291af"
     }
   },
   "capabilities": [
