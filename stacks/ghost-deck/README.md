@@ -35,6 +35,19 @@ like it, fill the `hand` with what must stay, give it a `hand_name` and a `hand_
 [`deck-downloads`](https://github.com/kody-w/RAR/releases/tag/deck-downloads). It takes no room on the site, and GitHub counts each download.
 A changed deck gets a new file name, so the old count stays, and RAR's [metrics](https://kody-w.github.io/RAR/metrics.html) add them up for each deck.
 
+## Product decks: is it a promise, or only a feature?
+
+OpenRappter's deck above has three neighbours. Each says what its product promises, so an idea can be held against it before anybody builds:
+[the Brainstem](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=brainstem),
+[the RAPP Trinity](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=rapp-trinity) and
+[agent.py](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=agent-py).
+In these three each card is a promise to a person: kept, not proven, or broken today. The hand is 24 questions to take an idea through,
+early to late. An idea that makes no promise truer is left out.
+
+`python3 prove.py` tries 19 of the promises on throwaway copies and says where a deck is out of date. The AI's replies in
+it are stand-ins, and promises that need people aren't tried. In the matches, one AI spoke for the product from what is on
+the cards, and another was Ghost.
+
 **Another, written as promises:** `match.html?deck=ai-raptr-product` holds the ten promises of [AI Raptr](https://airaptr.com/), one of them
 locked. It isn't a list of work. Every new idea is held up to it, and an idea that keeps no promise waits. The one page to read is
 [PRODUCT.md](decks/ai-raptr-product/PRODUCT.md). All ten cards are still open: each needs its test passed on a real phone.

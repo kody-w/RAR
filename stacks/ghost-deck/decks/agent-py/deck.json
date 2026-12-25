@@ -1,0 +1,575 @@
+{
+ "deck": "ghost-deck/1",
+ "by": "Rappter",
+ "license": "MIT",
+ "made": "2026-12-25",
+ "hand_name": "Before you add anything",
+ "hand_line": "Take an idea through these, early to late. Most ideas should end at an early one.",
+ "title": "agent.py",
+ "mark": "📄",
+ "product": {
+  "line": "One file. One skill. Send it like a photo.",
+  "who": "Anybody who can do something with their AI and wants to hand it to somebody else.",
+  "promise": "If you have the file, you have the whole thing."
+ },
+ "about": "One Python file that gives an AI one new skill. The instructions, the way to call it and the work itself are all inside, so sending the file sends the skill. This deck is about the file as a product. The engine that runs it, and the catalog that lists it, have their own.",
+ "head": "What an agent.py promises",
+ "final": "Pass It On",
+ "lead": "Each card here is a promise to a person, not a feature. An idea belongs in this product when it makes one of these promises truer. If it touches none of them, leave it out. The numbers come from all 2,016 agent files in the public catalog on 25 December 2026.",
+ "groups": [
+  {
+   "id": "breaks",
+   "name": "Promises it breaks today",
+   "line": "Mend these before anything new."
+  },
+  {
+   "id": "open",
+   "name": "Promises nobody has proven",
+   "line": "They may well be true. Somebody has to go and see."
+  },
+  {
+   "id": "keeps",
+   "name": "Promises it keeps",
+   "line": "Tried on the real thing, with the proof beside each. New work must not cost one of these."
+  }
+ ],
+ "left_out": [
+  "A second file: no settings file, no list of things to install, no read-me beside it.",
+  "Two skills in one file. Two skills are two files.",
+  "An app with windows of its own. That is a bundle, and has another home.",
+  "Knowing which AI is using it.",
+  "A new way of making agents. The one there is fits on a page."
+ ],
+ "parts": [
+  {
+   "id": "inside",
+   "name": "Is It All in There?",
+   "mark": "📦",
+   "size": 3,
+   "what": "The one thing that was missing is the one thing they needed."
+  },
+  {
+   "id": "honest",
+   "name": "Is the Name True?",
+   "mark": "🏷️",
+   "size": 5,
+   "what": "An AI picks it by its name and one sentence. Nothing else."
+  },
+  {
+   "id": "elsewhere",
+   "name": "Somebody Else's Computer",
+   "mark": "🖥️",
+   "size": 4,
+   "what": "It worked at home."
+  },
+  {
+   "id": "handed",
+   "name": "In Somebody's Hands",
+   "mark": "🤲",
+   "size": 4,
+   "what": "They have the file. Now what?"
+  }
+ ],
+ "missing": [
+  [
+   "What happens to somebody who holds an old copy?",
+   "It goes on working as it did. The file is theirs, and nothing reaches in to change it. There is no word to them that a better one exists."
+  ],
+  [
+   "If an agent stops halfway, does it say what it already did?",
+   "Nobody has looked. It belongs to the next deck, once the names are true."
+  ],
+  [
+   "If a stand-in opens the real one, is the file still the whole thing?",
+   "No, and that is why saying so in its sentence comes first."
+  ]
+ ],
+ "improve": [
+  {
+   "id": "name-is-true",
+   "name": "It Does What Its Name Says",
+   "mark": "🏷️",
+   "part": "honest",
+   "who": "breaks",
+   "size": 4,
+   "harm": 3,
+   "wrong": "252 of 2,016 files stand in for somebody else's skill. One says it watches your Teams chats and files your tasks. Run it, and it gives steps for writing a draft. All 252, run without a question, gave just 8 different answers.",
+   "better": "Your AI picks a skill by its name, and gets that skill.",
+   "fix": "Say it in the sentence the AI reads: “points to…, doesn't do it”. Better, let the file open the real one. Don't add more of them.",
+   "test": "Draw twenty files from all 2,016 and ask an AI for the job each one names. Run all twenty alone, without an AI. Each does the job, or says at once that it can't.",
+   "place": "RAR: the files marked aggregated, such as action_items_todo_agent.py",
+   "ghost": [
+    [
+     "Has anyone run the other 1,764?",
+     "No. The 252 were found by a mark in the file, so there may be more. The twenty are now drawn from all of them."
+    ],
+    [
+     "How will you know the file did it, and not the AI covering for it?",
+     "By running the file alone, without an AI."
+    ]
+   ]
+  },
+  {
+   "id": "first-time",
+   "name": "It Loads the First Time",
+   "mark": "🎬",
+   "part": "elsewhere",
+   "who": "breaks",
+   "size": 3,
+   "harm": 3,
+   "wrong": "21 of 2,016 files did not load in today's Brainstem. Eight hold the same agent twice under one name, six want a package that isn't there, and the rest have faults of their own or were never meant to load alone.",
+   "better": "Every file in the catalog starts, on a computer that has nothing extra.",
+   "fix": "One agent, once, in each file. A file that needs something says so in its answer, and doesn't fall over while it is being read.",
+   "test": "Put every listed file into a plain Brainstem, first alone and then all of them together. Each is there on the next message, or somebody other than its maker has marked it as not meant to be.",
+   "place": "RAR: the agents folder; seven of the 21 are under @aibast-agents-library/templates",
+   "ghost": [
+    [
+     "How can loading them one by one catch the ones that share a name?",
+     "In these eight, both copies are inside one file, so it did. Two files with one name wouldn't show, so all are now loaded together as well."
+    ]
+   ]
+  },
+  {
+   "id": "tells-how",
+   "name": "The File Tells You How",
+   "mark": "🎫",
+   "part": "handed",
+   "who": "breaks",
+   "size": 2,
+   "harm": 2,
+   "wrong": "1,867 of 2,016 files open with three steps for using them. The other 149 leave you with a file and no idea.",
+   "better": "Whoever gets the file, or whichever AI, knows what to do with it.",
+   "fix": "Give the other 149 the same first lines. Don't write a guide somewhere else.",
+   "test": "Give an AI that never heard of this five of the 149, and say “use this”. Then five with the lines. The lines help, or the card is dropped.",
+   "place": "The first lines of every agent file",
+   "ghost": [
+    [
+     "Does an AI already get there with one of the 149, just by reading the code?",
+     "Not known. The test now starts by trying five of them as they are. If they work, close the card and add nothing."
+    ]
+   ]
+  },
+  {
+   "id": "what-it-touches",
+   "name": "You Know What It Touches",
+   "mark": "🖐️",
+   "part": "honest",
+   "who": "open",
+   "size": 3,
+   "harm": 3,
+   "wrong": "An agent can do whatever you can do on your computer. Nothing in the file says, in a line a person would read, what it reads, changes or sends.",
+   "better": "You know what you're letting in before you let it in.",
+   "fix": "One plain line near the top of the file: reads this, changes that, sends to there. No new system for it.",
+   "test": "For five agents, a watched run does only what the line says, and an AI that reads the code finds nothing more. Ten people who read only the line can say which one sends something out.",
+   "place": "The top of the file, beside its description",
+   "ghost": [
+    [
+     "Who checks the line against what the code really does?",
+     "Nobody could tell from the card. The line now has to match what a watched run did."
+    ],
+    [
+     "What about something it sends only when a thing goes wrong?",
+     "One quiet run wouldn't show it. Another AI now reads the code for that as well."
+    ]
+   ]
+  },
+  {
+   "id": "five-minutes",
+   "name": "Sent, and Working in Five",
+   "mark": "⏲️",
+   "part": "handed",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Nobody has sat next to somebody who was just sent one of these.",
+   "better": "From “here, try this” to a first answer takes five minutes.",
+   "fix": "Take out a step. A sixth step can't be explained away.",
+   "test": "Send one of the ten most used files to five people who have a Brainstem and never added an agent. Four have, in five minutes, an answer that only the file could give.",
+   "place": "A message with one file attached",
+   "ghost": [
+    [
+     "How will you know the answer came from the agent and not from the AI on its own?",
+     "You wouldn't have. The file now holds an answer the AI can't guess."
+    ],
+    [
+     "Is the test file like the ones people really send?",
+     "It must be: one of the ten most used, with only its answer made unguessable."
+    ]
+   ]
+  },
+  {
+   "id": "survives-sending",
+   "name": "It Survives Being Sent",
+   "mark": "✉️",
+   "part": "inside",
+   "who": "open",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Some mail and chat programs block, rename or change files like this one. Nobody has tried them in turn.",
+   "better": "It arrives as it left, however it was sent.",
+   "fix": "Find out which ways break it, and say so. Then choose one that doesn't.",
+   "test": "Send one file to somebody at another company by mail, Teams, Slack, a phone and copy and paste. At the other end it has the same fingerprint and it works, or we know which way not to use.",
+   "place": "Any agent file, five ways of sending",
+   "ghost": [
+    [
+     "Does the file still load at the other end? A new name keeps the same fingerprint.",
+     "Right: a renamed file isn't found. It now has to work there, not only match."
+    ],
+    [
+     "Whose mail, and whose Teams?",
+     "It has to reach a stranger's workplace, because that is where files like this get stopped."
+    ]
+   ]
+  },
+  {
+   "id": "shows-result",
+   "name": "You See the Result",
+   "mark": "🖼️",
+   "part": "handed",
+   "who": "open",
+   "size": 3,
+   "harm": 2,
+   "wrong": "In December 2026 an agent made a picture and answered with the place where the file was saved.",
+   "better": "You get the thing you asked for, not directions to it.",
+   "fix": "The answer holds the result, or a link that opens it. Not a new viewer.",
+   "test": "Five agents that make a file each answer so that the person who asked, on their own phone, sees the result with one click.",
+   "place": "What perform() gives back",
+   "ghost": [
+    [
+     "Is the click tried by the person it was for, on their own device?",
+     "It is now. The link in December opened fine on the computer that made it."
+    ],
+    [
+     "For a phone to open it, does the picture have to leave the computer?",
+     "If it does, that is a new “sends”, and the line about what it touches has to name it."
+    ]
+   ]
+  },
+  {
+   "id": "whole",
+   "name": "The File Is the Whole Thing",
+   "mark": "📦",
+   "part": "inside",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, “send me your agent” starts a conversation about what else you need.",
+   "better": "Copy the file, and the skill comes with it.",
+   "fix": "When it doesn't fit in one file, it is two skills.",
+   "test": "Read what every file asks for before it starts. At least 98 in 100 ask for Python and the base, and nothing else.",
+   "place": "RAR: the first lines of all 2,016 files",
+   "done": {
+    "proof": "1,997 of 2,016 ask for nothing more. Of the other 19, most want one package that the Brainstem brings along.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "two-homes",
+   "name": "The Same File in Two Homes",
+   "mark": "🏘️",
+   "part": "elsewhere",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, a skill belongs to one program and dies with it.",
+   "better": "The same file works in a Brainstem and without one.",
+   "fix": "The file never asks where it is.",
+   "test": "Run one catalog file inside a Brainstem and in plain Python, unchanged. Both answer.",
+   "place": "RAR: action_items_todo_agent.py, in both",
+   "done": {
+    "proof": "The same file gave the same answer in both. Two homes were tried, with one file.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "short",
+   "name": "Short Enough to Read",
+   "mark": "📏",
+   "part": "honest",
+   "who": "keeps",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Without this, you have to trust the person who sent it.",
+   "better": "Anybody, or any AI, can read all of it before using it.",
+   "fix": "Shorter beats cleverer. Cut before you add.",
+   "test": "At least nine in ten are under 20,000 characters.",
+   "place": "RAR: all 2,016 files",
+   "done": {
+    "proof": "1,834 of 2,016 are. Half are under 5,500 characters, about four pages. The longest has 454,188.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "gone-is-gone",
+   "name": "Take It Out, and It's Gone",
+   "mark": "🧽",
+   "part": "elsewhere",
+   "who": "keeps",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Without this, trying something is a risk.",
+   "better": "Trying one costs nothing. Take the file away, and it's as if it never came.",
+   "fix": "An agent doesn't install itself anywhere else.",
+   "test": "Put a file in, use it, take it out. The next message can't use it.",
+   "place": "The agents folder of a Brainstem",
+   "done": {
+    "proof": "Used on one message, taken out, and unknown on the next. What an agent wrote elsewhere while it ran is not covered.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "wouldnt-load",
+   "name": "Forty-Eight Wouldn't Load",
+   "mark": "🧱",
+   "size": 6,
+   "effect": "grow",
+   "what": "They were all fine where they were made.",
+   "seen": "9 July 2026: all 194 agents in the catalog were put into a fresh Brainstem. 48 didn't load, 44 of them because of a name the AI doesn't accept."
+  },
+  {
+   "id": "eight-answers",
+   "name": "Two Hundred Names, Eight Answers",
+   "mark": "🎭",
+   "size": 6,
+   "effect": "ask3",
+   "what": "A long shelf of different names, and behind them the same few things.",
+   "seen": "25 December 2026: 252 catalog files were run without a question while this deck was made. Between them they gave 8 different answers."
+  },
+  {
+   "id": "heres-the-path",
+   "name": "“Saved to…”",
+   "mark": "🗺️",
+   "size": 4,
+   "effect": "ask",
+   "what": "It did the job, and then told you where to go and look for it.",
+   "seen": "21 December 2026: an agent answered with a file's location where the picture should have been. The person it was for couldn't easily get to it."
+  },
+  {
+   "id": "fine-at-home",
+   "name": "Fine at Home",
+   "mark": "🏡",
+   "size": 4,
+   "effect": "nap",
+   "what": "It only fails for people who aren't you.",
+   "seen": "9 November 2026: a published pack stopped with an error when no folder was named. Its maker always named one. Fetching it like a stranger found it."
+  },
+  {
+   "id": "same-twice",
+   "name": "The Same One Twice",
+   "mark": "👯",
+   "size": 3,
+   "effect": "drop",
+   "what": "Pasted in once more, and now neither works.",
+   "seen": "25 December 2026: eight catalog files were turned away on loading. Each holds two agents with the same name."
+  },
+  {
+   "id": "too-long",
+   "name": "Nobody Read That One",
+   "mark": "📜",
+   "size": 5,
+   "effect": "focus",
+   "what": "It is one file. It is also a small book.",
+   "seen": "25 December 2026: the longest agent in the catalog has 454,188 characters, over eighty times the usual one."
+  }
+ ],
+ "hand": [
+  {
+   "in": "m-goal-card",
+   "id": "ag-one-verb",
+   "name": "One Verb",
+   "mark": "☝️",
+   "what": "It does one thing, and you can say it.",
+   "play": "name the skill with one verb; an “and” makes it two files"
+  },
+  {
+   "in": "m-look-up",
+   "id": "ag-someone-has",
+   "name": "Somebody Made It",
+   "mark": "🗂️",
+   "what": "There are two thousand. Look first.",
+   "play": "search the catalog for the job, not for the name"
+  },
+  {
+   "in": "s-tracker",
+   "id": "ag-send-to",
+   "name": "Who Will You Send It To?",
+   "mark": "📨",
+   "what": "A file nobody is waiting for is practice.",
+   "play": "write the message you'd send with it, before the file"
+  },
+  {
+   "in": "s-drift",
+   "id": "ag-by-hand",
+   "name": "Do It by Hand Once",
+   "mark": "✍️",
+   "what": "You can't hand over what you haven't done.",
+   "play": "do the job yourself, and write down the steps"
+  },
+  {
+   "in": "m-person-can",
+   "id": "ag-they-ask",
+   "name": "What Would They Type?",
+   "mark": "⌨️",
+   "what": "Nobody types the name of an agent.",
+   "play": "write five ways a person would ask for this"
+  },
+  {
+   "in": "s-threads",
+   "id": "ag-later-file",
+   "name": "That's Another File",
+   "mark": "📎",
+   "what": "The extra idea is good. It's just not this file.",
+   "play": "give the extra idea a file name of its own, and go on"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "ag-picked",
+   "name": "Would It Be Picked?",
+   "mark": "🎯",
+   "what": "The AI sees one sentence, and chooses.",
+   "play": "put it beside nine others, and ask for the job in plain words"
+  },
+  {
+   "in": "m-fence",
+   "id": "ag-reads-sends",
+   "name": "Reads, Changes, Sends",
+   "mark": "🖐️",
+   "what": "Three words that say what you're letting in.",
+   "play": "write the three lines, even when all say “nothing”"
+  },
+  {
+   "in": "m-contract",
+   "id": "ag-example-first",
+   "name": "The Answer First",
+   "mark": "🧾",
+   "what": "Know what good looks like before you make it.",
+   "play": "write the exact answer you want to see"
+  },
+  {
+   "in": "s-scout",
+   "id": "ag-secret-inside",
+   "name": "Nothing Secret Inside",
+   "mark": "🔐",
+   "what": "It will be sent on. It always is.",
+   "play": "read the file for keys, names and folders"
+  },
+  {
+   "in": "s-look",
+   "id": "ag-open-in-hand",
+   "name": "Open It in Another Home",
+   "mark": "🏘️",
+   "what": "A Brainstem, then plain Python.",
+   "play": "run the same file in both, unchanged"
+  },
+  {
+   "in": "m-read-all",
+   "id": "ag-read-whole",
+   "name": "Read the Whole File",
+   "mark": "📖",
+   "what": "It's one file. You have no excuse.",
+   "play": "read it from top to bottom, out loud if it's yours"
+  },
+  {
+   "in": "s-workbench",
+   "id": "ag-first-draft",
+   "name": "The Smallest One That Works",
+   "mark": "🥚",
+   "what": "Forty lines that work beat four hundred that will.",
+   "play": "make it do the easy case today"
+  },
+  {
+   "in": "m-one-stays",
+   "id": "ag-cut-a-choice",
+   "name": "Cut a Choice",
+   "mark": "✂️",
+   "what": "Every setting is a question to somebody.",
+   "play": "take out one input, and let the file decide"
+  },
+  {
+   "in": "s-judge",
+   "id": "ag-with-without",
+   "name": "Can It Do It Without?",
+   "mark": "⚖️",
+   "what": "The AI may already know how.",
+   "play": "ask for the job without the file; if it's as good, delete the file"
+  },
+  {
+   "in": "s-parallel",
+   "id": "ag-three-asks",
+   "name": "Ask It Three Ways",
+   "mark": "🔀",
+   "what": "People don't ask the way you do.",
+   "play": "ask politely, in a hurry, and with half of it missing"
+  },
+  {
+   "in": "s-learn",
+   "id": "ag-inside-it",
+   "name": "Put It All Inside",
+   "mark": "📦",
+   "what": "The missing piece goes in the file, or away.",
+   "play": "bring the needed part into the file, or live without it"
+  },
+  {
+   "in": "s-gate",
+   "id": "ag-nothing-extra",
+   "name": "A Computer With Nothing",
+   "mark": "🪹",
+   "what": "No packages, no keys, no folders of yours.",
+   "play": "run it where nothing of yours is"
+  },
+  {
+   "in": "s-receipts",
+   "id": "ag-by-print",
+   "name": "Same at Both Ends",
+   "mark": "🫆",
+   "what": "Did they get what you sent?",
+   "play": "compare the fingerprint before and after"
+  },
+  {
+   "in": "m-again",
+   "id": "ag-beside-others",
+   "name": "Beside All the Others",
+   "mark": "👨‍👩‍👧‍👦",
+   "what": "It works alone. Does it upset the neighbours?",
+   "play": "put it in a full folder, and use three of the others"
+  },
+  {
+   "in": "s-swarm",
+   "id": "ag-other-ais",
+   "name": "Hand It to Three AIs",
+   "mark": "🤖",
+   "what": "Say only “use this”.",
+   "play": "give the bare file to three different AIs, and watch"
+  },
+  {
+   "in": "m-show",
+   "id": "ag-hand-it-over",
+   "name": "Hand It Over, Say Nothing",
+   "mark": "🤫",
+   "what": "The file has to do the talking.",
+   "play": "send it to one person, and don't explain"
+  },
+  {
+   "in": "s-lock",
+   "id": "ag-done-file",
+   "name": "This One Is Done",
+   "mark": "🔏",
+   "what": "A skill can be finished.",
+   "play": "write its version in it, and stop"
+  },
+  {
+   "in": "m-used",
+   "id": "ag-passed-on",
+   "name": "They Sent It On",
+   "mark": "🎁",
+   "what": "Somebody passed it to somebody you don't know.",
+   "play": "ask who they gave it to"
+  }
+ ]
+}

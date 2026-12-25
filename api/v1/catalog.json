@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-25T14:58:36Z",
+  "generated": "2026-12-25T14:56:14Z",
   "count": 391,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -18843,14 +18843,14 @@
     {
       "name": "deck-builder",
       "display_name": "Deck Builder",
-      "version": "0.1.1",
+      "version": "0.1.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/deck-builder",
       "purpose": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
       "files": {
         "README.md": {
-          "sha256": "442c23215adde1f77a48e420b39f13786d9305a035ae2c4ed793310ad46380ec",
+          "sha256": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8",
           "verified": true
         },
         "builder.html": {
@@ -18954,15 +18954,31 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "d4ce7d3ecad8c750e25acce7994d78511711acd001fae8b2cfc5a7cd0d3c6904",
+          "sha256": "937d61ce028e183496287116f6bf9ec6c974936e3dbb8dd06e81f4c67c3ec77b",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "d38183ddf4e4f0585c96485f8c3e15f927efb0e6b00bf3310d3cbc6564a5a9ad",
+          "sha256": "4452ef9c0c71c33c29e219bdc23e2d4fc95274b82992dc51ec11696b90eac96f",
           "verified": true
         },
         "check.js": {
           "sha256": "09300b6265bbe5a4ccd28cc9391048dd0d5acc392746055c2fec14373519d7f8",
+          "verified": true
+        },
+        "decks/agent-py/deck.json": {
+          "sha256": "150736e800f26b5ad3e7851dc0da6f2e70adbf64d4b5ce8b6cfb5d72a5d4d872",
+          "verified": true
+        },
+        "decks/agent-py/match.json": {
+          "sha256": "98fba2d6d06d623ef2a5e59288269d1677237f8caab9730629d06adad0137cf2",
+          "verified": true
+        },
+        "decks/brainstem/deck.json": {
+          "sha256": "a804df4266009dc9d17c05533db86bbbe3a2dbb0eb6189d52c95e191ea616c7f",
+          "verified": true
+        },
+        "decks/brainstem/match.json": {
+          "sha256": "e1d3aa0b3d05b47a4ffa05d93615eaba80bc1efc4d1ddb737ce252a8e6687247",
           "verified": true
         },
         "decks/deck-builder/deck.json": {
@@ -19033,42 +19049,6 @@
           "sha256": "547ac9bdaec276925042c40e334861f1f652155e6a53d86b11f9a7579d3798f8",
           "verified": true
         },
-        "engine.js": {
-          "sha256": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295",
-          "verified": true
-        },
-        "ghost.json": {
-          "sha256": "a5c0b4e553674cfc19d6362a2a337b788b3ec3abebd58e3581854b84c20b61d2",
-          "verified": true
-        },
-        "ghostdeck.py": {
-          "sha256": "e4bde6e418bc235a07b36d9f7b6e10ca97ed05b7787b46cd4d7bdcd1ce715b29",
-          "verified": true
-        },
-        "helpers.json": {
-          "sha256": "dc332566ac7bdf3490d5eb5e7c3cecfad8f284921447fad4da0cd88c2950a3b3",
-          "verified": true
-        },
-        "match.html": {
-          "sha256": "6b7d2f9f59d796dcd4a5d372955a7b3edfc8d6e5e69e7c15e5af015426845d8b",
-          "verified": true
-        },
-        "table.js": {
-          "sha256": "afb60f67396f36159dbf5515176584f39c41fe8b84a494c1f4d734f2f2015292",
-          "verified": true
-        },
-        "decks/ten-second-shorts/deck.json": {
-          "sha256": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56",
-          "verified": true
-        },
-        "decks/ten-second-shorts/match.json": {
-          "sha256": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991",
-          "verified": true
-        },
-        "test_ghostdeck.py": {
-          "sha256": "f13df4f9476287c6f0e35d15f14182e96293cb1715372bae023b2dbb66b92555",
-          "verified": true
-        },
         "decks/openrappter/deck.json": {
           "sha256": "e784f8d82350be1335a1db0bf13f69be2c314b9fdecef2d77b69d7a5e2022e80",
           "verified": true
@@ -19081,24 +19061,64 @@
           "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9",
           "verified": true
         },
-        "decks/ai-raptr-product/deck.json": {
-          "sha256": "6457d94fe0814b3bdc2807965797e43d9ad954d7d7fc349ca4736849ee4cec00",
+        "decks/rapp-trinity/deck.json": {
+          "sha256": "3391b28920a9add4766f61b7e4fb6c35642d01002b24167259fded9294f9a529",
           "verified": true
         },
-        "decks/ai-raptr-product/match.json": {
-          "sha256": "66d81174afff62c6da6bb6ca3bf584784dc14a828c9ac321040e276ee46dfef8",
+        "decks/rapp-trinity/match.json": {
+          "sha256": "b925021faa635dfb9b4683c2b757c69ea193d064a62cd74110bd19a93e4bbbf3",
           "verified": true
         },
-        "decks/ai-raptr-product/PRODUCT.md": {
-          "sha256": "200f214ef37dc0f6bce0f30f93b7c4cdb33c030dc01e51f07dfce736587d8195",
+        "decks/ten-second-shorts/deck.json": {
+          "sha256": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56",
+          "verified": true
+        },
+        "decks/ten-second-shorts/match.json": {
+          "sha256": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991",
+          "verified": true
+        },
+        "engine.js": {
+          "sha256": "6fca895a340890a2e3346fc0c3472469c221c20fddae9d59bce90f1e48482295",
+          "verified": true
+        },
+        "ghost.json": {
+          "sha256": "a5c0b4e553674cfc19d6362a2a337b788b3ec3abebd58e3581854b84c20b61d2",
+          "verified": true
+        },
+        "ghostdeck.py": {
+          "sha256": "12c4379f50de2c170e685310ce5688efebdd2ba1cce36c5b5a65abff83727e59",
+          "verified": true
+        },
+        "helpers.json": {
+          "sha256": "dc332566ac7bdf3490d5eb5e7c3cecfad8f284921447fad4da0cd88c2950a3b3",
+          "verified": true
+        },
+        "match.html": {
+          "sha256": "6b7d2f9f59d796dcd4a5d372955a7b3edfc8d6e5e69e7c15e5af015426845d8b",
+          "verified": true
+        },
+        "product.html": {
+          "sha256": "d133e1c8cfea24062da76c361a4b33ac6c9b443e3356583d1f8f15f8aadd7d91",
+          "verified": true
+        },
+        "prove.py": {
+          "sha256": "67fbff0470aad95c2642f9306c79cdc4dc3f9370761ea0877ec18c7ee8d67e12",
+          "verified": true
+        },
+        "table.js": {
+          "sha256": "afb60f67396f36159dbf5515176584f39c41fe8b84a494c1f4d734f2f2015292",
+          "verified": true
+        },
+        "test_ghostdeck.py": {
+          "sha256": "08e7dd32b76693612d01e8920b5772ac3770a2a000fd663349051a74dee4ea40",
           "verified": true
         }
       },
       "_verified": true,
       "maturity": "staging",
       "shelf": "pack",
-      "_seed": 10617744693172112900,
-      "_incantation": "BADGE RUNE HALO DROIT CHANNEL FLANK BRAND"
+      "_seed": 10617744693172245872,
+      "_incantation": "BEAR SEER HALO DROIT CHANNEL FLANK BRAND"
     },
     {
       "name": "grail-layers",
