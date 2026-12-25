@@ -85,7 +85,7 @@ You need Python 3.9 or later, and Node if you want to play. Nothing is installed
    `ghostdeck.py doubt DECK CARD "what he asked" "what you found" "what changes in the fix" "the better test"`.
 4. `ghostdeck.py next DECK` gives one card at a time. `red DECK CARD -- command` shows its test failing before the change,
    and `done DECK CARD "proof" -- command` closes it when the same test passes. `slip` keeps a new mistake.
-5. Want to play it? `fair DECK` checks it against the rules of [standard play](PLAY.md), then `table DECK` makes it ready for `play.html`: play by tapping, or watch. `versus DECK OTHER` plays two decks against each other. To play with Ghost's voice: `deal DECK`, then `day DECK "your words"` until it ends, and `page DECK` for the match to watch.
+5. Want to play it? `fair DECK` checks it against the rules of [standard play](PLAY.md), then `table DECK` makes it ready for `play.html`: play by tapping, or watch. `versus DECK OTHER` plays two decks against each other. To play with Ghost's voice: `deal DECK`, then `day DECK "your words" CARD` until it ends, with the card you are working on, and `page DECK` for the match to watch.
 6. `press DECK` makes one RAR card for each thing to improve, with a small agent.py inside that tells any Brainstem the
    fix, the place and the test.
 

@@ -2,24 +2,24 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
     "PLAY.md": {
       "purpose": "Standard play, version 2: the rules every deck is checked against.",
-      "size": 5939,
-      "sha256": "5d43dd56f438cf3c8f60ef0814d04ebe5eaf8962875769f60c7b9982e7336a21"
+      "size": 6439,
+      "sha256": "5f71000f5bdd35162469b986c6c3ef405671600b681ac1c1590e58004de628f6"
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 11043,
-      "sha256": "0693c36c4f6ef1b4f856c69e19a9bbb0db908ba91350094c313e5046277319eb"
+      "size": 11082,
+      "sha256": "d493c7efe87495bc297d3e6bcee7a50d846790d46c05de2452b0d8aa4e2cd489"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 14457,
-      "sha256": "3c46b0f6ea47409fc6701fbe9b0c277a6192983350ba5e017c03b5b157c6cc72"
+      "size": 14622,
+      "sha256": "d5c65c20044c2fd47820a27e1bc34f8e9d7346c2cac78724e9ff5955d48e6ebf"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -328,8 +328,8 @@
     },
     "engine.js": {
       "purpose": "The rules of the game.",
-      "size": 20497,
-      "sha256": "3ef966dd50cd3d3a51035a75a9628e8bcda6fd0c4d84ca4ea641f1114bbbe8c4"
+      "size": 20756,
+      "sha256": "632467d1140ab9dce715551df0fbfaf61082441d5bbba304fb8fa82fadbf16c7"
     },
     "ghost.json": {
       "purpose": "Ghost's 16 basic mistakes. Each really happened.",
@@ -338,8 +338,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 45485,
-      "sha256": "5928754f802dfce126ea5cdebf8b5ebd1b449076738fee1c60f0052e842ea2f9"
+      "size": 47928,
+      "sha256": "0c0a8c94e2e99c5e07db6fbb8a0cd7ab12349ff7839df41092649247f9d48c3d"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -373,13 +373,13 @@
     },
     "table.js": {
       "purpose": "One match, played again from its seed on every call.",
-      "size": 4176,
-      "sha256": "9cb06e644170342715d6b5d4ba7237099efae3e61b7b8e492e1ab84a45e65f28"
+      "size": 4733,
+      "sha256": "c136ca92d8b38aac7f0cdbff86fa96c4b791ef589f3b9160984d512bba3cdb4b"
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 18490,
-      "sha256": "484fef614368d5c7a7c3d225dfacf74aeca9018019d522cb358efad083faf831"
+      "size": 21019,
+      "sha256": "6ddeaa7de1e016bf76a46c331282383db50edea065f4546c30b5f8b6d10b3048"
     }
   },
   "capabilities": [

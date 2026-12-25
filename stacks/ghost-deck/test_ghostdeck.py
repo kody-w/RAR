@@ -22,19 +22,38 @@ class Round(unittest.TestCase):
     def test_private_things_are_found_before_sharing(self):
         self.deck(lambda k: k["improve"][0].update(place="/Users/" + "somebody/notes.txt")); self.run_("check"); self.assertIn("somebody's name", self.run_("check", "--public", code=1))
 
+    def turn(self):   # a sensible player: on one open card until it is answered
+        r = json.loads(subprocess.run(["node", str(H / "table.js"), str(self.d / "play")], capture_output=True, text=True, check=True).stdout)["now"]["asks"]; return "day", "one more", next((i for i, _, shut, *_ in r if not shut), "")
+
+    def test_only_the_card_i_name_can_be_answered(self):
+        self.assertIn("Not an open card: nope", self.run_("deal", "nope", code=1)); ids = [c["id"] for c in json.loads((self.d / "deck.json").read_text())["improve"]]; mine = ids[-1]
+        self.assertIn(f"({mine})", self.run_("deal", mine).split("You play for:")[1].split(",")[0]); self.assertIn("Which card are you really working on?", self.run_("day", "hm", code=1)); self.assertIn("Which card", self.run_("day", "hm", "nope", code=1))
+        self.assertEqual(json.loads((self.d / "play/state.json").read_text())["moves"], [], "a refused round costs nothing"); first = self.run_("day", "hm", mine); self.assertRegex(first, r"\d+ to go\..* Done when: ")
+        for _ in range(40):
+            out = self.run_("day", "still on it", *([] if _ % 2 else [mine]), code=0) if f" has an answer" not in first else first; first = out
+            if " has an answer" in out or "Ghost wins" in out: break
+        now = json.loads(subprocess.run(["node", str(H / "table.js"), str(self.d / "play")], capture_output=True, text=True, check=True).stdout)["now"]["asks"]; self.assertLessEqual({i for i, _, shut, *_ in now if shut}, {mine})
+
+    def test_built_is_not_done_and_is_half_as_heavy(self):
+        sys.path.insert(0, str(H)); import ghostdeck as G; k = json.loads((self.d / "deck.json").read_text()); i = k["improve"][0]["id"]; was = G.cards(k)["cards"][i]["weight"]
+        self.assertIn("built DECK CARD", self.run_("built", i, "short", code=1)); self.assertIn("1 built and not looked at", self.run_("built", i, "the sign hangs on the gate")); self.assertIn("0 closed", self.run_("built", i, "the sign hangs on the gate"))
+        k = json.loads((self.d / "deck.json").read_text()); self.assertLess(G.cards(k)["cards"][i]["weight"], .7 * was); self.assertNotIn(f"({i})", self.run_("next")); self.run_("check")
+        for c in k["improve"][1:]: c["done"] = {"proof": "seen and tried twice", "ran": "", "on": "2026-12-25"}
+        (self.d / "deck.json").write_text(json.dumps(k)); self.assertIn("Built already", self.run_("next")); self.run_("done", i, "stood at the gate and read it"); self.assertIn("Every card is closed", self.run_("next"))
+
     def test_a_match_is_played_to_the_end_and_drawn(self):
         self.run_("deal"); self.run_("check")  # checking in the middle must not spoil the match
         for _ in range(60):
-            if any(w in self.run_("day", "one more") for w in ("You win", "Ghost wins", "is over")): break
+            if any(w in self.run_(*self.turn()) for w in ("You win", "Ghost wins", "is over")): break
         else: self.fail("the match never ended")
         self.run_("page"); m = json.loads((self.d / "match.json").read_text()); self.assertEqual(m["beats"][-1]["k"], "over"); self.assertTrue(all(b["s"] < len(m["states"]) for b in m["beats"]))
 
     def test_ghost_plays_only_what_he_holds_and_can_pay_for(self):
         g = Path(self.t.name) / "g.py"; g.write_text("import sys; sys.stdin.read(); print('is that so?\\nPLAY: The Street, The Easy Test, Three Wishes')")
-        self.run_("deal"); self.assertIn("is that so?", self.run_("day", "hello", GHOST_CMD=f"{sys.executable} {g}")); talk = json.loads((self.d / "play/talk.json").read_text()); self.assertLessEqual(set(talk[1]["played"]), {"street"})
+        self.run_("deal"); self.assertIn("is that so?", self.run_("day", "hello", "sign", GHOST_CMD=f"{sys.executable} {g}")); talk = json.loads((self.d / "play/talk.json").read_text()); self.assertLessEqual(set(talk[1]["played"]), {"street"})
 
     def test_a_silent_ghost_costs_no_day(self):
-        self.run_("deal"); before = (self.d / "play/state.json").read_text(); self.assertIn("nothing was kept", self.run_("day", "hello", code=1, GHOST_CMD="false")); self.assertEqual(before, (self.d / "play/state.json").read_text())
+        self.run_("deal"); before = (self.d / "play/state.json").read_text(); self.assertIn("nothing was kept", self.run_("day", "hello", "sign", code=1, GHOST_CMD="false")); self.assertEqual(before, (self.d / "play/state.json").read_text())
 
     def test_a_doubt_changes_the_fix(self):
         self.run_("doubt", "sign", "and at night?", "it is dark by six", "Hang a lamp over it."); c = json.loads((self.d / "deck.json").read_text())["improve"][0]; self.assertTrue(c["fix"].endswith("Hang a lamp over it.")); self.assertEqual(c["ghost"][0][0], "and at night?")

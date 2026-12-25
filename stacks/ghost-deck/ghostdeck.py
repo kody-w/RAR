@@ -5,15 +5,16 @@
   ghostdeck.py build DECK ["your words"]   the Deck Builder: answer one question at a time, and it writes your deck
   ghostdeck.py fair DECK               is it standard play (PLAY.md)? Thousands of matches, about 10 seconds
   ghostdeck.py attack DECK             Ghost doubts every open card once, in one go. This is the part that matters
-  ghostdeck.py deal DECK               start a match, if somebody would like to play or watch
+  ghostdeck.py deal DECK [CARD ...]    start a match. The cards you name are among the six you play for
   ghostdeck.py table DECK              table.json, for play.html: play it by tapping, or watch
   ghostdeck.py versus DECK OTHER       two decks against each other, in two legs
-  ghostdeck.py day DECK "your words"   play a round. Ghost doubts your fixes and plays his cards
+  ghostdeck.py day DECK "your words" [CARD]   play a round on the card you are really working on. Only that one can be answered
   ghostdeck.py doubt DECK CARD "what Ghost asked" "what you found" ["what changes in the fix"] ["the better test"]
   ghostdeck.py used DECK HAND-CARD yes|no   did it help in real work? After ten times its strength follows the record
   ghostdeck.py next DECK               the next card to build, with everything a fresh AI needs to know
   ghostdeck.py red DECK CARD -- command              run the card's test before the change. It must fail
   ghostdeck.py done DECK CARD "proof" [-- command]   close a card. The command that was red must pass now
+  ghostdeck.py built DECK CARD "what was built"   made, and nobody has looked at it yet. It is still open, and half as heavy
   ghostdeck.py add DECK '{"id": ..., "name": ..., ...}'   one more card, checked before it is kept
   ghostdeck.py clear DECK CARD "what you ran and saw"   in a bug hunt: this suspect did not do it
   ghostdeck.py slip DECK ID "Name" "what goes wrong" "what really happened" [effect]   a new mistake card
@@ -82,9 +83,9 @@ def hand(k):
     """Forty cards. A card of the deck's own takes over the numbers of the starter card it names, so no deck gets stronger by wishing."""
     own = {c["in"]: c for c in k.get("hand") or []}
     return [{**c, **({q: own[c["id"]][q] for q in ("id", "name", "what", "mark", "play", "record") if own[c["id"]].get(q)} | {"base": False, "slot": c["id"]} if c["id"] in own else {})} for c in HELP]
-def table_for(k):
+def table_for(k, first=()):
     """What is on the table in one match (PLAY.md): at most six open things, five parts and sixteen mistakes. The deck's own mistakes push out Ghost's basics."""
-    todo = [c for c in k["improve"] if not c.get("done") and not c.get("cleared")] or list(k["improve"]); pick, mist = [], {g["id"]: g for g in GHOST}
+    todo = [c for c in k["improve"] if not c.get("done") and not c.get("cleared")] or list(k["improve"]); pick, mist = [c for i in first for c in todo if c["id"] == i][:6], {g["id"]: g for g in GHOST}; todo = [c for c in todo if c not in pick]
     while todo and len(pick) < 6: c = min(todo, key=lambda c: (sum(x["part"] == c["part"] for x in pick), -c.get("harm", 2))); todo.remove(c); pick.append(c)
     for m in k["mistakes"][-len(GHOST):]:
         near = min((g for g in mist.values() if g.get("base")), key=lambda g: abs(g["size"] - size(m))); mist[near["id"]] = {**near, **{q: m[q] for q in ("id", "name", "what", "seen", "effect")}, "mark": m.get("mark", "💥"), "base": False, "size": size(m), "weight": near["weight"], "real": m.get("real")}
@@ -92,9 +93,10 @@ def table_for(k):
 def size(c, was=3):
     """A card's number, from what was counted: 1 of anything is 3, and each doubling is one more. Without a count it is a guess, and the card says so."""
     r = c.get("real"); return max(1, min(8, 3 + round(math.log2(float(r["n"]))))) if r else int(c.get("size", was))
+def pile(k): return f"In the real work: {sum(1 for c in k['improve'] if c.get('done'))} closed, {sum(1 for c in k['improve'] if c.get('built') and not c.get('done'))} built and not looked at, of {len(k['improve'])}. A match closes nothing."
 def fact(c): r = c.get("real"); return f"Counted: {r['n']:g} {r['unit']}." if r else "Its number is a guess so far."
-def cards(k):
-    mine = hand(k); C = {c["id"]: dict(c) for c in mine}; pick, parts, mist = table_for(k); heavy = [4 + size(c) for c in pick]
+def cards(k, first=()):
+    mine = hand(k); C = {c["id"]: dict(c) for c in mine}; pick, parts, mist = table_for(k, first); heavy = [(4 + size(c)) / (2 if c.get("built") else 1) for c in pick]
     for c, w in zip(pick, heavy): s = size(c); C[c["id"]] = {"id": c["id"], "kind": "need", "name": c["name"], "mark": c.get("mark", "🔧"), "cost": s, "weight": max(1, round(108 * w / sum(heavy))), "drain": 1, "what": c["wrong"], "fact": fact(c)}
     for c in parts: s = size(c); C[c["id"]] = {"id": c["id"], "kind": "variant", "name": c["name"], "mark": c.get("mark", "🧩"), "cost": s, "weight": round((3 + s) * 2 / 3), "drain": 1 + s // 3, "what": c["what"]}
     for c in mist: C[c["id"]] = {"id": c["id"], "kind": "pitfall", "name": c["name"], "mark": c["mark"], "cost": c["size"], "weight": c["weight"], "drain": c["drain"], "what": c["what"], "seen": c["seen"], "fact": fact(c)}
@@ -102,8 +104,8 @@ def cards(k):
     C["build"] = {"id": "build", "kind": "build", "name": k["title"], "mark": k.get("mark", "🏁"), "cost": 5, "native": [], "hard": [], "what": k.get("about", "")}
     return {"play": 1, "style": k.get("style", "everyday"), "cards": C, "index": {p["id"]: {c["id"]: 1 for c in pick if c["part"] == p["id"]} for p in parts}, "fx": {c["id"]: [c["effect"], EFFECT[c["effect"]]] for c in mist}, "asks": [c["id"] for c in pick] + ["final"], "days": 17,
             "you": {"build": "build", "cards": {c["id"]: c["copies"] for c in mine}}, "foe": {"cards": {c["id"]: 1 for c in parts + mist}}}
-def fair(d):
-    p = d / "play"; p.mkdir(exist_ok=True); D = cards(read(d)); put(p / "tune.json", D); D = node("tune", p / "tune.json"); (p / "tune.json").unlink(); return D, D["wins"]
+def fair(d, first=(), *how):
+    p = d / "play"; p.mkdir(exist_ok=True); D = cards(read(d), first); put(p / "tune.json", D); D = node("tune", p / "tune.json", *how); (p / "tune.json").unlink(); return D, D["wins"]
 RULES = """You are Ghost: playful, a little spooky, short, never cruel. Lower case. You play a card game against somebody who wants to make their project better.
 You hold the parts nobody has cleared up and the mistakes that really happened. Your job is to doubt. When they name a fix, look for the hole: what could still go wrong, what they have not looked at, how their test could pass while the thing is still broken. If a fix or an answer is good, admit it. Do not repeat a question that was answered. Never make up facts about the project: you only know what is written here.
 Answer with two or three short sentences to them. Then a last line that starts with PLAY: and names the cards you put down, separated by commas, or PLAY: nothing."""
@@ -183,7 +185,10 @@ def main(a):
         k.setdefault("lock", []).append({"on": date.today().isoformat(), "why": " ".join(a[2:]).strip(), "cards": locked(k)}); put(d / "deck.json", k); print(f"Locked: {n} cards. Whoever changes what they say has to give a reason, and it stays in the deck."); return 0
     if do == "fair":
         D, _ = fair(d); f = p / "fair.json"; put(f, D); r = subprocess.run(["node", str(H / "check.js"), str(f)]); f.unlink(); return r.returncode
-    if do == "deal": D, w = fair(d); put(p / "cards.json", D); put(p / "state.json", {"seed": secrets.randbelow(2**31), "moves": []}); put(p / "talk.json", []); print(f"Dealt: forty cards each, first to six. You play {STYLES[D['style']]}. A plain player wins about {w:.0%}."); return 0
+    if do == "deal":
+        no = [i for i in a[2:] if i not in {c["id"] for c in k["improve"] if not c.get("done") and not c.get("cleared")}]
+        if no: print("Not an open card: " + ", ".join(no)); return 1
+        D, w = fair(d, a[2:], "aim"); put(p / "cards.json", D); put(p / "state.json", {"seed": secrets.randbelow(2**31), "moves": []}); put(p / "talk.json", []); print(f"Dealt: forty cards each, first to six. You play {STYLES[D['style']]}. A plain player wins about {w:.0%}.\nYou play for: " + ", ".join(f"{D['cards'][i]['name']} ({i})" for i in D["things"] if i in {c["id"] for c in k["improve"]}) + ". The last one opens when these are answered."); return 0
     if do == "table":
         D, _ = fair(d); (d / "table.json").write_text(json.dumps({**D, "title": k["title"]}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8"); print(f"The table is in {d.name}/table.json. Open play.html?deck={d.name} to play or to watch."); return 0
     if do == "versus":
@@ -205,10 +210,10 @@ def main(a):
         c["ghost"] = (c.get("ghost") or []) + [[a[3], a[4]]]; c["fix"] += " " + a[5] if len(a) > 5 and a[5].strip() else ""; c["test"] = a[6] if len(a) > 6 and a[6].strip() else c["test"]; put(d / "deck.json", k); print("Kept on the card."); return 0
     if do == "attack": return attack(d, k)
     if do == "next":
-        todo = [c for c in k["improve"] if not c.get("done") and not c.get("cleared")]; order = [g["id"] for g in k.get("groups", [])]; todo.sort(key=lambda c: (order.index(c["who"]) if c["who"] in order else 99, -c.get("harm", 2), int(c.get("size", 3))))
+        todo = [c for c in k["improve"] if not c.get("done") and not c.get("cleared")]; order = [g["id"] for g in k.get("groups", [])]; todo.sort(key=lambda c: (bool(c.get("built")), order.index(c["who"]) if c["who"] in order else 99, -c.get("harm", 2), int(c.get("size", 3))))
         if not todo: print("Every card is closed."); return 0
         c = todo[0]; g = next((g for g in k.get("groups", []) if g["id"] == c["who"]), {"name": c["who"], "line": ""})
-        print(f"{len(k['improve']) - len(todo)} of {len(k['improve'])} closed.\nNEXT: {c['name']} ({c['id']}), {g['name']}. {g['line']}\nWrong: {c['wrong']}\nWhy: {c['better']}\nFix: {c['fix']}\nPlace: {c['place']}\nDone when: {c['test']}" + "".join(f"\nGhost asked: {q} Found: {x}" for q, x in c.get("ghost") or []) + (f"\nIts test, seen failing: {c['red']['run']}" if c.get("red") else "") + "".join(f"\nWork in: {(d / w).resolve()}" for w in [(c.get("red") or next((x["red"] for x in k["improve"] if x.get("red")), {})).get("in") or k.get("project")] if w) + "\nKeep in mind, this happened: " + " ".join(f"{m['name']}: {m['seen']}" for m in k["mistakes"]) + ("\nLeave alone: " + " ".join(k["left_out"]) if k.get("left_out") else "")); return 0
+        print(f"{len(k['improve']) - len(todo)} of {len(k['improve'])} closed.\nNEXT: {c['name']} ({c['id']}), {g['name']}. {g['line']}" + (f"\nBuilt already, on {c['built']['on']}: {c['built']['what']} Look at it, then close it with done." if c.get("built") else "") + f"\nWrong: {c['wrong']}\nWhy: {c['better']}\nFix: {c['fix']}\nPlace: {c['place']}\nDone when: {c['test']}" + "".join(f"\nGhost asked: {q} Found: {x}" for q, x in c.get("ghost") or []) + (f"\nIts test, seen failing: {c['red']['run']}" if c.get("red") else "") + "".join(f"\nWork in: {(d / w).resolve()}" for w in [(c.get("red") or next((x["red"] for x in k["improve"] if x.get("red")), {})).get("in") or k.get("project")] if w) + "\nKeep in mind, this happened: " + " ".join(f"{m['name']}: {m['seen']}" for m in k["mistakes"]) + ("\nLeave alone: " + " ".join(k["left_out"]) if k.get("left_out") else "")); return 0
     if do == "red":
         c = next((c for c in k["improve"] if len(a) > 2 and c["id"] == a[2]), None); cmd = a[a.index("--") + 1:] if "--" in a else []
         if not c or not cmd: print("red DECK CARD -- the test command"); return 1
@@ -223,6 +228,10 @@ def main(a):
             r = subprocess.run(cmd, capture_output=True, text=True, timeout=1800, cwd=d / c["red"]["in"])
             if r.returncode: print(f"Still open: the command failed ({r.returncode}).\n" + (r.stdout + r.stderr)[-600:]); return 1
         c["done"] = {"proof": b[3].strip(), "ran": shlex.join(cmd) if cmd else "", "on": date.today().isoformat()}; put(d / "deck.json", k); print(f"Closed. {sum(1 for x in k['improve'] if not x.get('done') and not x.get('cleared'))} left."); return 0
+    if do == "built":
+        c = next((c for c in k["improve"] if len(a) > 2 and c["id"] == a[2] and not c.get("done") and not c.get("cleared")), None)
+        if not c or len(a) < 4 or len(a[3].strip()) < 12: print("built DECK CARD and what was built, for an open card."); return 1
+        c["built"] = {"what": a[3].strip(), "on": date.today().isoformat()}; put(d / "deck.json", k); print("Kept as built. It stays open until somebody has looked at it. " + pile(k)); return 0
     if do == "add":
         try: c = json.loads(a[2])
         except (IndexError, ValueError): print("add DECK and one card as JSON"); return 1
@@ -244,7 +253,11 @@ def main(a):
     if not (p / "state.json").exists(): print("Deal first."); return 1
     D = json.loads((p / "cards.json").read_text(encoding="utf-8")); talk = json.loads((p / "talk.json").read_text(encoding="utf-8")); nm = lambda i: D["cards"][i]["name"]
     if do == "day":
-        words = a[2] if len(a) > 2 else ""; before = (p / "state.json").read_text(); r = node(p, "day"); now = r["now"]; ev = [e for s in r["new"] for e in s["events"]]
+        words = a[2] if len(a) > 2 else ""; before = (p / "state.json").read_text(); was = node(p)["now"]; left = {i: (n, wall) for i, n, shut, _, wall in was["asks"] if not shut}
+        aim = a[3] if len(a) > 3 else next((m["day"] for m in reversed(json.loads(before)["moves"]) if isinstance(m, dict) and m.get("day")), "")
+        if len(left) == 1: aim = next(iter(left))   # only the last one is left
+        if not was["over"] and (aim not in left or aim == "final" and len(left) > 1): print("Which card are you really working on? Say it after your words. Open: " + ", ".join(f"{nm(i)} ({i})" for i in left if i != "final")); return 1
+        r = node(p, "day", aim); now = r["now"]; ev = [e for s in r["new"] for e in s["events"]]
         if not r["new"] and now["over"]: print("The match is over."); return 0
         talk.append({"who": "You", "day": now["d"], "text": words})
         if not now["over"]:
@@ -252,7 +265,7 @@ def main(a):
             except BaseException: put(p / "state.json", before); raise
             r2 = node(p, "end", *([json.dumps(picks)] if picks is not None else [])); played = [e["card"] for s in r2["new"] for e in s["events"] if e["t"] == "foe"]; talk.append({"who": "Ghost", "day": now["d"], "text": said, "played": played}); now = r2["now"]
             print("GHOST: " + (said or "(says nothing)") + "\nPLAYS: " + (", ".join(map(nm, played)) or "nothing"))
-        put(p / "talk.json", talk); print("YOU: " + ("; ".join(nm(e["card"]) + (" has an answer" if e["t"] == "answered" else " is cleared") for e in ev if e["t"] in ("answered", "read")) or "prepared") + f"\nRound {now['d']}: you {now['me']}, Ghost {6 - now['t']}, first to six. " + (("You win. " if now["over"]["won"] else "Ghost wins. ") + now["over"]["why"] + " Nothing is built yet." if now["over"] else "")); return 0
+        put(p / "talk.json", talk); print("YOU: " + ("; ".join(nm(e["card"]) + (" has an answer" if e["t"] == "answered" else " is cleared") for e in ev if e["t"] in ("answered", "read")) or "prepared") + (lambda n, w: "" if not n else f"\n{nm(aim)}: {n} to go." + (f" First clear up {nm(w)}." if w else "") + "".join(f" Done when: {c['test']}" for c in k["improve"] if c["id"] == aim))(*next(((n, w) for i, n, shut, _, w in now["asks"] if i == aim and not shut), (0, None))) + f"\nRound {now['d']}: you {now['me']}, Ghost {6 - now['t']}, first to six. " + (("You win. " if now["over"]["won"] else "Ghost wins. ") + now["over"]["why"] + " " + pile(k) if now["over"] else "")); return 0
     if D.get("play") != 2: print("This match was dealt under the older rules. Deal again to play on."); return 1
     if do == "page": return page(d, k, D, talk, node(p, "shots"))
     print(__doc__); return 1

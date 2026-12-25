@@ -119,9 +119,9 @@ tools and people of this project in the starter cards' places. `ghostdeck.py fai
 For a **product deck**, the hand is what is locked about the product, `improve` is only promises that aren't true yet, and `left_out` is what it will never be.
 See `decks/openrappter/`. Before building anything new, name the locked card it makes truer. `ghostdeck.py whole DECK` puts all of it in one card.
 
-**The game** is the same doubting, one round at a time, first to six ([PLAY.md](PLAY.md)). After real work, `used DECK HAND-CARD yes|no` keeps whether a tool helped, and its strength follows. It is played with cards on a table: `deal DECK`, `day DECK "your words"` until it
-ends, then `page DECK` and `match.html` to watch it. The game decides which card is played, so an answered card means only
-that it has an answer. Winning proves nothing about the project.
+**The game** is the same doubting, one round at a time, first to six ([PLAY.md](PLAY.md)). After real work, `used DECK HAND-CARD yes|no` keeps whether a tool helped, and its strength follows. It is played with cards on a table: `deal DECK YOUR-CARD`, `day DECK "your words" YOUR-CARD` until it
+ends (name the card you are really working on: only that one can be answered), then `page DECK` and `match.html` to watch it. An answered card means only that it has an answer in the game.
+Winning proves nothing about the project. When you have made something, `built DECK CARD "what"` keeps it open until somebody has looked at it.
 
 ## 3. Show the person
 

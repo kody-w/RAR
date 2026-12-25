@@ -74,6 +74,10 @@ against yours. `play.html` is the table: tap to play, or watch.
 ## What a match is worth
 - A match finds questions. **Winning closes nothing.** A thing to improve closes only with its test seen failing, then
   passing.
+- **At the keyboard you name the card you are really working on**, and only that one can be answered that round
+  (`ghostdeck.py day DECK "your words" CARD`). `deal DECK CARD ...` puts your cards among the six. A match dealt this way is tuned for
+  somebody who stays on one card. When nothing is answered, he tells how much is left, and what would prove it.
+- **Built is not done.** `ghostdeck.py built DECK CARD "what was built"` keeps it open until somebody has looked at it. It is half as heavy.
 - Playing a card with a command does not run it. Running it is real work, and is written down.
 - Ghost doubts, and admits a good answer. Ghost never makes up facts.
 - Lore, jokes and pictures are free. Costs, numbers and mistakes are not.
