@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-25T23:08:05Z",
+  "generated_at": "2026-12-25T23:55:11Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27202,7 +27202,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27213,11 +27213,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "a960e03da79ed3c9c8bca6cd7954b924360c297e1b81845e0a1d431fd95631a4",
+          "sha256": "af5c02ffd081cb1149c3f629b26134cc410c3ff9c78e96d844979bfddb971b25",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "9a7972a8d947a734757e986fffe164cb6d437a5f6042ffd9e0cd5856943f2c57",
+          "sha256": "efe764858d054bf64052ceadc458dd21bd87b67989f529f3de6be56488082bf7",
           "verified": true
         },
         "check.js": {
@@ -27485,7 +27485,7 @@
           "verified": true
         },
         "play.html": {
-          "sha256": "0189e04d6c25696e59b4b7d6e3949f43db7b6c74b511268508ed88e2270f42d3",
+          "sha256": "df05cce7838cc22c030ce2072016caccc420e6af9bd915c6c921635d790e3dd6",
           "verified": true
         },
         "product.html": {
@@ -27550,6 +27550,66 @@
         },
         "decks/muse-rival/table.json": {
           "sha256": "2178bbeefc0293cea09357c04115b103bc4d4191cb59828760d2be3adaaf8bf8",
+          "verified": true
+        },
+        "decks/emergence/deck.json": {
+          "sha256": "b576168935753bf3ae1e542f34015779077a377c9170d6cef1cf98e44836508c",
+          "verified": true
+        },
+        "decks/emergence/match.json": {
+          "sha256": "60abfc46659ef984bcaeb246a7d16d0564810cf09528c5ad749c308f441fa91b",
+          "verified": true
+        },
+        "decks/emergence/table.json": {
+          "sha256": "0e2fd2e2ede822fffd1067db15fda455e0b54fef949adaeb6bbf15fbba57d5e9",
+          "verified": true
+        },
+        "decks/smallville-rival/rival.json": {
+          "sha256": "9c6484d25ce817abc4655bfa7f078017f7f49d8d4b148f07f61ca869d7af7c87",
+          "verified": true
+        },
+        "decks/smallville-rival/match.json": {
+          "sha256": "ac27ecf0bd9bf35e6e07446e0c4201b805ff50ab2c8c8f52dba4d3d6bdf3eafb",
+          "verified": true
+        },
+        "decks/smallville-rival/table.json": {
+          "sha256": "f2ac0c64d7fd74b28694c4a76280504666e60bfeac461a27422cce063dfa6ff9",
+          "verified": true
+        },
+        "decks/project-sid-rival/rival.json": {
+          "sha256": "4e755ecc827c0b5f05fa634a60f1e1d67cea6e34598d93f48e56311482f9f3eb",
+          "verified": true
+        },
+        "decks/project-sid-rival/match.json": {
+          "sha256": "6f65cb4072d7c7e543c093ec82738f76e127d030c7c46e4cb1b2575f17f48fa7",
+          "verified": true
+        },
+        "decks/project-sid-rival/table.json": {
+          "sha256": "94f2610dadb03701273702f6e74ecdd2969ca8b4ebf37212bb142580e655dda6",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/rival.json": {
+          "sha256": "5b53400ea4411c4f1ceaaef41157b7e05086b105f7a367635587d40f64a7a127",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/match.json": {
+          "sha256": "c31d404a3be1382ff1bf010bc7a3e393c084c437934812dc439392d961df8b5a",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/table.json": {
+          "sha256": "2fe99b5e1854b18e687a0a26a2dfb81a6100e048e47b35a762c3188944c915f1",
+          "verified": true
+        },
+        "decks/ant-trail-rival/rival.json": {
+          "sha256": "d042965a81e25128bd1fada727eb365d1a167c118210fab4206633c72a2451d4",
+          "verified": true
+        },
+        "decks/ant-trail-rival/match.json": {
+          "sha256": "601cbd700f9f3bd59451bc47f08ee36a0db2c41acedef0ef0fa025e955ba16fb",
+          "verified": true
+        },
+        "decks/ant-trail-rival/table.json": {
+          "sha256": "8daf513f8bd8a1efcc4405c4ded14ebc37604a281f1850deb9ad7e7e737291af",
           "verified": true
         }
       },
