@@ -1,7 +1,7 @@
 {
   "schema": "rar-plugin/1.0",
   "name": "deck-builder",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "source": "https://github.com/kody-w/RAR/tree/main/stacks/deck-builder",
   "agents": {
     "deck_builder_agent.py": "98cc4061affc0da3b94284a015fff54950f13f8b2f58c4d44e288ced9de9aaa0"
