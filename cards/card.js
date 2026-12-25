@@ -354,12 +354,23 @@ var RarCard = (function () {
     return Object.keys(card.files).filter(function (p) { return /\.(py|md)$/.test(p); })
       .sort(function (a, b) { var x = hex(utf8(a)), y = hex(utf8(b)); return x < y ? -1 : x > y ? 1 : 0; });
   }
+  // The pictures a made card shows in its text: the fingerprinted files themselves (rar_card.card_pictures, the same).
+  var PICTURES = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp" }, PICTURE_MAX = 400000;
+  function cardPictures(card, files) {
+    if (card.kind !== "made") return [];
+    return Object.keys(card.files).filter(function (p) { var m = /\.([^.]*)$/.exec(p); return m && Object.prototype.hasOwnProperty.call(PICTURES, m[1]) && files[p].length <= PICTURE_MAX; })
+      .sort(function (a, b) { var x = hex(utf8(a)), y = hex(utf8(b)); return x < y ? -1 : x > y ? 1 : 0; })
+      .map(function (p) {
+        return "<" + 'img data-file="' + textEsc(p) + '" data-sha256="' + card.files[p] + '" alt="' + textEsc(p) + '" src="data:' +
+          PICTURES[/\.([^.]*)$/.exec(p)[1]] + ";base64," + b64(files[p]) + '">';
+      });
+  }
   function cardText(card, files, f) {
-    var out = ["<" + 'section id="rar-card-text" aria-label="This card as text">', "<h2>" + textEsc(card.title) + "</h2>",
+    var out = ["<" + 'section id="rar-card-text" aria-label="This card as text">', "<h2>" + textEsc(card.title) + "</h2>"].concat(cardPictures(card, files), [
                '<pre class="robot">' + textEsc(asciiRobot(card.name || card.title).map(function (l) { return l.replace(/\s+$/, ""); }).join("\n")) + "</pre>",
                "<pre>" + textEsc(asciiCard(card, f)) + "</pre>",
                "<p>Below is every file this card carries that reads as text, exactly as it runs. Each one is checked against " +
-               "the card's own sha256 fingerprint, and a card file whose text and code differ is refused.</p>"];
+               "the card's own sha256 fingerprint, and a card file whose text and code differ is refused.</p>"]);
     textPaths(card).forEach(function (p) {
       out.push("<h3>" + textEsc(p) + "</h3>");
       out.push('<pre data-file="' + textEsc(p) + '" data-sha256="' + card.files[p] + '">' + textEsc(utf8dec(files[p])) + "</pre>");

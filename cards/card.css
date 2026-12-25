@@ -202,5 +202,6 @@
   /* a card file shows itself as text below the card (CARDS.md §7.2): readable with no script, by people and AIs */
   #rar-card-text { max-width: 760px; margin: 28px auto 40px; padding: 0 16px; color: #8b949e; font: 12px/1.5 -apple-system, system-ui, sans-serif; }
   #rar-card-text h2, #rar-card-text h3 { color: #c9d1d9; font-size: 13px; margin: 16px 0 6px; }
+  #rar-card-text img { display: block; max-width: 100%; margin: 0 0 12px; border-radius: 6px; }
   #rar-card-text pre { margin: 0; padding: 10px 12px; max-height: 360px; overflow: auto; background: #0d1117; border: 1px solid #30363d;
     border-radius: 6px; color: #c9d1d9; font: 11px/1.45 ui-monospace, Menlo, monospace; white-space: pre-wrap; word-break: break-word; }

@@ -106,7 +106,7 @@ jobs:
       - name: Card tests
         run: |
           node --version
-          pytest tests/test_rar_card.py -v --tb=short
+          pytest tests/test_rar_card.py tests/test_kept_decks.py -v --tb=short
 
   # ─── PUBLISHED CLAIMS (reporting + the release path) ───────────
   # Everything RAR asserts in public: the per-agent numbers, and the release
