@@ -2,24 +2,24 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 9190,
-      "sha256": "0b3dd1f3bc7b137a86caf62d4a4a18f7f29966e547684c8e3bd41d404568dc66"
+      "size": 11262,
+      "sha256": "f2b03b14f103e043b33170d12126700f27d106bff9fb92d5939244a24caa6902"
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 3633,
-      "sha256": "04d4878be697ab5bd8b20dff65968b8af983cb1c251b92532b7090f3f63e8526"
+      "size": 4345,
+      "sha256": "53d5b691204cc7279b668fd178f73b75b276758d7cb9a6bebb8b78ab84a51dab"
     },
     "ghostdeck.py": {
-      "purpose": "The commands: check, attack, doubt, next, red, done, slip, press, and the game.",
-      "size": 23999,
-      "sha256": "20933189e3ca70c53846853f1fbe133cc1148ca91141a6fa76bd1d2c88742d6b"
+      "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
+      "size": 25803,
+      "sha256": "46316521aa0b127d9f0f1de2f3e6df1eb87c89340c1c0e701bed3a052a198c86"
     },
     "engine.js": {
       "purpose": "The rules of the game.",
@@ -38,8 +38,8 @@
     },
     "match.html": {
       "purpose": "The page that shows a match and the list it left.",
-      "size": 26374,
-      "sha256": "ef10a940ee2fd3d6100a9dd1a8430da3faf1336b9449d6ff290156cfa17e58ba"
+      "size": 26527,
+      "sha256": "67692b6dd9b12d6229259d6f6ed2d80088de78f1c34a1974a34aa958420e8946"
     },
     "decks/lemonade-stand/deck.json": {
       "purpose": "An invented starter deck.",
@@ -51,10 +51,75 @@
       "size": 29953,
       "sha256": "e3b874b93757fa3ff28111f0e93bc2f25ad10526294444af0448120619d80801"
     },
+    "decks/flatmates-ledger/deck.json": {
+      "purpose": "Part of a finished example deck: a tool made better.",
+      "size": 15846,
+      "sha256": "dc7cdf77a270e787b5b7bcb276d6e070889d096b02bdcd86a3395ed8f39e815c"
+    },
+    "decks/flatmates-ledger/match.json": {
+      "purpose": "Part of a finished example deck: a tool made better.",
+      "size": 48222,
+      "sha256": "6c7c9fca468386678a80f514dc4541cc133dfb7be1508b96263b572a60883950"
+    },
+    "decks/flatmates-ledger/before/ledger.py": {
+      "purpose": "Part of a finished example deck: a tool made better.",
+      "size": 1039,
+      "sha256": "cef512aefe35fadb59581af09f578e964c48db6ca2f23b95e67b3052892349de"
+    },
+    "decks/flatmates-ledger/before/NOTES.md": {
+      "purpose": "Part of a finished example deck: a tool made better.",
+      "size": 343,
+      "sha256": "6f71faa2413ac7986532fc37d9eb581f40b0fcee6078d21e963f6b4b822a6a74"
+    },
+    "decks/flatmates-ledger/after/ledger.py": {
+      "purpose": "Part of a finished example deck: a tool made better.",
+      "size": 4202,
+      "sha256": "47fdf98429b24073bcf75eb93616a51f84213f71e88e1b3c4bf355dfb168d9d2"
+    },
+    "decks/flatmates-ledger/after/test_ledger.py": {
+      "purpose": "Part of a finished example deck: a tool made better.",
+      "size": 5051,
+      "sha256": "eec09c99e98c7800ea33141b7431e762cf43b2c300ce7c46c3959b734ca77e50"
+    },
+    "decks/missing-order/deck.json": {
+      "purpose": "Part of a finished example deck: a bug hunt.",
+      "size": 9220,
+      "sha256": "5ac6954ca91a22aaaafdc287a0f8cac7b8ef9e5cc0a215229d5030892315c340"
+    },
+    "decks/missing-order/match.json": {
+      "purpose": "Part of a finished example deck: a bug hunt.",
+      "size": 31745,
+      "sha256": "547ac9bdaec276925042c40e334861f1f652155e6a53d86b11f9a7579d3798f8"
+    },
+    "decks/missing-order/clues.py": {
+      "purpose": "Part of a finished example deck: a bug hunt.",
+      "size": 2554,
+      "sha256": "5f5b5757a99ed0cdc8ef3858af108b6b5f4a39335d1e8205b35593aedb122b97"
+    },
+    "decks/missing-order/before/orders.py": {
+      "purpose": "Part of a finished example deck: a bug hunt.",
+      "size": 2091,
+      "sha256": "fed82bfb61e9f26d4130f939f893376f119b68a791262104f99692bbb4eb663e"
+    },
+    "decks/missing-order/before/NOTES.md": {
+      "purpose": "Part of a finished example deck: a bug hunt.",
+      "size": 601,
+      "sha256": "977fec5c0d924001e03ac945df067bade3c5a9922c19d1ca65eb5b9d4f64ef63"
+    },
+    "decks/missing-order/after/orders.py": {
+      "purpose": "Part of a finished example deck: a bug hunt.",
+      "size": 2175,
+      "sha256": "2c32721b9d3c746fb508547753d10870869537ffae81c4c9a33de75c5e01bf17"
+    },
+    "decks/missing-order/after/test_orders.py": {
+      "purpose": "Part of a finished example deck: a bug hunt.",
+      "size": 1607,
+      "sha256": "a1960adde619244256a859193ca9ac17a268a3aa25ee2d21df53e65ce99f41df"
+    },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 5898,
-      "sha256": "28d1a9c170ffa79c37d0ec9698a088331ec0a83bd0af2568129b75ce54d57c6d"
+      "size": 8295,
+      "sha256": "1d55d5e2b3f452324e767e977711caa4f3b162ee469269db68b540dc53995c0d"
     }
   },
   "capabilities": [

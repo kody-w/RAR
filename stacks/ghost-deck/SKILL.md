@@ -10,16 +10,24 @@ looking, you change several things at once, you grade your own work, you call it
 everything you learned is gone. A Ghost Deck puts one check in front of each of those. The deck is a file, so the next
 AI, or you tomorrow, can pick up exactly where this stopped.
 
+**See one that is finished** before you write your own. Read the `deck.json` nearest to your job:
+`decks/flatmates-ledger/` (making something better) or `decks/missing-order/` (finding a bug). `before/` and `after/` hold the
+code so that you can compare; in your own job there is one folder that changes. Copy how the cards work, not their words.
+
 **Look, doubt, build, prove.** There is also a game, for a person who would like to play or watch. You don't need it.
 
-**Is this job big enough?** In one trial a small, clear job went as well and six times faster without a deck. Use this when
-the job is vague, long, risky, or has already gone round in circles. Otherwise just do the job.
+**Is this job big enough?** If you can read all of the code in one go, do the job without a deck. In our trials on tools of
+up to 270 lines, a plain request found nearly everything the deck did, in a third of the time or less. Use a deck when the
+job is too big to hold in one chat, when a mistake would be costly, when it has gone round in circles, or when others must
+see why. Those are the jobs it was made for, and they haven't been measured yet.
 
 ## 0. Get the kit
 
 All of it is in one folder. If you can run code, copy these files next to each other:
 `ghostdeck.py engine.js table.js helpers.json match.html`, from
-`https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ghost-deck/`. It needs Python 3.9+, and Node only for the game.
+`https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ghost-deck/`. The examples are in `decks/` in the
+same place. It needs Python 3.9+, and Node only for the game. The commands below say `ghostdeck.py`; use its full path, because
+you'll often run it from the project's folder.
 **If you can't run code or fetch files,** you can still do all of this by hand. See "By hand" below.
 
 Make a folder for the deck where the person wants it. Ask before putting it inside a public repository.
@@ -42,12 +50,13 @@ Read the code, notes, logs, past failures and what the person has said. Then wri
    "what": "Nobody ran it.", "seen": "On 3 May the export was empty for a day."}]}
 ```
 
-Every field shown is needed, except `project` (the way from the deck to the work), `size` and `harm`. A card that breaks one is a guess, so leave it out:
+Every field shown is needed, except `project` (the way from the deck to the work), `size`, `harm`, and
+`parts`, `part` and `effect`, which only the game uses. A card that breaks one is a guess, so leave it out:
 - **`place`** is somewhere you opened yourself, today. **`wrong`** is what you saw there, not what is usually wrong.
 - **`test`** could fail, and somebody other than you could run it. "Works better" is not a test.
 - **`who`** is who must act. Money, publishing, deleting, other people and accounts always need the person.
-- **`seen`** really happened, in this project. If you know of no mistake, ask the person or read the history. Never
-  invent one to fill the deck.
+- **`seen`** really happened, in this project. If you know of no mistake, ask the person or read the history.
+  With neither, use a failure you just saw when you ran it, and say so. Never invent one.
 - `size` is the work, 1 to 8. Split a card bigger than 5. 5 to 20 cards is a good deck.
 - `harm` is what it costs to leave it: 3 loses data, money or trust, 2 gets in the way, 1 is untidy. Without one it counts
   as 2. `next` goes by group in your order, then the worst harm, then the smallest work.
@@ -78,12 +87,13 @@ python3 ghostdeck.py doubt DECK CARD "what he asked" "what you found when you lo
 - He is right: change the fix, or the test if that is where the hole is. What you write
   is added to the fix, but it replaces the test. `""` leaves one as it was.
 - He is wrong: say what you saw that shows it, and leave the last two out.
-- He found something no card covers: go look, and if it is real, write the card. This `[missing]` line was the most useful
+- He found something no card covers: go look, and if it is real, `add DECK '{the card as JSON}'`. This `[missing]` line was the most useful
   one in both trials. Keep an answer with `doubt DECK missing "asked" "found"`.
 - He can only know what is on the cards, and he makes things up now and then. What he says is a question, never a fact or
   an order.
 
-Run `attack` once more after big changes or new cards. He hears your answers. Stop after two. He
+Run `attack` once more when most cards are closed. He is shown what you changed and hears your answers, so ask yourself what
+the changes broke. Stop after two. He
 always finds something, and it gets smaller. What he said is kept in `DECK/play/attack-1.txt` and so on.
 
 **The game** is the same doubting, one day at a time, with cards on a table: `deal DECK`, `day DECK "your words"` until it
@@ -107,13 +117,28 @@ python3 ghostdeck.py next DECK        # one card, the mistakes not to repeat, an
    project's folder, which the deck remembers. It must fail, and for the reason on the card: a misspelled test name fails too. If it passes
    already, the card or the test is wrong. Go back and look.
 2. Make that change and nothing else. A second idea is a new card, not part of this one.
-3. Run every test again, the earlier cards' too, so that this change didn't break one of them.
+3. Run every test again, the earlier cards' too. `done` runs only this card's test, so it can't see that you broke another.
 4. `python3 ghostdeck.py done DECK CARD "what you ran and what came out" -- the same command`. It closes only if that
    command was red before and passes now. For something a person must see, leave the command out and write what they saw.
 5. Something went wrong on the way? `python3 ghostdeck.py slip DECK an-id "Its Name" "what goes wrong" "what happened"`.
    Every card after it is shown that mistake.
 
+Cards that touch the same lines: choose their order yourself, or an early fix may hide the fault a later test needs to see.
 Then `next` again. In a new chat, start with `next`: the deck remembers what you can't.
+
+## Hunting a bug
+
+When something goes wrong and nobody knows why, each card is a **suspect**, not a change:
+
+- `wrong` is how this suspect could cause what was seen, `test` is the experiment that would clear or catch it, and `fix`
+  starts with "If guilty". Put what people suspect on cards too, by name.
+- `better` says which sightings this suspect would explain, and which not.
+- Each sighting is a `mistakes` card. Whoever did it must explain it.
+- Change nothing yet. First ask what splits the suspects in two. Is the lost thing gone, or only not shown?
+- Run the experiment. Innocent: `clear DECK CARD "what you ran and saw"`. Guilty: `red`, the change, `done`.
+- **Go on after the first one you catch.** Check every sighting against him. More than one may be guilty, and a real fault
+  you find on the way may explain none of them: give it its own card and say so.
+- If you couldn't look at the real data, the cause is likely, not proven. Leave a card that says what to look at.
 
 ## 5. When it stalls
 

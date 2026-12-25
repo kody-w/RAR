@@ -1,0 +1,267 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "The Missing Order",
+ "mark": "🥖",
+ "by": "Claude",
+ "license": "MIT",
+ "project": "after",
+ "about": "A bug hunt. Sometimes an order is missing from the bakery's morning sheet. The bakery is invented; every experiment was really run. Each card is a suspect.",
+ "head": "Who took the missing order?",
+ "lead": "Each suspect was tested before anything was changed. python3 clues.py before repeats every experiment.",
+ "final": "Every Morning Explained",
+ "groups": [
+  {
+   "id": "suspect",
+   "name": "Suspects",
+   "line": "Cleared, or caught with a test that failed first."
+  },
+  {
+   "id": "found",
+   "name": "Found on the way",
+   "line": "Real faults, but no sighting needs them."
+  },
+  {
+   "id": "ask",
+   "name": "Needs a yes",
+   "line": "Only the bakery can say."
+  }
+ ],
+ "left_out": [
+  "The 18:00 rule itself. The bakery says it is right and must stay.",
+  "Changing anything before a suspect is caught."
+ ],
+ "parts": [
+  {
+   "id": "book",
+   "name": "The Book",
+   "mark": "📒",
+   "size": 3,
+   "what": "Orders saved in the file. Is the missing one in there?"
+  },
+  {
+   "id": "sheet",
+   "name": "The Sheet",
+   "mark": "📄",
+   "size": 3,
+   "what": "What is printed in the morning. Is the missing one in the book, but not here?"
+  }
+ ],
+ "improve": [
+  {
+   "id": "half-save",
+   "name": "The Half Save",
+   "mark": "💾",
+   "part": "book",
+   "who": "suspect",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Lena thinks the computer crashes while it saves, so the last order is lost.",
+   "better": "If guilty, orders are gone from the book, and all three mornings fit.",
+   "fix": "If guilty: save to a second file and swap it in.",
+   "test": "Stop a save halfway. If both orders are still in the book, he is cleared.",
+   "place": "before/orders.py, save()",
+   "ghost": [
+    [
+     "Was any missing order ever in the saved file?",
+     "The sightings don't say. That splits the suspects in two: lost from the book, or only from the sheet. It became the card Look In The Old Books."
+    ]
+   ],
+   "cleared": "A save stopped halfway left both orders in the book, because it writes a second file first."
+  },
+  {
+   "id": "late-rule",
+   "name": "The 18:00 Rule",
+   "mark": "🕕",
+   "part": "book",
+   "who": "suspect",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Tom thinks late orders are moved a day and forgotten.",
+   "better": "If guilty, the order is on the next day's sheet, and nobody looked there.",
+   "fix": "If guilty: show moved orders on the sheet. The rule stays.",
+   "test": "Take one order at 18:00 and one at 18:30 for tomorrow, and one late one for later. Each must be on exactly one sheet, and only the 18:30 one moved.",
+   "place": "before/orders.py, take()",
+   "ghost": [
+    [
+     "What about the edge of the rule?",
+     "17:59, 18:00 and 18:01 were right. Trying more times showed that 9:05 is moved too. That became the card Nine Comes After Eighteen."
+    ]
+   ],
+   "cleared": "The rule itself did what it says: 18:00 stays, 18:01 moves by one day and onto one sheet. The way it read the clock did not: see Nine Comes After Eighteen."
+  },
+  {
+   "id": "same-name",
+   "name": "The Same Name",
+   "mark": "👯",
+   "part": "sheet",
+   "who": "suspect",
+   "size": 2,
+   "harm": 3,
+   "wrong": "The sheet is built with one place for each name, so a second Ana Ruiz may push out the first.",
+   "better": "If guilty, both Anas are explained, but not Mr. Okafor.",
+   "fix": "If guilty: one line for each order, not for each name.",
+   "test": "Two orders for one name on one day: both in the book, both on the sheet.",
+   "place": "before/orders.py, bake()",
+   "ghost": [
+    [
+     "Is the name a key anywhere else?",
+     "No. Both orders are in the book. Only bake() uses the name as a key."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_orders.Case.test_same_name",
+    "in": "after"
+   },
+   "done": {
+    "proof": "Only bread was on the sheet before. Now cake and bread. Could explain 3 and 19 March",
+    "ran": "python3 -B -m unittest test_orders.Case.test_same_name",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "full-page",
+   "name": "The Full Page",
+   "mark": "📄",
+   "part": "sheet",
+   "who": "suspect",
+   "size": 1,
+   "harm": 3,
+   "wrong": "The sheet is cut at 20 lines, and nothing says so.",
+   "better": "If guilty, Mr. Okafor is explained, but neither Ana.",
+   "fix": "If guilty: print them all. The bakery says a second page is fine.",
+   "test": "23 callers for one day: 23 on the sheet.",
+   "place": "before/orders.py, sheet()",
+   "ghost": [
+    [
+     "Is 20 the only cut?",
+     "Yes: 23 in the book, 20 on the sheet, and nothing else in the file cuts a list."
+    ]
+   ],
+   "red": {
+    "run": "python3 -B -m unittest test_orders.Case.test_full_page",
+    "in": "after"
+   },
+   "done": {
+    "proof": "Caller 23 was missing before, and is on the sheet now. Could explain 14 March",
+    "ran": "python3 -B -m unittest test_orders.Case.test_full_page",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "wrong-cancel",
+   "name": "The Wrong Cancel",
+   "mark": "✂️",
+   "part": "book",
+   "who": "suspect",
+   "size": 1,
+   "harm": 3,
+   "wrong": "Cancelling one order may take another with it, or free a number that is used again.",
+   "better": "If guilty, somebody else cancelled on each of those days.",
+   "fix": "If guilty: numbers are never used twice.",
+   "test": "Take two, cancel the first, take a third: the other two are on the sheet and the new number is new.",
+   "place": "before/orders.py, cancel()",
+   "ghost": [
+    [
+     "What if the last one is cancelled?",
+     "Tried it. The next order got 3, not 2, because cancelled orders stay in the book."
+    ]
+   ],
+   "cleared": "Only the cancelled order went, and no number was used twice, also when the last one was cancelled."
+  },
+  {
+   "id": "early-call",
+   "name": "Nine Comes After Eighteen",
+   "mark": "🕘",
+   "part": "book",
+   "who": "found",
+   "size": 1,
+   "harm": 3,
+   "wrong": "Times are compared as words. A call at 9:05 counts as later than 18:00, so tomorrow's order is moved a day.",
+   "better": "A morning call is for tomorrow.",
+   "fix": "Compare hours and minutes as numbers. The 18:00 rule stays.",
+   "test": "9:05 and 18:00 stay on tomorrow, 18:01 moves.",
+   "place": "before/orders.py, take()",
+   "red": {
+    "run": "python3 -B -m unittest test_orders.Case.test_early_call",
+    "in": "after"
+   },
+   "done": {
+    "proof": "9:05 was moved to day 2 before, and stays on day 1 now. 18:01 still moves",
+    "ran": "python3 -B -m unittest test_orders.Case.test_early_call",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "at-once",
+   "name": "Two Phones, One Book",
+   "mark": "📞",
+   "part": "book",
+   "who": "found",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Twenty orders taken at the same moment left 10 in the book, because each one reads it before the others have written.",
+   "better": "Two people can take calls at once.",
+   "fix": "Hold a lock from reading the book to writing it.",
+   "test": "Twenty at the same moment: twenty in the book.",
+   "place": "before/orders.py, the main block",
+   "red": {
+    "run": "python3 -B -m unittest test_orders.Case.test_together",
+    "in": "after"
+   },
+   "done": {
+    "proof": "7 of 20 were kept before, 20 of 20 now",
+    "ran": "python3 -B -m unittest test_orders.Case.test_together",
+    "on": "2026-12-24"
+   }
+  },
+  {
+   "id": "look-back",
+   "name": "Look In The Old Books",
+   "mark": "🔎",
+   "part": "book",
+   "who": "ask",
+   "size": 1,
+   "harm": 3,
+   "wrong": "All of this was proved on made-up orders. Nobody has looked at the bakery's own books for the three mornings.",
+   "better": "We know, and don't only think, who did it.",
+   "fix": "Ask the bakery for the book of 3, 14 and 19 March, and for the hour of each call.",
+   "test": "For each morning: in the book but not on the sheet means The Same Name or The Full Page. On the next day's sheet means Nine Comes After Eighteen. Not in the book at all means Two Phones, or somebody new.",
+   "place": "the bakery's order files"
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "ana-one",
+   "name": "Ana's Cake",
+   "mark": "🎂",
+   "size": 3,
+   "effect": "ask",
+   "what": "A sighting. Whoever did it must explain this one.",
+   "seen": "Tuesday 3 March: Ana Ruiz phoned twice, for a cake and later for bread. Only the bread was on the sheet."
+  },
+  {
+   "id": "okafor",
+   "name": "Mr. Okafor's Rolls",
+   "mark": "🥖",
+   "size": 3,
+   "effect": "grow",
+   "what": "A sighting. Whoever did it must explain this one.",
+   "seen": "Saturday 14 March, the busiest day: one of the last callers was not on the sheet."
+  },
+  {
+   "id": "ana-two",
+   "name": "The Other Ana",
+   "mark": "👤",
+   "size": 3,
+   "effect": "trust",
+   "what": "A sighting. Whoever did it must explain this one.",
+   "seen": "Thursday 19 March: a different Ana Ruiz, who had never ordered before, was missing."
+  }
+ ],
+ "missing": [
+  [
+   "Does anything check that the whole book reaches the sheet, and who takes the calls?",
+   "Asking about calls led to trying twenty at the same moment. Ten were lost. That became the card Two Phones, One Book."
+  ]
+ ]
+}

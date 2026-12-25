@@ -1,0 +1,4 @@
+- Used by three flatmates since March. Keep the file format plain CSV; one of them opens it in Numbers.
+- 12 April: someone added "milk, eggs" and after that the notes column looked cut off.
+- 2 May: the ledger was empty one morning. Nobody knows why. We typed it in again from the receipts.
+- Do not add a database. We said no to that twice.
