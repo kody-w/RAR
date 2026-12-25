@@ -1,0 +1,630 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "The Full Stack",
+ "mark": "🏗️",
+ "by": "Wildhaven Homes LLC",
+ "product": {
+  "line": "A friend at the top, a promise all the way down.",
+  "who": "Whoever builds any part of it, person or AI, and has to know which floor an idea belongs on.",
+  "promise": "Each floor is whole by itself, and each one makes the floor above it possible."
+ },
+ "cap": "Five floors, one friend",
+ "about": "AI Raptr, OpenRappter, the Brainstem, agent.py and RAPP, from the person down to the standard. Each floor has a deck of its own. This one holds only what happens between the floors.",
+ "hand_name": "Take an idea down the stairs",
+ "hand_line": "Start at the top, with a person. Then go down only as far as you must.",
+ "head": "What the five promise together",
+ "lead": "No floor can keep one of these alone. An idea that makes none of them truer belongs in one floor's own deck, or nowhere.",
+ "final": "One Whole Day, Top to Bottom",
+ "groups": [
+  {
+   "id": "breaks",
+   "name": "Promises it breaks today",
+   "line": "Mend these before anything new."
+  },
+  {
+   "id": "open",
+   "name": "Promises nobody has proven",
+   "line": "They may well be true. Somebody has to go and see."
+  },
+  {
+   "id": "keeps",
+   "name": "Promises it keeps",
+   "line": "Looked at on the real thing, with the proof beside it. New work must not cost one of these."
+  }
+ ],
+ "left_out": [
+  "A sixth floor.",
+  "One big program that is all five. Each floor stays whole without the ones above it.",
+  "Changing the engine because one floor above would like it. Put it in a file, or on top.",
+  "What only one floor promises. That is in its own deck.",
+  "The names of the floors on a screen that a person reads. They meet a friend."
+ ],
+ "parts": [
+  {
+   "id": "raptr",
+   "name": "AI Raptr",
+   "mark": "🥚",
+   "size": 3,
+   "what": "The friend on your phone."
+  },
+  {
+   "id": "rappter",
+   "name": "OpenRappter",
+   "mark": "🦖",
+   "size": 4,
+   "what": "The dinosaur on your computer that does the work, and asks first."
+  },
+  {
+   "id": "brainstem",
+   "name": "The Brainstem",
+   "mark": "🧠",
+   "size": 4,
+   "what": "The engine that runs an AI made of files you own."
+  },
+  {
+   "id": "agent",
+   "name": "agent.py",
+   "mark": "🧩",
+   "size": 3,
+   "what": "One file, one new skill."
+  },
+  {
+   "id": "rapp",
+   "name": "RAPP",
+   "mark": "📜",
+   "size": 3,
+   "what": "How any two of them talk, and prove what they are."
+  }
+ ],
+ "improve": [
+  {
+   "id": "only-a-friend",
+   "name": "You Only Meet a Friend",
+   "mark": "🙂",
+   "part": "raptr",
+   "who": "open",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Five floors stand behind one answer. Nobody has watched whether a person ever has to learn one of their names.",
+   "better": "You ask a friend, and it gets done.",
+   "fix": "Whatever comes up from below is said in the friend's own words.",
+   "test": "Five people who never saw it use it for ten minutes, on the phone or the computer, and each gets one real thing done. Somebody else reads every answer they got: none is about files, programs or machinery that they hadn't asked about, each of the five says they got what they came for, and none asks what a word meant.",
+   "place": "AI Raptr on a phone; OpenRappter on a computer",
+   "ghost": [
+    [
+     "Would this catch the day he talked about his computer? No floor was named then.",
+     "No. Three forbidden words miss a floor that shows through without its name."
+    ],
+    [
+     "He could dodge with something vague and still pass.",
+     "The reader only looked for machine talk. The person who asked has to say whether it was an answer. Asked in the match."
+    ]
+   ]
+  },
+  {
+   "id": "one-or-two",
+   "name": "One Friend, or Two?",
+   "mark": "👥",
+   "part": "raptr",
+   "who": "breaks",
+   "size": 3,
+   "harm": 3,
+   "wrong": "OpenRappter's roadmap says your Mac, your laptop and your phone share one memory and one name. That stage isn't built: today what you tell the friend on your phone stays with that one. We found no page that tells a person so.",
+   "better": "You always know who knows what you said.",
+   "fix": "Say it where people meet the second one: this is somebody else, or this is the same one. Then keep it true. Nothing is carried over without your own yes.",
+   "test": "Somebody who has both tells one of them a thing. Before asking the other, they say whether it will know. Five of five are right. One says yes to carrying it over: it is there, and nothing else with it. Next day they correct it on one side: the other has the correction, or says that it kept the old one. Then again with a deletion, and once with the other one switched off.",
+   "place": "openrappter: docs/ROADMAP.md, Stage 4; the first meeting on each side",
+   "ghost": [
+    [
+     "What happens when they correct or delete it on one side, a day later?",
+     "The test asked once, right after the carrying."
+    ],
+    [
+     "What if they delete it, or the other one is switched off?",
+     "The test only corrected it, with both awake. Asked in the match."
+    ]
+   ]
+  },
+  {
+   "id": "plain-trouble",
+   "name": "Trouble Arrives as One True Sentence",
+   "mark": "🚨",
+   "part": "rappter",
+   "who": "open",
+   "size": 3,
+   "harm": 3,
+   "wrong": "When something breaks low down, the top has to explain it. In July 2026 a bad file became an empty answer. In December an empty answer from an AI account became “I can't look at pictures”, which wasn't true.",
+   "better": "When it can't, you know why, and what to do next.",
+   "fix": "Each floor hands up what happened, in a few plain facts. Only the top turns it into a sentence, and never guesses.",
+   "test": "Break one thing on each lower floor: a skill that can't be read, an engine that stopped, an AI that sends nothing, a card with one byte changed. At the top the sentence is true and says what to do. Then stop it halfway, after a note was saved: it says what is done and what isn't, and trying again doesn't save it twice.",
+   "place": "The answer a person sees, in AI Raptr and in OpenRappter",
+   "ghost": [
+    [
+     "What if the job was half done? “Try again” would save the note twice.",
+     "None of the breaks stopped in the middle of a job."
+    ]
+   ]
+  },
+  {
+   "id": "two-on-one",
+   "name": "Two Floors, One Computer",
+   "mark": "🏠",
+   "part": "rappter",
+   "who": "open",
+   "size": 3,
+   "harm": 3,
+   "wrong": "OpenRappter and a Brainstem can live on one computer. In December 2026 one said it was signed out while the other was signed in. That was mended. No card watched over it, or over both changing the same saved thing at once.",
+   "better": "They act as good neighbours, and you never have to settle it.",
+   "fix": "One place for each saved thing, and one that writes to it. The other asks.",
+   "test": "With both running: sign in once, and both say so. Take it away, and both say that. Tell each of them ten things at the same moment: all twenty are kept, where each of them belongs. Close one: the other goes on.",
+   "place": "A computer with OpenRappter and a Brainstem of its own",
+   "ghost": [
+    [
+     "Who keeps the mended sign-in mended?",
+     "No card did. This one came from that question."
+    ]
+   ]
+  },
+  {
+   "id": "same-door",
+   "name": "The Same Door on Every Floor",
+   "mark": "🚪",
+   "part": "rappter",
+   "who": "open",
+   "size": 4,
+   "harm": 2,
+   "wrong": "OpenRappter says it answers at /chat exactly as a Brainstem does. The standard has 25 cases that would show it. We looked through OpenRappter's files and found no run of them.",
+   "better": "Whatever can talk to one can talk to all of them.",
+   "fix": "Run the standard's own cases against each floor that has the door, at every release.",
+   "test": "All 25 cases against OpenRappter, started fresh, give what the standard expects, or each difference is written down with a reason. Break one answer on purpose, then take away a package the run needs: no release goes out, both times.",
+   "place": "rapp-1: conformance/grail; openrappter: its release checks",
+   "ghost": [
+    [
+     "If the run is red, or can't start, does the release stop?",
+     "Nothing said so. RAPP's weekly look was red for three weeks and nothing stopped."
+    ]
+   ]
+  },
+  {
+   "id": "no-names-up",
+   "name": "The Floor Below Doesn't Know You",
+   "mark": "🪜",
+   "part": "brainstem",
+   "who": "breaks",
+   "size": 2,
+   "harm": 1,
+   "wrong": "The Brainstem's own deck says it knows nothing about the things built on it. Its engine names OpenRappter in a dozen lines, so that old files made for OpenRappter still load.",
+   "better": "Anybody can build on top, without asking to be let in.",
+   "fix": "Write down that those lines are old, why they stay, and that no other name may join them. The engine itself is not touched for this.",
+   "test": "The check lists every module the engine makes room for, and compares it with a written list of what is allowed. A made-up product's name added in a copy makes it fail. An old file that uses the old lines still loads.",
+   "place": "rapp-installer: rapp_brainstem/brainstem.py, lines 1735 to 1747",
+   "ghost": [
+    [
+     "Does it fail for a product nobody has listed yet?",
+     "A list can't hold a name it doesn't know. So the list has to be of what is allowed."
+    ]
+   ]
+  },
+  {
+   "id": "update-below",
+   "name": "An Update Below Costs Nothing Above",
+   "mark": "🔧",
+   "part": "brainstem",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "One engine release in July 2026 left every answer empty until a file was taken out, and one in December was undone the day it came out. Whatever stands on the engine stands on that.",
+   "better": "A new engine is a quiet day upstairs.",
+   "fix": "A floor names the engine it was tried with, and moves to a new one only after its own promises were tried again on it.",
+   "test": "Put a new engine under a copy of each floor above. The same ten requests work before and after. Use it until it has saved, changed and forgotten something, then go back: the old one reads all of it. An engine broken on purpose is refused.",
+   "place": "rapp-1: conformance/grail/kernel.json; the engine that each floor brings with it",
+   "ghost": [
+    [
+     "Does going back still work after a week of use?",
+     "The test went back at once, before the new engine had saved anything."
+    ]
+   ]
+  },
+  {
+   "id": "same-skill",
+   "name": "The Same Skill on Every Floor",
+   "mark": "🧩",
+   "part": "agent",
+   "who": "breaks",
+   "size": 3,
+   "harm": 3,
+   "wrong": "A skill should be one file that works everywhere. The Hacker News skill and two memory skills are each a different file in the engine, in AI Raptr and in RAR. We compared their fingerprints.",
+   "better": "What you give to one, you can give to the others.",
+   "fix": "One file for all, wherever that works. Where the phone's small AI needs other words, its version has its own name and says what differs.",
+   "test": "Take one listed skill by its fingerprint and put it, unchanged, into plain Python, a Brainstem, OpenRappter and AI Raptr: it is picked when asked for, and gives the same answer. Of the three skills above, each is one file, or has its own name and a reason. Before the change, save a long note, an odd one and a very old one: afterwards every note is counted and compared.",
+   "place": "The agents folder of rapp-installer, RAR and AI Raptr",
+   "ghost": [
+    [
+     "Can the new file still read what the old ones saved?",
+     "The test compared files and answers, not what was already saved."
+    ],
+    [
+     "A merged skill that looks in the wrong place finds nothing, and says so sweetly. Would you notice?",
+     "No. “Still found” didn't say what had been there. Asked in the match."
+    ]
+   ]
+  },
+  {
+   "id": "before-you-let-it-in",
+   "name": "You Know What You Let In",
+   "mark": "🔍",
+   "part": "agent",
+   "who": "open",
+   "size": 3,
+   "harm": 3,
+   "wrong": "A skill can do whatever the floor it runs on may do. The file has no line that says what it reads, changes and sends, so no floor can show you one.",
+   "better": "You decide before it comes in, not after.",
+   "fix": "One line in the file, read the same way on every floor, shown before the first use, and held to every time.",
+   "test": "The same file is offered on the phone, on the computer and in a Brainstem: the same line is shown before anything ran, with who checked it, or that nobody did. A file that tries something its line doesn't name is stopped or asks first, also on its tenth run.",
+   "place": "The top of an agent file; where each floor takes one in",
+   "ghost": [
+    [
+     "The maker writes the line. What says that nobody has checked it?",
+     "Nothing does. A watched run can't prove what a file does later, either."
+    ]
+   ]
+  },
+  {
+   "id": "same-standard",
+   "name": "One Standard, Word for Word",
+   "mark": "📏",
+   "part": "rapp",
+   "who": "keeps",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Without this, each floor would mean something else by the same words.",
+   "better": "Every floor reads the standard with the same reader.",
+   "fix": "Keep it so: take the reader as it is, name the version, never mend a copy.",
+   "test": "Work out the fingerprint of the standard's reader on every floor that brings one, and compare.",
+   "place": "rapp-1: rapp.py; RAR: cards/vendor/rapp-1; openrappter: vendor/rapp-1; AI Raptr's own copy",
+   "ghost": [
+    [
+     "The same copy everywhere also means the same fault everywhere. Does each floor even use it?",
+     "True, both. Only the copies were compared. Whether each floor reads every card with its copy was not looked at, and a fault in the reader would be in all of them until each takes a new version."
+    ]
+   ],
+   "done": {
+    "proof": "The file in rapp-1, in RAR and in OpenRappter has one and the same sha256, starting 3c942991. AI Raptr's copy is the same once the three lines of heading put above it are taken off.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "arrives-whole",
+   "name": "What You Send Arrives Whole",
+   "mark": "📬",
+   "part": "rapp",
+   "who": "open",
+   "size": 3,
+   "harm": 3,
+   "wrong": "A friend from the phone travels on a card. Nobody has carried one card through every floor that can open it and compared both ends.",
+   "better": "What you gave is what they got.",
+   "fix": "One card, one number, checked by whoever opens it.",
+   "test": "Send a hatched one's card by message and by mail. At the first tap, with no scripts, the whole face is there and nothing says “checked”. Opened in AI Raptr on another phone and on RAR's card page, name, colour and number are the same. OpenRappter shows it too, or says plainly that it doesn't open cards, and its files agree. Change one byte: whoever opens it refuses.",
+   "place": "The card from AI Raptr; whatever opens it",
+   "ghost": [
+    [
+     "What does the receiver see at the first tap, inside the message, where no scripts run?",
+     "The face is there without scripts since 23 December. Nothing in that view can compare a number, so it must not look as if it did."
+    ],
+    [
+     "How do you tell a door that isn't there from one that doesn't answer?",
+     "The test took “I don't open cards” at its word. Asked in the match."
+    ]
+   ]
+  },
+  {
+   "id": "take-a-floor-away",
+   "name": "Take a Floor Away",
+   "mark": "🧱",
+   "part": "rapp",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "The three lowest floors were tried without each other. The two that people actually meet were not.",
+   "better": "If one of them ends, the rest live on, and so does what is yours.",
+   "fix": "Each floor carries what it needs, and what is yours is in files you can take.",
+   "test": "Take away the internet, RAR and the makers' websites, then the Brainstem that was already on the computer, then every added skill. After each, both friends still answer and remember, and say what they can't do now. Then take the top away: your notes and skills open in a plain Brainstem.",
+   "place": "All five, one missing at a time",
+   "ghost": [
+    [
+     "Where are the Brainstem, agent.py and RAPP taken away?",
+     "They weren't. Both friends carry an engine of their own, so the thing to take away is the one outside."
+    ]
+   ]
+  },
+  {
+   "id": "by-tonight",
+   "name": "From an Idea to a Friend's Pocket",
+   "mark": "🌇",
+   "part": "agent",
+   "who": "open",
+   "size": 4,
+   "harm": 2,
+   "wrong": "A skill passes all five floors on its way from whoever makes it to whoever uses it. Nobody has timed two people doing it.",
+   "better": "What one person made this morning helps somebody else tonight.",
+   "fix": "Make it a file, list it, find it by the need, let it in, ask for it.",
+   "test": "One person makes a skill that gives something no AI could know, and lists it. Another, told only of a need, uses it that evening on their phone or computer. Neither asks for help. The record shows that this file ran, and the second can say what it may touch.",
+   "place": "From the first line of a file to an answer from the friend",
+   "ghost": [
+    [
+     "How do you know the answer came from the new skill?",
+     "You don't. The friend's own AI may have known it."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "x-blank-card",
+   "name": "The Card That Never Opened",
+   "mark": "📭",
+   "size": 5,
+   "effect": "grow",
+   "what": "It works at the bottom, and the person sees nothing.",
+   "seen": "23 December 2026, AI Raptr: a shared card stayed on “Opening the card…”. The iPhone runs no scripts there."
+  },
+  {
+   "id": "x-own-computer",
+   "name": "The Floor Below Showed Through",
+   "mark": "🌿",
+   "size": 4,
+   "effect": "send",
+   "what": "The friend turns into the software he runs on.",
+   "seen": "24 December 2026, AI Raptr: asked about the weeds in his garden, he talked about his computer."
+  },
+  {
+   "id": "x-signed-out",
+   "name": "Signed Out, Beside a Sign-In",
+   "mark": "🔐",
+   "size": 3,
+   "effect": "ask3",
+   "what": "Two floors on one computer say different things.",
+   "seen": "24 December 2026, OpenRappter: it said it was signed out while the Brainstem on the same computer was signed in. Mended in 4.4.0."
+  },
+  {
+   "id": "x-guessed",
+   "name": "It Guessed About Itself",
+   "mark": "🙈",
+   "size": 3,
+   "effect": "ask",
+   "what": "Nothing came up from below, so the top made something up.",
+   "seen": "25 December 2026, OpenRappter: an empty reply from an AI account became “I can't look at pictures”."
+  },
+  {
+   "id": "x-one-file",
+   "name": "One Bad File, No Answers",
+   "mark": "🕳️",
+   "size": 6,
+   "effect": "nap",
+   "what": "The smallest part takes the whole house down.",
+   "seen": "8 July 2026, the Brainstem: version 0.6.7 sent back empty answers to every message until one agent file was taken out. Issue 33."
+  },
+  {
+   "id": "x-taken-back",
+   "name": "The Release We Took Back",
+   "mark": "↩️",
+   "size": 7,
+   "effect": "trust",
+   "what": "Everything standing on it had to wait.",
+   "seen": "13 December 2026, the Brainstem: version 0.6.20 added 9,371 lines across 38 files and was undone the same day."
+  },
+  {
+   "id": "x-eight",
+   "name": "Two Hundred Names, Eight Answers",
+   "mark": "🎭",
+   "size": 5,
+   "effect": "drop",
+   "what": "A name promised a skill, and there was none behind it.",
+   "seen": "25 December 2026, agent.py: 252 catalog files were run without a question. Between them they gave 8 different answers."
+  },
+  {
+   "id": "x-law",
+   "name": "One Day Old, and Already Law",
+   "mark": "⚖️",
+   "size": 4,
+   "effect": "tired",
+   "what": "Something new went to the lowest floor first.",
+   "seen": "5 November 2026, RAPP: a day-old experiment had been written into the standard and had to be pulled back out."
+  },
+  {
+   "id": "x-red",
+   "name": "Red for Three Weeks",
+   "mark": "🟥",
+   "size": 2,
+   "effect": "ask",
+   "what": "The check that watches the joins had stopped, and nobody looked.",
+   "seen": "7, 15 and 21 December 2026, RAPP: the weekly look at whether the parts still fit failed each time, for the same missing package."
+  }
+ ],
+ "hand": [
+  {
+   "in": "m-goal-card",
+   "id": "f-person",
+   "name": "Start With a Person",
+   "mark": "🙋",
+   "what": "Who, and what were they doing just then?",
+   "play": "write one name and one moment"
+  },
+  {
+   "in": "m-look-up",
+   "id": "f-already",
+   "name": "Is It There on Another Floor?",
+   "mark": "🔦",
+   "what": "Somebody one floor down may have built it.",
+   "play": "search RAR and the five decks for the need"
+  },
+  {
+   "in": "s-tracker",
+   "id": "f-which-floor",
+   "name": "Which Floor Is It For?",
+   "mark": "🛗",
+   "what": "Name one. If it is for all five, it isn't an idea yet.",
+   "play": "say the floor out loud"
+  },
+  {
+   "in": "s-drift",
+   "id": "f-whose-promise",
+   "name": "Whose Promise Is It?",
+   "mark": "🧭",
+   "what": "Each floor has a deck. Find the card that gets truer.",
+   "play": "open that floor's deck and name the card"
+  },
+  {
+   "in": "m-person-can",
+   "id": "f-top-words",
+   "name": "Say It at the Top",
+   "mark": "💬",
+   "what": "One sentence, no names of floors in it.",
+   "play": "say it as the friend would"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "f-go-down",
+   "name": "Down Only as Far as You Must",
+   "mark": "🪜",
+   "what": "Friend's words, then a file, then a layer. The engine and the standard come last.",
+   "play": "say why the floor above can't hold it"
+  },
+  {
+   "in": "m-fence",
+   "id": "f-below-stays",
+   "name": "The Floor Below Stays as It Is",
+   "mark": "🚧",
+   "what": "You may stand on it. You may not mend it to suit you.",
+   "play": "compare its fingerprint before and after"
+  },
+  {
+   "in": "m-contract",
+   "id": "f-the-join",
+   "name": "Look at the Join",
+   "mark": "🔗",
+   "what": "Trouble lives between floors, not on them.",
+   "play": "write what goes down and what comes up"
+  },
+  {
+   "in": "s-scout",
+   "id": "f-what-leaves",
+   "name": "What Leaves This Floor?",
+   "mark": "✉️",
+   "what": "Whatever a person said stays where they said it, until they say yes.",
+   "play": "list every address it talks to"
+  },
+  {
+   "in": "s-look",
+   "id": "f-ride",
+   "name": "Ride It Down",
+   "mark": "🛗",
+   "what": "Follow one request from the thumb to the file and back.",
+   "play": "ask one thing, and read what each floor wrote"
+  },
+  {
+   "in": "m-read-all",
+   "id": "f-five-fronts",
+   "name": "Read the Five Front Pages",
+   "mark": "📰",
+   "what": "Do they tell one story?",
+   "play": "read them in order, top to bottom"
+  },
+  {
+   "in": "s-workbench",
+   "id": "f-make-a-file",
+   "name": "Make It a File",
+   "mark": "🧩",
+   "what": "Most ideas are one agent.py. All floors can have it then.",
+   "play": "write the smallest one that works"
+  },
+  {
+   "in": "m-one-stays",
+   "id": "f-one-place",
+   "name": "One Place for It",
+   "mark": "📍",
+   "what": "Two floors doing the same job will one day disagree.",
+   "play": "name the floor that keeps it, and take it off the other"
+  },
+  {
+   "in": "s-judge",
+   "id": "f-both",
+   "name": "Same Request, Phone and Computer",
+   "mark": "📱",
+   "what": "Two answers side by side.",
+   "play": "give both the same sentence"
+  },
+  {
+   "in": "s-learn",
+   "id": "f-copy",
+   "name": "Try It on a Copy",
+   "mark": "🧪",
+   "what": "Never on the house somebody lives in.",
+   "play": "make a copy of every floor above it"
+  },
+  {
+   "in": "s-gate",
+   "id": "f-break-low",
+   "name": "Break It Low, Look High",
+   "mark": "🔨",
+   "what": "What does the person see?",
+   "play": "break one thing at the bottom and read the top"
+  },
+  {
+   "in": "s-receipts",
+   "id": "f-fingerprint",
+   "name": "Compare the Fingerprints",
+   "mark": "🔏",
+   "what": "Same name is not same file.",
+   "play": "shasum -a 256, on every floor"
+  },
+  {
+   "in": "m-again",
+   "id": "f-every-deck",
+   "name": "Every Floor's Promises Again",
+   "mark": "🔁",
+   "what": "You changed one floor. Ask all of them.",
+   "play": "python3 prove.py, and the tests in the five decks"
+  },
+  {
+   "in": "s-swarm",
+   "id": "f-strangers",
+   "name": "Five Strangers, Top Floor Only",
+   "mark": "🚶",
+   "what": "They never hear what is underneath.",
+   "play": "ten minutes each, no help"
+  },
+  {
+   "in": "m-show",
+   "id": "f-in-the-hand",
+   "name": "See It in Somebody's Hand",
+   "mark": "🤲",
+   "what": "Not in a test. In a hand.",
+   "play": "watch, and say nothing"
+  },
+  {
+   "in": "s-lock",
+   "id": "f-lock-low",
+   "name": "The Lower, the Stiller",
+   "mark": "🪨",
+   "what": "The top may change every day. The bottom almost never.",
+   "play": "write down what others stand on, and leave it"
+  },
+  {
+   "in": "m-used",
+   "id": "f-lives-on",
+   "name": "It Lives On",
+   "mark": "🌱",
+   "what": "One floor ends one day. Their friend doesn't.",
+   "play": "take a floor away and ask the friend something"
+  }
+ ],
+ "missing": [
+  [
+   "What happens to files and cards while some floors have the new version of the standard and some the old?",
+   "Nobody has looked. Today all four copies are the same version, so it hasn't come up. It belongs on a card the day the standard changes."
+  ]
+ ],
+ "ask": "Name the one promise in to_improve that this idea makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first. Then name the highest floor that can hold it."
+}

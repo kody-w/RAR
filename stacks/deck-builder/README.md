@@ -22,8 +22,9 @@ saw if you only say "it's better". Taking an answer back, and seeing your decks,
 
 **Tried on,** 24 and 25 December 2026, by talking to it. A strong AI took the right step in 13 of 13 messages. The small model inside
 an iPhone, run on a Mac, took the right step in 4 of 13 with the first version, and in 37 of 38 with this one: the first 11 messages of
-three chats, and the last 5 of one, up to a finished deck. Nobody has gone from the first message to the last in one go on it yet. The one
-miss was the model's own safety filter stopping a harmless reply; the answer was kept. It sometimes shortens what you said, so read
+three chats, and the last 5 of one, up to a finished deck. The one miss was the model's own safety filter stopping a harmless reply; the
+answer was kept. Later on 25 December three whole chats were played on it, from the first message to the last: all three ended in a finished
+deck, with the right step in 83 of 85 messages, and the next question clearly asked in 74 of 85. It sometimes shortens what you said, so read
 your cards. What helped: the person's words are the only input it must fill, a "next" that means "here is my answer" is taken as one,
 and the reply holds the exact question to ask, once.
 

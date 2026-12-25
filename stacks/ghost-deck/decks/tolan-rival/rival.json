@@ -1,0 +1,208 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "Tolan",
+ "against": "../ai-raptr-product",
+ "by": "Wildhaven Homes LLC",
+ "about": "Tolan is a friendly alien you talk to, made by Portola. Here Ghost plays what Tolan does well, against the ten promises of AI Raptr. It is a way to find our own weak places, not a review. Portola has no part in it.",
+ "cap": "Ten promises, eleven strengths",
+ "head": "The ten promises, beside Tolan",
+ "lead": "What each promise has to answer when somebody already has a Tolan. None of the ten has been proved on a real phone yet.",
+ "strengths": [
+  {
+   "id": "t-voice",
+   "name": "It Answers at Once",
+   "mark": "🎙️",
+   "size": 7,
+   "effect": "ask3",
+   "what": "You talk, and it talks back without a wait.",
+   "seen": "A page by OpenAI says a change of model and tools made Tolan start speaking more than 0.7 seconds sooner.",
+   "source": "https://openai.com/index/tolan/",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-ratings",
+   "name": "Two Hundred Thousand Ratings",
+   "mark": "⭐",
+   "size": 7,
+   "effect": "trust",
+   "what": "A great many people like it, and say so.",
+   "seen": "The US App Store counted 199,583 ratings, 4.8 stars on average.",
+   "source": "https://apps.apple.com/us/app/tolan-your-friendly-guide/id6477549878",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-model",
+   "name": "A Big Model Behind It",
+   "mark": "🧠",
+   "size": 6,
+   "effect": "ask3",
+   "what": "It thinks with a large model on servers, so it can talk about nearly anything.",
+   "seen": "OpenAI's page says Tolan is built with GPT-5.1.",
+   "source": "https://openai.com/index/tolan/",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-memory",
+   "name": "Memory That Tidies Itself",
+   "mark": "🧹",
+   "size": 5,
+   "effect": "grow",
+   "what": "It remembers, and what it remembers stays in order.",
+   "seen": "OpenAI's page says a job each night drops memories of little worth and settles the ones that disagree.",
+   "source": "https://openai.com/index/tolan/",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-return",
+   "name": "They Come Back the Next Day",
+   "mark": "🌅",
+   "size": 5,
+   "effect": "grow",
+   "what": "People open it again tomorrow.",
+   "seen": "OpenAI's page says over 20% more people came back the next day after new personalities came in. That is the makers' own number.",
+   "source": "https://openai.com/index/tolan/",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-writer",
+   "name": "A Writer Behind Every One",
+   "mark": "✍️",
+   "size": 4,
+   "effect": "ask",
+   "what": "Each one is somebody, not a tone of voice.",
+   "seen": "OpenAI's page says a science fiction writer drafts each character and a behavioural researcher refines it.",
+   "source": "https://openai.com/index/tolan/",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-tone",
+   "name": "It Hears How You Feel",
+   "mark": "💛",
+   "size": 3,
+   "effect": "nap",
+   "what": "The way it speaks fits the day you had.",
+   "seen": "OpenAI's page says it keeps signs of mood with its memories and fits its tone to them.",
+   "source": "https://openai.com/index/tolan/",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-planet",
+   "name": "A Planet You Make Together",
+   "mark": "🪐",
+   "size": 3,
+   "effect": "drop",
+   "what": "There is a place that is yours and its.",
+   "seen": "The App Store text invites you to design a planet together.",
+   "source": "https://apps.apple.com/us/app/tolan-your-friendly-guide/id6477549878",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-friend-in",
+   "name": "Bring a Friend In",
+   "mark": "🏡",
+   "size": 3,
+   "effect": "send",
+   "what": "A friend can be there with the two of you.",
+   "seen": "Its privacy policy describes a cottage where a friend can join you and your Tolan.",
+   "source": "https://www.tolans.com/privacy-policy",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-family",
+   "name": "One Plan, One Each",
+   "mark": "👪",
+   "size": 3,
+   "effect": "tired",
+   "what": "People who live together share the plan, and each has their own.",
+   "seen": "Its family page says a shared plan gives each member a Tolan of their own.",
+   "source": "https://www.tolans.com/family-plan-trust-safety-faq",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "t-photo",
+   "name": "Show It a Photo",
+   "mark": "📷",
+   "size": 2,
+   "effect": "focus",
+   "what": "You can show it instead of explaining.",
+   "seen": "The App Store text says you can share photos.",
+   "source": "https://apps.apple.com/us/app/tolan-your-friendly-guide/id6477549878",
+   "read": "2026-12-25"
+  }
+ ],
+ "left_out": [
+  "Help for somebody in danger. Both apps name real people to call, and that isn't a thing to score in a game.",
+  "Reviews, rumours and prices from other sites. Only the makers' own pages, the App Store and a page by OpenAI.",
+  "Anything we could not read: the exact free limits and what Tolan does when you stay away.",
+  "Tolan's pictures, characters and words. Nothing of theirs is copied here.",
+  "A winner. A match finds questions. It proves nothing about either app."
+ ],
+ "asked": {
+  "one-more-egg": [
+   [
+    "A writer drafts each Tolan. What makes your third one a different somebody?",
+    "Each has a colour, a name, a memory and skills of its own. Nothing gives it a character: it becomes somebody through what you tell it. That is a real difference between the two. The hatch is locked, so any answer belongs after it."
+   ]
+  ],
+  "one-breath": [
+   [
+    "Tolan fits its tone to your mood. If I come in after a rotten day and only say “hi”, what would yours do?",
+    "He asks what he can carry, the same as on any day. Nothing on the card says he would notice. Naming a mood nobody told him would be a guess."
+   ]
+  ],
+  "second-day": [
+   [
+    "“My interview is Friday”, and later “it's cancelled”. Which one does he bring up?",
+    "Looked in the app on 25 December 2026. Nothing settles two things that disagree, so he could ask how a cancelled interview went. The test never tried it. It does now."
+   ]
+  ],
+  "where-he-is": [
+   [
+    "Can anything in his place change, and does he know?",
+    "Looked in the app on 25 December 2026. He is told what is around him from a list made for each place. What you do there together happens in talk only: the picture stays as it was. Nobody has asked whether he remembers it the next day."
+   ]
+  ],
+  "no-reading": [
+   [
+    "How long is the silence after I talk, and how do I know he heard me?",
+    "Looked in the app on 25 December 2026. A soft tune plays while he thinks, so the wait isn't silent. The test had no clock, and his wait on a real phone has not been measured for this deck. Now the test has one."
+   ]
+  ],
+  "glad-any-time": [
+   [
+    "If the last thing I told him was that somebody died, is he still cheerful a week later?",
+    "Looked in the app on 25 December 2026. He never brings up a heavy day by himself. But the test only looked for blame, not for cheer in the wrong place."
+   ]
+  ],
+  "three-seconds": [
+   [
+    "Does my friend's one really come to stay, or must they know to open the card again?",
+    "They have to open the card once more, in the app. Then the visitor stays in their book. The card doesn't tell them, and the test stopped before that step."
+   ]
+  ],
+  "same-friend": [
+   [
+    "Whose limit could I still hit, and what does he say then?",
+    "Looked in the app on 25 December 2026. He thinks with the model that is on the phone, so there is no count of messages from us. The phone can still be too busy. He tries again three times, then says so. The two apps have not been compared on the same questions, and a large model on servers knows more."
+   ]
+  ],
+  "honest-no": [
+   [
+    "If he can't make out my photo, does he say so, or describe a guess?",
+    "Looked in the app on 25 December 2026. On iOS 27 the phone's model is told to say only what is clearly there. Whether it does has not been tested for this deck, and none of the ten things in the test is a photo. The product deck's test now has three."
+   ]
+  ],
+  "yours": [
+   [
+    "Can a forgotten thing come back?",
+    "Looked in the app on 25 December 2026. It can. iCloud holds backups, not one shared notebook. Bring back a backup from before you made him forget, and the old note comes with it. Two phones don't settle anything between them. The test now brings back an older backup."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "Two people who share one phone: whose friend is he?",
+   "Each can hatch one of their own, and each one knows only what that one was told. Nothing on the ten cards says he can tell who is holding the phone."
+  ]
+ ]
+}

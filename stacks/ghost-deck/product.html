@@ -42,9 +42,9 @@ summary::after{content:"More";grid-column:3;color:var(--soft);font-size:14px;tex
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const ALL=[['brainstem','The Brainstem'],['rapp-trinity','The RAPP Trinity'],['agent-py','agent.py'],['openrappter','OpenRappter']],want=new URLSearchParams(location.search).get('deck')||'',id=/^[a-z0-9-]+$/.test(want)?want:ALL[0][0];
+const ALL=[['full-stack','The Full Stack'],['ai-raptr-product','AI Raptr'],['openrappter','OpenRappter'],['brainstem','The Brainstem'],['agent-py','agent.py'],['rapp-trinity','The RAPP Trinity']],want=new URLSearchParams(location.search).get('deck')||'',id=/^[a-z0-9-]+$/.test(want)?want:'brainstem';
 $('nav').innerHTML=ALL.map(([i,n])=>`<a href="?deck=${i}"${i==id?' aria-current="page"':''}>${esc(n)}</a>`).join('');
-const STATE={breaks:'Broken today',open:'Not proven',keeps:'Kept'},STAGES=[['Early','See what is true.',c=>c<4],['Middle','Change it safely.',c=>c>3&&c<7],['Late','Prove it, and let it out.',c=>c>6]];
+const STATE={locked:'Locked',keep:'Not proven',breaks:'Broken today',open:'Not proven',keeps:'Kept'},STAGES=[['Early','See what is true.',c=>c<4],['Middle','Change it safely.',c=>c>3&&c<7],['Late','Prove it, and let it out.',c=>c>6]];
 const show=(k,help,m)=>{
  const now=c=>c.done?'keeps':c.who;
  const p=k.product||{},cost=Object.fromEntries(help.map(h=>[h.id,h.cost]));

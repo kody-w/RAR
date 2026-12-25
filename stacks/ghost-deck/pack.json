@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.5.2",
+  "version": "0.6.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,13 +13,13 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 8439,
-      "sha256": "6d605be8e56fb3c255d4e2a26cc4b412769ecd3b8a8c520056772167f37041c6"
+      "size": 9563,
+      "sha256": "4606adb80c084f33d7e1a10216d118549c00159b7a565dd1dec957e1e10063e9"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 13286,
-      "sha256": "9ace378ec696a97bc897e8935a6fa7728062e6f9672cec67d34be4601e4b15b8"
+      "size": 13865,
+      "sha256": "a9e2ed553394d3b8024029988b8aacee62be3f6797e33c81d0ab441c5f69eb7d"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -188,8 +188,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 38115,
-      "sha256": "773909a08b2674487e09557c0789a546b98e6771bfa2d4e99aed3d3c1c229917"
+      "size": 40522,
+      "sha256": "bcd2cb3fde18ed82a3d705dc05f84b313bb82f217757351b4cc4bfe9ef94965f"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -203,8 +203,8 @@
     },
     "product.html": {
       "purpose": "A product deck as a page: what is promised, what it isn't, and the questions to ask before adding anything.",
-      "size": 8888,
-      "sha256": "d133e1c8cfea24062da76c361a4b33ac6c9b443e3356583d1f8f15f8aadd7d91"
+      "size": 8988,
+      "sha256": "1d5c97d4969c2f21c989be1bb2688625131425c7935b48a3338ef61a1a06a890"
     },
     "prove.py": {
       "purpose": "Tries the promises of three product decks on throwaway copies, and says where a deck is out of date.",
@@ -218,8 +218,48 @@
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 14299,
-      "sha256": "4fec43a6694213cfedb2d1ba8b0e5d1cbeccb040f0ba6125a135f17b8ec33c64"
+      "size": 15954,
+      "sha256": "181f6d9873e3b5a8c5f4dcf524936aa7b72278b98eee949363e53ebac6881a68"
+    },
+    "decks/ai-raptr-product/deck.json": {
+      "purpose": "What AI Raptr is for: ten promises, the mistakes that got in front of one, and the cards to play them with.",
+      "size": 21144,
+      "sha256": "a4f6c23fc5f28a635e4c0c6929fd183623d6923c75336e0d9b66a4a74078274d"
+    },
+    "decks/ai-raptr-product/match.json": {
+      "purpose": "The product deck's match. Ghost's words came from a model.",
+      "size": 60098,
+      "sha256": "2493499a83c6876520d130e38e52847cbd597b20fbb8b1df84836b3dd13f18da"
+    },
+    "decks/ai-raptr-product/PRODUCT.md": {
+      "purpose": "The one page to hold a new idea up to: ten promises and five questions.",
+      "size": 2606,
+      "sha256": "5b281fc00da07832ff961a41af1549073bb74ca338ad6464a41e8ecbfe7a1edf"
+    },
+    "decks/full-stack/deck.json": {
+      "purpose": "The full stack, from AI Raptr down to RAPP: what happens between the five",
+      "size": 25580,
+      "sha256": "3471c92f6bad8e01418024580f20c1888f2a94b39b8530c3ddbb67f47eb38618"
+    },
+    "decks/full-stack/match.json": {
+      "purpose": "The match played with it",
+      "size": 72164,
+      "sha256": "31add3e1cb4955e20fd6f5da17cbc4c4c9a02b218338eb9b9f49ab3342140345"
+    },
+    "decks/full-stack/STACK.md": {
+      "purpose": "One page: which of the five an idea belongs in",
+      "size": 2386,
+      "sha256": "5b97cca885f82a0b39c4137eacdfec336c27e02ca6b0b0a661c51696f25d4e13"
+    },
+    "decks/tolan-rival/rival.json": {
+      "purpose": "What Tolan does well, for Ghost to play against AI Raptr",
+      "size": 8626,
+      "sha256": "305fd4060734113361c645e1aa2eea977f26ac9312d6392e2c0810af1633884e"
+    },
+    "decks/tolan-rival/match.json": {
+      "purpose": "The match against Tolan",
+      "size": 62020,
+      "sha256": "4255dbbff8b31a6194aec1270b2ddc4487aad90120b97769d2261556b39c6c9c"
     }
   },
   "capabilities": [

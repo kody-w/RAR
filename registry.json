@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-25T15:05:50Z",
+  "generated_at": "2026-12-25T15:29:11Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27102,14 +27102,14 @@
     {
       "name": "deck-builder",
       "display_name": "Deck Builder",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/deck-builder",
       "purpose": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
       "files": {
         "README.md": {
-          "sha256": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8",
+          "sha256": "442c23215adde1f77a48e420b39f13786d9305a035ae2c4ed793310ad46380ec",
           "verified": true
         },
         "builder.html": {
@@ -27202,7 +27202,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.5.2",
+      "version": "0.6.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27213,11 +27213,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "6d605be8e56fb3c255d4e2a26cc4b412769ecd3b8a8c520056772167f37041c6",
+          "sha256": "4606adb80c084f33d7e1a10216d118549c00159b7a565dd1dec957e1e10063e9",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "9ace378ec696a97bc897e8935a6fa7728062e6f9672cec67d34be4601e4b15b8",
+          "sha256": "a9e2ed553394d3b8024029988b8aacee62be3f6797e33c81d0ab441c5f69eb7d",
           "verified": true
         },
         "check.js": {
@@ -27353,7 +27353,7 @@
           "verified": true
         },
         "ghostdeck.py": {
-          "sha256": "773909a08b2674487e09557c0789a546b98e6771bfa2d4e99aed3d3c1c229917",
+          "sha256": "bcd2cb3fde18ed82a3d705dc05f84b313bb82f217757351b4cc4bfe9ef94965f",
           "verified": true
         },
         "helpers.json": {
@@ -27365,7 +27365,7 @@
           "verified": true
         },
         "product.html": {
-          "sha256": "d133e1c8cfea24062da76c361a4b33ac6c9b443e3356583d1f8f15f8aadd7d91",
+          "sha256": "1d5c97d4969c2f21c989be1bb2688625131425c7935b48a3338ef61a1a06a890",
           "verified": true
         },
         "prove.py": {
@@ -27377,7 +27377,39 @@
           "verified": true
         },
         "test_ghostdeck.py": {
-          "sha256": "4fec43a6694213cfedb2d1ba8b0e5d1cbeccb040f0ba6125a135f17b8ec33c64",
+          "sha256": "181f6d9873e3b5a8c5f4dcf524936aa7b72278b98eee949363e53ebac6881a68",
+          "verified": true
+        },
+        "decks/ai-raptr-product/deck.json": {
+          "sha256": "a4f6c23fc5f28a635e4c0c6929fd183623d6923c75336e0d9b66a4a74078274d",
+          "verified": true
+        },
+        "decks/ai-raptr-product/match.json": {
+          "sha256": "2493499a83c6876520d130e38e52847cbd597b20fbb8b1df84836b3dd13f18da",
+          "verified": true
+        },
+        "decks/ai-raptr-product/PRODUCT.md": {
+          "sha256": "5b281fc00da07832ff961a41af1549073bb74ca338ad6464a41e8ecbfe7a1edf",
+          "verified": true
+        },
+        "decks/full-stack/deck.json": {
+          "sha256": "3471c92f6bad8e01418024580f20c1888f2a94b39b8530c3ddbb67f47eb38618",
+          "verified": true
+        },
+        "decks/full-stack/match.json": {
+          "sha256": "31add3e1cb4955e20fd6f5da17cbc4c4c9a02b218338eb9b9f49ab3342140345",
+          "verified": true
+        },
+        "decks/full-stack/STACK.md": {
+          "sha256": "5b97cca885f82a0b39c4137eacdfec336c27e02ca6b0b0a661c51696f25d4e13",
+          "verified": true
+        },
+        "decks/tolan-rival/rival.json": {
+          "sha256": "305fd4060734113361c645e1aa2eea977f26ac9312d6392e2c0810af1633884e",
+          "verified": true
+        },
+        "decks/tolan-rival/match.json": {
+          "sha256": "4255dbbff8b31a6194aec1270b2ddc4487aad90120b97769d2261556b39c6c9c",
           "verified": true
         }
       },
