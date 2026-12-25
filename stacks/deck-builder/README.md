@@ -20,11 +20,12 @@ with proof. It is made for [standard play](../ghost-deck/PLAY.md), so it can be 
 "What is my next card?" gives the worst open card you can start on now. "Done, I saw ..." closes it, and asks for what you
 saw if you only say "it's better". Taking an answer back, and seeing your decks, work the same way.
 
-**Tried on,** 24 December 2026, by talking to it. A strong AI took the right step in 13 of 13 messages. The model inside an iPhone,
-run on a Mac, took the right step in 4 of 13 with the first version and in 16 of 17 with this one, in three short chats that did
-not go on to a finished deck. The one miss was one of the agent's own examples handed back as an answer, which it refuses on purpose.
-That small model sometimes shortens what you said, so read your cards. What helped: the person's words are the only input it must
-fill, a "next" that means "here is my answer" is taken as one, and the reply holds the exact question to ask, once.
+**Tried on,** 24 and 25 December 2026, by talking to it. A strong AI took the right step in 13 of 13 messages. The small model inside
+an iPhone, run on a Mac, took the right step in 4 of 13 with the first version, and in 37 of 38 with this one: the first 11 messages of
+three chats, and the last 5 of one, up to a finished deck. Nobody has gone from the first message to the last in one go on it yet. The one
+miss was the model's own safety filter stopping a harmless reply; the answer was kept. It sometimes shortens what you said, so read
+your cards. What helped: the person's words are the only input it must fill, a "next" that means "here is my answer" is taken as one,
+and the reply holds the exact question to ask, once.
 
 It checks that an answer could be tested. It can't tell whether it is true. You can. `test_deck_builder.py` holds the page and
 the agent to the same answers, and every deck they make to the Ghost Deck's own check.

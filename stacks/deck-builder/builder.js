@@ -2,6 +2,7 @@
 // Builder.run(["answer", ...]) plays every answer again from the start, so going back is only leaving the last one out.
 var Builder = (function () {
   var VAGUE = /^((i guess|i think|maybe|probably|hopefully|um|well)[, ]+)*(it |this |that |it'?s |they |(the|my|our) \w+ (\w+ )?)?(just )?((works?|is|are|looks?|feels?|gets?|runs?|tastes?|will be) ?)?((much|a lot|really|very|all) )?(better|good|right|well|nicer|fine|fixed|improved?|great|ok|no (bugs|problems))?( now| again)?([, ]+(i guess|i think|maybe|probably|hopefully))*[.!]?$/i;
+  var NAMELESS = /^(to |i want to )*((get|be|do|make|become|improve)( \w+){0,2} better( at)?( \w+)?|improve|something|anything|(a |my )?(deck|improvement))[.!]?$/i;
   var DONE = /^((ok|okay|no|nope|yes|yeah|well|um)[, ]+)*((i'?m|i am|we'?re|it'?s) )?(all )?(done|finished?|no more|nothing( else| more)?|none|skip|no|nope|that'?s (all|it|everything|enough))( for now| i have| i'?ve got)?([, ]+(i'?m )?(all )?(done|finished|thanks|thank you|for now))*[.!]*$/i, UNSURE = /^((um|well|er|hm+|no|honestly)[, ]+)*((i'?m )?not (really )?sure|(i )?(don'?t|do not) (really )?know|dunno|no idea)\b/i, FREE = /\b(nobody|no one|no-one|none)\b.*\b(yes|ask|say)\b/i, ASKS = /\b(ask(ing)?|check with|permission|allowed)\b|\b(some(body|one)|they|he|she|must|has to|have to|needs? to)\b.*\b(say|says|agree|yes|ok)\b/i, SELF = /\b(i can|i could|i'?ll|now|myself|me|my own|just (do|get|start)|go ahead|start)\b/i;
   var WHEN = /[0-9]|yesterday|today|tonight|last|week|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday|spring|summer|autumn|fall|winter|january|february|march|april|may|june|july|august|september|october|november|december|christmas|when|once|ago/i;
   // id, picture, name, the question, answers to start from, the shortest answer, why it is asked
@@ -30,6 +31,7 @@ var Builder = (function () {
     if (step === "harm") return score(a) ? "" : "say 3, 2 or 1.";
     if (step === "who") return who(a) ? "" : "can you start now, or must somebody say yes?";
     if (UNSURE.test(a)) return "that's fine. Go and look, or ask somebody, and tell me then.";
+    if (step === "title" && NAMELESS.test(a)) return "what is it that should get better?";
     if (step === "title" && a.length > 60) return "that is more than a name. A few words will do.";
     if (DONE.test(a)) { if (step === "keep" || step === "help" || step === "oops" && n.oops || step === "wrong" && n.cards >= MIN) return ""; if (step === "wrong") return "a deck needs at least " + MIN + " things. You have " + n.cards + "."; if (step === "oops") return "Ghost needs one true card. What went wrong once?"; }
     if (/^(wrong|fix|test|oops|help)$/.test(step) && Q[step][3].indexOf(a) >= 0) return "that one is my example. What is yours?";

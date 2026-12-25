@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-25T04:06:26Z",
+  "generated": "2026-12-25T04:51:24Z",
   "count": 391,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -18850,7 +18850,7 @@
       "purpose": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
       "files": {
         "README.md": {
-          "sha256": "bdc061a02521e7d86009e30be0c662d82c2ea63d9dd8ce4214207b6b4558d85e",
+          "sha256": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8",
           "verified": true
         },
         "builder.html": {
@@ -18858,15 +18858,15 @@
           "verified": true
         },
         "builder.js": {
-          "sha256": "500cdd3b1400857a70ad81039b08f039f53edea2d1aad27b761b3d67c0802780",
+          "sha256": "28c8a292682f7fd5d08d7d0b580030ed2b6b130e2b86516cd0fed7859c880212",
           "verified": true
         },
         "deck_builder_agent.py": {
-          "sha256": "3e233915be009c7aaa91e2f43e0847b93f075f0ca5bf35a5bb06f06672b2a091",
+          "sha256": "98cc4061affc0da3b94284a015fff54950f13f8b2f58c4d44e288ced9de9aaa0",
           "verified": true
         },
         "test_deck_builder.py": {
-          "sha256": "0441e78810d54341d1d873506f7cda2617662c547dab967f6d42e46081efb2d5",
+          "sha256": "acca2afcc32f24f4d40649179870996f240d341d4f6192872ddf56ff58415714",
           "verified": true
         }
       },

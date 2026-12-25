@@ -48,6 +48,7 @@ FREE, ASKS, SELF = (re.compile(x, re.I) for x in (r"\b(nobody|no one|no-one|none
 NOT_YET = re.compile(r"^no([,.!]|$)|\b(didn'?t|did not|doesn'?t|does not|isn'?t|is not|hasn'?t|has not|not) (really )?(work|fixed|done|help|better|yet|finished|change)|\bstill (have|has|had|got|gets?|wrong|broken|there|not|no|bad|miss|the same|fail)|\b(worse|failed)\b|\bno (change|difference|better)\b", re.I)
 WHEN = re.compile(r"[0-9]|yesterday|today|tonight|last|week|month|year|monday|tuesday|wednesday|thursday|friday|saturday|sunday|spring|summer|autumn|fall|winter|january|february|march|april|may|june|july|august|september|october|november|december|christmas|when|once|ago", re.I)
 # picture, name, the question, answers to start from, the shortest answer, why it is asked
+NAMELESS = re.compile(r"^(to |i want to )*((get|be|do|make|become|improve)( \w+){0,2} better( at)?( \w+)?|improve|something|anything|(a |my )?(deck|improvement))[.!]?$", re.I)
 NEW = re.compile(r"\b(build|make|start|new|help)\b.*\b(deck|cards?)\b|^((a|my|the|new) )*(deck|cards?)[.!]?$", re.I)
 ABOUT = re.compile(r"\b(my|the|this|next) (\w+ )?(deck|decks|card|cards)\b", re.I)
 Q = {
@@ -93,6 +94,7 @@ def _no(step, a, cards, oops):
     if step == "harm": return "" if _score(a) else "say 3, 2 or 1."
     if step == "who": return "" if _who(a) else "can you start now, or must somebody say yes?"
     if UNSURE.match(a): return "that's fine. Go and look, or ask somebody, and tell me then."
+    if step == "title" and NAMELESS.match(a): return "what is it that should get better?"
     if step == "title" and len(a) > 60: return "that is more than a name. A few words will do."
     if DONE.match(a):
         if step in ("keep", "help") or step == "oops" and oops or step == "wrong" and cards >= MIN: return ""

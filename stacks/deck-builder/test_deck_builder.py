@@ -5,7 +5,7 @@ H = Path(__file__).resolve().parent; sys.path.insert(0, str(H)); sys.dont_write_
 GOOD = {"title": ["Our garden", "Le café – été", "庭", "The booking page"], "about": ["We grow food for four people", "Guests book a table with it"], "wrong": ["The beans at the back get no water", "It says “error 12” when a table is taken", "Somebody always looks for a shoe!"], "place": ["Bed three", "src/booking.py:41"],
         "fix": ["Run the hose to the back bed first, before the front one gets any at all", "Say that table is taken"], "test": ["After a dry week the leaves still stand up", "Book a taken table: the next one is offered"], "harm": ["ok, 3 then", "a three", "it's a 2", "3", "2: it gets in the way", "1"], "who": ["nah it's my garden, I can just get on with it", "nobody has to say yes", "I need to ask Rosa", "I can start now", "Somebody has to say yes", "yes, I can", "ask Rosa"],
         "oops": ["In July every bean died in one hot week", "On 3 May two families got one table"], "keep": ["The old rose", "Nothing"], "help": ["Rain gauge: says how much fell", "Rosa — knows roses", "the neighbour"]}
-BAD = ["not 3, 2", "no, that's everything", "that's it, I'm done", "um, not sure really, it's just a garden", "the lettuce looks better I guess", "who knows", "", "no", "better", "it works now", "4", "done", "x", "skip", "hm"]
+BAD = ["get better", "get better at something", "my improvement", "not 3, 2", "no, that's everything", "that's it, I'm done", "um, not sure really, it's just a garden", "the lettuce looks better I guess", "who knows", "", "no", "better", "it works now", "4", "done", "x", "skip", "hm"]
 
 
 def walk(r, most=400):
@@ -54,7 +54,7 @@ class Builder(unittest.TestCase):
 
     def test_a_small_model_is_understood(self):
         """24 December 2026: a phone's own model said next for every answer, and called twice for one."""
-        self.assertIn("What Is It For?", self.say("a deck", "start")); self.say("Garden", "start"); self.say("We grow food for four people", "next", card="food"); self.say("We grow food for four people"); o = self.say("The tomatoes have black patches", "next"); self.assertIn("Where Is It?", o); self.assertEqual(o.count("Where exactly?"), 1)
+        self.assertIn("What Is It For?", self.say("a deck", "start")); self.assertIn("what is it that", self.say("get better at something")); self.say("Garden", "start"); self.say("We grow food for four people", "next", card="food"); self.say("We grow food for four people"); o = self.say("The tomatoes have black patches", "next"); self.assertIn("Where Is It?", o); self.assertEqual(o.count("Where exactly?"), 1)
         self.assertEqual(json.loads((Path(self.t.name) / "decks/building.part.txt").read_text()), ["Garden", "We grow food for four people", "The tomatoes have black patches"]); self.assertEqual(self.a.metadata["parameters"]["required"], ["words"])
 
     def test_an_example_is_not_an_answer(self): self.say("", "start"); self.say("Our garden"); self.say("We grow food for four people"); self.assertIn("my example", self.say("Somebody always looks for a shoe"))

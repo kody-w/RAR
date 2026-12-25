@@ -23,8 +23,8 @@
   "files": {
     "README.md": {
       "purpose": "For a person: what it is and the three ways in.",
-      "size": 2302,
-      "sha256": "bdc061a02521e7d86009e30be0c662d82c2ea63d9dd8ce4214207b6b4558d85e"
+      "size": 2389,
+      "sha256": "d4b0940c4237b37bd598d2dcf69a45a08db88765375984c0e99da5e4af4247e8"
     },
     "builder.html": {
       "purpose": "The same builder in a browser. Answers stay there.",
@@ -33,18 +33,18 @@
     },
     "builder.js": {
       "purpose": "The page's copy of the questions, held to the agent by the test.",
-      "size": 10757,
-      "sha256": "500cdd3b1400857a70ad81039b08f039f53edea2d1aad27b761b3d67c0802780"
+      "size": 11013,
+      "sha256": "28c8a292682f7fd5d08d7d0b580030ed2b6b130e2b86516cd0fed7859c880212"
     },
     "deck_builder_agent.py": {
       "purpose": "The whole builder as one agent: asks, writes the deck, hands out the next card, closes it with proof.",
-      "size": 22449,
-      "sha256": "3e233915be009c7aaa91e2f43e0847b93f075f0ca5bf35a5bb06f06672b2a091"
+      "size": 22715,
+      "sha256": "98cc4061affc0da3b94284a015fff54950f13f8b2f58c4d44e288ced9de9aaa0"
     },
     "test_deck_builder.py": {
       "purpose": "The agent, the page against the agent, and every deck against the Ghost Deck.",
-      "size": 9453,
-      "sha256": "0441e78810d54341d1d873506f7cda2617662c547dab967f6d42e46081efb2d5"
+      "size": 9583,
+      "sha256": "acca2afcc32f24f4d40649179870996f240d341d4f6192872ddf56ff58415714"
     }
   }
 }
