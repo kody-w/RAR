@@ -125,6 +125,28 @@ class Round(unittest.TestCase):
             got = json.loads(space["OpenRappterDeck"]().perform(idea="subtitles for films")); self.assertEqual([c["name"] for c in got["hand"]], [c["name"] for c in d["hand"]]); self.assertEqual(got["left_out"], d["left_out"])
             self.assertEqual([c["done_when"] for c in got["to_improve"]], [c["test"] for c in d["improve"]]); self.assertIn("the idea waits", got["ask"])
 
+    def test_a_rival_deck_tells_what_is_new_and_moves_its_mark(self):
+        import contextlib, io, json, shutil
+        import ghostdeck as K
+        d = self.d / "rival"; shutil.copytree(K.H / "decks" / "openrappter-rival", d, ignore=shutil.ignore_patterns("play", "cards")); k = K.read(d); k["rival"]["seen"] = "v2"
+        out = [{"tag_name": "v5", "draft": True}, {"tag_name": "v4", "published_at": "2026-12-26T00:00:00Z", "body": "## New\n\n\x1b[31mIt reads maps"}, {"tag_name": "v3", "body": None}, {"tag_name": "v2", "body": "old"}]
+        def said(a, get=lambda repo: out):
+            with contextlib.redirect_stdout(io.StringIO()) as o: code = K.rival(d, k, a, get)
+            return code, o.getvalue()
+        code, words = said([])
+        self.assertTrue(code == 0 and "It reads maps" in words and "2 new since v2" in words and "seen v4" in words and "v5" not in words and "\x1b" not in words and "old" not in words, words)
+        self.assertEqual(0, said(["seen", "v4"])[0]); self.assertEqual("v4", K.read(d)["rival"]["seen"]); self.assertIn("Nothing new", said([])[1])
+        def gone(repo): raise OSError("no line")
+        self.assertEqual(1, said([], gone)[0]); k["rival"]["repo"] = "../x y"; self.assertEqual(1, said([])[0])
+    def test_a_product_decks_card_asks_for_a_promise(self):
+        sys.path[:0] = [str(H.parents[1] / "cards")]; import rar_card as R
+        for name, cls in (("brainstem", "TheBrainstemDeck"), ("rapp-trinity", "TheRAPPTrinityDeck"), ("agent-py", "AgentPyDeck")):
+            d = json.loads((H / "decks" / name / "deck.json").read_text(encoding="utf-8")); new = self.d / name; new.mkdir(); shutil.copy(H / "decks" / name / "deck.json", new)
+            self.assertEqual(0, subprocess.run([sys.executable, str(H / "ghostdeck.py"), "whole", str(new)], capture_output=True).returncode)
+            card = json.loads((H / "decks" / name / "match.json").read_text(encoding="utf-8"))["card"]; files = R.read_cartridge((new / "cards" / card).read_bytes())["files"]; space = {}
+            exec(next(b for f, b in files.items() if f.endswith("_agent.py")).decode(), space); got = json.loads(space[cls]().perform(idea="a dashboard"))
+            self.assertIn("promise in to_improve", got["ask"]); self.assertEqual([c["promise"] for c in got["to_improve"]], [c["better"] for c in d["improve"]])
+
     def test_cards_are_pressed_and_their_agent_runs(self):
         self.assertIn("6 cards", self.run_("press")); sys.path[:0] = [str(H.parents[1] / "cards"), str(H.parents[1])]; import rar_card as R
         f = R.read_cartridge((self.d / "cards/sign.card.html").read_bytes())["files"]; ns = {}; exec(f["sign_agent.py"], ns); self.assertIn("across the street", ns["ASignYouCanRead"]().perform())

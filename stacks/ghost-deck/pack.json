@@ -13,13 +13,13 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 8399,
-      "sha256": "5c7e439b2ec13ab594e34fc9b3fff26ce2386eb99145aeb4d761384c9565c937"
+      "size": 9563,
+      "sha256": "4606adb80c084f33d7e1a10216d118549c00159b7a565dd1dec957e1e10063e9"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 12962,
-      "sha256": "076708b69122efd587f9710b630392858e9017d1a06e8da188b1c989b3d77c9e"
+      "size": 13865,
+      "sha256": "a9e2ed553394d3b8024029988b8aacee62be3f6797e33c81d0ab441c5f69eb7d"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -28,23 +28,23 @@
     },
     "decks/agent-py/deck.json": {
       "purpose": "The product deck of agent.py files: its promises, its limits, its past mistakes and 24 questions.",
-      "size": 20532,
-      "sha256": "150736e800f26b5ad3e7851dc0da6f2e70adbf64d4b5ce8b6cfb5d72a5d4d872"
+      "size": 20857,
+      "sha256": "76f0d38f221e8cc0971cada8c5d8644cedfeae428b3e0db13ddc8f0f17655605"
     },
     "decks/agent-py/match.json": {
       "purpose": "A match with the product deck of agent.py files, to watch.",
       "size": 76689,
-      "sha256": "98fba2d6d06d623ef2a5e59288269d1677237f8caab9730629d06adad0137cf2"
+      "sha256": "80fd27297e9735410965df9e270c21317ecc188d13c1bfd9caddb2b849ed935e"
     },
     "decks/brainstem/deck.json": {
       "purpose": "The product deck of the Brainstem: its promises, its limits, its past mistakes and 24 questions.",
-      "size": 22744,
-      "sha256": "a804df4266009dc9d17c05533db86bbbe3a2dbb0eb6189d52c95e191ea616c7f"
+      "size": 23069,
+      "sha256": "6081be74ee56e4b77220bb852e70d002c152874f916eda0c3d1058c2ca4ea24d"
     },
     "decks/brainstem/match.json": {
       "purpose": "A match with the product deck of the Brainstem, to watch.",
       "size": 91415,
-      "sha256": "e1d3aa0b3d05b47a4ffa05d93615eaba80bc1efc4d1ddb737ce252a8e6687247"
+      "sha256": "e5a9d107677628bdb22c2f0c584faf9d0433b61f9ffec451291f050151c437b8"
     },
     "decks/deck-builder/deck.json": {
       "purpose": "For new users: a playable deck whose cards are the steps of building your own.",
@@ -146,15 +146,25 @@
       "size": 22643,
       "sha256": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9"
     },
+    "decks/openrappter-rival/deck.json": {
+      "purpose": "A rival deck: OpenRappter beside Opensky, what both can do and which gaps are worth closing.",
+      "size": 25359,
+      "sha256": "953f600240e5f2fbd0306c7222a61b28d7a8dea4b6d0b8731fa62bd6b359a36c"
+    },
+    "decks/openrappter-rival/match.json": {
+      "purpose": "The rival deck's match against Ghost, for match.html.",
+      "size": 65356,
+      "sha256": "b77f7bb78b52d1ef165b81b691e9b6e0ab9df41204915ec97af40eeeea8adf1e"
+    },
     "decks/rapp-trinity/deck.json": {
       "purpose": "The product deck of the RAPP Trinity: its promises, its limits, its past mistakes and 24 questions.",
-      "size": 21502,
-      "sha256": "3391b28920a9add4766f61b7e4fb6c35642d01002b24167259fded9294f9a529"
+      "size": 21827,
+      "sha256": "29e353491a86b052098acf3f0f71968a89d52ff3469b914507ab7144826e6ae2"
     },
     "decks/rapp-trinity/match.json": {
       "purpose": "A match with the product deck of the RAPP Trinity, to watch.",
       "size": 64924,
-      "sha256": "b925021faa635dfb9b4683c2b757c69ea193d064a62cd74110bd19a93e4bbbf3"
+      "sha256": "43b3e17b69245653324e9d7012af1e4d6f1c5606c07934b0f664842c40930293"
     },
     "decks/ten-second-shorts/deck.json": {
       "purpose": "A real deck, still being played: ten-second videos, in early, mid and late game.",
@@ -178,8 +188,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 36008,
-      "sha256": "e4bde6e418bc235a07b36d9f7b6e10ca97ed05b7787b46cd4d7bdcd1ce715b29"
+      "size": 40522,
+      "sha256": "bcd2cb3fde18ed82a3d705dc05f84b313bb82f217757351b4cc4bfe9ef94965f"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -193,8 +203,8 @@
     },
     "product.html": {
       "purpose": "A product deck as a page: what is promised, what it isn't, and the questions to ask before adding anything.",
-      "size": 8888,
-      "sha256": "d133e1c8cfea24062da76c361a4b33ac6c9b443e3356583d1f8f15f8aadd7d91"
+      "size": 8988,
+      "sha256": "1d5c97d4969c2f21c989be1bb2688625131425c7935b48a3338ef61a1a06a890"
     },
     "prove.py": {
       "purpose": "Tries the promises of three product decks on throwaway copies, and says where a deck is out of date.",
@@ -208,23 +218,48 @@
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 12189,
-      "sha256": "f13df4f9476287c6f0e35d15f14182e96293cb1715372bae023b2dbb66b92555"
+      "size": 15954,
+      "sha256": "181f6d9873e3b5a8c5f4dcf524936aa7b72278b98eee949363e53ebac6881a68"
     },
     "decks/ai-raptr-product/deck.json": {
       "purpose": "What AI Raptr is for: ten promises, the mistakes that got in front of one, and the cards to play them with.",
-      "size": 19048,
-      "sha256": "6457d94fe0814b3bdc2807965797e43d9ad954d7d7fc349ca4736849ee4cec00"
+      "size": 21144,
+      "sha256": "a4f6c23fc5f28a635e4c0c6929fd183623d6923c75336e0d9b66a4a74078274d"
     },
     "decks/ai-raptr-product/match.json": {
       "purpose": "The product deck's match. Ghost's words came from a model.",
-      "size": 58699,
-      "sha256": "66d81174afff62c6da6bb6ca3bf584784dc14a828c9ac321040e276ee46dfef8"
+      "size": 60098,
+      "sha256": "2493499a83c6876520d130e38e52847cbd597b20fbb8b1df84836b3dd13f18da"
     },
     "decks/ai-raptr-product/PRODUCT.md": {
       "purpose": "The one page to hold a new idea up to: ten promises and five questions.",
-      "size": 2303,
-      "sha256": "200f214ef37dc0f6bce0f30f93b7c4cdb33c030dc01e51f07dfce736587d8195"
+      "size": 2606,
+      "sha256": "5b281fc00da07832ff961a41af1549073bb74ca338ad6464a41e8ecbfe7a1edf"
+    },
+    "decks/full-stack/deck.json": {
+      "purpose": "The full stack, from AI Raptr down to RAPP: what happens between the five",
+      "size": 25580,
+      "sha256": "3471c92f6bad8e01418024580f20c1888f2a94b39b8530c3ddbb67f47eb38618"
+    },
+    "decks/full-stack/match.json": {
+      "purpose": "The match played with it",
+      "size": 72164,
+      "sha256": "31add3e1cb4955e20fd6f5da17cbc4c4c9a02b218338eb9b9f49ab3342140345"
+    },
+    "decks/full-stack/STACK.md": {
+      "purpose": "One page: which of the five an idea belongs in",
+      "size": 2386,
+      "sha256": "5b97cca885f82a0b39c4137eacdfec336c27e02ca6b0b0a661c51696f25d4e13"
+    },
+    "decks/tolan-rival/rival.json": {
+      "purpose": "What Tolan does well, for Ghost to play against AI Raptr",
+      "size": 8626,
+      "sha256": "305fd4060734113361c645e1aa2eea977f26ac9312d6392e2c0810af1633884e"
+    },
+    "decks/tolan-rival/match.json": {
+      "purpose": "The match against Tolan",
+      "size": 62020,
+      "sha256": "4255dbbff8b31a6194aec1270b2ddc4487aad90120b97769d2261556b39c6c9c"
     }
   },
   "capabilities": [
@@ -236,7 +271,8 @@
     "standard-play",
     "deck-builder",
     "product-deck",
-    "product-decks"
+    "product-decks",
+    "rival-deck"
   ],
   "install": {
     "type": "local",

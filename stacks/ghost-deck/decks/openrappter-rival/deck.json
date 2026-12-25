@@ -1,0 +1,597 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "OpenRappter and Opensky",
+ "mark": "🦖",
+ "by": "OpenRappter",
+ "license": "MIT",
+ "made": "2026-12-25",
+ "rival": {
+  "name": "Opensky",
+  "repo": "saadkamal/opensky",
+  "seen": "v0.9.15",
+  "on": "2026-12-25"
+ },
+ "ask": "If the idea is on the left-out list, say that first. Then name the one gap in to_improve that it closes, and the one request to give to both to see it. If there is none, say so: the idea waits. A gap counts as closed only when both did it, on the same day.",
+ "hand_name": "Where the two stand",
+ "hand_line": "What both can do, and what only the dino can, read from Opensky's guide and OpenRappter's code on 25 December 2026. Nobody has tried them side by side yet. Each card says how to see it for yourself.",
+ "about": "Opensky is a good, free desktop helper by Saad Kamal and others. This deck keeps OpenRappter beside it: what both can do, what only one can, and which gaps are worth closing. Play it again whenever either has a new version. Not made or approved by Opensky.",
+ "head": "What Opensky can do and the dino can't yet",
+ "lead": "Every test is one request you can give to both. A gap is closed when both did it, on the same day, on the same computer.",
+ "final": "The Same Day With Both",
+ "groups": [
+  {
+   "id": "now",
+   "name": "Early game",
+   "line": "Small, and true at once."
+  },
+  {
+   "id": "next",
+   "name": "Mid game: hands and eyes",
+   "line": "In this order: show, press, ask, look again, stop."
+  },
+  {
+   "id": "late",
+   "name": "Late game",
+   "line": "Worth it once the hands are safe."
+  },
+  {
+   "id": "ask",
+   "name": "Needs a yes",
+   "line": "Only the owner can open this."
+  }
+ ],
+ "left_out": [
+  "Sending the screen and the microphone to an AI all the time.",
+  "A model of its own to download. The Mac brings one, and accounts you have do the rest.",
+  "Pages for keys and servers. The dino has no settings page up front.",
+  "A switch that turns off asking.",
+  "A second browser of its own.",
+  "Keeping up with every version. What makes no card of the OpenRappter deck truer stays over there."
+ ],
+ "parts": [
+  {
+   "id": "eyes",
+   "name": "Its eyes",
+   "size": 4,
+   "what": "It sees what is in front of you, and can show you where."
+  },
+  {
+   "id": "hands",
+   "name": "Its hands",
+   "size": 5,
+   "what": "It types and presses for you, asks before it costs, and stops at once."
+  },
+  {
+   "id": "voice",
+   "name": "Its ears",
+   "size": 3,
+   "what": "Keys and a few words are enough, on every computer."
+  },
+  {
+   "id": "start",
+   "name": "The first start",
+   "size": 3,
+   "what": "It opens without a warning and speaks your language."
+  },
+  {
+   "id": "keep",
+   "name": "Side by side",
+   "size": 3,
+   "what": "Both get the same words, and the results are kept."
+  }
+ ],
+ "improve": [
+  {
+   "id": "ask-both",
+   "name": "Ten Things, Asked of Both",
+   "mark": "📋",
+   "part": "keep",
+   "who": "now",
+   "size": 2,
+   "harm": 3,
+   "wrong": "This deck was made from Opensky's guide and OpenRappter's code. Nobody has given both the same request yet.",
+   "better": "The gap is something you saw, not something you read.",
+   "fix": "Write ten everyday requests from these cards. Give each to both, on one Mac, and keep what happened with both version numbers and the date. Both stay at one version for a whole round, with their updates switched off.",
+   "test": "The list has twenty results, two for each request, each with its version and its date. Someone else can repeat one from the words alone.",
+   "place": "branch one of kody-w/openrappter: docs/claims.md is the place for things that are said and proven",
+   "ghost": [
+    [
+     "A new version comes out in the middle. Do you start over, or mix versions?",
+     "It happens: Opensky brought out two on 24 December."
+    ]
+   ]
+  },
+  {
+   "id": "true-words",
+   "name": "It Says Click, and Can't",
+   "mark": "🖱️",
+   "part": "hands",
+   "who": "now",
+   "size": 1,
+   "harm": 3,
+   "wrong": "The words beside the Accessibility permission say it will type or click for you. The opening's page says click and type. No code of OpenRappter clicks.",
+   "better": "A permission is asked for what it really does.",
+   "fix": "Say only what is true today: it hears your keys and types. Put click back on the day it clicks. Tell the AI too what it can't do on the screen.",
+   "test": "Search every written sentence for the word click: each place has code behind it. Then ask the dino to click a button for you: it says that it can't, and what it can do.",
+   "place": "branch one of kody-w/openrappter: src/perms.rs:21, docs/opening.md:12",
+   "ghost": [
+    [
+     "The AI itself can say \"I'll click it\". Does your search see that?",
+     "No. The search only covers written words."
+    ]
+   ]
+  },
+  {
+   "id": "it-looks",
+   "name": "It Reads. It Doesn't Look",
+   "mark": "👁️",
+   "part": "eyes",
+   "who": "now",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Hold Option, Shift and Space and it takes a picture of the front window, but hands on only the words read off it. A chart, a photo or a red light is lost. Opensky hands its AI the picture.",
+   "better": "\"What's wrong here?\" works for things that aren't words.",
+   "fix": "Hand the picture along the way a dropped photo goes, with the same rule for what is private. The picture is never saved. Words read off it decide first whether it may leave. A picture without readable words leaves only for this one question, because the person pressed the keys for it. Otherwise it asks.",
+   "test": "Ask both over a chart without numbers: which bar is the tallest? Then over a window with a made-up password: no picture goes out, and none is left on the disk.",
+   "place": "branch one of kody-w/openrappter: native/Senses.swift:217",
+   "ghost": [
+    [
+     "The rule was made for a photo somebody chose to hand over. Does it hold for a picture of a window?",
+     "The picture is of one window, not of the whole screen (native/Senses.swift:217). Nothing had been said about keeping it."
+    ],
+    [
+     "A chart has no words. What decides whether that picture may leave?",
+     "Nothing did. The rule reads words."
+    ]
+   ]
+  },
+  {
+   "id": "one-number",
+   "name": "One Number, Measured the Same",
+   "mark": "⏱️",
+   "part": "keep",
+   "who": "now",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Opensky says how fast it is, with the raw numbers and a way to run it again. OpenRappter's page promises under two seconds and shows no measurement.",
+   "better": "Fast is a number anyone can check.",
+   "fix": "Measure from the end of a short question to the first word of the answer, twenty times, and publish every try, the slow ones too. Say which: first word on the screen. Count the first question after a start apart from the others.",
+   "test": "Twenty tries on each of two days, first questions apart. The middle and the slowest are both on the page.",
+   "place": "branch one of kody-w/openrappter: PRODUCT.md, the part on what success is",
+   "ghost": [
+    [
+     "Two runs on one evening agree, even on a slow line. And is the first word seen or heard?",
+     "Right, that proves little."
+    ]
+   ]
+  },
+  {
+   "id": "show-me-where",
+   "name": "Show Me Where",
+   "mark": "👉",
+   "part": "eyes",
+   "who": "next",
+   "size": 4,
+   "harm": 2,
+   "wrong": "\"Where do I turn on captions?\" gets a description. Opensky puts a mark on the button, and you click.",
+   "better": "You are shown, and you learn it.",
+   "fix": "Find the button by its name in the front window, and draw a mark on it that goes away by itself. A mark never clicks. Two buttons of that name: say so, don't choose. The mark is gone as soon as the window moves, scrolls or changes under it.",
+   "test": "Ask both to point to Save in a small test window: alone, twice with that name, half covered, and on a second display. The mark is on it, or the dino says why there is none. A click goes through it, and it is gone after a few seconds. Scroll the window under the mark: it is gone at once.",
+   "place": "branch one of kody-w/openrappter: src/perms.rs:21, the same permission; the mark is a new part",
+   "ghost": [
+    [
+     "The button is half off the screen, behind a window, or on a second display. Where does the mark land?",
+     "Nothing is built yet, so this is for the test."
+    ],
+    [
+     "The window scrolls and Delete comes up where the mark is. Who catches that?",
+     "Nobody would have. Found while playing, 25 December."
+    ]
+   ]
+  },
+  {
+   "id": "press-it",
+   "name": "Press It for Me",
+   "mark": "👆",
+   "part": "hands",
+   "who": "next",
+   "size": 6,
+   "harm": 3,
+   "wrong": "It can't press a button in another program. That is what Opensky is made for.",
+   "better": "A job doesn't end at \"now click on Export\".",
+   "fix": "Press a button by its name through Accessibility, without moving the person's mouse. Only one match counts. Everything else is said, not guessed. Look again after the press. Nothing changed: say so, and never press twice. Two of one name: ask which. Wait a moment for the change before saying that there was none.",
+   "test": "A test window with a button that works, one that ignores the press, and one in a web page. It is pressed once or the dino says that nothing happened. The mouse has not moved, and what you typed elsewhere is whole.",
+   "place": "branch one of kody-w/openrappter: native/Senses.swift:171 types today; pressing goes beside it",
+   "ghost": [
+    [
+     "Some programs ignore such a press. How does it know that it worked?",
+     "It can't know from the press alone. Opensky looks at the screen again after each click."
+    ],
+    [
+     "Two rows each have a Delete. And what if the change comes a second later?",
+     "One name twice was covered for the mark, not for the press."
+    ]
+   ]
+  },
+  {
+   "id": "costs-you",
+   "name": "Ask Before It Costs",
+   "mark": "🛑",
+   "part": "hands",
+   "who": "next",
+   "size": 3,
+   "harm": 3,
+   "wrong": "The dino asks before it sends or files something. A button in another program can pay, send or delete too, and it has no rule for those.",
+   "better": "You can let it press things without watching.",
+   "fix": "Look at the button's name and the program. Paying, deleting, sending and commands always get a card, with the exact words. If it can't tell, it asks. A button is harmless only when it is known to be. Unknown ones ask.",
+   "test": "A test window with Pay, OK, Continue, Kaufen, a picture without a name, and Next page: only the last one is pressed without a card.",
+   "place": "branch one of kody-w/openrappter: src/needs.rs, the cards that ask",
+   "ghost": [
+    [
+     "What about OK, Continue on a checkout page, or Purchase in German? You only test words you know.",
+     "Right. A list of words can never be complete."
+    ]
+   ]
+  },
+  {
+   "id": "same-button",
+   "name": "Still the Same Button?",
+   "mark": "🎯",
+   "part": "hands",
+   "who": "next",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Between the look and the click the window can change. Opensky looks again before each click and stops when it isn't the same. OpenRappter needs that from its first click on.",
+   "better": "It never presses the wrong thing.",
+   "fix": "Just before the press: same window, same button, same place, enabled. If not, look again once, then stop and say so. For a button that costs, check too what it would act on, and show that on the card.",
+   "test": "A test window swaps two buttons after the look: nothing is pressed, and it says why. Then another line gets selected while the card is open: the yes no longer counts.",
+   "place": "branch one of kody-w/openrappter: native/Senses.swift, beside the press",
+   "ghost": [
+    [
+     "The window changes after the last look. Or the button is the same, but another line is selected.",
+     "The first can't be ruled out, only made short. The second is a real hole."
+    ]
+   ]
+  },
+  {
+   "id": "one-key-stops",
+   "name": "One Key Stops Everything",
+   "mark": "⎋",
+   "part": "hands",
+   "who": "next",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Escape closes the box. It is not a way to stop work in another program. At Opensky it ends the task, the microphone and the sharing.",
+   "better": "You never have to fight it for your computer.",
+   "fix": "While it acts in another program, Escape and typing both end it, and a late answer can't start it again. It says how far it got, for a job stopped halfway leaves another program half done.",
+   "test": "Start five presses in the test window and hit Escape there after the second. The third never comes, not after a minute either, and the dino says: two of five are done.",
+   "place": "branch one of kody-w/openrappter: src/mac_face.rs:122",
+   "ghost": [
+    [
+     "The other program has the keyboard. Does the dino ever see Escape?",
+     "Its hold keys are heard from any program already, so it can hear this one while it works."
+    ]
+   ]
+  },
+  {
+   "id": "no-ai-needed",
+   "name": "Some Things Need No AI",
+   "mark": "⚡",
+   "part": "voice",
+   "who": "next",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Opensky opens a folder or scrolls by itself, without asking an AI. OpenRappter has no command for either.",
+   "better": "The simplest things are instant, and work without internet.",
+   "fix": "A short list, on the Mac alone: open a folder or a program, scroll, take a picture of the screen. Anything else goes on to the AI as before. What isn't on the list says at once that it needs an AI, when none can be reached.",
+   "test": "Without internet, say \"open downloads\" to both, then \"please open my downloads\", then something it doesn't know. The folder is there in under a second, and the third gets an honest sentence.",
+   "place": "branch one of kody-w/openrappter: src/builtins.rs, which answers without an AI already",
+   "ghost": [
+    [
+     "\"Downloads öffnen\", without internet. Does it hang?",
+     "It would go to the AI on the Mac, or wait for one that isn't there."
+    ]
+   ]
+  },
+  {
+   "id": "show-it-once",
+   "name": "Show It Once",
+   "mark": "🔂",
+   "part": "hands",
+   "who": "late",
+   "size": 5,
+   "harm": 2,
+   "wrong": "What it learns is an ability in code. It can't learn five clicks from watching itself do them. Opensky keeps up to eight steps under a name.",
+   "better": "A daily chore becomes one sentence.",
+   "fix": "After a job in another program, offer to keep it. The steps go by names, not by places, and what changes is asked for each time. Each run goes through the same questions and the same second look.",
+   "test": "Do a search in the test window once, keep it, run it with another word. Rename a button: it stops there and says so. Add Pay as the last step: it asks at every run.",
+   "place": "branch one of kody-w/openrappter: agents/take_back_agent.py, which undoes what was learned",
+   "ghost": [
+    [
+     "A button is renamed. And does a kept job ask each time, or only the first?",
+     "Opensky asks every time, whatever is set. That is the right rule."
+    ]
+   ]
+  },
+  {
+   "id": "voice-elsewhere",
+   "name": "A Voice on Windows",
+   "mark": "🪟",
+   "part": "voice",
+   "who": "late",
+   "size": 8,
+   "harm": 2,
+   "wrong": "On Windows you type to the dino. Opensky's Windows download listens from the start.",
+   "better": "The same dino on every computer.",
+   "fix": "Hold the same keys on Windows: it listens, answers, and stops when you speak.",
+   "test": "On a Windows PC, hold the keys on both and ask the time. Speak while it answers: it stops. If another program has the keys, it says so.",
+   "place": "branch one of kody-w/openrappter: README.md, the line \"Talk over it\", marked Mac",
+   "ghost": [
+    [
+     "Does it stop when you speak over its own voice? And are those keys free on Windows?",
+     "Not known. Nobody has tried it there."
+    ]
+   ]
+  },
+  {
+   "id": "your-language",
+   "name": "The Buttons in Your Language",
+   "mark": "🌍",
+   "part": "start",
+   "who": "late",
+   "size": 4,
+   "harm": 2,
+   "wrong": "It answers in your language, but its opening and its buttons are English. Opensky has its own in English, Korean and two kinds of Chinese.",
+   "better": "Your grandmother can use it too.",
+   "fix": "Put every sentence a person reads in one place, then add the first three languages, read by somebody who speaks them. The cards that ask come first, before the opening.",
+   "test": "Set a Mac to German: no English sentence in the opening or on a card, nothing is cut off, and a button called Löschen still brings the card.",
+   "place": "branch one of kody-w/openrappter: ui/opening.html, ui/chat.html",
+   "ghost": [
+    [
+     "Are the cards that ask translated too, and does a translated Delete still ask?",
+     "The rule for buttons must not hang on one language: see Ask Before It Costs."
+    ]
+   ]
+  },
+  {
+   "id": "no-warning",
+   "name": "Opens Without a Warning",
+   "mark": "🍎",
+   "part": "start",
+   "who": "ask",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Opensky's downloads are signed, and Apple checked the Mac one. For OpenRappter a person has to find a switch in System Settings first.",
+   "better": "Nobody is asked to go against their computer's advice.",
+   "fix": "Have Apple check the file. That needs the owner's account with Apple. Tell people before the update that changes it.",
+   "test": "Download both with a browser on a Mac that never had them, and double-click: both open. Then update an older dino: what it was allowed is still on, or a card says what to switch on again.",
+   "place": "branch one of kody-w/openrappter: .github/workflows/release.yml",
+   "ghost": [
+    [
+     "Does a newly signed version have to be allowed everything again?",
+     "Possibly, once. That has to be seen."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "out-again",
+   "name": "They Brought Out Another One",
+   "mark": "🚀",
+   "size": 4,
+   "effect": "grow",
+   "what": "The rival moves while you build.",
+   "seen": "Opensky brought out 20 versions from 15 to 25 December 2026, from 0.6.2 to 0.9.15."
+  },
+  {
+   "id": "wrong-window",
+   "name": "The Wrong Window",
+   "mark": "🪤",
+   "size": 5,
+   "effect": "trust",
+   "what": "It types or clicks where nobody wanted it.",
+   "seen": "Opensky 0.9.2, on 18 December 2026, had to mend typing that went into the wrong window."
+  },
+  {
+   "id": "words-without-hands",
+   "name": "Words Without Hands",
+   "mark": "🧤",
+   "size": 3,
+   "effect": "ask",
+   "what": "The promise is taken over, and the thing behind it isn't.",
+   "seen": "On 24 December 2026 OpenRappter's new opening said click and type. It could only type."
+  },
+  {
+   "id": "read-not-tried",
+   "name": "Read, Not Tried",
+   "mark": "📚",
+   "size": 4,
+   "effect": "trust",
+   "what": "A comparison made from what each one says about itself.",
+   "seen": "This deck's first version, 25 December 2026, was made that way. That is why its first card asks both."
+  },
+  {
+   "id": "everything-they-have",
+   "name": "Everything They Have",
+   "mark": "🛍️",
+   "size": 4,
+   "effect": "focus",
+   "what": "It is on their list, so it is built.",
+   "seen": "On 24 and 25 December 2026, 14 versions of OpenRappter added files, photos and films that nobody had held against the product first."
+  },
+  {
+   "id": "twice-as-far",
+   "name": "Twice as Far",
+   "mark": "📜",
+   "size": 2,
+   "effect": "nap",
+   "what": "It works on one system and overshoots on the next.",
+   "seen": "Until Opensky 0.9.12, on 23 December 2026, one scroll on Windows went twice as far."
+  }
+ ],
+ "hand": [
+  {
+   "in": "s-tracker",
+   "id": "r-whats-new",
+   "name": "What's New Over There?",
+   "mark": "📡",
+   "what": "Opensky brought out 20 versions in 11 days. Look first, then play.",
+   "play": "ghostdeck.py rival DECK"
+  },
+  {
+   "in": "s-drift",
+   "id": "r-same-words",
+   "name": "The Same Words to Both",
+   "mark": "⚖️",
+   "what": "Level means both were given the same words and both did it. Reading about it is a guess.",
+   "play": "type the card's test into both, and write down what happened"
+  },
+  {
+   "in": "m-look-up",
+   "id": "r-still-the-dino",
+   "name": "Is It Still the Dino?",
+   "mark": "🦖",
+   "what": "Take over what makes a locked card of the OpenRappter deck truer. Leave the rest to Opensky.",
+   "play": "open the OpenRappter deck and name the card"
+  },
+  {
+   "in": "m-goal-card",
+   "id": "r-thanks",
+   "name": "Take It, and Say So",
+   "mark": "🤝",
+   "what": "Opensky is free to use under the MIT license. Whatever is taken keeps its author's name.",
+   "play": "read NOTICE before the release"
+  },
+  {
+   "in": "m-person-can",
+   "id": "r-press-and-talk",
+   "name": "Both: Press and Talk",
+   "mark": "🎙️",
+   "what": "Both listen when you press their keys. Both turn speech into text on a Mac without sending the sound away.",
+   "play": "hold Option and Space here, press Control and Space there, and ask the time"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "r-ai-you-have",
+   "name": "Both: The AI You Have",
+   "mark": "🔌",
+   "what": "Opensky: ChatGPT, a key or your own server. OpenRappter: GitHub Copilot or Claude Code. Neither has a bill of its own.",
+   "play": "sign in with an account you already have"
+  },
+  {
+   "in": "m-fence",
+   "id": "r-stays-home",
+   "name": "Both: Nothing Leaves",
+   "mark": "🏠",
+   "what": "Both can answer on the Mac alone. Opensky downloads a model of 1.9 GB, OpenRappter uses the one Apple put there.",
+   "play": "turn the internet off and ask"
+  },
+  {
+   "in": "m-contract",
+   "id": "r-asks-first",
+   "name": "Both: It Asks First",
+   "mark": "🃏",
+   "what": "Both stop before a step that could cost you something and show what it is.",
+   "play": "ask for something to be sent, and say no"
+  },
+  {
+   "in": "s-look",
+   "id": "r-first-start",
+   "name": "Both: The First Start",
+   "mark": "🌋",
+   "what": "OpenRappter's opening follows Opensky's order and wording rules, with its own dino world. The credit is in NOTICE.",
+   "play": "start each on a Mac that never had it"
+  },
+  {
+   "in": "s-learn",
+   "id": "r-writes-for-you",
+   "name": "Both: It Writes Where You Are",
+   "mark": "✍️",
+   "what": "Both write what you say into the program you are in.",
+   "play": "put the cursor in a note and dictate a sentence"
+  },
+  {
+   "in": "s-parallel",
+   "id": "r-goes-on-alone",
+   "name": "Only Here: It Works While You Don't",
+   "mark": "🌙",
+   "what": "A long job goes on out of sight. Opensky acts on the screen in front of you, on purpose.",
+   "play": "give it a long job, close the window, come back"
+  },
+  {
+   "in": "s-workbench",
+   "id": "r-papers",
+   "name": "Only Here: Papers In, Papers Out",
+   "mark": "📄",
+   "what": "Hand it a PDF, a photo or a table, and get a letter, a table or a PDF back.",
+   "play": "drop a bill on it and ask for a letter about it"
+  },
+  {
+   "in": "s-remember",
+   "id": "r-remembers",
+   "name": "Only Here: It Remembers",
+   "mark": "🧠",
+   "what": "What you tell a dino is still known tomorrow. Opensky keeps a talk only while its connection is open.",
+   "play": "tell both your cat's name, start both again, ask"
+  },
+  {
+   "in": "s-swarm",
+   "id": "r-herd",
+   "name": "Only Here: A Herd",
+   "mark": "🦕",
+   "what": "One for work, one for home, one for the side venture. Each has its own memory.",
+   "play": "tell Rex something, then ask Bronto"
+  },
+  {
+   "in": "m-again",
+   "id": "r-pack",
+   "name": "Only Here: Your Other Computers",
+   "mark": "🐾",
+   "what": "Each computer runs the same dino, and any of them can give the job.",
+   "play": "openrappter --lead swarm \"...\""
+  },
+  {
+   "in": "m-show",
+   "id": "r-teach",
+   "name": "Only Here: Teach It Anything",
+   "mark": "🎓",
+   "what": "It writes itself a new ability, tries it, and unlearns it when you say so. Opensky replays up to eight of its own commands.",
+   "play": "learn to ..., then undo what you learned"
+  },
+  {
+   "in": "s-gate",
+   "id": "r-next-one",
+   "name": "A Different Choice: The Next AI",
+   "mark": "🔁",
+   "what": "When one account is full, the dino asks the next. Opensky never switches by itself, so you always know who heard you.",
+   "play": "sign one account out and ask again"
+  },
+  {
+   "in": "s-lock",
+   "id": "r-not-everything",
+   "name": "We Don't Need It All",
+   "mark": "🚫",
+   "what": "Being level is no reason to build. What is left out is written down with the deck.",
+   "play": "read what is left out before adding a card"
+  },
+  {
+   "in": "m-used",
+   "id": "r-play-again",
+   "name": "Play It Again",
+   "mark": "🏁",
+   "what": "A new version there or here: play this deck again. Closed cards stay closed only while their test still passes.",
+   "play": "run every closed card's test once more"
+  }
+ ],
+ "missing": [
+  [
+   "The person types while the dino presses, or two jobs want the same window. No card says who waits.",
+   "Now under One Key Stops Everything (typing ends it). Two jobs in one window: only one may act at a time, to be decided with Press It for Me."
+  ],
+  [
+   "Marks and presses are new features, right after a mistake card about too many of them.",
+   "They make two locked cards truer: it does your work, and no promise it can't keep. The deck still puts the honest words first."
+  ]
+ ]
+}

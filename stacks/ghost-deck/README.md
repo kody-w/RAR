@@ -31,6 +31,10 @@ aren't quite true yet, and its mistakes happened. Hold a new idea against the ha
 Its page also gives the whole deck as one file, with an agent.py inside that any Brainstem can load and ask. To make a deck
 like it, fill the `hand` with what must stay, give it a `hand_name` and a `hand_line`, and run `whole DECK`.
 
+**A rival deck:** `match.html?deck=openrappter-rival` keeps OpenRappter beside Opensky. Its hand shows where the two stand, its open cards are what
+only the other one can do, and every test is one request you can give to both. `ghostdeck.py rival DECK` tells what the rival brought out since the
+last look: play again, add what is new, or write down why it stays out. For your own, add `"rival": {"name", "repo", "seen"}` to the deck.
+
 **Deck files are downloads, not files of this repository.** A deck with a `made` date is pressed into one card and put on the release
 [`deck-downloads`](https://github.com/kody-w/RAR/releases/tag/deck-downloads). It takes no room on the site, and GitHub counts each download.
 A changed deck gets a new file name, so the old count stays, and RAR's [metrics](https://kody-w.github.io/RAR/metrics.html) add them up for each deck.
