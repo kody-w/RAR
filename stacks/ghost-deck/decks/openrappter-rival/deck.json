@@ -11,6 +11,7 @@
   "seen": "v0.9.15",
   "on": "2026-12-25"
  },
+ "ask": "If the idea is on the left-out list, say that first. Then name the one gap in to_improve that it closes, and the one request to give to both to see it. If there is none, say so: the idea waits. A gap counts as closed only when both did it, on the same day.",
  "hand_name": "Where the two stand",
  "hand_line": "What both can do, and what only the dino can, read from Opensky's guide and OpenRappter's code on 25 December 2026. Nobody has tried them side by side yet. Each card says how to see it for yourself.",
  "about": "Opensky is a good, free desktop helper by Saad Kamal and others. This deck keeps OpenRappter beside it: what both can do, what only one can, and which gaps are worth closing. Play it again whenever either has a new version. Not made or approved by Opensky.",

@@ -301,7 +301,7 @@ class {cls}(BasicAgent):
 
     def perform(self, **kwargs):
         idea = str(kwargs.get("idea") or "").strip()
-        ask = "Name the one card of the hand that this idea makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first."
+        ask = DECK.get("ask") or "Name the one card of the hand that this idea makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first."
         return json.dumps({{"idea": idea, "ask": ask, **DECK}} if idea else DECK, ensure_ascii=False)
 '''
 def card_file(d):
@@ -320,6 +320,7 @@ def whole(d, k):
     cls = "".join(w[:1].upper() + w[1:] for w in re.findall(r"[A-Za-z0-9]+", title)) + "Deck"; cls = cls if cls[:1].isalpha() else "The" + cls
     deck = {"deck": title, "about": k.get("about", ""), "hand": [{q: c.get(q, "") for q in ("name", "what", "play")} for c in own], "to_improve": [{"name": c["name"], "wrong": c["wrong"], "done_when": c["test"], "state": state(c).strip() or "open"} for c in todo],
             "mistakes": [{"name": m["name"], "seen": m["seen"]} for m in k["mistakes"]], "left_out": k.get("left_out", [])}
+    if k.get("ask"): deck["ask"] = k["ask"]; [x.update(promise=c["better"], group=G.get(c["who"], c["who"])) for x, c in zip(deck["to_improve"], todo)]   # its promises are the cards to improve, not the hand
     desc = f"The deck {title}: what is in its hand, what is still to improve, the mistakes that happened and what is left out on purpose. Use it before building or suggesting anything for {title}, and give the idea to hold it against the deck."
     text = ([{"keyword": name, "text": f"{len(own)} cards."}] if own else []) + [{"keyword": "Still open", "text": f"{sum(1 for c in todo if not state(c))} cards, each with a place and a test."}, {"keyword": "Mistakes", "text": f"{len(k['mistakes'])}, and all of them happened."}]
     with tempfile.TemporaryDirectory() as t:
