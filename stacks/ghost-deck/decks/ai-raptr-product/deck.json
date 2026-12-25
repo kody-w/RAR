@@ -307,7 +307,7 @@
  ],
  "mistakes": [
   {
-   "id": "one-small",
+   "id": "one-small", "real": {"n": 4, "unit": "changes tried and put away", "from": "the day itself, 24 December 2026"},
    "name": "One Small Improvement",
    "mark": "🐣",
    "size": 7,
@@ -316,7 +316,7 @@
    "seen": "24 December 2026: a microphone, names read out, little pictures, evener colours. All were tried on the hatch in one day and all were put away. Then it was locked."
   },
   {
-   "id": "own-computer",
+   "id": "own-computer", "real": {"n": 4, "unit": "wrong answers of 8", "from": "the answers measured on 24 December 2026"},
    "name": "He Talked About His Computer",
    "mark": "🌿",
    "size": 4,
@@ -334,7 +334,7 @@
    "seen": "23 December 2026: left to choose, the AI that helps build the app picked the calculator. Nobody would come back for it."
   },
   {
-   "id": "four-forms",
+   "id": "four-forms", "real": {"n": 4, "unit": "questions before anything was given", "from": "the first minute as it was until 23 December 2026"},
    "name": "Four Questions at the Door",
    "mark": "🚪",
    "size": 3,

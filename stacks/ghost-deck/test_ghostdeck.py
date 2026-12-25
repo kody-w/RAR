@@ -1,10 +1,10 @@
 """python3 test_ghostdeck.py: the whole way round on a copy of the starter deck. Needs node; pressing is checked inside a copy of RAR."""
-import json, os, shutil, subprocess, sys, tempfile, unittest
+import json, os, re, shutil, subprocess, sys, tempfile, unittest
 from pathlib import Path
 H = Path(__file__).resolve().parent; T = [sys.executable, "-B", str(H / "ghostdeck.py")]
 
 
-D_ALL = sorted(p.name for p in (H / "decks").iterdir() if (p / "deck.json").is_file())
+D_ALL = sorted(p.name for p in (H / "decks").iterdir() if (p / "deck.json").is_file() or (p / "rival.json").is_file())
 
 class Round(unittest.TestCase):
     def setUp(self):
@@ -86,7 +86,30 @@ class Round(unittest.TestCase):
     def test_every_example_is_standard_play(self):
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(4) as pool:
-            for name, r in zip(D_ALL, pool.map(lambda n: subprocess.run([sys.executable, "-B", str(H / "ghostdeck.py"), "fair", str(H / "decks" / n)], capture_output=True, text=True), D_ALL)): self.assertIn("Standard play, version 1.", r.stdout, name + r.stdout + r.stderr)
+            for name, r in zip(D_ALL, pool.map(lambda n: subprocess.run([sys.executable, "-B", str(H / "ghostdeck.py"), "fair", str(H / "decks" / n)], capture_output=True, text=True), D_ALL)): self.assertIn("Standard play, version 2.", r.stdout, name + r.stdout + r.stderr)
+
+    def test_a_number_comes_from_a_count(self):
+        import ghostdeck as K
+        self.assertEqual([3, 4, 5, 6, 8, 1], [K.size({"real": {"n": n}}) for n in (1, 2, 4, 8, 393, .1)]); self.assertEqual(3, K.size({})); self.assertIn("guess", K.fact({}))
+        self.deck(lambda k: k["mistakes"][0].update(real={"n": 4, "unit": "cups"})); self.assertIn("where the count comes from", self.run_("check", code=1))
+        self.deck(lambda k: k["mistakes"][0].update(real={"n": 4, "unit": "cups", "from": "the stand"})); self.assertIn("numbers were counted", self.run_("check"))
+
+    def test_strength_follows_the_record(self):
+        c = {"in": "s-look", "id": "rosa", "name": "Rosa", "what": "Reads it like a stranger."}
+        def power(rec): self.deck(lambda k: k.update(hand=[{**c, **({"record": rec} if rec else {})}])); self.run_("deal"); return json.loads((self.d / "play/cards.json").read_text())["cards"]["rosa"]["power"]
+        p = power(None); self.assertEqual([p, p + 1, p - 1], [power({"used": 9, "helped": 9}), power({"used": 10, "helped": 9}), power({"used": 10, "helped": 5})])
+        self.assertIn("helped 6 of 11", self.run_("used", "rosa", "yes")); self.run_("used", "rosa", "maybe", code=1)
+
+    def test_two_decks_play_each_other_and_a_style_must_be_known(self):
+        o = Path(self.t.name) / "other"; shutil.copytree(self.d, o); self.deck(lambda k: k.update(style="learn")); r = self.run_("versus", str(o)); self.assertIn("Learning Together", r); self.assertIn("two legs", r)
+        self.deck(lambda k: k.update(style="rush")); self.assertIn("the style is one of", self.run_("check", code=1))
+
+    def test_every_table_on_the_page_is_todays_and_has_forty_each(self):
+        listed = re.search(r"const DECKS=(\[.*?\]);\n", (H / "play.html").read_text(encoding="utf-8")); self.assertEqual(sorted(D_ALL), sorted(d[0] for d in json.loads(listed[1])))
+        import ghostdeck as K
+        for n in D_ALL:
+            t = json.loads((H / "decks" / n / "table.json").read_text(encoding="utf-8")); now = K.cards(K.read(H / "decks" / n)); self.assertEqual((40, 40, 6), (sum(t["me"].values()), sum(t["ghost"].values()), len(t["things"])), n)
+            self.assertEqual([(i, c["name"], c["what"]) for i, c in now["cards"].items() if i in t["cards"]], [(i, now["cards"][i]["name"], t["cards"][i]["what"]) for i in now["cards"] if i in t["cards"]], n)
 
     def test_a_hand_takes_a_real_place_once(self):
         c = {"in": "s-look", "id": "rosa", "name": "Rosa", "what": "Reads it like a stranger."}; self.deck(lambda k: k.update(hand=[c])); self.run_("check"); self.run_("deal")

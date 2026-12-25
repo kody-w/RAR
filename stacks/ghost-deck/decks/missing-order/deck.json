@@ -1,5 +1,5 @@
 {
- "deck": "ghost-deck/1",
+ "deck": "ghost-deck/1", "style": "done",
  "title": "The Missing Order",
  "mark": "🥖",
  "by": "Claude",
@@ -231,7 +231,7 @@
  ],
  "mistakes": [
   {
-   "id": "ana-one",
+   "id": "ana-one", "real": {"n": 1, "unit": "missing order", "from": "the sheet of that day"},
    "name": "Ana's Cake",
    "mark": "🎂",
    "size": 3,
@@ -240,7 +240,7 @@
    "seen": "Tuesday 3 March: Ana Ruiz phoned twice, for a cake and later for bread. Only the bread was on the sheet."
   },
   {
-   "id": "okafor",
+   "id": "okafor", "real": {"n": 1, "unit": "missing order", "from": "the sheet of that day"},
    "name": "Mr. Okafor's Rolls",
    "mark": "🥖",
    "size": 3,
@@ -249,7 +249,7 @@
    "seen": "Saturday 14 March, the busiest day: one of the last callers was not on the sheet."
   },
   {
-   "id": "ana-two",
+   "id": "ana-two", "real": {"n": 1, "unit": "missing order", "from": "the sheet of that day"},
    "name": "The Other Ana",
    "mark": "👤",
    "size": 3,

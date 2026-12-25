@@ -129,14 +129,15 @@ const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=
 let M,at=0,on=false,timer=0,speed=1,days=[];const C=i=>M.cards[i]||{n:i,m:'?',k:'basic'},calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const big=(i,x='')=>{const c=C(i);return `<div class="card k-${esc(c.k)} ${x}"><h3>${esc(c.n)}</h3><div class="art">${esc(c.m)}</div><p>${c.w?c.w+' weight'+(c.k!='need'?', −'+c.r+' a day':''):c.p?'Power '+c.p:esc(c.x)}</p></div>`};
 const table=s=>{
- $('tn').textContent=s.t;$('tb').style.width=Math.min(100,s.t/M.trust*100)+'%';$('stage').classList.toggle('low',s.t<M.trust/2);$('dn').textContent='Day '+s.d;$('fn').textContent='Focus '+s.f;
+ $('tn').textContent=s.t;$('tb').style.width=Math.min(100,s.t/M.trust*100)+'%';$('stage').classList.toggle('low',s.t<M.trust/2);$('dn').textContent=DAY()+' '+s.d;$('fn').textContent='Focus '+s.f;
  const mini=(i,l,x='')=>`<button class="mini k-${esc(C(i).k)} ${x}" data-card="${esc(i)}" aria-label="${esc(C(i).n)}">${esc(C(i).m)}<b>${esc(l)}</b></button>`,put=(id,h)=>{if($(id).dataset.h!==h){$(id).innerHTML=h;$(id).dataset.h=h}};
  put('field',s.field.map(f=>mini(f[0],f[1])).join(''));put('bench',s.bench.map(f=>mini(f[0],C(f[0]).p,f[1]?'':'rest')).join(''));
  put('seals',s.asks.map(a=>`<button class="seal ${a[2]?'done':a[3]?'':'shut'}" data-card="${esc(a[0])}" aria-label="${esc(C(a[0]).n)}">${esc(C(a[0]).m)}<b>${a[2]?'✓':a[1]}</b></button>`).join(''))};
 const need=i=>M.needs.find(n=>n.id==i)||{};
+const DAY=()=>M.play==2?'Round':'Day';
 const FN={
  open:b=>['wide','#e5422f',`<div class="txt pop"><div class="big" style="font-size:min(${Math.floor(112/Math.max(8,...M.title.split(/\s+/).map(w=>w.length)))}cqw,84px)">${esc(M.title)}</div><span class="cap">${esc(M.cap)}</span></div>`,'Narrator',M.intro],
- day:b=>['day','#0f8a80',`<div class="txt pop"><div class="big">Day ${b.d}</div></div>`,'Narrator','A new day.'],
+ day:b=>['day','#0f8a80',`<div class="txt pop"><div class="big">${DAY()} ${b.d}</div></div>`,'Narrator',M.play==2?'First to six.':'A new day.'],
  say:b=>['','','',b.who=='ghost'?'Ghost':'You',b.text],
  play:b=>['','#8bcf5a',`<div class="in one">${big(b.card,'fall')}<div class="txt pop"><div class="big">Go!</div></div></div>`,'You play',C(b.card).n+'. '+C(b.card).t],
  foe:b=>['','#43546b',`<div class="in one"><div class="txt pop"><div class="big">Ghost plays</div></div>${big(b.card,'fall')}</div>`,'Ghost plays',C(b.card).n+'. '+C(b.card).t],
@@ -145,6 +146,7 @@ const FN={
  read:b=>['','#2f7fa6',`<div class="in one">${big(b.card,'fall')}<div class="txt pop"><div class="big">Cleared!</div></div></div>`,C(b.card).n,C(b.card).t],
  drain:b=>['','#7c1f1a',`<div class="txt pop"><div class="big">−${b.hit} Trust</div><span class="cap">Night falls</span></div>`,'Narrator','The cards on Ghost’s side cost '+b.hit+' Trust.'],
  fx:b=>['','#7c1f1a',`<div class="in one">${big(b.card,'r')}<div class="txt pop"><span class="cap">${esc(b.text)}</span></div></div>`,C(b.card).n,b.text],
+ tell:b=>['','#2f7fa6',`<div class="in one">${big(b.card,'fall')}<div class="txt pop"><span class="cap">${esc(b.text)}</span></div></div>`,C(b.card).n,b.text],
  over:b=>['wide','#ffc61a',`<div class="txt pop"><div class="big">${M.won?'Every one has an answer!':'Ghost wins'}</div><span class="cap">${esc(M.end)}</span></div>`,'Narrator','The list it left is right below.']};
 const time=b=>({open:3800,day:1500,play:1500,foe:2400,hit:1300,answered:5200,read:1900,drain:1400,fx:2200,over:3600}[b.k]||Math.max(2600,b.text.length*46+1000));
 const show=i=>{clearTimeout(timer);at=Math.max(0,Math.min(M.beats.length-1,i));const b=M.beats[at],[cls,f,h,who,txt]=FN[b.k](b),cut=$('cut');table(M.states[b.s]);
@@ -155,12 +157,12 @@ const show=i=>{clearTimeout(timer);at=Math.max(0,Math.min(M.beats.length-1,i));c
  if(on)timer=setTimeout(()=>at<M.beats.length-1?show(at+1):play(false),time(b)/speed)};
 const play=v=>{on=v;$('go').textContent=v?'Pause':'Play';if(v)show(at>=M.beats.length-1?0:at);else clearTimeout(timer)},step=n=>{on=false;$('go').textContent='Play';show(at+n)};
 const start=()=>{
- M.beats.forEach((b,i)=>b.k=='day'&&days.push(i));$('pos').max=M.beats.length-1;$('dy').innerHTML=days.map((x,j)=>`<option value="${j}">Day ${j+1}</option>`).join('');
+ M.beats.forEach((b,i)=>b.k=='day'&&days.push(i));$('pos').max=M.beats.length-1;$('dy').innerHTML=days.map((x,j)=>`<option value="${j}">${DAY()} ${j+1}</option>`).join('');
  document.title=M.title;if(/^[a-z0-9-]+\.card\.html$/.test(M.card||'')){$('take').hidden=false;$('tk').href='https://github.com/kody-w/RAR/releases/download/deck-downloads/'+M.card}if(M.hand){$('hand').hidden=false;$('hh').textContent=M.hand.name;$('hl').textContent=M.hand.line;$('hc').innerHTML=M.hand.cards.map(c=>`<article><h3>${esc(c.mark||'🃏')} ${esc(c.name)}</h3><p>${esc(c.what)}</p>${c.play?`<p class="gap"><b>See it:</b> ${esc(c.play)}</p>`:''}</article>`).join('')}$('hd').textContent=M.head;$('ld').textContent=M.lead;$('hw').textContent=M.how;$('lo').innerHTML=M.out.map(x=>`<li>${esc(x)}</li>`).join('');$('left').hidden=!M.out.length;$('log').closest('section').hidden=!M.talk.some(t=>t.text);
  const G=M.groups.map(g=>({...g,list:M.needs.filter(n=>n.who==g.id)})).filter(g=>g.list.length);
  $('jump').innerHTML=G.map(g=>`<a href="#g-${esc(g.id)}">${esc(g.name)}: ${g.list.length}</a>`).join('');
  $('groups').innerHTML=G.map(g=>`<div class="grp" id="g-${esc(g.id)}"><h2>${esc(g.name)}</h2><p>${esc(g.line)}</p><div class="list">${g.list.map(n=>`<article><h3>${esc(n.mark||C(n.id).m)} ${esc(n.name||C(n.id).n)}</h3><p>${esc(n.wrong)}</p><p><b>Why it matters:</b> ${esc(n.better)}</p><p><b>The change:</b> ${esc(n.fix)}</p><p><b>Done when:</b> ${esc(n.test)}</p>${(n.ghost||[]).map(g=>`<p class="g"><b>Ghost asked:</b> ${esc(g[0])} <b>Found:</b> ${esc(g[1])}</p>`).join('')}${n.cleared?`<p class="g"><b style="color:var(--teal)">Cleared:</b> ${esc(n.cleared)}</p>`:''}${n.done?`<p class="g"><b style="color:var(--teal)">Done ${esc(n.done.on)}:</b> ${esc(n.done.proof)}</p>`:''}<code>${esc(n.place)}</code></article>`).join('')}</div></div>`).join('');
- $('log').innerHTML=M.talk.map(t=>`<div class="turn ${t.who=='Ghost'?'Ghost':'Rappter'}"><header><b>${esc(t.who)}, day ${esc(t.day)}</b></header><div class="t">${esc(t.text)}</div>${t.played&&t.played.length?`<div style="color:var(--soft)">Plays ${esc(t.played.map(i=>C(i).n).join(', '))}</div>`:''}</div>`).join('');
+ $('log').innerHTML=M.talk.map(t=>`<div class="turn ${t.who=='Ghost'?'Ghost':'Rappter'}"><header><b>${esc(t.who)}, ${DAY().toLowerCase()} ${esc(t.day)}</b></header><div class="t">${esc(t.text)}</div>${t.played&&t.played.length?`<div style="color:var(--soft)">Plays ${esc(t.played.map(i=>C(i).n).join(', '))}</div>`:''}</div>`).join('');
  let i=0;try{i=+localStorage.getItem('gd-'+M.id)||0}catch{}show(i)};
 $('go').onclick=()=>play(!on);$('bk').onclick=()=>step(-1);$('nx').onclick=()=>step(1);$('sp').onclick=()=>{speed=speed==1?1.5:speed==1.5?2.5:1;$('sp').textContent='Speed '+speed+'×'};
 $('pos').oninput=e=>{on=false;$('go').textContent='Play';show(+e.target.value)};$('dy').onchange=e=>show(days[+e.target.value]);

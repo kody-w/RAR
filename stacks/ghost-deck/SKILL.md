@@ -33,7 +33,7 @@ see why. Those are the jobs it was made for, and they haven't been measured yet.
 ## 0. Get the kit
 
 All of it is in one folder. If you can run code, copy these files next to each other:
-`ghostdeck.py engine.js table.js check.js helpers.json ghost.json match.html`, from
+`ghostdeck.py engine.js table.js check.js helpers.json ghost.json match.html play.html`, from
 `https://raw.githubusercontent.com/kody-w/RAR/main/stacks/ghost-deck/`, and `deck_builder_agent.py` from `stacks/deck-builder/`. The examples are in `decks/` in the
 same place. It needs Python 3.9+, and Node only for the game. The commands below say `ghostdeck.py`; use its full path, because
 you'll often run it from the project's folder.
@@ -68,6 +68,7 @@ Read the code, notes, logs, past failures and what the person has said. Then wri
 
 Every field shown is needed, except `project` (the way from the deck to the work), `size`, `harm`, and
 `parts`, `part` and `effect`, which only the game uses. A card that breaks one is a guess, so leave it out:
+- **`real`** is what was counted: `{"n": 4, "unit": "cups that came back", "from": "the Saturday it happened"}`. The card's number follows from it. No count? Leave it out; the card then says it is a guess. Never invent one.
 - **`place`** is somewhere you opened yourself, today. **`wrong`** is what you saw there, not what is usually wrong.
 - **`test`** could fail, and somebody other than you could run it. "Works better" is not a test.
 - **`who`** is who must act. Money, publishing, deleting, other people and accounts always need the person.
@@ -118,7 +119,7 @@ tools and people of this project in the starter cards' places. `ghostdeck.py fai
 For a **product deck**, the hand is what is locked about the product, `improve` is only promises that aren't true yet, and `left_out` is what it will never be.
 See `decks/openrappter/`. Before building anything new, name the locked card it makes truer. `ghostdeck.py whole DECK` puts all of it in one card.
 
-**The game** is the same doubting, one day at a time, with cards on a table: `deal DECK`, `day DECK "your words"` until it
+**The game** is the same doubting, one round at a time, first to six ([PLAY.md](PLAY.md)). After real work, `used DECK HAND-CARD yes|no` keeps whether a tool helped, and its strength follows. It is played with cards on a table: `deal DECK`, `day DECK "your words"` until it
 ends, then `page DECK` and `match.html` to watch it. The game decides which card is played, so an answered card means only
 that it has an answer. Winning proves nothing about the project.
 

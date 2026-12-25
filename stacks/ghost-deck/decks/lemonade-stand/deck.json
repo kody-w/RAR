@@ -1,5 +1,5 @@
 {
- "deck": "ghost-deck/1",
+ "deck": "ghost-deck/1", "style": "play",
  "title": "The Lemonade Stand",
  "mark": "🍋",
  "by": "RAR",
@@ -75,7 +75,7 @@
    "place": "till.csv, column 3"
   },
   {
-   "id": "change",
+   "id": "change", "real": {"n": 3, "unit": "people who walked away", "from": "counted at the stand"},
    "name": "Enough Small Change",
    "mark": "🪙",
    "who": "ask",
@@ -151,7 +151,7 @@
  ],
  "mistakes": [
   {
-   "id": "by-eye",
+   "id": "by-eye", "real": {"n": 4, "unit": "cups that came back", "from": "the Saturday it happened"},
    "name": "Mixed by Eye",
    "mark": "👁️",
    "size": 3,
