@@ -1,0 +1,190 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "The Lemonade Stand",
+ "mark": "🍋",
+ "by": "RAR",
+ "license": "MIT",
+ "about": "An invented lemonade stand, so you can see how a deck is made before you make your own.",
+ "head": "Six things to make the stand better",
+ "lead": "Every one names a place and a test. Nothing here is real.",
+ "final": "A Good Saturday",
+ "groups": [
+  {
+   "id": "now",
+   "name": "Can start now",
+   "line": "Nobody has to be asked. Smallest first."
+  },
+  {
+   "id": "ask",
+   "name": "Needs a yes",
+   "line": "It costs money or touches somebody else."
+  },
+  {
+   "id": "later",
+   "name": "Later",
+   "line": "Worth doing, but not next."
+  }
+ ],
+ "left_out": [
+  "A second stand. One good Saturday comes first."
+ ],
+ "improve": [
+  {
+   "id": "sign",
+   "name": "A Sign You Can Read",
+   "mark": "🪧",
+   "who": "now",
+   "part": "street",
+   "size": 1,
+   "wrong": "The price is in small yellow letters on white. People slow down, squint and walk on.",
+   "better": "More people stop.",
+   "fix": "Paint the price in black, as tall as a hand.",
+   "test": "Someone across the street reads the price aloud.",
+   "place": "sign.txt, line 2"
+  },
+  {
+   "id": "ice",
+   "name": "Ice Until Closing",
+   "mark": "🧊",
+   "who": "now",
+   "part": "table",
+   "size": 2,
+   "wrong": "The ice is gone by two, and the last third of the day sells warm lemonade.",
+   "better": "The last cup is as good as the first.",
+   "fix": "Keep half of the ice in a closed cooler and open it at one.",
+   "test": "The last cup poured on Saturday has ice in it.",
+   "place": "saturday-plan.txt, step 4",
+   "ghost": [
+    [
+     "Ice in the cooler does not prove the last cup was cold.",
+     "Right. The test looked at the cooler, not at the cup."
+    ]
+   ]
+  },
+  {
+   "id": "count",
+   "name": "Count the Cups",
+   "mark": "🧮",
+   "who": "now",
+   "part": "till",
+   "size": 2,
+   "wrong": "The till is counted, but the cups are not, so nobody knows if a cup was free or forgotten.",
+   "better": "You know what really sold.",
+   "fix": "Count the cups before and after, and write both next to the money.",
+   "test": "Cups gone times the price is the money in the till.",
+   "place": "till.csv, column 3"
+  },
+  {
+   "id": "change",
+   "name": "Enough Small Change",
+   "mark": "🪙",
+   "who": "ask",
+   "part": "till",
+   "size": 2,
+   "wrong": "Three people walked away because there was no change for a big note.",
+   "better": "Nobody leaves for want of coins.",
+   "fix": "Bring twenty small coins from home.",
+   "test": "Coins are left at noon and at closing.",
+   "place": "saturday-plan.txt, step 1",
+   "ghost": [
+    [
+     "Do people always say why they walk away?",
+     "They don't, so counting sorries would miss some."
+    ]
+   ]
+  },
+  {
+   "id": "taste",
+   "name": "The Same Taste Every Time",
+   "mark": "🥤",
+   "who": "now",
+   "part": "table",
+   "size": 3,
+   "wrong": "Each jug is mixed by eye, and people say it was better last week.",
+   "better": "People come back for the taste they liked.",
+   "fix": "Write the recipe for one jug, and measure it. Taste the juice first, and write down how sour it is.",
+   "test": "Two jugs, two people, nobody can tell which is which.",
+   "place": "recipe.txt",
+   "ghost": [
+    [
+     "What if this week's lemons are sourer?",
+     "He was right. The recipe counts lemons, not how sour they are."
+    ]
+   ]
+  },
+  {
+   "id": "shade",
+   "name": "Shade for the Line",
+   "mark": "⛱️",
+   "who": "later",
+   "part": "street",
+   "size": 4,
+   "wrong": "At noon the line stands in the sun, and people leave it.",
+   "better": "People stay in the line.",
+   "fix": "Move the table under the tree before noon.",
+   "test": "The line at noon is as long as the line at ten.",
+   "place": "saturday-plan.txt, step 6"
+  }
+ ],
+ "parts": [
+  {
+   "id": "street",
+   "name": "The Street",
+   "mark": "🛣️",
+   "size": 2,
+   "what": "What people see before they stop."
+  },
+  {
+   "id": "table",
+   "name": "The Table",
+   "mark": "🍋",
+   "size": 3,
+   "what": "Where the lemonade is made."
+  },
+  {
+   "id": "till",
+   "name": "The Till",
+   "mark": "💰",
+   "size": 2,
+   "what": "Money in, money out."
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "by-eye",
+   "name": "Mixed by Eye",
+   "mark": "👁️",
+   "size": 3,
+   "effect": "ask",
+   "what": "It looked right, so nobody measured.",
+   "seen": "Two Saturdays ago one jug was so sour that four cups came back."
+  },
+  {
+   "id": "busy",
+   "name": "Busy Is Not Sold",
+   "mark": "🏃",
+   "size": 2,
+   "effect": "nap",
+   "what": "A long line felt like a good day.",
+   "seen": "The busiest hour sold less than the quiet one, because the change ran out."
+  },
+  {
+   "id": "three-at-once",
+   "name": "Three Changes at Once",
+   "mark": "🎲",
+   "size": 3,
+   "effect": "grow",
+   "what": "When it got better, nobody knew why.",
+   "seen": "New sign, new recipe and new price on one day. Sales went up, and nobody could say which did it."
+  },
+  {
+   "id": "easy-test",
+   "name": "The Easy Test",
+   "mark": "🍬",
+   "size": 4,
+   "effect": "trust",
+   "what": "The test was passed by the person who wrote it.",
+   "seen": "The one who mixed it said it tasted fine."
+  }
+ ]
+}
