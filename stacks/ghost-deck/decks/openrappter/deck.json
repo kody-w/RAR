@@ -40,7 +40,9 @@
   "A second app, or a server beside the one program.",
   "Marks, counts and pings beside the dino.",
   "A sign-in of its own as the normal way in.",
-  "More kinds of files and more film tricks, until a person asks for one."
+  "More kinds of files and more film tricks, until a person asks for one.",
+  "A switch that turns off asking.",
+  "Everything another app can do. The rival deck, OpenRappter and Opensky, keeps watch; only what makes a card here truer comes over."
  ],
  "parts": [
   {
@@ -58,11 +60,10 @@
    "what": "Is it quick, and can you just talk?"
   },
   {
-   "id": "herd",
-   "name": "The Herd",
-   "mark": "🦕",
+   "id": "hands",
+   "name": "Its eyes and hands",
    "size": 3,
-   "what": "Do you know who is who?"
+   "what": "Can it help inside the program in front of you?"
   },
   {
    "id": "word",
@@ -128,7 +129,7 @@
    "who": "early",
    "size": 2,
    "harm": 2,
-   "wrong": "The product page promises an answer in under two seconds. No page says how long it takes. On 25 December 2026 one short question, asked three times on one Mac, took 3.5, 1.4 and 1.6 seconds.",
+   "wrong": "The product page promises an answer in under two seconds. No page says how long it takes. On 25 December 2026 one short question, asked three times on one Mac, took 3.5, 1.4 and 1.6 seconds. Later that day, version 4.51.0 took 2.0 seconds twice.",
    "better": "The promise is a number somebody can check.",
    "fix": "Time 20 short questions for each release, the first one after a rest apart, and write them down. Give the first question a number of its own, and name the computer and the account.",
    "test": "docs/claims.md holds both numbers for this version. The middle one of 20 is under two seconds, and the first after a rest is under four.",
@@ -178,13 +179,46 @@
      "The dino itself can say the word in chat, and that stands in no file.",
      "Right. The page that tells it who it is isn't the only place it hears the word: its abilities say it too."
     ]
+   ],
+   "done": {
+    "proof": "Version 4.51.0. The check that reads every sentence found raptr before and finds none now (tests/words_true.rs). Asked five times what it is and who else is here, it said dino or dinosaur each time and raptr never.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "show-me-where",
+   "name": "Show Me Where",
+   "mark": "👉",
+   "part": "hands",
+   "who": "early",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Since 4.52.0, \"where do I turn on subtitles?\" puts a green mark on the button, and you press it. That was tried in one made-up window, not in the programs people have open.",
+   "better": "You are shown the button instead of being told about it.",
+   "fix": "Try it in ten programs people really use, among them a browser, a mail program and a video call. Where a program hides its buttons, say so plainly.",
+   "test": "Ten programs, one question each: the mark is on the right button, or the dino says why there is none. One mark on a wrong button and the card stays open.",
+   "place": "branch one of kody-w/openrappter: src/show_where.rs, native/Show.swift",
+   "ghost": [
+    [
+     "What if Delete comes up where the mark was?",
+     "Tried on 25 December: when the window scrolled, and when Save became Delete all, the mark was gone within 0.6 seconds."
+    ],
+    [
+     "What does the AI get to know about my window?",
+     "Names of buttons and menus. Never the words in it, nor names of files."
+    ],
+    [
+     "A program shows only half of its window. Does it still say the button isn't there?",
+     "It would have. It has to say: I don't see it among the buttons this program shows me."
+    ]
    ]
   },
   {
    "id": "fourth-dino",
    "name": "The Fourth Dino",
    "mark": "🥚",
-   "part": "herd",
+   "part": "dino",
    "who": "mid",
    "size": 4,
    "harm": 1,
@@ -198,6 +232,91 @@
      "And the one hatched before, that already looks like Rex? And when all looks are taken?",
      "Looked again: it has another color, but the same shape. The kind is kept with the dino, so nothing changes by itself."
     ]
+   ],
+   "done": {
+    "proof": "Version 4.51.0. Stegosaurus, pteranodon and ankylosaurus came along, and the next three hatched after the first herd were exactly these (src/herd.rs, a_newborn_gets_a_shape_nobody_has). The kind is kept with each dino.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "it-looks",
+   "name": "It Looks, Not Only Reads",
+   "mark": "👁️",
+   "part": "hands",
+   "who": "mid",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Hold Option, Shift and Space, and it takes a picture of the window in front. It uses only the words in it. A chart, a photo or a red light is lost.",
+   "better": "\"What's wrong here?\" also works for things that aren't words.",
+   "fix": "Hand the picture along the way a dropped photo goes, for this one question, and never keep it. The words in it decide first whether it may leave the computer.",
+   "test": "Over a chart without numbers: which bar is the tallest? Over a window with a made-up password: no picture goes out. Afterwards none is on the disk, in the logs or in the temp folder.",
+   "place": "branch one of kody-w/openrappter: native/Senses.swift line 217",
+   "ghost": [
+    [
+     "A chart has no words. What decides whether that picture may leave?",
+     "Nothing did. A picture without readable words leaves only because the person pressed the keys for it, and only for this question."
+    ],
+    [
+     "A password in a strange font passes as no words. And are there temp copies or logs of the picture?",
+     "Reading can miss it, so the page says so. The logs and the temp folder belong to the test."
+    ]
+   ]
+  },
+  {
+   "id": "first-press",
+   "name": "The First Press",
+   "mark": "👆",
+   "part": "hands",
+   "who": "mid",
+   "size": 7,
+   "harm": 3,
+   "wrong": "It does your work, but it can't press a button in another program. A job ends at \"now press Export\".",
+   "better": "The job is done, and you kept your mouse.",
+   "fix": "Press one button by its name, without moving the mouse. It comes with its three guards or not at all: it asks unless the button is known to be harmless, it looks again right before, and Escape ends it from anywhere.",
+   "test": "In a made-up window with Pay, OK, Kaufen, a picture without a name, and Next page: only the last is pressed without a card. Swap two buttons, or select another row, after the yes: nothing is pressed. Escape after the second of five: the third never comes, and it says two of five. The window in front stays in front.",
+   "place": "branch one of kody-w/openrappter: native/Senses.swift line 158 types today; pressing goes beside native/Show.swift",
+   "ghost": [
+    [
+     "Close can throw away unsaved work, and Next can be the last step of a checkout. Who writes the harmless list?",
+     "Nobody can finish it. So it stays very short, and everything else asks."
+    ],
+    [
+     "The person says yes, and the window changes before the press.",
+     "Then the yes no longer counts, and it asks again."
+    ],
+    [
+     "Same title, same button, but another row is selected. The yes lands on the wrong thing.",
+     "Then what is selected belongs to what the card shows, and to what is looked at again."
+    ],
+    [
+     "Does pressing pull that window in front of what I'm typing?",
+     "It must not. That is in the test now."
+    ]
+   ]
+  },
+  {
+   "id": "needs-no-ai",
+   "name": "Some Things Need No AI",
+   "mark": "⚡",
+   "part": "door",
+   "who": "mid",
+   "size": 2,
+   "harm": 2,
+   "wrong": "\"Open my downloads\" goes to an AI like any other question. Without internet and without the Mac's own AI, nothing happens.",
+   "better": "The simplest things are instant.",
+   "fix": "A short list that the computer does alone: open a folder or a program, scroll, a picture of the screen. The rest goes on as before.",
+   "test": "Without internet: \"open downloads\" shows the folder in under a second, and something it doesn't know gets one honest sentence.",
+   "place": "branch one of kody-w/openrappter: src/builtins.rs",
+   "ghost": [
+    [
+     "\"Downloads öffnen\": does it wait for an AI that isn't there?",
+     "It would. What isn't on the list has to say at once that it needs an AI."
+    ],
+    [
+     "Three folders have that name, or two windows are open. Which one?",
+     "It asks which. It never takes the first."
+    ]
    ]
   },
   {
@@ -206,9 +325,9 @@
    "mark": "🙈",
    "part": "word",
    "who": "mid",
-   "size": 3,
+   "size": 2,
    "harm": 3,
-   "wrong": "When an AI account sends back nothing for a few pictures, the dino is told that this account takes only words, and tells the person so. The same account had just described pictures.",
+   "wrong": "Since 4.51.0 it asks again with fewer pictures, and says that they didn't get through instead of \"I can only read words\". But if that goes on all week, it says \"just now\" for ever.",
    "better": "It never says something untrue about itself.",
    "fix": "Ask again with fewer pictures. If that fails too, say that it didn't get through just now. Tell it which pictures it did not get, so that it says so. The third time in a day, it says that something is wrong and offers a report.",
    "test": "A stand-in that sends nothing for three pictures and an answer for two: the person gets the answer, and hears which picture was not looked at. One that always sends nothing: \"takes only words\" is never said. Broken three times in a day: it says that something is wrong.",
@@ -496,6 +615,15 @@
    "effect": "trust",
    "what": "It explains a hiccup with something untrue.",
    "seen": "On 25 December 2026 an empty reply from an AI account became \"I can't look at pictures\"."
+  },
+  {
+   "id": "words-without-hands",
+   "name": "Words Without Hands",
+   "mark": "🧤",
+   "size": 3,
+   "effect": "ask",
+   "what": "The promise is there, and the thing behind it isn't.",
+   "seen": "On 24 December 2026 the new opening asked for permission to \"click and type\". It could only type. Mended in 4.52.0."
   }
  ],
  "hand": [
@@ -704,6 +832,10 @@
   [
    "Two mistakes really happened and no card looks at them: the keyboard and the sign-in.",
    "Right. Two cards were added."
+  ],
+  [
+   "The deck promised that it does your work, and had no card for its eyes and hands.",
+   "Playing the rival deck showed it, on 25 December. Four cards were added, and the finished herd made room on the table."
   ]
  ]
 }
