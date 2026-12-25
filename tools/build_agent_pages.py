@@ -188,6 +188,12 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
         f"<title>{escape(agent['display_name'])} - RAPP agent ticket</title>\n"
         f'<meta name="description" content="{escape(agent["description"], quote=True)}">\n'
         f'<link rel="canonical" href="{escape(page_url(agent), quote=True)}">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta property="og:site_name" content="RAPP Agent Repository">\n'
+        f'<meta property="og:title" content="{escape(agent["display_name"], quote=True)}">\n'
+        f'<meta property="og:description" content="{escape(agent["description"], quote=True)}">\n'
+        f'<meta property="og:url" content="{escape(page_url(agent), quote=True)}">\n'
+        '<meta name="twitter:card" content="summary">\n'
         f'<link rel="stylesheet" href="{root}nav.css">\n'
         f'<style>{PAGE_STYLE}</style>\n'
         f'<script src="{root}nav.js" defer></script>\n'
