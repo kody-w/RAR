@@ -1,0 +1,95 @@
+name: Deploy Site
+
+# The site without the old copies of RAR's lists (versions/api, versions/registry).
+# They are append-only, by far the biggest and fastest growing part, and GitHub
+# Pages stops at 1 GB. They stay in the repository, at raw.githubusercontent.com.
+# Old copies of agents stay on the site: some agents name that address. The
+# AIBAST library keeps its agent.py files off its site in the same way.
+#
+# Asleep until the repository's Pages source is "GitHub Actions". To undo, set
+# it back to "Deploy from a branch": main.
+
+on:
+  push:
+    branches: [main]
+  # A push made with the workflow token starts no other workflow, so follow
+  # every workflow that commits. tests/test_pages_site.py holds this list.
+  workflow_run:
+    workflows:
+      - 'Agent card bundles (staging)'
+      - 'Aggregate and Rank'
+      - 'Notarize Agent Mutation Batch'
+      - 'Notarize Agent Mutation'
+      - 'Notarize Skill Catalog Mutation'
+      - 'Build Agent Registry'
+      - 'Build Microsoft Scout Exports'
+      - 'Metrics Snapshot'
+      - 'Process Community Issues'
+      - 'Rappterpedia Heartbeat'
+      - 'Refresh Community Data'
+      - 'Seasonal Release'
+      - 'Template Setup'
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-site
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Is this the site's source?
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          kind=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          echo "kind=$kind" >> "$GITHUB_OUTPUT"
+          [ "$kind" = workflow ] || echo "::notice::The site is still built from the branch, so nothing is deployed here."
+
+      - name: Take everything but the old copies
+        if: steps.source.outputs.kind == 'workflow'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/versions/api/
+            !/versions/registry/
+
+      - name: Lay out the site
+        if: steps.source.outputs.kind == 'workflow'
+        run: |
+          rsync -a --exclude=/.git --exclude=/_site ./ _site/
+          test -f _site/index.html && test -f _site/registry.json && test -f _site/.nojekyll
+          test ! -e _site/versions/api && test ! -e _site/versions/registry
+          size=$(du -sb _site | cut -f1)
+          echo "The site is $((size / 1000000)) MB"
+          [ "$size" -lt 900000000 ] || { echo "::error::The site is over 900 MB; GitHub Pages stops at 1 GB."; exit 1; }
+
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+        if: steps.source.outputs.kind == 'workflow'
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        if: steps.source.outputs.kind == 'workflow'
+        with:
+          path: _site
+          include-hidden-files: true
+      - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        id: deployment
+        if: steps.source.outputs.kind == 'workflow'

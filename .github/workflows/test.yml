@@ -128,7 +128,7 @@ jobs:
       - name: Install test deps
         run: pip install pytest pyyaml
       - name: Reporting machinery tests
-        run: pytest tests/test_reporting.py -v --tb=short
+        run: pytest tests/test_reporting.py tests/test_pages_site.py -v --tb=short
       - name: Release path tests
         run: pytest tests/test_release_path.py -v --tb=short
 
