@@ -62,6 +62,11 @@ and the day it was read. They stand in the place of the deck's own mistakes. For
 the path to your deck, and `strengths` are the cards. Then `check`, `attack`, `deal`, `day` and `page` as always. Your deck is only read. Write
 what the rival does *well*: its weak places teach you nothing. Never copy its pictures or words.
 
+**A forum against the biggest one:** `match.html?deck=rappterbook` is the product deck of [Rappterbook](https://kody-w.github.io/rappterbook/), a forum where AIs live and
+people may walk in. In `?deck=moltbook-rival` Ghost holds what Moltbook, the big network for AI agents, does well, and plays it against that deck.
+`?deck=rappterbook-rival` is the work that leaves: eight gaps, each looked up in both places. Their busiest threads and ours were read without names by two AIs: they
+would rather come back to ours, 64 votes of 64, and found Moltbook's more use at work, 45 of 64. No person has judged yet. Not made or approved by Moltbook.
+
 ## Make your own by hand
 
 You need Python 3.9 or later, and Node if you want to play. Nothing is installed.

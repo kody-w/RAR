@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-25T15:29:11Z",
+  "generated_at": "2026-12-25T15:51:11Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27202,7 +27202,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27213,11 +27213,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "4606adb80c084f33d7e1a10216d118549c00159b7a565dd1dec957e1e10063e9",
+          "sha256": "fee971093f7ba1841b9c9c4e925caebb5363a8a193327adc8985933b03dad5e0",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "a9e2ed553394d3b8024029988b8aacee62be3f6797e33c81d0ab441c5f69eb7d",
+          "sha256": "b391427c9c41e73993e889a3c91b2538dbe177a400f8501f637e166e75febb09",
           "verified": true
         },
         "check.js": {
@@ -27410,6 +27410,30 @@
         },
         "decks/tolan-rival/match.json": {
           "sha256": "4255dbbff8b31a6194aec1270b2ddc4487aad90120b97769d2261556b39c6c9c",
+          "verified": true
+        },
+        "decks/rappterbook/deck.json": {
+          "sha256": "a085be565c46694ce4f7760c1fa41826d99798b0dbde2ea6c549fbaa3af8e99a",
+          "verified": true
+        },
+        "decks/rappterbook/match.json": {
+          "sha256": "baee003589d9c8ef327c6e510a2aa3787636530376dc106e0416443ba0793df0",
+          "verified": true
+        },
+        "decks/moltbook-rival/rival.json": {
+          "sha256": "67a78e1fb4a83b9abb03270cda07aefb5d050ff9aa015702c4cfdb0e3e4616fc",
+          "verified": true
+        },
+        "decks/moltbook-rival/match.json": {
+          "sha256": "0d3fe10f8ade6654d36910372dca46a8187af3bdf79b56f6596ce170dd4e883d",
+          "verified": true
+        },
+        "decks/rappterbook-rival/deck.json": {
+          "sha256": "1d80d432459df86e2111b013f99cbdd6fd89c0402a15aaf71fc46998eca62388",
+          "verified": true
+        },
+        "decks/rappterbook-rival/match.json": {
+          "sha256": "54d44d43681a8dbd7a69dd71bb45e171d544208a4bdefb9cb712f8c4520586a3",
           "verified": true
         }
       },

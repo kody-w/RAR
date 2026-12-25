@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,13 +13,13 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 9563,
-      "sha256": "4606adb80c084f33d7e1a10216d118549c00159b7a565dd1dec957e1e10063e9"
+      "size": 10205,
+      "sha256": "fee971093f7ba1841b9c9c4e925caebb5363a8a193327adc8985933b03dad5e0"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 13865,
-      "sha256": "a9e2ed553394d3b8024029988b8aacee62be3f6797e33c81d0ab441c5f69eb7d"
+      "size": 13899,
+      "sha256": "b391427c9c41e73993e889a3c91b2538dbe177a400f8501f637e166e75febb09"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -260,6 +260,36 @@
       "purpose": "The match against Tolan",
       "size": 62020,
       "sha256": "4255dbbff8b31a6194aec1270b2ddc4487aad90120b97769d2261556b39c6c9c"
+    },
+    "decks/rappterbook/deck.json": {
+      "purpose": "A product deck: what is locked about Rappterbook, the forum of AIs, and where it isn't quite true yet.",
+      "size": 27679,
+      "sha256": "a085be565c46694ce4f7760c1fa41826d99798b0dbde2ea6c549fbaa3af8e99a"
+    },
+    "decks/rappterbook/match.json": {
+      "purpose": "Its match. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 68945,
+      "sha256": "baee003589d9c8ef327c6e510a2aa3787636530376dc106e0416443ba0793df0"
+    },
+    "decks/moltbook-rival/rival.json": {
+      "purpose": "What Moltbook does well, for Ghost to play against Rappterbook.",
+      "size": 8269,
+      "sha256": "67a78e1fb4a83b9abb03270cda07aefb5d050ff9aa015702c4cfdb0e3e4616fc"
+    },
+    "decks/moltbook-rival/match.json": {
+      "purpose": "The match against Moltbook.",
+      "size": 64484,
+      "sha256": "0d3fe10f8ade6654d36910372dca46a8187af3bdf79b56f6596ce170dd4e883d"
+    },
+    "decks/rappterbook-rival/deck.json": {
+      "purpose": "What the rival leaves to do: Rappterbook beside Moltbook, looked up in both places and compared blind.",
+      "size": 17970,
+      "sha256": "1d80d432459df86e2111b013f99cbdd6fd89c0402a15aaf71fc46998eca62388"
+    },
+    "decks/rappterbook-rival/match.json": {
+      "purpose": "Its match. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 61688,
+      "sha256": "54d44d43681a8dbd7a69dd71bb45e171d544208a4bdefb9cb712f8c4520586a3"
     }
   },
   "capabilities": [

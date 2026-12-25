@@ -14,8 +14,8 @@ AI, or you tomorrow, can pick up exactly where this stopped.
 `decks/flatmates-ledger/` (making something better) or `decks/missing-order/` (finding a bug). `before/` and `after/` hold the
 code so that you can compare; in your own job there is one folder that changes. Copy how the cards work, not their words.
 
-**Working on the Brainstem, the RAPP Trinity, an agent.py or OpenRappter?** Read its product deck first: `decks/brainstem/`,
-`decks/rapp-trinity/`, `decks/agent-py/` or `decks/openrappter/`. Name the promise your idea makes truer. If there is none, say so and leave the
+**Working on the Brainstem, the RAPP Trinity, an agent.py, OpenRappter or Rappterbook?** Read its product deck first: `decks/brainstem/`,
+`decks/rapp-trinity/`, `decks/agent-py/` `decks/openrappter/` or `decks/rappterbook/`. Name the promise your idea makes truer. If there is none, say so and leave the
 idea out. A promise that is broken today comes before anything new.
 
 **Working on AI Raptr, or unsure which layer an idea belongs in?** Read `decks/ai-raptr-product/PRODUCT.md`, or `decks/full-stack/STACK.md` for all five layers.
