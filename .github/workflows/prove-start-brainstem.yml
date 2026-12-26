@@ -1,7 +1,8 @@
 name: Prove Start Brainstem
 
-# Run by hand. On fresh Windows, Linux and macOS machines, the catalog's Start Brainstem agent is asked to
-# start a Brainstem where none is installed. It must ask first, then install, and a real Brainstem must answer.
+# Run by hand. On fresh Windows, Linux and macOS machines, a real Brainstem must answer:
+#   prove  the catalog's Start Brainstem agent is asked to start one where none is installed, and asks first;
+#   lines  the lines of the install page are run the way a person pastes them.
 on:
   workflow_dispatch:
 
@@ -20,3 +21,22 @@ jobs:
       - uses: actions/checkout@v4
       - name: Ask the agent to start a Brainstem on a machine that has none
         run: python3 scripts/prove_start_brainstem.py
+
+  lines:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+        line: [old-address, with-parts]
+        exclude:
+          - {os: windows-latest, line: with-parts}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the line, then look
+        run: python3 -u scripts/prove_install_lines.py ${{ matrix.line }}
+      - name: The installer's log
+        if: always()
+        shell: bash
+        run: tail -c 9000 install.log || true

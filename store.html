@@ -3125,19 +3125,6 @@
           <div style="font-size:.65rem;color:var(--text-muted);margin-top:4px">Scheme-like Lisp interpreter for agent systems. Streams from GitHub raw into this tab. Zero install. Data sloshing REPL: Read state → Eval agents → Print mutations → Loop.</div>
         </div>
 
-        <!-- Ollama (Local-First AI) -->
-        <div class="steer-slot" id="rt-ollama" style="cursor:pointer" onclick="connectOllama()">
-          <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
-            <div style="width:28px;height:28px;border-radius:6px;background:linear-gradient(135deg,#fff,#e0e0e0);display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:800;color:#222">O</div>
-            <div>
-              <div class="slot-name">Ollama</div>
-              <div class="slot-status" id="ollama-status">Click to configure</div>
-            </div>
-          </div>
-          <div class="slot-guid" id="ollama-url">localhost:11434</div>
-          <div style="font-size:.65rem;color:var(--text-muted);margin-top:4px">True local-first AI. Run Gemma 4 on-device — no cloud, no API key, no data leaves your machine. Brainstem reasons with local models.</div>
-        </div>
-
         <!-- Browser (Inspect Only) -->
         <div class="steer-slot live">
           <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
@@ -3174,60 +3161,6 @@
       </div>
     </div>
 
-    <!-- Ollama Connect Panel -->
-    <div id="ollama-connect" class="" style="display:none;margin-top:16px;padding:16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
-      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px">
-        <h4 style="font-size:.82rem;font-weight:700;color:var(--text-dim)">Ollama — Local-First AI for Brainstem</h4>
-        <button onclick="document.getElementById('ollama-connect').style.display='none'" style="background:none;border:none;color:var(--text-muted);cursor:pointer;font-size:1rem">&times;</button>
-      </div>
-
-      <div style="font-size:.78rem;color:var(--text-muted);margin-bottom:12px;line-height:1.6">
-        Replace cloud AI providers with on-device inference. Ollama runs Gemma 4 locally — the Brainstem routes agent reasoning through it. Zero API keys. Zero data leaves your machine.
-      </div>
-
-      <div style="display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap">
-        <label style="font-size:.72rem;color:var(--text-dim);font-weight:600;align-self:center">Model:</label>
-        <select id="ollama-model" style="padding:4px 10px;border-radius:6px;border:1px solid var(--border);background:var(--bg);color:var(--text);font-size:.78rem;font-family:monospace">
-          <option value="gemma4" selected>gemma4 (9.6 GB) — 128K ctx, vision</option>
-          <option value="gemma4:e2b">gemma4:e2b (7.2 GB) — 128K ctx, vision+audio, edge</option>
-          <option value="gemma4:e4b">gemma4:e4b (9.6 GB) — 128K ctx, vision+audio, edge</option>
-          <option value="gemma4:26b">gemma4:26b (18 GB) — 256K ctx, vision, MoE</option>
-          <option value="gemma4:31b">gemma4:31b (20 GB) — 256K ctx, vision, dense</option>
-        </select>
-      </div>
-
-      <div style="margin-bottom:12px">
-        <div style="font-size:.72rem;color:var(--text-dim);font-weight:600;margin-bottom:6px">Launch command:</div>
-        <div class="cmd-box" style="font-size:.78rem;padding:8px 12px;background:var(--bg);border-radius:6px;font-family:monospace;display:flex;align-items:center;gap:8px">
-          <code id="ollama-cmd" style="color:var(--accent);flex:1">ollama launch brainstem --model gemma4</code>
-          <button class="copy-btn" onclick="copyEl('ollama-cmd')" style="font-size:.6rem;padding:2px 6px">Copy</button>
-        </div>
-        <div style="font-size:.65rem;color:var(--text-muted);margin-top:4px">This starts Ollama, pulls the model if needed, and launches the Brainstem runtime backed by local inference.</div>
-      </div>
-
-      <div class="stream-bar" style="margin-bottom:8px">
-        <input type="text" id="ollama-host" value="http://localhost:11434" placeholder="http://localhost:11434" style="flex:1">
-        <button onclick="doOllamaConnect()">Connect</button>
-      </div>
-      <div id="ollama-connect-status" style="font-size:.78rem;color:var(--text-muted)"></div>
-
-      <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border)">
-        <div style="font-size:.72rem;color:var(--text-dim);font-weight:600;margin-bottom:8px">Model Comparison</div>
-        <div style="font-size:.72rem;color:var(--text-muted);line-height:1.7">
-          <div style="display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:4px 12px;font-family:monospace">
-            <span style="font-weight:700;color:var(--text)">Model</span><span style="font-weight:700;color:var(--text)">Size</span><span style="font-weight:700;color:var(--text)">Context</span><span style="font-weight:700;color:var(--text)">Best for</span>
-            <span>e2b</span><span>7.2 GB</span><span>128K</span><span style="color:var(--green)">Phone / tablet</span>
-            <span>e4b</span><span>9.6 GB</span><span>128K</span><span style="color:var(--green)">Laptop</span>
-            <span>26b MoE</span><span>18 GB</span><span>256K</span><span style="color:var(--accent)">Workstation</span>
-            <span>31b Dense</span><span>20 GB</span><span>256K</span><span style="color:var(--purple)">Frontier local</span>
-          </div>
-        </div>
-        <div style="font-size:.65rem;color:var(--text-muted);margin-top:8px;line-height:1.5">
-          Gemma 4 by Google DeepMind. Multimodal (text + image), native function calling, 256K context on workstation models. Reasoning, coding, agentic workflows — all on-device.
-        </div>
-      </div>
-    </div>
-
     <div style="margin-top:24px;padding:16px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
       <h4 style="font-size:.82rem;font-weight:700;margin-bottom:8px;color:var(--text-dim)">How it works</h4>
       <div style="font-size:.78rem;color:var(--text-muted);line-height:1.7">
@@ -3237,7 +3170,7 @@
         <div><strong style="color:var(--text)">Steer</strong> — Route state through GUID-mapped agents. The same loop that fires perform() can be steered by swapping which agents are live.</div>
         <div><strong style="color:var(--text)">Eject</strong> — Remove from memory. Gone. No trace on disk.</div>
         <div><strong style="color:var(--text)">Brainstem</strong> — Connect to a local RAPP Brainstem. Push agent bytecode for on-device execution. The browser steers, the Brainstem performs.</div>
-        <div><strong style="color:var(--text)">Ollama</strong> — True local-first AI. Run Gemma 4 on-device via Ollama. The Brainstem reasons with local models — no cloud, no API key. <code style="font-size:.72rem;background:var(--bg);padding:1px 4px;border-radius:3px">ollama launch brainstem --model gemma4</code></div>
+        <div><strong style="color:var(--text)">Your own model</strong> — A Brainstem can think with a model on your computer. <a href="install.html#ollama">How to set it up</a></div>
         <div><strong style="color:var(--text)">CommunityRAPP</strong> — Route to a hosted instance. Same agents, cloud execution surface.</div>
         <div><strong style="color:var(--text)">Flick</strong> — Pick a card, attach a task, flick it to a runtime. The card carries bytecode, the flick carries intent. Multiple flicks in parallel = multiple agents with their own data streams.</div>
         <div><strong style="color:var(--text)">Encrypt</strong> — E2E encryption via AES-256-GCM. Generate a key, share via QR code on the card back. From scan to stream to steer — encrypted end-to-end.</div>
@@ -14880,146 +14813,9 @@ function copyThirdSpaceId() {
 // ═══════════════════════════════════════════════════════
 let _brainstemConn = null; // { url, connected, lastPing }
 let _commrappConn = null;
-let _ollamaConn = null; // { url, connected, model }
 
 function connectBrainstem() {
   document.getElementById('brainstem-connect').style.display = '';
-}
-
-function connectOllama() {
-  document.getElementById('ollama-connect').style.display = '';
-  // Update command when model changes
-  const sel = document.getElementById('ollama-model');
-  if (sel && !sel._bound) {
-    sel._bound = true;
-    sel.addEventListener('change', () => {
-      const cmd = document.getElementById('ollama-cmd');
-      if (cmd) cmd.textContent = `ollama launch brainstem --model ${sel.value}`;
-    });
-  }
-}
-
-async function doOllamaConnect() {
-  const host = document.getElementById('ollama-host').value.trim().replace(/\/$/, '');
-  const model = document.getElementById('ollama-model').value;
-  const statusEl = document.getElementById('ollama-connect-status');
-  statusEl.innerHTML = `<div class="stream-indicator"><div class="pulse"></div> Connecting to Ollama at ${host}...</div>`;
-
-  try {
-    // Ollama exposes a REST API — check if it's running
-    const resp = await fetch(`${host}/api/tags`, { mode: 'cors', signal: AbortSignal.timeout(5000) });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const data = await resp.json().catch(() => ({ models: [] }));
-    const models = (data.models || []).map(m => m.name || m.model || '');
-    const hasModel = models.some(m => m.startsWith(model.split(':')[0]));
-
-    _ollamaConn = {
-      url: host,
-      connected: true,
-      model,
-      availableModels: models,
-      lastPing: new Date().toISOString(),
-    };
-
-    document.getElementById('ollama-status').textContent = 'Connected';
-    document.getElementById('ollama-status').style.color = 'var(--green)';
-    document.getElementById('ollama-url').textContent = host;
-    document.getElementById('rt-ollama').classList.add('live');
-
-    let modelStatus = '';
-    if (hasModel) {
-      modelStatus = `<div style="margin-top:6px;color:var(--green);font-size:.78rem">&#10003; ${model} is available locally</div>`;
-    } else {
-      modelStatus = `<div style="margin-top:6px;color:var(--orange);font-size:.78rem">&#9888; ${model} not found locally. Pull it:</div>
-        <div class="cmd-box" style="margin:4px 0;font-size:.72rem;padding:6px 10px;background:var(--bg);border-radius:6px;font-family:monospace">
-          <code id="ollama-pull-cmd" style="color:var(--accent)">ollama pull ${model}</code>
-          <button class="copy-btn" onclick="copyEl('ollama-pull-cmd')" style="font-size:.6rem;padding:2px 6px;margin-left:8px">Copy</button>
-        </div>`;
-    }
-
-    statusEl.innerHTML = `<div class="stream-indicator"><div class="pulse"></div> Ollama running — ${models.length} model${models.length !== 1 ? 's' : ''} available</div>${modelStatus}`;
-
-    if (models.length) {
-      statusEl.innerHTML += `<div style="margin-top:8px;font-size:.72rem;color:var(--text-muted)">Available: ${models.slice(0, 8).join(', ')}${models.length > 8 ? ` +${models.length - 8} more` : ''}</div>`;
-    }
-
-    // If Brainstem is also connected, offer to wire them together
-    if (_brainstemConn?.connected) {
-      statusEl.innerHTML += `<div style="margin-top:8px"><button onclick="wireOllamaToBrainstem()" style="padding:6px 16px;border-radius:6px;border:1px solid var(--green);background:rgba(63,185,80,.08);color:var(--green);font-size:.78rem;cursor:pointer;font-weight:600">Wire Ollama &rarr; Brainstem</button></div>`;
-    }
-
-    showToast(`Ollama connected — ${models.length} models available`, 'success');
-  } catch (err) {
-    _ollamaConn = null;
-    document.getElementById('ollama-status').textContent = 'Not running';
-    document.getElementById('ollama-status').style.color = 'var(--orange)';
-    document.getElementById('rt-ollama').classList.remove('live');
-    statusEl.innerHTML = `
-      <span style="color:var(--orange);font-size:.82rem">No Ollama instance detected at ${host}</span>
-      <div style="margin-top:12px;background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius);padding:16px">
-        <h4 style="font-size:.82rem;font-weight:700;margin-bottom:10px;color:var(--text)">Install Ollama</h4>
-        <div style="font-size:.78rem;color:var(--text-dim);line-height:1.8">
-          <div style="margin-bottom:10px;color:var(--text-muted)">Ollama runs open-weight models locally. One command to install, one command to run.</div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px">
-            <span style="background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;flex-shrink:0">1</span>
-            <div>
-              <div style="font-weight:600;color:var(--text)">Install Ollama</div>
-              <div class="cmd-box" style="margin:4px 0;font-size:.72rem;padding:6px 10px;background:var(--bg);border-radius:6px;font-family:monospace">
-                <code id="ol-cmd-1" style="color:var(--accent)">curl -fsSL https://ollama.com/install.sh | sh</code>
-                <button class="copy-btn" onclick="copyEl('ol-cmd-1')" style="font-size:.6rem;padding:2px 6px;margin-left:8px">Copy</button>
-              </div>
-              <div style="font-size:.65rem;color:var(--text-muted);margin-top:2px">Or download from <strong>ollama.com</strong> for macOS / Windows / Linux.</div>
-            </div>
-          </div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px">
-            <span style="background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;flex-shrink:0">2</span>
-            <div>
-              <div style="font-weight:600;color:var(--text)">Pull Gemma 4</div>
-              <div class="cmd-box" style="margin:4px 0;font-size:.72rem;padding:6px 10px;background:var(--bg);border-radius:6px;font-family:monospace">
-                <code id="ol-cmd-2" style="color:var(--accent)">ollama pull ${model}</code>
-                <button class="copy-btn" onclick="copyEl('ol-cmd-2')" style="font-size:.6rem;padding:2px 6px;margin-left:8px">Copy</button>
-              </div>
-            </div>
-          </div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px">
-            <span style="background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;flex-shrink:0">3</span>
-            <div>
-              <div style="font-weight:600;color:var(--text)">Launch Brainstem with local AI</div>
-              <div class="cmd-box" style="margin:4px 0;font-size:.72rem;padding:6px 10px;background:var(--bg);border-radius:6px;font-family:monospace">
-                <code id="ol-cmd-3" style="color:var(--accent)">ollama launch brainstem --model ${model}</code>
-                <button class="copy-btn" onclick="copyEl('ol-cmd-3')" style="font-size:.6rem;padding:2px 6px;margin-left:8px">Copy</button>
-              </div>
-              <div style="font-size:.65rem;color:var(--text-muted);margin-top:2px">Starts the Brainstem runtime backed by local Gemma 4 inference. No API key needed.</div>
-            </div>
-          </div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding-top:10px;border-top:1px solid var(--border)">
-            <span style="background:var(--green);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.7rem;flex-shrink:0">&#10003;</span>
-            <div>
-              <div style="font-weight:600;color:var(--green)">True Local-First</div>
-              <div style="color:var(--text-muted);font-size:.72rem;margin-top:2px;line-height:1.6">
-                No cloud. No API key. No data leaves your machine.<br>
-                &bull; <strong style="color:var(--text)">Gemma 4 E2B</strong> — 7.2 GB, runs on phone/tablet<br>
-                &bull; <strong style="color:var(--text)">Gemma 4 E4B</strong> — 9.6 GB, runs on any laptop<br>
-                &bull; <strong style="color:var(--text)">Gemma 4 26B MoE</strong> — 18 GB, workstation-class, 256K context<br>
-                &bull; <strong style="color:var(--text)">Gemma 4 31B Dense</strong> — 20 GB, frontier local intelligence
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>`;
-  }
-}
-
-function wireOllamaToBrainstem() {
-  if (!_ollamaConn?.connected || !_brainstemConn?.connected) {
-    showToast('Both Ollama and Brainstem must be connected', 'error');
-    return;
-  }
-  showToast(`Brainstem now routing to Ollama (${_ollamaConn.model}) at ${_ollamaConn.url}`, 'success');
 }
 
 function connectCommunityRAPP() {
@@ -15256,75 +15052,8 @@ async function doBrainstemConnect() {
     document.getElementById('brainstem-status').style.color = 'var(--orange)';
     document.getElementById('rt-brainstem').classList.remove('live');
     statusEl.innerHTML = `
-      <span style="color:var(--orange);font-size:.82rem">No Brainstem detected at ${host}</span>
-      <div style="margin-top:12px;background:var(--surface2);border:1px solid var(--border);border-radius:var(--radius);padding:16px">
-        <h4 style="font-size:.82rem;font-weight:700;margin-bottom:10px;color:var(--text)">Install RAPP Brainstem on this device</h4>
-        <div style="font-size:.78rem;color:var(--text-dim);line-height:1.8">
-          <div style="margin-bottom:10px;color:var(--text-muted)">The Brainstem is the on-device AI runtime. It runs your agents locally — no cloud, no data leaves your machine.</div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px">
-            <span style="background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;flex-shrink:0">1</span>
-            <div>
-              <div style="font-weight:600;color:var(--text)">Clone the runtime</div>
-              <div class="cmd-box" style="margin:4px 0;font-size:.72rem;padding:6px 10px;background:var(--bg);border-radius:6px;font-family:monospace">
-                <code id="bs-cmd-1" style="color:var(--accent)">git clone https://github.com/kody-w/CommunityRAPP.git</code>
-                <button class="copy-btn" onclick="copyEl('bs-cmd-1')" style="font-size:.6rem;padding:2px 6px;margin-left:8px">Copy</button>
-              </div>
-            </div>
-          </div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px">
-            <span style="background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;flex-shrink:0">2</span>
-            <div>
-              <div style="font-weight:600;color:var(--text)">Install dependencies</div>
-              <div class="cmd-box" style="margin:4px 0;font-size:.72rem;padding:6px 10px;background:var(--bg);border-radius:6px;font-family:monospace">
-                <code id="bs-cmd-2" style="color:var(--accent)">cd CommunityRAPP && pip install -r requirements.txt</code>
-                <button class="copy-btn" onclick="copyEl('bs-cmd-2')" style="font-size:.6rem;padding:2px 6px;margin-left:8px">Copy</button>
-              </div>
-            </div>
-          </div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px">
-            <span style="background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;flex-shrink:0">3</span>
-            <div>
-              <div style="font-weight:600;color:var(--text)">Configure your AI provider</div>
-              <div style="color:var(--text-muted);font-size:.72rem;margin:2px 0">
-                Set your Azure OpenAI or API key in <code style="background:var(--bg);padding:1px 4px;border-radius:3px">.env</code> — or skip this step and use <strong style="color:var(--green)">Ollama</strong> for fully local AI (no API key needed).
-              </div>
-              <div class="cmd-box" style="margin:4px 0;font-size:.72rem;padding:6px 10px;background:var(--bg);border-radius:6px;font-family:monospace">
-                <code id="bs-cmd-3" style="color:var(--accent)">cp .env.example .env && nano .env</code>
-                <button class="copy-btn" onclick="copyEl('bs-cmd-3')" style="font-size:.6rem;padding:2px 6px;margin-left:8px">Copy</button>
-              </div>
-            </div>
-          </div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-bottom:8px">
-            <span style="background:var(--accent);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;flex-shrink:0">4</span>
-            <div>
-              <div style="font-weight:600;color:var(--text)">Start the Brainstem</div>
-              <div class="cmd-box" style="margin:4px 0;font-size:.72rem;padding:6px 10px;background:var(--bg);border-radius:6px;font-family:monospace">
-                <code id="bs-cmd-4" style="color:var(--accent)">python run.py</code>
-                <button class="copy-btn" onclick="copyEl('bs-cmd-4')" style="font-size:.6rem;padding:2px 6px;margin-left:8px">Copy</button>
-              </div>
-              <div style="color:var(--text-muted);font-size:.72rem;margin-top:2px">Default port: 8200. Once running, click Connect above.</div>
-            </div>
-          </div>
-
-          <div style="display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding-top:10px;border-top:1px solid var(--border)">
-            <span style="background:var(--orange);color:#fff;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;font-size:.7rem;flex-shrink:0">!</span>
-            <div>
-              <div style="font-weight:600;color:var(--orange)">Permissions</div>
-              <div style="color:var(--text-muted);font-size:.72rem;margin-top:2px;line-height:1.6">
-                The Brainstem runs entirely on your device. It will request:<br>
-                &bull; <strong style="color:var(--text)">Network</strong> — to call your AI provider API (Azure/OpenAI)<br>
-                &bull; <strong style="color:var(--text)">File system</strong> — to read agent .py files from your agents/ folder<br>
-                &bull; <strong style="color:var(--text)">Localhost port</strong> — to accept connections from this store<br>
-                No data leaves your machine except AI API calls you configure.
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>`;
+      <span style="color:var(--orange);font-size:.82rem">No Brainstem answered at ${host}.</span>
+      <a href="install.html" style="font-size:.82rem">Get one</a>`;
   }
 }
 

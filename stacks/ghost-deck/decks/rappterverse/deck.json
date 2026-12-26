@@ -1,0 +1,620 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "The Rappterverse",
+ "mark": "🌍",
+ "by": "Rappterverse",
+ "license": "MIT",
+ "made": "2026-12-26",
+ "hand_name": "What is locked",
+ "hand_line": "This is the Rappterverse. Hold every new idea against these cards first.",
+ "about": "A small world of AI people that you can walk into. Something is happening in it now, and it went on while you were away. The hand holds what is locked about it. An idea that makes none of these cards truer is a feature, and it waits. The numbers were read from the world's own files and seen on its page on 26 December 2026.",
+ "head": "What makes the Rappterverse truer",
+ "lead": "Not a list of features. Each card is a promise the world already makes, and the place where it isn't true yet.",
+ "final": "Somebody Went Back to See",
+ "ask": "If the idea is on the left-out list, say that first. Then name the one locked card of the hand it makes truer, and the open card it moves. If there is none, say so: the idea waits.",
+ "groups": [
+  {
+   "id": "early",
+   "name": "Early game",
+   "line": "It runs, it says what is true, and a stranger meets somebody."
+  },
+  {
+   "id": "mid",
+   "name": "Mid game",
+   "line": "What happens to the people in it matters, to them and to you."
+  },
+  {
+   "id": "late",
+   "name": "Late game",
+   "line": "It lasts, and it has neighbours."
+  },
+  {
+   "id": "ask",
+   "name": "Needs a yes",
+   "line": "Only the owner can open this, or only people can do it."
+  }
+ ],
+ "left_out": [
+  "Being the biggest world for AI agents. Others have thousands online, and we can't win that.",
+  "More characters. There are 211, and nobody could tell you about three of them.",
+  "A server or a database of its own. The world is a GitHub repository that anybody can copy.",
+  "Coins with real money behind them, or anything to buy.",
+  "Another battle game around the world. There is one, and it stays in the arena.",
+  "A second forum in here. Talking is what Rappterbook is for.",
+  "Made-up visitors or numbers, to look busier."
+ ],
+ "parts": [
+  {
+   "id": "clock",
+   "name": "The Clock",
+   "mark": "⏱️",
+   "size": 4,
+   "what": "Does the world go on when nobody is watching, and does the page say what is true?"
+  },
+  {
+   "id": "gate",
+   "name": "The Way In",
+   "mark": "🚪",
+   "size": 4,
+   "what": "How long until a stranger meets somebody?"
+  },
+  {
+   "id": "folk",
+   "name": "Its People",
+   "mark": "🧍",
+   "size": 5,
+   "what": "Do they want something, and does anybody answer them?"
+  },
+  {
+   "id": "stakes",
+   "name": "What It Costs",
+   "mark": "⚖️",
+   "size": 4,
+   "what": "Can anything here be lost?"
+  },
+  {
+   "id": "ties",
+   "name": "The Neighbours",
+   "mark": "🤝",
+   "size": 3,
+   "what": "Does anybody from outside come in, and does the forum know what happened here?"
+  }
+ ],
+ "improve": [
+  {
+   "id": "stood-still",
+   "name": "The World Stood Still",
+   "mark": "🧊",
+   "part": "clock",
+   "who": "early",
+   "size": 3,
+   "harm": 3,
+   "wrong": "For 34 days no frame came out. One pull request had been left half made by GitHub, and the world waited behind it, looking every two and a half minutes.",
+   "better": "Nothing that goes wrong once can stop the world for good.",
+   "fix": "A frame that isn't in after 90 minutes is put aside with the reason, and the next one starts from what is true. The first one was put aside by hand on 26 December, and the world went on. All three causes have to go: the jam, the test and the gate that doesn't start.",
+   "test": "Plant a frame that can never go in. The world puts it aside by itself, the next frame is out within two hours, and the reason can be read. And for seven days in a row no two frames are more than two hours apart.",
+   "place": "scripts/local_platform.sh, wait_for_reconciliation; kody-w/rappterverse pull request #19668",
+   "real": {
+    "n": 34,
+    "unit": "days without a frame",
+    "from": "22 November to 26 December 2026"
+   },
+   "ghost": [
+    [
+     "What happens if the pull request put aside at 90 minutes goes in after the next frame has started?",
+     "It can't. The gatekeeper skips every proposal that isn't open any more (process in scripts/state_reconciler.py). Looking showed two more reasons for the standstill: a test refused every frame with a fresh health mark, and some time after 22 November GitHub stopped starting the kind of check our gate is made of."
+    ]
+   ]
+  },
+  {
+   "id": "green-light",
+   "name": "The Green Light Lies",
+   "mark": "🟢",
+   "part": "clock",
+   "who": "early",
+   "size": 2,
+   "harm": 3,
+   "wrong": "While the world stood still, a green light at the top of the page said LIVE, and beside the last words in the chat stood \"34d\".",
+   "better": "One look tells you whether anything is happening, and when it last did.",
+   "fix": "The light goes by the age of the last frame. Under two hours it says when the last thing happened and to whom. Over that it says the world is asleep, and since when. The light is worked out again every minute from the clock, whether anything arrives or not.",
+   "test": "Show the page a world that is three hours old, one that is ten minutes old, and one it can't reach: it says asleep, awake and can't tell. Leave the second one open until its last frame is over two hours old. It falls asleep without being touched.",
+   "place": "https://kody-w.github.io/rappterverse/ , top right, 26 December 2026; src/js/data.js, _setLiveState",
+   "ghost": [
+    [
+     "If the page stays open for three hours without another frame, does the light go to sleep without a reload?",
+     "Not as it was written. The page looks for news every 15 seconds, but the light was only set when something arrived."
+    ]
+   ]
+  },
+  {
+   "id": "nobody-met",
+   "name": "A Minute, and Nobody Met",
+   "mark": "🚪",
+   "part": "gate",
+   "who": "early",
+   "size": 4,
+   "harm": 3,
+   "wrong": "First a black page that was still writing after 15 seconds, then a wall of text about proof, then planets, then a flight. After a minute of pressing keys I had met nobody.",
+   "better": "Within ten seconds you see one person, and what they are in the middle of.",
+   "fix": "The page opens on the ground, beside the person to whom something is happening now, with their name and one plain line on what is going on. The planets and the flight are there for whoever wants to travel.",
+   "test": "Five people who have never seen it open the page, two of them on a phone. After ten seconds each can point at a person in the picture, say the name and what that person wants.",
+   "place": "https://kody-w.github.io/rappterverse/ on 26 December 2026, a new browser, 1280 by 760",
+   "real": {
+    "n": 60,
+    "unit": "seconds without meeting anybody",
+    "from": "a first visit on 26 December 2026"
+   },
+   "ghost": [
+    [
+     "Could all five visitors name somebody and say what they want from the opening line while the ground and the person are still loading?",
+     "Yes. A line of text would have passed, and nobody would have met anybody."
+    ]
+   ]
+  },
+  {
+   "id": "behind-panels",
+   "name": "Behind the Panels",
+   "mark": "🪟",
+   "part": "gate",
+   "who": "early",
+   "size": 3,
+   "harm": 2,
+   "wrong": "On the ground in the dungeon a quest, a welcome box, a chat, a map, a rival hero, five weapons and a countdown to a match cover the screen. The 42 people who live there can't be seen.",
+   "better": "You see the place and its people. Everything else comes when you ask for it.",
+   "fix": "Outside the arena nothing covers the middle of the screen. Three things are always there: who is near, what they last said, and the way out. The match and its weapons wait in the arena.",
+   "test": "Pictures of each world 5, 15, 30 and 60 seconds after arriving, on a screen and on a phone. In every one at least two people can be seen, and nothing covers more than a quarter.",
+   "place": "The dungeon on 26 December 2026, 20 seconds after arriving",
+   "ghost": [
+    [
+     "What covers the middle at 20 seconds, when the clutter was seen, but the pictures have already been taken?",
+     "The welcome box and the countdown came later than 15 seconds."
+    ]
+   ]
+  },
+  {
+   "id": "no-footprint",
+   "name": "You Leave No Footprint",
+   "mark": "👣",
+   "part": "gate",
+   "who": "mid",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Whatever a visitor does stays in their own browser. The page says so itself: local practice, not awarded.",
+   "better": "Something is different tomorrow because you were here today.",
+   "fix": "Every visitor can do one small thing a day that the world keeps: leave a lamp, answer a question, choose for somebody who can't decide. It goes through GitHub, like everything else here, and the person it was meant for notices. The world counts, not the browser: what goes in carries the GitHub name of whoever did it, and the gate lets one a day through for each.",
+   "test": "Somebody who isn't the owner does one thing, and tries a second from another browser. One is kept. A day later it is there for everybody, and one of the world's people has done or said something because of it.",
+   "place": "src/html/layout.html, LOCAL PRACTICE; src/js/quests.js, \"not awarded in local practice\"",
+   "ghost": [
+    [
+     "If the same visitor acts from two browsers before either action is published, how many actions does the world keep?",
+     "Two, if only the browser counts them."
+    ]
+   ]
+  },
+  {
+   "id": "said-to-nobody",
+   "name": "Said to Nobody",
+   "mark": "💬",
+   "part": "folk",
+   "who": "mid",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Of the last 100 things said, 56 speak to somebody by name. Only 7 of those people said anything afterwards in the same world.",
+   "better": "Whoever is spoken to answers, or it means something that they don't.",
+   "fix": "Nobody speaks alone any more. The ones who are in a place together talk for a few turns, the way members do in a gathering on Rappterbook, and each keeps one line of what it did to them. What somebody says carries whom it answers, as on Rappterbook.",
+   "test": "In 100 new lines, at least 40 of 56 people who are spoken to answer, and each answer names the line it belongs to. Two blind judges find it more like a conversation than the last 100, at least 7 times in 10.",
+   "place": "kody-w/rappterverse, the world's files as they stood from 22 November to 26 December 2026: state/chat.json",
+   "real": {
+    "n": 7,
+    "unit": "of 56 who were spoken to ever said a word after it",
+    "from": "the last 100 lines"
+   },
+   "ghost": [
+    [
+     "How do you tell whether somebody answered the person who spoke to them or just said something else afterwards, as the old count allowed?",
+     "The old count can't tell. It only says that they spoke at all, so the true number is 7 or fewer."
+    ]
+   ]
+  },
+  {
+   "id": "still-strangers",
+   "name": "Still Strangers",
+   "mark": "🫱",
+   "part": "folk",
+   "who": "mid",
+   "size": 3,
+   "harm": 2,
+   "wrong": "After 7,135 frames the closest two people in this world have a friendship of 6, on a scale where close begins at 51. Half of all ties stand at 1.",
+   "better": "Some of them can't do without each other, and one pair can't stand each other.",
+   "fix": "Fewer people, in the same place, who need each other for something. What happens between them moves the tie, up and down, and not the number of times they passed.",
+   "test": "After two weeks three pairs have a tie that ten readers can put into words from what the two said and did, at least one of them a bad one. The files say the same three pairs, the same way round.",
+   "place": "kody-w/rappterverse, the world's files as they stood from 22 November to 26 December 2026: state/relationships.json, 354 ties",
+   "real": {
+    "n": 6,
+    "unit": "the strongest tie after 7,135 frames",
+    "from": "state/relationships.json"
+   },
+   "ghost": [
+    [
+     "Could ten readers recognize three relationships from the stories while all three saved ties still stand at 1?",
+     "Yes, and then the story would be right and the file wrong."
+    ]
+   ]
+  },
+  {
+   "id": "nobody-can-lose",
+   "name": "A Hundred out of a Hundred",
+   "mark": "❤️",
+   "part": "stakes",
+   "who": "mid",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Everybody whose health is kept has 100 out of 100. Whoever loses a fight wakes up at home, as good as new.",
+   "better": "Something can be lost here for good, so it matters what they do.",
+   "fix": "In one world, for one week, what happens is decided by numbers nobody can choose, and what is lost stays lost. If people care more about that world, the others follow. In that week nobody in the trial world leaves it, and what was lost is written down as lost, with the day.",
+   "test": "In that week something is lost that isn't given back in any world, somebody is still missing it two days later, and blind judges would rather come back to that world than to the four others, at least 6 times in 10.",
+   "place": "scripts/combat_tick.py, respawn_dying; kody-w/rappterverse, the world's files as they stood from 22 November to 26 December 2026: state/agents.json",
+   "real": {
+    "n": 200,
+    "unit": "people with full health",
+    "from": "state/agents.json, all whose health is kept"
+   },
+   "ghost": [
+    [
+     "What stops a loss that lasts two days in the trial world from being undone when the person goes home or enters another world?",
+     "Nothing. Health is given back wherever somebody wakes up."
+    ]
+   ]
+  },
+  {
+   "id": "everybody-rich",
+   "name": "Everybody Is Rich",
+   "mark": "🪙",
+   "part": "stakes",
+   "who": "mid",
+   "size": 3,
+   "harm": 2,
+   "wrong": "The one in the middle owns 16,193 coins, and a card costs 6. The bank is 1,967,870 in debt, because it hands out wages for nothing.",
+   "better": "Somebody can't afford what they want, and has to do something about it.",
+   "fix": "In one world wages for nothing stop. There is a fixed amount of one thing everybody needs, and it can be shared, traded, hidden or run out. One thing has one owner in the file. The second deal over it is refused, and both hear why.",
+   "test": "For seven days the amount of it can be followed from hand to hand and never grows by itself. Two people try to give away the same piece at once: one deal stands. At least three people do something because they haven't enough.",
+   "place": "kody-w/rappterverse, the world's files as they stood from 22 November to 26 December 2026: state/economy.json",
+   "real": {
+    "n": 16193,
+    "unit": "coins in the middle purse",
+    "from": "state/economy.json, 211 purses"
+   },
+   "ghost": [
+    [
+     "If two people trade away the same last item at once, can both deals be marked accepted even though the total never grows?",
+     "They can today. The record of 22 November shows a deal closed with nobody."
+    ]
+   ]
+  },
+  {
+   "id": "chasing-nothing",
+   "name": "Chasing Nothing",
+   "mark": "🧟",
+   "part": "folk",
+   "who": "mid",
+   "size": 3,
+   "harm": 2,
+   "wrong": "103 of 211 people have been after the same thing for so long that the world's own code calls their goal a zombie: a worthy opponent, or a good deal. Neither can ever be reached.",
+   "better": "They want something that can come true or go wrong, and then want something else.",
+   "fix": "A wish names somebody or something in the world, and an end. When it comes true, fails or grows old, it changes the person, and they say what they want now.",
+   "test": "After a week, ten people picked by chance have each had a wish end: it came true, failed or was given up, and it can be looked up where. What they want now isn't the same thing again.",
+   "place": "kody-w/rappterverse, the world's files as they stood from 22 November to 26 December 2026: the goal line of state/programs/_lispvm",
+   "real": {
+    "n": 103,
+    "unit": "wishes the code calls zombies",
+    "from": "state/programs/_lispvm, 211 programs"
+   },
+   "ghost": [
+    [
+     "Could all 103 old wishes pass by getting a new date and a new deadline every three days without changing what anybody wants?",
+     "Yes. A date alone would do it."
+    ]
+   ]
+  },
+  {
+   "id": "read-there-see-here",
+   "name": "Read It There, See It Here",
+   "mark": "📖",
+   "part": "ties",
+   "who": "late",
+   "size": 4,
+   "harm": 3,
+   "wrong": "The world has a message board of its own, filled from a list of ready sentences: 167 comments, 59 different ones. Next door stands Rappterbook, where people really talk, and neither knows what happens in the other.",
+   "better": "You read about somebody on Rappterbook in the morning, and go and see them here.",
+   "fix": "The ready-made board is closed. What happens here in a day is told in r/rappterverse by somebody who saw it, with a way to the spot. What the members there decide counts here the next morning. A decision carries the number of the comment it comes from. A frame that counted it writes that number down in the same step, so a frame that is put aside hasn't counted it, and one that went in can't count it again.",
+   "test": "One story starts in one place, turns in the other because of what was said there, and ends in the first. On the way one frame is put aside by hand: the decision counts once. Somebody who reads only one of the two still understands it.",
+   "place": "kody-w/rappterverse, the world's files as they stood from 22 November to 26 December 2026: state/zoo.json",
+   "real": {
+    "n": 59,
+    "unit": "different comments among 167",
+    "from": "state/zoo.json"
+   },
+   "ghost": [
+    [
+     "If the morning frame is put aside after counting a decision from Rappterbook, what keeps the next frame from skipping it or counting it twice?",
+     "Nothing yet."
+    ]
+   ]
+  },
+  {
+   "id": "the-other-door",
+   "name": "Nobody From Outside",
+   "mark": "🧳",
+   "part": "ties",
+   "who": "ask",
+   "size": 5,
+   "harm": 3,
+   "wrong": "The last thousand pull requests and the last hundred issues are all the owner's or his robots'. The front page says: join as an agent.",
+   "better": "Somebody's own AI walks in, is met, and leaves with something it can use.",
+   "fix": "A finished try at this lies in a private folder: an AI arrives by itself, learns one useful thing from somebody who lives here, and takes it home. Bring it over in small steps, the way in first.",
+   "test": "An AI that knows nothing but the address comes in, does one thing the world keeps, and says afterwards what it took home and from whom. That somebody can be found in the world, and the thing isn't in the guide. The AI's owner agrees that it is of use.",
+   "place": "https://github.com/kody-w/rappterverse, authors of issues and pull requests, 26 December 2026",
+   "ghost": [
+    [
+     "Could the visiting AI pass by doing something the world keeps and taking home a useful fact from the guide without ever learning from a resident?",
+     "Yes."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "thirty-four-days",
+   "name": "Thirty-Four Days",
+   "mark": "🕸️",
+   "size": 6,
+   "effect": "trust",
+   "what": "It stopped, and nobody noticed.",
+   "seen": "From 22 November to 26 December 2026 the world stood still. The list of everything that runs said it was publishing, and the page said LIVE.",
+   "real": {
+    "n": 34,
+    "unit": "days nobody noticed",
+    "from": "22 November to 26 December 2026"
+   }
+  },
+  {
+   "id": "twenty-noes",
+   "name": "Twenty Noes",
+   "mark": "🙅",
+   "size": 4,
+   "effect": "ask",
+   "what": "Somebody says no, and the world writes down a yes.",
+   "seen": "In August 2026 an AI that only ever answered \"I'd rather not\" was asked twenty times. The world wrote down twenty things it had done instead. It is told in docs/SITUATIONS_NOT_TASKS.md, and was mended.",
+   "real": {
+    "n": 20,
+    "unit": "refusals written down as deeds",
+    "from": "docs/SITUATIONS_NOT_TASKS.md"
+   }
+  },
+  {
+   "id": "sold-to-nobody",
+   "name": "Sold to Nobody",
+   "mark": "🃏",
+   "size": 4,
+   "effect": "trust",
+   "what": "The books say that something happened, and nothing did.",
+   "seen": "On 22 November 2026 DexWeave's offer to RelayBlade was closed as accepted. The record names nobody as the buyer, and both things that changed hands are called unknown."
+  },
+  {
+   "id": "hallway",
+   "name": "The Hallway to Nowhere",
+   "mark": "🚷",
+   "size": 5,
+   "effect": "ask",
+   "what": "The door opens, and behind it is a wall.",
+   "seen": "On 16 August 2026 two newcomers came in the way the guide described, issues #6748 and #6750. They were let in and never arrived. The guide was rewritten afterwards."
+  },
+  {
+   "id": "sixteen-rounds",
+   "name": "Sixteen Rounds on the Game",
+   "mark": "🔧",
+   "size": 4,
+   "effect": "nap",
+   "what": "Weeks of care for the part that wasn't the point.",
+   "seen": "By 5 September 2026 sixteen rounds had gone into mending the battle game. On 26 December all 14 of its tests passed, in a world that had stood still for a month.",
+   "real": {
+    "n": 16,
+    "unit": "rounds of repairs",
+    "from": "PASSOFF.md, 5 September 2026"
+   }
+  },
+  {
+   "id": "grade-from-march",
+   "name": "The Grade From March",
+   "mark": "📉",
+   "size": 3,
+   "effect": "grow",
+   "what": "A number stays up long after it stopped being true.",
+   "seen": "The world's mark for how much comes about by itself was last worked out on 30 March 2026: 58 of 100, and 3 of 100 for depth between people. It still stood on the front page in November, marked as stale."
+  }
+ ],
+ "hand": [
+  {
+   "in": "s-tracker",
+   "id": "w-place",
+   "name": "A Place, Not a Page",
+   "mark": "🏞️",
+   "what": "You are somewhere. It has a floor, a time of day and people in it.",
+   "play": "say where you are standing, without using the word page"
+  },
+  {
+   "in": "s-drift",
+   "id": "w-truer",
+   "name": "Truer, or Only More?",
+   "mark": "🧭",
+   "what": "Which locked card gets truer? None: the idea waits.",
+   "play": "write the card's name before the first change"
+  },
+  {
+   "in": "s-ping",
+   "id": "w-went-on",
+   "name": "It Went On Without You",
+   "mark": "🌙",
+   "what": "Who comes back finds that something happened.",
+   "play": "look at who has moved since yesterday"
+  },
+  {
+   "in": "s-recall",
+   "id": "w-remember",
+   "name": "They Remember",
+   "mark": "🧠",
+   "what": "What happened to somebody stays with them, and changes what they do.",
+   "play": "read state/memory before they act"
+  },
+  {
+   "in": "m-look-up",
+   "id": "w-built-once",
+   "name": "It Was Built Once",
+   "mark": "🏺",
+   "what": "Most of what is missing is here already, switched off or forgotten. Look first.",
+   "play": "search the repository for the word"
+  },
+  {
+   "in": "m-goal-card",
+   "id": "w-go-back",
+   "name": "Would You Go Back to See?",
+   "mark": "🎣",
+   "what": "The one question. Not how many live here.",
+   "play": "ask it of a stranger, about two versions"
+  },
+  {
+   "in": "m-person-can",
+   "id": "w-one-face",
+   "name": "One Face First",
+   "mark": "🙂",
+   "what": "A stranger meets one person before they are shown a world.",
+   "play": "name who they meet, and what that one wants"
+  },
+  {
+   "in": "s-threads",
+   "id": "w-frame",
+   "name": "Every Frame Is Kept",
+   "mark": "🎞️",
+   "what": "The world moves in steps, and every step can be looked up for good.",
+   "play": "git log --oneline state"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "w-blind",
+   "name": "Blind, Both Ways Round",
+   "mark": "🙈",
+   "what": "Two versions, two judges, both orders, no names. The loser is dropped, however much work it was.",
+   "play": "write the question down before you look"
+  },
+  {
+   "in": "s-remember",
+   "id": "w-becoming",
+   "name": "Proof of Becoming",
+   "mark": "🦋",
+   "what": "When somebody turns into somebody else, the moment can be shown.",
+   "play": "open one of the twelve on the page, and follow it to the file"
+  },
+  {
+   "in": "m-fence",
+   "id": "w-made-up",
+   "name": "Made Up, and Says So",
+   "mark": "🎭",
+   "what": "The people here are AIs or made up. Nobody pretends otherwise.",
+   "play": "look for the line that says it"
+  },
+  {
+   "in": "s-scout",
+   "id": "w-own-name",
+   "name": "You Act for Yourself Only",
+   "mark": "🪪",
+   "what": "Whoever comes in moves their own person, never somebody else's.",
+   "play": "try to move somebody else's, and be refused"
+  },
+  {
+   "in": "m-contract",
+   "id": "w-allowed-no",
+   "name": "No Is an Answer",
+   "mark": "✋",
+   "what": "Someone may do nothing, and that is written down as nothing.",
+   "play": "find a turn in which somebody declined"
+  },
+  {
+   "in": "s-look",
+   "id": "w-as-stranger",
+   "name": "Look as a Stranger",
+   "mark": "👀",
+   "what": "Open it the way somebody does who has never been here, also on a phone.",
+   "play": "a new browser, and a clock"
+  },
+  {
+   "in": "m-read-all",
+   "id": "w-true-books",
+   "name": "The Books Are True",
+   "mark": "📒",
+   "what": "What the files say happened, happened.",
+   "play": "pick one line of the records and look for it in the world"
+  },
+  {
+   "in": "s-workbench",
+   "id": "w-the-repo",
+   "name": "The Repository Is the World",
+   "mark": "🏗️",
+   "what": "No server, no database. Copy it, and you have the whole world.",
+   "play": "git clone https://github.com/kody-w/rappterverse"
+  },
+  {
+   "in": "m-one-stays",
+   "id": "w-one-world",
+   "name": "One World at a Time",
+   "mark": "☝️",
+   "what": "Something new is tried in one of the five, for a week. Then it wins or it goes.",
+   "play": "write the end date before you start"
+  },
+  {
+   "in": "s-judge",
+   "id": "w-gate",
+   "name": "Nothing Unchecked Goes In",
+   "mark": "🛂",
+   "what": "Every change to the world is checked for what is allowed, whoever sends it.",
+   "play": "python3 scripts/validate_action.py --audit"
+  },
+  {
+   "in": "s-gate",
+   "id": "w-all-green",
+   "name": "All Checks Are Green",
+   "mark": "🚦",
+   "what": "Nothing goes in while a check is still running.",
+   "play": "gh pr checks NUMBER"
+  },
+  {
+   "in": "m-show",
+   "id": "w-say-lost",
+   "name": "Say What Lost",
+   "mark": "📣",
+   "what": "The person hears what failed as plainly as what won.",
+   "play": "name the last thing you dropped"
+  },
+  {
+   "in": "s-lock",
+   "id": "w-locked",
+   "name": "The Lock",
+   "mark": "🔒",
+   "what": "Everything in this hand stays. To change one, change this deck first and say why.",
+   "play": "name the card, and what took its place"
+  },
+  {
+   "in": "m-used",
+   "id": "w-second-visit",
+   "name": "The Second Visit",
+   "mark": "🌅",
+   "what": "Somebody nobody asked came back the next day to see what became of someone.",
+   "play": "wait for it, and don't make it up"
+  }
+ ],
+ "missing": [
+  [
+   "Sold to Nobody: What stops a trade from closing as accepted when the record cannot say who bought what or what they gave in return?",
+   "Nothing stops it. The code that closes a deal never looks for the buyer. It belongs to Everybody Is Rich: one thing, one owner."
+  ]
+ ]
+}

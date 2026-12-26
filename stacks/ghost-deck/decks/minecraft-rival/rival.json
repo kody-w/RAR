@@ -1,0 +1,113 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "Minecraft",
+ "against": "../living-world",
+ "by": "Rappterverse",
+ "about": "Minecraft is a game by Mojang Studios, 2011. What is alive there is MAKING: whatever stands in a world stands there because somebody put it there. It is a way to find our own weak places, not a review, and nobody from there has a part in it.",
+ "cap": "Nine places, six strengths",
+ "head": "What if it was still there next year?",
+ "lead": "If Minecraft's cards hurt you most, build Nobody Here Made Anything first: things made by our people, in the gallery, for a week.",
+ "emerges": "making",
+ "strengths": [
+  {
+   "id": "n-put",
+   "name": "Somebody Put It There",
+   "mark": "🧱",
+   "size": 7,
+   "effect": "ask3",
+   "what": "Nearly everything can be taken apart and built up again.",
+   "seen": "Players break blocks and set them down elsewhere, and so build whatever they like.",
+   "source": "https://en.wikipedia.org/wiki/Minecraft",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "n-stays",
+   "name": "Sixteen Years, Same World",
+   "mark": "🏛️",
+   "size": 7,
+   "effect": "trust",
+   "what": "What was built stays built.",
+   "seen": "The server 2b2t has kept going since December 2010, and over a million players have walked its map.",
+   "source": "https://en.wikipedia.org/wiki/2b2t",
+   "read": "2026-12-26",
+   "real": {
+    "n": 16,
+    "unit": "years of one world",
+    "from": "https://en.wikipedia.org/wiki/2b2t"
+   }
+  },
+  {
+   "id": "n-nogoal",
+   "name": "Nobody Says What For",
+   "mark": "🗺️",
+   "size": 5,
+   "effect": "ask",
+   "what": "There is no task. You find out what you want by starting.",
+   "seen": "The game has no goal that must be reached.",
+   "source": "https://en.wikipedia.org/wiki/Minecraft",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "n-parts",
+   "name": "Four Things Become a Machine",
+   "mark": "⚙️",
+   "size": 5,
+   "effect": "ask3",
+   "what": "Simple parts go together into things their makers never thought of.",
+   "seen": "With one material, redstone, players have built working circuits.",
+   "source": "https://en.wikipedia.org/wiki/Minecraft",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "n-night",
+   "name": "Then It Gets Dark",
+   "mark": "🌑",
+   "size": 4,
+   "effect": "grow",
+   "what": "You build because the night is coming.",
+   "seen": "A day there takes 20 minutes, and at night what hunts you comes out.",
+   "source": "https://en.wikipedia.org/wiki/Minecraft",
+   "read": "2026-12-26",
+   "real": {
+    "n": 20,
+    "unit": "minutes from one night to the next",
+    "from": "https://en.wikipedia.org/wiki/Minecraft"
+   }
+  },
+  {
+   "id": "n-drop",
+   "name": "You Drop What You Carried",
+   "mark": "🎒",
+   "size": 5,
+   "effect": "trust",
+   "what": "Dying costs you what you had on you.",
+   "seen": "Whoever loses all their health drops what they carried and wakes up where they last slept.",
+   "source": "https://en.wikipedia.org/wiki/Minecraft",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "A world without an end. Five places are enough.",
+  "Blocks. Ours is about who made it and for whom."
+ ],
+ "asked": {
+  "nobody-made-it": [
+   [
+    "If nothing can be saved for five hours, does a piece crumble while somebody is tending it?",
+    "It would. In November the world stood still for 34 days, and everything in the gallery would have been gone."
+   ]
+  ],
+  "nothing-lost": [
+   [
+    "Could the oil be lost and quarrelled over, though nothing anybody did could have saved it?",
+    "Yes, and that would only be bad luck."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "What can ten of you make together that none of you had thought of?",
+   "Nothing yet. That is what redstone is praised for, rightly."
+  ]
+ ]
+}

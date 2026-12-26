@@ -1,0 +1,109 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "RimWorld",
+ "against": "../living-world",
+ "by": "Rappterverse",
+ "about": "RimWorld is a game by Tynan Sylvester's Ludeon Studios. What is alive there is TROUBLE: a handful of people, too little of everything, and something that decides when it gets worse. It is a way to find our own weak places, not a review, and nobody from there has a part in it.",
+ "cap": "Nine places, six strengths",
+ "head": "What if it could go wrong?",
+ "lead": "If RimWorld's cards hurt you most, build Nothing Can Go Wrong first: ten people, one store of lamp oil and a public number each morning, in the dungeon, for a week.",
+ "emerges": "trouble",
+ "strengths": [
+  {
+   "id": "r-teller",
+   "name": "The Storyteller",
+   "mark": "🎻",
+   "size": 7,
+   "effect": "ask3",
+   "what": "Something watches how things stand, and chooses what happens next.",
+   "seen": "One of its three storytellers lets the tension rise and fall. Another gives you time to breathe. The third throws whatever comes.",
+   "source": "https://en.wikipedia.org/wiki/RimWorld",
+   "read": "2026-12-26",
+   "real": {
+    "n": 3,
+    "unit": "storytellers to choose from",
+    "from": "https://en.wikipedia.org/wiki/RimWorld"
+   }
+  },
+  {
+   "id": "r-break",
+   "name": "Somebody Breaks",
+   "mark": "💢",
+   "size": 7,
+   "effect": "trust",
+   "what": "Need too much for too long, and you do something you can't take back.",
+   "seen": "People there whose needs aren't met can fall into a daze, set fires or go for each other.",
+   "source": "https://en.wikipedia.org/wiki/RimWorld",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "r-story",
+   "name": "A Story, Not a Score",
+   "mark": "📖",
+   "size": 6,
+   "effect": "ask3",
+   "what": "Losing makes the better story.",
+   "seen": "Its maker means it as a story generator, not as a test of skill.",
+   "source": "https://en.wikipedia.org/wiki/RimWorld",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "r-mood",
+   "name": "You Can See Why",
+   "mark": "🌡️",
+   "size": 5,
+   "effect": "ask",
+   "what": "Everybody's mood can be read, with the reasons.",
+   "seen": "A bar shows how near somebody is to breaking. Needs, character and past all move it.",
+   "source": "https://en.wikipedia.org/wiki/RimWorld",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "r-past",
+   "name": "They Had a Life Before",
+   "mark": "🧳",
+   "size": 4,
+   "effect": "grow",
+   "what": "Whoever arrives brings a past that still matters.",
+   "seen": "Each has a backstory, and it changes how they bear things.",
+   "source": "https://en.wikipedia.org/wiki/RimWorld",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "r-few",
+   "name": "A Handful",
+   "mark": "✋",
+   "size": 4,
+   "effect": "nap",
+   "what": "Few enough that each one lost is somebody.",
+   "seen": "The whole game is about keeping one small colony of people alive.",
+   "source": "https://en.wikipedia.org/wiki/RimWorld",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "Fights as the main thing.",
+  "Cruelty as a joke. What happens to our people may be hard, never a gag.",
+  "A storyteller that picks trouble to keep you watching. Ours is a public number."
+ ],
+ "asked": {
+  "nothing-lost": [
+   [
+    "Could the oil be lost and quarrelled over, though nothing anybody did could have saved it?",
+    "Yes, and that would only be bad luck."
+   ]
+  ],
+  "grooves": [
+   [
+    "If one says grooves and another says scratches, does the place grow two sets?",
+    "Nothing prevents it yet. And if the first voice is missed, the wrong name stands beside it."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "If I find Tom in ten seconds, can I see how close he is to breaking, and why?",
+   "No. You would see what is broken on the shelf, not in him. RimWorld shows both."
+  ]
+ ]
+}

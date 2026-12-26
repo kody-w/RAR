@@ -1,120 +1,51 @@
 #!/usr/bin/env bash
-# RAR Brainstem Installer — Cloud Mode (GitHub Copilot)
-# Usage: curl -fsSL https://raw.githubusercontent.com/kody-w/RAR/main/scripts/install.sh | bash
+# RAR has no installer of its own. This published address hands over to the Brainstem's own installer.
+#
+#   curl -fsSL https://raw.githubusercontent.com/kody-w/RAR/main/scripts/install.sh | bash
+#
+# Until 26 December 2026 this file put a different program into ~/.brainstem/src and could not start it.
+# What that left behind would block the real install, so it is set aside first. Nothing is deleted.
 set -euo pipefail
 
-BRAINSTEM_DIR="$HOME/.brainstem"
-REPO="https://github.com/kody-w/CommunityRAPP.git"
-REQUIRED_PYTHON="3.11"
+ENGINE="https://kody-w.github.io/rapp-installer/install.sh"
+WITH_PARTS="https://kody-w.github.io/grail-layers/install.sh"   # runs ENGINE itself, then adds RAR's extra parts
 
-echo ""
-echo "  ╔══════════════════════════════════════════╗"
-echo "  ║     RAR Brainstem — Cloud Install        ║"
-echo "  ║     AI engine: GitHub Copilot            ║"
-echo "  ╚══════════════════════════════════════════╝"
-echo ""
-
-# ── Check OS ──
-OS="$(uname -s)"
-case "$OS" in
-  Linux*)  PLATFORM="linux" ;;
-  Darwin*) PLATFORM="mac" ;;
-  *)       echo "Unsupported OS: $OS"; exit 1 ;;
-esac
-echo "[1/5] Platform: $PLATFORM"
-
-# ── Python ──
-install_python() {
-  echo "[2/5] Python $REQUIRED_PYTHON not found. Installing..."
-  if [ "$PLATFORM" = "mac" ]; then
-    if command -v brew &>/dev/null; then
-      brew install python@3.11
-    else
-      echo "  Installing Homebrew first..."
-      /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-      brew install python@3.11
-    fi
-  else
-    if command -v apt-get &>/dev/null; then
-      sudo apt-get update -qq && sudo apt-get install -y python3.11 python3.11-venv python3-pip
-    elif command -v dnf &>/dev/null; then
-      sudo dnf install -y python3.11
-    else
-      echo "  Could not auto-install Python. Please install Python $REQUIRED_PYTHON+ manually."
-      exit 1
-    fi
+set_aside_the_old_try() {
+  local src="$HOME/.brainstem/src" kept rc line
+  if [ -d "$src/.git" ] && [ ! -e "$src/rapp_brainstem" ] \
+     && grep -qi 'kody-w/CommunityRAPP' "$src/.git/config" 2>/dev/null; then
+    kept="$HOME/.brainstem/src.before-$(date +%Y%m%d-%H%M%S)"
+    mv "$src" "$kept"
+    echo "An earlier install line from RAR left another program here. It now lies in $kept"
   fi
+  # The same earlier line made the word "brainstem" start that program. Take back exactly that one line.
+  line="alias brainstem='cd $src && python3 run.py'"
+  for rc in "$HOME/.zshrc" "$HOME/.bashrc"; do
+    if [ -f "$rc" ] && grep -qxF "$line" "$rc"; then
+      cp -p "$rc" "$rc.before-brainstem"
+      { grep -vxF "$line" "$rc.before-brainstem" || true; } > "$rc"
+      echo "Took its old 'brainstem' shortcut out of $rc (the file as it was: $rc.before-brainstem)"
+    fi
+  done
 }
 
-if command -v python3 &>/dev/null; then
-  PY_VER="$(python3 -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')"
-  echo "[2/5] Python $PY_VER found"
-  if [ "$(echo "$PY_VER < $REQUIRED_PYTHON" | bc -l 2>/dev/null || echo 0)" = "1" ]; then
-    install_python
+main() {
+  set_aside_the_old_try
+  if [ "${1:-}" = "--own-model" ]; then
+    shift
+    echo "This sets up the Brainstem with the part that finds models on this computer."
+    echo "You sign in to GitHub once: the engine asks for it before any model answers."
+    echo "Until you pick your own model, GitHub's AI answers. Afterwards your messages stay here."
+    echo
+    curl -fsSL "$WITH_PARTS" | bash -s -- "$@"
+    echo
+    echo "Now your own model:"
+    echo "  1. Get Ollama from https://ollama.com/download"
+    echo "  2. ollama pull llama3.2"
+    echo "  3. Open http://localhost:7071 and pick 'llama3.2:latest (local, Ollama)' in the list at the top."
+    return
   fi
-else
-  install_python
-fi
+  curl -fsSL "$ENGINE" | bash -s -- "$@"
+}
 
-# ── Git ──
-if ! command -v git &>/dev/null; then
-  echo "[3/5] Installing git..."
-  if [ "$PLATFORM" = "mac" ]; then
-    xcode-select --install 2>/dev/null || true
-  else
-    sudo apt-get install -y git 2>/dev/null || sudo dnf install -y git
-  fi
-else
-  echo "[3/5] Git found"
-fi
-
-# ── GitHub CLI ──
-if ! command -v gh &>/dev/null; then
-  echo "[4/5] Installing GitHub CLI..."
-  if [ "$PLATFORM" = "mac" ]; then
-    brew install gh
-  else
-    curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo dd of=/usr/share/keyrings/githubcli-archive-keyring.gpg
-    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/githubcli-archive-keyring.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null
-    sudo apt-get update -qq && sudo apt-get install -y gh
-  fi
-else
-  echo "[4/5] GitHub CLI found"
-fi
-
-# ── Clone & Install ──
-echo "[5/5] Setting up Brainstem..."
-mkdir -p "$BRAINSTEM_DIR"
-
-if [ -d "$BRAINSTEM_DIR/src" ]; then
-  echo "  Updating existing install..."
-  cd "$BRAINSTEM_DIR/src" && git pull --ff-only
-else
-  git clone "$REPO" "$BRAINSTEM_DIR/src"
-fi
-
-cd "$BRAINSTEM_DIR/src"
-python3 -m venv .venv 2>/dev/null || true
-source .venv/bin/activate 2>/dev/null || true
-pip3 install -r requirements.txt -q 2>/dev/null || pip install -r requirements.txt -q
-
-# ── Shell alias ──
-SHELL_RC="$HOME/.bashrc"
-[ -f "$HOME/.zshrc" ] && SHELL_RC="$HOME/.zshrc"
-if ! grep -q "brainstem" "$SHELL_RC" 2>/dev/null; then
-  echo "" >> "$SHELL_RC"
-  echo "# RAR Brainstem" >> "$SHELL_RC"
-  echo "alias brainstem='cd $BRAINSTEM_DIR/src && python3 run.py'" >> "$SHELL_RC"
-  echo "  Added 'brainstem' alias to $SHELL_RC"
-fi
-
-echo ""
-echo "  ✓ Brainstem installed at $BRAINSTEM_DIR/src"
-echo ""
-echo "  Next steps:"
-echo "    1. gh auth login          # authenticate with GitHub"
-echo "    2. brainstem              # start the agent server"
-echo "    3. open localhost:7071    # chat with your agents"
-echo ""
-echo "  Or open the Agent Store: https://kody-w.github.io/RAR/"
-echo ""
+main "$@"
