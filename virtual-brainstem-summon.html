@@ -630,7 +630,9 @@
   .summon-toast b { font-weight: 800; }
 
   @media (max-width: 768px) {
-    header { padding: 10px 16px; padding-top: calc(10px + env(safe-area-inset-top)); }
+    header { padding: 10px 16px; padding-top: calc(10px + env(safe-area-inset-top)); flex-wrap: wrap; row-gap: 8px; }
+    /* One long row of buttons made the whole page wider than a phone, and pushed the sign-in card off it. */
+    header .controls { flex-wrap: wrap; row-gap: 6px; margin-left: 0; width: 100%; }
     #chat { padding: 16px 12px; }
     .bubble, .chat-bubble { max-width: 100%; }
     #agents-panel, #agentDropdownPanel { width: min(320px, calc(100vw - 32px)); }
@@ -783,9 +785,9 @@
 
     <!-- step 1: kick off the GitHub device-code flow -->
     <div id="login-step1">
-      <p>Sign in with your GitHub account to chat through GitHub Copilot (full model catalog incl. Claude Opus 4.7). You can also skip and run Python agents in your browser without signing in.</p>
+      <p>Sign in with your GitHub account to chat through GitHub Copilot (full model catalog incl. Claude Opus 4.7). Without it you can look around and run agents by hand, but it can't answer you.</p>
       <button class="login-btn" id="loginStartBtn" onclick="startLogin()">Sign in with GitHub</button>
-      <button class="login-skip" onclick="dismissLogin()">Skip &mdash; explore without signing in</button>
+      <button class="login-skip" onclick="dismissLogin()">Skip: look around first</button>
       <label class="login-track">
         <input type="checkbox" id="trackOptOut" onchange="setTrackOptOut(this.checked)">
         <span>Don&rsquo;t count my agent runs.

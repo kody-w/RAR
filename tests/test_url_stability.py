@@ -192,3 +192,39 @@ def test_edit_in_place_is_allowed(sandbox):
         "agents are maintained"
     )
 
+
+@pytest.mark.integrity
+def test_a_page_that_goes_has_to_be_handed_over(sandbox):
+    """On 26 December 2026 four of RAR's pages were found dead: no check had looked at pages."""
+    mod, agents_dir = sandbox
+    root = agents_dir.parent
+    (root / "cards").mkdir()
+    for page in ("index.html", "tree.html"):
+        (root / page).write_text("<h1>x</h1>", encoding="utf-8")
+    ledger = mod.load_ledger()
+    assert mod.do_update(ledger)[1] == ["index.html", "tree.html"]
+    mod.save_ledger(ledger)
+    assert mod.do_check(mod.load_ledger())["ok"]
+
+    (root / "tree.html").rename(root / "cards" / "tree.html")
+    result = mod.do_check(mod.load_ledger())
+    assert not result["ok"] and result["dead_pages"] == [{"page": "tree.html", "handed_to": None}]
+
+    hand_over = '<script type="application/json" id="moved">{"tree.html": "%s"}</script>'
+    (root / "404.html").write_text(hand_over % "cards/gone.html", encoding="utf-8")
+    assert not mod.do_check(mod.load_ledger())["ok"], "handed to a page that isn't there"
+    (root / "404.html").write_text(hand_over % "cards/tree.html", encoding="utf-8")
+    assert mod.do_check(mod.load_ledger())["ok"]
+
+
+@pytest.mark.integrity
+def test_the_not_found_page_hands_over_every_page_that_ever_moved():
+    """The four that died before anybody looked, and the two that were moved that day."""
+    spec = importlib.util.spec_from_file_location("_url_pages", SCRIPT)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    moved = mod.moved_pages()
+    assert {"binder.html", "encantation-hero.html", "incantation-hero.html", "orappter.html", "orappter-desktop.html", "tree.html"} <= set(moved)
+    assert all((REPO_ROOT / new).is_file() for new in moved.values())
+    assert set(moved) <= set(json.loads(LEDGER.read_text(encoding="utf-8"))["pages"])
+    assert not [old for old in moved if (REPO_ROOT / old).exists()], "a page that is there is never handed over"

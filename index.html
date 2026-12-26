@@ -160,7 +160,7 @@ header {
 .ra-card .ra-time { display: flex; align-items: center; gap: 4px; color: var(--green); font-weight: 500; }
 
 .agents-grid {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px;
 }
 .agent-card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
@@ -398,10 +398,52 @@ header {
 .ai-tip-cmd.copied { border-color: var(--green); }
 .ai-tip-cmd.copied .copy-hint { color: var(--green); }
 
+/* ─── The one question ─── */
+.ask { max-width: 640px; min-height: calc(76vh - var(--rar-nav-height, 60px)); margin: 0 auto; padding: 12vh 0 8px; text-align: center; }
+.ask h1 { font-size: clamp(2rem, 8vw, 3.1rem); line-height: 1.12; letter-spacing: -.025em; margin: 0 0 10px; }
+.ask .gives { margin: 0 0 26px; color: var(--text-dim); font-size: 1.08rem; }
+.ask form { display: flex; gap: 8px; }
+.ask input {
+  flex: 1; min-width: 0; padding: 15px 18px; font: inherit; font-size: 1.08rem; color: var(--text);
+  background: var(--surface); border: 1px solid var(--border-hover); border-radius: 12px; outline: none;
+}
+.ask input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(88,166,255,.22); }
+.ask input::placeholder { color: var(--text-dim); }
+.ask form button, .found .get {
+  font: inherit; font-weight: 600; color: #fff; background: #238636; border: 0; border-radius: 12px; padding: 12px 20px; cursor: pointer;
+}
+.ask form button:hover, .found .get:hover { background: #2ea043; }
+.ask button:focus-visible, .see-all button:focus-visible, .found a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.try { margin: 18px 0 0; color: var(--text-dim); font-size: .95rem; }
+.try button, .found .plain, .see-all button {
+  font: inherit; color: var(--accent); background: none; border: 0; padding: 6px 4px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+}
+#answer { text-align: left; }
+.found { margin: 26px 0 0; padding: 22px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+.found h2 { font-size: 1.35rem; line-height: 1.25; margin: 0 0 6px; }
+.found p { margin: 0 0 14px; color: var(--text); }
+.found .note { color: var(--text-dim); font-size: .92rem; }
+.found .needs { display: block; margin-top: 6px; color: var(--text-dim); font-size: .92rem; }
+.found .do { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 0; }
+.found .done { margin: 14px 0 0; }
+.found .done:empty { display: none; }
+.found .words { user-select: all; overflow-wrap: anywhere; font: .86rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-dim); }
+.also { margin: 20px 0 0; padding: 0; list-style: none; }
+.also li { padding: 12px 2px; border-top: 1px solid var(--border); }
+.also a { font-weight: 600; }
+.also span { display: block; color: var(--text-dim); font-size: .92rem; }
+.away { margin-top: 28px; }
+.away summary { cursor: pointer; font-weight: 600; color: var(--accent); padding: 12px 0; }
+.away p { color: var(--text-dim); margin: 0 0 16px; }
+.see-all { text-align: center; margin: 24px 0 14vh; font-size: .95rem; }
+.see-all button { font-weight: 600; }
+
 @media (max-width: 640px) {
+  .ask { padding-top: 7vh; }
+  .ask form { flex-direction: column; }
   header { padding: 12px 16px; }
   .container { padding: 20px 16px; }
-  .agents-grid { grid-template-columns: 1fr; }
+  .agents-grid { grid-template-columns: minmax(0, 1fr); }
   .modal-overlay { padding: 16px 10px; }
   .modal { padding: 24px 16px; }
   .copilot-agent { padding: 14px; }
@@ -409,12 +451,13 @@ header {
 </style>
 <link rel="stylesheet" href="nav.css">
 <script src="nav.js" defer></script>
+<script src="scripts/find.js"></script>
 </head>
 <body>
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Browse</a><a href="distros.html">Distros</a><a href="skills.html">Skills</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="front.html">Front page</a><a href="store.html">Advanced</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="skills.html">Skills</a><a href="front.html">Ranking</a><a href="store.html">Full store</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
 <details class="rar-more"><summary>More</summary><div class="rar-more-content">
   <a href="virtual-brainstem.html">Get Started</a>
@@ -467,11 +510,19 @@ header {
 </div>
 
 <div class="container">
-  <section class="home-hero" style="text-align:center;padding:28px 8px 18px">
-    <h1 style="font-size:2rem;margin:0 0 8px">Add new skills to your AI helper</h1>
-    <p style="color:var(--text-muted);margin:0 auto 16px;max-width:620px">Each agent below teaches your own AI one new job, running on your computer. Find one you like, then paste one line into GitHub Copilot and it sets everything up for you.</p>
-    <a class="hero-cta" href="install.html" style="display:inline-block;background:#2ea043;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600">New here? Start with the install guide</a>
+  <section class="ask" id="ask" aria-labelledby="ask-title">
+    <h1 id="ask-title">What do you need done?</h1>
+    <p class="gives">RAR gives your AI the skill to do it.</p>
+    <form id="ask-form" role="search">
+      <input type="text" id="ask-words" aria-labelledby="ask-title" placeholder="In your own words" autocomplete="off" enterkeyhint="search">
+      <button type="submit">Find it</button>
+    </form>
+    <p class="try" id="try" aria-label="Examples"><button type="button">read me a PDF</button> <button type="button">what am I spending?</button> <button type="button">slides for tomorrow</button></p>
+    <div id="answer" aria-live="polite"></div>
+    <noscript><p class="try">This page needs JavaScript to answer. Without it, the plain list is at the bottom of this page.</p></noscript>
   </section>
+  <p class="see-all"><button type="button" id="see-all" aria-expanded="false" aria-controls="everything">See everything</button></p>
+  <section id="everything" hidden>
   <div class="search-box">
     <span class="si"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 20 20"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/><line x1="12" y1="12" x2="17" y2="17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/></svg></span>
     <input type="text" id="search" placeholder="Search agents..." oninput="render()">
@@ -510,6 +561,7 @@ header {
   <!-- Ecosystem — federated peer stores (rapplications and senses)
        browsed here, hosted in their home repos; state/federation.json -->
   <div id="ecosystem-section" style="display:none;margin-top:36px"></div>
+  </section>
   <details class="ai-footer-wrap" style="margin-top:28px"><summary style="cursor:pointer;color:var(--text-muted)">For developers and AI assistants</summary>
   <section class="ai-footer" aria-labelledby="for-ais-title">
     <h2 id="for-ais-title">For AIs</h2>
@@ -531,7 +583,26 @@ header {
 <script>
 let OWNER = 'kody-w', REPO_NAME = 'RAR';
 let RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO_NAME}/main`;
-let allAgents = [];
+let allAgents = [], allStacks = [];
+
+// The first screen is one question. The whole shelf, its numbers and its reviews load when somebody wants them.
+const forAll = [];
+let allLoaded = false;
+function later(work) { if (allLoaded) work(); else forAll.push(work); }
+function loadAll() {
+  if (allLoaded) return;
+  allLoaded = true;
+  forAll.splice(0).forEach(work => work());
+}
+function showAll(open = true) {
+  document.getElementById('everything').hidden = !open;
+  const button = document.getElementById('see-all');
+  button.setAttribute('aria-expanded', String(open));
+  button.textContent = open ? 'Hide everything' : 'See everything';
+  updateCartUI();
+  if (open) loadAll();
+}
+
 let currentCat = 'all';
 let currentPub = 'all';
 
@@ -584,7 +655,7 @@ function updateModeNote() {
   if (!el || !audienceMap) return;
   const shown = allAgents.filter(a => inMode(a) && (showGated || a.type !== 'stub')).length;
   if (currentMode === 'all') {
-    el.innerHTML = 'All ' + shown + ' agents. Pick a mode to hide what is not for you.';
+    el.innerHTML = 'Pick one to hide what is not for you.';
   } else if (currentMode === 'business') {
     el.innerHTML = shown + ' agents suited to work. Games, collectibles and novelty are hidden. ' +
       '<a href="discover.html">Open the focused view &rarr;</a>';
@@ -608,7 +679,7 @@ async function loadAudienceMap() {
   return null;
 }
 
-loadAudienceMap().then(map => {
+later(() => loadAudienceMap().then(map => {
   if (!map) return;  // fail open: no map, no modes, page unchanged
   audienceMap = map;
   const bar = document.getElementById('modebar');
@@ -617,7 +688,7 @@ loadAudienceMap().then(map => {
     el.classList.toggle('active', el.dataset.mode === currentMode);
   });
   if (allAgents.length) { buildPills(); updateModeNote(); render(); }
-});
+}));
 
 let showGated = (() => {
   try { return localStorage.getItem('rar_show_gated') === '1'; }
@@ -643,16 +714,19 @@ async function init() {
     if (!res.ok) throw new Error(res.status);
     const reg = await res.json();
     allAgents = reg.agents || [];
+    allStacks = reg.stack_packs || [];
 
     const publishers = new Set(allAgents.map(a => a.name.split('/')[0])).size;
     document.getElementById('stats-bar').style.display = 'flex';
     document.getElementById('stats-bar').innerHTML =
-      `<div class="stat"><strong>${allAgents.length}</strong> Agents</div>` +
+      `<div class="stat"><strong>${allAgents.filter(a => a.type !== 'stub' && !elsewhere(a)).length}</strong> Agents here</div>` +
+      `<div class="stat"><strong>${allAgents.filter(elsewhere).length}</strong> More that live elsewhere</div>` +
       `<div class="stat"><strong>${publishers}</strong> Publishers</div>`;
 
     buildPills();
     updateModeNote();
     render();
+    updateCartUI();
     // Fire-and-forget: fetch LIVE commit dates from GitHub so Recently
     // Added reflects ACTUAL recent commits, not the stale registry.json
     // _added_at field (which is only updated when build_registry.py runs).
@@ -777,6 +851,8 @@ function renderRecentlyAdded() {
     </div>`;
 }
 
+function elsewhere(a) { return !!(a.source && a.source.aggregated); }
+
 function render() {
   const q = document.getElementById('search').value.toLowerCase().trim();
   let filtered = allAgents.filter(a => {
@@ -813,7 +889,13 @@ function render() {
     return;
   }
 
-  document.getElementById('grid').innerHTML = `<div class="agents-grid">${filtered.map(card).join('')}</div>`;
+  // First what RAR hands over. What it only points to stands behind one line that says so.
+  const here = filtered.filter(a => !elsewhere(a)), away = filtered.filter(elsewhere);
+  const narrowed = q || currentCat !== 'all' || currentPub !== 'all';
+  document.getElementById('grid').innerHTML = (here.length ? `<div class="agents-grid">${here.map(card).join('')}</div>` : '') +
+    (away.length ? `<details class="away"${narrowed ? ' open' : ''}><summary>${away.length} more that live elsewhere</summary>
+      <p>Made for other programs, in other people's libraries. RAR knows where each one is, and takes you there.</p>
+      <div class="agents-grid">${away.map(card).join('')}</div></details>` : '');
   renderRecentlyAdded();
   renderEcosystemIndex();
 }
@@ -824,19 +906,19 @@ const LOCK_SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12"
 // agent's Discussion thread; snapshot baked by refresh-ratings.yml).
 let ghRatings = { agents: {} };
 const THUMB_SVG = '<svg viewBox="0 0 16 16" width="11" height="11" fill="currentColor" style="display:inline-block;vertical-align:-1px"><path d="M8.834.066c.763.087 1.5.295 2.01.884.505.581.656 1.378.656 2.3 0 .467-.087 1.119-.157 1.637L11.328 5h1.422c.603 0 1.174.085 1.668.333.508.254.911.679 1.137 1.2.453.998.438 2.447.188 4.316l-.04.306c-.105.79-.195 1.473-.313 2.033-.131.63-.315 1.209-.668 1.672C13.97 15.847 12.706 16 11 16c-1.848 0-3.234-.333-4.388-.653-.165-.045-.323-.09-.475-.133-.658-.186-1.2-.34-1.725-.415A1.75 1.75 0 0 1 2.75 16h-1A1.75 1.75 0 0 1 0 14.25v-7.5C0 5.784.784 5 1.75 5h1a1.75 1.75 0 0 1 1.514.872c.258-.105.59-.268.918-.508C5.853 4.874 6.5 4.079 6.5 2.75v-.5c0-1.202.994-2.337 2.334-2.184Z"/></svg>';
-fetch(RAW + '/state/discussion_ratings.json')
+later(() => fetch(RAW + '/state/discussion_ratings.json')
   .then(r => r.ok ? r.json() : null)
   .then(d => { if (d && d.agents) { ghRatings = d; if (allAgents.length) render(); } })
-  .catch(() => {});
+  .catch(() => {}));
 
 // Federated peer-store catalog (rapplications and senses) —
 // one storefront, content stays in its home repo. Same snapshot the
 // full store's Ecosystem tab reads.
 let federation = null;
-fetch(RAW + '/state/federation.json')
+later(() => fetch(RAW + '/state/federation.json')
   .then(r => r.ok ? r.json() : null)
   .then(d => { if (d) { federation = d; renderEcosystemIndex(); } })
-  .catch(() => {});
+  .catch(() => {}));
 
 function copyFedUrl(url, btn) {
   navigator.clipboard.writeText(url).then(() => {
@@ -932,23 +1014,23 @@ function userReviewsFor(name) {
   return userReviews[name] || userReviews[normKey(name)] || [];
 }
 
-fetch(RAW + '/state/metrics.json?t=' + Date.now())
+later(() => fetch(RAW + '/state/metrics.json?t=' + Date.now())
   .then(r => r.ok ? r.json() : null)
   .then(d => {
     if (!d || !d.agent_metrics) return;
     for (const [k, v] of Object.entries(d.agent_metrics)) agentMetrics[normKey(k)] = v;
     if (allAgents.length) render();
   })
-  .catch(() => {});
+  .catch(() => {}));
 
-fetch(RAW + '/state/reviews.json?t=' + Date.now())
+later(() => fetch(RAW + '/state/reviews.json?t=' + Date.now())
   .then(r => r.ok ? r.json() : null)
   .then(d => {
     if (!d || !d.agents) return;
     for (const [k, v] of Object.entries(d.agents)) userReviews[normKey(k)] = v;
     if (allAgents.length) render();
   })
-  .catch(() => {});
+  .catch(() => {}));
 
 const STAR = '&#9733;';
 // Reviews are hidden for now — upvotes only, to keep it simple. Flip to true to bring the review UI back.
@@ -987,7 +1069,7 @@ function card(a) {
       ${metricBadges(a)}
       <div class="card-footer">
         <span style="display:flex;gap:8px;align-items:center;min-width:0">
-          <span class="cat-badge">${(a.category || '').replace(/_/g, ' ')}</span>
+          <span class="cat-badge">${elsewhere(a) ? 'lives elsewhere' : (a.category || '').replace(/_/g, ' ')}</span>
           <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">by ${esc(a.author)}</span>
         </span>
         ${((ghRatings.agents?.[a.name]?.upvotes || 0) > 0 || (ghRatings.agents?.[a.name]?.downloads || 0) > 0) ? `<a href="${esc(ghRatings.agents[a.name].url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="cat-badge" style="text-decoration:none;display:inline-flex;align-items:center;gap:3px" title="GitHub Discussion — thumbs-up the post to upvote; ⬇ = unique installers">${(ghRatings.agents[a.name].upvotes || 0) > 0 ? `${THUMB_SVG} ${ghRatings.agents[a.name].upvotes}` : ''}${(ghRatings.agents[a.name].downloads || 0) > 0 ? `${(ghRatings.agents[a.name].upvotes || 0) > 0 ? ' &middot; ' : ''}&#8595;${ghRatings.agents[a.name].downloads}` : ''}</a>` : ''}
@@ -1015,6 +1097,7 @@ function clearCart() {
   updateCartUI();
 }
 function toggleCart() {
+  loadAll();   // the cart needs each agent's file name
   document.getElementById('cart-sidebar').classList.toggle('open');
   updateCartUI();
 }
@@ -1022,6 +1105,8 @@ function updateCartUI() {
   const badge = document.getElementById('cart-badge');
   const n = cart.size;
   badge.style.display = n > 0 ? 'flex' : 'none';
+  // An empty cart is one more thing to press. It comes with the shelf, or with something in it.
+  document.getElementById('cart-toggle').style.display = n > 0 || !document.getElementById('everything').hidden ? '' : 'none';
   badge.textContent = n;
   document.getElementById('cart-count').textContent = n;
 
@@ -1036,9 +1121,11 @@ function updateCartUI() {
     document.getElementById('share-box').style.display = 'none';
     return;
   }
+  // The Stacks page keeps its picks in this same cart. They go in with one line, from there.
+  const stacks = [...cart].filter(name => allStacks.some(p => p.name === name));
   body.innerHTML = [...cart].map(name => {
-    const a = allAgents.find(x => x.name === name);
-    if (!a) return '';
+    const a = allAgents.find(x => x.name === name) || allStacks.find(x => x.name === name);
+    if (!a) return allAgents.length ? '' : `<div class="cart-item"><div class="cart-item-info"><div class="cart-item-ns">${esc(name)}</div></div></div>`;
     return `<div class="cart-item">
       <div class="cart-item-info">
         <div class="cart-item-name">${esc(a.display_name)}</div>
@@ -1046,7 +1133,8 @@ function updateCartUI() {
       </div>
       <button class="cart-item-remove" onclick="toggleCartItem('${esc(name)}')">&#10005;</button>
     </div>`;
-  }).join('');
+  }).join('') + (stacks.length ? `<p class="cart-empty"><a href="distros.html">${stacks.length === 1 ? 'The stack goes' : 'The ' + stacks.length + ' stacks go'} in from the Stacks page</a></p>` : '');
+  if (stacks.length === n) document.getElementById('download-cart-btn').style.display = 'none';
 }
 
 function cartToast(msg) {
@@ -1329,7 +1417,10 @@ async function copyAgentPrompt() {
 // yet, so retry briefly until it's populated.
 function handleAgentHash() {
   const h = location.hash;
+  if (h === '#everything') return showAll();
+  if (h.startsWith('#ask=')) return askedInAddress();
   if (!h.startsWith('#agent/')) return;
+  loadAll();
   const name = decodeURIComponent(h.slice('#agent/'.length));
   let tries = 0;
   const tick = setInterval(() => {
@@ -1378,13 +1469,88 @@ function copyTip(el) {
 
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeModal();
-  if (e.key === '/' && document.activeElement !== document.getElementById('search')) {
+  if (e.key === '/' && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) {
     e.preventDefault();
-    document.getElementById('search').focus();
+    document.getElementById(document.getElementById('everything').hidden ? 'ask-words' : 'search').focus();
   }
 });
 
-init();
+later(init);
+
+// ─── The one question ─────────────────────────────────────────────────────
+// scripts/find.js answers from api/v1/find.json, here in the page: nothing typed leaves it.
+const EASY = 'https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md';
+let finder = null;
+function findData() {
+  return finder || (finder = fetch('api/v1/find.json', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error('find.json ' + r.status); return r.json(); })
+    .then(RarFind.load).catch(e => { finder = null; throw e; }));
+}
+// A button that copies. What it copies is shown too, so it can be read first, and copied by hand if the browser says no.
+function copies(label, text, after) {
+  return { html: `<button type="button" class="get" data-copy="${esc(text).replace(/"/g, '&quot;')}" data-after="${esc(after)}">${esc(label)}</button>`, text };
+}
+function answerFor(r, said) {
+  const mine = copies('Copy my words', said, 'Copied. Paste it into the chat with your AI.');
+  const made = `Read https://kody-w.github.io/RAR/template_agent.py and make me one agent file like it that does this: ${said}. Test it, show me what it does, then put it in my Brainstem's agents folder.`;
+  const make = copies('Have your AI make it', made, 'Copied. Paste it into an AI that can run commands on your computer.');
+  const box = (title, text, buttons, small = '') => `<div class="found"><h2>${title}</h2><p>${text}</p><p class="do">${buttons}</p><p class="done note" role="status"></p>${small}</div>`;
+  const list = (cards, lead) => cards.length ? `<p class="try">${lead}</p><ul class="also">${cards.map(h => `<li><a href="${esc(h.card.page)}">${esc(h.card.title)}</a><span>${esc(h.card.say || h.card.what)}${h.card.elsewhere ? ' Lives elsewhere.' : ''}</span></li>`).join('')}</ul>` : '';
+  if (r.kind === 'does') {
+    const c = r.cards[0].card, also = list(r.cards.slice(1), 'Also close');
+    if (c.built_in) return box(esc(c.title), `${esc(c.say || c.what)} Every Brainstem already has this. Just ask it.`, mine.html) + also;
+    if (c.elsewhere) {
+      const at = c.elsewhere, where = c.made_up ? `It shows the idea on made-up data and lives in the ${esc(at.at)}.`
+        : `It was made for Microsoft ${esc(at.for.join(', ').replace(/, ([^,]*)$/, ' and $1'))}, not for a Brainstem, and lives in ${esc(at.at)}.`;
+      return box(esc(c.title), esc(c.say || c.what), `<a class="plain" href="${esc(at.url)}">Open it there</a> <a class="plain" href="${esc(c.page)}">What RAR knows about it</a>`, `<p class="note">${where} RAR only shows the way.</p>`) + also;
+    }
+    const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title} and tries it out.`);
+    const needs = c.needs ? ` <span class="needs">You'll need ${esc(c.needs)}.</span>` : '';
+    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${get.html} <a class="plain" href="${esc(c.page)}">Read it first</a>`) + also;
+  }
+  if (r.kind === 'already') return box('Your AI can do that already', `${esc(r.card.what)}: any AI can, with nothing added. Just ask it.`, mine.html);
+  if (r.kind === 'not_yet') return box('Nobody has made that yet', `${esc(r.card.what)}: RAR has nothing for it. Your AI can try to make one.`, make.html);
+  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', `${mine.html} <button type="button" class="plain" data-copy="${esc(made).replace(/"/g, '&quot;')}" data-after="${esc('Copied. Paste it into an AI that can run commands on your computer.')}">Have your AI make it</button>`)
+    + list(r.near || [], 'Close, but maybe not it');
+}
+function answer(said) {
+  const out = document.getElementById('answer');
+  said = said.trim();
+  // The question stands in the address, after the #: going back or reloading brings the answer again, and no server sees it.
+  history.replaceState(history.state, '', location.pathname + (said ? '#ask=' + encodeURIComponent(said) : ''));
+  if (!said) { out.innerHTML = ''; return; }
+  return findData().then(index => { out.innerHTML = answerFor(RarFind.ask(index, said), said); })
+    .catch(e => { out.innerHTML = `<div class="found"><h2>RAR can't answer right now</h2><p>Its list didn't load (${esc(e.message)}). Try again, or see everything below.</p></div>`; });
+}
+function askedInAddress() {
+  let words = location.hash.slice('#ask='.length);
+  try { words = decodeURIComponent(words); } catch (error) { /* a link cut in half: take it as it is */ }
+  if (words === document.getElementById('ask-words').value.trim() && document.getElementById('answer').innerHTML) return;
+  document.getElementById('ask-words').value = words;
+  answer(words);
+}
+document.getElementById('ask-form').addEventListener('submit', e => { e.preventDefault(); answer(document.getElementById('ask-words').value); });
+document.getElementById('ask-words').addEventListener('focus', () => { findData().catch(() => {}); }, { once: true });
+document.getElementById('try').addEventListener('click', e => {
+  if (e.target.tagName !== 'BUTTON') return;
+  document.getElementById('ask-words').value = e.target.textContent;
+  answer(e.target.textContent);
+});
+document.getElementById('answer').addEventListener('click', async e => {
+  const button = e.target.closest('[data-copy]');
+  if (!button) return;
+  const done = button.closest('.found').querySelector('.done'), text = button.dataset.copy;
+  let ok = true;
+  try { await navigator.clipboard.writeText(text); } catch (error) { ok = false; }
+  done.innerHTML = `${esc(ok ? button.dataset.after : 'Your browser did not let me copy. Copy these words yourself:')}<br><span class="words">${esc(text)}</span>`;
+});
+document.getElementById('see-all').addEventListener('click', () => showAll(document.getElementById('everything').hidden));
+(() => {
+  const asked = new URLSearchParams(location.search);
+  if (asked.get('mode') || location.hash === '#everything') showAll();
+  if (asked.get('agents')) loadAll();
+  if (asked.get('search')) { document.getElementById('ask-words').value = asked.get('search'); answer(asked.get('search')); }
+})();
 </script>
 </body>
 </html>

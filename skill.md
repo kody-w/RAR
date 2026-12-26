@@ -14,7 +14,7 @@
 > Fetch https://raw.githubusercontent.com/kody-w/RAR/main/skill.md and use it to help me browse, search, install, and submit agents to the RAPP registry.
 > ```
 >
-> Once your AI has this file, it can: search 180+ agents, install them with one command, scaffold new agents, submit to the registry, resolve cards from seeds, and more — all without you visiting GitHub.
+> Once your AI has this file, it can: find an agent or a stack for what you need, install it with one command, scaffold new agents, submit to the registry, resolve cards from seeds, and more — all without you visiting GitHub.
 
 ---
 
@@ -48,6 +48,26 @@ GET https://raw.githubusercontent.com/kody-w/RAR/main/api.json
 ```
 
 Returns the full API manifest with all endpoints, auth requirements, and self-submission instructions. Start here.
+
+### 0. Find What Somebody Needs
+
+```
+GET https://kody-w.github.io/RAR/api/v1/find.json
+```
+
+One row per agent and stack in `cards[]`: `say` is one plain sentence, `needs` is what the person must have first (tell
+them before you install), `asks` are the words people use for it. `elsewhere` means RAR only points to it: the real one
+lives at that `url`, for the programs in `for`. `built_in` means every Brainstem already has it. `already[]` is what you
+can do by yourself, so just do it. `not_yet[]` is what nobody has made: say so, and don't offer something that is only close.
+
+An **agent** is one file. A **stack** is a few agents for one job, in `stacks/<name>/` (`registry.json` lists them as
+`stack_packs[]`). Both go in with the same line:
+
+```
+curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- <stack or @publisher/agent> ...
+```
+
+The one page that explains the whole: https://kody-w.github.io/RAR/RAPP.md
 
 ### 1. Fetch the Registry
 

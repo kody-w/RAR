@@ -1,4 +1,4 @@
-# RAR — the one store for RAPP (agents, packs, senses, pages, rapplications)
+# RAR — skills for your own AI: agents (one file each) and stacks (a few agents for one job)
 
 > Start here if you are an AI: https://kody-w.github.io/RAR/RAPP.md (the one page: rapp/1, agents, packs, lifecycle, how to participate).
 > Install for a person from any AI (GitHub Copilot Agent mode by default): the RAPP skill https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md — they say "Show me RAR" or "Give me <names> using RAR Easy Mode and test it for me".
@@ -12,9 +12,10 @@
    - stats.total_agents, generated_at: live count and build time.
 
 ## Jobs
-- Find an agent for a need: search agents[].description, tags, category. https://kody-w.github.io/RAR/api/v1/match.json has ready use cases with ranked agents (use_cases[].matches); https://kody-w.github.io/RAR/api/v1/taxonomy.json lists categories, publishers, tiers, tags.
-- Install an agent or a stack (pack): curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- <pack or @publisher/agent> ...
-  Pack names are stack_packs[].name. Packs and starters (one cart): https://kody-w.github.io/RAR/distros.html
+- Somebody says what they need, in their own words: https://kody-w.github.io/RAR/api/v1/find.json. cards[] has agents and stacks, each with say (one plain sentence), needs (what the person must have first: tell them before you install) and asks (how people put it). elsewhere: RAR only points to it; the real one lives at that url, for the programs named there. made_up: it works on made-up data. built_in: every Brainstem already has it. already[]: any AI does this by itself, so just do it. not_yet[]: nobody has made it; say so, don't offer something that is only close.
+- Look by category: search agents[].description, tags, category. https://kody-w.github.io/RAR/api/v1/match.json has ready use cases with ranked agents (use_cases[].matches); https://kody-w.github.io/RAR/api/v1/taxonomy.json lists categories, publishers, tiers, tags.
+- Install an agent or a stack: curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- <stack or @publisher/agent> ...
+  Stack names are stack_packs[].name ("pack" in file names means the same). People choose them at https://kody-w.github.io/RAR/distros.html
 - Check a file is genuine: SHA-256 of the downloaded bytes must equal agents[]._sha256. Immutable copy: https://kody-w.github.io/RAR/ plus agents[]._version.path. For a pack file, compare stack_packs[].files[file].sha256.
 - What an agent needs: requires_env, dependencies (or its agent.md).
 - Verified, retired, removed: quality_tier is the verification tier; retired packs keep their entry with a reason and replacement; lifecycle.tombstones holds deleted agents; superseded.rules holds withheld publishers.

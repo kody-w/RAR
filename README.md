@@ -7,9 +7,10 @@ RAPP/1 · **New to RAPP?** [Start here: get your Brainstem →](https://github.c
 
 > **Spec:** `rapp-registry/1.0` — the canonical agent registry + minting authority (peer to RAPP_Store/RAPP_Sense_Store).
 
-**The open single-file agent ecosystem.** Browse, build, collect, and share AI agents. Every agent is one `.py` file.
+**What do you need done?** Say it at [kody-w.github.io/RAR](https://kody-w.github.io/RAR/), and RAR gives your AI the skill to do it.
+Every agent is one `.py` file you can read first. What RAR only points to, in somebody else's library, says so.
 
-1,798 notarized agents. 12 publishers. 24 categories. Every card has a seed.
+How many there are today: [`api/v1/status.json`](api/v1/status.json).
 
 **RAPP + X™** is the headless collaboration pattern behind the ecosystem:
 `X` may be a person, AI, twin, rapplication, Brainstem, or neighborhood peer.
@@ -100,10 +101,11 @@ by LF and no other normalization. Successful checks produce a receipt committed 
 RAPP is npm for AI agents — but local-first, single-file, and offline-capable. No `node_modules`. No build step. No server.
 
 The nine main UI pages (`index`, `distros`, `skills`, `install`, `front`, `store`,
-`discover`, `metrics`, and `submit`) share `nav.js` and `nav.css`. Add primary
+`discover`, `metrics`, and `submit`) share `nav.js` and `nav.css`. The bar holds
+four words, and a new one goes in only when an old one goes out; everything else
+is under the native `More` dropdown, with the legacy links and controls. Change
 destinations in `nav.js` and keep each page's plain `<noscript>` links in sync.
-The shared bar contains the brand, seven primary links, a native `More` dropdown
-for legacy links and controls, and the existing cart where available. Legacy
+The brand leads home, and the existing cart stays where available. Legacy
 header rows stay hidden with their script-referenced IDs intact; live controls
 move into `More` and the store tab bar stays as the secondary row. No fetch or
 build step is needed, including when opening a page from `file://`. The dropdown
@@ -142,7 +144,8 @@ the receiving application owns and constrains execution.
 
 The store (`index.html`) is a single HTML file. Open it in any browser.
 
-- **Browse** — search 1,798 agents across 24 categories, filter by tier, sort by votes
+- **Ask** — say what you need done in your own words, and get one honest answer: this does it, your AI can do that already, or nobody has made it yet. [`scripts/find.js`](scripts/find.js) answers in the page from [`api/v1/find.json`](api/v1/find.json); nothing you type leaves it
+- **Browse** — everything, behind one press
 - **Cards** — every agent is a collectible card with types, stats, abilities, and art
 - **Decks** — collect agents into named decks, present as slideshows
 - **Workbench** — write agents in the browser, validate, preview as card

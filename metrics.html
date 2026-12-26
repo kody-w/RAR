@@ -82,7 +82,7 @@ header {
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-@media (max-width: 900px) { .grid2, .grid3 { grid-template-columns: 1fr; } .kpi.hero { grid-column: span 2; } }
+@media (max-width: 900px) { .card { overflow-x: auto; } .grid2, .grid3 { grid-template-columns: minmax(0, 1fr); } .kpi.hero { grid-column: span 2; } }
 
 /* chart */
 .chart { width: 100%; height: 190px; display: block; }
@@ -150,7 +150,7 @@ footer { border-top: 1px solid var(--border); margin-top: 46px; padding-top: 20p
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Browse</a><a href="distros.html">Distros</a><a href="skills.html">Skills</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="front.html">Front page</a><a href="store.html">Advanced</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="skills.html">Skills</a><a href="front.html">Ranking</a><a href="store.html">Full store</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
 <details class="rar-more"><summary>More</summary><div class="rar-more-content">
   <a href="rappterpedia/index.html">Rappterpedia</a>

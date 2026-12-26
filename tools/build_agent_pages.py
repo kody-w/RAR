@@ -144,10 +144,10 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
     spa_url = f"{SITE}/#agent/{quote(agent['name'], safe='@/')}"
     root = "../../../"
     destinations = (
-        ("Browse", "index.html"), ("Distros", "distros.html"),
-        ("Skills", "skills.html"), ("Decks", "cards/decks/index.html"), ("Install", "install.html"),
-        ("Front page", "front.html"), ("Advanced", "store.html"),
-        ("For AIs", "llms.txt"),
+        ("Find", "index.html"), ("Stacks", "distros.html"),
+        ("Decks", "cards/decks/index.html"), ("Install", "install.html"),
+        ("Skills", "skills.html"), ("Ranking", "front.html"),
+        ("Full store", "store.html"), ("For AIs", "llms.txt"),
     )
     fallback = "".join(
         f'<a href="{root}{target}">{label}</a>' for label, target in destinations

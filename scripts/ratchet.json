@@ -4,12 +4,12 @@
  "set": "2026-11-10",
  "limits": {
   "root_files": {
-   "limit": 63,
-   "ruling": "baseline 2026-11-10: the count on the day the ratchet was added"
+   "limit": 62,
+   "ruling": "lowered 2026-12-26: two pages that nothing led to moved into folders, and 404.html came in to answer for every address that is gone"
   },
   "root_pages": {
-   "limit": 23,
-   "ruling": "baseline 2026-11-10: the count on the day the ratchet was added"
+   "limit": 22,
+   "ruling": "lowered 2026-12-26: two pages that nothing led to moved into folders, and 404.html came in to answer for every address that is gone"
   },
   "top_folders": {
    "limit": 24,
@@ -26,6 +26,10 @@
   "categories": {
    "limit": 14,
    "ruling": "baseline 2026-11-10: the count on the day the ratchet was added"
+  },
+  "menu_words": {
+   "limit": 4,
+   "ruling": "2026-12-26: the bar had seven words and had just got one more. Four stay: Find, Stacks, Decks, Install. The rest is under More."
   }
  }
 }

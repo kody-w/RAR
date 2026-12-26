@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Distros — RAR</title>
-<!-- Every RAR stack (distro) as a gallery card: name, two facts, a big icon, tags, one button.
+<title>Stacks — RAR</title>
+<!-- Every RAR stack as a gallery card: name, two facts, a big icon, tags, one button.
      "View Details" holds the rest: what it is, its 7-word chant, a QR code (drawn in the browser, never sent to a
      QR service; unverified stacks get none), the summon link, and "Rip it open" (the pack reveal: one card at a time).
      A thin view over registry.json and each stacks/<name>/pack.json. Layout after the UTM gallery (Kody, 2026-11-04). -->
@@ -164,7 +164,7 @@
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Browse</a><a href="distros.html">Distros</a><a href="skills.html">Skills</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="front.html">Front page</a><a href="store.html">Advanced</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="skills.html">Skills</a><a href="front.html">Ranking</a><a href="store.html">Full store</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
 <details class="rar-more"><summary>More</summary><div class="rar-more-content">
   <a href="metrics.html">Metrics</a>
@@ -173,11 +173,10 @@
 </nav>
 <main>
   <header>
-    <h1>Distros</h1>
-    <p class="sub">Every distro is a sealed pack: your own Brainstem for one job, on the unchanged grail. Rip one open to
-      see every card inside. The last card is the summon card, with its QR code and chant (or say the chant at <a href="s.html">s.html</a>).
-      <b>Add several to your cart and rip them all together:</b> keep or drop each card, and everything you keep installs into
-      your one Brainstem, all or nothing, in the same order whatever order you picked. Starter packs fill the cart for you.</p>
+    <h1>Stacks</h1>
+    <p class="sub">A stack is a few agents for one job, sealed in one pack. Rip it open, keep the cards you want, and they go
+      into your own Brainstem, all or nothing. <b>Want several? Add them to the cart and rip them together.</b> A starter fills
+      the cart for you. The last card in every pack is its summon card, with a QR code and a chant you can say at <a href="s.html">s.html</a>.</p>
   </header>
   <div class="grid" id="list">Loading…</div>
   <nav class="pager" id="pager" aria-label="Pages"></nav>
@@ -185,7 +184,7 @@
     <button type="button" class="btn ghost" id="cartcopy">Copy</button><button type="button" class="btn ghost" id="cartai" title="Copies a plain sentence for GitHub Copilot Chat (Agent mode) or any AI that can run commands">Do it with an AI</button><button type="button" class="btn ghost" id="cartclear">Clear</button>
     <small id="cartaihint" hidden>Copied. 1) <a href="https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md" download="SKILL.md">Download this skill</a> and drag it into GitHub Copilot Chat in Agent mode (or any AI that runs commands). 2) Paste and send. It installs, tests and tells you what passed.</small></div>
 </main>
-<div class="detail" id="detail" role="dialog" aria-modal="true" aria-label="Distro details"></div>
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-label="Stack details"></div>
 <div class="veil" id="veil" role="dialog" aria-modal="true" aria-label="Pack reveal"></div>
 <script>
 (function () {
@@ -206,7 +205,7 @@
   function wait(ms) { return new Promise(function (res) { setTimeout(res, REDUCED ? 0 : ms); }); }
   function size(n) { return n >= 1048576 ? (n / 1048576).toFixed(2) + " MB" : n >= 1024 ? Math.round(n / 1024) + " KB" : n + " B"; }
 
-  // One big icon per distro (drawn here, no image requests). Unknown names get the plain monitor.
+  // One big icon per stack (drawn here, no image requests). Unknown names get the plain monitor.
   var ICON = {
     "paperwork-desk": '<rect x="34" y="18" width="82" height="110" rx="6" fill="#fff" stroke="#495057" stroke-width="5"/><rect x="48" y="40" width="54" height="6" fill="#495057"/><rect x="48" y="56" width="54" height="6" fill="#adb5bd"/><rect x="48" y="72" width="40" height="6" fill="#adb5bd"/><circle cx="104" cy="108" r="20" fill="#dc3545"/><rect x="102" y="96" width="4" height="14" fill="#fff"/><rect x="102" y="113" width="4" height="4" fill="#fff"/>',
     "money-watch": '<circle cx="75" cy="75" r="54" fill="#198754"/><text x="75" y="98" font-size="70" text-anchor="middle" fill="#fff" font-family="system-ui" font-weight="700">$</text>',
@@ -354,7 +353,7 @@
       "<div class='minipack' role='button' tabindex='0' aria-label='Rip open the " + esc(p.display_name) + " pack'><div class='crimp'></div>" +
       "<div class='brand'>RAR</div><div class='art'>" + logo(p.name) + "</div><div class='seal'>Sealed pack</div>" +
       "<div class='count'>" + n + " card" + (n === 1 ? "" : "s") + " \u00b7 1 summon card</div></div><div class='tags'><span class='pill blue'>RAR</span>" +
-      "<span class='pill green'>" + (/^starter-/.test(p.name) ? "starter" : isRappter(p.name) ? "set-up" : p.shelf === "app" ? "app" : p.kernel ? "distro" : "pack") + "</span>" +
+      (/^starter-/.test(p.name) ? "<span class='pill green'>starter</span>" : "") +
       (isRappter(p.name) ? "<span class='pill' style='background:#6f42c1;color:#fff'>OpenRappter</span>" : "") +
       (p.status === "retired" ? "<span class='pill gray'>retired</span>" : "") +
       (ok ? "" : "<span class='pill gray'>unverified</span>") + "</div></div>" +
@@ -554,7 +553,7 @@
       var sa = /^starter-/.test(a.name), sb = /^starter-/.test(b.name);
       return (b._verified === true) - (a._verified === true) || sb - sa || String(a.display_name).localeCompare(b.display_name);
     });
-    if (!packs.length) { document.getElementById("list").textContent = "No distros yet."; return; }
+    if (!packs.length) { document.getElementById("list").textContent = "No stacks yet."; return; }
     render(); cart();  // show what is already in the shared cart (from this page or the store page)
   }).catch(function () { document.getElementById("list").textContent = "Couldn't load the registry."; });
 })();

@@ -1,0 +1,138 @@
+/* RAR's one answer to "What do you need done?"
+
+   Find.load(data) reads api/v1/find.json once. Find.ask(index, words) answers with one of four honest kinds:
+     does      a card in RAR does this
+     already   any AI does this by itself: just ask it
+     not_yet   nobody has made this yet
+     unsure    nothing fits well enough to say so
+   It runs in the page and in the tests (node). There is no server, and nothing typed leaves the page. */
+(function (root) {
+  "use strict";
+  var STOP = {};
+  ("a an the and or for to of in on with that this it its is are be as by from at into via when which their them all any " +
+   "based each one other than then they i me my we us our you your he she his her can could will would should may might must do does did " +
+   "am was were been being have has had just so if there here what who how why where not no yes please need needs want wants like help " +
+   "get got let make makes made making give gives use using able about up out over under some something someone somebody anything thing things " +
+   "every really very also too more most much many lot now again only own ai agent agents tool app way go going keep im ive id dont cant wont doesnt isnt " +
+   "thats whats theres lets").split(" ").forEach(function (w) { STOP[w] = 1; });
+
+  /* Words that mean the same to somebody who asks. The first one stands for all of them. */
+  var SAME = {};
+  ("slides slide deck decks powerpoint ppt pptx presentation presentations keynote|excel spreadsheet spreadsheets xlsx xls|invoice invoices bill bills|" +
+   "resume cv|picture pictures photo photos image images pic pics|email emails mail mails inbox|chat chats conversation conversations|customer customers client clients|" +
+   "employee employees staff|bug bugs error errors|video videos film films movie movies clip clips|summary summaries summarize summarise summarized summarizing summarising recap|" +
+   "contract contracts agreement agreements|website websites site sites webpage webpages|document documents doc docs|write wrote written writes writing|buy bought|spend spent spending|" +
+   "say said|send sent|find found|speak spoke spoken speaking speech|teach taught teaching|child children kid kids|remember remembers remembering remembered memory memories|" +
+   "color colour colors colours|check cheque|program programme|center centre|holiday holidays vacation|test tests testing tested exam exams quiz").split("|").forEach(function (row) {
+    row = row.split(" "); row.forEach(function (w) { SAME[w] = row[0]; });
+  });
+
+  /* The same word in its usual forms: plan, planned and planning are one word. Small on purpose. */
+  function stem(w) {
+    if (SAME[w]) return SAME[w];
+    if (w.length < 4 || /\d/.test(w)) return w;
+    w = w.replace(/ies$/, "y").replace(/(ss|sh|ch|x|z)es$/, "$1").replace(/([^su])s$/, "$1").replace(/is(e|ed|ing|ation)$/, "iz$1");
+    var m = /^(.*[aeiouy].*)(ing|ed)$/.exec(w);
+    if (m && m[1].length > 2) {
+      w = m[1];
+      if (/([bdfgmnprt])\1$/.test(w)) w = w.slice(0, -1);
+    }
+    return w.replace(/(ation|ations)$/, "ate").replace(/ly$/, "").replace(/y$/, "i").replace(/e$/, "");
+  }
+  function tokens(text) { return String(text || "").toLowerCase().replace(/[\u2019']/g, "").match(/[a-z0-9]+/g) || []; }
+  function words(text) { return tokens(text).filter(function (w) { return !STOP[w] && w.length > 1; }).map(stem); }
+  /* One slip of the finger apart: a letter missing, added, changed, or two swapped. */
+  function slip(a, b) {
+    if (a === b || Math.abs(a.length - b.length) > 1) return a === b;
+    var i = 0, j = 0; while (i < a.length && a[i] === b[i]) i++;
+    while (j < a.length - i && j < b.length - i && a[a.length - 1 - j] === b[b.length - 1 - j]) j++;
+    var x = a.length - i - j, y = b.length - i - j;
+    return (x <= 1 && y <= 1) || (x === 2 && y === 2 && a[i] === b[i + 1] && a[i + 1] === b[i]);
+  }
+  function set(list) { var s = {}; list.forEach(function (w) { s[w] = 1; }); return Object.keys(s); }
+
+  /* data.say is the bridge from the catalog's words to everyday ones: { "refund": ["money back", "reimburse"] }. */
+  function load(data) {
+    var index = { cards: [], known: {}, means: {}, P: { near: .5, cover: .5, via: .75, strange: 3, body: .55, sure: .5, close: .8 } };
+    index.cards = data.cards.map(function (c) { return { card: c, kind: "does" }; })
+      .concat((data.already || []).map(function (c) { return { card: c, kind: "already" }; }), (data.not_yet || []).map(function (c) { return { card: c, kind: "not_yet" }; }));
+    index.cards.forEach(function (c) {
+      var k = c.card;
+      c.lines = (k.asks || []).concat(k.title || [], k.say || k.what || []).map(function (a) { return set(words(a)); });
+      c.has = {};
+      words((k.does || "") + " " + (k.tags || []).join(" ")).forEach(function (w) { c.has[w] = index.P.body; });
+      c.lines.forEach(function (l) { l.forEach(function (w) { c.has[w] = 1; }); });
+      Object.keys(c.has).forEach(function (w) { index.known[w] = (index.known[w] || 0) + 1; });
+    });
+    Object.keys(data.say || {}).forEach(function (word) {
+      var to = stem(word);
+      data.say[word].forEach(function (phrase) {
+        var key = tokens(phrase).map(function (w) { return STOP[w] ? w : stem(w); }).join(" ");
+        if (key !== to) (index.means[key] = index.means[key] || {})[to] = 1;
+      });
+    });
+    index.cards.forEach(function (c) {
+      c.lines = c.lines.map(function (l) { return { has: l.reduce(function (h, w) { h[w] = 1; return h; }, {}), size: Math.sqrt(l.reduce(function (n, w) { return n + Math.pow(rare(index, w), 2); }, 0)) }; });
+    });
+    return index;
+  }
+  function rare(index, w) { return Math.log(1 + index.cards.length / (1 + (index.known[w] || 0))); }
+
+  /* What was said, as the things it is about. "He wants his money back" is one thing, refund, and not also money. */
+  function parts(index, text) {
+    var seq = tokens(text).map(function (w) { return STOP[w] ? w : stem(w); }), out = [], i = 0;
+    while (i < seq.length) {
+      var n = 3, key = "";
+      for (; n > 0; n--) { key = seq.slice(i, i + n).join(" "); if (i + n <= seq.length && index.means[key] && (n > 1 || !STOP[key])) break; }
+      if (n < 2) {
+        n = 1; key = seq[i];
+        if (STOP[key] || key.length < 2) { i++; continue; }
+        if (!index.known[key] && !index.means[key] && key.length > 4) key = nearest(index, key);
+      }
+      var own = key.split(" ").filter(function (w) { return !STOP[w]; }), to = Object.keys(index.means[key] || {});
+      var weight = Math.max.apply(null, own.concat(to).filter(function (w) { return index.known[w]; }).map(function (w) { return rare(index, w); }).concat(0));
+      out.push({ own: own, to: to, weight: weight || index.P.strange });
+      i += n;
+    }
+    return out.filter(function (p, k) { return out.findIndex(function (q) { return q.own.join() === p.own.join() && q.to.join() === p.to.join(); }) === k; });
+  }
+  function nearest(index, w) {
+    var near = Object.keys(index.known).filter(function (k) { return k.length > 3 && k[0] === w[0] && slip(k, w); });
+    return near.sort(function (a, b) { return index.known[b] - index.known[a]; })[0] || w;
+  }
+  /* How surely this thing is in there: said outright, or by an everyday word for it. */
+  function match(index, part, has) {
+    var own = part.own.length ? part.own.reduce(function (n, w) { return n + (has[w] || 0); }, 0) / part.own.length : 0, via = 0;
+    part.to.forEach(function (w) { via = Math.max(via, has[w] || 0); });
+    return Math.max(own, via * index.P.via);
+  }
+
+  /* near: how much the ask is like one thing people say for this card. cover: how much of the ask the card knows at all. */
+  function rank(index, text, hide) {
+    var P = index.P, ask = parts(index, text), all = 0, size = 0;
+    ask.forEach(function (p) { all += p.weight; size += p.weight * p.weight; });
+    if (!all) return [];
+    size = Math.sqrt(size);
+    return index.cards.map(function (c, i) {
+      var near = 0, cover = 0, has = c.has;
+      if (hide && hide.card === i) { has = Object.assign({}, c.has); Object.keys(c.lines[hide.line].has).forEach(function (w) { if (!c.lines.some(function (l, j) { return j !== hide.line && l.has[w]; })) delete has[w]; }); }
+      c.lines.forEach(function (l, j) {
+        if (!l.size || (hide && hide.card === i && hide.line === j)) return;
+        var both = 0; ask.forEach(function (p) { both += p.weight * p.weight * match(index, p, l.has); });
+        near = Math.max(near, both / (l.size * size));
+      });
+      ask.forEach(function (p) { cover += p.weight * match(index, p, has); });
+      return { kind: c.kind, card: c.card, near: near, cover: cover / all, score: P.near * Math.min(1, near) + P.cover * cover / all };
+    }).filter(function (h) { return h.score > 0; }).sort(function (a, b) { return b.score - a.score; });
+  }
+
+  function ask(index, text) {
+    var hits = rank(index, text), P = index.P, top = hits[0], does = hits.filter(function (h) { return h.kind === "does"; });
+    if (!top || top.score < P.sure) return { kind: "unsure", cards: [], near: does.slice(0, 3) };
+    var sure = does.filter(function (h) { return h.score >= P.sure && h.score >= top.score * P.close; }).slice(0, 3);
+    return top.kind === "does" ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
+  }
+
+  var Find = { words: words, load: load, parts: parts, rank: rank, ask: ask };
+  if (typeof module === "object" && module.exports) module.exports = Find; else root.RarFind = Find;
+})(typeof self === "object" ? self : this);

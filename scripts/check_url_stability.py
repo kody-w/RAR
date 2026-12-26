@@ -9,7 +9,7 @@ them. So a published path may never be renamed, moved, or deleted.
 
 This script is the machine check behind that promise.
 
-    state/published_paths.json   append-only ledger of every path ever published
+    state/published_paths.json   append-only ledger of every agent path (paths) and every page (pages) ever published
     check  (default)             fail if any ledger entry vanished or was renamed
     --update                     record newly published agents into the ledger
 
@@ -17,6 +17,9 @@ Usage:
     python scripts/check_url_stability.py            # verify (CI gate, exit 1 on break)
     python scripts/check_url_stability.py --update   # record new agents after they land
     python scripts/check_url_stability.py --json     # machine-readable result
+
+Pages are kept too, since 26 December 2026, when four of them were found dead. A page may move, because a browser can be
+handed over and an installer can't: then 404.html has to know where it went, and what it points to has to be there.
 
 Design notes:
   * Manifests are read via AST, never imported — same posture as build_registry.py.
@@ -29,6 +32,7 @@ Design notes:
 import argparse
 import ast
 import json
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -85,6 +89,23 @@ def discover_published() -> dict[str, str | None]:
         rel = path.relative_to(REPO_ROOT).as_posix()
         found[rel] = extract_manifest_name(path)
     return found
+
+
+def discover_pages() -> list[str]:
+    """Every page a person can open, but for the ones built per agent (a/) and the kept old versions (versions/)."""
+    skip = {"a", "versions", "agents", "tests", "node_modules"}
+    pages = [p for p in REPO_ROOT.glob("*.html") if p.name != "404.html"]
+    for folder in REPO_ROOT.iterdir():
+        if folder.is_dir() and folder.name not in skip and not folder.name.startswith("."):
+            pages += folder.rglob("*.html")
+    return sorted(p.relative_to(REPO_ROOT).as_posix() for p in pages)
+
+
+def moved_pages() -> dict[str, str]:
+    """Old address -> new one, as 404.html hands them over."""
+    page = REPO_ROOT / "404.html"
+    found = re.search(r'id="moved">(.*?)</script>', page.read_text(encoding="utf-8"), re.S) if page.exists() else None
+    return json.loads(found[1]) if found else {}
 
 
 # ── git helpers ─────────────────────────────────────────────────────────────
@@ -160,6 +181,11 @@ def do_update(ledger: dict) -> tuple[int, list[str]]:
         }
         added.append(rel)
 
+    pages = ledger.setdefault("pages", [])
+    new_pages = sorted(set(discover_pages()) - set(pages))
+    pages += new_pages
+    added += new_pages
+
     return len(added), added
 
 
@@ -200,13 +226,19 @@ def do_check(ledger: dict) -> dict:
 
     unrecorded = sorted(set(on_disk) - set(paths))
 
+    moved = moved_pages()
+    dead_pages = [{"page": page, "handed_to": moved.get(page)} for page in ledger.get("pages", [])
+                  if not (REPO_ROOT / page).is_file() and not (page in moved and (REPO_ROOT / moved[page]).is_file())]
+
     return {
         "checked": len(paths),
         "on_disk": len(on_disk),
         "missing": missing,
         "renamed_manifest": renamed_manifest,
         "unrecorded": unrecorded,
-        "ok": not missing and not renamed_manifest,
+        "pages": len(ledger.get("pages", [])),
+        "dead_pages": dead_pages,
+        "ok": not missing and not renamed_manifest and not dead_pages,
     }
 
 
@@ -217,6 +249,7 @@ def report(result: dict) -> None:
     print(f"URL stability — Article XXIII (The Permanent URL Contract)")
     print(f"  ledger entries : {result['checked']}")
     print(f"  agents on disk : {result['on_disk']}")
+    print(f"  pages          : {result['pages']}")
 
     if result["missing"]:
         print()
@@ -245,6 +278,13 @@ def report(result: dict) -> None:
             print(f"      was : {r['was']}")
             print(f"      now : {r['now']}  → revert to the published name")
 
+    if result["dead_pages"]:
+        print()
+        print(f"  ✗ {len(result['dead_pages'])} PAGE(S) NO LONGER ANSWER")
+        for d in result["dead_pages"]:
+            print(f"    {d['page']}" + (f": 404.html hands it to {d['handed_to']}, which isn't there" if d["handed_to"]
+                                       else ": put it back, or write in 404.html where it went"))
+
     if result["unrecorded"]:
         print()
         print(f"  · {len(result['unrecorded'])} new agent(s) not yet in the ledger "
@@ -256,7 +296,7 @@ def report(result: dict) -> None:
 
     print()
     if result["ok"]:
-        print("  ✓ OK — every published agent URL still resolves.")
+        print("  ✓ OK — every published agent URL still resolves, and every page answers.")
     else:
         print("  ✗ FAIL — the permanent URL contract is broken. See above.")
 

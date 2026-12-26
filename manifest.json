@@ -6,7 +6,7 @@
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
   "pages_base": "https://kody-w.github.io/RAR",
-  "generated": "2026-11-05T03:14:46Z",
+  "generated": "2026-12-26T11:06:40Z",
   "cors": "open — GitHub raw and jsDelivr both send Access-Control-Allow-Origin: *",
   "auth": "none",
   "stability": "Agent source paths are frozen permanently under CONSTITUTION.md Article XXIII and verified in CI on every pull request. A URL that resolves today resolves forever.",
@@ -50,6 +50,11 @@
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/front.json",
       "description": "One ranked list over every hosted agent and every indexed third-party entry, newest ranking first. Each item carries the components it was scored on and a `why` a human can read. Built by build_front_page.py, not by this script.",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/front.json"
+    },
+    "find": {
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/find.json",
+      "description": "What somebody can ask for in their own words, and what answers: one row per agent and stack with the words people use for it, and with elsewhere, made_up and built_in where they apply. already[] is what any AI does by itself; not_yet[] is what nobody has made.",
+      "pages_url": "https://kody-w.github.io/RAR/api/v1/find.json"
     },
     "taxonomy": {
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/taxonomy.json",

@@ -1,0 +1,77 @@
+"""The front page's one question: find.js answers it from api/v1/find.json.
+
+tests/find_bench.json holds 144 asks in people's own words with their right answers. Three writers who never saw the search
+wrote them on 26 December 2026; 46 have no answer in RAR, and saying so is the right answer. On that day the page for work
+had the right one first for 15 of the 98 others, and claimed a fit for 40 of the 46."""
+import json
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+FIND = json.loads((ROOT / "api/v1/find.json").read_text(encoding="utf-8"))
+ASKS = json.loads((ROOT / "state/asks.json").read_text(encoding="utf-8"))
+REGISTRY = json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))
+BENCH = json.loads((ROOT / "tests/find_bench.json").read_text(encoding="utf-8"))
+needs_node = pytest.mark.skipif(not shutil.which("node"), reason="node runs find.js")
+
+
+def ask(*asks):
+    """Every ask through find.js, as the page does it: [(kind, [names])]."""
+    program = """const F=require(process.argv[1]),I=F.load(JSON.parse(require('fs').readFileSync(process.argv[2])));
+const A=JSON.parse(require('fs').readFileSync(0));console.log(JSON.stringify(A.map(a=>{const r=F.ask(I,a);return [r.kind,r.kind==='does'?r.cards.map(c=>c.card.name):[]]})))"""
+    out = subprocess.run(["node", "-e", program, str(ROOT / "scripts/find.js"), str(ROOT / "api/v1/find.json")],
+                         input=json.dumps(asks), capture_output=True, text=True, check=True).stdout
+    return json.loads(out)
+
+
+def test_every_live_agent_and_stack_can_be_found_and_no_other():
+    live = {a["name"] for a in REGISTRY["agents"] if a.get("type") != "stub"} | {p["name"] for p in REGISTRY["stack_packs"] if p.get("status") != "retired"}
+    assert {c["name"] for c in FIND["cards"]} == live
+    assert set(ASKS["cards"]) <= live, "state/asks.json names something that isn't in RAR"
+
+
+def test_a_signpost_says_so():
+    """RAR only points to these. Offering "Get it" would hand somebody a list of steps under a big name."""
+    points = {a["name"] for a in REGISTRY["agents"] if (a.get("source") or {}).get("aggregated")}
+    assert points == {c["name"] for c in FIND["cards"] if "elsewhere" in c}
+    assert all(c["elsewhere"]["url"].startswith("https://") for c in FIND["cards"] if "elsewhere" in c)
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    does = page[page.index("if (r.kind === 'does')"):page.index("if (r.kind === 'already')")]
+    assert does.index("if (c.elsewhere)") < does.index("'Get it'")
+
+
+def test_nothing_typed_leaves_the_page():
+    code = (ROOT / "scripts/find.js").read_text(encoding="utf-8")
+    assert not re.search(r"fetch|XMLHttpRequest|sendBeacon|WebSocket|localStorage|import\(", code)
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    part = page[page.index("// ─── The one question"):]
+    assert re.findall(r"fetch\(([^,)]+)", part) == ["'api/v1/find.json'"]
+
+
+@needs_node
+def test_the_examples_on_the_front_page_are_answered():
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    tries = re.findall(r"<button type=\"button\">([^<]+)</button>", page[page.index('id="try"'):page.index('id="answer"')])
+    assert len(tries) == 3
+    where = {c["name"]: c for c in FIND["cards"]}
+    for said, (kind, names) in zip(tries, ask(*tries)):
+        assert kind == "does" and "elsewhere" not in where[names[0]], f"{said}: {kind} {names}"
+
+
+@needs_node
+def test_asks_in_peoples_own_words():
+    got = ask(*[b["ask"] for b in BENCH])
+    has = [(b, names) for b, (_, names) in zip(BENCH, got) if b["right"]]
+    first = sum(names[:1] != [] and names[0] in b["right"] for b, names in has)
+    honest = [b["ask"] for b, (_, names) in zip(BENCH, got) if not b["right"] and names and names[0] not in b["also_ok"]]
+    assert (len(has), len(BENCH) - len(has)) == (98, 46)
+    assert first >= LEAST_FIRST, f"the right one came first for {first} of 98"
+    assert len(honest) <= MOST_CLAIMS, f"claims something for: {honest}"
+
+
+# These only ever get stricter. They are what find.js did on the day it was written.
+LEAST_FIRST, MOST_CLAIMS = 0, 46

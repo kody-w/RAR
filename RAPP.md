@@ -26,7 +26,7 @@ publish to it. This page is the summary; where it and a linked spec disagree, th
    `replacement` may be `null`; omitting `status` means `current`. Retirement changes discovery metadata only:
    keep the version, file bytes, hashes, seeds, ticket pages and raw URLs unchanged so exact pins still resolve.
    `registry.json` and `api/v1/catalog.json` retain retired packs and their metadata under `stack_packs`.
-   Distros and the advanced store's installable Packs list hide them unless **Show retired (N)** is enabled;
+   Stacks (`distros.html`) and the full store's installable Packs list hide them unless **Show retired (N)** is enabled;
    collectible booster packs are separate. A starter (name `starter-*` or shelf `starter`) must not include
    a retired pack, directly or transitively. `build_registry.py` validates this and the retirement fields in CI.
 

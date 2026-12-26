@@ -669,7 +669,7 @@ function save(){ localStorage.setItem(SAVE_KEY, JSON.stringify(S)); }
 // ── registry data ──
 const RAW_URL = 'https://raw.githubusercontent.com/kody-w/RAR/main/registry.json';
 const HOLO_URL = 'https://raw.githubusercontent.com/kody-w/RAR/main/cards/holo_cards.json';
-const SHARE_BASE = 'https://kody-w.github.io/RAR/incantation-hero.html'; // QR target (live once published)
+const SHARE_BASE = 'https://kody-w.github.io/RAR/cards/incantation-hero.html'; // QR target; the old address hands over to this one (404.html)
 const GRAIL_BASE = 'https://kody-w.github.io/RAR/grail.html'; // canonical single-card renderer we embed
 let HOLO = {};         // agent_name -> real RAR card (avatar_svg, stats, abilities, etc.)
 let ALL = [];          // every agent {name, display, desc, cat, tags, tier, seed(BigInt), words[]}
@@ -686,7 +686,7 @@ async function boot(){
     text = await res.text();
   }catch(e){
     // fallback for local repo serving
-    try{ const r2=await fetch('./registry.json',{cache:'no-store'}); text=await r2.text(); }
+    try{ const r2=await fetch('../registry.json',{cache:'no-store'}); text=await r2.text(); }
     catch(e2){ document.getElementById('loadmsg').textContent='Could not reach the registry. Check your connection and reload.'; return; }
   }
   // CRITICAL: wrap 64-bit _seed as a string before JSON.parse, or doubles corrupt it.
@@ -707,7 +707,7 @@ async function boot(){
   try{
     let htext;
     try{ htext = await (await fetch(HOLO_URL,{cache:'no-store'})).text(); }
-    catch(e){ htext = await (await fetch('./cards/holo_cards.json',{cache:'no-store'})).text(); }
+    catch(e){ htext = await (await fetch('./holo_cards.json',{cache:'no-store'})).text(); }
     htext = htext.replace(/"seed":\s*(\d+)/g, '"seed":"$1"'); // cosmetic only, keep parser happy
     HOLO = JSON.parse(htext);
   }catch(e){ HOLO = {}; } // game still works with procedural sigils if forge is unreachable

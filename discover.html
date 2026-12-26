@@ -257,7 +257,7 @@
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Browse</a><a href="distros.html">Distros</a><a href="skills.html">Skills</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="front.html">Front page</a><a href="store.html">Advanced</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="skills.html">Skills</a><a href="front.html">Ranking</a><a href="store.html">Full store</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
 <details class="rar-more"><summary>More</summary><div class="rar-more-content">
   <a href="metrics.html">Metrics</a>
@@ -316,6 +316,7 @@
   <div class="src" style="margin-top:9px" id="src"></div>
 </footer>
 
+<script src="scripts/find.js"></script>
 <script>
 /* ────────────────────────────────────────────────────────────────────────
    The whole experience is three static GETs against a CDN. There is no
@@ -339,6 +340,7 @@ const STOP = new Set(('a an the and or for to of in on with that this it is are 
   'about would could should so if then out up down over under before after new').split(' '));
 
 let CATALOG = null, INDEX = null, USE_CASES = [], SCORES = null;
+let FIND = null, BY_NAME = null;   // the same finder as the front page (scripts/find.js), kept to agents for work
 let ACTIVE_FACET = null;
 
 // Results shown to the user in one search. Kept modest deliberately: past
@@ -493,8 +495,17 @@ function groupByStack(hits) {
   return groups;
 }
 
+/* Asked in words, this page answers as the front page does: a fit is measured against the ask, never against the best of a
+   bad lot. Below "close" it says nothing. The old index still serves the browse buttons, and a page without the finder. */
+function found(query) {
+  const close = FIND.P.sure * .8;
+  return RarFind.rank(FIND, query)
+    .filter(h => h.kind === 'does' && h.score >= close && BY_NAME.has(h.card.name))
+    .map(h => ({ id: BY_NAME.get(h.card.name).id, score: h.score, terms: [], sure: h.score >= FIND.P.sure }));
+}
+
 function rank(query) {
-  const ranked = rawRank(query);
+  const ranked = FIND && query && !ACTIVE_FACET ? found(query) : rawRank(query);
   const picked = diversify(ranked, RESULT_SLOTS);
   return groupByStack(picked);
 }
@@ -502,8 +513,10 @@ function rank(query) {
 function card(group, best) {
   const hit = group.primary;
   const a = CATALOG.get(hit.id);
-  const pct = Math.max(12, Math.round((hit.score / best) * 100));
-  const strength = pct > 66 ? 'Strong fit' : pct > 33 ? 'Good fit' : 'Possible fit';
+  const asked = 'sure' in hit;
+  const pct = Math.max(12, Math.round((asked ? Math.min(1, hit.score) : hit.score / best) * 100));
+  const strength = asked ? (hit.sure ? 'Good fit' : 'Maybe') : 'In this process';
+  const row = FIND ? FIND.cards.find(c => c.card.name === a.name)?.card : null;
 
   const tags = (a.tags || []).slice(0, 5)
     .map(t => `<span class="tag">${esc(t)}</span>`).join('');
@@ -542,7 +555,8 @@ function card(group, best) {
     <div class="card-top">
       <div>
         <h3>${esc(a.display_name || a.name)}</h3>
-        <p>${esc(a.description)}</p>
+        <p>${esc(row?.say || a.description)}${row?.needs ? ` You'll need ${esc(row.needs)}.` : ''}</p>
+        <p class="take"><a href="a/${esc(a.name)}/">${row?.elsewhere ? 'Lives in ' + esc(row.elsewhere.at) + ': see it' : 'Get it'}</a></p>
       </div>
       <div class="fit">
         <div class="fit-bar"><i style="width:${pct}%"></i></div>
@@ -575,8 +589,8 @@ function render(query) {
 
   if (!groups.length) {
     out.innerHTML = `<div class="empty">
-      Nothing matched that description yet. Try naming the business process —
-      contracts, forecasting, onboarding, supplier risk, support tickets.
+      RAR has nothing for work that surely does that. Your AI may be able to do it by itself: ask it first.
+      You can also <a href="index.html?search=${encodeURIComponent(query)}">look in all of RAR</a>.
     </div>`;
     return;
   }
@@ -619,7 +633,8 @@ function seedFacets() {
       if (/^[a-z]+_to_[a-z]+$/.test(t)) freq.set(t, (freq.get(t) || 0) + 1);
     }
   }
-  const top = [...freq.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
+  // A button with one thing behind it is not a way to browse.
+  const top = [...freq.entries()].filter(([, n]) => n > 2).sort((a, b) => b[1] - a[1]).slice(0, 10);
   if (!top.length) return;
   box.innerHTML = '<span class="lbl">Browse by business process:</span>';
   for (const [tag, count] of top) {
@@ -637,6 +652,7 @@ function setFacet(tag) {
   document.querySelectorAll('.chip.facet').forEach(el => {
     el.classList.toggle('active', el.dataset.tag === ACTIVE_FACET);
   });
+  if (ACTIVE_FACET) $('q').value = '';   // browsing a process is not a second filter on an ask that was typed before
   render($('q').value.trim());
 }
 
@@ -646,8 +662,8 @@ async function boot() {
   const t0 = performance.now();
 
   try {
-    const [catRes, matchRes, scoresRes] = await Promise.all([
-      fetch(ENDPOINTS.catalog), fetch(ENDPOINTS.match), fetch(ENDPOINTS.audienceMap)
+    const [catRes, matchRes, scoresRes, findRes] = await Promise.all([
+      fetch(ENDPOINTS.catalog), fetch(ENDPOINTS.match), fetch(ENDPOINTS.audienceMap), fetch('api/v1/find.json').catch(() => null)
     ]);
     if (!catRes.ok || !matchRes.ok) throw new Error('HTTP ' + catRes.status + '/' + matchRes.status);
 
@@ -656,6 +672,8 @@ async function boot() {
     CATALOG = new Map(cat.agents.map(a => [a.id, a]));
     INDEX = match.index;
     USE_CASES = match.use_cases || [];
+    BY_NAME = new Map(cat.agents.map(a => [a.name, a]));
+    FIND = findRes && findRes.ok && window.RarFind ? RarFind.load(await findRes.json()) : null;
     // The continuous business-language score is additive and optional — its
     // absence (older cache, endpoint unreachable) only turns off the small
     // ranking nudge, never breaks search.

@@ -13,6 +13,7 @@ Raising a limit means editing scripts/ratchet.json by hand, in a pull request, w
 ruling that allows it written in that entry's "ruling" field. Nothing here raises one.
 """
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -27,6 +28,7 @@ WHAT = {
     "entry_kinds": "kinds of thing the registry lists (agents, stacks, ...)",
     "quality_tiers": "quality tiers in use across the registry",
     "categories": "agent categories in use",
+    "menu_words": "words in the menu bar on every page",
 }
 
 
@@ -35,8 +37,8 @@ def tracked(root=ROOT):
     return [line for line in out.splitlines() if line]
 
 
-def measure(files, registry):
-    """Counts from a file list and a registry dict. Pure, so tests can feed it anything."""
+def measure(files, registry, nav="const inBar = 0;"):
+    """Counts from a file list, a registry dict and nav.js. Pure, so tests can feed it anything."""
     root_files = [f for f in files if "/" not in f]
     entries = {k: v for k, v in registry.items() if isinstance(v, list) and v and isinstance(v[0], dict)
                and k not in ("releases",)}
@@ -49,6 +51,7 @@ def measure(files, registry):
         "entry_kinds": len(entries),
         "quality_tiers": len(tiers),
         "categories": len(categories),
+        "menu_words": int(re.search(r"const inBar = (\d+);", nav)[1]),
     }
 
 
@@ -60,7 +63,7 @@ def compare(counts, limits):
 
 
 def main(argv):
-    counts = measure(tracked(), json.loads((ROOT / "registry.json").read_text()))
+    counts = measure(tracked(), json.loads((ROOT / "registry.json").read_text()), (ROOT / "nav.js").read_text())
     if "--json" in argv:
         print(json.dumps(counts, indent=1))
         return 0

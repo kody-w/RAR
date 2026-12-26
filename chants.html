@@ -75,7 +75,7 @@
   fetch("registry.json", { cache: "no-cache" }).then(function (r) { return r.text(); }).then(parseExact).then(function (reg) {
     var packs = (reg.stack_packs || []).filter(function (p) { return p._verified === true && p._incantation; });
     var list = document.getElementById("list");
-    if (!packs.length) { list.textContent = "No distros to summon yet."; return; }
+    if (!packs.length) { list.textContent = "No stacks to summon yet."; return; }
     list.innerHTML = "";
     packs.forEach(function (p) {
       var words = p._incantation.split(/\s+/);

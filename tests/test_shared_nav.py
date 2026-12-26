@@ -13,13 +13,13 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = ("index", "distros", "skills", "install", "front", "store",
          "discover", "metrics", "submit")
 DESTINATIONS = [
-    ("Browse", "index.html"),
-    ("Distros", "distros.html"),
-    ("Skills", "skills.html"),
+    ("Find", "index.html"),
+    ("Stacks", "distros.html"),
     ("Decks", "cards/decks/index.html"),
     ("Install", "install.html"),
-    ("Front page", "front.html"),
-    ("Advanced", "store.html"),
+    ("Skills", "skills.html"),
+    ("Ranking", "front.html"),
+    ("Full store", "store.html"),
     ("For AIs", "llms.txt"),
 ]
 

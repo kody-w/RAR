@@ -216,7 +216,7 @@ jobs:
           state/agent_lifecycle.json state/receipts \
           state/published_paths.json registry.json manifest.json \
           api/v1/catalog.json api/v1/taxonomy.json api/v1/match.json \
-          api/v1/marketplaces.json api/v1/cards.json \
+          api/v1/marketplaces.json api/v1/cards.json api/v1/find.json \
           api/v1/status.json api/v1/badge.json \
           api/v1/audience api/v1/index.json api/v1/agent api/v1/sprite versions"
           if [ -z "$(git status --porcelain $FILES)" ]; then
