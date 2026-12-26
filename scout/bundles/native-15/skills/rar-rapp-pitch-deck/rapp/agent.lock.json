@@ -1,7 +1,7 @@
 {
   "agent": "@rapp/pitch_deck_agent",
   "agent_file": "pitch_deck_agent.py",
-  "agent_sha256": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e",
+  "agent_sha256": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PitchDeckAgent",
   "host_dependencies": [],
@@ -26,7 +26,7 @@
       "html",
       "executive"
     ],
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   "runtime_name": "PitchDeck",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "1.0.2"
+  "version": "1.0.3"
 }

@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "9603b1e94fc0267601c8d70ad5f9fdd0cd574a3d66dc260307f7f95eea184b5e",
+    "scout_catalog": "689b40f38d51e1036ff3e955ca11214df562b20d61189edbbfc99ac364593087",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -42007,23 +42007,23 @@
       ],
       "slug": "rar-rapp-pitch-deck",
       "source": {
-        "artifact_sha256": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e",
+        "artifact_sha256": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe",
         "entrypoint": "scout/bundles/native-15/skills/rar-rapp-pitch-deck/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-15/skills/rar-rapp-pitch-deck/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-15/skills/rar-rapp-pitch-deck/SKILL.md",
-            "sha256": "5ef50fd98c5b2637e40a310f66008137eafe311941638d4aac9b64b0f17f3a7d",
+            "sha256": "cfb6e9151c8893700b1dfea214880750ce5c7784e4972193cba427da214ee51b",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-15/skills/rar-rapp-pitch-deck/SKILL.md"
           },
           {
             "path": "scout/bundles/native-15/skills/rar-rapp-pitch-deck/pitch_deck_agent.py",
-            "sha256": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e",
+            "sha256": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-15/skills/rar-rapp-pitch-deck/pitch_deck_agent.py"
           },
           {
             "path": "scout/bundles/native-15/skills/rar-rapp-pitch-deck/rapp/agent.lock.json",
-            "sha256": "004475ba39f27a85c6d089321c11504af58385e41336d89ab36af80b081306ba",
+            "sha256": "a5774132825b6fd121afd8549caf2b3dd9cedb96743925a21a12e6d1e6dd2ee5",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-15/skills/rar-rapp-pitch-deck/rapp/agent.lock.json"
           },
           {
@@ -42033,7 +42033,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "fa5fc7aefd3c106b635321006d3324d3ecdeca79",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -42047,7 +42047,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     {
       "artifact_type": "skill",
