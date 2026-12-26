@@ -7600,7 +7600,7 @@
       "title": "Ghost Deck",
       "what": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "by": "RAR",
-      "version": "0.15.0",
+      "version": "0.15.1",
       "files": {
         "stacks/ghost-deck/PLAY.md": "8c4f70727a6b65207be087814f575ab555316a6370927bbdd49b31221e228d5e",
         "stacks/ghost-deck/README.md": "b0a746755874ecb78cb43cb8d8017c3c313c3ad223ad0e2b7182b2065554def0",
@@ -7630,7 +7630,7 @@
         "stacks/ghost-deck/decks/dwarf-fortress-rival/rival.json": "5b53400ea4411c4f1ceaaef41157b7e05086b105f7a367635587d40f64a7a127",
         "stacks/ghost-deck/decks/dwarf-fortress-rival/table.json": "68d83a4b7c62259f352f6cd0d6e47ee066f246385b87cc1e9968a59d6c745211",
         "stacks/ghost-deck/decks/emergence/deck.json": "c905584f9721bc56d63f5c6a0a9661592d88690dc90384da3aea471b97609198",
-        "stacks/ghost-deck/decks/emergence/match.json": "60abfc46659ef984bcaeb246a7d16d0564810cf09528c5ad749c308f441fa91b",
+        "stacks/ghost-deck/decks/emergence/match.json": "4a671a629c10fb0288053e82e0d5edfaf47652bc54a51d48bbb9d6fcf4d38c61",
         "stacks/ghost-deck/decks/emergence/table.json": "acf5e48c876c751b2f287c1daad82ea66461e450ed1b2e8070487d9358d2b373",
         "stacks/ghost-deck/decks/flatmates-ledger/after/ledger.py": "47fdf98429b24073bcf75eb93616a51f84213f71e88e1b3c4bf355dfb168d9d2",
         "stacks/ghost-deck/decks/flatmates-ledger/after/test_ledger.py": "eec09c99e98c7800ea33141b7431e762cf43b2c300ce7c46c3959b734ca77e50",
@@ -7704,7 +7704,7 @@
         "stacks/ghost-deck/decks/tolan-rival/table.json": "132d45c0404cf9267e465cd57d16a86a800dcf4dc97bfc794dc2e03d1c5cf953",
         "stacks/ghost-deck/engine.js": "a9879cf6866bc2e272e759d8d36bd99526e74c7b9497cd838c09af47ea3b309c",
         "stacks/ghost-deck/ghost.json": "7192b2e95bf4dd80b617133d2ca1a432476492fe2998ea181836abb4fddecb57",
-        "stacks/ghost-deck/ghostdeck.py": "f2935f63d6966b713635259be3c3770a27f1759ed0fc0ad1be55e852be28304f",
+        "stacks/ghost-deck/ghostdeck.py": "b0dc5c2cf75cfe3b4520e3d34a95dec8f1c2bb2d3ade54f3908b3ee6fa454e0c",
         "stacks/ghost-deck/helpers.json": "4110607ebca344ea2b975472f265be6e0fb961e1ab62f73572e5ce3df94dc27c",
         "stacks/ghost-deck/match.html": "0632fa9af1df1d257b7762fe450a708e0f91d0960aaf0df0af5711c0fec5ce9c",
         "stacks/ghost-deck/play.html": "c4bc6cd222d7cea3dc6c200226184a6373c4878b5fea37b513057d8e7f636231",
@@ -7714,7 +7714,7 @@
         "stacks/ghost-deck/prove_rar.py": "edcab08996cda159eca71e0f98623e9e4952a839cc86ee2bc253c34d6c251df2",
         "stacks/ghost-deck/prove_stack.py": "55c99c135d931ae7c52d65f9105fb26d7dbb96774ce490a868531aa2e9e2b504",
         "stacks/ghost-deck/table.js": "4b8cdf39e713c9a470b7956e5438bdb23a9825b2e3d236ef9f11906e24116ed9",
-        "stacks/ghost-deck/test_ghostdeck.py": "3693da172699a1da047d787eb69c702b2d6091d9dc4b327104554729aef1be07"
+        "stacks/ghost-deck/test_ghostdeck.py": "995672ea786b89ff2885ed969e4d2d936fb57c91f357f3b84a9a5ac01cf34be1"
       },
       "seed_aliases": [
         "10617744693172769046"

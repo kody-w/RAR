@@ -378,6 +378,10 @@ class {cls}(BasicAgent):
 def card_file(d):
     """The name of the deck's own card. It changes when the deck does: a release counts the downloads of a name, and starts again at zero when a file is replaced."""
     return f"{d.name}-{hashlib.sha256((d / 'deck.json').read_bytes()).hexdigest()[:8]}.card.html"
+def line(about, most=300):
+    """What fits on the card's own line: whole sentences, as many as go in. The deck inside keeps every word."""
+    if len(about) <= most: return about
+    cut = about[:most + 1]; end = max(cut.rfind(x) for x in (". ", "? ", "! ")); return cut[:end + 1] if end > 0 else about[:most - 1].rstrip() + "…"
 def whole(d, k):
     """One .card.html for the whole deck. CardMaker presses it; `made` in the deck keeps its words the same each time."""
     rar = next((p for p in (Path(os.environ.get("RAR", "/none")), H.parents[1]) if (p / "cards/press/card_maker_agent.py").is_file()), None)
@@ -396,7 +400,7 @@ def whole(d, k):
     text = ([{"keyword": name, "text": f"{len(own)} cards."}] if own else []) + [{"keyword": "Still open", "text": f"{sum(1 for c in todo if not state(c))} cards, each with a place and a test."}, {"keyword": "Mistakes", "text": f"{len(k['mistakes'])}, and all of them happened."}]
     with tempfile.TemporaryDirectory() as t:
         f = Path(t) / (re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_") + "_deck_agent.py"); f.write_text(WHOLE.format(name=cls, title=title, cls=cls, deck=json.dumps(deck, ensure_ascii=False), desc=desc), encoding="utf-8")
-        r = M.make(title, k.get("about") or title, k.get("by") or "Someone", str(f), text, type_line=f"Deck — {len(own) + len(todo) + len(k['mistakes'])} cards", out=t, made=k.get("made"), picture=str(d / Path(k["picture"]).name) if k.get("picture") else None, files={"CARD.md": "\n\n".join(x for x in md if x).encode() + b"\n"})
+        r = M.make(title, line(k.get("about") or title), k.get("by") or "Someone", str(f), text, type_line=f"Deck — {len(own) + len(todo) + len(k['mistakes'])} cards", out=t, made=k.get("made"), picture=str(d / Path(k["picture"]).name) if k.get("picture") else None, files={"CARD.md": "\n\n".join(x for x in md if x).encode() + b"\n"})
         out = d / "cards" / card_file(d); out.parent.mkdir(exist_ok=True); out.write_bytes(Path(r["file"]).read_bytes())
     print(f"{out.name}: the whole deck in one card, {out.stat().st_size // 1000} KB. Its words: {r['chant']}"); return 0
 if __name__ == "__main__": sys.exit(main(sys.argv[1:]))
