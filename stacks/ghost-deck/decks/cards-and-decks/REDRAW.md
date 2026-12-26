@@ -26,7 +26,7 @@ flowchart LR
 | The agent in it | Says what the card says, takes no input | A tool card carries the real agent from RAR, unchanged. 13 of the game's 17 helper cards already share their name with one |
 | A deck | Five things with that name | One: cards that belong together, by fingerprint. Old files stay readable |
 | The table | A web page that knows no agents | One agent.py. The page becomes a window to it |
-| Loading | Every card into the agents folder | Only the table. *Tried: 27 cards loaded make each message 12,543 characters about tools, the table with 28 cards 2,627, none 2,361* |
+| Loading | Every card into the agents folder | Only the table. *Tried: 27 cards loaded make each message 12,543 characters about tools, the table with 40 cards 3,180, none 2,361* |
 | A hit | A number on the card | The same number, but a tool card only hits when its agent found something. The odds have to be counted again: that is standard play, version 3 |
 | A battle | A model speaks for both cards | Both agents run on the task, and the judge sees what came back |
 | Where files are | In the site, or nowhere, until 25 December | On releases, one file for each version. The site looks up which are there, and GitHub counts |
@@ -36,7 +36,7 @@ flowchart LR
 
 1. You say which card you play, and on what: “Log Detective, on shop.log”.
 2. The table reads that card's file, checks its fingerprint, and the first time asks **you**: who made it, and what it will be given.
-3. It runs the card's agent apart from the Brainstem, with only that. *Tried: it found the 12 time-outs in the log, in 0.2 seconds. A changed card was refused.*
+3. It runs the card's agent apart from the Brainstem, with only that. *Tried: it found the 12 time-outs in the log, in 0.1 seconds. A changed card was refused.*
 4. What it found is on the table. The rules decide what that is worth, and Ghost answers.
 5. What ran is written down: which agent, on what, with what result. Only that can close a real card, with its own test.
 
@@ -47,7 +47,8 @@ A match is still a match and mints no proof. A battle does, and only when both a
 1. **Right downloads, counted.** The store gave an old file or an error. **Done on 25 December.**
 2. **One list and one door.** Made from the folders. Small, and everything after it is found by somebody. **Done on 25 December:** `decks/index.json` and RAR's page `cards/decks/`.
 3. **Tool cards carry their real agent.** A change in how decks are pressed, about one line for each card in a deck.
-4. **The table agent**, first without rules: deal, play, show. The try-out in `prove_cards.py` is about 25 lines.
+4. **The table agent**, first without rules. **Built on 25 December:** the [Card Table](../../../card-table/README.md). It asks you on a page,
+   shuts the card in on a Mac, and writes down what ran.
 5. **The rules move in.** The table starts the `engine.js` that is there. No second copy. Then count the odds again.
 6. **Two people, and a phone.** Only now, because it needs all the others.
 
