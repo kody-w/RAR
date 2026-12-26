@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T19:54:03Z",
+  "generated": "2026-12-26T20:27:03Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -17572,7 +17572,7 @@
       "name": "@rapp/exec_brief_agent",
       "display_name": "Executive Brief",
       "description": "Produces an executive brief on a topic by chaining four inlined LLM personas over Azure OpenAI, OpenAI, or a local Copilot session.",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "publisher": "@rapp",
       "author": "@rapp",
       "category": "analysis",
@@ -17589,17 +17589,17 @@
         "path": "agents/@rapp/exec_brief_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/exec_brief_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@rapp/exec_brief_agent.py",
-        "sha256": "6a532d4551853ff4ec03b015ae683962b339dbbcdc609990e0259d70347dea9c",
+        "sha256": "eccacfa46c364f51633aa347d029686ff88380f1095ed288d5f57d19a2675fa7",
         "pages": "https://kody-w.github.io/RAR/agents/@rapp/exec_brief_agent.py",
         "version": {
-          "sha256": "6a532d4551853ff4ec03b015ae683962b339dbbcdc609990e0259d70347dea9c",
-          "sha8": "6a532d455185",
-          "path": "versions/@rapp/exec_brief_agent/6a532d455185.py"
+          "sha256": "eccacfa46c364f51633aa347d029686ff88380f1095ed288d5f57d19a2675fa7",
+          "sha8": "eccacfa46c36",
+          "path": "versions/@rapp/exec_brief_agent/eccacfa46c36.py"
         }
       },
       "stats": {
-        "lines": 695,
-        "size_kb": 28.3,
+        "lines": 713,
+        "size_kb": 29.6,
         "added_at": "2026-04-27T21:23:24Z"
       }
     },

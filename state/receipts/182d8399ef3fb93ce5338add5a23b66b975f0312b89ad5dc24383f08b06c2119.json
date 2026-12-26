@@ -1,0 +1,50 @@
+{
+  "acceptance": {
+    "checks": [
+      "manifest",
+      "namespace",
+      "content_sha256",
+      "base_precondition",
+      "security_scan",
+      "registry_build",
+      "card_forge",
+      "full_test_suite"
+    ],
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "policy": "rar-notary/1.0",
+    "workflow_run": "52004140724"
+  },
+  "action": "agent.update",
+  "agent": "@rapp/exec_brief_agent",
+  "artifact": {
+    "algorithm": "sha256-lf-v1",
+    "digest": "eccacfa46c364f51633aa347d029686ff88380f1095ed288d5f57d19a2675fa7"
+  },
+  "canonical_path": "agents/@rapp/exec_brief_agent.py",
+  "controller": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
+  "created_at": "2026-12-26T20:28:06.052743+00:00",
+  "id": "rar_182d8399ef3fb93ce5338add5a23b66b975f0312b89ad5dc24383f08b06c2119",
+  "issuer": "github:kody-w/RAR",
+  "previous": {
+    "digest": "6a532d4551853ff4ec03b015ae683962b339dbbcdc609990e0259d70347dea9c",
+    "receipt": "rar_b2838c9a2244dc1a7f519f690b60d1780899c15054234facf25ee70b04c5775d",
+    "version": "1.2.2"
+  },
+  "quality_tier": "official",
+  "request_id": "req_ab29b82f6dade36f651eabd2",
+  "revision_id": "182d8399ef3fb93ce5338add5a23b66b975f0312b89ad5dc24383f08b06c2119",
+  "schema": "rar-receipt/1.0",
+  "status": "notarized",
+  "submission": {
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "issue_node_id": "I_kwDOR48twc8AAAABsvVCOg",
+    "issue_number": 1974,
+    "source_body_sha256": "f92f5e68780742170b3c16ec9cb2a4d385d4719f530118aa96e9e69e8fdde234"
+  },
+  "version": "1.2.3"
+}

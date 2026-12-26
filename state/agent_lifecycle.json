@@ -21605,15 +21605,15 @@
       "version": "1.0.2"
     },
     "@rapp/exec_brief_agent": {
-      "canonical_path": "agents/@rapp/exec_brief_agent.py",
-      "latest_receipt": "rar_b2838c9a2244dc1a7f519f690b60d1780899c15054234facf25ee70b04c5775d",
+      "status": "active",
+      "version": "1.2.3",
+      "quality_tier": "official",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "official",
-      "sha256": "6a532d4551853ff4ec03b015ae683962b339dbbcdc609990e0259d70347dea9c",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.2.2"
+      "canonical_path": "agents/@rapp/exec_brief_agent.py",
+      "sha256": "eccacfa46c364f51633aa347d029686ff88380f1095ed288d5f57d19a2675fa7",
+      "latest_receipt": "rar_182d8399ef3fb93ce5338add5a23b66b975f0312b89ad5dc24383f08b06c2119",
+      "updated_at": "2026-12-26T20:28:06.052743+00:00"
     },
     "@rapp/fleet_commander": {
       "canonical_path": "agents/@rapp/fleet_commander_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-26T19:55:17.498535+00:00"
+  "updated_at": "2026-12-26T20:28:06.052743+00:00"
 }

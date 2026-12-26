@@ -46,6 +46,7 @@ import importlib.util
 import json
 import os
 import re
+import sys
 import time
 
 # Best-effort index-card import. If the brainstem bound a turn to this
@@ -65,7 +66,7 @@ import urllib.error
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@rapp/exec_brief_agent",
-    "version": "1.2.2",
+    "version": "1.2.3",
     "display_name": "Executive Brief",
     "description": "Produces an executive brief on a topic by chaining four inlined LLM personas over Azure OpenAI, OpenAI, or a local Copilot session.",
     "author": "@rapp",
@@ -547,10 +548,6 @@ class ExecBrief(BasicAgent):
         })
 
 
-class ExecBriefAgent(ExecBrief):
-    pass
-
-
 # ─── DeckForge: deliverable builder (optional — uses @rapp/pitch_deck) ───
 
 def _build_pitch_deck(topic, brief, research, analysis, strategy, workspace):
@@ -658,6 +655,9 @@ def _llm_call(soul: str, user_prompt: str) -> str:
                      {"Content-Type": "application/json",
                       "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]})
 
+    if any(hasattr(sys.modules.get(host), "call_copilot") for host in ("__main__", "brainstem")):
+        return _brainstem_ai(messages)  # with its own model: the installer's GITHUB_MODEL is "auto", which is no model's name
+
     import time as _time
     session_file = os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
@@ -678,7 +678,25 @@ def _llm_call(soul: str, user_prompt: str) -> str:
         except Exception:
             pass
 
-    return "(no LLM configured — set AZURE_OPENAI_*, OPENAI_API_KEY, or start brainstem for Copilot)"
+    raise RuntimeError("The AI can't be reached. Check that this runs in a Brainstem you are signed in to, or set OPENAI_API_KEY, then ask again.")
+
+
+def _brainstem_ai(messages):
+    """Ask the AI of the Brainstem this skill runs in. (`python brainstem.py` runs the engine as __main__.)"""
+    why = "there is no Brainstem here"
+    for host in ("__main__", "brainstem"):
+        ask = getattr(sys.modules.get(host), "call_copilot", None)
+        if ask:
+            try:
+                answer = ask(messages)  # (the answer, the name of the model)
+                answer = answer[0] if isinstance(answer, tuple) else answer
+                text = answer["choices"][0]["message"].get("content")
+                if (text or "").strip():
+                    return text
+                why = "it gave an empty answer"
+            except Exception as e:
+                why = str(e)
+    raise RuntimeError(f"The AI can't be reached ({why}). Check that this runs in a Brainstem you are signed in to, or set OPENAI_API_KEY, then ask again.")
 
 
 def _post(url, body, headers):
@@ -690,6 +708,6 @@ def _post(url, body, headers):
         choices = j.get("choices") or []
         return (choices[0]["message"].get("content") or "") if choices else ""
     except urllib.error.HTTPError as e:
-        return f"(LLM HTTP {e.code}: {e.read().decode('utf-8')[:200]})"
+        raise RuntimeError(f"The AI answered with an error (HTTP {e.code}: {e.read().decode('utf-8')[:200]}). Check your key, then ask again.")
     except urllib.error.URLError as e:
-        return f"(LLM network error: {e})"
+        raise RuntimeError(f"The AI can't be reached ({e}). Check your connection, then ask again.")
