@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T00:33:17Z",
+  "generated_at": "2026-12-26T00:52:38Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27890,7 +27890,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.14.0",
+      "version": "0.15.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -28005,7 +28005,7 @@
           "verified": true
         },
         "decks/emergence/deck.json": {
-          "sha256": "b576168935753bf3ae1e542f34015779077a377c9170d6cef1cf98e44836508c",
+          "sha256": "c905584f9721bc56d63f5c6a0a9661592d88690dc90384da3aea471b97609198",
           "verified": true
         },
         "decks/emergence/match.json": {
@@ -28013,7 +28013,7 @@
           "verified": true
         },
         "decks/emergence/table.json": {
-          "sha256": "fdb0ad6fc3dd547a40cf82350924d08b0b9f9b54f3233371da00c5613d99fb18",
+          "sha256": "acf5e48c876c751b2f287c1daad82ea66461e450ed1b2e8070487d9358d2b373",
           "verified": true
         },
         "decks/flatmates-ledger/after/ledger.py": {

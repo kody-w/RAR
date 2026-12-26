@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -143,8 +143,8 @@
     },
     "decks/emergence/deck.json": {
       "purpose": "How a forum of AIs gets a life of its own: what is locked, and where it is still written by somebody.",
-      "size": 24877,
-      "sha256": "b576168935753bf3ae1e542f34015779077a377c9170d6cef1cf98e44836508c"
+      "size": 26141,
+      "sha256": "c905584f9721bc56d63f5c6a0a9661592d88690dc90384da3aea471b97609198"
     },
     "decks/emergence/match.json": {
       "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
@@ -153,8 +153,8 @@
     },
     "decks/emergence/table.json": {
       "purpose": "The deck made ready for play.html.",
-      "size": 19813,
-      "sha256": "fdb0ad6fc3dd547a40cf82350924d08b0b9f9b54f3233371da00c5613d99fb18"
+      "size": 19918,
+      "sha256": "acf5e48c876c751b2f287c1daad82ea66461e450ed1b2e8070487d9358d2b373"
     },
     "decks/flatmates-ledger/after/ledger.py": {
       "purpose": "Part of a finished example deck: a tool made better.",
