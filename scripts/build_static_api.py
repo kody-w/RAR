@@ -28,6 +28,7 @@ Written surface (existing URLs are retained):
     api/v1/catalog.json            every agent, lean records, plus stack packs (including retired)
     api/v1/taxonomy.json           categories, publishers, tags
     api/v1/match.json              use-case → ranked agents + term index
+    api/v1/find.json               what the front page answers from (find.js, build_find.py)
     api/v1/marketplaces.json       ratified rapp@x plugin identities
     api/v1/audience/business.json  curated enterprise slice
     api/v1/audience/consumer.json  curated consumer slice
@@ -51,6 +52,7 @@ from tempfile import TemporaryDirectory
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
+from scripts.build_find import build as build_find
 from scripts.static_api import commit_timestamp, json_bytes, publish_frame, stable_document, write_json
 
 REGISTRY = REPO_ROOT / "registry.json"
@@ -76,6 +78,7 @@ OWNED_PATHS = [
     API_DIR / "match.json",
     API_DIR / "marketplaces.json",
     API_DIR / "cards.json",
+    API_DIR / "find.json",
     AUDIENCE_DIR / "business.json",
     AUDIENCE_DIR / "consumer.json",
     AUDIENCE_DIR / "map.json",
@@ -677,6 +680,7 @@ def main() -> int:
     sys.path.insert(0, str(REPO_ROOT / "cards"))
     import rar_card
     cards = stable_output(API_DIR / "cards.json", rar_card.catalog_from_registry(registry, f"{OWNER}/{REPO}"))
+    find = stable_output(API_DIR / "find.json", build_find(registry))
     business_doc = stable_output(AUDIENCE_DIR / "business.json", business_doc)
     consumer_doc = stable_output(AUDIENCE_DIR / "consumer.json", consumer_doc)
     audience_map = stable_output(AUDIENCE_DIR / "map.json", audience_map)
@@ -791,6 +795,15 @@ def main() -> int:
                     "read. Built by build_front_page.py, not by this script."
                 ),
             },
+            "find": {
+                "url": f"{RAW_BASE}/api/v1/find.json",
+                "description": (
+                    "What somebody can ask for in their own words, and what answers: one row "
+                    "per agent and stack with the words people use for it, and with "
+                    "elsewhere, made_up, built_in and stuck where they apply. already[] is what any AI "
+                    "does by itself; not_yet[] is what people asked for and RAR doesn't have yet."
+                ),
+            },
             "taxonomy": {
                 "url": f"{RAW_BASE}/api/v1/taxonomy.json",
                 "description": "Categories, publishers, quality tiers and tags with counts.",
@@ -869,6 +882,7 @@ def main() -> int:
         (API_DIR / "match.json", match),
         (API_DIR / "marketplaces.json", marketplaces),
         (API_DIR / "cards.json", cards),
+        (API_DIR / "find.json", find),
         (AUDIENCE_DIR / "business.json", business_doc),
         (AUDIENCE_DIR / "consumer.json", consumer_doc),
         (AUDIENCE_DIR / "map.json", audience_map),

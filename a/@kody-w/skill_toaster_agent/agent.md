@@ -2,6 +2,8 @@
 
 Turns an aggregated third-party entry into a real, deterministic RAPP agent: licensed recipes are carried verbatim with attribution (prompt, prerequisites, steps, expected output), metadata-only entries get a method for their shape, and a model pass through the local Brainstem can enrich either into a cached, digest-keyed refinement the build consumes.
 
+Needs to run it from inside a copy of the whole RAR project, or it only shows an example.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent, @kody-w/rappter_engine_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/skill_toaster_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/skill_toaster_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/skill_toaster_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/skill_toaster_agent/agent.md

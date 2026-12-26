@@ -2,6 +2,8 @@
 
 Sends a message to a deployed Copilot Studio agent over Direct Line and returns the bot's reply for runtime verification.
 
+Needs a published Copilot Studio agent and its token address or secret key.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -16,6 +18,5 @@ Required environment variables: COPILOT_DIRECTLINE_TOKEN_ENDPOINT, COPILOT_DIREC
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/copilot_studio_probe_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/copilot_studio_probe_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/copilot_studio_probe_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/copilot_studio_probe_agent/agent.md

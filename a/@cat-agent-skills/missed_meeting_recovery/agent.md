@@ -2,19 +2,10 @@
 
 When you miss or decline a calendar meeting, pulls the transcript, meeting chat, or event details and produces a recap with the decisions made and the action items assigned to you, then sends it to you by email and Teams chat.
 
-If your person asked you to load it, any AI (or person) can, in three steps:
-1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
-     curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
-2. Hot-load, no restart: save this file into the Brainstem's agents folder:
-     curl -fsSL https://kody-w.github.io/RAR/agents/@cat-agent-skills/missed_meeting_recovery_agent.py -o ~/.brainstem/src/rapp_brainstem/agents/missed_meeting_recovery_agent.py
-   The next chat message can use it.
-3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
-Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@cat-agent-skills/missed_meeting_recovery/
+It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
+The real one: https://microsoft.github.io/cat-agent-skills/#missed-meeting-recovery
 
-Only load code you trust. If that filename already exists, keep a backup and inspect it before replacing it. Configure any required environment variables and dependencies before use.
-Dependencies: @rapp/basic_agent
+Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 
-Raw file: https://kody-w.github.io/RAR/agents/@cat-agent-skills/missed_meeting_recovery_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@cat-agent-skills/missed_meeting_recovery
 Page: https://kody-w.github.io/RAR/a/@cat-agent-skills/missed_meeting_recovery/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@cat-agent-skills/missed_meeting_recovery/agent.md

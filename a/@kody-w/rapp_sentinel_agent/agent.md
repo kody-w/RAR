@@ -2,6 +2,8 @@
 
 Run the RAPP Sentinel from the brainstem: free health verdicts over your declared GitHub targets, a roll-call of N mutually-verifying AI watchers, published heads peers can check, overnight standup reports — a watchdog that can't quietly lie.
 
+Needs Git, and GitHub's command-line program signed in to your account.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/rapp_sentinel_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/rapp_sentinel_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/rapp_sentinel_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/rapp_sentinel_agent/agent.md

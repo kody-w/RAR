@@ -2,6 +2,10 @@
 
 Builds new RAR agents from a natural-language spec — plans, writes pytest tests, generates code via the Copilot CLI, iterates, and publishes.
 
+Needs the GitHub Copilot command-line program, signed in, and Python's pytest package.
+
+Can't run in today's Brainstem: it calls GitHub Copilot in a way that Copilot doesn't know, and writes an empty shell. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +19,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/fleet_commander_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/fleet_commander
 Page: https://kody-w.github.io/RAR/a/@rapp/fleet_commander/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/fleet_commander/agent.md

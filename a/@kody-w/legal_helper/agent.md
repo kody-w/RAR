@@ -18,6 +18,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/legal_helper_agent.py.stub
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/legal_helper
 Page: https://kody-w.github.io/RAR/a/@kody-w/legal_helper/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/legal_helper/agent.md

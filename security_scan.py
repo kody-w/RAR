@@ -44,7 +44,8 @@ fails = []
 capabilities = {}
 scanned = 0
 
-for f in sorted(Path("agents").rglob("*.py")):
+# What "Get it" puts into a Brainstem: every agent, and from the stacks what goes in with them.
+for f in sorted([*Path("agents").rglob("*.py"), *(p for p in Path("stacks").rglob("*.py") if re.search(r"_(agent|sense|page|organ)\.py$", p.name))]):
     scanned += 1
     src = f.read_text(encoding="utf-8", errors="replace")
 

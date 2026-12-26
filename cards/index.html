@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-O0D09y89o2wn5RFK/q/kDl1CCxTGMMkBpi1e3DMrcME='; style-src 'sha256-D2bbX/hLYQEWhaZyjcujnA5AjF9hUakGleT1Mbpri+M='; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vXeOyJE/CrzdY+XU2skpt1og3YGpTbV+E0q2nwfLWtc='; style-src 'sha256-D2bbX/hLYQEWhaZyjcujnA5AjF9hUakGleT1Mbpri+M='; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>RAR card</title>
 <!-- The RAR card page (cards/CARDS.md). A card's QR code opens it:
@@ -443,8 +443,8 @@ var RarCard = (function () {
   // card never loads it) this only normalizes; with it, unknown words are refused. Nothing is guessed.
   function readChant(text) {
     var w = (Array.isArray(text) ? text.join(" ") : String(text)).toUpperCase().split(/[\s,.\-]+/).filter(Boolean);
-    if (w.length !== 7) throw new Error("a chant is exactly seven words, not " + w.length);
-    if (INDEX) { var bad = w.filter(function (x) { return !(x in INDEX); }); if (bad.length) throw new Error("not chant words: " + bad.join(", ")); }
+    if (w.length !== 7) throw new Error("a card answers to exactly seven words, not " + w.length);
+    if (INDEX) { var bad = w.filter(function (x) { return !(x in INDEX); }); if (bad.length) throw new Error("not words that cards use: " + bad.join(", ")); }
     return w;
   }
   function chantOf(seed) {
@@ -574,7 +574,7 @@ var RarCard = (function () {
       throw e instanceof RangeError ? new Error("not enough memory on this device to check") : e;
     }).then(function (key) { return subtle().importKey("raw", key, "AES-GCM", false, ["decrypt"]); }).then(function (k) {
       return subtle().decrypt({ name: "AES-GCM", iv: lock.slice(16, 28), additionalData: utf8("rar/2 lock") }, k, lock.slice(28));
-    }).then(function (raw) { return new Uint8Array(raw); }, function () { throw new Error("this chant doesn't open this card"); });
+    }).then(function (raw) { return new Uint8Array(raw); }, function () { throw new Error("these seven words don't open this card"); });
   }
 
   // ── rapp-html/1 helpers, for exporting a card as an offline cartridge (CARDS.md §7) ───────────────────
@@ -2532,7 +2532,7 @@ if (typeof module !== "undefined") module.exports = RarCard;
   function practiceBlock(intro) {
     return "<div class='card'><h2>Prove it</h2><p class='note'>" + esc(intro) + "</p>" +
       "<input id='said' autocomplete='off' autocorrect='off' autocapitalize='characters' spellcheck='false' " +
-      "placeholder='the seven words' aria-label='Say the chant'>" +
+      "placeholder='the seven words' aria-label='The seven words'>" +
       "<button id='check'>Check</button><p class='result' id='result' aria-live='polite'></p></div>";
   }
   function wire(words, prove) {
@@ -2561,7 +2561,7 @@ if (typeof module !== "undefined") module.exports = RarCard;
       setTimeout(function () {   // let the message paint before the work starts
         prove(said, function (f) { result.textContent = "All seven right. Proving it on this phone… " + Math.round(f * 100) + "%"; }).then(function (msg) {
           result.className = "result good"; result.textContent = "✓ " + msg;
-          say("Confirmed. Your chant works."); if (navigator.vibrate) navigator.vibrate([60, 60, 120]);
+          say("Confirmed. Your words work."); if (navigator.vibrate) navigator.vibrate([60, 60, 120]);
         }, function (e) { result.className = "result bad"; result.textContent = "✗ " + (e && e.message || e); })
           .then(function () { $("check").disabled = false; });
       }, 50);
@@ -2575,11 +2575,11 @@ if (typeof module !== "undefined") module.exports = RarCard;
     show("<div class='card sealed'><div class='kind'>Sealed card</div><h1>" + esc(c.title || "Your card") + "</h1>" +
       "<div class='by'>In no catalog. Nothing on this page leaves your phone.</div>" + chantBlock(c.chant) +
       "<p class='note'>Anyone holding this card's code can open what it locks. Keep the card like a key.</p></div>" +
-      practiceBlock("Say or type the chant back. Get it right and this phone unlocks the card's key to prove it works. It takes a few seconds.") +
+      practiceBlock("Say or type the seven words back. Get them right and this phone unlocks the card's key to prove it works. It takes a few seconds.") +
       "<details><summary>How the proof works</summary><p>The words unlock the card's key with scrypt (N=2^17, r=8, p=1) and " +
-      "AES-256-GCM, here on this phone. If it opens, the chant is right; nothing is sent anywhere.</p></details>");
+      "AES-256-GCM, here on this phone. If it opens, the words are right; nothing is sent anywhere.</p></details>");
     wire(c.chant, function (said, progress) {
-      return R.unlock(c.lock, said, progress).then(function () { return "This chant opens " + (c.title || "this card") + "."; });
+      return R.unlock(c.lock, said, progress).then(function () { return "These words open " + (c.title || "this card") + "."; });
     });
   }
 
@@ -2603,16 +2603,19 @@ if (typeof module !== "undefined") module.exports = RarCard;
     if (!held) history.replaceState(null, "", "#" + link.split("#")[1]);
     document.title = c.title + " · RAR card";
     var n = Object.keys(c.files || {}).length;
-    show("<div class='faces' id='faceChoice'></div><div id='face'></div>" +
-      "<div class='card'><div class='kind'>" + esc(c.kind) + (c.version ? " · v" + esc(c.version) : "") + (team ? " · " + esc(team) : "") + "</div>" +
-      "<h1>" + esc(c.title) + "</h1><div class='by'>by " + esc(c.by) + "</div><p>" + esc(c.what) + "</p>" + chantBlock(words) +
+    var about = "<div class='kind'>" + esc(c.kind) + (c.version ? " · v" + esc(c.version) : "") + (team ? " · " + esc(team) : "") + "</div>" +
+      "<h1>" + esc(c.title) + "</h1><div class='by'>by " + esc(c.by) + "</div><p>" + esc(c.what) + "</p>";
+    var here = !team && !held && c.verified;   // somebody sent it, and RAR has it: what it does and one button come first
+    show((here ? "<div class='card'>" + about + "<button id='get'>Get it</button><p class='note' id='got' aria-live='polite' hidden></p></div>" : "") +
+      "<div class='faces' id='faceChoice'></div><div id='face'></div>" +
+      "<div class='card'>" + (here ? "<h2>Its seven words</h2>" : about) + chantBlock(words) +
       (c.verified ? "" : "<p class='warn'>Not verified" + (c.status === "retired" ? " (retired)" : "") + ", so it can't be summoned.</p>") + "</div>" +
-      practiceBlock("Say or type the chant back. Get it right and this phone downloads " + (n === 1 ? "the card's file" : "all " + n + " of its files") +
+      practiceBlock("Say or type the seven words back. Get them right and this device downloads " + (n === 1 ? "the card's file" : "all " + n + " of its files") +
         " and checks each fingerprint against the catalog.") +
       "<div id='action'></div><div id='keep'></div>" +
       "<details><summary>Details</summary><p><code>" + esc(c.name) + "</code></p><p>" + n + " file" + (n === 1 ? "" : "s") + ", each pinned by SHA-256.</p>" +
       "<p>Card link: <code>" + esc(link) + "</code></p>" +
-      ((c.seed_aliases || []).length ? "<p>Older chants for this card still work: " + c.seed_aliases.map(function (a) { return esc(R.chantOf(a).join(" ")); }).join("; ") + ".</p>" : "") +
+      ((c.seed_aliases || []).length ? "<p>Older words for this card still work: " + c.seed_aliases.map(function (a) { return esc(R.chantOf(a).join(" ")); }).join("; ") + ".</p>" : "") +
       "</details>");
     wire(words, function (said) {
       return R.provePublic(c, said, function (path) {
@@ -2620,15 +2623,33 @@ if (typeof module !== "undefined") module.exports = RarCard;
         return fetch(base + path.split("/").map(encodeURIComponent).join("/"), { cache: "no-cache", credentials: "omit" })
           .then(function (r) { if (!r.ok) throw new Error(path); return r.arrayBuffer(); });
       }).then(function (r) {
-        if (!r.ok) throw new Error(/fingerprint/.test(r.why) ? "The chant is right, but " + r.why + ". Don't summon it." : r.why);
-        return "This chant is " + c.title + ", and " + (r.files === 1 ? "its file matches" : "all " + r.files + " files match") + " the catalog's fingerprint" + (r.files === 1 ? "." : "s.");
+        if (!r.ok) throw new Error(/fingerprint/.test(r.why) ? "The words are right, but " + r.why + ". Don't summon it." : r.why);
+        return "These are the words of " + c.title + ", and " + (r.files === 1 ? "its file matches" : "all " + r.files + " files match") + " the catalog's fingerprint" + (r.files === 1 ? "." : "s.");
       });
     });
     var face = faces(c, team, held && held.faces, startFace);
+    if (here) getIt(c);
     summon(c, team);
     keep(c, team, held, face);
   }
 
+
+  // The same words as on RAR's front page. A skill is added on a computer, so a phone sends this card there.
+  function getIt(c) {
+    var b = $("get"), got = $("got"), phone = matchMedia("(hover: none) and (pointer: coarse)").matches;
+    var easy = "Follow https://" + "kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md and give me " + c.name + ". Test it for me.";
+    function tell(lead, words) { got.hidden = false; got.textContent = lead; if (words) { got.appendChild(document.createElement("br")); got.appendChild(document.createElement("code")).textContent = words; } }
+    function copy(text, done) {
+      return Promise.resolve().then(function () { return navigator.clipboard.writeText(text); })
+        .then(function () { tell(done, text); }, function () { tell("Your browser did not let me copy. Copy these words yourself:", text); });
+    }
+    if (phone) b.textContent = "Send this to my computer";
+    b.onclick = function () {
+      if (!phone) return copy(easy, "Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds " + c.title + " and tries it out.");
+      if (!navigator.share) return copy(location.href, "Link copied. Open it on your computer.");
+      navigator.share({ title: c.title, url: location.href }).catch(function (e) { if (e.name !== "AbortError") tell("Open this address on your computer:", location.href); });
+    };
+  }
 
   // ── Faces (CARDS.md §8) ─────────────────────────────────────────────────────────────────────────────────
   // A face is art and words an artist puts on a card. This page draws the card's real title, the QR (made here,
@@ -2744,15 +2765,15 @@ if (typeof module !== "undefined") module.exports = RarCard;
       act.innerHTML = "<a class='btn' id='go'>Summon into my Brainstem</a>";
       $("go").href = side + "/" + path + (k ? "?k=" + encodeURIComponent(k) : "");
     } else {
-      act.innerHTML = "<button disabled>Summon</button><p class='note'>To summon, pair this phone with your Brainstem once: " +
+      act.innerHTML = "<details><summary>Put it into your Brainstem from this phone</summary><p class='note'>Pair this phone with your Brainstem once: " +
         "scan the pairing code it shows at <b>/pair</b>, or paste the pairing link.</p>" +
-        "<input id='pairlink' class='plain' placeholder='pairing link'><button id='pair' class='quiet'>Pair</button>";
+        "<input id='pairlink' class='plain' placeholder='pairing link'><button id='pair' class='quiet'>Pair</button></details>";
       $("pair").onclick = function () { if (savePair($("pairlink").value.trim())) location.reload(); };
     }
   }
 
   function askForChant(msg) {
-    show("<div class='card'><h1>Say a chant</h1><p class='note'>" + esc(msg || "Type a card's seven words, or tap the microphone on your keyboard and say them.") + "</p>" +
+    show("<div class='card'><h1>Say a card's seven words</h1><p class='note'>" + esc(msg || "Type them, or tap the microphone on your keyboard and say them.") + "</p>" +
       "<input id='ask' autocomplete='off' autocorrect='off' autocapitalize='characters' spellcheck='false' placeholder='the seven words'>" +
       "<button id='go'>Find the card</button></div>");
     function go() { location.hash = "p/" + $("ask").value.trim().replace(/[\s,.]+/g, "-"); location.reload(); }
@@ -2795,7 +2816,7 @@ if (typeof module !== "undefined") module.exports = RarCard;
       catch (e) { askForChant(e.message + "."); return; }
       c = bySeed(cat, link.seed); startFace = link.face;
     }
-    if (!c) { askForChant("No card in " + (team || "RAR") + " has that chant. Check the words and try again."); return; }
+    if (!c) { askForChant("No card in " + (team || "RAR") + " has those seven words. Check them and try again."); return; }
     publicCard(c, team, null, startFace);
   }).catch(function (e) {
     fail(team ? "Can't open " + team + "'s catalog" : "Couldn't reach RAR",

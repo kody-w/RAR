@@ -2,6 +2,10 @@
 
 Converts a moment (commit, message, idea) into a publishable Drop through seven inlined LLM personas, calling Azure OpenAI.
 
+Needs a paid OpenAI or Azure key, and a Brainstem that can load it, as the standard one cannot.
+
+Can't run in today's Brainstem: it refuses the file. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -16,6 +20,5 @@ Required environment variables: AZURE_OPENAI_ENDPOINT, AZURE_OPENAI_API_KEY, AZU
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rarbookworld/momentfactory_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rarbookworld/momentfactory
 Page: https://kody-w.github.io/RAR/a/@rarbookworld/momentfactory/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rarbookworld/momentfactory/agent.md

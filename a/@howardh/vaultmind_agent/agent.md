@@ -2,6 +2,8 @@
 
 Manages an Obsidian vault through 28 actions — 30-60-90 plans, OKRs, Kanban boards, dashboards, briefs, wiki ingestion, and health checks.
 
+Needs the free Obsidian notes app, and your notes folder set in the Brainstem's settings file.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -16,6 +18,5 @@ Required environment variables: OBSIDIAN_VAULT
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@howardh/vaultmind_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@howardh/vaultmind_agent
 Page: https://kody-w.github.io/RAR/a/@howardh/vaultmind_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@howardh/vaultmind_agent/agent.md

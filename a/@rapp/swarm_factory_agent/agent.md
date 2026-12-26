@@ -2,6 +2,8 @@
 
 Generates, builds, installs, and uninstalls RAPP swarms — converging local agents into single shareable .py files via the RAPP Store catalog.
 
+Needs to have your AI write the team first; its ready-made teams are gone, and packing your own doesn't work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/swarm_factory_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/swarm_factory_agent
 Page: https://kody-w.github.io/RAR/a/@rapp/swarm_factory_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/swarm_factory_agent/agent.md

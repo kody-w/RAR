@@ -2,6 +2,8 @@
 
 Analyzes contract documents in Azure File Storage with Azure OpenAI — clause extraction, risk flagging, and comparison.
 
+Needs an Azure account with OpenAI, contracts in its file storage, and Azure's Python add-ons.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -16,6 +18,5 @@ Required environment variables: AZURE_FILES_SHARE_NAME, AZURE_OPENAI_API_VERSION
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@discreetRappers/sharepoint_contract_analysis_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@discreetRappers/sharepoint_contract_analysis_agent
 Page: https://kody-w.github.io/RAR/a/@discreetRappers/sharepoint_contract_analysis_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@discreetRappers/sharepoint_contract_analysis_agent/agent.md

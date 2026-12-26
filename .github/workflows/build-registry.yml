@@ -25,6 +25,8 @@ on:
       - 'build_registry.py'
       - 'scripts/static_api.py'
       - 'scripts/build_static_api.py'
+      - 'scripts/build_find.py'
+      - 'state/asks.json'
       - 'scripts/build_front_page.py'
       - 'scripts/build_plugins.py'
       - 'scripts/plugin_server.py'
@@ -215,7 +217,7 @@ jobs:
                   state/published_skill_paths.json \
                   state/agent_commit_dates.json \
                   manifest.json api/v1/catalog.json api/v1/taxonomy.json \
-                  api/v1/match.json api/v1/marketplaces.json api/v1/cards.json \
+                  api/v1/match.json api/v1/marketplaces.json api/v1/cards.json api/v1/find.json \
                   api/v1/faces.json api/v1/faces \
                   api/v1/skills.json \
                   api/v1/status.json api/v1/badge.json \

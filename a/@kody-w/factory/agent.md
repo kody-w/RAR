@@ -2,6 +2,8 @@
 
 Turns any caller-selected group of local RAPP agent.py files into one provisioned, functionally parity-tested Copilot Studio Draft.
 
+Needs a Copilot Studio account, a Mac with Edge, pac, Copilot CLI and the Parity Deploy agent.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent, @kody-w/copilot_studio_parity_deploy
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/factory_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/factory
 Page: https://kody-w.github.io/RAR/a/@kody-w/factory/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/factory/agent.md

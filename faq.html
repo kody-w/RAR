@@ -240,7 +240,7 @@ header p{color:var(--dim);font-size:15px}
     <div class="answer">
       <p>Yes. Three levels of offline:</p>
       <p><strong>1. Seed resolution</strong> — always works offline. It's pure math. Type a seed number, see a card. No network ever.</p>
-      <p><strong>2. Cached store</strong> — tap "Cache" once while you have signal. The entire registry and card database is stored in localStorage. Now you can browse all 133 agents in the woods with no signal.</p>
+      <p><strong>2. Cached store</strong> — tap "Cache" once while you have signal. The entire registry and card database is stored in localStorage. Now you can browse every agent in the woods with no signal.</p>
       <p><strong>3. Git clone</strong> — <code>git clone</code> the repo and open <code>index.html</code> from your filesystem. Everything works from <code>file://</code>. No server. No internet. You have the entire registry.</p>
     </div>
   </details>
@@ -255,7 +255,7 @@ header p{color:var(--dim);font-size:15px}
       <p><strong>2. SDK</strong> — <code>python rapp_sdk.py submit my_agent.py</code></p>
       <p><strong>3. Federation</strong> — from your own RAR clone: <code>python scripts/federate.py submit @yourname/my_agent</code></p>
       <p><strong>4. Pull Request</strong> — fork, add your file to <code>agents/@yourname/</code>, run <code>python build_registry.py</code>, open PR.</p>
-      <p>All paths land in <code>staging/</code> for review. Nothing enters the registry without admin approval.</p>
+      <p>All paths land in <code>staging/</code> for review. What somebody sends in enters the registry only after an admin approved it. Entries that say “lives elsewhere” are different: a robot lists them from two public libraries, and they only show the way.</p>
     </div>
   </details>
 </div>
@@ -274,7 +274,7 @@ header p{color:var(--dim);font-size:15px}
   <details>
     <summary>Why does submission go through staging?</summary>
     <div class="answer">
-      <p>Because trust must be earned. npm auto-publishes and the result is malware in the supply chain. RAPP auto-validates but <strong>never auto-publishes</strong>.</p>
+      <p>Because trust must be earned. npm auto-publishes and the result is malware in the supply chain. RAPP checks by itself, but what somebody sends in is <strong>never published by itself</strong>.</p>
       <p>Submissions land in <code>staging/</code>. An admin reviews the code, checks the security scan results, and adds the <code>approved</code> label. Only then does the agent enter <code>agents/</code>, get its card forged, and join the registry.</p>
       <p>This is the curation model. RAPP is public but not unmoderated. The forge and the stamp come from RAPP.</p>
     </div>
@@ -286,7 +286,7 @@ header p{color:var(--dim);font-size:15px}
     <summary>How is code kept safe?</summary>
     <div class="answer">
       <p><strong>Five layers:</strong></p>
-      <p>1. <strong>Static security scanner</strong> — rejects <code>eval()</code>, <code>exec()</code>, <code>subprocess</code>, <code>os.system()</code>, <code>__import__()</code>, hardcoded secrets. Runs in CI and nightly.</p>
+      <p>1. <strong>Static security scanner</strong> — RAR refuses a file that calls <code>os.system()</code>, opens the computer's own password or settings files (<code>/etc</code>, <code>/proc</code>, <code>.env</code>, <code>.ssh</code>, <code>passwd</code>), or has a password or key written into it. It allows <code>eval()</code>, <code>exec()</code> and starting other programs. So read a file before you take it.</p>
       <p>2. <strong>AST parsing, never execution</strong> — the registry builder reads manifests via Python's AST module. Your code is never run during registration.</p>
       <p>3. <strong>SHA256 integrity hashes</strong> — every agent in the registry has a hash. Verified nightly. Silent changes are rejected.</p>
       <p>4. <strong>Version immutability</strong> — you can't change an agent's content without bumping the version. The build rejects hash mismatches.</p>
@@ -445,9 +445,8 @@ header p{color:var(--dim);font-size:15px}
   <details>
     <summary>What's a rapp egg?</summary>
     <div class="answer">
-      <p>An egg is an entire Brainstem environment compressed to seeds. Each agent is a 64-bit integer. 20 agents = 217 characters. Fits in a QR code.</p>
-      <p><code>python rapp_sdk.py egg forge @kody/deal_desk @borg/borg_agent</code> → compact string. Text it to someone. They run <code>egg hatch</code>. Their client resolves every seed, downloads the agents, reconstructs the environment. Done.</p>
-      <p>This is sneakernet AI trading. Two people in a room with no internet exchange entire AI environments by scanning a QR code. The egg carries seeds. Seeds carry cards. Cards carry agents. Agents carry intelligence.</p>
+      <p>Your whole Brainstem in one file, your own things included: its agents, its words and its memory. <a href="https://github.com/kody-w/RAR/tree/main/stacks/egg-hatch#readme">Egg hatch</a> makes one, and wakes it up again on another computer or inside another AI. Keep that file to yourself.</p>
+      <p>There is a small one too, a line of text that names some agents: <code>python rapp_sdk.py egg forge @kody-w/pdf_reader_agent @kody-w/github_agent_library_agent</code>. Send it to somebody. They run <code>egg hatch</code> on it and have the same agents. Only the agents: your settings, your words and your memory stay with you.</p>
     </div>
   </details>
 </div>

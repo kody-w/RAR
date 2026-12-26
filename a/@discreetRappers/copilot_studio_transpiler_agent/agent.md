@@ -2,6 +2,8 @@
 
 Transpiles RAPP Python agents to fully native Copilot Studio solutions without Azure Function dependency.
 
+Needs the free PyYAML add-on, and Microsoft Copilot Studio, to copy the drafts in by hand.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -16,6 +18,5 @@ Required environment variables: AZURE_TENANT_ID, COPILOT_STUDIO_CLIENT_ID, DATAV
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@discreetRappers/copilot_studio_transpiler_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@discreetRappers/copilot_studio_transpiler_agent
 Page: https://kody-w.github.io/RAR/a/@discreetRappers/copilot_studio_transpiler_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@discreetRappers/copilot_studio_transpiler_agent/agent.md

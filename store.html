@@ -187,7 +187,7 @@
   .agent-card.tier-official::before { background: linear-gradient(90deg, var(--accent), var(--purple)); }
   .agent-card.tier-verified { border-color: rgba(255,215,0,.2); }
 
-  .card-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 6px; gap: 8px; }
+  .card-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 6px; gap: 8px; flex-wrap: wrap; }
   .card-title { font-size: 1.05rem; font-weight: 600; }
   .card-ns { font-size: .78rem; color: var(--text-muted); font-family: 'SF Mono', Consolas, monospace; margin-bottom: 8px; }
   .card-desc {
@@ -1865,10 +1865,10 @@
   .cart-sidebar {
     position: fixed; top: 0; right: -440px; width: 420px; height: 100vh;
     background: var(--surface); border-left: 1px solid var(--border);
-    z-index: 60; transition: right .3s ease; display: flex; flex-direction: column;
+    z-index: 60; transition: right .3s ease, visibility .3s; visibility: hidden; display: flex; flex-direction: column;
     box-shadow: -4px 0 30px rgba(0,0,0,.4);
   }
-  .cart-sidebar.open { right: 0; }
+  .cart-sidebar.open { right: 0; visibility: visible; }
   .cart-header {
     padding: 20px 24px; border-bottom: 1px solid var(--border);
     display: flex; align-items: center; justify-content: space-between;
@@ -1934,7 +1934,9 @@
     .container { padding: 16px; }
     .hero { padding: 32px 16px 24px; }
     .hero h1 { font-size: 1.7rem; }
-    .agents-grid { grid-template-columns: 1fr; }
+    .agents-grid { grid-template-columns: minmax(0, 1fr); }  /* plain 1fr grows with its longest word, wider than the phone */
+    .agent-card, .agent-card * { min-width: 0; }
+    .agent-card { overflow: hidden; }
     .toolbar { flex-direction: column; }
     .filter-pills { overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; }
     .cart-sidebar { width: 100%; right: -100%; }
@@ -2457,26 +2459,13 @@
 <link rel="stylesheet" href="nav.css">
 <script src="nav.js" defer></script>
 </head>
-<body>
+<body class="rar-store">
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Browse</a><a href="distros.html">Distros</a><a href="skills.html">Skills</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="front.html">Front page</a><a href="store.html">Advanced</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="discover.html">For work</a><a href="store.html">Full store</a><a href="submit.html">Add yours</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
-<details class="rar-more"><summary>More</summary><div class="rar-more-content">
-  <a href="metrics.html">Metrics</a>
-  <a href="rappterpedia/">Wiki</a>
-  <button class="nav-btn" onclick="startTour()">Tour</button>
-  <button class="nav-btn" onclick="switchTab('leaderboard')">Leaderboard</button>
-  <button class="nav-btn" onclick="switchTab('cards')">Cards</button>
-  <button class="nav-btn" onclick="switchTab('packs')">Packs</button>
-  <button class="nav-btn" onclick="switchTab('stream')">Stream</button>
-  <button class="nav-btn" onclick="switchTab('swarms')">Swarms</button>
-  <button class="nav-btn" onclick="switchTab('ecosystem')">Ecosystem</button>
-  <button class="nav-btn" onclick="switchTab('market')">Market</button>
-  <button class="nav-btn" onclick="switchTab('workbench')">Workbench</button>
-  <button class="nav-btn" onclick="switchTab('submit')">Submit</button>
-</div></details>
+<details class="rar-more"><summary>More</summary><div class="rar-more-content"></div></details>
 </nav>
 
 <header class="rar-page-header">
@@ -2558,6 +2547,7 @@
     <div style="margin-top:16px" id="agents-container">
       <div class="loading"><div class="spinner"></div><br>Loading registry...</div>
     </div>
+  <p style="margin:32px 0 0;color:var(--text-dim);font-size:.84rem">Also: <a href="front.html">Ranking</a> &middot; <a href="metrics.html">Metrics</a> &middot; <a href="skills.html">Skills for other AIs</a> &middot; <a href="rappterpedia/index.html">Rappterpedia</a> &middot; <a href="#" onclick="startTour(); return false">Take the tour</a></p>
   </div>
 
   <!-- Leaderboard -->
@@ -3254,8 +3244,10 @@ let showGated = (() => {
 })();
 let ghUser = null;
 // Shared auth with RAPPterBook — check rb_access_token first, then gh_token
-let ghToken = localStorage.getItem('rb_access_token') || localStorage.getItem('gh_token');
-let cart = new Set(JSON.parse(localStorage.getItem('rar_cart') || '[]'));
+let ghToken = (() => { try { return localStorage.getItem('rb_access_token') || localStorage.getItem('gh_token'); } catch (e) { return null; } })();
+// Names also come from links, and end up in a line for the terminal. So only a name counts as a name.
+const NAME = /^(@[\w-]+\/)?[\w.-]+$/;
+let cart = (() => { try { return new Set(JSON.parse(localStorage.getItem('rar_cart') || '[]').filter(n => typeof n === 'string' && NAME.test(n))); } catch (e) { return new Set(); } })();
 
 // ═══════════════════════════════════════════════════════
 // Local-First: IndexedDB for local agents
@@ -4387,7 +4379,7 @@ function agentCard(a) {
           ${isStub ? `<span class="add-cart-btn" title="${esc(lockedTitle)}" style="font-size:.7rem;padding:2px 6px;cursor:help;opacity:.7;display:inline-flex;align-items:center;gap:4px">${svgIcon('lock','#bc8cff',11)}gated</span>` : ''}
           ${!isLocal && a._file && !isStub ? `<button class="add-cart-btn" onclick="event.stopPropagation();downloadAgentPy('${esc(a.name)}')" title="Download agent.py" style="font-size:.7rem;padding:2px 6px">&#11015; .py</button>` : ''}
           ${true ? `${IS_INSTANCE && a._source === 'local' ? `<button class="add-cart-btn" onclick="event.stopPropagation();submitToUpstream('${esc(a.name)}')" title="Submit to main RAPP registry" style="font-size:.7rem;padding:2px 6px">&#8593; RAPP</button>` : ''}
-          <button class="add-cart-btn ${cart.has(a.name)?'in-cart':''}" onclick="event.stopPropagation();toggleCartItem('${esc(a.name)}')">${cart.has(a.name)?'&#10003;':'+'}</button>
+          ${a.source && a.source.aggregated ? `<a class="add-cart-btn" style="text-decoration:none;font-size:.7rem;padding:2px 6px" href="a/${esc(a.name)}/" onclick="event.stopPropagation()">lives elsewhere</a>` : `<button class="add-cart-btn ${cart.has(a.name)?'in-cart':''}" onclick="event.stopPropagation();toggleCartItem('${esc(a.name)}')">${cart.has(a.name)?'&#10003;':'+'}</button>`}
           ${s > 0 ? `<div class="vote-chip ${voted ? 'voted' : ''}" onclick="event.stopPropagation();quickVote('${esc(a.name)}')">&#9650; ${s}</div>` : ''}
           ${ghUp(a) > 0 || ghComments(a) > 0 || ghDownloads(a) > 0 ? `<a class="vote-chip" href="${esc(ghDiscussionUrl(a))}" target="_blank" rel="noopener" onclick="event.stopPropagation()" title="GitHub Discussion — upvote with a reaction, comment to discuss; ⬇ = unique installers" style="text-decoration:none">${GH_THUMB_SVG} ${ghUp(a)}${ghDownloads(a) > 0 ? ` &middot; &#8595; ${ghDownloads(a)}` : ''}${ghComments(a) > 0 ? ` &middot; ${GH_COMMENT_SVG} ${ghComments(a)}` : ''}</a>` : ''}` : ''}
         </div>
@@ -6011,7 +6003,7 @@ function loadSharedCart() {
   const params = new URLSearchParams(window.location.search);
   const agents = params.get('agents');
   if (agents) {
-    const names = agents.split(',').map(a => decodeURIComponent(a)).filter(Boolean);
+    const names = agents.split(',').map(a => decodeURIComponent(a)).filter(n => NAME.test(n));
     window.history.replaceState({}, '', window.location.pathname);
     if (names.length === 1) {
       // Single agent — open directly in-app
@@ -6035,7 +6027,7 @@ function loadSharedCart() {
 // ═══════════════════════════════════════════════════════
 // Utils
 // ═══════════════════════════════════════════════════════
-function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = String(s); return d.innerHTML; }
+function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = String(s); return d.innerHTML.replace(/"/g, '&quot;'); }
 function copyEl(id) { navigator.clipboard.writeText(document.getElementById(id)?.value || document.getElementById(id)?.textContent?.trim()); showToast('Copied!', 'success'); }
 function shareAgent(name) {
   const url = new URL('a/' + name + '/', window.location.href).href;
@@ -6064,18 +6056,7 @@ document.addEventListener('keydown', e => {
 let allDecks = JSON.parse(localStorage.getItem('rar_decks') || '{}');
 // Migrate or initialize with starter decks
 if (!Object.keys(allDecks).length) {
-  const old = JSON.parse(localStorage.getItem('rar_deck') || '[]');
-  if (old.length) {
-    allDecks = { 'My Deck': old };
-  } else {
-    // Curated starter decks — stack decks from registry get merged in syncStackDecks()
-    allDecks = {
-      'Core Toolkit': ['@rapp/basic-agent', '@kody/rar_remote_agent', '@kody/agent_workbench', '@kody/github_agent_library', '@kody/manage_memory'],
-      'Sales Suite': ['@discreetRappers/sales_assistant', '@discreetRappers/demo_script_generator', '@discreetRappers/email_drafting', '@discreetRappers/dynamics_crud'],
-      'Builder Stack': ['@kody/agent_workbench', '@discreetRappers/agent_generator', '@discreetRappers/agent_transpiler', '@borg/cardsmith_agent', '@discreetRappers/rapp_pipeline'],
-      'Creative Studio': ['@borg/cardsmith_agent', '@discreetRappers/powerpoint_generator', '@discreetRappers/architecture_diagram', '@discreetRappers/demo_script_generator', '@discreetRappers/scripted_demo'],
-    };
-  }
+  allDecks = { 'My Deck': JSON.parse(localStorage.getItem('rar_deck') || '[]') };
   localStorage.setItem('rar_decks', JSON.stringify(allDecks));
 }
 let currentDeckName = localStorage.getItem('rar_current_deck') || Object.keys(allDecks)[0] || 'My Deck';
@@ -9072,8 +9053,7 @@ function formatBtcValue(pts) {
   return { btc: (pts / 1000).toFixed(3), usd: `${pts} pts`, raw: pts, rawBtc: pts / 1000 };
 }
 
-// Fetch on load
-fetchBtcPrice();
+// The price is asked for when somebody opens a pack or their collection. Looking at RAR asks nobody else for anything.
 
 // ── Play History & Card Wear ──
 // Cards wear based on the USER'S rating of the agent's work.
@@ -10658,7 +10638,7 @@ function switchCollView(mode, btn) {
 }
 
 async function renderCollection() {
-  await fetchBtcPrice();
+  if (document.getElementById('collection-grid')?.offsetParent) await fetchBtcPrice();   // only when somebody looks at it
   const cards = await getAllMinted();
   const countEl = document.getElementById('coll-count');
   const gridEl = document.getElementById('collection-grid');
@@ -13208,7 +13188,7 @@ const TOUR_STEPS = [
   {
     target: '.logo',
     title: 'Welcome to the RAPP Agent Repository',
-    text: 'The open registry for single-file AI agents. Every agent is one .py file you can download and run immediately. No setup, no dependencies — just drop it into your project.',
+    text: 'The open registry for single-file AI agents. Every agent is one .py file for your Brainstem. Some need a package or a key, and many live elsewhere: their card shows the way.',
     tab: 'browse'
   },
   {
@@ -13220,7 +13200,7 @@ const TOUR_STEPS = [
   {
     target: '#agents-container',
     title: 'Browse the Library',
-    text: 'Click any agent to see its full description, source code, and a one-click download. Each agent is a complete, self-contained .py file ready to deploy.',
+    text: 'Click any agent to see its full description, source code, and a one-click download. Not every one can run yet: its own page says so.',
     tab: 'browse'
   },
   {

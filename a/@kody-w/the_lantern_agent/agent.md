@@ -2,6 +2,8 @@
 
 Sets up Blender on this computer and makes a 10 second horror film with sound.
 
+Needs 6 GB of free disk space, and Windows, Linux or a Mac with an Apple chip.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/the_lantern_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/the_lantern_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/the_lantern_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/the_lantern_agent/agent.md

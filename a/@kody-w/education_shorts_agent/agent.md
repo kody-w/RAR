@@ -2,6 +2,8 @@
 
 Turns a topic into an animated 9:16 educational YouTube Short: linted script, HyperFrames composition, check, MP4 — every stage a file on a chained ledger.
 
+Needs Git, Node.js 22.19 or newer, and ffmpeg for the film.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/education_shorts_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/education_shorts_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/education_shorts_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/education_shorts_agent/agent.md

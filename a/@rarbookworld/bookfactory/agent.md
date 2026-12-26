@@ -2,6 +2,10 @@
 
 Writes, edits, gates, and publishes a chapter through five inlined LLM personas over Azure OpenAI, with structured verdicts that halt on hold.
 
+Needs an OpenAI or Azure OpenAI key.
+
+Can't run in today's Brainstem: it refuses the file. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -16,6 +20,5 @@ Required environment variables: AZURE_OPENAI_ENDPOINT, AZURE_OPENAI_API_KEY, AZU
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rarbookworld/bookfactory_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rarbookworld/bookfactory
 Page: https://kody-w.github.io/RAR/a/@rarbookworld/bookfactory/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rarbookworld/bookfactory/agent.md

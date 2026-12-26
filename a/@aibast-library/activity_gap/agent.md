@@ -2,19 +2,10 @@
 
 Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact.
 
-If your person asked you to load it, any AI (or person) can, in three steps:
-1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
-     curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
-2. Hot-load, no restart: save this file into the Brainstem's agents folder:
-     curl -fsSL https://kody-w.github.io/RAR/agents/@aibast-library/activity_gap_agent.py -o ~/.brainstem/src/rapp_brainstem/agents/activity_gap_agent.py
-   The next chat message can use it.
-3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
-Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@aibast-library/activity_gap/
+It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
+The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/activity_gap_agent.py
 
-Only load code you trust. If that filename already exists, keep a backup and inspect it before replacing it. Configure any required environment variables and dependencies before use.
-Dependencies: @rapp/basic_agent
+Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 
-Raw file: https://kody-w.github.io/RAR/agents/@aibast-library/activity_gap_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@aibast-library/activity_gap
 Page: https://kody-w.github.io/RAR/a/@aibast-library/activity_gap/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@aibast-library/activity_gap/agent.md

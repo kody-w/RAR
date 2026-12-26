@@ -522,7 +522,7 @@ window.__INLINED_CARD__ = null;
 window.__INLINED_PY__ = null;
 window.__INLINED_AT__ = null;
 
-function esc(s) { const d = document.createElement('div'); d.textContent = String(s ?? ''); return d.innerHTML; }
+function esc(s) { const d = document.createElement('div'); d.textContent = String(s ?? ''); return d.innerHTML.replace(/"/g, '&quot;'); }
 function shortSha(s) { return s ? String(s).slice(0, 8) : '—'; }
 
 function parseManaCost(cost) {

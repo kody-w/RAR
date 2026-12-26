@@ -91,7 +91,7 @@ def test_splice_replaces_block_when_end_marker_is_missing(reports):
 
 def test_signal_channels_agree_across_surfaces(reports, ratings):
     """The 7 channels are declared in three places — the collector, the report
-    card, and stats.html. They are a contract: if they drift, a reaction is
+    card, and docs/stats.html. They are a contract: if they drift, a reaction is
     counted under one name and displayed under another, and the number silently
     stops meaning what the label says."""
     collector = set(getattr(ratings, "SIGNAL_MAP", {}).values())
@@ -104,11 +104,11 @@ def test_signal_channels_agree_across_surfaces(reports, ratings):
         f"card-only={card - collector} collector-only={collector - card}"
     )
 
-    stats = REPO_ROOT / "stats.html"
+    stats = REPO_ROOT / "docs/stats.html"
     if stats.exists():
         html = stats.read_text(encoding="utf-8")
         missing = [c for c in collector if c not in html]
-        assert not missing, f"stats.html is missing channel(s): {missing}"
+        assert not missing, f"docs/stats.html is missing channel(s): {missing}"
 
 
 def test_every_signal_channel_maps_to_a_distinct_reaction(ratings):

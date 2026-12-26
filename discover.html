@@ -14,7 +14,7 @@
   :root {
     --ink:        #14161a;
     --ink-soft:   #545a63;
-    --ink-faint:  #878e99;
+    --ink-faint:  #6a717c;
     --line:       #e4e7ec;
     --line-soft:  #f0f2f5;
     --bg:         #ffffff;
@@ -127,6 +127,8 @@
     border: 1px solid var(--line); background: var(--bg-tint); color: var(--ink-soft);
     transition: all .16s var(--ease);
   }
+  .take a { color: var(--accent); font-weight: 600; }
+  .chip, .take a, details.tech > summary { min-height: 40px; display: inline-flex; align-items: center; }
   .chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
 
   /* ── results ──────────────────────────────────────────────────────── */
@@ -257,34 +259,20 @@
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Browse</a><a href="distros.html">Distros</a><a href="skills.html">Skills</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="front.html">Front page</a><a href="store.html">Advanced</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="discover.html">For work</a><a href="store.html">Full store</a><a href="submit.html">Add yours</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
-<details class="rar-more"><summary>More</summary><div class="rar-more-content">
-  <a href="metrics.html">Metrics</a>
-  <a href="submit.html">Submit</a>
-</div></details>
+<details class="rar-more"><summary>More</summary><div class="rar-more-content"></div></details>
 </nav>
 
-<header class="rar-page-header">
-  <div class="wrap header-row">
-    <div class="brand">
-      <div class="brand-mark">R</div>
-      <div>
-        Agent Registry
-        <small>Find the agent that fits your work</small>
-      </div>
-    </div>
-    <div class="conn"><span class="dot" id="dot"></span><span id="conn-label">connecting…</span></div>
-  </div>
-</header>
+<header class="rar-page-header"><div class="conn"><span class="dot" id="dot"></span><span id="conn-label">connecting…</span></div></header>
 
 <main class="wrap">
 
   <section class="hero">
     <h1>Describe what you need to get done.</h1>
     <p class="lede">
-      Tell us the problem in your own words. We will rank the agents that fit,
-      explain why each one matched, and show you exactly what it needs to run.
+      Tell us the problem in your own words. We will rank the agents that fit
+      and show you what each one needs to run.
     </p>
 
     <div class="ask">
@@ -316,6 +304,7 @@
   <div class="src" style="margin-top:9px" id="src"></div>
 </footer>
 
+<script src="scripts/find.js" defer></script>
 <script>
 /* ────────────────────────────────────────────────────────────────────────
    The whole experience is three static GETs against a CDN. There is no
@@ -339,6 +328,7 @@ const STOP = new Set(('a an the and or for to of in on with that this it is are 
   'about would could should so if then out up down over under before after new').split(' '));
 
 let CATALOG = null, INDEX = null, USE_CASES = [], SCORES = null;
+let FIND = null, BY_NAME = null;   // the same finder as the front page (scripts/find.js), kept to agents for work
 let ACTIVE_FACET = null;
 
 // Results shown to the user in one search. Kept modest deliberately: past
@@ -493,8 +483,19 @@ function groupByStack(hits) {
   return groups;
 }
 
+/* Asked in words, this page answers as the front page does: a fit is measured against the ask, never against the best of a
+   bad lot. Below "close" it says nothing. The old index still serves the browse buttons, and a page without the finder. */
+function found(query) {
+  const example = USE_CASES.find(u => u.label === query);   // the page's own examples bring their answers along
+  if (example) return example.matches.filter(m => BY_NAME.has(m.name)).map(m => ({ id: BY_NAME.get(m.name).id, score: 1, terms: [], sure: null }));   // picked for this example, not measured against it
+  const close = FIND.P.sure;
+  return RarFind.rank(FIND, query)
+    .filter(h => h.kind === 'does' && h.score >= close && BY_NAME.has(h.card.name))
+    .map(h => ({ id: BY_NAME.get(h.card.name).id, score: h.score, terms: [], sure: RarFind.fits(FIND, query, h) }));
+}
+
 function rank(query) {
-  const ranked = rawRank(query);
+  const ranked = FIND && query && !ACTIVE_FACET ? found(query) : rawRank(query);
   const picked = diversify(ranked, RESULT_SLOTS);
   return groupByStack(picked);
 }
@@ -502,8 +503,10 @@ function rank(query) {
 function card(group, best) {
   const hit = group.primary;
   const a = CATALOG.get(hit.id);
-  const pct = Math.max(12, Math.round((hit.score / best) * 100));
-  const strength = pct > 66 ? 'Strong fit' : pct > 33 ? 'Good fit' : 'Possible fit';
+  const asked = 'sure' in hit;
+  const pct = Math.max(12, Math.round((asked ? Math.min(1, hit.score) : hit.score / best) * 100));
+  const strength = asked ? (hit.sure ? 'Good fit' : 'Maybe') : ACTIVE_FACET ? 'In this process' : 'Maybe';
+  const row = FIND ? FIND.cards.find(c => c.card.name === a.name)?.card : null;
 
   const tags = (a.tags || []).slice(0, 5)
     .map(t => `<span class="tag">${esc(t)}</span>`).join('');
@@ -542,12 +545,13 @@ function card(group, best) {
     <div class="card-top">
       <div>
         <h3>${esc(a.display_name || a.name)}</h3>
-        <p>${esc(a.description)}</p>
+        <p>${esc(row?.say || a.description)}${row?.made_up && !row.say ? ' It shows the idea on made-up data.' : ''}${row?.stuck ? ` It can't run yet: ${esc(row.stuck)}.` : row?.needs ? ` You'll need ${esc(row.needs)}.` : ''}</p>
+        <p class="take"><a href="${row?.elsewhere ? esc(row.elsewhere.url) : `a/${esc(a.name)}/`}">${row?.elsewhere ? 'Lives in ' + esc(row.elsewhere.at) + ': see it' : row?.stuck ? 'Read about it' : 'Get it'}</a></p>
       </div>
-      <div class="fit">
+      ${hit.sure === null ? '' : `<div class="fit">
         <div class="fit-bar"><i style="width:${pct}%"></i></div>
         <div class="fit-label">${strength}</div>
-      </div>
+      </div>`}
     </div>
     <div class="tags">${tier}${env}${tags}</div>
     ${why}
@@ -569,14 +573,15 @@ function card(group, best) {
   </article>`;
 }
 
-function render(query) {
+async function render(query) {
   const out = $('results');
+  if (query && !ACTIVE_FACET) { if (!FIND) out.innerHTML = '<div class="empty" role="status">Looking\u2026</div>'; FIND = await finder(); }
   const groups = rank(query);
 
   if (!groups.length) {
-    out.innerHTML = `<div class="empty">
-      Nothing matched that description yet. Try naming the business process —
-      contracts, forecasting, onboarding, supplier risk, support tickets.
+    out.innerHTML = `<div class="empty" role="status">
+      RAR has nothing for work that surely does that. Your AI may be able to do it by itself: ask it first.
+      You can also <a href="index.html#ask=${encodeURIComponent(query)}">look in all of RAR</a>.
     </div>`;
     return;
   }
@@ -585,11 +590,12 @@ function render(query) {
   const totalCount = groups.reduce((n, g) => n + 1 + g.variants.length, 0);
   out.innerHTML = `
     <div class="results-head">
-      <h2>${groups.length} result${groups.length > 1 ? 's' : ''} matched${totalCount > groups.length ? ` (${totalCount} agents, grouped by family)` : ''}</h2>
+      <h2 tabindex="-1">${groups.length} result${groups.length > 1 ? 's' : ''} matched${totalCount > groups.length ? ` (${totalCount} agents, grouped by family)` : ''}</h2>
       <div class="meta">ranked in your browser · no query left this device</div>
     </div>
     ${groups.map(g => card(g, best)).join('')}`;
-  out.querySelector('.results-head').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  out.querySelector('h2').focus({ preventScroll: true });
+  out.querySelector('.results-head').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
 }
 
 function seedExamples() {
@@ -619,7 +625,8 @@ function seedFacets() {
       if (/^[a-z]+_to_[a-z]+$/.test(t)) freq.set(t, (freq.get(t) || 0) + 1);
     }
   }
-  const top = [...freq.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10);
+  // A button with one thing behind it is not a way to browse.
+  const top = [...freq.entries()].filter(([, n]) => n > 2).sort((a, b) => b[1] - a[1]).slice(0, 10);
   if (!top.length) return;
   box.innerHTML = '<span class="lbl">Browse by business process:</span>';
   for (const [tag, count] of top) {
@@ -637,8 +644,13 @@ function setFacet(tag) {
   document.querySelectorAll('.chip.facet').forEach(el => {
     el.classList.toggle('active', el.dataset.tag === ACTIVE_FACET);
   });
+  if (ACTIVE_FACET) $('q').value = '';   // browsing a process is not a second filter on an ask that was typed before
   render($('q').value.trim());
 }
+
+// The words for the finder come after the page's own two files. Without them the page still answers, from its own index.
+let finding = null;
+const finder = () => finding = finding || fetch('api/v1/find.json').then(r => r.ok ? r.json() : null).then(data => data && window.RarFind ? RarFind.load(data) : null).catch(() => null);
 
 async function boot() {
   const out = $('results');
@@ -647,7 +659,7 @@ async function boot() {
 
   try {
     const [catRes, matchRes, scoresRes] = await Promise.all([
-      fetch(ENDPOINTS.catalog), fetch(ENDPOINTS.match), fetch(ENDPOINTS.audienceMap)
+      fetch(ENDPOINTS.catalog), fetch(ENDPOINTS.match), fetch(ENDPOINTS.audienceMap).catch(() => ({ ok: false }))
     ]);
     if (!catRes.ok || !matchRes.ok) throw new Error('HTTP ' + catRes.status + '/' + matchRes.status);
 
@@ -656,6 +668,7 @@ async function boot() {
     CATALOG = new Map(cat.agents.map(a => [a.id, a]));
     INDEX = match.index;
     USE_CASES = match.use_cases || [];
+    BY_NAME = new Map(cat.agents.map(a => [a.name, a]));
     // The continuous business-language score is additive and optional — its
     // absence (older cache, endpoint unreachable) only turns off the small
     // ranking nudge, never breaks search.
@@ -671,6 +684,7 @@ async function boot() {
     out.innerHTML = '';
     seedExamples();
     seedFacets();
+    finder();
   } catch (err) {
     setConn('err', 'offline');
     out.innerHTML = `<div class="empty">

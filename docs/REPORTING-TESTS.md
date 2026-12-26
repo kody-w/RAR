@@ -37,7 +37,7 @@ daily run, forever.
 
 The rest pin the contracts that make a daily rewrite safe to leave unattended:
 splice is idempotent and preserves human text on both sides; the seven feedback
-channels agree across the collector, the card, and `stats.html`; no two channels
+channels agree across the collector, the card, and `docs/stats.html`; no two channels
 share a reaction; snapshots refuse to overwrite real data with zeroes; and an
 unknown download count renders as an em-dash rather than `0`.
 

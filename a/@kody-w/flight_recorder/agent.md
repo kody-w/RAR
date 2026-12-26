@@ -16,6 +16,5 @@ Required environment variables: FLIGHT_RECORDER_DIR
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/flight_recorder_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/flight_recorder
 Page: https://kody-w.github.io/RAR/a/@kody-w/flight_recorder/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/flight_recorder/agent.md

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-00LQVonMPkRzo5HOE+w/pjal0gVEd/gaDH1h18wrr9I=' https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js; style-src 'sha256-cIE3GBmrzDgI88GJsoyZ2MIvvEepx/8vrZ+CRaTZTsE='; connect-src 'self' https://rapp-auth.kwildfeuer.workers.dev https://0.peerjs.com wss://0.peerjs.com https://api.open-meteo.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-9mrXa92AJQSSoDeNCWQpwVAIKDNfNX369IfgENrBT8U=' https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js; style-src 'sha256-cIE3GBmrzDgI88GJsoyZ2MIvvEepx/8vrZ+CRaTZTsE='; connect-src 'self' https://rapp-auth.kwildfeuer.workers.dev https://0.peerjs.com wss://0.peerjs.com https://api.open-meteo.com; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>RAR card press</title>
 <!-- The RAR card press (cards/CARDS.md §9, §10). Anyone makes their own cards here; RAR's own stay official.
@@ -482,8 +482,8 @@ var RarCard = (function () {
   // card never loads it) this only normalizes; with it, unknown words are refused. Nothing is guessed.
   function readChant(text) {
     var w = (Array.isArray(text) ? text.join(" ") : String(text)).toUpperCase().split(/[\s,.\-]+/).filter(Boolean);
-    if (w.length !== 7) throw new Error("a chant is exactly seven words, not " + w.length);
-    if (INDEX) { var bad = w.filter(function (x) { return !(x in INDEX); }); if (bad.length) throw new Error("not chant words: " + bad.join(", ")); }
+    if (w.length !== 7) throw new Error("a card answers to exactly seven words, not " + w.length);
+    if (INDEX) { var bad = w.filter(function (x) { return !(x in INDEX); }); if (bad.length) throw new Error("not words that cards use: " + bad.join(", ")); }
     return w;
   }
   function chantOf(seed) {
@@ -613,7 +613,7 @@ var RarCard = (function () {
       throw e instanceof RangeError ? new Error("not enough memory on this device to check") : e;
     }).then(function (key) { return subtle().importKey("raw", key, "AES-GCM", false, ["decrypt"]); }).then(function (k) {
       return subtle().decrypt({ name: "AES-GCM", iv: lock.slice(16, 28), additionalData: utf8("rar/2 lock") }, k, lock.slice(28));
-    }).then(function (raw) { return new Uint8Array(raw); }, function () { throw new Error("this chant doesn't open this card"); });
+    }).then(function (raw) { return new Uint8Array(raw); }, function () { throw new Error("these seven words don't open this card"); });
   }
 
   // ── rapp-html/1 helpers, for exporting a card as an offline cartridge (CARDS.md §7) ───────────────────

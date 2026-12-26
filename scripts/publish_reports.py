@@ -11,7 +11,7 @@ agent's report card, so the place people land is the place the numbers live.
 Two levels of reporting, one pattern:
 
     per agent   -> this script, rendered into the Discussion top post
-    portfolio   -> stats.html, rendered from the same snapshots
+    portfolio   -> metrics.html, rendered from the same snapshots
 
 Both read the same state files, so the two can never disagree. Nobody types
 a field: if a number has to be typed, it will be wrong by the next quarter.
@@ -182,7 +182,7 @@ def render(agent: dict, rating: dict,
         "_Generated from the registry's public state files and refreshed daily; "
         "no field here is typed by hand. Counts are of people, never identities. "
         "Portfolio-level figures: "
-        f"[registry statistics](https://kody-w.github.io/RAR/stats.html)._",
+        f"[registry statistics](https://kody-w.github.io/RAR/metrics.html)._",
         END,
     ]
     block = "\n".join(lines)

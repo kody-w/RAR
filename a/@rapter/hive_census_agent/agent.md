@@ -2,6 +2,8 @@
 
 Emit this box's census as deterministic static JSON — protocol revision, anchor hash, resident populations, posture, trust — computed from local filesystem and git facts with NO language-model call. Byte-stable for the same inputs, sorted and string-valued so it drops straight into a rapp/1 frame payload and two boxes computing the same census produce the same hash. Counts things, never names them.
 
+Needs a Mac, or the programs that run by themselves always count as zero.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapter/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapter/hive_census_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapter/hive_census_agent
 Page: https://kody-w.github.io/RAR/a/@rapter/hive_census_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapter/hive_census_agent/agent.md

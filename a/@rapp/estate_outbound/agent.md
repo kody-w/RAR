@@ -2,6 +2,8 @@
 
 Writes an already-signed neighborhood event into ~/.brainstem/outbound/ for federation roll-up; pushing to the estate repo stays manual.
 
+Needs a post that is already signed, and a public GitHub project of your own to put it in.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/estate_outbound_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/estate_outbound
 Page: https://kody-w.github.io/RAR/a/@rapp/estate_outbound/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/estate_outbound/agent.md

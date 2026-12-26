@@ -38,7 +38,7 @@
 (function () {
   "use strict";
   var synth = window.speechSynthesis;
-  function esc(s) { var d = document.createElement("div"); d.textContent = String(s == null ? "" : s); return d.innerHTML; }
+  function esc(s) { var d = document.createElement("div"); d.textContent = String(s == null ? "" : s); return d.innerHTML.replace(/"/g, '&quot;'); }
   function parseExact(t) { return JSON.parse(t.replace(/("_seed"\s*:\s*)(\d+)/g, '$1"$2"')); }
 
   // Best available English voice: Siri-quality "Enhanced"/"Premium" first, then Samantha.
@@ -73,9 +73,9 @@
   }
 
   fetch("registry.json", { cache: "no-cache" }).then(function (r) { return r.text(); }).then(parseExact).then(function (reg) {
-    var packs = (reg.stack_packs || []).filter(function (p) { return p._verified === true && p._incantation; });
+    var packs = (reg.stack_packs || []).filter(function (p) { return p._verified === true && p._incantation && p.status !== "retired"; });
     var list = document.getElementById("list");
-    if (!packs.length) { list.textContent = "No distros to summon yet."; return; }
+    if (!packs.length) { list.textContent = "No stacks to summon yet."; return; }
     list.innerHTML = "";
     packs.forEach(function (p) {
       var words = p._incantation.split(/\s+/);

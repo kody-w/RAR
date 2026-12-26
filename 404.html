@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>That page isn't here · RAR</title>
+<!-- GitHub Pages shows this for every address that isn't there. A page that moved is handed over at once, with whatever
+     came after ? and #. Any other address gets the one question that the front page asks.
+     When a page moves, write its old address below: scripts/check_url_stability.py fails until it is there. -->
+<script type="application/json" id="moved">{
+  "binder.html": "cards/index.html",
+  "encantation-hero.html": "cards/incantation-hero.html",
+  "incantation-hero.html": "cards/incantation-hero.html",
+  "orappter-desktop.html": "orappter/orappter-desktop.html",
+  "orappter.html": "orappter/orappter.html",
+  "pitch.html": "docs/pitch.html",
+  "stats.html": "docs/stats.html",
+  "tree.html": "docs/ecosystem-tree.html"
+}</script>
+<script>
+// On github.io the first folder is the project's name; anywhere else the site is at the top.
+const home = location.hostname.endsWith('.github.io') ? '/' + location.pathname.split('/')[1] + '/' : '/';
+const plain = text => { try { return decodeURIComponent(text); } catch (error) { return text; } };
+const wanted = plain(location.pathname).slice(home.length);
+const list = JSON.parse(document.getElementById('moved').textContent), moved = list[wanted] || list[wanted + '.html'];   // GitHub Pages answers without .html too
+if (moved) location.replace(home + moved + location.search + location.hash);
+</script>
+<style>
+body { margin: 0; min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; justify-items: center; gap: 14px; padding: 24px; box-sizing: border-box;
+  background: #0d1117; color: #e6edf3; font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; text-align: center; }
+h1 { margin: 0; font-size: clamp(1.8rem, 7vw, 2.6rem); line-height: 1.15; } p { margin: 0; color: #8b949e; } a { color: #58a6ff; }
+form { display: flex; gap: 8px; width: min(560px, 100%); margin-top: 6px; }
+input { flex: 1; min-width: 0; padding: 14px 16px; border: 1px solid #30363d; border-radius: 12px; background: #161b22; color: inherit; font: inherit; }
+input::placeholder { color: #8b949e; }
+button { padding: 14px 18px; border: 0; border-radius: 12px; background: #58a6ff; color: #0d1117; font: inherit; font-weight: 700; cursor: pointer; }
+:focus-visible { outline: 3px solid #a5d6ff; outline-offset: 2px; }
+</style>
+</head>
+<body>
+<h1>That page isn't here.</h1>
+<p>What did you come to get done?</p>
+<form id="ask" role="search"><input id="words" aria-label="What do you need done?" placeholder="In your own words" autocomplete="off"><button>Find it</button></form>
+<p><a id="front" href="/RAR/">RAR's front page</a></p>
+<script>
+document.getElementById('front').href = home;
+// The address of a file or an agent has words in it: agents/@someone/pdf_reader_agent.py is about a pdf reader.
+const last = wanted.replace(/\/(index\.html|agent\.md)?$/, '').split('/').pop().replace(/\.[a-z0-9]+$/i, '').replace(/_agent$/i, '').replace(/[-_+\s]+/g, ' ').trim();
+document.getElementById('words').value = /[a-z]{3}/i.test(last) ? last : '';
+document.getElementById('ask').addEventListener('submit', event => {
+  event.preventDefault();
+  const words = document.getElementById('words').value.trim();   // after the # they stay in this browser: no server sees them
+  location.href = home + (words ? '#ask=' + encodeURIComponent(words) : '');
+});
+</script>
+</body>
+</html>

@@ -60,7 +60,7 @@ HOME = os.path.join(os.path.expanduser("~"), ".brainstem", "rar-press")
 # ── engine pins ──
 ENGINE = {
     "cards/rar_card.py": "f347c17ba19e061e0cf2d6b310038825194153d313b21a9d9f486d0e33cd3520",
-    "cards/index.html": "f74d3080dff17cb53c8cf4be34713ad391886f34b4bde9861b02803773fce419",
+    "cards/index.html": "ae9c7121be069cd0553b63e3a731df42f97d1b8826a667d4ab631926c8ba2b79",
     "cards/genres.json": "e0ebed147952ab3f56424b49c2264226feed129b8795917ae321caca815484e5",
     "cards/editions.json": "34d61285d754dc582d332572a7d4e63d31c928af594f5b9ad9bf8bc748c1c890",
     "cards/rars.json": "17bc025b326da7da2b19a90b742bb70dff6d23f28f119ee6f6c34a1b1605ecb4",

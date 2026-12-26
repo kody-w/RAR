@@ -401,6 +401,10 @@ def apply_request(
             request.get("agent", ""), str(request.get("reason", "")).strip() or "Retired by its owner.",
             str(request.get("upstream", "") or ""), previous_version), encoding="utf-8")
         status = "deleted"
+        # A signed face shows a card that is in the catalog. This one no longer is: its face is kept, out of the press's way.
+        for face in sorted((REPO_ROOT / "cards" / "faces").glob(f"*/cards/agent__{request['agent'][1:].replace('/', '__')}.json")):
+            (face.parent.parent / "taken-out").mkdir(exist_ok=True)
+            face.rename(face.parent.parent / "taken-out" / face.name)
         artifact_sha256 = previous_sha256
         version = previous_version
         quality_tier = request.get("base_quality_tier", "community")

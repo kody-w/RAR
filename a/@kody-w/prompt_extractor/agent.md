@@ -2,6 +2,10 @@
 
 Extract the prompts shown on screen in a video by OCRing it frame by frame, merging scrolled and repeated views into one entry each, so prompts demoed in a screen recording do not have to be transcribed by hand.
 
+Needs ffmpeg, a text reader (Xcode tools on a Mac, or Tesseract), and yt-dlp for web videos.
+
+Can't run in today's Brainstem: the installer refuses its file name. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -17,6 +21,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/prompt_extractor.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/prompt_extractor
 Page: https://kody-w.github.io/RAR/a/@kody-w/prompt_extractor/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/prompt_extractor/agent.md

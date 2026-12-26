@@ -154,7 +154,9 @@ jobs:
           steps.legacy.outputs.changed == 'true'
         run: |
           python security_scan.py
-          python -m pytest -q --ignore=tests/test_scout_rapp_skill.py
+          # The three examples on the front page can change when another library adds a skill. That is for a person: every pull request and the nightly run test it.
+          python -m pytest -q --ignore=tests/test_scout_rapp_skill.py \
+            --deselect tests/test_find.py::test_the_examples_on_the_front_page_are_answered
 
       # Unconditional, and so is the commit below. This is the step that used
       # to be gated: build-registry.yml rebuilt the static API behind
@@ -216,7 +218,7 @@ jobs:
           state/agent_lifecycle.json state/receipts \
           state/published_paths.json registry.json manifest.json \
           api/v1/catalog.json api/v1/taxonomy.json api/v1/match.json \
-          api/v1/marketplaces.json api/v1/cards.json \
+          api/v1/marketplaces.json api/v1/cards.json api/v1/find.json \
           api/v1/status.json api/v1/badge.json \
           api/v1/audience api/v1/index.json api/v1/agent api/v1/sprite versions"
           if [ -z "$(git status --porcelain $FILES)" ]; then

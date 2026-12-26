@@ -18,7 +18,7 @@
   --border-hover: #484f58;
   --text: #e6edf3;
   --text-dim: #8b949e;
-  --text-muted: #656d76;
+  --text-muted: #8b949e;
   --accent: #58a6ff;
   --purple: #bc8cff;
   --green: #3fb950;
@@ -82,7 +82,7 @@ header {
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
 .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
-@media (max-width: 900px) { .grid2, .grid3 { grid-template-columns: 1fr; } .kpi.hero { grid-column: span 2; } }
+@media (max-width: 900px) { .card { overflow-x: auto; } .grid2, .grid3 { grid-template-columns: minmax(0, 1fr); } .kpi.hero { grid-column: span 2; } }
 
 /* chart */
 .chart { width: 100%; height: 190px; display: block; }
@@ -150,24 +150,12 @@ footer { border-top: 1px solid var(--border); margin-top: 46px; padding-top: 20p
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Browse</a><a href="distros.html">Distros</a><a href="skills.html">Skills</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="front.html">Front page</a><a href="store.html">Advanced</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="discover.html">For work</a><a href="store.html">Full store</a><a href="submit.html">Add yours</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
-<details class="rar-more"><summary>More</summary><div class="rar-more-content">
-  <a href="rappterpedia/index.html">Rappterpedia</a>
-  <a href="https://github.com/kody-w/RAR" target="_blank" rel="noopener">GitHub</a>
-</div></details>
+<details class="rar-more"><summary>More</summary><div class="rar-more-content"></div></details>
 </nav>
 
-<header class="rar-page-header">
-  <div class="logo"><div class="logo-mark">RAR</div> Registry Metrics</div>
-  <div class="header-right">
-    <a class="nav-link" href="index.html">Browse</a>
-    <a class="nav-link" href="store.html">Store</a>
-    <a class="nav-link" href="rappterpedia/index.html">Rappterpedia</a>
-    <button class="nav-link" id="refresh">↻ Refresh live</button>
-    <a class="nav-link primary" href="https://github.com/kody-w/RAR" target="_blank" rel="noopener">GitHub</a>
-  </div>
-</header>
+<header class="rar-page-header"><button class="nav-link" id="refresh">↻ Refresh live</button></header>
 
 <div class="container">
 
@@ -193,7 +181,7 @@ footer { border-top: 1px solid var(--border); margin-top: 46px; padding-top: 20p
       <svg class="chart" id="chart" preserveAspectRatio="none"></svg>
       <div class="legend">
         <span><i style="background:var(--accent)"></i>Clones (downloads)</span>
-        <span><i style="background:var(--purple)"></i>Page views</span>
+        <span><i style="background:var(--purple)"></i>Views of the code on GitHub</span>
         <span><i style="background:var(--green)"></i>CDN hits</span>
       </div>
       <div id="annotations"></div>
@@ -224,10 +212,6 @@ footer { border-top: 1px solid var(--border); margin-top: 46px; padding-top: 20p
     <div>
       <div class="section-head"><h2>Quality tiers</h2></div>
       <div class="card" id="tier-bars"></div>
-    </div>
-    <div>
-      <div class="section-head"><h2>Rating spread</h2><div class="hint">human reviews</div></div>
-      <div class="card" id="rating-bars"></div>
     </div>
   </div>
 
@@ -269,12 +253,11 @@ footer { border-top: 1px solid var(--border); margin-top: 46px; padding-top: 20p
         tracking and never double-counts.
       </p>
       <p class="note" style="margin-top:10px">
-        <b>On downloads.</b> The headline figure adds repository clones, CDN file hits and release asset
-        downloads. Be aware that GitHub counts every <code>actions/checkout</code> as a clone, and this
+        <b>On downloads.</b> The first number is the narrow one, because it is the one to trust. "All downloads
+        together" adds repository clones, CDN file hits and release asset downloads. Be aware that GitHub counts every <code>actions/checkout</code> as a clone, and this
         repository runs a dozen scheduled and push-triggered workflows — so clones, the largest component,
         are substantially self-generated. The estimated CI baseline is published as
         <code>ci_clone_estimate</code> alongside <code>clones_excluding_ci_estimate</code> in the snapshot.
-        <b>Agent file fetches</b> is the narrowest and most trustworthy number on this page.
       </p>
       <p class="note" style="margin-top:10px">
         <b>On reviews and votes.</b> Only real user reviews from <code>state/reviews.json</code> — submitted through the
@@ -372,8 +355,6 @@ function render() {
   renderPublishers();
   renderBars('cat-bars', (M.leaderboards.categories || []).slice(0, 12).map(c => ({ label: c.name.replace(/_/g,' '), value: c.agents, extra: `${c.reviews} reviews` })));
   renderBars('tier-bars', Object.entries(M.leaderboards.tiers || {}).map(([k, v]) => ({ label: k, value: v })));
-  const usr = (M.reviews && M.reviews.user) || {};
-  renderBars('rating-bars', Object.entries(usr.distribution || {}).reverse().map(([k, v]) => ({ label: '★'.repeat(+k), value: v })));
   renderCDNFiles();
   renderPaths();
   renderReferrers();
@@ -383,17 +364,11 @@ function render() {
 }
 
 function renderKPIs() {
-  const t = M.totals, r = M.repo || {};
+  const t = M.totals;
   const cards = [
-    { hero: true, label: 'Total downloads', value: num(t.downloads), sub: `${num(t.clones)} repository clones (includes this repo's own CI) · ${num(t.cdn_hits)} CDN hits · ${num(t.release_downloads)} release assets` },
-    { label: 'Agent file fetches', value: num(t.agent_file_downloads), sub: 'individual agent files pulled from the CDN — the cleanest signal here' },
-    { label: 'Unique cloners', value: num(t.clone_uniques_14d), sub: `last 14 days · ${num(t.clone_uniques_daily_sum)} daily-unique sum since ${t.tracking_since || '—'}` },
+    { hero: true, label: 'Agent files fetched', value: num(t.agent_file_downloads), sub: 'one agent at a time, from the CDN. The cleanest signal here' },
     { label: 'Agents', value: num(t.agents), sub: `${num(t.publishers)} publishers · ${num(t.categories)} categories` },
-    { label: 'Reviews', value: num(t.reviews), sub: t.reviews ? `${num(t.agents_reviewed)} agents · ★ ${t.avg_rating} avg` : 'no user reviews yet' },
-    { label: 'Upvotes', value: num(t.upvotes), sub: 'distinct people · RAR tracks upvotes only' },
-    { label: 'Page views', value: num(t.page_views), sub: `${num(t.view_uniques_14d)} unique visitors (14d)` },
-    { label: 'Stars', value: num(r.stars), sub: `${num(r.forks)} forks · ${num(r.open_issues)} open issues` },
-    { label: 'Registry size', value: num(t.total_lines), sub: `lines of Python · ${num(t.swarms)} swarms` }
+    { label: 'Views of the code on GitHub', value: num(t.page_views), sub: `${num(t.view_uniques_14d)} visitors in 14 days. RAR\u2019s own pages count nobody` }
   ];
   $('kpis').innerHTML = cards.map(c =>
     `<div class="kpi${c.hero ? ' hero' : ''}">
@@ -437,9 +412,6 @@ function renderChart() {
 
 const BOARDS = [
   { id: 'most_downloaded', label: 'Most downloaded', metric: 'downloads', unit: 'downloads' },
-  { id: 'most_upvoted', label: 'Most upvoted', metric: 'score', unit: 'upvotes' },
-  { id: 'most_reviewed', label: 'Most reviewed', metric: 'reviews', unit: 'reviews' },
-  { id: 'highest_rated', label: 'Highest rated', metric: 'rating', unit: 'avg ★' },
   { id: 'newest', label: 'Newest', metric: 'added_at', unit: 'added' },
   { id: 'largest', label: 'Biggest', metric: 'lines', unit: 'lines' }
 ];

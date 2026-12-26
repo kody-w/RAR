@@ -2,6 +2,8 @@
 
 Fetches canonical RAPP spec sources from GitHub, detects schema-version drift, and reports which source wins per the fixed authority order.
 
+Needs GitHub's command line tool signed in, only to file what it finds.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/drift_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/drift
 Page: https://kody-w.github.io/RAR/a/@rapp/drift/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/drift/agent.md

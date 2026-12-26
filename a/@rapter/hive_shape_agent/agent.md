@@ -2,6 +2,8 @@
 
 Look at every cubby in a hive at once and report its SHAPE — divergence (who disagrees about what the world is), silence (who did not answer, always named), mass (where the population actually lives), and spread (how unlike each other the members are). Private by construction: publishes nothing, writes no frame, and leaves the picture on the operator's machine.
 
+Needs the computers' names, password-free Remote Login, and the Hive Census agent run on each.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapter/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapter/hive_shape_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapter/hive_shape_agent
 Page: https://kody-w.github.io/RAR/a/@rapter/hive_shape_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapter/hive_shape_agent/agent.md

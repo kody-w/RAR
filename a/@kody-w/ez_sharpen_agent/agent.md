@@ -2,6 +2,10 @@
 
 Grows in-between detail for recorded commons frames by bounded interpolation, keeping only candidates consistent with signed neighbor frames.
 
+Needs a recording from Commons Show or Commons Life, which need a script RAR does not include.
+
+Can't run in today's Brainstem: it needs a recording script that RAR doesn't have. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +19,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/ez_sharpen_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/ez_sharpen_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/ez_sharpen_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/ez_sharpen_agent/agent.md

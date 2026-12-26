@@ -26,8 +26,21 @@ def commit_timestamp() -> str:
     ).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def json_bytes(payload: dict) -> bytes:
-    return (json.dumps(payload, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+def json_bytes(payload: dict, rows: bool = False) -> bytes:
+    """rows: one row a line. An AI that reads only the beginning of a long file then sees more of them."""
+    if not rows:
+        return (json.dumps(payload, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    line = lambda value: json.dumps(value, ensure_ascii=False)
+    parts = []
+    for key, value in payload.items():
+        if isinstance(value, list) and value and isinstance(value[0], dict):
+            body = "[\n" + ",\n".join(map(line, value)) + "\n]"
+        elif isinstance(value, dict) and value:
+            body = "{\n" + ",\n".join(f"{line(k)}: {line(v)}" for k, v in value.items()) + "\n}"
+        else:
+            body = line(value)
+        parts.append(f"{line(key)}: {body}")
+    return ("{\n" + ",\n".join(parts) + "\n}\n").encode("utf-8")
 
 
 def stable_document(path: Path, payload: dict) -> dict:
@@ -48,7 +61,7 @@ def stable_document(path: Path, payload: dict) -> dict:
 
 
 def write_json(path: Path, payload: dict) -> int:
-    rendered = json_bytes(stable_document(path, payload))
+    rendered = json_bytes(stable_document(path, payload), rows=path.name == "find.json")
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists() or path.read_bytes() != rendered:
         path.write_bytes(rendered)

@@ -15,6 +15,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/rapp_x_notary_canary_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/rapp_x_notary_canary_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/rapp_x_notary_canary_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/rapp_x_notary_canary_agent/agent.md

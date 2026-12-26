@@ -2,6 +2,8 @@
 
 Watches drift-labeled GitHub Issues via the gh CLI and stages each proposed fix as a pull request; proposes only, never merges or closes.
 
+Needs Git, and GitHub's command-line program signed in with access to the project.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/drift_watcher_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/drift_watcher
 Page: https://kody-w.github.io/RAR/a/@rapp/drift_watcher/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/drift_watcher/agent.md

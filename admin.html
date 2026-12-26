@@ -368,7 +368,7 @@ const AUTH_WORKER_URL = 'https://rappterbook-auth.kwildfeuer.workers.dev';
 let ghToken = sessionStorage.getItem('rb_access_token') || sessionStorage.getItem('gh_token');
 let ghUser = null;
 
-function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML.replace(/"/g, '&quot;'); }
 
 function showToast(msg, type = 'success') {
   const t = document.createElement('div');

@@ -57,6 +57,25 @@ console.log(JSON.stringify(groups.map(g => ({{
     return json.loads(result.stdout)
 
 
+def test_a_fit_is_measured_against_the_ask_and_not_against_the_best_of_a_bad_lot():
+    """On 26 December 2026 the first answer was always a "Strong fit": a cheap flight got FlightRecorder."""
+    records = [_agent("contracts", "@a"), _agent("flight", "@b")]
+    find = {"cards": [
+        {"name": records[0]["name"], "title": "Contract Review", "does": "Finds the risks in a contract", "asks": ["check this contract for me"]},
+        {"name": records[1]["name"], "title": "FlightRecorder", "does": "Records both sides of every chat", "asks": ["keep a log of my chats"]}],
+        "already": [], "not_yet": [{"what": "Book a trip", "asks": ["cheap flight to Rome", "book me a flight"]}], "say": {"contract": ["agreement"]}}
+    program = f"""
+const RarFind = require({json.dumps(str(REPO_ROOT / "scripts" / "find.js"))});
+{_extract_pure_js()}
+CATALOG = new Map({json.dumps(records)}.map(a => [a.id, a])); INDEX = {{flight: ["flight:9"]}};
+BY_NAME = new Map([...CATALOG.values()].map(a => [a.name, a])); FIND = RarFind.load({json.dumps(find)});
+console.log(JSON.stringify(["check my agreement for risks", "cheap flight to Rome"].map(q => rank(q).map(g => [g.primary.id, g.primary.sure]))));"""
+    out = subprocess.run(["node", "-e", program], capture_output=True, text=True, timeout=15)
+    assert out.returncode == 0, out.stderr
+    assert json.loads(out.stdout) == [[["contracts", True]], []]
+    assert "Strong fit" not in DISCOVER.read_text(encoding="utf-8")
+
+
 def _agent(id_, publisher, path=None, tags=None):
     return {
         "id": id_,

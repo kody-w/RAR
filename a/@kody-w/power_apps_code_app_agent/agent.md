@@ -2,6 +2,8 @@
 
 Generates a complete Power Apps code app (vite + React + @microsoft/power-apps) from a structured spec, deploys it via the PAC CLI (pac code init / npm build / pac code push), and packages it for team sharing - a portable source zip with one-command deploy scripts, plus an ALM solution zip where the environment supports code-app solution components.
 
+Needs Node.js, Microsoft's PAC program and a Power Platform account with Code Apps switched on.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/power_apps_code_app_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/power_apps_code_app_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/power_apps_code_app_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/power_apps_code_app_agent/agent.md

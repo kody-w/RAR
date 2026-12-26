@@ -15,6 +15,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent, @howardh/borg_agent, @kody-w/rappterbook_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/recon_deck_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/recon_deck_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/recon_deck_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/recon_deck_agent/agent.md

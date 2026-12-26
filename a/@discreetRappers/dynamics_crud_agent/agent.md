@@ -15,6 +15,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@discreetRappers/dynamics_crud_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@discreetRappers/dynamics_crud_agent
 Page: https://kody-w.github.io/RAR/a/@discreetRappers/dynamics_crud_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@discreetRappers/dynamics_crud_agent/agent.md

@@ -290,7 +290,7 @@ def sync(root: Path = ROOT, *, write: bool = False) -> tuple[list[str], int]:
     table = (
         "\n\nGenerated from `stacks/*/pack.json` identities/points and each part file's declarations. "
         "Versions come from comments beside the declared engine SHA, not from a guessed kernel pin.\n\n"
-        "| Part / source | Pack | Kind / point | Seeded | Status | Proven engines (sha256 prefix / version) |\n"
+        "| Part / source | Stack | Kind / point | Seeded | Status | Proven engines (sha256 prefix / version) |\n"
         "|---|---|---|---|---|---|\n" + "\n".join(rows) + "\n\n"
     )
     output(docs_path, (docs[:start] + table + docs[end:]).encode(), "LAYERS.md: generated part table differs from file facts")

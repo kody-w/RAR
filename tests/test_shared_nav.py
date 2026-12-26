@@ -13,13 +13,13 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = ("index", "distros", "skills", "install", "front", "store",
          "discover", "metrics", "submit")
 DESTINATIONS = [
-    ("Browse", "index.html"),
-    ("Distros", "distros.html"),
-    ("Skills", "skills.html"),
+    ("Find", "index.html"),
+    ("Stacks", "distros.html"),
     ("Decks", "cards/decks/index.html"),
     ("Install", "install.html"),
-    ("Front page", "front.html"),
-    ("Advanced", "store.html"),
+    ("For work", "discover.html"),
+    ("Full store", "store.html"),
+    ("Add yours", "submit.html"),
     ("For AIs", "llms.txt"),
 ]
 
@@ -37,9 +37,6 @@ class NavigationParser(HTMLParser):
         self.brands = 0
         self.dropdowns = 0
         self.in_primary = False
-        self.in_legacy_header = False
-        self.primary_targets = set()
-        self.legacy_targets = set()
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -54,20 +51,13 @@ class NavigationParser(HTMLParser):
             self.in_primary = True
             assert attrs.get("aria-label") == "Primary"
             self.placeholders += 1
-        if tag == "header" and attrs.get("class") == "rar-page-header":
-            self.in_legacy_header = True
-        if tag == "a" and "href" in attrs:
-            if self.in_primary:
-                self.primary_targets.add(attrs["href"])
-            if self.in_legacy_header:
-                self.legacy_targets.add(attrs["href"])
         if tag == "link" and attrs.get("href") == self.root + "nav.css":
             assert attrs.get("rel") == "stylesheet"
             self.stylesheets += 1
         if tag == "script" and attrs.get("src") == self.root + "nav.js":
             assert "defer" in attrs
             self.scripts += 1
-        if tag == "a" and self.in_noscript:
+        if tag == "a" and self.in_noscript and self.in_primary:
             self.link = ["", attrs["href"]]
 
     def handle_data(self, data):
@@ -77,8 +67,6 @@ class NavigationParser(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "nav":
             self.in_primary = False
-        if tag == "header":
-            self.in_legacy_header = False
         if tag == "a" and self.link is not None:
             self.links.append(tuple(self.link))
             self.link = None
@@ -93,7 +81,8 @@ def test_shared_navigation_and_plain_fallback(page):
     assert parser.placeholders == parser.stylesheets == parser.scripts == 1
     assert parser.brands == parser.dropdowns == 1
     assert parser.links == DESTINATIONS
-    assert parser.legacy_targets <= parser.primary_targets
+    # One list for every page. Until 26 December 2026 each page added its own: 26 different words stood under More, 6 to 16 on a page.
+    assert '<div class="rar-more-content"></div>' in (ROOT / f"{page}.html").read_text(encoding="utf-8")
 
 
 def test_the_page_of_decks_uses_the_same_navigation_from_its_folder():

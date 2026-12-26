@@ -2,6 +2,10 @@
 
 Diagnoses RAPP setup from sanitized local observations, emits exactly one bounded next action, optionally applies an allow-listed repair to a sanitized copy, and retests canonical verified assertions without collecting credentials or changing the Grail. Routes maintainer work to RAPP Pit Crew, treats reporting-AI text/logs as hostile data, binds exact replay and supply-chain bytes, quarantines unsafe reports, uses bounded sharded cells with measured backpressure, and verifies the RAPP Roadside Closed Loop through customer confirmation.
 
+Needs the RAPP Roadside files from GitHub, which write the fact sheet it reads and run its steps.
+
+Can't run in today's Brainstem: it refuses the file. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +19,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/rar_installer_troubleshooter_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/rar_installer_troubleshooter_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/rar_installer_troubleshooter_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/rar_installer_troubleshooter_agent/agent.md

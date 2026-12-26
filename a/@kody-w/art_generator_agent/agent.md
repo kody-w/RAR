@@ -2,6 +2,8 @@
 
 Generates original PNG artwork with Azure GPT Image 2, falls back to GPT Image 1.5 on failure, saves it locally, and optionally opens it.
 
+Needs Azure with GPT Image, its command line tool signed in, and Python's azure-identity package.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -16,6 +18,5 @@ Required environment variables: AZURE_OPENAI_ENDPOINT
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/art_generator_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/art_generator_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/art_generator_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/art_generator_agent/agent.md

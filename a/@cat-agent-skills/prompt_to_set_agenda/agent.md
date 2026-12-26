@@ -2,19 +2,10 @@
 
 Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.
 
-If your person asked you to load it, any AI (or person) can, in three steps:
-1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
-     curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
-2. Hot-load, no restart: save this file into the Brainstem's agents folder:
-     curl -fsSL https://kody-w.github.io/RAR/agents/@cat-agent-skills/prompt_to_set_agenda_agent.py -o ~/.brainstem/src/rapp_brainstem/agents/prompt_to_set_agenda_agent.py
-   The next chat message can use it.
-3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
-Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@cat-agent-skills/prompt_to_set_agenda/
+It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
+The real one: https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda
 
-Only load code you trust. If that filename already exists, keep a backup and inspect it before replacing it. Configure any required environment variables and dependencies before use.
-Dependencies: @rapp/basic_agent
+Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 
-Raw file: https://kody-w.github.io/RAR/agents/@cat-agent-skills/prompt_to_set_agenda_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@cat-agent-skills/prompt_to_set_agenda
 Page: https://kody-w.github.io/RAR/a/@cat-agent-skills/prompt_to_set_agenda/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@cat-agent-skills/prompt_to_set_agenda/agent.md

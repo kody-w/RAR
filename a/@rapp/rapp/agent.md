@@ -2,6 +2,8 @@
 
 Navigates the whole RAPP estate — identity, doors, local cubbies, shared neighborhood repos, eggs, super-RAR search — and serves the spec map.
 
+Needs Git, and GitHub's command line tool signed in, for anything you share.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/rapp_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/rapp
 Page: https://kody-w.github.io/RAR/a/@rapp/rapp/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/rapp/agent.md

@@ -2,19 +2,10 @@
 
 Check a PowerPoint deck, Word document, HTML page, or Markdown file against Microsoft's Accessibility Checker rules (missing alt text, untitled slides, headerless tables, low contrast, illogical reading order) and fix what it finds.
 
-If your person asked you to load it, any AI (or person) can, in three steps:
-1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
-     curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
-2. Hot-load, no restart: save this file into the Brainstem's agents folder:
-     curl -fsSL https://kody-w.github.io/RAR/agents/@cat-agent-skills/accessibility_pass_agent.py -o ~/.brainstem/src/rapp_brainstem/agents/accessibility_pass_agent.py
-   The next chat message can use it.
-3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
-Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@cat-agent-skills/accessibility_pass/
+It was made for Microsoft Copilot Studio and Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
+The real one: https://microsoft.github.io/cat-agent-skills/#accessibility-pass
 
-Only load code you trust. If that filename already exists, keep a backup and inspect it before replacing it. Configure any required environment variables and dependencies before use.
-Dependencies: @rapp/basic_agent
+Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 
-Raw file: https://kody-w.github.io/RAR/agents/@cat-agent-skills/accessibility_pass_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@cat-agent-skills/accessibility_pass
 Page: https://kody-w.github.io/RAR/a/@cat-agent-skills/accessibility_pass/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@cat-agent-skills/accessibility_pass/agent.md

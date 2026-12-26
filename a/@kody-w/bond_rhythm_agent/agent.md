@@ -2,6 +2,8 @@
 
 Audits local-versus-global RAPP repo drift, classifies push/pull direction, suggests operator actions, and records rhythm bond events.
 
+Needs the RAPP source code, to say which folder it is in, and to ask for a live check.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -15,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/ecosystem-grail-stack/bond_rhythm_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/bond_rhythm_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/bond_rhythm_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/bond_rhythm_agent/agent.md

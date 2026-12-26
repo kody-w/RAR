@@ -327,12 +327,7 @@ this exception automatically.
 
 ## Security
 
-The following patterns are **rejected** automatically:
-
-- `eval()`, `exec()`, `compile()` with exec mode
-- `os.system()`, `subprocess.*`
-- `__import__()`
-- Hardcoded secrets (API key patterns)
+RAR refuses a file that calls `os.system()`, opens the computer's own password or settings files (`/etc`, `/proc`, `.env`, `.ssh`, `passwd`), or has a password or key written into it. It allows `eval()`, `exec()` and starting other programs. So read a file before you take it.
 
 ## Leaving Staging
 

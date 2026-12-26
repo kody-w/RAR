@@ -20,6 +20,7 @@ OWNED = (
     "api/v1/match.json",
     "api/v1/marketplaces.json",
     "api/v1/cards.json",
+    "api/v1/find.json",
     "api/v1/audience/business.json",
     "api/v1/audience/consumer.json",
     "api/v1/audience/map.json",
@@ -29,7 +30,8 @@ OWNED = (
 @pytest.fixture
 def checkout(tmp_path):
     for relative in (
-        "scripts/build_static_api.py", "scripts/static_api.py",
+        "scripts/build_static_api.py", "scripts/static_api.py", "scripts/build_find.py", "state/asks.json",
+        "tools/build_agent_pages.py", "tools/stamp_ticket.py",
         "registry.json", "marketplaces.json", "api/v1/skills.json",
         "cards/rar_card.py", "rapp_sdk.py",
         *OWNED,
