@@ -28,6 +28,7 @@ import stat
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -90,6 +91,21 @@ DEFAULT_SCHEDULE = {
     "hour": 9,
     "minute": 0,
 }
+
+
+def _read(request, tries=5):
+    """Fetch a file. A busy server (429, 5xx) or a dropped line gets another chance, after 2, 4, 8 and 16 seconds.
+
+    Until 26 December 2026 one 503 among dozens of files ended the whole run. What arrives is still checked against its fingerprint."""
+    for again in range(tries):
+        try:
+            with urllib.request.urlopen(request, timeout=30) as answer:
+                return answer.read()
+        except urllib.error.URLError as error:
+            refused = getattr(error, "code", None)
+            if again == tries - 1 or (refused and refused != 429 and refused < 500):
+                raise
+            time.sleep(2 ** (again + 1))
 
 
 def _json(value):
@@ -168,7 +184,7 @@ def _load_toaster():
             headers={"User-Agent": "rar-scout-export/1.0"},
         )
         try:
-            data = urllib.request.urlopen(request, timeout=30).read()
+            data = _read(request)
         except urllib.error.URLError as error:
             raise RuntimeError(f"could not fetch pinned RAPP Toaster: {error}") from error
         temporary = tempfile.NamedTemporaryFile(
@@ -207,7 +223,7 @@ def _installer_bytes(filename):
             headers={"User-Agent": "rar-scout-export/1.0"},
         )
         try:
-            data = urllib.request.urlopen(request, timeout=30).read()
+            data = _read(request)
         except urllib.error.URLError as error:
             raise RuntimeError(
                 f"could not fetch pinned {filename}: {error}"
@@ -663,7 +679,7 @@ def _fetch_federated(entry):
         headers={"User-Agent": "rar-scout-export/1.0"},
     )
     try:
-        raw = urllib.request.urlopen(request, timeout=30).read()
+        raw = _read(request)
     except urllib.error.URLError as error:
         raise RuntimeError(f"{entry['id']}: fetch failed: {error}") from error
     actual = _sha256(_lf(raw))
