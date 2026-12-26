@@ -128,7 +128,7 @@ def test_the_live_count_has_its_own_jobs_and_never_gates_the_front_door():
     triggers, jobs = _workflow("nightly.yml")
     steps, live = jobs["nightly"]["steps"], _live_checks(jobs["nightly"])
     assert "schedule" in triggers and len(live) == 1
-    assert steps.index(live[0]) == len(steps) - 2 and steps[-1]["name"] == "Open issue on failure"
+    assert steps.index(live[0]) == len(steps) - 2 and steps[-1]["name"] == "One alarm for each check"
     assert live[0]["if"] == "${{ !cancelled() }}" and live[0]["shell"] == "bash"
     run = live[0]["run"]
     assert "tee -a /tmp/test_output.txt" in run

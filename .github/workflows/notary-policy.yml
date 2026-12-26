@@ -1,7 +1,11 @@
 name: Notary Policy
 
+# Not `pull_request_target`: since December 2026 GitHub doesn't start that on a public
+# repository, and this check ran on no pull request for almost three weeks. It needs no
+# secret, so the ordinary event does. The scripts still come from main. A pull request
+# could change this file itself; CODEOWNERS and the `notary` job on main are for that.
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
 
 permissions:
@@ -18,11 +22,11 @@ jobs:
           path: trusted
           fetch-depth: 1
 
+      # The pull request as it would be merged. Its first parent is main, so the comparison
+      # below holds this pull request's own changes and nothing that main got since.
       - name: Check out candidate without executing it
         uses: actions/checkout@v4
         with:
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
-          ref: ${{ github.event.pull_request.head.sha }}
           path: candidate
           fetch-depth: 0
           persist-credentials: false
@@ -35,7 +39,7 @@ jobs:
         run: |
           python trusted/scripts/check_notarized_changes.py \
             --repo-root candidate \
-            --base "${{ github.event.pull_request.base.sha }}" \
+            --base HEAD^1 \
             --pull-request
 
       # Would have caught event-stream: a namespace changing hands. The
@@ -46,4 +50,4 @@ jobs:
         run: |
           python3 trusted/scripts/check_controller_continuity.py \
             --repo-root candidate \
-            --base "${{ github.event.pull_request.base.sha }}"
+            --base HEAD^1
