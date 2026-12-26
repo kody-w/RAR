@@ -101,3 +101,13 @@ def test_asks_in_peoples_own_words():
 
 # These only ever get stricter. They are what find.js did on the day it was written.
 RIGHT_WHEN_CLAIMED, SHOWN, INVENTED = 0, 0, 46
+
+
+def test_there_is_one_list_and_everything_is_in_it():
+    """Of RAR's 67 stacks, 48 could not be found by their name on the front page, and a second shop beside it handed out
+    older files than RAR's own. An agent and a stack stand in one list now, with one search and one way to get them."""
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert "allAgents = [...allStacks, ...agents]" in page
+    assert "federation.json" not in page
+    stacks = {p["name"] for p in REGISTRY["stack_packs"] if p["status"] == "current"}
+    assert stacks <= {c["name"] for c in FIND["cards"]}
