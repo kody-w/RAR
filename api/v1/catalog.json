@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T20:27:03Z",
+  "generated": "2026-12-26T20:40:02Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -17890,7 +17890,7 @@
       "name": "@rapp/pitch_deck_agent",
       "display_name": "PitchDeck",
       "description": "Generates a self-contained HTML executive pitch deck from a topic — one LLM call shapes the narrative, a fixed template assembles the slides.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "publisher": "@rapp",
       "author": "RAPP / AIBAST",
       "category": "productivity",
@@ -17912,17 +17912,17 @@
         "path": "agents/@rapp/pitch_deck_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/pitch_deck_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@rapp/pitch_deck_agent.py",
-        "sha256": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e",
+        "sha256": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe",
         "pages": "https://kody-w.github.io/RAR/agents/@rapp/pitch_deck_agent.py",
         "version": {
-          "sha256": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e",
-          "sha8": "515d8cf7589e",
-          "path": "versions/@rapp/pitch_deck_agent/515d8cf7589e.py"
+          "sha256": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe",
+          "sha8": "c2acb19d1a90",
+          "path": "versions/@rapp/pitch_deck_agent/c2acb19d1a90.py"
         }
       },
       "stats": {
-        "lines": 1097,
-        "size_kb": 57.1,
+        "lines": 1122,
+        "size_kb": 58.5,
         "added_at": "2026-04-27T21:24:10Z"
       }
     },

@@ -21682,15 +21682,15 @@
       "version": "1.0.1"
     },
     "@rapp/pitch_deck_agent": {
-      "canonical_path": "agents/@rapp/pitch_deck_agent.py",
-      "latest_receipt": "rar_e4cda294a7c933314381e1aa7879ed3557989d17557bb1de17e7c4f144203f23",
+      "status": "active",
+      "version": "1.0.3",
+      "quality_tier": "official",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "official",
-      "sha256": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.2"
+      "canonical_path": "agents/@rapp/pitch_deck_agent.py",
+      "sha256": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe",
+      "latest_receipt": "rar_673f3fe8194fed30d6d21e9adf55ad51439a13400f31d789ba581d808f2797be",
+      "updated_at": "2026-12-26T20:40:34.139925+00:00"
     },
     "@rapp/rapp": {
       "canonical_path": "agents/@rapp/rapp_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-26T20:28:06.052743+00:00"
+  "updated_at": "2026-12-26T20:40:34.139925+00:00"
 }

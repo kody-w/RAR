@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T20:35:37Z",
+  "generated_at": "2026-12-26T20:40:02Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -26243,7 +26243,7 @@
       "display_name": "PitchDeck",
       "description": "Generates a self-contained HTML executive pitch deck from a topic \u2014 one LLM call shapes the narrative, a fixed template assembles the slides.",
       "author": "RAPP / AIBAST",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "tags": [
         "pitch",
         "deck",
@@ -26261,27 +26261,31 @@
       "example_call": "Generate an executive pitch deck for our internal agent-sharing proposal, framed as a contribution that complements existing tooling",
       "_file": "agents/@rapp/pitch_deck_agent.py",
       "_install_filename": "rar_rapp_pitch_deck_agent.py",
-      "_sha256": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e",
+      "_sha256": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe",
       "_lifecycle": "notarized",
-      "_receipt": "rar_e4cda294a7c933314381e1aa7879ed3557989d17557bb1de17e7c4f144203f23",
+      "_receipt": "rar_673f3fe8194fed30d6d21e9adf55ad51439a13400f31d789ba581d808f2797be",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1975,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 2887497502809669128,
-      "_size_kb": 57.1,
-      "_lines": 1097,
+      "_size_kb": 58.5,
+      "_lines": 1122,
       "_has_card": true,
       "_added_at": "2026-04-27T21:24:10Z",
       "_first_commit_sha": "19a12cd44ac21bb729195545dd4d3e3ea0f605b8",
@@ -26289,9 +26293,9 @@
       "_card_sha256": "a5f4e72fe20242cc4e577d87480eadb8970712a558c215a645b34af64c6ae6c1",
       "_seed_text": "2887497502809669128",
       "_version": {
-        "sha256": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e",
-        "sha8": "515d8cf7589e",
-        "path": "versions/@rapp/pitch_deck_agent/515d8cf7589e.py"
+        "sha256": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe",
+        "sha8": "c2acb19d1a90",
+        "path": "versions/@rapp/pitch_deck_agent/c2acb19d1a90.py"
       }
     },
     {

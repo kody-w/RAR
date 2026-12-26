@@ -28,6 +28,7 @@ Usage:
 
 import os
 import re
+import sys
 import json
 import time
 import html as _html
@@ -44,7 +45,7 @@ __manifest__ = {
     "display_name": "PitchDeck",
     "description": "Generates a self-contained HTML executive pitch deck from a topic \u2014 one LLM call shapes the narrative, a fixed template assembles the slides.",
     "author": "RAPP / AIBAST",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "tags": ["pitch", "deck", "slides", "narrative", "html", "executive"],
     "category": "productivity",
     "quality_tier": "official",
@@ -300,7 +301,7 @@ def _default_content(inputs):
             ],
             "punchline": '"I just sent you a file. You dropped it in a browser. It works. That\'s what sharing should feel like."',
         },
-        "run_commands": "# Fresh install (if needed)\n$ curl -fsSL https://kody-w.github.io/RAPP/installer/install.sh | bash\n\n# Install from the store\nInstall ExecBrief from the store\n\n# Run the demo\nCreate an executive brief about why we need a unified sharing standard\n\n# Converge to a singleton\nUse SwarmFactory to converge the current agents into a single file",
+        "run_commands": "# Fresh install (if needed)\n$ curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash\n\n# Install from the store\nInstall ExecBrief from the store\n\n# Run the demo\nCreate an executive brief about why we need a unified sharing standard\n\n# Converge to a singleton\nUse SwarmFactory to converge the current agents into a single file",
         "cta": {
             "title_prefix": "Everything is ",
             "title_grad": "deployed & live.",
@@ -308,8 +309,8 @@ def _default_content(inputs):
             "micro": f"{name} is a complement to the great tooling across the org — built to accelerate the work in flight and make agents accessible to everyone through easy sharing and learning.",
             "links": [
                 {"label": "🚀 Home", "url": "https://kody-w.github.io/RAPP/", "style": "primary"},
-                {"label": "🏪 Store", "url": "https://kody-w.github.io/RAPP/store/", "style": "outline"},
-                {"label": "📄 Spec", "url": "https://github.com/kody-w/RAPP/blob/main/docs/SPEC.md", "style": "outline"},
+                {"label": "🏪 Store", "url": "https://kody-w.github.io/RAR/", "style": "outline"},
+                {"label": "📄 Spec", "url": "https://github.com/kody-w/RAPP/blob/main/pages/docs/SPEC.md", "style": "outline"},
                 {"label": "⌨️ GitHub", "url": "https://github.com/kody-w/RAPP", "style": "green"},
             ],
         },
@@ -909,6 +910,9 @@ def _llm_call(soul, user_prompt):
                      {"model": os.environ.get("OPENAI_MODEL", "gpt-4o"), "messages": messages},
                      {"Content-Type": "application/json",
                       "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]})
+    if any(hasattr(sys.modules.get(host), "call_copilot") for host in ("__main__", "brainstem")):
+        return _brainstem_ai(messages)  # with its own model: the installer's GITHUB_MODEL is "auto", which is no model's name
+
     session_file = os.path.join(
         os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
         ".copilot_session")
@@ -927,6 +931,24 @@ def _llm_call(soul, user_prompt):
         except Exception:
             pass
     return ""
+
+
+def _brainstem_ai(messages):
+    """Ask the AI of the Brainstem this skill runs in. (`python brainstem.py` runs the engine as __main__.)"""
+    why = "there is no Brainstem here"
+    for host in ("__main__", "brainstem"):
+        ask = getattr(sys.modules.get(host), "call_copilot", None)
+        if ask:
+            try:
+                answer = ask(messages)  # (the answer, the name of the model)
+                answer = answer[0] if isinstance(answer, tuple) else answer
+                text = answer["choices"][0]["message"].get("content")
+                if (text or "").strip():
+                    return text
+                why = "it gave an empty answer"
+            except Exception as e:
+                why = str(e)
+    raise RuntimeError(f"The AI can't be reached ({why}). Check that this runs in a Brainstem you are signed in to, or set OPENAI_API_KEY, then ask again.")
 
 
 def _post(url, body, headers):
@@ -1073,6 +1095,9 @@ class PitchDeckAgent(BasicAgent):
                 f"→ [`{output_path}`](file://{output_path})\n\n"
                 f"Open in a browser. Press `T` for theme, `R` for rehearse mode, "
                 f"arrows / swipe to navigate."
+                + ("" if llm_used else
+                   "\n\nThe AI didn't answer, so these slides hold the built-in example, not your idea. "
+                   "Check that you are signed in to your Brainstem, then ask again.")
             ),
             "data_slush": {"deck_path": output_path, "topic": topic, "product_name": content.get("product_name")},
         })

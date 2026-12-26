@@ -6885,9 +6885,9 @@
       "title": "PitchDeck",
       "what": "Generates a self-contained HTML executive pitch deck from a topic — one LLM call shapes the narrative, a fixed template assembles the slides.",
       "by": "RAPP / AIBAST",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "files": {
-        "agents/@rapp/pitch_deck_agent.py": "515d8cf7589e9ddfb4dd4a0575245f08e87b02a86837385df5b5c926f5958d1e"
+        "agents/@rapp/pitch_deck_agent.py": "c2acb19d1a90d4915c477f1fddefcabcad75012bdd517c214a88de72936eb7fe"
       },
       "seed_aliases": [
         "2887497502809669128"
