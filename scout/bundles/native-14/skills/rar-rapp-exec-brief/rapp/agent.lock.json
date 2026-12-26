@@ -1,7 +1,7 @@
 {
   "agent": "@rapp/exec_brief_agent",
   "agent_file": "exec_brief_agent.py",
-  "agent_sha256": "6a532d4551853ff4ec03b015ae683962b339dbbcdc609990e0259d70347dea9c",
+  "agent_sha256": "eccacfa46c364f51633aa347d029686ff88380f1095ed288d5f57d19a2675fa7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ExecBrief",
   "host_dependencies": [],
@@ -30,7 +30,7 @@
       "exec-brief-pipeline",
       "singleton"
     ],
-    "version": "1.2.2"
+    "version": "1.2.3"
   },
   "runtime_name": "ExecBrief",
   "schema": "rapp-agent-lock/1.0",
@@ -46,5 +46,5 @@
     ],
     "type": "object"
   },
-  "version": "1.2.2"
+  "version": "1.2.3"
 }
