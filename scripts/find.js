@@ -61,7 +61,7 @@
 
   /* data.say is the bridge from the catalog's words to everyday ones: { "refund": ["money back", "reimburse"] }. */
   function load(data) {
-    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, plain: .55, firm: .6, missed: .25, close: .8, same: .6, away: .95, made: .85, extra: .98 } };
+    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, plain: .55, firm: .7, like: .8, missed: .25, close: .8, same: .6, away: .95, made: .85, extra: .98 } };
     index.cards = data.cards.map(function (c) { return { card: c, kind: c.stuck ? "stuck" : "does" }; })
       .concat((data.already || []).map(function (c) { return { card: c, kind: "already" }; }), (data.not_yet || []).map(function (c) { return { card: c, kind: "not_yet" }; }));
     index.cards.forEach(function (c) {
@@ -166,10 +166,11 @@
     var top = hits[0], does = hits.filter(function (h) { return h.kind === "does"; });
     // "Any AI does that" has to be meant: "mow my lawn" isn't, though any AI knows about gardens.
     if (!top || top.score < (top.kind === "already" ? P.plain : P.sure)) return { kind: "unsure", cards: [], near: does.filter(function (h) { return h.score >= P.sure; }).slice(0, 3) };
-    // On the bench the first one is right nine times in ten from .6 up, and every other time below. So below, the page asks.
-    // It asks too when the card knows nothing of a quarter of what was said: "get a small business loan" is not Business starter.
+    // A wrong "Get it" costs more than one press. So the page names one answer only when the ask is really like one thing people say
+    // for it: on the bench 18 of 18 such answers are right. Below that it asks, and also when the card knows nothing of a quarter of
+    // what was said: "get a small business loan" is not Business starter.
     // And when there is one word to go by: of 129 everyday words, 86 had a sure answer, and 25 of those were about something else.
-    if (top.kind === "does" && (top.score < P.firm || top.missed > P.missed || parts(index, text).length < 2)) return { kind: "maybe", cards: does.filter(function (h) { return h.score >= top.score * P.same; }).slice(0, 3) };
+    if (top.kind === "does" && (top.score < P.firm || top.near < P.like || top.missed > P.missed || parts(index, text).length < 2)) return { kind: "maybe", cards: does.filter(function (h) { return h.score >= top.score * P.same; }).slice(0, 3) };
     var sure = does.filter(function (h) { return h.score >= P.sure && h.score >= top.score * P.close; }).slice(0, 3);
     return top.kind === "does" ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
   }
