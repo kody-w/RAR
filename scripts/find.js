@@ -54,7 +54,7 @@
 
   /* data.say is the bridge from the catalog's words to everyday ones: { "refund": ["money back", "reimburse"] }. */
   function load(data) {
-    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .4, firm: .6, close: .8, away: .95, extra: .98 } };
+    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, firm: .6, close: .8, away: .95, made: .85, extra: .98 } };
     index.cards = data.cards.map(function (c) { return { card: c, kind: c.stuck ? "stuck" : "does" }; })
       .concat((data.already || []).map(function (c) { return { card: c, kind: "already" }; }), (data.not_yet || []).map(function (c) { return { card: c, kind: "not_yet" }; }));
     index.cards.forEach(function (c) {
@@ -94,7 +94,9 @@
         if (!index.known[key] && !index.means[key] && key.length > 4) key = nearest(index, key);
       }
       var own = key.split(" ").filter(function (w) { return !STOP[w]; }), to = Object.keys(index.means[key] || {});
-      var weight = Math.max.apply(null, own.concat(to).filter(function (w) { return index.known[w]; }).map(function (w) { return rare(index, w); }).concat(0));
+      /* A word weighs what it weighs itself. A phrase weighs what it means: "money back" is as rare as refund. */
+      var known = function (w) { return index.known[w]; }, mine = own.filter(known);
+      var weight = Math.max.apply(null, (n === 1 && mine.length ? mine : own.concat(to).filter(known)).map(function (w) { return rare(index, w); }).concat(0));
       out.push({ own: own, to: to, weight: weight || index.P.strange });
       i += n;
     }
@@ -132,7 +134,7 @@
       near = Math.min(1, near);
       if (ask.length === 1) { hold *= Math.min(1, near * 1.5); cover *= Math.min(1, near * 1.5); }   // one word: it has to be what the sentence is about
       var score = (near + hold + cover) / 3 * (met < 2 && ask.length > 1 ? P.lone : 1);   // one thing in common is not enough
-      return { kind: c.kind, card: c.card, near: near, score: score * (c.card.elsewhere ? P.away : c.card.needs ? P.extra : 1) };
+      return { kind: c.kind, card: c.card, near: near, score: score * (c.card.made_up ? P.made : c.card.elsewhere ? P.away : c.card.needs ? P.extra : 1) };
     }).filter(function (h) { return h.score > 0; }).sort(function (a, b) { return b.score - a.score; });
   }
 

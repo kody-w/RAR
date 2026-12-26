@@ -498,7 +498,7 @@ function groupByStack(hits) {
 /* Asked in words, this page answers as the front page does: a fit is measured against the ask, never against the best of a
    bad lot. Below "close" it says nothing. The old index still serves the browse buttons, and a page without the finder. */
 function found(query) {
-  const close = FIND.P.sure * .8;
+  const close = FIND.P.sure;
   return RarFind.rank(FIND, query)
     .filter(h => h.kind === 'does' && h.score >= close && BY_NAME.has(h.card.name))
     .map(h => ({ id: BY_NAME.get(h.card.name).id, score: h.score, terms: [], sure: h.score >= FIND.P.firm }));
