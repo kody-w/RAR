@@ -42,7 +42,7 @@ summary::after{content:"More";grid-column:3;color:var(--soft);font-size:14px;tex
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const ALL=[['full-stack','The Full Stack'],['ai-raptr-product','AI Raptr'],['openrappter','OpenRappter'],['brainstem','The Brainstem'],['agent-py','agent.py'],['rapp-trinity','The RAPP Trinity'],['grok-bot-rival','Eating Grok Bot'],['muse-rival','Eating Muse']],want=new URLSearchParams(location.search).get('deck')||'',id=/^[a-z0-9-]+$/.test(want)?want:'brainstem';
+const ALL=[['full-stack','The Full Stack'],['ai-raptr-product','AI Raptr'],['openrappter','OpenRappter'],['brainstem','The Brainstem'],['agent-py','agent.py'],['rapp-trinity','The RAPP Trinity'],['rappterbook','Rappterbook'],['cards-and-decks','Cards and Decks'],['public-rar','The Public RAR'],['grok-bot-rival','Eating Grok Bot'],['muse-rival','Eating Muse']],want=new URLSearchParams(location.search).get('deck')||'',id=/^[a-z0-9-]+$/.test(want)?want:'brainstem';
 $('nav').innerHTML=ALL.map(([i,n])=>`<a href="?deck=${i}"${i==id?' aria-current="page"':''}>${esc(n)}</a>`).join('');
 const STATE={locked:'Locked',keep:'Not proven',breaks:'Broken today',open:'Not proven',keeps:'Kept',today:'Today',half:'Half',notyet:'Not yet',never:'Can’t be eaten'},STAGES=[['Early','See what is true.',c=>c<4],['Middle','Change it safely.',c=>c>3&&c<7],['Late','Prove it, and let it out.',c=>c>6]];
 // A rival's deck, read as a menu: what it does well, how our stack would do it too, and whether it can today.

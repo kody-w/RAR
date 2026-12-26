@@ -1,0 +1,765 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "RAR's Cards and Decks",
+ "mark": "🃏",
+ "by": "RAR",
+ "license": "MIT",
+ "made": "2026-12-25",
+ "product": {
+  "line": "A card you can read, prove and play, because there is a real agent in it.",
+  "who": "Anybody who makes, plays or passes on a card, and whoever builds something for them.",
+  "promise": "Put a deck into any Brainstem and play it. When you play a card, its own agent.py does the work."
+ },
+ "cap": "Nine cards locked, and a table to build",
+ "about": "What RAR's cards and decks are together. Nine cards are locked: what a card is, and that any Brainstem can be the table. The others are what isn't true yet, each tried on 25 December 2026.",
+ "head": "What a card is, and what isn't true yet",
+ "lead": "The locked cards say what this is. Each one also says how far it is true today. An idea that bends one of them is a no, however good it is.",
+ "hand_name": "Fourteen real tools, and the questions",
+ "hand_line": "The tools are agents that RAR already has. Their names stood in the game from the start. Now each says where its agent.py is.",
+ "ask": "First read the locked cards in to_improve: if this idea bends one, say which, and the answer is no. Then name the one promise it makes truer, and what somebody would see. If there is none, say so: the idea waits. If it is on the left-out list, say that first. Look for it in RAR before you say that it has to be made.",
+ "final": "A Match Where the Work Got Done",
+ "groups": [
+  {
+   "id": "locked",
+   "name": "Locked, what a card is",
+   "line": "Decided by the owner between May and December 2026, and locked on 25 December. Build towards these. They don't change because an idea would like them to."
+  },
+  {
+   "id": "breaks",
+   "name": "Not true today",
+   "line": "Each was tried, and prove_cards.py tries it again. Mend these before anything new."
+  },
+  {
+   "id": "open",
+   "name": "Nobody has proven it",
+   "line": "The try-out went well. That isn't the same as a match, a phone or a person."
+  },
+  {
+   "id": "keeps",
+   "name": "True today",
+   "line": "Tried on the real thing. New work must not cost it."
+  }
+ ],
+ "left_out": [
+  "A binder, or any other place where your cards are kept for you.",
+  "Money for packs, streaks, timers or anything that makes somebody feel they have to come back.",
+  "An app of its own only for playing cards. The table is one agent.py.",
+  "A change to the Brainstem's engine because of cards.",
+  "A second file format beside .card.html.",
+  "A card that runs because it was opened. Opening shows, playing runs.",
+  "A match that counts as proof of the work. Only what ran, with its test, does.",
+  "A feed, a ranking of people or a map of who plays."
+ ],
+ "parts": [
+  {
+   "id": "card",
+   "name": "The Card",
+   "mark": "🃏",
+   "size": 3,
+   "what": "One file with words, a picture and an agent in it. Can you read it, prove it and run it?"
+  },
+  {
+   "id": "table",
+   "name": "The Table",
+   "mark": "🎲",
+   "size": 5,
+   "what": "Where a deck is played. Do the real agents run, and only when somebody wants it?"
+  },
+  {
+   "id": "shelf",
+   "name": "The Shelf",
+   "mark": "🗂️",
+   "size": 3,
+   "what": "Where decks are found. Does anybody get there without being given a link?"
+  },
+  {
+   "id": "word",
+   "name": "Its Word",
+   "mark": "🗣️",
+   "size": 3,
+   "what": "Does it say the same everywhere, and is it true?"
+  }
+ ],
+ "missing": [
+  [
+   "An agent.py put straight into the agents folder runs without the table asking. Who guards that way in?",
+   "Nobody but the person who put it there. That is the Brainstem's own rule, and no card here changes it. A card that is taken in as a card always comes through the table."
+  ]
+ ],
+ "improve": [
+  {
+   "id": "one-file",
+   "name": "One Card, One File",
+   "mark": "📄",
+   "part": "card",
+   "who": "locked",
+   "size": 2,
+   "harm": 3,
+   "wrong": "The usual way is a new wrapper for every kind of thing. Today: true for cards. Five other files are still called a deck.",
+   "better": "A card is one .card.html. You can send it, keep it and open it like any other file.",
+   "fix": "Everything a card needs is inside it: its words, its picture, its agent. No second format beside it, and no wrapper around it. A whole deck can be one card too.",
+   "test": "Send a card to somebody who has never heard of RAR. They open it offline and see what it is.",
+   "place": "cards/CARDS.md, part 7"
+  },
+  {
+   "id": "reads-itself",
+   "name": "Anybody Can Read It",
+   "mark": "👁️",
+   "part": "card",
+   "who": "locked",
+   "size": 2,
+   "harm": 3,
+   "wrong": "A file that needs its own program is closed to everybody without it. Today: true. The picture side of a card does use a script, the words and the agent don't.",
+   "better": "A person or an AI can read a card, agent.py and all, with no script, no app and no internet.",
+   "fix": "What a card says and what its agent does stay in the page as plain text. Nothing important is only in the picture or only in the code.",
+   "test": "Take every script out of a card. Its name, its words and its whole agent.py are still there to read.",
+   "place": "cards/rar_card.py: cartridge()",
+   "ghost": [
+    [
+     "Can a person see it without scripts, or is it only in the page's source?",
+     "It is on the screen, below the line “Opening the card…”. That line stays when no script runs, and it looks like a card that is stuck."
+    ]
+   ]
+  },
+  {
+   "id": "card-is-agent",
+   "name": "Every Card Is an agent.py",
+   "mark": "🧩",
+   "part": "card",
+   "who": "locked",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Elsewhere a card is a picture with numbers on it. Today: every card that is pressed from a deck carries one agent.py, and 391 cards of the catalog are agents. In a game the cards still only recite.",
+   "better": "A card can do something, because there is a real agent in it.",
+   "fix": "One card, one agent.py, the same kind any Brainstem takes. The picture is how you find it. The agent is what it is.",
+   "test": "Press a deck. Each card holds exactly one agent.py, and each answers when a Brainstem calls it.",
+   "place": "stacks/ghost-deck/ghostdeck.py: press()"
+  },
+  {
+   "id": "any-table",
+   "name": "Any Brainstem Is the Table",
+   "mark": "🧠",
+   "part": "table",
+   "who": "locked",
+   "size": 5,
+   "harm": 3,
+   "wrong": "Usually a card game needs its own app and a server. Today: the cards hot-load into any Brainstem and answer. The match itself is still played on a web page that knows nothing of their agents.",
+   "better": "You put a deck into any Brainstem, and it is played there and then, with the real agents in the cards.",
+   "fix": "The table is one agent.py like every other. No special app, no server of ours, no change to the engine. What a page shows is only a window to that table.",
+   "test": "A fresh Brainstem that never heard of cards gets one table file and one deck. Play Log Detective on a log. It names what went wrong in that log, and the card doesn't.",
+   "place": "The agents folder of any Brainstem",
+   "ghost": [
+    [
+     "Would the test pass with a card that only recites?",
+     "It would have. The card that is played now has to find something in a file that isn't on the card."
+    ]
+   ]
+  },
+  {
+   "id": "proves-itself",
+   "name": "It Proves Itself",
+   "mark": "🔏",
+   "part": "card",
+   "who": "locked",
+   "size": 2,
+   "harm": 3,
+   "wrong": "Anybody can copy a picture of a card, and a changed agent can do harm. Today: true for one card. A deck has no such proof of which cards belong in it.",
+   "better": "Seven words and a fingerprint say that this is the card it claims to be, and nothing in it was changed.",
+   "fix": "A card that doesn't match is not shown, not kept and not run. There is no “open anyway”.",
+   "test": "Change one letter of the agent, the maker's name and a word on the face, one at a time. Every reader refuses all three. Make it again with a new fingerprint: the seven words are others.",
+   "place": "cards/rar_card.py: read_cartridge()",
+   "ghost": [
+    [
+     "What if somebody changes the maker's name or the words, or changes the agent and makes a new fingerprint to match?",
+     "Tried on 25 December: another name and another word were both refused. With a new fingerprint the card is taken, as a new card with seven other words. So the seven words have to come from whoever you trust."
+    ]
+   ]
+  },
+  {
+   "id": "one-game",
+   "name": "One Game for Every Deck",
+   "mark": "🃏",
+   "part": "table",
+   "who": "locked",
+   "size": 3,
+   "harm": 2,
+   "wrong": "With rules of its own, each deck has to be learned again. Today: true. Every deck here is tried by the same checker.",
+   "better": "Learn it once, in five lines, and you can play any deck against any other.",
+   "fix": "Forty cards, the same rules for all, numbers that somebody counted, and a checker that decides what is fair. New rules are a new version, for every deck at once.",
+   "test": "Run the checker on every deck in RAR. All pass the same version.",
+   "place": "stacks/ghost-deck/PLAY.md, check.js"
+  },
+  {
+   "id": "your-folder",
+   "name": "Your Folder Is Your Collection",
+   "mark": "📁",
+   "part": "shelf",
+   "who": "locked",
+   "size": 2,
+   "harm": 2,
+   "wrong": "A collection in somebody's account can be closed, sold or lost. Today: true. RAR had a binder until May 2026 and took it out.",
+   "better": "The cards you have are files you have. No account, no second place where they are kept.",
+   "fix": "A page may list what RAR has. It never becomes the place where your cards live. No binder comes back under another name.",
+   "test": "Copy the folder to another computer without internet. Every card is there, and every one still plays.",
+   "place": "CONSTITUTION.md, article XVI"
+  },
+  {
+   "id": "earned",
+   "name": "Earned, Never Bought",
+   "mark": "🎁",
+   "part": "word",
+   "who": "locked",
+   "size": 1,
+   "harm": 3,
+   "wrong": "Card games earn by selling chances, to children too. Today: true. Nothing here has a price.",
+   "better": "Cards are made, earned, given or traded. Nobody pays for a chance.",
+   "fix": "No money in packs, and the odds are published. No streaks, no timers, no guilt.",
+   "test": "Look for a price, a paid pack or a timer on every page about cards. There is none.",
+   "place": "cards/CARDS.md, part 14"
+  },
+  {
+   "id": "howards-base",
+   "name": "Howard's Card Is the Base",
+   "mark": "🏔️",
+   "part": "card",
+   "who": "locked",
+   "size": 1,
+   "harm": 2,
+   "wrong": "Without one simple base, every new idea becomes something every card must have. Today: true, and his deck is hard to find from RAR's front page.",
+   "better": "A card is something you did, kept. Everything else is an extra that a card may leave out.",
+   "fix": "The Alaska Card by Howard (BlazingBeard) stays the base and set zero. A reader that knows only the base still shows every deck card.",
+   "test": "Open a deck that uses no extension at all. It shows, and it can be claimed.",
+   "place": "cards/decks/alaska-card/"
+  },
+  {
+   "id": "cards-act",
+   "name": "A Played Card Does Something",
+   "mark": "🎬",
+   "part": "card",
+   "who": "breaks",
+   "size": 4,
+   "harm": 3,
+   "wrong": "The agent in each of 27 pressed cards takes no input. Called, it says what is written on the card, and that is all.",
+   "better": "You play Log Detective, and it reads your log.",
+   "fix": "A card that stands for a tool carries that tool's own agent.py from the catalog, unchanged. A card that stands for a question or a promise may go on saying its words, and its face says which of the two it is. The mark comes from what the card carries, not from whoever made it.",
+   "test": "Press a deck. Give every card that carries a catalog agent a small job whose answer is only in a file it is given. The answer comes back, and with the agent taken out it doesn't.",
+   "place": "stacks/ghost-deck/ghostdeck.py:290, AGENT",
+   "ghost": [
+    [
+     "An error message isn't written on the card either. Would a tool that always fails pass?",
+     "Yes, it would have."
+    ],
+    [
+     "The table may know the answer itself. And who checks that a card marked as a question isn't a broken tool?",
+     "Nobody would. So the mark isn't set by hand: a card that carries an agent from the catalog is a tool, and every other card isn't."
+    ]
+   ]
+  },
+  {
+   "id": "battle-is-real",
+   "name": "A Battle Runs Both Cards",
+   "mark": "⚔️",
+   "part": "table",
+   "who": "breaks",
+   "size": 4,
+   "harm": 3,
+   "wrong": "The card rules say “Each card's agent answers”. The code says “no carried code is run”, and a model speaks for both from their titles. The result is then signed as a proof.",
+   "better": "When a card wins a battle, its agent did the better work.",
+   "fix": "Run each card's agent on the task, away from the Brainstem, and let the judge see what came back. A card whose agent can't take the task loses by saying so. Battles judged the old way keep their proof, with a word that tells which way it was.",
+   "test": "Two cards, one whose agent returns a word only it knows. The word is in what the judge reads. Swap the two answers and leave the titles: the winner changes.",
+   "place": "cards/press/card_press_agent.py:403, battle()",
+   "ghost": [
+    [
+     "The judge could read the word and still decide from the titles.",
+     "Right. So the answers are swapped too."
+    ]
+   ]
+  },
+  {
+   "id": "light-hand",
+   "name": "A Full Hand Weighs Nothing",
+   "mark": "🪶",
+   "part": "table",
+   "who": "breaks",
+   "size": 3,
+   "harm": 2,
+   "wrong": "With 27 cards in the agents folder every message carries 12,543 characters about tools instead of 2,361. A forty-card deck would be worse, and a small model on a phone would choke.",
+   "better": "A deck of forty is as light as one agent.",
+   "fix": "The cards stay in their deck folder. Only the table is in the agents folder, and it runs the card that is played.",
+   "test": "Put a deck of forty on the table. What each message carries about tools grows by less than 1,000 characters.",
+   "place": "The table agent, not built yet",
+   "ghost": [
+    [
+     "If the table lists all forty cards in its own words, is every message as heavy as before?",
+     "It would be. The try-out table didn't list them: 2,627 characters with 28 cards, and 2,361 without any."
+    ]
+   ]
+  },
+  {
+   "id": "drop-it-in",
+   "name": "Drop the Card In",
+   "mark": "📥",
+   "part": "table",
+   "who": "breaks",
+   "size": 3,
+   "harm": 2,
+   "wrong": "A .card.html in the agents folder is not loaded. Somebody has to know that there is an agent.py inside, and take it out.",
+   "better": "You drop the file you were sent, and you can play it.",
+   "fix": "The table looks into its deck folder for card files, checks each one and uses the agent inside. The engine stays as it is.",
+   "test": "Put a card file into the deck folder of a running table. The next message can play it, and nothing was restarted.",
+   "place": "The table agent, not built yet",
+   "ghost": [
+    [
+     "If a card is replaced while the table runs, which one is played next?",
+     "In the try-out the file was read again for every play, and a changed one was refused."
+    ]
+   ]
+  },
+  {
+   "id": "one-list",
+   "name": "One List of Every Deck",
+   "mark": "🗂️",
+   "part": "shelf",
+   "who": "breaks",
+   "size": 2,
+   "harm": 2,
+   "wrong": "RAR has 20 decks and no list of them all. The longest is inside the game's menu, is kept by hand, and leaves out Howard's.",
+   "better": "Anybody can see every deck, and read, play or take it.",
+   "fix": "One small file, made from the folders when RAR builds itself, and one page that shows it. The game's menu and the page of product decks read the same file, so nobody keeps a list by hand.",
+   "test": "Add a deck folder and build. The deck is on the page, in the game's menu and in the file, and no page was edited. Take a folder away: the build stops and names the deck that is gone.",
+   "place": "stacks/ghost-deck/play.html, product.html, cards/decks/index.json",
+   "ghost": [
+    [
+     "If RAR builds from a short copy, all three pages agree and miss the same deck. What notices?",
+     "Nothing today. The build has to compare with the list of the last one."
+    ]
+   ]
+  },
+  {
+   "id": "front-door",
+   "name": "A Door From the Front Page",
+   "mark": "🚪",
+   "part": "shelf",
+   "who": "breaks",
+   "size": 1,
+   "harm": 2,
+   "wrong": "Neither RAR's menu nor any of the seven pages in it leads to a deck. Whoever has no link never learns that decks exist.",
+   "better": "From the front page it is one tap to the decks.",
+   "fix": "One word in RAR's menu: Decks. It opens the list of every deck, and nothing else is added to the menu.",
+   "test": "Start at RAR's front page, on a phone, with somebody who was told nothing. Ask what they can do here. They come upon the decks by themselves.",
+   "place": "nav.js",
+   "ghost": [
+    [
+     "Somebody who was told “there are decks” isn't the one the card is about.",
+     "True."
+    ]
+   ]
+  },
+  {
+   "id": "lists-agree",
+   "name": "Lists That Agree",
+   "mark": "🧾",
+   "part": "shelf",
+   "who": "keeps",
+   "size": 1,
+   "harm": 1,
+   "wrong": "On 25 December the page of product decks left one out, because somebody forgot a line. It has them all now, and the list is still kept by hand.",
+   "better": "No deck is forgotten because somebody forgot a line.",
+   "fix": "Keep it so, until the page takes its names from the one list.",
+   "test": "Every deck with a product in it is in the page's menu.",
+   "place": "stacks/ghost-deck/product.html, ALL",
+   "done": {
+    "proof": "Rappterbook's deck was put in on 25 December. prove_cards.py compares the folders with the menu each time.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  },
+  {
+   "id": "one-meaning",
+   "name": "Deck Means One Thing",
+   "mark": "🔤",
+   "part": "word",
+   "who": "breaks",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Five things are called a deck: Howard's kind (rar-deck/1), the kind you play (ghost-deck/1), the store's list of agents, the store's shared file (rad.deck/1.0) and kept work.",
+   "better": "When somebody says “take this deck”, everybody knows what they get.",
+   "fix": "A deck is a set of cards that belong together, and every one can be read by one reader. Old files stay readable for ever. The store's list becomes a deck like the others or gets another name.",
+   "test": "Give one reader a deck of each kind. It shows the cards of every one.",
+   "place": "cards/CARDS.md, part 0; store.html:6129; cards/press/card_maker_agent.py:247",
+   "ghost": [
+    [
+     "What happens to kept work, which the fix never mentions?",
+     "It is a set of cards that belong together, so the one reader has to show it too. If the store's list gets another name, it isn't a deck any more, and the reader need not know it."
+    ]
+   ]
+  },
+  {
+   "id": "plays-for-real",
+   "name": "A Whole Match in a Brainstem",
+   "mark": "🎲",
+   "part": "table",
+   "who": "open",
+   "size": 6,
+   "harm": 3,
+   "wrong": "One card was played for real, on a try-out table that knows no rules. Nobody has played a match that way.",
+   "better": "You and somebody else play a full match in a chat, and the work is done as the cards are played.",
+   "fix": "The table agent keeps the rules of standard play, deals, and writes down the match. What a card's agent found decides whether the thing it worked on is answered. The page shows the same match as it happens.",
+   "test": "Two decks, one fresh Brainstem, one match to the end. At least three cards ran their own agent on real files, a second person followed it on the page, and the page gets the same end from the same moves.",
+   "place": "stacks/ghost-deck/engine.js; the table agent, not built yet",
+   "ghost": [
+    [
+     "The rules are in engine.js and the table is Python. Will there be two copies of the rules?",
+     "There must not be. The table starts the same engine.js, or the rules move whole. A second copy is what RAR has too much of already."
+    ]
+   ]
+  },
+  {
+   "id": "asks-first",
+   "name": "A Stranger's Card Asks First",
+   "mark": "🛂",
+   "part": "table",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "A card can run code on your computer. The fingerprint says that nobody changed it. It doesn't say that whoever made it is kind.",
+   "better": "A card from somebody you don't know does nothing until you say yes.",
+   "fix": "Before a card's agent runs for the first time, the table says who made it and what it will be given, and waits for the person, not for the AI. It then runs where it can see only what it was given. RAR's own files are known by their fingerprint. The yes counts for that file only.",
+   "test": "Give the table a card made by a stranger that tries to read a file it wasn't given, also while it is being loaded. It gets nothing, before the yes and after it.",
+   "place": "The table agent, not built yet; open pull request 1917 does this for the browser",
+   "ghost": [
+    [
+     "An agent finds out which file it wants only while it runs. How can the question name it?",
+     "It can't. So the question says who made it and what it is given, and the agent runs where it sees only that."
+    ],
+    [
+     "What if the stranger's card sends out what it was given? And if nobody is there to say yes?",
+     "It is given no internet unless the question said so. Without a yes the card stays in the hand, and the match goes on."
+    ]
+   ]
+  },
+  {
+   "id": "on-a-phone",
+   "name": "It Plays on a Phone",
+   "mark": "📱",
+   "part": "table",
+   "who": "open",
+   "size": 5,
+   "harm": 2,
+   "wrong": "Cards are opened on phones. There a browser Brainstem runs small agents, and nobody has played a deck in it.",
+   "better": "The deck you were sent is played on the phone it was sent to.",
+   "fix": "The same table file, in the Brainstem that runs in a browser. A card that needs a computer says so before it is played.",
+   "test": "Open a deck on a phone that has nothing installed. Play three cards. At least two run their agent there, and the third says what it needs.",
+   "place": "virtual-brainstem.html",
+   "ghost": [
+    [
+     "If all three say “I need a computer”, was anything played?",
+     "No."
+    ]
+   ]
+  },
+  {
+   "id": "first-minute",
+   "name": "Somebody New Plays a Card",
+   "mark": "👋",
+   "part": "word",
+   "who": "open",
+   "size": 2,
+   "harm": 3,
+   "wrong": "The rules fit in five lines, and still nobody new has been watched while they read them.",
+   "better": "A person who never heard of RAR plays a card in their first minute, and says why.",
+   "fix": "Watch one person who wasn't there when it was made. Change only what stopped them.",
+   "test": "One new person, no help. They play a card within a minute, and can say what it did.",
+   "place": "stacks/ghost-deck/play.html"
+  },
+  {
+   "id": "what-ran-stays",
+   "name": "What Really Ran Is Written Down",
+   "mark": "🧾",
+   "part": "word",
+   "who": "open",
+   "size": 3,
+   "harm": 2,
+   "wrong": "A match leaves its moves. It doesn't leave which agent ran, on what, and what came out.",
+   "better": "After a match you can see what was only played and what was really done.",
+   "fix": "For every card that ran: its fingerprint, what it was given and what it said, in the match file, on your own computer. Only that can close a real thing to improve, with its test.",
+   "test": "Play a match with one tool that ran and one that didn't. The page tells them apart. Somebody else runs the same card on the same input and gets the same answer.",
+   "place": "stacks/ghost-deck/match.html",
+   "ghost": [
+    [
+     "Could somebody write such a file by hand, with an invented answer?",
+     "Yes. A fingerprint shows which agent it was, not that it ran. Whoever doubts it runs the same card on the same input."
+    ]
+   ]
+  },
+  {
+   "id": "hot-loads",
+   "name": "In and Out Without a Restart",
+   "mark": "🔌",
+   "part": "table",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, a deck would be something you install, and playing would begin with waiting.",
+   "better": "A whole deck comes in between two messages, and goes the same way.",
+   "fix": "Keep the folder the only door. Nothing about cards goes into the engine.",
+   "test": "Put every agent of a deck into a running Brainstem. All answer. Take them out: gone, and it is still the same process.",
+   "place": "The agents folder of any Brainstem",
+   "done": {
+    "proof": "27 cards' agents were put into a running Brainstem. All 27 answered when they were called, and all were gone after they were taken out. prove_cards.py tries it again.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "cx-not-saved",
+   "name": "Made, and Not Saved",
+   "mark": "💾",
+   "size": 5,
+   "effect": "grow",
+   "what": "Something is made new every time, and is on no list of what to keep.",
+   "seen": "25 December 2026: the refresh of RAR's catalog made the list of cards again, and the list wasn't among the files it saves. The whole refresh stopped, with 10 new agents in it. Run 51774747997."
+  },
+  {
+   "id": "cx-spoke-for",
+   "name": "Somebody Spoke for the Card",
+   "mark": "🎭",
+   "size": 5,
+   "effect": "ask",
+   "what": "The rules promise that the agent answers. A model answers in its place, and it looks the same.",
+   "seen": "Since 13 December 2026, when cards version 2 came in: part 13.1 of the card rules says one thing and battle() does another. Found on 25 December."
+  },
+  {
+   "id": "cx-dull",
+   "name": "Fair, and Dull",
+   "mark": "🥱",
+   "size": 4,
+   "effect": "tired",
+   "what": "The numbers are right and nobody wants to watch.",
+   "seen": "25 December 2026: standard play, version 1, had fair odds. Ghost never hit back and the end was a clock. Version 2 took its place within a day."
+  },
+  {
+   "id": "cx-binder",
+   "name": "A Second Place for Cards",
+   "mark": "📒",
+   "size": 4,
+   "effect": "focus",
+   "what": "A collection page with a ledger of its own, beside the folder that has the cards already.",
+   "seen": "11 May 2026: the binder, its page and its ledger were taken out of RAR. The folder is the collection."
+  },
+  {
+   "id": "cx-too-big",
+   "name": "The Number That Got Rounded",
+   "mark": "🔢",
+   "size": 3,
+   "effect": "nap",
+   "what": "A card's number is right in the file and wrong in the browser.",
+   "seen": "Issue 1810: 331 of 381 card numbers in RAR's list are too big for a browser or a database, and get rounded without a word."
+  },
+  {
+   "id": "cx-by-hand",
+   "name": "A List Kept by Hand",
+   "mark": "✍️",
+   "size": 3,
+   "effect": "send",
+   "what": "A new deck is made, and one page isn't told.",
+   "seen": "25 December 2026: Rappterbook's deck came in, and the page of product decks didn't have it. Seven decks, six names."
+  },
+  {
+   "id": "cx-blank",
+   "name": "The Card That Never Opened",
+   "mark": "📭",
+   "size": 4,
+   "effect": "trust",
+   "what": "It works for whoever made it. The person who got it sees nothing.",
+   "seen": "23 December 2026, AI Raptr: a shared card stayed on “Opening the card…”. The iPhone runs no scripts there."
+  }
+ ],
+ "hand": [
+  {
+   "in": "s-tracker",
+   "id": "cd-project-tracker",
+   "name": "Project Tracker",
+   "mark": "🗂️",
+   "what": "Who does what, and what is next.",
+   "play": "run stacks/project-tracker/project_tracker_agent.py"
+  },
+  {
+   "in": "s-drift",
+   "id": "cd-drift-watch",
+   "name": "Drift Watcher",
+   "mark": "🧭",
+   "what": "Two copies, and one is wrong. Which?",
+   "play": "run agents/@rapp/drift_watcher_agent.py"
+  },
+  {
+   "in": "s-ping",
+   "id": "cd-ping",
+   "name": "Ping",
+   "mark": "🏓",
+   "what": "Is it there at all? The smallest agent there is.",
+   "play": "run agents/@rapp/ping_agent.py"
+  },
+  {
+   "in": "s-recall",
+   "id": "cd-recall",
+   "name": "Journal Recall",
+   "mark": "📖",
+   "what": "What did we already say about this?",
+   "play": "run agents/@kody-w/journal_recall_agent.py"
+  },
+  {
+   "in": "m-look-up",
+   "id": "cd-is-it-there",
+   "name": "Scan RAR First",
+   "mark": "🔎",
+   "what": "Half of what is asked for is there already.",
+   "play": "search the registry before anything new is made"
+  },
+  {
+   "in": "m-goal-card",
+   "id": "cd-bends-a-lock",
+   "name": "Does It Bend a Lock?",
+   "mark": "🔐",
+   "what": "Nine cards say what this is. An idea that bends one stops here.",
+   "play": "read the nine out loud, then the idea"
+  },
+  {
+   "in": "m-person-can",
+   "id": "cd-who-plays",
+   "name": "Who Plays It?",
+   "mark": "🙋",
+   "what": "A person by first name, and what they do with it.",
+   "play": "say who, and what they can do that they couldn't before"
+  },
+  {
+   "in": "s-threads",
+   "id": "cd-threads",
+   "name": "Thread Tracker",
+   "mark": "🧵",
+   "what": "Park a side remark without losing it.",
+   "play": "run agents/@kody-w/thread_tracker_agent.py"
+  },
+  {
+   "in": "s-logs",
+   "id": "cd-log-detective",
+   "name": "Log Detective",
+   "mark": "🕵️",
+   "what": "Finds what really happened.",
+   "play": "run stacks/log-detective/log_detective_agent.py"
+  },
+  {
+   "in": "m-two-strikes",
+   "id": "cd-plain-file",
+   "name": "Is It Still One File?",
+   "mark": "📄",
+   "what": "A second file beside the card is a second format.",
+   "play": "send the card alone, and see what is missing"
+  },
+  {
+   "in": "s-scout",
+   "id": "cd-pii-scout",
+   "name": "PII Scout",
+   "mark": "🧹",
+   "what": "Finds what must not be published, before it is.",
+   "play": "run stacks/pii-scout/pii_scout_agent.py"
+  },
+  {
+   "in": "m-red",
+   "id": "cd-prove-it",
+   "name": "Try It on a Copy",
+   "mark": "🧪",
+   "what": "Every claim here has a command that can fail.",
+   "play": "python3 prove_cards.py"
+  },
+  {
+   "in": "m-fence",
+   "id": "cd-no-new-place",
+   "name": "No Second Place",
+   "mark": "📁",
+   "what": "Does this list cards, or does it start to keep them?",
+   "play": "turn it off, and see whether anybody lost a card"
+  },
+  {
+   "in": "s-workbench",
+   "id": "cd-workbench",
+   "name": "Agent Workbench",
+   "mark": "🛠️",
+   "what": "Makes and tries one agent file.",
+   "play": "run agents/@kody-w/agent_workbench_agent.py"
+  },
+  {
+   "in": "m-one-stays",
+   "id": "cd-one-list",
+   "name": "One List, Not Three",
+   "mark": "🗂️",
+   "what": "Two lists of one thing: one of them is wrong already.",
+   "play": "make the list from the folders, and let every page read it"
+  },
+  {
+   "in": "s-judge",
+   "id": "cd-judge",
+   "name": "Regression Judge",
+   "mark": "⚖️",
+   "what": "Better, or only different? Graded twice, order swapped.",
+   "play": "run stacks/judge/regression_judge_agent.py"
+  },
+  {
+   "in": "s-learn",
+   "id": "cd-learn-new",
+   "name": "Learn New",
+   "mark": "🌱",
+   "what": "Makes the agent that is missing.",
+   "play": "run agents/@rapp/learn_new_agent.py"
+  },
+  {
+   "in": "s-gate",
+   "id": "cd-trust-gate",
+   "name": "Trust Gate",
+   "mark": "🚦",
+   "what": "Nothing passes on a promise.",
+   "play": "run stacks/trust-gate/trust_gate_agent.py"
+  },
+  {
+   "in": "s-receipts",
+   "id": "cd-receipts",
+   "name": "Work Receipts",
+   "mark": "🧾",
+   "what": "What was really run, day by day.",
+   "play": "run stacks/work-receipts/work_receipts_agent.py"
+  },
+  {
+   "in": "s-swarm",
+   "id": "cd-swarm",
+   "name": "Neuron Swarm",
+   "mark": "🐝",
+   "what": "Many experts on one question, one answer.",
+   "play": "run agents/@kody-w/neuron_swarm_agent.py"
+  },
+  {
+   "in": "m-show",
+   "id": "cd-somebody-new",
+   "name": "Somebody Who Wasn't There",
+   "mark": "👋",
+   "what": "They open the card, and you say nothing.",
+   "play": "watch one new person play one card"
+  },
+  {
+   "in": "s-lock",
+   "id": "cd-lock",
+   "name": "Prototype Lock",
+   "mark": "🔒",
+   "what": "What was accepted can't slide.",
+   "play": "run agents/@kody-w/prototype_lock_factory_agent.py"
+  }
+ ],
+ "lock": [
+  {
+   "on": "2026-12-25",
+   "why": "The owner asked for it on 25 December 2026: a deck that locks in what RAR's cards and decks are. New that day: the agent.py in a card is hot-loaded and really played, in any Brainstem. The other eight were decided from May to December 2026.",
+   "cards": "b942b86b5abf683386d5fbcbc48959d68e7917984c4251d60a01d1faca22e4e4"
+  }
+ ]
+}

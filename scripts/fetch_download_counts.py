@@ -116,6 +116,9 @@ def asset_to_agent() -> dict[str, str]:
     return mapping
 
 
+# On 25 December 2026 a check of our own fetched every agent of this release once. Nobody used those, and GitHub can't take a count back.
+OWN_CHECKS = {"v2.0.0": 1}
+
 STACK_ASSET_PREFIX = "rar-stack-"  # same rule as stage_release_assets.py
 
 
@@ -160,8 +163,8 @@ def build_snapshot(releases: list[dict], mapping: dict[str, str],
             fname = asset.get("name")
             if not fname:
                 continue
-            per_asset[fname] = per_asset.get(fname, 0) + int(
-                asset.get("download_count") or 0)
+            ours = OWN_CHECKS.get(rel.get("tag_name"), 0) if fname in mapping else 0
+            per_asset[fname] = per_asset.get(fname, 0) + max(0, int(asset.get("download_count") or 0) - ours)
 
     stack_mapping = stack_mapping or {}
     agents: dict[str, dict] = {}

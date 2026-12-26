@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T00:19:51Z",
+  "generated_at": "2026-12-26T00:33:17Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27890,7 +27890,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.13.0",
+      "version": "0.14.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27901,11 +27901,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "af5c02ffd081cb1149c3f629b26134cc410c3ff9c78e96d844979bfddb971b25",
+          "sha256": "b0a746755874ecb78cb43cb8d8017c3c313c3ad223ad0e2b7182b2065554def0",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "fed968a2b7229f40ac2213282fcdf3d74d59658d50cf71e4cc1f1849a27d884a",
+          "sha256": "720d0b7899550586c669b948f74c4b3e0be46d4d3133b17c6aa38fba83d4ebec",
           "verified": true
         },
         "check.js": {
@@ -27940,6 +27940,18 @@
           "sha256": "520921cea488a128af0c5f86f22dbc019f52d09e25117b872d2a6d0a9a41ff36",
           "verified": true
         },
+        "decks/ant-trail-rival/match.json": {
+          "sha256": "601cbd700f9f3bd59451bc47f08ee36a0db2c41acedef0ef0fa025e955ba16fb",
+          "verified": true
+        },
+        "decks/ant-trail-rival/rival.json": {
+          "sha256": "d042965a81e25128bd1fada727eb365d1a167c118210fab4206633c72a2451d4",
+          "verified": true
+        },
+        "decks/ant-trail-rival/table.json": {
+          "sha256": "372b0e4c523af4a46f85aeb62f13a3d9db93fd4ebceedee60dd1e51122d8e263",
+          "verified": true
+        },
         "decks/brainstem/deck.json": {
           "sha256": "6081be74ee56e4b77220bb852e70d002c152874f916eda0c3d1058c2ca4ea24d",
           "verified": true
@@ -27952,6 +27964,22 @@
           "sha256": "417c8b0cd74e79d32f301c2adf3afdd96ac56245a31717f761249c87af149445",
           "verified": true
         },
+        "decks/cards-and-decks/REDRAW.md": {
+          "sha256": "a3e9c146721344bbea1b39a0757b3edad8646d3887aebdc62128427b68bce7a6",
+          "verified": true
+        },
+        "decks/cards-and-decks/deck.json": {
+          "sha256": "7fca57c03e80298c7e9dde69329f530b76f5b76b09f59e9a4d5727b78c1bc7c7",
+          "verified": true
+        },
+        "decks/cards-and-decks/match.json": {
+          "sha256": "7f5f1fd868371248a8bc51c0cbe3929d34ad9feb33399a33fa8ceec4e2a307f3",
+          "verified": true
+        },
+        "decks/cards-and-decks/table.json": {
+          "sha256": "f2ea4e387b86929331dacb9d6adfa117fdc321a8add384d3d8d3387e12734186",
+          "verified": true
+        },
         "decks/deck-builder/deck.json": {
           "sha256": "f4313938f8d5314069466aae023ab13998f7cd889a39dd33d1be80bba684491b",
           "verified": true
@@ -27962,6 +27990,30 @@
         },
         "decks/deck-builder/table.json": {
           "sha256": "9c7114f0c4e9fbbf4bcd56d6c063c755d9f3eec45e979fcfa30fafc824edb036",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/match.json": {
+          "sha256": "c31d404a3be1382ff1bf010bc7a3e393c084c437934812dc439392d961df8b5a",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/rival.json": {
+          "sha256": "5b53400ea4411c4f1ceaaef41157b7e05086b105f7a367635587d40f64a7a127",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/table.json": {
+          "sha256": "68d83a4b7c62259f352f6cd0d6e47ee066f246385b87cc1e9968a59d6c745211",
+          "verified": true
+        },
+        "decks/emergence/deck.json": {
+          "sha256": "b576168935753bf3ae1e542f34015779077a377c9170d6cef1cf98e44836508c",
+          "verified": true
+        },
+        "decks/emergence/match.json": {
+          "sha256": "60abfc46659ef984bcaeb246a7d16d0564810cf09528c5ad749c308f441fa91b",
+          "verified": true
+        },
+        "decks/emergence/table.json": {
+          "sha256": "fdb0ad6fc3dd547a40cf82350924d08b0b9f9b54f3233371da00c5613d99fb18",
           "verified": true
         },
         "decks/flatmates-ledger/after/ledger.py": {
@@ -28000,12 +28052,36 @@
           "sha256": "70e8cc86295967146972e53dbdff98a6d482c9432d358acf9f35621ecf156681",
           "verified": true
         },
+        "decks/full-stack/match-jump-1.json": {
+          "sha256": "47b6e2c1b1a6a5da1ba37b26cc665a54665bf8c135f9dfa93d231091621c29c6",
+          "verified": true
+        },
         "decks/full-stack/match.json": {
           "sha256": "c03f7432c004ecb4a404355a9c0f1010f8c5201a4c45527fcbfe1398c685741f",
           "verified": true
         },
         "decks/full-stack/table.json": {
           "sha256": "be7697ccfc65998b9354d4b480188b20c3a83064513fae363aef588b81b51d1f",
+          "verified": true
+        },
+        "decks/grok-bot-rival/match-jump-1.json": {
+          "sha256": "0e3f5295d4838f2fd1c0191259280db9286f7a7b3747ab84c1909b401f99b5b4",
+          "verified": true
+        },
+        "decks/grok-bot-rival/match-warm-up.json": {
+          "sha256": "5e45e91c842fa2a7093f0e4854c6371ac6ef02ab7af1edd352e3d4a98dd4d27e",
+          "verified": true
+        },
+        "decks/grok-bot-rival/match.json": {
+          "sha256": "77094a4fa910d9546d32ab3bcebfea16f6afbe55adaf13e4467005f9ef950f6a",
+          "verified": true
+        },
+        "decks/grok-bot-rival/rival.json": {
+          "sha256": "b7b96dfb777910ff56dc67dc5835634f14744e55d29e1092eb1179dfc1f70eb0",
+          "verified": true
+        },
+        "decks/grok-bot-rival/table.json": {
+          "sha256": "e485a0204c4299c26ba4141070b1a3942ad449539e9f0309a354806febaecbf7",
           "verified": true
         },
         "decks/lemonade-stand/deck.json": {
@@ -28064,6 +28140,26 @@
           "sha256": "2fe74c28e1716c517d553e4479009ef1ab5dd192c1ec6f752bc66619b364b6ba",
           "verified": true
         },
+        "decks/muse-rival/match-jump-1.json": {
+          "sha256": "c9e3caa2a6601a55e7f70b1bd6b4c0d59430526c5108a56d1778e4a0464ff824",
+          "verified": true
+        },
+        "decks/muse-rival/match-warm-up.json": {
+          "sha256": "374ba33c46b259910f313ef85ac8a53aca9e3b9d69f85eb62d40b0c2e552c8ee",
+          "verified": true
+        },
+        "decks/muse-rival/match.json": {
+          "sha256": "5ff12f5690fbf7c085a79ceacbd7417a323cf9a78780bd63c167ed64270ae3f4",
+          "verified": true
+        },
+        "decks/muse-rival/rival.json": {
+          "sha256": "0dd57a186b1fb27e5441abdb0ad0ddfcccd6f9fec457c8cfbd2b8a12be664e26",
+          "verified": true
+        },
+        "decks/muse-rival/table.json": {
+          "sha256": "6bbaf9c9e7edc6ab3fdad3f4f1ecec26c509ec135804642d2df679f995dfa58d",
+          "verified": true
+        },
         "decks/openrappter-rival/deck.json": {
           "sha256": "953f600240e5f2fbd0306c7222a61b28d7a8dea4b6d0b8731fa62bd6b359a36c",
           "verified": true
@@ -28090,6 +28186,42 @@
         },
         "decks/openrappter/table.json": {
           "sha256": "deb8aa589d759611886e5f3a826beeebcc50c7aac6c5822fc9a0a068cab5ebc1",
+          "verified": true
+        },
+        "decks/project-sid-rival/match.json": {
+          "sha256": "6f65cb4072d7c7e543c093ec82738f76e127d030c7c46e4cb1b2575f17f48fa7",
+          "verified": true
+        },
+        "decks/project-sid-rival/rival.json": {
+          "sha256": "4e755ecc827c0b5f05fa634a60f1e1d67cea6e34598d93f48e56311482f9f3eb",
+          "verified": true
+        },
+        "decks/project-sid-rival/table.json": {
+          "sha256": "baf9a585df0ba682d8f0de08de04949db00af9835aaf6e13a24137d22adcaf47",
+          "verified": true
+        },
+        "decks/public-rar-rival/deck.json": {
+          "sha256": "2cd324cd0ea91a30c487bbc628f182f49024e7af345a0a367962192dc02c437c",
+          "verified": true
+        },
+        "decks/public-rar-rival/match.json": {
+          "sha256": "d8206c4bd62bd0241f70a133036cf56d49395b91a829971f8165311db6a692a9",
+          "verified": true
+        },
+        "decks/public-rar-rival/table.json": {
+          "sha256": "a6d6781093023d469614be1a27bd26fc9ce86d74639224c2f2d93282eb2fd9ed",
+          "verified": true
+        },
+        "decks/public-rar/deck.json": {
+          "sha256": "aab75bcf8e2cd7396e6952214ef17d1ecd57774b7b3c5c501700e368476c9f27",
+          "verified": true
+        },
+        "decks/public-rar/match.json": {
+          "sha256": "486ac9c86ac63a70e7f361f2b1421d29403d4bc0d0421345a1c063da4ddb6832",
+          "verified": true
+        },
+        "decks/public-rar/table.json": {
+          "sha256": "28bb313faf8753b721dd8f1584cd4bab88a903ff686fe03f0132f474d2448bc2",
           "verified": true
         },
         "decks/rapp-trinity/deck.json": {
@@ -28126,6 +28258,18 @@
         },
         "decks/rappterbook/table.json": {
           "sha256": "2b916e0a1f702b1c82ea564d0b3a3eacd2558ebb80e9e321e785127dbb5f25f3",
+          "verified": true
+        },
+        "decks/smallville-rival/match.json": {
+          "sha256": "ac27ecf0bd9bf35e6e07446e0c4201b805ff50ab2c8c8f52dba4d3d6bdf3eafb",
+          "verified": true
+        },
+        "decks/smallville-rival/rival.json": {
+          "sha256": "9c6484d25ce817abc4655bfa7f078017f7f49d8d4b148f07f61ca869d7af7c87",
+          "verified": true
+        },
+        "decks/smallville-rival/table.json": {
+          "sha256": "5bd9f72f0af5dc45e1d97175728eda928ba5f399623effb17390733dcb79b47f",
           "verified": true
         },
         "decks/ten-second-shorts/deck.json": {
@@ -28173,15 +28317,23 @@
           "verified": true
         },
         "play.html": {
-          "sha256": "df05cce7838cc22c030ce2072016caccc420e6af9bd915c6c921635d790e3dd6",
+          "sha256": "c4bc6cd222d7cea3dc6c200226184a6373c4878b5fea37b513057d8e7f636231",
           "verified": true
         },
         "product.html": {
-          "sha256": "68bfdda886f8345ae7e2c7fd7cee2a9aeb980853d12be7457b42abc1bbc40806",
+          "sha256": "98e91792a6352ae06878876bfcf5251fbe25ea66629d5fb1fa99e4efc6267dcf",
           "verified": true
         },
         "prove.py": {
           "sha256": "67fbff0470aad95c2642f9306c79cdc4dc3f9370761ea0877ec18c7ee8d67e12",
+          "verified": true
+        },
+        "prove_cards.py": {
+          "sha256": "5b4e9b5b461d51946cbb22339e08c802f2aaef19d2c28af0e48f959a1cfb7ecc",
+          "verified": true
+        },
+        "prove_rar.py": {
+          "sha256": "edcab08996cda159eca71e0f98623e9e4952a839cc86ee2bc253c34d6c251df2",
           "verified": true
         },
         "prove_stack.py": {
@@ -28194,110 +28346,6 @@
         },
         "test_ghostdeck.py": {
           "sha256": "3693da172699a1da047d787eb69c702b2d6091d9dc4b327104554729aef1be07",
-          "verified": true
-        },
-        "decks/full-stack/match-jump-1.json": {
-          "sha256": "47b6e2c1b1a6a5da1ba37b26cc665a54665bf8c135f9dfa93d231091621c29c6",
-          "verified": true
-        },
-        "decks/grok-bot-rival/match-jump-1.json": {
-          "sha256": "0e3f5295d4838f2fd1c0191259280db9286f7a7b3747ab84c1909b401f99b5b4",
-          "verified": true
-        },
-        "decks/grok-bot-rival/match-warm-up.json": {
-          "sha256": "5e45e91c842fa2a7093f0e4854c6371ac6ef02ab7af1edd352e3d4a98dd4d27e",
-          "verified": true
-        },
-        "decks/grok-bot-rival/match.json": {
-          "sha256": "77094a4fa910d9546d32ab3bcebfea16f6afbe55adaf13e4467005f9ef950f6a",
-          "verified": true
-        },
-        "decks/grok-bot-rival/rival.json": {
-          "sha256": "b7b96dfb777910ff56dc67dc5835634f14744e55d29e1092eb1179dfc1f70eb0",
-          "verified": true
-        },
-        "decks/grok-bot-rival/table.json": {
-          "sha256": "e485a0204c4299c26ba4141070b1a3942ad449539e9f0309a354806febaecbf7",
-          "verified": true
-        },
-        "decks/muse-rival/match-jump-1.json": {
-          "sha256": "c9e3caa2a6601a55e7f70b1bd6b4c0d59430526c5108a56d1778e4a0464ff824",
-          "verified": true
-        },
-        "decks/muse-rival/match-warm-up.json": {
-          "sha256": "374ba33c46b259910f313ef85ac8a53aca9e3b9d69f85eb62d40b0c2e552c8ee",
-          "verified": true
-        },
-        "decks/muse-rival/match.json": {
-          "sha256": "5ff12f5690fbf7c085a79ceacbd7417a323cf9a78780bd63c167ed64270ae3f4",
-          "verified": true
-        },
-        "decks/muse-rival/rival.json": {
-          "sha256": "0dd57a186b1fb27e5441abdb0ad0ddfcccd6f9fec457c8cfbd2b8a12be664e26",
-          "verified": true
-        },
-        "decks/muse-rival/table.json": {
-          "sha256": "6bbaf9c9e7edc6ab3fdad3f4f1ecec26c509ec135804642d2df679f995dfa58d",
-          "verified": true
-        },
-        "decks/emergence/deck.json": {
-          "sha256": "b576168935753bf3ae1e542f34015779077a377c9170d6cef1cf98e44836508c",
-          "verified": true
-        },
-        "decks/emergence/match.json": {
-          "sha256": "60abfc46659ef984bcaeb246a7d16d0564810cf09528c5ad749c308f441fa91b",
-          "verified": true
-        },
-        "decks/emergence/table.json": {
-          "sha256": "fdb0ad6fc3dd547a40cf82350924d08b0b9f9b54f3233371da00c5613d99fb18",
-          "verified": true
-        },
-        "decks/smallville-rival/rival.json": {
-          "sha256": "9c6484d25ce817abc4655bfa7f078017f7f49d8d4b148f07f61ca869d7af7c87",
-          "verified": true
-        },
-        "decks/smallville-rival/match.json": {
-          "sha256": "ac27ecf0bd9bf35e6e07446e0c4201b805ff50ab2c8c8f52dba4d3d6bdf3eafb",
-          "verified": true
-        },
-        "decks/smallville-rival/table.json": {
-          "sha256": "5bd9f72f0af5dc45e1d97175728eda928ba5f399623effb17390733dcb79b47f",
-          "verified": true
-        },
-        "decks/project-sid-rival/rival.json": {
-          "sha256": "4e755ecc827c0b5f05fa634a60f1e1d67cea6e34598d93f48e56311482f9f3eb",
-          "verified": true
-        },
-        "decks/project-sid-rival/match.json": {
-          "sha256": "6f65cb4072d7c7e543c093ec82738f76e127d030c7c46e4cb1b2575f17f48fa7",
-          "verified": true
-        },
-        "decks/project-sid-rival/table.json": {
-          "sha256": "baf9a585df0ba682d8f0de08de04949db00af9835aaf6e13a24137d22adcaf47",
-          "verified": true
-        },
-        "decks/dwarf-fortress-rival/rival.json": {
-          "sha256": "5b53400ea4411c4f1ceaaef41157b7e05086b105f7a367635587d40f64a7a127",
-          "verified": true
-        },
-        "decks/dwarf-fortress-rival/match.json": {
-          "sha256": "c31d404a3be1382ff1bf010bc7a3e393c084c437934812dc439392d961df8b5a",
-          "verified": true
-        },
-        "decks/dwarf-fortress-rival/table.json": {
-          "sha256": "68d83a4b7c62259f352f6cd0d6e47ee066f246385b87cc1e9968a59d6c745211",
-          "verified": true
-        },
-        "decks/ant-trail-rival/rival.json": {
-          "sha256": "d042965a81e25128bd1fada727eb365d1a167c118210fab4206633c72a2451d4",
-          "verified": true
-        },
-        "decks/ant-trail-rival/match.json": {
-          "sha256": "601cbd700f9f3bd59451bc47f08ee36a0db2c41acedef0ef0fa025e955ba16fb",
-          "verified": true
-        },
-        "decks/ant-trail-rival/table.json": {
-          "sha256": "372b0e4c523af4a46f85aeb62f13a3d9db93fd4ebceedee60dd1e51122d8e263",
           "verified": true
         }
       },
