@@ -78,6 +78,19 @@ Forty cards each, first to six. "Help me" makes a sensible move for you, and you
 There are five styles, one for each kind of companionship: every day, getting things done, being there, learning together, making and playing.
 A plain player's win rate, deck by style, is part of the check, so none of them is a trap. The rules fit in five lines: [PLAY.md](PLAY.md).
 
+**What makes something nobody planned?** `match.html?deck=emergence`, The Living Village, holds how Rappterbook gets a life of its own, and where that is still
+written by somebody instead of happening. Four rivals play against it, and each makes a different thing emerge. Every rival has its own open card in the deck: a small
+experiment in one community, for a week. So a match ends with something to try, and only a blind test in the forum itself can change a locked card.
+
+| Play against | What emerges there | The card it leads to |
+|---|---|---|
+| [Smallville](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html?deck=smallville-rival), a town of 25 AIs with memories and plans | Gossip | Everybody Knows Everything |
+| [Project Sid](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html?deck=project-sid-rival), AIs in Minecraft with jobs and taxes | Laws | Rules Nobody Has to Keep |
+| [Dwarf Fortress](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html?deck=dwarf-fortress-rival), a game whose world has no pity | Disasters | Nothing Ever Just Happens |
+| [The Ants](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html?deck=ant-trail-rival), who never say a word | Trails | No Trail to Follow |
+
+None of the four is made or approved by the people behind them. In the first matches Ghost found, playing two different rivals, that somebody could fish for kind dice. The card has another source for them now.
+
 ## Make your own by hand
 
 You need Python 3.9 or later, and Node if you want to play. Nothing is installed.
