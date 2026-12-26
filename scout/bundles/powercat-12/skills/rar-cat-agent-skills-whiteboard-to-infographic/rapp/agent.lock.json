@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/whiteboard_to_infographic",
   "agent_file": "whiteboard_to_infographic_agent.py",
-  "agent_sha256": "0d39d06f2819bbe36cb4e09d6d08401cba0232f23a379f9af09035cb7ba4af4b",
+  "agent_sha256": "1a876911c9a3f8b332dc9ec34aa40986dd658671e183162f80ff4e7d2d2de13a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WhiteboardToInfographic",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "8ba98fb5f2eb84f8",
+      "content_digest": "c26db1029ec52406",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "whiteboard-to-infographic",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#whiteboard-to-infographic",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/whiteboard-to-infographic/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "design",
       "consulting"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "WhiteboardToInfographic",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

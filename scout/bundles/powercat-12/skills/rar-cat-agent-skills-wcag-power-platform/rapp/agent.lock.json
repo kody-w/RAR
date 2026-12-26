@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/wcag_power_platform",
   "agent_file": "wcag_power_platform_agent.py",
-  "agent_sha256": "fcd22c913fc835ae83ff41a7ab8e9bd01ea977e290a401462651c622c0ae156c",
+  "agent_sha256": "c6c2c92475beaef178b06e340275f83b608adf86da9ea48812e8d98bd9773d2d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WcagPowerPlatform",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "df1198a270713293",
+      "content_digest": "958e1274b7c575d3",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "wcag-power-platform",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#wcag-power-platform",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/wcag-power-platform/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "power_pages",
       "web"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "WcagPowerPlatform",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

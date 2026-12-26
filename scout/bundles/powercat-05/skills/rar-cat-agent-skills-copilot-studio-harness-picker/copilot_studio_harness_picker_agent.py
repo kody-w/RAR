@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#copilot-studio-harness-picker
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-harness-picker/
   Upstream author: Liam O'Grady
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/copilot_studio_harness_picker',
-    "version": '3.1.2',
+    "version": '3.1.3',
     "display_name": 'Copilot Studio Harness Picker',
     "description": 'Choose the right Copilot Studio harness and build shape; in Cowork, use GPT-5.6 with High effort for Detailed mode, Claude Opus 5 as fallback, or Auto for Quick mode.',
     "author": "Liam O'Grady",
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'copilot-studio-harness-picker',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#copilot-studio-harness-picker',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-harness-picker/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'eff1a28fe7b6e467',
+        "content_digest": '2cfbe1a43cedec43',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

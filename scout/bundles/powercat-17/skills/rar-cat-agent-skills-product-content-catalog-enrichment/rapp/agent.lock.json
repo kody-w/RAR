@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/product_content_catalog_enrichment",
   "agent_file": "product_content_catalog_enrichment_agent.py",
-  "agent_sha256": "0dd13446eaca883e995514efbb40460fcf680f38bd096b6c102c3a595bdf8ac7",
+  "agent_sha256": "d2ba04e6ad2c9a8264b4725a4b79744a4378be01f3db515581a2a30a65218a2b",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ProductContentCatalogEnrichment",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "02afb1f1fc2c37cd",
+      "content_digest": "994a3034c01b9250",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "product-content-catalog-enrichment",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#product-content-catalog-enrichment",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/product-content-catalog-enrichment/",
       "upstream_version": "1.0.5"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "gtin",
       "catalog"
     ],
-    "version": "3.0.5"
+    "version": "3.0.6"
   },
   "runtime_name": "ProductContentCatalogEnrichment",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.5"
+  "version": "3.0.6"
 }

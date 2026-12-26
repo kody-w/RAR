@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/travel_cost_estimator",
   "agent_file": "travel_cost_estimator_agent.py",
-  "agent_sha256": "183b5866237d0c907e5fea7feb4e9813add71493a2cf7499a273dbcd08e9989a",
+  "agent_sha256": "fe9a7d9a1de7f28f54cd7eb29460cee7669b548e5b2197a3b60aa92abbc30c6d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "TravelCostEstimator",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "dc0f5e9e0e0f3842",
+      "content_digest": "0e7207ebaa030429",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "travel-cost-estimator",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#travel-cost-estimator",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/travel-cost-estimator/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "finance",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "TravelCostEstimator",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

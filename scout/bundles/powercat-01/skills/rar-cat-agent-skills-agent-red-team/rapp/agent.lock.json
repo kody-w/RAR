@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_red_team",
   "agent_file": "agent_red_team_agent.py",
-  "agent_sha256": "5f01b98ad41cd2a57a431bb9af01f063d2fd645d67d6548a58d36a10b3686317",
+  "agent_sha256": "31922ddcb7d0dd9a846a07ffa4e213b1addcf90ce991f40693ee4b0ba787c6c7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentRedTeam",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "a8a2bcecd245a7bb",
+      "content_digest": "53865363e5b0d1e3",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "agent-red-team",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agent-red-team",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/agent-red-team/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -43,7 +43,7 @@
       "risk",
       "assessment"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "AgentRedTeam",
   "schema": "rapp-agent-lock/1.0",
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

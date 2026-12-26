@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/conditional_chat_reminder",
   "agent_file": "conditional_chat_reminder_agent.py",
-  "agent_sha256": "903949cd5aff8c68b6177aff8e377b4e321f90c6d9e30f3fb6db7e177293e57c",
+  "agent_sha256": "ea035a8fdc38d97baa3906df926e80a489089353840751871a7d6c2e44e1143d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ConditionalChatReminder",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "a519bd3119d92722",
+      "content_digest": "168a1a1effb715e7",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "conditional-chat-reminder",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#conditional-chat-reminder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/conditional-chat-reminder/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "follow_up",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "ConditionalChatReminder",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

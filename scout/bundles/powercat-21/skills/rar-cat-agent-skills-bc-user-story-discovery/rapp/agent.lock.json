@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/bc_user_story_discovery",
   "agent_file": "bc_user_story_discovery_agent.py",
-  "agent_sha256": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e",
+  "agent_sha256": "9f31cfdde9b97e22b27f0d596941ee05ea30230d5ba9ef86913fc595264e675a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BcUserStoryDiscovery",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "5a62308bc02bf93b",
+      "content_digest": "fdcb66d3e16521eb",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "bc-user-story-discovery",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/bc-user-story-discovery/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -37,7 +37,7 @@
       "requirements",
       "productivity"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "BcUserStoryDiscovery",
   "schema": "rapp-agent-lock/1.0",
@@ -67,5 +67,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

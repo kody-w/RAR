@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/fsi_commercial_banking",
   "agent_file": "fsi_commercial_banking_agent.py",
-  "agent_sha256": "0c65cbb57dc132b7b41f9becac8e6610ac11f3fab1e30b6d16e05ab5674ef2fc",
+  "agent_sha256": "fdd4f4be4929a87432ef5c5e32a6bb15972a4af32c5bd22818b56a3ccc12c91c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FsiCommercialBanking",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "f49f3700885f66d3",
+      "content_digest": "2154c8b8056b866b",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "fsi-commercial-banking",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#fsi-commercial-banking",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/fsi-commercial-banking/",
       "upstream_version": "1.0.1"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "covenants",
       "spreading"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "runtime_name": "FsiCommercialBanking",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

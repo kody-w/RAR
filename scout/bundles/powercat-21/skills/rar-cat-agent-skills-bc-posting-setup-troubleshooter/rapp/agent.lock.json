@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/bc_posting_setup_troubleshooter",
   "agent_file": "bc_posting_setup_troubleshooter_agent.py",
-  "agent_sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
+  "agent_sha256": "0952d3ff1d74cfe94d21b9716f18b3d146b47eaa458d5e7390077a002a4af3a7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BcPostingSetupTroubleshooter",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "09c8192a1d75eb5e",
+      "content_digest": "20536eddb65f6ba6",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "bc-posting-setup-troubleshooter",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#bc-posting-setup-troubleshooter",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/bc-posting-setup-troubleshooter/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "posting_groups",
       "troubleshooting"
     ],
-    "version": "2.1.0"
+    "version": "2.1.1"
   },
   "runtime_name": "BcPostingSetupTroubleshooter",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.0"
+  "version": "2.1.1"
 }

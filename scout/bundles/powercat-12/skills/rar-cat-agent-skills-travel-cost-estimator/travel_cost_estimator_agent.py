@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#travel-cost-estimator
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/travel-cost-estimator/
   Upstream author: Al Macey
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/travel_cost_estimator',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Travel Cost Estimator',
     "description": 'Price a business trip from live fares in your corporate booking tool, benchmark the non-bookable lines against your own approved expense reports, and produce an estimate a manager can approve — with a hard guardrail that never enters the booking funnel.',
     "author": 'Al Macey',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'travel-cost-estimator',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#travel-cost-estimator',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/travel-cost-estimator/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'dc0f5e9e0e0f3842',
+        "content_digest": '0e7207ebaa030429',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

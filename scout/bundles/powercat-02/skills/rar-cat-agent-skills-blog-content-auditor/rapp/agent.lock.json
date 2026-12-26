@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/blog_content_auditor",
   "agent_file": "blog_content_auditor_agent.py",
-  "agent_sha256": "902a9938856104a577bedd98478f6436adf0d6c55935978ff18563beec80d169",
+  "agent_sha256": "281734313fa07e0b505bb2af46119e6b30668442c131e7cbf3bd172255cfcbb0",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BlogContentAuditor",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "a5c6bd31581e4eda",
+      "content_digest": "11303ca8769f1a1f",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "blog-content-auditor",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#blog-content-auditor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/blog-content-auditor/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "seo",
       "productivity"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "BlogContentAuditor",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

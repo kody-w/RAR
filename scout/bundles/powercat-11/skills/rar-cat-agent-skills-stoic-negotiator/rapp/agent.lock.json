@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/stoic_negotiator",
   "agent_file": "stoic_negotiator_agent.py",
-  "agent_sha256": "c74fb9856ed7018e68218cddcd1930ac99ccd995855c5106c6feb4cab241d398",
+  "agent_sha256": "a44533d48aa105091ed908d568a4ed31501917f50092f2fa62b27639f5d5f610",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StoicNegotiator",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "c1a8d265f7e75943",
+      "content_digest": "230fb8cf8261c707",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "stoic-negotiator",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#stoic-negotiator",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/stoic-negotiator/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -43,7 +43,7 @@
       "batna",
       "zopa"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "StoicNegotiator",
   "schema": "rapp-agent-lock/1.0",
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

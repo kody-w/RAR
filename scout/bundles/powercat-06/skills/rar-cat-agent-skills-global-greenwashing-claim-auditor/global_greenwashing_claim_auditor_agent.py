@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#global-greenwashing-claim-auditor
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/global-greenwashing-claim-auditor/
   Upstream author: Chris Garty
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/global_greenwashing_claim_auditor',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Global Greenwashing Claim Auditor',
     "description": 'Audit environmental claims in CSV, XLSX, DOCX, PPTX, conversational text, and public websites with separate ANY, CA, EU, and UK findings.',
     "author": 'Chris Garty',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'global-greenwashing-claim-auditor',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#global-greenwashing-claim-auditor',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/global-greenwashing-claim-auditor/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '4eb5e370798c4538',
+        "content_digest": '1c3ff6e802935603',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

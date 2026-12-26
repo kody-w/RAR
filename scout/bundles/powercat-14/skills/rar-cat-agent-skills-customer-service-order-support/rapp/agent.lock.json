@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/customer_service_order_support",
   "agent_file": "customer_service_order_support_agent.py",
-  "agent_sha256": "eced82c56caee9778c74c8c43d74699be5090f3ecf33aa8cc7ca64563d550bd0",
+  "agent_sha256": "06fd9eabe0b4b9432fbe66a8cec05b1467a328353dd568d61478a3c8e67babf0",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CustomerServiceOrderSupport",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "9b017afab0ba34c1",
+      "content_digest": "f352203770a8574e",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "customer-service-order-support",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#customer-service-order-support",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/customer-service-order-support/",
       "upstream_version": "1.0.4"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "intent",
       "escalation"
     ],
-    "version": "3.0.4"
+    "version": "3.0.5"
   },
   "runtime_name": "CustomerServiceOrderSupport",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.4"
+  "version": "3.0.5"
 }

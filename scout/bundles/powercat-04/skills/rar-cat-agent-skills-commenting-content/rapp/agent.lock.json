@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/commenting_content",
   "agent_file": "commenting_content_agent.py",
-  "agent_sha256": "9c7b154df5c10cdacffbad111641404a33a2d64cc6cb64867c867d8df66f8489",
+  "agent_sha256": "0b1c53aa3c4572e41caa83571a1252743ae0eaf81c01404ed1b66f048b591373",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CommentingContent",
   "host_dependencies": [],
@@ -23,21 +23,21 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "fcac24466182f80a",
+      "content_digest": "b0ab21e0a97c0065",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "commenting-content",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#commenting-content",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/commenting-content/",
       "upstream_version": "1.0.0"
     },
     "tags": [
       "documents",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "CommentingContent",
   "schema": "rapp-agent-lock/1.0",
@@ -67,5 +67,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

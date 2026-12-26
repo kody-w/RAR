@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_performance_triage",
   "agent_file": "agent_performance_triage_agent.py",
-  "agent_sha256": "c733f72d68b4a9d519b6a7ff701c963143d0a361037a576be6f8f298fe17ca82",
+  "agent_sha256": "3c576e2c8b675310500718c5f909bbc67116ea75f1eb3f8c6594c44f306fa07f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentPerformanceTriage",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "7498e78b8a1f891e",
+      "content_digest": "45f532880077b381",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "agent-performance-triage",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agent-performance-triage",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/agent-performance-triage/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -43,7 +43,7 @@
       "assessment",
       "monitoring"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "AgentPerformanceTriage",
   "schema": "rapp-agent-lock/1.0",
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

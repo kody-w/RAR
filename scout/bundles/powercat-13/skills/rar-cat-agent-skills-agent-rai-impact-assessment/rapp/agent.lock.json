@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_rai_impact_assessment",
   "agent_file": "agent_rai_impact_assessment_agent.py",
-  "agent_sha256": "46e8272a450794cf1697e332765b40b1c44c9e03f00e4c6c43a4a8161379170b",
+  "agent_sha256": "91cdef0024a5140154f669ed477d2d354102a7ea1ffa624aee7bd4fcf2323387",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentRaiImpactAssessment",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "13997762add9168d",
+      "content_digest": "a0adba3b84a5e6d5",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "agent-rai-impact-assessment",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agent-rai-impact-assessment",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/agent-rai-impact-assessment/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "risk_assessment",
       "governance"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "AgentRaiImpactAssessment",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

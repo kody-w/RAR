@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/persona_reaction_panel",
   "agent_file": "persona_reaction_panel_agent.py",
-  "agent_sha256": "df0ee4b0cb412b509cf0dd8f9eb98c6373665213472e3b933a078379eab7b0f7",
+  "agent_sha256": "6b0c994c3fa9f4d9fcefae50e86d80f0ebdd94cbe987eca8262991f0148dab34",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PersonaReactionPanel",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "d947b7c2da61f3de",
+      "content_digest": "716ed9d9a9e1029c",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "persona-reaction-panel",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#persona-reaction-panel",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/persona-reaction-panel/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "personas",
       "qa"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "PersonaReactionPanel",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

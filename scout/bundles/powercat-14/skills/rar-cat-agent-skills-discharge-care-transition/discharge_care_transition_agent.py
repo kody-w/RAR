@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#discharge-care-transition
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/discharge-care-transition/
   Upstream author: Microsoft
   Upstream version: 1.0.3
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/discharge_care_transition',
-    "version": '3.0.3',
+    "version": '3.0.4',
     "display_name": 'Discharge Transition Packet',
     "description": 'The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'discharge-care-transition',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#discharge-care-transition',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/discharge-care-transition/',
         "upstream_version": '1.0.3',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '0e0f32c25d7f6237',
+        "content_digest": 'fab2aaac25b0a2cd',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

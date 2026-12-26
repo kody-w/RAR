@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/prompt-to-set-agenda/
   Upstream author: Payal Awasthi
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/prompt_to_set_agenda',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Prompt to Set Agenda',
     "description": 'Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.',
     "author": 'Payal Awasthi',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'prompt-to-set-agenda',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/prompt-to-set-agenda/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '9d0dd17530ef2ed7',
+        "content_digest": '8f78b60570e2aaa4',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

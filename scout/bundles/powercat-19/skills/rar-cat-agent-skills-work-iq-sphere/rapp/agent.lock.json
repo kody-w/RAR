@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/work_iq_sphere",
   "agent_file": "work_iq_sphere_agent.py",
-  "agent_sha256": "488cd90b7178e9e2f0ad5358a2bc92e8357f7ddcf7049612bfa2633912fb6608",
+  "agent_sha256": "261d50ca70ad33a78976bfeb6ebeef3c1e85ca5a5ba8649df5dde9491474d31f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WorkIqSphere",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "9f966e540c50d880",
+      "content_digest": "4a98c25ca97a133b",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "work-iq-sphere",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#work-iq-sphere",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/work-iq-sphere/",
       "upstream_version": "2.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "data_visualization",
       "powerpoint"
     ],
-    "version": "4.0.0"
+    "version": "4.0.1"
   },
   "runtime_name": "WorkIqSphere",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "4.0.0"
+  "version": "4.0.1"
 }

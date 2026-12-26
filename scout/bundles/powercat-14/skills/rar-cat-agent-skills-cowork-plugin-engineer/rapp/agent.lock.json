@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/cowork_plugin_engineer",
   "agent_file": "cowork_plugin_engineer_agent.py",
-  "agent_sha256": "373c8520f35831c16ddd52b1c9ab7d127314a108a159699f259b63d400535519",
+  "agent_sha256": "5de6abc7e24a624db6d46580f6df8f1b43ba11bd65cd5b8511d1f53216cee979",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CoworkPluginEngineer",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "6c0e2fdb3b133562",
+      "content_digest": "d0ff4d81d8397551",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "cowork-plugin-engineer",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#cowork-plugin-engineer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-plugin-engineer/",
       "upstream_version": "1.1.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "evaluations",
       "developer_tools"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "runtime_name": "CoworkPluginEngineer",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

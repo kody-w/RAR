@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_api_plugin_readiness",
   "agent_file": "copilot_api_plugin_readiness_agent.py",
-  "agent_sha256": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951",
+  "agent_sha256": "650658a15afdef914d5797059f2aecca121060498b049f6ab3dc8b6b031beac1",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotApiPluginReadiness",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "95d8b7f742bde4ba",
+      "content_digest": "30f69cc8f0081629",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "copilot-api-plugin-readiness",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-api-plugin-readiness",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-api-plugin-readiness/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "authentication",
       "schema"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "CopilotApiPluginReadiness",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

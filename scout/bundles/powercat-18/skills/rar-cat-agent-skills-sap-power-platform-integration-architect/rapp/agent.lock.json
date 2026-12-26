@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/sap_power_platform_integration_architect",
   "agent_file": "sap_power_platform_integration_architect_agent.py",
-  "agent_sha256": "337d93f902647476a5cfd3c27cac2d1db528d0f4529c158cd0bb3e206ac7f56d",
+  "agent_sha256": "d860fa39b60431a65a605ae7bd7c8f3fd5906e6585fb4a8bacc9f913aa3ebb48",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SapPowerPlatformIntegrationArchitect",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "c38a8fbd0012599b",
+      "content_digest": "fb8e4045fa36ac05",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "sap-power-platform-integration-architect",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/sap-power-platform-integration-architect/",
       "upstream_version": "0.3.1"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "advisor",
       "extensibility"
     ],
-    "version": "2.3.1"
+    "version": "2.3.2"
   },
   "runtime_name": "SapPowerPlatformIntegrationArchitect",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "2.3.1"
+  "version": "2.3.2"
 }

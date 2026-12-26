@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agentic_company_verification",
   "agent_file": "agentic_company_verification_agent.py",
-  "agent_sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
+  "agent_sha256": "96d60a975a3c8666abe1925d28a64925806f96968e9d76b69aabf2cd7d59101d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgenticCompanyVerification",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "c7ee4f602a977a94",
+      "content_digest": "2e3c26b48dd49ea2",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "agentic-company-verification",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agentic-company-verification",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/agentic-company-verification/",
       "upstream_version": "1.1.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "dataverse",
       "dynamics_365"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "runtime_name": "AgenticCompanyVerification",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

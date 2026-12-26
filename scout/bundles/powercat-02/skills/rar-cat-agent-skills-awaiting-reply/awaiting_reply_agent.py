@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#awaiting-reply
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/awaiting-reply/
   Upstream author: Allan De Castro
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/awaiting_reply',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Awaiting Reply',
     "description": "A weekday-morning Scout automation that finds emails you sent that asked for something and never got an answer, reports how many are waiting, and prepares follow-up drafts in each thread's own language that it never sends.",
     "author": 'Allan De Castro',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'awaiting-reply',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#awaiting-reply',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/awaiting-reply/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'd269450ca78b236a',
+        "content_digest": 'f5562deaf6832263',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

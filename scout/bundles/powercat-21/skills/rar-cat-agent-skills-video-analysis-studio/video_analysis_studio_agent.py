@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#video-analysis-studio
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/video-analysis-studio/
   Upstream author: Rocky Quach
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/video_analysis_studio',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Video Analysis Studio',
     "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
     "author": 'Rocky Quach',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'video-analysis-studio',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#video-analysis-studio',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/video-analysis-studio/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '963c9b3ed6046b8e',
+        "content_digest": '876e5d7270ca766f',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

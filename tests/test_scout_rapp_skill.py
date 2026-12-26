@@ -1002,3 +1002,29 @@ def test_a_new_skill_never_moves_a_published_one():
     assert {name: grown[name] for name in first} == before
     assert max(list(grown.values()).count(b) for b in set(grown.values())) <= exports.MAX_BUNDLE_SKILLS
     assert place(first, {}) == before          # and a first build is still deterministic
+
+
+def test_a_busy_server_gets_another_chance(monkeypatch):
+    """On 26 December 2026 one 503 among dozens of files ended two runs, and the skill folders stayed old."""
+    import io
+    import urllib.error
+    answers, waits = [], []
+
+    def urlopen(request, timeout):
+        answer = answers.pop(0)
+        if isinstance(answer, int):
+            raise urllib.error.HTTPError("https://example.invalid", answer, "no", {}, None)
+        return io.BytesIO(answer)
+
+    monkeypatch.setattr(build_scout_exports.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(build_scout_exports.time, "sleep", waits.append)
+    answers[:] = [503, 429, b"here"]
+    assert build_scout_exports._read("request") == b"here" and waits == [2, 4]
+    answers[:] = [404, b"never asked for"]
+    with pytest.raises(urllib.error.HTTPError):
+        build_scout_exports._read("request")
+    assert len(answers) == 1
+    answers[:] = [503] * 6
+    with pytest.raises(urllib.error.HTTPError):
+        build_scout_exports._read("request")
+    assert len(answers) == 1

@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#capital-markets-for-cowork
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/capital-markets-for-cowork/
   Upstream author: Microsoft
   Upstream version: 1.0.7
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/capital_markets_for_cowork',
-    "version": '3.0.7',
+    "version": '3.0.8',
     "display_name": 'Capital Markets',
     "description": 'Analyst work for banking, research and private equity.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'capital-markets-for-cowork',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#capital-markets-for-cowork',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/capital-markets-for-cowork/',
         "upstream_version": '1.0.7',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'eba48b3bfbefeb78',
+        "content_digest": 'c86478a094f7f9c6',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

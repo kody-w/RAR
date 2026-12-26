@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/project_planning_cowork",
   "agent_file": "project_planning_cowork_agent.py",
-  "agent_sha256": "fda97432aa0e7429c9d2ad51296f40f984228907447ef92a9d48f29e87a9d73b",
+  "agent_sha256": "5b5506988fb38b5e88e875636c5426f75a4cb19c864c1ef912041028bee74e10",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ProjectPlanningCowork",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "fc0d7c1a47191dac",
+      "content_digest": "7d37eedbe4939c34",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "project-planning-cowork",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#project-planning-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/project-planning-cowork/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "risk",
       "productivity"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "ProjectPlanningCowork",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

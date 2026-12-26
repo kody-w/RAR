@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/power_platform_solution_compare",
   "agent_file": "power_platform_solution_compare_agent.py",
-  "agent_sha256": "4e04a599a3550cd6b7f7a6d29e89b703ad74272a43d2afd1b9fcd285c7191d71",
+  "agent_sha256": "9b09833189c2528e4f619340663ed6f7bccdb6fee36a2999de755a8a0c730558",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerPlatformSolutionCompare",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "13a3515c8493b0c9",
+      "content_digest": "254dbcdbe5882364",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "power-platform-solution-compare",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#power-platform-solution-compare",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/power-platform-solution-compare/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "python",
       "scripts"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "PowerPlatformSolutionCompare",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

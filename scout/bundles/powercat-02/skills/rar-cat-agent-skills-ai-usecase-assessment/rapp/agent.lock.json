@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/ai_usecase_assessment",
   "agent_file": "ai_usecase_assessment_agent.py",
-  "agent_sha256": "a0e344bae6eb0ee5cf9cc52c14d873e9db7d95e0f3c7e3c7f68bee5739b908f8",
+  "agent_sha256": "734981b46016e679a72ace8b5843403e8cc0933d572984d8be3e92b8184b53da",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AiUsecaseAssessment",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "8d143663df287664",
+      "content_digest": "e73182594763c33f",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "ai-usecase-assessment",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#ai-usecase-assessment",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/ai-usecase-assessment/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -43,7 +43,7 @@
       "html",
       "intake"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "AiUsecaseAssessment",
   "schema": "rapp-agent-lock/1.0",
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

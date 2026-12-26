@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#engagement-staffing-bench-match
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/engagement-staffing-bench-match/
   Upstream author: Microsoft
   Upstream version: 1.1.14
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/engagement_staffing_bench_match',
-    "version": '3.1.14',
+    "version": '3.1.15',
     "display_name": 'Staffing & Bench Match',
     "description": 'A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'engagement-staffing-bench-match',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#engagement-staffing-bench-match',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/engagement-staffing-bench-match/',
         "upstream_version": '1.1.14',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '00170242168740c8',
+        "content_digest": 'bc2ee613ad2b195a',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

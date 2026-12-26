@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#reschedule-declined-1-1
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/reschedule-declined-1-1/
   Upstream author: Payal Awasthi
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/reschedule_declined_1_1',
-    "version": '3.1.0',
+    "version": '3.1.1',
     "display_name": 'Reschedule Declined 1:1',
     "description": 'When a one-on-one meeting is declined — by you or by the other person — finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.',
     "author": 'Payal Awasthi',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'reschedule-declined-1-1',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#reschedule-declined-1-1',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/reschedule-declined-1-1/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'f87053fa1b047967',
+        "content_digest": '50c98430d5503104',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

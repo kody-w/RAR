@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/content_quality_auditor",
   "agent_file": "content_quality_auditor_agent.py",
-  "agent_sha256": "cd8db2c4cd8e2a03a2e6ad4aa7879a1a9cf9f78cbaf3eb95e9ef25f0efdda293",
+  "agent_sha256": "e03b0973d638df32c05c54815694273cf2399345fcb12b60f3cd92434f33fe8a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ContentQualityAuditor",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "b2eca5049c1ef246",
+      "content_digest": "68d65123dcb635e0",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "content-quality-auditor",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#content-quality-auditor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/content-quality-auditor/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "productivity",
       "governance"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "ContentQualityAuditor",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

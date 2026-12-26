@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/finance_for_cowork",
   "agent_file": "finance_for_cowork_agent.py",
-  "agent_sha256": "dea73ae33346360abd869ff6a66deaa96a62a25b4236c16f39284f75e0c75152",
+  "agent_sha256": "7d8bafa66211178ab4c050b5127b8d1bacf0a440864eae09210c34be1fb7bbba",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FinanceForCowork",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "7fd819d3815eb15a",
+      "content_digest": "8c4fb20085d419fc",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "finance-for-cowork",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#finance-for-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/finance-for-cowork/",
       "upstream_version": "1.0.7"
     },
     "tags": [
@@ -37,7 +37,7 @@
       "financial_modeling",
       "reporting"
     ],
-    "version": "3.0.7"
+    "version": "3.0.8"
   },
   "runtime_name": "FinanceForCowork",
   "schema": "rapp-agent-lock/1.0",
@@ -67,5 +67,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.7"
+  "version": "3.0.8"
 }

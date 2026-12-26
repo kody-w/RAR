@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/prompt_to_set_agenda",
   "agent_file": "prompt_to_set_agenda_agent.py",
-  "agent_sha256": "b0dc69f230e4795bec5dd26c6effa3eb45de5e4f36605176b832645506412a24",
+  "agent_sha256": "716fbe10c0d2fa32c1aea069fae09f7cee58884a07b9550605038fdc0bff09e2",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PromptToSetAgenda",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "9d0dd17530ef2ed7",
+      "content_digest": "8f78b60570e2aaa4",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "prompt-to-set-agenda",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/prompt-to-set-agenda/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "teams",
       "productivity"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "PromptToSetAgenda",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

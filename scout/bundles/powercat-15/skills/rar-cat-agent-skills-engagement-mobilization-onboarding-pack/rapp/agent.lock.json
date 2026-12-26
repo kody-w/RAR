@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
   "agent_file": "engagement_mobilization_onboarding_pack_agent.py",
-  "agent_sha256": "4d8a8cdcaff441599fb55e217aa4af62b6c1e7589cbd17268db106cc05d78230",
+  "agent_sha256": "c1f516c7424eb72d4060621f0c1ef47711475ff927bfb9a27598b98d030ea975",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EngagementMobilizationOnboardingPack",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "688ca65ee7a1df4b",
+      "content_digest": "37a33fa284b66e97",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "engagement-mobilization-onboarding-pack",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#engagement-mobilization-onboarding-pack",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/engagement-mobilization-onboarding-pack/",
       "upstream_version": "1.0.7"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "access",
       "knowledge_reuse"
     ],
-    "version": "3.0.7"
+    "version": "3.0.8"
   },
   "runtime_name": "EngagementMobilizationOnboardingPack",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.7"
+  "version": "3.0.8"
 }

@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#call-for-speakers-digest
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/call-for-speakers-digest/
   Upstream author: Michael Heath
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/call_for_speakers_digest',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Call for Speakers Digest',
     "description": "Weekly HTML email digest of open conference Call for Speakers (CFP) opportunities matching your topics of interest. Pulls from confs.tech, Papercall, AdatoSystems' CFP tracker, CFP Radar, Sessionize's public user-groups directory, community-specific hubs (like communitydays.org for the Microsoft ecosystem), targeted search of standalone Sessionize conferences and run.events, and general web searc…",
     "author": 'Michael Heath',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'call-for-speakers-digest',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#call-for-speakers-digest',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/call-for-speakers-digest/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'd964e313b2ca6981',
+        "content_digest": '8ff7f6a46cb8bc03',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

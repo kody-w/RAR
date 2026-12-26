@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/idea_refiner",
   "agent_file": "idea_refiner_agent.py",
-  "agent_sha256": "48843aa159ca7a02aebbc259496476dc6c4e7aeb87efc227372c9fd55711cd84",
+  "agent_sha256": "4301439aca611c354eae7d355090de66f64b635e834e87e33b822a909cb937e9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "IdeaRefiner",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "f0afbd6c6948a24e",
+      "content_digest": "c2953430c0264e89",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "idea-refiner",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#idea-refiner",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/idea-refiner/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "refinement",
       "brainstorming"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "IdeaRefiner",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

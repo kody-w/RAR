@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#cowork-plugin-engineer
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/cowork-plugin-engineer/
   Upstream author: Srinivas Varukala
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/cowork_plugin_engineer',
-    "version": '3.1.0',
+    "version": '3.1.1',
     "display_name": 'Copilot Cowork Plugin Engineer',
     "description": 'Create, import, validate, authenticate, package, evaluate, and troubleshoot Microsoft Copilot Cowork plugins with repeatable engineering guardrails.',
     "author": 'Srinivas Varukala',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'cowork-plugin-engineer',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#cowork-plugin-engineer',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/cowork-plugin-engineer/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '6c0e2fdb3b133562',
+        "content_digest": 'd0ff4d81d8397551',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

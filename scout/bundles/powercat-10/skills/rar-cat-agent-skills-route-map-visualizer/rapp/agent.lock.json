@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/route_map_visualizer",
   "agent_file": "route_map_visualizer_agent.py",
-  "agent_sha256": "2f00ce5f28aaef338a2dcf9c25b34c562518cbee5d91d999961a8254e22a5115",
+  "agent_sha256": "5e06441d2e84b0c3fe3091c34dd3ad2537bf66c95f482d586430516104951663",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RouteMapVisualizer",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "f6e86f5cfd0f8994",
+      "content_digest": "0f5d69923c4a5e4c",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "route-map-visualizer",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#route-map-visualizer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/route-map-visualizer/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "geojson",
       "kml"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "RouteMapVisualizer",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

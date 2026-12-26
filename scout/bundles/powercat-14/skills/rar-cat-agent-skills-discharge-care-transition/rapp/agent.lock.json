@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/discharge_care_transition",
   "agent_file": "discharge_care_transition_agent.py",
-  "agent_sha256": "6a26a600eacb21db7f41928f06d61925762f1b0facd6b606aded2bd1e01093e9",
+  "agent_sha256": "8a3f112be168d5f6dd39d06d8e0563b56dd6b9d5dcacb4b95c2316c6ea194e6a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DischargeCareTransition",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "0e0f32c25d7f6237",
+      "content_digest": "fab2aaac25b0a2cd",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "discharge-care-transition",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#discharge-care-transition",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/discharge-care-transition/",
       "upstream_version": "1.0.3"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "patient_instructions",
       "follow_up"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "runtime_name": "DischargeCareTransition",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

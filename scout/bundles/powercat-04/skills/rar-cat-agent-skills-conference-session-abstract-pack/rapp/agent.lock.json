@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/conference_session_abstract_pack",
   "agent_file": "conference_session_abstract_pack_agent.py",
-  "agent_sha256": "84d48403786831ecf324b56d1a8686cd7b9ea6797c0a356761ad9295533b4dda",
+  "agent_sha256": "57398500a806fa78be1bf84b8ad0bb2210eb968ac44ef66c4a0eb841256d7526",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ConferenceSessionAbstractPack",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "79b0788cb04dc619",
+      "content_digest": "af1f6bbe55f99d05",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "conference-session-abstract-pack",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#conference-session-abstract-pack",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/conference-session-abstract-pack/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "content",
       "productivity"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "ConferenceSessionAbstractPack",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/d365_fo_batch_job_health",
   "agent_file": "d365_fo_batch_job_health_agent.py",
-  "agent_sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
+  "agent_sha256": "bb79cc6f4829fb694a567d42465f15c5c2943db8e807459dafd0274cd4f34cb0",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "D365FoBatchJobHealth",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "b33aa58c638ee9de",
+      "content_digest": "79bd39487259799a",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "d365-fo-batch-job-health",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#d365-fo-batch-job-health",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/d365-fo-batch-job-health/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -44,7 +44,7 @@
       "diagnostics",
       "operations"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "D365FoBatchJobHealth",
   "schema": "rapp-agent-lock/1.0",
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

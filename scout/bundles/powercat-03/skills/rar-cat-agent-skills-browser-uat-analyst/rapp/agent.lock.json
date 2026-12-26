@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/browser_uat_analyst",
   "agent_file": "browser_uat_analyst_agent.py",
-  "agent_sha256": "1c9fbb8d48aaf02473498265789011da312ac8431035b97dbb21a8d021a8f256",
+  "agent_sha256": "96f6f700499b0a034a5fbc6082eaa896881be010b0dc0c5b4446181ce7b21984",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BrowserUatAnalyst",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "09f0ebd3b94914ed",
+      "content_digest": "b1c05be5463ed326",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "browser-uat-analyst",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#browser-uat-analyst",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/browser-uat-analyst/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "power_platform",
       "automation"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "BrowserUatAnalyst",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

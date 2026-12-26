@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/wild_fonts_showcase",
   "agent_file": "wild_fonts_showcase_agent.py",
-  "agent_sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+  "agent_sha256": "8737180f5c0c696bcb4e3f31ccf440c51660d733a95aed4b7202f6b95b57d20d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WildFontsShowcase",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "85cb0a63afa42a5e",
+      "content_digest": "7233f4b22a3552ac",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "wild-fonts-showcase",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/wild-fonts-showcase/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "design",
       "fonts"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "WildFontsShowcase",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

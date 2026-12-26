@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/deliverable_review_quality_gate",
   "agent_file": "deliverable_review_quality_gate_agent.py",
-  "agent_sha256": "86c63d347336741c8b851f89ed96485dcbf28aa0e6301bcf229973bdac0d62db",
+  "agent_sha256": "b26ba40afa019a86a540ad745e55d4ec7a09f3c479a9743d70e609f8e9798aec",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DeliverableReviewQualityGate",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "e297f6a024c450c9",
+      "content_digest": "54ed57ca4bf18382",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "deliverable-review-quality-gate",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#deliverable-review-quality-gate",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/deliverable-review-quality-gate/",
       "upstream_version": "1.0.9"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "evidence",
       "release_gate"
     ],
-    "version": "3.0.9"
+    "version": "3.0.10"
   },
   "runtime_name": "DeliverableReviewQualityGate",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.9"
+  "version": "3.0.10"
 }

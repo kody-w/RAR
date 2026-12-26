@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/clt_hr_assistant",
   "agent_file": "clt_hr_assistant_agent.py",
-  "agent_sha256": "f009d97229e7ac098108d20b4188d705620dfaebc5f359b00ec2bd747bbe2eea",
+  "agent_sha256": "c3ab2caac937bf3d929e977dc562a4bda5c524f310e19089585994b3cf4adc66",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CltHrAssistant",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "b57e7dd7cdb6e7f3",
+      "content_digest": "f698432e1511c22c",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "clt-hr-assistant",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#clt-hr-assistant",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/clt-hr-assistant/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -44,7 +44,7 @@
       "inss",
       "irrf"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "CltHrAssistant",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

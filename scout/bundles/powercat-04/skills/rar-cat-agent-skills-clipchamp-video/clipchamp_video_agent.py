@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#clipchamp-video
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/clipchamp-video/
   Upstream author: Phi-Lay Nguyen
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/clipchamp_video',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Clipchamp Narrated Demo Video',
     "description": 'Produce a polished, narrated demo video of a live web app or Copilot Studio agent — real screen-flow footage under an AI (Ava neural) voiceover — either fully headless (ffmpeg + edge-tts) or assembled in the Clipchamp web UI as an editable project.',
     "author": 'Phi-Lay Nguyen',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'clipchamp-video',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#clipchamp-video',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/clipchamp-video/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'c2e348b1022ad7a1',
+        "content_digest": 'ceb2b97a648f0241',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

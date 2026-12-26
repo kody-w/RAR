@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#sales-for-cowork
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/sales-for-cowork/
   Upstream author: Microsoft
   Upstream version: 1.0.3
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/sales_for_cowork',
-    "version": '3.0.3',
+    "version": '3.0.4',
     "display_name": 'Sales',
     "description": 'Delegate sales work and turn customer context into action with Copilot Cowork.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'sales-for-cowork',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#sales-for-cowork',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/sales-for-cowork/',
         "upstream_version": '1.0.3',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'c5fff4fb49249661',
+        "content_digest": 'c6eb2a22189bad20',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agentic_transformation_advisor",
   "agent_file": "agentic_transformation_advisor_agent.py",
-  "agent_sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+  "agent_sha256": "09ebe5ba2a3f51f2bb247232c08822f32de450ab72f94f59877eb9d849f9bb7f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgenticTransformationAdvisor",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "674e918c25d8214c",
+      "content_digest": "fda5805e752ba5a8",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "agentic-transformation-advisor",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agentic-transformation-advisor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/agentic-transformation-advisor/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "strategy",
       "microsoft_learn"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "AgenticTransformationAdvisor",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

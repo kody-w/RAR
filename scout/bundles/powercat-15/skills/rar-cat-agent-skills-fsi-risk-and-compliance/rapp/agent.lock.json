@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/fsi_risk_and_compliance",
   "agent_file": "fsi_risk_and_compliance_agent.py",
-  "agent_sha256": "879f3ff81edc4018783997f6f625b28fc8ca4a32f80c3e8e58daa76409aa5be9",
+  "agent_sha256": "f58d082fe3a38b6b3a821fd490448ce7aafbf9482efa8c61bd75b1c0acd17d03",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FsiRiskAndCompliance",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "a1a194a756a950c2",
+      "content_digest": "3f5b1c8096dc1b90",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "fsi-risk-and-compliance",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#fsi-risk-and-compliance",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/fsi-risk-and-compliance/",
       "upstream_version": "1.0.29"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "kyc",
       "vendor_risk"
     ],
-    "version": "3.0.29"
+    "version": "3.0.30"
   },
   "runtime_name": "FsiRiskAndCompliance",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.29"
+  "version": "3.0.30"
 }

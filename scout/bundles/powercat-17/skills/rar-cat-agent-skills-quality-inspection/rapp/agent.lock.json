@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/quality_inspection",
   "agent_file": "quality_inspection_agent.py",
-  "agent_sha256": "03fc93e8ddb40eae8434a85b5e851f8ab672b7e89e41eff1bee14979cf9dfc54",
+  "agent_sha256": "debcd68567e84bd57ada06ee1cd2478fa0ad64b09ace2640d035f1f9076de34f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "QualityInspection",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "4b8683ed632fcc72",
+      "content_digest": "97cf5b41972462ce",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "quality-inspection",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#quality-inspection",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/quality-inspection/",
       "upstream_version": "3.1.1"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "tolerance",
       "mrb"
     ],
-    "version": "5.1.1"
+    "version": "5.1.2"
   },
   "runtime_name": "QualityInspection",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "5.1.1"
+  "version": "5.1.2"
 }

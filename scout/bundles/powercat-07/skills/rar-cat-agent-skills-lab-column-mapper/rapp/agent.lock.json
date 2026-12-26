@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/lab_column_mapper",
   "agent_file": "lab_column_mapper_agent.py",
-  "agent_sha256": "0287bd0110c25b87219dd922e473ed65e8c5fec0e6ef39071b21a2d0aa8239d7",
+  "agent_sha256": "c6fa47c74b40bd1f18d535db7a37dc0567a722b718b5aad03c7afdc3ed319ae3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LabColumnMapper",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "a5d0633999e8c453",
+      "content_digest": "9c66d6fff5b6529f",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "lab-column-mapper",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#lab-column-mapper",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/lab-column-mapper/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "loinc",
       "azure_ai_search"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "LabColumnMapper",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

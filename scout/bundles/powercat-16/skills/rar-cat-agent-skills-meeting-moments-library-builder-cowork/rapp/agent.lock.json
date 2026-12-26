@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/meeting_moments_library_builder_cowork",
   "agent_file": "meeting_moments_library_builder_cowork_agent.py",
-  "agent_sha256": "c056dbcf5638f42d31ce1342feae13b1d1d8dc3c22c05e43b1f94a4a055234cc",
+  "agent_sha256": "707905b7527e5dbc981c5dbe67ec1719b854500cc90099b92e7f7695d16e755e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MeetingMomentsLibraryBuilderCowork",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "fef8b3e3a15ad022",
+      "content_digest": "53dea7d463bac4e0",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "meeting-moments-library-builder-cowork",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#meeting-moments-library-builder-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/meeting-moments-library-builder-cowork/",
       "upstream_version": "1.2.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "deep_links",
       "productivity"
     ],
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "runtime_name": "MeetingMomentsLibraryBuilderCowork",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.0"
+  "version": "3.2.1"
 }

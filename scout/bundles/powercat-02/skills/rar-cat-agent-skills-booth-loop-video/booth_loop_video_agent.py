@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#booth-loop-video
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/booth-loop-video/
   Upstream author: Al Macey
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/booth_loop_video',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Booth Loop Video',
     "description": 'Generate a silent, looping 1920x1080 MP4 for a conference booth, kiosk, or lobby screen — rendered frame-by-frame in Python (Pillow + ffmpeg), with previews before the full render.',
     "author": 'Al Macey',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'booth-loop-video',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#booth-loop-video',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/booth-loop-video/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '4be125c262ad5707',
+        "content_digest": '6437ab76634bad98',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

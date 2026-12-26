@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/workshop_pack_builder",
   "agent_file": "workshop_pack_builder_agent.py",
-  "agent_sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
+  "agent_sha256": "49ae27f02a0bd40028de89bfdeba8d338c217dd88baf19522b884b14def38b81",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WorkshopPackBuilder",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "74eac3ff3fce3fe0",
+      "content_digest": "5a8724fd295873f3",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "workshop-pack-builder",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#workshop-pack-builder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/workshop-pack-builder/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "exercises",
       "branding"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "WorkshopPackBuilder",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

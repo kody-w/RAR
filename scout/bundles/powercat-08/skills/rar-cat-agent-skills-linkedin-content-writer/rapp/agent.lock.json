@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/linkedin_content_writer",
   "agent_file": "linkedin_content_writer_agent.py",
-  "agent_sha256": "a6d7fa21211ae1f4b734b11aded5d0278fb3c47fd78e3c763bf630ebaacf691f",
+  "agent_sha256": "5bb8b8019d027b5455a9524045a675cf0208d4088654d3788fa00573e682312f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LinkedinContentWriter",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "b67b1c225f5d7237",
+      "content_digest": "f9a2e3968bc4e0cb",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "linkedin-content-writer",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#linkedin-content-writer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-writer/",
       "upstream_version": "1.0.1"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "writing",
       "content"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "runtime_name": "LinkedinContentWriter",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

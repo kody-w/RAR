@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/sharepoint_list_formatter",
   "agent_file": "sharepoint_list_formatter_agent.py",
-  "agent_sha256": "8d46667639bcef5592415180941620139a0b843fe27c8f605456fb68a5316ced",
+  "agent_sha256": "a0bf73f409e4d9c379fe230bda3829e23a769c452b840a9fd750a926a7204b50",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SharepointListFormatter",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "081ee2e4c6d01a36",
+      "content_digest": "c71b27e1d3d9bb96",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "sharepoint-list-formatter",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-list-formatter",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-formatter/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "tables",
       "data"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "SharepointListFormatter",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

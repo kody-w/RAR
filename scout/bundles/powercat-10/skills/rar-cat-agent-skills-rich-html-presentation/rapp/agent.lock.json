@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/rich_html_presentation",
   "agent_file": "rich_html_presentation_agent.py",
-  "agent_sha256": "840d0228ff9167063d5c04517549c9a9b64c22fa85f9e8a8da393481809fb956",
+  "agent_sha256": "746ecd6f7745ec401ec466ba77ee9bdd63a505745f4403e38ccdeff3226e9696",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RichHtmlPresentation",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "dc40638371835363",
+      "content_digest": "14ddc55771d8f961",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "rich-html-presentation",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#rich-html-presentation",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/rich-html-presentation/",
       "upstream_version": "1.2.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "productivity",
       "writing"
     ],
-    "version": "3.2.2"
+    "version": "3.2.3"
   },
   "runtime_name": "RichHtmlPresentation",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.2"
+  "version": "3.2.3"
 }

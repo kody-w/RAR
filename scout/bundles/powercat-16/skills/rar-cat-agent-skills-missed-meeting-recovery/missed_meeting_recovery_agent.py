@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#missed-meeting-recovery
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/missed-meeting-recovery/
   Upstream author: Payal Awasthi
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/missed_meeting_recovery',
-    "version": '3.1.0',
+    "version": '3.1.1',
     "display_name": 'Missed-Meeting Recovery',
     "description": 'When you miss or decline a calendar meeting, pulls the transcript, meeting chat, or event details and produces a recap with the decisions made and the action items assigned to you, then sends it to you by email and Teams chat.',
     "author": 'Payal Awasthi',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'missed-meeting-recovery',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#missed-meeting-recovery',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/missed-meeting-recovery/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'e82998f28ecc37b7',
+        "content_digest": 'b7e6aa417da8db29',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

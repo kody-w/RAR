@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/capital_markets_for_cowork",
   "agent_file": "capital_markets_for_cowork_agent.py",
-  "agent_sha256": "74cfd0ce1966b7b384102942ed587e375a3aa25e119acabf3133092fab0f0b77",
+  "agent_sha256": "be43f857e23fdbf35823943c629d18bb161b57691cbfc0ece5346b24fa87c8cc",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CapitalMarketsForCowork",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "eba48b3bfbefeb78",
+      "content_digest": "c86478a094f7f9c6",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "capital-markets-for-cowork",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#capital-markets-for-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/capital-markets-for-cowork/",
       "upstream_version": "1.0.7"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "investment_research",
       "due_diligence"
     ],
-    "version": "3.0.7"
+    "version": "3.0.8"
   },
   "runtime_name": "CapitalMarketsForCowork",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.7"
+  "version": "3.0.8"
 }

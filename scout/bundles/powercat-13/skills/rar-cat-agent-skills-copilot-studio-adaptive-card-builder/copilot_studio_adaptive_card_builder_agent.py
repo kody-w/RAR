@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#copilot-studio-adaptive-card-builder
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-adaptive-card-builder/
   Upstream author: Marc Pascal Solling
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/copilot_studio_adaptive_card_builder',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Copilot Studio Adaptive Card Builder',
     "description": 'Build a validated, paste-ready Adaptive Card package for Copilot Studio standard-harness agents, with wiring, mappings, accessibility guidance, sample data, and a text fallback.',
     "author": 'Marc Pascal Solling',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'copilot-studio-adaptive-card-builder',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#copilot-studio-adaptive-card-builder',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-adaptive-card-builder/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'a3dc471ecba47d58',
+        "content_digest": '915ad8f8c0430f34',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

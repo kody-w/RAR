@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#nudge-for-response
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/nudge-for-response/
   Upstream author: Payal Awasthi
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/nudge_for_response',
-    "version": '3.1.0',
+    "version": '3.1.1',
     "display_name": 'Nudge for Response',
     "description": 'Every weekday at 9:00 AM, finds sent emails with an ask that has gone unanswered for 3+ business days, saves brief polite nudge replies as drafts for manual review, and posts a Teams summary. Never sends mail.',
     "author": 'Payal Awasthi',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'nudge-for-response',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#nudge-for-response',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/nudge-for-response/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '272dec701ecccba8',
+        "content_digest": 'fffe4615e6d6de8c',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

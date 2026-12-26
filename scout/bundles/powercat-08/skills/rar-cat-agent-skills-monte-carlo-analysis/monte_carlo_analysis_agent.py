@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#monte-carlo-analysis
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/monte-carlo-analysis/
   Upstream author: Nazish Qasim
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/monte_carlo_analysis',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Monte Carlo Analysis',
     "description": 'Run Monte Carlo simulations from natural-language risk inputs — triangular, normal, uniform, or log-normal — and return percentiles, a histogram PNG, optional interactive HTML, and a downloadable results spreadsheet.',
     "author": 'Nazish Qasim',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'monte-carlo-analysis',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#monte-carlo-analysis',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/monte-carlo-analysis/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '8a9d6a293cabe5cc',
+        "content_digest": '341ac1162f604a17',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

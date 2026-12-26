@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pov_line_generator",
   "agent_file": "pov_line_generator_agent.py",
-  "agent_sha256": "a44620f4c73e4333235c8caf48c5f63607e423bd181878e3a813b3c995c1e3d0",
+  "agent_sha256": "8ea95f0160c6c084b113da7b1c893c09332c2b5479e8b63edc63bac461c60965",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PovLineGenerator",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "bf492abfe32d66ad",
+      "content_digest": "a5bb87c7c037065c",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "pov-line-generator",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#pov-line-generator",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/pov-line-generator/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "content",
       "social_media"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "PovLineGenerator",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

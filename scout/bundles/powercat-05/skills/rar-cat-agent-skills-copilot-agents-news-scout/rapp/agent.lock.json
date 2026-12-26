@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_agents_news_scout",
   "agent_file": "copilot_agents_news_scout_agent.py",
-  "agent_sha256": "0121f58ca0194995eceb2c1c014371e45312be27668c438506c656cc63bd9d96",
+  "agent_sha256": "385dabdb91c1d566cbd2555cce90955b5d031dccf8c14d4b437b0733b247eb87",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotAgentsNewsScout",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "fc3502443ed8b977",
+      "content_digest": "8788508bf8b6f1d2",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "copilot-agents-news-scout",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-agents-news-scout",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-agents-news-scout/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "weekly",
       "teams"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "CopilotAgentsNewsScout",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

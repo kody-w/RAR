@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/global_greenwashing_claim_auditor",
   "agent_file": "global_greenwashing_claim_auditor_agent.py",
-  "agent_sha256": "7e0ac1c1c0852d3418f1bf9f90892ca2f4598397294b05a12aa62e7d541ed7b3",
+  "agent_sha256": "1478e29d985a4c020a992e226c3897a298c5b591c0a2477f12532308d43ab58a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GlobalGreenwashingClaimAuditor",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "4eb5e370798c4538",
+      "content_digest": "1c3ff6e802935603",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "global-greenwashing-claim-auditor",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#global-greenwashing-claim-auditor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/global-greenwashing-claim-auditor/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -44,7 +44,7 @@
       "united_kingdom",
       "documents"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "GlobalGreenwashingClaimAuditor",
   "schema": "rapp-agent-lock/1.0",
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

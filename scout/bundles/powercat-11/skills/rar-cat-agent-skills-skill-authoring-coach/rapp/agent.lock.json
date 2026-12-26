@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/skill_authoring_coach",
   "agent_file": "skill_authoring_coach_agent.py",
-  "agent_sha256": "d87d562cb6ff69f03c5fbe70ec218c4a216e2f3a22cb4aa2055fdc360addc454",
+  "agent_sha256": "a60a4d9f25c687360546b3838533429beb065784872cb5cc19ca4b2c5e12194e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SkillAuthoringCoach",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "dd0ed10e586119e5",
+      "content_digest": "7e613fc0beb43d96",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "skill-authoring-coach",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#skill-authoring-coach",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/skill-authoring-coach/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "productivity",
       "agent"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "SkillAuthoringCoach",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

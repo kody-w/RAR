@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/knowledge_source_router",
   "agent_file": "knowledge_source_router_agent.py",
-  "agent_sha256": "28de060ce9e856846c1ed608ec2cee0367fb8584d3b8b16ad583db18d97fe305",
+  "agent_sha256": "db7a12215fc7ed6b13914f1f00b453d9d99b5e5097b23aaa6f89c1b8faecdbc0",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "KnowledgeSourceRouter",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "222db16ad4565ae2",
+      "content_digest": "93c1669415468e23",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "knowledge-source-router",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#knowledge-source-router",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/knowledge-source-router/",
       "upstream_version": "2.0.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "metadata",
       "grounding"
     ],
-    "version": "4.0.2"
+    "version": "4.0.3"
   },
   "runtime_name": "KnowledgeSourceRouter",
   "schema": "rapp-agent-lock/1.0",
@@ -65,5 +65,5 @@
     ],
     "type": "object"
   },
-  "version": "4.0.2"
+  "version": "4.0.3"
 }

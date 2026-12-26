@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/power_automate_documentation",
   "agent_file": "power_automate_documentation_agent.py",
-  "agent_sha256": "3344a86f74a0583dbd4ef3455746795bec78b962fa22169be50ad5f5e6094454",
+  "agent_sha256": "0ebd4585afc321f16c2b575616611f89f309ca9c326f6c57621b0058de42b3e4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerAutomateDocumentation",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "4c5eb6e7dd7c2d70",
+      "content_digest": "409d6c26962f4e0f",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "power-automate-documentation",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#power-automate-documentation",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/power-automate-documentation/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "audit",
       "governance"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "PowerAutomateDocumentation",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

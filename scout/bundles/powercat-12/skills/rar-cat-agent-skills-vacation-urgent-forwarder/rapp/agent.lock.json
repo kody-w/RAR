@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/vacation_urgent_forwarder",
   "agent_file": "vacation_urgent_forwarder_agent.py",
-  "agent_sha256": "c4a04ec663c7617f56de6dfe01f5dff6d5ee25a69d631c6e6d25f66d513f1024",
+  "agent_sha256": "ba1ce24cd4c2a8a9a44e1afb578b1816d389bb987b676a8131537c43a9d33f74",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "VacationUrgentForwarder",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "e2fd9f42fce2d9e9",
+      "content_digest": "65f62ce4eb31f925",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "vacation-urgent-forwarder",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#vacation-urgent-forwarder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/vacation-urgent-forwarder/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "teams",
       "out_of_office"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "VacationUrgentForwarder",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
   "agent_file": "copilot_studio_agent_inventory_audit_agent.py",
-  "agent_sha256": "2722f70e506a8be9cc660b5333b1ff513093c94417a9c42b2e32ea2fb1c415ff",
+  "agent_sha256": "74e9db358140d162fa4ba61128b3505582d1c478c97c2683cae1dce1b61be0e3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioAgentInventoryAudit",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "fa498264ee61defa",
+      "content_digest": "c37a2be297bd1492",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "copilot-studio-agent-inventory-audit",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-inventory-audit",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-inventory-audit/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -44,7 +44,7 @@
       "audit",
       "python"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "CopilotStudioAgentInventoryAudit",
   "schema": "rapp-agent-lock/1.0",
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

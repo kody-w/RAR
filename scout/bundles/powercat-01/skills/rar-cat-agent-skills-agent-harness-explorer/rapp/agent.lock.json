@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_harness_explorer",
   "agent_file": "agent_harness_explorer_agent.py",
-  "agent_sha256": "4e86bceb09a0a54ccd4332a264a2601cd15a61f27f86be2cbf1a859693f83cd5",
+  "agent_sha256": "70159f6ee5b1a6dabebdf55d3b9ae9fafa338fbd06dab27d1ee8b6e420260bc9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentHarnessExplorer",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "61ae6c239cb9c236",
+      "content_digest": "8f732e67e5765a77",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "agent-harness-explorer",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agent-harness-explorer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/agent-harness-explorer/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "snapshots",
       "scripts"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "AgentHarnessExplorer",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

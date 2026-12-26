@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#fsi-risk-and-compliance
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/fsi-risk-and-compliance/
   Upstream author: Microsoft
   Upstream version: 1.0.29
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/fsi_risk_and_compliance',
-    "version": '3.0.29',
+    "version": '3.0.30',
     "display_name": 'Risk and Compliance',
     "description": 'Cited working papers for compliance, risk, and audit teams: regulatory change triage, policy gap tables, exam request trackers, enforcement read-across, vendor SOC 2 reviews, and KYC research records.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'fsi-risk-and-compliance',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#fsi-risk-and-compliance',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/fsi-risk-and-compliance/',
         "upstream_version": '1.0.29',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'a1a194a756a950c2',
+        "content_digest": '3f5b1c8096dc1b90',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

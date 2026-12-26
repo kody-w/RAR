@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/service_for_cowork",
   "agent_file": "service_for_cowork_agent.py",
-  "agent_sha256": "7df81f600fed922b7be3fcaecbdf33a67105dc2d36d28b0a8ea5dd69c46289cb",
+  "agent_sha256": "8236b9da7cf699a7d7449e51b10a8638ca39a8f15bfc56f5d088025b261edf9d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ServiceForCowork",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "aa2b4f303d76ea08",
+      "content_digest": "f8fad8874a3e7317",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "service-for-cowork",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#service-for-cowork",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/service-for-cowork/",
       "upstream_version": "1.0.1"
     },
     "tags": [
@@ -37,7 +37,7 @@
       "case_management",
       "knowledge"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "runtime_name": "ServiceForCowork",
   "schema": "rapp-agent-lock/1.0",
@@ -67,5 +67,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

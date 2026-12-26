@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/wild-fonts-showcase/
   Upstream author: Adi Leibowitz
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/wild_fonts_showcase',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Wild Fonts Showcase',
     "description": 'Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.',
     "author": 'Adi Leibowitz',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'wild-fonts-showcase',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/wild-fonts-showcase/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '85cb0a63afa42a5e',
+        "content_digest": '7233f4b22a3552ac',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

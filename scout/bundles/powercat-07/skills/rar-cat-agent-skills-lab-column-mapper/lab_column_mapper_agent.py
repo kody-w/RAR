@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#lab-column-mapper
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/lab-column-mapper/
   Upstream author: Rafsan Huseynov
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/lab_column_mapper',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Lab Column Mapper',
     "description": "When a health system's lab results ingestion pipeline hits an unknown column header, this skill semantically matches the source column against the canonical clinical schema (LOINC-anchored), scoped by lab and clinical domain, and writes a suggested mapping to a Dataverse review queue for a clinical informatics steward to approve.",
     "author": 'Rafsan Huseynov',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'lab-column-mapper',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#lab-column-mapper',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/lab-column-mapper/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'a5d0633999e8c453',
+        "content_digest": '9c66d6fff5b6529f',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

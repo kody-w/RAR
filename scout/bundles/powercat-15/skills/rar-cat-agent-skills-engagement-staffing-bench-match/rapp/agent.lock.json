@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/engagement_staffing_bench_match",
   "agent_file": "engagement_staffing_bench_match_agent.py",
-  "agent_sha256": "afdd2e1acc2f0b8907d6cbb7e9c2cc474292e7e4ce4133369cc914a34c22233d",
+  "agent_sha256": "251427ef9ff8794c1af47c781db7447464afae6f257c2e2b34acca31d5133587",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EngagementStaffingBenchMatch",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "00170242168740c8",
+      "content_digest": "bc2ee613ad2b195a",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "engagement-staffing-bench-match",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#engagement-staffing-bench-match",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/engagement-staffing-bench-match/",
       "upstream_version": "1.1.14"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "independence",
       "conflicts"
     ],
-    "version": "3.1.14"
+    "version": "3.1.15"
   },
   "runtime_name": "EngagementStaffingBenchMatch",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.14"
+  "version": "3.1.15"
 }

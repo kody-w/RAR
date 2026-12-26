@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/create_copilot_adoption_dashboard",
   "agent_file": "create_copilot_adoption_dashboard_agent.py",
-  "agent_sha256": "0d787f8e619c5a2311d8a2aed5248188d98fbee89fabcddede6bae453ea83a72",
+  "agent_sha256": "c607e7c191339efe1d16f8a8f9d6cb70942aabc3489634e064e0516f3ba416da",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CreateCopilotAdoptionDashboard",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "93bbfbf45337f23c",
+      "content_digest": "83105a81c8ae9cda",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "create-copilot-adoption-dashboard",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#create-copilot-adoption-dashboard",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/create-copilot-adoption-dashboard/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "kpis",
       "measure"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "CreateCopilotAdoptionDashboard",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

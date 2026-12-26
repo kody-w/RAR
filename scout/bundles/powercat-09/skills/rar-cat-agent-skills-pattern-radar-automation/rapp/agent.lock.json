@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pattern_radar_automation",
   "agent_file": "pattern_radar_automation_agent.py",
-  "agent_sha256": "319cb185009cc709612e02345f0c748a7e79856f0213477ae666fd0287f20ad2",
+  "agent_sha256": "ebf98f34af392520aac948ac4d8d1dd8e92f7cb247fcead99bccbbc4e0d1ee1f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PatternRadarAutomation",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "137112290f4a7fbf",
+      "content_digest": "8614d273b0009475",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "pattern-radar-automation",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#pattern-radar-automation",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/pattern-radar-automation/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "content",
       "insights"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "PatternRadarAutomation",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

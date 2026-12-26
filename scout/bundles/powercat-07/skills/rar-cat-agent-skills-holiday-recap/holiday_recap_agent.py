@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#holiday-recap
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/holiday-recap/
   Upstream author: Suparna Banerjee
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/holiday_recap',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Holiday Recap',
     "description": 'Catch up after annual leave in one pass — a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions.',
     "author": 'Suparna Banerjee',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'holiday-recap',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#holiday-recap',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/holiday-recap/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'b77bc3573d477e5b',
+        "content_digest": 'f5362dc1379b925a',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

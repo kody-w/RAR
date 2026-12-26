@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/ai_demo_assistant",
   "agent_file": "ai_demo_assistant_agent.py",
-  "agent_sha256": "81d3ff99c254c9028c88fe4f843eb0a271892a3a97fac80c6b6a2340a0acb687",
+  "agent_sha256": "2e8144519f9b253ce2ef5c25e3e84f8ab5225fde8cc8cfe792674070efbb4f8a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AiDemoAssistant",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "c768346e949547d4",
+      "content_digest": "d2522fa50acd22f6",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "ai-demo-assistant",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#ai-demo-assistant",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/ai-demo-assistant/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "content",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "AiDemoAssistant",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

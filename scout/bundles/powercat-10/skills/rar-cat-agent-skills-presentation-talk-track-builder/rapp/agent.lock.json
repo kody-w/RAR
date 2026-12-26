@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/presentation_talk_track_builder",
   "agent_file": "presentation_talk_track_builder_agent.py",
-  "agent_sha256": "f164a6beb6d907f4b605378966693ea50532a14d39c7bb7d8b1c5a66e65a2794",
+  "agent_sha256": "00a450ded03c4c5c7030b5bcdc3cf6f3985eed874a10ea77e5b146f851e6584a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PresentationTalkTrackBuilder",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "10389b967a5e68a1",
+      "content_digest": "05cd2e539ea65eb0",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "presentation-talk-track-builder",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#presentation-talk-track-builder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/presentation-talk-track-builder/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "writing",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "PresentationTalkTrackBuilder",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

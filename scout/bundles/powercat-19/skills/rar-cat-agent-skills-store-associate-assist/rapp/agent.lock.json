@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/store_associate_assist",
   "agent_file": "store_associate_assist_agent.py",
-  "agent_sha256": "9060e24fd8ccb773cb27d458f7eedd84f5df9f7ccbeec95ac277f63daaa5a642",
+  "agent_sha256": "0342fe0b14c32fdd74d9930b509437dab6515016f6cc6c2f37e0c4e3d401db5c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StoreAssociateAssist",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "bcd3a15d88b4cce3",
+      "content_digest": "15c7d76494259488",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "store-associate-assist",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#store-associate-assist",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/store-associate-assist/",
       "upstream_version": "1.0.9"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "promotion",
       "product_compare"
     ],
-    "version": "3.0.9"
+    "version": "3.0.10"
   },
   "runtime_name": "StoreAssociateAssist",
   "schema": "rapp-agent-lock/1.0",
@@ -66,5 +66,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.9"
+  "version": "3.0.10"
 }

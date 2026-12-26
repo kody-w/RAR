@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#institutional-knowledge
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/institutional-knowledge/
   Upstream author: Srinivas Varukala
   Upstream version: 1.0.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/institutional_knowledge',
-    "version": '3.0.3',
+    "version": '3.0.4',
     "display_name": 'Institutional Knowledge Archivist',
     "description": "Preserve a departing senior leader's institutional knowledge — decisions, rationale, relationships, and tribal knowledge — by mining their M365 signals into a structured, multi-phase archive a successor can ground on.",
     "author": 'Srinivas Varukala',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'institutional-knowledge',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#institutional-knowledge',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/institutional-knowledge/',
         "upstream_version": '1.0.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '3ac7896e76455716',
+        "content_digest": '8eac6e50bb56a56c',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

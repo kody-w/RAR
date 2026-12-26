@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#idea-refiner
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/idea-refiner/
   Upstream author: Mathias Salomonsen
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/idea_refiner',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Idea Refiner',
     "description": 'Refines an existing plan, decision, or draft through relentless, branch-by-branch questioning. Grouped in batches of 2-5 with recommended answers, pulling facts from Work IQ where possible, until every part has been fully thought through.',
     "author": 'Mathias Salomonsen',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'idea-refiner',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#idea-refiner',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/idea-refiner/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'f0afbd6c6948a24e',
+        "content_digest": 'c2953430c0264e89',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

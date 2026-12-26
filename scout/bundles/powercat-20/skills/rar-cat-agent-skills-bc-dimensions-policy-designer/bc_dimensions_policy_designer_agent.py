@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#bc-dimensions-policy-designer
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/bc-dimensions-policy-designer/
   Upstream author: Fernando Artigas
   Upstream version: 0.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/bc_dimensions_policy_designer',
-    "version": '2.1.0',
+    "version": '2.1.1',
     "display_name": 'BC Dimensions Policy Designer',
     "description": 'Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.',
     "author": 'Fernando Artigas',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'bc-dimensions-policy-designer',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#bc-dimensions-policy-designer',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/bc-dimensions-policy-designer/',
         "upstream_version": '0.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '4c9cf60f7af14012',
+        "content_digest": '4bbbb08a918af2d5',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

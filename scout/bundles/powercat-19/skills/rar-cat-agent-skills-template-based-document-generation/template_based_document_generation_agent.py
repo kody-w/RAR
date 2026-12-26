@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#template-based-document-generation
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/template-based-document-generation/
   Upstream author: sgshaji
   Upstream version: 3.8.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/template_based_document_generation',
-    "version": '5.8.0',
+    "version": '5.8.1',
     "display_name": 'Template-Based Document Generation',
     "description": 'Populate an existing Word template from supplied data while preserving branding, repeating table rows, and reporting missing values and changes for review.',
     "author": 'sgshaji',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'template-based-document-generation',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#template-based-document-generation',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/template-based-document-generation/',
         "upstream_version": '3.8.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'bab9b65da5bfa1fe',
+        "content_digest": 'c5ddb66ebbff4d18',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch
