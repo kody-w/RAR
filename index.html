@@ -1197,6 +1197,10 @@ function answerFor(r, said) {
   return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine(false, LOOK) + makeToo)
     + list(r.near || [], 'Close, but maybe not it');
 }
+// The finder knows words, not what somebody means. So whenever it isn't sure of a skill, the questions RAR has an answer to can be picked by hand.
+function aboutRar(index) {
+  return index.about ? `<details class="try"><summary>Is it about RAR itself?</summary><ul class="also">${index.about.cards.map(c => `<li><a href="#ask=${encodeURIComponent(c.card.asks[0])}">${esc(c.card.asks[0])}</a></li>`).join('')}</ul></details>` : '';
+}
 function answer(said) {
   const out = document.getElementById('answer');
   // Nothing is copied that couldn't be seen: no invisible letters, no long gaps. What doesn't fit into the box stands above the answer.
@@ -1208,7 +1212,7 @@ function answer(said) {
   history[/^#ask=/.test(location.hash) && location.hash !== there ? 'pushState' : 'replaceState'](null, '', location.pathname + there);
   if (!said) { out.innerHTML = ''; return; }
   out.innerHTML = '<p class="try">Looking\u2026</p>';   // on a slow line the list takes a moment
-  return findData().then(index => { out.innerHTML = (box.scrollWidth > box.clientWidth ? `<p class="note" style="overflow-wrap:anywhere">You asked: ${esc(said)}</p>` : '') + answerFor(RarFind.ask(index, said), said); out.querySelector('.found').scrollIntoView({ block: 'nearest' }); })
+  return findData().then(index => { const found = RarFind.ask(index, said); out.innerHTML = (box.scrollWidth > box.clientWidth ? `<p class="note" style="overflow-wrap:anywhere">You asked: ${esc(said)}</p>` : '') + answerFor(found, said) + (found.kind === 'does' ? '' : aboutRar(index)); out.querySelector('.found').scrollIntoView({ block: 'nearest' }); })
     .catch(e => { out.innerHTML = `<div class="found"><h2>RAR can't answer right now</h2><p>Its list didn't load (${esc(e.message)}). Try again, or see everything below.</p></div>`; });
 }
 // Piece by piece, so that a link cut in half still brings the part that arrived.
