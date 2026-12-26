@@ -44,6 +44,12 @@ def test_a_signpost_says_so():
     assert does.index("if (c.elsewhere)") < does.index("'Get it'")
 
 
+def test_what_was_asked_goes_along():
+    """One question, one paste: the sentence that Get it copies ends in the person's own words."""
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert "Test it for me.${asked}" in page and "Then use it for this: ${said}" in page
+
+
 def test_nothing_typed_leaves_the_page():
     code = (ROOT / "scripts/find.js").read_text(encoding="utf-8")
     assert not re.search(r"fetch|XMLHttpRequest|sendBeacon|WebSocket|localStorage|import\(", code)
@@ -60,6 +66,20 @@ def test_the_examples_on_the_front_page_are_answered():
     where = {c["name"]: c for c in FIND["cards"]}
     for said, (kind, names) in zip(tries, ask(*tries)):
         assert kind == "does" and "elsewhere" not in where[names[0]], f"{said}: {kind} {names}"
+
+
+@needs_node
+def test_somebody_who_types_its_name_gets_it():
+    here = [c for c in FIND["cards"] if "elsewhere" not in c and "stuck" not in c]
+    missed = [c["title"] for c, (kind, names) in zip(here, ask(*[c["title"] for c in here])) if kind != "does" or c["name"] not in names]
+    assert not missed
+
+
+@needs_node
+def test_what_cannot_run_is_never_the_answer():
+    stuck = [c for c in FIND["cards"] if "stuck" in c]
+    asks = [a for c in stuck for a in [c["title"], *c.get("asks", [])]]
+    assert not {c["name"] for c in stuck} & {n for _, names in ask(*asks) for n in names}
 
 
 @needs_node

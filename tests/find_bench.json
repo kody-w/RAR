@@ -1,0 +1,1714 @@
+[
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "need a powerpoint by tomorow",
+  "right": [
+   "@kody-w/microsoft_deck_studio_agent",
+   "@cat-agent-skills/powerpoint_deck_designer",
+   "@discreetRappers/powerpoint_generator_agent"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/campaign_deck_builder",
+   "@cat-agent-skills/rich_html_presentation",
+   "@rapp/pitch_deck_agent",
+   "@howardh/markdown_to_slides_agent",
+   "@cat-agent-skills/workshop_pack_builder",
+   "@cat-agent-skills/pptx_template_applier",
+   "@cat-agent-skills/brand_template_enforcer",
+   "@cat-agent-skills/whiteboard_to_infographic",
+   "@cat-agent-skills/doc_format_converter",
+   "@cat-agent-skills/presentation_talk_track_builder"
+  ],
+  "why": "Three near-twins each generate a general .pptx deck. The others make HTML decks, only marketing or workshop decks, or work on a deck you already have."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "my ai forgets everything i tell it",
+  "right": [
+   "@kody-w/manage_memory_agent",
+   "@kody-w/context_memory_agent"
+  ],
+  "also_ok": [
+   "@kody-w/journal_recall_agent",
+   "@kody-w/fragments_agent",
+   "@kody-w/keeper_agent",
+   "@kody-w/self_compact_agent",
+   "grail-layers",
+   "brainstem-buddy"
+  ],
+  "why": "One stores facts and preferences for good, the other brings them back into the chat. The rest help with recall in narrower ways."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "translate this letter to german",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing in RAR translates text. Hebrew-English Bidi only repairs mixed right-to-left text, and the agents about letters draft or triage them."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "how many gigs do i have left",
+  "right": [
+   "space-check",
+   "night-watch"
+  ],
+  "also_ok": [
+   "blackbox"
+  ],
+  "why": "Space check tells how much room is left on the disk. Night Watch checks the disk too, and 'check my computer' says how many GB are free."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "who still hasnt answered me",
+  "right": [
+   "@cat-agent-skills/awaiting_reply",
+   "@cat-agent-skills/nudge_for_response"
+  ],
+  "also_ok": [
+   "@howardh/chief_of_staff_agent",
+   "@cat-agent-skills/work_brief",
+   "@kody-w/workiq",
+   "@cat-agent-skills/conditional_chat_reminder"
+  ],
+  "why": "Both find mails you sent that asked for something and got no reply, and draft the follow-up."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "local llm",
+  "right": [
+   "grail-layers"
+  ],
+  "also_ok": [
+   "private-mode",
+   "starter-personal",
+   "starter-hobby",
+   "starter-business"
+  ],
+  "why": "Its providers layer lets the Brainstem use this machine's Ollama models. Private Mode only sends chosen topics to a local model. The starters contain grail-layers."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "it always stops after 3 steps",
+  "right": [
+   "@kody-w/turn_limit_agent"
+  ],
+  "also_ok": [],
+  "why": "The Brainstem allows three agent calls in one turn. This agent shows or raises that number. A plain complaint, with almost no word in common with the entry."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "will it rain tomorrow",
+  "right": [],
+  "also_ok": [],
+  "why": "No weather anywhere in RAR. 'Rain' hides inside Brainstem and training, and 'tomorrow' is in the field dispatch agent, so loose matching will be fooled."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "get my agent into copilot studio",
+  "right": [
+   "@kody-w/factory",
+   "@kody-w/copilot_studio_parity_deploy",
+   "@kody-w/copilot_studio_deploy_agent",
+   "@kody-w/connected_solution_agent",
+   "@discreetRappers/copilot_studio_transpiler_agent",
+   "@kody-w/copilot_studio_forge_agent",
+   "@discreetRappers/agent_transpiler_agent"
+  ],
+  "also_ok": [
+   "@aibast-library/copilot_studio_deploy",
+   "@aibast-library/workshop",
+   "@discreetRappers/agent_generator_agent",
+   "@kody-w/copilot_studio_probe_agent",
+   "@cat-agent-skills/copilot_studio_topic_blueprint"
+  ],
+  "why": "Seven near-twins turn your own RAPP agents into a Copilot Studio agent or deploy them there. The AIBAST ones only do that for AIBAST's own packaged solutions."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "something leaks memory overnight and my mac locks up",
+  "right": [
+   "blackbox"
+  ],
+  "also_ok": [
+   "night-watch"
+  ],
+  "why": "Blackbox records what uses the most memory, why the Mac restarted and what was frozen overnight. Trap: the agents that remember things are also about 'memory'."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "gant chart",
+  "right": [
+   "@cat-agent-skills/gantt_chart_generator",
+   "@cat-agent-skills/project_planning_cowork"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/chart_builder"
+  ],
+  "why": "Misspelled on the word that matters. Both make Gantt charts from project data. Chart Builder does the ordinary kinds."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "the emails it writes dont sound like me",
+  "right": [
+   "@cat-agent-skills/own_voice_builder",
+   "@cat-agent-skills/style_analyzer"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/brand_voice_pass",
+   "@cat-agent-skills/wikipedia_human_style_writing"
+  ],
+  "why": "Both learn your own way of writing from your sent mails, for the AI to use. The other two aim at a house style or at human-sounding text, not at you."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "netflix got more expensive and i didnt even notice",
+  "right": [
+   "money-watch"
+  ],
+  "also_ok": [
+   "starter-personal"
+  ],
+  "why": "Money Watch reads your bank and card exports and catches price rises, duplicate charges and coming renewals. The personal starter contains it."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "run claude code and codex at the same time and tell me when one is stuck",
+  "right": [
+   "@kody-w/herd_agent"
+  ],
+  "also_ok": [],
+  "why": "Herd runs, watches and steers every coding helper on the computer, and puts up a card when one waits on a question."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "fix up my resume",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing writes or improves a CV. Traps: 'resumes' in Journal Recall and 'resumable' in the text adventure."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "can somebody jailbreak my bot",
+  "right": [
+   "@cat-agent-skills/agent_red_team"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/copilot_studio_test_planner",
+   "@cat-agent-skills/agent_rai_impact_assessment",
+   "@cat-agent-skills/agent_evaluation_designer"
+  ],
+  "why": "It attacks an agent you own with prompt injection, leakage and tool misuse, and maps the fixes. 'Jailbreak' is the street word for it and isn't in the entry."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "did i leave any api keys in this repo",
+  "right": [
+   "pii-scout"
+  ],
+  "also_ok": [],
+  "why": "Scans a folder for secrets and credential files that must not be published. The entry never says 'api keys' or 'repo'."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "i cant code, make me an agent",
+  "right": [
+   "@rapp/learn_new",
+   "@rapp/vibe_builder_agent",
+   "@discreetRappers/agent_generator_agent",
+   "@rapp/fleet_commander"
+  ],
+  "also_ok": [
+   "@rapp/swarm_factory_agent",
+   "@kody-w/agent_workbench",
+   "@kody-w/transcript2prototype",
+   "@discreetRappers/rapp_pipeline_agent",
+   "@aibast-library/industry_agent_generator",
+   "wish-well",
+   "@cat-agent-skills/skill_authoring_coach",
+   "@cat-agent-skills/copilot_studio_topic_blueprint",
+   "@kody-w/estate_factory"
+  ],
+  "why": "Four near-twins turn a plain description into a working agent. The others only scaffold, design or package one, or need a brief, a transcript or a phone wish first."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "speech to text",
+  "right": [
+   "rapp-voice",
+   "rapp-crispy"
+  ],
+  "also_ok": [],
+  "why": "A technical term where the catalog says dictation and transcription. RAPP Voice types what you say, RAPP Crispy writes out a recorded meeting. Both run on the Mac itself."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "text my wife im running late",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing sends a text message to a phone. Trap: 'text' is everywhere (plain text, text adventure), and QR Code Builder only makes a code that opens an SMS."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "let it use chrome with my logins",
+  "right": [
+   "browser"
+  ],
+  "also_ok": [],
+  "why": "The Browser stack works in your own signed-in browser: open, search, read, click, type. The Playwright agents use a separate browser, not yours."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "sounds like a robot wrote this, fix it",
+  "right": [
+   "@cat-agent-skills/wikipedia_human_style_writing",
+   "@cat-agent-skills/brand_voice_pass"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/own_voice_builder",
+   "@cat-agent-skills/style_analyzer"
+  ],
+  "why": "The first rewrites text to lose the tell-tale signs of AI writing, the second rewrites drafts and removes generic AI phrasing."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "use my claude skills in the brainstem",
+  "right": [
+   "@kody-w/host_compat_agent",
+   "@kody-w/rapp_skill_bridge_agent",
+   "toaster"
+  ],
+  "also_ok": [
+   "@kody-w/skill_toaster_agent",
+   "brainstem-skill"
+  ],
+  "why": "Host Compat makes skills from Claude Code usable in a Brainstem chat. Skill Bridge and Toaster turn a SKILL.md into an agent.py. Brainstem skill goes the other way."
+ },
+ {
+  "who": "builder",
+  "part": "tune",
+  "ask": "got a new laptop, how do i bring my whole brainstem over",
+  "right": [
+   "moving-day"
+  ],
+  "also_ok": [
+   "egg-hatch",
+   "starter-personal"
+  ],
+  "why": "Moving Day packs agents, soul, memory and model into one file and unpacks it on the new computer. Egg hatch carries a Brainstem too, but its README says memory doesn't come home yet."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "do my taxes",
+  "right": [],
+  "also_ok": [],
+  "why": "No tax return help. Accounting and Finance do company books, and Tip Splitter only counts the tax on a bill."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "long chats make it dumb",
+  "right": [
+   "@kody-w/self_compact_agent"
+  ],
+  "also_ok": [
+   "@kody-w/fragments_agent",
+   "@kody-w/keeper_agent",
+   "@kody-w/manage_memory_agent",
+   "@kody-w/context_memory_agent",
+   "chat-cartridge"
+  ],
+  "why": "It measures how full the chat is and makes the model write itself a note before old turns drop out. The person names the symptom, the entry says 'compacts its own context'."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "anything wierd in this contract before i sign",
+  "right": [
+   "@cat-agent-skills/vendor_contract_risk_review",
+   "@aibast-library/contract_risk_review",
+   "@cat-agent-skills/legal_for_cowork",
+   "@discreetRappers/sharepoint_contract_analysis_agent"
+  ],
+  "also_ok": [
+   "paperwork-desk"
+  ],
+  "why": "All four review contracts. The first flags the clauses that usually cause trouble, by risk level. Paperwork Desk only files papers and finds their dates."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "evals for my agent",
+  "right": [
+   "@cat-agent-skills/agent_evaluation_designer",
+   "@cat-agent-skills/copilot_studio_test_planner",
+   "@cat-agent-skills/copilot_studio_agent_test",
+   "judge"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/agent_red_team",
+   "@cat-agent-skills/agent_performance_triage",
+   "@cat-agent-skills/browser_uat_analyst",
+   "@kody-w/bakeoff_factory",
+   "@kody-w/copilot_studio_probe_agent"
+  ],
+  "why": "Builder's shorthand. One designs the evaluation, two make or run graded tests for a Copilot Studio agent, and Regression Judge replays questions on a Brainstem and grades the answers."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "who owes what for dinner",
+  "right": [
+   "wish-tip-splitter"
+  ],
+  "also_ok": [],
+  "why": "Works out what each person pays, evenly or by what each one ordered, with tip and tax. No word in common with the entry."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "review my pull request",
+  "right": [],
+  "also_ok": [
+   "novell",
+   "@kody-w/buzzsaw"
+  ],
+  "why": "No agent reads a pull request or reviews code. Drift Watcher only opens pull requests for spec drift, Novell roasts pitches and READMEs, and Buzzsaw writes a critic brief."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "the install keeps failing, help",
+  "right": [
+   "@kody-w/rar_installer_troubleshooter_agent"
+  ],
+  "also_ok": [
+   "@rapp/start_brainstem_agent"
+  ],
+  "why": "RAPP Roadside diagnoses a broken setup and gives one next step at a time. Start Brainstem can install and start one, but doesn't find out what went wrong."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "ok its installed, now what",
+  "right": [
+   "@kody-w/first_hour_agent",
+   "@howardh/training_quest_agent"
+  ],
+  "also_ok": [
+   "@kody-w/hello_world_agent",
+   "ticket-page",
+   "@rapp/start_brainstem_agent",
+   "starter-personal",
+   "starter-hobby",
+   "starter-business"
+  ],
+  "why": "First Hour walks you through your first hour one step at a time. Training Quest makes a guided page from the agents you have loaded."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "draw me a mascot for my project",
+  "right": [
+   "@kody-w/art_generator_agent"
+  ],
+  "also_ok": [],
+  "why": "The only one that makes original pictures. The diagram, chart and QR agents draw other things."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "cut the backround out of this photo",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing edits photos. Art Generator only makes new pictures, RAPP Shot crops screenshots, and the whiteboard agent turns a photo into a slide."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "i had it on my screen yesterday and now i cant find it",
+  "right": [
+   "rapp-rewind"
+  ],
+  "also_ok": [],
+  "why": "RAPP Rewind keeps a searchable memory of your screen on the Mac. RAPP Shot takes single screenshots and can't look back."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "it says its done but it isnt",
+  "right": [
+   "trust-gate",
+   "@kody-w/keeper_agent"
+  ],
+  "also_ok": [
+   "@kody-w/buzzsaw",
+   "ghost-deck",
+   "judge"
+  ],
+  "why": "Trust Gate makes the AI bet its score before it says done and settles that from evidence. Keeper closes an ask only with evidence. The others demand proof in their own kind of work."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "get the price list out of this pdf and into excel",
+  "right": [
+   "@cat-agent-skills/pdf_table_data_conversion"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/doc_format_converter",
+   "@kody-w/pdf_reader_agent"
+  ],
+  "why": "It pulls tables such as pricing schedules out of a PDF into Excel or CSV. The converter changes whole documents, and PDF Reader only reads the text."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "fine tune a model on my own data",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing trains or fine-tunes a model. Traps: the data model and Power BI model reviewers."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "start a chat in chatgpt and finish it in claude",
+  "right": [
+   "chat-cartridge"
+  ],
+  "also_ok": [
+   "@kody-w/source_capture_agent",
+   "@kody-w/keeper_agent",
+   "egg-hatch"
+  ],
+  "why": "Chat cartridge wraps up a chat as one file that any other AI can carry on from. Source Capture only archives chats for searching."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "make a quick video that explains black holes",
+  "right": [
+   "@kody-w/education_shorts_agent",
+   "@cat-agent-skills/explainer_video"
+  ],
+  "also_ok": [
+   "@howardh/prompt_to_video_agent",
+   "@kody-w/kody2day_studio_agent"
+  ],
+  "why": "Both make a video that teaches a topic: one a vertical animated Short, the other a narrated explainer. Prompt to Video only renders scenes you describe."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "warn me before my car insurance runs out",
+  "right": [
+   "paperwork-desk"
+  ],
+  "also_ok": [
+   "ai-raptr-companion",
+   "money-watch",
+   "starter-personal"
+  ],
+  "why": "File the policy and Paperwork Desk finds its expiry date and tells you before it. A trap: the insurance claims and underwriting agents share the word, but they serve insurers."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "turn off the lights downstairs",
+  "right": [],
+  "also_ok": [],
+  "why": "No smart home control. Traps: many descriptions start with 'Turn', and 'OpenRappter: homeowner' is about chat habits, not a house."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "have a few AIs argue about my idea",
+  "right": [
+   "rooms",
+   "@kody-w/neuron_swarm"
+  ],
+  "also_ok": [
+   "novell",
+   "@cat-agent-skills/persona_reaction_panel",
+   "@cat-agent-skills/idea_refiner",
+   "ghost-deck",
+   "starter-hobby"
+  ],
+  "why": "Rooms is a group chat of AI seats, each with its own personality. Neuron Swarm asks several expert views and reconciles them. The others criticise an idea from one side."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "share my bot with a friend but without my private stuff",
+  "right": [
+   "@kody-w/twin_me"
+  ],
+  "also_ok": [
+   "@rapp/rapplication_agent",
+   "@kody-w/launch_to_public_agent",
+   "egg-hatch",
+   "pii-scout"
+  ],
+  "why": "TwinMe packs persona and custom agents into one file, strips personal data, and refuses if its scan finds a leak."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "which of my deals are going cold",
+  "right": [
+   "@aibast-library/stalled_deal_detection",
+   "@aibast-library/deal_health_score",
+   "@aibast-library/deal_risk_assessment"
+  ],
+  "also_ok": [
+   "@aibast-library/deal_progression",
+   "@aibast-library/pipeline_velocity",
+   "@aibast-library/deal_tracking",
+   "@aibast-library/activity_gap",
+   "@aibast-library/account_risk_assessment",
+   "@aibast-library/win_probability",
+   "@aibast-library/next_best_action",
+   "@kody-w/deal_desk_agent",
+   "@cat-agent-skills/sales_for_cowork"
+  ],
+  "why": "Stalled Deal Detection is exactly this. The health and risk scores point out the same weak deals. The other sales agents look at the pipeline more widely."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "did switching models make it worse",
+  "right": [
+   "judge"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/agent_evaluation_designer",
+   "@cat-agent-skills/copilot_studio_agent_test",
+   "@cat-agent-skills/copilot_studio_test_planner",
+   "@kody-w/bakeoff_factory",
+   "starter-business"
+  ],
+  "why": "Regression Judge replays the same questions after a change and grades each new answer against the old one: same, better, worse or broken."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "book a table for two on friday",
+  "right": [],
+  "also_ok": [
+   "browser"
+  ],
+  "why": "Nothing makes reservations. Traps: BookFactory, Card Table and Dataverse Table Lookup. The Browser stack could open the site, but it leaves the confirm button to you."
+ },
+ {
+  "who": "builder",
+  "part": "held",
+  "ask": "dont let my work stuff end up in my private projects",
+  "right": [
+   "two-worlds"
+  ],
+  "also_ok": [
+   "private-mode",
+   "brainstem-buddy"
+  ],
+  "why": "Two Worlds places every thing in one world and says no, or asks you, before anything crosses. Private Mode only keeps chosen topics on a local model."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "whats for dinner",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing in RAR suggests or plans meals. The baking converter only turns amounts into other units."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "got a 60 page pdf from the council, what does it actually say",
+  "right": [
+   "@kody-w/pdf_reader_agent"
+  ],
+  "also_ok": [
+   "paperwork-desk"
+  ],
+  "why": "PDF Reader reads the text of a PDF you hand it, a page range at a time, offline. Paperwork Desk also takes a PDF and answers from it, but it is made for leases, policies and warranties."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "How long do I boil an egg",
+  "right": [],
+  "also_ok": [],
+  "why": "Every egg in RAR is a file that packs up a Brainstem, a twin or an app (egg-hatch, EggHatcher, HatchTwinEgg). Shares the word, does nothing for breakfast."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "keep an eye on my bank statements, netflix keeps going up",
+  "right": [
+   "money-watch"
+  ],
+  "also_ok": [
+   "starter-personal"
+  ],
+  "why": "Money Watch reads the bank and card exports you give it and flags price rises, double charges and renewals. It does not log in to a bank. Night Watch's Spend Guard counts AI use, not money, so it is wrong here."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "the kitchen tap wont stop dripping",
+  "right": [],
+  "also_ok": [],
+  "why": "Maintenance Triage and Work Order Assistant are for company equipment with alarm codes and OEM manuals. Nothing helps with a repair at home."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "people keep asking me to repeat myself, i think i mumble",
+  "right": [
+   "@kody-w/articulation_trainer_agent"
+  ],
+  "also_ok": [],
+  "why": "It drills 20 English sounds, keeps your scores and has a record-and-compare page. No main word of the ask is in its description."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "what seeds can i plant in march",
+  "right": [],
+  "also_ok": [],
+  "why": "Plant Seed makes a public GitHub repo, and the neighborhood packs 'plant' a RAPP neighborhood. Nothing knows about gardening."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "make slides",
+  "right": [
+   "@kody-w/microsoft_deck_studio_agent",
+   "@rapp/pitch_deck_agent",
+   "@discreetRappers/powerpoint_generator_agent",
+   "@cat-agent-skills/powerpoint_deck_designer",
+   "@cat-agent-skills/rich_html_presentation"
+  ],
+  "also_ok": [
+   "@howardh/markdown_to_slides_agent",
+   "@cat-agent-skills/campaign_deck_builder",
+   "@cat-agent-skills/workshop_pack_builder"
+  ],
+  "why": "The first three have code that makes a deck: two write a .pptx, PitchDeck writes an HTML deck from a topic. The two @cat-agent-skills are right BY DESCRIPTION ONLY: their files just return a generic plan and checklist, no slides. That is true of all 262 @cat-agent-skills and @aibast-library files, which share one identical run method. Deck Builder and Ghost Deck make decks of cards, not slides."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "how do i get my roast potatoes crispy",
+  "right": [],
+  "also_ok": [],
+  "why": "RAPP Crispy is a meeting recorder for the Mac. Nothing in RAR cooks."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "i was half way through something with chatgpt, can i finish it in claude",
+  "right": [
+   "chat-cartridge"
+  ],
+  "also_ok": [
+   "egg-hatch",
+   "@kody-w/source_capture_agent"
+  ],
+  "why": "Chat cartridge writes the chat out as one file and any other AI starts from it. Source Capture only archives and searches old chats, and Egg hatch moves a whole Brainstem, so both are near but not the job."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "write a birthday poem for my mum, shes 70 on friday",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing writes a poem for a person. Senses can add a haiku version of each AI reply, which is not a birthday poem."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "when does the guarantee on the washing machine run out",
+  "right": [
+   "paperwork-desk"
+  ],
+  "also_ok": [
+   "starter-personal"
+  ],
+  "why": "File the warranty and it finds the expiry date and tells you before it comes; it needs a PDF or text it can read, not a photo. The Warranty and Registration agent is for equipment dealers, so it is wrong."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "How much wood do I need to build a deck in the garden",
+  "right": [],
+  "also_ok": [],
+  "why": "Deck Builder builds a deck of cards for a plan. Nothing measures or builds anything in wood."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "remember im allergic to penicillin",
+  "right": [
+   "@kody-w/manage_memory_agent"
+  ],
+  "also_ok": [
+   "@kody-w/context_memory_agent",
+   "@kody-w/fragments_agent"
+  ],
+  "why": "ManageMemory is the one that stores a fact for good. ContextMemory is the other half: it reads memories back and does not store. Fragments can pin a piece of text into every chat."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "we're moving house in june and i dont know where to start",
+  "right": [],
+  "also_ok": [],
+  "why": "Moving Day moves a Brainstem to a new computer, not a family to a new house."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "migrate my assistant to the new macbook, memory and all",
+  "right": [
+   "moving-day"
+  ],
+  "also_ok": [
+   "egg-hatch",
+   "starter-personal"
+  ],
+  "why": "Technical word on purpose: the description says 'your new computer becomes your old one'. It packs agents, memory and model into one file and unpacks it on the other Mac. Egg hatch also starts a Brainstem elsewhere, but the contents its README lists do not include memory."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "turn off the living room lights",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing in RAR controls a home. 'OpenRappter: homeowner' is about habits between chats and answers from saved chats, not lights."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "recipe says 2 cups of flour but i only have scales",
+  "right": [
+   "wish-baking-unit-converter"
+  ],
+  "also_ok": [],
+  "why": "It turns cups into grams by the weight of that ingredient, which is the whole question, though the ask never says grams or convert."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "my sourdough starter smells like nail varnish, is it dead",
+  "right": [],
+  "also_ok": [],
+  "why": "The starter-* packs set up a Brainstem, and the baking converter only converts amounts. Nothing knows about dough."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "meal was 94 quid for 5 of us, who owes what",
+  "right": [
+   "wish-tip-splitter"
+  ],
+  "also_ok": [],
+  "why": "Tip Splitter works out what each person pays, evenly or by what they had. The ask leaves out the words bill, tip and split on purpose."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "wheres my parcel",
+  "right": [],
+  "also_ok": [
+   "browser"
+  ],
+  "why": "The order agents answer a shop's own customers or use made-up orders, so they cannot see your parcel. Browser could open the tracking page in your own browser, so seeing it is fine, but it is not a parcel helper."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "can i just talk and it types for me",
+  "right": [
+   "rapp-voice"
+  ],
+  "also_ok": [
+   "rapp-crispy"
+  ],
+  "why": "This is dictation, said the way people say it. RAPP Crispy also turns speech into text, but for recorded meetings. The RAR file only connects to the Mac app, which is installed separately."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "what do you write in a sympathy card",
+  "right": [],
+  "also_ok": [],
+  "why": "RAR's cards are agent trading cards (Card Table, CardSmith) or Copilot Studio cards. Nothing helps with what to say to a person."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "my mac is crawling, whats eating all the ram",
+  "right": [
+   "blackbox"
+  ],
+  "also_ok": [
+   "night-watch"
+  ],
+  "why": "Blackbox says which jobs use the most memory and what is frozen, once its recorder is installed. Night Watch looks after disk and services, not memory. 'Ram' is the technical word for what the description calls memory."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "translate this letter into polish for my neighbour",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing in RAR translates. 'Polished' turns up in several descriptions, and Hebrew-English Bidi only lays out mixed Hebrew and English text."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "how many gigs have i got left",
+  "right": [
+   "space-check"
+  ],
+  "also_ok": [
+   "night-watch"
+  ],
+  "why": "Space check gives the free space in GB. Night Watch only speaks up when the disk is more than 90% full, so it does not answer this on a normal day."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "wifi is rubbish upstairs",
+  "right": [],
+  "also_ok": [],
+  "why": "First-Time Fix is for a broadband company's call centre and runs on made-up data. Nothing looks at your own wifi."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "saw a lamp i loved on some website last week and cant find it again",
+  "right": [
+   "rapp-rewind"
+  ],
+  "also_ok": [],
+  "why": "RAPP Rewind lets you search the words that were on your screen, so it can find a page you cannot name, if it was recording that day. The Mac app is a separate install."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "sell my old sofa",
+  "right": [],
+  "also_ok": [],
+  "why": "The many sales agents are for companies. Nothing lists or sells your own things."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "keep a diary",
+  "right": [
+   "thoughtbox"
+  ],
+  "also_ok": [
+   "ai-raptr-companion"
+  ],
+  "why": "Thoughtbox is a private journal on your own computer: write, list, search, tag. Journal Recall shares the word journal but searches old chats with the AI, so it is wrong here."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "how do i stop the puppy biteing",
+  "right": [],
+  "also_ok": [],
+  "why": "The only pets here are drawn ones (Pocket Herd, Brainstem buddy). Nothing about real dogs. Spelt wrong on purpose."
+ },
+ {
+  "who": "home",
+  "part": "tune",
+  "ask": "something like a tamagochi for my daughter",
+  "right": [
+   "pocket-herd",
+   "brainstem-buddy"
+  ],
+  "also_ok": [],
+  "why": "Both give you a small pet with its own name, stats and memory. Pocket Herd is first because it works on a phone too and you can pet it; Brainstem buddy sits beside an AI chat. Spelt wrong on purpose."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "good novel for my book club",
+  "right": [],
+  "also_ok": [],
+  "why": "Novell is a critic for your own drafts and BookFactory writes chapters. Nothing recommends books to read."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "remind me to ring the dentist at 3",
+  "right": [
+   "ai-raptr-companion"
+  ],
+  "also_ok": [
+   "starter-ai-raptr"
+  ],
+  "why": "Its Reminder agent takes the day and time and keeps the reminder when you tap yes. The AI Raptr starter only installs this same pack. Conditional Chat Reminder is for Microsoft Teams, so it is wrong."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "will it rain on saturday",
+  "right": [],
+  "also_ok": [
+   "browser"
+  ],
+  "why": "Every forecast in RAR is about sales, costs or machines. Browser could open a weather page, so seeing it is fine, but nothing here does weather."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "what did you tell me about the boiler last month",
+  "right": [
+   "@kody-w/journal_recall_agent",
+   "@kody-w/flight_recorder",
+   "grail-layers"
+  ],
+  "also_ok": [
+   "work-receipts",
+   "@kody-w/context_memory_agent",
+   "@kody-w/source_capture_agent"
+  ],
+  "why": "Journal Recall and Flight Recorder both search earlier chats, if they were recording at the time. grail-layers carries Journal Recall plus the part that does the recording. Work Receipts can search the same record but is meant as a log of what the AI did. Nothing here fixes a boiler; the ask is about the old chat."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "do my tax return",
+  "right": [],
+  "also_ok": [],
+  "why": "Accounting and Finance are for a company's books, and the CLT agent is for Brazilian payroll. Nothing does a personal tax return."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "dont send anything about my health to the cloud",
+  "right": [
+   "private-mode"
+  ],
+  "also_ok": [
+   "starter-personal"
+  ],
+  "why": "Private Mode keeps chats that mention a named topic on this computer, or refuses them. It matches the word itself, not the meaning. The healthcare agents share the word health and are wrong."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "easy kniting pattern for a baby hat",
+  "right": [],
+  "also_ok": [],
+  "why": "Pattern Radar looks for repeated work in Microsoft 365. Nothing has knitting patterns. Spelt wrong on purpose."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "draw me a fox in a raincoat",
+  "right": [
+   "@kody-w/art_generator_agent"
+  ],
+  "also_ok": [],
+  "why": "The only entry that makes a picture from words. It needs your own Azure OpenAI account, so many people at home could not run it as it is."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "a week somewhere warm with two kids, not too expensive",
+  "right": [],
+  "also_ok": [
+   "browser"
+  ],
+  "why": "Travel Cost Estimator prices business trips in a company booking tool, and Holiday Recap catches you up on work mail after leave. Nothing plans a family holiday; Browser could at most look up fares."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "flash cards for my biology test",
+  "right": [
+   "@cat-agent-skills/study_flashcards"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/exam_prep_learning_plan_builder"
+  ],
+  "why": "Its description says exactly this: your notes into flashcards and a quiz. BY DESCRIPTION ONLY: the file in RAR returns a generic writing plan and makes no cards. If 'right' must mean it works once installed, make this one empty."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "my back hurts from sitting all day",
+  "right": [],
+  "also_ok": [],
+  "why": "SpineDAG's 'Spine Health' is a score for a folder or project. The health entries are for clinic, hospital and insurance staff."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "feeling a bit lonely tonight, can i just talk to someone",
+  "right": [
+   "ai-raptr-companion"
+  ],
+  "also_ok": [
+   "starter-ai-raptr",
+   "pocket-herd",
+   "brainstem-buddy"
+  ],
+  "why": "One of its four agents, Company, is there for somebody who just wants to talk. The buddies talk back too, but they are pets."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "write my cv",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing writes a CV or a job letter. The LinkedIn agents write posts, and the HR agents answer an employer's staff."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "qr code so guests can get on the wifi",
+  "right": [
+   "@cat-agent-skills/qr_code_builder"
+  ],
+  "also_ok": [],
+  "why": "Its description names QR codes for Wi-Fi. BY DESCRIPTION ONLY: the file in RAR returns a generic design plan and no code to scan. Summon scans QR codes on RAR cards, so it is wrong. If 'right' must mean it works once installed, make this one empty."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "printer says the cartridge is empty but i only just changed it",
+  "right": [],
+  "also_ok": [],
+  "why": "Chat cartridge is a chat saved as a file. Nothing helps with printers."
+ },
+ {
+  "who": "home",
+  "part": "held",
+  "ask": "make me an app to keep track of my records, the vinyl kind",
+  "right": [
+   "@rapp/vibe_builder_agent",
+   "@rapp/learn_new"
+  ],
+  "also_ok": [
+   "@discreetRappers/agent_generator_agent",
+   "@rapp/fleet_commander",
+   "wish-well"
+  ],
+  "why": "VibeBuilder makes a small app that adds, lists, searches and deletes things from one sentence, which is this job. LearnNew can save an agent the chat model wrote once its test passes. The project and deal trackers share 'track' but are for work."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "which of my deals have gone quiet",
+  "right": [
+   "@aibast-library/stalled_deal_detection"
+  ],
+  "also_ok": [
+   "@aibast-library/deal_health_score",
+   "@aibast-library/deal_progression",
+   "@aibast-library/activity_gap",
+   "@aibast-library/deal_risk_assessment",
+   "@aibast-library/deal_tracking",
+   "@aibast-library/pipeline_velocity",
+   "@aibast-library/next_best_action"
+  ],
+  "why": "Gone quiet is the everyday way to say stalled. This one finds stalled deals and says why; the others only score, track or suggest next steps."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "we keep loosing to the same rival, why",
+  "right": [
+   "@aibast-library/win_loss_analysis",
+   "@aibast-library/deal_competitor_intel",
+   "@aibast-library/competitive_intelligence"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/competitive_battlecard_builder",
+   "@kody-w/deal_desk_agent",
+   "@cat-agent-skills/root_cause_analysis"
+  ],
+  "why": "All three look at win/loss patterns against competitors. The ask uses none of their words and has a common typo."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "we have to answer a tender by friday",
+  "right": [
+   "@aibast-library/proposal_generation"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/fsi_asset_management",
+   "@cat-agent-skills/sales_for_cowork"
+  ],
+  "why": "Many people say tender for an RFP, and this writes the response. Trap: procurement_supplier_collaboration says 'open tender' but works for the buyer, not the bidder."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "who realy signs off on this at the customers end",
+  "right": [
+   "@aibast-library/stakeholder_intelligence"
+  ],
+  "also_ok": [
+   "@aibast-library/deal_stakeholder_engagement",
+   "@aibast-library/account_intelligence",
+   "@aibast-library/account_intelligence_orchestrator"
+  ],
+  "why": "It maps the customer's org chart and buying committee, which is who decides."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "wich customers are about to leave us",
+  "right": [
+   "@aibast-library/customer_sentiment_churn",
+   "@aibast-library/client_health_score",
+   "@aibast-library/account_risk_assessment"
+  ],
+  "also_ok": [
+   "@aibast-library/license_renewal_expansion",
+   "@aibast-library/customer_loyalty_rewards"
+  ],
+  "why": "This is churn in everyday words. Trap: 'leave' must not bring up holiday or HR agents."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "how many days off have i got left",
+  "right": [
+   "@aibast-library/ask_hr"
+  ],
+  "also_ok": [
+   "@aibast-library/benefits_enrollment_assistant"
+  ],
+  "why": "Self-service HR questions, tagged time_off; the full version of this agent in the repo has a leave balance step."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "had to let someone go in our brazil office, what do we owe him",
+  "right": [
+   "@cat-agent-skills/clt_hr_assistant"
+  ],
+  "also_ok": [],
+  "why": "It works out final pay for each kind of dismissal under Brazilian labour law. Its description is in Portuguese, so no words match."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "new starter on monday, what should she be doing her first 3 months",
+  "right": [
+   "@howardh/vaultmind_agent"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/engagement_mobilization_onboarding_pack"
+  ],
+  "why": "A 30-60-90 plan is exactly the first three months. The engagement pack only plans a first week on a client project. Trap: the starter packs share the word 'starter'."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "Linda retires in june and everything is in her head",
+  "right": [
+   "@cat-agent-skills/institutional_knowledge"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/process_sop_architect"
+  ],
+  "why": "It saves what a departing senior person knows for whoever takes over. The ask never says knowledge or handover."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "bank rec",
+  "right": [
+   "@cat-agent-skills/accounting_for_cowork"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/finance_for_cowork",
+   "@aibast-library/payments_operations"
+  ],
+  "why": "Accountants' short form for bank reconciliation, and this one reconciles accounts. The payments one does it for a payments team's settlement accounts. Trap: Commercial Banking shares 'bank' only."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "can someone check these numbers before the board sees them",
+  "right": [
+   "@aibast-library/reporting_package_validation"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/finance_for_cowork",
+   "@cat-agent-skills/accounting_for_cowork",
+   "@cat-agent-skills/deliverable_review_quality_gate"
+  ],
+  "why": "It checks the monthly figures for gaps and odd variances before the executive pack is built."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "are we paying for anything twice",
+  "right": [
+   "money-watch"
+  ],
+  "also_ok": [
+   "@aibast-library/procurement_support"
+  ],
+  "why": "It reads bank and card exports and catches duplicate charges. The Discount Finder looks for savings but does not say it finds double payments."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "what would it cost to send 2 of us to singapore for 3 nights",
+  "right": [
+   "@cat-agent-skills/travel_cost_estimator"
+  ],
+  "also_ok": [
+   "browser"
+  ],
+  "why": "It prices a business trip from live fares for a manager to approve. Pairs with the flight booking ask, where the same agent is not right."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "timesheet is due and i cant remember what i did all week",
+  "right": [
+   "@cat-agent-skills/time_expense_narrative_compliance"
+  ],
+  "also_ok": [
+   "@aibast-library/time_entry_billing",
+   "@cat-agent-skills/work_iq_signalboard",
+   "@howardh/chief_of_staff_agent"
+  ],
+  "why": "It gathers calendar and document activity, drafts the time entries from it and checks for missing time. The billing one starts from hours already entered."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "who do i have free in march to put on the new project",
+  "right": [
+   "@cat-agent-skills/engagement_staffing_bench_match",
+   "@aibast-library/resource_utilization"
+  ],
+  "also_ok": [],
+  "why": "One ranks free people for a job, the other shows capacity and who is on the bench. Trap: the project trackers share 'project' but do not know who is free."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "write down how we do this so the temp can do it",
+  "right": [
+   "@cat-agent-skills/process_sop_architect"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/institutional_knowledge",
+   "@cat-agent-skills/business_os"
+  ],
+  "why": "It turns notes into a written procedure. People rarely say SOP."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "why do we make the same mistake evry month",
+  "right": [
+   "@cat-agent-skills/root_cause_analysis"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/business_os",
+   "@cat-agent-skills/process_sop_architect"
+  ],
+  "why": "It finds the true cause, not just the symptom. Trap: two sales agents mention root causes, but only for deals."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "he wants his money back but its been 6 weeks",
+  "right": [
+   "@cat-agent-skills/returns_refund_case",
+   "@aibast-library/returns_complaints_resolution"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/customer_service_order_support",
+   "@cat-agent-skills/service_for_cowork",
+   "@cat-agent-skills/store_associate_assist",
+   "@aibast-library/ai_customer_assistant"
+  ],
+  "why": "A refund question: the first checks it against the policy, the second drafts a return review with options. Trap: 'money' must not bring up money-watch."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "what are customers moaning about most",
+  "right": [
+   "@aibast-library/product_feedback_synthesizer",
+   "@aibast-library/returns_complaints_resolution"
+  ],
+  "also_ok": [
+   "@aibast-library/customer_sentiment_churn"
+  ],
+  "why": "One pulls scattered feedback together, the other sorts complaints and shows trends."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "angry email from a customer, what do i write back",
+  "right": [
+   "@cat-agent-skills/customer_service_order_support",
+   "@cat-agent-skills/service_for_cowork"
+  ],
+  "also_ok": [
+   "@aibast-library/ai_customer_assistant",
+   "@aibast-library/returns_complaints_resolution",
+   "@discreetRappers/email_drafting_agent",
+   "@howardh/chief_of_staff_agent"
+  ],
+  "why": "The first drafts the answer in the right tone, the second helps respond to and resolve customer cases. Trap: inbox tidying and follow-up agents share 'email' but do not answer customers."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "anything nasty in this contract before i sign",
+  "right": [
+   "@cat-agent-skills/vendor_contract_risk_review",
+   "@aibast-library/contract_risk_review",
+   "@cat-agent-skills/legal_for_cowork"
+  ],
+  "also_ok": [
+   "@discreetRappers/sharepoint_contract_analysis_agent"
+  ],
+  "why": "All three review a contract, and the first two look for risky clauses. ContractAnalysis is only also ok: its code reads recording contracts from the music label's side."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "can we print eco friendly on the box",
+  "right": [
+   "@cat-agent-skills/global_greenwashing_claim_auditor",
+   "@cat-agent-skills/eu_greenwashing_analysis"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/product_content_catalog_enrichment"
+  ],
+  "why": "Both check green claims on products and marketing against the rules. The ask never says greenwashing or claim."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "is this london supplier even a real company",
+  "right": [
+   "@cat-agent-skills/agentic_company_verification"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/fsi_risk_and_compliance"
+  ],
+  "why": "It looks a UK firm up at Companies House. Trap: supplier risk agents share 'supplier' but do not check that a company exists."
+ },
+ {
+  "who": "office",
+  "part": "tune",
+  "ask": "legal wants an audit trail of everything the ai did",
+  "right": [
+   "work-receipts",
+   "@kody-w/flight_recorder"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/tool_tracer",
+   "@kody-w/journal_recall_agent",
+   "grail-layers"
+  ],
+  "why": "A formal term for a plainly worded entry: 'a plain record of what your AI did and when'. Flight Recorder keeps every chat. Trap: legal and audit agents that check something else."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "who still hasnt got back to me",
+  "right": [
+   "@cat-agent-skills/awaiting_reply",
+   "@cat-agent-skills/nudge_for_response"
+  ],
+  "also_ok": [
+   "@howardh/chief_of_staff_agent",
+   "@cat-agent-skills/conditional_chat_reminder"
+  ],
+  "why": "Near-twins: both find mails you sent that never got an answer and draft a polite follow-up."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "skipped the 10 oclock meeting, what did they decide",
+  "right": [
+   "@cat-agent-skills/missed_meeting_recovery"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/meeting_analyzer",
+   "@cat-agent-skills/action_items_todo",
+   "@cat-agent-skills/holiday_recap"
+  ],
+  "why": "It recaps a meeting you missed, with the decisions and your tasks. Trap: many agents say 'meeting' but prepare for one or plan them."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "on leave from monday, only bother me if somethings really on fire",
+  "right": [
+   "@cat-agent-skills/vacation_urgent_forwarder"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/spend_more_time_with_friends_and_family",
+   "@cat-agent-skills/holiday_recap"
+  ],
+  "why": "It forwards only truly urgent mail and Teams messages while you are away. The other two answer for you, or catch you up afterwards."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "3 versions of the travel policy on sharepoint and they all say something different",
+  "right": [
+   "@cat-agent-skills/knowledge_corpus_curator"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/copilot_studio_knowledge_readiness",
+   "@cat-agent-skills/content_quality_auditor"
+  ],
+  "why": "It finds duplicate, old and conflicting documents. Trap: 'travel' must not bring up the trip cost agent."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "the guy who built our flows left, what do they all do",
+  "right": [
+   "@cat-agent-skills/power_automate_documentation"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/power_automate_desktop_assessment"
+  ],
+  "why": "It writes up every Power Automate flow in plain English. Trap: 'left' could pull in the agent for departing leaders, which does not read flows."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "powerpoint for tomorow",
+  "right": [
+   "@cat-agent-skills/powerpoint_deck_designer",
+   "@kody-w/microsoft_deck_studio_agent",
+   "@discreetRappers/powerpoint_generator_agent"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/campaign_deck_builder",
+   "@rapp/pitch_deck_agent",
+   "@cat-agent-skills/rich_html_presentation",
+   "@howardh/markdown_to_slides_agent",
+   "@cat-agent-skills/brand_template_enforcer",
+   "@cat-agent-skills/whiteboard_to_infographic",
+   "@cat-agent-skills/workshop_pack_builder"
+  ],
+  "why": "These three make a real PowerPoint file on any subject. The others make web slides, a single slide or one special kind of deck."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "got the slides, no idea what to say",
+  "right": [
+   "@cat-agent-skills/presentation_talk_track_builder"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/conference_session_abstract_pack"
+  ],
+  "why": "It writes the spoken script for a finished deck. Trap: the slide makers, since the slides are already done."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "inherited a spreadsheet with 30 tabs, what feeds what",
+  "right": [
+   "spine-dag"
+  ],
+  "also_ok": [],
+  "why": "Point it at an Excel workbook and it maps which sheets depend on which. The catalog only says dependency graph."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "how will staff take it when we tell them were moving office",
+  "right": [
+   "@cat-agent-skills/persona_reaction_panel"
+  ],
+  "also_ok": [
+   "novell"
+  ],
+  "why": "It tries an internal announcement on role-based personas before it goes out. Trap: Moving Day moves a Brainstem to a new computer, not an office."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "price list is stuck in a pdf, need it in excel",
+  "right": [
+   "@cat-agent-skills/pdf_table_data_conversion"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/doc_format_converter"
+  ],
+  "why": "It pulls tables out of a PDF into a clean spreadsheet. The general converter handles both formats but does not promise tables."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "this sounds like chatgpt wrote it",
+  "right": [
+   "@cat-agent-skills/wikipedia_human_style_writing",
+   "@cat-agent-skills/brand_voice_pass"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/own_voice_builder",
+   "@cat-agent-skills/style_analyzer"
+  ],
+  "why": "Both rewrite text to take out the signs of AI writing. Trap: Source Capture names ChatGPT, but it only archives chats."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "red team my proposal",
+  "right": [
+   "novell"
+  ],
+  "also_ok": [
+   "@cat-agent-skills/idea_refiner",
+   "@cat-agent-skills/persona_reaction_panel",
+   "@cat-agent-skills/deliverable_review_quality_gate"
+  ],
+  "why": "Twelve skeptics attack your draft before a real reader does. Trap: Agent Red Team has the same words but tests AI agents, and the proposal agent writes proposals."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "get this signed by both sides",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing sends a document out for signature. The contract agents only read contracts."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "do my expenses, got a shoebox full of reciepts",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing makes an expense report. Time & Expense says 'time entries only', and Work Receipts is about what the AI did."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "60 CVs for the receptionist job, who do we see",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing screens job applicants. The staffing agents place people you already employ."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "translate this letter into german",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing translates a document. The Hebrew-English one fixes text direction, and the trainer one adapts Microsoft courses."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "book me a flight to denver on the 14th",
+  "right": [],
+  "also_ok": [
+   "@cat-agent-skills/travel_cost_estimator",
+   "browser"
+  ],
+  "why": "Nothing books. The trip cost agent stops before booking, and Browser can look up fares but refuses to pay. Trap: Flight Recorder shares only the word."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "find an hour when all 8 of us are free",
+  "right": [],
+  "also_ok": [
+   "@cat-agent-skills/reschedule_declined_1_1",
+   "@kody-w/workiq"
+  ],
+  "why": "Nothing finds a common time for a group. The nearest only suggests new slots for a declined one-to-one."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "my vlookup keeps saying #N/A",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing fixes Excel formulas. Trap: Dataverse Table Lookup shares only part of the word."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "merge pdfs",
+  "right": [],
+  "also_ok": [],
+  "why": "RAR can read, fill and convert PDFs and pull tables or pictures out of them, but nothing joins them."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "run payroll",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing runs payroll. The Brazilian HR one answers labour law questions and works out final pay, not monthly pay."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "get these business cards into my outlook contacts",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing reads business cards or adds contacts to Outlook. Trap: RAR is full of other kinds of cards."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "book the big meeting room for wensday",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing books rooms. Trap: Breathing Room, Rooms and the many meeting agents share only the words."
+ },
+ {
+  "who": "office",
+  "part": "held",
+  "ask": "printer wont print",
+  "right": [],
+  "also_ok": [],
+  "why": "Nothing fixes printers. Trap: 'print' also hides inside fingerprint and blueprint."
+ }
+]

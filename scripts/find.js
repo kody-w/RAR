@@ -1,9 +1,10 @@
 /* RAR's one answer to "What do you need done?"
 
-   Find.load(data) reads api/v1/find.json once. Find.ask(index, words) answers with one of four honest kinds:
+   Find.load(data) reads api/v1/find.json once. Find.ask(index, words) answers with one of five honest kinds:
      does      a card in RAR does this
      already   any AI does this by itself: just ask it
      not_yet   nobody has made this yet
+     stuck     somebody made it, but it can't run in today's Brainstem
      unsure    nothing fits well enough to say so
    It runs in the page and in the tests (node). There is no server, and nothing typed leaves the page. */
 (function (root) {
@@ -18,7 +19,7 @@
 
   /* Words that mean the same to somebody who asks. The first one stands for all of them. */
   var SAME = {};
-  ("slides slide deck decks powerpoint ppt pptx presentation presentations keynote|excel spreadsheet spreadsheets xlsx xls|invoice invoices bill bills|" +
+  ("slides slide deck decks powerpoint ppt pptx presentation presentations keynote|excel spreadsheet spreadsheets xlsx xls|invoice invoices|" +
    "resume cv|picture pictures photo photos image images pic pics|email emails mail mails inbox|chat chats conversation conversations|customer customers client clients|" +
    "employee employees staff|bug bugs error errors|video videos film films movie movies clip clips|summary summaries summarize summarise summarized summarizing summarising recap|" +
    "contract contracts agreement agreements|website websites site sites webpage webpages|document documents doc docs|write wrote written writes writing|buy bought|spend spent spending|" +
@@ -53,14 +54,17 @@
 
   /* data.say is the bridge from the catalog's words to everyday ones: { "refund": ["money back", "reimburse"] }. */
   function load(data) {
-    var index = { cards: [], known: {}, means: {}, P: { near: .5, cover: .5, via: .75, strange: 3, body: .55, sure: .5, close: .8 } };
-    index.cards = data.cards.map(function (c) { return { card: c, kind: "does" }; })
+    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .4, close: .8, away: .95, extra: .98 } };
+    index.cards = data.cards.map(function (c) { return { card: c, kind: c.stuck ? "stuck" : "does" }; })
       .concat((data.already || []).map(function (c) { return { card: c, kind: "already" }; }), (data.not_yet || []).map(function (c) { return { card: c, kind: "not_yet" }; }));
     index.cards.forEach(function (c) {
-      var k = c.card;
-      c.lines = (k.asks || []).concat(k.title || [], k.say || k.what || []).map(function (a) { return set(words(a)); });
+      var k = c.card, said = {}, title = words(k.title);
+      c.lines = (k.asks || []).concat(k.say || k.what || [], (k.words || "").split(" ")).map(function (a) { return set(words(a)); });
+      c.lines.forEach(function (l) { l.forEach(function (w) { said[w] = 1; }); });
+      /* Egg Hatcher has nothing to do with eggs: a word that stands only in the title counts for less. */
+      c.lines.push(set(title.filter(function (w) { return said[w]; })));
       c.has = {};
-      words((k.does || "") + " " + (k.tags || []).join(" ")).forEach(function (w) { c.has[w] = index.P.body; });
+      words((k.does || "") + " " + (k.tags || []).join(" ")).concat(title).forEach(function (w) { c.has[w] = index.P.body; });
       c.lines.forEach(function (l) { l.forEach(function (w) { c.has[w] = 1; }); });
       Object.keys(c.has).forEach(function (w) { index.known[w] = (index.known[w] || 0) + 1; });
     });
@@ -107,30 +111,44 @@
     return Math.max(own, via * index.P.via);
   }
 
-  /* near: how much the ask is like one thing people say for this card. cover: how much of the ask the card knows at all. */
+  /* Three looks that count the same. near: how much the ask is like one thing people say for this card. hold: how much of the
+     ask stands in that one sentence. cover: how much of it the card knows at all.
+     away, extra: of two that fit equally well, the one that can be taken right here, and the one that needs nothing else, comes first. */
   function rank(index, text, hide) {
     var P = index.P, ask = parts(index, text), all = 0, size = 0;
     ask.forEach(function (p) { all += p.weight; size += p.weight * p.weight; });
     if (!all) return [];
     size = Math.sqrt(size);
     return index.cards.map(function (c, i) {
-      var near = 0, cover = 0, has = c.has;
+      var near = 0, hold = 0, cover = 0, met = 0, has = c.has;
       if (hide && hide.card === i) { has = Object.assign({}, c.has); Object.keys(c.lines[hide.line].has).forEach(function (w) { if (!c.lines.some(function (l, j) { return j !== hide.line && l.has[w]; })) delete has[w]; }); }
       c.lines.forEach(function (l, j) {
         if (!l.size || (hide && hide.card === i && hide.line === j)) return;
-        var both = 0; ask.forEach(function (p) { both += p.weight * p.weight * match(index, p, l.has); });
-        near = Math.max(near, both / (l.size * size));
+        var both = 0, share = 0;
+        ask.forEach(function (p) { var m = match(index, p, l.has); both += p.weight * p.weight * m; share += p.weight * m / all; });
+        near = Math.max(near, both / (l.size * size)); hold = Math.max(hold, share);
       });
-      ask.forEach(function (p) { cover += p.weight * match(index, p, has); });
-      return { kind: c.kind, card: c.card, near: near, cover: cover / all, score: P.near * Math.min(1, near) + P.cover * cover / all };
+      ask.forEach(function (p) { var m = match(index, p, has); cover += p.weight * m / all; met += m > .3; });
+      near = Math.min(1, near);
+      if (ask.length === 1) { hold *= Math.min(1, near * 1.5); cover *= Math.min(1, near * 1.5); }   // one word: it has to be what the sentence is about
+      var score = (near + hold + cover) / 3 * (met < 2 && ask.length > 1 ? P.lone : 1);   // one thing in common is not enough
+      return { kind: c.kind, card: c.card, near: near, score: score * (c.card.elsewhere ? P.away : c.card.needs ? P.extra : 1) };
     }).filter(function (h) { return h.score > 0; }).sort(function (a, b) { return b.score - a.score; });
   }
 
+  /* Somebody who types its name gets it. */
+  function named(index, text) {
+    var it = set(words(text)).sort().join();
+    return it ? index.cards.filter(function (c) { return c.kind === "does" && [c.card.title, String(c.card.name).split("/").pop()].some(function (n) { return set(words(n)).sort().join() === it; }); }) : [];
+  }
+
   function ask(index, text) {
+    var own = named(index, text);
+    if (own.length) return { kind: "does", cards: own.slice(0, 3).map(function (c) { return { kind: "does", card: c.card, near: 1, score: 1 }; }) };
     var hits = rank(index, text), P = index.P, top = hits[0], does = hits.filter(function (h) { return h.kind === "does"; });
     if (!top || top.score < P.sure) return { kind: "unsure", cards: [], near: does.slice(0, 3) };
     var sure = does.filter(function (h) { return h.score >= P.sure && h.score >= top.score * P.close; }).slice(0, 3);
-    return top.kind === "does" ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
+    return top.kind === "does" || (top.kind === "stuck" && sure.length) ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
   }
 
   var Find = { words: words, load: load, parts: parts, rank: rank, ask: ask };

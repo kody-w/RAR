@@ -214,10 +214,10 @@ header {
 .cart-sidebar {
   position: fixed; top: 0; right: -440px; width: 420px; height: 100vh;
   background: var(--surface); border-left: 1px solid var(--border);
-  z-index: 60; transition: right .3s ease; display: flex; flex-direction: column;
+  z-index: 60; transition: right .3s ease, visibility .3s; visibility: hidden; display: flex; flex-direction: column;
   box-shadow: -4px 0 30px rgba(0,0,0,.4);
 }
-.cart-sidebar.open { right: 0; }
+.cart-sidebar.open { right: 0; visibility: visible; }
 .cart-header {
   padding: 20px 24px; border-bottom: 1px solid var(--border);
   display: flex; align-items: center; justify-content: space-between;
@@ -517,7 +517,7 @@ header {
       <input type="text" id="ask-words" aria-labelledby="ask-title" placeholder="In your own words" autocomplete="off" enterkeyhint="search">
       <button type="submit">Find it</button>
     </form>
-    <p class="try" id="try" aria-label="Examples"><button type="button">read me a PDF</button> <button type="button">what am I spending?</button> <button type="button">slides for tomorrow</button></p>
+    <p class="try" id="try" aria-label="Examples"><button type="button">read me a PDF</button> <button type="button">did they charge me twice?</button> <button type="button">slides for tomorrow</button></p>
     <div id="answer" aria-live="polite"></div>
     <noscript><p class="try">This page needs JavaScript to answer. Without it, the plain list is at the bottom of this page.</p></noscript>
   </section>
@@ -1494,6 +1494,9 @@ function answerFor(r, said) {
   const mine = copies('Copy my words', said, 'Copied. Paste it into the chat with your AI.');
   const made = `Read https://kody-w.github.io/RAR/template_agent.py and make me one agent file like it that does this: ${said}. Test it, show me what it does, then put it in my Brainstem's agents folder.`;
   const make = copies('Have your AI make it', made, 'Copied. Paste it into an AI that can run commands on your computer.');
+  // A skill is added on a computer. From a phone, the address brings this very answer there.
+  const phone = matchMedia('(hover: none) and (pointer: coarse)').matches;
+  const onComputer = button => phone ? '<button type="button" class="get" data-send>Send this to my computer</button>' : button;
   const box = (title, text, buttons, small = '') => `<div class="found"><h2>${title}</h2><p>${text}</p><p class="do">${buttons}</p><p class="done note" role="status"></p>${small}</div>`;
   const list = (cards, lead) => cards.length ? `<p class="try">${lead}</p><ul class="also">${cards.map(h => `<li><a href="${esc(h.card.page)}">${esc(h.card.title)}</a><span>${esc(h.card.say || h.card.what)}${h.card.elsewhere ? ' Lives elsewhere.' : ''}</span></li>`).join('')}</ul>` : '';
   if (r.kind === 'does') {
@@ -1504,13 +1507,16 @@ function answerFor(r, said) {
         : `It was made for Microsoft ${esc(at.for.join(', ').replace(/, ([^,]*)$/, ' and $1'))}, not for a Brainstem, and lives in ${esc(at.at)}.`;
       return box(esc(c.title), esc(c.say || c.what), `<a class="plain" href="${esc(at.url)}">Open it there</a> <a class="plain" href="${esc(c.page)}">What RAR knows about it</a>`, `<p class="note">${where} RAR only shows the way.</p>`) + also;
     }
-    const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title} and tries it out.`);
+    // What was asked goes along, so that one paste is enough. Somebody who typed only its name has asked for nothing yet.
+    const asked = r.cards[0].score < 1 || said.split(/\s+/).length > 3 ? ` Then use it for this: ${said}` : '';
+    const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}, tries it out${asked ? ', and then does what you asked' : ''}.`);
     const needs = c.needs ? ` <span class="needs">You'll need ${esc(c.needs)}.</span>` : '';
-    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${get.html} <a class="plain" href="${esc(c.page)}">Read it first</a>`) + also;
+    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get.html)} <a class="plain" href="${esc(c.page)}">Read it first</a>`) + also;
   }
-  if (r.kind === 'already') return box('Your AI can do that already', `${esc(r.card.what)}: any AI can, with nothing added. Just ask it.`, mine.html);
-  if (r.kind === 'not_yet') return box('Nobody has made that yet', `${esc(r.card.what)}: RAR has nothing for it. Your AI can try to make one.`, make.html);
-  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', `${mine.html} <button type="button" class="plain" data-copy="${esc(made).replace(/"/g, '&quot;')}" data-after="${esc('Copied. Paste it into an AI that can run commands on your computer.')}">Have your AI make it</button>`)
+  if (r.kind === 'already') return box('Your AI can do that already', `Any AI can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}, with nothing added. Just ask it.`, mine.html);
+  if (r.kind === 'stuck') return box('Made, but it can\u2019t run yet', `${esc(r.card.title)} is meant for this. In today\u2019s Brainstem it can\u2019t work: ${esc(r.card.stuck)}. Your AI can try to make one.`, `${onComputer(make.html)} <a class="plain" href="${esc(r.card.page)}">Read it</a>`);
+  if (r.kind === 'not_yet') return box('Nobody has made that yet', `RAR has nothing yet that can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}. Your AI can try to make it.`, onComputer(make.html));
+  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine.html + (phone ? '' : ` <button type="button" class="plain" data-copy="${esc(made).replace(/"/g, '&quot;')}" data-after="${esc('Copied. Paste it into an AI that can run commands on your computer.')}">Have your AI make it</button>`))
     + list(r.near || [], 'Close, but maybe not it');
 }
 function answer(said) {
@@ -1537,7 +1543,13 @@ document.getElementById('try').addEventListener('click', e => {
   answer(e.target.textContent);
 });
 document.getElementById('answer').addEventListener('click', async e => {
-  const button = e.target.closest('[data-copy]');
+  const send = e.target.closest('[data-send]'), button = e.target.closest('[data-copy]');
+  if (send) {
+    try {
+      if (navigator.share) await navigator.share({ title: 'RAR: ' + document.getElementById('ask-words').value.trim(), url: location.href });
+      else { await navigator.clipboard.writeText(location.href); send.textContent = 'Link copied'; }
+    } catch (error) { if (error.name !== 'AbortError') send.closest('.found').querySelector('.done').textContent = location.href; }
+  }
   if (!button) return;
   const done = button.closest('.found').querySelector('.done'), text = button.dataset.copy;
   let ok = true;

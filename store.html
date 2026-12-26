@@ -1865,10 +1865,10 @@
   .cart-sidebar {
     position: fixed; top: 0; right: -440px; width: 420px; height: 100vh;
     background: var(--surface); border-left: 1px solid var(--border);
-    z-index: 60; transition: right .3s ease; display: flex; flex-direction: column;
+    z-index: 60; transition: right .3s ease, visibility .3s; visibility: hidden; display: flex; flex-direction: column;
     box-shadow: -4px 0 30px rgba(0,0,0,.4);
   }
-  .cart-sidebar.open { right: 0; }
+  .cart-sidebar.open { right: 0; visibility: visible; }
   .cart-header {
     padding: 20px 24px; border-bottom: 1px solid var(--border);
     display: flex; align-items: center; justify-content: space-between;
