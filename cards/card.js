@@ -177,8 +177,8 @@ var RarCard = (function () {
   // card never loads it) this only normalizes; with it, unknown words are refused. Nothing is guessed.
   function readChant(text) {
     var w = (Array.isArray(text) ? text.join(" ") : String(text)).toUpperCase().split(/[\s,.\-]+/).filter(Boolean);
-    if (w.length !== 7) throw new Error("a chant is exactly seven words, not " + w.length);
-    if (INDEX) { var bad = w.filter(function (x) { return !(x in INDEX); }); if (bad.length) throw new Error("not chant words: " + bad.join(", ")); }
+    if (w.length !== 7) throw new Error("a card answers to exactly seven words, not " + w.length);
+    if (INDEX) { var bad = w.filter(function (x) { return !(x in INDEX); }); if (bad.length) throw new Error("not words that cards use: " + bad.join(", ")); }
     return w;
   }
   function chantOf(seed) {
@@ -308,7 +308,7 @@ var RarCard = (function () {
       throw e instanceof RangeError ? new Error("not enough memory on this device to check") : e;
     }).then(function (key) { return subtle().importKey("raw", key, "AES-GCM", false, ["decrypt"]); }).then(function (k) {
       return subtle().decrypt({ name: "AES-GCM", iv: lock.slice(16, 28), additionalData: utf8("rar/2 lock") }, k, lock.slice(28));
-    }).then(function (raw) { return new Uint8Array(raw); }, function () { throw new Error("this chant doesn't open this card"); });
+    }).then(function (raw) { return new Uint8Array(raw); }, function () { throw new Error("these seven words don't open this card"); });
   }
 
   // ── rapp-html/1 helpers, for exporting a card as an offline cartridge (CARDS.md §7) ───────────────────

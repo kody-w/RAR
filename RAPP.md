@@ -21,13 +21,13 @@ publish to it. This page is the summary; where it and a linked spec disagree, th
    never change (a fix is a new version). Identities are rappids (rapp/1 §6), never derived from names.
 5. **Nothing is deleted.** Old names get a status (current, alias of X, retiring on a date, tombstone) and every URL
    that ever worked keeps working.
-   Packs may declare `"status": "retired"` and
-   `"retired": {"since": "YYYY-MM-DD", "reason": "non-empty explanation", "replacement": "@publisher/agent or pack name"}`.
+   A stack may declare, in its `pack.json`, `"status": "retired"` and
+   `"retired": {"since": "YYYY-MM-DD", "reason": "non-empty explanation", "replacement": "@publisher/agent or stack name"}`.
    `replacement` may be `null`; omitting `status` means `current`. Retirement changes discovery metadata only:
    keep the version, file bytes, hashes, seeds, ticket pages and raw URLs unchanged so exact pins still resolve.
-   `registry.json` and `api/v1/catalog.json` retain retired packs and their metadata under `stack_packs`.
-   Stacks (`distros.html`) and the full store's installable Packs list hide them unless **Show retired (N)** is enabled;
-   collectible booster packs are separate. A stack must not include
+   `registry.json` and `api/v1/catalog.json` retain retired stacks and their metadata under `stack_packs`.
+   Stacks (`distros.html`) and the full store's list of stacks hide them unless **Show retired (N)** is enabled.
+   A stack must not include
    a retired one, directly or transitively. `build_registry.py` validates this and the retirement fields in CI.
 
 ## 2. The parts you can ship (all in RAR, the one store: https://kody-w.github.io/RAR/)
@@ -37,7 +37,7 @@ publish to it. This page is the summary; where it and a linked spec disagree, th
 | layer | `grail-layer/1` Python with `apply()` | applied in memory by the supervisor | serves every user (providers, journal); declares `TOUCHES` (exclusive) or `WRAPS` (composable) and `PROVEN_GRAIL` shas |
 | sense | `*_sense.py` (`name, delimiter, response_key, system_prompt`) | `~/.brainstem/senses/` | one extra field beside each plain `/chat` reply (headline, tl;dr). Senses and pages hot-load like agents: no restart; only a new layer restarts once |
 | page | `*_page.py` (`name, handle(method, path, body)`) | `~/.brainstem/pages/` | a local read-only page (GET) at `/api/<name>/`; a convenience with no RAPP semantics; changes go through `/chat`. `organ` is an alias of page |
-| stack | `stacks/<name>/pack.json` (`rapp-rar-stack/1.2`) | the cart | a few of the parts above that go in together, sha-pinned, with optional `includes` (other stacks). Pack, starter, distro and app are older words for one |
+| stack | `stacks/<name>/pack.json` (`rapp-rar-stack/1.2`) | the cart | one or more of the parts above that go in together, sha-pinned, with optional `includes` (other stacks). Pack, starter, distro and app are older words for one |
 | egg | rapp/1 §9 ZIP (`organism`, `rapplication`, ...) | anywhere | a whole Brainstem in one file, its owner's own data included: move it or hatch it, never publish it |
 
 **Write or install a layer:** [LAYERS.md](https://kody-w.github.io/RAR/LAYERS.md) contains the
@@ -46,7 +46,7 @@ author/AI contract, generated part facts, engine proof, gate, fallback and zero-
 ## 3. Installing (what the person runs, or you run for them)
 ```bash
 curl -fsSL https://kody-w.github.io/grail-layers/install.sh | bash        # the grail, then layers over it
-curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- starter-personal @rapp/twin_agent   # packs and store agents, one cart
+curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- starter-personal @rapp/twin_agent   # stacks and agents, one cart
 ```
 The installer resolves the cart as a sorted set (any order gives the same plan), checks every sha before
 touching anything, boots the layers in a lab and sends a real `/chat` before going live, never overwrites (same
@@ -61,7 +61,7 @@ Status: PROPOSAL (`rapp-alm/1`, https://github.com/kody-w/rapp-1/pull/59, not ye
 differs from the accepted rapp/1 spec, the accepted spec wins; re-read this page before relying on it.
 Author → publish (immutable version + shas) → verify (RAR CI, receipts) → cart → plan → gate → install →
 upgrade → undo → alias → tombstone (only after measured zero use). Ids are publisher-scoped from the first publish
-(`@you/part`). A pack only adds; it never edits the kernel or another publisher's part. A use case is an agent,
+(`@you/part`). A stack only adds; it never edits the kernel or another publisher's part. A use case is an agent,
 never a layer. Full rules and the lessons behind them: https://kody-w.github.io/grail-layers/ALM.md (proposed as
 `rapp-alm/1`: https://github.com/kody-w/rapp-1/pull/59).
 

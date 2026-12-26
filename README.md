@@ -8,7 +8,7 @@ RAPP/1 · **New to RAPP?** [Start here: get your Brainstem →](https://github.c
 > **Spec:** `rapp-registry/1.0` — the canonical agent registry + minting authority (peer to RAPP_Store/RAPP_Sense_Store).
 
 **What do you need done?** Say it at [kody-w.github.io/RAR](https://kody-w.github.io/RAR/), and RAR gives your AI the skill to do it.
-An **agent** is one `.py` file you can read first. A **[stack](https://kody-w.github.io/RAR/distros.html)** is a few of them that go in together.
+An **agent** is one `.py` file you can read first. A **[stack](https://kody-w.github.io/RAR/distros.html)** is one or more of them that go in together.
 What RAR only points to, in somebody else's library, says so.
 
 How many there are today: [`api/v1/status.json`](api/v1/status.json).
@@ -114,7 +114,7 @@ and plain fallback links also work without JavaScript.
 
 - **Every agent is one `.py` file** — the file IS the package, the manifest, and the documentation
 - **Every card has a seed** — a 64-bit number that reconstructs the full card offline, anywhere
-- **Every seed has an incantation** — 7 words that summon the card: `TWIST MOLD BEQUEST VALOR LEFT ORBIT RUNE`
+- **Every card answers to its seven words** — say or type them and the card is there: `TWIST MOLD BEQUEST VALOR LEFT ORBIT RUNE`
 - **`git clone` = you have everything** — works from `file://`, no internet required
 
 Read **[The Ode](https://kody-w.github.io/RAR/ode.html)** for why single-file agents are the only pattern that scales to all of humanity.
@@ -199,8 +199,8 @@ production conformance.
 | `delete @pub/slug --reason "..."` | Request hash-bound deletion |
 | `request-read @pub/slug` | Create an auditable read Issue |
 | `request-status ISSUE` | Read the Issues-backed lifecycle |
-| `card resolve NAME` | Resolve card from name, seed number, or 7-word incantation |
-| `card words NAME` | Get the 7-word incantation for any agent |
+| `card resolve NAME` | Find a card by its name, its number or its seven words |
+| `card words NAME` | Get the seven words of any agent |
 | `egg forge @a @b @c` | Compress agents to a shareable string |
 | `egg hatch STRING` | Reconstruct agents from compact string |
 
@@ -238,7 +238,7 @@ Three ways to resolve a card:
 - **From file:** `python rapp_sdk.py card mint agent.py`
 - **From name:** `python rapp_sdk.py card resolve @kody-w/deal_desk_agent`
 - **From seed:** `python rapp_sdk.py card resolve 3736335358696106227`
-- **From incantation:** `python rapp_sdk.py card resolve TWIST MOLD BEQUEST VALOR LEFT ORBIT RUNE`
+- **From its seven words:** `python rapp_sdk.py card resolve TWIST MOLD BEQUEST VALOR LEFT ORBIT RUNE`
 
 All four produce the same card. Lossless. Offline. Permanent.
 
@@ -362,4 +362,4 @@ python scripts/federate.py sync      # pull from upstream
 
 ---
 
-*One file. One seed. One incantation. The card self-assembles.*
+*One file. One card. Seven words.*

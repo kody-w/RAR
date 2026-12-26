@@ -245,7 +245,7 @@
     var one = pack && pack.install && pack.install.one_liner;
     el.innerHTML = "<div class='art'>" + GLYPH.summon + "</div><div class='kind'>summon</div><div class='title'>" +
       esc(p.display_name) + " " + esc((pack && pack.version) || p.version || "") + "</div>" +
-      "<div class='what'>" + (p._incantation ? "Chant: <b>" + esc(p._incantation) + "</b>" : "") + "</div>" +
+      "<div class='what'>" + (p._incantation ? "Its seven words: <b>" + esc(p._incantation) + "</b>" : "") + "</div>" +
       (link && qrImg(link) ? "<div class='qr' title='Scan with your paired phone'>" + qrImg(link) + "</div>" : "") +
       (one ? "<div class='one'>" + esc(one) + "</div>" : "") +
       "<div class='foot'>" + (link ? "<a class='go' href='" + esc(link) + "'>Summon it</a>" : "<span>Not verified yet, so it can't be summoned.</span>") + "</div>";
