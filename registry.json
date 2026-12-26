@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T00:13:39Z",
+  "generated_at": "2026-12-26T00:19:51Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -7683,9 +7683,9 @@
       "_size_kb": 13.8,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
         "sha8": "6495e4966188",
@@ -8110,9 +8110,9 @@
       "_size_kb": 13.9,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
         "sha8": "1e76aa339014",
@@ -8674,9 +8674,9 @@
       "_size_kb": 13.7,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
         "sha8": "f965846fba1c",
@@ -8741,9 +8741,9 @@
       "_size_kb": 13.7,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
         "sha8": "537bb3a34eec",
@@ -8807,9 +8807,9 @@
       "_size_kb": 13.6,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e",
         "sha8": "80efd9c837e4",
@@ -11490,9 +11490,9 @@
       "_size_kb": 13.9,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
         "sha8": "ec341e6fea24",
@@ -11559,9 +11559,9 @@
       "_size_kb": 13.8,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d",
         "sha8": "8b0fca3cb829",
@@ -13094,9 +13094,9 @@
       "_size_kb": 13.5,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
         "sha8": "bd03de5af6fd",
@@ -18366,9 +18366,9 @@
       "_size_kb": 13.6,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
         "sha8": "a72d0c787461",
@@ -18717,9 +18717,9 @@
       "_size_kb": 13.5,
       "_lines": 272,
       "_has_card": false,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
+      "_added_at": "2026-12-26T00:19:23Z",
+      "_first_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "_latest_commit_sha": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
       "_version": {
         "sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
         "sha8": "53d7f725ee5d",
@@ -27890,7 +27890,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -27901,11 +27901,11 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "a960e03da79ed3c9c8bca6cd7954b924360c297e1b81845e0a1d431fd95631a4",
+          "sha256": "af5c02ffd081cb1149c3f629b26134cc410c3ff9c78e96d844979bfddb971b25",
           "verified": true
         },
         "SKILL.md": {
-          "sha256": "8a04d39e39d53398a0bba2673c1f11b7d87fb2cd6a45a7a47cd6f75f9d9f54f6",
+          "sha256": "fed968a2b7229f40ac2213282fcdf3d74d59658d50cf71e4cc1f1849a27d884a",
           "verified": true
         },
         "check.js": {
@@ -28173,7 +28173,7 @@
           "verified": true
         },
         "play.html": {
-          "sha256": "0189e04d6c25696e59b4b7d6e3949f43db7b6c74b511268508ed88e2270f42d3",
+          "sha256": "df05cce7838cc22c030ce2072016caccc420e6af9bd915c6c921635d790e3dd6",
           "verified": true
         },
         "product.html": {
@@ -28238,6 +28238,66 @@
         },
         "decks/muse-rival/table.json": {
           "sha256": "6bbaf9c9e7edc6ab3fdad3f4f1ecec26c509ec135804642d2df679f995dfa58d",
+          "verified": true
+        },
+        "decks/emergence/deck.json": {
+          "sha256": "b576168935753bf3ae1e542f34015779077a377c9170d6cef1cf98e44836508c",
+          "verified": true
+        },
+        "decks/emergence/match.json": {
+          "sha256": "60abfc46659ef984bcaeb246a7d16d0564810cf09528c5ad749c308f441fa91b",
+          "verified": true
+        },
+        "decks/emergence/table.json": {
+          "sha256": "fdb0ad6fc3dd547a40cf82350924d08b0b9f9b54f3233371da00c5613d99fb18",
+          "verified": true
+        },
+        "decks/smallville-rival/rival.json": {
+          "sha256": "9c6484d25ce817abc4655bfa7f078017f7f49d8d4b148f07f61ca869d7af7c87",
+          "verified": true
+        },
+        "decks/smallville-rival/match.json": {
+          "sha256": "ac27ecf0bd9bf35e6e07446e0c4201b805ff50ab2c8c8f52dba4d3d6bdf3eafb",
+          "verified": true
+        },
+        "decks/smallville-rival/table.json": {
+          "sha256": "5bd9f72f0af5dc45e1d97175728eda928ba5f399623effb17390733dcb79b47f",
+          "verified": true
+        },
+        "decks/project-sid-rival/rival.json": {
+          "sha256": "4e755ecc827c0b5f05fa634a60f1e1d67cea6e34598d93f48e56311482f9f3eb",
+          "verified": true
+        },
+        "decks/project-sid-rival/match.json": {
+          "sha256": "6f65cb4072d7c7e543c093ec82738f76e127d030c7c46e4cb1b2575f17f48fa7",
+          "verified": true
+        },
+        "decks/project-sid-rival/table.json": {
+          "sha256": "baf9a585df0ba682d8f0de08de04949db00af9835aaf6e13a24137d22adcaf47",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/rival.json": {
+          "sha256": "5b53400ea4411c4f1ceaaef41157b7e05086b105f7a367635587d40f64a7a127",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/match.json": {
+          "sha256": "c31d404a3be1382ff1bf010bc7a3e393c084c437934812dc439392d961df8b5a",
+          "verified": true
+        },
+        "decks/dwarf-fortress-rival/table.json": {
+          "sha256": "68d83a4b7c62259f352f6cd0d6e47ee066f246385b87cc1e9968a59d6c745211",
+          "verified": true
+        },
+        "decks/ant-trail-rival/rival.json": {
+          "sha256": "d042965a81e25128bd1fada727eb365d1a167c118210fab4206633c72a2451d4",
+          "verified": true
+        },
+        "decks/ant-trail-rival/match.json": {
+          "sha256": "601cbd700f9f3bd59451bc47f08ee36a0db2c41acedef0ef0fa025e955ba16fb",
+          "verified": true
+        },
+        "decks/ant-trail-rival/table.json": {
+          "sha256": "372b0e4c523af4a46f85aeb62f13a3d9db93fd4ebceedee60dd1e51122d8e263",
           "verified": true
         }
       },

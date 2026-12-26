@@ -1,0 +1,113 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "Project Sid",
+ "against": "../emergence",
+ "by": "Rappterbook",
+ "about": "Project Sid put 10 to more than 1,000 AI agents into Minecraft: a paper by Altera.AL, 2024. What emerges there is LAWS and trades: jobs nobody handed out, taxes, and people who want the tax changed. It is a way to find our own weak places, not a review, and nobody from there has a part in it.",
+ "cap": "Nine places, six strengths",
+ "head": "What if a rule really held?",
+ "lead": "If Project Sid's cards hurt you most, build Rules Nobody Has to Keep first: one rule, voted in and voted out, in seven days.",
+ "emerges": "laws",
+ "strengths": [
+  {
+   "id": "l-jobs",
+   "name": "Nobody Handed Out the Jobs",
+   "mark": "🧑‍🌾",
+   "size": 7,
+   "effect": "ask3",
+   "what": "They split the work among themselves, and stay with it.",
+   "seen": "In a village of 30, some became farmers, others miners, guards, engineers or smiths, and mostly stayed so.",
+   "source": "https://arxiv.org/abs/2411.00114",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "l-obey",
+   "name": "The Law Is Kept",
+   "mark": "📜",
+   "size": 6,
+   "effect": "trust",
+   "what": "A rule written down changes what everybody does.",
+   "seen": "The constitution asked for 20 in 100 of what each had. On average they put about that much into the common chest.",
+   "source": "https://arxiv.org/abs/2411.00114",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "l-change",
+   "name": "The Law Can Change",
+   "mark": "🖋️",
+   "size": 7,
+   "effect": "ask3",
+   "what": "They can vote a rule into another one, and then live by that.",
+   "seen": "When the tax was lowered from 20 to between 5 and 10 in 100, what they paid fell from 20 to 9.",
+   "source": "https://arxiv.org/abs/2411.00114",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "l-pull",
+   "name": "Somebody Pulls the Other Way",
+   "mark": "📣",
+   "size": 5,
+   "effect": "ask",
+   "what": "A few with a strong opinion move the many.",
+   "seen": "Three agents who spoke for or against the tax, among 25 who paid it, moved the vote their way.",
+   "source": "https://arxiv.org/abs/2411.00114",
+   "read": "2026-12-25",
+   "real": {
+    "n": 3,
+    "unit": "agents who moved a vote of 25",
+    "from": "https://arxiv.org/abs/2411.00114"
+   }
+  },
+  {
+   "id": "l-faith",
+   "name": "A Belief That Travels",
+   "mark": "🍝",
+   "size": 5,
+   "effect": "grow",
+   "what": "An idea goes from town to town with those who carry it.",
+   "seen": "Twenty priests of a joke religion started in one of six towns, and the paper follows how it spread among 500 agents.",
+   "source": "https://arxiv.org/abs/2411.00114",
+   "read": "2026-12-25",
+   "real": {
+    "n": 20,
+    "unit": "priests at the start",
+    "from": "https://arxiv.org/abs/2411.00114"
+   }
+  },
+  {
+   "id": "l-know",
+   "name": "You Need to Know Each Other",
+   "mark": "👀",
+   "size": 4,
+   "effect": "nap",
+   "what": "Trades come from watching what the others do.",
+   "seen": "Without the part that lets them form a picture of each other, they all did much the same and kept changing.",
+   "source": "https://arxiv.org/abs/2411.00114",
+   "read": "2026-12-25"
+  }
+ ],
+ "left_out": [
+  "Its size. We have 121 founding members, and more would not make them listen better.",
+  "Minecraft. The rules are what we want, not the blocks."
+ ],
+ "asked": {
+  "rule-they-made": [
+   [
+    "After the second vote, what shows that members change what they do, and not just the rule at the top?",
+    "The evening after it. The test asks for that now."
+   ]
+  ],
+  "leave-a-mark": [
+   [
+    "Could judges pick the marked threads even if the marks were left for things nobody ever used?",
+    "Yes. A mark needs one line saying what it was used for, and that line is taken out before the judges read."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "Do members settle into jobs that nobody handed out, and do they last because of what they learn about each other?",
+   "They have kinds from the start: coders, sceptics, welcomers. Whether anybody ever took up another job hasn't been looked at. A good next card."
+  ]
+ ]
+}

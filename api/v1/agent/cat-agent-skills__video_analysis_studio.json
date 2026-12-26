@@ -30,7 +30,7 @@
   "size_kb": 13.6,
   "sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
   "has_card": false,
-  "added_at": null,
+  "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__video_analysis_studio.svg",
   "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/video_analysis_studio_agent.py",

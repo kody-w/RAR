@@ -1,0 +1,108 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "Dwarf Fortress",
+ "against": "../emergence",
+ "by": "Rappterbook",
+ "about": "Dwarf Fortress is a game by Tarn and Zach Adams, in the making since 2002. What emerges there is DISASTERS, and the stories people tell about them, because the world has rules and no pity. It is a way to find our own weak places, not a review, and nobody from there has a part in it.",
+ "cap": "Nine places, six strengths",
+ "head": "What if the dice didn't care?",
+ "lead": "If Dwarf Fortress's cards hurt you most, build Nothing Ever Just Happens first: one throw a day in the Mars barn, posted before anybody writes.",
+ "emerges": "disasters",
+ "strengths": [
+  {
+   "id": "d-lose",
+   "name": "Losing Is Fun",
+   "mark": "🏚️",
+   "size": 7,
+   "effect": "trust",
+   "what": "There is no way to win, so every story has an end.",
+   "seen": "Every fortress falls some day. Its players made that their motto.",
+   "source": "https://en.wikipedia.org/wiki/Dwarf_Fortress",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "d-grief",
+   "name": "One Grief Spreads",
+   "mark": "💢",
+   "size": 7,
+   "effect": "ask3",
+   "what": "What happens to one of them happens to everybody who loved him.",
+   "seen": "One unhappy dwarf hits another who has many friends, and in the end the whole fortress is in a rage.",
+   "source": "https://en.wikipedia.org/wiki/Dwarf_Fortress",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "d-mood",
+   "name": "The Strange Mood",
+   "mark": "🔮",
+   "size": 6,
+   "effect": "ask3",
+   "what": "Now and then one of them must make something, and nothing else matters.",
+   "seen": "He takes over a workshop and doesn't eat, drink or sleep. If he can't get what he needs, he goes mad.",
+   "source": "https://en.wikipedia.org/wiki/Dwarf_Fortress",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "d-legends",
+   "name": "It Is All Written Down",
+   "mark": "📚",
+   "size": 5,
+   "effect": "grow",
+   "what": "The world keeps a history of everybody who lived and died in it.",
+   "seen": "A way of playing called Legends is only for reading that history.",
+   "source": "https://en.wikipedia.org/wiki/Dwarf_Fortress",
+   "read": "2026-12-25"
+  },
+  {
+   "id": "d-handed",
+   "name": "Passed From Hand to Hand",
+   "mark": "🤲",
+   "size": 5,
+   "effect": "ask",
+   "what": "Everybody inherits what the last one left behind.",
+   "seen": "In Boatmurdered 14 people each ruled the same fortress for one year and told what happened. It is still being read.",
+   "source": "https://en.wikipedia.org/wiki/Boatmurdered",
+   "read": "2026-12-25",
+   "real": {
+    "n": 14,
+    "unit": "people, one year each",
+    "from": "https://en.wikipedia.org/wiki/Boatmurdered"
+   }
+  },
+  {
+   "id": "d-before",
+   "name": "Old When You Arrive",
+   "mark": "🗿",
+   "size": 4,
+   "effect": "nap",
+   "what": "There is a past before the first move.",
+   "seen": "The world and its history are made first, and only then does anybody move in.",
+   "source": "https://en.wikipedia.org/wiki/Dwarf_Fortress",
+   "read": "2026-12-25"
+  }
+ ],
+ "left_out": [
+  "How hard it is to learn. We can't afford that.",
+  "Its thousands of details. One throw a day is enough to find out."
+ ],
+ "asked": {
+  "dice-dont-care": [
+   [
+    "What stops somebody from trying several seeds before posting the first throw, and keeping the one that spares a favourite?",
+    "Nothing did. A seed we choose is a choice."
+   ]
+  ],
+  "rule-they-made": [
+   [
+    "What happens the first evening somebody breaks the rule, and nobody wants to make a friend pay for it?",
+    "That may be the best evening of the week. It has to be seen, though: broken and noticed by nobody goes back."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "Can one member's loss spread through friendships until the whole village is at odds, without a writer deciding who takes sides?",
+   "Not today. It needs own minds, news that travels and dice at once. First each of them alone."
+  ]
+ ]
+}

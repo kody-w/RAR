@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "consumer",
   "description": "Agents appropriate for an individual audience. Enterprise-only agents are excluded.",
-  "generated": "2026-12-26T00:13:39Z",
+  "generated": "2026-12-26T00:19:51Z",
   "count": 321,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/consumer.json",
   "agents": [
@@ -2930,7 +2930,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.8,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -3167,7 +3167,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -3493,7 +3493,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.7,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -3538,7 +3538,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.7,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -3582,7 +3582,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.6,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -5081,7 +5081,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.9,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -5127,7 +5127,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.8,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -5912,7 +5912,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.5,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -8439,7 +8439,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.6,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
@@ -8674,7 +8674,7 @@
       "stats": {
         "lines": 272,
         "size_kb": 13.5,
-        "added_at": null
+        "added_at": "2026-12-26T00:19:23Z"
       }
     },
     {
