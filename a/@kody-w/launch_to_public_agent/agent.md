@@ -2,6 +2,8 @@
 
 Snapshots the local brainstem via bond.py and plants it onto a public GitHub repo with a continuation manifest and launch fingerprint.
 
+Needs a GitHub account, with GitHub's gh tool signed in.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

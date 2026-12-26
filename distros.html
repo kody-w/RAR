@@ -317,15 +317,17 @@
     return el;
   }
 
-  var packs = [], chosen = {};
+  var packs = [], chosen = {}, has = null;   // has: what one paste can bring. An old list or link can name what RAR no longer has.
   var ADD = "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- ";
   // One cart for all of RAR: the store page and this page share it. Names starting with @ are catalog agents.
   function shared() { try { return JSON.parse(localStorage.getItem("rar_cart") || "[]"); } catch (e) { return []; } }
   shared().forEach(function (n) { if (n.charAt(0) !== "@") chosen[n] = true; });
+  function can(n) { return !has || has[n]; }
+  function agentsPicked() { return shared().filter(function (n) { return n.charAt(0) === "@"; }); }
   function cart() {
-    var names = Object.keys(chosen), bar = document.getElementById("cart");
-    var agents = shared().filter(function (n) { return n.charAt(0) === "@"; });
-    try { localStorage.setItem("rar_cart", JSON.stringify(agents.concat(names.sort()))); } catch (e) {}
+    var bar = document.getElementById("cart");
+    try { localStorage.setItem("rar_cart", JSON.stringify(agentsPicked().concat(Object.keys(chosen).sort()))); } catch (e) {}
+    var names = Object.keys(chosen).filter(can), agents = agentsPicked().filter(can);
     bar.classList.toggle("on", names.length + agents.length > 0);
     document.getElementById("cartn").textContent = [names.length ? many(names.length, "stack") : "", agents.length ? many(agents.length, "agent") : ""].filter(Boolean).join(" and ") + " picked";
     document.getElementById("cartget").textContent = ON_PHONE ? "Send to my computer" : names.length + agents.length === 1 ? "Get it" : "Get them";
@@ -341,13 +343,13 @@
   document.getElementById("cartcopy").onclick = function () { copy(document.getElementById("cartcmd").textContent, "Copied. Paste it into the terminal of a Mac or Linux computer."); };
   // Skills go in on a computer. From a phone, the address brings what was picked there.
   document.getElementById("cartget").onclick = function () {
-    var names = Object.keys(chosen).sort().concat(shared().filter(function (n) { return n.charAt(0) === "@"; }).sort());
+    var names = Object.keys(chosen).filter(can).sort().concat(agentsPicked().filter(can).sort());
     if (!ON_PHONE) return copy("Follow " + EASY + " and give me " + names.join(" ") + ". Test " + (names.length === 1 ? "it" : "them") + " for me.",
       "Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex.");
     var url = location.href.split("#")[0] + "#pick=" + names.join(",");
     if (navigator.share) navigator.share({ title: "RAR: " + names.join(", "), url: url }).catch(function () {}); else copy(url, "Link copied. Open it on your computer.");
   };
-  document.getElementById("cartrip").onclick = function () { ripCart(Object.keys(chosen).sort()); };
+  document.getElementById("cartrip").onclick = function () { ripCart(Object.keys(chosen).filter(can).sort()); };
 
   // ---- Rip the whole cart: one sealed bundle, every card once (same bytes = one card), one card at a time,
   // a Keep toggle on each, then a summary with the one install line (--skip for every card you dropped).
@@ -440,7 +442,7 @@
       loaded.then(function () { return wait(600); }).then(function () { bundle.classList.add("gone"); return wait(450); }).then(function () { show(0); });
     };
   }
-  document.getElementById("cartclear").onclick = function () { chosen = {}; cart(); render(); };
+  document.getElementById("cartclear").onclick = function () { chosen = {}; try { localStorage.removeItem("rar_cart"); } catch (e) {} cart(); render(); };
   var showRetired = false;
   // The starters come first, and of them the one for a person's own life: somebody new needs one, not 63 others.
   var FIRST = ["starter-personal", "starter-business", "starter-hobby"];
@@ -473,10 +475,13 @@
     packs = (reg.stack_packs || []).slice().sort(function (a, b) {
       return (b._verified === true) - (a._verified === true) || String(a.display_name).localeCompare(b.display_name);
     });
+    has = {};
+    (reg.agents || []).forEach(function (a) { if (a.type !== "stub" && !(a.source && a.source.aggregated)) has[a.name] = 1; });
+    packs.forEach(function (p) { if (p.adds && p.status !== "retired") has[p.name] = 1; });
     var sent = /^#pick=([\w@\/.,-]+)$/.exec(location.hash.replace(/%40/g, "@").replace(/%2[cC]/g, ",").replace(/%2[fF]/g, "/"));
     if (sent) {   // picked on a phone, opened here: only names that RAR has
-      var names = sent[1].split(","), known = (reg.agents || []).filter(function (a) { return names.indexOf(a.name) >= 0; }).map(function (a) { return a.name; });
-      packs.forEach(function (p) { if (p.adds && names.indexOf(p.name) >= 0) chosen[p.name] = true; });
+      var known = sent[1].split(",").filter(function (n) { return has[n] && n.charAt(0) === "@"; });
+      sent[1].split(",").forEach(function (n) { if (has[n] && n.charAt(0) !== "@") chosen[n] = true; });
       try { localStorage.setItem("rar_cart", JSON.stringify(shared().filter(function (n) { return known.indexOf(n) < 0; }).concat(known))); } catch (e) {}
       history.replaceState(null, "", location.pathname + location.search);
     }

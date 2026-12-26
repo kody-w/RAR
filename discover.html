@@ -283,8 +283,8 @@
   <section class="hero">
     <h1>Describe what you need to get done.</h1>
     <p class="lede">
-      Tell us the problem in your own words. We will rank the agents that fit,
-      explain why each one matched, and show you exactly what it needs to run.
+      Tell us the problem in your own words. We will rank the agents that fit
+      and show you what each one needs to run.
     </p>
 
     <div class="ask">
@@ -556,7 +556,7 @@ function card(group, best) {
       <div>
         <h3>${esc(a.display_name || a.name)}</h3>
         <p>${esc(row?.say || a.description)}${row?.needs ? ` You'll need ${esc(row.needs)}.` : ''}</p>
-        <p class="take"><a href="a/${esc(a.name)}/">${row?.elsewhere ? 'Lives in ' + esc(row.elsewhere.at) + ': see it' : 'Get it'}</a></p>
+        <p class="take"><a href="${row?.elsewhere ? esc(row.elsewhere.url) : `a/${esc(a.name)}/`}">${row?.elsewhere ? 'Lives in ' + esc(row.elsewhere.at) + ': see it' : 'Get it'}</a></p>
       </div>
       <div class="fit">
         <div class="fit-bar"><i style="width:${pct}%"></i></div>

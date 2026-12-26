@@ -2,6 +2,10 @@
 
 Converts a moment (commit, message, idea) into a publishable Drop through seven inlined LLM personas, calling Azure OpenAI.
 
+Needs a paid OpenAI or Azure key, and a Brainstem that can load it, as the standard one cannot.
+
+Can't run in today's Brainstem: it refuses the file. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

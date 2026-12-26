@@ -78,7 +78,7 @@ jobs:
           PY
       - name: Commit the cards
         run: |
-          rm -rf stacks/agentcard-bundles/cards
+          # A card that wasn't rebuilt stays where it was: what RAR has published never goes away.
           mkdir -p stacks/agentcard-bundles
           cp -R "$RUNNER_TEMP/agentcards/." stacks/agentcard-bundles/
           git config user.name "github-actions[bot]"

@@ -170,7 +170,7 @@ assert.equal(shown().length, 2);
 def test_a_stack_that_brings_no_agent_never_says_add():
     """Until 26 December 2026 all 67 said "Add to cart", and 11 of them put nothing into a Brainstem."""
     page = (ROOT / "distros.html").read_text()
-    js = page[page.index("  function many("):page.index("  // One big icon per stack")] + page[page.index("  function cardFor(p)"):page.index("  var packs = [], chosen = {};")]
+    js = page[page.index("  function many("):page.index("  // One big icon per stack")] + page[page.index("  function cardFor(p)"):page.index("  var packs = [], chosen = {}")]
     stacks = json.loads((ROOT / "registry.json").read_text())["stack_packs"]
     for stack in stacks:
         own = [f for f in stack["files"] if f.endswith("_agent.py") and "/" not in f]

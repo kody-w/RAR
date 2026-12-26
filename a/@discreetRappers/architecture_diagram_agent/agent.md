@@ -2,6 +2,8 @@
 
 Generates architecture diagrams as PNG, SVG, PDF, Mermaid, or Draw.io XML from node/connection configs via the diagrams+graphviz library.
 
+Needs the Graphviz program and Python's diagrams package for picture files.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

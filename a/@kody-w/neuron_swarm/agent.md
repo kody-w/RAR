@@ -2,6 +2,10 @@
 
 Fans a task out across parallel expert 'neuron' prompts using the host brainstem's own LLM call, then reconciles them into one converged answer.
 
+Needs an older Brainstem, as it gets no answers from the current one (version 0.6.16).
+
+Can't run in today's Brainstem: this skill gets no answers from it. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

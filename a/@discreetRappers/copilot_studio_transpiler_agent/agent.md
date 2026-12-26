@@ -2,6 +2,8 @@
 
 Transpiles RAPP Python agents to fully native Copilot Studio solutions without Azure Function dependency.
 
+Needs the free PyYAML add-on, and Microsoft Copilot Studio, to copy the drafts in by hand.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

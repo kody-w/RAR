@@ -25,23 +25,29 @@
    "employee employees staff|bug bugs error errors|video videos film films movie movies clip clips|summary summaries summarize summarise summarized summarizing summarising recap|" +
    "contract contracts agreement agreements|website websites site sites webpage webpages|document documents doc docs|write wrote written writes writing|buy bought|spend spent spending|" +
    "say said|send sent|find found|speak spoke spoken speaking speech|teach taught teaching|child children kid kids|remember remembers remembering remembered memory memories|" +
-   "color colour colors colours|check cheque|program programme|center centre|holiday holidays vacation|test tests testing tested exam exams quiz").split("|").forEach(function (row) {
+   "color colour colors colours|check cheque|program programme|center centre|holiday holidays vacation|test tests testing tested exam exams quiz|news|apply applies applied applying").split("|").forEach(function (row) {
     row = row.split(" "); row.forEach(function (w) { SAME[w] = row[0]; });
   });
 
-  /* The same word in its usual forms: plan, planned and planning are one word. Small on purpose. */
+  /* The same word in its usual forms: plan, planned and planning are one word, and plane is another. Small on purpose. */
   function stem(w) {
     if (SAME[w]) return SAME[w];
-    if (w.length < 4 || /\d/.test(w)) return w;
-    w = w.replace(/ies$/, "y").replace(/(ss|sh|ch|x|z)es$/, "$1").replace(/([^su])s$/, "$1").replace(/is(e|ed|ing|ation)$/, "iz$1");
-    var m = /^(.*[aeiouy].*)(ing|ed)$/.exec(w);
-    if (m && m[1].length > 2) {
-      w = m[1];
-      if (/([bdfgmnprt])\1$/.test(w)) w = w.slice(0, -1);
+    if (w.length < 3 || /\d/.test(w)) return w;
+    if (w.length > 3) {
+      w = w.replace(/([^aeiou].*)ies$/, "$1y").replace(/(ss|sh|ch|x|z)es$/, "$1").replace(/([^su])s$/, "$1").replace(/is(e|ed|ing|ation)$/, "iz$1");
+      var m = /^(.*[aeiouy].*)(ing|ed)$/.exec(w);
+      if (m && m[1].length > 2) {
+        w = m[1];
+        if (/..([bdfgmnprt])\1$/.test(w)) w = w.slice(0, -1);
+        else if (SHORT.test(w)) w += "e";   // timed is time, not Tim
+      }
+      w = w.replace(/ization$/, "ize").replace(/(...)ation$/, "$1ate").replace(/(...)ly$/, "$1");
+      if (!SHORT.test(w.slice(0, -1))) w = w.replace(/e$/, "");
     }
-    return w.replace(/(ation|ations)$/, "ate").replace(/ly$/, "").replace(/y$/, "i").replace(/e$/, "");
+    return w.replace(/([^aeiou])y$/, "$1i");
   }
-  function tokens(text) { return String(text || "").toLowerCase().replace(/[\u2019']/g, "").match(/[a-z0-9]+/g) || []; }
+  var SHORT = /^[^aeiou]*[aeiouy][^aeiouwxy]$/;   // plan, win, car, not: with an e behind it, a word like this is another word
+  function tokens(text) { return String(text || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2019']/g, "").match(/[a-z0-9]+/g) || []; }
   function words(text) { return tokens(text).filter(function (w) { return !STOP[w] && w.length > 1; }).map(stem); }
   /* One slip of the finger apart: a letter missing, added, changed, or two swapped. */
   function slip(a, b) {
@@ -143,8 +149,10 @@
 
   /* Somebody who types its name gets it, or hears that it can't run. */
   function named(index, text) {
-    var it = set(words(text)).sort().join();
-    return it ? index.cards.filter(function (c) { return (c.kind === "does" || c.kind === "stuck") && [c.card.title, String(c.card.name).split("/").pop()].some(function (n) { return set(words(n)).sort().join() === it; }); }) : [];
+    var said = String(text || "").trim().toLowerCase(), it = set(words(text)).sort().join();   // "To Do" is only little words, so letter by letter counts too
+    return said ? index.cards.filter(function (c) {
+      return (c.kind === "does" || c.kind === "stuck") && [c.card.title, c.card.name, String(c.card.name).split("/").pop()].some(function (n) { return n.toLowerCase() === said || (it && set(words(n)).sort().join() === it); });
+    }) : [];
   }
 
   function ask(index, text) {
@@ -153,13 +161,15 @@
     if (own.length) return { kind: "stuck", named: true, card: own[0].card, cards: [] };
     var hits = rank(index, text), P = index.P, runs = hits.filter(function (h) { return h.kind !== "stuck"; });
     // Made, but it can't run: something else that surely does it comes first.
-    if (runs[0] && runs[0].score >= (runs[0].kind === "already" ? P.plain : P.firm) && runs[0].missed <= P.missed) hits = runs;
+    if (parts(index, text).length < 2) hits = runs;   // one word is not enough to say so
+    else if (runs[0] && runs[0].score >= (runs[0].kind === "already" ? P.plain : P.firm) && runs[0].missed <= P.missed) hits = runs;
     var top = hits[0], does = hits.filter(function (h) { return h.kind === "does"; });
     // "Any AI does that" has to be meant: "mow my lawn" isn't, though any AI knows about gardens.
     if (!top || top.score < (top.kind === "already" ? P.plain : P.sure)) return { kind: "unsure", cards: [], near: does.filter(function (h) { return h.score >= P.sure; }).slice(0, 3) };
     // On the bench the first one is right nine times in ten from .6 up, and every other time below. So below, the page asks.
     // It asks too when the card knows nothing of a quarter of what was said: "get a small business loan" is not Business starter.
-    if (top.kind === "does" && (top.score < P.firm || top.missed > P.missed)) return { kind: "maybe", cards: does.filter(function (h) { return h.score >= top.score * P.same; }).slice(0, 3) };
+    // And when there is one word to go by: of 129 everyday words, 86 had a sure answer, and 25 of those were about something else.
+    if (top.kind === "does" && (top.score < P.firm || top.missed > P.missed || parts(index, text).length < 2)) return { kind: "maybe", cards: does.filter(function (h) { return h.score >= top.score * P.same; }).slice(0, 3) };
     var sure = does.filter(function (h) { return h.score >= P.sure && h.score >= top.score * P.close; }).slice(0, 3);
     return top.kind === "does" ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
   }

@@ -2,6 +2,8 @@
 
 Generates PowerPoint decks from slide specs with python-pptx, using Microsoft templates and smart layout selection.
 
+Needs the free python-pptx add-on and Microsoft's slide templates, which RAR does not include.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

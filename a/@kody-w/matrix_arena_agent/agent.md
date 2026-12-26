@@ -2,6 +2,10 @@
 
 Drives multiple headless RAPP Commons browser tabs via a local Playwright harness to sync-test host-led presence, signed actions, and succession.
 
+Needs the matrix_tabs.py test script, which isn't included, and Python's Playwright package.
+
+Can't run in today's Brainstem: it needs a test script that RAR doesn't have. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

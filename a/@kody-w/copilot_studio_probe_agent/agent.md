@@ -2,6 +2,8 @@
 
 Sends a message to a deployed Copilot Studio agent over Direct Line and returns the bot's reply for runtime verification.
 
+Needs a published Copilot Studio agent and its token address or secret key.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

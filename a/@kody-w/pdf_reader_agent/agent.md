@@ -2,6 +2,8 @@
 
 Lists the PDFs handed to this Brainstem and reads the text of one, a page range at a time; read-only, no network.
 
+Needs the free pypdf package for Python, which reads PDF files.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

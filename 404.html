@@ -21,7 +21,7 @@
 const home = location.hostname.endsWith('.github.io') ? '/' + location.pathname.split('/')[1] + '/' : '/';
 const plain = text => { try { return decodeURIComponent(text); } catch (error) { return text; } };
 const wanted = plain(location.pathname).slice(home.length);
-const moved = JSON.parse(document.getElementById('moved').textContent)[wanted];
+const list = JSON.parse(document.getElementById('moved').textContent), moved = list[wanted] || list[wanted + '.html'];   // GitHub Pages answers without .html too
 if (moved) location.replace(home + moved + location.search + location.hash);
 </script>
 <style>

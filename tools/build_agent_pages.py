@@ -1,36 +1,40 @@
 """Deterministic, human-first ticket pages with a plain-text AI counterpart.
 
 Regenerate with build_agent_pages(json.loads(Path("registry.json").read_text())["agents"]).
-The prompt mirrors index.html's agent modal; tests enforce byte-for-byte parity.
+The line for an AI is the one in index.html's agent window; tests enforce byte-for-byte parity.
+What an agent does and needs, and what people ask it, comes from state/asks.json, like the answers on the front page.
 """
 
 from __future__ import annotations
 
+from functools import cache
 from html import escape
+import json
 from pathlib import Path
-import re
 from urllib.parse import quote
 
 from tools.stamp_ticket import SITE, agent_path, page_url, ticket_text
 
 
 SKILL_URL = "https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md"
-PROMPT_END = (
-    "If I don't have a Brainstem yet, install it first the same way. "
-    "When it's loaded, send the Brainstem one message that uses the agent "
-    "and show me the reply."
-)
+ASKS = Path(__file__).resolve().parents[1] / "state" / "asks.json"
+CAN_RUN = "an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex"
 PAGE_STYLE = """
 :root{--bg:#f7f5f0;--card:#fff;--ink:#1c1f23;--muted:#5b636b;--line:#e4e0d6;--accent:#0f766e;--soft:#0f766e14}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:720px;margin:0 auto;padding:56px 16px 80px}
 h1{font-size:clamp(34px,7vw,52px);line-height:1.1;margin:0 0 20px;letter-spacing:-.02em;overflow-wrap:anywhere}
+.does{font-size:21px;line-height:1.5;margin:0 0 12px;overflow-wrap:anywhere}
+.needs{color:var(--muted);margin:0 0 12px}
+.asked{margin:28px 0 4px;color:var(--muted)}
 .promises{list-style:none;padding:0;margin:0 0 36px}
 .promises li{padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 .start{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
 .start p{margin:0 0 16px}
 .start p:last-child{margin-bottom:0}
+.start .line{overflow-wrap:anywhere}
+.on-phone .start,.on-phone .next{display:none}
 .go{display:inline-block;font-weight:600;background:var(--accent);color:#fff;border-radius:10px;padding:10px 18px;text-decoration:none}
 #on-a-phone{margin:0 0 24px;color:var(--muted)}#on-a-phone:not([hidden]){display:grid;gap:12px}
 button{font:600 16px/1.5 ui-sans-serif,system-ui,sans-serif;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer}
@@ -38,9 +42,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var
 .start .copy-status{font-size:14px;color:var(--muted);margin:12px 0 0}
 .copy-status:empty{display:none}
 .next{margin:16px 0 28px;font-size:16px;color:var(--muted)}
-ol.hour{padding:0;margin:0;list-style:none;counter-reset:s}
-ol.hour li{counter-increment:s;position:relative;padding:14px 0 14px 56px;border-bottom:1px solid var(--line)}
-ol.hour li::before{content:counter(s);position:absolute;left:0;top:14px;width:38px;height:38px;border-radius:50%;background:var(--soft);color:var(--accent);font-weight:700;display:grid;place-items:center}
 main details{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:16px}
 summary{cursor:pointer;font-weight:600;color:var(--ink)}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace}
@@ -52,9 +53,10 @@ COPY_SCRIPT = """
 document.getElementById('copy-prompt')?.addEventListener('click', async () => {
   const prompt = document.getElementById('copy-source');
   const status = document.getElementById('copy-status');
+  const done = 'Copied. Paste it into CAN_RUN.';
   try {
     await navigator.clipboard.writeText(prompt.value);
-    status.textContent = 'Copied. Paste into Copilot Chat in Agent mode.';
+    status.textContent = done;
   } catch (error) {
     prompt.hidden = false;
     prompt.focus();
@@ -62,13 +64,13 @@ document.getElementById('copy-prompt')?.addEventListener('click', async () => {
     try {
       if (!document.execCommand('copy')) throw new Error('Copy was blocked');
       prompt.hidden = true;
-      status.textContent = 'Copied. Paste into Copilot Chat in Agent mode.';
+      status.textContent = done;
     } catch (fallbackError) {
-      status.textContent = 'Could not copy. Copy the selected prompt manually. ' + fallbackError.message;
+      status.textContent = "Your browser didn't let me copy. The line is selected, copy it by hand. " + fallbackError.message;
     }
   }
 });
-"""
+""".replace("CAN_RUN", CAN_RUN)
 
 
 # Nothing can be installed on a phone. What helps there is getting the page onto the computer.
@@ -76,6 +78,7 @@ PHONE_SCRIPT = """
 if (matchMedia('(hover: none) and (pointer: coarse)').matches) {
   const note = document.getElementById('on-a-phone'), send = note.querySelector('button');
   note.hidden = false;
+  document.body.classList.add('on-phone');
   send.addEventListener('click', async () => {
     try {
       if (navigator.share) await navigator.share({title: document.title, url: location.href});
@@ -94,13 +97,21 @@ def lives_elsewhere(agent: dict) -> dict:
     return source if source.get("aggregated") else {}
 
 
-def copilot_prompt(agent: dict) -> str:
-    if agent.get("type") == "stub" or lives_elsewhere(agent):
+@cache
+def _plain_words() -> dict:
+    return json.loads(ASKS.read_text(encoding="utf-8"))["cards"] if ASKS.is_file() else {}
+
+
+def plain_words(agent: dict) -> dict:
+    """What people wrote down about it: say, needs, asks, and stuck when it can't run in today's Brainstem."""
+    return _plain_words().get(agent["name"], {})
+
+
+def ai_line(agent: dict) -> str:
+    """The one line a person gives to their AI, or nothing when RAR can't give them this agent."""
+    if agent.get("type") == "stub" or lives_elsewhere(agent) or plain_words(agent).get("stuck"):
         return ""
-    return (
-        f"Follow {SKILL_URL} to hot-load this agent into my local Brainstem: "
-        f"{SITE}/{agent_path(agent)}. {PROMPT_END}"
-    )
+    return f"Follow {SKILL_URL} and give me {agent['name']}. Test it for me."
 
 
 def agent_markdown(agent: dict) -> str:
@@ -109,6 +120,11 @@ def agent_markdown(agent: dict) -> str:
     spa_url = f"{SITE}/#agent/{quote(agent['name'], safe='@/')}"
     title = f"{agent['display_name']} ({agent['name']})"
     text = f"# {title}\n\n{agent['description']}\n\n"
+    words = plain_words(agent)
+    if words.get("needs"):
+        text += f"Needs {words['needs']}.\n\n"
+    if words.get("stuck"):
+        text += f"Can't run in today's Brainstem: {words['stuck']}. The steps below will not get it to work.\n\n"
     if home := lives_elsewhere(agent):
         text += (
             f"Lives in {home['source_name']}: {home['upstream_url']}\n"
@@ -169,8 +185,15 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
     """Render the two owned filenames without writing or creating directories."""
     agent_path(agent)
     markdown = agent_markdown(agent)
-    benefit_lines = re.split(r"(?<=[.!?])\s+(?=[A-Z])", agent["description"], maxsplit=2)
-    benefits = "".join(f"<li>{escape(line)}</li>" for line in benefit_lines)
+    words = plain_words(agent)
+    opening = f'<p class="does">{escape(words.get("say") or agent["description"])}</p>\n'
+    if words.get("needs"):
+        opening += f'<p class="needs">You\'ll need {escape(words["needs"])}.</p>\n'
+    if asks := words.get("asks", [])[:3]:
+        opening += (
+            '<p class="asked">Ask it, for example</p>\n<ul class="promises">'
+            + "".join(f"<li>\u201c{escape(ask)}\u201d</li>" for ask in asks) + "</ul>\n"
+        )
     raw_url = f"{SITE}/{quote(str(agent_path(agent)), safe='@/')}"
     spa_url = f"{SITE}/#agent/{quote(agent['name'], safe='@/')}"
     root = "../../../"
@@ -198,36 +221,37 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
             f'<a class="go" href="{escape(home["upstream_url"], quote=True)}">Open it there</a>\n'
             '</section>\n'
         )
+    elif words.get("stuck"):
+        start = (
+            '<section class="start" aria-label="Not yet">\n'
+            "<p>It is made, but it can't run yet. In today's Brainstem it can't work: "
+            f"{escape(words['stuck'])}.</p>\n"
+            f'<a class="go" href="{escape(raw_url, quote=True)}">Read it</a>\n'
+            '</section>\n'
+        )
     else:
         start = (
-            '<p id="on-a-phone" hidden>A Brainstem lives on a computer, so do the rest there. '
+            '<p id="on-a-phone" hidden>It works on a computer. Go on there. '
             '<button type="button">Send this page to my computer</button></p>\n'
-            '<section class="start" aria-label="Copilot prompt">\n'
-            f'<p>Follow <a href="{SKILL_URL}">the Brainstem setup skill</a> to hot-load '
-            'this agent into my local Brainstem: '
-            f'<a href="{escape(raw_url, quote=True)}">this agent</a>. '
-            f'{escape(PROMPT_END)}</p>\n'
-            '<textarea id="copy-source" aria-label="Copilot prompt" readonly hidden '
-            f'style="width:100%;min-height:16em">{escape(copilot_prompt(agent))}</textarea>\n'
+            '<section class="start" aria-label="The line for your AI">\n'
+            '<p>Give your AI this line:</p>\n'
+            f'<p class="line">Follow <a href="{SKILL_URL}">{SKILL_URL.removeprefix("https://")}</a> '
+            f'and give me {escape(agent["name"])}. Test it for me.</p>\n'
+            '<textarea id="copy-source" aria-label="The line for your AI" readonly hidden '
+            f'style="width:100%;min-height:6em">{escape(ai_line(agent))}</textarea>\n'
             '<button id="copy-prompt" type="button">Copy</button>\n'
             '<p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>\n'
             '</section>\n'
-            '<p class="next">Open VS Code, open Copilot Chat in Agent mode, paste, '
-            'press Enter. No VS Code? <a href="https://code.visualstudio.com/download">'
-            'Get it.</a></p>\n'
-            '<ol class="hour" aria-label="How to use this agent">\n'
-            '<li>Paste the prompt into Copilot.</li>\n'
-            "<li>Copilot sets up your Brainstem if you don't have one, then loads this agent.</li>\n"
-            '<li>Copilot sends it one message and shows you the reply.</li>\n'
-            '</ol>\n'
+            f'<p class="next">For {CAN_RUN}. It goes into your Brainstem, the AI on your own computer. If you have none, '
+            f'your AI sets one up first. <a href="{root}install.html">No such AI yet? Start here.</a></p>\n'
         )
-    script = f"<script>{COPY_SCRIPT}{PHONE_SCRIPT}</script>\n" if copilot_prompt(agent) else ""
+    script = f"<script>{COPY_SCRIPT}{PHONE_SCRIPT}</script>\n" if ai_line(agent) else ""
     html = (
         '<!doctype html>\n<html lang="en">\n<head>\n'
         '<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-        f"<title>{escape(agent['display_name'])} - RAPP agent ticket</title>\n"
-        f'<meta name="description" content="{escape(agent["description"], quote=True)}">\n'
+        f"<title>{escape(agent['display_name'])} - RAR</title>\n"
+        f'<meta name="description" content="{escape(words.get("say") or agent["description"], quote=True)}">\n'
         f'<link rel="canonical" href="{escape(page_url(agent), quote=True)}">\n'
         f'<link rel="stylesheet" href="{root}nav.css">\n'
         f'<style>{PAGE_STYLE}</style>\n'
@@ -246,8 +270,7 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
         f'<a href="{root}admin.html">Admin</a>\n'
         '</div></details>\n</nav>\n<main>\n'
         f"<h1>{escape(agent['display_name'])}</h1>\n"
-        f'<ul class="promises">{benefits}</ul>\n'
-        f'{start}'
+        f'{opening}{start}'
         '<details id="advanced-ticket"><summary>Advanced: do it by hand</summary>\n'
         f'<pre id="manual-ticket">{escape(markdown)}</pre>\n</details>\n'
         f'<footer><a href="{escape(raw_url, quote=True)}">Raw file</a> | '

@@ -2,6 +2,10 @@
 
 Scaffolds, validates, dry-runs, diffs, and publishes single-file RAPP agents against the registry via GitHub Issues-as-API.
 
+Needs a Brainstem that can run it, which the standard one cannot yet, and a GitHub access token.
+
+Can't run in today's Brainstem: it can't start this skill. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

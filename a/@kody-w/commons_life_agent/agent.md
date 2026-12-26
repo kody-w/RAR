@@ -2,6 +2,10 @@
 
 Records the live commons as signed frames via Playwright, grows in-between fidelity with EZsharpen, and emits an HTML LifePlayer scrubber.
 
+Needs a separate recording script, commons_show_capture.py, which RAR does not include.
+
+Can't run in today's Brainstem: it needs a recording script that RAR doesn't have. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

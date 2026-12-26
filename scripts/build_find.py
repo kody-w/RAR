@@ -47,7 +47,7 @@ def rows(registry, asks, cards):
         if a["name"] in asks["built_in"]:
             row["built_in"] = True
         yield row
-    for p in sorted(registry["stack_packs"], key=lambda p: p["name"]):
+    for p in sorted(registry.get("stack_packs", []), key=lambda p: p["name"]):
         if p.get("status") != "retired" and p.get("_verified") and p["name"] in carded:
             yield {"name": p["name"], "kind": "stack", "title": p["display_name"], "what": first_sentence(p["purpose"]),
                    "does": p["purpose"], "tags": [], "adds": p["adds"], **({"opens": p["opens"]} if "opens" in p else {}),
@@ -56,7 +56,7 @@ def rows(registry, asks, cards):
 
 
 def build(registry, cards):
-    asks = json.loads(ASKS.read_text(encoding="utf-8"))
+    asks = json.loads(ASKS.read_text(encoding="utf-8")) if ASKS.is_file() else {"cards": {}, "built_in": [], "already": [], "not_yet": [], "say": {}}
     return {"schema": "rar-find/1.0", "about": "What somebody can ask RAR for, and what answers. find.js reads this file; so can any AI.",
             "generated": registry["generated_at"], "cards": list(rows(registry, asks, cards)),
             "already": asks["already"], "not_yet": asks["not_yet"], "say": asks["say"]}

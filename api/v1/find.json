@@ -12108,7 +12108,6 @@
         "I have pages of raw notes and need something finished by tonight",
         "Draft this, then have an editor cut the weak parts",
         "If the review score is low, rewrite it once more",
-        "Use my Azure OpenAI account to write up my research",
         "help me write my book"
       ]
     },
@@ -13825,6 +13824,7 @@
       "what": "Sum up a text you paste",
       "asks": [
         "summarize this article",
+        "write a summary",
         "give me the short version",
         "what are the main points of this text",
         "tl;dr",
@@ -13943,6 +13943,7 @@
       "asks": [
         "write a cover letter",
         "improve my CV",
+        "fix my resume",
         "make my resume better",
         "describe my job experience",
         "LinkedIn profile text"

@@ -2,6 +2,10 @@
 
 Provides a base class for rules-as-data content engines — subclass it, override tick(), and run it as a CLI or brainstem tool.
 
+Needs to write your own Python on top of it.
+
+Can't run in today's Brainstem: it refuses the file. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

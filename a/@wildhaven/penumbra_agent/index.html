@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Penumbra - RAPP agent ticket</title>
-<meta name="description" content="Returns any input as twin lines — the surface text plus a whispered heuristic read of what was almost said; no LLM or network calls.">
+<title>Penumbra - RAR</title>
+<meta name="description" content="Guesses what you meant but didn&#x27;t quite say, just for fun, from a few fixed rules.">
 <link rel="canonical" href="https://kody-w.github.io/RAR/a/@wildhaven/penumbra_agent/">
 <link rel="stylesheet" href="../../../nav.css">
 <style>
@@ -13,11 +13,16 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 main{max-width:720px;margin:0 auto;padding:56px 16px 80px}
 h1{font-size:clamp(34px,7vw,52px);line-height:1.1;margin:0 0 20px;letter-spacing:-.02em;overflow-wrap:anywhere}
+.does{font-size:21px;line-height:1.5;margin:0 0 12px;overflow-wrap:anywhere}
+.needs{color:var(--muted);margin:0 0 12px}
+.asked{margin:28px 0 4px;color:var(--muted)}
 .promises{list-style:none;padding:0;margin:0 0 36px}
 .promises li{padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 .start{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
 .start p{margin:0 0 16px}
 .start p:last-child{margin-bottom:0}
+.start .line{overflow-wrap:anywhere}
+.on-phone .start,.on-phone .next{display:none}
 .go{display:inline-block;font-weight:600;background:var(--accent);color:#fff;border-radius:10px;padding:10px 18px;text-decoration:none}
 #on-a-phone{margin:0 0 24px;color:var(--muted)}#on-a-phone:not([hidden]){display:grid;gap:12px}
 button{font:600 16px/1.5 ui-sans-serif,system-ui,sans-serif;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer}
@@ -25,9 +30,6 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var
 .start .copy-status{font-size:14px;color:var(--muted);margin:12px 0 0}
 .copy-status:empty{display:none}
 .next{margin:16px 0 28px;font-size:16px;color:var(--muted)}
-ol.hour{padding:0;margin:0;list-style:none;counter-reset:s}
-ol.hour li{counter-increment:s;position:relative;padding:14px 0 14px 56px;border-bottom:1px solid var(--line)}
-ol.hour li::before{content:counter(s);position:absolute;left:0;top:14px;width:38px;height:38px;border-radius:50%;background:var(--soft);color:var(--accent);font-weight:700;display:grid;place-items:center}
 main details{margin-top:48px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:16px}
 summary{cursor:pointer;font-weight:600;color:var(--ink)}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace}
@@ -51,20 +53,18 @@ footer{margin-top:32px;font-size:14px;color:var(--muted)}
 </nav>
 <main>
 <h1>Penumbra</h1>
-<ul class="promises"><li>Returns any input as twin lines — the surface text plus a whispered heuristic read of what was almost said; no LLM or network calls.</li></ul>
-<p id="on-a-phone" hidden>A Brainstem lives on a computer, so do the rest there. <button type="button">Send this page to my computer</button></p>
-<section class="start" aria-label="Copilot prompt">
-<p>Follow <a href="https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md">the Brainstem setup skill</a> to hot-load this agent into my local Brainstem: <a href="https://kody-w.github.io/RAR/agents/@wildhaven/penumbra_agent.py">this agent</a>. If I don&#x27;t have a Brainstem yet, install it first the same way. When it&#x27;s loaded, send the Brainstem one message that uses the agent and show me the reply.</p>
-<textarea id="copy-source" aria-label="Copilot prompt" readonly hidden style="width:100%;min-height:16em">Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md to hot-load this agent into my local Brainstem: https://kody-w.github.io/RAR/agents/@wildhaven/penumbra_agent.py. If I don&#x27;t have a Brainstem yet, install it first the same way. When it&#x27;s loaded, send the Brainstem one message that uses the agent and show me the reply.</textarea>
+<p class="does">Guesses what you meant but didn&#x27;t quite say, just for fun, from a few fixed rules.</p>
+<p class="asked">Ask it, for example</p>
+<ul class="promises"><li>“read between the lines”</li><li>“hidden meaning”</li><li>“What am I really asking for in this message?”</li></ul>
+<p id="on-a-phone" hidden>It works on a computer. Go on there. <button type="button">Send this page to my computer</button></p>
+<section class="start" aria-label="The line for your AI">
+<p>Give your AI this line:</p>
+<p class="line">Follow <a href="https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md">kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md</a> and give me @wildhaven/penumbra_agent. Test it for me.</p>
+<textarea id="copy-source" aria-label="The line for your AI" readonly hidden style="width:100%;min-height:6em">Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md and give me @wildhaven/penumbra_agent. Test it for me.</textarea>
 <button id="copy-prompt" type="button">Copy</button>
 <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
 </section>
-<p class="next">Open VS Code, open Copilot Chat in Agent mode, paste, press Enter. No VS Code? <a href="https://code.visualstudio.com/download">Get it.</a></p>
-<ol class="hour" aria-label="How to use this agent">
-<li>Paste the prompt into Copilot.</li>
-<li>Copilot sets up your Brainstem if you don't have one, then loads this agent.</li>
-<li>Copilot sends it one message and shows you the reply.</li>
-</ol>
+<p class="next">For an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It goes into your Brainstem, the AI on your own computer. If you have none, your AI sets one up first. <a href="../../../install.html">No such AI yet? Start here.</a></p>
 <details id="advanced-ticket"><summary>Advanced: do it by hand</summary>
 <pre id="manual-ticket"># Penumbra (@wildhaven/penumbra_agent)
 
@@ -94,9 +94,10 @@ Plain text for AIs: https://kody-w.github.io/RAR/a/@wildhaven/penumbra_agent/age
 document.getElementById('copy-prompt')?.addEventListener('click', async () => {
   const prompt = document.getElementById('copy-source');
   const status = document.getElementById('copy-status');
+  const done = 'Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex.';
   try {
     await navigator.clipboard.writeText(prompt.value);
-    status.textContent = 'Copied. Paste into Copilot Chat in Agent mode.';
+    status.textContent = done;
   } catch (error) {
     prompt.hidden = false;
     prompt.focus();
@@ -104,9 +105,9 @@ document.getElementById('copy-prompt')?.addEventListener('click', async () => {
     try {
       if (!document.execCommand('copy')) throw new Error('Copy was blocked');
       prompt.hidden = true;
-      status.textContent = 'Copied. Paste into Copilot Chat in Agent mode.';
+      status.textContent = done;
     } catch (fallbackError) {
-      status.textContent = 'Could not copy. Copy the selected prompt manually. ' + fallbackError.message;
+      status.textContent = "Your browser didn't let me copy. The line is selected, copy it by hand. " + fallbackError.message;
     }
   }
 });
@@ -114,6 +115,7 @@ document.getElementById('copy-prompt')?.addEventListener('click', async () => {
 if (matchMedia('(hover: none) and (pointer: coarse)').matches) {
   const note = document.getElementById('on-a-phone'), send = note.querySelector('button');
   note.hidden = false;
+  document.body.classList.add('on-phone');
   send.addEventListener('click', async () => {
     try {
       if (navigator.share) await navigator.share({title: document.title, url: location.href});

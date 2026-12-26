@@ -2,6 +2,8 @@
 
 Starts self-building from any RAPP frame: checks it, says what that life knew and what comes next, and writes the next frame.
 
+Needs an AI coding tool, to do the building itself.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

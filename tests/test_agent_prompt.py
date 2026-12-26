@@ -1,5 +1,6 @@
-"""Homepage AI discovery and the modal's primary Copilot hot-load action."""
+"""Homepage AI discovery, and the one line a person gives to their AI: the same in the window and on the agent's page."""
 
+from html import unescape
 import json
 from pathlib import Path
 import shutil
@@ -8,7 +9,7 @@ import subprocess
 import pytest
 
 from tests.test_install_prompt import InstallParser
-from tools.build_agent_pages import agent_page_contents, copilot_prompt
+from tools.build_agent_pages import agent_page_contents, ai_line, plain_words
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,6 +50,8 @@ def render_modal():
     )[1].split("// On page load", 1)[0]
 
     def render(agent, name=None, blocked=False):
+        words = plain_words(agent)   # the page gets them from api/v1/find.json, which is made from the same file
+        agent = {**agent, **{key: words[key] for key in ("say", "needs", "stuck") if key in words}}
         setup = """
 const agent = JSON.parse(process.argv[1]);
 const name = process.argv[2];
@@ -101,11 +104,7 @@ def test_source_capture_prompt_and_clipboard(render_modal):
     elements = parser.elements
     expected = (
         "Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md "
-        "to hot-load this agent into my local Brainstem: "
-        f"https://kody-w.github.io/RAR/{SOURCE_CAPTURE['_file']}. "
-        "If I don't have a Brainstem yet, install it first the same way. "
-        "When it's loaded, send the Brainstem one message that uses the agent "
-        "and show me the reply."
+        f"and give me {SOURCE_CAPTURE['name']}. Test it for me."
     )
     assert elements["agent-prompt"]["text"] == expected
     assert result["clipboard"] == expected
@@ -113,10 +112,11 @@ def test_source_capture_prompt_and_clipboard(render_modal):
     assert elements["copy-agent-prompt"]["attrs"]["onclick"] == "copyAgentPrompt()"
     assert elements["agent-prompt-status"]["attrs"]["role"] == "status"
     assert result["route"] == "#agent/%40kody-w%2Fsource_capture"
-    assert "Prompt copied." in result["status"]
+    assert "Copied. Paste it into an AI that can run commands on your computer" in result["status"]
     assert result["html"].index('class="desc"') < result["html"].index('class="copilot-agent"')
     assert result["html"].index('class="copilot-agent"') < result["html"].index("<details")
-    assert 'href="https://code.visualstudio.com/download"' in result["html"]
+    assert "If you have none, your AI sets one up first." in result["html"]
+    assert plain_words(SOURCE_CAPTURE)["say"] in result["html"].split('class="desc"', 1)[1].split("</div>", 1)[0]
     assert f'href="a/{SOURCE_CAPTURE["name"]}/agent.md"' in result["html"]
     assert not any(parent[0] == "details" for parent in elements["metrics"]["parents"])
     assert not any(parent[0] == "details" for parent in elements["reviews"]["parents"])
@@ -137,7 +137,7 @@ def test_blocked_clipboard_reports_failure_and_selects_prompt(render_modal):
     result = render_modal(SOURCE_CAPTURE, blocked=True)
     assert result["clipboard"] is None
     assert result["focused"] and result["selected"]
-    assert "Could not copy prompt." in result["status"]
+    assert "didn't let me copy" in result["status"]
     assert "Permission denied" in result["status"]
 
 
@@ -164,14 +164,18 @@ def test_ticket_prompt_matches_modal_exactly(render_modal, agent):
     assert page.elements["manual-ticket"]["text"] == agent_page_contents(agent)["agent.md"]
     assert "open" not in page.elements["advanced-ticket"]["attrs"]
     home = agent.get("source") or {}
-    if agent.get("type") == "stub" or home.get("aggregated"):
-        assert copilot_prompt(agent) == ""
+    stuck = plain_words(agent).get("stuck")
+    if agent.get("type") == "stub" or home.get("aggregated") or stuck:
+        assert ai_line(agent) == ""
         assert "copy-source" not in page.elements
         assert modal["clipboard"] is None
         if home.get("aggregated"):   # RAR only points to these: both lead there, and neither offers to load the signpost
             for html in (modal["html"], agent_page_contents(agent)["index.html"]):
                 assert home["source_name"] in html and "Open it there" in html
                 assert f'href="{home["upstream_url"]}"' in html
+        elif stuck:   # nobody is sent to install what can't work
+            for html in (modal["html"], agent_page_contents(agent)["index.html"]):
+                assert "it can't run yet" in html and stuck in unescape(html)
     else:
-        assert page.elements["copy-source"]["text"] == modal["clipboard"] == copilot_prompt(agent)
+        assert page.elements["copy-source"]["text"] == modal["clipboard"] == ai_line(agent)
         assert page.elements["copy-source"]["attrs"]["readonly"] is None

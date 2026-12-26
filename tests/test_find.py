@@ -32,7 +32,10 @@ const A=JSON.parse(require('fs').readFileSync(0));console.log(JSON.stringify(A.m
 def test_every_live_agent_and_stack_can_be_found_and_no_other():
     live = {a["name"] for a in REGISTRY["agents"] if a.get("type") != "stub"} | {p["name"] for p in REGISTRY["stack_packs"] if p.get("status") != "retired"}
     assert {c["name"] for c in FIND["cards"]} == live
-    assert set(ASKS["cards"]) <= live, "state/asks.json names something that isn't in RAR"
+    # The robot that takes an agent out at its owner's wish runs this test too, and never touches asks.json.
+    gone = {n for n, a in json.loads((ROOT / "state/agent_lifecycle.json").read_text(encoding="utf-8"))["agents"].items() if a["status"] != "active"} \
+        | {p["name"] for p in REGISTRY["stack_packs"] if p.get("status") == "retired"}
+    assert set(ASKS["cards"]) <= live | gone, "state/asks.json names something that was never in RAR"
 
 
 def test_a_signpost_says_so():
@@ -107,6 +110,36 @@ def test_somebody_who_types_its_name_gets_it():
     here = [c for c in FIND["cards"] if "elsewhere" not in c and "stuck" not in c]
     missed = [c["title"] for c, (kind, names) in zip(here, ask(*[c["title"] for c in here])) if kind != "does" or c["name"] not in names]
     assert not missed
+
+
+@needs_node
+def test_a_name_of_little_words_or_in_another_alphabet_is_found():
+    """A new agent called To Do was refused by this very file, and its maker couldn't have changed that."""
+    program = """const F=require(process.argv[1]),d=JSON.parse(require('fs').readFileSync(process.argv[2]));
+const card=t=>({name:'@new/x_agent',kind:'agent',title:t,what:'Does a thing.',does:'Does a thing.',tags:[],page:'a/x/'});
+console.log(JSON.stringify(JSON.parse(process.argv[3]).map(t=>F.ask(F.load({...d,cards:[...d.cards,card(t)]}),t).cards.map(c=>c.card.title))))"""
+    names = ["To Do", "Help", "M\u00e9t\u00e9o", "\u5929\u6c17\u30d8\u30eb\u30d1\u30fc", "First Try"]
+    out = subprocess.run(["node", "-e", program, str(ROOT / "scripts/find.js"), str(ROOT / "api/v1/find.json"), json.dumps(names)],
+                         capture_output=True, text=True, check=True).stdout
+    assert all(name in found for name, found in zip(names, json.loads(out)))
+
+
+@needs_node
+def test_words_that_only_look_alike_stay_apart():
+    """"When does my plane leave" got a plan, "a good wine" got a win, and "fix my r\u00e9sum\u00e9" got a CEO, because of a sum."""
+    same = [("planning", "plans"), ("timed", "time"), ("paying", "pay"), ("r\u00e9sum\u00e9", "cv"), ("organization", "organize"), ("adding", "adds"), ("tried", "try")]
+    other = [("plane", "plan"), ("wine", "win"), ("care", "car"), ("news", "new"), ("notes", "not"), ("themes", "them"), ("applying", "app")]
+    out = subprocess.run(["node", "-e", "const F=require(process.argv[1]);console.log(JSON.stringify(JSON.parse(process.argv[2]).map(p=>p.map(w=>F.words(w).join(' ')))))",
+                          str(ROOT / "scripts/find.js"), json.dumps(same + other)], capture_output=True, text=True, check=True).stdout
+    got = json.loads(out)
+    assert all(a == b and a for a, b in got[:len(same)]), got[:len(same)]
+    assert all(a and a != b for a, b in got[len(same):]), got[len(same):]
+
+
+@needs_node
+def test_one_word_is_a_question_and_not_a_fit():
+    words = ["chess", "health", "car", "poker", "backup", "wifi", "passwords", "news"]
+    assert "does" not in {kind for kind, _ in ask(*words)}
 
 
 @needs_node

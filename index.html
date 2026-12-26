@@ -717,6 +717,7 @@ async function loadConfig() {
 async function init() {
   await loadConfig();
   try {
+    const words = findData().catch(() => ({ cards: [] }));   // plain words, the same that the question above answers with
     const res = await fetch(RAW + '/registry.json?t=' + Date.now());
     if (!res.ok) throw new Error(res.status);
     const reg = await res.json();
@@ -724,6 +725,8 @@ async function init() {
     allStacks = (reg.stack_packs || []).filter(p => p.status !== 'retired').map(p => ({ ...p, stack: true, description: p.say || p.purpose,
       author: 'RAR', category: 'stacks', tags: ['stacks distros packs starters apps rapplications senses', p.purpose] }));   // the old words still find them
     allAgents = [...allStacks, ...agents];
+    const plain = new Map((await words).cards.map(c => [c.card.name, c.card]));
+    allAgents.forEach(a => { const c = plain.get(a.name) || {}; a.say = c.say; a.needs = c.needs; a.stuck = c.stuck; });
 
     const publishers = new Set(agents.map(pubOf)).size;
     document.getElementById('stats-bar').style.display = 'flex';
@@ -850,7 +853,7 @@ function renderRecentlyAdded() {
           const ago = t ? timeAgo(t) : '';
           return `<div class="ra-card" onclick="openAgent('${esc(a.name)}')">
             <div class="ra-title">${esc(a.display_name)}</div>
-            <div class="ra-desc">${esc(a.description)}</div>
+            <div class="ra-desc">${esc(a.say || a.description)}</div>
             <div class="ra-meta">
               <span class="cat-badge">${(a.category || '').replace(/_/g,' ')}</span>
               ${ago ? `<span class="ra-time">&#9679; ${ago}</span>` : ''}
@@ -862,6 +865,8 @@ function renderRecentlyAdded() {
 }
 
 function elsewhere(a) { return !!(a.source && a.source.aggregated); }
+// What one paste can bring: not what is locked, lives elsewhere or can't run yet, and no stack that puts nothing in.
+function canGet(a) { return a.type !== 'stub' && !elsewhere(a) && !a.stuck && (!a.stack || a.adds > 0); }
 function pubOf(a) { return a.stack ? 'RAR' : a.name.split('/')[0]; }
 
 function render() {
@@ -874,7 +879,7 @@ function render() {
     if (currentCat !== 'all' && a.category !== currentCat) return false;
     if (currentPub !== 'all' && pubOf(a) !== currentPub) return false;
     if (!q) return true;
-    const hay = [a.display_name, a.description, a.category?.replace(/_/g, ' '), ...(a.tags || []), a.author || '', pubOf(a)].join(' ').toLowerCase();
+    const hay = [a.display_name, a.description, a.say || '', a.category?.replace(/_/g, ' '), ...(a.tags || []), a.author || '', pubOf(a)].join(' ').toLowerCase();
     return words.some(w => w.test(hay));
   });
 
@@ -984,13 +989,12 @@ function card(a) {
     ? `<span class="cat-badge" style="background:rgba(188,140,255,.12);color:#bc8cff;border-color:rgba(188,140,255,.3)" title="Gated agent — bytes hosted in ${esc(a._source?.repo || 'a private repo')}. Install requires access.">${LOCK_SVG}LOCKED</span>`
     : '';
   const inCart = cart.has(a.name);
-  const cartBtn = isStub || elsewhere(a) || (a.stack && !a.adds)
-    ? '' // A stub's bytes live in a private repo, and what lives elsewhere is taken there. A stack that brings no agent is opened, not added.
-    : `<button class="add-cart-btn ${inCart ? 'in-cart' : ''}" onclick="event.stopPropagation();toggleCartItem('${esc(a.name)}')" title="${inCart ? 'In cart' : 'Add to cart'}">${inCart ? '&#10003;' : '+'}</button>`;
+  const cartBtn = !canGet(a) ? ''
+    : `<button class="add-cart-btn ${inCart ? 'in-cart' : ''}" onclick="event.stopPropagation();toggleCartItem('${esc(a.name)}')" title="${inCart ? 'Picked' : 'Pick it'}">${inCart ? '&#10003;' : '+'}</button>`;
   return `
     <div class="agent-card" onclick="openAgent('${esc(a.name)}')">
       <div class="card-name">${lockBadge}${esc(a.display_name)}</div>
-      <div class="card-desc">${esc(a.description)}</div>
+      <div class="card-desc">${esc(a.say || a.description)}</div>
       ${metricBadges(a)}
       <div class="card-footer">
         <span style="display:flex;gap:8px;align-items:center;min-width:0">
@@ -1026,9 +1030,11 @@ function toggleCart() {
   document.getElementById('cart-sidebar').classList.toggle('open');
   updateCartUI();
 }
+// An old list or an old link can name what RAR can't give any more. It keeps its row, and the number and the sentence leave it out.
+function picked() { return [...cart].filter(name => !allAgents.length || allAgents.some(a => a.name === name && canGet(a))); }
 function updateCartUI() {
   const badge = document.getElementById('cart-badge');
-  const n = cart.size;
+  const names = picked(), n = names.length;
   badge.style.display = n > 0 ? 'flex' : 'none';
   // An empty cart is one more thing to press. It comes with the shelf, or with something in it.
   document.getElementById('cart-toggle').style.display = n > 0 || !document.getElementById('everything').hidden ? '' : 'none';
@@ -1041,27 +1047,27 @@ function updateCartUI() {
   document.getElementById('get-cart-btn').textContent = onPhone ? 'Send to my computer' : n === 1 ? 'Get it' : 'Get them';
   document.getElementById('cart-note').hidden = true;
   document.getElementById('share-cart-btn').style.display = show;
-  document.getElementById('clear-cart-btn').style.display = show;
+  document.getElementById('clear-cart-btn').style.display = cart.size ? '' : 'none';
 
   const body = document.getElementById('cart-body');
-  if (n === 0) {
+  if (cart.size === 0) {
     body.innerHTML = '<div class="cart-empty">Nothing yet. Press <strong>+</strong> on anything you want.</div>';
     document.getElementById('share-box').style.display = 'none';
     return;
   }
   body.innerHTML = [...cart].map(name => {
     const a = allAgents.find(x => x.name === name);
-    if (!a) return allAgents.length ? '' : `<div class="cart-item"><div class="cart-item-info"><div class="cart-item-ns">${esc(name)}</div></div></div>`;
-    return `<div class="cart-item">
+    const not = names.includes(name) ? '' : !a ? 'RAR doesn\u2019t have this one.' : elsewhere(a) ? `Lives in ${a.source.source_name}. Take it from there.` : a.stuck ? 'Can\u2019t run yet.' : a.stack ? 'Nothing to add: open it instead.' : 'Locked.';
+    return `<div class="cart-item"${not ? ' style="opacity:.65"' : ''}>
       <div class="cart-item-info">
-        <div class="cart-item-name">${esc(a.display_name)}</div>
-        <div class="cart-item-ns">${esc(a.name)}</div>
+        <div class="cart-item-name">${esc(a ? a.display_name : name)}</div>
+        <div class="cart-item-ns">${not ? esc(not) : esc(name)}</div>
       </div>
       <button class="cart-item-remove" onclick="toggleCartItem('${esc(name)}')">&#10005;</button>
     </div>`;
   }).join('');
   // A stack is more than one file: it goes in with one line, not as a download.
-  if ([...cart].every(name => name[0] !== '@')) document.getElementById('download-cart-btn').style.display = 'none';
+  if (names.every(name => name[0] !== '@')) document.getElementById('download-cart-btn').style.display = 'none';
 }
 
 function cartToast(msg) {
@@ -1075,7 +1081,7 @@ function cartToast(msg) {
 
 // The same sentence for one thing or ten, agents and stacks alike. From a phone the list goes to the computer first.
 async function getCart() {
-  const names = [...cart].sort(), note = document.getElementById('cart-note');
+  const names = picked().sort(), note = document.getElementById('cart-note');
   const say = `Follow ${EASY} and give me ${names.join(' ')}. Test ${names.length === 1 ? 'it' : 'them'} for me.`;
   const url = new URL('distros.html#pick=' + names.join(','), location.href).href;
   try {
@@ -1087,11 +1093,11 @@ async function getCart() {
 }
 
 async function downloadCart() {
-  if (cart.size === 0) return;
+  if (!picked().length) return;
   cartToast('Preparing download...');
 
   const files = [];
-  for (const name of cart) {
+  for (const name of picked()) {
     const a = allAgents.find(x => x.name === name);
     if (!a || !a._file) continue;
     try {
@@ -1138,13 +1144,13 @@ async function downloadCart() {
 }
 
 function shareCart() {
-  if (cart.size === 0) return;
-  const agents = [...cart].map(n => encodeURIComponent(n)).join(',');
+  if (!picked().length) return;
+  const agents = picked().map(n => encodeURIComponent(n)).join(',');
   const url = `${window.location.origin}${window.location.pathname}?agents=${agents}`;
   document.getElementById('share-url').value = url;
   document.getElementById('share-box').style.display = 'flex';
   navigator.clipboard.writeText(url);
-  cartToast('Share link copied to clipboard');
+  cartToast('Link copied');
 }
 function copyShareUrl() {
   const el = document.getElementById('share-url');
@@ -1165,7 +1171,7 @@ function loadSharedCart() {
   setTimeout(() => {
     updateCartUI();
     document.getElementById('cart-sidebar').classList.add('open');
-    cartToast(`Loaded ${names.length} shared agent(s) into your cart`);
+    cartToast('What came with this link is under What you picked.');
   }, 300);
 }
 
@@ -1244,7 +1250,7 @@ function openAgent(name) {
     || allAgents.find(x => x.name === name + '_agent');
   if (!a) return;
   if (a.stack) { location.href = 'cards/index.html#p/' + a._incantation.trim().split(/\s+/).join('-'); return; }
-  promptGoesTo = 'GitHub Copilot in Agent mode';
+  promptGoesTo = CAN_RUN;
   const isStub = a.type === 'stub';
   const rawUrl = a._file && !isStub ? RAW + '/' + a._file : null;
   const ghUrl = a._file ? `https://github.com/${OWNER}/${REPO_NAME}/blob/main/${a._file}` : null;
@@ -1252,8 +1258,8 @@ function openAgent(name) {
     ? a.requires_env.map(e => `<span class="env-tag">${esc(e)}</span>`).join('')
     : '<span style="color:var(--green)">None required</span>';
   const away = elsewhere(a) ? a.source : null;
-  const prompt = rawUrl && !away
-    ? `Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md to hot-load this agent into my local Brainstem: https://kody-w.github.io/RAR/${a._file}. If I don't have a Brainstem yet, install it first the same way. When it's loaded, send the Brainstem one message that uses the agent and show me the reply.`
+  const prompt = rawUrl && !away && !a.stuck
+    ? `Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md and give me ${a.name}. Test it for me.`
     : '';
   const src = a._source || {};
   const stubGhUrl = isStub && src.repo && src.path
@@ -1285,18 +1291,20 @@ function openAgent(name) {
     <button class="modal-close" onclick="closeModal()">&times;</button>
     <h2>${esc(a.display_name)}</h2>
     <div class="meta">${esc(a.category.replace(/_/g, ' '))} &middot; v${esc(a.version)} &middot; by ${esc(a.author)}</div>
-    <div class="desc">${esc(a.description)}</div>
+    <div class="desc">${esc(a.say || a.description)}${a.needs ? ` You'll need ${esc(a.needs)}.` : ''}</div>
+    ${a.stuck ? `<section class="copilot-agent"><h3>Made, but it can't run yet</h3>
+      <p>In today's Brainstem it can't work: ${esc(a.stuck)}.</p></section>` : ''}
     ${away ? `<section class="copilot-agent"><h3>Lives in ${esc(away.source_name)}</h3>
       <p>RAR only shows the way. Take it from there.</p>
       <a class="copy-agent-prompt" href="${esc(away.upstream_url)}">Open it there</a></section>` : ''}
     ${prompt ? `<section class="copilot-agent" aria-labelledby="agent-prompt-title">
-      <h3 id="agent-prompt-title">Paste into GitHub Copilot (VS Code, Agent mode)</h3>
+      <h3 id="agent-prompt-title">Give your AI this line</h3>
       ${(a.requires_env || []).length ? `<p class="agent-env-warning">Requires environment variables: ${a.requires_env.map(esc).join(', ')}</p>` : ''}
-      <textarea class="agent-prompt" id="agent-prompt" aria-label="Agent hot-load prompt" readonly rows="8">${esc(prompt)}</textarea>
-      <button type="button" class="copy-agent-prompt" id="copy-agent-prompt" onclick="copyAgentPrompt()">Copy prompt</button>
+      <textarea class="agent-prompt" id="agent-prompt" aria-label="The line for your AI" readonly rows="4">${esc(prompt)}</textarea>
+      <button type="button" class="copy-agent-prompt" id="copy-agent-prompt" onclick="copyAgentPrompt()">Copy</button>
       <p class="agent-prompt-status" id="agent-prompt-status" role="status" aria-live="polite"></p>
-      <p class="agent-prompt-links">No VS Code? <a href="https://code.visualstudio.com/download">Get it</a> &middot;
-        <button type="button" class="other-ai" onclick="otherAI('${esc(a.name)}')">Use it in another AI</button></p>
+      <p class="agent-prompt-links">It goes into your Brainstem, the AI on your own computer. If you have none, your AI sets one up first.
+        <button type="button" class="other-ai" onclick="otherAI('${esc(a.name)}')">Use it in another AI, without a Brainstem</button></p>
     </section>` : ''}
     ${stubSection}
     <details class="agent-alternatives">
@@ -1330,13 +1338,17 @@ function openAgent(name) {
 }
 
 function closeModal() {
+  if (!document.getElementById('modal').classList.contains('open')) return;
   document.getElementById('modal').classList.remove('open');
   document.body.style.overflow = '';
-  history.replaceState(null, '', location.pathname + location.search);
+  // The question stays in the address for as long as its answer is on the page.
+  const said = document.getElementById('answer').innerHTML && document.getElementById('ask-words').value.trim();
+  history.replaceState(null, '', location.pathname + location.search + (said ? '#ask=' + encodeURIComponent(said) : ''));
 }
 
 // RAR also keeps every agent as a skill of its own, for an AI without a Brainstem (scout/). One folder, and nothing else comes along.
-let promptGoesTo = 'GitHub Copilot in Agent mode';
+const CAN_RUN = 'an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex';
+let promptGoesTo = CAN_RUN;
 async function otherAI(name) {
   const status = document.getElementById('agent-prompt-status');
   status.textContent = 'One moment.';
@@ -1347,9 +1359,9 @@ async function otherAI(name) {
     if (!skill) throw new Error('RAR has this one only for the Brainstem');
     const folder = `https://github.com/${OWNER}/${REPO_NAME}/tree/main/` + skill.source.entrypoint.replace(/\/SKILL\.md$/, '');
     document.getElementById('agent-prompt').value = `Add this one skill to yourself: ${folder} (the whole folder, and nothing else from there; its SKILL.md says how to run it). Then use it once and show me what it does.`;
-    promptGoesTo = 'any AI that can run commands on your computer';
-    document.getElementById('agent-prompt-title').textContent = 'Paste into ' + promptGoesTo;
-    status.textContent = 'It works without a Brainstem, in Claude Code or Codex for example. Press Copy.';
+    promptGoesTo = 'the AI that should have it: Claude Code, Codex or another that can run commands';
+    document.getElementById('agent-prompt-title').textContent = 'Give this line to the other AI';
+    status.textContent = 'This one works without a Brainstem. Press Copy.';
   } catch (error) { status.textContent = 'Not this time: ' + error.message + '.'; }
 }
 
@@ -1357,7 +1369,7 @@ async function shareAgent(name) {
   const url = new URL('a/' + name + '/', location.href);
   try {
     await navigator.clipboard.writeText(url.href);
-    cartToast('Agent ticket link copied');
+    cartToast('Link copied');
   } catch (error) {
     cartToast('Could not copy link: ' + error.message);
   }
@@ -1368,11 +1380,11 @@ async function copyAgentPrompt() {
   const status = document.getElementById('agent-prompt-status');
   try {
     await navigator.clipboard.writeText(prompt.value);
-    status.textContent = `Prompt copied. Paste it into ${promptGoesTo}.`;
+    status.textContent = `Copied. Paste it into ${promptGoesTo}.`;
   } catch (error) {
     prompt.focus();
     prompt.select();
-    status.textContent = 'Could not copy prompt. Copy the selected text manually: ' + error.message;
+    status.textContent = 'Your browser didn\'t let me copy. The line is selected, copy it by hand: ' + error.message;
   }
 }
 
@@ -1501,7 +1513,8 @@ function answer(said) {
 }
 function askedInAddress() {
   let words = location.hash.slice('#ask='.length);
-  try { words = decodeURIComponent(words); } catch (error) { /* a link cut in half: take it as it is */ }
+  // Piece by piece, so that a link cut in half still brings the part that arrived.
+  words = words.replace(/(%[0-9a-f]{2})+/gi, part => { try { return decodeURIComponent(part); } catch (error) { return ''; } }).replace(/%[0-9a-f]?$/i, '');
   if (words === document.getElementById('ask-words').value.trim() && document.getElementById('answer').innerHTML) return;
   document.getElementById('ask-words').value = words;
   answer(words);

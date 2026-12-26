@@ -2,6 +2,8 @@
 
 Compiles caller-selected local RAPP agents into a provisioned, functionally parity-tested Copilot Studio Draft.
 
+Needs a Mac with Edge, and the GitHub Copilot, Power Platform and Azure command tools signed in.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

@@ -2,6 +2,8 @@
 
 Renders videos from structured scene descriptions using Remotion — title, content, quote, and list scenes with style presets.
 
+Needs Node.js, a free program, installed on your computer.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
