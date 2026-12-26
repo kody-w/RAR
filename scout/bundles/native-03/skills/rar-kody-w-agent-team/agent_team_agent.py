@@ -41,6 +41,7 @@ Inspired by `billwhalenmsft/agent-team-starter-kit`. Published under
 from __future__ import annotations
 
 import json
+import sys
 
 try:
     from agents.basic_agent import BasicAgent
@@ -55,7 +56,7 @@ __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/agent_team_agent",
     "display_name": "AgentTeam",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "description": (
         "Turns a project goal into an outcome frame, persona route, and paste-ready GitHub issue body for the Agent Team Starter Kit in one LLM call."
     ),
@@ -310,6 +311,24 @@ def _ensure_core_personas(envelope: dict) -> dict:
 # ─── BasicAgent ──────────────────────────────────────────────────────────
 
 
+def _brainstem_ai(messages):
+    """Ask the AI of the Brainstem this skill runs in. (`python brainstem.py` runs the engine as __main__.)"""
+    why = "there is no Brainstem here"
+    for host in ("__main__", "brainstem"):
+        ask = getattr(sys.modules.get(host), "call_copilot", None)
+        if ask:
+            try:
+                answer = ask(messages)  # (the answer, the name of the model)
+                answer = answer[0] if isinstance(answer, tuple) else answer
+                text = answer["choices"][0]["message"].get("content")
+                if (text or "").strip():
+                    return text
+                why = "it gave an empty answer"
+            except Exception as e:
+                why = str(e)
+    raise RuntimeError(f"The AI can't be reached ({why}). Check that this runs in a Brainstem you are signed in to, then ask again.")
+
+
 class AgentTeamAgent(BasicAgent):
     def __init__(self):
         self.name = "AgentTeam"
@@ -371,8 +390,8 @@ class AgentTeamAgent(BasicAgent):
 
         try:
             from utils.llm import call_llm
-        except Exception as e:
-            return json.dumps({"error": f"LLM dispatch unavailable: {e}"})
+        except Exception:
+            call_llm = _brainstem_ai  # the standard Brainstem has no utils.llm
 
         messages = [
             {"role": "system", "content": system},
