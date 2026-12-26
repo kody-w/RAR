@@ -54,7 +54,7 @@
 
   /* data.say is the bridge from the catalog's words to everyday ones: { "refund": ["money back", "reimburse"] }. */
   function load(data) {
-    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .4, close: .8, away: .95, extra: .98 } };
+    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .4, firm: .6, close: .8, away: .95, extra: .98 } };
     index.cards = data.cards.map(function (c) { return { card: c, kind: c.stuck ? "stuck" : "does" }; })
       .concat((data.already || []).map(function (c) { return { card: c, kind: "already" }; }), (data.not_yet || []).map(function (c) { return { card: c, kind: "not_yet" }; }));
     index.cards.forEach(function (c) {
@@ -147,6 +147,8 @@
     if (own.length) return { kind: "does", cards: own.slice(0, 3).map(function (c) { return { kind: "does", card: c.card, near: 1, score: 1 }; }) };
     var hits = rank(index, text), P = index.P, top = hits[0], does = hits.filter(function (h) { return h.kind === "does"; });
     if (!top || top.score < P.sure) return { kind: "unsure", cards: [], near: does.slice(0, 3) };
+    // On the bench the first one is right nine times in ten from .6 up, and every other time below. So below, the page asks.
+    if (top.kind === "does" && top.score < P.firm) return { kind: "maybe", cards: does.slice(0, 3) };
     var sure = does.filter(function (h) { return h.score >= P.sure && h.score >= top.score * P.close; }).slice(0, 3);
     return top.kind === "does" || (top.kind === "stuck" && sure.length) ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
   }

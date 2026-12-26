@@ -422,6 +422,7 @@ header {
 #answer { text-align: left; }
 .found { margin: 26px 0 0; padding: 22px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
 .found h2 { font-size: 1.35rem; line-height: 1.25; margin: 0 0 6px; }
+.found h2:focus { outline: none; }
 .found p { margin: 0 0 14px; color: var(--text); }
 .found .note { color: var(--text-dim); font-size: .92rem; }
 .found .needs { display: block; margin-top: 6px; color: var(--text-dim); font-size: .92rem; }
@@ -1428,9 +1429,10 @@ function answerFor(r, said) {
   const mine = copies('Copy my words', said, 'Copied. Paste it into the chat with your AI.');
   const made = `Read https://kody-w.github.io/RAR/template_agent.py and make me one agent file like it that does this: ${said}. Test it, show me what it does, then put it in my Brainstem's agents folder.`;
   const make = copies('Have your AI make it', made, 'Copied. Paste it into an AI that can run commands on your computer.');
+  const makeToo = onPhone ? '' : ' ' + make.html.replace('class="get"', 'class="plain"');
   // A skill is added on a computer. From a phone, the address brings this very answer there.
   const onComputer = button => onPhone ? '<button type="button" class="get" data-send>Send this to my computer</button>' : button;
-  const box = (title, text, buttons, small = '') => `<div class="found"><h2>${title}</h2><p>${text}</p><p class="do">${buttons}</p><p class="done note" role="status"></p>${small}</div>`;
+  const box = (title, text, buttons, small = '') => `<div class="found"><h2 tabindex="-1">${title}</h2><p>${text}</p><p class="do">${buttons}</p><p class="done note" role="status"></p>${small}</div>`;
   const list = (cards, lead) => cards.length ? `<p class="try">${lead}</p><ul class="also">${cards.map(h => `<li><a href="${esc(h.card.page)}">${esc(h.card.title)}</a><span>${esc(h.card.say || h.card.what)}${h.card.elsewhere ? ' Lives elsewhere.' : ''}</span></li>`).join('')}</ul>` : '';
   if (r.kind === 'does') {
     const c = r.cards[0].card, also = list(r.cards.slice(1), 'Also close');
@@ -1446,10 +1448,14 @@ function answerFor(r, said) {
     const needs = c.needs ? ` <span class="needs">You'll need ${esc(c.needs)}.</span>` : '';
     return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get.html)} <a class="plain" href="${esc(c.page)}">Read it first</a>`) + also;
   }
+  if (r.kind === 'maybe') {
+    const one = h => `<li><button type="button" class="plain" data-this="${esc(h.card.name)}">${esc(h.card.title)}</button><span>${esc(h.card.say || h.card.what)}${h.card.elsewhere ? ' Lives elsewhere.' : ''}</span></li>`;
+    return `<div class="found"><h2>${r.cards.length > 1 ? 'Is it one of these?' : 'Is it this?'}</h2><ul class="also">${r.cards.map(one).join('')}</ul><p class="try">If not, ask your AI. It may know how, and if it doesn't, it can make you an agent for it.</p><p class="do">${mine.html}${makeToo}</p><p class="done note" role="status"></p></div>`;
+  }
   if (r.kind === 'already') return box('Your AI can do that already', `Any AI can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}, with nothing added. Just ask it.`, mine.html);
   if (r.kind === 'stuck') return box('Made, but it can\u2019t run yet', `${esc(r.card.title)} is meant for this. In today\u2019s Brainstem it can\u2019t work: ${esc(r.card.stuck)}. Your AI can try to make one.`, `${onComputer(make.html)} <a class="plain" href="${esc(r.card.page)}">Read it</a>`);
   if (r.kind === 'not_yet') return box('Nobody has made that yet', `RAR has nothing yet that can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}. Your AI can try to make it.`, onComputer(make.html));
-  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine.html + (onPhone ? '' : ` <button type="button" class="plain" data-copy="${esc(made).replace(/"/g, '&quot;')}" data-after="${esc('Copied. Paste it into an AI that can run commands on your computer.')}">Have your AI make it</button>`))
+  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine.html + makeToo)
     + list(r.near || [], 'Close, but maybe not it');
 }
 function answer(said) {
@@ -1476,7 +1482,13 @@ document.getElementById('try').addEventListener('click', e => {
   answer(e.target.textContent);
 });
 document.getElementById('answer').addEventListener('click', async e => {
-  const send = e.target.closest('[data-send]'), button = e.target.closest('[data-copy]');
+  const send = e.target.closest('[data-send]'), button = e.target.closest('[data-copy]'), one = e.target.closest('[data-this]');
+  if (one) {
+    const card = (await findData()).cards.find(c => c.kind === 'does' && c.card.name === one.dataset.this);
+    document.getElementById('answer').innerHTML = answerFor({ kind: 'does', cards: [{ card: card.card, score: .6 }] }, document.getElementById('ask-words').value.trim());
+    document.querySelector('#answer h2').focus();
+    return;
+  }
   if (send) {
     try {
       if (navigator.share) await navigator.share({ title: 'RAR: ' + document.getElementById('ask-words').value.trim(), url: location.href });

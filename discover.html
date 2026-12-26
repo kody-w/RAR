@@ -501,7 +501,7 @@ function found(query) {
   const close = FIND.P.sure * .8;
   return RarFind.rank(FIND, query)
     .filter(h => h.kind === 'does' && h.score >= close && BY_NAME.has(h.card.name))
-    .map(h => ({ id: BY_NAME.get(h.card.name).id, score: h.score, terms: [], sure: h.score >= FIND.P.sure }));
+    .map(h => ({ id: BY_NAME.get(h.card.name).id, score: h.score, terms: [], sure: h.score >= FIND.P.firm }));
 }
 
 function rank(query) {
