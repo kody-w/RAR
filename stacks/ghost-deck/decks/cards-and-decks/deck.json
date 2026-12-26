@@ -287,13 +287,17 @@
    "better": "A deck of forty is as light as one agent.",
    "fix": "The cards stay in their deck folder. Only the table is in the agents folder, and it runs the card that is played.",
    "test": "Put a deck of forty on the table. What each message carries about tools grows by less than 1,000 characters.",
-   "place": "The table agent, not built yet",
+   "place": "stacks/card-table/",
    "ghost": [
     [
      "If the table lists all forty cards in its own words, is every message as heavy as before?",
      "It would be. The try-out table didn't list them: 2,627 characters with 28 cards, and 2,361 without any."
     ]
-   ]
+   ],
+   "built": {
+    "what": "The Card Table (stacks/card-table): 40 cards on it add 819 characters about tools to a message, in a real Brainstem.",
+    "on": "2026-12-25"
+   }
   },
   {
    "id": "drop-it-in",
@@ -307,13 +311,17 @@
    "better": "You drop the file you were sent, and you can play it.",
    "fix": "The table looks into its deck folder for card files, checks each one and uses the agent inside. The engine stays as it is.",
    "test": "Put a card file into the deck folder of a running table. The next message can play it, and nothing was restarted.",
-   "place": "The table agent, not built yet",
+   "place": "stacks/card-table/",
    "ghost": [
     [
      "If a card is replaced while the table runs, which one is played next?",
      "In the try-out the file was read again for every play, and a changed one was refused."
     ]
-   ]
+   ],
+   "built": {
+    "what": "The Card Table looks into ~/.rar/table with every message. A card file put there was in the hand with the next one, without a restart.",
+    "on": "2026-12-25"
+   }
   },
   {
    "id": "one-list",
@@ -411,11 +419,11 @@
    "who": "open",
    "size": 6,
    "harm": 3,
-   "wrong": "One card was played for real, on a try-out table that knows no rules. Nobody has played a match that way.",
+   "wrong": "Cards are played for real on the Card Table, one at a time, but it knows no rules. Nobody has played a match that way.",
    "better": "You and somebody else play a full match in a chat, and the work is done as the cards are played.",
    "fix": "The table agent keeps the rules of standard play, deals, and writes down the match. What a card's agent found decides whether the thing it worked on is answered. The page shows the same match as it happens.",
    "test": "Two decks, one fresh Brainstem, one match to the end. At least three cards ran their own agent on real files, a second person followed it on the page, and the page gets the same end from the same moves.",
-   "place": "stacks/ghost-deck/engine.js; the table agent, not built yet",
+   "place": "stacks/ghost-deck/engine.js; stacks/card-table/",
    "ghost": [
     [
      "The rules are in engine.js and the table is Python. Will there be two copies of the rules?",
@@ -435,7 +443,7 @@
    "better": "A card from somebody you don't know does nothing until you say yes.",
    "fix": "Before a card's agent runs for the first time, the table says who made it and what it will be given, and waits for the person, not for the AI. It then runs where it can see only what it was given. RAR's own files are known by their fingerprint. The yes counts for that file only.",
    "test": "Give the table a card made by a stranger that tries to read a file it wasn't given, also while it is being loaded. It gets nothing, before the yes and after it.",
-   "place": "The table agent, not built yet; open pull request 1917 does this for the browser",
+   "place": "stacks/card-table/; open pull request 1917 does this for the browser",
    "ghost": [
     [
      "An agent finds out which file it wants only while it runs. How can the question name it?",
@@ -445,7 +453,11 @@
      "What if the stranger's card sends out what it was given? And if nobody is there to say yes?",
      "It is given no internet unless the question said so. Without a yes the card stays in the hand, and the match goes on."
     ]
-   ]
+   ],
+   "built": {
+    "what": "The Card Table asks on a page on your own computer, and the AI has no input for a yes. On a Mac a stranger's card runs shut in and got nothing it wasn't given. Elsewhere it is refused.",
+    "on": "2026-12-25"
+   }
   },
   {
    "id": "on-a-phone",
@@ -489,7 +501,7 @@
    "who": "open",
    "size": 3,
    "harm": 2,
-   "wrong": "A match leaves its moves. It doesn't leave which agent ran, on what, and what came out.",
+   "wrong": "A match leaves its moves. The Card Table writes down which agent ran, on what, and what came out, but the page of a match doesn't show it.",
    "better": "After a match you can see what was only played and what was really done.",
    "fix": "For every card that ran: its fingerprint, what it was given and what it said, in the match file, on your own computer. Only that can close a real thing to improve, with its test.",
    "test": "Play a match with one tool that ran and one that didn't. The page tells them apart. Somebody else runs the same card on the same input and gets the same answer.",
