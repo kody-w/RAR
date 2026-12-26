@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7nOOVctf1YXkcp8hZz2H7NG5ORq9ZV7ZLGXQQTJU2y4='; style-src 'sha256-D2bbX/hLYQEWhaZyjcujnA5AjF9hUakGleT1Mbpri+M='; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-O0D09y89o2wn5RFK/q/kDl1CCxTGMMkBpi1e3DMrcME='; style-src 'sha256-D2bbX/hLYQEWhaZyjcujnA5AjF9hUakGleT1Mbpri+M='; connect-src 'self' https://raw.githubusercontent.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>RAR card</title>
 <!-- The RAR card page (cards/CARDS.md). A card's QR code opens it:
@@ -2695,7 +2695,15 @@ if (typeof module !== "undefined") module.exports = RarCard;
       "<button class='quiet' id='keepit'>Keep it with my cards, to trade or share</button>" +
       "<p class='note'>Or <a href='press.html'>make your own cards</a>.</p>";
     $("keepit").onclick = function () { $("export").keep = true; $("export").click(); };
+    // The same card as a file on a GitHub release, where GitHub counts it (scripts/counted_files.py). Only when the list
+    // says it is there, and it holds these files. With a face, or if it isn't there, the card is packed right here.
+    var counted = null, print = R.hex(R.sha256(R.utf8(Object.keys(c.files).sort().map(function (p) { return p + " " + c.files[p] + "\n"; }).join("")))).slice(0, 12);
+    fetch("../api/v1/stats/downloads.json").then(function (r) { return r.json(); }).then(function (d) {
+      var file = ((d.cards || {})[c.name] || {}).file || "";
+      if (file.split("__")[1] === print + ".card.html") counted = "https://" + "github.com/kody-w/RAR/releases/download/" + file;
+    }).catch(function () {});
     $("export").onclick = function () {
+      if (counted && !this.keep && !face().name) { location.href = counted; return; }
       var b = this, toCards = b.keep; b.keep = false; b.disabled = true; b.textContent = "Packing the card…";
       var paths = Object.keys(c.files), files = {};
       Promise.all([getText(location.pathname),

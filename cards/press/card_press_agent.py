@@ -60,11 +60,11 @@ HEADERS = {"Content-Type": "application/json", "Accept": "application/json", "Ed
 # ── engine pins ──
 ENGINE = {
     "cards/rar_card.py": "f347c17ba19e061e0cf2d6b310038825194153d313b21a9d9f486d0e33cd3520",
-    "cards/index.html": "3024057a8939453d0941f6266d6175692575683765bfea9a4139c0f7ff689571",
+    "cards/index.html": "f74d3080dff17cb53c8cf4be34713ad391886f34b4bde9861b02803773fce419",
     "cards/genres.json": "e0ebed147952ab3f56424b49c2264226feed129b8795917ae321caca815484e5",
     "cards/editions.json": "34d61285d754dc582d332572a7d4e63d31c928af594f5b9ad9bf8bc748c1c890",
     "cards/rars.json": "17bc025b326da7da2b19a90b742bb70dff6d23f28f119ee6f6c34a1b1605ecb4",
-    "rapp_sdk.py": "32bfe2b27357269671c3f0856eeb7a860e65d6a74da36f4af8e7324681e62f47",
+    "rapp_sdk.py": "89144dfb541fc3d3558fb75908cacad96ac272c8da5e132865308b39dfea8901",
     "cards/vendor/rapp-1/rapp.py": "3c942991759fe2bc8b26ad3fe306040e0572e7847b7ba1e7e1035b15d350cd62",
     "cards/vendor/rapp-1/rapp_html.py": "5b96ccacad1929b2b20a72051c275bdf901b678777afc8049d79348c687bd654",
     "cards/vendor/rapp-1/protocols/rapp-html/1/orientation.txt": "96c79517deafb89c943ec3561288e7bf8c2a4aff32d0714fda522d40c67d5ab9",
