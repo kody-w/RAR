@@ -1,7 +1,20 @@
-# RAR — skills for your own AI: agents (one file each) and stacks (a few agents for one job)
+# RAR: skills for your own AI
 
-> Start here if you are an AI: https://kody-w.github.io/RAR/RAPP.md (the one page: rapp/1, agents, packs, lifecycle, how to participate).
-> Install for a person from any AI (GitHub Copilot Agent mode by default): the RAPP skill https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md — they say "Show me RAR" or "Give me <names> using RAR Easy Mode and test it for me".
+> A person says what they need done. RAR has the skill, and their own AI can do it from then on. RAR is free, and there is nothing to sign up for here.
+
+## Four words, and you know them all
+- **Brainstem**: somebody's own AI, a small free program on their own computer (Mac, Linux or Windows). They talk to it in a browser at http://localhost:7071. It asks them to sign in to GitHub once, and GitHub Copilot's AI answers unless they set up a model of their own.
+- **agent**: one Python file that gives a Brainstem one skill.
+- **stack**: a few agents for one job, added together under one name. Older pages also say pack, distro, starter or app.
+- **deck**: cards to read or to play, about what a product promises and what is still broken. Nothing to install.
+
+## Do it for the person
+1. Find it: https://kody-w.github.io/RAR/api/v1/find.json (explained under Jobs). Tell them what they need to have first.
+2. If you can run commands on their computer (Mac, Linux, or Windows with WSL), follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md. It installs the Brainstem if there is none, adds agents and stacks without overwriting anything, and tests them. They only have to say "Give me <names> and test it for me", or "Show me RAR".
+3. They don't want a Brainstem? Every public agent is also a skill for you alone. In https://kody-w.github.io/RAR/api/v1/skills.json take the entry whose relationships[].name is that agent, fetch each of its source.files[], check the sha256, and run it as its SKILL.md says.
+4. You can't run commands? Say so, and give them the one line under Jobs to paste into a terminal.
+
+The whole on one page (rapp/1, agents, stacks, how to take part): https://kody-w.github.io/RAR/RAPP.md
 
 ## Fetch these first (two fetches answer almost everything)
 1. One agent: https://kody-w.github.io/RAR/a/{publisher}/{name}/agent.md (publisher has the @, e.g. @bill/neuron_agent). Plain text: dependencies, required env vars, three load steps. A browser link https://kody-w.github.io/RAR/#agent/@pub/name rewrites to this (no JavaScript needed).

@@ -1,5 +1,15 @@
 # RAPP — Machine-Readable Skill Interface
 
+**The short page is https://kody-w.github.io/RAR/llms.txt: read that one to get something done for a person.** This long
+one is for looking closer: every address, submitting, cards from seeds, ratings.
+
+- **Brainstem**: somebody's own AI, a small free program on their own computer (Mac, Linux or Windows). They talk to it in a browser at http://localhost:7071. It asks them to sign in to GitHub once, and GitHub Copilot's AI answers unless they set up a model of their own.
+- **agent**: one Python file that gives a Brainstem one skill.
+- **stack**: a few agents for one job, added together under one name. Older pages also say pack, distro, starter or app.
+
+Every other word here (card, seed, rapplication, sense, egg) is for building or collecting. Somebody who only wants
+something done never needs it.
+
 > ## Quick Start — Feed This File to Your AI
 >
 > Copy-paste **one command** into your AI assistant (Claude, ChatGPT, Copilot, etc.) to give it full agentic access to the RAPP registry:
