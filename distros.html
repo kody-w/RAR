@@ -8,9 +8,6 @@
      what happens (Add, Play, Open or Read it). "Rip it open" is the pack reveal, one card at a time; its last card has the
      7-word chant and a QR code (drawn in the browser, never sent to a QR service; unverified stacks get none).
      A thin view over registry.json, and over a stack's pack.json once it is ripped. Layout after the UTM gallery (Kody, 2026-11-04). -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"
-        integrity="sha384-mZT2gIty7ZDdOGkxfP6joZcYdMW1Jvj9dRlfpTmaJAKKXTqzygtB22k7FLe+KZC1"
-        crossorigin="anonymous"></script>
 <style>
   * { box-sizing: border-box; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
@@ -160,6 +157,17 @@
   function esc(s) { var d = document.createElement("div"); d.textContent = String(s == null ? "" : s); return d.innerHTML; }
   // 64-bit seeds lose precision as JS numbers: quote them before parsing.
   function parseExact(t) { return JSON.parse(t.replace(/("_seed"\s*:\s*)(\d+)/g, '$1"$2"')); }
+  // What draws the QR code comes when somebody rips a stack open. Looking at RAR asks nobody else for anything.
+  var qrMaker;
+  function qrReady() {
+    return qrMaker = qrMaker || new Promise(function (done) {
+      var s = document.createElement("script");
+      s.src = "https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js";
+      s.integrity = "sha384-mZT2gIty7ZDdOGkxfP6joZcYdMW1Jvj9dRlfpTmaJAKKXTqzygtB22k7FLe+KZC1"; s.crossOrigin = "anonymous";
+      s.onload = s.onerror = done; setTimeout(done, 3000);
+      document.head.appendChild(s);
+    });
+  }
   function qrImg(link) {
     if (typeof qrcode !== "function") return null;
     var q = qrcode(0, "M"); q.addData(link); q.make();
@@ -261,7 +269,7 @@
     var state = { cards: null, pj: null, i: -1, ripped: false, skipped: false };
     veil.querySelector("#close").onclick = closeVeil;
     var loaded = fetch(p.path + "/pack.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.text().then(parseExact) : null; })
-      .catch(function () { return null; }).then(function (pj) { state.pj = pj; state.cards = cardsFor(p, pj); return state; });
+      .catch(function () { return null; }).then(function (pj) { state.pj = pj; state.cards = cardsFor(p, pj); return qrReady(); });
     function show(i) {
       var old = veil.querySelector(".card, .pack"); if (old) old.remove();
       var total = state.cards.length + 1;
@@ -366,7 +374,7 @@
   function ripCart(names) {
     if (!names.length) return;
     veil.innerHTML = "<div class='pack'><div class='tear'></div><div class='brand'>RAR</div><div class='seal'>Your cart, sealed</div>" +
-      "<div class='name'>" + names.length + " pack" + (names.length === 1 ? "" : "s") + "</div><div class='star'>\u2726</div>" +
+      "<div class='name'>" + many(names.length, "stack") + "</div><div class='star'>\u2726</div>" +
       "<div class='count'>" + esc(names.join(" \u00b7 ")) + "</div></div><div class='cap' id='cap'>Click to rip them all</div>" +
       "<div><button type='button' class='x' id='skip'>Skip to the end</button> <button type='button' class='x' id='close'>Close</button></div>";
     veil.classList.add("open");

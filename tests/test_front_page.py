@@ -642,3 +642,15 @@ def test_the_payloads_own_prose_carries_no_emoji(payload):
         or ord(ch) in (0xFE0F, 0x2B50, 0x2705, 0x274C)
     ]
     assert not offenders, f"emoji in authored prose: {offenders[:5]}"
+
+
+def test_looking_at_rar_asks_nobody_else():
+    """"No Account, No Counter" is locked. The store asked another company for the price of bitcoin whenever somebody opened
+    it, and the page of stacks fetched its QR maker from another company before anybody wanted one."""
+    root = Path(__file__).resolve().parent.parent
+    for page in ("index.html", "distros.html", "install.html", "404.html", "faq.html", "skills.html"):
+        text = (root / page).read_text(encoding="utf-8")
+        assert not re.findall(r"<(?:script|link|img|iframe)\b[^>]*(?:src|href)=[\"'](?:https?:)?//(?!kody-w\.github\.io)[^\"']+\.(?:js|css|png|svg|woff2?)", text), page
+    store = (root / "store.html").read_text(encoding="utf-8")
+    assert not re.search(r"^fetchBtcPrice\(\);", store, re.M)
+    assert "collection-grid')?.offsetParent) await fetchBtcPrice()" in store

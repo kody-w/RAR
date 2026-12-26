@@ -9063,8 +9063,7 @@ function formatBtcValue(pts) {
   return { btc: (pts / 1000).toFixed(3), usd: `${pts} pts`, raw: pts, rawBtc: pts / 1000 };
 }
 
-// Fetch on load
-fetchBtcPrice();
+// The price is asked for when somebody opens a pack or their collection. Looking at RAR asks nobody else for anything.
 
 // ── Play History & Card Wear ──
 // Cards wear based on the USER'S rating of the agent's work.
@@ -10649,7 +10648,7 @@ function switchCollView(mode, btn) {
 }
 
 async function renderCollection() {
-  await fetchBtcPrice();
+  if (document.getElementById('collection-grid')?.offsetParent) await fetchBtcPrice();   // only when somebody looks at it
   const cards = await getAllMinted();
   const countEl = document.getElementById('coll-count');
   const gridEl = document.getElementById('collection-grid');
