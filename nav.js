@@ -6,6 +6,7 @@
     ['Browse', 'index.html'],
     ['Distros', 'distros.html'],
     ['Skills', 'skills.html'],
+    ['Decks', 'cards/decks/index.html'],
     ['Install', 'install.html'],
     ['Front page', 'front.html'],
     ['Advanced', 'store.html'],
@@ -13,12 +14,12 @@
   ];
   const primary = nav.querySelector('.rar-primary');
   const root = nav.dataset.root || '';
-  const currentPage = root ? '' : location.pathname.split('/').pop() || 'index.html';
+  const page = href => new URL(href, location.href).pathname.replace(/\/$/, '/index.html');
   for (const [label, href] of destinations) {
     const link = document.createElement('a');
     link.textContent = label;
     link.setAttribute('href', root + href);
-    if (href === currentPage) link.setAttribute('aria-current', 'page');
+    if (page(root + href) === page(location.pathname)) link.setAttribute('aria-current', 'page');
     // Human first: the plain-text AI index lives under "More", not in the top bar.
     const target = href === 'llms.txt' ? nav.querySelector('.rar-more-content') : primary;
     (target || primary).appendChild(link);

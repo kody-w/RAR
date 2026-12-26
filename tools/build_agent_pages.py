@@ -145,7 +145,7 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
     root = "../../../"
     destinations = (
         ("Browse", "index.html"), ("Distros", "distros.html"),
-        ("Skills", "skills.html"), ("Install", "install.html"),
+        ("Skills", "skills.html"), ("Decks", "cards/decks/index.html"), ("Install", "install.html"),
         ("Front page", "front.html"), ("Advanced", "store.html"),
         ("For AIs", "llms.txt"),
     )

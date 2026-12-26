@@ -72,11 +72,11 @@ def on_paper(T, P):
 
 def on_the_site():
     page = lambda p: (R / p).read_text(encoding="utf-8", errors="replace"); mine = {d.name for d in DECKS.iterdir() if d.is_dir()}; base = set(json.loads(page("cards/decks/index.json"))["decks"]); every = mine | base
-    pages = [p for p in [*R.glob("*.html"), *R.glob("*.json"), *(R / "cards").glob("*.html"), *(R / "cards/decks").glob("*.*"), *H.glob("*.html"), *(R / "api/v1").glob("*.json")]]; best = max(((sum(f'"{d}"' in t or f"'{d}'" in t or f"decks/{d}/" in t for d in every), p) for p in pages for t in [p.read_text(encoding="utf-8", errors="replace")]), key=lambda x: x[0])
+    pages = [p for p in [*R.glob("*.html"), *R.glob("*.json"), *(R / "cards").glob("*.html"), *(R / "cards/decks").glob("*.*"), *H.glob("*.html"), DECKS / "index.json", *(R / "api/v1").glob("*.json")]]; best = max(((sum(f'"{d}"' in t or f"'{d}'" in t or f"decks/{d}/" in t for d in every), p) for p in pages for t in [p.read_text(encoding="utf-8", errors="replace")]), key=lambda x: x[0])
     say("one-list", best[0] == len(every), f"RAR has {len(every)} decks. The longest list of them, {best[1].relative_to(R)}, has {best[0]}.")
-    goes = re.compile(r"ghost-deck/(play|product|match)\.html|cards/(set|deck)\.html|decks?\.html"); front = ["nav.js", "index.html", "distros.html", "skills.html", "install.html", "front.html", "store.html"]; doors = [p for p in front if goes.search(page(p))]
+    goes = re.compile(r"ghost-deck/(play|product|match)\.html|cards/(set|deck)\.html|cards/decks/"); front = ["nav.js", "index.html", "distros.html", "skills.html", "install.html", "front.html", "store.html"]; doors = [p for p in front if goes.search(page(p))]
     say("front-door", bool(doors), f"of the menu and its {len(front) - 1} pages, {len(doors) or 'none'} lead" + ("s" if len(doors) == 1 else "") + " to a deck.")
-    menu = set(re.findall(r"\['([a-z0-9-]+)'", (H / "product.html").read_text(encoding="utf-8").split("const ALL=")[1].split(";")[0])); product = {d for d in mine if (DECKS / d / "deck.json").is_file() for k in [json.loads((DECKS / d / "deck.json").read_text(encoding="utf-8"))] if k.get("product") or k.get("hand_name") == "What is locked"}
+    menu = {x["id"] for x in json.loads((DECKS / "index.json").read_text(encoding="utf-8"))["decks"] if x.get("read")}; product = {d for d in mine if (DECKS / d / "deck.json").is_file() for k in [json.loads((DECKS / d / "deck.json").read_text(encoding="utf-8"))] if k.get("product") or k.get("hand_name") == "What is locked"}
     say("lists-agree", product <= menu, f"{len(product)} decks say what a product is, and the page of product decks lists {len(product & menu)} of them" + (f". Not there: {', '.join(sorted(product - menu))}." if product - menu else "."))
     words = {w for p in ("cards/CARDS.md", "cards/deck.html", "store.html", "stacks/ghost-deck/SKILL.md", "cards/press/card_maker_agent.py") for w in re.findall(r"rar-deck/1|ghost-deck/1|rad\.deck/1\.0|rar_decks|def keep\(deck", page(p))}
     say("one-meaning", len(words) <= 1, f"{len(words)} different things are called a deck, each with a file of its own kind: {', '.join(sorted(words)).replace('def keep(deck', 'a kept deck.json')}.")
@@ -109,7 +109,7 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         T = Path(t).resolve(); P = {**pressed(T, "openrappter"), **pressed(T, "lemonade-stand")}; ai = ThreadingHTTPServer(("127.0.0.1", 0), prove.AI); threading.Thread(target=ai.serve_forever, daemon=True).start()
         on_paper(T, P); on_the_site(); could = in_a_brainstem(T, P, ai.server_port); ai.shutdown()
-    k = json.loads((DECKS / "cards-and-decks/deck.json").read_text(encoding="utf-8")) if (DECKS / "cards-and-decks/deck.json").is_file() else {"improve": []}; state = {c["id"]: "keeps" if c.get("done") else c["who"] for c in k["improve"]}
+    k = json.loads((DECKS / "cards-and-decks/deck.json").read_text(encoding="utf-8")) if (DECKS / "cards-and-decks/deck.json").is_file() else {"improve": []}; state = {c["id"]: "keeps" if c.get("done") else "built" if c.get("built") else c["who"] for c in k["improve"]}
     odd = [i for i, h in said if i in state and state[i] in ("keeps", "breaks") and (state[i] == "keeps") != h]; none = [i for i, _ in said if state and i not in state]
     print(f"\n{sum(h for _, h in said)} promises held, {sum(not h for _, h in said)} are broken today." + (f" The deck is out of date on: {', '.join(odd)}." if odd else " The deck says the same.") + (f" No card for: {', '.join(none)}." if none else "")); return 1 if odd or none or not could else 0
 

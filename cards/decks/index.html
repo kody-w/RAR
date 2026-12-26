@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAR Decks</title>
+<meta name="description" content="Every deck of cards in RAR. Read one, watch a match, or play it in your browser.">
+<style>
+:root { --bg: #0d1117; --surface: #161b22; --border: #30363d; --text: #e6edf3; --dim: #9aa4af; --accent: #58a6ff; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--text); background: var(--bg); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+main { max-width: 920px; margin: 0 auto; padding: 48px 20px 80px; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
+.lead { max-width: 60ch; margin: 12px 0 0; color: var(--dim); font-size: 1.05rem; }
+section { margin-top: 48px; }
+h2 { margin: 0; font-size: 1.35rem; }
+h2 + p { margin: 4px 0 12px; color: var(--dim); }
+ul { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--border); }
+li { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 4px 14px; align-items: center; padding: 16px 0; border-top: 1px solid var(--border); }
+.mark { font-size: 1.9rem; line-height: 1; text-align: center; }
+h3 { margin: 0; font-size: 1.05rem; }
+.line { margin: 2px 0 0; color: var(--dim); font-size: .95rem; }
+.do { display: flex; gap: 8px; }
+.do a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font-weight: 600; text-decoration: none; }
+.do a:hover { border-color: var(--accent); }
+.do a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.make { margin-top: 48px; color: var(--dim); }
+.make a, #state a { color: var(--accent); }
+@media (max-width: 640px) {
+  main { padding-top: 32px; }
+  li { grid-template-columns: 36px minmax(0, 1fr); align-items: start; }
+  .do { grid-column: 2; margin-top: 8px; flex-wrap: wrap; }
+}
+</style>
+<link rel="stylesheet" href="../../nav.css">
+<script src="../../nav.js" defer></script>
+</head>
+<body>
+<nav id="rar-nav" data-root="../../" aria-label="Primary">
+<a class="rar-brand" href="../../index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
+<span class="rar-primary"><noscript><span class="rar-nav-fallback">
+  <a href="../../index.html">Browse</a><a href="../../distros.html">Distros</a><a href="../../skills.html">Skills</a><a href="../../cards/decks/index.html">Decks</a><a href="../../install.html">Install</a><a href="../../front.html">Front page</a><a href="../../store.html">Advanced</a><a href="../../llms.txt">For AIs</a>
+</span></noscript></span>
+<details class="rar-more"><summary>More</summary><div class="rar-more-content">
+  <a href="../../discover.html">For Work</a>
+  <a href="../../metrics.html">Metrics</a>
+</div></details>
+</nav>
+<main>
+<h1>Decks</h1>
+<p class="lead">A deck is a set of cards about one thing: what it promises, what is still broken, and what already went wrong once. You can read it, watch it played, or play it yourself.</p>
+<p id="state" role="status"><noscript>This list needs JavaScript. The same list is a file, linked below.</noscript></p>
+<div id="decks"></div>
+<p class="make">Want one for something of your own? <a href="../../stacks/deck-builder/builder.html">Build your first deck</a>. For an AI, the same list is <a href="../../stacks/ghost-deck/decks/index.json">one file</a>.</p>
+</main>
+<script>
+(() => {
+  const KIT = '../../stacks/ghost-deck/';
+  const GROUPS = [
+    ['is', 'What something is', 'Its promises, as locked cards, and what isn’t true yet.'],
+    ['work', 'Work, bug hunts and practice', 'Things to make better, one card at a time.'],
+    ['against', 'Against somebody else', 'What another project does well, played as the other side. Its makers have no part in it.'],
+    ['collect', 'To collect', 'Cards made to be looked at.'],
+  ];
+  const make = (tag, props, ...inside) => { const e = Object.assign(document.createElement(tag), props); e.append(...inside); return e; };
+  const row = d => {
+    const id = encodeURIComponent(d.id), links = [];
+    if (d.read) links.push(['Read', `${KIT}product.html?deck=${id}`]);
+    if (d.watch) links.push(['Watch', `${KIT}match.html?deck=${id}`]);
+    if (d.play) links.push(['Play', `${KIT}play.html?deck=${id}`]);
+    if (/^cards\/decks\/[a-z0-9-]+\/$/.test(d.at || '')) links.push(['Open', '../../' + d.at]);
+    const mark = make('span', { className: 'mark', textContent: d.mark }); mark.setAttribute('aria-hidden', 'true');
+    return make('li', { id: d.id }, mark,
+      make('div', {}, make('h3', { textContent: d.title }), make('p', { className: 'line', textContent: d.line })),
+      make('div', { className: 'do' }, ...links.map(([textContent, href]) => { const a = make('a', { textContent, href }); a.setAttribute('aria-label', `${textContent}: ${d.title}`); return a; })));
+  };
+  fetch(KIT + 'decks/index.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(({ decks }) => {
+    for (const [kind, name, line] of GROUPS) {
+      const own = decks.filter(d => d.kind === kind);
+      if (own.length) document.getElementById('decks').append(make('section', {}, make('h2', { textContent: name }), make('p', { textContent: line }), make('ul', {}, ...own.map(row))));
+    }
+    const at = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (at) at.scrollIntoView();
+  }).catch(() => { document.getElementById('state').textContent = 'The list of decks couldn’t be loaded. Reload the page to try again.'; });
+})();
+</script>
+</body>
+</html>

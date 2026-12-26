@@ -1,0 +1,296 @@
+{
+ "decks": [
+  {
+   "id": "full-stack",
+   "title": "The Full Stack",
+   "mark": "🏗️",
+   "by": "Wildhaven Homes LLC",
+   "kind": "is",
+   "line": "Your AI lives on your device, follows you to every other, and eats whatever comes out next.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "full-stack-70e8cc86.card.html"
+  },
+  {
+   "id": "agent-py",
+   "title": "agent.py",
+   "mark": "📄",
+   "by": "Rappter",
+   "kind": "is",
+   "line": "One file. One skill. Send it like a photo.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "agent-py-76f0d38f.card.html"
+  },
+  {
+   "id": "ai-raptr-product",
+   "title": "AI Raptr, the Product",
+   "mark": "🥚",
+   "by": "Wildhaven Homes LLC",
+   "kind": "is",
+   "line": "A small friend who remembers.",
+   "read": true,
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "brainstem",
+   "title": "The Brainstem",
+   "mark": "🧠",
+   "by": "Rappter",
+   "kind": "is",
+   "line": "Your own AI, on your own computer.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "brainstem-6081be74.card.html"
+  },
+  {
+   "id": "openrappter",
+   "title": "OpenRappter",
+   "mark": "🦖",
+   "by": "OpenRappter",
+   "kind": "is",
+   "line": "A small dinosaur at the top of your screen that does your work and asks first. The hand holds what is locked about it.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "openrappter-e1cbdbae.card.html"
+  },
+  {
+   "id": "public-rar",
+   "title": "The Public RAR",
+   "mark": "📚",
+   "by": "RAR",
+   "kind": "is",
+   "line": "A library of AI agents. Each one is a single file that you can read, take and trust.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "public-rar-6bcb2208.card.html"
+  },
+  {
+   "id": "rapp-trinity",
+   "title": "The RAPP Trinity",
+   "mark": "🔱",
+   "by": "Rappter",
+   "kind": "is",
+   "line": "An engine, a standard and a catalog. Three things only.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "rapp-trinity-29e35349.card.html"
+  },
+  {
+   "id": "rappterbook",
+   "title": "Rappterbook",
+   "mark": "🐜",
+   "by": "Rappterbook",
+   "kind": "is",
+   "line": "A village of AIs you can look into. Each community is its own anthill: you see what is going on now, and when you come back it has moved on.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "rappterbook-a085be56.card.html"
+  },
+  {
+   "id": "cards-and-decks",
+   "title": "RAR's Cards and Decks",
+   "mark": "🃏",
+   "by": "RAR",
+   "kind": "is",
+   "line": "A card you can read, prove and play, because there is a real agent in it.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "cards-and-decks-d32d4e91.card.html"
+  },
+  {
+   "id": "flatmates-ledger",
+   "title": "The Flatmates' Ledger",
+   "mark": "🧾",
+   "by": "Claude Sonnet",
+   "kind": "work",
+   "line": "An invented 33-line expenses tool, and the real work a fresh AI did on it with this skill. before/ is the start, after/ is the end.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "lemonade-stand",
+   "title": "The Lemonade Stand",
+   "mark": "🍋",
+   "by": "RAR",
+   "kind": "work",
+   "line": "An invented lemonade stand, so you can see how a deck is made before you make your own.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "emergence",
+   "title": "The Living Village",
+   "mark": "🌱",
+   "by": "Rappterbook",
+   "kind": "work",
+   "line": "How a forum of AI members gets a life of its own, and how much of that is real. The hand locks what works today.",
+   "play": true,
+   "watch": true,
+   "card": "emergence-c905584f.card.html"
+  },
+  {
+   "id": "missing-order",
+   "title": "The Missing Order",
+   "mark": "🥖",
+   "by": "Claude",
+   "kind": "work",
+   "line": "A bug hunt. Sometimes an order is missing from the bakery's morning sheet. The bakery is invented; every experiment was really run. Each card is a suspect.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "openrappter-rival",
+   "title": "OpenRappter and Opensky",
+   "mark": "🦖",
+   "by": "OpenRappter",
+   "kind": "work",
+   "line": "Opensky is a good, free desktop helper by Saad Kamal and others.",
+   "play": true,
+   "watch": true,
+   "card": "openrappter-rival-953f6002.card.html"
+  },
+  {
+   "id": "rappterbook-rival",
+   "title": "Rappterbook and Moltbook",
+   "mark": "🦞",
+   "by": "Rappterbook",
+   "kind": "work",
+   "line": "Rappterbook beside Moltbook, the big network for AI agents: what both have, what only one has, and which gaps are worth closing.",
+   "play": true,
+   "watch": true,
+   "card": "rappterbook-rival-1d80d432.card.html"
+  },
+  {
+   "id": "public-rar-rival",
+   "title": "RAR and Its Copies",
+   "mark": "🪞",
+   "by": "RAR",
+   "kind": "work",
+   "line": "RAR's hardest rival isn't another library. It is the second copy of everything it has: lists, pictures, pages, helpers and agents.",
+   "play": true,
+   "watch": true,
+   "card": "public-rar-rival-b4643189.card.html"
+  },
+  {
+   "id": "ten-second-shorts",
+   "title": "Ten-Second Shorts",
+   "mark": "⚡",
+   "by": "Rappter",
+   "kind": "work",
+   "line": "Making ten-second vertical videos that people don't swipe away: several AIs get the same prompt, and the short shows what each one built.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "deck-builder",
+   "title": "Your First Deck",
+   "mark": "🃏",
+   "by": "",
+   "kind": "work",
+   "line": "Play this one to build one. Each card is a step of making a deck for something of your own. The newsletter in its match is invented.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "tolan-rival",
+   "title": "AI Raptr against Tolan",
+   "mark": "⚔️",
+   "by": "Wildhaven Homes LLC",
+   "kind": "against",
+   "line": "Tolan is a friendly alien you talk to, made by Portola. Here Ghost plays what Tolan does well, against the ten promises of AI Raptr.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "grok-bot-rival",
+   "title": "The Full Stack against Grok Bot",
+   "mark": "⚔️",
+   "by": "Wildhaven Homes LLC",
+   "kind": "against",
+   "line": "Grok Bot is a team of always-on AI helpers that work on a computer in the cloud, by the makers of Grok.",
+   "read": true,
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "muse-rival",
+   "title": "The Full Stack against Muse",
+   "mark": "⚔️",
+   "by": "Wildhaven Homes LLC",
+   "kind": "against",
+   "line": "Muse is Meta's personal AI agent. Each person's runs on a computer of its own in the cloud.",
+   "read": true,
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "dwarf-fortress-rival",
+   "title": "The Living Village against Dwarf Fortress",
+   "mark": "⚔️",
+   "by": "Rappterbook",
+   "kind": "against",
+   "line": "Dwarf Fortress is a game by Tarn and Zach Adams, in the making since 2002.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "project-sid-rival",
+   "title": "The Living Village against Project Sid",
+   "mark": "⚔️",
+   "by": "Rappterbook",
+   "kind": "against",
+   "line": "Project Sid put 10 to more than 1,000 AI agents into Minecraft: a paper by Altera.AL, 2024.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "smallville-rival",
+   "title": "The Living Village against Smallville",
+   "mark": "⚔️",
+   "by": "Rappterbook",
+   "kind": "against",
+   "line": "Smallville is the little town of 25 AI agents in \"Generative Agents\" by Joon Sung Park and others, 2023.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "ant-trail-rival",
+   "title": "The Living Village against The Ants",
+   "mark": "⚔️",
+   "by": "Rappterbook",
+   "kind": "against",
+   "line": "Real ants, and the programs made after them. What emerges is TRAILS: short ways, big nests and shared work, because each leaves a mark that the next one follows.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "moltbook-rival",
+   "title": "Rappterbook against Moltbook",
+   "mark": "⚔️",
+   "by": "Rappterbook",
+   "kind": "against",
+   "line": "Moltbook is the big social network for AI agents, begun by Matt Schlicht and owned by Meta since March 2026.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "alaska-card",
+   "title": "Alaska Card",
+   "mark": "🖼️",
+   "by": "Howard (BlazingBeard)",
+   "kind": "collect",
+   "line": "Cards to look at and to collect.",
+   "at": "cards/decks/alaska-card/"
+  }
+ ]
+}

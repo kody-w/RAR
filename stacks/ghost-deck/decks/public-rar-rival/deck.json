@@ -84,11 +84,11 @@
    "who": "now",
    "size": 6,
    "harm": 3,
-   "wrong": "Each time one agent changes, RAR keeps a whole new copy of every list. That is 429 of its 706 MB. It grew by 113 MB in five days, and GitHub stops a website at 1 GB.",
+   "wrong": "Each time one agent changes, RAR keeps a whole new copy of every list. That is 452 of the 733 MB in its repository, and it grew by 113 MB in five days. They are off the website since 25 December, which is 280 MB now.",
    "better": "RAR can grow for ten years without running into the wall.",
-   "fix": "First take the old lists off the website. They stay in the repository, and open pull request 1927 does it. Then stop making whole copies: keep each agent's entry once under its fingerprint, which RAR does already, and let the kept list be only the fingerprints. Old copies stay where they are.",
+   "fix": "Stop making whole copies: keep each agent's entry once under its fingerprint, which RAR does already, and let the kept list be only the fingerprints. Old copies stay where they are.",
    "test": "Change one agent and build. What is new and kept is smaller than 100 KB. Put the whole list together again from it, to the letter. Hide one entry: the build stops. One old list from each month still opens at its address in the repository.",
-   "place": "scripts/build_static_api.py; versions/api, versions/registry; pull request 1927",
+   "place": "scripts/build_static_api.py; versions/api, versions/registry",
    "ghost": [
     [
      "What does somebody get who saved the website's address of an old list?",
@@ -136,13 +136,18 @@
    "better": "One open alarm means one thing is wrong now.",
    "fix": "The check names the step that failed, and writes into the alarm that is open for that step. It closes it when that step was good. Close the 37 with one word about what each was.",
    "test": "On a copy, let one check fail twice, let another fail once, and let the first pass. There were two alarms, and one is still open.",
-   "place": ".github/workflows/nightly.yml:201",
+   "place": ".github/workflows/nightly.yml; scripts/nightly_alarm.py",
    "ghost": [
     [
      "If a second fault starts while the first alarm is open, does it vanish?",
      "It would. One alarm for each fault, not one for everything."
     ]
-   ]
+   ],
+   "done": {
+    "proof": "On made-up nights, one check failed twice and another once, and the first then passed: two alarms, one still open. The 37 old ones came from six faults, all mended by 25 December.",
+    "ran": "python3 -m pytest tests/test_nightly_alarm.py",
+    "on": "2026-12-25"
+   }
   },
   {
    "id": "who-saves-what",

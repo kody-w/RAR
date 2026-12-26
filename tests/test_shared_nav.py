@@ -16,6 +16,7 @@ DESTINATIONS = [
     ("Browse", "index.html"),
     ("Distros", "distros.html"),
     ("Skills", "skills.html"),
+    ("Decks", "cards/decks/index.html"),
     ("Install", "install.html"),
     ("Front page", "front.html"),
     ("Advanced", "store.html"),
@@ -93,6 +94,16 @@ def test_shared_navigation_and_plain_fallback(page):
     assert parser.brands == parser.dropdowns == 1
     assert parser.links == DESTINATIONS
     assert parser.legacy_targets <= parser.primary_targets
+
+
+def test_the_page_of_decks_uses_the_same_navigation_from_its_folder():
+    parser = NavigationParser("../../")
+    page = (ROOT / "cards" / "decks" / "index.html").read_text(encoding="utf-8")
+    parser.feed(page)
+    assert parser.placeholders == parser.stylesheets == parser.scripts == 1
+    assert parser.brands == parser.dropdowns == 1
+    assert parser.links == [(label, "../../" + target) for label, target in DESTINATIONS]
+    assert 'data-root="../../"' in page
 
 
 def test_shared_script_destinations_match_fallback():
