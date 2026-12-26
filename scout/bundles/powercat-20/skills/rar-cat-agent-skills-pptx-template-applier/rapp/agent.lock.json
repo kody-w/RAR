@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pptx_template_applier",
   "agent_file": "pptx_template_applier_agent.py",
-  "agent_sha256": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee",
+  "agent_sha256": "7c3697f19cb1a3197874df266cfacb437ded5fcb66d9806abb69c9ff19f98ff2",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PptxTemplateApplier",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "6798282c11512fe1",
+      "content_digest": "1231f45593aead3a",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "pptx-template-applier",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#pptx-template-applier",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/pptx-template-applier/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "rebrand",
       "visual_qa"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "PptxTemplateApplier",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

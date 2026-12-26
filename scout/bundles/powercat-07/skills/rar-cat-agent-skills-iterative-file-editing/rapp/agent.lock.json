@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/iterative_file_editing",
   "agent_file": "iterative_file_editing_agent.py",
-  "agent_sha256": "2250fc38fc33af9fc658a7a03db2db27ddcde3a4f9263e061f0a01561369a12e",
+  "agent_sha256": "f0b771bcadeb96d662a962faa1864b9b076f0d326ee5b7fe1bcab97bc730c29b",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "IterativeFileEditing",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "fe1e0e3d17cbdfee",
+      "content_digest": "e1644f6beeca3d75",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "iterative-file-editing",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#iterative-file-editing",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/iterative-file-editing/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "collaboration",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "IterativeFileEditing",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

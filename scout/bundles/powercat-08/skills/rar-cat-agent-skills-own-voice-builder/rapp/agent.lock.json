@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/own_voice_builder",
   "agent_file": "own_voice_builder_agent.py",
-  "agent_sha256": "119badda228da2db2f7f2f54e60355d7fa9a424acd2f954acb659a9e41b4b498",
+  "agent_sha256": "c2e8654e6ce1d06494448be2ef3a1e6552ca3951577c7b4b28220f5a51796065",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "OwnVoiceBuilder",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "45c780ef5e1ffdad",
+      "content_digest": "3dad8097765c0492",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "own-voice-builder",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#own-voice-builder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/own-voice-builder/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "productivity",
       "microsoft_365"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "OwnVoiceBuilder",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

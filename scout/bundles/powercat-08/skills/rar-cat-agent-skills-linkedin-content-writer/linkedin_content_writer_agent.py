@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#linkedin-content-writer
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-writer/
   Upstream author: Becky Still, Digital Boop Ltd
   Upstream version: 1.0.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/linkedin_content_writer',
-    "version": '3.0.3',
+    "version": '3.0.4',
     "display_name": 'LinkedIn Content Writer',
     "description": 'Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence.',
     "author": 'Becky Still, Digital Boop Ltd',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'linkedin-content-writer',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#linkedin-content-writer',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-writer/',
         "upstream_version": '1.0.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'b67b1c225f5d7237',
+        "content_digest": 'f9a2e3968bc4e0cb',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

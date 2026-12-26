@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/store_task_promotion_execution",
   "agent_file": "store_task_promotion_execution_agent.py",
-  "agent_sha256": "73cb9ffc8f3bfb09d23ee6d00e82f85be36781d028d3b5ecaaf4ea1027a41335",
+  "agent_sha256": "03bce191acb234aa39d215bf002f59aefeb80d62f3bff630a3fdd1c85e1727bb",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StoreTaskPromotionExecution",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "64379dca3e8a5833",
+      "content_digest": "387ca663ab42ef83",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "store-task-promotion-execution",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#store-task-promotion-execution",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/store-task-promotion-execution/",
       "upstream_version": "1.0.5"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "execution",
       "readiness"
     ],
-    "version": "3.0.5"
+    "version": "3.0.6"
   },
   "runtime_name": "StoreTaskPromotionExecution",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.5"
+  "version": "3.0.6"
 }

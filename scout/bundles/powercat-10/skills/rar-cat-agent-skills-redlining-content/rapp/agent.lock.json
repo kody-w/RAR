@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/redlining_content",
   "agent_file": "redlining_content_agent.py",
-  "agent_sha256": "23f87285631370ceeebed84404c33b157dde7837d12fcffb70a243232f687688",
+  "agent_sha256": "05a9a2ab6afdabadc3fe3c8893251d47c0eabeaf0e3095e4318ec49416612b9e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RedliningContent",
   "host_dependencies": [],
@@ -23,21 +23,21 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "1c2ec4d219101bd1",
+      "content_digest": "1a39b6b734e2ff39",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "redlining-content",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#redlining-content",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/redlining-content/",
       "upstream_version": "1.0.0"
     },
     "tags": [
       "documents",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "RedliningContent",
   "schema": "rapp-agent-lock/1.0",
@@ -67,5 +67,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#denials-appeals-response
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/denials-appeals-response/
   Upstream author: Microsoft
   Upstream version: 1.0.3
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/denials_appeals_response',
-    "version": '3.0.3',
+    "version": '3.0.4',
     "display_name": 'Denials & Appeals Response',
     "description": 'A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'denials-appeals-response',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#denials-appeals-response',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/denials-appeals-response/',
         "upstream_version": '1.0.3',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'a04c70d11397845e',
+        "content_digest": 'e4c2e5d0bdc1fe7f',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

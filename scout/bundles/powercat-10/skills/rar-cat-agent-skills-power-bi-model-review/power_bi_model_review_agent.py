@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#power-bi-model-review
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/power-bi-model-review/
   Upstream author: Tim Karlsson
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/power_bi_model_review',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Power BI Model Review',
     "description": 'Review a Power BI or Analysis Services semantic model (TMDL, BIM/JSON, or a pasted table/measure list) for relationship, DAX, date-handling, and naming issues, with corrected DAX for anything flagged.',
     "author": 'Tim Karlsson',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'power-bi-model-review',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#power-bi-model-review',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/power-bi-model-review/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'd7479319485ce4bf',
+        "content_digest": '17f5fccc7ec3c1c7',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

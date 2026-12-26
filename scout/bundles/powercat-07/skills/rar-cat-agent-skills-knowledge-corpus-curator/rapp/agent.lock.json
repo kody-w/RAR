@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/knowledge_corpus_curator",
   "agent_file": "knowledge_corpus_curator_agent.py",
-  "agent_sha256": "10ffef6ab60d115b4c4de25df5f583e6259ff262bdee6283a7524c223c70ebf1",
+  "agent_sha256": "9cd40dd4196e7747c1e08f1bc3fcae8a65f0e62d27d02e2012de238e30599e22",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "KnowledgeCorpusCurator",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "44b7b1e672580b5c",
+      "content_digest": "241431e9fa7cf7ab",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "knowledge-corpus-curator",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#knowledge-corpus-curator",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/knowledge-corpus-curator/",
       "upstream_version": "0.8.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "uploads",
       "excel"
     ],
-    "version": "2.8.2"
+    "version": "2.8.3"
   },
   "runtime_name": "KnowledgeCorpusCurator",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "2.8.2"
+  "version": "2.8.3"
 }

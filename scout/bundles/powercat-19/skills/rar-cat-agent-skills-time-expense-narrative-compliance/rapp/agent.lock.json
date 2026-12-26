@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/time_expense_narrative_compliance",
   "agent_file": "time_expense_narrative_compliance_agent.py",
-  "agent_sha256": "2fcfdd99d6c67c1207ab2bb5cc2679a20d6c617de57d1df463ebd2f18a1f920e",
+  "agent_sha256": "23c97310ed9988dd0d0c08c0ae660531fc7b8a6282546755adbf7793ca875178",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "TimeExpenseNarrativeCompliance",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "25b9699d3f17b1cf",
+      "content_digest": "aa3f111f018ff181",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "time-expense-narrative-compliance",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#time-expense-narrative-compliance",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/time-expense-narrative-compliance/",
       "upstream_version": "1.0.13"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "billing_guidelines",
       "wip"
     ],
-    "version": "3.0.13"
+    "version": "3.0.14"
   },
   "runtime_name": "TimeExpenseNarrativeCompliance",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.13"
+  "version": "3.0.14"
 }

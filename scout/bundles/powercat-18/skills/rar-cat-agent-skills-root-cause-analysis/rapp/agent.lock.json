@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/root_cause_analysis",
   "agent_file": "root_cause_analysis_agent.py",
-  "agent_sha256": "83fd58afdc1fd986488ab7a8ceac4cd9d9d09d1d0d98f75207490e6e644142a2",
+  "agent_sha256": "3dcddc303b368398a31313b59fed372ca3e5e681e7f738d75ba360f6b49ddb6e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RootCauseAnalysis",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "a6c2ac1e1a44a08d",
+      "content_digest": "4faafad8626b2b63",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "root-cause-analysis",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#root-cause-analysis",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/root-cause-analysis/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "investigation",
       "debugging"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "RootCauseAnalysis",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

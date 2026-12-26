@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_test_planner",
   "agent_file": "copilot_studio_test_planner_agent.py",
-  "agent_sha256": "1ff5ecc58626978dfa6177c233f43cb7f545aec0fd3025735830c380f44b8564",
+  "agent_sha256": "1b2316c4b9d554b1ad289bbf6b06edaa611e81c340f0a41eec62284b6661886d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioTestPlanner",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "ddaf3694d8c2a432",
+      "content_digest": "5d3af18523f6eb9b",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "copilot-studio-test-planner",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-test-planner",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-test-planner/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "regression",
       "agent"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "CopilotStudioTestPlanner",
   "schema": "rapp-agent-lock/1.0",
@@ -64,5 +64,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

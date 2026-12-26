@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/work_order_assist",
   "agent_file": "work_order_assist_agent.py",
-  "agent_sha256": "2958936c1579ed3672e0dbd00ef3791d17f6ba027ff6453069f3b9c888b11843",
+  "agent_sha256": "1b547105680577d5e67c7219b9c0024fdc63737fce58f32baae64805950c7e38",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WorkOrderAssist",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "2392558b55dbbe03",
+      "content_digest": "4e631183008e87e1",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "work-order-assist",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#work-order-assist",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/work-order-assist/",
       "upstream_version": "4.0.1"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "parts",
       "storeroom"
     ],
-    "version": "6.0.1"
+    "version": "6.0.2"
   },
   "runtime_name": "WorkOrderAssist",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "6.0.1"
+  "version": "6.0.2"
 }

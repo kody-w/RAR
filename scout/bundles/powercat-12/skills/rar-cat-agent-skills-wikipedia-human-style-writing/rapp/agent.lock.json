@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/wikipedia_human_style_writing",
   "agent_file": "wikipedia_human_style_writing_agent.py",
-  "agent_sha256": "ec40d454b5af83d585e82045cc3a98514cf04def8ec70f25a3e94f819abe8bf2",
+  "agent_sha256": "0c3a304fcdf181ec2ff4698e05899929cb6bbf8b8dbef8c63b93b56e0d21579c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WikipediaHumanStyleWriting",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "4a55ea6837b037ca",
+      "content_digest": "db37a65a78421741",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "wikipedia-human-style-writing",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#wikipedia-human-style-writing",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/wikipedia-human-style-writing/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -43,7 +43,7 @@
       "ai_detection",
       "wikipedia"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "WikipediaHumanStyleWriting",
   "schema": "rapp-agent-lock/1.0",
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

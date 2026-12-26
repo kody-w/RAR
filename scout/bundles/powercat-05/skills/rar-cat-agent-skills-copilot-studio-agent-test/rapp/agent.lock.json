@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_agent_test",
   "agent_file": "copilot_studio_agent_test_agent.py",
-  "agent_sha256": "1075b0924639851f5066ff8f70c560ddf98829c6bbff4bf5fbfbc8bdb0cffd91",
+  "agent_sha256": "d3e2d380f079adcfc58e4a41249e3e6b1c3cec7bc582cdb41d0b064182abd0c8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioAgentTest",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "ac86f61bb9663d51",
+      "content_digest": "d428d1d6c9e2b7e0",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "copilot-studio-agent-test",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-test",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-test/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "agents",
       "power_platform"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "CopilotStudioAgentTest",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

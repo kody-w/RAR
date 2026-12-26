@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/call_for_speakers_digest",
   "agent_file": "call_for_speakers_digest_agent.py",
-  "agent_sha256": "5ea0d443f429476b193cd018fdf370d484de2bd510263c087c133d8dc0146951",
+  "agent_sha256": "36f6e945e6a627293d5ebd2b6b0e277a54d20deb9738f568a0d6530a10eebe22",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CallForSpeakersDigest",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "d964e313b2ca6981",
+      "content_digest": "8ff7f6a46cb8bc03",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "call-for-speakers-digest",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#call-for-speakers-digest",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/call-for-speakers-digest/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "conference",
       "automation"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "CallForSpeakersDigest",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

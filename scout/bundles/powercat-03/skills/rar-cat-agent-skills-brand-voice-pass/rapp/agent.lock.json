@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/brand_voice_pass",
   "agent_file": "brand_voice_pass_agent.py",
-  "agent_sha256": "8fe0e9ae3edc03da2cc0329fd08af34c4871530aa826d606972e1d38bf2c5127",
+  "agent_sha256": "7a31be6b854d11472fe323aa901edc5bd3036228f821285dda24375d4e4ec7a7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BrandVoicePass",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "ab6312662367dcfc",
+      "content_digest": "ca9b05b574cdc07f",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "brand-voice-pass",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#brand-voice-pass",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/brand-voice-pass/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "authoring",
       "productivity"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "BrandVoicePass",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

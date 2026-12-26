@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#gantt-chart-generator
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/gantt-chart-generator/
   Upstream author: Nazish Qasim
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/gantt_chart_generator',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Gantt Chart Builder',
     "description": 'Generate clean, consistently-styled matplotlib Gantt charts from a schedule CSV or DataFrame — with group colours, completion overlays, and a today line.',
     "author": 'Nazish Qasim',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'gantt-chart-generator',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#gantt-chart-generator',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/gantt-chart-generator/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'fe66d46e3035d79c',
+        "content_digest": 'a4e9ad2d777e73cd',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

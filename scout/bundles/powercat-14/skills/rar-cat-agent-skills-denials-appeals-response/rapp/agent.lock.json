@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/denials_appeals_response",
   "agent_file": "denials_appeals_response_agent.py",
-  "agent_sha256": "e7108ef26bc6420365a92573a9a95a53e91c61eccc5d3c1b57057bc9cf687ac9",
+  "agent_sha256": "102c2ee82b2993d36f329f7855224862949858f24323d3e1e1d003ba86c246f4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DenialsAppealsResponse",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "a04c70d11397845e",
+      "content_digest": "e4c2e5d0bdc1fe7f",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "denials-appeals-response",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#denials-appeals-response",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/denials-appeals-response/",
       "upstream_version": "1.0.3"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "payer",
       "claims"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "runtime_name": "DenialsAppealsResponse",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

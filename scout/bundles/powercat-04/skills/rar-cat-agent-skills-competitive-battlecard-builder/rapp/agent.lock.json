@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/competitive_battlecard_builder",
   "agent_file": "competitive_battlecard_builder_agent.py",
-  "agent_sha256": "89f511488361213aaf07ded3e0492e5111c9ad61267bbdcaf45e2363e34deff7",
+  "agent_sha256": "80dd6bf4f9226e1a2bac8a30a1377e8d2d76b3bb913ac92132f7bb9ff458c5b9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CompetitiveBattlecardBuilder",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "d2d932cf8ec2e523",
+      "content_digest": "341b726bd6b3bda5",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "competitive-battlecard-builder",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#competitive-battlecard-builder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/competitive-battlecard-builder/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -37,7 +37,7 @@
       "productivity",
       "comparison"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "CompetitiveBattlecardBuilder",
   "schema": "rapp-agent-lock/1.0",
@@ -67,5 +67,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

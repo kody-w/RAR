@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#rich-html-presentation
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/rich-html-presentation/
   Upstream author: Henry Jammes
   Upstream version: 1.2.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/rich_html_presentation',
-    "version": '3.2.2',
+    "version": '3.2.3',
     "display_name": 'Rich HTML Presentation',
     "description": 'Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components.',
     "author": 'Henry Jammes',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'rich-html-presentation',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#rich-html-presentation',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/rich-html-presentation/',
         "upstream_version": '1.2.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'dc40638371835363',
+        "content_digest": '14ddc55771d8f961',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

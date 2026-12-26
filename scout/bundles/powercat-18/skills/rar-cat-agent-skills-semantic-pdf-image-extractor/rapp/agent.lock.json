@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/semantic_pdf_image_extractor",
   "agent_file": "semantic_pdf_image_extractor_agent.py",
-  "agent_sha256": "3f973579b7bafacbdde97a663687ba40253fde9de78c4ab312cd4ef5f6832644",
+  "agent_sha256": "1ac123c0eabe36f330224b9de62efd443d4301683b66c0abf5fb62db01cdaea5",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SemanticPdfImageExtractor",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "43d5f038aff424d2",
+      "content_digest": "ba1c21beaaeb8412",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "semantic-pdf-image-extractor",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/semantic-pdf-image-extractor/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "computer_vision",
       "knowledge_retrieval"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "SemanticPdfImageExtractor",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

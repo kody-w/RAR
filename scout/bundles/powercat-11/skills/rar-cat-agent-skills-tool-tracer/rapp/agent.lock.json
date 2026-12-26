@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/tool_tracer",
   "agent_file": "tool_tracer_agent.py",
-  "agent_sha256": "795258346e89a87dcd4972fa952b9f58ed8e728ee53155c36f30dc0ff307ef89",
+  "agent_sha256": "548ad93d258aa179bccb7d7b5e2f702c058ffdcecbdc6e569ebb11da8daf2107",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ToolTracer",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "5fcd9f882c958e11",
+      "content_digest": "b0ad1e53dd3c6ba7",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "tool-tracer",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#tool-tracer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/tool-tracer/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "json",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "ToolTracer",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

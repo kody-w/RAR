@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/what_to_use_when",
   "agent_file": "what_to_use_when_agent.py",
-  "agent_sha256": "de37690c140876aa9124ffc85a7712d4c93d0a5423e25cc6814416fcaba0e993",
+  "agent_sha256": "0681bcf815474bf1535938ca3741ef9ac89d53ad47207df51108022b2f8d3f0a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WhatToUseWhen",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "d9b46fe1f7df7e9f",
+      "content_digest": "ea8a0c69c5b5c80d",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "what-to-use-when",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#what-to-use-when",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/what-to-use-when/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "copilot",
       "routing"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "WhatToUseWhen",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

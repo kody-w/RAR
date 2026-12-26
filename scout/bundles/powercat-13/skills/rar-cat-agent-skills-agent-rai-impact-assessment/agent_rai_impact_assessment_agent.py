@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#agent-rai-impact-assessment
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/agent-rai-impact-assessment/
   Upstream author: Arindam Choudhury
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/agent_rai_impact_assessment',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Agent RAI Impact Assessment',
     "description": 'Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.',
     "author": 'Arindam Choudhury',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'agent-rai-impact-assessment',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#agent-rai-impact-assessment',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/agent-rai-impact-assessment/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '13997762add9168d',
+        "content_digest": 'a0adba3b84a5e6d5',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/spend_more_time_with_friends_and_family",
   "agent_file": "spend_more_time_with_friends_and_family_agent.py",
-  "agent_sha256": "4743e9c8b7ee1fa73e987d108f61e04136cdc16eea4ee7d16d01fd4db0d6984d",
+  "agent_sha256": "b2db0472d14698a58182887a8548f7c112a281a94db591c986d978b2c0b4e1af",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SpendMoreTimeWithFriendsAndFamily",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "bd12abb4ba09a5e5",
+      "content_digest": "e854169486cf20fc",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "spend-more-time-with-friends-and-family",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#spend-more-time-with-friends-and-family",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/spend-more-time-with-friends-and-family/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "out_of_office",
       "knowledge"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "SpendMoreTimeWithFriendsAndFamily",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

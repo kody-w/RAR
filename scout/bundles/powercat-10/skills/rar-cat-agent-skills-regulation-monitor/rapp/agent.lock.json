@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/regulation_monitor",
   "agent_file": "regulation_monitor_agent.py",
-  "agent_sha256": "ce654fcd227627fd462961af89fec4cb8c416bc90754779e76bfa97cde0fbd2b",
+  "agent_sha256": "90b6858f31a2665cee3f137beae2d72a099c19a55400085857fca8a491d0dbb9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RegulationMonitor",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "455a25cb3f6e394c",
+      "content_digest": "bf976219510823a3",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "regulation-monitor",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#regulation-monitor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/regulation-monitor/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "dashboard",
       "research"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "RegulationMonitor",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

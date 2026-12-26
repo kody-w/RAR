@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#mct-excellence-iq
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/mct-excellence-iq/
   Upstream author: Faride Ilanda
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/mct_excellence_iq',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'MCT Excellence IQ',
     "description": 'An AI-powered Instructional Intelligence Skill that helps Microsoft Certified Trainers design, deliver, assess, localize, and continuously improve world-class Microsoft learning experiences across Azure, Business Applications, Data & AI, Modern Work, and Security.',
     "author": 'Faride Ilanda',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'mct-excellence-iq',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#mct-excellence-iq',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/mct-excellence-iq/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'dc7072f847ebe5f9',
+        "content_digest": 'f4614351c3bbf2bc',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

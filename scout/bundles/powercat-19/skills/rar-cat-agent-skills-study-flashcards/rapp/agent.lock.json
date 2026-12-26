@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/study_flashcards",
   "agent_file": "study_flashcards_agent.py",
-  "agent_sha256": "6329ae44d614efea3b477907f5c686598a60a6dffd2d6fe9205f20f1ca774204",
+  "agent_sha256": "fbab90e3fa311f56374a243db181437209818dfaa287d0a702f28cd3c13029fe",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StudyFlashcards",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "73896e16283e8d32",
+      "content_digest": "a03ab60f801a6b59",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "study-flashcards",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#study-flashcards",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/study-flashcards/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "documents",
       "html"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "StudyFlashcards",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

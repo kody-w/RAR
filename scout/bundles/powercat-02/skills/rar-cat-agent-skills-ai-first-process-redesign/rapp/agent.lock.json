@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/ai_first_process_redesign",
   "agent_file": "ai_first_process_redesign_agent.py",
-  "agent_sha256": "e3d9ccd12cc26c79c1e294a7e0af59f2d7eb628d2366098ee45835223936c01b",
+  "agent_sha256": "f6803abe77da2f745ce2c346acc40250b9a6ea6fb09afcc62c3f89c20fe8d218",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AiFirstProcessRedesign",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "ae3bcfad1b711034",
+      "content_digest": "dddd1163a16c0ce7",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "ai-first-process-redesign",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#ai-first-process-redesign",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/ai-first-process-redesign/",
       "upstream_version": "2.1.1"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "process_improvement",
       "agentic_workflow"
     ],
-    "version": "4.1.3"
+    "version": "4.1.4"
   },
   "runtime_name": "AiFirstProcessRedesign",
   "schema": "rapp-agent-lock/1.0",
@@ -64,5 +64,5 @@
     ],
     "type": "object"
   },
-  "version": "4.1.3"
+  "version": "4.1.4"
 }

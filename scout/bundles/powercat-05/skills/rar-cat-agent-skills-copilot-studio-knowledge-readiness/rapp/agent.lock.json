@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_knowledge_readiness",
   "agent_file": "copilot_studio_knowledge_readiness_agent.py",
-  "agent_sha256": "9e86d57d4ff70581b2367925a2653531ce3b14d3dde20848b17b720b60511a93",
+  "agent_sha256": "5b4bf11d00899b78a229f77b994cf65ad7c3038faeb8bcbc8687ee9bafe9603b",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioKnowledgeReadiness",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "d4fe7450b56dfe2a",
+      "content_digest": "d7c74b918db443b5",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "copilot-studio-knowledge-readiness",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-knowledge-readiness",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-knowledge-readiness/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "readiness",
       "assessment"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "CopilotStudioKnowledgeReadiness",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

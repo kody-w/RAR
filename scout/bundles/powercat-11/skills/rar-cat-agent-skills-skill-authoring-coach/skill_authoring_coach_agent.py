@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#skill-authoring-coach
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/skill-authoring-coach/
   Upstream author: Simon Owen
   Upstream version: 0.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/skill_authoring_coach',
-    "version": '2.1.2',
+    "version": '2.1.3',
     "display_name": 'Skill Authoring Coach',
     "description": 'Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.',
     "author": 'Simon Owen',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'skill-authoring-coach',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#skill-authoring-coach',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/skill-authoring-coach/',
         "upstream_version": '0.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'dd0ed10e586119e5',
+        "content_digest": '7e613fc0beb43d96',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

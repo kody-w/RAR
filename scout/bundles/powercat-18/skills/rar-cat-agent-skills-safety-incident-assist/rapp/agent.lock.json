@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/safety_incident_assist",
   "agent_file": "safety_incident_assist_agent.py",
-  "agent_sha256": "d8e565af6fbca16137e2e1543ac7bcc2b7b8a5eebde5ef029171f6b9f71a1c19",
+  "agent_sha256": "9ce6bc9815fc0408e57a36987388f8a94060a4140e85e8366bc32c47420b7601",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SafetyIncidentAssist",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "3617b047102aba03",
+      "content_digest": "a137ae4c4392c7e1",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "safety-incident-assist",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#safety-incident-assist",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/safety-incident-assist/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "manufacturing",
       "drafting"
     ],
-    "version": "2.1.0"
+    "version": "2.1.1"
   },
   "runtime_name": "SafetyIncidentAssist",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.0"
+  "version": "2.1.1"
 }

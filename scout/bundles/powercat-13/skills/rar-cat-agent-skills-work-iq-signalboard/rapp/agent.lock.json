@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/work_iq_signalboard",
   "agent_file": "work_iq_signalboard_agent.py",
-  "agent_sha256": "5c8656fd0619330356b42a88ac5ec7cdf57ad539fe5f8f82863bfbf9618e1a43",
+  "agent_sha256": "67add967cdead50b73d9ff01e2346b7fee335d4f44a0c1aeeb0f8ec5f399e6f8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WorkIqSignalboard",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "267a75f8911138e0",
+      "content_digest": "f92d0d8c09284a08",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "work-iq-signalboard",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#work-iq-signalboard",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/work-iq-signalboard/",
       "upstream_version": "2.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "work_patterns",
       "analytics"
     ],
-    "version": "4.0.2"
+    "version": "4.0.3"
   },
   "runtime_name": "WorkIqSignalboard",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "4.0.2"
+  "version": "4.0.3"
 }

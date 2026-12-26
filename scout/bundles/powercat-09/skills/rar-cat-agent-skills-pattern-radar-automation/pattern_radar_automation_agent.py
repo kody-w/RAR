@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#pattern-radar-automation
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/pattern-radar-automation/
   Upstream author: Srinivas Varukala
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/pattern_radar_automation',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Pattern Radar (Scheduled)',
     "description": 'Twice a week, scans your recent Microsoft 365 signals and posts a Teams summary of recurring patterns worth productizing — things you keep explaining (blog candidates) and multi-step tasks you keep doing by hand (automation candidates). Read-only and privacy-aware.',
     "author": 'Srinivas Varukala',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'pattern-radar-automation',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#pattern-radar-automation',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/pattern-radar-automation/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '137112290f4a7fbf',
+        "content_digest": '8614d273b0009475',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#store-task-promotion-execution
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/store-task-promotion-execution/
   Upstream author: Microsoft
   Upstream version: 1.0.5
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/store_task_promotion_execution',
-    "version": '3.0.5',
+    "version": '3.0.6',
     "display_name": 'Store Task & Promotion Execution',
     "description": "Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief.",
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'store-task-promotion-execution',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#store-task-promotion-execution',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/store-task-promotion-execution/',
         "upstream_version": '1.0.5',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '64379dca3e8a5833',
+        "content_digest": '387ca663ab42ef83',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/mct_excellence_iq",
   "agent_file": "mct_excellence_iq_agent.py",
-  "agent_sha256": "5e72826d7dd23ae3dcbfa497f3d675289e23afbf850393f02b749d5e46912e14",
+  "agent_sha256": "4852bb090336712fc8acec7660fd97ffc4d9dd9451cb4f8947244af1c636d822",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MctExcellenceIq",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "dc7072f847ebe5f9",
+      "content_digest": "f4614351c3bbf2bc",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "mct-excellence-iq",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#mct-excellence-iq",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/mct-excellence-iq/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -43,7 +43,7 @@
       "business_applications",
       "data_ai"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "MctExcellenceIq",
   "schema": "rapp-agent-lock/1.0",
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

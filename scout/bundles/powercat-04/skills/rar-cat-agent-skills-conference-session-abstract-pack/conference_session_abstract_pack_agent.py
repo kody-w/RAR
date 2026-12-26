@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#conference-session-abstract-pack
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/conference-session-abstract-pack/
   Upstream author: Simon Owen
   Upstream version: 0.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/conference_session_abstract_pack',
-    "version": '2.1.2',
+    "version": '2.1.3',
     "display_name": 'Conference Session Abstract Pack',
     "description": 'Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.',
     "author": 'Simon Owen',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'conference-session-abstract-pack',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#conference-session-abstract-pack',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/conference-session-abstract-pack/',
         "upstream_version": '0.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '79b0788cb04dc619',
+        "content_digest": 'af1f6bbe55f99d05',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

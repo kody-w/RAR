@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/generating_podcast_script",
   "agent_file": "generating_podcast_script_agent.py",
-  "agent_sha256": "088f3508f57592e23049713c53ec4dbbe00dba83ce2fe83bef96a6e98a3aed17",
+  "agent_sha256": "cff2750f901c300399a635eded262076a53d362e5158e3b205d386850349e558",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GeneratingPodcastScript",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "b619697cd53a907a",
+      "content_digest": "df5bcd321fd51546",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "generating-podcast-script",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#generating-podcast-script",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/generating-podcast-script/",
       "upstream_version": "1.1.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "ssml",
       "news"
     ],
-    "version": "3.1.2"
+    "version": "3.1.3"
   },
   "runtime_name": "GeneratingPodcastScript",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.2"
+  "version": "3.1.3"
 }

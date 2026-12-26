@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_consolidation_planner",
   "agent_file": "agent_consolidation_planner_agent.py",
-  "agent_sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+  "agent_sha256": "cf563f9850727a8fd5a3b8504b224b3cfd15ef83dafe730c79a6ca6b22eedcef",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentConsolidationPlanner",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "5305fdbe48b7dc56",
+      "content_digest": "8c715cb94be62b59",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "agent-consolidation-planner",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/agent-consolidation-planner/",
       "upstream_version": "1.5.5"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "agent_discovery",
       "csv"
     ],
-    "version": "3.5.5"
+    "version": "3.5.6"
   },
   "runtime_name": "AgentConsolidationPlanner",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.5.5"
+  "version": "3.5.6"
 }

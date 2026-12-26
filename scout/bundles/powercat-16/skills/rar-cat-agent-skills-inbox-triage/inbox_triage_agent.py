@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#inbox-triage
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/inbox-triage/
   Upstream author: Jagmeet Chabra (Microsoft)
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/inbox_triage',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Inbox Triage',
     "description": 'Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from.',
     "author": 'Jagmeet Chabra (Microsoft)',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'inbox-triage',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#inbox-triage',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/inbox-triage/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'deedd54620322de9',
+        "content_digest": '5014b5864b01be27',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

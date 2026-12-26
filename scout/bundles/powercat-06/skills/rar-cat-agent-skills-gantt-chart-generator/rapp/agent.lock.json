@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/gantt_chart_generator",
   "agent_file": "gantt_chart_generator_agent.py",
-  "agent_sha256": "061ce3cfa4ea2f9aa26ffd7d11a22e3555748d5b254ca6ce2d6eb091b2c48a3a",
+  "agent_sha256": "d17de576e4d1792dbca5ff0d351355942ede22b41b601c2fd283a7148034d69a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GanttChartGenerator",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "fe66d46e3035d79c",
+      "content_digest": "a4e9ad2d777e73cd",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "gantt-chart-generator",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#gantt-chart-generator",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/gantt-chart-generator/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "charts",
       "scripts"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "GanttChartGenerator",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

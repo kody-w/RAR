@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/anonymised_case_study_writer",
   "agent_file": "anonymised_case_study_writer_agent.py",
-  "agent_sha256": "49d3b3efccee510686f44a4fed6b95a9b507f706bb3c594d126aa9cda655b398",
+  "agent_sha256": "294857d10ab34972c11417e3978a79ad5d0d47f4fa8d7ac41bcb6781c87cd175",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AnonymisedCaseStudyWriter",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "30ca39e3e8405c3e",
+      "content_digest": "e1640a56b0393310",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "anonymised-case-study-writer",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#anonymised-case-study-writer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/anonymised-case-study-writer/",
       "upstream_version": "0.1.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "content",
       "privacy"
     ],
-    "version": "2.1.2"
+    "version": "2.1.3"
   },
   "runtime_name": "AnonymisedCaseStudyWriter",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.2"
+  "version": "2.1.3"
 }

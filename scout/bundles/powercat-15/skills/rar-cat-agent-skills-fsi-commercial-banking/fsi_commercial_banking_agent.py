@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#fsi-commercial-banking
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/fsi-commercial-banking/
   Upstream author: Microsoft
   Upstream version: 1.0.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/fsi_commercial_banking',
-    "version": '3.0.1',
+    "version": '3.0.2',
     "display_name": 'Commercial Banking',
     "description": 'Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'fsi-commercial-banking',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#fsi-commercial-banking',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/fsi-commercial-banking/',
         "upstream_version": '1.0.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'f49f3700885f66d3',
+        "content_digest": '2154c8b8056b866b',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

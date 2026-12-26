@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/grab_my_files",
   "agent_file": "grab_my_files_agent.py",
-  "agent_sha256": "4e061e2a8f91902cfcee4405227ad8e5b37c9e36652786af4f49858348569b10",
+  "agent_sha256": "83d29451ff0f007faa3e21f90eef0c9cff5e5ae6e2f81a9b867519510f626719",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GrabMyFiles",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "846bd7a050af6ac5",
+      "content_digest": "e4ce3112bad59312",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "grab-my-files",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#grab-my-files",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/grab-my-files/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -39,7 +39,7 @@
       "download",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "GrabMyFiles",
   "schema": "rapp-agent-lock/1.0",
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

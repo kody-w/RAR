@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/inbox_triage",
   "agent_file": "inbox_triage_agent.py",
-  "agent_sha256": "a4a35cacf1163b1c4218913d597cfe306b584f6294a70c6afec0b4d80bcac2ca",
+  "agent_sha256": "048367890d4997ec717b36aa213b02aa6736ee205f8be3d8f7394739a1c5edcc",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "InboxTriage",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "deedd54620322de9",
+      "content_digest": "5014b5864b01be27",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "inbox-triage",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#inbox-triage",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/inbox-triage/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "cleanup",
       "triage"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "InboxTriage",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

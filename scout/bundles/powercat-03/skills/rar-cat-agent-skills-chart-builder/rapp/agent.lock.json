@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/chart_builder",
   "agent_file": "chart_builder_agent.py",
-  "agent_sha256": "f4ed638b191940f09a2bf01dde7ab052dbca6fba9627b2bfb957f3de8ffa0917",
+  "agent_sha256": "b4172ea4de369d6a2828f6b17970e641ca7e7518202e277c67df51e1579ce42e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ChartBuilder",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "f32fa164a482da33",
+      "content_digest": "d4d5c554821cd152",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "chart-builder",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#chart-builder",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/chart-builder/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "matplotlib",
       "scripts"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "ChartBuilder",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

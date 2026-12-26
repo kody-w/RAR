@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/powerpoint_deck_designer",
   "agent_file": "powerpoint_deck_designer_agent.py",
-  "agent_sha256": "b9c8aa7b2f3052164205c19ea8e9ca9271e45709807145a51465b9618f906336",
+  "agent_sha256": "c2a8088fcfd36aea6f1e0bbb02fba7eb41e6462d7307e00043e1b32ee1aa033e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerpointDeckDesigner",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "13a4c71ffb14ed1c",
+      "content_digest": "49d3dfce5083280b",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "powerpoint-deck-designer",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#powerpoint-deck-designer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/powerpoint-deck-designer/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -38,7 +38,7 @@
       "python",
       "charts"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "PowerpointDeckDesigner",
   "schema": "rapp-agent-lock/1.0",
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

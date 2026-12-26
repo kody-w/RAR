@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/vendor_contract_risk_review",
   "agent_file": "vendor_contract_risk_review_agent.py",
-  "agent_sha256": "5da2d82c01864eb2ad6792ec0fe9535f2dffe88c3229432f661aef0e99efad33",
+  "agent_sha256": "6ed753358caccedbfff3d12f1dd5b53ba2ec19e3b9ca6b6687fa1993a87d26ff",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "VendorContractRiskReview",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "b809a298c80e1782",
+      "content_digest": "c80425b80d144771",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "vendor-contract-risk-review",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#vendor-contract-risk-review",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/vendor-contract-risk-review/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "vendor_management",
       "review"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "VendorContractRiskReview",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

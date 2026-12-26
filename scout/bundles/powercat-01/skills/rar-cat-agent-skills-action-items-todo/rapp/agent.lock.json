@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/action_items_todo",
   "agent_file": "action_items_todo_agent.py",
-  "agent_sha256": "e25f86131c9f129f445e79151a7dc8cce0859a7e1025062b538fc7c5fb142929",
+  "agent_sha256": "ad543970d4bf66e9e2f357b49a73f3e8431b4215a8148c2f6d494044d95f9698",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ActionItemsTodo",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "ad7ddb14bd369108",
+      "content_digest": "2213620b4b3550ec",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "action-items-todo",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#action-items-todo",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/action-items-todo/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "microsoft_365",
       "action_items"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "ActionItemsTodo",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pattern_radar",
   "agent_file": "pattern_radar_agent.py",
-  "agent_sha256": "90a634b339d0eba2c582866b47bb51b2256d8ec11182e3503bebd5486dbe1d1b",
+  "agent_sha256": "24ee0eca80e51b2ffdec5e9e13eb119ab6c333a6c496d2c37f8d56968d441c87",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PatternRadar",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "cde1b5f304153695",
+      "content_digest": "7cf8673aaf166cca",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "pattern-radar",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#pattern-radar",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/pattern-radar/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "teams",
       "insights"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "PatternRadar",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

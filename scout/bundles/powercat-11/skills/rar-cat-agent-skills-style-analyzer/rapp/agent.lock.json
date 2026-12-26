@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/style_analyzer",
   "agent_file": "style_analyzer_agent.py",
-  "agent_sha256": "1363ed8c46022859bf6dc1a2b7e0d09752f35890797cdc99d9530e2af2965880",
+  "agent_sha256": "edb65a375fcd6e60487c56eae59f685efe7bdff03675e47930a935e8a6591d32",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StyleAnalyzer",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "e5e6f66aa29bdddf",
+      "content_digest": "220756a5c2d416b5",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "style-analyzer",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#style-analyzer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/style-analyzer/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "memory",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "StyleAnalyzer",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

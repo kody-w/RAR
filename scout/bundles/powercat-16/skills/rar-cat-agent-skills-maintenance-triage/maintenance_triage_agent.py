@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#maintenance-triage
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/maintenance-triage/
   Upstream author: Microsoft
   Upstream version: 1.3.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/maintenance_triage',
-    "version": '3.3.1',
+    "version": '3.3.2',
     "display_name": 'Maintenance Triage',
     "description": 'Move a fault forward: read the fault note, alarm codes and asset history, rank the likely failure modes against OEM manuals and past work orders, prioritise by asset criticality and downtime cost, and draft the work-order update with a recommended action.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'maintenance-triage',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#maintenance-triage',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/maintenance-triage/',
         "upstream_version": '1.3.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '8582458089a52a86',
+        "content_digest": '4eac5757a9521973',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

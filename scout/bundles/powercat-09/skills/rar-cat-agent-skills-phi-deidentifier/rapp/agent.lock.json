@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/phi_deidentifier",
   "agent_file": "phi_deidentifier_agent.py",
-  "agent_sha256": "77b48fe098a6dec2baf3dcc034e398f412505f61d6996ffd77a77d54ce38e7c7",
+  "agent_sha256": "ef5b3fe4eec01a06d52c029ceeccf96da077ce0534f163599d00f0fb79dd75df",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PhiDeidentifier",
   "host_dependencies": [],
@@ -24,14 +24,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "3f01dadc878ece3e",
+      "content_digest": "1e5026a48518e594",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "phi-deidentifier",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#phi-deidentifier",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/phi-deidentifier/",
       "upstream_version": "1.1.0"
     },
     "tags": [
@@ -44,7 +44,7 @@
       "compliance",
       "scripts"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "runtime_name": "PhiDeidentifier",
   "schema": "rapp-agent-lock/1.0",
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

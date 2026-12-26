@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pdf_table_data_conversion",
   "agent_file": "pdf_table_data_conversion_agent.py",
-  "agent_sha256": "c2f7ffba47f5e99eb59ff6fe2453844e159de3085d334c9748b900508c361d04",
+  "agent_sha256": "b40c530e10e5d1bb8c2fe73319b664cfac933d81d0e19a10cc741a5be02f4a43",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PdfTableDataConversion",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "a997eb9d6266624c",
+      "content_digest": "12f1ef556aa31285",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "pdf-table-data-conversion",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#pdf-table-data-conversion",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/pdf-table-data-conversion/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "tables",
       "sharepoint"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "PdfTableDataConversion",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

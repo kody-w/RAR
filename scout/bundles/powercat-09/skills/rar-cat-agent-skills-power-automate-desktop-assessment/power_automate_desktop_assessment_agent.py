@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#power-automate-desktop-assessment
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/power-automate-desktop-assessment/
   Upstream author: Ricardo Calejo
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/power_automate_desktop_assessment',
-    "version": '3.1.2',
+    "version": '3.1.3',
     "display_name": 'Power Automate Desktop Assessment',
     "description": 'Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance.',
     "author": 'Ricardo Calejo',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'power-automate-desktop-assessment',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#power-automate-desktop-assessment',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/power-automate-desktop-assessment/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'd026e3d4a8378798',
+        "content_digest": '2d647f38e23113d0',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

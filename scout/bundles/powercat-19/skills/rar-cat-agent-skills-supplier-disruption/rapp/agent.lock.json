@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/supplier_disruption",
   "agent_file": "supplier_disruption_agent.py",
-  "agent_sha256": "ce1a0c957ba5c52907213eb24b35cf9eb59e1fe0ba0db5238a2bc4b25e003e1e",
+  "agent_sha256": "ba3e333ec62c23f0fbc504c1f406ea49eea8b13656fbb29892a49c0c27842788",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SupplierDisruption",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "6619096cdb58492e",
+      "content_digest": "10926f0112aa8693",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "supplier-disruption",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#supplier-disruption",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/supplier-disruption/",
       "upstream_version": "1.4.3"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "erp",
       "mrp"
     ],
-    "version": "3.4.3"
+    "version": "3.4.4"
   },
   "runtime_name": "SupplierDisruption",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.4.3"
+  "version": "3.4.4"
 }

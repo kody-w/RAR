@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#process-sop-architect
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/process-sop-architect/
   Upstream author: Parag Dessai
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/process_sop_architect',
-    "version": '3.1.2',
+    "version": '3.1.3',
     "display_name": 'Process & SOP Architect',
     "description": 'Turn process notes and transcripts into an editable SOP, process map, RACI, control register, improvement backlog, and polished PowerPoint briefing.',
     "author": 'Parag Dessai',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'process-sop-architect',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#process-sop-architect',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/process-sop-architect/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '3851098193863859',
+        "content_digest": '51f04e26decbb614',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

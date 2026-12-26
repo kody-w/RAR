@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#ai-demo-assistant
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/ai-demo-assistant/
   Upstream author: Doak Moore
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/ai_demo_assistant',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'AI Demo Assistant',
     "description": 'Turns a customer name, line of business, and personas into a ready-to-seed Microsoft 365 Copilot demo — fictional Word/PowerPoint/Excel example files plus a full delivery and provisioning plan, with optional one-click seeding to OneDrive and Teams.',
     "author": 'Doak Moore',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'ai-demo-assistant',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#ai-demo-assistant',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/ai-demo-assistant/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'c768346e949547d4',
+        "content_digest": 'd2522fa50acd22f6',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

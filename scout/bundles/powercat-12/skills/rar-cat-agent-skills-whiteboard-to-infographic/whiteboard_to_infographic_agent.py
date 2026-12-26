@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#whiteboard-to-infographic
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/whiteboard-to-infographic/
   Upstream author: Andy Zehr
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/whiteboard_to_infographic',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Whiteboard to Infographic',
     "description": "Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container.",
     "author": 'Andy Zehr',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'whiteboard-to-infographic',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#whiteboard-to-infographic',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/whiteboard-to-infographic/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '8ba98fb5f2eb84f8',
+        "content_digest": 'c26db1029ec52406',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

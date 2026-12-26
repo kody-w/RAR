@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#ai-first-process-redesign
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/ai-first-process-redesign/
   Upstream author: Tim Sparks
   Upstream version: 2.1.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/ai_first_process_redesign',
-    "version": '4.1.3',
+    "version": '4.1.4',
     "display_name": 'AI-First Process Redesign',
     "description": 'Redesign your existing processes with AI-first thinking',
     "author": 'Tim Sparks',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'ai-first-process-redesign',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#ai-first-process-redesign',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/ai-first-process-redesign/',
         "upstream_version": '2.1.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'ae3bcfad1b711034',
+        "content_digest": 'dddd1163a16c0ce7',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

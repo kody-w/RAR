@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/cowork_use_case_one_pager",
   "agent_file": "cowork_use_case_one_pager_agent.py",
-  "agent_sha256": "ea74002cbb93d2e5d5d336f091b9f4b6d89012e4669548ce3057b6443d09d75f",
+  "agent_sha256": "c4a26da6954bf9500e32d8468462a3289ea0148ec72b102c29e62bd23e2597a3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CoworkUseCaseOnePager",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "e6c8d90451f0dc94",
+      "content_digest": "c864bac2b560b514",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "cowork-use-case-one-pager",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#cowork-use-case-one-pager",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-use-case-one-pager/",
       "upstream_version": "1.0.1"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "writing",
       "audit"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "runtime_name": "CoworkUseCaseOnePager",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

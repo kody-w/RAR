@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_topic_blueprint",
   "agent_file": "copilot_studio_topic_blueprint_agent.py",
-  "agent_sha256": "e2024d790e12876be0154250bf26a90cee1e959d35146d58c5a4107b9f58ce36",
+  "agent_sha256": "06ac8f30679ccaba8144aa10c8f7e1b3e7e99e076c0c208dd59fc4077f29ed51",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioTopicBlueprint",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "05163d5246a491ef",
+      "content_digest": "723332b6541aa653",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "copilot-studio-topic-blueprint",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-topic-blueprint",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-topic-blueprint/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -41,7 +41,7 @@
       "orchestration",
       "adaptive_card"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "CopilotStudioTopicBlueprint",
   "schema": "rapp-agent-lock/1.0",
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

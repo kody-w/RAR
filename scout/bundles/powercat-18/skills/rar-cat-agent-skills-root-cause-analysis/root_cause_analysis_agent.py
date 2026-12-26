@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#root-cause-analysis
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/root-cause-analysis/
   Upstream author: Nayananshu Garai
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/root_cause_analysis',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Root Cause Analysis',
     "description": 'Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.',
     "author": 'Nayananshu Garai',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'root-cause-analysis',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#root-cause-analysis',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/root-cause-analysis/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'a6c2ac1e1a44a08d',
+        "content_digest": '4faafad8626b2b63',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

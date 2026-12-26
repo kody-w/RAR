@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/clipchamp_video",
   "agent_file": "clipchamp_video_agent.py",
-  "agent_sha256": "d2cfd098c26b1ed16c4eb39226dc8486860550d40cd1b8f1c0c6672dc6793515",
+  "agent_sha256": "ba2cb966dadee600d07f8bcd463c5a3895b990429b084e4f8f92e979e8a2c315",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ClipchampVideo",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "c2e348b1022ad7a1",
+      "content_digest": "ceb2b97a648f0241",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "clipchamp-video",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#clipchamp-video",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/clipchamp-video/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "clipchamp",
       "tts"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "runtime_name": "ClipchampVideo",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#reg-submission-authoring
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/reg-submission-authoring/
   Upstream author: Microsoft
   Upstream version: 1.0.3
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/reg_submission_authoring',
-    "version": '3.0.3',
+    "version": '3.0.4',
     "display_name": 'Reg Submission Authoring',
     "description": 'A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'reg-submission-authoring',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#reg-submission-authoring',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/reg-submission-authoring/',
         "upstream_version": '1.0.3',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '1642ba019502be89',
+        "content_digest": '125c60568f2bfd71',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

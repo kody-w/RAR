@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/cowork_consumption_advisor",
   "agent_file": "cowork_consumption_advisor_agent.py",
-  "agent_sha256": "178d4c27e759fa24b3032676a1c19f302ece8181bc7f150ce60a98d398039363",
+  "agent_sha256": "e882e573d2c06bd2ac6bfb3de79463fd4916079832e8a1bd33ebc3a1c249b556",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CoworkConsumptionAdvisor",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "45ffdc3542918e18",
+      "content_digest": "d25ab6a0f4eb5f25",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "cowork-consumption-advisor",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#cowork-consumption-advisor",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-consumption-advisor/",
       "upstream_version": "1.0.0"
     },
     "tags": [
@@ -42,7 +42,7 @@
       "dashboard",
       "analysis"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "runtime_name": "CoworkConsumptionAdvisor",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

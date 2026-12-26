@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#qr-code-builder
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/qr-code-builder/
   Upstream author: Bobby Chang
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/qr_code_builder',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'QR Code Builder',
     "description": 'Make branded, scannable QR codes (PNG, SVG, PDF, JPG, WEBP) for a link, Wi-Fi, contact card, email, SMS, phone, map, or event, with optional shapes, colors, logo, caption, and outer frame.',
     "author": 'Bobby Chang',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'qr-code-builder',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#qr-code-builder',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/qr-code-builder/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '85e03cd4040b49df',
+        "content_digest": 'dbc4a267eacc3c9e',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

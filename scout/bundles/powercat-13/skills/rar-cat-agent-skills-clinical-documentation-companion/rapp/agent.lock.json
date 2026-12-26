@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/clinical_documentation_companion",
   "agent_file": "clinical_documentation_companion_agent.py",
-  "agent_sha256": "e205f7550bed27bf4527e60b9be0dec047a976c1de773f5c6bc2208d15798c9c",
+  "agent_sha256": "0dd7b10c4d479dcc5350c0804a8c67b10753791f372d94f2ee3e6fc7eb509016",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ClinicalDocumentationCompanion",
   "host_dependencies": [],
@@ -22,14 +22,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "cf1bc10c06c22185",
+      "content_digest": "672f5d102ea9a2f8",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "clinical-documentation-companion",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#clinical-documentation-companion",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/clinical-documentation-companion/",
       "upstream_version": "1.0.3"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "quality_measures",
       "coding"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "runtime_name": "ClinicalDocumentationCompanion",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

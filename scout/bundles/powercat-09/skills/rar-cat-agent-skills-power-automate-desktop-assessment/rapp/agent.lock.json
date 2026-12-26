@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/power_automate_desktop_assessment",
   "agent_file": "power_automate_desktop_assessment_agent.py",
-  "agent_sha256": "6c1fa43efa6dfc4b2812aa7a445ddbbd121f75290f2dbfee020c30425e347d3b",
+  "agent_sha256": "631123141f87a01b36c47f3018934f3615a8c26d465e5417e82d6aeaaa115d38",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerAutomateDesktopAssessment",
   "host_dependencies": [],
@@ -23,14 +23,14 @@
     "schema": "rapp-agent/1.0",
     "source": {
       "aggregated": true,
-      "content_digest": "d026e3d4a8378798",
+      "content_digest": "2d647f38e23113d0",
       "license": "unverified",
       "license_verified": false,
       "source_id": "cat-agent-skills",
       "source_name": "CAT Agent Skills",
       "source_url": "https://microsoft.github.io/cat-agent-skills/",
       "upstream_slug": "power-automate-desktop-assessment",
-      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#power-automate-desktop-assessment",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/skills/power-automate-desktop-assessment/",
       "upstream_version": "1.1.0"
     },
     "tags": [
@@ -40,7 +40,7 @@
       "assessment",
       "governance"
     ],
-    "version": "3.1.2"
+    "version": "3.1.3"
   },
   "runtime_name": "PowerAutomateDesktopAssessment",
   "schema": "rapp-agent-lock/1.0",
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.2"
+  "version": "3.1.3"
 }
