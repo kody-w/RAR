@@ -121,6 +121,14 @@ class Round(unittest.TestCase):
         with ThreadPoolExecutor(4) as pool:
             for name, r in zip(D_ALL, pool.map(lambda n: subprocess.run([sys.executable, "-B", str(H / "ghostdeck.py"), "fair", str(H / "decks" / n)], capture_output=True, text=True), D_ALL)): self.assertIn("Standard play, version 2.", r.stdout, name + r.stdout + r.stderr)
 
+    def test_every_offered_deck_fits_on_its_card(self):
+        import ghostdeck as K
+        self.assertEqual("One. Two?", K.line("One. Two? " + "x" * 300)); self.assertEqual(300, len(K.line("y" * 500))); self.assertEqual("Short.", K.line("Short."))
+        for f in sorted((H / "decks").glob("*/deck.json")): self.assertLessEqual(len(K.line(json.loads(f.read_text(encoding="utf-8")).get("about") or "x")), 300, f)
+        for f in sorted((H / "decks").glob("*/match.json")):
+            card = json.loads(f.read_text(encoding="utf-8")).get("card")
+            if card: self.assertEqual(K.card_file(f.parent), card, f"{f.parent.name}: the page offers another version than the deck. Run page again.")
+
     def test_a_number_comes_from_a_count(self):
         import ghostdeck as K
         self.assertEqual([3, 4, 5, 6, 8, 1], [K.size({"real": {"n": n}}) for n in (1, 2, 4, 8, 393, .1)]); self.assertEqual(3, K.size({})); self.assertIn("guess", K.fact({}))
