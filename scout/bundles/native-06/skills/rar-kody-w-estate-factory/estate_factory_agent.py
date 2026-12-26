@@ -84,7 +84,7 @@ except ModuleNotFoundError:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/estate_factory",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "display_name": "EstateFactory",
     "description": (
         "Generates a complete digital estate from an intent \u2014 org tree, factory agent stubs, souls, HTML dashboard \u2014 via brainstem or LLM APIs when available."
@@ -201,7 +201,7 @@ def _llm_call(system: str, user: str, timeout: int = 180, retries: int = 3) -> s
             {"Content-Type": "application/json",
              "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]},
         )
-    return "(no LLM configured)"
+    raise RuntimeError("The AI can't be reached. Start your Brainstem, sign in at http://localhost:7071, then ask again.")
 
 
 def _post(url, body, headers):
@@ -213,9 +213,9 @@ def _post(url, body, headers):
         choices = j.get("choices") or []
         return (choices[0]["message"].get("content") or "") if choices else ""
     except urllib.error.HTTPError as e:
-        return f"(LLM HTTP {e.code}: {e.read().decode('utf-8')[:200]})"
+        raise RuntimeError(f"The AI answered with an error (HTTP {e.code}: {e.read().decode('utf-8')[:200]}). Check your key, then ask again.")
     except urllib.error.URLError as e:
-        return f"(LLM network error: {e})"
+        raise RuntimeError(f"The AI can't be reached ({e}). Check your connection, then ask again.")
 
 
 # ─── Estate-type templates ──────────────────────────────────────────────────
@@ -537,10 +537,6 @@ class {class_name}Agent(BasicAgent):
         out = input
 {souls_calls}
         return out
-
-
-class {class_name}(Agent := {class_name}Agent):
-    pass
 '''
 
 
@@ -888,10 +884,6 @@ class EstateFactoryAgent(BasicAgent):
                 "message": f"unknown action '{action}'."})
         except Exception as e:
             return json.dumps({"status": "error", "exception": str(e)})
-
-
-class EstateFactory(EstateFactoryAgent):
-    pass
 
 
 def _make_readme(estate: dict, ws: pathlib.Path) -> str:

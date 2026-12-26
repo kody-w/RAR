@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "49fca3ff438539900ed0fb54adea577d67ee738b586f65c6041a2eec7d4fa507",
+    "scout_catalog": "e03f9099fe0bb832e96e9d88865dd7cfabb08e0b6face8e366ca327c00444f74",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -34303,23 +34303,23 @@
       ],
       "slug": "rar-kody-w-estate-factory",
       "source": {
-        "artifact_sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
+        "artifact_sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
         "entrypoint": "scout/bundles/native-06/skills/rar-kody-w-estate-factory/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-06/skills/rar-kody-w-estate-factory/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-06/skills/rar-kody-w-estate-factory/SKILL.md",
-            "sha256": "2044a7ecc5328123302369a4f3e01676af74b06bd7478c957a65adaaaa805b45",
+            "sha256": "5820da637bc0737b5e7f60c33c9c186556b35099410133b7e0a16347b93ee9d6",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-06/skills/rar-kody-w-estate-factory/SKILL.md"
           },
           {
             "path": "scout/bundles/native-06/skills/rar-kody-w-estate-factory/estate_factory_agent.py",
-            "sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
+            "sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-06/skills/rar-kody-w-estate-factory/estate_factory_agent.py"
           },
           {
             "path": "scout/bundles/native-06/skills/rar-kody-w-estate-factory/rapp/agent.lock.json",
-            "sha256": "5a005cc59cca0ca2f5bc58bf167b3f2d4205d09f43c4385733633af838b7f86c",
+            "sha256": "fc53f5555a48ecadf9aee09ea4571e66b5594883c75bc73dba0c459fd363f3f2",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-06/skills/rar-kody-w-estate-factory/rapp/agent.lock.json"
           },
           {
@@ -34329,7 +34329,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "2b983dcf95c238400b6340c1de155548ed39df8e",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -34343,7 +34343,7 @@
         "projection",
         "scout"
       ],
-      "version": "0.1.2"
+      "version": "0.1.3"
     },
     {
       "artifact_type": "skill",

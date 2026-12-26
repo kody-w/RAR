@@ -86,7 +86,7 @@
       ]
     },
     {
-      "bytes": 1563099,
+      "bytes": 1563389,
       "channel": "native",
       "files": 32,
       "id": "native-06",
@@ -23062,17 +23062,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "2044a7ecc5328123302369a4f3e01676af74b06bd7478c957a65adaaaa805b45",
+          "sha256": "5820da637bc0737b5e7f60c33c9c186556b35099410133b7e0a16347b93ee9d6",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-06/skills/rar-kody-w-estate-factory/SKILL.md"
         },
         {
           "path": "estate_factory_agent.py",
-          "sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
+          "sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-06/skills/rar-kody-w-estate-factory/estate_factory_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "5a005cc59cca0ca2f5bc58bf167b3f2d4205d09f43c4385733633af838b7f86c",
+          "sha256": "fc53f5555a48ecadf9aee09ea4571e66b5594883c75bc73dba0c459fd363f3f2",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-06/skills/rar-kody-w-estate-factory/rapp/agent.lock.json"
         },
         {
@@ -23122,11 +23122,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-estate-factory",
-      "skill_sha256": "2044a7ecc5328123302369a4f3e01676af74b06bd7478c957a65adaaaa805b45",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "5820da637bc0737b5e7f60c33c9c186556b35099410133b7e0a16347b93ee9d6",
+      "source_commit": "2b983dcf95c238400b6340c1de155548ed39df8e",
       "source_kind": "rar-agent",
-      "source_sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
-      "version": "0.1.2"
+      "source_sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
+      "version": "0.1.3"
     },
     {
       "bundle": "native-06",

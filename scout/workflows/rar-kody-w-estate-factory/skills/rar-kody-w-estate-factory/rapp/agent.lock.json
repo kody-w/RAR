@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/estate_factory",
   "agent_file": "estate_factory_agent.py",
-  "agent_sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
+  "agent_sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EstateFactoryAgent",
   "host_dependencies": [],
@@ -32,7 +32,7 @@
       "rapplication",
       "singleton"
     ],
-    "version": "0.1.2"
+    "version": "0.1.3"
   },
   "runtime_name": "EstateFactory",
   "schema": "rapp-agent-lock/1.0",
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "0.1.2"
+  "version": "0.1.3"
 }
