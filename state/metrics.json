@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-26T11:46:54Z",
+ "generated_at": "2026-12-26T18:57:49Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -10,17 +10,17 @@
   "forks": 1,
   "watchers": 0,
   "open_issues": 18,
-  "size_kb": 202083,
+  "size_kb": 196416,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-26T11:06:40Z",
+  "pushed_at": "2026-12-26T18:57:26Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 29229,
+  "downloads": 29232,
   "clones": 26785,
   "cdn_hits": 1268,
-  "release_downloads": 1176,
+  "release_downloads": 1179,
   "agent_file_downloads": 32,
   "clones_excluding_ci_estimate": 20757,
   "ci_clone_estimate": 6028,
@@ -767,7 +767,7 @@
   "clones_14d": 5315,
   "views_14d": 44,
   "live": true,
-  "as_of": "2026-12-26T11:46:54Z"
+  "as_of": "2026-12-26T18:57:49Z"
  },
  "cdn": {
   "total_hits": 1268,
@@ -1018,7 +1018,7 @@
   ]
  },
  "releases": {
-  "total_downloads": 1176,
+  "total_downloads": 1179,
   "count": 5,
   "releases": [
    {
@@ -2531,6 +2531,11 @@
       "name": "ghost-deck__9b7a594699f2.card.html",
       "downloads": 0,
       "size": 5222495
+     },
+     {
+      "name": "ghost-deck__b09e430da76e.card.html",
+      "downloads": 0,
+      "size": 6107905
      },
      {
       "name": "ghost-deck__de58d25ff14a.card.html",
@@ -5401,7 +5406,7 @@
     "tag": "deck-downloads",
     "name": "Decks",
     "published_at": "2026-12-25T14:47:48Z",
-    "downloads": 30,
+    "downloads": 33,
     "assets": [
      {
       "name": "agent-py-150736e8.card.html",
@@ -5452,6 +5457,11 @@
       "name": "full-stack-93734d3d.card.html",
       "downloads": 3,
       "size": 364654
+     },
+     {
+      "name": "living-world-7dbb8fd1.card.html",
+      "downloads": 1,
+      "size": 319567
      },
      {
       "name": "openrappter-0c5f8727.card.html",
@@ -5512,6 +5522,16 @@
       "name": "rappterbook-rival-1d80d432.card.html",
       "downloads": 1,
       "size": 303608
+     },
+     {
+      "name": "rappterverse-aa8179b2.card.html",
+      "downloads": 1,
+      "size": 328787
+     },
+     {
+      "name": "rappterverse-rival-2e2076d1.card.html",
+      "downloads": 1,
+      "size": 307848
      }
     ]
    },
@@ -6678,12 +6698,27 @@
     "versions": 1
    },
    {
+    "deck": "living-world",
+    "downloads": 1,
+    "versions": 1
+   },
+   {
     "deck": "openrappter-rival",
     "downloads": 1,
     "versions": 1
    },
    {
     "deck": "rappterbook-rival",
+    "downloads": 1,
+    "versions": 1
+   },
+   {
+    "deck": "rappterverse",
+    "downloads": 1,
+    "versions": 1
+   },
+   {
+    "deck": "rappterverse-rival",
     "downloads": 1,
     "versions": 1
    },

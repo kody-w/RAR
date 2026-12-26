@@ -575,7 +575,7 @@
   }
  },
  "last_known": {
-  "at": "2026-12-26T11:46:54Z",
+  "at": "2026-12-26T18:57:49Z",
   "clone_uniques_14d": 511,
   "clones_14d": 5315,
   "paths": [
@@ -2778,6 +2778,16 @@
   },
   {
    "at": "2026-12-26T11:46:54Z",
+   "cdn_all_time": 1268,
+   "clone_uniques_all_time": 4587,
+   "clones_all_time": 26785,
+   "days_tracked": 137,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 231,
+   "views_all_time": 449
+  },
+  {
+   "at": "2026-12-26T18:57:49Z",
    "cdn_all_time": 1268,
    "clone_uniques_all_time": 4587,
    "clones_all_time": 26785,
