@@ -25,3 +25,9 @@ def test_nothing_names_an_old_list_on_the_site():
     bad = re.compile(r"kody-w\.github\.io/RAR/versions/(api|registry)")
     for f in [*ROOT.glob("*.html"), *ROOT.glob("*.js"), *ROOT.glob("scripts/*.py"), *ROOT.glob("agents/**/*.py"), *ROOT.glob("stacks/**/*.html")]:
         assert not bad.search(f.read_text(encoding="utf-8", errors="replace")), f
+
+
+def test_a_robot_that_loses_the_race_tries_again():
+    """Two robots saved at once on 26 December and one lost its work. A copy made from the template starts alone."""
+    alone = [f.name for f in WORKFLOWS.glob("*.yml") if "git push" in f.read_text() and "git pull" not in f.read_text()]
+    assert alone == ["template_setup.yml"]
