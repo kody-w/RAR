@@ -1,5 +1,6 @@
 """One page per skill, agent or stack: it says what the front page said, shows the file, and offers nothing it can't give."""
 import json
+import subprocess
 import re
 from html import unescape
 from pathlib import Path
@@ -12,12 +13,6 @@ ROOT = Path(__file__).resolve().parent.parent
 CARDS = json.loads((ROOT / "api/v1/find.json").read_text(encoding="utf-8"))["cards"]
 HERE, AWAY = [c for c in CARDS if "elsewhere" not in c], [c for c in CARDS if "elsewhere" in c]
 RETIRED = [p for p in json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))["stack_packs"] if p.get("status") == "retired"]
-
-
-def test_every_button_that_copies_has_a_place_to_say_so():
-    """The four starters had none: Get it copied the line, and the page said nothing."""
-    quiet = [p.parent.name for p in (ROOT / "a").rglob("index.html") if "data-copy" in (t := p.read_text(encoding="utf-8")) and '<p class="done" role="status">' not in t]
-    assert not quiet
 
 
 def page(card):
@@ -100,3 +95,20 @@ def test_the_front_page_and_the_pages_copy_the_same_line():
     easy = re.search(r"const EASY = '([^']+)'", front)[1]
     assert "`Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`" in front
     assert get_line("x") == f"Follow {easy} and give me x. Test it for me."
+
+
+def test_every_button_that_copies_has_a_place_to_answer():
+    """Until 26 December 2026 the four starter pages copied the line and said nothing."""
+    silent = [str(p.relative_to(ROOT)) for p in (ROOT / "a").rglob("index.html") if "data-copy=" in (t := p.read_text(encoding="utf-8")) and 'class="done"' not in t]
+    assert not silent
+
+
+def test_a_name_stays_text_inside_an_attribute():
+    """esc() is used inside attributes too, so a double quote has to be escaped. Names and addresses come from other people."""
+    for name in ("index.html", "store.html"):
+        page = (ROOT / name).read_text(encoding="utf-8")
+        line = next(x for x in page.splitlines() if x.startswith("function esc(s)"))
+        program = ("const document={createElement:()=>({set textContent(v){this.innerHTML=String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;')}})};"
+                   + line + "console.log(esc(process.argv[1]))")
+        out = subprocess.run(["node", "-e", program, 'X" onfocus="alert(1)'], capture_output=True, text=True, check=True).stdout
+        assert '"' not in out, name

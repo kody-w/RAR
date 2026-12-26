@@ -21,7 +21,7 @@
 
   var POINTS = { "this": 1, it: 1, these: 1, them: 1, you: 1, your: 1, rar: 1, here: 1 };
   var MAKE = { make: 1, build: 1, create: 1, write: 1 };
-  var TASK = /^\W*((please|can you|could you|help me|i want to|i need to|i have to|let me)\W+)*(make|build|create|write|check|scan|test)\b/i;   // "write this up" and "check this file" are work, "who wrote this" is a question about RAR
+  var TASK = /^\W*((please|can you|could you|help me|i want to|i need to|i have to|let me)\W+)*(make|build|create|write|check|scan|test|fix my)\b/i;   // "write this up" and "check this file" are work, "who wrote this" is a question about RAR
 
   /* Words that mean the same to somebody who asks. The first one stands for all of them. */
   var SAME = {};
@@ -52,8 +52,9 @@
     return w.replace(/([^aeiou])y$/, "$1i");
   }
   var SHORT = /^[^aeiou]*[aeiouy][^aeiouwxy]$/;   // plan, win, car, not: with an e behind it, a word like this is another word
-  function tokens(text) { return String(text || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2019']/g, "").match(/[a-z0-9]+/g) || []; }
-  function words(text) { return tokens(text).filter(function (w) { return !STOP[w] && w.length > 1; }).map(stem); }
+  function tokens(text) { return String(text || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2019']/g, "")
+    .replace(/\bwont\b/g, "will not").replace(/\bcan(t|not)\b/g, "can not").replace(/\b(do|does|did|is|are|was|has|have|would|could)nt\b/g, "$1 not").replace(/\bits not\b/g, "it is not").match(/[a-z0-9]+/g) || []; }
+  function words(text, not) { return tokens(text).filter(function (w) { return (not && w === "not") || (!STOP[w] && w.length > 1); }).map(stem); }
   /* One slip of the finger apart: a letter missing, added, changed, or two swapped. */
   function slip(a, b) {
     if (a === b || Math.abs(a.length - b.length) > 1) return a === b;
@@ -64,22 +65,20 @@
   }
   function set(list) { var s = {}; list.forEach(function (w) { s[w] = 1; }); return Object.keys(s); }
 
-  /* RAR's own answers are for questions about RAR. "How do I delete it" points at it, "delete old files" doesn't. 2: says "it". 1: points in another way. */
-  function points(text) { return Math.max.apply(null, tokens(text).map(function (t) { return t === "it" ? 2 : /^(this|these|those|they|them|you|your|rar|here)$/.test(t) ? 1 : 0; }).concat(0)); }
   /* data.say is the bridge from the catalog's words to everyday ones: { "refund": ["money back", "reimburse"] }. */
   function load(data) {
-    var index = { cards: [], exact: {}, shared: {}, about: data.rar && load({ cards: data.rar, points: points }), known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, plain: .55, firm: .7, like: .8, missed: .25, close: .8, same: .6, away: .95, made: .85, extra: .98 } };
+    var index = { cards: [], exact: {}, shared: {}, about: data.rar && load({ cards: data.rar, not: 1 }), known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, plain: .55, firm: .7, like: .8, missed: .25, close: .8, same: .6, away: .95, made: .85, extra: .98 } };
     data.cards.forEach(function (c) { Object.assign(c, (data.words || {})[c.name]); });
     index.cards = data.cards.map(function (c) { return { card: c, kind: c.stuck ? "stuck" : "does" }; })
       .concat((data.already || []).map(function (c) { return { card: c, kind: "already" }; }), (data.not_yet || []).map(function (c) { return { card: c, kind: "not_yet" }; }));
     index.cards.forEach(function (c) {
       var k = c.card, said = {}, title = words(k.title);
       (k.asks || []).concat(k.title || []).forEach(function (a) { var key = set(tokens(a)).sort().join(" "); if (index.exact[key] && index.exact[key] !== k) index.shared[key] = 1; index.exact[key] = index.exact[key] || k; });
-      c.lines = (k.asks || []).concat(k.say || k.what || [], (k.words || "").split(" ")).map(function (a) { var l = set(words(a)); l.it = data.points && points(a) ? 1 : 0; return l; })
-        .concat((k.asks_it || []).map(function (a) { var l = set(words(a)); l.it = 2; return l; }));
+      c.lines = (k.asks || []).concat(k.say || k.what || [], (k.words || "").split(" ")).map(function (a) { return set(words(a, data.not)); })
+        .concat((k.asks_it || []).map(function (a) { var l = set(words(a, data.not)); l.it = tokens(a).indexOf("it") >= 0 ? "it" : "this"; return l; }));
       c.lines.forEach(function (l) { l.forEach(function (w) { said[w] = 1; }); });
       /* Egg Hatcher has nothing to do with eggs: a word that stands only in the title counts for less. */
-      var named = set(title.filter(function (w) { return said[w]; })); named.it = data.points && points(k.title) ? 1 : 0; c.lines.push(named);
+      c.lines.push(set(title.filter(function (w) { return said[w]; })));
       c.has = {};
       words((k.does || "") + " " + (k.tags || []).join(" ")).concat(title).forEach(function (w) { c.has[w] = index.P.body; });
       c.lines.forEach(function (l) { l.forEach(function (w) { c.has[w] = 1; }); });
@@ -93,7 +92,7 @@
       });
     });
     index.cards.forEach(function (c) {
-      c.lines = c.lines.map(function (l) { return { it: l.it || 0, has: l.reduce(function (h, w) { h[w] = 1; return h; }, {}), size: Math.sqrt(l.reduce(function (n, w) { return n + Math.pow(rare(index, w), 2); }, 0)) }; });
+      c.lines = c.lines.map(function (l) { return { it: l.it, has: l.reduce(function (h, w) { h[w] = 1; return h; }, {}), size: Math.sqrt(l.reduce(function (n, w) { return n + Math.pow(rare(index, w), 2); }, 0)) }; });
     });
     if (index.about) index.about.whole = index;   // "contracts" is a word of its own here, not "contact" with a slip
     return index;
@@ -108,10 +107,10 @@
       for (; n > 0; n--) { key = seq.slice(i, i + n).join(" "); if (i + n <= seq.length && index.means[key] && (n > 1 || !STOP[key])) break; }
       if (n < 2) {
         n = 1; key = seq[i];
-        if (STOP[key] || key.length < 2) { i++; continue; }
+        if ((STOP[key] && !(index.whole && key === "not")) || key.length < 2) { i++; continue; }
         if (!index.known[key] && !index.means[key] && key.length > 4 && !(index.whole && index.whole.known[key])) key = nearest(index, key);
       }
-      var own = key.split(" ").filter(function (w) { return !STOP[w]; }), to = Object.keys(index.means[key] || {});
+      var own = key.split(" ").filter(function (w) { return !STOP[w] || (index.whole && key === "not"); }), to = Object.keys(index.means[key] || {});
       /* A word weighs what it weighs itself. A phrase weighs what it means: "money back" is as rare as refund. */
       var known = function (w) { return index.known[w]; }, mine = own.filter(known);
       var weight = Math.max.apply(null, (n === 1 && mine.length ? mine : own.concat(to).filter(known)).map(function (w) { return rare(index, w); }).concat(0));
@@ -140,16 +139,17 @@
      ask stands in that one sentence. cover: how much of it the card knows at all.
      away, extra: of two that fit equally well, the one that can be taken right here, and the one that needs nothing else, comes first. */
   function rank(index, text, hide) {
-    var P = index.P, ask = parts(index, text), all = 0, size = 0, it = points(text);
+    var P = index.P, ask = parts(index, text), all = 0, size = 0;
+    var it = {}; tokens(text).forEach(function (t) { it[t] = 1; });   // asks_it: "can it spend my money" is about RAR, "spend less money" isn't
     ask.forEach(function (p) { all += p.weight; size += p.weight * p.weight; });
     if (!all) return [];
     size = Math.sqrt(size);
     return index.cards.map(function (c, i) {
       var near = 0, hold = 0, cover = 0, met = 0, missed = 0, has = c.has;
-      if (index.whole && it < 2) { has = {}; c.lines.forEach(function (l) { if (l.it <= it) Object.assign(has, l.has); }); }
+      if (index.whole) { has = {}; c.lines.forEach(function (l) { if (!l.it || it[l.it]) Object.assign(has, l.has); }); }
       if (hide && hide.card === i) { has = Object.assign({}, c.has); Object.keys(c.lines[hide.line].has).forEach(function (w) { if (!c.lines.some(function (l, j) { return j !== hide.line && l.has[w]; })) delete has[w]; }); }
       c.lines.forEach(function (l, j) {
-        if (!l.size || l.it > it || (hide && hide.card === i && hide.line === j)) return;
+        if (!l.size || (l.it && !it[l.it]) || (hide && hide.card === i && hide.line === j)) return;
         var both = 0, share = 0;
         ask.forEach(function (p) { var m = match(index, p, l.has); both += p.weight * p.weight * m; share += p.weight * m / all; });
         near = Math.max(near, both / (l.size * size)); hold = Math.max(hold, share);

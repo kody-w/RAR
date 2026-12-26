@@ -1184,7 +1184,7 @@ function answerFor(r, said) {
   }
   if (r.kind === 'rar') {
     const c = r.card;
-    return box(esc(c.title), esc(c.say), (c.copy ? copies(c.copy[0], c.copy[1], 'Copied. Paste it into the chat with your AI.') : '') + (c.go ? ` <a class="plain" href="${esc(c.go[1])}">${esc(c.go[0])}</a>` : ''), ifNot);
+    return box(esc(c.title), esc(c.say), (c.copy ? onComputer(copies(c.copy[0], c.copy[1], 'Copied. Paste it into the AI that put it in, or into another one that can run commands on your computer.')) : '') + (c.go ? ` <a class="plain" href="${esc(c.go[1])}">${esc(c.go[0])}</a>` : ''), ifNot);
   }
   if (r.kind === 'maybe') {
     return `<div class="found"><h2>${r.cards.length > 1 ? 'Is it one of these?' : 'Is it this?'}</h2><ul class="also">${r.cards.map(one).join('')}</ul><p class="try">If not, ask your AI. It may know how, and if it doesn't, it can make you an agent for it.</p><p class="do">${mine(false, LOOK)}${makeToo}</p><p class="done note" role="status"></p></div>`;
