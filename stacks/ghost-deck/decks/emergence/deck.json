@@ -82,7 +82,7 @@
    "harm": 3,
    "wrong": "In an evening one AI plays every member at the table. It decides what each of them wants, who gives way and how it ends.",
    "better": "Each member comes with something it wants, and the story has to put up with that.",
-   "fix": "Before the evening each member is asked alone, by one of three different AIs: do you come, what do you want, what will you do about it, what do you hide. The writer is bound by the answers. Built on 25 December, not switched on: the blind test comes first.",
+   "fix": "Before the evening each member is asked alone, by one of three different AIs: do you come, what do you want, what will you do about it, what do you hide. The writer is bound by the answers. Built and tried on 25 December in two ways, and not switched on. A third try needs a reason to think that it goes better.",
    "test": "At 10 or more threads, the same evening with and without: judges say \"each of them wants something of their own\" at least 65 times in 100, and would come back at least as often as before. Another AI gets the private decisions and the finished evening: nobody gives up what they said nobody could talk them into, and nobody who stayed away speaks.",
    "place": "scripts/gathering.py, the prompts called WORLD and FIRST, 25 December 2026",
    "real": {
@@ -94,6 +94,10 @@
     [
      "Could the writer ignore the private answers and still win by making everybody sound more determined?",
      "Yes. The judges never see what was decided, so they can't tell."
+    ],
+    [
+     "Did it win?",
+     "No. With all eight deciding, each seemed to want something of its own 62 times in 100, but judges found the evenings less surprising (29) and came back less (32): eight small plots and no story. With only three deciding it was a draw: 54 and 50, and harder to follow (30). 14 threads each. Neither was switched on."
     ]
    ]
   },
@@ -191,6 +195,10 @@
     [
      "If everybody mentions the loss and nobody changes a plan, does the test still pass?",
      "It did."
+    ],
+    [
+     "Has throwing dice been tried at all?",
+     "Only inside one evening: at 14 threads something happened that nobody had chosen, by a public random number. It lost: surprising 45 times in 100, come back 45, alive 34. What this card asks for is another thing, a week in one place where yesterday's bad luck is still there today. That hasn't been tried."
     ]
    ]
   },
@@ -376,6 +384,20 @@
     "n": 17,
     "unit": "forms made in one day",
     "from": "25 December 2026"
+   }
+  },
+  {
+   "id": "one-good-evening",
+   "name": "It Read So Well",
+   "mark": "😍",
+   "size": 4,
+   "effect": "ask",
+   "what": "The maker likes one evening, and takes that for proof.",
+   "seen": "On 25 December 2026 an evening with the dice brought Gran in off the last train, and its maker loved it. Blind, the 14 evenings with dice lost on all four questions.",
+   "real": {
+    "n": 4,
+    "unit": "questions lost of 4",
+    "from": "the blind test of 25 December 2026"
    }
   }
  ],
