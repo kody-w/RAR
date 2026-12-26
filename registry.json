@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T20:47:35Z",
+  "generated_at": "2026-12-26T20:52:04Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -26120,7 +26120,7 @@
       "display_name": "MomentFactory",
       "description": "Converts a moment (commit, message, idea) into a publishable Drop \u2014 hook, body, channel, card, and seed \u2014 through seven inlined LLM personas.",
       "author": "RAPP",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "tags": [
         "composite",
         "moment-pipeline",
@@ -26151,27 +26151,31 @@
       },
       "_file": "agents/@rapp/moment_factory_agent.py",
       "_install_filename": "rar_rapp_moment_factory_agent.py",
-      "_sha256": "57786378d57cca18fb846fb4dce7d167734d4826d41dfcadc8569f3ca91a19e9",
+      "_sha256": "9959eaec27c5a9e9415029fbbaab00b8b17ca8dd5a9a7e123f3fbc5d11bd52de",
       "_lifecycle": "notarized",
-      "_receipt": "rar_c127f7edd481471a7c8a562ff422cb543dadeed67d7ab15c124198a5cd8ddbde",
+      "_receipt": "rar_45a655fe7a93a23d60ef9bb416ac080ef84df6bcc85913f539f399c237d35ffc",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1976,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 48759968425442943959,
-      "_size_kb": 24.8,
-      "_lines": 522,
+      "_size_kb": 25.8,
+      "_lines": 541,
       "_has_card": true,
       "_added_at": "2026-04-27T21:16:54Z",
       "_first_commit_sha": "402803456fb795b747528ab122420beb2cfdedcf",
@@ -26179,9 +26183,9 @@
       "_card_sha256": "5ecca79bfd6bdac332aa46b4b212a3abc8a4ecce465b00c4347ae19e581d9917",
       "_seed_text": "48759968425442943959",
       "_version": {
-        "sha256": "57786378d57cca18fb846fb4dce7d167734d4826d41dfcadc8569f3ca91a19e9",
-        "sha8": "57786378d57c",
-        "path": "versions/@rapp/moment_factory_agent/57786378d57c.py"
+        "sha256": "9959eaec27c5a9e9415029fbbaab00b8b17ca8dd5a9a7e123f3fbc5d11bd52de",
+        "sha8": "9959eaec27c5",
+        "path": "versions/@rapp/moment_factory_agent/9959eaec27c5.py"
       }
     },
     {

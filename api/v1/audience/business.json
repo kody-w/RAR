@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-26T20:40:02Z",
+  "generated": "2026-12-26T20:52:04Z",
   "count": 397,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -17619,7 +17619,7 @@
       "name": "@rapp/moment_factory_agent",
       "display_name": "MomentFactory",
       "description": "Converts a moment (commit, message, idea) into a publishable Drop — hook, body, channel, card, and seed — through seven inlined LLM personas.",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "publisher": "@rapp",
       "author": "RAPP",
       "category": "creative",
@@ -17640,17 +17640,17 @@
         "path": "agents/@rapp/moment_factory_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/moment_factory_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@rapp/moment_factory_agent.py",
-        "sha256": "57786378d57cca18fb846fb4dce7d167734d4826d41dfcadc8569f3ca91a19e9",
+        "sha256": "9959eaec27c5a9e9415029fbbaab00b8b17ca8dd5a9a7e123f3fbc5d11bd52de",
         "pages": "https://kody-w.github.io/RAR/agents/@rapp/moment_factory_agent.py",
         "version": {
-          "sha256": "57786378d57cca18fb846fb4dce7d167734d4826d41dfcadc8569f3ca91a19e9",
-          "sha8": "57786378d57c",
-          "path": "versions/@rapp/moment_factory_agent/57786378d57c.py"
+          "sha256": "9959eaec27c5a9e9415029fbbaab00b8b17ca8dd5a9a7e123f3fbc5d11bd52de",
+          "sha8": "9959eaec27c5",
+          "path": "versions/@rapp/moment_factory_agent/9959eaec27c5.py"
         }
       },
       "stats": {
-        "lines": 522,
-        "size_kb": 24.8,
+        "lines": 541,
+        "size_kb": 25.8,
         "added_at": "2026-04-27T21:16:54Z"
       }
     },

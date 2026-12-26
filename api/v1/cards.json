@@ -6849,9 +6849,9 @@
       "title": "MomentFactory",
       "what": "Converts a moment (commit, message, idea) into a publishable Drop — hook, body, channel, card, and seed — through seven inlined LLM personas.",
       "by": "RAPP",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "files": {
-        "agents/@rapp/moment_factory_agent.py": "57786378d57cca18fb846fb4dce7d167734d4826d41dfcadc8569f3ca91a19e9"
+        "agents/@rapp/moment_factory_agent.py": "9959eaec27c5a9e9415029fbbaab00b8b17ca8dd5a9a7e123f3fbc5d11bd52de"
       },
       "seed_aliases": [
         "48759968425442943959"

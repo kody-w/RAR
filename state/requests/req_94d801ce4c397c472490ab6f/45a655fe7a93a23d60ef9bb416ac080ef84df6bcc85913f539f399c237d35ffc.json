@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@rapp/moment_factory_agent",
+  "applied_at": "2026-12-26T21:31:49.968516+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "rar_c127f7edd481471a7c8a562ff422cb543dadeed67d7ab15c124198a5cd8ddbde",
   "base_lifecycle_sha256": "57786378d57cca18fb846fb4dce7d167734d4826d41dfcadc8569f3ca91a19e9",
   "base_lifecycle_version": "0.1.4",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-26T20:49:54Z",
   "publisher": "@rapp",
   "reason": "",
+  "receipt": "rar_45a655fe7a93a23d60ef9bb416ac080ef84df6bcc85913f539f399c237d35ffc",
   "repository_id": 1200565697,
   "request_id": "req_94d801ce4c397c472490ab6f",
   "revision_id": "45a655fe7a93a23d60ef9bb416ac080ef84df6bcc85913f539f399c237d35ffc",
@@ -29,5 +35,5 @@
   "slug": "moment_factory_agent",
   "source_body_sha256": "b3ffd721c180000b75409311ec5587ea51b48f4fcceaee79f6b86b2439ef234e",
   "source_url": "",
-  "status": "pending_review"
+  "status": "applied"
 }
