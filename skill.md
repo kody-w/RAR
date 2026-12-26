@@ -63,7 +63,8 @@ An **agent** is one file. A **stack** is one or more of them that go in together
 curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- NAME
 ```
 
-`NAME` is the row's `name`, such as `money-watch` or `@kody-w/pdf_reader_agent`. The line runs on a Mac, on Linux and in WSL,
+`NAME` is the row's `name`, such as `money-watch` or `@kody-w/pdf_reader_agent`. A row with `opens` puts nothing in: open that address
+instead. The line runs on a Mac, on Linux and in WSL,
 installs a Brainstem if there is none, checks every file's SHA-256 and overwrites nothing.
 
 The one page that explains the whole: https://kody-w.github.io/RAR/RAPP.md

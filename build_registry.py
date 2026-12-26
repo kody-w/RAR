@@ -1134,7 +1134,8 @@ def build_registry():
         # (pure-Python wheels, sibling files) so it can run on a phone. Absent for most agents.
         _ac = Path("stacks/agentcard-bundles/cards") / Path(serialized_path).relative_to("agents").with_suffix(".agentcard") \
             if serialized_path.startswith("agents/") else None
-        if _ac is not None and _ac.is_file():
+        # An older card stays at its address, but only one with today's code in it is offered.
+        if _ac is not None and _ac.is_file() and json.loads(_ac.read_text(encoding="utf-8")).get("sha256") == sha256:
             manifest["_agentcard"] = _ac.as_posix()
             manifest["_agentcard_sha256"] = compute_sha256(_ac)
         manifest.update(_lifecycle_metadata(

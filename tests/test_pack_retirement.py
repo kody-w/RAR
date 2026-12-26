@@ -182,8 +182,9 @@ const document = {createElement: element}, esc = x => String(x), logo = () => ''
 """ + js + """
 for (const p of packs) {
   const tile = cardFor(p).innerHTML, adds = />Add</.test(tile);
-  assert.equal(adds, p.adds > 0 && !p.stuck, p.name);
-  if (p.stuck && p.status === 'current') assert.match(tile, /It can&#39;t run yet/, p.name);   // it says so instead of offering itself
+  assert.equal(adds, p.adds > 0 && !p.stuck && p.status === 'current', p.name);
+  if (p.status !== 'current') assert.match(tile, /Retired 20/, p.name);                       // and what to use instead
+  else if (p.stuck) assert.match(tile, /It can&#39;t run yet/, p.name);   // it says so instead of offering itself
   else if (!adds) assert.match(tile, />(Play|Open|Read it)</, p.name);
   if (p.status === 'current') assert.ok(tile.includes(p.say), p.name + ' has to say what it is for');
 }

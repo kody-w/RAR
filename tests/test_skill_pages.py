@@ -6,11 +6,12 @@ from pathlib import Path
 
 import pytest
 
-from tools.build_agent_pages import get_line
+from tools.build_agent_pages import build_agent_pages, get_line
 
 ROOT = Path(__file__).resolve().parent.parent
 CARDS = json.loads((ROOT / "api/v1/find.json").read_text(encoding="utf-8"))["cards"]
 HERE, AWAY = [c for c in CARDS if "elsewhere" not in c], [c for c in CARDS if "elsewhere" in c]
+RETIRED = [p for p in json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))["stack_packs"] if p.get("status") == "retired"]
 
 
 def page(card):
@@ -25,6 +26,27 @@ def test_the_page_says_what_the_front_page_said(card):
     assert not card.get("needs") or f"You'll need {card['needs']}." in text
     assert (f'data-copy="{get_line(card["name"])}"' in text) == (not card.get("stuck") and not card.get("built_in") and not card.get("opens"))
     assert not card.get("opens") or f">{card['opens'][0]}</a>" in text
+
+
+@pytest.mark.parametrize("card", [c for c in HERE if c["kind"] == "agent"], ids=lambda c: c["name"])
+def test_an_ai_hears_it_too(card):
+    """Somebody's AI reads agent.md, not the page. Until 26 December 2026 that gave steps for a skill that can't run, without a word about it."""
+    text = (ROOT / card["page"] / "agent.md").read_text(encoding="utf-8")
+    assert f"Needs {card.get('needs')}." in text or not card.get("needs")
+    assert f"Can't run in today's Brainstem: {card.get('stuck')}." in text or not card.get("stuck")
+    assert ("Every Brainstem already has this." in text) == bool(card.get("built_in"))
+
+
+def test_a_retired_stack_answers_at_its_old_address(tmp_path):
+    """It says why it is gone and what to take. One that never had a page gets no new address."""
+    assert RETIRED
+    for stack in RETIRED:
+        (tmp_path / "a" / stack["name"]).mkdir(parents=True)
+        build_agent_pages([], tmp_path, [stack])
+        text, use = unescape((tmp_path / "a" / stack["name"] / "index.html").read_text(encoding="utf-8")), stack["retired"].get("replacement")
+        assert stack["retired"]["reason"] in text and "data-copy" not in text
+        assert not use or f'href="../{use}/">Take this one instead</a>' in text
+    assert build_agent_pages([], tmp_path / "new", RETIRED) == 0 and not (tmp_path / "new").exists()
 
 
 @pytest.mark.parametrize("card", HERE, ids=lambda c: c["name"])

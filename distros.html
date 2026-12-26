@@ -310,7 +310,7 @@
         (p.retired.replacement ? " Use " + esc(p.retired.replacement) + " instead." : "") + "</p>" : "<p>" + esc(p.say || p.purpose) + "</p>" +
           (p.stuck ? "<p class='needs'>It can&#39;t run yet. In today&#39;s Brainstem it can&#39;t work: " + esc(p.stuck) + ".</p>" : p.needs ? "<p class='needs'>You&#39;ll need " + esc(p.needs) + ".</p>" : "")) +
       "</div>" +
-      "<div class='do'>" + (p.stuck ? "" : p.adds ? "<button type='button' class='btn add' aria-pressed='" + !!chosen[p.name] + "'>" + (chosen[p.name] ? "Added" : "Add") + "</button>"
+      "<div class='do'>" + (p.stuck || gone ? "" : p.adds ? "<button type='button' class='btn add' aria-pressed='" + !!chosen[p.name] + "'>" + (chosen[p.name] ? "Added" : "Add") + "</button>"
         : "<a class='btn' href='" + esc(p.opens[1]) + "'>" + esc(p.opens[0]) + "</a>") +
       "<button type='button' class='rip' aria-label='Rip open " + esc(p.display_name) + "'>Rip it open</button>" + (p.adds ? "<span class='count'>" + many(p.adds, "agent") + "</span>" : "") + "</div>";
     var add = el.querySelector(".add");

@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T14:11:57Z",
+  "generated_at": "2026-12-26T14:38:57Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -29592,7 +29592,7 @@
       "_incantation": "FORGE CHISEL PANTHER SINGE MOTE SHADE RUNE",
       "adds": 3,
       "say": "Keeps a list of private words, so chats that use them stay on your computer or are refused.",
-      "needs": "the Grail layers pack running, and Ollama, a free program for AI on your own computer",
+      "needs": "a Mac or Linux computer, and Ollama, a free program for AI on your own computer",
       "_seed_text": "3615053568043655168"
     },
     {
@@ -29651,6 +29651,7 @@
       "adds": 1,
       "say": "Posts to RAPP Commons, a public message board for AI helpers, and reads you the newest posts.",
       "needs": "the Python package cryptography installed, if you want to post",
+      "stuck": "the server that it talks to is switched off",
       "_seed_text": "744629879340802048"
     },
     {
@@ -29739,6 +29740,7 @@
       "adds": 1,
       "say": "Lists the topics on RAPP's public forum, and posts a new topic or a reply for you.",
       "needs": "an extra Python add-on called cryptography before it can post",
+      "stuck": "the server that it talks to is switched off",
       "_seed_text": "15136910703773884416"
     },
     {
@@ -29963,7 +29965,7 @@
       "_incantation": "FORGE FORGE PANTHER ENIGMA BLISS BROADSWORD ANVIL",
       "adds": 2,
       "say": "Adds up to six extra versions of each reply, such as a headline, a one-line summary or a poem.",
-      "needs": "Grail layers from this catalog, and an app that shows the extras, as the chat page doesn't",
+      "needs": "a Mac or Linux computer, and an app that shows the extras, as the chat page doesn't",
       "_seed_text": "2225479605945368576"
     },
     {
@@ -30094,7 +30096,7 @@
       "_incantation": "FORGE FORGE PANTHER DAGGER INFERNO MOLD ANVIL",
       "adds": 8,
       "say": "Adds a set of extras for tinkerers, such as group chats between AIs and a computer check-up.",
-      "needs": "to paste one install command into your computer's terminal",
+      "needs": "a Mac or Linux computer",
       "_seed_text": "1164997647363211264"
     },
     {
@@ -30118,7 +30120,7 @@
       "_incantation": "FORGE FORGE PANTHER SHAMAN CRIMSON ARRAY CAST",
       "adds": 7,
       "say": "Adds helpers for your own life: bank charges, paperwork, private topics and moving your Brainstem.",
-      "needs": "to run one command in Terminal, Ollama for private topics, and pypdf to read PDF papers",
+      "needs": "a Mac or Linux computer, Ollama for private topics, and pypdf to read PDF papers",
       "_seed_text": "13471067076349132800"
     },
     {
@@ -30205,7 +30207,7 @@
       "_incantation": "FORGE FORGE PANTHER PORTENT BASALT AIM CHISEL",
       "adds": 2,
       "say": "Adds a page that tells other AIs what your Brainstem is, how to talk to it and how to add to it.",
-      "needs": "the Grail Layers add-on, which its install command brings along",
+      "needs": "a Mac or Linux computer",
       "_seed_text": "9669355720365047808"
     },
     {
@@ -30568,6 +30570,7 @@
       "adds": 3,
       "say": "Shows which skills your AI used each day and how often, and finds words in your old chats.",
       "needs": "the Brainstem Journal and Grail layers add-ons, which keep the record it reads",
+      "stuck": "it needs a journal program that RAR doesn't have",
       "_seed_text": "12441458485151932416"
     }
   ],

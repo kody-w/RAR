@@ -21,7 +21,7 @@
 
   var POINTS = { "this": 1, it: 1, these: 1, them: 1, you: 1, your: 1, rar: 1, here: 1 };
   var MAKE = { make: 1, build: 1, create: 1, write: 1 };
-  var TASK = /^\W*((please|can you|could you|help me|i want to|i need to|i have to|let me)\W+)*(make|build|create|write)\b/i;   // "write this up" is work, "who wrote this" is a question about RAR
+  var TASK = /^\W*((please|can you|could you|help me|i want to|i need to|i have to|let me)\W+)*(make|build|create|write|check|scan|test)\b/i;   // "write this up" and "check this file" are work, "who wrote this" is a question about RAR
 
   /* Words that mean the same to somebody who asks. The first one stands for all of them. */
   var SAME = {};
@@ -115,7 +115,10 @@
       out.push({ own: own, to: to, weight: weight || index.P.strange });
       i += n;
     }
-    return out.filter(function (p, k) { return out.findIndex(function (q) { return q.own.join() === p.own.join() && q.to.join() === p.to.join(); }) === k; });
+    out = out.filter(function (p, k) { return out.findIndex(function (q) { return q.own.join() === p.own.join() && q.to.join() === p.to.join(); }) === k; });
+    // A word that somebody used stands for itself only: in "play a game", "learn by playing" isn't also the game.
+    out.forEach(function (p) { p.to = p.to.filter(function (w) { return !out.some(function (q) { return q !== p && q.own.indexOf(w) >= 0; }); }); });
+    return out;
   }
   function nearest(index, w) {
     var near = Object.keys(index.known).filter(function (k) { return k.length > 3 && k[0] === w[0] && slip(k, w); });

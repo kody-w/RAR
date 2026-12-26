@@ -202,6 +202,8 @@ def test_an_ai_that_reads_only_the_beginning_reads_what_rar_has():
     """find.json has a million characters. Until 26 December 2026 the first of RAR's own 204 stood behind 150,000 of them."""
     away = ["elsewhere" in c for c in FIND["cards"]]
     assert away == sorted(away), "a signpost stands before one of RAR's own"
+    text, last = (ROOT / "api/v1/find.json").read_text(encoding="utf-8"), [c["name"] for c in FIND["cards"] if "elsewhere" not in c][-1]
+    assert text.index(json.dumps({"name": last})[:-1]) < 100_000, "much of what reads this file for an AI stops there"
     assert list(FIND).index("words") > list(FIND).index("cards"), "the long lists of words come after all the rows"
 
 
@@ -216,7 +218,7 @@ console.log(JSON.stringify(JSON.parse(process.argv[3]).map(a=>{const r=F.ask(I,a
                                     capture_output=True, text=True, check=True).stdout)
     assert not [(a, title, g) for (title, a), g in zip(asks, got) if g != title]
     others = [a for c in FIND["cards"] for a in c.get("asks", [])] + [b["ask"] for b in BENCH]
-    others += ["contracts", "write this up", "summarize this", "translate this", "is this email a scam", "paint my house"]
+    others += ["contracts", "write this up", "summarize this", "translate this", "is this email a scam", "paint my house", "check this file for viruses"]
     assert not [a for a, (kind, _) in zip(others, ask(*others)) if kind == "rar"]
 
 

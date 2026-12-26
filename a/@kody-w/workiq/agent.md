@@ -2,7 +2,7 @@
 
 Queries Microsoft 365 through the official Work IQ CLI, including direct entity reads for live Teams data when semantic ask results are insufficient.
 
-Needs a Microsoft 365 work account, Node.js, and Microsoft's Work IQ program signed in.
+Needs a Microsoft 365 work account whose admin has turned on Work IQ, which is billed by use, and Node.js.
 
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:

@@ -4,6 +4,8 @@ Installs the full rappter-distro over a bare kernel by fetching files from raw.g
 
 Needs to start the new Brainstem yourself afterwards, with a typed command.
 
+Can't run in today's Brainstem: its list of files is out of date, so the new Brainstem stays unfinished. The steps below will not get it to work.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

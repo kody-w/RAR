@@ -2,7 +2,7 @@
 
 Generates, builds, installs, and uninstalls RAPP swarms — converging local agents into single shareable .py files via the RAPP Store catalog.
 
-Needs to say which helpers to leave out, and to test the file, as some stop working once packed.
+Needs to have your AI write the team first; its ready-made teams are gone, and packing your own doesn't work.
 
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
