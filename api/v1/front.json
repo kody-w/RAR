@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-26T21:52:35Z",
+  "generated": "2026-12-26T22:26:55Z",
   "counts": {
     "native": 401,
     "aggregated": 0,
@@ -987,7 +987,7 @@
           "channels": {},
           "tier": "official",
           "age_days": 215,
-          "lines": 747,
+          "lines": 751,
           "has_card": true
         },
         "source": null
@@ -996,7 +996,7 @@
         "no community feedback yet - scored at the population median",
         "official tier",
         "added 215 days ago",
-        "747 lines",
+        "751 lines",
         "has a rendered card"
       ]
     },

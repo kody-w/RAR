@@ -30,7 +30,7 @@ problems before they reach the registry.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/agent_workbench",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "display_name": "Agent Workbench",
     "description": "Scaffolds, validates, dry-runs, diffs, and publishes single-file RAPP agents against the registry via GitHub Issues-as-API.",
     "author": "RAPP Core Team",
@@ -117,7 +117,7 @@ TEMPLATES = {
                 }}
                 super().__init__(self.name, self.metadata)
 
-            async def perform(self, **kwargs):
+            def perform(self, **kwargs):
                 task = kwargs.get("task", "")
                 return f"{{self.name}} received: {{task}}"
     '''),
@@ -175,7 +175,7 @@ TEMPLATES = {
                 }}
                 super().__init__(self.name, self.metadata)
 
-            async def perform(self, **kwargs):
+            def perform(self, **kwargs):
                 api_key = os.environ.get("{env_var}")
                 if not api_key:
                     return "Error: {env_var} not set. Add it to your .env file."
@@ -274,7 +274,7 @@ class AgentWorkbenchAgent(BasicAgent):
     # Dispatcher
     # ──────────────────────────────────────────────────────────
 
-    async def perform(self, **kwargs):
+    def perform(self, **kwargs):
         action = kwargs.get("action", "")
         dispatch = {
             "scaffold": self._scaffold,
@@ -289,15 +289,15 @@ class AgentWorkbenchAgent(BasicAgent):
                 f"Unknown action '{action}'. "
                 f"Valid: {', '.join(dispatch.keys())}"
             )
-        return await handler(**kwargs)
+        return handler(**kwargs)
 
     # ──────────────────────────────────────────────────────────
     # scaffold
     # ──────────────────────────────────────────────────────────
 
-    async def _scaffold(self, **kwargs):
+    def _scaffold(self, **kwargs):
         template_key = kwargs.get("template", "blank")
-        publisher = kwargs.get("publisher", "your-username")
+        publisher = kwargs.get("publisher", "your-username").lstrip("@")
         slug = kwargs.get("slug", "my_agent")
         display_name = kwargs.get("display_name", slug.replace("_", " ").title())
         author = kwargs.get("author", publisher)
@@ -348,7 +348,7 @@ class AgentWorkbenchAgent(BasicAgent):
     # validate
     # ──────────────────────────────────────────────────────────
 
-    async def _validate(self, **kwargs):
+    def _validate(self, **kwargs):
         path = self._resolve_path(kwargs.get("agent_path", ""))
         if not path:
             return "Error: agent_path is required for validate"
@@ -443,6 +443,8 @@ class AgentWorkbenchAgent(BasicAgent):
                     if isinstance(item, (ast.FunctionDef, ast.AsyncFunctionDef)):
                         if item.name == "perform":
                             has_perform = True
+                            if isinstance(item, ast.AsyncFunctionDef):
+                                errors.append("perform() is async — a Brainstem doesn't wait for it; write `def perform`")
 
         if not has_basic_agent:
             errors.append("No class inheriting BasicAgent found")
@@ -484,7 +486,7 @@ class AgentWorkbenchAgent(BasicAgent):
     # dry_run
     # ──────────────────────────────────────────────────────────
 
-    async def _dry_run(self, **kwargs):
+    def _dry_run(self, **kwargs):
         path = self._resolve_path(kwargs.get("agent_path", ""))
         if not path:
             return "Error: agent_path is required for dry_run"
@@ -539,7 +541,9 @@ class AgentWorkbenchAgent(BasicAgent):
             # Handle both sync and async perform
             if hasattr(result, "__await__"):
                 import asyncio
-                result = await result
+                from concurrent.futures import ThreadPoolExecutor
+                with ThreadPoolExecutor(1) as pool:  # its own thread: here a loop may be running already
+                    result = pool.submit(asyncio.run, result).result()
         except Exception as e:
             return (
                 f"Runtime error in perform():\n"
@@ -557,7 +561,7 @@ class AgentWorkbenchAgent(BasicAgent):
     # diff
     # ──────────────────────────────────────────────────────────
 
-    async def _diff(self, **kwargs):
+    def _diff(self, **kwargs):
         path = self._resolve_path(kwargs.get("agent_path", ""))
         if not path:
             return "Error: agent_path is required for diff"
@@ -627,7 +631,7 @@ class AgentWorkbenchAgent(BasicAgent):
     # publish
     # ──────────────────────────────────────────────────────────
 
-    async def _publish(self, **kwargs):
+    def _publish(self, **kwargs):
         path = self._resolve_path(kwargs.get("agent_path", ""))
         if not path:
             return "Error: agent_path is required for publish"
@@ -635,7 +639,7 @@ class AgentWorkbenchAgent(BasicAgent):
             return f"File not found: {path}"
 
         # Validate first
-        validation = await self._validate(**kwargs)
+        validation = self._validate(**kwargs)
         if "ERROR" in validation:
             return f"Cannot publish — fix errors first:\n\n{validation}"
 

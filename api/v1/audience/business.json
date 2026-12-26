@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-26T21:52:35Z",
+  "generated": "2026-12-26T22:26:55Z",
   "count": 397,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -13295,7 +13295,7 @@
       "name": "@kody-w/agent_workbench",
       "display_name": "Agent Workbench",
       "description": "Scaffolds, validates, dry-runs, diffs, and publishes single-file RAPP agents against the registry via GitHub Issues-as-API.",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "publisher": "@kody-w",
       "author": "RAPP Core Team",
       "category": "devtools",
@@ -13317,17 +13317,17 @@
         "path": "agents/@kody-w/agent_workbench_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/agent_workbench_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/agent_workbench_agent.py",
-        "sha256": "c0a0329cdb06728062ac11043d8989c1c1262c33f69f0afdf9d65e87f0d0575c",
+        "sha256": "3be732c0ccab1272d1d89163183de4ec1d4cd30e80139223bc9cca1384be48a8",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/agent_workbench_agent.py",
         "version": {
-          "sha256": "c0a0329cdb06728062ac11043d8989c1c1262c33f69f0afdf9d65e87f0d0575c",
-          "sha8": "c0a0329cdb06",
-          "path": "versions/@kody-w/agent_workbench/c0a0329cdb06.py"
+          "sha256": "3be732c0ccab1272d1d89163183de4ec1d4cd30e80139223bc9cca1384be48a8",
+          "sha8": "3be732c0ccab",
+          "path": "versions/@kody-w/agent_workbench/3be732c0ccab.py"
         }
       },
       "stats": {
-        "lines": 747,
-        "size_kb": 30.3,
+        "lines": 751,
+        "size_kb": 30.7,
         "added_at": "2026-05-24T21:45:25-04:00"
       }
     },
