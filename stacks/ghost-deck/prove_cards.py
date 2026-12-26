@@ -109,7 +109,7 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         T = Path(t).resolve(); P = {**pressed(T, "openrappter"), **pressed(T, "lemonade-stand")}; ai = ThreadingHTTPServer(("127.0.0.1", 0), prove.AI); threading.Thread(target=ai.serve_forever, daemon=True).start()
         on_paper(T, P); on_the_site(); could = in_a_brainstem(T, P, ai.server_port); ai.shutdown()
-    k = json.loads((DECKS / "cards-and-decks/deck.json").read_text(encoding="utf-8")) if (DECKS / "cards-and-decks/deck.json").is_file() else {"improve": []}; state = {c["id"]: "keeps" if c.get("done") else c["who"] for c in k["improve"] if not c.get("built")}
+    k = json.loads((DECKS / "cards-and-decks/deck.json").read_text(encoding="utf-8")) if (DECKS / "cards-and-decks/deck.json").is_file() else {"improve": []}; state = {c["id"]: "keeps" if c.get("done") else "built" if c.get("built") else c["who"] for c in k["improve"]}
     odd = [i for i, h in said if i in state and state[i] in ("keeps", "breaks") and (state[i] == "keeps") != h]; none = [i for i, _ in said if state and i not in state]
     print(f"\n{sum(h for _, h in said)} promises held, {sum(not h for _, h in said)} are broken today." + (f" The deck is out of date on: {', '.join(odd)}." if odd else " The deck says the same.") + (f" No card for: {', '.join(none)}." if none else "")); return 1 if odd or none or not could else 0
 

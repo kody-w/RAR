@@ -553,8 +553,8 @@
     },
     "prove_cards.py": {
       "purpose": "Tries what the deck of cards and decks says in a fresh Brainstem, and plays one card with its own agent.",
-      "size": 12233,
-      "sha256": "5886088d3b41c8d63325de7fcc1c9d8e8f36c60311beaaa73d650e41b2ad0720"
+      "size": 12242,
+      "sha256": "29dc1cb6f4034b4b940031507bfc4d8980d8148f9d34165211be8314b1b01297"
     },
     "prove_rar.py": {
       "purpose": "Counts what the decks about the public RAR say: what holds, and what is there more than once.",

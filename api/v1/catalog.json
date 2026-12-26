@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T03:29:07Z",
+  "generated": "2026-12-26T03:32:13Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -19850,7 +19850,7 @@
           "verified": true
         },
         "prove_cards.py": {
-          "sha256": "5886088d3b41c8d63325de7fcc1c9d8e8f36c60311beaaa73d650e41b2ad0720",
+          "sha256": "29dc1cb6f4034b4b940031507bfc4d8980d8148f9d34165211be8314b1b01297",
           "verified": true
         },
         "prove_rar.py": {
