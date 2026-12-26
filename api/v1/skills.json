@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "e03f9099fe0bb832e96e9d88865dd7cfabb08e0b6face8e366ca327c00444f74",
+    "scout_catalog": "4b228189fc1b6e5ae0a57b882389d1df5cc4e1388b57f42316e576f7706a3b9d",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -36634,23 +36634,23 @@
       ],
       "slug": "rar-kody-w-neuron-swarm",
       "source": {
-        "artifact_sha256": "271579577537088ee30aa14aa9bc28887d9f564cda195bdeb777d5a0da897815",
+        "artifact_sha256": "005dd703acaeb6853bbf55e8e4f95beaff3dc5dd49b7c30df6e3bf2da3333d46",
         "entrypoint": "scout/bundles/native-09/skills/rar-kody-w-neuron-swarm/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-neuron-swarm/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-09/skills/rar-kody-w-neuron-swarm/SKILL.md",
-            "sha256": "fc97dd708cbd3d864e1ab090fb382eb437ca4d345064f2ebaf8351137854625a",
+            "sha256": "dd50630f234c63eed157ec0bfec3e43dd4213fde41e21f9d89799eb2f6d29f05",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-neuron-swarm/SKILL.md"
           },
           {
             "path": "scout/bundles/native-09/skills/rar-kody-w-neuron-swarm/neuron_swarm_agent.py",
-            "sha256": "271579577537088ee30aa14aa9bc28887d9f564cda195bdeb777d5a0da897815",
+            "sha256": "005dd703acaeb6853bbf55e8e4f95beaff3dc5dd49b7c30df6e3bf2da3333d46",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-neuron-swarm/neuron_swarm_agent.py"
           },
           {
             "path": "scout/bundles/native-09/skills/rar-kody-w-neuron-swarm/rapp/agent.lock.json",
-            "sha256": "9bb22efee923470fcd53f92bae652faba1e12397ba6221e273266ddf857854d2",
+            "sha256": "769bc90d2fb9ff25f4194ad2aa8942cbf4ed616b3dc3998e436f3ca48cb82611",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-neuron-swarm/rapp/agent.lock.json"
           },
           {
@@ -36660,7 +36660,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "3b8fcf543441e86929535720af957a0f31439653",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -36674,7 +36674,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "artifact_type": "skill",
