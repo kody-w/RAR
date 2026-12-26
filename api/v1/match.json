@@ -1,7 +1,7 @@
 {
   "schema": "rar-match/1.0",
   "description": "Precomputed use-case matching. A host application asks the user to describe a use case, tokenizes it, sums the term weights from `index`, and returns the top agents — entirely client-side, with no backend and no GitHub access.",
-  "generated": "2026-12-26T00:13:39Z",
+  "generated": "2026-12-26T19:54:03Z",
   "how_to_query": {
     "canonical": "Look up a use_cases[].id for a curated, ranked list.",
     "free_text": "Lowercase the query, split on non-alphanumerics, drop tokens of 2 characters or fewer, then for each token read index[token] (entries are 'agent_id:weight'). Sum weights per agent_id and sort descending."
@@ -5674,7 +5674,6 @@
       "kody-w__neuron_swarm:1",
       "kody-w__self_compact_agent:1",
       "kody-w__turn_limit_agent:1",
-      "rapp__basic_agent:1",
       "rapp__learn_new:1",
       "rapp__twin_agent:1"
     ],
@@ -7228,7 +7227,6 @@
       "kody-w__project_tracker_agent:1",
       "kody-w__self_compact_agent:1",
       "kody-w__twin_me:1",
-      "rapp__basic_agent:1",
       "rapp__learn_new:1",
       "rapp__rapp_publish_agent:1",
       "rapp__twin_agent:1",
@@ -17867,7 +17865,7 @@
     "inherits": [
       "rapp__basic_agent:1"
     ],
-    "behavior": [
+    "describes": [
       "rapp__basic_agent:1"
     ],
     "commonspost": [

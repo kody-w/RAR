@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__agent_consolidation_planner",
+  "name": "Agent Consolidation Planner",
+  "rar_name": "@cat-agent-skills/agent_consolidation_planner",
+  "rappid": "rappid:@cat-agent-skills/agent_consolidation_planner:3515566ebf5205b5b3cafc3f7ae65fff39ffaa24e0ffaf24c172255619ff9002",
+  "_migrated_from": "rappid:@cat-agent-skills/agent_consolidation_planner:f6e5cf964ac933d9bcb00aa6587de31c83d110255bda1a487f14dbe200bbf4da",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/agent_consolidation_planner:f6e5cf964ac933d9bcb00aa6587de31c83d110255bda1a487f14dbe200bbf4da"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.5.6",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "agent_inventory",
+    "governance",
+    "consolidation",
+    "agent_discovery",
+    "csv"
+  ],
+  "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+  "author": "Alex Clark",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.8,
+  "sha256": "cf563f9850727a8fd5a3b8504b224b3cfd15ef83dafe730c79a6ca6b22eedcef",
+  "has_card": true,
+  "added_at": "2026-12-26T00:19:23Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agent_consolidation_planner.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agent_consolidation_planner_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_consolidation_planner.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_consolidation_planner.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/agent_consolidation_planner_agent.py"
+}

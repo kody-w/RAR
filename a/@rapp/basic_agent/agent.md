@@ -1,6 +1,6 @@
 # BasicAgent (@rapp/basic_agent)
 
-Provides the base class every RAPP agent inherits from; stores the agent's name and metadata, with no behavior of its own.
+Provides the base class every RAPP agent inherits from; stores the agent's name and metadata, and describes the agent to the AI.
 
 Every Brainstem already has this.
 

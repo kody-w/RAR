@@ -21539,15 +21539,15 @@
       "version": "1.0.1"
     },
     "@rapp/basic_agent": {
-      "canonical_path": "agents/@rapp/basic_agent.py",
-      "latest_receipt": "rar_e5772f1d878ae1efe65ff5992b716b65091cfd4eac6fcad0997f8904b652626f",
+      "status": "active",
+      "version": "1.0.2",
+      "quality_tier": "official",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "official",
-      "sha256": "84809dbeb5a57867d3341909cae42c9a286ddbaec97e5b4084f3b89c4a4e564b",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.1"
+      "canonical_path": "agents/@rapp/basic_agent.py",
+      "sha256": "73997ff8ece25743dd8ce2618c2dd35ed26c119f13ec809240d3ae600b8aa99b",
+      "latest_receipt": "rar_a28e90610477f33156811ca96de6fd77f87e0e2cf95a2c2d84688a3542859b64",
+      "updated_at": "2026-12-26T19:55:17.498535+00:00"
     },
     "@rapp/commons_post": {
       "canonical_path": "agents/@rapp/commons_post_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-26T19:03:11.096528+00:00"
+  "updated_at": "2026-12-26T19:55:17.498535+00:00"
 }

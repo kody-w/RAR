@@ -32,7 +32,7 @@
   "lines": 272,
   "size_kb": 13.9,
   "sha256": "96d60a975a3c8666abe1925d28a64925806f96968e9d76b69aabf2cd7d59101d",
-  "has_card": false,
+  "has_card": true,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
   "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agentic_company_verification.svg",

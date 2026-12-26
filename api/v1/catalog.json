@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T18:58:56Z",
+  "generated": "2026-12-26T19:54:03Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -17293,8 +17293,8 @@
       "id": "rapp__basic_agent",
       "name": "@rapp/basic_agent",
       "display_name": "BasicAgent",
-      "description": "Provides the base class every RAPP agent inherits from; stores the agent's name and metadata, with no behavior of its own.",
-      "version": "1.0.1",
+      "description": "Provides the base class every RAPP agent inherits from; stores the agent's name and metadata, and describes the agent to the AI.",
+      "version": "1.0.2",
       "publisher": "@rapp",
       "author": "RAPP Core",
       "category": "devtools",
@@ -17311,17 +17311,17 @@
         "path": "agents/@rapp/basic_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/basic_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@rapp/basic_agent.py",
-        "sha256": "84809dbeb5a57867d3341909cae42c9a286ddbaec97e5b4084f3b89c4a4e564b",
+        "sha256": "73997ff8ece25743dd8ce2618c2dd35ed26c119f13ec809240d3ae600b8aa99b",
         "pages": "https://kody-w.github.io/RAR/agents/@rapp/basic_agent.py",
         "version": {
-          "sha256": "84809dbeb5a57867d3341909cae42c9a286ddbaec97e5b4084f3b89c4a4e564b",
-          "sha8": "84809dbeb5a5",
-          "path": "versions/@rapp/basic_agent/84809dbeb5a5.py"
+          "sha256": "73997ff8ece25743dd8ce2618c2dd35ed26c119f13ec809240d3ae600b8aa99b",
+          "sha8": "73997ff8ece2",
+          "path": "versions/@rapp/basic_agent/73997ff8ece2.py"
         }
       },
       "stats": {
-        "lines": 39,
-        "size_kb": 2.4,
+        "lines": 72,
+        "size_kb": 3.7,
         "added_at": "2026-04-06T14:07:43-04:00"
       }
     },

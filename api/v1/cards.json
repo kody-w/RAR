@@ -6649,11 +6649,11 @@
       "chant": "INFUSE ENCHANT KNELL CHAR CHARGE BASIN RAW",
       "name": "@rapp/basic_agent",
       "title": "BasicAgent",
-      "what": "Provides the base class every RAPP agent inherits from; stores the agent's name and metadata, with no behavior of its own.",
+      "what": "Provides the base class every RAPP agent inherits from; stores the agent's name and metadata, and describes the agent to the AI.",
       "by": "RAPP Core",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "files": {
-        "agents/@rapp/basic_agent.py": "84809dbeb5a57867d3341909cae42c9a286ddbaec97e5b4084f3b89c4a4e564b"
+        "agents/@rapp/basic_agent.py": "73997ff8ece25743dd8ce2618c2dd35ed26c119f13ec809240d3ae600b8aa99b"
       },
       "seed_aliases": [
         "2282791009467636617"
