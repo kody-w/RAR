@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deck-First Design | RAPP Engineering Blog</title>
+<meta name="description" content="Make a small deck of cards before you make the thing: your promises, your rivals and your work. The definition, seven rules and a first quarter of an hour.">
+<meta name="author" content="Kody Wildfeuer">
+<link rel="canonical" href="https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html">
+<meta property="og:title" content="Deck-First Design">
+<meta property="og:description" content="Make a small deck of cards before you make the thing: your promises, your rivals and your work. The definition, seven rules and a first quarter of an hour.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html">
+<meta property="og:site_name" content="RAPP Engineering Blog">
+<meta property="article:published_time" content="2026-12-26">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Deck-First Design",
+  "description": "Make a small deck of cards before you make the thing: your promises, your rivals and your work. The definition, seven rules and a first quarter of an hour.",
+  "url": "https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html",
+  "mainEntityOfPage": "https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "version": "1.0",
+  "inLanguage": "en",
+  "author": {
+    "@type": "Person",
+    "name": "Kody Wildfeuer",
+    "url": "https://github.com/kody-w"
+  },
+  "license": "https://github.com/kody-w/RAR/blob/main/LICENSE",
+  "isPartOf": {
+    "@type": "Blog",
+    "name": "RAPP Engineering Blog",
+    "url": "https://kody-w.github.io/RAR/blog/"
+  },
+  "about": {
+    "@type": "DefinedTerm",
+    "name": "Deck-First Design",
+    "description": "Deck-First Design means making a small deck of cards before you make the thing: your promises, your rivals and your work. Somebody else doubts every promise and every job first, and only proof closes a card.",
+    "url": "https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html#definition"
+  }
+}
+</script>
+<style>
+  :root {
+    --bg: #0d1117; --surface: #161b22; --surface2: #1c2333;
+    --border: #30363d; --text: #e6edf3; --text-dim: #8b949e;
+    --accent: #58a6ff; --green: #39d353; --purple: #d2a8ff; --orange: #f0883e;
+    color-scheme: dark;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+    line-height: 1.7; max-width: 780px; margin: 0 auto; padding: 40px 24px;
+    -webkit-text-size-adjust: 100%; overflow-wrap: break-word;
+  }
+  a { color: var(--accent); text-decoration: underline; text-decoration-color: #58a6ff66; text-underline-offset: 3px; }
+  a:hover { text-decoration-color: currentColor; }
+  .blog-nav { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: .85rem; }
+  .blog-nav a { color: var(--text-dim); text-decoration: none; }
+  .blog-nav a:hover { text-decoration: underline; }
+
+  h1 { font-size: 2.3rem; line-height: 1.2; letter-spacing: -.5px; margin: 28px 0 8px; }
+  h2 { font-size: 1.4rem; line-height: 1.35; margin: 44px 0 16px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  h3 { font-size: 1.1rem; line-height: 1.45; margin: 26px 0 6px; color: var(--purple); }
+  p { margin: 14px 0; }
+  h3 + p { margin-top: 0; }
+  ul, ol { margin: 14px 0 14px 24px; }
+  li { margin: 8px 0; }
+  .rules li { margin: 12px 0; padding-left: 4px; }
+  .rules li::marker { color: var(--purple); font-weight: 700; }
+  .byline { color: var(--text-dim); font-size: .9rem; margin: 0 0 28px; }
+  .definition {
+    font-size: 1.3rem; line-height: 1.5; margin: 32px 0; padding: 20px 22px; text-wrap: pretty;
+    background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--purple); border-radius: 12px;
+  }
+  dfn { font-style: normal; color: var(--purple); }
+
+  .card {
+    width: 100%; margin: 24px 0; border: 1px solid var(--border); border-radius: 0 0 12px 12px;
+    border-collapse: separate; border-spacing: 0; background: var(--surface); font-size: .95rem; line-height: 1.55;
+  }
+  .card caption {
+    text-align: left; font-size: 1.1rem; font-weight: 700; padding: 12px 16px;
+    background: var(--surface2); border: 1px solid var(--border); border-bottom: 0; border-radius: 12px 12px 0 0;
+  }
+  .card th, .card td { padding: 10px 16px; text-align: left; vertical-align: top; border-top: 1px solid var(--border); }
+  .card tr:first-child th, .card tr:first-child td { border-top-color: transparent; }
+  .card th { width: 6.6rem; padding-right: 0; font-weight: 600; color: var(--text-dim); }
+  .card .promise th { color: var(--purple); }
+  .card .doubt th { color: var(--orange); }
+  .card .proof th { color: var(--green); }
+
+  .cite { padding: 14px 16px; background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; font-size: .92rem; }
+  .last { font-size: 1.15rem; font-weight: 700; margin: 28px 0; }
+  .notes { font-size: .92rem; }
+  .blog-nav.end { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); }
+
+  @media (max-width: 600px) {
+    body { padding: 20px 16px 32px; }
+    h1 { font-size: 1.95rem; margin-top: 20px; }
+    .byline { margin-bottom: 20px; }
+    .definition { font-size: 1.15rem; padding: 16px 18px; margin: 26px 0; }
+    .card th, .card td { padding: 9px 12px; }
+    .card caption { padding: 10px 12px; }
+    .card th { width: 5.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="blog-nav"><a href="../index.html">&larr; RAPP Engineering Blog</a></nav>
+
+<article>
+
+<h1>Deck-First Design</h1>
+
+<p class="byline">Version 1.0, <time datetime="2026-12-26">26 December 2026</time>, by <a rel="author" href="https://github.com/kody-w">Kody Wildfeuer</a></p>
+
+<p>The plan was twenty pages long, and nobody has opened it since the meeting. The list of ideas only grows. And the AI has already built three of them, quickly and well, in the wrong direction.</p>
+
+<p>Start smaller. Take a few index cards: a deck to play with, not slides. On each, write a promise you make, something a rival does better, or a job and how you will know it worked. Then a friend, or a second AI, sits down across the table and looks for the hole in every card. What still stands, you build, one card at a time.</p>
+
+<p class="definition" id="definition"><strong><dfn>Deck-First Design</dfn> means making a small deck of cards before you make the thing: your promises, your rivals and your work. Somebody else doubts every promise and every job first, and only proof closes a card.</strong></p>
+
+<h2 id="three-decks-three-questions">Three decks, three questions</h2>
+
+<p>We, Kody and a few AIs, use all three for <a href="https://kody-w.github.io/RAR/">RAR</a>, our free library of AI agents. An agent is a small file that teaches an AI one skill. The bakery in the examples is made up.</p>
+
+<h3 id="product-deck">The product deck: what do we promise?</h3>
+<p>On each card: what you say to a person, how you would see that it is true, and how often is enough. <em>What you order for tomorrow is ready tomorrow, every time.</em> Mark it <em>kept</em>, <em>broken</em> or <em>not proven</em>. A promise that has to stay is <em>locked</em>, like <a href="https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=public-rar#address-forever">one of ours</a>: “What you installed from here once can be fetched again in ten years.”</p>
+
+<h3 id="rival-deck">The rival deck: who does it better, and what is it like to lose to them?</h3>
+<p>On each card: one thing they do well, where you saw it, and what it costs you. <em>The supermarket never loses an order, because the bread is already on the shelf. Seen on Tuesday at eight. It costs us everybody who forgets to call.</em> In <a href="https://kody-w.github.io/RAR/stacks/ghost-deck/match.html?deck=ant-trail-rival">one of ours</a> the rival is an ant trail, and every card names its source. A rival can even be your own last version.</p>
+
+<h3 id="work-deck">The work deck: what do we do next, and how will we see that it worked?</h3>
+<p>On each card: the <em>promise</em> it keeps, what is <em>wrong</em>, the <em>fix</em>, the <em>place</em> and the <em>test</em>. The other side’s <em>doubt</em> and the <em>proof</em> come later. A rival’s card that hurts becomes a job here. So does a broken promise, and that one goes first. Five to twenty cards are enough.</p>
+
+<p>If the thing doesn’t exist yet, <em>wrong</em> is what people put up with today, and <em>place</em> is where it will go. Your first deck can mix all three kinds.</p>
+
+<p>Make them in this order. We learned it by doing it in another one: our first was a work deck. Later a rival showed us what a product deck had left out. It promised a helper that does your work on your computer, and no card said how it would see the screen.</p>
+
+<h2 id="seven-rules">Seven rules</h2>
+
+<ol class="rules">
+<li id="rule-1"><strong>Every idea names the promise it keeps, or it waits.</strong> Otherwise the thing gets bigger, not better.</li>
+<li id="rule-2"><strong>Every promise and every job has a place and a test.</strong> The place is where you can point: a screen, a page, a line in a program, or the spot where it will go. Without it the card is a guess, and without a test it is never finished. A rival’s card has a source instead.</li>
+<li id="rule-3"><strong>Somebody else doubts it first.</strong> You already believe your own idea.</li>
+<li id="rule-4"><strong>See it fail before you mend it.</strong> A test that has never failed may be looking at nothing.</li>
+<li id="rule-5"><strong>A card closes with proof, not with a word.</strong> “Done” is easy to say, for people and for machines.</li>
+<li id="rule-6"><strong>Lock what people came for.</strong> Then nobody touches it, not even to improve it, because many small changes rub it away. Only the owner unlocks it, and says why.</li>
+<li id="rule-7"><strong>What went wrong is a card, not a shame.</strong> Write down what was seen, and it can be played against the next idea.</li>
+</ol>
+
+<h2 id="one-card-taken-apart">One card, taken apart</h2>
+
+<p>The bakery sometimes loses an order. On its busiest day Mr. Okafor was one of the last to call, and his rolls weren’t on the morning sheet. One guess was that the computer crashes while it saves. Another was the rule that orders after 18:00 wait a day. Both got a card, and tests cleared both. This card got further:</p>
+
+<table class="card">
+<caption>The Full Page</caption>
+<tr class="promise"><th scope="row">Promise</th><td>What you order for tomorrow is ready tomorrow.</td></tr>
+<tr class="wrong"><th scope="row">Wrong</th><td>23 people called for one day, and only 20 were on the sheet. It stops there and doesn’t say so.</td></tr>
+<tr class="fix"><th scope="row">Fix</th><td>Print them all. The bakery says a second page is fine.</td></tr>
+<tr class="place"><th scope="row">Place</th><td><a href="https://github.com/kody-w/RAR/blob/ef1944c78/stacks/ghost-deck/decks/missing-order/before/orders.py#L42">Line 42 of the order program</a>, where the sheet is cut.</td></tr>
+<tr class="doubt"><th scope="row">Doubt</th><td>Is 20 the only cut? Yes. All 23 are in the order book, and nothing else shortens a list.</td></tr>
+<tr class="test"><th scope="row">Test</th><td>23 people call for one day, and all 23 are on the sheet.</td></tr>
+<tr class="proof"><th scope="row">Proof</th><td>Before, caller 23 was missing. Now all 23 are there.</td></tr>
+</table>
+
+<p><em>Wrong</em> says what was seen, not what usually goes wrong. <em>Fix</em> shows that somebody asked the bakery. <em>Doubt</em> is the other side’s question, with what we found. <em>Test</em> can fail, and anybody can run it.</p>
+
+<p>This could explain Mr. Okafor’s rolls. To be sure, somebody has to look in the bakery’s old books, and that is the next card.</p>
+
+<p>We wrote the bakery’s program ourselves, faults included. <a href="https://kody-w.github.io/RAR/stacks/ghost-deck/match.html?deck=missing-order">All eight cards</a> are listed under a game that was played with them, and <a href="https://github.com/kody-w/RAR/tree/main/stacks/ghost-deck/decks/missing-order">the code and the tests</a> are there to try. The bakery is small so that you can see all of it. A job this size doesn’t need a deck.</p>
+
+<h2 id="your-first-quarter-of-an-hour">Your first quarter of an hour</h2>
+
+<p>Paper will do. Write three cards: a promise, a job with its test, and something that went wrong last time. Give the last one to the other side.</p>
+
+<p>Lay down the job, read it aloud and say which promise it keeps. <em>The sign-up form is too long. Cut it in half. It keeps: if you want to join, you can. Test: people are done sooner.</em></p>
+
+<p>The other side may ask one question, the hardest it can find. It can use the card in its hand: <em>Would this have stopped that?</em> Or it asks a new one: <em>What if they are done sooner because they gave up?</em></p>
+
+<p>Don’t argue. Go and look. If you can show the answer, it goes on the card. If not, the card changes. Here the test did:</p>
+
+<table class="card">
+<caption>Half the Form</caption>
+<tr class="promise"><th scope="row">Promise</th><td>If you want to join, you can.</td></tr>
+<tr class="wrong"><th scope="row">Wrong</th><td>It asks for twelve things, and we use six.</td></tr>
+<tr class="fix"><th scope="row">Fix</th><td>Cut it in half.</td></tr>
+<tr class="place"><th scope="row">Place</th><td>The sign-up page.</td></tr>
+<tr class="doubt"><th scope="row">Doubt</th><td>Are they done sooner because they gave up? We couldn’t tell.</td></tr>
+<tr class="test"><th scope="row">Test</th><td>More people reach the end. (It was: people are done sooner.)</td></tr>
+<tr class="proof"><th scope="row">Proof</th><td>Empty, until somebody has counted.</td></tr>
+</table>
+
+<p>That is one card played. Next card.</p>
+
+<p>Two people change seats halfway. Alone, write today and be somebody else tomorrow. With an AI, open a fresh chat, give it only the cards and ask: <em>How could the test pass while the thing is still broken?</em> Treat what it says as a question, never as a fact.</p>
+
+<p>Going through the cards twice is enough. Nobody has to win. What counts is what changed on them. Next time, the other side holds what a rival does well.</p>
+
+<p>Then ask somebody who will use the thing. If you haven’t asked anybody yet, write that on the card.</p>
+
+<p>We have only played this with an AI in the other chair. Try it with a friend, and <a href="https://github.com/kody-w/RAR/issues">tell us</a> how it went. No paper? <a href="https://kody-w.github.io/RAR/stacks/deck-builder/builder.html">This page</a> asks you one question at a time.</p>
+
+<h2 id="why-cards-now-that-machines-build">Why cards, now that machines build</h2>
+
+<p>When building was slow, a bad idea had weeks to be found out. Now it is finished the same day, so the doubting has to come first.</p>
+
+<p>On a big or loose job, tell a machine to “make it better”, and it changes something, scores itself and goes round again. A card breaks that circle, because its test came first and somebody else has doubted it.</p>
+
+<p>A card also fits into a head, and into a machine that starts every chat knowing nothing. Try that with page nine of a plan.</p>
+
+<h2 id="when-not-to-use-it">When not to use it</h2>
+
+<p>When the job is small. We gave AIs <a href="https://github.com/kody-w/RAR/blob/main/stacks/ghost-deck/README.md#does-it-help">the same jobs</a> with and without a deck. Asked plainly, one passed 10 of 10 checks on a 33-line tool in one minute. With a deck it passed 9 in six minutes, and 8 in four minutes on a second try. On a bug hunt like the bakery’s, both found everything: 29 seconds without a deck, three minutes with one. That was one model and one or two tries each, so it is a hint and not a proof.</p>
+
+<p>If you can take in the whole job at once, just do it. We think a deck pays off on bigger jobs, but we haven’t measured one yet.</p>
+
+<h2 id="who-came-before">Who came before</h2>
+
+<p>Every part of this has a parent. Planning as <a href="https://c2.com/xp/PlanningGame.html">a game with cards</a>, each one <a href="https://ronjeffries.com/xprog/articles/expcardconversationconfirmation/">confirmed by a test</a>, comes from Extreme Programming, and rule four from <a href="https://martinfowler.com/bliki/TestDrivenDevelopment.html">test-driven development</a>. Designers have worked with decks for decades: <a href="https://www.open.ac.uk/blogs/design/?p=2520">one review</a> counted 155. The <a href="https://www.strategyzer.com/library/validate-your-ideas-with-the-test-card">Test Card</a> asks for the test and the bar before you try an idea. In <a href="https://shostack.org/games/elevation-of-privilege">Elevation of Privilege</a> people play attack cards against their own design, in <a href="https://gamestorming.com/challenge-cards/">Challenge Cards</a> a team with problems plays a team with answers, and in <a href="https://en.wikipedia.org/wiki/Business_war_games">business war games</a> a team plays the competitor.</p>
+
+<p>For AI agents, <a href="https://github.com/zauberzeug/game-of-cards">Game of Cards</a> keeps work on cards, closes one only when every box on it is ticked, and already says <a href="https://github.com/zauberzeug/game-of-cards/blob/main/goc.md">“deck-first”</a>. So even the word is older than this page. <a href="https://github.com/alvarocalle2003-design/futuredeck">futuredeck</a> plays thirty future troubles against a design before there is code. In its own blind comparison an AI passed 54 of 56 checks with it, and 44 without. We have no number like that.</p>
+
+<p>Ours is the whole: three decks, for promises, rivals and work, set against each other, doubted first and proven after. We looked for that on the web on 26 December 2026 and found none, which only means that we didn’t find one. If you know an older one, <a href="https://github.com/kody-w/RAR/issues">tell us</a>, and it goes on this page.</p>
+
+<h2 id="what-we-dont-know-yet">What we don’t know yet</h2>
+
+<p>This is two days old. AIs wrote most of our cards. An AI asked every question, and an AI decided whether the answer held. No person has sat in the other chair yet. Most of RAR’s decks are about things that already existed, nearly all of them software.</p>
+
+<p>Nobody has counted how many of the 331 answered doubts found a real fault. On real work we can’t show rule four yet: of 48 closed cards, 15 have a saved test that failed first, and all 15 are in two invented projects. The others rest on a note of what was seen.</p>
+
+<p>We miss two more of our own rules. Of the 48, only 26 carry a doubt by somebody else. And no card in our work decks has a line yet for the promise it keeps. The one above got it for this page.</p>
+
+<h2 id="start-here">Start here</h2>
+
+<ul>
+<li><a href="https://kody-w.github.io/RAR/stacks/ghost-deck/match.html?deck=lemonade-stand">Watch a deck being played</a>. It is for a lemonade stand, and the doubter is called Ghost.</li>
+<li><a href="https://kody-w.github.io/RAR/stacks/deck-builder/builder.html">Make your first deck</a>. It asks one question at a time, and your answers stay in your browser.</li>
+<li>Working with an AI? Give it <a href="https://github.com/kody-w/RAR/blob/main/stacks/ghost-deck/SKILL.md">these instructions</a>. They have changed since our trials, and nobody has measured this version yet.</li>
+</ul>
+
+<p>It is free to use, change and teach, and this text is under RAR’s <a href="https://github.com/kody-w/RAR/blob/main/LICENSE">MIT license</a>. If it helps you, please call it Deck-First Design and link here. If you change a rule, please say which.</p>
+
+<p class="cite" id="cite">Cite it as: Kody Wildfeuer, “Deck-First Design”, version 1.0, 26 December 2026, <a href="https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html">https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html</a></p>
+
+<p class="last">First the deck, then the doubt, then the work.</p>
+
+<section class="notes">
+
+<h2 id="notes">Notes</h2>
+
+<p><strong>More of the family.</strong> Programmers played “what-if” with index cards <a href="https://c2.com/doc/oopsla89/paper.html">in 1989</a>. Gary Klein’s <a href="https://en.wikipedia.org/wiki/Pre-mortem">pre-mortem</a> starts from the failure. Sales teams keep <a href="https://builtin.com/articles/battle-cards-12633">battle cards</a> on their rivals. In the <a href="https://web.archive.org/web/20211020074324/https://formidable.com/blog/2019/ux-deck/">UX Deck</a> of 2019, future users put a product together from cards, and other cards throw trouble at it. In <a href="https://playandtell.com/product/yomi-play-to-win/">Yomi: Play to Win</a>, teams work out a strategy with cards, and some players are spies. A <a href="https://doi.org/10.1145/3544548.3580712">paper from 2023</a> sorts 161 decks for designers, the oldest from 1952.</p>
+
+<p><strong>The word.</strong> “Deck-first” was in use before this page. <a href="https://utdeck.com/">A builder of outdoor decks</a> says exactly “deck-first design”. The kit in RAR is called Ghost Deck, after its doubter. Consultants give <a href="https://strategyu.co/ghost-deck/">the same name</a> to slides they write before the work: a cousin. An older post on this blog uses “deck” for a set of agent files, and that is something else again.</p>
+
+<p><strong>The numbers</strong> were counted on 26 December 2026 in the decks on <a href="https://github.com/kody-w/RAR/blob/ef1944c78/stacks/ghost-deck/decks/index.json">RAR’s public list</a>. There were 33 to play: 10 about a product, 11 about work and 12 against a rival. RAR’s list sorts them this way. Four of the eleven work decks also set us beside a rival, the first one among them. The 331 doubts are on the cards of the product and work decks. <a href="https://kody-w.github.io/RAR/cards/decks/">All the decks are here.</a></p>
+
+<p><strong>The trials</strong> were run on 24 December 2026. There was a third job, a 270-line tool: 12 of 13 checks in two minutes when asked plainly, and 13 in six with a deck. But those checks leaned towards the deck.</p>
+
+<p><strong>The dates</strong> are US Eastern time. The first <a href="https://github.com/kody-w/RAR/pull/1920">work deck</a> came on the evening of 24 December 2026, the first <a href="https://github.com/kody-w/RAR/pull/1926">product deck</a> the next morning, and the first <a href="https://github.com/kody-w/RAR/pull/1930">rival deck</a> within the hour.</p>
+
+<p><strong>Versions.</strong> 1.0 is the first. If the definition or a rule changes, the number changes, and the reason is written here.</p>
+
+</section>
+
+</article>
+
+<nav class="blog-nav end">
+  <a href="../index.html">All posts</a>
+  <a href="../../index.html">RAR, the library</a>
+  <a href="https://github.com/kody-w/RAR">GitHub</a>
+</nav>
+
+</body>
+</html>

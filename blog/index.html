@@ -137,6 +137,11 @@ async function loadPost(slug, posts) {
   try {
     const res = await fetch(`posts/${slug}.html`);
     const html = await res.text();
+    // A post that is a whole page has its own address: go there, and keep the Back button working.
+    if (/^\s*<!doctype html/i.test(html)) {
+      if (location.hash) location.replace(res.url); else location.href = res.url;
+      return;
+    }
     document.getElementById('blog-index').style.display = 'none';
     const el = document.getElementById('blog-post');
     el.className = 'post-content active';
