@@ -816,17 +816,36 @@
       ]
     },
     {
-      "bytes": 255046,
+      "bytes": 407933,
       "channel": "powercat",
-      "files": 20,
+      "files": 32,
       "id": "powercat-20",
       "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
       "skills": [
+        "rar-cat-agent-skills-agent-consolidation-planner",
+        "rar-cat-agent-skills-agentic-company-verification",
         "rar-cat-agent-skills-agentic-transformation-advisor",
+        "rar-cat-agent-skills-bc-dimensions-policy-designer",
         "rar-cat-agent-skills-copilot-api-plugin-readiness",
         "rar-cat-agent-skills-pptx-template-applier",
         "rar-cat-agent-skills-sharepoint-site-kit",
         "rar-cat-agent-skills-workshop-pack-builder"
+      ]
+    },
+    {
+      "bytes": 353501,
+      "channel": "powercat",
+      "files": 28,
+      "id": "powercat-21",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-21",
+      "skills": [
+        "rar-cat-agent-skills-bc-posting-setup-troubleshooter",
+        "rar-cat-agent-skills-bc-user-story-discovery",
+        "rar-cat-agent-skills-d365-fo-batch-job-health",
+        "rar-cat-agent-skills-dataverse-schema-reviewer",
+        "rar-cat-agent-skills-hebrew-english-bidi",
+        "rar-cat-agent-skills-video-analysis-studio",
+        "rar-cat-agent-skills-wild-fonts-showcase"
       ]
     },
     {
@@ -8851,6 +8870,70 @@
       "version": "3.0.2"
     },
     {
+      "bundle": "powercat-20",
+      "channel": "powercat",
+      "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "74c90ae3e455795e0d50aa06a7d07de0ac72720131cd987ebab0af76b2f68132",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agent-consolidation-planner/SKILL.md"
+        },
+        {
+          "path": "agent_consolidation_planner_agent.py",
+          "sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agent-consolidation-planner/agent_consolidation_planner_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "1d000dff84905eac667ea9a2df08d7cb1c23805ad7c19247ecf3b85337c617a2",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agent-consolidation-planner/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agent-consolidation-planner/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/agent_consolidation_planner",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
+      "linked_agent": "agent_consolidation_planner_agent.py",
+      "parameters": {
+        "properties": {
+          "criteria": {
+            "description": "Optional. The standard to review against, if narrower than the default.",
+            "type": "string"
+          },
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "What is being reviewed — a file path, URL, document or system.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-agent-consolidation-planner",
+      "skill_sha256": "74c90ae3e455795e0d50aa06a7d07de0ac72720131cd987ebab0af76b2f68132",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+      "version": "3.5.5"
+    },
+    {
       "bundle": "powercat-01",
       "channel": "powercat",
       "description": "Design a rigorous, platform-aware evaluation for an AI agent - define what good looks like, pick the right grading method, build a test set, and turn results into a defensible go/no-go decision.",
@@ -9169,6 +9252,70 @@
       "source_kind": "rar-agent",
       "source_sha256": "5f01b98ad41cd2a57a431bb9af01f063d2fd645d67d6548a58d36a10b3686317",
       "version": "3.0.2"
+    },
+    {
+      "bundle": "powercat-20",
+      "channel": "powercat",
+      "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ccb66cc9bfb05b7f3066bdaf3590c13e7d7c2feba78bc3b2455c71335391f070",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-company-verification/SKILL.md"
+        },
+        {
+          "path": "agentic_company_verification_agent.py",
+          "sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-company-verification/agentic_company_verification_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "83483038a6f9720b814602258b8f1aa06c2936f5b94c937d33393537763b9785",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-company-verification/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-agentic-company-verification/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/agentic_company_verification",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
+      "linked_agent": "agentic_company_verification_agent.py",
+      "parameters": {
+        "properties": {
+          "criteria": {
+            "description": "Optional. The standard to review against, if narrower than the default.",
+            "type": "string"
+          },
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "What is being reviewed — a file path, URL, document or system.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-agentic-company-verification",
+      "skill_sha256": "ccb66cc9bfb05b7f3066bdaf3590c13e7d7c2feba78bc3b2455c71335391f070",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
+      "version": "3.1.0"
     },
     {
       "bundle": "powercat-20",
@@ -9613,6 +9760,198 @@
       "source_kind": "rar-agent",
       "source_sha256": "8cc4246e1e7974a219004eefc17de83bb2b40c83523cc4f89c47d14275832397",
       "version": "3.0.2"
+    },
+    {
+      "bundle": "powercat-20",
+      "channel": "powercat",
+      "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1c3a2032043ee440530e7f139cf5a7cd2a25bbc211827e1a68bac4e9ea5481da",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-bc-dimensions-policy-designer/SKILL.md"
+        },
+        {
+          "path": "bc_dimensions_policy_designer_agent.py",
+          "sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-bc-dimensions-policy-designer/bc_dimensions_policy_designer_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "c80d63496e5bc0e83f40f18648c0e0de36f365e0998d3aec04130c41f4670fd3",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-bc-dimensions-policy-designer/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-20/skills/rar-cat-agent-skills-bc-dimensions-policy-designer/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-20",
+      "linked_agent": "bc_dimensions_policy_designer_agent.py",
+      "parameters": {
+        "properties": {
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "The input to convert — path, URL or payload.",
+            "type": "string"
+          },
+          "target_format": {
+            "description": "Optional. The desired output format.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-bc-dimensions-policy-designer",
+      "skill_sha256": "1c3a2032043ee440530e7f139cf5a7cd2a25bbc211827e1a68bac4e9ea5481da",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
+      "version": "2.1.0"
+    },
+    {
+      "bundle": "powercat-21",
+      "channel": "powercat",
+      "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "86104cee6441c0baa6d1b166b0cdb5c772eda3c2f4f804d279d19dbaa3afcae9",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-bc-posting-setup-troubleshooter/SKILL.md"
+        },
+        {
+          "path": "bc_posting_setup_troubleshooter_agent.py",
+          "sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-bc-posting-setup-troubleshooter/bc_posting_setup_troubleshooter_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "d21c22dd1b1ccd0ddcb83ba592485f2589e080518d7f4aa1cd3e7a3c29ab1589",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-bc-posting-setup-troubleshooter/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-bc-posting-setup-troubleshooter/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-21",
+      "linked_agent": "bc_posting_setup_troubleshooter_agent.py",
+      "parameters": {
+        "properties": {
+          "environment": {
+            "description": "Optional. Where it happens, and where it does not.",
+            "type": "string"
+          },
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "The symptom — what was observed, not what you think caused it.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-bc-posting-setup-troubleshooter",
+      "skill_sha256": "86104cee6441c0baa6d1b166b0cdb5c772eda3c2f4f804d279d19dbaa3afcae9",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
+      "version": "2.1.0"
+    },
+    {
+      "bundle": "powercat-21",
+      "channel": "powercat",
+      "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "9d628a6500b8ce42c197f047d74c38bfa0e2f62d1b17a1b0b4ff35717483bbfc",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-bc-user-story-discovery/SKILL.md"
+        },
+        {
+          "path": "bc_user_story_discovery_agent.py",
+          "sha256": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-bc-user-story-discovery/bc_user_story_discovery_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "58ccf0dea33db7bfc89aeaf90a62e72d51f8122052ec06dfa29fb5050775d0cd",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-bc-user-story-discovery/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-bc-user-story-discovery/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/bc_user_story_discovery",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-21",
+      "linked_agent": "bc_user_story_discovery_agent.py",
+      "parameters": {
+        "properties": {
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "The input to convert — path, URL or payload.",
+            "type": "string"
+          },
+          "target_format": {
+            "description": "Optional. The desired output format.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-bc-user-story-discovery",
+      "skill_sha256": "9d628a6500b8ce42c197f047d74c38bfa0e2f62d1b17a1b0b4ff35717483bbfc",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e",
+      "version": "3.0.0"
     },
     {
       "bundle": "powercat-02",
@@ -11967,6 +12306,134 @@
       "version": "3.0.4"
     },
     {
+      "bundle": "powercat-21",
+      "channel": "powercat",
+      "description": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d62afa89a1aa71da8b4d8583b87553bbf97197601c90bdcbb377e547f8ae6a93",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-d365-fo-batch-job-health/SKILL.md"
+        },
+        {
+          "path": "d365_fo_batch_job_health_agent.py",
+          "sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-d365-fo-batch-job-health/d365_fo_batch_job_health_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "539332064c324a0eace6175f2814786d1c193314275a983688557786274fdc22",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-d365-fo-batch-job-health/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-d365-fo-batch-job-health/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/d365_fo_batch_job_health",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-21",
+      "linked_agent": "d365_fo_batch_job_health_agent.py",
+      "parameters": {
+        "properties": {
+          "environment": {
+            "description": "Optional. Where it happens, and where it does not.",
+            "type": "string"
+          },
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "The symptom — what was observed, not what you think caused it.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-d365-fo-batch-job-health",
+      "skill_sha256": "d62afa89a1aa71da8b4d8583b87553bbf97197601c90bdcbb377e547f8ae6a93",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
+      "version": "3.0.0"
+    },
+    {
+      "bundle": "powercat-21",
+      "channel": "powercat",
+      "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "74417ad5647ca7259216ca55fbe91720b761f9db453dd0ac7fa0c46ee7409527",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-dataverse-schema-reviewer/SKILL.md"
+        },
+        {
+          "path": "dataverse_schema_reviewer_agent.py",
+          "sha256": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-dataverse-schema-reviewer/dataverse_schema_reviewer_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "1f02a3e9f9ae5843d9a852c9e157f192ca48a48ed29965148c6b67a8a23603a9",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-dataverse-schema-reviewer/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-dataverse-schema-reviewer/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/dataverse_schema_reviewer",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-21",
+      "linked_agent": "dataverse_schema_reviewer_agent.py",
+      "parameters": {
+        "properties": {
+          "criteria": {
+            "description": "Optional. The standard to review against, if narrower than the default.",
+            "type": "string"
+          },
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "What is being reviewed — a file path, URL, document or system.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-dataverse-schema-reviewer",
+      "skill_sha256": "74417ad5647ca7259216ca55fbe91720b761f9db453dd0ac7fa0c46ee7409527",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d",
+      "version": "3.0.0"
+    },
+    {
       "bundle": "powercat-14",
       "channel": "powercat",
       "description": "A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.",
@@ -13309,6 +13776,70 @@
       "source_kind": "rar-agent",
       "source_sha256": "4e061e2a8f91902cfcee4405227ad8e5b37c9e36652786af4f49858348569b10",
       "version": "3.0.2"
+    },
+    {
+      "bundle": "powercat-21",
+      "channel": "powercat",
+      "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6040a155ac1e7b94a15d540ac06b63f1d50789038a03a06dc0597ef62094806f",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-hebrew-english-bidi/SKILL.md"
+        },
+        {
+          "path": "hebrew_english_bidi_agent.py",
+          "sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-hebrew-english-bidi/hebrew_english_bidi_agent.py"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "439f88dac985d02f04795c7c1dc9671a3a161a983f2ac094add779a6f7f8309c",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-hebrew-english-bidi/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-hebrew-english-bidi/scripts/run_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/hebrew_english_bidi",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-21",
+      "linked_agent": "hebrew_english_bidi_agent.py",
+      "parameters": {
+        "properties": {
+          "audience": {
+            "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+            "type": "string"
+          },
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "What to produce, and about what.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-hebrew-english-bidi",
+      "skill_sha256": "6040a155ac1e7b94a15d540ac06b63f1d50789038a03a06dc0597ef62094806f",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
+      "version": "3.0.1"
     },
     {
       "bundle": "powercat-07",
@@ -18035,6 +18566,70 @@
       "version": "3.0.2"
     },
     {
+      "bundle": "powercat-21",
+      "channel": "powercat",
+      "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "c25dd445294d2207916e80a89f94aad5f6ccbda6134b6b167e58cfa31a6a5f37",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-video-analysis-studio/SKILL.md"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "3912b85fe99697663b43f9aad943eb3845e8295ef22bf26b04add6baab7c20e9",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-video-analysis-studio/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-video-analysis-studio/scripts/run_agent.py"
+        },
+        {
+          "path": "video_analysis_studio_agent.py",
+          "sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-video-analysis-studio/video_analysis_studio_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/video_analysis_studio",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-21",
+      "linked_agent": "video_analysis_studio_agent.py",
+      "parameters": {
+        "properties": {
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "The input to convert — path, URL or payload.",
+            "type": "string"
+          },
+          "target_format": {
+            "description": "Optional. The desired output format.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-video-analysis-studio",
+      "skill_sha256": "c25dd445294d2207916e80a89f94aad5f6ccbda6134b6b167e58cfa31a6a5f37",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
+      "version": "3.0.0"
+    },
+    {
       "bundle": "powercat-12",
       "channel": "powercat",
       "description": "Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.",
@@ -18289,6 +18884,70 @@
       "source_kind": "rar-agent",
       "source_sha256": "ec40d454b5af83d585e82045cc3a98514cf04def8ec70f25a3e94f819abe8bf2",
       "version": "2.1.2"
+    },
+    {
+      "bundle": "powercat-21",
+      "channel": "powercat",
+      "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "b2ebb5d8972ac9ba2112c7cf2f449073f1ee393736c71bf5bf59ae7b1d57b5b3",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-wild-fonts-showcase/SKILL.md"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "28c8b6b308a7a1d9650779b671deb70ebed819e82ddf735ddaf7ad053080bd7c",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-wild-fonts-showcase/rapp/agent.lock.json"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "0e91afc74150f12fa53e52e0e498b9c81046204a9af7470fe584dacdc1c06742",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-wild-fonts-showcase/scripts/run_agent.py"
+        },
+        {
+          "path": "wild_fonts_showcase_agent.py",
+          "sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/powercat-21/skills/rar-cat-agent-skills-wild-fonts-showcase/wild_fonts_showcase_agent.py"
+        }
+      ],
+      "identity": "@cat-agent-skills/wild_fonts_showcase",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/powercat-21",
+      "linked_agent": "wild_fonts_showcase_agent.py",
+      "parameters": {
+        "properties": {
+          "constraints": {
+            "description": "Optional. Hard constraints — budget, platform, deadline, compliance.",
+            "type": "string"
+          },
+          "operation": {
+            "description": "What to do: run, plan, checklist, describe.",
+            "enum": [
+              "run",
+              "plan",
+              "checklist",
+              "describe"
+            ],
+            "type": "string"
+          },
+          "subject": {
+            "description": "What is being designed.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "operation"
+        ],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-cat-agent-skills-wild-fonts-showcase",
+      "skill_sha256": "b2ebb5d8972ac9ba2112c7cf2f449073f1ee393736c71bf5bf59ae7b1d57b5b3",
+      "source_commit": "ee40fb51f0347d0d813ad3d4deb80eaacb3a7509",
+      "source_kind": "rar-agent",
+      "source_sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+      "version": "3.0.0"
     },
     {
       "bundle": "powercat-12",
@@ -29157,56 +29816,6 @@
       "federation_id": "spine_dag",
       "identity": "@blazingbeard/spine-dag-singleton",
       "reason": "Published singleton bytes no longer match the federation SHA-256; blocked until the upstream catalog is repaired."
-    },
-    {
-      "aggregate_id": "agent-consolidation-planner",
-      "identity": "@cat-agent-skills/agent_consolidation_planner",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "agentic-company-verification",
-      "identity": "@cat-agent-skills/agentic_company_verification",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "bc-dimensions-policy-designer",
-      "identity": "@cat-agent-skills/bc_dimensions_policy_designer",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "bc-posting-setup-troubleshooter",
-      "identity": "@cat-agent-skills/bc_posting_setup_troubleshooter",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "bc-user-story-discovery",
-      "identity": "@cat-agent-skills/bc_user_story_discovery",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "d365-fo-batch-job-health",
-      "identity": "@cat-agent-skills/d365_fo_batch_job_health",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "dataverse-schema-reviewer",
-      "identity": "@cat-agent-skills/dataverse_schema_reviewer",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "hebrew-english-bidi",
-      "identity": "@cat-agent-skills/hebrew_english_bidi",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "video-analysis-studio",
-      "identity": "@cat-agent-skills/video_analysis_studio",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
-    },
-    {
-      "aggregate_id": "wild-fonts-showcase",
-      "identity": "@cat-agent-skills/wild_fonts_showcase",
-      "reason": "aggregated PowerCAT entry has no notarized RAR container agent to Toast reversibly"
     },
     {
       "identity": "@kody-w/example_private",

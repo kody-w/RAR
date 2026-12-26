@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 461,
+  "count": 471,
   "cards": [
     {
       "card": "rar/2",
@@ -1825,6 +1825,24 @@
     {
       "card": "rar/2",
       "kind": "agent",
+      "seed": "856145211785437146518",
+      "chant": "HUM EPOCH TYPHOON SINGE SUBLIME TRENCH CINDER",
+      "name": "@cat-agent-skills/agent_consolidation_planner",
+      "title": "Agent Consolidation Planner",
+      "what": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+      "by": "Alex Clark",
+      "version": "3.5.5",
+      "files": {
+        "agents/@cat-agent-skills/agent_consolidation_planner_agent.py": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79"
+      },
+      "seed_aliases": [
+        "34612226744296029160"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
       "seed": "1063780989594649708812",
       "chant": "STARK FORTRESS DRUM SANCTIFY PROUD STRAY DYNASTY",
       "name": "@cat-agent-skills/agent_evaluation_designer",
@@ -1909,6 +1927,24 @@
       },
       "seed_aliases": [
         "61000065301223586071"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "296738464591626075918",
+      "chant": "WARLORD MALICE GOBLET FALCON THYME OAT GLOW",
+      "name": "@cat-agent-skills/agentic_company_verification",
+      "title": "agentic-company-verification",
+      "what": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+      "by": "Suneetha Akula",
+      "version": "3.1.0",
+      "files": {
+        "agents/@cat-agent-skills/agentic_company_verification_agent.py": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf"
+      },
+      "seed_aliases": [
+        "26231165912335004378"
       ],
       "verified": true
     },
@@ -2035,6 +2071,60 @@
       },
       "seed_aliases": [
         "28701214583504515273"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "497418663873891500620",
+      "chant": "GROOM WOVEN TONIC VIPER GLINT HEATH VERVE",
+      "name": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "title": "BC Dimensions Policy Designer",
+      "what": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+      "by": "Fernando Artigas",
+      "version": "2.1.0",
+      "files": {
+        "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf"
+      },
+      "seed_aliases": [
+        "26211861284275108435"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "1073491397170138058841",
+      "chant": "CLIFF DISK HOWL DOOM TREATY OPAL CIPHER",
+      "name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "title": "BC Posting Setup Troubleshooter",
+      "what": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+      "by": "Fernando Artigas",
+      "version": "2.1.0",
+      "files": {
+        "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e"
+      },
+      "seed_aliases": [
+        "32293109661979648539"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "77913788654009951782",
+      "chant": "GRAFT HEMLOCK VAST REDWOOD ECLIPSE MORSE SCORCH",
+      "name": "@cat-agent-skills/bc_user_story_discovery",
+      "title": "Business Central User Story Discovery",
+      "what": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+      "by": "Fernando Artigas Alfonso",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/bc_user_story_discovery_agent.py": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e"
+      },
+      "seed_aliases": [
+        "29548091326033440440"
       ],
       "verified": true
     },
@@ -2707,6 +2797,42 @@
     {
       "card": "rar/2",
       "kind": "agent",
+      "seed": "924195807027796967441",
+      "chant": "ALLOY MOTE BARROW COMPACT ASCETIC DREDGE CORSAIR",
+      "name": "@cat-agent-skills/d365_fo_batch_job_health",
+      "title": "D365 F&O Batch Job Health",
+      "what": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
+      "by": "Brandon Ward",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c"
+      },
+      "seed_aliases": [
+        "20757419393830363918"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "168273093706521938095",
+      "chant": "VAULT CREED ABYSS SLASH DEFT ZIGGURAT GRYPHON",
+      "name": "@cat-agent-skills/dataverse_schema_reviewer",
+      "title": "Dataverse Schema Reviewer",
+      "what": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+      "by": "sapanpatel1230",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d"
+      },
+      "seed_aliases": [
+        "20560241547383811014"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
       "seed": "662436876517771621824",
       "chant": "PASS BOLD MATRIARCH CHANNEL GOLEM LOOM MOLT",
       "name": "@cat-agent-skills/deliverable_review_quality_gate",
@@ -3079,6 +3205,24 @@
       },
       "seed_aliases": [
         "29416481463118475464"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "258178060778533975252",
+      "chant": "CHARGE REMAIN EDICT JOT HELM BALLISTA MALICE",
+      "name": "@cat-agent-skills/hebrew_english_bidi",
+      "title": "Hebrew-English Bidi",
+      "what": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+      "by": "Ofir Gavish",
+      "version": "3.0.1",
+      "files": {
+        "agents/@cat-agent-skills/hebrew_english_bidi_agent.py": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464"
+      },
+      "seed_aliases": [
+        "34796893252577142471"
       ],
       "verified": true
     },
@@ -4417,6 +4561,24 @@
     {
       "card": "rar/2",
       "kind": "agent",
+      "seed": "995556485697513998031",
+      "chant": "PARADIGM GRAVE KRAKEN BURST SLAYER TOKEN NEGATE",
+      "name": "@cat-agent-skills/video_analysis_studio",
+      "title": "Video Analysis Studio",
+      "what": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+      "by": "Rocky Quach",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/video_analysis_studio_agent.py": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f"
+      },
+      "seed_aliases": [
+        "60591999101422155722"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
       "seed": "702983124616953515735",
       "chant": "AMASS PROPHECY DECREE GROWL MOOR HUNTER STARCH",
       "name": "@cat-agent-skills/wcag_power_platform",
@@ -4483,6 +4645,24 @@
       },
       "seed_aliases": [
         "23448475821218345692"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "77798911262001975718",
+      "chant": "CRAFT COIL SLIVER SEARCH CALM STRUT SCORCH",
+      "name": "@cat-agent-skills/wild_fonts_showcase",
+      "title": "Wild Fonts Showcase",
+      "what": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+      "by": "Adi Leibowitz",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/wild_fonts_showcase_agent.py": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86"
+      },
+      "seed_aliases": [
+        "57998220694410240837"
       ],
       "verified": true
     },
@@ -7420,11 +7600,11 @@
       "title": "Ghost Deck",
       "what": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "by": "RAR",
-      "version": "0.13.0",
+      "version": "0.12.0",
       "files": {
         "stacks/ghost-deck/PLAY.md": "8c4f70727a6b65207be087814f575ab555316a6370927bbdd49b31221e228d5e",
-        "stacks/ghost-deck/README.md": "af5c02ffd081cb1149c3f629b26134cc410c3ff9c78e96d844979bfddb971b25",
-        "stacks/ghost-deck/SKILL.md": "fed968a2b7229f40ac2213282fcdf3d74d59658d50cf71e4cc1f1849a27d884a",
+        "stacks/ghost-deck/README.md": "a960e03da79ed3c9c8bca6cd7954b924360c297e1b81845e0a1d431fd95631a4",
+        "stacks/ghost-deck/SKILL.md": "8a04d39e39d53398a0bba2673c1f11b7d87fb2cd6a45a7a47cd6f75f9d9f54f6",
         "stacks/ghost-deck/check.js": "53c72f2079f0174943f1b45b041b3434679a04ab6f0c563b3f519622e503a0c0",
         "stacks/ghost-deck/decks/agent-py/deck.json": "76f0d38f221e8cc0971cada8c5d8644cedfeae428b3e0db13ddc8f0f17655605",
         "stacks/ghost-deck/decks/agent-py/match.json": "80fd27297e9735410965df9e270c21317ecc188d13c1bfd9caddb2b849ed935e",
@@ -7433,21 +7613,12 @@
         "stacks/ghost-deck/decks/ai-raptr-product/deck.json": "f822ef6ae7e4d9cc11e95ab8fcfcbe079cfe9ab394d51a78e252ec71e3876a03",
         "stacks/ghost-deck/decks/ai-raptr-product/match.json": "2493499a83c6876520d130e38e52847cbd597b20fbb8b1df84836b3dd13f18da",
         "stacks/ghost-deck/decks/ai-raptr-product/table.json": "520921cea488a128af0c5f86f22dbc019f52d09e25117b872d2a6d0a9a41ff36",
-        "stacks/ghost-deck/decks/ant-trail-rival/match.json": "601cbd700f9f3bd59451bc47f08ee36a0db2c41acedef0ef0fa025e955ba16fb",
-        "stacks/ghost-deck/decks/ant-trail-rival/rival.json": "d042965a81e25128bd1fada727eb365d1a167c118210fab4206633c72a2451d4",
-        "stacks/ghost-deck/decks/ant-trail-rival/table.json": "372b0e4c523af4a46f85aeb62f13a3d9db93fd4ebceedee60dd1e51122d8e263",
         "stacks/ghost-deck/decks/brainstem/deck.json": "6081be74ee56e4b77220bb852e70d002c152874f916eda0c3d1058c2ca4ea24d",
         "stacks/ghost-deck/decks/brainstem/match.json": "e5a9d107677628bdb22c2f0c584faf9d0433b61f9ffec451291f050151c437b8",
         "stacks/ghost-deck/decks/brainstem/table.json": "417c8b0cd74e79d32f301c2adf3afdd96ac56245a31717f761249c87af149445",
         "stacks/ghost-deck/decks/deck-builder/deck.json": "f4313938f8d5314069466aae023ab13998f7cd889a39dd33d1be80bba684491b",
         "stacks/ghost-deck/decks/deck-builder/match.json": "93a65666a51edad21f97500822e694d1c7a6a7a8094a82f09b862104baff753c",
         "stacks/ghost-deck/decks/deck-builder/table.json": "9c7114f0c4e9fbbf4bcd56d6c063c755d9f3eec45e979fcfa30fafc824edb036",
-        "stacks/ghost-deck/decks/dwarf-fortress-rival/match.json": "c31d404a3be1382ff1bf010bc7a3e393c084c437934812dc439392d961df8b5a",
-        "stacks/ghost-deck/decks/dwarf-fortress-rival/rival.json": "5b53400ea4411c4f1ceaaef41157b7e05086b105f7a367635587d40f64a7a127",
-        "stacks/ghost-deck/decks/dwarf-fortress-rival/table.json": "68d83a4b7c62259f352f6cd0d6e47ee066f246385b87cc1e9968a59d6c745211",
-        "stacks/ghost-deck/decks/emergence/deck.json": "b576168935753bf3ae1e542f34015779077a377c9170d6cef1cf98e44836508c",
-        "stacks/ghost-deck/decks/emergence/match.json": "60abfc46659ef984bcaeb246a7d16d0564810cf09528c5ad749c308f441fa91b",
-        "stacks/ghost-deck/decks/emergence/table.json": "fdb0ad6fc3dd547a40cf82350924d08b0b9f9b54f3233371da00c5613d99fb18",
         "stacks/ghost-deck/decks/flatmates-ledger/after/ledger.py": "47fdf98429b24073bcf75eb93616a51f84213f71e88e1b3c4bf355dfb168d9d2",
         "stacks/ghost-deck/decks/flatmates-ledger/after/test_ledger.py": "eec09c99e98c7800ea33141b7431e762cf43b2c300ce7c46c3959b734ca77e50",
         "stacks/ghost-deck/decks/flatmates-ledger/before/NOTES.md": "6f71faa2413ac7986532fc37d9eb581f40b0fcee6078d21e963f6b4b822a6a74",
@@ -7491,9 +7662,6 @@
         "stacks/ghost-deck/decks/openrappter/match.json": "56fe1fe524ae586d65e3fe812ee41f8d5f5d3abde478ace02d62906ae2f14b0e",
         "stacks/ghost-deck/decks/openrappter/picture.jpg": "1397a7db019dd00af2ada90605c5749a124eeda97f15f44ed464eab46d4bf9f9",
         "stacks/ghost-deck/decks/openrappter/table.json": "deb8aa589d759611886e5f3a826beeebcc50c7aac6c5822fc9a0a068cab5ebc1",
-        "stacks/ghost-deck/decks/project-sid-rival/match.json": "6f65cb4072d7c7e543c093ec82738f76e127d030c7c46e4cb1b2575f17f48fa7",
-        "stacks/ghost-deck/decks/project-sid-rival/rival.json": "4e755ecc827c0b5f05fa634a60f1e1d67cea6e34598d93f48e56311482f9f3eb",
-        "stacks/ghost-deck/decks/project-sid-rival/table.json": "baf9a585df0ba682d8f0de08de04949db00af9835aaf6e13a24137d22adcaf47",
         "stacks/ghost-deck/decks/rapp-trinity/deck.json": "29e353491a86b052098acf3f0f71968a89d52ff3469b914507ab7144826e6ae2",
         "stacks/ghost-deck/decks/rapp-trinity/match.json": "43b3e17b69245653324e9d7012af1e4d6f1c5606c07934b0f664842c40930293",
         "stacks/ghost-deck/decks/rapp-trinity/table.json": "87eef89a046c76a44a10f3aa5af8f52f24f542feb39807eb87b8dedf90145635",
@@ -7503,9 +7671,6 @@
         "stacks/ghost-deck/decks/rappterbook/deck.json": "a085be565c46694ce4f7760c1fa41826d99798b0dbde2ea6c549fbaa3af8e99a",
         "stacks/ghost-deck/decks/rappterbook/match.json": "baee003589d9c8ef327c6e510a2aa3787636530376dc106e0416443ba0793df0",
         "stacks/ghost-deck/decks/rappterbook/table.json": "2b916e0a1f702b1c82ea564d0b3a3eacd2558ebb80e9e321e785127dbb5f25f3",
-        "stacks/ghost-deck/decks/smallville-rival/match.json": "ac27ecf0bd9bf35e6e07446e0c4201b805ff50ab2c8c8f52dba4d3d6bdf3eafb",
-        "stacks/ghost-deck/decks/smallville-rival/rival.json": "9c6484d25ce817abc4655bfa7f078017f7f49d8d4b148f07f61ca869d7af7c87",
-        "stacks/ghost-deck/decks/smallville-rival/table.json": "5bd9f72f0af5dc45e1d97175728eda928ba5f399623effb17390733dcb79b47f",
         "stacks/ghost-deck/decks/ten-second-shorts/deck.json": "9e20ff38e3cfca0e79be70afbeda64c61c152f26ad7377e324435e88c1e29b56",
         "stacks/ghost-deck/decks/ten-second-shorts/match.json": "76ebaa236e7be2ee8651b42ae00a824753d1c27d8084a810988c368abc41e991",
         "stacks/ghost-deck/decks/ten-second-shorts/table.json": "85a60093effa73d1cc5fefc4ecf377f787784654cbf3c4bf723c10b16b964cc1",
@@ -7517,7 +7682,7 @@
         "stacks/ghost-deck/ghostdeck.py": "f2935f63d6966b713635259be3c3770a27f1759ed0fc0ad1be55e852be28304f",
         "stacks/ghost-deck/helpers.json": "4110607ebca344ea2b975472f265be6e0fb961e1ab62f73572e5ce3df94dc27c",
         "stacks/ghost-deck/match.html": "0632fa9af1df1d257b7762fe450a708e0f91d0960aaf0df0af5711c0fec5ce9c",
-        "stacks/ghost-deck/play.html": "df05cce7838cc22c030ce2072016caccc420e6af9bd915c6c921635d790e3dd6",
+        "stacks/ghost-deck/play.html": "0189e04d6c25696e59b4b7d6e3949f43db7b6c74b511268508ed88e2270f42d3",
         "stacks/ghost-deck/product.html": "68bfdda886f8345ae7e2c7fd7cee2a9aeb980853d12be7457b42abc1bbc40806",
         "stacks/ghost-deck/prove.py": "67fbff0470aad95c2642f9306c79cdc4dc3f9370761ea0877ec18c7ee8d67e12",
         "stacks/ghost-deck/prove_stack.py": "55c99c135d931ae7c52d65f9105fb26d7dbb96774ce490a868531aa2e9e2b504",

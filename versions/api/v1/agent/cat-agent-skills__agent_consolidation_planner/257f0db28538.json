@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__agent_consolidation_planner",
+  "name": "Agent Consolidation Planner",
+  "rar_name": "@cat-agent-skills/agent_consolidation_planner",
+  "rappid": "rappid:@cat-agent-skills/agent_consolidation_planner:f6e5cf964ac933d9bcb00aa6587de31c83d110255bda1a487f14dbe200bbf4da",
+  "_migrated_from": null,
+  "_migrated_from_all": [],
+  "_migrated_from_note": null,
+  "version": "3.5.5",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "agent_inventory",
+    "governance",
+    "consolidation",
+    "agent_discovery",
+    "csv"
+  ],
+  "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+  "author": "Alex Clark",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.8,
+  "sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+  "has_card": false,
+  "added_at": "2026-12-26T00:19:23Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agent_consolidation_planner.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agent_consolidation_planner_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_consolidation_planner.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_consolidation_planner.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/agent_consolidation_planner_agent.py"
+}

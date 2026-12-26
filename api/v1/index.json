@@ -3,8 +3,8 @@
   "name": "RAR Pokédex API",
   "description": "Static catalog API for bare RAPP agents (single-file Python, BasicAgent subclass, perform()). Mirrors the RAPP_Store API shape so the rapp-zoo can browse all federation stores with the same client code. Each entry has a sprite, a downloadable .py (and .card holocard if shipped), lineage back to the species root, and stats (lines, size, sha256).",
   "version": "1.0.0",
-  "generated_at": "2026-12-24T23:09:12Z",
-  "count": 391,
+  "generated_at": "2026-12-26T00:13:39Z",
+  "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/index.json",
   "agents": [
     {
@@ -1321,6 +1321,19 @@
       "card": null
     },
     {
+      "id": "cat-agent-skills__agent_consolidation_planner",
+      "name": "Agent Consolidation Planner",
+      "rar_name": "@cat-agent-skills/agent_consolidation_planner",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "3.5.5",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_consolidation_planner.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agent_consolidation_planner.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_consolidation_planner.py",
+      "card": null
+    },
+    {
       "id": "cat-agent-skills__agent_evaluation_designer",
       "name": "Agent Evaluation Designer",
       "rar_name": "@cat-agent-skills/agent_evaluation_designer",
@@ -1383,6 +1396,19 @@
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_red_team.json",
       "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agent_red_team.svg",
       "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_red_team.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__agentic_company_verification",
+      "name": "agentic-company-verification",
+      "rar_name": "@cat-agent-skills/agentic_company_verification",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "3.1.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agentic_company_verification.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agentic_company_verification.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agentic_company_verification.py",
       "card": null
     },
     {
@@ -1474,6 +1500,45 @@
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__b2b_outreach_suite.json",
       "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__b2b_outreach_suite.svg",
       "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__b2b_outreach_suite.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__bc_dimensions_policy_designer",
+      "name": "BC Dimensions Policy Designer",
+      "rar_name": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "2.1.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_dimensions_policy_designer.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__bc_dimensions_policy_designer.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_dimensions_policy_designer.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__bc_posting_setup_troubleshooter",
+      "name": "BC Posting Setup Troubleshooter",
+      "rar_name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "2.1.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_posting_setup_troubleshooter.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__bc_posting_setup_troubleshooter.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_posting_setup_troubleshooter.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__bc_user_story_discovery",
+      "name": "Business Central User Story Discovery",
+      "rar_name": "@cat-agent-skills/bc_user_story_discovery",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_user_story_discovery.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__bc_user_story_discovery.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_user_story_discovery.py",
       "card": null
     },
     {
@@ -1958,6 +2023,32 @@
       "card": null
     },
     {
+      "id": "cat-agent-skills__d365_fo_batch_job_health",
+      "name": "D365 F&O Batch Job Health",
+      "rar_name": "@cat-agent-skills/d365_fo_batch_job_health",
+      "publisher": "@cat-agent-skills",
+      "category": "devtools",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__d365_fo_batch_job_health.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__d365_fo_batch_job_health.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__d365_fo_batch_job_health.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__dataverse_schema_reviewer",
+      "name": "Dataverse Schema Reviewer",
+      "rar_name": "@cat-agent-skills/dataverse_schema_reviewer",
+      "publisher": "@cat-agent-skills",
+      "category": "general",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__dataverse_schema_reviewer.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__dataverse_schema_reviewer.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__dataverse_schema_reviewer.py",
+      "card": null
+    },
+    {
       "id": "cat-agent-skills__deliverable_review_quality_gate",
       "name": "Deliverable Quality Gate",
       "rar_name": "@cat-agent-skills/deliverable_review_quality_gate",
@@ -2228,6 +2319,19 @@
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__grab_my_files.json",
       "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__grab_my_files.svg",
       "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__grab_my_files.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__hebrew_english_bidi",
+      "name": "Hebrew-English Bidi",
+      "rar_name": "@cat-agent-skills/hebrew_english_bidi",
+      "publisher": "@cat-agent-skills",
+      "category": "productivity",
+      "version": "3.0.1",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__hebrew_english_bidi.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__hebrew_english_bidi.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__hebrew_english_bidi.py",
       "card": null
     },
     {
@@ -3193,6 +3297,19 @@
       "card": null
     },
     {
+      "id": "cat-agent-skills__video_analysis_studio",
+      "name": "Video Analysis Studio",
+      "rar_name": "@cat-agent-skills/video_analysis_studio",
+      "publisher": "@cat-agent-skills",
+      "category": "creative",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__video_analysis_studio.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__video_analysis_studio.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__video_analysis_studio.py",
+      "card": null
+    },
+    {
       "id": "cat-agent-skills__wcag_power_platform",
       "name": "WCAG 2.1 for Web Apps & Power Platform",
       "rar_name": "@cat-agent-skills/wcag_power_platform",
@@ -3242,6 +3359,19 @@
       "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__wikipedia_human_style_writing.json",
       "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__wikipedia_human_style_writing.svg",
       "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__wikipedia_human_style_writing.py",
+      "card": null
+    },
+    {
+      "id": "cat-agent-skills__wild_fonts_showcase",
+      "name": "Wild Fonts Showcase",
+      "rar_name": "@cat-agent-skills/wild_fonts_showcase",
+      "publisher": "@cat-agent-skills",
+      "category": "creative",
+      "version": "3.0.0",
+      "has_card": false,
+      "url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__wild_fonts_showcase.json",
+      "sprite": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__wild_fonts_showcase.svg",
+      "py": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__wild_fonts_showcase.py",
       "card": null
     },
     {

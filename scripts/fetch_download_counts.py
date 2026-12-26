@@ -40,6 +40,9 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from counted_files import COUNTED, agent_file, card_file, is_shelf  # noqa: E402
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 REGISTRY_FILE = REPO_ROOT / "registry.json"
 SNAPSHOT_FILE = REPO_ROOT / "state" / "downloads.json"
@@ -80,7 +83,23 @@ def fetch_all_releases() -> list[dict]:
         if not isinstance(page, list):
             raise RuntimeError(f"unexpected API payload: {str(page)[:120]}")
         releases.extend(page)
+    for rel in releases:            # the list may leave out files of a big release: ask for all of them
+        if len(rel.get("assets") or []) >= 100:
+            assets, url = [], f"https://api.github.com/repos/{REPO}/releases/{rel['id']}/assets?per_page=100"
+            while url:
+                page, url = api_get(url)
+                assets.extend(page)
+            rel["assets"] = assets
     return releases
+
+
+def counted_files() -> dict[str, dict[str, str]]:
+    """{"agents": {file: name}, "cards": {file: name}}: the file of what RAR lists today (counted_files.py)."""
+    agents = json.loads(REGISTRY_FILE.read_text(encoding="utf-8")).get("agents", []) if REGISTRY_FILE.exists() else []
+    cards_file = REPO_ROOT / "api" / "v1" / "cards.json"
+    cards = json.loads(cards_file.read_text(encoding="utf-8")).get("cards", []) if cards_file.exists() else []
+    return {"agents": {f: a["name"] for a in agents for f in [agent_file(a)] if f},
+            "cards": {f: c["name"] for c in cards for f in [card_file(c)] if f}}
 
 
 def asset_to_agent() -> dict[str, str]:
@@ -109,8 +128,32 @@ def asset_to_stack() -> dict[str, str]:
 
 
 def build_snapshot(releases: list[dict], mapping: dict[str, str],
-                   stack_mapping: dict[str, str] | None = None) -> dict:
-    """Sum download_count per asset across every release it appears in."""
+                   stack_mapping: dict[str, str] | None = None,
+                   files: dict[str, dict[str, str]] | None = None) -> dict:
+    """Sum download_count per asset across every release it appears in, and every version of a counted file."""
+    files = files or {"agents": {}, "cards": {}}
+    by_version = {("_agent.py"): dict(mapping), (".card.html"): {}}      # what stays the same in a file's name -> whose it is
+    for kind, end in (("agents", "_agent.py"), ("cards", ".card.html")):
+        for f, name in files[kind].items():
+            by_version[end][COUNTED.match(f)["stem"] + end] = name
+    counted: dict[str, dict[str, dict]] = {"agents": {}, "cards": {}}
+    lost = 0
+    for rel in releases:
+        if not is_shelf(rel.get("tag_name")):
+            continue
+        for asset in rel.get("assets") or []:
+            m = COUNTED.match(asset.get("name") or "")
+            n, kind = int(asset.get("download_count") or 0), "agents" if m and m["end"] == "_agent.py" else "cards"
+            name = by_version[m["end"]].get(m["stem"] + m["end"]) if m else None
+            if not name:
+                lost += n
+                continue
+            row = counted[kind].setdefault(name, {"downloads": 0})
+            row["downloads"] += n
+            if asset["name"] in files[kind]:
+                row["file"] = f"{rel['tag_name']}/{asset['name']}"
+    shelves = [r for r in releases if is_shelf(r.get("tag_name"))]
+    releases = [r for r in releases if not is_shelf(r.get("tag_name"))]
     per_asset: dict[str, int] = {}
     for rel in releases:
         for asset in rel.get("assets") or []:
@@ -123,7 +166,7 @@ def build_snapshot(releases: list[dict], mapping: dict[str, str],
     stack_mapping = stack_mapping or {}
     agents: dict[str, dict] = {}
     stacks: dict[str, dict] = {}
-    unmapped = 0
+    unmapped = lost
     for fname, count in per_asset.items():
         stack = stack_mapping.get(fname)
         if stack:
@@ -136,6 +179,10 @@ def build_snapshot(releases: list[dict], mapping: dict[str, str],
             unmapped += count
             continue
         agents[name] = {"downloads": count, "asset": fname}
+    for name, row in counted["agents"].items():
+        old = agents.get(name, {"downloads": 0})
+        agents[name] = {**old, **row, "downloads": old["downloads"] + row["downloads"]}
+    cards = counted["cards"]
 
     return {
         "schema": SNAPSHOT_SCHEMA,
@@ -143,18 +190,23 @@ def build_snapshot(releases: list[dict], mapping: dict[str, str],
         "source": "github release asset download_count (server-side, anonymous)",
         "note": ("A floor, not a total: raw.githubusercontent.com fetches are "
                  "not counted. Report as 'release downloads', never 'installs'."),
+        # "file" is there only when what RAR lists today is published. A page links to
+        # https://github.com/<repo>/releases/download/<file>, and to nothing it doesn't find here.
         "agents": {n: agents[n] for n in sorted(agents)},
+        "cards": {n: cards[n] for n in sorted(cards)},
         # Staging stacks, one zip asset each, summed across releases the same
         # way. A stack appears here only once a release has carried its asset,
         # so "absent" means "not counted yet", never "zero pulls".
         "stacks": {n: stacks[n] for n in sorted(stacks)},
         "totals": {
             "downloads": (sum(v["downloads"] for v in agents.values())
-                          + sum(v["downloads"] for v in stacks.values()) + unmapped),
+                          + sum(v["downloads"] for v in stacks.values())
+                          + sum(v["downloads"] for v in cards.values()) + unmapped),
+            "card_downloads": sum(v["downloads"] for v in cards.values()),
             "stack_downloads": sum(v["downloads"] for v in stacks.values()),
             "attributed_downloads": sum(v["downloads"] for v in agents.values()),
             "unattributed_downloads": unmapped,
-            "assets_published": len(per_asset),
+            "assets_published": len(per_asset) + sum(len(r.get("assets") or []) for r in shelves),
             "agents_with_downloads": sum(
                 1 for v in agents.values() if v["downloads"] > 0),
         },
@@ -206,7 +258,7 @@ def main() -> int:
              "Cut a release with assets first (see release.yml).")
         return 0
 
-    snapshot = build_snapshot(releases, asset_to_agent(), asset_to_stack())
+    snapshot = build_snapshot(releases, asset_to_agent(), asset_to_stack(), counted_files())
     if persist(snapshot):
         t = snapshot["totals"]
         print(f"[downloads] {t['attributed_downloads']} attributed download(s) "

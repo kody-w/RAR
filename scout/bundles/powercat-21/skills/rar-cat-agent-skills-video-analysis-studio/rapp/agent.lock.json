@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/video_analysis_studio",
+  "agent_file": "video_analysis_studio_agent.py",
+  "agent_sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "VideoAnalysisStudio",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Rocky Quach",
+    "category": "creative",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+    "display_name": "Video Analysis Studio",
+    "name": "@cat-agent-skills/video_analysis_studio",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "963c9b3ed6046b8e",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "video-analysis-studio",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#video-analysis-studio",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "video",
+      "demo",
+      "talk_track",
+      "narration",
+      "dubbing",
+      "editing",
+      "ffmpeg"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "VideoAnalysisStudio",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The input to convert — path, URL or payload.",
+        "type": "string"
+      },
+      "target_format": {
+        "description": "Optional. The desired output format.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

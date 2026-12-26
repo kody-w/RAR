@@ -1,14 +1,14 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-24T23:09:12Z",
+  "generated": "2026-12-26T00:13:39Z",
   "categories": [
     {
       "name": "general",
-      "count": 175
+      "count": 181
     },
     {
       "name": "productivity",
-      "count": 60
+      "count": 61
     },
     {
       "name": "core",
@@ -16,7 +16,7 @@
     },
     {
       "name": "devtools",
-      "count": 32
+      "count": 33
     },
     {
       "name": "integrations",
@@ -27,12 +27,12 @@
       "count": 19
     },
     {
-      "name": "analysis",
-      "count": 12
+      "name": "creative",
+      "count": 13
     },
     {
-      "name": "creative",
-      "count": 11
+      "name": "analysis",
+      "count": 12
     },
     {
       "name": "platform",
@@ -62,7 +62,7 @@
   "publishers": [
     {
       "name": "@cat-agent-skills",
-      "count": 157
+      "count": 167
     },
     {
       "name": "@aibast-library",
@@ -108,7 +108,7 @@
   "quality_tiers": [
     {
       "name": "frontier",
-      "count": 252
+      "count": 262
     },
     {
       "name": "community",
@@ -130,7 +130,7 @@
   "tags": [
     {
       "name": "productivity",
-      "count": 50
+      "count": 52
     },
     {
       "name": "sales",
@@ -165,12 +165,12 @@
       "count": 16
     },
     {
-      "name": "teams",
+      "name": "documents",
       "count": 16
     },
     {
-      "name": "documents",
-      "count": 15
+      "name": "teams",
+      "count": 16
     },
     {
       "name": "writing",
@@ -185,11 +185,11 @@
       "count": 13
     },
     {
-      "name": "healthcare",
-      "count": 12
+      "name": "governance",
+      "count": 13
     },
     {
-      "name": "governance",
+      "name": "healthcare",
       "count": 12
     },
     {
@@ -198,6 +198,10 @@
     },
     {
       "name": "professional_services",
+      "count": 11
+    },
+    {
+      "name": "power_platform",
       "count": 11
     },
     {
@@ -213,11 +217,15 @@
       "count": 10
     },
     {
-      "name": "power_platform",
+      "name": "python",
       "count": 10
     },
     {
-      "name": "python",
+      "name": "video",
+      "count": 10
+    },
+    {
+      "name": "design",
       "count": 10
     },
     {
@@ -233,24 +241,16 @@
       "count": 9
     },
     {
+      "name": "architecture",
+      "count": 9
+    },
+    {
       "name": "presentations",
       "count": 9
     },
     {
       "name": "testing",
       "count": 9
-    },
-    {
-      "name": "video",
-      "count": 9
-    },
-    {
-      "name": "design",
-      "count": 9
-    },
-    {
-      "name": "architecture",
-      "count": 8
     },
     {
       "name": "memory",
@@ -293,6 +293,10 @@
       "count": 7
     },
     {
+      "name": "dataverse",
+      "count": 7
+    },
+    {
       "name": "analysis",
       "count": 7
     },
@@ -329,6 +333,10 @@
       "count": 6
     },
     {
+      "name": "finance",
+      "count": 6
+    },
+    {
       "name": "copilot",
       "count": 6
     },
@@ -338,6 +346,10 @@
     },
     {
       "name": "quality",
+      "count": 6
+    },
+    {
+      "name": "pdf",
       "count": 6
     },
     {
@@ -397,11 +409,11 @@
       "count": 5
     },
     {
-      "name": "bootstrap",
+      "name": "demo",
       "count": 5
     },
     {
-      "name": "dataverse",
+      "name": "bootstrap",
       "count": 5
     },
     {
@@ -409,7 +421,7 @@
       "count": 5
     },
     {
-      "name": "pdf",
+      "name": "monitoring",
       "count": 5
     },
     {
@@ -501,15 +513,11 @@
       "count": 4
     },
     {
+      "name": "operations",
+      "count": 4
+    },
+    {
       "name": "contracts",
-      "count": 4
-    },
-    {
-      "name": "demo",
-      "count": 4
-    },
-    {
-      "name": "finance",
       "count": 4
     },
     {
@@ -526,10 +534,6 @@
     },
     {
       "name": "accessibility",
-      "count": 4
-    },
-    {
-      "name": "monitoring",
       "count": 4
     },
     {
@@ -681,6 +685,10 @@
       "count": 3
     },
     {
+      "name": "kyc",
+      "count": 3
+    },
+    {
       "name": "reliability",
       "count": 3
     },
@@ -697,11 +705,11 @@
       "count": 3
     },
     {
-      "name": "communication",
+      "name": "erp",
       "count": 3
     },
     {
-      "name": "operations",
+      "name": "communication",
       "count": 3
     },
     {
@@ -729,6 +737,10 @@
       "count": 3
     },
     {
+      "name": "csv",
+      "count": 3
+    },
+    {
       "name": "sales_enablement",
       "count": 3
     },
@@ -745,7 +757,15 @@
       "count": 3
     },
     {
+      "name": "business_central",
+      "count": 3
+    },
+    {
       "name": "blog",
+      "count": 3
+    },
+    {
+      "name": "ffmpeg",
       "count": 3
     },
     {
@@ -754,6 +774,10 @@
     },
     {
       "name": "digest",
+      "count": 3
+    },
+    {
+      "name": "schema",
       "count": 3
     },
     {
@@ -985,10 +1009,6 @@
       "count": 2
     },
     {
-      "name": "kyc",
-      "count": 2
-    },
-    {
       "name": "asset_management",
       "count": 2
     },
@@ -1010,10 +1030,6 @@
     },
     {
       "name": "campaign",
-      "count": 2
-    },
-    {
-      "name": "erp",
       "count": 2
     },
     {
@@ -1073,6 +1089,10 @@
       "count": 2
     },
     {
+      "name": "performance",
+      "count": 2
+    },
+    {
       "name": "workshop",
       "count": 2
     },
@@ -1093,7 +1113,19 @@
       "count": 2
     },
     {
+      "name": "diagnostics",
+      "count": 2
+    },
+    {
       "name": "responsible_ai",
+      "count": 2
+    },
+    {
+      "name": "due_diligence",
+      "count": 2
+    },
+    {
+      "name": "dynamics_365",
       "count": 2
     },
     {
@@ -1121,11 +1153,15 @@
       "count": 2
     },
     {
-      "name": "animation",
+      "name": "troubleshooting",
       "count": 2
     },
     {
-      "name": "ffmpeg",
+      "name": "requirements",
+      "count": 2
+    },
+    {
+      "name": "animation",
       "count": 2
     },
     {
@@ -1153,15 +1189,15 @@
       "count": 2
     },
     {
+      "name": "narration",
+      "count": 2
+    },
+    {
       "name": "microsoft_365_copilot",
       "count": 2
     },
     {
       "name": "authentication",
-      "count": 2
-    },
-    {
-      "name": "schema",
       "count": 2
     },
     {
@@ -1253,10 +1289,6 @@
       "count": 2
     },
     {
-      "name": "csv",
-      "count": 2
-    },
-    {
       "name": "extraction",
       "count": 2
     },
@@ -1294,38 +1326,6 @@
     },
     {
       "name": "logging",
-      "count": 2
-    },
-    {
-      "name": "json",
-      "count": 2
-    },
-    {
-      "name": "diagrams",
-      "count": 2
-    },
-    {
-      "name": "demos",
-      "count": 2
-    },
-    {
-      "name": "scripted",
-      "count": 2
-    },
-    {
-      "name": "project-management",
-      "count": 2
-    },
-    {
-      "name": "interactive",
-      "count": 2
-    },
-    {
-      "name": "executive",
-      "count": 2
-    },
-    {
-      "name": "render",
       "count": 2
     }
   ]

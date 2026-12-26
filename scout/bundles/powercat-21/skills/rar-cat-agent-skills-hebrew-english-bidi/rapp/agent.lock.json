@@ -1,0 +1,75 @@
+{
+  "agent": "@cat-agent-skills/hebrew_english_bidi",
+  "agent_file": "hebrew_english_bidi_agent.py",
+  "agent_sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "HebrewEnglishBidi",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Ofir Gavish",
+    "category": "productivity",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+    "display_name": "Hebrew-English Bidi",
+    "name": "@cat-agent-skills/hebrew_english_bidi",
+    "platforms": [
+      "Cowork",
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "70255b52fb7785cf",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "hebrew-english-bidi",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#hebrew-english-bidi",
+      "upstream_version": "1.0.1"
+    },
+    "tags": [
+      "hebrew",
+      "english",
+      "rtl",
+      "bidi",
+      "documents",
+      "productivity"
+    ],
+    "version": "3.0.1"
+  },
+  "runtime_name": "HebrewEnglishBidi",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "audience": {
+        "description": "Optional. Who reads it — this drives register, length and what can be assumed.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What to produce, and about what.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.1"
+}

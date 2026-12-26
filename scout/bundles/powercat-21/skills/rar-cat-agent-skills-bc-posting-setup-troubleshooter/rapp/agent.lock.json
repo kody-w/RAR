@@ -1,0 +1,72 @@
+{
+  "agent": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+  "agent_file": "bc_posting_setup_troubleshooter_agent.py",
+  "agent_sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "BcPostingSetupTroubleshooter",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Fernando Artigas",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+    "display_name": "BC Posting Setup Troubleshooter",
+    "name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "09c8192a1d75eb5e",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "bc-posting-setup-troubleshooter",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#bc-posting-setup-troubleshooter",
+      "upstream_version": "0.1.0"
+    },
+    "tags": [
+      "business_central",
+      "finance",
+      "posting_groups",
+      "troubleshooting"
+    ],
+    "version": "2.1.0"
+  },
+  "runtime_name": "BcPostingSetupTroubleshooter",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "environment": {
+        "description": "Optional. Where it happens, and where it does not.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The symptom — what was observed, not what you think caused it.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "2.1.0"
+}

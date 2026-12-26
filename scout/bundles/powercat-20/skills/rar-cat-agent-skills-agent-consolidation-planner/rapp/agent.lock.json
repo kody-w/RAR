@@ -1,0 +1,73 @@
+{
+  "agent": "@cat-agent-skills/agent_consolidation_planner",
+  "agent_file": "agent_consolidation_planner_agent.py",
+  "agent_sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "AgentConsolidationPlanner",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Alex Clark",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+    "display_name": "Agent Consolidation Planner",
+    "name": "@cat-agent-skills/agent_consolidation_planner",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "5305fdbe48b7dc56",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "agent-consolidation-planner",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner",
+      "upstream_version": "1.5.5"
+    },
+    "tags": [
+      "agent_inventory",
+      "governance",
+      "consolidation",
+      "agent_discovery",
+      "csv"
+    ],
+    "version": "3.5.5"
+  },
+  "runtime_name": "AgentConsolidationPlanner",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.5.5"
+}

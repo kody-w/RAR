@@ -1,0 +1,72 @@
+{
+  "agent": "@cat-agent-skills/bc_dimensions_policy_designer",
+  "agent_file": "bc_dimensions_policy_designer_agent.py",
+  "agent_sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "BcDimensionsPolicyDesigner",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Fernando Artigas",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+    "display_name": "BC Dimensions Policy Designer",
+    "name": "@cat-agent-skills/bc_dimensions_policy_designer",
+    "platforms": [
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "4c9cf60f7af14012",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "bc-dimensions-policy-designer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#bc-dimensions-policy-designer",
+      "upstream_version": "0.1.0"
+    },
+    "tags": [
+      "business_central",
+      "finance",
+      "dimensions",
+      "configuration"
+    ],
+    "version": "2.1.0"
+  },
+  "runtime_name": "BcDimensionsPolicyDesigner",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "The input to convert — path, URL or payload.",
+        "type": "string"
+      },
+      "target_format": {
+        "description": "Optional. The desired output format.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "2.1.0"
+}

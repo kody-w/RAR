@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 461,
+  "count": 471,
   "cards": [
     {
       "card": "rar/2",
@@ -1825,6 +1825,24 @@
     {
       "card": "rar/2",
       "kind": "agent",
+      "seed": "856145211785437146518",
+      "chant": "HUM EPOCH TYPHOON SINGE SUBLIME TRENCH CINDER",
+      "name": "@cat-agent-skills/agent_consolidation_planner",
+      "title": "Agent Consolidation Planner",
+      "what": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+      "by": "Alex Clark",
+      "version": "3.5.5",
+      "files": {
+        "agents/@cat-agent-skills/agent_consolidation_planner_agent.py": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79"
+      },
+      "seed_aliases": [
+        "34612226744296029160"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
       "seed": "1063780989594649708812",
       "chant": "STARK FORTRESS DRUM SANCTIFY PROUD STRAY DYNASTY",
       "name": "@cat-agent-skills/agent_evaluation_designer",
@@ -1909,6 +1927,24 @@
       },
       "seed_aliases": [
         "61000065301223586071"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "296738464591626075918",
+      "chant": "WARLORD MALICE GOBLET FALCON THYME OAT GLOW",
+      "name": "@cat-agent-skills/agentic_company_verification",
+      "title": "agentic-company-verification",
+      "what": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+      "by": "Suneetha Akula",
+      "version": "3.1.0",
+      "files": {
+        "agents/@cat-agent-skills/agentic_company_verification_agent.py": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf"
+      },
+      "seed_aliases": [
+        "26231165912335004378"
       ],
       "verified": true
     },
@@ -2035,6 +2071,60 @@
       },
       "seed_aliases": [
         "28701214583504515273"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "497418663873891500620",
+      "chant": "GROOM WOVEN TONIC VIPER GLINT HEATH VERVE",
+      "name": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "title": "BC Dimensions Policy Designer",
+      "what": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+      "by": "Fernando Artigas",
+      "version": "2.1.0",
+      "files": {
+        "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf"
+      },
+      "seed_aliases": [
+        "26211861284275108435"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "1073491397170138058841",
+      "chant": "CLIFF DISK HOWL DOOM TREATY OPAL CIPHER",
+      "name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "title": "BC Posting Setup Troubleshooter",
+      "what": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+      "by": "Fernando Artigas",
+      "version": "2.1.0",
+      "files": {
+        "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e"
+      },
+      "seed_aliases": [
+        "32293109661979648539"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "77913788654009951782",
+      "chant": "GRAFT HEMLOCK VAST REDWOOD ECLIPSE MORSE SCORCH",
+      "name": "@cat-agent-skills/bc_user_story_discovery",
+      "title": "Business Central User Story Discovery",
+      "what": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+      "by": "Fernando Artigas Alfonso",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/bc_user_story_discovery_agent.py": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e"
+      },
+      "seed_aliases": [
+        "29548091326033440440"
       ],
       "verified": true
     },
@@ -2707,6 +2797,42 @@
     {
       "card": "rar/2",
       "kind": "agent",
+      "seed": "924195807027796967441",
+      "chant": "ALLOY MOTE BARROW COMPACT ASCETIC DREDGE CORSAIR",
+      "name": "@cat-agent-skills/d365_fo_batch_job_health",
+      "title": "D365 F&O Batch Job Health",
+      "what": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
+      "by": "Brandon Ward",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c"
+      },
+      "seed_aliases": [
+        "20757419393830363918"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "168273093706521938095",
+      "chant": "VAULT CREED ABYSS SLASH DEFT ZIGGURAT GRYPHON",
+      "name": "@cat-agent-skills/dataverse_schema_reviewer",
+      "title": "Dataverse Schema Reviewer",
+      "what": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+      "by": "sapanpatel1230",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d"
+      },
+      "seed_aliases": [
+        "20560241547383811014"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
       "seed": "662436876517771621824",
       "chant": "PASS BOLD MATRIARCH CHANNEL GOLEM LOOM MOLT",
       "name": "@cat-agent-skills/deliverable_review_quality_gate",
@@ -3079,6 +3205,24 @@
       },
       "seed_aliases": [
         "29416481463118475464"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "258178060778533975252",
+      "chant": "CHARGE REMAIN EDICT JOT HELM BALLISTA MALICE",
+      "name": "@cat-agent-skills/hebrew_english_bidi",
+      "title": "Hebrew-English Bidi",
+      "what": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+      "by": "Ofir Gavish",
+      "version": "3.0.1",
+      "files": {
+        "agents/@cat-agent-skills/hebrew_english_bidi_agent.py": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464"
+      },
+      "seed_aliases": [
+        "34796893252577142471"
       ],
       "verified": true
     },
@@ -4417,6 +4561,24 @@
     {
       "card": "rar/2",
       "kind": "agent",
+      "seed": "995556485697513998031",
+      "chant": "PARADIGM GRAVE KRAKEN BURST SLAYER TOKEN NEGATE",
+      "name": "@cat-agent-skills/video_analysis_studio",
+      "title": "Video Analysis Studio",
+      "what": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+      "by": "Rocky Quach",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/video_analysis_studio_agent.py": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f"
+      },
+      "seed_aliases": [
+        "60591999101422155722"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
       "seed": "702983124616953515735",
       "chant": "AMASS PROPHECY DECREE GROWL MOOR HUNTER STARCH",
       "name": "@cat-agent-skills/wcag_power_platform",
@@ -4483,6 +4645,24 @@
       },
       "seed_aliases": [
         "23448475821218345692"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "agent",
+      "seed": "77798911262001975718",
+      "chant": "CRAFT COIL SLIVER SEARCH CALM STRUT SCORCH",
+      "name": "@cat-agent-skills/wild_fonts_showcase",
+      "title": "Wild Fonts Showcase",
+      "what": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+      "by": "Adi Leibowitz",
+      "version": "3.0.0",
+      "files": {
+        "agents/@cat-agent-skills/wild_fonts_showcase_agent.py": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86"
+      },
+      "seed_aliases": [
+        "57998220694410240837"
       ],
       "verified": true
     },
