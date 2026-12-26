@@ -1,0 +1,108 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "Animal Crossing",
+ "against": "../living-world",
+ "by": "Rappterverse",
+ "about": "Animal Crossing: New Horizons is a game by Nintendo, 2020. What is alive there is a HOME: it is evening when it is evening with you, and the neighbours know you. It is a way to find our own weak places, not a review, and nobody from there has a part in it.",
+ "cap": "Nine places, six strengths",
+ "head": "What if somebody noticed you were gone?",
+ "lead": "If Animal Crossing's cards hurt you most, build Nobody Noticed You Came Back first: ten neighbours in the hub, on your own clock, for a week.",
+ "emerges": "a home",
+ "strengths": [
+  {
+   "id": "a-clock",
+   "name": "The Same Evening as Yours",
+   "mark": "🌆",
+   "size": 7,
+   "effect": "ask3",
+   "what": "It runs in real time, and even the seasons are yours.",
+   "seen": "Time there passes as it does with you, and the weather follows the half of the earth you live on.",
+   "source": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "a-yesterday",
+   "name": "I Saw You Yesterday",
+   "mark": "👋",
+   "size": 7,
+   "effect": "trust",
+   "what": "Neighbours talk about what you did.",
+   "seen": "They often mention what the player did the day before, such as burying money in the ground.",
+   "source": "https://nookipedia.com/wiki/Villager",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "a-leaving",
+   "name": "I'm Thinking of Moving",
+   "mark": "📦",
+   "size": 6,
+   "effect": "ask3",
+   "what": "Somebody you like may go.",
+   "seen": "A neighbour can come up and say that they are thinking of moving away.",
+   "source": "https://nookipedia.com/wiki/Villager",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "a-photo",
+   "name": "The Photo",
+   "mark": "🖼️",
+   "size": 5,
+   "effect": "ask",
+   "what": "A friendship ends in a thing you can keep.",
+   "seen": "Somebody who has become a friend is likely to give the player a picture of themselves, with a line of their own on it.",
+   "source": "https://nookipedia.com/wiki/Villager",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "a-few",
+   "name": "Two to Begin With",
+   "mark": "🙂",
+   "size": 5,
+   "effect": "grow",
+   "what": "It starts small enough to know everybody.",
+   "seen": "On the first day two others live on the island besides the player.",
+   "source": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons",
+   "read": "2026-12-26",
+   "real": {
+    "n": 2,
+    "unit": "neighbours on the first day",
+    "from": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons"
+   }
+  },
+  {
+   "id": "a-loved",
+   "name": "Fifty Million",
+   "mark": "💛",
+   "size": 4,
+   "effect": "nap",
+   "what": "A quiet place can be what people want most.",
+   "seen": "It has sold more than 50 million copies.",
+   "source": "https://en.wikipedia.org/wiki/Animal_Crossing:_New_Horizons",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "Paying off a house. If somebody comes back only to pay, they didn't come back for the neighbours.",
+  "Its look and its characters. They are Nintendo's."
+ ],
+ "asked": {
+  "no-morning": [
+   [
+    "On a day when nothing stirred, what would bring anybody back?",
+    "Probably nothing, and then the neighbour should say so and not make up news."
+   ]
+  ],
+  "ten-names": [
+   [
+    "Could a visitor pass by repeating what a neighbour made up about themselves?",
+    "Yes. And an eleventh, awake next door from an old list, wouldn't be noticed either."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "If the browser forgets me, who here knows that I came back?",
+   "Nobody. Then you are greeted as somebody new. Animal Crossing does that better."
+  ]
+ ]
+}

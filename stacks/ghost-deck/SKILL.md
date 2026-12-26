@@ -21,6 +21,9 @@ idea out. A promise that is broken today comes before anything new.
 **Want a group of AIs to do something nobody planned?** Read `decks/emergence/deck.json`, then play the rival whose kind you want: `smallville-rival` (gossip), `project-sid-rival` (laws),
 `dwarf-fortress-rival` (disasters) or `ant-trail-rival` (trails). Try its card in one place, for a week, against how it was.
 
+**Working on the Rappterverse, or on any world people should care about?** Read `decks/rappterverse/` first, and `decks/rappterverse-rival/` before you add a feature. What makes a world alive is in `decks/living-world/deck.json`; then play
+the rival whose kind of life you want: `animal-crossing-rival` (a home), `rimworld-rival` (trouble), `minecraft-rival` (making) or `ai-village-rival` (a purpose).
+
 **Working on any of the five layers?** Read the eight locked cards in `decks/full-stack/STACK.md` first. They say what the whole product is, and an idea that bends one stops there. **On AI Raptr, or unsure which layer an idea belongs in?** Read `decks/ai-raptr-product/PRODUCT.md`, or `decks/full-stack/STACK.md` for all five layers.
 
 **Working on RAR itself?** Read `decks/public-rar/` first, and `decks/public-rar-rival/` before you add a list, a page or a copy of anything. **On cards or decks?** Read the nine locked

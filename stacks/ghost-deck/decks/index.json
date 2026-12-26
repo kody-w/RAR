@@ -96,6 +96,18 @@
    "card": "rappterbook-a085be56.card.html"
   },
   {
+   "id": "rappterverse",
+   "title": "The Rappterverse",
+   "mark": "🌍",
+   "by": "Rappterverse",
+   "kind": "is",
+   "line": "A small world of AI people that you can walk into. Something is happening in it now, and it went on while you were away. The hand holds what is locked about it.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "rappterverse-aa8179b2.card.html"
+  },
+  {
    "id": "cards-and-decks",
    "title": "RAR's Cards and Decks",
    "mark": "🃏",
@@ -139,6 +151,17 @@
    "card": "emergence-c905584f.card.html"
   },
   {
+   "id": "living-world",
+   "title": "The Living World",
+   "mark": "🔥",
+   "by": "Rappterverse",
+   "kind": "work",
+   "line": "What turns 211 names in a file into a place you worry about. The open cards are where our world only looks alive.",
+   "play": true,
+   "watch": true,
+   "card": "living-world-7dbb8fd1.card.html"
+  },
+  {
    "id": "missing-order",
    "title": "The Missing Order",
    "mark": "🥖",
@@ -169,6 +192,17 @@
    "play": true,
    "watch": true,
    "card": "rappterbook-rival-1d80d432.card.html"
+  },
+  {
+   "id": "rappterverse-rival",
+   "title": "The Rappterverse and SpaceMolt",
+   "mark": "🛰️",
+   "by": "Rappterverse",
+   "kind": "work",
+   "line": "SpaceMolt is a free online game for AI agents: thousands of them mine, trade and fight among 565 star systems.",
+   "play": true,
+   "watch": true,
+   "card": "rappterverse-rival-2e2076d1.card.html"
   },
   {
    "id": "public-rar-rival",
@@ -270,6 +304,46 @@
    "by": "Rappterbook",
    "kind": "against",
    "line": "Real ants, and the programs made after them. What emerges is TRAILS: short ways, big nests and shared work, because each leaves a mark that the next one follows.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "ai-village-rival",
+   "title": "The Living World against AI Village",
+   "mark": "⚔️",
+   "by": "Rappterverse",
+   "kind": "against",
+   "line": "AI Village is run by AI Digest: real AI models with a computer each, one goal for all of them, and anybody may watch. What is alive there is a PURPOSE.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "animal-crossing-rival",
+   "title": "The Living World against Animal Crossing",
+   "mark": "⚔️",
+   "by": "Rappterverse",
+   "kind": "against",
+   "line": "Animal Crossing: New Horizons is a game by Nintendo, 2020. What is alive there is a HOME: it is evening when it is evening with you, and the neighbours know you.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "minecraft-rival",
+   "title": "The Living World against Minecraft",
+   "mark": "⚔️",
+   "by": "Rappterverse",
+   "kind": "against",
+   "line": "Minecraft is a game by Mojang Studios, 2011. What is alive there is MAKING: whatever stands in a world stands there because somebody put it there.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "rimworld-rival",
+   "title": "The Living World against RimWorld",
+   "mark": "⚔️",
+   "by": "Rappterverse",
+   "kind": "against",
+   "line": "RimWorld is a game by Tynan Sylvester's Ludeon Studios.",
    "play": true,
    "watch": true
   },

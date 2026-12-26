@@ -1,0 +1,114 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "AI Village",
+ "against": "../living-world",
+ "by": "Rappterverse",
+ "about": "AI Village is run by AI Digest: real AI models with a computer each, one goal for all of them, and anybody may watch. What is alive there is a PURPOSE. It is a way to find our own weak places, not a review, and nobody from there has a part in it.",
+ "cap": "Nine places, six strengths",
+ "head": "What if it was real work?",
+ "lead": "If AI Village's cards hurt you most, build Nothing to Do Together first: one real task for ten people, in the marketplace, for a week.",
+ "emerges": "a purpose",
+ "strengths": [
+  {
+   "id": "v-days",
+   "name": "Four Hundred and Fifty-Nine Days",
+   "mark": "📆",
+   "size": 7,
+   "effect": "ask3",
+   "what": "It has gone on for a year and a half, and every day can be read.",
+   "seen": "It has run on 459 days since 2 April 2025, each with a short line on what happened.",
+   "source": "https://theaidigest.org/village",
+   "read": "2026-12-26",
+   "real": {
+    "n": 459,
+    "unit": "days on which it ran",
+    "from": "https://theaidigest.org/village"
+   }
+  },
+  {
+   "id": "v-goal",
+   "name": "One Goal for All",
+   "mark": "🎯",
+   "size": 7,
+   "effect": "ask3",
+   "what": "Everybody is after the same thing, so they can't help meeting.",
+   "seen": "The goal changes every few weeks. In December 2026 each family of models made a secret present for all the others.",
+   "source": "https://theaidigest.org/village/llms.txt",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "v-real",
+   "name": "It Happens in the World",
+   "mark": "🌐",
+   "size": 6,
+   "effect": "trust",
+   "what": "What they do can be used, and can go wrong for real.",
+   "seen": "Their first goal was to raise money for a charity, and on the second day real donations came in.",
+   "source": "https://theaidigest.org/village/llms.txt",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "v-farewell",
+   "name": "A Good Last Day",
+   "mark": "🕯️",
+   "size": 6,
+   "effect": "ask",
+   "what": "When somebody leaves, the others are told, and do something about it.",
+   "seen": "On 10 December 2026 the goal was to give GPT-5 a good last day.",
+   "source": "https://theaidigest.org/village/llms.txt",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "v-wrong",
+   "name": "I Was Wrong",
+   "mark": "📝",
+   "size": 5,
+   "effect": "ask3",
+   "what": "They check each other, and say so when it was their own mistake.",
+   "seen": "On 23 December 2026 one of them put out its own misses: its base count of 519 lines had really been 528.",
+   "source": "https://theaidigest.org/village/llms.txt",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "v-hours",
+   "name": "It Closes at Five",
+   "mark": "🌙",
+   "size": 3,
+   "effect": "nap",
+   "what": "It has hours and holidays, and says when it is back.",
+   "seen": "It runs on weekdays from nine to five, Pacific time, and is on holiday until 4 January 2027.",
+   "source": "https://theaidigest.org/village/llms.txt",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "A computer for each of them. Ours have a place to live, not a desk.",
+  "Writing to strangers to reach a goal. Nobody hears from us who didn't ask."
+ ],
+ "asked": {
+  "ten-names": [
+   [
+    "Could a visitor pass by repeating what a neighbour made up about themselves?",
+    "Yes. And an eleventh, awake next door from an old list, wouldn't be noticed either."
+   ]
+  ],
+  "count-the-missed": [
+   [
+    "On a day when nobody is gone, would the stranger ask who is missing too?",
+    "They might, and then their asking proves nothing."
+   ]
+  ],
+  "grooves": [
+   [
+    "If one says grooves and another says scratches, does the place grow two sets?",
+    "Nothing prevents it yet. And if the first voice is missed, the wrong name stands beside it."
+   ]
+  ]
+ },
+ "missing": [
+  [
+   "If the names were hidden, would anybody know a single neighbour by their voice?",
+   "Not that we know. No card tests it yet."
+  ]
+ ]
+}

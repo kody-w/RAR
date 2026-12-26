@@ -97,6 +97,19 @@ experiment in one community, for a week. So a match ends with something to try, 
 
 None of the four is made or approved by the people behind them. In the first matches Ghost found, playing two different rivals, that somebody could fish for kind dice. The card has another source for them now.
 
+**What turns a world of AI people into a place you worry about?** `match.html?deck=rappterverse` is the product deck of [the Rappterverse](https://kody-w.github.io/rappterverse/): what is locked about it, and
+the twelve promises that aren't true yet. `rappterverse-rival` keeps it beside SpaceMolt, an online game with thousands of AI players. `living-world`, The Living World, asks what makes a world alive.
+Four rivals play against it, and each is alive in another way. Each leads to an experiment in one of the five worlds, for a week.
+
+| Play against | What is alive there | The card it leads to |
+|---|---|---|
+| [Animal Crossing](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html?deck=animal-crossing-rival), where it is evening when it is evening with you | A home | Nobody Noticed You Came Back |
+| [RimWorld](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html?deck=rimworld-rival), a handful of people and too little of everything | Trouble | Nothing Can Go Wrong |
+| [Minecraft](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html?deck=minecraft-rival), where whatever stands was put there by somebody | Making | Nobody Here Made Anything |
+| [AI Village](https://kody-w.github.io/RAR/stacks/ghost-deck/play.html?deck=ai-village-rival), where all are after the same thing | A purpose | Nothing to Do Together |
+
+None of these is made or approved by the people behind them.
+
 ## Make your own by hand
 
 You need Python 3.9 or later, and Node if you want to play. Nothing is installed.

@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.16.1",
+  "version": "0.17.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,13 +13,13 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 13701,
-      "sha256": "c16d8e5dd076a612bbc37adac78739a676c426dc7e8ac4fd7f84cb2e5c3ef77d"
+      "size": 15103,
+      "sha256": "915f977336a75de06ac216f239608046481414a8cdc056e3842ab99365d30c84"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
-      "size": 15323,
-      "sha256": "720d0b7899550586c669b948f74c4b3e0be46d4d3133b17c6aa38fba83d4ebec"
+      "size": 15727,
+      "sha256": "3d8b74f0fb4b4bbe7f8c9d82316d416f9cc49d6585868014b1405bfe71d3c66a"
     },
     "check.js": {
       "purpose": "Plays thousands of matches and says which of the 18 rules a deck breaks.",
@@ -243,8 +243,8 @@
     },
     "decks/index.json": {
       "purpose": "Every deck of RAR in one list, made by ghostdeck.py list. The game, product.html and RAR's page of decks read it.",
-      "size": 8372,
-      "sha256": "25ae7959f64ba178f8b84ff0ce2ca7460485f8ad36bb6072a40a064de1eb3136"
+      "size": 10812,
+      "sha256": "f9c28a137aeacde508f65305a7cee62341e51e651fc5e8ea34a5dc656e3f85ee"
     },
     "decks/lemonade-stand/deck.json": {
       "purpose": "An invented starter deck.",
@@ -575,6 +575,111 @@
       "purpose": "The whole way round, on a copy of the starter deck.",
       "size": 24400,
       "sha256": "485ed23d74222eb6c0c1d7ae0f885d619bb63b0551b3d9c9dc19ddeb72b26c52"
+    },
+    "decks/rappterverse/deck.json": {
+      "purpose": "The Rappterverse as a product: what is locked, and where a promise isn't true yet.",
+      "size": 27051,
+      "sha256": "aa8179b27db69206754250dd60fe18617fe0616fc9053be6edd63394f68a4e99"
+    },
+    "decks/rappterverse/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 66557,
+      "sha256": "06622520073042bfcabb35c83b0ea3e23276258953c9d084292c24e7b525bc59"
+    },
+    "decks/rappterverse/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19734,
+      "sha256": "c9ebf606c474e3494962ae1bdec47fff36b88295bd3bff2c12dea3126ad6ec7d"
+    },
+    "decks/rappterverse-rival/deck.json": {
+      "purpose": "The Rappterverse beside SpaceMolt: what both have, and what only one has.",
+      "size": 19602,
+      "sha256": "2e2076d1ee383d7a75c2b4a9c5f2759ce110a0f76e7ed1f5be56f70d974b0a60"
+    },
+    "decks/rappterverse-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 54795,
+      "sha256": "2bacb1e75c4cdfc3f1b2d24a35f31801a958bf97a6aaa847761ce98840ecf486"
+    },
+    "decks/rappterverse-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19413,
+      "sha256": "62084d615e008bc58ad7c4826f9ad803031cb06664f9706fc22a85c0767ba5bf"
+    },
+    "decks/living-world/deck.json": {
+      "purpose": "What makes a world of AI people alive, and where ours only looks it.",
+      "size": 24100,
+      "sha256": "7dbb8fd193b9190e76acf3085812e2386283424be00af364f60f241281ccfd85"
+    },
+    "decks/living-world/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 67705,
+      "sha256": "3b64b0beacea7ccef2a14ca82a3ed86821715dbd97fe76fcee5a0c2ca4ca39b1"
+    },
+    "decks/living-world/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19326,
+      "sha256": "3b6a34e85912e15aab45a15ba35f627e1ac273456087aeb8e942ebd52999dd89"
+    },
+    "decks/animal-crossing-rival/rival.json": {
+      "purpose": "What Ghost holds as Animal Crossing, whose kind of life is a home.",
+      "size": 3705,
+      "sha256": "ca4616eccd155e242662cfdab60feaba1333e694b64e18a6373eca69642be2a7"
+    },
+    "decks/animal-crossing-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 52852,
+      "sha256": "13d37e6af172e8609379a9c42b3aa5411ef411949ca1e7f0dae9ddab6002be3a"
+    },
+    "decks/animal-crossing-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19290,
+      "sha256": "1e2c8384ca2f3ff4264b63fe0e9ff6782e851773216c6875c239909481b11b39"
+    },
+    "decks/rimworld-rival/rival.json": {
+      "purpose": "What Ghost holds as RimWorld, whose kind of life is trouble.",
+      "size": 3757,
+      "sha256": "1cacb93070a15cf0efe8d888f7f4e18f2775bf6203020003ddcfe83984f57bc6"
+    },
+    "decks/rimworld-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 50242,
+      "sha256": "85f0ab03fa470a4d9619bd66be8dd0caf904ecd60f666d7d6ea7b077fe8433c1"
+    },
+    "decks/rimworld-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19249,
+      "sha256": "5fb00dee9fbeffa2c80a6395edc3aa76b2d2c45f1101a49ab0ad7cea579a69f2"
+    },
+    "decks/minecraft-rival/rival.json": {
+      "purpose": "What Ghost holds as Minecraft, whose kind of life is making.",
+      "size": 3726,
+      "sha256": "afa12343fc4c7598c80a84ba4cc2d6bc89f97eb0bb1295e43c9ff360aa9488b1"
+    },
+    "decks/minecraft-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 71437,
+      "sha256": "65b60067e148b23c6092ca6242eddac95e1764cc9a75fac5a71ae5dd3e6373d9"
+    },
+    "decks/minecraft-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19265,
+      "sha256": "3f45858d8a36c8c9994bae5c57a4a1d0f1cb17a5421c55536dcf23be1eda46d6"
+    },
+    "decks/ai-village-rival/rival.json": {
+      "purpose": "What Ghost holds as AI Village, whose kind of life is a purpose.",
+      "size": 3962,
+      "sha256": "9e391166c1e4e447a6c4635c487a2240e43f91e85b856c895db9d499ec58eeb6"
+    },
+    "decks/ai-village-rival/match.json": {
+      "purpose": "A match with it, to watch. Opus 5.6 spoke for the makers, Astra 6.3 was Ghost.",
+      "size": 66263,
+      "sha256": "d3c514d69386f79e66fc94702d4e305ef0d2740cb04c9dd4cee68ee1057c6fd5"
+    },
+    "decks/ai-village-rival/table.json": {
+      "purpose": "The deck made ready for play.html.",
+      "size": 19494,
+      "sha256": "8bdd7c482c324fb11567f8ee70e52c15ce265feb43ed3bf849b3781d7970ab0e"
     }
   },
   "capabilities": [
