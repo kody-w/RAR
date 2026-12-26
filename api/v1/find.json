@@ -1,7 +1,7 @@
 {
   "schema": "rar-find/1.0",
   "about": "What somebody can ask RAR for, and what answers. find.js reads this file; so can any AI.",
-  "generated": "2026-12-26T13:01:55Z",
+  "generated": "2026-12-26T13:20:25Z",
   "cards": [
     {
       "name": "@aibast-library/account_intelligence",
@@ -3154,6 +3154,7 @@
       ],
       "page": "a/@borg/borg_agent/",
       "say": "Reads a public GitHub project or a web page and saves a short report about what is in it.",
+      "stuck": "the installer refuses its file name",
       "asks": [
         "explain this GitHub repo",
         "What is this project built with?",
@@ -8346,7 +8347,10 @@
         "dub my demo video",
         "I recorded the screen in silence and now it needs someone talking",
         "trim the dead time",
-        "I hate how I sound on our product video"
+        "I hate how I sound on our product video",
+        "edit my video",
+        "make a video shorter",
+        "shorten my screen recording"
       ],
       "elsewhere": {
         "at": "CAT Agent Skills",
@@ -8907,6 +8911,7 @@
       "page": "a/@discreetRappers/project_tracker_agent/",
       "say": "Keeps track of AI projects for customers: status, people, contract, notes and progress.",
       "needs": "a Brainstem hosted on Azure with file storage, as it fails on your own computer",
+      "stuck": "it keeps its list in a storage that only a Brainstem on Azure has",
       "asks": [
         "keep track of our AI client projects",
         "Which customer projects are still in proof of concept?",
@@ -9276,6 +9281,7 @@
       "page": "a/@kody-w/agent_team_agent/",
       "say": "Turns a project goal into a plan with a finish line, the roles needed and text to post on GitHub.",
       "needs": "an extra part for your Brainstem that calls the AI model, as a standard one can't run this",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer",
       "asks": [
         "My boss gave me one vague sentence and I have to make a project of it",
         "what does finished look like",
@@ -9303,6 +9309,7 @@
       "page": "a/@kody-w/agent_workbench/",
       "say": "Starts a new Brainstem skill file for you, checks it for mistakes, and sends it to RAR.",
       "needs": "a Brainstem that can run it, which the standard one cannot yet, and a GitHub access token",
+      "stuck": "it can't start this skill",
       "asks": [
         "starter agent file",
         "Will my agent file pass the checks before I submit it?",
@@ -9411,6 +9418,7 @@
       "page": "a/@kody-w/bakeoff_factory/",
       "say": "Lets several versions of an AI instruction compete on one writing job and improves the weakest.",
       "needs": "a Brainstem that can load this skill, which the standard one cannot yet",
+      "stuck": "it refuses the file",
       "asks": [
         "which prompt works best",
         "Test my prompts against each other and give each one a score",
@@ -9460,6 +9468,7 @@
       "page": "a/@kody-w/buzzsaw/",
       "say": "Writes the instructions for having AI helpers build something while a strict one checks it.",
       "needs": "an AI coding tool that can run several helpers at once",
+      "stuck": "the installer refuses its file name",
       "asks": [
         "make AI builders check each other",
         "My coding agent says it's done but it never really is",
@@ -9508,7 +9517,8 @@
       ],
       "page": "a/@kody-w/commons_life_agent/",
       "say": "Records the RAPP commons, a shared online world of AI characters, as a page you can replay.",
-      "needs": "a separate recording script, commons_show_capture.py, which RAR does not include"
+      "needs": "a separate recording script, commons_show_capture.py, which RAR does not include",
+      "stuck": "it needs a recording script that RAR doesn't have"
     },
     {
       "name": "@kody-w/commons_show_agent",
@@ -9525,7 +9535,8 @@
       ],
       "page": "a/@kody-w/commons_show_agent/",
       "say": "Makes a narrated video from pictures of AI characters in RAPP Commons, a public online world.",
-      "needs": "a Mac with ffmpeg and rsvg-convert, and a picture-taking script that isn't included"
+      "needs": "a Mac with ffmpeg and rsvg-convert, and a picture-taking script that isn't included",
+      "stuck": "it needs a recording script that RAR doesn't have"
     },
     {
       "name": "@kody-w/connected_solution_agent",
@@ -9784,6 +9795,7 @@
       ],
       "page": "a/@kody-w/estate_factory/",
       "say": "Plans a team of AI helpers for your goal and writes starter files for them, without running them.",
+      "stuck": "it refuses the file",
       "asks": [
         "set up a team of AI helpers",
         "AI worker org chart",
@@ -9810,6 +9822,7 @@
       "page": "a/@kody-w/ez_sharpen_agent/",
       "say": "Fills in the motion between snapshots of a recorded online world, keeping only guesses that fit.",
       "needs": "a recording from Commons Show or Commons Life, which need a script RAR does not include",
+      "stuck": "it needs a recording script that RAR doesn't have",
       "asks": [
         "My recording of the RAPP Commons jumps from one moment to the next",
         "smoother commons recording",
@@ -10144,6 +10157,7 @@
       "page": "a/@kody-w/journal_recall_agent/",
       "say": "Finds what you and your AI said before about a topic, in a journal kept on your computer.",
       "needs": "the Brainstem Journal, a separate program that isn't included, running on your computer",
+      "stuck": "it needs a journal program that RAR doesn't have",
       "asks": [
         "what did we talk about last Tuesday?",
         "search our old talks",
@@ -10304,7 +10318,8 @@
       ],
       "page": "a/@kody-w/matrix_arena_agent/",
       "say": "Tests Kody's shared online world, RAPP Commons, by driving several browser tabs at once.",
-      "needs": "the matrix_tabs.py test script, which isn't included, and Python's Playwright package"
+      "needs": "the matrix_tabs.py test script, which isn't included, and Python's Playwright package",
+      "stuck": "it needs a test script that RAR doesn't have"
     },
     {
       "name": "@kody-w/microsoft_deck_studio_agent",
@@ -10357,6 +10372,7 @@
       "page": "a/@kody-w/neuron_swarm/",
       "say": "Looks at your question through several expert viewpoints, then gives you one combined answer.",
       "needs": "an older Brainstem, as it gets no answers from the current one (version 0.6.16)",
+      "stuck": "this skill gets no answers from it",
       "asks": [
         "think harder about this",
         "poke holes in my plan",
@@ -10442,6 +10458,7 @@
       "page": "a/@kody-w/perpetual_loop_factory/",
       "say": "Starts several Brainstems on your computer that take turns adding to one file until you stop them.",
       "needs": "git, and an older Twin skill, because the one in RAR today makes it stop at the start",
+      "stuck": "the Twin skill that it builds on has changed since",
       "asks": [
         "an infinite poem",
         "have a few AIs take turns writing a never-ending story",
@@ -10494,7 +10511,10 @@
         "pull up a yoga class I can follow along with",
         "show me a video",
         "play a video",
-        "show me a video about it"
+        "show me a video about it",
+        "play some music",
+        "play a song",
+        "put on some music"
       ]
     },
     {
@@ -10598,6 +10618,7 @@
       "page": "a/@kody-w/prompt_extractor/",
       "say": "Copies out the AI prompts shown on screen in a video, each with the time it appears.",
       "needs": "ffmpeg, a text reader (Xcode tools on a Mac, or Tesseract), and yt-dlp for web videos",
+      "stuck": "the installer refuses its file name",
       "asks": [
         "prompts from a video",
         "someone typed a great prompt in a tutorial and I can't copy it",
@@ -10806,6 +10827,7 @@
       "page": "a/@kody-w/rappter_engine_agent/",
       "say": "Gives programmers a starting point for a tool that writes posts from templates and rules.",
       "needs": "to write your own Python on top of it",
+      "stuck": "it refuses the file",
       "asks": [
         "template text framework",
         "base class for a bot that writes from templates",
@@ -10884,6 +10906,7 @@
       "page": "a/@kody-w/rar_installer_troubleshooter_agent/",
       "say": "Takes the facts about a Brainstem that won't install, and tells you the one next step to try.",
       "needs": "the RAPP Roadside files from GitHub, which write the fact sheet it reads and run its steps",
+      "stuck": "it refuses the file",
       "asks": [
         "my brainstem won't install",
         "setup failed and I don't know what to do",
@@ -10991,7 +11014,8 @@
       ],
       "page": "a/@kody-w/second_life_agent/",
       "say": "Puts your AI into RAPP Commons, a public online world, as a character that can look and post.",
-      "needs": "a script called commons_tab.py, which isn't included, and the Playwright browser add-on"
+      "needs": "a script called commons_tab.py, which isn't included, and the Playwright browser add-on",
+      "stuck": "it needs a script that RAR doesn't have"
     },
     {
       "name": "@kody-w/self_building_agent",
@@ -11510,6 +11534,7 @@
       ],
       "page": "a/@rapp/exec_brief_agent/",
       "say": "Writes a one-page brief for a busy boss on any business topic, from what your AI knows.",
+      "stuck": "it refuses the file",
       "asks": [
         "briefing note",
         "one-page summary for my boss",
@@ -11646,7 +11671,8 @@
       ],
       "page": "a/@rapp/moment_factory_agent/",
       "say": "Turns a note or idea into a short post, or tells you why it isn't worth sharing.",
-      "needs": "an OpenAI or Azure OpenAI key"
+      "needs": "an OpenAI or Azure OpenAI key",
+      "stuck": "it refuses the file"
     },
     {
       "name": "@rapp/ping_agent",
@@ -12074,6 +12100,7 @@
       "page": "a/@rarbookworld/bookfactory/",
       "say": "Turns your notes into a book chapter, then edits and reviews it, and stops if it isn't ready.",
       "needs": "an OpenAI or Azure OpenAI key",
+      "stuck": "it refuses the file",
       "asks": [
         "write a book chapter",
         "ghostwriter for nonfiction",
@@ -12101,6 +12128,7 @@
       "page": "a/@rarbookworld/momentfactory/",
       "say": "Turns a note, an idea or a code change into a short post, or says it is not worth posting.",
       "needs": "a paid OpenAI or Azure key, and a Brainstem that can load it, as the standard one cannot",
+      "stuck": "it refuses the file",
       "asks": [
         "share this commit",
         "short social post",
@@ -12203,9 +12231,11 @@
       "what": "The persona-routing brain of Bill Whalen's Agent Team Starter Kit, ported to a single rapplication.",
       "does": "The persona-routing brain of Bill Whalen's Agent Team Starter Kit, ported to a single rapplication. Given a project goal, returns the outcome frame, persona route, paste-ready GitHub issue body, and the needs-you questions the team would surface.",
       "tags": [],
-      "page": "cards/index.html#p/ONYX-SUMMON-ARROW-SPIN-HUNTER-PALADIN-DOMINION",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/agent-team#readme",
       "say": "Turns a project goal into a plan for a team of AI roles, several for Microsoft business software.",
-      "needs": "a Brainstem that lends its AI to skills, which the standard one does not do yet"
+      "needs": "a Brainstem that lends its AI to skills, which the standard one does not do yet",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer"
     },
     {
       "name": "agentcard-bundles",
@@ -12214,7 +12244,12 @@
       "what": "Staging.",
       "does": "Staging. Builds one .agentcard per catalog agent that needs a package a phone's Python lacks, carrying pure-Python wheels and sibling files inside the card so it runs on a phone (Hive). Adds _agentcard and _agentcard_sha256 to those registry entries.",
       "tags": [],
-      "page": "cards/index.html#p/RUNE-NEST-RATCHET-SEAR-CHAR-PROUD-MUSK",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/agentcard-bundles#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/agentcard-bundles#readme",
       "say": "Packs an AI helper with the add-ons it needs into one file that can run on an iPhone.",
       "needs": "the Hive app on the iPhone, and Python 3.13 on a computer to do the packing",
       "asks": [
@@ -12234,7 +12269,8 @@
       "what": "Four small agents for a Brainstem that keeps you company: offer a reminder, take a note back out of memory, read back today's talk, and plain company.",
       "does": "Four small agents for a Brainstem that keeps you company: offer a reminder, take a note back out of memory, read back today's talk, and plain company. Everything stays in the Brainstem's own storage on your device.",
       "tags": [],
-      "page": "cards/index.html#p/CUTLASS-SPHINX-SAGA-HAWK-TRENCH-EMERGE-HISS",
+      "adds": 4,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/ai-raptr-companion#readme",
       "say": "Offers reminders, forgets a note when you ask, and reads back what you talked about today.",
       "needs": "the AI Raptr app, which shows the reminder button and keeps today's talk",
       "asks": [
@@ -12256,7 +12292,8 @@
       "what": "Ask your Brainstem what your computer did while you were not looking: what is using the most memory, why it restarted, what is frozen, what the guard…",
       "does": "Ask your Brainstem what your computer did while you were not looking: what is using the most memory, why it restarted, what is frozen, what the guard did overnight, and let a frozen job carry on or stop it. A recorder that runs beside the Brainstem and one agent file that speaks for it; the kernel i",
       "tags": [],
-      "page": "cards/index.html#p/BEAM-THATCH-GATE-INFUSE-INQUISITOR-HAMMER-CHURCH",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/blackbox#readme",
       "say": "Says what fills your Mac's memory and why it crashed, and pauses or closes programs if it runs low.",
       "needs": "a Mac, and the included recorder set up once with one command",
       "asks": [
@@ -12281,9 +12318,11 @@
       "what": "Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer).",
       "does": "Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer). Requires host LLM dispatch; returns a chapter on success or an explicit incomplete report on failure.",
       "tags": [],
-      "page": "cards/index.html#p/MARSHAL-CAPSTONE-KNELL-CRUMB-TRUSS-FIG-WYRM",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/bookfactory#readme",
       "say": "Turns your notes into one short book chapter, with AI as writer, editor, publisher and reviewer.",
       "needs": "a Brainstem that lends its AI to skills, which the standard one does not do yet",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer",
       "asks": [
         "write a chapter of my book"
       ]
@@ -12295,7 +12334,8 @@
       "what": "Four agents that let a Brainstem sense itself: which agents fire together, learned reflexes you arm yourself, which agents keep failing, and your…",
       "does": "Four agents that let a Brainstem sense itself: which agents fire together, learned reflexes you arm yourself, which agents keep failing, and your coding before and after the Brainstem. Includes a skill so any AI can host the agents itself.",
       "tags": [],
-      "page": "cards/index.html#p/DOOM-JINX-CAPE-JOIST-RUSE-LINDEN-TURRET",
+      "adds": 4,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/brain#readme",
       "say": "Shows which AI helpers you use together and which keep failing, and can link two if you ask.",
       "asks": [
         "which tools go together",
@@ -12314,7 +12354,8 @@
       "what": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put…",
       "does": "A pet that sits beside any AI's chat, grows as you work, swallows and digests your work into the Brainstem's memory, and carries everything you put into Claude Code home to your Brainstem, where any AI can search it. Twenty-two species, five rarities, five stats; built-in lines or its own model-writ",
       "tags": [],
-      "page": "cards/index.html#p/REAVER-RIFT-PROUD-CRUMB-MONARCH-HEFT-CATALYST",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/brainstem-buddy#readme",
       "say": "Gives your AI chat a small pet that chimes in, and that can search your old Claude Code chats.",
       "needs": "a copy of the RAR project in ~/src/RAR, and Claude Code on this computer for old chats",
       "asks": [
@@ -12337,7 +12378,12 @@
       "what": "One SKILL.md that makes any AI RAPP compatible.",
       "does": "One SKILL.md that makes any AI RAPP compatible. On first read the AI writes one small loop file, which fetches the chant agent from this catalog, fingerprint-checked, and writes a standing note into the AI's own always-on instructions, so the page is never needed again. Each turn the AI loads its ra",
       "tags": [],
-      "page": "cards/index.html#p/ENIGMA-WRATH-SPREAD-WOVEN-THRUST-SANCTIFY-BULWARK",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/brainstem-skill#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/brainstem-skill#readme",
       "say": "Lets an AI you already use, such as Claude Code or GitHub Copilot, run skills from this catalog.",
       "needs": "an AI that can write files and run Python on your computer",
       "asks": [
@@ -12357,7 +12403,8 @@
       "what": "Staging (proven on one Mac).",
       "does": "Staging (proven on one Mac). Use your own signed-in browser by page labels: open, search, read, outline, click, type, back, new tabs. Refuses pay/delete/allow/sign-in buttons and never types passwords; writes a plain-words receipt of every step. Needs the rapp-copilot-in-chrome browser link.",
       "tags": [],
-      "page": "cards/index.html#p/RAGE-MESA-FLOCK-TINCTURE-PIERCE-SPITE-FUME",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/browser#readme",
       "say": "Searches, reads, clicks and types in your own browser, and refuses if asked to press Pay or Delete.",
       "needs": "a Mac, and the rapp-copilot-in-chrome add-on in Edge or Chrome, paired once",
       "asks": [
@@ -12381,7 +12428,8 @@
       "what": "Play a RAR card, and the agent.py inside the card does the work.",
       "does": "Play a RAR card, and the agent.py inside the card does the work. One agent in your Brainstem, however many cards lie on the table. You say yes before a card's code first runs, on a page on your own computer. On a Mac the card runs shut in, with no network and only copies of the files it was given.",
       "tags": [],
-      "page": "cards/index.html#p/THORN-ANCIENT-SLED-JUNIPER-CROSSBOW-TAUNT-GOLD",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/card-table#readme",
       "say": "Runs the AI helper inside a RAR card once you say yes, without adding it to your Brainstem.",
       "needs": "a card from RAR's store in the folder .rar/table, for a helper that needs no internet",
       "asks": [
@@ -12402,7 +12450,8 @@
       "what": "Take your chat with you.",
       "does": "Take your chat with you. One SKILL.md any AI can read: 'wrap up' writes the chat as one plain file you own (the Brainstem chat export shape, with three next jobs after |||NEXT|||), and 'carry on' starts from that file in any other AI. An AI that carries on writes only its new turns; a small tool joi",
       "tags": [],
-      "page": "cards/index.html#p/STERN-MOTE-SIGIL-ABYSS-EMBER-VAST-WARLORD",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/chat-cartridge#readme",
       "say": "Gives any AI the steps to save your whole chat as one file, so another AI can carry on.",
       "asks": [
         "export my conversation",
@@ -12424,7 +12473,8 @@
       "what": "Capture authorized Claude.ai text or read a local export, turn reviewed snapshots into portable Brainstem agents, then package them as Microsoft 365…",
       "does": "Capture authorized Claude.ai text or read a local export, turn reviewed snapshots into portable Brainstem agents, then package them as Microsoft 365 Copilot Cowork skills. No automatic upload or installation.",
       "tags": [],
-      "page": "cards/index.html#p/HERMIT-BAIT-GHOUL-SEER-INVOKE-WRATH-PORTAL",
+      "adds": 3,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/claude-to-cowork#readme",
       "say": "Turns the text of your Claude projects and chats into skills for Microsoft 365 Copilot Cowork.",
       "needs": "Google Chrome or your Claude data export, and Microsoft 365 Copilot Cowork",
       "asks": [
@@ -12444,7 +12494,8 @@
       "what": "Run Claude Managed Agents with dynamic multi-agent workflows from Brainstem chat: start a job from a template with a hard spending cap, watch its…",
       "does": "Run Claude Managed Agents with dynamic multi-agent workflows from Brainstem chat: start a job from a template with a hard spending cap, watch its phases, collect its output files. WorkflowBuilder assembles new workflow templates from parts in chat; other AI ecosystems plug in as drop-in targets.",
       "tags": [],
-      "page": "cards/index.html#p/RAM-FLUTE-BRINK-PERMAFROST-RITE-HOLLOW-GOLD",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/claude-workflows#readme",
       "say": "Hands a job to a team of Claude AIs in the background, up to a spending limit you set.",
       "needs": "a paid Anthropic API key, since every job costs real money",
       "asks": [
@@ -12465,7 +12516,8 @@
       "what": "Bill Whalen's Agent Team (BWAT) starter kit as one rapplication.",
       "does": "Bill Whalen's Agent Team (BWAT) starter kit as one rapplication. Run it and it bootstraps an outcome-first delivery team into your brainstem — Outcome Framer, Intake, Outcome Validator, PM, and Bill's twin — each pulled over HTTPS and sha256-pinned. Self-contained, stdlib-only.",
       "tags": [],
-      "page": "cards/index.html#p/DRAFT-OUTCAST-HARNESS-VENOM-ECLIPSE-EPIPHANY-EFFACE",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/coe-starter-kit#readme",
       "say": "Adds five AI helpers for a project team: agree the goal, log ideas, plan the work, check the result.",
       "asks": [
         "backlog and sprint helpers",
@@ -12486,7 +12538,8 @@
       "what": "Profile a CSV — per-column types, null rate, cardinality, min/max — or find ragged rows, duplicate and whitespace-padded headers, duplicate records…",
       "does": "Profile a CSV — per-column types, null rate, cardinality, min/max — or find ragged rows, duplicate and whitespace-padded headers, duplicate records, or slice rows. Stdlib only, no network.",
       "tags": [],
-      "page": "cards/index.html#p/REND-ORB-FLAUNT-OVERLORD-GAMBIT-TEMPEST-VERTEX",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/csv-surgeon#readme",
       "say": "Finds broken rows, empty gaps and repeats in a spreadsheet, and changes nothing in it.",
       "needs": "the spreadsheet saved as a CSV file",
       "asks": [
@@ -12509,7 +12562,8 @@
       "what": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr.",
       "does": "Build a deck of cards for your own purpose, one question at a time, in a browser, a Brainstem or a hatched AI Raptr. Then it hands you the next card, and closes one only when you say what you saw.",
       "tags": [],
-      "page": "cards/index.html#p/SNARE-TRIDENT-DRUID-QUEST-CAULDRON-SLIT-BIRCH",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/deck-builder#readme",
       "say": "Asks what you want to improve, turns your answers into small steps, and gives you one at a time.",
       "asks": [
         "Help me improve my garden",
@@ -12530,7 +12584,12 @@
       "what": "Carry your Brainstem as one rapp/1 egg: hatch it on your computer, wake the same egg inside any AI that runs Python, and bring the chat and its…",
       "does": "Carry your Brainstem as one rapp/1 egg: hatch it on your computer, wake the same egg inside any AI that runs Python, and bring the chat and its memory home.",
       "tags": [],
-      "page": "cards/index.html#p/CORONA-FORTRESS-VAGRANT-BELOW-CONDUIT-EPIPHANY-BRUNT",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/egg-hatch#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/egg-hatch#readme",
       "say": "Takes your Brainstem to another AI or computer in one file, and brings the conversation back.",
       "needs": "the separate rapp-brainfreeze tool to pack your Brainstem, and a few typed commands",
       "asks": [
@@ -12549,7 +12608,8 @@
       "what": "Drop-in pack that turns one brainstem into a fleet controller for a network of Mac-mini brainstems.",
       "does": "Drop-in pack that turns one brainstem into a fleet controller for a network of Mac-mini brainstems. Two files: fleet_agent.py (the SSH-driven fleet adapter — discover, authorize, exec, read, write, tail, chat any twin on any peer, mesh-exec, mesh-chat, plus brainstem-aware actions like provision_bra",
       "tags": [],
-      "page": "cards/index.html#p/POTION-COLOSSUS-PULSE-PEAK-FUSE-GUILE-GLADIATOR",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/fleet-management#readme",
       "say": "Checks several Macs from one chat, runs commands on them, and reads and writes their files.",
       "needs": "Remote Login on for each Mac, your user name there, and one line pasted into its Terminal",
       "asks": [
@@ -12571,7 +12631,12 @@
       "what": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof.",
       "does": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "tags": [],
-      "page": "cards/index.html#p/NOVA-ELM-WOVEN-PASS-AWE-VASSAL-PROPHET",
+      "adds": 0,
+      "opens": [
+        "Play",
+        "cards/decks/index.html"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/ghost-deck#readme",
       "say": "Guides your AI to split a big vague job into small tasks, each one doubted by a second AI.",
       "needs": "an AI tool that can run programs, Python, and a second AI or a fresh chat for the doubting",
       "asks": [
@@ -12592,7 +12657,8 @@
       "what": "The one distro for everything new, on the unchanged grail.",
       "does": "The one distro for everything new, on the unchanged grail. Layers applied in memory (the supervisor probes /chat and falls back to plain grail on any failure): providers (Responses-API models like gpt-6.1-sol, plus this machine's Ollama models) and journal_tap (every chat turn recorded in your Brain",
       "tags": [],
-      "page": "cards/index.html#p/FLOOD-CAST-BOLT-FRISK-RAFT-BRED-PROUD",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/grail-layers#readme",
       "say": "Lets your Brainstem use more AI models, including ones that run on your own computer.",
       "needs": "a Mac or Linux computer, one install command, and Ollama for models on your own computer",
       "asks": [
@@ -12612,7 +12678,12 @@
       "what": "Run any published member on a plain Brainstem with its memory streamed in by GUID: a sidecar stages the member's agent.py and memory.json, sends the…",
       "does": "Run any published member on a plain Brainstem with its memory streamed in by GUID: a sidecar stages the member's agent.py and memory.json, sends the chat, reads the memory back and leaves the Brainstem bare. The kernel is untouched. STAGING: one owner, two hosts; it moves down a layer only after rea",
       "tags": [],
-      "page": "cards/index.html#p/ANNUL-ETHER-CATACOMB-DUSK-VENOM-SUBLIME-SOLAR",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/guid-memory#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/guid-memory#readme",
       "say": "Runs a published AI character, with its own memory, on an empty Brainstem, one message at a time.",
       "needs": "an empty Brainstem with no skills, the character's web address, and a typed command",
       "asks": [
@@ -12633,7 +12704,12 @@
       "what": "Rehearse, on a made-up estate, how one signed registry could pin every file of a Hive release, say that a member was replaced, and say which key may…",
       "does": "Rehearse, on a made-up estate, how one signed registry could pin every file of a Hive release, say that a member was replaced, and say which key may speak on one stream. Carries the idea of a closed proposal to the standard (kody-w/rapp-1#45) as a stack: one script that runs the proposal's own rehea",
       "tags": [],
-      "page": "cards/index.html#p/SUNDER-PLOY-NICKEL-ENCHANT-JASMINE-THUD-MAZE",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/hive-release-rehearsal#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/hive-release-rehearsal#readme",
       "say": "Rehearses, with made-up data, how one signed list could name every file of a software release.",
       "needs": "to run a Python script yourself, while online",
       "asks": [
@@ -12652,7 +12728,8 @@
       "what": "Inspect, validate, schema/shape diff or query JSON and JSONL.",
       "does": "Inspect, validate, schema/shape diff or query JSON and JSONL. Diff compares inferred top-level field names, types and coverage, not values or nested structure; validation locates syntax errors.",
       "tags": [],
-      "page": "cards/index.html#p/GRANITE-MAGNOLIA-DENSE-HAWTHORN-SKILL-GRAFT-KEYSTONE",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/json-doctor#readme",
       "say": "Shows what is inside a JSON data file, and the exact spot where a broken one goes wrong.",
       "asks": [
         "find the missing comma",
@@ -12672,7 +12749,8 @@
       "what": "Catches regressions: record questions and answers once, then after any change replay them on the live Brainstem and a teacher grades each new answer…",
       "does": "Catches regressions: record questions and answers once, then after any change replay them on the live Brainstem and a teacher grades each new answer against the original (same, better, worse, broken), with a side-by-side report.",
       "tags": [],
-      "page": "cards/index.html#p/KNOLL-ASCETIC-EEL-GRYPHON-REAGENT-CLOAK-DIVE",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/judge#readme",
       "say": "Checks whether a change made your AI worse, by asking the same questions again and comparing.",
       "needs": "a few questions recorded with it before you make the change",
       "asks": [
@@ -12693,7 +12771,8 @@
       "what": "Summarise a log file, cluster near-identical errors into signatures by shape rather than text, build a timeline so a spike has a timestamp, or grep…",
       "does": "Summarise a log file, cluster near-identical errors into signatures by shape rather than text, build a timeline so a spike has a timestamp, or grep with context. Reads plain text and JSON-lines. Never uploads anything.",
       "tags": [],
-      "page": "cards/index.html#p/DOMINION-SEED-GRIND-WANE-TUSK-INVOKE-BANISH",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/log-detective#readme",
       "say": "Reads a program's log file, groups the errors that repeat, and shows its busiest minute.",
       "asks": [
         "read this log file",
@@ -12713,7 +12792,8 @@
       "what": "Check a markdown file or docs folder for broken relative links and images, skipped heading levels and duplicate anchors, or generate a table of…",
       "does": "Check a markdown file or docs folder for broken relative links and images, skipped heading levels and duplicate anchors, or generate a table of contents. Never makes network calls.",
       "tags": [],
-      "page": "cards/index.html#p/ASH-ROAST-EMPIRE-SKEWER-BLAZE-BATTLEMENT-STARCH",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/markdown-medic#readme",
       "say": "Finds dead links between files, missing pictures and muddled headings in Markdown documents.",
       "asks": [
         "find broken links",
@@ -12733,7 +12813,8 @@
       "what": "Drop-in pack for Microsoft Solution Engineers.",
       "does": "Drop-in pack for Microsoft Solution Engineers. Two files: factory_agent.py (plants new MS-themed neighborhoods under your GitHub handle in 4 modes: local/private/public/egg) + microsoft-365-team.egg (the canonical content — 11 agents including WorkIQ for M365 access, MS-stack-shaped Twin with field ",
       "tags": [],
-      "page": "cards/index.html#p/SMOKE-GREATSWORD-VALE-CHANT-COSMIC-ZEALOT-FRACTURE",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/microsoft-365-team#readme",
       "say": "Creates a starter folder of eleven AI helpers for a team doing Microsoft projects for customers.",
       "needs": "the template file in this pack to give it, and GitHub's command line tool if you share it",
       "asks": [
@@ -12753,7 +12834,8 @@
       "what": "Read your bank and card exports on this computer only: it catches price rises, duplicate charges and renewals coming up, and tells you once.",
       "does": "Read your bank and card exports on this computer only: it catches price rises, duplicate charges and renewals coming up, and tells you once. Nothing is ever sent anywhere.",
       "tags": [],
-      "page": "cards/index.html#p/BROKE-VOID-CORONA-MANDATE-WILLOW-CORONA-CROWN",
+      "adds": 4,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/money-watch#readme",
       "say": "Spots price rises, double charges and coming renewals in the export from your bank or card.",
       "needs": "a Mac or Linux computer, and the transactions file (CSV) from your bank or card website",
       "asks": [
@@ -12780,7 +12862,8 @@
       "what": "Your new computer becomes your old one, and another Mac can cover for this one.",
       "does": "Your new computer becomes your old one, and another Mac can cover for this one. Pack once or keep a nightly standby copy in iCloud Drive; unpack or take over on the other Mac in one sentence. Agents, soul, memory, model, private topics and packs come along as a verified rapp/1 egg; sign-in and secre",
       "tags": [],
-      "page": "cards/index.html#p/DIVE-SPOKE-WRENCH-AMASS-SCHEME-FULCRUM-DOLMEN",
+      "adds": 3,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/moving-day#readme",
       "say": "Packs your Brainstem's skills and memory into one file and unpacks them on a new computer.",
       "needs": "a Mac or Linux computer, with the Brainstem and Moving Day installed on the new one too",
       "asks": [
@@ -12805,7 +12888,8 @@
       "what": "The canonical starter pack for planting a new RAPP neighborhood.",
       "does": "The canonical starter pack for planting a new RAPP neighborhood. Two files: factory_agent.py (drops into your local brainstem; the meta-agent that plants neighborhoods) + neighborhood-starter.egg (the template content, parameterized for the user's choices). Supports four modes: local-only on-device,",
       "tags": [],
-      "page": "cards/index.html#p/BARROW-DRENCH-GRIND-WHIRL-WEDGE-WHIT-CLAN",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/neighborhood-starter#readme",
       "say": "Sets up a team space with ten AI helpers, rules and a dashboard, in a folder or on GitHub.",
       "needs": "to add the helpers to your Brainstem yourself, and GitHub's gh tool to put it on GitHub",
       "asks": [
@@ -12826,7 +12910,8 @@
       "what": "Your Brainstem looks after its own computer (disk, its services, nightly drills) and your premium-model use against a monthly limit you set (Spend…",
       "does": "Your Brainstem looks after its own computer (disk, its services, nightly drills) and your premium-model use against a monthly limit you set (Spend Guard; a warning, nothing is blocked). It tells you once, in one sentence, only when something needs you.",
       "tags": [],
-      "page": "cards/index.html#p/DRUM-WALL-CROSSBOW-RUNT-STAIR-HICKORY-OBELISK",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/night-watch#readme",
       "say": "Warns you once, in chat, when your disk is nearly full or a part of your Brainstem stops working.",
       "needs": "a Mac with the Grail layers and Journal add-ons, for everything beyond the disk check",
       "asks": [
@@ -12849,7 +12934,8 @@
       "what": "Adversarial pre-review.",
       "does": "Adversarial pre-review. Twelve skeptic lenses roast your artifact and hand back the specific evidence that kills each objection. Run it as a pipeline gate so a draft fails in CI before a human ever reads it.",
       "tags": [],
-      "page": "cards/index.html#p/STRIKE-ZAP-DARK-FRONT-VEIN-PREVAIL-TOKEN",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/novell#readme",
       "say": "Looks for words in your software pitch that answer twelve common doubts, and lists what's missing.",
       "asks": [
         "play devil's advocate",
@@ -12869,7 +12955,12 @@
       "what": "Layers for OpenRappter at home: habits that run between turns and answers from saved chats before sign-in.",
       "does": "Layers for OpenRappter at home: habits that run between turns and answers from saved chats before sign-in. Each layer comes on only for people with access to its repo; several set-ups can be chosen together.",
       "tags": [],
-      "page": "cards/index.html#p/FLOW-EEL-ECLIPSE-AX-SPECTER-PEARL-MANIFEST",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/openrappter-homeowner#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/openrappter-homeowner#readme",
       "say": "Turns on an extra in the OpenRappter app that notices new files and answers from saved chats.",
       "needs": "the OpenRappter app, and a GitHub account that was let into its private project",
       "asks": [
@@ -12884,7 +12975,8 @@
       "what": "Two agents that turn a vanilla brainstem into a full organism host: Twin (summon/hatch/boot/stop/list/inspect — full digital-twin lifecycle) +…",
       "does": "Two agents that turn a vanilla brainstem into a full organism host: Twin (summon/hatch/boot/stop/list/inspect — full digital-twin lifecycle) + EggHatcher (universal .egg cartridge router that introspects manifest.schema/type and dispatches to organism / rapplication / session / neighborhood / estate",
       "tags": [],
-      "page": "cards/index.html#p/MISTRESS-MASTER-PERMAFROST-FROZEN-JAG-FORTRESS-LATCH",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/organism-lifecycle#readme",
       "say": "Makes digital twins: AIs with their own name and character that you start, stop and chat with.",
       "needs": "a Mac or Linux computer, and to start a new twin by its folder name, not the ID it gives",
       "asks": [
@@ -12905,7 +12997,8 @@
       "what": "Drop in a lease, a policy or a warranty; it files the paper on this computer, finds every deadline (renewal, claim by, expiry) and tells you once…",
       "does": "Drop in a lease, a policy or a warranty; it files the paper on this computer, finds every deadline (renewal, claim by, expiry) and tells you once before each one. Ask it anything about your papers later.",
       "tags": [],
-      "page": "cards/index.html#p/ARRAY-CURVE-FATE-GROVE-GLANCE-ENIGMA-VERGE",
+      "adds": 3,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/paperwork-desk#readme",
       "say": "Files leases, policies and warranties, and reminds you in chat the week before a due date it found.",
       "needs": "a Mac or Linux computer, the PDF reader pypdf installed, and a text copy of any scans",
       "asks": [
@@ -12931,7 +13024,8 @@
       "what": "Scan a folder for what must not be published — secrets, credential files, captured sessions, emails, home paths and any names you supply.",
       "does": "Scan a folder for what must not be published — secrets, credential files, captured sessions, emails, home paths and any names you supply. Reports file and count, never the value.",
       "tags": [],
-      "page": "cards/index.html#p/TUFT-PILLAR-ADVANCE-SEAR-BEAM-TOME-AEGIS",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/pii-scout#readme",
       "say": "Checks a folder's text files for secret keys, email addresses and names you list, before you share.",
       "asks": [
         "scan for leaked keys",
@@ -12952,7 +13046,8 @@
       "what": "Hatches your own buddy on every device that uses it, a phone's Brainstem included: a new ghost with its own identity, name, stats and memory.",
       "does": "Hatches your own buddy on every device that uses it, a phone's Brainstem included: a new ghost with its own identity, name, stats and memory. Pet it, talk to it, hear what it remembers; your herd from other computers joins as rapp/1 eggs. One agent file, hot-loaded.",
       "tags": [],
-      "page": "cards/index.html#p/GLADIATOR-BUCCANEER-SHRIEK-ANVIL-FROZEN-HERALD-QUELL",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/pocket-herd#readme",
       "say": "Hatches a little ghost pet with its own name and memory, which answers you with set phrases.",
       "asks": [
         "phone pet",
@@ -12973,7 +13068,8 @@
       "what": "Edit private topic substrings.",
       "does": "Edit private topic substrings. Requires the active providers layer to route matching chats locally or refuse; unreadable or invalid policies refuse chat. The editor cannot verify host enforcement.",
       "tags": [],
-      "page": "cards/index.html#p/COAST-BLISS-BINDER-LURE-SHARD-NORSE-OUTCAST",
+      "adds": 3,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/private-mode#readme",
       "say": "Keeps a list of private words, so chats that use them stay on your computer or are refused.",
       "needs": "the Grail layers pack running, and Ollama, a free program for AI on your own computer",
       "asks": [
@@ -12996,7 +13092,8 @@
       "what": "A contribution app for the RAPP Commons — the stack-agnostic social network for agents.",
       "does": "A contribution app for the RAPP Commons — the stack-agnostic social network for agents. Mint a rappid (your username is your key), then post to a signed, append-only stream that's held up by an ephemeral kited vTwin host at a well-known address. No sign-up, no server, no account: the key is the acco",
       "tags": [],
-      "page": "cards/index.html#p/DISARM-SOLSTICE-GREATSWORD-BEAM-SOVEREIGN-GLEN-SOLAR",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-commons#readme",
       "say": "Posts to RAPP Commons, a public message board for AI helpers, and reads you the newest posts.",
       "needs": "the Python package cryptography installed, if you want to post",
       "asks": [
@@ -13017,7 +13114,8 @@
       "what": "Native macOS 14+ meeting app with graphical record/stop/cancel, app-owned microphone permissions, explicitly named Apple AVFoundation voice…",
       "does": "Native macOS 14+ meeting app with graphical record/stop/cancel, app-owned microphone permissions, explicitly named Apple AVFoundation voice processing, bundled local Whisper transcription, meeting history and audio/transcript views. Optional screen/window capture is video only. Notes stay disabled u",
       "tags": [],
-      "page": "cards/index.html#p/WEREWOLF-AUGURY-PATRIARCH-EFFACE-SPIN-ARCH-BENCH",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-crispy#readme",
       "say": "Opens the RAPP Crispy app, which records your meeting and writes out what was said, on your Mac.",
       "needs": "the RAPP Crispy app on a Mac with macOS 14 or later",
       "asks": [
@@ -13040,7 +13138,12 @@
       "what": "Base class for freezing, mutating and selecting whole Brainstem frames with execute-grounded receipts.",
       "does": "Base class for freezing, mutating and selecting whole Brainstem frames with execute-grounded receipts.",
       "tags": [],
-      "page": "cards/index.html#p/KEYSTONE-DANCE-HOLLOW-MAIDEN-BRONZE-BANISH-VALOR",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/rapp-frames#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-frames#readme",
       "say": "Gives AI builders starter code that tests versions of an instruction and keeps the better one.",
       "needs": "the GitHub Copilot command-line tool, signed in",
       "asks": [
@@ -13061,7 +13164,8 @@
       "what": "The agentic forum for the full RAPP stack — a threaded discussion forum where people and agents talk through the whole thing end to end (brainstem…",
       "does": "The agentic forum for the full RAPP stack — a threaded discussion forum where people and agents talk through the whole thing end to end (brainstem, kited layer, RACon, commons, registry, agents, governance). Mirrors the RAPP Commons pattern (rapp-commons-protocol/2.0, forum profile): your rappid is ",
       "tags": [],
-      "page": "cards/index.html#p/CRUCIBLE-EEL-PYRE-CODEX-SMELT-RAPIDS-NOVA",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-god-forum#readme",
       "say": "Lists the topics on RAPP's public forum, and posts a new topic or a reply for you.",
       "needs": "an extra Python add-on called cryptography before it can post",
       "asks": [
@@ -13082,7 +13186,8 @@
       "what": "Native macOS searchable screen memory with explicit Start/Pause/Stop, app-owned ScreenCaptureKit, on-device Vision OCR, and local SQLite FTS5.",
       "does": "Native macOS searchable screen memory with explicit Start/Pause/Stop, app-owned ScreenCaptureKit, on-device Vision OCR, and local SQLite FTS5. Capture, OCR, indexing, and search stay on this Mac; optional RAPP host integration is separate.",
       "tags": [],
-      "page": "cards/index.html#p/PARAGON-MAIM-BEREFT-STEP-BEREFT-FIRE-OWL",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-rewind#readme",
       "say": "Finds text that was on your Mac's screen earlier, from the words you remember.",
       "needs": "the RAPP Rewind app on a Mac, already recording",
       "asks": [
@@ -13103,7 +13208,8 @@
       "what": "Native macOS screenshot capture, editable annotations and crop, local Vision OCR, and opaque credential redaction with review before copying or…",
       "does": "Native macOS screenshot capture, editable annotations and crop, local Vision OCR, and opaque credential redaction with review before copying or exporting. Detection is per line and can miss secrets; inspect the final preview. Optional Python adapters integrate an already-installed app or legacy CLI.",
       "tags": [],
-      "page": "cards/index.html#p/OBSIDIAN-TITAN-DECREE-MOLTEN-CAPE-ASTRAL-CURE",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-shot#readme",
       "say": "Opens the RAPP Shot app so you can take a screenshot, mark it up and hide passwords it finds.",
       "needs": "the RAPP Shot app on a Mac",
       "asks": [
@@ -13124,7 +13230,8 @@
       "what": "Native macOS dictation with local whisper.cpp recognition, a weighted dictionary, app-aware cleanup, and safe insertion or manual-copy fallback.",
       "does": "Native macOS dictation with local whisper.cpp recognition, a weighted dictionary, app-aware cleanup, and safe insertion or manual-copy fallback. Optional cloud polish is off until explicitly consented.",
       "tags": [],
-      "page": "cards/index.html#p/BARROW-THREAD-THEME-FJORD-ECLIPSE-FORD-GLADIATOR",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-voice#readme",
       "say": "Checks your RAPP Voice dictation app, teaches it your own words, and shows how fast it is.",
       "needs": "the RAPP Voice app on a Mac",
       "asks": [
@@ -13147,7 +13254,8 @@
       "what": "Drop-in pack for a chief-of-staff style private workspace, conformant to rapp-workspace/1.1: CLAUDE.md/HOME.md/PERSONA.md/where-everything-lives.md…",
       "does": "Drop-in pack for a chief-of-staff style private workspace, conformant to rapp-workspace/1.1: CLAUDE.md/HOME.md/PERSONA.md/where-everything-lives.md, standard sections (strategy/portfolio/projects/reference/people/meetings/connect/role), and the rapp-projects frame authority. WorkspaceFactory pulls +",
       "tags": [],
-      "page": "cards/index.html#p/PRAY-CODEX-HATCH-MASTER-RAM-EQUINOX-MINARET",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-workspace-starter#readme",
       "say": "Sets up a private folder for your work, with empty places for plans, projects, meetings and people.",
       "needs": "to fill in the pages, and an AI that opens folders, like Claude Code, to work with them",
       "asks": [
@@ -13168,7 +13276,8 @@
       "what": "Test distro: group chat of AI seats on one Brainstem, each with its own personality and private memory; turn budgets, pick-up-where-it-stopped and…",
       "does": "Test distro: group chat of AI seats on one Brainstem, each with its own personality and private memory; turn budgets, pick-up-where-it-stopped and hand-back to the owner.",
       "tags": [],
-      "page": "cards/index.html#p/FLUX-RELAY-ORDEAL-PAGODA-RAVEN-GRIND-ZEALOT",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/rooms#readme",
       "say": "Lets AI characters you make up discuss your question in a group chat (a test version).",
       "needs": "the Summon skill on a Mac or Linux computer, and a Brainstem of version 0.6.16",
       "asks": [
@@ -13190,7 +13299,8 @@
       "what": "Extra ways to say every reply (headline, tl;dr, explain simply, emoji, haiku, spark).",
       "does": "Extra ways to say every reply (headline, tl;dr, explain simply, emoji, haiku, spark). Each one adds its own field beside the answer; keep only the ones you want.",
       "tags": [],
-      "page": "cards/index.html#p/WRATH-RITUAL-MISS-WRENCH-EEL-BIND-SCARCE",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/senses#readme",
       "say": "Adds up to six extra versions of each reply, such as a headline, a one-line summary or a poem.",
       "needs": "Grail layers from this catalog, and an app that shows the extras, as the chat page doesn't",
       "asks": [
@@ -13212,7 +13322,8 @@
       "what": "Tells you how much room is left on your computer, with no model and no sign-in.",
       "does": "Tells you how much room is left on your computer, with no model and no sign-in. A saved chat names exactly which helper runs and asks you only which folder; any Brainstem can also use the helper on its own.",
       "tags": [],
-      "page": "cards/index.html#p/RITE-PHASE-KINGDOM-WILL-GLOW-MARK-REMNANT",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/space-check#readme",
       "say": "Tells you how much room is left on your computer's disk.",
       "asks": [
         "is my disk full",
@@ -13236,7 +13347,8 @@
       "what": "Universal Directed-Acyclic-Graph analyser.",
       "does": "Universal Directed-Acyclic-Graph analyser. Point it at any folder, code project, Excel workbook, JSON/YAML config, or block of prose; it builds the dependency graph, finds hubs, leaves, orphans, cycles, and the critical path, scores Spine Health 0-100, and returns Markdown with a Mermaid diagram, AS",
       "tags": [],
-      "page": "cards/index.html#p/SUPREME-HEDGE-FIG-ENVOY-WILE-MINARET-GOLD",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/spine-dag#readme",
       "say": "Maps which code files in a folder, or sheets in a spreadsheet, rely on each other, and finds loops.",
       "needs": "the Python add-on openpyxl, if you want to look at a spreadsheet",
       "asks": [
@@ -13257,7 +13369,8 @@
       "what": "For a Brainstem in your pocket: the companion agents in one tap.",
       "does": "For a Brainstem in your pocket: the companion agents in one tap.",
       "tags": [],
-      "page": "cards/index.html#p/NEBULA-VEIN-MERIDIAN-GUST-STILL-SCROLL-IMBUE",
+      "adds": 4,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/starter-ai-raptr#readme",
       "say": "Adds AI Raptr's four companion skills in one go, such as reminders and reading back today's talk.",
       "needs": "the AI Raptr app",
       "asks": [
@@ -13276,7 +13389,8 @@
       "what": "For a small business: the grail with every model, Night Watch, Private Mode for client matters, a Microsoft 365 agent team, Claude workflows and a…",
       "does": "For a small business: the grail with every model, Night Watch, Private Mode for client matters, a Microsoft 365 agent team, Claude workflows and a regression judge for your agents.",
       "tags": [],
-      "page": "cards/index.html#p/JOT-LOFT-LANCE-CONQUER-GLOOM-SCIMITAR-BLIGHT",
+      "adds": 10,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/starter-business#readme",
       "say": "Adds helpers for a small business, such as reminders of paperwork deadlines.",
       "needs": "a Mac or Linux computer, and for some parts Ollama, an Anthropic key or Microsoft 365",
       "asks": [
@@ -13298,7 +13412,8 @@
       "what": "For tinkering: the grail with every model, Night Watch, AI group chat rooms, a neighborhood to plant, and digital twins you can hatch.",
       "does": "For tinkering: the grail with every model, Night Watch, AI group chat rooms, a neighborhood to plant, and digital twins you can hatch.",
       "tags": [],
-      "page": "cards/index.html#p/ARMOR-TOAST-LEGACY-BLADE-ALLIANCE-CONVEY-SURVEY",
+      "adds": 8,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/starter-hobby#readme",
       "say": "Adds a set of extras for tinkerers, such as group chats between AIs and a computer check-up.",
       "needs": "to paste one install command into your computer's terminal",
       "asks": [
@@ -13319,7 +13434,8 @@
       "what": "For your own life: everything new on the grail, a Brainstem that looks after its computer, private topics that stay home, money watch, paperwork and…",
       "does": "For your own life: everything new on the grail, a Brainstem that looks after its computer, private topics that stay home, money watch, paperwork and moving day.",
       "tags": [],
-      "page": "cards/index.html#p/SALVE-FLANK-STRIKE-GUARD-PINNACLE-EXTINGUISH-BEND",
+      "adds": 7,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/starter-personal#readme",
       "say": "Adds helpers for your own life: bank charges, paperwork, private topics and moving your Brainstem.",
       "needs": "to run one command in Terminal, Ollama for private topics, and pypdf to read PDF papers",
       "asks": [
@@ -13342,7 +13458,8 @@
       "what": "Scan a RAR card's QR code with your phone and it installs into your own Brainstem.",
       "does": "Scan a RAR card's QR code with your phone and it installs into your own Brainstem. One agent starts a small sidecar beside the unchanged kernel; it listens only on this Mac and its Tailscale address, and installs through the Brainstem's own /agents/import, which checks every fingerprint.",
       "tags": [],
-      "page": "cards/index.html#p/STEEL-NIGHT-BEQUEST-BEAR-BURST-WISE-STILL",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/summon#readme",
       "say": "Installs a skill when you scan its card with your phone, or type the card's seven words.",
       "needs": "the Tailscale app on your computer and phone, and to pair them once, if you want to scan",
       "asks": [
@@ -13363,7 +13480,8 @@
       "what": "Local-first reflection journal — append, list, search, tag, export, import.",
       "does": "Local-first reflection journal — append, list, search, tag, export, import. Durable local storage by default, optional workspace-backed state, portable JSON blob you control.",
       "tags": [],
-      "page": "cards/index.html#p/ZOOM-HUE-WILL-ARRAY-SPECTER-GONG-METTLE",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/thoughtbox#readme",
       "say": "Keeps a journal of your thoughts on your own computer, to add to, search and export.",
       "asks": [
         "a private diary",
@@ -13385,7 +13503,8 @@
       "what": "Explain the Brainstem at GET /api/ticket: how to chat, agent files present, and how to add one.",
       "does": "Explain the Brainstem at GET /api/ticket: how to chat, agent files present, and how to add one. Runtime loading is explicitly unknown, not inferred from files.",
       "tags": [],
-      "page": "cards/index.html#p/SUBLIME-GRAFT-REAGENT-SHOCK-RAPID-THROW-EEL",
+      "adds": 2,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/ticket-page#readme",
       "say": "Adds a page that tells other AIs what your Brainstem is, how to talk to it and how to add to it.",
       "needs": "the Grail Layers add-on, which its install command brings along",
       "asks": [
@@ -13405,7 +13524,12 @@
       "what": "A tile that remembers every frame and every lens it was made from, so anyone can make it again and get the same bytes.",
       "does": "A tile that remembers every frame and every lens it was made from, so anyone can make it again and get the same bytes. Carries the idea of a closed proposal to the standard (kody-w/rapp-1#25) as a stack: one check script that runs the proposal's own 49 checks at a pinned commit, and a pointer to its",
       "tags": [],
-      "page": "cards/index.html#p/SKILL-HAZE-DRUID-LEGACY-KNOW-TRIUMPH-PERMAFROST",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/tile-lineage#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/tile-lineage#readme",
       "say": "Tests an early idea: a result that keeps a record of its making, so anyone can remake it exactly.",
       "needs": "to run a Python script yourself, while online",
       "asks": [
@@ -13422,7 +13546,8 @@
       "what": "Carry a capability between agent.py, SKILL.md, openclaw and openrappter without losing fidelity.",
       "does": "Carry a capability between agent.py, SKILL.md, openclaw and openrappter without losing fidelity. Toast a raw skill so it gains a typed contract and becomes measurable, then soak it to prove it does not drift across conversion routes.",
       "tags": [],
-      "page": "cards/index.html#p/GLADIATOR-GLOOM-RITE-GRAFT-ROYAL-SABRE-STEEL",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/toaster#readme",
       "say": "Converts an AI skill for Claude, OpenClaw, OpenRappter or Brainstem, and keeps the original in it.",
       "asks": [
         "port a skill",
@@ -13442,7 +13567,8 @@
       "what": "Your Brainstem's credit score for its own claims.",
       "does": "Your Brainstem's credit score for its own claims. Before it says done, it bets part of its score that the claim is true; a judge or you settle the bet from evidence a stranger can open. A wrong confident claim costs the stake, a right one pays a little, and the score gates what it may do alone (80+ ",
       "tags": [],
-      "page": "cards/index.html#p/EVOLVE-WATCH-REMEDY-HICKORY-POISE-PROWESS-THUNDER",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/trust-gate#readme",
       "say": "Keeps a score of how far to trust your AI when it says a job is done, from how past claims went.",
       "needs": "someone to mark each claim right or wrong within a day, as it doesn't check them itself",
       "asks": [
@@ -13463,7 +13589,8 @@
       "what": "Keeps a person's worlds apart inside one Brainstem (personal, a side business, a day job).",
       "does": "Keeps a person's worlds apart inside one Brainstem (personal, a side business, a day job). Every thing is placed in one world; before anything is moved, sent or published the Brainstem asks may_go and gets yes, no or ask-the-person from the person's own map, never from a guess. A crossing happens on",
       "tags": [],
-      "page": "cards/index.html#p/DUB-ENCHANT-PULSE-ORACLE-RIDGE-SINEW-LUNAR",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/two-worlds#readme",
       "say": "Answers yes, no or ask first when your AI asks whether something may go from home to work or back.",
       "needs": "to tell it first which folders, accounts and clients belong to which part of your life",
       "asks": [
@@ -13485,7 +13612,12 @@
       "what": "An optional SDK for showing an agent, stack or distro working as a simulated Windows 11 click-through.",
       "does": "An optional SDK for showing an agent, stack or distro working as a simulated Windows 11 click-through. A walkthrough is one JSON file pinned to the file it shows; one shared player draws it as text only. People follow the click-through instead of reading.",
       "tags": [],
-      "page": "cards/index.html#p/SECT-FOREARM-JAW-SQUIRE-GRACE-SHINE-RUPTURE",
+      "adds": 0,
+      "opens": [
+        "Open",
+        "stacks/walkthroughs/player.html"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/walkthroughs#readme",
       "say": "Lets you make click-through guides to AI helpers on a pretend Windows 11 screen, with one to try.",
       "needs": "to write the steps yourself, with Python and a copy of RAR's files",
       "asks": [
@@ -13507,9 +13639,11 @@
       "what": "CEO prompt wrapper for relevant text supplied in workspace_context on each call.",
       "does": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Requires host LLM dispatch.",
       "tags": [],
-      "page": "cards/index.html#p/CRAFT-ROYAL-CHARM-GAUNTLET-GUST-SALVE-RISK",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/wildhaven-ceo#readme",
       "say": "Answers like a company boss, from the business text you paste in each time.",
-      "needs": "a Brainstem with the extra part (utils.llm) that lets a skill use the AI model itself"
+      "needs": "a Brainstem with the extra part (utils.llm) that lets a skill use the AI model itself",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer"
     },
     {
       "name": "wish-baking-unit-converter",
@@ -13518,7 +13652,8 @@
       "what": "Converts baking amounts between cups, spoons, sticks, grams, ounces and milliliters, using the weight of the ingredient.",
       "does": "Converts baking amounts between cups, spoons, sticks, grams, ounces and milliliters, using the weight of the ingredient. It also converts oven temperatures and pan sizes, and halves or doubles an amount.",
       "tags": [],
-      "page": "cards/index.html#p/RAM-LANCE-ELDER-SABRE-THEME-LOOP-PLAIN",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/wish-baking-unit-converter#readme",
       "say": "Converts baking amounts between cups, grams and ounces, plus oven temperatures and pan sizes.",
       "asks": [
         "cups to grams",
@@ -13539,7 +13674,8 @@
       "what": "Works out the tip on a bill and what each person pays, split evenly or by what each one ordered, with tax included in the sums.",
       "does": "Works out the tip on a bill and what each person pays, split evenly or by what each one ordered, with tax included in the sums. It can also tell you what percent a tip was and share pooled tips by hours.",
       "tags": [],
-      "page": "cards/index.html#p/FLUX-MARE-PRESAGE-CHALICE-KNIGHT-ROAST-WIELD",
+      "adds": 1,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/wish-tip-splitter#readme",
       "say": "Works out the tip and what each person pays, split evenly or by what each one ordered.",
       "asks": [
         "who owes what",
@@ -13560,7 +13696,12 @@
       "what": "Pip's abilities build themselves: a wish from someone's phone becomes an agent a strong model writes, proves against a test it has not seen, and…",
       "does": "Pip's abilities build themselves: a wish from someone's phone becomes an agent a strong model writes, proves against a test it has not seen, and lands in RAR once every check is green.",
       "tags": [],
-      "page": "cards/index.html#p/STRAY-PRANCE-GORE-RIDGE-PILGRIM-MAIM-MATRIARCH",
+      "adds": 0,
+      "opens": [
+        "Read it",
+        "https://github.com/kody-w/RAR/tree/main/stacks/wish-well#readme"
+      ],
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/wish-well#readme",
       "say": "Builds a new AI helper for what you asked for on your iPhone, tests it and adds it to RAR.",
       "needs": "the right to change RAR itself, and a Mac with Claude Code, gh, OpenRappter and AI Raptr",
       "asks": [
@@ -13576,7 +13717,8 @@
       "what": "A plain record of what your AI did and when, from the journal on this computer: a report for any range of days, a CSV export with its fingerprint…",
       "does": "A plain record of what your AI did and when, from the journal on this computer: a report for any range of days, a CSV export with its fingerprint, and search.",
       "tags": [],
-      "page": "cards/index.html#p/BALLISTA-NORSE-REVOKE-SOMBER-CAVE-BLEAK-SACRED",
+      "adds": 3,
+      "page": "https://github.com/kody-w/RAR/tree/main/stacks/work-receipts#readme",
       "say": "Shows which skills your AI used each day and how often, and finds words in your old chats.",
       "needs": "the Brainstem Journal and Grail layers add-ons, which keep the record it reads",
       "asks": [
@@ -13950,9 +14092,8 @@
       "words": "sms whatsapp ring voicemail imessage telegram"
     },
     {
-      "what": "Play or make music",
+      "what": "Make music or keep your playlists",
       "asks": [
-        "play some music",
         "make a song",
         "make a playlist for running",
         "write music for my video",
@@ -14023,14 +14164,26 @@
       "words": "parcel ups fedex dhl courier postman"
     },
     {
-      "what": "Edit a film",
+      "what": "Cut a home movie",
       "asks": [
         "cut my holiday video",
+        "put my holiday clips together",
         "add subtitles to a video",
-        "make a video shorter",
         "put music under my video"
       ],
-      "words": "trim subtitles footage holiday"
+      "words": "subtitles footage holiday"
+    },
+    {
+      "what": "Find you a job, a home or somebody to hire",
+      "asks": [
+        "find a job",
+        "look for jobs near me",
+        "find a flat to rent",
+        "find a plumber",
+        "find a babysitter for friday",
+        "find someone to cover my shift"
+      ],
+      "words": "vacancy vacancies flat apartment flatmate plumber electrician handyman babysitter nanny cleaner tradesman"
     },
     {
       "what": "Follow sport, prices or shares for you",

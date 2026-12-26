@@ -2,6 +2,9 @@
 
 A practical operating system for Copilot Studio that gives agents a consistent way to clarify outcomes, choose the right approach, solve problems, make decisions, plan projects, improve processes, handle incidents, and turn repeatable work into reusable skills. Unlike a standard Copilot experience that relies mainly on the prompt and available context, Business OS adds a structured way of working…
 
+Lives in CAT Agent Skills: https://microsoft.github.io/cat-agent-skills/#business-os
+Take it from there. What RAR has is a signpost: an agent that says what the skill does and where it is. These steps load the signpost.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

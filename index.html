@@ -347,6 +347,7 @@ header {
   color: #fff; border: 0; border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer;
 }
 .copy-agent-prompt:hover { background: #2ea043; }
+a.copy-agent-prompt { display: block; margin-top: 12px; text-align: center; text-decoration: none; }
 .copy-agent-prompt:focus-visible, .agent-prompt:focus-visible, .agent-alternatives > summary:focus-visible {
   outline: 2px solid var(--accent); outline-offset: 4px;
 }
@@ -428,7 +429,9 @@ header {
 .found .note { color: var(--text-dim); font-size: .92rem; }
 .found .needs { display: block; margin-top: 6px; color: var(--text-dim); font-size: .92rem; }
 .found .do { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 0; }
-.found .done { margin: 14px 0 0; }
+.found .do + .note, .found .done { margin: 14px 0 0; }
+.found .note .plain { padding: 0; font-size: inherit; }
+.found a.get { display: inline-block; text-decoration: none; }
 .found .done:empty { display: none; }
 .found .words { user-select: all; overflow-wrap: anywhere; font: .86rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text-dim); }
 .also { margin: 20px 0 0; padding: 0; list-style: none; }
@@ -863,6 +866,8 @@ function pubOf(a) { return a.stack ? 'RAR' : a.name.split('/')[0]; }
 
 function render() {
   const q = document.getElementById('search').value.toLowerCase().trim();
+  // From the start of a word: "application" isn't rapplication, and "cat" isn't dedicated.
+  const words = q.split(/\s+/).filter(w => w.length > 1).map(w => new RegExp('(^|[^a-z0-9])' + w.replace(/[^a-z0-9]/g, '\\$&')));
   let filtered = allAgents.filter(a => {
     if (a.type === 'stub' && !showGated) return false;
     if (!inMode(a)) return false;
@@ -870,18 +875,17 @@ function render() {
     if (currentPub !== 'all' && pubOf(a) !== currentPub) return false;
     if (!q) return true;
     const hay = [a.display_name, a.description, a.category?.replace(/_/g, ' '), ...(a.tags || []), a.author || '', pubOf(a)].join(' ').toLowerCase();
-    return q.split(/\s+/).some(w => w.length > 1 && hay.includes(w));
+    return words.some(w => w.test(hay));
   });
 
   if (q) {
-    const words = q.split(/\s+/).filter(w => w.length > 1);
     filtered.forEach(a => {
       let s = 0;
       const name = (a.display_name || '').toLowerCase();
       const desc = (a.description || '').toLowerCase();
       for (const w of words) {
-        if (name.includes(w)) s += 10;
-        if (desc.includes(w)) s += 5;
+        if (w.test(name)) s += 10;
+        if (w.test(desc)) s += 5;
       }
       a._score = s;
     });
@@ -891,7 +895,7 @@ function render() {
   }
 
   if (!filtered.length) {
-    document.getElementById('grid').innerHTML = '<div class="empty">No agents found.</div>';
+    document.getElementById('grid').innerHTML = '<div class="empty">Nothing here has those words.</div>';
     renderRecentlyAdded();
     return;
   }
@@ -980,8 +984,8 @@ function card(a) {
     ? `<span class="cat-badge" style="background:rgba(188,140,255,.12);color:#bc8cff;border-color:rgba(188,140,255,.3)" title="Gated agent — bytes hosted in ${esc(a._source?.repo || 'a private repo')}. Install requires access.">${LOCK_SVG}LOCKED</span>`
     : '';
   const inCart = cart.has(a.name);
-  const cartBtn = isStub || (a.stack && !a.adds)
-    ? '' // A stub's bytes live in a private repo; and a stack that brings no agent is opened, not added.
+  const cartBtn = isStub || elsewhere(a) || (a.stack && !a.adds)
+    ? '' // A stub's bytes live in a private repo, and what lives elsewhere is taken there. A stack that brings no agent is opened, not added.
     : `<button class="add-cart-btn ${inCart ? 'in-cart' : ''}" onclick="event.stopPropagation();toggleCartItem('${esc(a.name)}')" title="${inCart ? 'In cart' : 'Add to cart'}">${inCart ? '&#10003;' : '+'}</button>`;
   return `
     <div class="agent-card" onclick="openAgent('${esc(a.name)}')">
@@ -990,7 +994,7 @@ function card(a) {
       ${metricBadges(a)}
       <div class="card-footer">
         <span style="display:flex;gap:8px;align-items:center;min-width:0">
-          <span class="cat-badge">${elsewhere(a) ? 'lives elsewhere' : a.stack ? 'stack' + (a.adds ? ` of ${a.adds}` : '') : (a.category || '').replace(/_/g, ' ')}</span>
+          <span class="cat-badge">${elsewhere(a) ? 'lives elsewhere' : a.stack ? 'stack' : (a.category || '').replace(/_/g, ' ')}</span>${a.stack && a.adds ? `<span style="white-space:nowrap">${a.adds} agent${a.adds === 1 ? '' : 's'}</span>` : ''}
           <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">by ${esc(a.author)}</span>
         </span>
         ${((ghRatings.agents?.[a.name]?.upvotes || 0) > 0 || (ghRatings.agents?.[a.name]?.downloads || 0) > 0) ? `<a href="${esc(ghRatings.agents[a.name].url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="cat-badge" style="text-decoration:none;display:inline-flex;align-items:center;gap:3px" title="GitHub Discussion — thumbs-up the post to upvote; ⬇ = unique installers">${(ghRatings.agents[a.name].upvotes || 0) > 0 ? `${THUMB_SVG} ${ghRatings.agents[a.name].upvotes}` : ''}${(ghRatings.agents[a.name].downloads || 0) > 0 ? `${(ghRatings.agents[a.name].upvotes || 0) > 0 ? ' &middot; ' : ''}&#8595;${ghRatings.agents[a.name].downloads}` : ''}</a>` : ''}
@@ -1247,7 +1251,8 @@ function openAgent(name) {
   const envHtml = (a.requires_env || []).length
     ? a.requires_env.map(e => `<span class="env-tag">${esc(e)}</span>`).join('')
     : '<span style="color:var(--green)">None required</span>';
-  const prompt = rawUrl
+  const away = elsewhere(a) ? a.source : null;
+  const prompt = rawUrl && !away
     ? `Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md to hot-load this agent into my local Brainstem: https://kody-w.github.io/RAR/${a._file}. If I don't have a Brainstem yet, install it first the same way. When it's loaded, send the Brainstem one message that uses the agent and show me the reply.`
     : '';
   const src = a._source || {};
@@ -1281,7 +1286,10 @@ function openAgent(name) {
     <h2>${esc(a.display_name)}</h2>
     <div class="meta">${esc(a.category.replace(/_/g, ' '))} &middot; v${esc(a.version)} &middot; by ${esc(a.author)}</div>
     <div class="desc">${esc(a.description)}</div>
-    ${rawUrl ? `<section class="copilot-agent" aria-labelledby="agent-prompt-title">
+    ${away ? `<section class="copilot-agent"><h3>Lives in ${esc(away.source_name)}</h3>
+      <p>RAR only shows the way. Take it from there.</p>
+      <a class="copy-agent-prompt" href="${esc(away.upstream_url)}">Open it there</a></section>` : ''}
+    ${prompt ? `<section class="copilot-agent" aria-labelledby="agent-prompt-title">
       <h3 id="agent-prompt-title">Paste into GitHub Copilot (VS Code, Agent mode)</h3>
       ${(a.requires_env || []).length ? `<p class="agent-env-warning">Requires environment variables: ${a.requires_env.map(esc).join(', ')}</p>` : ''}
       <textarea class="agent-prompt" id="agent-prompt" aria-label="Agent hot-load prompt" readonly rows="8">${esc(prompt)}</textarea>
@@ -1442,40 +1450,44 @@ function findData() {
     .then(RarFind.load).catch(e => { finder = null; throw e; }));
 }
 // A button that copies. What it copies is shown too, so it can be read first, and copied by hand if the browser says no.
-function copies(label, text, after) {
-  return { html: `<button type="button" class="get" data-copy="${esc(text).replace(/"/g, '&quot;')}" data-after="${esc(after)}">${esc(label)}</button>`, text };
+function copies(label, text, after, plain = false, start = false) {
+  return `<button type="button" class="${plain ? 'plain' : 'get'}" data-copy="${esc(text).replace(/"/g, '&quot;')}" data-after="${esc(after)}"${start ? ' data-start' : ''}>${esc(label)}</button>`;
 }
 function answerFor(r, said) {
-  const mine = copies('Copy my words', said, 'Copied. Paste it into the chat with your AI.');
-  const made = `Read https://kody-w.github.io/RAR/template_agent.py and make me one agent file like it that does this: ${said}. Test it, show me what it does, then put it in my Brainstem's agents folder.`;
-  const make = copies('Have your AI make it', made, 'Copied. Paste it into an AI that can run commands on your computer.');
-  const makeToo = onPhone ? '' : ' ' + make.html.replace('class="get"', 'class="plain"');
+  const mine = plain => copies('Copy my words', said, 'Copied. Paste it into the chat with your AI.', plain);
+  const made = `Read https://kody-w.github.io/RAR/template_agent.py and make me one agent file like it that does this: ${said}. Test it, show me what it does, then put it in my Brainstem's agents folder. If I don't have a Brainstem yet, install it first: follow ${EASY}.`;
+  const make = plain => copies('Have your AI make it', made, 'Copied. Paste it into an AI that can run commands on your computer.', plain, true);
+  const makeToo = onPhone ? '' : ' ' + make(true);
   // A skill is added on a computer. From a phone, the address brings this very answer there.
   const onComputer = button => onPhone ? '<button type="button" class="get" data-send>Send this to my computer</button>' : button;
-  const box = (title, text, buttons, small = '') => `<div class="found"><h2 tabindex="-1">${title}</h2><p>${text}</p><p class="do">${buttons}</p><p class="done note" role="status"></p>${small}</div>`;
-  const list = (cards, lead) => cards.length ? `<p class="try">${lead}</p><ul class="also">${cards.map(h => `<li><a href="${esc(h.card.page)}">${esc(h.card.title)}</a><span>${esc(h.card.say || h.card.what)}${h.card.elsewhere ? ' Lives elsewhere.' : ''}</span></li>`).join('')}</ul>` : '';
+  const box = (title, text, buttons, small = '') => `<div class="found"><h2 tabindex="-1">${title}</h2><p>${text}</p><p class="do">${buttons}</p>${small}<p class="done note" role="status"></p></div>`;
+  const one = h => `<li><button type="button" class="plain" data-this="${esc(h.card.name)}">${esc(h.card.title)}</button><span>${esc(h.card.say || h.card.what)}${h.card.elsewhere ? ' Lives elsewhere.' : ''}</span></li>`;
+  const list = (cards, lead) => cards.length ? `<p class="try">${lead}</p><ul class="also">${cards.map(one).join('')}</ul>` : '';
+  // The finder knows words, not what somebody means. So there is always a way on.
+  const ifNot = r.named ? '' : `<p class="note">Not what you meant? Ask your AI, it may know how. ${mine(true)}</p>`;
   if (r.kind === 'does') {
     const c = r.cards[0].card, also = list(r.cards.slice(1), 'Also close');
-    if (c.built_in) return box(esc(c.title), `${esc(c.say || c.what)} Every Brainstem already has this. Just ask it.`, mine.html) + also;
+    if (c.built_in) return box(esc(c.title), `${esc(c.say || c.what)} Every <a href="install.html">Brainstem</a>, the AI on your own computer, already has this. Just ask it.`, mine()) + also;
     if (c.elsewhere) {
       const at = c.elsewhere, where = c.made_up ? `It shows the idea on made-up data and lives in the ${esc(at.at)}.`
         : `It was made for Microsoft ${esc(at.for.join(', ').replace(/, ([^,]*)$/, ' and $1'))}, not for a Brainstem, and lives in ${esc(at.at)}.`;
-      return box(esc(c.title), esc(c.say || c.what), `<a class="plain" href="${esc(at.url)}">Open it there</a> <a class="plain" href="${esc(c.page)}">What RAR knows about it</a>`, `<p class="note">${where} RAR only shows the way.</p>`) + also;
+      return box(esc(c.title), esc(c.say || c.what), `<a class="get" href="${esc(at.url)}">Open it there</a> <a class="plain" href="${esc(c.page)}">What RAR knows about it</a>`, `<p class="note">${where} RAR only shows the way.</p>${ifNot}`) + also;
     }
-    // What was asked goes along, so that one paste is enough. Somebody who typed only its name has asked for nothing yet.
-    const asked = r.cards[0].score < 1 || said.split(/\s+/).length > 3 ? ` Then use it for this: ${said}` : '';
-    const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}, tries it out${asked ? ', and then does what you asked' : ''}.`);
     const needs = c.needs ? ` <span class="needs">You'll need ${esc(c.needs)}.</span>` : '';
-    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get.html)} <a class="plain" href="${esc(c.page)}">Read it first</a>`) + also;
+    // A few stacks put nothing into a Brainstem. Their button says what it does instead.
+    if (c.opens) return box(esc(c.title), esc(c.say || c.what) + needs, `<a class="get" href="${esc(c.opens[1])}">${esc(c.opens[0])}</a>${c.opens[1] === c.page ? '' : ` <a class="plain" href="${esc(c.page)}">Read it first</a>`}`, ifNot) + also;
+    // What was asked goes along, so that one paste is enough. Somebody who typed only its name has asked for nothing yet.
+    const asked = r.named ? '' : ` Then use it for this: ${said}`;
+    const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}, tries it out${asked ? ', and then tries what you asked' : ''}.`, false, true);
+    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get)} <a class="plain" href="${esc(c.page)}">Read it first</a>`, ifNot) + also;
   }
   if (r.kind === 'maybe') {
-    const one = h => `<li><button type="button" class="plain" data-this="${esc(h.card.name)}">${esc(h.card.title)}</button><span>${esc(h.card.say || h.card.what)}${h.card.elsewhere ? ' Lives elsewhere.' : ''}</span></li>`;
-    return `<div class="found"><h2>${r.cards.length > 1 ? 'Is it one of these?' : 'Is it this?'}</h2><ul class="also">${r.cards.map(one).join('')}</ul><p class="try">If not, ask your AI. It may know how, and if it doesn't, it can make you an agent for it.</p><p class="do">${mine.html}${makeToo}</p><p class="done note" role="status"></p></div>`;
+    return `<div class="found"><h2>${r.cards.length > 1 ? 'Is it one of these?' : 'Is it this?'}</h2><ul class="also">${r.cards.map(one).join('')}</ul><p class="try">If not, ask your AI. It may know how, and if it doesn't, it can make you an agent for it.</p><p class="do">${mine()}${makeToo}</p><p class="done note" role="status"></p></div>`;
   }
-  if (r.kind === 'already') return box('Your AI can do that already', `Any AI can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}, with nothing added. Just ask it.`, mine.html);
-  if (r.kind === 'stuck') return box('Made, but it can\u2019t run yet', `${esc(r.card.title)} is meant for this. In today\u2019s Brainstem it can\u2019t work: ${esc(r.card.stuck)}. Your AI can try to make one.`, `${onComputer(make.html)} <a class="plain" href="${esc(r.card.page)}">Read it</a>`);
-  if (r.kind === 'not_yet') return box('Nobody has made that yet', `RAR has nothing yet that can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}. Your AI can try to make it.`, onComputer(make.html));
-  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine.html + makeToo)
+  if (r.kind === 'already') return box('Ask your AI', `Any AI can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}, with nothing added. If that\u2019s what you meant, just ask it.`, mine());
+  if (r.kind === 'stuck') return box('Made, but it can\u2019t run yet', `${esc(r.card.title)} is meant for this. In today\u2019s Brainstem it can\u2019t work: ${esc(r.card.stuck)}. Your AI can try to make one.`, `${onComputer(make())} <a class="plain" href="${esc(r.card.page)}">Read it</a>`, ifNot);
+  if (r.kind === 'not_yet') return box('Nobody has made that yet', `RAR has nothing yet that can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}. Your AI can try to make it.`, onComputer(make()));
+  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine() + makeToo)
     + list(r.near || [], 'Close, but maybe not it');
 }
 function answer(said) {
@@ -1519,7 +1531,8 @@ document.getElementById('answer').addEventListener('click', async e => {
   const done = button.closest('.found').querySelector('.done'), text = button.dataset.copy;
   let ok = true;
   try { await navigator.clipboard.writeText(text); } catch (error) { ok = false; }
-  done.innerHTML = `${esc(ok ? button.dataset.after : 'Your browser did not let me copy. Copy these words yourself:')}<br><span class="words">${esc(text)}</span>`;
+  const start = 'start' in button.dataset ? ` <a href="install.html">None of these yet? Start here.</a>${/Windows/.test(navigator.userAgent) ? ' On Windows this needs WSL, which is Linux inside Windows.' : ''}` : '';
+  done.innerHTML = `${esc(ok ? button.dataset.after : 'Your browser did not let me copy. Copy these words yourself:')}${start}<br><span class="words">${esc(text)}</span>`;
 });
 document.getElementById('see-all').addEventListener('click', () => showAll(document.getElementById('everything').hidden));
 (() => {

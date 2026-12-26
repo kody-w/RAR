@@ -5,7 +5,7 @@
 ## Four words, and you know them all
 - **Brainstem**: an AI of somebody's own, a small free program on their computer (Mac, Linux or Windows). They talk to it in a browser at http://localhost:7071, and it answers when they ask. They sign in to GitHub once, because GitHub Copilot's AI does the thinking: what they tell it goes there, and Copilot's free plan is enough to begin, up to a limit. With the stack `grail-layers`, an AI on their own computer can answer instead.
 - **agent**: one Python file, one skill. A Brainstem loads it. An AI that can run commands can also use it without a Brainstem.
-- **stack**: a few agents for one job, added together under one name. Older pages also say pack, distro, starter or app.
+- **stack**: one or more agents that go in together under one name. A few are something to read, play or open, and put nothing in. Older pages also say pack, distro, starter or app.
 - **deck**: cards about one product, what it promises and what is still broken. People read it or play it. It adds nothing to an AI.
 
 ## Do it for the person

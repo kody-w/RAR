@@ -135,7 +135,7 @@
 <main>
   <header>
     <h1>Stacks</h1>
-    <p class="sub">A stack is a few agents that belong together. Add one, and your Brainstem has them all.
+    <p class="sub">A stack is one or more agents that go in together. Add one, and your <a href="install.html">Brainstem</a>, the AI on your own computer, has it.
       Not sure which? <a href="index.html">Say what you need done.</a></p>
   </header>
   <div id="list">Loading…</div>
@@ -294,11 +294,7 @@
     };
   }
 
-  // What the button does. A stack that puts nothing into a Brainstem never says Add.
-  function opens(p) {
-    return p.files["play.html"] ? ["Play", "cards/decks/index.html"] : p.files["player.html"] ? ["Open", p.path + "/player.html"]
-      : ["Read it", "https://github.com/kody-w/RAR/tree/main/" + p.path + "#readme"];
-  }
+  // A stack that puts nothing into a Brainstem never says Add: p.opens says what its button does instead.
   function cardFor(p) {
     var link = p._verified === true && p._seed ? PAGE + p._seed : null, gone = p.status === "retired";
     var el = document.createElement("div"); el.className = "tile" + (chosen[p.name] ? " chosen" : "");
@@ -307,7 +303,7 @@
         (p.retired.replacement ? " Use " + esc(p.retired.replacement) + " instead." : "") + "</p>" : "<p>" + esc(p.say || p.purpose) + "</p>") +
       "</div>" +
       "<div class='do'>" + (p.adds ? "<button type='button' class='btn add' aria-pressed='" + !!chosen[p.name] + "'>" + (chosen[p.name] ? "Added" : "Add") + "</button>"
-        : "<a class='btn' href='" + esc(opens(p)[1]) + "'>" + opens(p)[0] + "</a>") +
+        : "<a class='btn' href='" + esc(p.opens[1]) + "'>" + esc(p.opens[0]) + "</a>") +
       "<button type='button' class='rip' aria-label='Rip open " + esc(p.display_name) + "'>Rip it open</button>" + (p.adds ? "<span class='count'>" + many(p.adds, "agent") + "</span>" : "") + "</div>";
     var add = el.querySelector(".add");
     if (add) add.onclick = function () {
@@ -315,7 +311,9 @@
       el.classList.toggle("chosen", !!chosen[p.name]); add.textContent = chosen[p.name] ? "Added" : "Add";
       add.setAttribute("aria-pressed", String(!!chosen[p.name])); cart();
     };
-    el.querySelector(".rip").onclick = function () { rip(p, link); };
+    // A starter brings other stacks along: rip those open too, so that everything it adds is seen.
+    var own = Object.keys(p.files || {}).filter(function (f) { return /^[^/]+_agent\.py$/.test(f); }).length;
+    el.querySelector(".rip").onclick = function () { if (p.adds > own) ripCart([p.name]); else rip(p, link); };
     return el;
   }
 
@@ -373,8 +371,8 @@
   }
   function ripCart(names) {
     if (!names.length) return;
-    veil.innerHTML = "<div class='pack'><div class='tear'></div><div class='brand'>RAR</div><div class='seal'>Your cart, sealed</div>" +
-      "<div class='name'>" + many(names.length, "stack") + "</div><div class='star'>\u2726</div>" +
+    veil.innerHTML = "<div class='pack'><div class='tear'></div><div class='brand'>RAR</div><div class='seal'>Sealed foil pack</div>" +
+      "<div class='name'>" + (names.length > 1 ? many(names.length, "stack") : esc(packs.find(function (p) { return p.name === names[0]; }).display_name)) + "</div><div class='star'>\u2726</div>" +
       "<div class='count'>" + esc(names.join(" \u00b7 ")) + "</div></div><div class='cap' id='cap'>Click to rip them all</div>" +
       "<div><button type='button' class='x' id='skip'>Skip to the end</button> <button type='button' class='x' id='close'>Close</button></div>";
     veil.classList.add("open");

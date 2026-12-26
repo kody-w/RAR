@@ -2,6 +2,9 @@
 
 Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform — connector, gateway, API layer, single sign-on — with a shareable HTML architecture report.
 
+Lives in CAT Agent Skills: https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect
+Take it from there. What RAR has is a signpost: an agent that says what the skill does and where it is. These steps load the signpost.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

@@ -2,6 +2,9 @@
 
 The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.
 
+Lives in CAT Agent Skills: https://microsoft.github.io/cat-agent-skills/#store-associate-assist
+Take it from there. What RAR has is a signpost: an agent that says what the skill does and where it is. These steps load the signpost.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

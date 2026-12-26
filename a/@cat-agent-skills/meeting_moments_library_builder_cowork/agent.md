@@ -2,6 +2,9 @@
 
 Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.
 
+Lives in CAT Agent Skills: https://microsoft.github.io/cat-agent-skills/#meeting-moments-library-builder-cowork
+Take it from there. What RAR has is a signpost: an agent that says what the skill does and where it is. These steps load the signpost.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

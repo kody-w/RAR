@@ -29,6 +29,7 @@ WHAT = {
     "quality_tiers": "quality tiers in use across the registry",
     "categories": "agent categories in use",
     "menu_words": "words in the menu bar on every page",
+    "menu_places": "places the whole menu leads to, with what is under More",
 }
 
 
@@ -52,6 +53,7 @@ def measure(files, registry, nav="const inBar = 0;"):
         "quality_tiers": len(tiers),
         "categories": len(categories),
         "menu_words": int(re.search(r"const inBar = (\d+);", nav)[1]),
+        "menu_places": len(re.findall(r"^    \['[^']+', '[^']+'\],$", nav, re.M)),
     }
 
 

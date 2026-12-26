@@ -22,7 +22,7 @@
       "publisher": "microsoft",
       "home_url": "https://microsoft.github.io/cat-agent-skills/",
       "index_url": "https://microsoft.github.io/cat-agent-skills/skills.json",
-      "item_url_template": "https://microsoft.github.io/cat-agent-skills/#{slug}",
+      "item_url_template": "https://microsoft.github.io/cat-agent-skills/skills/{slug}/",
       "format": "cat-skills/1",
       "license": "unverified",
       "license_verified": false,

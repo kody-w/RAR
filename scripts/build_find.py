@@ -4,11 +4,12 @@
 One row per agent and stack that can still be added, from registry.json. From state/asks.json come one plain sentence for
 a person (say), what they'll need (needs), and the words people use for it (asks), and for the catalog's own words (say). find.js reads the file in the browser: there is no server, and nothing typed leaves the page.
 
-Four facts travel with a row, because an answer without them would mislead:
+Five facts travel with a row, because an answer without them would mislead:
   stuck       it can't run in today's Brainstem, and why. It is never the answer.
   elsewhere   RAR only points to it. The real one lives in another library, for the programs named there.
   made_up     it shows the idea on made-up data, not on yours.
-  built_in    every Brainstem already has it."""
+  built_in    every Brainstem already has it.
+  opens       a stack that puts nothing into a Brainstem: what its button does instead, and where it leads."""
 import json
 import re
 from pathlib import Path
@@ -32,7 +33,7 @@ def rows(registry, asks, cards):
         """The plain sentence for a person, what they'll need, why it can't run today (stuck), and the words people use for it."""
         a = asks["cards"].get(name, {})
         return {k: a[k] for k in ("say", "needs", "stuck", "asks") if a.get(k)}
-    chant = {c["name"]: "-".join(c["chant"].split()) for c in cards if c["kind"] == "stack"}
+    carded = {c["name"] for c in cards if c["kind"] == "stack"}
     for a in sorted(registry["agents"], key=lambda a: a["name"]):
         if a.get("type") == "stub":
             continue
@@ -47,9 +48,11 @@ def rows(registry, asks, cards):
             row["built_in"] = True
         yield row
     for p in sorted(registry["stack_packs"], key=lambda p: p["name"]):
-        if p.get("status") != "retired" and p.get("_verified") and p["name"] in chant:
+        if p.get("status") != "retired" and p.get("_verified") and p["name"] in carded:
             yield {"name": p["name"], "kind": "stack", "title": p["display_name"], "what": first_sentence(p["purpose"]),
-                   "does": p["purpose"], "tags": [], "page": "cards/index.html#p/" + chant[p["name"]], **said(p["name"])}
+                   "does": p["purpose"], "tags": [], "adds": p["adds"], **({"opens": p["opens"]} if "opens" in p else {}),
+                   "page": f"https://github.com/kody-w/RAR/tree/main/{p['path']}#readme",
+                   **said(p["name"])}
 
 
 def build(registry, cards):

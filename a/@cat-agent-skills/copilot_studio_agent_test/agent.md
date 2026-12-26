@@ -2,6 +2,9 @@
 
 Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.
 
+Lives in CAT Agent Skills: https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-test
+Take it from there. What RAR has is a signpost: an agent that says what the skill does and where it is. These steps load the signpost.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

@@ -72,7 +72,7 @@ const navigator = {clipboard: {async writeText(text) {
   clipboard = text;
 }}};
 const history = {replaceState(a, b, value) {route = value;}};
-"""
+""" + "function elsewhere(a)" + HTML.split("function elsewhere(a)", 1)[1].split("\n", 1)[0]
         exercise = """
 openAgent(name);
 const html = elements['modal-content'].innerHTML;
@@ -163,10 +163,15 @@ def test_ticket_prompt_matches_modal_exactly(render_modal, agent):
     page = parse(agent_page_contents(agent)["index.html"])
     assert page.elements["manual-ticket"]["text"] == agent_page_contents(agent)["agent.md"]
     assert "open" not in page.elements["advanced-ticket"]["attrs"]
-    if agent.get("type") == "stub":
+    home = agent.get("source") or {}
+    if agent.get("type") == "stub" or home.get("aggregated"):
         assert copilot_prompt(agent) == ""
         assert "copy-source" not in page.elements
         assert modal["clipboard"] is None
+        if home.get("aggregated"):   # RAR only points to these: both lead there, and neither offers to load the signpost
+            for html in (modal["html"], agent_page_contents(agent)["index.html"]):
+                assert home["source_name"] in html and "Open it there" in html
+                assert f'href="{home["upstream_url"]}"' in html
     else:
         assert page.elements["copy-source"]["text"] == modal["clipboard"] == copilot_prompt(agent)
         assert page.elements["copy-source"]["attrs"]["readonly"] is None

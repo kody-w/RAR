@@ -5,7 +5,7 @@ one is for looking closer: every address, submitting, cards from seeds, ratings.
 
 - **Brainstem**: an AI of somebody's own, a small free program on their computer (Mac, Linux or Windows). They talk to it in a browser at http://localhost:7071, and it answers when they ask. They sign in to GitHub once, because GitHub Copilot's AI does the thinking: what they tell it goes there, and Copilot's free plan is enough to begin, up to a limit. With the stack `grail-layers`, an AI on their own computer can answer instead.
 - **agent**: one Python file, one skill. A Brainstem loads it. An AI that can run commands can also use it without a Brainstem.
-- **stack**: a few agents for one job, added together under one name. Older pages also say pack, distro, starter or app.
+- **stack**: one or more agents that go in together under one name. A few are something to read, play or open, and put nothing in. Older pages also say pack, distro, starter or app.
 
 Get a Brainstem: https://kody-w.github.io/RAR/install.html. The line that adds an agent or a stack (under 0 below) brings one too.
 
@@ -56,7 +56,7 @@ points to it: the real one lives at that `url`, for the programs in `for`. `made
 so just do it. `not_yet[]` is what nobody has made. Not in any of them? Say that RAR has nothing for it, and don't offer
 something that is only close.
 
-An **agent** is one file. A **stack** is a few agents for one job, in `stacks/<name>/` (`registry.json` lists them as
+An **agent** is one file. A **stack** is one or more of them that go in together, in `stacks/<name>/` (`registry.json` lists them as
 `stack_packs[]`). Both go in with the same line:
 
 ```

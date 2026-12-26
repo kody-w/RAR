@@ -31,6 +31,8 @@ h1{font-size:clamp(34px,7vw,52px);line-height:1.1;margin:0 0 20px;letter-spacing
 .start{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
 .start p{margin:0 0 16px}
 .start p:last-child{margin-bottom:0}
+.go{display:inline-block;font-weight:600;background:var(--accent);color:#fff;border-radius:10px;padding:10px 18px;text-decoration:none}
+#on-a-phone{margin:0 0 24px;color:var(--muted)}#on-a-phone:not([hidden]){display:grid;gap:12px}
 button{font:600 16px/1.5 ui-sans-serif,system-ui,sans-serif;background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer}
 button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .start .copy-status{font-size:14px;color:var(--muted);margin:12px 0 0}
@@ -69,8 +71,31 @@ document.getElementById('copy-prompt')?.addEventListener('click', async () => {
 """
 
 
+# Nothing can be installed on a phone. What helps there is getting the page onto the computer.
+PHONE_SCRIPT = """
+if (matchMedia('(hover: none) and (pointer: coarse)').matches) {
+  const note = document.getElementById('on-a-phone'), send = note.querySelector('button');
+  note.hidden = false;
+  send.addEventListener('click', async () => {
+    try {
+      if (navigator.share) await navigator.share({title: document.title, url: location.href});
+      else { await navigator.clipboard.writeText(location.href); send.textContent = 'Link copied'; }
+    } catch (error) {
+      if (error.name !== 'AbortError') send.textContent = location.href;
+    }
+  });
+}
+"""
+
+
+def lives_elsewhere(agent: dict) -> dict:
+    """The library that an indexed skill lives in. RAR only shows the way there."""
+    source = agent.get("source") or {}
+    return source if source.get("aggregated") else {}
+
+
 def copilot_prompt(agent: dict) -> str:
-    if agent.get("type") == "stub":
+    if agent.get("type") == "stub" or lives_elsewhere(agent):
         return ""
     return (
         f"Follow {SKILL_URL} to hot-load this agent into my local Brainstem: "
@@ -84,6 +109,12 @@ def agent_markdown(agent: dict) -> str:
     spa_url = f"{SITE}/#agent/{quote(agent['name'], safe='@/')}"
     title = f"{agent['display_name']} ({agent['name']})"
     text = f"# {title}\n\n{agent['description']}\n\n"
+    if home := lives_elsewhere(agent):
+        text += (
+            f"Lives in {home['source_name']}: {home['upstream_url']}\n"
+            "Take it from there. What RAR has is a signpost: an agent that says what the skill does "
+            "and where it is. These steps load the signpost.\n\n"
+        )
     if agent.get("type") == "stub":
         source = agent["_source"]
         text += (
@@ -160,8 +191,17 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
             f'<a href="{escape(spa_url, quote=True)}">Request access in RAR</a>\n'
             '</section>\n'
         )
+    elif home := lives_elsewhere(agent):
+        start = (
+            '<section class="start" aria-label="Where it lives">\n'
+            f"<p>This lives in {escape(home['source_name'])}. RAR only shows the way.</p>\n"
+            f'<a class="go" href="{escape(home["upstream_url"], quote=True)}">Open it there</a>\n'
+            '</section>\n'
+        )
     else:
         start = (
+            '<p id="on-a-phone" hidden>A Brainstem lives on a computer, so do the rest there. '
+            '<button type="button">Send this page to my computer</button></p>\n'
             '<section class="start" aria-label="Copilot prompt">\n'
             f'<p>Follow <a href="{SKILL_URL}">the Brainstem setup skill</a> to hot-load '
             'this agent into my local Brainstem: '
@@ -181,6 +221,7 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
             '<li>Copilot sends it one message and shows you the reply.</li>\n'
             '</ol>\n'
         )
+    script = f"<script>{COPY_SCRIPT}{PHONE_SCRIPT}</script>\n" if copilot_prompt(agent) else ""
     html = (
         '<!doctype html>\n<html lang="en">\n<head>\n'
         '<meta charset="utf-8">\n'
@@ -212,7 +253,7 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
         f'<footer><a href="{escape(raw_url, quote=True)}">Raw file</a> | '
         f'<a href="{escape(spa_url, quote=True)}">Browse in RAR</a> | '
         '<a href="agent.md">Plain text for AIs</a></footer>\n'
-        f'</main>\n<script>{COPY_SCRIPT}</script>\n</body>\n</html>\n'
+        f'</main>\n{script}</body>\n</html>\n'
     )
     return {"agent.md": markdown, "index.html": html}
 

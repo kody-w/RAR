@@ -671,6 +671,10 @@ def build_stack_packs(taken_seeds: set, root: Path = Path("stacks")) -> list[dic
     said = json.loads(words.read_text(encoding="utf-8"))["cards"] if words.is_file() else {}
     for entry in packs:
         entry["adds"] = len(agents_of(entry["name"]))
+        if not entry["adds"]:  # It puts nothing into a Brainstem. What the button does instead, and where it leads.
+            entry["opens"] = (["Play", "cards/decks/index.html"] if "play.html" in entry["files"]
+                              else ["Open", entry["path"] + "/player.html"] if "player.html" in entry["files"]
+                              else ["Read it", f"https://github.com/kody-w/RAR/tree/main/{entry['path']}#readme"])
         if said.get(entry["name"], {}).get("say"):
             entry["say"] = said[entry["name"]]["say"]
     return packs

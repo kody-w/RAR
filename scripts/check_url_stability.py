@@ -10,7 +10,8 @@ them. So a published path may never be renamed, moved, or deleted.
 This script is the machine check behind that promise.
 
     state/published_paths.json   append-only ledger of everything ever published: every agent (paths), every page (pages),
-                                 and every file of every stack, deck and swarm (files)
+                                 and every file of every stack, deck and swarm, every agent's own page, and the texts
+                                 and lists that other people's AIs and programs read (files)
     check  (default)             fail if any ledger entry vanished or was renamed
     --update                     record newly published agents into the ledger
 
@@ -50,6 +51,10 @@ LEDGER_SCHEMA = "rar-published-paths/1.0"
 
 RAW_BASE = "https://raw.githubusercontent.com/kody-w/RAR/main"
 CDN_BASE = "https://cdn.jsdelivr.net/gh/kody-w/RAR@main"
+
+# At the top level, and read by address. A web page may move, because 404.html hands a browser over. These may not.
+READ_BY_OTHERS = ("llms.txt", "skill.md", "RAPP.md", "LAYERS.md", "rapp_skill.md", "rapp_skills.md", "template_agent.py",
+                  "registry.json", "manifest.json")
 
 # Suffixes that constitute a published, installable artifact.
 PUBLISHED_SUFFIXES = (".py",)
@@ -106,9 +111,12 @@ def discover_pages() -> list[str]:
 
 
 def discover_files() -> list[str]:
-    """Every file of every stack and swarm; a deck is a folder in a stack. Leaves out what a computer makes for itself."""
+    """Every file of every stack and swarm (a deck is a folder in a stack), every agent's own page (a/), and what other
+    people's AIs and programs read by its address. Leaves out what a computer makes for itself."""
     made = {"__pycache__", "node_modules", ".pytest_cache", ".DS_Store"}
-    return sorted(p.relative_to(REPO_ROOT).as_posix() for folder in ("stacks", "swarms") for p in (REPO_ROOT / folder).rglob("*")
+    found = [p for folder in ("stacks", "swarms", "a") for p in (REPO_ROOT / folder).rglob("*")]
+    found += [REPO_ROOT / name for name in READ_BY_OTHERS] + list((REPO_ROOT / "api" / "v1").glob("*.json"))
+    return sorted(p.relative_to(REPO_ROOT).as_posix() for p in found
                   if p.is_file() and p.suffix != ".pyc" and not made & set(p.relative_to(REPO_ROOT).parts))
 
 
@@ -270,7 +278,7 @@ def report(result: dict) -> None:
     print(f"  ledger entries : {result['checked']}")
     print(f"  agents on disk : {result['on_disk']}")
     print(f"  pages          : {result['pages']}")
-    print(f"  stack files    : {result['files']}")
+    print(f"  other files    : {result['files']}")
 
     if result["missing"]:
         print()
@@ -308,7 +316,7 @@ def report(result: dict) -> None:
 
     if result["dead_files"]:
         print()
-        print(f"  ✗ {len(result['dead_files'])} FILE(S) OF A STACK, DECK OR SWARM ARE GONE")
+        print(f"  ✗ {len(result['dead_files'])} PUBLISHED FILE(S) ARE GONE")
         for name in result["dead_files"]:
             print(f"    {name}: put it back. It may say that it is retired, but it has to answer")
 
@@ -323,7 +331,7 @@ def report(result: dict) -> None:
 
     print()
     if result["ok"]:
-        print("  ✓ OK — every published agent URL still resolves, and every page, stack, deck and swarm answers.")
+        print("  ✓ OK — every published agent URL still resolves, and every page, stack, deck, swarm and list answers.")
     else:
         print("  ✗ FAIL — the permanent URL contract is broken. See above.")
 

@@ -21,7 +21,8 @@ def limits(**over):
 
 def test_measure_counts_what_a_visitor_meets():
     assert r.measure(FILES, REGISTRY) == {"root_files": 3, "root_pages": 2, "top_folders": 3,
-                                          "entry_kinds": 2, "quality_tiers": 2, "categories": 2, "menu_words": 0}
+                                          "entry_kinds": 2, "quality_tiers": 2, "categories": 2, "menu_words": 0,
+                                          "menu_places": 0}
 
 
 def test_at_the_limit_passes():
@@ -38,6 +39,9 @@ def test_one_more_word_in_the_menu_is_over():
     over, _ = r.compare(r.measure(FILES, REGISTRY, bar(5)), limits(menu_words=4))
     assert over == {"menu_words": (5, 4)}
     assert r.compare(r.measure(FILES, REGISTRY, bar(4)), limits(menu_words=4)) == ({}, {})
+    # A word taken out of the bar can't come back under More.
+    more = "    ['Find', 'index.html'],\n    ['Yet another', 'one.html'],\n" + bar(1)
+    assert r.compare(r.measure(FILES, REGISTRY, more), limits(menu_words=1, menu_places=1))[0] == {"menu_places": (2, 1)}
 
 
 def test_a_new_kind_or_tier_is_over():

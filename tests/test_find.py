@@ -45,6 +45,39 @@ def test_a_signpost_says_so():
     assert does.index("if (c.elsewhere)") < does.index("'Get it'")
 
 
+def test_a_stack_that_puts_nothing_in_says_what_its_button_does():
+    """The one line would answer "Done", and the Brainstem would have nothing new."""
+    adds = {p["name"]: p["adds"] for p in REGISTRY["stack_packs"] if p["status"] == "current"}
+    for card in FIND["cards"]:
+        if card["kind"] == "stack":
+            assert ("opens" in card) == (adds[card["name"]] == 0), card["name"]
+            assert card["page"].startswith("https://github.com/kody-w/RAR/tree/main/stacks/") and card["page"].endswith("#readme")
+        if "opens" in card:
+            label, address = card["opens"]
+            assert label in ("Play", "Open", "Read it") and (address == card["page"] or (ROOT / address).is_file())
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    does = page[page.index("if (r.kind === 'does')"):page.index("if (r.kind === 'already')")]
+    assert does.index("if (c.opens)") < does.index("'Get it'")
+
+
+@needs_node
+def test_a_name_that_somebody_types_is_answered_even_when_it_cannot_run():
+    stuck = [c for c in FIND["cards"] if "stuck" in c]
+    able = {c["title"].lower() for c in FIND["cards"] if "stuck" not in c}
+    for card, (kind, names) in zip(stuck, ask(*[c["title"] for c in stuck])):
+        assert kind == "stuck" or card["title"].lower() in able, f"{card['title']}: {kind} {names}"
+
+
+def test_every_answer_has_a_way_on():
+    """The finder knows words, not what somebody means. When it is wrong, the person still needs somewhere to go."""
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    code = page[page.index("function answerFor("):page.index("function answer(said)")]
+    for kind in ("does", "stuck"):
+        part = code[code.index(f"if (r.kind === '{kind}')"):]
+        assert "ifNot" in part[:part.index("if (r.kind === ", 10)], kind
+    assert "None of these yet? Start here." in page and "On Windows this needs WSL" in page
+
+
 def test_what_was_asked_goes_along():
     """One question, one paste: the sentence that Get it copies ends in the person's own words."""
     page = (ROOT / "index.html").read_text(encoding="utf-8")

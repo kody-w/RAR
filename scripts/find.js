@@ -55,7 +55,7 @@
 
   /* data.say is the bridge from the catalog's words to everyday ones: { "refund": ["money back", "reimburse"] }. */
   function load(data) {
-    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, firm: .6, close: .8, away: .95, made: .85, extra: .98 } };
+    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, plain: .55, firm: .6, missed: .25, close: .8, same: .6, away: .95, made: .85, extra: .98 } };
     index.cards = data.cards.map(function (c) { return { card: c, kind: c.stuck ? "stuck" : "does" }; })
       .concat((data.already || []).map(function (c) { return { card: c, kind: "already" }; }), (data.not_yet || []).map(function (c) { return { card: c, kind: "not_yet" }; }));
     index.cards.forEach(function (c) {
@@ -109,7 +109,9 @@
   }
   /* How surely this thing is in there: said outright, or by an everyday word for it. */
   function match(index, part, has) {
-    var own = part.own.length ? part.own.reduce(function (n, w) { return n + (has[w] || 0); }, 0) / part.own.length : 0, via = 0;
+    var all = 0, own = 0, via = 0;   // "business loan" met only by business is met by little: each word counts for what it weighs
+    part.own.forEach(function (w) { var r = index.known[w] ? rare(index, w) : index.P.strange; all += r; own += r * (has[w] || 0); });
+    own = all ? own / all : 0;
     part.to.forEach(function (w) { via = Math.max(via, has[w] || 0); });
     return Math.max(own, via * index.P.via);
   }
@@ -123,7 +125,7 @@
     if (!all) return [];
     size = Math.sqrt(size);
     return index.cards.map(function (c, i) {
-      var near = 0, hold = 0, cover = 0, met = 0, has = c.has;
+      var near = 0, hold = 0, cover = 0, met = 0, missed = 0, has = c.has;
       if (hide && hide.card === i) { has = Object.assign({}, c.has); Object.keys(c.lines[hide.line].has).forEach(function (w) { if (!c.lines.some(function (l, j) { return j !== hide.line && l.has[w]; })) delete has[w]; }); }
       c.lines.forEach(function (l, j) {
         if (!l.size || (hide && hide.card === i && hide.line === j)) return;
@@ -131,29 +133,35 @@
         ask.forEach(function (p) { var m = match(index, p, l.has); both += p.weight * p.weight * m; share += p.weight * m / all; });
         near = Math.max(near, both / (l.size * size)); hold = Math.max(hold, share);
       });
-      ask.forEach(function (p) { var m = match(index, p, has); cover += p.weight * m / all; met += m > .3; });
+      ask.forEach(function (p) { var m = match(index, p, has); cover += p.weight * m / all; met += m > .3; missed += m < .5 ? p.weight / all : 0; });
       near = Math.min(1, near);
       if (ask.length === 1) { hold *= Math.min(1, near * 1.5); cover *= Math.min(1, near * 1.5); }   // one word: it has to be what the sentence is about
       var score = (near + hold + cover) / 3 * (met < 2 && ask.length > 1 ? P.lone : 1);   // one thing in common is not enough
-      return { kind: c.kind, card: c.card, near: near, score: score * (c.card.made_up ? P.made : c.card.elsewhere ? P.away : c.card.needs ? P.extra : 1) };
+      return { kind: c.kind, card: c.card, near: near, missed: missed, score: score * (c.card.made_up ? P.made : c.card.elsewhere ? P.away : c.card.needs ? P.extra : 1) };
     }).filter(function (h) { return h.score > 0; }).sort(function (a, b) { return b.score - a.score; });
   }
 
-  /* Somebody who types its name gets it. */
+  /* Somebody who types its name gets it, or hears that it can't run. */
   function named(index, text) {
     var it = set(words(text)).sort().join();
-    return it ? index.cards.filter(function (c) { return c.kind === "does" && [c.card.title, String(c.card.name).split("/").pop()].some(function (n) { return set(words(n)).sort().join() === it; }); }) : [];
+    return it ? index.cards.filter(function (c) { return (c.kind === "does" || c.kind === "stuck") && [c.card.title, String(c.card.name).split("/").pop()].some(function (n) { return set(words(n)).sort().join() === it; }); }) : [];
   }
 
   function ask(index, text) {
-    var own = named(index, text);
-    if (own.length) return { kind: "does", cards: own.slice(0, 3).map(function (c) { return { kind: "does", card: c.card, near: 1, score: 1 }; }) };
-    var hits = rank(index, text), P = index.P, top = hits[0], does = hits.filter(function (h) { return h.kind === "does"; });
-    if (!top || top.score < P.sure) return { kind: "unsure", cards: [], near: does.slice(0, 3) };
+    var own = named(index, text), able = own.filter(function (c) { return c.kind === "does"; });
+    if (able.length) return { kind: "does", named: true, cards: able.slice(0, 3).map(function (c) { return { kind: "does", card: c.card, near: 1, score: 1 }; }) };
+    if (own.length) return { kind: "stuck", named: true, card: own[0].card, cards: [] };
+    var hits = rank(index, text), P = index.P, runs = hits.filter(function (h) { return h.kind !== "stuck"; });
+    // Made, but it can't run: something else that surely does it comes first.
+    if (runs[0] && runs[0].score >= (runs[0].kind === "already" ? P.plain : P.firm) && runs[0].missed <= P.missed) hits = runs;
+    var top = hits[0], does = hits.filter(function (h) { return h.kind === "does"; });
+    // "Any AI does that" has to be meant: "mow my lawn" isn't, though any AI knows about gardens.
+    if (!top || top.score < (top.kind === "already" ? P.plain : P.sure)) return { kind: "unsure", cards: [], near: does.filter(function (h) { return h.score >= P.sure; }).slice(0, 3) };
     // On the bench the first one is right nine times in ten from .6 up, and every other time below. So below, the page asks.
-    if (top.kind === "does" && top.score < P.firm) return { kind: "maybe", cards: does.slice(0, 3) };
+    // It asks too when the card knows nothing of a quarter of what was said: "get a small business loan" is not Business starter.
+    if (top.kind === "does" && (top.score < P.firm || top.missed > P.missed)) return { kind: "maybe", cards: does.filter(function (h) { return h.score >= top.score * P.same; }).slice(0, 3) };
     var sure = does.filter(function (h) { return h.score >= P.sure && h.score >= top.score * P.close; }).slice(0, 3);
-    return top.kind === "does" || (top.kind === "stuck" && sure.length) ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
+    return top.kind === "does" ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
   }
 
   var Find = { words: words, load: load, parts: parts, rank: rank, ask: ask };

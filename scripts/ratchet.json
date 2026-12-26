@@ -30,6 +30,10 @@
   "menu_words": {
    "limit": 4,
    "ruling": "2026-12-26: the bar had seven words and had just got one more. Four stay: Find, Stacks, Decks, Install. The rest is under More."
+  },
+  "menu_places": {
+   "limit": 8,
+   "ruling": "2026-12-26: counted from the day the bar got shorter, so that a word taken out of it can't come back under More"
   }
  }
 }
