@@ -1,7 +1,8 @@
 /* RAR's one answer to "What do you need done?"
 
-   Find.load(data) reads api/v1/find.json once. Find.ask(index, words) answers with one of five honest kinds:
+   Find.load(data) reads api/v1/find.json once. Find.ask(index, words) answers with one of six honest kinds:
      does      a card in RAR does this
+     maybe     something close: up to three names and a question, no claim
      already   any AI does this by itself: just ask it
      not_yet   nobody has made this yet
      stuck     somebody made it, but it can't run in today's Brainstem
