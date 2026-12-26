@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T20:52:04Z",
+  "generated_at": "2026-12-26T21:37:43Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -26179,7 +26179,7 @@
       "_has_card": true,
       "_added_at": "2026-04-27T21:16:54Z",
       "_first_commit_sha": "402803456fb795b747528ab122420beb2cfdedcf",
-      "_latest_commit_sha": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "_latest_commit_sha": "0c985f2170c97e632460cd1bc36bed842efe5503",
       "_card_sha256": "5ecca79bfd6bdac332aa46b4b212a3abc8a4ecce465b00c4347ae19e581d9917",
       "_seed_text": "48759968425442943959",
       "_version": {

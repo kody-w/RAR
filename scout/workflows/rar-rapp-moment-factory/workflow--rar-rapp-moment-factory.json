@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-04-27T21:16:54.000Z",
-  "description": "Disabled Scout workflow projected from @rapp/moment_factory_agent (0.1.4). Edit inputs or schedule before enabling.",
+  "description": "Disabled Scout workflow projected from @rapp/moment_factory_agent (0.1.5). Edit inputs or schedule before enabling.",
   "enabled": false,
   "id": "aecee7f4721a4a8b",
   "lastExecutedAt": null,

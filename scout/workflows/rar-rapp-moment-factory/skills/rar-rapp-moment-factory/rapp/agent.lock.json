@@ -1,7 +1,7 @@
 {
   "agent": "@rapp/moment_factory_agent",
   "agent_file": "moment_factory_agent.py",
-  "agent_sha256": "57786378d57cca18fb846fb4dce7d167734d4826d41dfcadc8569f3ca91a19e9",
+  "agent_sha256": "9959eaec27c5a9e9415029fbbaab00b8b17ca8dd5a9a7e123f3fbc5d11bd52de",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MomentFactory",
   "host_dependencies": [],
@@ -39,7 +39,7 @@
       "rappterbook-engine",
       "singleton"
     ],
-    "version": "0.1.4"
+    "version": "0.1.5"
   },
   "runtime_name": "MomentFactory",
   "schema": "rapp-agent-lock/1.0",
@@ -63,5 +63,5 @@
     ],
     "type": "object"
   },
-  "version": "0.1.4"
+  "version": "0.1.5"
 }
