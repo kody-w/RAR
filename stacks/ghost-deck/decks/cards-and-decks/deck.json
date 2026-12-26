@@ -327,13 +327,18 @@
    "better": "Anybody can see every deck, and read, play or take it.",
    "fix": "One small file, made from the folders when RAR builds itself, and one page that shows it. The game's menu and the page of product decks read the same file, so nobody keeps a list by hand.",
    "test": "Add a deck folder and build. The deck is on the page, in the game's menu and in the file, and no page was edited. Take a folder away: the build stops and names the deck that is gone.",
-   "place": "stacks/ghost-deck/play.html, product.html, cards/decks/index.json",
+   "place": "stacks/ghost-deck/decks/index.json; ghostdeck.py list; cards/decks/",
    "ghost": [
     [
      "If RAR builds from a short copy, all three pages agree and miss the same deck. What notices?",
      "Nothing today. The build has to compare with the list of the last one."
     ]
-   ]
+   ],
+   "done": {
+    "proof": "On a copy, a new deck folder was added. It was in the list, on the page of decks and in the game, and no page was edited. Taken away again, the test stopped and named it.",
+    "ran": "",
+    "on": "2026-12-25"
+   }
   },
   {
    "id": "front-door",
@@ -347,13 +352,17 @@
    "better": "From the front page it is one tap to the decks.",
    "fix": "One word in RAR's menu: Decks. It opens the list of every deck, and nothing else is added to the menu.",
    "test": "Start at RAR's front page, on a phone, with somebody who was told nothing. Ask what they can do here. They come upon the decks by themselves.",
-   "place": "nav.js",
+   "place": "nav.js; cards/decks/",
    "ghost": [
     [
      "Somebody who was told “there are decks” isn't the one the card is about.",
      "True."
     ]
-   ]
+   ],
+   "built": {
+    "what": "“Decks” is in the menu of RAR's pages and opens all 27. Nobody new was watched finding it yet.",
+    "on": "2026-12-25"
+   }
   },
   {
    "id": "lists-agree",
@@ -363,13 +372,13 @@
    "who": "keeps",
    "size": 1,
    "harm": 1,
-   "wrong": "On 25 December the page of product decks left one out, because somebody forgot a line. It has them all now, and the list is still kept by hand.",
+   "wrong": "On 25 December the page of product decks left one out, because somebody forgot a line. Now it takes its names from the one list.",
    "better": "No deck is forgotten because somebody forgot a line.",
-   "fix": "Keep it so, until the page takes its names from the one list.",
+   "fix": "Keep it so. No page has a list of its own.",
    "test": "Every deck with a product in it is in the page's menu.",
-   "place": "stacks/ghost-deck/product.html, ALL",
+   "place": "stacks/ghost-deck/product.html, decks/index.json",
    "done": {
-    "proof": "Rappterbook's deck was put in on 25 December. prove_cards.py compares the folders with the menu each time.",
+    "proof": "The game and the page of product decks both read the one list, and a test refuses a list kept by hand. prove_cards.py compares them each time.",
     "ran": "",
     "on": "2026-12-25"
    }

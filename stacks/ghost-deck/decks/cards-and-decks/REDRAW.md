@@ -29,8 +29,8 @@ flowchart LR
 | Loading | Every card into the agents folder | Only the table. *Tried: 27 cards loaded make each message 12,543 characters about tools, the table with 28 cards 2,627, none 2,361* |
 | A hit | A number on the card | The same number, but a tool card only hits when its agent found something. The odds have to be counted again: that is standard play, version 3 |
 | A battle | A model speaks for both cards | Both agents run on the task, and the judge sees what came back |
-| Where files are | In the site, or nowhere | On releases, one file for each version. The site looks up which are there, and GitHub counts |
-| Finding a deck | Nobody links to them | One word in the menu, one list made from the folders |
+| Where files are | In the site, or nowhere, until 25 December | On releases, one file for each version. The site looks up which are there, and GitHub counts |
+| Finding a deck | Nobody linked to them until 25 December | One word in the menu, one list made from the folders |
 
 ## How a turn goes
 
@@ -44,8 +44,8 @@ A match is still a match and mints no proof. A battle does, and only when both a
 
 ## In which order
 
-1. **Right downloads, counted.** Today the store gives an old file or an error. Built and tried on the branch `downloads/counted-files`.
-2. **One list and one door.** Made from the folders. Small, and everything after it is found by somebody.
+1. **Right downloads, counted.** The store gave an old file or an error. **Done on 25 December.**
+2. **One list and one door.** Made from the folders. Small, and everything after it is found by somebody. **Done on 25 December:** `decks/index.json` and RAR's page `cards/decks/`.
 3. **Tool cards carry their real agent.** A change in how decks are pressed, about one line for each card in a deck.
 4. **The table agent**, first without rules: deal, play, show. The try-out in `prove_cards.py` is about 25 lines.
 5. **The rules move in.** The table starts the `engine.js` that is there. No second copy. Then count the odds again.

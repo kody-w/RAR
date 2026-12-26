@@ -146,8 +146,9 @@ class Round(unittest.TestCase):
         self.deck(lambda k: k.update(style="rush")); self.assertIn("the style is one of", self.run_("check", code=1))
 
     def test_every_table_on_the_page_is_todays_and_has_forty_each(self):
-        listed = re.search(r"const DECKS=(\[.*?\]);\n", (H / "play.html").read_text(encoding="utf-8")); self.assertEqual(sorted(D_ALL), sorted(d[0] for d in json.loads(listed[1])))
         import ghostdeck as K
+        L = json.loads((H / "decks/index.json").read_text(encoding="utf-8")); now, ids = K.shelf(), lambda x: {d["id"] for d in x["decks"]}; self.assertEqual([], sorted(ids(now) ^ ids(L)), "these decks came or went: run ghostdeck.py list again"); self.assertEqual(now, L, "run ghostdeck.py list again"); self.assertEqual(D_ALL, sorted(d["id"] for d in L["decks"] if d.get("play")))
+        for f in ("play.html", "product.html"): t = (H / f).read_text(encoding="utf-8"); self.assertIn("'decks/index.json'", t); self.assertFalse([n for n in D_ALL if f"'{n}'" in t and n not in ("brainstem", "full-stack")], f + " keeps a list of its own")
         for n in D_ALL:
             t = json.loads((H / "decks" / n / "table.json").read_text(encoding="utf-8")); now = K.cards(K.read(H / "decks" / n)); self.assertEqual((40, 40, 6), (sum(t["me"].values()), sum(t["ghost"].values()), len(t["things"])), n)
             same = lambda D: {i: [D["cards"][i].get(q) for q in ("name", "what", "seen", "fact", "record", *([] if t["cards"][i]["kind"] == "part" else ["cost"]))] for i in now["cards"] if i in t["cards"]}

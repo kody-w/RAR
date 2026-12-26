@@ -206,7 +206,7 @@
    "harm": 3,
    "wrong": "The store's download button goes to a release from 24 October. 170 of 391 agents aren't in it: the page is an error. The other 221 are an older file than the one RAR lists. The Python kit installs that older file and says nothing.",
    "better": "You press download, and you have the version you were looking at.",
-   "fix": "The page looks up which file is published and goes there only when it holds the version shown. If not, it takes the file from RAR itself. A fix is written and tried in a browser, and waits for the owner's yes.",
+   "fix": "The page looks up which file is published and goes there only when it holds the version shown. If not, it takes the file from RAR itself.",
    "test": "Press download for one agent that is new and one that changed since October, and install both with the kit. All four files have the fingerprint that the page shows.",
    "place": "store.html, downloadAgentPy(); rapp_sdk.py, install_agent()",
    "ghost": [
@@ -239,7 +239,7 @@
    "harm": 2,
    "wrong": "GitHub counts a file only on a release. 221 agents have such a file, from October. New agents and all 461 cards have none, so nobody knows what is used.",
    "better": "For every agent and every card you see how often it was taken.",
-   "fix": "As in the AIBAST library: each agent and each card is a file on a rolling release, one for each version, and GitHub counts it. The site only looks up where it is. It takes no room on the site and asks nobody who they are. Written and tried, not switched on.",
+   "fix": "As in the AIBAST library: each agent and each card is a file on a rolling release, one for each version, and GitHub counts it. The site only looks up where it is. It takes no room on the site and asks nobody who they are.",
    "test": "Take one card and one agent. The next day their numbers are one higher, and the page shows it.",
    "place": "scripts/fetch_download_counts.py; the release agent-downloads of microsoft/aibast-agents-library",
    "ghost": [
@@ -257,7 +257,7 @@
     ]
    ],
    "built": {
-    "what": "All 389 agents and 211 cards have a counted file since 25 December, pull request 1942. The other cards follow. Nobody has seen a day's number go up on the page yet.",
+    "what": "399 of 401 agents and 465 cards have such a file. Some robot took nearly each of them once, so a 1 can mean nobody.",
     "on": "2026-12-25"
    }
   },
@@ -271,7 +271,7 @@
    "harm": 3,
    "wrong": "The work that brings in new agents from other libraries ended in an error in five of its last six runs. Ten new agents wait. One file it makes isn't on its list of files to save.",
    "better": "An agent that came out this morning is here tonight.",
-   "fix": "Put the missing file on the list, and let a test compare the list with what is made. Written and tried, not merged.",
+   "fix": "Put the missing file on the list, and let a test compare the list with what is made.",
    "test": "Three runs on the clock in a row end well, the ten are in the store, and the next new agent comes in by itself.",
    "place": ".github/workflows/aggregate.yml",
    "real": {
@@ -286,7 +286,7 @@
     ]
    ],
    "built": {
-    "what": "Pull request 1941. The first run after it brought the ten in: RAR lists 401. That run was started by hand. The three on the clock are still to come.",
+    "what": "The file is on the list. One run by hand brought in the ten that were waiting. Three runs by themselves are still to come.",
     "on": "2026-12-25"
    }
   },

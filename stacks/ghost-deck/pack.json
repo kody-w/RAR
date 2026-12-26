@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.15.1",
+  "version": "0.16.0",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -93,18 +93,18 @@
     },
     "decks/cards-and-decks/REDRAW.md": {
       "purpose": "A suggestion: how cards and decks could be played with the real agents in them, step by step.",
-      "size": 4642,
-      "sha256": "a3e9c146721344bbea1b39a0757b3edad8646d3887aebdc62128427b68bce7a6"
+      "size": 4716,
+      "sha256": "a61cf35caeaa13bef6e07c8574bbad04bd6c3ec598e9f85f1a446f09df19fdc2"
     },
     "decks/cards-and-decks/deck.json": {
       "purpose": "A product deck: nine locked cards that say what a RAR card and deck are, and what isn't true yet.",
-      "size": 32486,
-      "sha256": "7fca57c03e80298c7e9dde69329f530b76f5b76b09f59e9a4d5727b78c1bc7c7"
+      "size": 32918,
+      "sha256": "d32d4e9183a1283dd9ca5d3ab9450b2ff4439d1a5fae117e8e85fcc0762f770f"
     },
     "decks/cards-and-decks/match.json": {
       "purpose": "Its match. Claude Opus 5.6 spoke for RAR with the words on the cards, another Opus was Ghost.",
-      "size": 78727,
-      "sha256": "7f5f1fd868371248a8bc51c0cbe3929d34ad9feb33399a33fa8ceec4e2a307f3"
+      "size": 78963,
+      "sha256": "246f60860479f13a90b43d7376207122d7f8bdfa5c36fa0928dfc958d1bf30ca"
     },
     "decks/cards-and-decks/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
@@ -240,6 +240,11 @@
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
       "size": 20268,
       "sha256": "e485a0204c4299c26ba4141070b1a3942ad449539e9f0309a354806febaecbf7"
+    },
+    "decks/index.json": {
+      "purpose": "Every deck of RAR in one list, made by ghostdeck.py list. The game, product.html and RAR's page of decks read it.",
+      "size": 8372,
+      "sha256": "ceb6b79654d50e8e1f9f3583bf397722ba876960668e9516467d66049ceae6f5"
     },
     "decks/lemonade-stand/deck.json": {
       "purpose": "An invented starter deck.",
@@ -388,28 +393,28 @@
     },
     "decks/public-rar-rival/deck.json": {
       "purpose": "A rival deck: everything RAR has more than once, and which one stays.",
-      "size": 27044,
-      "sha256": "2cd324cd0ea91a30c487bbc628f182f49024e7af345a0a367962192dc02c437c"
+      "size": 27284,
+      "sha256": "b464318907c4e4266f096dc9e598a942d0b02a2b4132f5772a74f030abc904d7"
     },
     "decks/public-rar-rival/match.json": {
       "purpose": "Its match. Claude Opus 5.6 spoke for RAR with the words on the cards, another Opus was Ghost.",
-      "size": 55775,
-      "sha256": "d8206c4bd62bd0241f70a133036cf56d49395b91a829971f8165311db6a692a9"
+      "size": 55976,
+      "sha256": "0c3150237c6dbba390ce0fe6674a3f83c3f187bdbb6176fd1b2904e97dc9ab19"
     },
     "decks/public-rar-rival/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
-      "size": 19051,
-      "sha256": "a6d6781093023d469614be1a27bd26fc9ce86d74639224c2f2d93282eb2fd9ed"
+      "size": 19102,
+      "sha256": "0f17842661f9998be8aeb00c9a6ca1ca714bcca5704191dc5fed4da1171e7fba"
     },
     "decks/public-rar/deck.json": {
       "purpose": "A product deck: what the public RAR is, in seven laws, and where it doesn't keep its word.",
-      "size": 30282,
-      "sha256": "aab75bcf8e2cd7396e6952214ef17d1ecd57774b7b3c5c501700e368476c9f27"
+      "size": 30068,
+      "sha256": "6bcb220858fb1505706cb4e372015926003b725adb715d81480f8861896b2ad0"
     },
     "decks/public-rar/match.json": {
       "purpose": "Its match. Claude Opus 5.6 spoke for RAR with the words on the cards, another Opus was Ghost.",
-      "size": 80433,
-      "sha256": "486ac9c86ac63a70e7f361f2b1421d29403d4bc0d0421345a1c063da4ddb6832"
+      "size": 80294,
+      "sha256": "0d9b9e7fbe8f62215b655e837a19ccd80f265c258cd6e3870bba960b515fe965"
     },
     "decks/public-rar/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
@@ -518,8 +523,8 @@
     },
     "ghostdeck.py": {
       "purpose": "The commands: check, attack, doubt, next, red, done, clear, slip, press, and the game.",
-      "size": 50430,
-      "sha256": "b0dc5c2cf75cfe3b4520e3d34a95dec8f1c2bb2d3ade54f3908b3ee6fa454e0c"
+      "size": 52691,
+      "sha256": "510022bc6adacab3f6ec032cc82994c4bf12f62401d2810d1b061f2c8fb37c2f"
     },
     "helpers.json": {
       "purpose": "The 32 starter cards, 40 with copies. A deck's own cards take their places.",
@@ -533,13 +538,13 @@
     },
     "play.html": {
       "purpose": "The table: play any deck by tapping, or watch. Five styles. A match is kept on the device.",
-      "size": 20619,
-      "sha256": "c4bc6cd222d7cea3dc6c200226184a6373c4878b5fea37b513057d8e7f636231"
+      "size": 19624,
+      "sha256": "d08d3c47505adf88f46c213f8ec55899da68822aff7505736a01186e3e04af34"
     },
     "product.html": {
       "purpose": "A product deck as a page: what is promised, what it isn't, and the questions to ask before adding anything.",
-      "size": 10806,
-      "sha256": "98e91792a6352ae06878876bfcf5251fbe25ea66629d5fb1fa99e4efc6267dcf"
+      "size": 10583,
+      "sha256": "2abcb651b2acae6cfa9d1df42daf6d5149c5fe234749ad3dffca725a84152d9b"
     },
     "prove.py": {
       "purpose": "Tries the promises of three product decks on throwaway copies, and says where a deck is out of date.",
@@ -548,8 +553,8 @@
     },
     "prove_cards.py": {
       "purpose": "Tries what the deck of cards and decks says in a fresh Brainstem, and plays one card with its own agent.",
-      "size": 12205,
-      "sha256": "5b4e9b5b461d51946cbb22339e08c802f2aaef19d2c28af0e48f959a1cfb7ecc"
+      "size": 12233,
+      "sha256": "5886088d3b41c8d63325de7fcc1c9d8e8f36c60311beaaa73d650e41b2ad0720"
     },
     "prove_rar.py": {
       "purpose": "Counts what the decks about the public RAR say: what holds, and what is there more than once.",
@@ -568,8 +573,8 @@
     },
     "test_ghostdeck.py": {
       "purpose": "The whole way round, on a copy of the starter deck.",
-      "size": 23943,
-      "sha256": "995672ea786b89ff2885ed969e4d2d936fb57c91f357f3b84a9a5ac01cf34be1"
+      "size": 24400,
+      "sha256": "485ed23d74222eb6c0c1d7ae0f885d619bb63b0551b3d9c9dc19ddeb72b26c52"
     }
   },
   "capabilities": [

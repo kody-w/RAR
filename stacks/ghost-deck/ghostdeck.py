@@ -22,6 +22,7 @@
   ghostdeck.py press DECK [CARD ...]   RAR cards, one per thing to improve, each with an agent.py that holds the work
   ghostdeck.py whole DECK              the whole deck as one RAR card: every card to read, and an agent.py that knows them
   ghostdeck.py page DECK               match.json, for match.html
+  ghostdeck.py list                    decks/index.json: every deck there is. table and page write it too, so nobody keeps it by hand
   ghostdeck.py lock DECK "why"          lock what the cards of the group "locked" say, or say why it changed. check refuses a silent change
   ghostdeck.py rival DECK [seen TAG]   a deck that keeps beside another project: what came out there since the last look
 
@@ -170,7 +171,22 @@ def rival(d, k, a, get=news):
         print(f"\n{show(x.get('tag_name'))}, {show(x.get('published_at'))[:10]}")
         print("\n".join("  " + show(l).strip()[:200] for l in [l for l in str(x.get("body") or "").splitlines() if l.strip()][:12]))
     print(f"\n{len(new)} new since {r.get('seen')}. For each thing a person can now do there: is it on a card? Then give its test to both again. Is it new? `add` a card, or write under left_out why not.\nThen: ghostdeck.py rival DECK seen {show(new[0].get('tag_name'))}"); return 0
+def shelf():
+    """Every deck of RAR in one list, made from the folders. The game, product.html and RAR's page of decks read it."""
+    out, order = [], ["is", "work", "against", "collect"]
+    for d in sorted((H / "decks").iterdir()):
+        foe = (d / "rival.json").is_file()
+        if not foe and not (d / "deck.json").is_file(): continue
+        k = read(d); raw = json.loads((d / ("rival.json" if foe else "deck.json")).read_text(encoding="utf-8")); card = json.loads((d / "match.json").read_text(encoding="utf-8")).get("card") if (d / "match.json").is_file() else None
+        told = bool(raw.get("product") or raw.get("hand_name") == "What is locked" or foe and all(c.get("eat") for c in raw["strengths"]))   # product.html can tell this one
+        out.append({"id": d.name, "title": k["title"], "mark": raw.get("mark") or ("⚔️" if foe else "🃏"), "by": raw.get("by") or "", "kind": "against" if foe else "is" if told else "work",
+                    "line": line((raw.get("product") or {}).get("line") or raw.get("about") or k["title"], 170), **({"read": True} if told else {}), **({"play": True} if (d / "table.json").is_file() else {}), **({"watch": True} if (d / "match.json").is_file() else {}), **({"card": card} if card else {})})
+    base = H.parents[1] / "cards/decks/index.json"   # the decks for collecting. A copy of this pack on its own has none
+    for i, x in (json.loads(base.read_text(encoding="utf-8")).get("decks", {}) if base.is_file() else {}).items(): out.append({"id": i, "title": x["title"], "mark": "🖼️", "by": x.get("by") or "", "kind": "collect", "line": "Cards to look at and to collect.", "at": x["page"]})
+    return {"decks": sorted(out, key=lambda x: (order.index(x["kind"]), x["id"] != "full-stack", x["title"].lower().removeprefix("the ")))}
+def write_shelf(d): (d.parent == H / "decks") and (H / "decks/index.json").write_text(json.dumps(shelf(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 def main(a):
+    if a[:1] == ["list"]: write_shelf(H / "decks" / "any"); print(f"{len(shelf()['decks'])} decks are in decks/index.json."); return 0
     if len(a) < 2: print(__doc__); return 1
     do, d = a[0], Path(a[1]).expanduser().resolve()
     if do == "build": return build(d, a[2:])
@@ -195,7 +211,7 @@ def main(a):
         if no: print("Not an open card: " + ", ".join(no)); return 1
         D, w = fair(d, a[2:], "aim"); put(p / "cards.json", D); put(p / "state.json", {"seed": secrets.randbelow(2**31), "moves": []}); put(p / "talk.json", []); print(f"Dealt: forty cards each, first to six. You play {STYLES[D['style']]}. A plain player wins about {w:.0%}.\nYou play for: " + ", ".join(f"{D['cards'][i]['name']} ({i})" for i in D["things"] if i in {c["id"] for c in k["improve"]}) + ". The last one opens when these are answered."); return 0
     if do == "table":
-        D, _ = fair(d); (d / "table.json").write_text(json.dumps({**D, "title": k["title"]}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8"); print(f"The table is in {d.name}/table.json. Open play.html?deck={d.name} to play or to watch."); return 0
+        D, _ = fair(d); (d / "table.json").write_text(json.dumps({**D, "title": k["title"]}, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8"); write_shelf(d); print(f"The table is in {d.name}/table.json. Open play.html?deck={d.name} to play or to watch."); return 0
     if do == "versus":
         o = Path(a[2]).expanduser().resolve() if len(a) > 2 else None
         if not o or not o.is_dir(): print("versus DECK OTHER-DECK"); return 1
@@ -313,7 +329,7 @@ def page(d, k, D, talk, S):
     if k.get("made"): out["card"] = card_file(d)   # pressed and offered as a download, see deck-downloads.yml
     if k.get("foe"): out["hand"] = {"name": f"What {k['foe']} does well", "line": "The cards Ghost played, each from a public page.", "cards": [{"name": c["name"], "mark": c.get("mark", ""), "what": c["what"], "play": c["seen"]} for c in k["mistakes"]]}
     elif k.get("hand"): out["hand"] = {"name": k.get("hand_name") or "The hand", "line": k.get("hand_line") or "The cards this deck brings itself.", "cards": [{q: c.get(q, "") for q in ("name", "mark", "what", "play")} for c in k["hand"]]}
-    (d / "match.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"); print(f"{len(beats)} moments in {d.name}/match.json"); return 0
+    (d / "match.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"); write_shelf(d); print(f"{len(beats)} moments in {d.name}/match.json"); return 0
 AGENT = '''"""{name}: one thing to improve in {title}. It only tells; it changes nothing. Any Brainstem can load it."""
 import json
 try:

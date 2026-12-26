@@ -42,8 +42,7 @@ summary::after{content:"More";grid-column:3;color:var(--soft);font-size:14px;tex
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const ALL=[['full-stack','The Full Stack'],['ai-raptr-product','AI Raptr'],['openrappter','OpenRappter'],['brainstem','The Brainstem'],['agent-py','agent.py'],['rapp-trinity','The RAPP Trinity'],['rappterbook','Rappterbook'],['cards-and-decks','Cards and Decks'],['public-rar','The Public RAR'],['grok-bot-rival','Eating Grok Bot'],['muse-rival','Eating Muse']],want=new URLSearchParams(location.search).get('deck')||'',id=/^[a-z0-9-]+$/.test(want)?want:'brainstem';
-$('nav').innerHTML=ALL.map(([i,n])=>`<a href="?deck=${i}"${i==id?' aria-current="page"':''}>${esc(n)}</a>`).join('');
+const want=new URLSearchParams(location.search).get('deck')||'',id=/^[a-z0-9-]+$/.test(want)?want:'brainstem';
 const STATE={locked:'Locked',keep:'Not proven',breaks:'Broken today',open:'Not proven',keeps:'Kept',today:'Today',half:'Half',notyet:'Not yet',never:'Can’t be eaten'},STAGES=[['Early','See what is true.',c=>c<4],['Middle','Change it safely.',c=>c>3&&c<7],['Late','Prove it, and let it out.',c=>c>6]];
 // A rival's deck, read as a menu: what it does well, how our stack would do it too, and whether it can today.
 const EAT=[['today','We can do this today','Eaten, or it was ours already.'],['half','Half eaten','A part of it works.'],['notyet','Next on the menu','We would like it, and can’t do it yet, or nobody has looked.'],['never','Can’t be eaten','No skill gives you this.']];
@@ -66,6 +65,8 @@ const show=(k,help,m)=>{
   $('links').innerHTML=`<a href="?deck=full-stack">The locked stack</a><a href="decks/${id}/rival.json">The deck file</a><a href="match.html?deck=${id}">Watch it played against Ghost</a><a href="play.html?deck=${id}">Play it yourself</a>`}
  $('main').hidden=false;const at=location.hash&&document.getElementById(location.hash.slice(1));if(at&&at.open===false){at.open=true;at.scrollIntoView()}};
 const load=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});
-Promise.all([/^(grok-bot|muse)-rival$/.test(id)?load(`decks/${id}/rival.json`).then(menu):load(`decks/${id}/deck.json`),load('helpers.json'),load(`decks/${id}/match.json`)]).then(a=>show(...a)).catch(()=>{$('line').textContent='This deck couldn’t be opened. Choose one above. On your own computer, open this page from a web server.'});
+load('decks/index.json').then(({decks})=>{
+ $('nav').innerHTML=decks.filter(d=>d.read).map(d=>`<a href="?deck=${d.id}"${d.id==id?' aria-current="page"':''}>${esc(d.title)}</a>`).join('')+'<a href="../../cards/decks/">All decks</a>';
+ return Promise.all([decks.some(d=>d.id==id&&d.kind=='against')?load(`decks/${id}/rival.json`).then(menu):load(`decks/${id}/deck.json`),load('helpers.json'),load(`decks/${id}/match.json`)])}).then(a=>show(...a)).catch(()=>{$('line').textContent='This deck couldn’t be opened. Choose one above. On your own computer, open this page from a web server.'});
 }
 </script></body></html>
