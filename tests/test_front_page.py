@@ -658,7 +658,7 @@ def test_looking_at_rar_asks_nobody_else():
 
 def test_both_pages_for_ais_say_the_same_words():
     """An AI that read only one of them could not say what a Brainstem is (26 December 2026). Both explain it now, and alike."""
-    short, long = ((ROOT / n).read_text(encoding="utf-8") for n in ("llms.txt", "skill.md"))
+    short, long = ((REPO_ROOT / n).read_text(encoding="utf-8") for n in ("llms.txt", "skill.md"))
     for word in ("Brainstem", "agent", "stack"):
         lines = [next((l for l in t.splitlines() if l.startswith(f"- **{word}**: ")), "") for t in (short, long)]
         assert lines[0] and lines[0] == lines[1], word
