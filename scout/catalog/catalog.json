@@ -24998,17 +24998,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "2bf3467b2f0d3f52bff5f5019b740d874dee9c117ad66e6459d64a9b6388dc85",
+          "sha256": "9efe00e5e1282c01de5ff9838f2ddc52b4c810290628ea1eb8e5fae54a3a815e",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-plant-seed/SKILL.md"
         },
         {
           "path": "plant_seed_agent.py",
-          "sha256": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06",
+          "sha256": "b735aa7f9743de5f6196b2f70f43c1b27fa3ddcb913d84918ee06f74919a94b1",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-plant-seed/plant_seed_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "209e2b09fd2ea5bd13bc823ab7d0347fcc2645c80b925bd7285cbb36e15690b5",
+          "sha256": "1f7221d7feb4435d22b82aed6ab2823dc6a7f2550dec44328fea913facb408ab",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-plant-seed/rapp/agent.lock.json"
         },
         {
@@ -25071,11 +25071,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-plant-seed",
-      "skill_sha256": "2bf3467b2f0d3f52bff5f5019b740d874dee9c117ad66e6459d64a9b6388dc85",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "9efe00e5e1282c01de5ff9838f2ddc52b4c810290628ea1eb8e5fae54a3a815e",
+      "source_commit": "2f693c0acb9233ff95df57998d41130471999bbf",
       "source_kind": "rar-agent",
-      "source_sha256": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06",
-      "version": "1.0.4"
+      "source_sha256": "b735aa7f9743de5f6196b2f70f43c1b27fa3ddcb913d84918ee06f74919a94b1",
+      "version": "1.0.5"
     },
     {
       "bundle": "native-09",

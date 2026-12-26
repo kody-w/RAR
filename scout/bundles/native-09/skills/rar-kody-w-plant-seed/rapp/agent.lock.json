@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/plant_seed_agent",
   "agent_file": "plant_seed_agent.py",
-  "agent_sha256": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06",
+  "agent_sha256": "b735aa7f9743de5f6196b2f70f43c1b27fa3ddcb913d84918ee06f74919a94b1",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PlantSeedAgent",
   "host_dependencies": [],
@@ -26,7 +26,7 @@
       "grail",
       "operator-mediated"
     ],
-    "version": "1.0.4"
+    "version": "1.0.5"
   },
   "runtime_name": "PlantSeed",
   "schema": "rapp-agent-lock/1.0",
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "1.0.4"
+  "version": "1.0.5"
 }

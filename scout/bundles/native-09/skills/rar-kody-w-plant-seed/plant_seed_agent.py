@@ -61,7 +61,7 @@ except ImportError:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/plant_seed_agent",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "display_name": "Plant Seed",
     "description": "Creates a grail-complete public seed repo (neighborhood or twin) via the gh CLI, showing the full file plan first with dry-run on by default.",
     "author": "kody-w",
@@ -402,7 +402,7 @@ def _build_twin_files(rappid: str, owner: str, name: str, display_name: str,
         f"4. Reload — you are now {display_name}\n\n"
         f"### Install locally\n\n"
         f"```bash\n"
-        f"curl -fsSL https://kody-w.github.io/RAPP/installer/install.sh | bash\n"
+        f"curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash\n"
         f"# then point your brainstem at this twin's identity\n"
         f"```\n\n"
         f"## Identity\n\n"
