@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/agent_workbench",
   "agent_file": "agent_workbench_agent.py",
-  "agent_sha256": "c0a0329cdb06728062ac11043d8989c1c1262c33f69f0afdf9d65e87f0d0575c",
+  "agent_sha256": "3be732c0ccab1272d1d89163183de4ec1d4cd30e80139223bc9cca1384be48a8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentWorkbenchAgent",
   "host_dependencies": [
@@ -27,7 +27,7 @@
       "testing",
       "publishing"
     ],
-    "version": "1.1.2"
+    "version": "1.1.3"
   },
   "runtime_name": "AgentWorkbench",
   "schema": "rapp-agent-lock/1.0",
@@ -82,5 +82,5 @@
     ],
     "type": "object"
   },
-  "version": "1.1.2"
+  "version": "1.1.3"
 }

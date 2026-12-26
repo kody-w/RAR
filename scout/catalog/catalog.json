@@ -52,7 +52,7 @@
       ]
     },
     {
-      "bytes": 564366,
+      "bytes": 565556,
       "channel": "native",
       "files": 32,
       "id": "native-04",
@@ -21560,17 +21560,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "4a7d5780226ecb8c9b4d93d67d74ef8e68d67134d2be022722990619d85a951c",
+          "sha256": "0abcb18b99c0b9b2bb2a85dbb2c7568eb5dcec4ccfa0fd191f37b4fcae41f2ad",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-agent-workbench/SKILL.md"
         },
         {
           "path": "agent_workbench_agent.py",
-          "sha256": "c0a0329cdb06728062ac11043d8989c1c1262c33f69f0afdf9d65e87f0d0575c",
+          "sha256": "3be732c0ccab1272d1d89163183de4ec1d4cd30e80139223bc9cca1384be48a8",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-agent-workbench/agent_workbench_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "25f85b6fff7dab3eb3c0613188734f9219840e7c9f5b30c69b36b378a8e8cfa6",
+          "sha256": "eb6fe8967252b1ed9d41e1fff2b91851e298c77faf243fbd5716a5bfb492d4bb",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-agent-workbench/rapp/agent.lock.json"
         },
         {
@@ -21635,11 +21635,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-agent-workbench",
-      "skill_sha256": "4a7d5780226ecb8c9b4d93d67d74ef8e68d67134d2be022722990619d85a951c",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "0abcb18b99c0b9b2bb2a85dbb2c7568eb5dcec4ccfa0fd191f37b4fcae41f2ad",
+      "source_commit": "9f13b84a9addf5c7e95f760297102f02fdadd628",
       "source_kind": "rar-agent",
-      "source_sha256": "c0a0329cdb06728062ac11043d8989c1c1262c33f69f0afdf9d65e87f0d0575c",
-      "version": "1.1.2"
+      "source_sha256": "3be732c0ccab1272d1d89163183de4ec1d4cd30e80139223bc9cca1384be48a8",
+      "version": "1.1.3"
     },
     {
       "bundle": "native-04",
