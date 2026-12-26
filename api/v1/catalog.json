@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-25T23:55:11Z",
+  "generated": "2026-12-26T00:00:53Z",
   "count": 391,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -18943,7 +18943,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",

@@ -7420,7 +7420,7 @@
       "title": "Ghost Deck",
       "what": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "by": "RAR",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "files": {
         "stacks/ghost-deck/PLAY.md": "5f71000f5bdd35162469b986c6c3ef405671600b681ac1c1590e58004de628f6",
         "stacks/ghost-deck/README.md": "af5c02ffd081cb1149c3f629b26134cc410c3ff9c78e96d844979bfddb971b25",
