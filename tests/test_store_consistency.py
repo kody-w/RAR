@@ -212,11 +212,19 @@ def test_store_has_swarm_download():
 def test_store_swarms_nav_button():
     assert 'data-tab="swarms"' in html
 
-def test_store_swarm_packs():
-    """Swarms should be presentable as openable card packs."""
-    assert "buildSwarmPacks" in html
-    assert "openSwarmAsPack" in html
-    assert "Open Pack" in html or "Open as Pack" in html
+def test_a_swarm_opens_in_a_window_the_page_has():
+    """Until 26 December 2026 a click on a swarm looked for `agent-detail`, which the page doesn't have, and nothing opened."""
+    start = html.index("function openSwarmDetail(")
+    ids = re.findall(r"getElementById\('([\w-]+)'\)", html[start:html.index("\n}\n", start)])
+    assert ids
+    for one in ids:
+        assert f'id="{one}"' in html, one
+
+def test_store_offers_no_packs_that_dont_exist():
+    """"Open as Pack" on a swarm found no pack and did nothing; the catalog has no `stacks` to build them from."""
+    assert "stacks" not in registry
+    for gone in ("reg.stacks", "openSwarmAsPack", "Open Pack", "Open as Pack"):
+        assert gone not in html
 
 
 # ═══════════════════════════════════════════════════════

@@ -194,7 +194,7 @@ assert.match(cardFor(packs.find(p => p.name === 'ghost-deck')).innerHTML, />Play
 
 def test_store_installable_packs_hide_retired_until_toggle():
     page = (ROOT / "store.html").read_text()
-    js = page[page.index("let installablePacks = []"):page.index("function buildVerticalPacks(reg)")]
+    js = page[page.index("let installablePacks = []"):page.index("// ── Collection (IndexedDB) ──")]
     _node("""
 const assert = require('node:assert/strict');
 const elements = Object.fromEntries(
