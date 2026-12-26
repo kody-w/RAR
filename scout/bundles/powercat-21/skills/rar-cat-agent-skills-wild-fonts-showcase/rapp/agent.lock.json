@@ -1,0 +1,72 @@
+{
+  "agent": "@cat-agent-skills/wild_fonts_showcase",
+  "agent_file": "wild_fonts_showcase_agent.py",
+  "agent_sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "WildFontsShowcase",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Adi Leibowitz",
+    "category": "creative",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+    "display_name": "Wild Fonts Showcase",
+    "name": "@cat-agent-skills/wild_fonts_showcase",
+    "platforms": [
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "85cb0a63afa42a5e",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "wild-fonts-showcase",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "pdf",
+      "typography",
+      "design",
+      "fonts"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "WildFontsShowcase",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "constraints": {
+        "description": "Optional. Hard constraints — budget, platform, deadline, compliance.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being designed.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}

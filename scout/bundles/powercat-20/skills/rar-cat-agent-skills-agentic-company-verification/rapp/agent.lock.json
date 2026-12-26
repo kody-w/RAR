@@ -1,0 +1,76 @@
+{
+  "agent": "@cat-agent-skills/agentic_company_verification",
+  "agent_file": "agentic_company_verification_agent.py",
+  "agent_sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "AgenticCompanyVerification",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "Suneetha Akula",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+    "display_name": "agentic-company-verification",
+    "name": "@cat-agent-skills/agentic_company_verification",
+    "platforms": [
+      "Copilot Studio"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "c7ee4f602a977a94",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "agentic-company-verification",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agentic-company-verification",
+      "upstream_version": "1.1.0"
+    },
+    "tags": [
+      "companies_house",
+      "uk",
+      "company_verification",
+      "kyc",
+      "due_diligence",
+      "sic_code",
+      "dataverse",
+      "dynamics_365"
+    ],
+    "version": "3.1.0"
+  },
+  "runtime_name": "AgenticCompanyVerification",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.1.0"
+}

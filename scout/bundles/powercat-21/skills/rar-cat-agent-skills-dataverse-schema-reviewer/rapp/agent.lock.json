@@ -1,0 +1,74 @@
+{
+  "agent": "@cat-agent-skills/dataverse_schema_reviewer",
+  "agent_file": "dataverse_schema_reviewer_agent.py",
+  "agent_sha256": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "DataverseSchemaReviewer",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "sapanpatel1230",
+    "category": "general",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+    "display_name": "Dataverse Schema Reviewer",
+    "name": "@cat-agent-skills/dataverse_schema_reviewer",
+    "platforms": [
+      "Copilot Studio",
+      "Cowork"
+    ],
+    "quality_tier": "frontier",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "source": {
+      "aggregated": true,
+      "content_digest": "6a6b833b774448fe",
+      "license": "unverified",
+      "license_verified": false,
+      "source_id": "cat-agent-skills",
+      "source_name": "CAT Agent Skills",
+      "source_url": "https://microsoft.github.io/cat-agent-skills/",
+      "upstream_slug": "dataverse-schema-reviewer",
+      "upstream_url": "https://microsoft.github.io/cat-agent-skills/#dataverse-schema-reviewer",
+      "upstream_version": "1.0.0"
+    },
+    "tags": [
+      "dataverse",
+      "power_platform",
+      "schema",
+      "data_modeling",
+      "architecture"
+    ],
+    "version": "3.0.0"
+  },
+  "runtime_name": "DataverseSchemaReviewer",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "criteria": {
+        "description": "Optional. The standard to review against, if narrower than the default.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "What to do: run, plan, checklist, describe.",
+        "enum": [
+          "run",
+          "plan",
+          "checklist",
+          "describe"
+        ],
+        "type": "string"
+      },
+      "subject": {
+        "description": "What is being reviewed — a file path, URL, document or system.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "operation"
+    ],
+    "type": "object"
+  },
+  "version": "3.0.0"
+}
