@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__agent_rai_impact_assessment",
+  "name": "Agent RAI Impact Assessment",
+  "rar_name": "@cat-agent-skills/agent_rai_impact_assessment",
+  "rappid": "rappid:@cat-agent-skills/agent_rai_impact_assessment:d87188223ba09f8e7ec9f006506828dba3507de3fc7538c3d75c9f3bb7cc19be",
+  "_migrated_from": "rappid:@cat-agent-skills/agent_rai_impact_assessment:521b4918c1337b4157ea1f5fd0430f66762b110c1dc46d0b797a437c507fec32",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/agent_rai_impact_assessment:521b4918c1337b4157ea1f5fd0430f66762b110c1dc46d0b797a437c507fec32"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "responsible_ai",
+    "agents",
+    "architecture",
+    "risk_assessment",
+    "governance"
+  ],
+  "description": "Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.",
+  "author": "Arindam Choudhury",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.8,
+  "sha256": "91cdef0024a5140154f669ed477d2d354102a7ea1ffa624aee7bd4fcf2323387",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agent_rai_impact_assessment.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agent_rai_impact_assessment_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_rai_impact_assessment.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_rai_impact_assessment.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/agent_rai_impact_assessment_agent.py"
+}

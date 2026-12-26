@@ -1,0 +1,45 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__kql_grounded_queries",
+  "name": "KQL Grounded Queries",
+  "rar_name": "@cat-agent-skills/kql_grounded_queries",
+  "rappid": "rappid:@cat-agent-skills/kql_grounded_queries:65549300717c35b799be6f49b500370973ab5fd78bcb3e8ed1152b930b1f21b6",
+  "_migrated_from": "rappid:@cat-agent-skills/kql_grounded_queries:d651b05397ea614da2f5194389382a41c845d3b32a97f40dfc51033687144fd0",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/kql_grounded_queries:d651b05397ea614da2f5194389382a41c845d3b32a97f40dfc51033687144fd0"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "kql",
+    "sentinel",
+    "defender_xdr",
+    "log_analytics",
+    "security",
+    "threat_hunting",
+    "detection_engineering",
+    "grounding"
+  ],
+  "description": "Writes KQL for Sentinel, Log Analytics and Defender XDR without inventing table or column names \u2014 checks every identifier against its real source, Microsoft documentation or your own tenant's schema, and stops instead of guessing.",
+  "author": "Shashank Raina",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.0,
+  "sha256": "7daf485d3c33b538d95d4729ff6740ef000e421ca7157dc83ab530de115ab03a",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__kql_grounded_queries.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/kql_grounded_queries_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__kql_grounded_queries.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__kql_grounded_queries.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/kql_grounded_queries_agent.py"
+}

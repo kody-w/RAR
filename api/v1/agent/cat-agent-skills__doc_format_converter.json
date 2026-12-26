@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__doc_format_converter",
   "name": "Universal Document Converter",
   "rar_name": "@cat-agent-skills/doc_format_converter",
-  "rappid": "rappid:@cat-agent-skills/doc_format_converter:d24ff52019eb249f09ff1a50625ef2502005f79a354fa585a97e44471e2da33c",
-  "_migrated_from": "rappid:@cat-agent-skills/doc_format_converter:c7750d14b4d8e098c59301fd79e2c18b9607b61ca4def93a94dacdee5475ab10",
+  "rappid": "rappid:@cat-agent-skills/doc_format_converter:9c6c7d79742bf94a9efc0cd4e031d42ed21ad7b3277e1be8b306b597d64a0226",
+  "_migrated_from": "rappid:@cat-agent-skills/doc_format_converter:d24ff52019eb249f09ff1a50625ef2502005f79a354fa585a97e44471e2da33c",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/doc_format_converter:61884b93b5e9a48fc18551cfbb2c2d9fa6da1ab12cc93ac08f52ff0d68af48d1",
-    "rappid:@cat-agent-skills/doc_format_converter:c7750d14b4d8e098c59301fd79e2c18b9607b61ca4def93a94dacdee5475ab10"
+    "rappid:@cat-agent-skills/doc_format_converter:c7750d14b4d8e098c59301fd79e2c18b9607b61ca4def93a94dacdee5475ab10",
+    "rappid:@cat-agent-skills/doc_format_converter:d24ff52019eb249f09ff1a50625ef2502005f79a354fa585a97e44471e2da33c"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -30,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 13.5,
-  "sha256": "f4717f434448dedb4118c9bac67f91897994ccf3a9cee2ebed68021661ec4131",
+  "sha256": "2c8a6d97ae769cfbef6da58c1016e5cade28009ce8b4287d6f44cbd28de37bda",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

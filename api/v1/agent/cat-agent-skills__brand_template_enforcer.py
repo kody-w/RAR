@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#brand-template-enforcer
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/brand-template-enforcer/
   Upstream author: Doug Bellingeri
   Upstream version: 1.2.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/brand_template_enforcer',
-    "version": '3.2.2',
+    "version": '3.2.3',
     "display_name": 'Brand Template Enforcer',
     "description": 'Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.',
     "author": 'Doug Bellingeri',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'brand-template-enforcer',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#brand-template-enforcer',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/brand-template-enforcer/',
         "upstream_version": '1.2.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '5bd07a11a05931f7',
+        "content_digest": 'c4ae5ed5f0803bfd',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

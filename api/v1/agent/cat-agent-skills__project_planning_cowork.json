@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__project_planning_cowork",
   "name": "Project Planning",
   "rar_name": "@cat-agent-skills/project_planning_cowork",
-  "rappid": "rappid:@cat-agent-skills/project_planning_cowork:f11d9add72e2665c75a5bc376755b0a9ad7e9ab5c3c67ce07668cd77ed2734e7",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/project_planning_cowork:5a3b80834b00360d4c387a5fc770fa52db1cebe6598ed0cc512fcd2450438100",
+  "_migrated_from": "rappid:@cat-agent-skills/project_planning_cowork:f11d9add72e2665c75a5bc376755b0a9ad7e9ab5c3c67ce07668cd77ed2734e7",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/project_planning_cowork:f11d9add72e2665c75a5bc376755b0a9ad7e9ab5c3c67ce07668cd77ed2734e7"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -26,7 +28,7 @@
   ],
   "lines": 272,
   "size_kb": 13.7,
-  "sha256": "fda97432aa0e7429c9d2ad51296f40f984228907447ef92a9d48f29e87a9d73b",
+  "sha256": "5b5506988fb38b5e88e875636c5426f75a4cb19c864c1ef912041028bee74e10",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

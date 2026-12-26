@@ -3,7 +3,7 @@
 Redlines a document based on changes from a template with Track Changes.
 
 It was made for Microsoft Cowork and Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#redlining-content
+The real one: https://microsoft.github.io/cat-agent-skills/skills/redlining-content/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

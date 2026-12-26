@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__store_task_promotion_execution",
   "name": "Store Task & Promotion Execution",
   "rar_name": "@cat-agent-skills/store_task_promotion_execution",
-  "rappid": "rappid:@cat-agent-skills/store_task_promotion_execution:0e5723b082f374366e192b4eb97a9b978fe4472bd55c292af74b214e851f87aa",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.5",
+  "rappid": "rappid:@cat-agent-skills/store_task_promotion_execution:80f01155084dd82a47c78eeeab048d5c9ab7b03c6e48b88492fbfe0a7f763176",
+  "_migrated_from": "rappid:@cat-agent-skills/store_task_promotion_execution:0e5723b082f374366e192b4eb97a9b978fe4472bd55c292af74b214e851f87aa",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/store_task_promotion_execution:0e5723b082f374366e192b4eb97a9b978fe4472bd55c292af74b214e851f87aa"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.6",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -26,8 +28,8 @@
     "@rapp/basic_agent"
   ],
   "lines": 272,
-  "size_kb": 13.8,
-  "sha256": "73cb9ffc8f3bfb09d23ee6d00e82f85be36781d028d3b5ecaaf4ea1027a41335",
+  "size_kb": 13.9,
+  "sha256": "03bce191acb234aa39d215bf002f59aefeb80d62f3bff630a3fdd1c85e1727bb",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

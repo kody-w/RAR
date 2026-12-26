@@ -1,0 +1,45 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__reschedule_declined_1_1",
+  "name": "Reschedule Declined 1:1",
+  "rar_name": "@cat-agent-skills/reschedule_declined_1_1",
+  "rappid": "rappid:@cat-agent-skills/reschedule_declined_1_1:dde97b5857fe152b9220d145104473c8b03229be10b9773531ba7b0fd67b44fd",
+  "_migrated_from": "rappid:@cat-agent-skills/reschedule_declined_1_1:f7414057d1a19d9fa352351560f8114f7eae704a7d1628db1dfbc022aeca2ad8",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/reschedule_declined_1_1:f7414057d1a19d9fa352351560f8114f7eae704a7d1628db1dfbc022aeca2ad8"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "automation",
+    "meetings",
+    "calendar",
+    "scheduling",
+    "one_on_one",
+    "outlook",
+    "teams",
+    "email"
+  ],
+  "description": "When a one-on-one meeting is declined \u2014 by you or by the other person \u2014 finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
+  "author": "Payal Awasthi",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.9,
+  "sha256": "a25b2bf15e512c8dd01d1b38d2d411cb3ac91867b9530a1c377a4ea4be1a1474",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__reschedule_declined_1_1.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/reschedule_declined_1_1_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__reschedule_declined_1_1.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__reschedule_declined_1_1.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/reschedule_declined_1_1_agent.py"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__fsi_commercial_banking",
+  "name": "Commercial Banking",
+  "rar_name": "@cat-agent-skills/fsi_commercial_banking",
+  "rappid": "rappid:@cat-agent-skills/fsi_commercial_banking:a499fdba724922d9a0a5142b123495ed430fd9ccf75722b9c9b426ecd9e966a5",
+  "_migrated_from": "rappid:@cat-agent-skills/fsi_commercial_banking:ecb108bc4f0638191cc6608100d103338bf0ef254d984ff9caca6070020e4bf6",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/fsi_commercial_banking:ecb108bc4f0638191cc6608100d103338bf0ef254d984ff9caca6070020e4bf6"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "financial_services",
+    "commercial_banking",
+    "credit",
+    "covenants",
+    "spreading"
+  ],
+  "description": "Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.7,
+  "sha256": "fdd4f4be4929a87432ef5c5e32a6bb15972a4af32c5bd22818b56a3ccc12c91c",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__fsi_commercial_banking.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/fsi_commercial_banking_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__fsi_commercial_banking.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__fsi_commercial_banking.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/fsi_commercial_banking_agent.py"
+}

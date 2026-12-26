@@ -3,7 +3,7 @@
 Every weekday at 9:00 AM, finds sent emails with an ask that has gone unanswered for 3+ business days, saves brief polite nudge replies as drafts for manual review, and posts a Teams summary. Never sends mail.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#nudge-for-response
+The real one: https://microsoft.github.io/cat-agent-skills/skills/nudge-for-response/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

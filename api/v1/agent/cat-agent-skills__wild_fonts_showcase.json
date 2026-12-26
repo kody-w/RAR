@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__wild_fonts_showcase",
   "name": "Wild Fonts Showcase",
   "rar_name": "@cat-agent-skills/wild_fonts_showcase",
-  "rappid": "rappid:@cat-agent-skills/wild_fonts_showcase:3bfe46c3fce9df1c41b6896bf3815e2885628833d60b06449e6b814d85dc74fb",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/wild_fonts_showcase:d3e25b2a024705e6a9b79c1e6e9834d87373e1c9dcb5a4e5b35fcee0a457c797",
+  "_migrated_from": "rappid:@cat-agent-skills/wild_fonts_showcase:3bfe46c3fce9df1c41b6896bf3815e2885628833d60b06449e6b814d85dc74fb",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/wild_fonts_showcase:3bfe46c3fce9df1c41b6896bf3815e2885628833d60b06449e6b814d85dc74fb"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "creative",
   "tags": [
@@ -25,7 +27,7 @@
   ],
   "lines": 272,
   "size_kb": 13.5,
-  "sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+  "sha256": "8737180f5c0c696bcb4e3f31ccf440c51660d733a95aed4b7202f6b95b57d20d",
   "has_card": false,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

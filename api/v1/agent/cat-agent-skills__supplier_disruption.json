@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__supplier_disruption",
   "name": "Supplier Disruption Assist",
   "rar_name": "@cat-agent-skills/supplier_disruption",
-  "rappid": "rappid:@cat-agent-skills/supplier_disruption:f16d0fb01f80a4b825394cc9a982c51effcdccb83aab04ead813fd611cd27a26",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.4.3",
+  "rappid": "rappid:@cat-agent-skills/supplier_disruption:e0c9e33079c9b1a631d1bdd0b54d44fe19b6d1dc051f77973ee036627af734b2",
+  "_migrated_from": "rappid:@cat-agent-skills/supplier_disruption:f16d0fb01f80a4b825394cc9a982c51effcdccb83aab04ead813fd611cd27a26",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/supplier_disruption:f16d0fb01f80a4b825394cc9a982c51effcdccb83aab04ead813fd611cd27a26"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.4.4",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 13.8,
-  "sha256": "ce1a0c957ba5c52907213eb24b35cf9eb59e1fe0ba0db5238a2bc4b25e003e1e",
+  "sha256": "ba3e333ec62c23f0fbc504c1f406ea49eea8b13656fbb29892a49c0c27842788",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

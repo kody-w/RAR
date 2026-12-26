@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#knowledge-corpus-curator
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/knowledge-corpus-curator/
   Upstream author: Doug Bellingeri
   Upstream version: 0.8.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/knowledge_corpus_curator',
-    "version": '2.8.2',
+    "version": '2.8.3',
     "display_name": 'Knowledge Corpus Curator',
     "description": 'Review uploaded knowledge-source files for duplication, redundancy, staleness, overlap, and potentially conflicting guidance, then produce an evidence-based curation backlog.',
     "author": 'Doug Bellingeri',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'knowledge-corpus-curator',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#knowledge-corpus-curator',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/knowledge-corpus-curator/',
         "upstream_version": '0.8.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '44b7b1e672580b5c',
+        "content_digest": '241431e9fa7cf7ab',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

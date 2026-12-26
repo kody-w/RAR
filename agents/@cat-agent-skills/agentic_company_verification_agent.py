@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#agentic-company-verification
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/agentic-company-verification/
   Upstream author: Suneetha Akula
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/agentic_company_verification',
-    "version": '3.1.0',
+    "version": '3.1.1',
     "display_name": 'agentic-company-verification',
     "description": 'Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.',
     "author": 'Suneetha Akula',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'agentic-company-verification',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#agentic-company-verification',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/agentic-company-verification/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'c7ee4f602a977a94',
+        "content_digest": '2e3c26b48dd49ea2',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

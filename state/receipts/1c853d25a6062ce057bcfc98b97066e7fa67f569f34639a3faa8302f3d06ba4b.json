@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-26"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/travel_cost_estimator",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "fe9a7d9a1de7f28f54cd7eb29460cee7669b548e5b2197a3b60aa92abbc30c6d"
+ },
+ "canonical_path": "agents/@cat-agent-skills/travel_cost_estimator_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-26T19:03:11.096528+00:00",
+ "id": "rar_1c853d25a6062ce057bcfc98b97066e7fa67f569f34639a3faa8302f3d06ba4b",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "183b5866237d0c907e5fea7feb4e9813add71493a2cf7499a273dbcd08e9989a",
+  "receipt": "rar_bd00d99ef484b18edfd3554683b082bc3a7dd4771dd6e62614b7910e1fdd5d1a",
+  "version": "3.0.2"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_1c853d25a6062ce057bcfc98",
+ "revision_id": "1c853d25a6062ce057bcfc98b97066e7fa67f569f34639a3faa8302f3d06ba4b",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.3"
+}

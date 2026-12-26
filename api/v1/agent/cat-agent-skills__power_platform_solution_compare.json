@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__power_platform_solution_compare",
   "name": "Power Platform Solution Compare",
   "rar_name": "@cat-agent-skills/power_platform_solution_compare",
-  "rappid": "rappid:@cat-agent-skills/power_platform_solution_compare:2189d89a914562f9f6fe2a9e1de1dcbf45780084b659fd56c115bac5578d6d6d",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/power_platform_solution_compare:9b42b5f731d7a8f3ba3b4c73ada592c46af48b4a795b7da82e1c2881efdd54fa",
+  "_migrated_from": "rappid:@cat-agent-skills/power_platform_solution_compare:2189d89a914562f9f6fe2a9e1de1dcbf45780084b659fd56c115bac5578d6d6d",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/power_platform_solution_compare:2189d89a914562f9f6fe2a9e1de1dcbf45780084b659fd56c115bac5578d6d6d"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -28,7 +30,7 @@
   ],
   "lines": 272,
   "size_kb": 13.8,
-  "sha256": "4e04a599a3550cd6b7f7a6d29e89b703ad74272a43d2afd1b9fcd285c7191d71",
+  "sha256": "9b09833189c2528e4f619340663ed6f7bccdb6fee36a2999de755a8a0c730558",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__semantic_pdf_image_extractor",
+  "name": "Semantic PDF Image Extractor",
+  "rar_name": "@cat-agent-skills/semantic_pdf_image_extractor",
+  "rappid": "rappid:@cat-agent-skills/semantic_pdf_image_extractor:ac29086998c21b3668b72a5787b327916bed12c7c80eae671e19459d7dbb27d0",
+  "_migrated_from": "rappid:@cat-agent-skills/semantic_pdf_image_extractor:7ab67ff7a45251c471ec79a2fd8d405dbf4de697ceb49aef293766839bed2a20",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/semantic_pdf_image_extractor:7ab67ff7a45251c471ec79a2fd8d405dbf4de697ceb49aef293766839bed2a20"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "pdf",
+    "images",
+    "document_processing",
+    "computer_vision",
+    "knowledge_retrieval"
+  ],
+  "description": "Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.",
+  "author": "Bas",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.7,
+  "sha256": "1ac123c0eabe36f330224b9de62efd443d4301683b66c0abf5fb62db01cdaea5",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__semantic_pdf_image_extractor.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/semantic_pdf_image_extractor_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__semantic_pdf_image_extractor.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__semantic_pdf_image_extractor.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/semantic_pdf_image_extractor_agent.py"
+}

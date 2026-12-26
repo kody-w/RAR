@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__create_copilot_adoption_dashboard",
   "name": "Copilot Adoption Dashboard",
   "rar_name": "@cat-agent-skills/create_copilot_adoption_dashboard",
-  "rappid": "rappid:@cat-agent-skills/create_copilot_adoption_dashboard:bf3a2d9a44a3b871ef94987707cfedc6ca7c21d95f6ace9e09fc10d57c9180bf",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/create_copilot_adoption_dashboard:74e33c31317f610e1662a25fa72c293cfd2d1a4623d4e55f14d126d9347e461e",
+  "_migrated_from": "rappid:@cat-agent-skills/create_copilot_adoption_dashboard:bf3a2d9a44a3b871ef94987707cfedc6ca7c21d95f6ace9e09fc10d57c9180bf",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/create_copilot_adoption_dashboard:bf3a2d9a44a3b871ef94987707cfedc6ca7c21d95f6ace9e09fc10d57c9180bf"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "pipeline",
   "tags": [
@@ -26,8 +28,8 @@
     "@rapp/basic_agent"
   ],
   "lines": 272,
-  "size_kb": 13.5,
-  "sha256": "0d787f8e619c5a2311d8a2aed5248188d98fbee89fabcddede6bae453ea83a72",
+  "size_kb": 13.6,
+  "sha256": "c607e7c191339efe1d16f8a8f9d6cb70942aabc3489634e064e0516f3ba416da",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

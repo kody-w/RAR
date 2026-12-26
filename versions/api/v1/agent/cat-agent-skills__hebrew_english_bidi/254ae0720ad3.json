@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__hebrew_english_bidi",
+  "name": "Hebrew-English Bidi",
+  "rar_name": "@cat-agent-skills/hebrew_english_bidi",
+  "rappid": "rappid:@cat-agent-skills/hebrew_english_bidi:6d9a482fbb6eeff68b589c44fccc23aa08ee5267639aadd9d7afd83343cf43cf",
+  "_migrated_from": "rappid:@cat-agent-skills/hebrew_english_bidi:555b6c72aa063669c71eafdb749592e1bfa7dab0ef61c0dbba298f84620e17d3",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/hebrew_english_bidi:555b6c72aa063669c71eafdb749592e1bfa7dab0ef61c0dbba298f84620e17d3"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "hebrew",
+    "english",
+    "rtl",
+    "bidi",
+    "documents",
+    "productivity"
+  ],
+  "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+  "author": "Ofir Gavish",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.5,
+  "sha256": "cde15c88920c4c27ce1b9cee6d0e3f6769901a3c794f84d6ae4afcb0ce17c0df",
+  "has_card": false,
+  "added_at": "2026-12-26T00:19:23Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__hebrew_english_bidi.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/hebrew_english_bidi_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__hebrew_english_bidi.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__hebrew_english_bidi.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/hebrew_english_bidi_agent.py"
+}

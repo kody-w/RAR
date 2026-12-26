@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__fsi_commercial_banking",
   "name": "Commercial Banking",
   "rar_name": "@cat-agent-skills/fsi_commercial_banking",
-  "rappid": "rappid:@cat-agent-skills/fsi_commercial_banking:ecb108bc4f0638191cc6608100d103338bf0ef254d984ff9caca6070020e4bf6",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.1",
+  "rappid": "rappid:@cat-agent-skills/fsi_commercial_banking:a499fdba724922d9a0a5142b123495ed430fd9ccf75722b9c9b426ecd9e966a5",
+  "_migrated_from": "rappid:@cat-agent-skills/fsi_commercial_banking:ecb108bc4f0638191cc6608100d103338bf0ef254d984ff9caca6070020e4bf6",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/fsi_commercial_banking:ecb108bc4f0638191cc6608100d103338bf0ef254d984ff9caca6070020e4bf6"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -26,7 +28,7 @@
   ],
   "lines": 272,
   "size_kb": 13.7,
-  "sha256": "0c65cbb57dc132b7b41f9becac8e6610ac11f3fab1e30b6d16e05ab5674ef2fc",
+  "sha256": "fdd4f4be4929a87432ef5c5e32a6bb15972a4af32c5bd22818b56a3ccc12c91c",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

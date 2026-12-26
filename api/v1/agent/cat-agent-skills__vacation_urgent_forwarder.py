@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#vacation-urgent-forwarder
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/vacation-urgent-forwarder/
   Upstream author: Giorgio Ughini
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/vacation_urgent_forwarder',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Vacation Urgent Forwarder',
     "description": 'A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.',
     "author": 'Giorgio Ughini',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'vacation-urgent-forwarder',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#vacation-urgent-forwarder',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/vacation-urgent-forwarder/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'e2fd9f42fce2d9e9',
+        "content_digest": '65f62ce4eb31f925',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

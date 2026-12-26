@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__vendor_contract_risk_review",
   "name": "Vendor Contract Risk Review",
   "rar_name": "@cat-agent-skills/vendor_contract_risk_review",
-  "rappid": "rappid:@cat-agent-skills/vendor_contract_risk_review:3681b9b1a16056eb35f681edb89370abebe09dde49b2d90e28ed778d1af5ad04",
-  "_migrated_from": "rappid:@cat-agent-skills/vendor_contract_risk_review:01ea2822ffa0ab57bfd260d01673021e4403471896b453374ccb3b6489653d46",
+  "rappid": "rappid:@cat-agent-skills/vendor_contract_risk_review:bce40eb7e77dce0f71c7ae78db647e8bef6cfbfcc3eefb207f830a6a573d80bc",
+  "_migrated_from": "rappid:@cat-agent-skills/vendor_contract_risk_review:3681b9b1a16056eb35f681edb89370abebe09dde49b2d90e28ed778d1af5ad04",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/vendor_contract_risk_review:ad3b2607c77eee810a64097861846c185f1fb074fa3e14572017d037ad83f619",
-    "rappid:@cat-agent-skills/vendor_contract_risk_review:01ea2822ffa0ab57bfd260d01673021e4403471896b453374ccb3b6489653d46"
+    "rappid:@cat-agent-skills/vendor_contract_risk_review:01ea2822ffa0ab57bfd260d01673021e4403471896b453374ccb3b6489653d46",
+    "rappid:@cat-agent-skills/vendor_contract_risk_review:3681b9b1a16056eb35f681edb89370abebe09dde49b2d90e28ed778d1af5ad04"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -30,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 14.0,
-  "sha256": "5da2d82c01864eb2ad6792ec0fe9535f2dffe88c3229432f661aef0e99efad33",
+  "sha256": "6ed753358caccedbfff3d12f1dd5b53ba2ec19e3b9ca6b6687fa1993a87d26ff",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

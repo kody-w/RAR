@@ -3,7 +3,7 @@
 Tells you which Microsoft 365 / Copilot Studio agent option fits your scenario — use M365 Copilot as-is, build a standard (declarative) agent, or build a custom (custom engine) agent — and which Copilot Studio harness (GitHub Copilot, standard, or Copilot chat) to build on.
 
 It was made for Microsoft Cowork, Copilot Studio and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#copilot-agent-advisor
+The real one: https://microsoft.github.io/cat-agent-skills/skills/copilot-agent-advisor/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

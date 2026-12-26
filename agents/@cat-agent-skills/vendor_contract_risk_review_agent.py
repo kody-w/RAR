@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#vendor-contract-risk-review
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/vendor-contract-risk-review/
   Upstream author: Tim Karlsson
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/vendor_contract_risk_review',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Vendor Contract Risk Review',
     "description": 'First-pass review of a vendor contract or SOW for the clauses that commonly cause problems (auto-renewal, liability caps, termination, IP ownership), flagged by risk level to prepare for legal review, not replace it.',
     "author": 'Tim Karlsson',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'vendor-contract-risk-review',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#vendor-contract-risk-review',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/vendor-contract-risk-review/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'b809a298c80e1782',
+        "content_digest": 'c80425b80d144771',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

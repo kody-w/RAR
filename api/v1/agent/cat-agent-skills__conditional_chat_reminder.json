@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__conditional_chat_reminder",
   "name": "Conditional Chat Reminder",
   "rar_name": "@cat-agent-skills/conditional_chat_reminder",
-  "rappid": "rappid:@cat-agent-skills/conditional_chat_reminder:4cfb6a1fd672ac52229a39af0bf8465d4b729e2709bd6f3d690789c124d76004",
-  "_migrated_from": "rappid:@cat-agent-skills/conditional_chat_reminder:f833e12dc6d358bcde0d140a889a948252126d2f8c82a511d6cbae72c952a42d",
+  "rappid": "rappid:@cat-agent-skills/conditional_chat_reminder:b13a9856cbdd1914e41f139ba601ab760cd294db4ebe397afa5155beaefbabed",
+  "_migrated_from": "rappid:@cat-agent-skills/conditional_chat_reminder:4cfb6a1fd672ac52229a39af0bf8465d4b729e2709bd6f3d690789c124d76004",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/conditional_chat_reminder:c15df6996f2685c7304f5861178a0f33eb2cffe2f4f36e60a067d6e94bc47ff1",
-    "rappid:@cat-agent-skills/conditional_chat_reminder:f833e12dc6d358bcde0d140a889a948252126d2f8c82a511d6cbae72c952a42d"
+    "rappid:@cat-agent-skills/conditional_chat_reminder:f833e12dc6d358bcde0d140a889a948252126d2f8c82a511d6cbae72c952a42d",
+    "rappid:@cat-agent-skills/conditional_chat_reminder:4cfb6a1fd672ac52229a39af0bf8465d4b729e2709bd6f3d690789c124d76004"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "integrations",
   "tags": [
@@ -29,7 +30,7 @@
   ],
   "lines": 272,
   "size_kb": 13.6,
-  "sha256": "903949cd5aff8c68b6177aff8e377b4e321f90c6d9e30f3fb6db7e177293e57c",
+  "sha256": "ea035a8fdc38d97baa3906df926e80a489089353840751871a7d6c2e44e1143d",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

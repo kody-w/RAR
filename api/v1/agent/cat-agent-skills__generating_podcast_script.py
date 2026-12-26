@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#generating-podcast-script
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/generating-podcast-script/
   Upstream author: Remi Dyon
   Upstream version: 1.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/generating_podcast_script',
-    "version": '3.1.2',
+    "version": '3.1.3',
     "display_name": 'Podcast Script Generator',
     "description": 'Turn a topic or a pile of source material — a newsletter, news digest, or set of articles — into a two-host, NotebookLM-style podcast episode, with multi-voice SSML and optional Azure Text-to-Speech audio.',
     "author": 'Remi Dyon',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'generating-podcast-script',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#generating-podcast-script',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/generating-podcast-script/',
         "upstream_version": '1.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'b619697cd53a907a',
+        "content_digest": 'df5bcd321fd51546',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__gantt_chart_generator",
   "name": "Gantt Chart Builder",
   "rar_name": "@cat-agent-skills/gantt_chart_generator",
-  "rappid": "rappid:@cat-agent-skills/gantt_chart_generator:807c8a44307c8e14bb8bd02136d8cb4ea580c182a37016e86ec131b9005d32e0",
-  "_migrated_from": "rappid:@cat-agent-skills/gantt_chart_generator:d6c8d65811488ec956482cf6beff041c69215ddcfd03482e0849dea702ded47d",
+  "rappid": "rappid:@cat-agent-skills/gantt_chart_generator:ce97c685f54c09738f71b3a534f6b4d8992e1cb6fb3c1af93543d72daa0542d9",
+  "_migrated_from": "rappid:@cat-agent-skills/gantt_chart_generator:807c8a44307c8e14bb8bd02136d8cb4ea580c182a37016e86ec131b9005d32e0",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/gantt_chart_generator:a4ffec497f632fdfa097a11fa6a3aa65255a333ce28ba54c8aa544d7f883d7ca",
-    "rappid:@cat-agent-skills/gantt_chart_generator:d6c8d65811488ec956482cf6beff041c69215ddcfd03482e0849dea702ded47d"
+    "rappid:@cat-agent-skills/gantt_chart_generator:d6c8d65811488ec956482cf6beff041c69215ddcfd03482e0849dea702ded47d",
+    "rappid:@cat-agent-skills/gantt_chart_generator:807c8a44307c8e14bb8bd02136d8cb4ea580c182a37016e86ec131b9005d32e0"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -30,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 13.7,
-  "sha256": "061ce3cfa4ea2f9aa26ffd7d11a22e3555748d5b254ca6ce2d6eb091b2c48a3a",
+  "sha256": "d17de576e4d1792dbca5ff0d351355942ede22b41b601c2fd283a7148034d69a",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

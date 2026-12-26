@@ -1,0 +1,45 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__agentic_company_verification",
+  "name": "agentic-company-verification",
+  "rar_name": "@cat-agent-skills/agentic_company_verification",
+  "rappid": "rappid:@cat-agent-skills/agentic_company_verification:fd8f93f6a1719d2234c54a7569beec82735655ff8fcf1190166d60ed3577e0cc",
+  "_migrated_from": "rappid:@cat-agent-skills/agentic_company_verification:6a89580e7f8b2bf4bedfff871a6e19ff6634ef85366a7e9e8e1b0e3085622b2d",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/agentic_company_verification:6a89580e7f8b2bf4bedfff871a6e19ff6634ef85366a7e9e8e1b0e3085622b2d"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "companies_house",
+    "uk",
+    "company_verification",
+    "kyc",
+    "due_diligence",
+    "sic_code",
+    "dataverse",
+    "dynamics_365"
+  ],
+  "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+  "author": "Suneetha Akula",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.9,
+  "sha256": "96d60a975a3c8666abe1925d28a64925806f96968e9d76b69aabf2cd7d59101d",
+  "has_card": false,
+  "added_at": "2026-12-26T00:19:23Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agentic_company_verification.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agentic_company_verification_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agentic_company_verification.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agentic_company_verification.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/agentic_company_verification_agent.py"
+}

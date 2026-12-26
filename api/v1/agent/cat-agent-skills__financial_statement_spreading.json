@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__financial_statement_spreading",
   "name": "Financial Statement Spreading & Analysis",
   "rar_name": "@cat-agent-skills/financial_statement_spreading",
-  "rappid": "rappid:@cat-agent-skills/financial_statement_spreading:38ce43fb11919d5fc960a73f93fe9ae0a86030c3960422b27d9246357af52ecd",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/financial_statement_spreading:bcbe0dd37199e659ca11f38f002a73febf1e2c0f12bfbd84fb314213ea34a471",
+  "_migrated_from": "rappid:@cat-agent-skills/financial_statement_spreading:38ce43fb11919d5fc960a73f93fe9ae0a86030c3960422b27d9246357af52ecd",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/financial_statement_spreading:38ce43fb11919d5fc960a73f93fe9ae0a86030c3960422b27d9246357af52ecd"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -29,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 14.0,
-  "sha256": "effdfc7dfa22d88ffcd8b042030a3ac51f5a5a204007d688b478dd703049c06a",
+  "sha256": "018b375b2e685ac01736ac1bcf030a789a8f4486337e518e0430b70d89a3e56e",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

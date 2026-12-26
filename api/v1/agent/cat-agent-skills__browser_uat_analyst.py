@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#browser-uat-analyst
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/browser-uat-analyst/
   Upstream author: Al Macey
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/browser_uat_analyst',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Browser UAT Analyst',
     "description": 'Run evidence-driven UAT on any browser-based app — Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app — with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config.',
     "author": 'Al Macey',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'browser-uat-analyst',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#browser-uat-analyst',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/browser-uat-analyst/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '09f0ebd3b94914ed',
+        "content_digest": 'b1c05be5463ed326',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

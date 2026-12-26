@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#store-associate-assist
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/store-associate-assist/
   Upstream author: Microsoft
   Upstream version: 1.0.9
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/store_associate_assist',
-    "version": '3.0.9',
+    "version": '3.0.10',
     "display_name": 'Store Associate Assist',
     "description": "The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'store-associate-assist',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#store-associate-assist',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/store-associate-assist/',
         "upstream_version": '1.0.9',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'bcd3a15d88b4cce3',
+        "content_digest": '15c7d76494259488',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

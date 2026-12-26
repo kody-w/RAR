@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__copilot_studio_mcp_readiness",
   "name": "Copilot Studio MCP Readiness",
   "rar_name": "@cat-agent-skills/copilot_studio_mcp_readiness",
-  "rappid": "rappid:@cat-agent-skills/copilot_studio_mcp_readiness:313b8ff989a63201cdb13b1a0eadc838575235b46bf81fdc30ce3a1da9cc45f8",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.1",
+  "rappid": "rappid:@cat-agent-skills/copilot_studio_mcp_readiness:d4cfda678c9fc38ef44be9fadeb62e0acd99cbb219aca1318d3edb0f6fd1f0c0",
+  "_migrated_from": "rappid:@cat-agent-skills/copilot_studio_mcp_readiness:313b8ff989a63201cdb13b1a0eadc838575235b46bf81fdc30ce3a1da9cc45f8",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/copilot_studio_mcp_readiness:313b8ff989a63201cdb13b1a0eadc838575235b46bf81fdc30ce3a1da9cc45f8"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "integrations",
   "tags": [
@@ -28,7 +30,7 @@
   ],
   "lines": 272,
   "size_kb": 14.2,
-  "sha256": "c0b148c3e874caa4f5f2586795659b0e32c7719af53861bb0826d4627697da74",
+  "sha256": "3eb96584777cb9104584d0adb54afeb2ccaaab6a857257352f00eedfdba0eb09",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

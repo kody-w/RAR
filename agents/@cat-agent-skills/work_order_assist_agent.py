@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#work-order-assist
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/work-order-assist/
   Upstream author: Microsoft
   Upstream version: 4.0.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/work_order_assist',
-    "version": '6.0.1',
+    "version": '6.0.2',
     "display_name": 'Work Order Assistant',
     "description": 'Everything a technician or planner needs for a work order in one place: asset context, the relevant SOPs and OEM manuals, the most similar past jobs ranked, a parts-readiness check against the storeroom and supersession table, and clean drafted notes with the next best action.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'work-order-assist',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#work-order-assist',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/work-order-assist/',
         "upstream_version": '4.0.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '2392558b55dbbe03',
+        "content_digest": '4e631183008e87e1',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

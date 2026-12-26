@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__accounting_for_cowork",
   "name": "Accounting",
   "rar_name": "@cat-agent-skills/accounting_for_cowork",
-  "rappid": "rappid:@cat-agent-skills/accounting_for_cowork:abc6e292e4b2a072b837d0712db0b157ab6d13b64e4dec682bae6c0157cb96df",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.2",
+  "rappid": "rappid:@cat-agent-skills/accounting_for_cowork:6fb8fb46b8bbfc258a82bb30f2e84a940c8b60746343ff9ff775db4b87c291d9",
+  "_migrated_from": "rappid:@cat-agent-skills/accounting_for_cowork:abc6e292e4b2a072b837d0712db0b157ab6d13b64e4dec682bae6c0157cb96df",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/accounting_for_cowork:abc6e292e4b2a072b837d0712db0b157ab6d13b64e4dec682bae6c0157cb96df"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -24,7 +26,7 @@
   ],
   "lines": 272,
   "size_kb": 13.3,
-  "sha256": "535b8450c43da5aa0b26204ef6d579a9708131582fad6479f4742eeadaaeaa52",
+  "sha256": "27adcb4be82ba5847ceddb8060910a1eb8f97b1fe5e42e351bab6f158321ed8d",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

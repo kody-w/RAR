@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__dataverse_schema_reviewer",
+  "name": "Dataverse Schema Reviewer",
+  "rar_name": "@cat-agent-skills/dataverse_schema_reviewer",
+  "rappid": "rappid:@cat-agent-skills/dataverse_schema_reviewer:908fef13553b9b250a3f8abda15a73ed026fa7ac95304351a4fa41dca1299f24",
+  "_migrated_from": "rappid:@cat-agent-skills/dataverse_schema_reviewer:05b2d64ad2488210acd0b8b0a3f9b3e60da2307e5cb2b986ed4447dbf7594d42",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/dataverse_schema_reviewer:05b2d64ad2488210acd0b8b0a3f9b3e60da2307e5cb2b986ed4447dbf7594d42"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "dataverse",
+    "power_platform",
+    "schema",
+    "data_modeling",
+    "architecture"
+  ],
+  "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+  "author": "sapanpatel1230",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.8,
+  "sha256": "8107a6bcfac8ca11220d207f0df5aed8c8715b2efa9eb9df0dec6f662285ff71",
+  "has_card": false,
+  "added_at": "2026-12-26T00:19:23Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__dataverse_schema_reviewer.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__dataverse_schema_reviewer.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__dataverse_schema_reviewer.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py"
+}

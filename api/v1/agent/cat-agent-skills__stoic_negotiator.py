@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#stoic-negotiator
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/stoic-negotiator/
   Upstream author: Faride Ilanda
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/stoic_negotiator',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Stoic Negotiator',
     "description": 'A principled negotiation intelligence skill that combines Stoic decision disciplines with evidence-backed research to help individuals, executives, and analyst agents prepare, analyze, and execute high-quality negotiations. Supports interactive scoping workflows, Deep Research sourcing (citations and source URLs), and audit-ready outputs.',
     "author": 'Faride Ilanda',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'stoic-negotiator',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#stoic-negotiator',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/stoic-negotiator/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'c1a8d265f7e75943',
+        "content_digest": '230fb8cf8261c707',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

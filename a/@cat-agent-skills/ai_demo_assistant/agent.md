@@ -3,7 +3,7 @@
 Turns a customer name, line of business, and personas into a ready-to-seed Microsoft 365 Copilot demo — fictional Word/PowerPoint/Excel example files plus a full delivery and provisioning plan, with optional one-click seeding to OneDrive and Teams.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#ai-demo-assistant
+The real one: https://microsoft.github.io/cat-agent-skills/skills/ai-demo-assistant/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

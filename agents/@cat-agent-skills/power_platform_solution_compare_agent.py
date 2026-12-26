@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#power-platform-solution-compare
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/power-platform-solution-compare/
   Upstream author: Arindam Choudhury
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/power_platform_solution_compare',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Power Platform Solution Compare',
     "description": 'Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.',
     "author": 'Arindam Choudhury',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'power-platform-solution-compare',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#power-platform-solution-compare',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/power-platform-solution-compare/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '13a3515c8493b0c9',
+        "content_digest": '254dbcdbe5882364',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__product_content_catalog_enrichment",
   "name": "Product Content & Catalog Enrichment",
   "rar_name": "@cat-agent-skills/product_content_catalog_enrichment",
-  "rappid": "rappid:@cat-agent-skills/product_content_catalog_enrichment:11dad01623a15fc99f6ac9d114e00876af9d84d9e61c7643ac52c40061ea52da",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.5",
+  "rappid": "rappid:@cat-agent-skills/product_content_catalog_enrichment:49e67d2b2939c056ab64fe3e35d1ef748e3d53296081b7b7e63075c16e92c63a",
+  "_migrated_from": "rappid:@cat-agent-skills/product_content_catalog_enrichment:11dad01623a15fc99f6ac9d114e00876af9d84d9e61c7643ac52c40061ea52da",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/product_content_catalog_enrichment:11dad01623a15fc99f6ac9d114e00876af9d84d9e61c7643ac52c40061ea52da"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.6",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 14.2,
-  "sha256": "0dd13446eaca883e995514efbb40460fcf680f38bd096b6c102c3a595bdf8ac7",
+  "sha256": "d2ba04e6ad2c9a8264b4725a4b79744a4378be01f3db515581a2a30a65218a2b",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

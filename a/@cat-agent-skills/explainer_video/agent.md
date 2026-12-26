@@ -3,7 +3,7 @@
 Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#explainer-video
+The real one: https://microsoft.github.io/cat-agent-skills/skills/explainer-video/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__sharepoint_file_creation",
+  "name": "SharePoint File Creation",
+  "rar_name": "@cat-agent-skills/sharepoint_file_creation",
+  "rappid": "rappid:@cat-agent-skills/sharepoint_file_creation:772912de7aba5ca1003511c84893684341ff9159c0afefe4592389e033a1a979",
+  "_migrated_from": "rappid:@cat-agent-skills/sharepoint_file_creation:e963da1022b32b4e60d8d2f5b6d3979ef0bcb1c3d570b9c6053e96238323e4eb",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/sharepoint_file_creation:e963da1022b32b4e60d8d2f5b6d3979ef0bcb1c3d570b9c6053e96238323e4eb"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
+  "publisher": "@cat-agent-skills",
+  "category": "integrations",
+  "tags": [
+    "sharepoint",
+    "files",
+    "upload",
+    "microsoft_365"
+  ],
+  "description": "Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.",
+  "author": "Lewis Baybutt",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.5,
+  "sha256": "4884885dcf1128cc24ea5a2ad2abcf796496dce0b4d3b2bb98012c6efb0229c6",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__sharepoint_file_creation.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/sharepoint_file_creation_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__sharepoint_file_creation.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__sharepoint_file_creation.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/sharepoint_file_creation_agent.py"
+}

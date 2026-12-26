@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__prior_auth_assist",
+  "name": "Prior Authorization Packet",
+  "rar_name": "@cat-agent-skills/prior_auth_assist",
+  "rappid": "rappid:@cat-agent-skills/prior_auth_assist:d38bc19155132b7fc2168e7d15f251babc74aa2cb4f020db9a67817845b68e69",
+  "_migrated_from": "rappid:@cat-agent-skills/prior_auth_assist:32a0a764d063ee8abea0dbdd919a56ba3921150d7494525c197aa462553b7521",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/prior_auth_assist:32a0a764d063ee8abea0dbdd919a56ba3921150d7494525c197aa462553b7521"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.4",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "healthcare",
+    "prior_authorization",
+    "payer",
+    "utilization_management",
+    "medical_necessity",
+    "revenue_cycle"
+  ],
+  "description": "A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.0,
+  "sha256": "6a5dd0d3737360e3fd62ab81564412ad92f29add9ecc2786903d51df52863a18",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__prior_auth_assist.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/prior_auth_assist_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__prior_auth_assist.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__prior_auth_assist.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/prior_auth_assist_agent.py"
+}

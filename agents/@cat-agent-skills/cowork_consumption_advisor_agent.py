@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#cowork-consumption-advisor
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/cowork-consumption-advisor/
   Upstream author: Bojan Buhac
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/cowork_consumption_advisor',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Cowork & Work IQ Consumption Advisor',
     "description": 'Turn Microsoft 365 Cost Management exports into an interactive Cowork and Work IQ consumption report, with service breakdowns, spending-limit analysis, forecasts, and evidence-backed recommendations.',
     "author": 'Bojan Buhac',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'cowork-consumption-advisor',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#cowork-consumption-advisor',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/cowork-consumption-advisor/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '45ffdc3542918e18',
+        "content_digest": 'd25ab6a0f4eb5f25',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

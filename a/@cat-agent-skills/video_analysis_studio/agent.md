@@ -3,7 +3,7 @@
 Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#video-analysis-studio
+The real one: https://microsoft.github.io/cat-agent-skills/skills/video-analysis-studio/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

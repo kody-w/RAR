@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#what-to-use-when
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/what-to-use-when/
   Upstream author: Gaurav Mahajan
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/what_to_use_when',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'What to Use When',
     "description": 'Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work.',
     "author": 'Gaurav Mahajan',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'what-to-use-when',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#what-to-use-when',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/what-to-use-when/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'd9b46fe1f7df7e9f',
+        "content_digest": 'ea8a0c69c5b5c80d',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

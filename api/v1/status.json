@@ -1,6 +1,6 @@
 {
   "schema": "rar-static-api-status/1.0",
-  "generated": "2026-12-26T14:38:57Z",
+  "generated": "2026-12-26T18:58:56Z",
   "summary": {
     "agents": 401,
     "publishers": 11,
@@ -14,8 +14,8 @@
     {
       "name": "catalog",
       "count": 401,
-      "sha8": "f0ee2114c7a8",
-      "version_path": "versions/api/v1/catalog/f0ee2114c7a8.json",
+      "sha8": "c00f6ff838db",
+      "version_path": "versions/api/v1/catalog/c00f6ff838db.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/catalog.json"
     },
     {
@@ -35,15 +35,15 @@
     {
       "name": "audience/business",
       "count": 397,
-      "sha8": "623501cd9f46",
-      "version_path": "versions/api/v1/audience/business/623501cd9f46.json",
+      "sha8": "aad4049003c6",
+      "version_path": "versions/api/v1/audience/business/aad4049003c6.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/business.json"
     },
     {
       "name": "audience/consumer",
       "count": 321,
-      "sha8": "085d66458d96",
-      "version_path": "versions/api/v1/audience/consumer/085d66458d96.json",
+      "sha8": "d7296101b33d",
+      "version_path": "versions/api/v1/audience/consumer/d7296101b33d.json",
       "pages_url": "https://kody-w.github.io/RAR/api/v1/audience/consumer.json"
     },
     {

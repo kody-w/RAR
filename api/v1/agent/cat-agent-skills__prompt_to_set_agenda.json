@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__prompt_to_set_agenda",
   "name": "Prompt to Set Agenda",
   "rar_name": "@cat-agent-skills/prompt_to_set_agenda",
-  "rappid": "rappid:@cat-agent-skills/prompt_to_set_agenda:9220c95e2bc802d82c9d16452deb76e230b0dc72bcfeabcc63211cf54c9e715a",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/prompt_to_set_agenda:f8aa57307e63ed43dd0f0d5cc913eda2f5a43324d168e15e2a7951b2a7de552b",
+  "_migrated_from": "rappid:@cat-agent-skills/prompt_to_set_agenda:9220c95e2bc802d82c9d16452deb76e230b0dc72bcfeabcc63211cf54c9e715a",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/prompt_to_set_agenda:9220c95e2bc802d82c9d16452deb76e230b0dc72bcfeabcc63211cf54c9e715a"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "integrations",
   "tags": [
@@ -28,7 +30,7 @@
   ],
   "lines": 272,
   "size_kb": 13.8,
-  "sha256": "b0dc69f230e4795bec5dd26c6effa3eb45de5e4f36605176b832645506412a24",
+  "sha256": "716fbe10c0d2fa32c1aea069fae09f7cee58884a07b9550605038fdc0bff09e2",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

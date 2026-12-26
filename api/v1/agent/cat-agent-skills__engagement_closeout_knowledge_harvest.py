@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#engagement-closeout-knowledge-harvest
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/engagement-closeout-knowledge-harvest/
   Upstream author: Microsoft
   Upstream version: 1.0.5
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/engagement_closeout_knowledge_harvest',
-    "version": '3.0.5',
+    "version": '3.0.6',
     "display_name": 'Closeout Knowledge Harvest',
     "description": 'Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice review.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'engagement-closeout-knowledge-harvest',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#engagement-closeout-knowledge-harvest',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/engagement-closeout-knowledge-harvest/',
         "upstream_version": '1.0.5',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'a42387aeddf6e9e6',
+        "content_digest": 'ecd447acf0906c64',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

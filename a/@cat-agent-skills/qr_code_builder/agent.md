@@ -3,7 +3,7 @@
 Make branded, scannable QR codes (PNG, SVG, PDF, JPG, WEBP) for a link, Wi-Fi, contact card, email, SMS, phone, map, or event, with optional shapes, colors, logo, caption, and outer frame.
 
 It was made for Microsoft Cowork and Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#qr-code-builder
+The real one: https://microsoft.github.io/cat-agent-skills/skills/qr-code-builder/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

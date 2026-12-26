@@ -3,7 +3,7 @@
 Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#pptx-template-applier
+The real one: https://microsoft.github.io/cat-agent-skills/skills/pptx-template-applier/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-26"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/copilot_studio_topic_blueprint",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "06ac8f30679ccaba8144aa10c8f7e1b3e7e99e076c0c208dd59fc4077f29ed51"
+ },
+ "canonical_path": "agents/@cat-agent-skills/copilot_studio_topic_blueprint_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-26T19:03:11.096528+00:00",
+ "id": "rar_0f86fbc8ba30e03233fe2330b5b104569af8fd72512cb40c9f589d68dbe1a98a",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "e2024d790e12876be0154250bf26a90cee1e959d35146d58c5a4107b9f58ce36",
+  "receipt": "rar_2ebcad3f556d62ac37f5af2fde40509d66802f03323e86b22474446494e029f6",
+  "version": "3.0.2"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_0f86fbc8ba30e03233fe2330",
+ "revision_id": "0f86fbc8ba30e03233fe2330b5b104569af8fd72512cb40c9f589d68dbe1a98a",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.3"
+}

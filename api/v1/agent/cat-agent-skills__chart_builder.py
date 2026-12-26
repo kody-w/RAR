@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#chart-builder
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/chart-builder/
   Upstream author: Adi Leibowitz
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/chart_builder',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Chart Builder',
     "description": 'Generate clean, consistently-styled matplotlib charts (bar, line, scatter, histogram, pie) from a DataFrame or CSV with one call.',
     "author": 'Adi Leibowitz',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'chart-builder',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#chart-builder',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/chart-builder/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'f32fa164a482da33',
+        "content_digest": 'd4d5c554821cd152',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

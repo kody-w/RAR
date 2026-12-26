@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#persona-reaction-panel
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/persona-reaction-panel/
   Upstream author: Olivia Zhang
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/persona_reaction_panel',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Persona Reaction Panel',
     "description": 'Pre-test an internal launch, comms, or enablement artefact against your own role-based personas before it ships — surfaces blackspots, domain gaps, credible-detractor risks, and concrete edits. Bring your own personas file.',
     "author": 'Olivia Zhang',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'persona-reaction-panel',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#persona-reaction-panel',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/persona-reaction-panel/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'd947b7c2da61f3de',
+        "content_digest": '716ed9d9a9e1029c',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

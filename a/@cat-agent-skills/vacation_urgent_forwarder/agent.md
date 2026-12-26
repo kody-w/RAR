@@ -3,7 +3,7 @@
 A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#vacation-urgent-forwarder
+The real one: https://microsoft.github.io/cat-agent-skills/skills/vacation-urgent-forwarder/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

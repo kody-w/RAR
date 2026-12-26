@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__workshop_pack_builder",
   "name": "Workshop Pack Builder",
   "rar_name": "@cat-agent-skills/workshop_pack_builder",
-  "rappid": "rappid:@cat-agent-skills/workshop_pack_builder:5ed16109900742ba80839bc0c291e81859ca657f6379b7b5a9b6e76d46848f7f",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/workshop_pack_builder:3f29f936e6c803f6d485467c97dca02482e484033756a8b088d9d95caf63f77b",
+  "_migrated_from": "rappid:@cat-agent-skills/workshop_pack_builder:5ed16109900742ba80839bc0c291e81859ca657f6379b7b5a9b6e76d46848f7f",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/workshop_pack_builder:5ed16109900742ba80839bc0c291e81859ca657f6379b7b5a9b6e76d46848f7f"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,8 +29,8 @@
     "@rapp/basic_agent"
   ],
   "lines": 272,
-  "size_kb": 13.5,
-  "sha256": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b",
+  "size_kb": 13.6,
+  "sha256": "49ae27f02a0bd40028de89bfdeba8d338c217dd88baf19522b884b14def38b81",
   "has_card": true,
   "added_at": "2026-12-02T07:18:43Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

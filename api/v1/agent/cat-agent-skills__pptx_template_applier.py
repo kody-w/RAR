@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#pptx-template-applier
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/pptx-template-applier/
   Upstream author: Manuela Pichler
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/pptx_template_applier',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'PowerPoint Template Applier',
     "description": 'Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.',
     "author": 'Manuela Pichler',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'pptx-template-applier',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#pptx-template-applier',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/pptx-template-applier/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '6798282c11512fe1',
+        "content_digest": '1231f45593aead3a',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

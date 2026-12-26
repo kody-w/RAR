@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__meeting_moments_library_builder_cowork",
   "name": "Meeting Moments Library Builder for Cowork",
   "rar_name": "@cat-agent-skills/meeting_moments_library_builder_cowork",
-  "rappid": "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:e67db386d886f3b21641c099cf03a27dde142a65e84a6d37002130d6492bc13b",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.2.0",
+  "rappid": "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:f4f7099085e0f251387e4ab2716f1956d56babf04f86a81a502ec4ef80d146ef",
+  "_migrated_from": "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:e67db386d886f3b21641c099cf03a27dde142a65e84a6d37002130d6492bc13b",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:e67db386d886f3b21641c099cf03a27dde142a65e84a6d37002130d6492bc13b"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.2.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 13.9,
-  "sha256": "c056dbcf5638f42d31ce1342feae13b1d1d8dc3c22c05e43b1f94a4a055234cc",
+  "sha256": "707905b7527e5dbc981c5dbe67ec1719b854500cc90099b92e7f7695d16e755e",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

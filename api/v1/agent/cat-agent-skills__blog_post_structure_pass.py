@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#blog-post-structure-pass
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/blog-post-structure-pass/
   Upstream author: Simon Owen
   Upstream version: 0.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/blog_post_structure_pass',
-    "version": '2.1.2',
+    "version": '2.1.3',
     "display_name": 'Blog Post Structure Pass',
     "description": 'Restructure draft or existing blog posts into a stronger narrative without inventing new claims.',
     "author": 'Simon Owen',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'blog-post-structure-pass',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#blog-post-structure-pass',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/blog-post-structure-pass/',
         "upstream_version": '0.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'bae79e6f9e5b1b0c',
+        "content_digest": '1c1ad747aa4f5658',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

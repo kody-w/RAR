@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#copilot-agent-advisor
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/copilot-agent-advisor/
   Upstream author: Sandra Boucenna
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/copilot_agent_advisor',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Copilot Agent Advisor',
     "description": 'Tells you which Microsoft 365 / Copilot Studio agent option fits your scenario — use M365 Copilot as-is, build a standard (declarative) agent, or build a custom (custom engine) agent — and which Copilot Studio harness (GitHub Copilot, standard, or Copilot chat) to build on.',
     "author": 'Sandra Boucenna',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'copilot-agent-advisor',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#copilot-agent-advisor',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/copilot-agent-advisor/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'b04c9390fef8539e',
+        "content_digest": '6c7ddee7045458cd',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

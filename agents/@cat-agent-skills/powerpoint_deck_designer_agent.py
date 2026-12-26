@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#powerpoint-deck-designer
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/powerpoint-deck-designer/
   Upstream author: Ferran Chopo
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/powerpoint_deck_designer',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'PowerPoint Deck Designer',
     "description": "Creates polished PowerPoint decks from a JSON specification using python-pptx. Designed as a Copilot Studio Skill that runs natively inside the agent's Python container (no Azure Function or custom connector required). Supports 8 layouts plus native charts (bar, column, line, pie, donut with stacked / 100% stacked variants).",
     "author": 'Ferran Chopo',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'powerpoint-deck-designer',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#powerpoint-deck-designer',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/powerpoint-deck-designer/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '13a4c71ffb14ed1c',
+        "content_digest": '49d3dfce5083280b',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

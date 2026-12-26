@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-26"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "c1f516c7424eb72d4060621f0c1ef47711475ff927bfb9a27598b98d030ea975"
+ },
+ "canonical_path": "agents/@cat-agent-skills/engagement_mobilization_onboarding_pack_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-26T19:03:11.096528+00:00",
+ "id": "rar_55bc9f5d8de89bdfe60a2c72e6c270562573f14d85cf09c04b48aed830d8e7e5",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "4d8a8cdcaff441599fb55e217aa4af62b6c1e7589cbd17268db106cc05d78230",
+  "receipt": "rar_2df6891b75cc2fa07813c72ec8dc37dc45f37c99eb1d9799fa8c1471da72c278",
+  "version": "3.0.7"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_55bc9f5d8de89bdfe60a2c72",
+ "revision_id": "55bc9f5d8de89bdfe60a2c72e6c270562573f14d85cf09c04b48aed830d8e7e5",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.8"
+}

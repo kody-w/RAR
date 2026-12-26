@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__quality_inspection",
   "name": "Quality Inspection & Nonconformance",
   "rar_name": "@cat-agent-skills/quality_inspection",
-  "rappid": "rappid:@cat-agent-skills/quality_inspection:2c376f045939298317bb774e099d1a7c103ed591dd026332a7b7b268d81c28e6",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "5.1.1",
+  "rappid": "rappid:@cat-agent-skills/quality_inspection:f3c2372f9f2cca3db4197a00e68f04162eaa40687ace143a920bcdda026f3994",
+  "_migrated_from": "rappid:@cat-agent-skills/quality_inspection:2c376f045939298317bb774e099d1a7c103ed591dd026332a7b7b268d81c28e6",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/quality_inspection:2c376f045939298317bb774e099d1a7c103ed591dd026332a7b7b268d81c28e6"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "5.1.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 14.0,
-  "sha256": "03fc93e8ddb40eae8434a85b5e851f8ab672b7e89e41eff1bee14979cf9dfc54",
+  "sha256": "debcd68567e84bd57ada06ee1cd2478fa0ad64b09ace2640d035f1f9076de34f",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -3,7 +3,7 @@
 Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.
 
 It was made for Microsoft Cowork and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#power-platform-solution-compare
+The real one: https://microsoft.github.io/cat-agent-skills/skills/power-platform-solution-compare/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

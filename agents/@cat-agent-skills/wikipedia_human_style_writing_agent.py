@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#wikipedia-human-style-writing
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/wikipedia-human-style-writing/
   Upstream author: Chris Garty
   Upstream version: 0.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/wikipedia_human_style_writing',
-    "version": '2.1.2',
+    "version": '2.1.3',
     "display_name": 'Wikipedia Human Style Writing',
     "description": "Rewrite or draft prose so it avoids the tell-tale signs of AI writing, using Wikipedia's 'Signs of AI writing' field guide.",
     "author": 'Chris Garty',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'wikipedia-human-style-writing',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#wikipedia-human-style-writing',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/wikipedia-human-style-writing/',
         "upstream_version": '0.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '4a55ea6837b037ca',
+        "content_digest": 'db37a65a78421741',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__copilot_studio_adaptive_card_builder",
   "name": "Copilot Studio Adaptive Card Builder",
   "rar_name": "@cat-agent-skills/copilot_studio_adaptive_card_builder",
-  "rappid": "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:1e5dbfa576156f6cf7ed7e6c3e7acd0c57b1746a2ffbb4a3bccad06b9251c7de",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:a2275ea32a6c18198d2deafc095bc37035272934dcd9a5de1aa68a9223f43a31",
+  "_migrated_from": "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:1e5dbfa576156f6cf7ed7e6c3e7acd0c57b1746a2ffbb4a3bccad06b9251c7de",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:1e5dbfa576156f6cf7ed7e6c3e7acd0c57b1746a2ffbb4a3bccad06b9251c7de"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 14.0,
-  "sha256": "7868f22c2ff2095fb2db22005a501e6fae66cbe4a38fafd1e3091c4a245555e3",
+  "sha256": "bf8f45898b4c6b653ec95943b068c96b318fa8f5d40658c41392e1bbb51330e1",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

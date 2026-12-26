@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#project-planning-cowork
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/project-planning-cowork/
   Upstream author: Andrew Hess
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/project_planning_cowork',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Project Planning',
     "description": 'Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.',
     "author": 'Andrew Hess',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'project-planning-cowork',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#project-planning-cowork',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/project-planning-cowork/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'fc0d7c1a47191dac',
+        "content_digest": '7d37eedbe4939c34',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

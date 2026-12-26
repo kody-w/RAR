@@ -3,7 +3,7 @@
 Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.
 
 It was made for Microsoft Cowork, Copilot Studio and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#conference-session-abstract-pack
+The real one: https://microsoft.github.io/cat-agent-skills/skills/conference-session-abstract-pack/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

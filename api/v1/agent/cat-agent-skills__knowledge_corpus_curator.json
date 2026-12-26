@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__knowledge_corpus_curator",
   "name": "Knowledge Corpus Curator",
   "rar_name": "@cat-agent-skills/knowledge_corpus_curator",
-  "rappid": "rappid:@cat-agent-skills/knowledge_corpus_curator:a82868be5567ef6dbfe31522ddd4bca25ff639d4a12442984ed614a87f13bc7e",
-  "_migrated_from": "rappid:@cat-agent-skills/knowledge_corpus_curator:d6ac428fe78b48fb7bf0ba9e770eab7d0ed42e99319d4e86e847c69b0adf0e0e",
+  "rappid": "rappid:@cat-agent-skills/knowledge_corpus_curator:0abba0451c6cb0939f0bd55bed7298c13c0358a17b6af4dc495cc1378ef34001",
+  "_migrated_from": "rappid:@cat-agent-skills/knowledge_corpus_curator:a82868be5567ef6dbfe31522ddd4bca25ff639d4a12442984ed614a87f13bc7e",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/knowledge_corpus_curator:e720f16199ecd393e3205209e0264388b8df8ad7aa7a846623e18190c977c056",
-    "rappid:@cat-agent-skills/knowledge_corpus_curator:d6ac428fe78b48fb7bf0ba9e770eab7d0ed42e99319d4e86e847c69b0adf0e0e"
+    "rappid:@cat-agent-skills/knowledge_corpus_curator:d6ac428fe78b48fb7bf0ba9e770eab7d0ed42e99319d4e86e847c69b0adf0e0e",
+    "rappid:@cat-agent-skills/knowledge_corpus_curator:a82868be5567ef6dbfe31522ddd4bca25ff639d4a12442984ed614a87f13bc7e"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.8.2",
+  "version": "2.8.3",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -31,7 +32,7 @@
   ],
   "lines": 272,
   "size_kb": 13.9,
-  "sha256": "10ffef6ab60d115b4c4de25df5f583e6259ff262bdee6283a7524c223c70ebf1",
+  "sha256": "9cd40dd4196e7747c1e08f1bc3fcae8a65f0e62d27d02e2012de238e30599e22",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

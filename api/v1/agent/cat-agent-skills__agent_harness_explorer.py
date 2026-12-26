@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#agent-harness-explorer
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/agent-harness-explorer/
   Upstream author: Chris Garty and Andrew Hess
   Upstream version: 0.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/agent_harness_explorer',
-    "version": '2.1.2',
+    "version": '2.1.3',
     "display_name": 'Agent Harness Explorer',
     "description": 'Discover, document, and monitor what the agent harness can do — Python libraries, tools, MCP servers, and runtime capabilities — with repeatable, comparable snapshots.',
     "author": 'Chris Garty and Andrew Hess',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'agent-harness-explorer',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#agent-harness-explorer',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/agent-harness-explorer/',
         "upstream_version": '0.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '61ae6c239cb9c236',
+        "content_digest": '8f732e67e5765a77',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

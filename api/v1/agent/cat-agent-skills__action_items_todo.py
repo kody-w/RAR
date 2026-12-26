@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#action-items-todo
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/action-items-todo/
   Upstream author: Matteo Pagani
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/action_items_todo',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Action Items to To Do',
     "description": 'Watches your Teams chats, meeting transcripts, and Outlook mail for things people actually asked you to do, and files each one as a Microsoft To Do task with a due date, priority, and source link.',
     "author": 'Matteo Pagani',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'action-items-todo',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#action-items-todo',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/action-items-todo/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'ad7ddb14bd369108',
+        "content_digest": '2213620b4b3550ec',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

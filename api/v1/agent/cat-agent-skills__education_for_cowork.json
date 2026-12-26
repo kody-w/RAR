@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__education_for_cowork",
   "name": "Education",
   "rar_name": "@cat-agent-skills/education_for_cowork",
-  "rappid": "rappid:@cat-agent-skills/education_for_cowork:10c978bdea0d0fe06ebefbed97b85c90bd2a715096341090523233dbe5921619",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/education_for_cowork:edec13f36682fcd43e402e4f100966744c93f77e4746f3269d98c56460f8b817",
+  "_migrated_from": "rappid:@cat-agent-skills/education_for_cowork:10c978bdea0d0fe06ebefbed97b85c90bd2a715096341090523233dbe5921619",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/education_for_cowork:10c978bdea0d0fe06ebefbed97b85c90bd2a715096341090523233dbe5921619"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -24,7 +26,7 @@
   ],
   "lines": 272,
   "size_kb": 13.5,
-  "sha256": "09aebdc73bf5d2693b9c9cd7b755a288e81df00f2dfbefcc0404ed12c24657d7",
+  "sha256": "c421d72cc3f68fed8b7ca7574fc1d0ad3122f2a5fa5d69720b308df97937b892",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__work_iq_sphere",
+  "name": "Work IQ Sphere",
+  "rar_name": "@cat-agent-skills/work_iq_sphere",
+  "rappid": "rappid:@cat-agent-skills/work_iq_sphere:7e3e3734acf5546d2d73ab3df9d2b477be51e58ccf25d1f825bdb736eb2f7fed",
+  "_migrated_from": "rappid:@cat-agent-skills/work_iq_sphere:12007ec9b94bfd3bfe8913f6e4bce94ef3c778d24cbbe5917399f501a35227eb",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/work_iq_sphere:12007ec9b94bfd3bfe8913f6e4bce94ef3c778d24cbbe5917399f501a35227eb"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "4.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "work_iq",
+    "microsoft_365",
+    "data_visualization",
+    "powerpoint"
+  ],
+  "description": "Turn your Microsoft 365 work into an interactive 3D Work IQ sphere, a customer-safe view, and a matching PowerPoint slide.",
+  "author": "raemone",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.4,
+  "sha256": "261d50ca70ad33a78976bfeb6ebeef3c1e85ca5a5ba8649df5dde9491474d31f",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__work_iq_sphere.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/work_iq_sphere_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__work_iq_sphere.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__work_iq_sphere.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/work_iq_sphere_agent.py"
+}

@@ -3,7 +3,7 @@
 Pre-test an internal launch, comms, or enablement artefact against your own role-based personas before it ships — surfaces blackspots, domain gaps, credible-detractor risks, and concrete edits. Bring your own personas file.
 
 It was made for Microsoft Cowork and Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#persona-reaction-panel
+The real one: https://microsoft.github.io/cat-agent-skills/skills/persona-reaction-panel/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

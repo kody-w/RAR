@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__idea_refiner",
   "name": "Idea Refiner",
   "rar_name": "@cat-agent-skills/idea_refiner",
-  "rappid": "rappid:@cat-agent-skills/idea_refiner:bdf8262e073df711f247f65687605d68d5bd9b6bdd25f47b32395a5b646c4feb",
-  "_migrated_from": "rappid:@cat-agent-skills/idea_refiner:82e422b4741c4798b4993c2336a78b6f2b4d80564df11d9f2a3d18ef5e80ef32",
+  "rappid": "rappid:@cat-agent-skills/idea_refiner:2f82d65b1b299007af98bbc3ca9bca5cd0eef0a6994ac01cbf1eadd870c0dc44",
+  "_migrated_from": "rappid:@cat-agent-skills/idea_refiner:bdf8262e073df711f247f65687605d68d5bd9b6bdd25f47b32395a5b646c4feb",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/idea_refiner:af5b98c25eca9de6795356b410649615e83a133ba6d65a5128e7fc12df3228a2",
-    "rappid:@cat-agent-skills/idea_refiner:82e422b4741c4798b4993c2336a78b6f2b4d80564df11d9f2a3d18ef5e80ef32"
+    "rappid:@cat-agent-skills/idea_refiner:82e422b4741c4798b4993c2336a78b6f2b4d80564df11d9f2a3d18ef5e80ef32",
+    "rappid:@cat-agent-skills/idea_refiner:bdf8262e073df711f247f65687605d68d5bd9b6bdd25f47b32395a5b646c4feb"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -29,7 +30,7 @@
   ],
   "lines": 272,
   "size_kb": 13.7,
-  "sha256": "48843aa159ca7a02aebbc259496476dc6c4e7aeb87efc227372c9fd55711cd84",
+  "sha256": "4301439aca611c354eae7d355090de66f64b635e834e87e33b822a909cb937e9",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

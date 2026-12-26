@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#accessibility-pass
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/accessibility-pass/
   Upstream author: Tim Karlsson
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/accessibility_pass',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Accessibility Pass',
     "description": "Check a PowerPoint deck, Word document, HTML page, or Markdown file against Microsoft's Accessibility Checker rules (missing alt text, untitled slides, headerless tables, low contrast, illogical reading order) and fix what it finds.",
     "author": 'Tim Karlsson',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'accessibility-pass',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#accessibility-pass',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/accessibility-pass/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '183550ba28bed17f',
+        "content_digest": '1eea90ad035d00d1',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

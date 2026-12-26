@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__safety_incident_assist",
   "name": "Safety Incident Assist",
   "rar_name": "@cat-agent-skills/safety_incident_assist",
-  "rappid": "rappid:@cat-agent-skills/safety_incident_assist:ecbebcb55368dfcbb4469e57744eb8b45abfeb919ae143193c4786288666724e",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "2.1.0",
+  "rappid": "rappid:@cat-agent-skills/safety_incident_assist:a5a44c6c32a7650d49a1983bcf9bfd621894ae054d3fcd2c6ac7ffe2ebf34482",
+  "_migrated_from": "rappid:@cat-agent-skills/safety_incident_assist:ecbebcb55368dfcbb4469e57744eb8b45abfeb919ae143193c4786288666724e",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/safety_incident_assist:ecbebcb55368dfcbb4469e57744eb8b45abfeb919ae143193c4786288666724e"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "2.1.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -26,7 +28,7 @@
   ],
   "lines": 272,
   "size_kb": 13.5,
-  "sha256": "d8e565af6fbca16137e2e1543ac7bcc2b7b8a5eebde5ef029171f6b9f71a1c19",
+  "sha256": "9ce6bc9815fc0408e57a36987388f8a94060a4140e85e8366bc32c47420b7601",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

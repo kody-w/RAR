@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__product_content_catalog_enrichment",
+  "name": "Product Content & Catalog Enrichment",
+  "rar_name": "@cat-agent-skills/product_content_catalog_enrichment",
+  "rappid": "rappid:@cat-agent-skills/product_content_catalog_enrichment:49e67d2b2939c056ab64fe3e35d1ef748e3d53296081b7b7e63075c16e92c63a",
+  "_migrated_from": "rappid:@cat-agent-skills/product_content_catalog_enrichment:11dad01623a15fc99f6ac9d114e00876af9d84d9e61c7643ac52c40061ea52da",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/product_content_catalog_enrichment:11dad01623a15fc99f6ac9d114e00876af9d84d9e61c7643ac52c40061ea52da"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.6",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "retailer",
+    "merchandising",
+    "pim",
+    "gdsn",
+    "gtin",
+    "catalog"
+  ],
+  "description": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.2,
+  "sha256": "d2ba04e6ad2c9a8264b4725a4b79744a4378be01f3db515581a2a30a65218a2b",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__product_content_catalog_enrichment.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/product_content_catalog_enrichment_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__product_content_catalog_enrichment.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__product_content_catalog_enrichment.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/product_content_catalog_enrichment_agent.py"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__service_for_cowork",
+  "name": "Service",
+  "rar_name": "@cat-agent-skills/service_for_cowork",
+  "rappid": "rappid:@cat-agent-skills/service_for_cowork:676d2ef8c716c90f7815313fa5359eb9c60b37d2b177103ff20d66fc6b7c502e",
+  "_migrated_from": "rappid:@cat-agent-skills/service_for_cowork:12c06f9999ee65bc9b9c2802276bf47961c4b798e5ffc20af31468ad1d41f31e",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/service_for_cowork:12c06f9999ee65bc9b9c2802276bf47961c4b798e5ffc20af31468ad1d41f31e"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "customer_service",
+    "case_management",
+    "knowledge"
+  ],
+  "description": "Investigate, respond, and resolve customer needs faster.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.2,
+  "sha256": "8236b9da7cf699a7d7449e51b10a8638ca39a8f15bfc56f5d088025b261edf9d",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__service_for_cowork.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/service_for_cowork_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__service_for_cowork.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__service_for_cowork.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/service_for_cowork_agent.py"
+}

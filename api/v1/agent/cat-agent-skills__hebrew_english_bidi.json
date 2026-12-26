@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__hebrew_english_bidi",
   "name": "Hebrew-English Bidi",
   "rar_name": "@cat-agent-skills/hebrew_english_bidi",
-  "rappid": "rappid:@cat-agent-skills/hebrew_english_bidi:555b6c72aa063669c71eafdb749592e1bfa7dab0ef61c0dbba298f84620e17d3",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.1",
+  "rappid": "rappid:@cat-agent-skills/hebrew_english_bidi:6d9a482fbb6eeff68b589c44fccc23aa08ee5267639aadd9d7afd83343cf43cf",
+  "_migrated_from": "rappid:@cat-agent-skills/hebrew_english_bidi:555b6c72aa063669c71eafdb749592e1bfa7dab0ef61c0dbba298f84620e17d3",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/hebrew_english_bidi:555b6c72aa063669c71eafdb749592e1bfa7dab0ef61c0dbba298f84620e17d3"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 13.5,
-  "sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
+  "sha256": "cde15c88920c4c27ce1b9cee6d0e3f6769901a3c794f84d6ae4afcb0ce17c0df",
   "has_card": false,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

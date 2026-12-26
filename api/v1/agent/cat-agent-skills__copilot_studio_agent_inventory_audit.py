@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-inventory-audit
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-inventory-audit/
   Upstream author: Arindam Choudhury
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/copilot_studio_agent_inventory_audit',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Copilot Studio Agent Inventory Audit',
     "description": 'Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.',
     "author": 'Arindam Choudhury',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'copilot-studio-agent-inventory-audit',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-inventory-audit',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-inventory-audit/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'fa498264ee61defa',
+        "content_digest": 'c37a2be297bd1492',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

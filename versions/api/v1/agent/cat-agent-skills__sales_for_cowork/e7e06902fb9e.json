@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__sales_for_cowork",
+  "name": "Sales",
+  "rar_name": "@cat-agent-skills/sales_for_cowork",
+  "rappid": "rappid:@cat-agent-skills/sales_for_cowork:e251f6f088c6a251067721be83c90bb51311edc7627c9a5f95ba055253cd6bdd",
+  "_migrated_from": "rappid:@cat-agent-skills/sales_for_cowork:bd41f493201cbc1b11f2a418b6f259cffcbc0f043d185edf423b22556c9d79f1",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/sales_for_cowork:bd41f493201cbc1b11f2a418b6f259cffcbc0f043d185edf423b22556c9d79f1"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.4",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "sales",
+    "pipeline",
+    "customer_engagement",
+    "presentations"
+  ],
+  "description": "Delegate sales work and turn customer context into action with Copilot Cowork.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.3,
+  "sha256": "53a76c145e2eb06e11f81026bd723d2621ecc9366954c391ed4b9b52f0096910",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__sales_for_cowork.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/sales_for_cowork_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__sales_for_cowork.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__sales_for_cowork.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/sales_for_cowork_agent.py"
+}

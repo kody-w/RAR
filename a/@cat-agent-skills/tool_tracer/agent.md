@@ -3,7 +3,7 @@
 On-demand tool/action trace for Copilot Studio runs (`/special-debug tool-trace` → `tool_trace.json`).
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#tool-tracer
+The real one: https://microsoft.github.io/cat-agent-skills/skills/tool-tracer/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#sharepoint-file-creation
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/sharepoint-file-creation/
   Upstream author: Lewis Baybutt
   Upstream version: 1.0.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/sharepoint_file_creation',
-    "version": '3.0.1',
+    "version": '3.0.2',
     "display_name": 'SharePoint File Creation',
     "description": 'Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.',
     "author": 'Lewis Baybutt',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'sharepoint-file-creation',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#sharepoint-file-creation',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/sharepoint-file-creation/',
         "upstream_version": '1.0.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '8ede2f22ae89553d',
+        "content_digest": '60c16ee5072a90b7',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

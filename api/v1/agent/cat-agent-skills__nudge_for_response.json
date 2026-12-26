@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__nudge_for_response",
   "name": "Nudge for Response",
   "rar_name": "@cat-agent-skills/nudge_for_response",
-  "rappid": "rappid:@cat-agent-skills/nudge_for_response:c4346b84b3d7d92038caaae13db16c0c1e647fcbf7966c97c379beb826f4c317",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.1.0",
+  "rappid": "rappid:@cat-agent-skills/nudge_for_response:b21203a24147fc95d8d582c7d42c22e0b4eb81c4e9d8eae79a58a79b42d68c8f",
+  "_migrated_from": "rappid:@cat-agent-skills/nudge_for_response:c4346b84b3d7d92038caaae13db16c0c1e647fcbf7966c97c379beb826f4c317",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/nudge_for_response:c4346b84b3d7d92038caaae13db16c0c1e647fcbf7966c97c379beb826f4c317"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -27,8 +29,8 @@
     "@rapp/basic_agent"
   ],
   "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "f78269f2edbec3b41e3765bd8554fdabf33ed058cce93b524dc5e8614d77d16e",
+  "size_kb": 13.8,
+  "sha256": "e427b4b346de94d91120598c87e97f1b7307aea5fdbe779247cab893a8749ca8",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

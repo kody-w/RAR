@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__ai_usecase_assessment",
   "name": "AI Use Case Assessment",
   "rar_name": "@cat-agent-skills/ai_usecase_assessment",
-  "rappid": "rappid:@cat-agent-skills/ai_usecase_assessment:8732d39fbb0936abb7f8abb58e7f704af56121d9b4e69c7aded33f7392230a4a",
-  "_migrated_from": "rappid:@cat-agent-skills/ai_usecase_assessment:9520850a10162c39c92596e3e296584aa458b1902ae8f4f555f6adb51198a02b",
+  "rappid": "rappid:@cat-agent-skills/ai_usecase_assessment:f54f90ee42d42f9a38c8b03d38a5778de0d9ae8135e860754a61ccb4fe0150a8",
+  "_migrated_from": "rappid:@cat-agent-skills/ai_usecase_assessment:8732d39fbb0936abb7f8abb58e7f704af56121d9b4e69c7aded33f7392230a4a",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/ai_usecase_assessment:c49783f01a9d6cd453ecff632719fe9509981417eba5b124ab73eff65b02fc6b",
-    "rappid:@cat-agent-skills/ai_usecase_assessment:9520850a10162c39c92596e3e296584aa458b1902ae8f4f555f6adb51198a02b"
+    "rappid:@cat-agent-skills/ai_usecase_assessment:9520850a10162c39c92596e3e296584aa458b1902ae8f4f555f6adb51198a02b",
+    "rappid:@cat-agent-skills/ai_usecase_assessment:8732d39fbb0936abb7f8abb58e7f704af56121d9b4e69c7aded33f7392230a4a"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "analysis",
   "tags": [
@@ -32,7 +33,7 @@
   ],
   "lines": 272,
   "size_kb": 14.0,
-  "sha256": "a0e344bae6eb0ee5cf9cc52c14d873e9db7d95e0f3c7e3c7f68bee5739b908f8",
+  "sha256": "734981b46016e679a72ace8b5843403e8cc0933d572984d8be3e92b8184b53da",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

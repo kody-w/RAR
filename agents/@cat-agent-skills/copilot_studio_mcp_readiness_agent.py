@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#copilot-studio-mcp-readiness
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-mcp-readiness/
   Upstream author: Elliot Margot
   Upstream version: 1.0.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/copilot_studio_mcp_readiness',
-    "version": '3.0.1',
+    "version": '3.0.2',
     "display_name": 'Copilot Studio MCP Readiness',
     "description": 'Check an MCP server against the constraints Microsoft documents for Copilot Studio before you wire it up: transport, tool schema shapes that silently drop a tool, supported authentication, orchestration fit, and connector data policy. Returns a per-check verdict with the fix on the server side.',
     "author": 'Elliot Margot',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'copilot-studio-mcp-readiness',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#copilot-studio-mcp-readiness',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-mcp-readiness/',
         "upstream_version": '1.0.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '2d55967bc24eab23',
+        "content_digest": 'c3d619477d6e560c',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

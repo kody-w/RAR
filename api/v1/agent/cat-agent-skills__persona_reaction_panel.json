@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__persona_reaction_panel",
   "name": "Persona Reaction Panel",
   "rar_name": "@cat-agent-skills/persona_reaction_panel",
-  "rappid": "rappid:@cat-agent-skills/persona_reaction_panel:d0730ee5fe0386973141682b01a69f70e5aec7bf7df0fd6b084d619930bbbcd1",
-  "_migrated_from": "rappid:@cat-agent-skills/persona_reaction_panel:7d76757b554239d137f8a05e75da1820fe8ea59f5cb4bf1da388b21cbd9cbb3e",
+  "rappid": "rappid:@cat-agent-skills/persona_reaction_panel:8766ca2c39b5d384303d3029dc841d13a53f742baa68c7cc4fb933c5c0fb1114",
+  "_migrated_from": "rappid:@cat-agent-skills/persona_reaction_panel:d0730ee5fe0386973141682b01a69f70e5aec7bf7df0fd6b084d619930bbbcd1",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/persona_reaction_panel:ebdda6310bb07d43b3dc2882bcc408416c91e7cf3f5b4a5d036e6875f0a63b76",
-    "rappid:@cat-agent-skills/persona_reaction_panel:7d76757b554239d137f8a05e75da1820fe8ea59f5cb4bf1da388b21cbd9cbb3e"
+    "rappid:@cat-agent-skills/persona_reaction_panel:7d76757b554239d137f8a05e75da1820fe8ea59f5cb4bf1da388b21cbd9cbb3e",
+    "rappid:@cat-agent-skills/persona_reaction_panel:d0730ee5fe0386973141682b01a69f70e5aec7bf7df0fd6b084d619930bbbcd1"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -29,7 +30,7 @@
   ],
   "lines": 272,
   "size_kb": 13.9,
-  "sha256": "df0ee4b0cb412b509cf0dd8f9eb98c6373665213472e3b933a078379eab7b0f7",
+  "sha256": "6b0c994c3fa9f4d9fcefae50e86d80f0ebdd94cbe987eca8262991f0148dab34",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

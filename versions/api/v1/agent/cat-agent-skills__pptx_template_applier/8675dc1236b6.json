@@ -1,0 +1,44 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__pptx_template_applier",
+  "name": "PowerPoint Template Applier",
+  "rar_name": "@cat-agent-skills/pptx_template_applier",
+  "rappid": "rappid:@cat-agent-skills/pptx_template_applier:d3f3e8979e19fe346b5b7987e49d1e7964cf1d7e9937cfbc53ff0f628f09e3d6",
+  "_migrated_from": "rappid:@cat-agent-skills/pptx_template_applier:be684b2f7fc81c077c7c38789d2398a49a678d269ed7597a18602057a98c5185",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/pptx_template_applier:be684b2f7fc81c077c7c38789d2398a49a678d269ed7597a18602057a98c5185"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "powerpoint",
+    "branding",
+    "template",
+    "slides",
+    "design",
+    "rebrand",
+    "visual_qa"
+  ],
+  "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
+  "author": "Manuela Pichler",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.6,
+  "sha256": "7c3697f19cb1a3197874df266cfacb437ded5fcb66d9806abb69c9ff19f98ff2",
+  "has_card": true,
+  "added_at": "2026-12-02T07:18:43Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__pptx_template_applier.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/pptx_template_applier_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__pptx_template_applier.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__pptx_template_applier.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/pptx_template_applier_agent.py"
+}

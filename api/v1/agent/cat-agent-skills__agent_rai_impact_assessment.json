@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__agent_rai_impact_assessment",
   "name": "Agent RAI Impact Assessment",
   "rar_name": "@cat-agent-skills/agent_rai_impact_assessment",
-  "rappid": "rappid:@cat-agent-skills/agent_rai_impact_assessment:521b4918c1337b4157ea1f5fd0430f66762b110c1dc46d0b797a437c507fec32",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/agent_rai_impact_assessment:d87188223ba09f8e7ec9f006506828dba3507de3fc7538c3d75c9f3bb7cc19be",
+  "_migrated_from": "rappid:@cat-agent-skills/agent_rai_impact_assessment:521b4918c1337b4157ea1f5fd0430f66762b110c1dc46d0b797a437c507fec32",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/agent_rai_impact_assessment:521b4918c1337b4157ea1f5fd0430f66762b110c1dc46d0b797a437c507fec32"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -26,7 +28,7 @@
   ],
   "lines": 272,
   "size_kb": 13.8,
-  "sha256": "46e8272a450794cf1697e332765b40b1c44c9e03f00e4c6c43a4a8161379170b",
+  "sha256": "91cdef0024a5140154f669ed477d2d354102a7ea1ffa624aee7bd4fcf2323387",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

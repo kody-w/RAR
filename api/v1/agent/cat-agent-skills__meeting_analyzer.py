@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#meeting-analyzer
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/meeting-analyzer/
   Upstream author: Michael Ferro Pereira
   Upstream version: 0.1.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/meeting_analyzer',
-    "version": '2.1.2',
+    "version": '2.1.3',
     "display_name": 'Meeting Analyzer',
     "description": 'Analyzes meeting content pasted as text or provided as audio/video transcripts. Delivers a structured intelligence report: explicit decisions and action items, participant persona profiles, and — most importantly — hidden insights: unspoken tensions, implicit risks, unresolved topics, and signals that were not made explicit during the meeting but are critical to the context.',
     "author": 'Michael Ferro Pereira',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'meeting-analyzer',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#meeting-analyzer',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/meeting-analyzer/',
         "upstream_version": '0.1.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '71c742aa9f713491',
+        "content_digest": '291355682a30a3eb',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

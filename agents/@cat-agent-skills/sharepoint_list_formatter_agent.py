@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#sharepoint-list-formatter
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-formatter/
   Upstream author: Mathias Salomonsen
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/sharepoint_list_formatter',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'SharePoint List Formatter',
     "description": 'Turns any SharePoint list data into a clean, consistent markdown table. Dynamic columns based on list type and query, plus a one-click Open link for every row.',
     "author": 'Mathias Salomonsen',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'sharepoint-list-formatter',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#sharepoint-list-formatter',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-formatter/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '081ee2e4c6d01a36',
+        "content_digest": 'c71b27e1d3d9bb96',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

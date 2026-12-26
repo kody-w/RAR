@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-26"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/meeting_moments_library_builder_cowork",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "707905b7527e5dbc981c5dbe67ec1719b854500cc90099b92e7f7695d16e755e"
+ },
+ "canonical_path": "agents/@cat-agent-skills/meeting_moments_library_builder_cowork_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-26T19:03:11.096528+00:00",
+ "id": "rar_a0ae981ded28728aa0f16225c4f8415d790edb389d0b9a329c2b13d0c5c753b3",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "c056dbcf5638f42d31ce1342feae13b1d1d8dc3c22c05e43b1f94a4a055234cc",
+  "receipt": "rar_943814163030a6d2ae5a4c15c0761c27bfa99ef8548527bd61569a3f0b948a88",
+  "version": "3.2.0"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_a0ae981ded28728aa0f16225",
+ "revision_id": "a0ae981ded28728aa0f16225c4f8415d790edb389d0b9a329c2b13d0c5c753b3",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.2.1"
+}

@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__lab_column_mapper",
   "name": "Lab Column Mapper",
   "rar_name": "@cat-agent-skills/lab_column_mapper",
-  "rappid": "rappid:@cat-agent-skills/lab_column_mapper:619233286005be3933efb28022a7cf06d1bbda54c072cea0922b0e7b2caf7c72",
-  "_migrated_from": "rappid:@cat-agent-skills/lab_column_mapper:bf9250e1298b38c86adad4b7b456271169ea3dabf748b64bd103995dab3a84d4",
+  "rappid": "rappid:@cat-agent-skills/lab_column_mapper:af2773326548eac2ddbcbd710d2a85a1e4c993555f3d3f41c78e1241338c526d",
+  "_migrated_from": "rappid:@cat-agent-skills/lab_column_mapper:619233286005be3933efb28022a7cf06d1bbda54c072cea0922b0e7b2caf7c72",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/lab_column_mapper:b38661e67b984c8bc8f31750078c17758e794395308296010d7b1e1848e9ecb1",
-    "rappid:@cat-agent-skills/lab_column_mapper:bf9250e1298b38c86adad4b7b456271169ea3dabf748b64bd103995dab3a84d4"
+    "rappid:@cat-agent-skills/lab_column_mapper:bf9250e1298b38c86adad4b7b456271169ea3dabf748b64bd103995dab3a84d4",
+    "rappid:@cat-agent-skills/lab_column_mapper:619233286005be3933efb28022a7cf06d1bbda54c072cea0922b0e7b2caf7c72"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -32,7 +33,7 @@
   ],
   "lines": 272,
   "size_kb": 14.1,
-  "sha256": "0287bd0110c25b87219dd922e473ed65e8c5fec0e6ef39071b21a2d0aa8239d7",
+  "sha256": "c6fa47c74b40bd1f18d535db7a37dc0567a722b718b5aad03c7afdc3ed319ae3",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

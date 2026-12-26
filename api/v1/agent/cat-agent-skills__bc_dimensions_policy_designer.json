@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__bc_dimensions_policy_designer",
   "name": "BC Dimensions Policy Designer",
   "rar_name": "@cat-agent-skills/bc_dimensions_policy_designer",
-  "rappid": "rappid:@cat-agent-skills/bc_dimensions_policy_designer:1a04ac41b34399bc18b64e163cd6213aa079ffc59f419398023da7601571aa21",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "2.1.0",
+  "rappid": "rappid:@cat-agent-skills/bc_dimensions_policy_designer:fd88234a78c22daafc44f040225158195fae869fc0274521624057f8d670e474",
+  "_migrated_from": "rappid:@cat-agent-skills/bc_dimensions_policy_designer:1a04ac41b34399bc18b64e163cd6213aa079ffc59f419398023da7601571aa21",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/bc_dimensions_policy_designer:1a04ac41b34399bc18b64e163cd6213aa079ffc59f419398023da7601571aa21"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "2.1.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -25,7 +27,7 @@
   ],
   "lines": 272,
   "size_kb": 13.7,
-  "sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
+  "sha256": "007ed9f32b5a08c1ab4fea879b4e3e9a54417216b37858eebfc5ebba6cdeeacf",
   "has_card": false,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

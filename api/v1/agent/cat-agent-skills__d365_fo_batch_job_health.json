@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__d365_fo_batch_job_health",
   "name": "D365 F&O Batch Job Health",
   "rar_name": "@cat-agent-skills/d365_fo_batch_job_health",
-  "rappid": "rappid:@cat-agent-skills/d365_fo_batch_job_health:58428c538c78ee6f31b66fd70ee64b821d3811936fa688e205a6f89cf74f057d",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/d365_fo_batch_job_health:0505703fa114655fc5dbb72468e6280e80f30e3c58bdf0bb87d500dad04ac252",
+  "_migrated_from": "rappid:@cat-agent-skills/d365_fo_batch_job_health:58428c538c78ee6f31b66fd70ee64b821d3811936fa688e205a6f89cf74f057d",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/d365_fo_batch_job_health:58428c538c78ee6f31b66fd70ee64b821d3811936fa688e205a6f89cf74f057d"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -28,8 +30,8 @@
     "@rapp/basic_agent"
   ],
   "lines": 272,
-  "size_kb": 13.9,
-  "sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
+  "size_kb": 14.0,
+  "sha256": "bb79cc6f4829fb694a567d42465f15c5c2943db8e807459dafd0274cd4f34cb0",
   "has_card": false,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

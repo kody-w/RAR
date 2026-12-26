@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__competitive_battlecard_builder",
   "name": "Competitive Battlecard Builder",
   "rar_name": "@cat-agent-skills/competitive_battlecard_builder",
-  "rappid": "rappid:@cat-agent-skills/competitive_battlecard_builder:f5e0445eff779ea6daf15655cde588aea23ecb2ea89071f969924147821f4333",
-  "_migrated_from": "rappid:@cat-agent-skills/competitive_battlecard_builder:c3cce0bb200b7d1d6c994cfa97ee16c825cdbb63db55bb7e73d33f715e510e3d",
+  "rappid": "rappid:@cat-agent-skills/competitive_battlecard_builder:9ecfd877a9f0bfcf0ffaa0add0217d8f103506c31cdd2d5cd39095f1c8a0e6de",
+  "_migrated_from": "rappid:@cat-agent-skills/competitive_battlecard_builder:f5e0445eff779ea6daf15655cde588aea23ecb2ea89071f969924147821f4333",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/competitive_battlecard_builder:bcf7b1584e879d861bd8e625f051d565b9f2e68612924dd6803158e903a9a2a6",
-    "rappid:@cat-agent-skills/competitive_battlecard_builder:c3cce0bb200b7d1d6c994cfa97ee16c825cdbb63db55bb7e73d33f715e510e3d"
+    "rappid:@cat-agent-skills/competitive_battlecard_builder:c3cce0bb200b7d1d6c994cfa97ee16c825cdbb63db55bb7e73d33f715e510e3d",
+    "rappid:@cat-agent-skills/competitive_battlecard_builder:f5e0445eff779ea6daf15655cde588aea23ecb2ea89071f969924147821f4333"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -26,8 +27,8 @@
     "@rapp/basic_agent"
   ],
   "lines": 272,
-  "size_kb": 14.0,
-  "sha256": "89f511488361213aaf07ded3e0492e5111c9ad61267bbdcaf45e2363e34deff7",
+  "size_kb": 14.1,
+  "sha256": "80dd6bf4f9226e1a2bac8a30a1377e8d2d76b3bb913ac92132f7bb9ff458c5b9",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

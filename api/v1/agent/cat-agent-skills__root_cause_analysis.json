@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__root_cause_analysis",
   "name": "Root Cause Analysis",
   "rar_name": "@cat-agent-skills/root_cause_analysis",
-  "rappid": "rappid:@cat-agent-skills/root_cause_analysis:f33cdf5a534b78fa2d30583430f8b59bbdfb083e358a6094256da175dda002e7",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/root_cause_analysis:d4192e89099133e658c81fd2fd4ea933a0830aa34e4c442eb1e85dfa8a9e15ca",
+  "_migrated_from": "rappid:@cat-agent-skills/root_cause_analysis:f33cdf5a534b78fa2d30583430f8b59bbdfb083e358a6094256da175dda002e7",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/root_cause_analysis:f33cdf5a534b78fa2d30583430f8b59bbdfb083e358a6094256da175dda002e7"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "analysis",
   "tags": [
@@ -26,7 +28,7 @@
   ],
   "lines": 272,
   "size_kb": 13.5,
-  "sha256": "83fd58afdc1fd986488ab7a8ceac4cd9d9d09d1d0d98f75207490e6e644142a2",
+  "sha256": "3dcddc303b368398a31313b59fed372ca3e5e681e7f738d75ba360f6b49ddb6e",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

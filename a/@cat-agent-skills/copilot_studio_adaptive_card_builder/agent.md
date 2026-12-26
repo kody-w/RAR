@@ -3,7 +3,7 @@
 Build a validated, paste-ready Adaptive Card package for Copilot Studio standard-harness agents, with wiring, mappings, accessibility guidance, sample data, and a text fallback.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#copilot-studio-adaptive-card-builder
+The real one: https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-adaptive-card-builder/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

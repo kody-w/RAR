@@ -1759,9 +1759,9 @@
       "title": "Accessibility Pass",
       "what": "Check a PowerPoint deck, Word document, HTML page, or Markdown file against Microsoft's Accessibility Checker rules (missing alt text, untitled slides, headerless tables, low contrast, illogical reading order) and fix what it finds.",
       "by": "Tim Karlsson",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/accessibility_pass_agent.py": "87ab5363801dd38441801dd9d3cfc6ec1fa5da08c259b741f21dc1026b289b09"
+        "agents/@cat-agent-skills/accessibility_pass_agent.py": "442c37619aa90a9c8cfb6967d46b57a26024e8b5b147a760b77c3456c196fdd3"
       },
       "seed_aliases": [
         "27950782190482898131"
@@ -1777,9 +1777,9 @@
       "title": "Accounting",
       "what": "Reconcile accounts, prepare journal entries, analyze variances, and report.",
       "by": "Microsoft",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/accounting_for_cowork_agent.py": "535b8450c43da5aa0b26204ef6d579a9708131582fad6479f4742eeadaaeaa52"
+        "agents/@cat-agent-skills/accounting_for_cowork_agent.py": "27adcb4be82ba5847ceddb8060910a1eb8f97b1fe5e42e351bab6f158321ed8d"
       },
       "seed_aliases": [
         "26908773505319713446"
@@ -1795,9 +1795,9 @@
       "title": "AcroForm Writer",
       "what": "Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF",
       "by": "Sandeep Angara",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/acroform_writer_agent.py": "d9cb428f86f969b809e2bb18378be5096f7e87a590f6bd2d8321d18e6087091d"
+        "agents/@cat-agent-skills/acroform_writer_agent.py": "0c3e422a12fd7c24d55ba41fe5014df696810093609dac0384f10ba54317d762"
       },
       "seed_aliases": [
         "29924264348194848336"
@@ -1813,9 +1813,9 @@
       "title": "Action Items to To Do",
       "what": "Watches your Teams chats, meeting transcripts, and Outlook mail for things people actually asked you to do, and files each one as a Microsoft To Do task with a due date, priority, and source link.",
       "by": "Matteo Pagani",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/action_items_todo_agent.py": "e25f86131c9f129f445e79151a7dc8cce0859a7e1025062b538fc7c5fb142929"
+        "agents/@cat-agent-skills/action_items_todo_agent.py": "ad543970d4bf66e9e2f357b49a73f3e8431b4215a8148c2f6d494044d95f9698"
       },
       "seed_aliases": [
         "31640234208504327331"
@@ -1831,9 +1831,9 @@
       "title": "Agent Consolidation Planner",
       "what": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
       "by": "Alex Clark",
-      "version": "3.5.5",
+      "version": "3.5.6",
       "files": {
-        "agents/@cat-agent-skills/agent_consolidation_planner_agent.py": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79"
+        "agents/@cat-agent-skills/agent_consolidation_planner_agent.py": "cf563f9850727a8fd5a3b8504b224b3cfd15ef83dafe730c79a6ca6b22eedcef"
       },
       "seed_aliases": [
         "34612226744296029160"
@@ -1849,9 +1849,9 @@
       "title": "Agent Evaluation Designer",
       "what": "Design a rigorous, platform-aware evaluation for an AI agent - define what good looks like, pick the right grading method, build a test set, and turn results into a defensible go/no-go decision.",
       "by": "James Papadimitriou",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/agent_evaluation_designer_agent.py": "3eb41727a5557227f7de268386141ced0eb30e2a55b6fd292c8ce8d6f93f7b97"
+        "agents/@cat-agent-skills/agent_evaluation_designer_agent.py": "764a5bcaec3ad6ea85183b446b5d86163504a790b97a08be294e7088979eb32e"
       },
       "seed_aliases": [
         "29290906914822693770"
@@ -1867,9 +1867,9 @@
       "title": "Agent Harness Explorer",
       "what": "Discover, document, and monitor what the agent harness can do — Python libraries, tools, MCP servers, and runtime capabilities — with repeatable, comparable snapshots.",
       "by": "Chris Garty and Andrew Hess",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/agent_harness_explorer_agent.py": "4e86bceb09a0a54ccd4332a264a2601cd15a61f27f86be2cbf1a859693f83cd5"
+        "agents/@cat-agent-skills/agent_harness_explorer_agent.py": "70159f6ee5b1a6dabebdf55d3b9ae9fafa338fbd06dab27d1ee8b6e420260bc9"
       },
       "seed_aliases": [
         "35624676012963150133"
@@ -1885,9 +1885,9 @@
       "title": "Agent Performance Triage",
       "what": "Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.",
       "by": "Marco Zama",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/agent_performance_triage_agent.py": "c733f72d68b4a9d519b6a7ff701c963143d0a361037a576be6f8f298fe17ca82"
+        "agents/@cat-agent-skills/agent_performance_triage_agent.py": "3c576e2c8b675310500718c5f909bbc67116ea75f1eb3f8c6594c44f306fa07f"
       },
       "seed_aliases": [
         "67855866749716013987"
@@ -1903,9 +1903,9 @@
       "title": "Agent RAI Impact Assessment",
       "what": "Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.",
       "by": "Arindam Choudhury",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/agent_rai_impact_assessment_agent.py": "46e8272a450794cf1697e332765b40b1c44c9e03f00e4c6c43a4a8161379170b"
+        "agents/@cat-agent-skills/agent_rai_impact_assessment_agent.py": "91cdef0024a5140154f669ed477d2d354102a7ea1ffa624aee7bd4fcf2323387"
       },
       "seed_aliases": [
         "34138024657839333722"
@@ -1921,9 +1921,9 @@
       "title": "Agent Red Team",
       "what": "Adversarial assurance review for agents you own: prompt injection, oversharing, leakage and tool misuse, mapped to fixes.",
       "by": "Marco Zama",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/agent_red_team_agent.py": "5f01b98ad41cd2a57a431bb9af01f063d2fd645d67d6548a58d36a10b3686317"
+        "agents/@cat-agent-skills/agent_red_team_agent.py": "31922ddcb7d0dd9a846a07ffa4e213b1addcf90ce991f40693ee4b0ba787c6c7"
       },
       "seed_aliases": [
         "61000065301223586071"
@@ -1939,9 +1939,9 @@
       "title": "agentic-company-verification",
       "what": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
       "by": "Suneetha Akula",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "files": {
-        "agents/@cat-agent-skills/agentic_company_verification_agent.py": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf"
+        "agents/@cat-agent-skills/agentic_company_verification_agent.py": "96d60a975a3c8666abe1925d28a64925806f96968e9d76b69aabf2cd7d59101d"
       },
       "seed_aliases": [
         "26231165912335004378"
@@ -1957,9 +1957,9 @@
       "title": "Agentic Transformation Advisor",
       "what": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
       "by": "Manuela Pichler",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/agentic_transformation_advisor_agent.py": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba"
+        "agents/@cat-agent-skills/agentic_transformation_advisor_agent.py": "09ebe5ba2a3f51f2bb247232c08822f32de450ab72f94f59877eb9d849f9bb7f"
       },
       "seed_aliases": [
         "26949576282942089226"
@@ -1975,9 +1975,9 @@
       "title": "AI Demo Assistant",
       "what": "Turns a customer name, line of business, and personas into a ready-to-seed Microsoft 365 Copilot demo — fictional Word/PowerPoint/Excel example files plus a full delivery and provisioning plan, with optional one-click seeding to OneDrive and Teams.",
       "by": "Doak Moore",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/ai_demo_assistant_agent.py": "81d3ff99c254c9028c88fe4f843eb0a271892a3a97fac80c6b6a2340a0acb687"
+        "agents/@cat-agent-skills/ai_demo_assistant_agent.py": "2e8144519f9b253ce2ef5c25e3e84f8ab5225fde8cc8cfe792674070efbb4f8a"
       },
       "seed_aliases": [
         "27487402339934676149"
@@ -1993,9 +1993,9 @@
       "title": "AI-First Process Redesign",
       "what": "Redesign your existing processes with AI-first thinking",
       "by": "Tim Sparks",
-      "version": "4.1.3",
+      "version": "4.1.4",
       "files": {
-        "agents/@cat-agent-skills/ai_first_process_redesign_agent.py": "e3d9ccd12cc26c79c1e294a7e0af59f2d7eb628d2366098ee45835223936c01b"
+        "agents/@cat-agent-skills/ai_first_process_redesign_agent.py": "f6803abe77da2f745ce2c346acc40250b9a6ea6fb09afcc62c3f89c20fe8d218"
       },
       "seed_aliases": [
         "34828338649610206599"
@@ -2011,9 +2011,9 @@
       "title": "AI Use Case Assessment",
       "what": "Turn any AI/agentic use case idea (chat, uploaded doc, or attached file) into an evidence-grounded, rubric-scored assessment with a customer-branded HTML report. Guides the user question-by-question through intake, categorisation, strengthening, scoring, and reporting — grounded in the Agentic Use C",
       "by": "Alicja Gilderdale",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/ai_usecase_assessment_agent.py": "a0e344bae6eb0ee5cf9cc52c14d873e9db7d95e0f3c7e3c7f68bee5739b908f8"
+        "agents/@cat-agent-skills/ai_usecase_assessment_agent.py": "734981b46016e679a72ace8b5843403e8cc0933d572984d8be3e92b8184b53da"
       },
       "seed_aliases": [
         "66265179397760760969"
@@ -2029,9 +2029,9 @@
       "title": "Anonymised Case Study Writer",
       "what": "Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/anonymised_case_study_writer_agent.py": "49d3b3efccee510686f44a4fed6b95a9b507f706bb3c594d126aa9cda655b398"
+        "agents/@cat-agent-skills/anonymised_case_study_writer_agent.py": "294857d10ab34972c11417e3978a79ad5d0d47f4fa8d7ac41bcb6781c87cd175"
       },
       "seed_aliases": [
         "34986150140366831261"
@@ -2047,9 +2047,9 @@
       "title": "Awaiting Reply",
       "what": "A weekday-morning Scout automation that finds emails you sent that asked for something and never got an answer, reports how many are waiting, and prepares follow-up drafts in each thread's own language that it never sends.",
       "by": "Allan De Castro",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/awaiting_reply_agent.py": "b7aa264d0020c3aa19ae1edc112ef65f8ddcd16dcc3ec5d78bd9775e3b957719"
+        "agents/@cat-agent-skills/awaiting_reply_agent.py": "11c0fc3ba05490b33f76a4e7ae9067891a205e01f972d321c142e60116f0f220"
       },
       "seed_aliases": [
         "32060860374644044677"
@@ -2065,9 +2065,9 @@
       "title": "B2B Outreach Suite",
       "what": "A six-playbook toolkit for agentic B2B sales outreach: prospect research briefings, cold emails, LinkedIn/social DMs, follow-up cadences, ad copywriting, and objection handling. Configurable via a company profile template, works for any industry, market, and language.",
       "by": "Marcel",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/b2b_outreach_suite_agent.py": "8cc4246e1e7974a219004eefc17de83bb2b40c83523cc4f89c47d14275832397"
+        "agents/@cat-agent-skills/b2b_outreach_suite_agent.py": "f26cb266230c0b8c3aac7ce72fa27549367a6d9b98b4b09cf692b44f62e3f53f"
       },
       "seed_aliases": [
         "28701214583504515273"
@@ -2083,9 +2083,9 @@
       "title": "BC Dimensions Policy Designer",
       "what": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
       "by": "Fernando Artigas",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "files": {
-        "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf"
+        "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py": "007ed9f32b5a08c1ab4fea879b4e3e9a54417216b37858eebfc5ebba6cdeeacf"
       },
       "seed_aliases": [
         "26211861284275108435"
@@ -2101,9 +2101,9 @@
       "title": "BC Posting Setup Troubleshooter",
       "what": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
       "by": "Fernando Artigas",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "files": {
-        "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e"
+        "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py": "0952d3ff1d74cfe94d21b9716f18b3d146b47eaa458d5e7390077a002a4af3a7"
       },
       "seed_aliases": [
         "32293109661979648539"
@@ -2119,9 +2119,9 @@
       "title": "Business Central User Story Discovery",
       "what": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
       "by": "Fernando Artigas Alfonso",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/bc_user_story_discovery_agent.py": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e"
+        "agents/@cat-agent-skills/bc_user_story_discovery_agent.py": "9f31cfdde9b97e22b27f0d596941ee05ea30230d5ba9ef86913fc595264e675a"
       },
       "seed_aliases": [
         "29548091326033440440"
@@ -2137,9 +2137,9 @@
       "title": "Blog Content Auditor",
       "what": "Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/blog_content_auditor_agent.py": "902a9938856104a577bedd98478f6436adf0d6c55935978ff18563beec80d169"
+        "agents/@cat-agent-skills/blog_content_auditor_agent.py": "281734313fa07e0b505bb2af46119e6b30668442c131e7cbf3bd172255cfcbb0"
       },
       "seed_aliases": [
         "23314945094762375651"
@@ -2155,9 +2155,9 @@
       "title": "Blog Post Structure Pass",
       "what": "Restructure draft or existing blog posts into a stronger narrative without inventing new claims.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/blog_post_structure_pass_agent.py": "43bbdec88cbd22f1df3c807a5ec76ded944fe911c957b5b1f5eb84cc660be546"
+        "agents/@cat-agent-skills/blog_post_structure_pass_agent.py": "e17d06ea18c57d64abbb52e374c783619952cc47ec9d6a857b1c6cd763bbaec6"
       },
       "seed_aliases": [
         "27046774575538648113"
@@ -2173,9 +2173,9 @@
       "title": "Booth Loop Video",
       "what": "Generate a silent, looping 1920x1080 MP4 for a conference booth, kiosk, or lobby screen — rendered frame-by-frame in Python (Pillow + ffmpeg), with previews before the full render.",
       "by": "Al Macey",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/booth_loop_video_agent.py": "575d67a2bcd525e8ebc8092fd3e0cee5e5ed253e5f72d9a6e2cda8505ca17753"
+        "agents/@cat-agent-skills/booth_loop_video_agent.py": "a19cad9644f608ec819e84bb8a1973c72eb7257c5ec81298b6133440ca431c3b"
       },
       "seed_aliases": [
         "27708641585209943133"
@@ -2191,9 +2191,9 @@
       "title": "Brand Template Enforcer",
       "what": "Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.",
       "by": "Doug Bellingeri",
-      "version": "3.2.2",
+      "version": "3.2.3",
       "files": {
-        "agents/@cat-agent-skills/brand_template_enforcer_agent.py": "9b55307c395f49f3800d1bafe751f64efa1519e40b9e69b3a57e9bebbc02c541"
+        "agents/@cat-agent-skills/brand_template_enforcer_agent.py": "72355cd9bc44d3f4177bd1cb8523a8b129e9f6330140a2bf102b3791a20b70bc"
       },
       "seed_aliases": [
         "34161471197824169444"
@@ -2209,9 +2209,9 @@
       "title": "Brand Voice Pass",
       "what": "Rewrite drafts into a configurable house style, preserving meaning while removing generic AI phrasing.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/brand_voice_pass_agent.py": "8fe0e9ae3edc03da2cc0329fd08af34c4871530aa826d606972e1d38bf2c5127"
+        "agents/@cat-agent-skills/brand_voice_pass_agent.py": "7a31be6b854d11472fe323aa901edc5bd3036228f821285dda24375d4e4ec7a7"
       },
       "seed_aliases": [
         "35957814902706023828"
@@ -2227,9 +2227,9 @@
       "title": "Breathing Room",
       "what": "Shows where your own week has room to breathe and where it does not, from your calendar and what you send: meeting density, back-to-back runs, deep-work blocks, evenings and weekends, and the load already building three to ten days out. When a day or a coming week is overloaded it points to the most",
       "by": "Allan De Castro",
-      "version": "3.1.3",
+      "version": "3.1.4",
       "files": {
-        "agents/@cat-agent-skills/breathing_room_agent.py": "c1c264754985128b9c1ffd20b0e9b22a6766c10b6b2e72a0714764af07e00b0a"
+        "agents/@cat-agent-skills/breathing_room_agent.py": "916bdb243e6361d219da0850b48f7d00f48184d386af027edee51ae423a634f5"
       },
       "seed_aliases": [
         "24292682910726497534"
@@ -2245,9 +2245,9 @@
       "title": "Browser UAT Analyst",
       "what": "Run evidence-driven UAT on any browser-based app — Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app — with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config.",
       "by": "Al Macey",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/browser_uat_analyst_agent.py": "1c9fbb8d48aaf02473498265789011da312ac8431035b97dbb21a8d021a8f256"
+        "agents/@cat-agent-skills/browser_uat_analyst_agent.py": "96f6f700499b0a034a5fbc6082eaa896881be010b0dc0c5b4446181ce7b21984"
       },
       "seed_aliases": [
         "24846435999137283891"
@@ -2263,9 +2263,9 @@
       "title": "Business OS",
       "what": "A practical operating system for Copilot Studio that gives agents a consistent way to clarify outcomes, choose the right approach, solve problems, make decisions, plan projects, improve processes, handle incidents, and turn repeatable work into reusable skills. Unlike a standard Copilot experience t",
       "by": "Matthew James Davis",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/business_os_agent.py": "50b4ed46678a131759dff285b8e288b0d0ecaf9cda86969b1d25453f21926a58"
+        "agents/@cat-agent-skills/business_os_agent.py": "84c2cd7e4ac773d29a488e65adca2881ea38843e869956dc0fc428dd1e312687"
       },
       "seed_aliases": [
         "32411534146625484067"
@@ -2281,9 +2281,9 @@
       "title": "Call for Speakers Digest",
       "what": "Weekly HTML email digest of open conference Call for Speakers (CFP) opportunities matching your topics of interest. Pulls from confs.tech, Papercall, AdatoSystems' CFP tracker, CFP Radar, Sessionize's public user-groups directory, community-specific hubs (like communitydays.org for the Microsoft eco",
       "by": "Michael Heath",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/call_for_speakers_digest_agent.py": "5ea0d443f429476b193cd018fdf370d484de2bd510263c087c133d8dc0146951"
+        "agents/@cat-agent-skills/call_for_speakers_digest_agent.py": "36f6e945e6a627293d5ebd2b6b0e277a54d20deb9738f568a0d6530a10eebe22"
       },
       "seed_aliases": [
         "21366214241022386777"
@@ -2299,9 +2299,9 @@
       "title": "Campaign Deck Builder",
       "what": "Turn a short interview into a charming, vibrant 3-slide marketing-campaign deck by filling a bundled PowerPoint template.",
       "by": "Adi Leibowitz",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/campaign_deck_builder_agent.py": "c83e942f9e64a210e436258385a286a7ad7808a844d8e3b0bfcba90cdae4917a"
+        "agents/@cat-agent-skills/campaign_deck_builder_agent.py": "9163a98ec24c748d0ad78638c1bb00e58bf3d32d5a50a56ed2159edde43b2d8d"
       },
       "seed_aliases": [
         "36222075933341397331"
@@ -2317,9 +2317,9 @@
       "title": "Capital Markets",
       "what": "Analyst work for banking, research and private equity.",
       "by": "Microsoft",
-      "version": "3.0.7",
+      "version": "3.0.8",
       "files": {
-        "agents/@cat-agent-skills/capital_markets_for_cowork_agent.py": "74cfd0ce1966b7b384102942ed587e375a3aa25e119acabf3133092fab0f0b77"
+        "agents/@cat-agent-skills/capital_markets_for_cowork_agent.py": "be43f857e23fdbf35823943c629d18bb161b57691cbfc0ece5346b24fa87c8cc"
       },
       "seed_aliases": [
         "30500898269804638912"
@@ -2335,9 +2335,9 @@
       "title": "Chart Builder",
       "what": "Generate clean, consistently-styled matplotlib charts (bar, line, scatter, histogram, pie) from a DataFrame or CSV with one call.",
       "by": "Adi Leibowitz",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/chart_builder_agent.py": "f4ed638b191940f09a2bf01dde7ab052dbca6fba9627b2bfb957f3de8ffa0917"
+        "agents/@cat-agent-skills/chart_builder_agent.py": "b4172ea4de369d6a2828f6b17970e641ca7e7518202e277c67df51e1579ce42e"
       },
       "seed_aliases": [
         "31573135600499827265"
@@ -2353,9 +2353,9 @@
       "title": "Classic Text Adventure",
       "what": "Play a deterministic, resumable Colossal Cave adventure with exact game output and built-in diagnostics.",
       "by": "Andreas Adner",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/classic_text_adventure_agent.py": "4c4a86cbf7aeee5e0f57eff39d2e15f30542f45222da4cb6bad6b6993f190995"
+        "agents/@cat-agent-skills/classic_text_adventure_agent.py": "9e8792b3313d99ee79212b7b14212b5a54b3718ae70dfbbf33662f6ac3bf1fc1"
       },
       "seed_aliases": [
         "29788389827970212794"
@@ -2371,9 +2371,9 @@
       "title": "Clinical Docs Companion",
       "what": "The documents that follow a signed visit note: draft the referral letter, after-visit summary and clinician handoff, build the coding rationale for codes already on the claim and check quality measures, each cited to a line of the note.",
       "by": "Microsoft",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/clinical_documentation_companion_agent.py": "e205f7550bed27bf4527e60b9be0dec047a976c1de773f5c6bc2208d15798c9c"
+        "agents/@cat-agent-skills/clinical_documentation_companion_agent.py": "0dd7b10c4d479dcc5350c0804a8c67b10753791f372d94f2ee3e6fc7eb509016"
       },
       "seed_aliases": [
         "18555127372316422240"
@@ -2389,9 +2389,9 @@
       "title": "Clipchamp Narrated Demo Video",
       "what": "Produce a polished, narrated demo video of a live web app or Copilot Studio agent — real screen-flow footage under an AI (Ava neural) voiceover — either fully headless (ffmpeg + edge-tts) or assembled in the Clipchamp web UI as an editable project.",
       "by": "Phi-Lay Nguyen",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/clipchamp_video_agent.py": "d2cfd098c26b1ed16c4eb39226dc8486860550d40cd1b8f1c0c6672dc6793515"
+        "agents/@cat-agent-skills/clipchamp_video_agent.py": "ba2cb966dadee600d07f8bcd463c5a3895b990429b084e4f8f92e979e8a2c315"
       },
       "seed_aliases": [
         "73657463708058657429"
@@ -2407,9 +2407,9 @@
       "title": "Assistente CLT para RH",
       "what": "Assistente de legislação trabalhista brasileira (CLT) para equipes de RH e Departamento Pessoal. Responde dúvidas sobre férias, 13º salário, aviso prévio, jornada e tipos de rescisão, e calcula verbas rescisórias com memória de cálculo completa usando as tabelas oficiais vigentes de 2026 (salário mí",
       "by": "Michael Ferro Pereira",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/clt_hr_assistant_agent.py": "f009d97229e7ac098108d20b4188d705620dfaebc5f359b00ec2bd747bbe2eea"
+        "agents/@cat-agent-skills/clt_hr_assistant_agent.py": "c3ab2caac937bf3d929e977dc562a4bda5c524f310e19089585994b3cf4adc66"
       },
       "seed_aliases": [
         "18861325838674044470"
@@ -2425,9 +2425,9 @@
       "title": "Commenting Content",
       "what": "Comments Word or PowerPoint files with Comments.",
       "by": "AndrewHessMSFT",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/commenting_content_agent.py": "9c7b154df5c10cdacffbad111641404a33a2d64cc6cb64867c867d8df66f8489"
+        "agents/@cat-agent-skills/commenting_content_agent.py": "0b1c53aa3c4572e41caa83571a1252743ae0eaf81c01404ed1b66f048b591373"
       },
       "seed_aliases": [
         "19998310334418139450"
@@ -2443,9 +2443,9 @@
       "title": "Competitive Battlecard Builder",
       "what": "Build an interactive comparison app, either a sales battlecard advocating for your product against named competitors, or a neutral, unbiased comparison across two or more peer items with no side taken. Filterable by item and category, with live search, a compact scorecard, and copy-to-clipboard talk",
       "by": "Michael Heath",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/competitive_battlecard_builder_agent.py": "89f511488361213aaf07ded3e0492e5111c9ad61267bbdcaf45e2363e34deff7"
+        "agents/@cat-agent-skills/competitive_battlecard_builder_agent.py": "80dd6bf4f9226e1a2bac8a30a1377e8d2d76b3bb913ac92132f7bb9ff458c5b9"
       },
       "seed_aliases": [
         "33710534760398727787"
@@ -2461,9 +2461,9 @@
       "title": "Conditional Chat Reminder",
       "what": "Schedule a Teams reminder that sends only when the expected person has not already posted a relevant update.",
       "by": "Giorgio Ughini",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/conditional_chat_reminder_agent.py": "903949cd5aff8c68b6177aff8e377b4e321f90c6d9e30f3fb6db7e177293e57c"
+        "agents/@cat-agent-skills/conditional_chat_reminder_agent.py": "ea035a8fdc38d97baa3906df926e80a489089353840751871a7d6c2e44e1143d"
       },
       "seed_aliases": [
         "36578908877571633851"
@@ -2479,9 +2479,9 @@
       "title": "Conference Session Abstract Pack",
       "what": "Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/conference_session_abstract_pack_agent.py": "84d48403786831ecf324b56d1a8686cd7b9ea6797c0a356761ad9295533b4dda"
+        "agents/@cat-agent-skills/conference_session_abstract_pack_agent.py": "57398500a806fa78be1bf84b8ad0bb2210eb968ac44ef66c4a0eb841256d7526"
       },
       "seed_aliases": [
         "26821252143542706731"
@@ -2497,9 +2497,9 @@
       "title": "Content Quality Auditor",
       "what": "Score documents, pages, posts, or artefact libraries against a configurable quality rubric and recommend fixes.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/content_quality_auditor_agent.py": "cd8db2c4cd8e2a03a2e6ad4aa7879a1a9cf9f78cbaf3eb95e9ef25f0efdda293"
+        "agents/@cat-agent-skills/content_quality_auditor_agent.py": "e03b0973d638df32c05c54815694273cf2399345fcb12b60f3cd92434f33fe8a"
       },
       "seed_aliases": [
         "27977399692373537211"
@@ -2515,9 +2515,9 @@
       "title": "Copilot Agent Advisor",
       "what": "Tells you which Microsoft 365 / Copilot Studio agent option fits your scenario — use M365 Copilot as-is, build a standard (declarative) agent, or build a custom (custom engine) agent — and which Copilot Studio harness (GitHub Copilot, standard, or Copilot chat) to build on.",
       "by": "Sandra Boucenna",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/copilot_agent_advisor_agent.py": "cf82b12d57ab776f1e9e989e305df5f5cb1acbf749e45dc601841f6e62d83b2d"
+        "agents/@cat-agent-skills/copilot_agent_advisor_agent.py": "bd4be284158b4a084334a3b41a72822cd3ab1eb4498b9b90575f9de5b74347c5"
       },
       "seed_aliases": [
         "20167080258405281196"
@@ -2533,9 +2533,9 @@
       "title": "Copilot & Agents News Scout",
       "what": "A Monday-morning Scout automation that scans authoritative Microsoft sources for the past week's Copilot, Copilot Studio, and agent news and posts a concise, linked digest to Teams.",
       "by": "Elliot Margot",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/copilot_agents_news_scout_agent.py": "0121f58ca0194995eceb2c1c014371e45312be27668c438506c656cc63bd9d96"
+        "agents/@cat-agent-skills/copilot_agents_news_scout_agent.py": "385dabdb91c1d566cbd2555cce90955b5d031dccf8c14d4b437b0733b247eb87"
       },
       "seed_aliases": [
         "35403155120661079520"
@@ -2551,9 +2551,9 @@
       "title": "Copilot API Plugin Readiness",
       "what": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and ret",
       "by": "Elliot Margot",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/copilot_api_plugin_readiness_agent.py": "9174a9a8d42dcf3fd32bd227382c3affa3e86056320bf3957f16a4e9f58a9951"
+        "agents/@cat-agent-skills/copilot_api_plugin_readiness_agent.py": "650658a15afdef914d5797059f2aecca121060498b049f6ab3dc8b6b031beac1"
       },
       "seed_aliases": [
         "23413316042229689004"
@@ -2569,9 +2569,9 @@
       "title": "Copilot Studio Adaptive Card Builder",
       "what": "Build a validated, paste-ready Adaptive Card package for Copilot Studio standard-harness agents, with wiring, mappings, accessibility guidance, sample data, and a text fallback.",
       "by": "Marc Pascal Solling",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/copilot_studio_adaptive_card_builder_agent.py": "7868f22c2ff2095fb2db22005a501e6fae66cbe4a38fafd1e3091c4a245555e3"
+        "agents/@cat-agent-skills/copilot_studio_adaptive_card_builder_agent.py": "bf8f45898b4c6b653ec95943b068c96b318fa8f5d40658c41392e1bbb51330e1"
       },
       "seed_aliases": [
         "33492427022520827894"
@@ -2587,9 +2587,9 @@
       "title": "Copilot Studio Agent Inventory Audit",
       "what": "Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.",
       "by": "Arindam Choudhury",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/copilot_studio_agent_inventory_audit_agent.py": "2722f70e506a8be9cc660b5333b1ff513093c94417a9c42b2e32ea2fb1c415ff"
+        "agents/@cat-agent-skills/copilot_studio_agent_inventory_audit_agent.py": "74e9db358140d162fa4ba61128b3505582d1c478c97c2683cae1dce1b61be0e3"
       },
       "seed_aliases": [
         "26149392942856414673"
@@ -2605,9 +2605,9 @@
       "title": "Copilot Studio Agent Test",
       "what": "Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.",
       "by": "Matteo Pagani",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/copilot_studio_agent_test_agent.py": "1075b0924639851f5066ff8f70c560ddf98829c6bbff4bf5fbfbc8bdb0cffd91"
+        "agents/@cat-agent-skills/copilot_studio_agent_test_agent.py": "d3e2d380f079adcfc58e4a41249e3e6b1c3cec7bc582cdb41d0b064182abd0c8"
       },
       "seed_aliases": [
         "18846825792859289633"
@@ -2623,9 +2623,9 @@
       "title": "Copilot Studio Harness Picker",
       "what": "Choose the right Copilot Studio harness and build shape; in Cowork, use GPT-5.6 with High effort for Detailed mode, Claude Opus 5 as fallback, or Auto for Quick mode.",
       "by": "Liam O'Grady",
-      "version": "3.1.2",
+      "version": "3.1.3",
       "files": {
-        "agents/@cat-agent-skills/copilot_studio_harness_picker_agent.py": "1260a59deabc3fa4f801f715786f4e643a4ef09184950388aae09939855f7091"
+        "agents/@cat-agent-skills/copilot_studio_harness_picker_agent.py": "e5a70b7dc1b05742cde5d62b969af9ce41439252aa7fa2a2ffbfb6ba20d1c332"
       },
       "seed_aliases": [
         "24713351107349063463"
@@ -2641,9 +2641,9 @@
       "title": "Copilot Studio Knowledge Readiness",
       "what": "Assess whether an uploaded or exported document set is ready to power a Copilot Studio agent. Produces a corpus-based readiness score, prioritized cleanup backlog, chunking and metadata guidance, and a test-prompt suite, while calling out any evidence gaps that require live system review.",
       "by": "Jay Padimiti",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/copilot_studio_knowledge_readiness_agent.py": "9e86d57d4ff70581b2367925a2653531ce3b14d3dde20848b17b720b60511a93"
+        "agents/@cat-agent-skills/copilot_studio_knowledge_readiness_agent.py": "5b4bf11d00899b78a229f77b994cf65ad7c3038faeb8bcbc8687ee9bafe9603b"
       },
       "seed_aliases": [
         "32498170903802164563"
@@ -2659,9 +2659,9 @@
       "title": "Copilot Studio MCP Readiness",
       "what": "Check an MCP server against the constraints Microsoft documents for Copilot Studio before you wire it up: transport, tool schema shapes that silently drop a tool, supported authentication, orchestration fit, and connector data policy. Returns a per-check verdict with the fix on the server side.",
       "by": "Elliot Margot",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "files": {
-        "agents/@cat-agent-skills/copilot_studio_mcp_readiness_agent.py": "c0b148c3e874caa4f5f2586795659b0e32c7719af53861bb0826d4627697da74"
+        "agents/@cat-agent-skills/copilot_studio_mcp_readiness_agent.py": "3eb96584777cb9104584d0adb54afeb2ccaaab6a857257352f00eedfdba0eb09"
       },
       "seed_aliases": [
         "29640122489052739811"
@@ -2677,9 +2677,9 @@
       "title": "Copilot Studio Test Planner",
       "what": "Reads an exported Copilot Studio agent and generates a graded, runnable test suite (happy-path, paraphrase, disambiguation, negative, knowledge-grounding, multilingual, and safety cases) plus a regression set, ready to run in the free Copilot Studio test panel.",
       "by": "Elliot Margot",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/copilot_studio_test_planner_agent.py": "1ff5ecc58626978dfa6177c233f43cb7f545aec0fd3025735830c380f44b8564"
+        "agents/@cat-agent-skills/copilot_studio_test_planner_agent.py": "1b2316c4b9d554b1ad289bbf6b06edaa611e81c340f0a41eec62284b6661886d"
       },
       "seed_aliases": [
         "18855054095499670362"
@@ -2695,9 +2695,9 @@
       "title": "Copilot Studio Topic Blueprint",
       "what": "Turn a one-line use case into a build-ready Microsoft Copilot Studio agent blueprint: recommended agent type and orchestration, topics, tools, knowledge, variables, a welcome Adaptive Card, security and Copilot Credits notes, and a first test plan.",
       "by": "Elliot Margot",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/copilot_studio_topic_blueprint_agent.py": "e2024d790e12876be0154250bf26a90cee1e959d35146d58c5a4107b9f58ce36"
+        "agents/@cat-agent-skills/copilot_studio_topic_blueprint_agent.py": "06ac8f30679ccaba8144aa10c8f7e1b3e7e99e076c0c208dd59fc4077f29ed51"
       },
       "seed_aliases": [
         "60359179386846323701"
@@ -2713,9 +2713,9 @@
       "title": "Cowork & Work IQ Consumption Advisor",
       "what": "Turn Microsoft 365 Cost Management exports into an interactive Cowork and Work IQ consumption report, with service breakdowns, spending-limit analysis, forecasts, and evidence-backed recommendations.",
       "by": "Bojan Buhac",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/cowork_consumption_advisor_agent.py": "178d4c27e759fa24b3032676a1c19f302ece8181bc7f150ce60a98d398039363"
+        "agents/@cat-agent-skills/cowork_consumption_advisor_agent.py": "e882e573d2c06bd2ac6bfb3de79463fd4916079832e8a1bd33ebc3a1c249b556"
       },
       "seed_aliases": [
         "61349212010350391051"
@@ -2731,9 +2731,9 @@
       "title": "Copilot Cowork Plugin Engineer",
       "what": "Create, import, validate, authenticate, package, evaluate, and troubleshoot Microsoft Copilot Cowork plugins with repeatable engineering guardrails.",
       "by": "Srinivas Varukala",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "files": {
-        "agents/@cat-agent-skills/cowork_plugin_engineer_agent.py": "373c8520f35831c16ddd52b1c9ab7d127314a108a159699f259b63d400535519"
+        "agents/@cat-agent-skills/cowork_plugin_engineer_agent.py": "5de6abc7e24a624db6d46580f6df8f1b43ba11bd65cd5b8511d1f53216cee979"
       },
       "seed_aliases": [
         "29882122567441988608"
@@ -2749,9 +2749,9 @@
       "title": "Cowork Use Case One-Pager",
       "what": "Turn a Cowork conversation, into a one-page HTML use case write-up — narrative, impact figures, workflow steps, and outputs.",
       "by": "Tim Sparks",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/cowork_use_case_one_pager_agent.py": "ea74002cbb93d2e5d5d336f091b9f4b6d89012e4669548ce3057b6443d09d75f"
+        "agents/@cat-agent-skills/cowork_use_case_one_pager_agent.py": "c4a26da6954bf9500e32d8468462a3289ea0148ec72b102c29e62bd23e2597a3"
       },
       "seed_aliases": [
         "29823587042296868900"
@@ -2767,9 +2767,9 @@
       "title": "Copilot Adoption Dashboard",
       "what": "Using exported files from MAC usage reports, build html Copilot Adoption Dashboard with integrated framework that suggest next steps",
       "by": "Sead Borovina",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/create_copilot_adoption_dashboard_agent.py": "0d787f8e619c5a2311d8a2aed5248188d98fbee89fabcddede6bae453ea83a72"
+        "agents/@cat-agent-skills/create_copilot_adoption_dashboard_agent.py": "c607e7c191339efe1d16f8a8f9d6cb70942aabc3489634e064e0516f3ba416da"
       },
       "seed_aliases": [
         "33654448066290003675"
@@ -2785,9 +2785,9 @@
       "title": "Customer Service & Order Support",
       "what": "A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone.",
       "by": "Microsoft",
-      "version": "3.0.4",
+      "version": "3.0.5",
       "files": {
-        "agents/@cat-agent-skills/customer_service_order_support_agent.py": "eced82c56caee9778c74c8c43d74699be5090f3ecf33aa8cc7ca64563d550bd0"
+        "agents/@cat-agent-skills/customer_service_order_support_agent.py": "06fd9eabe0b4b9432fbe66a8cec05b1467a328353dd568d61478a3c8e67babf0"
       },
       "seed_aliases": [
         "19027089542999718098"
@@ -2803,9 +2803,9 @@
       "title": "D365 F&O Batch Job Health",
       "what": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
       "by": "Brandon Ward",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c"
+        "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py": "bb79cc6f4829fb694a567d42465f15c5c2943db8e807459dafd0274cd4f34cb0"
       },
       "seed_aliases": [
         "20757419393830363918"
@@ -2821,9 +2821,9 @@
       "title": "Dataverse Schema Reviewer",
       "what": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
       "by": "sapanpatel1230",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d"
+        "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py": "8107a6bcfac8ca11220d207f0df5aed8c8715b2efa9eb9df0dec6f662285ff71"
       },
       "seed_aliases": [
         "20560241547383811014"
@@ -2839,9 +2839,9 @@
       "title": "Deliverable Quality Gate",
       "what": "A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.",
       "by": "Microsoft",
-      "version": "3.0.9",
+      "version": "3.0.10",
       "files": {
-        "agents/@cat-agent-skills/deliverable_review_quality_gate_agent.py": "86c63d347336741c8b851f89ed96485dcbf28aa0e6301bcf229973bdac0d62db"
+        "agents/@cat-agent-skills/deliverable_review_quality_gate_agent.py": "b26ba40afa019a86a540ad745e55d4ec7a09f3c479a9743d70e609f8e9798aec"
       },
       "seed_aliases": [
         "27830688944092881017"
@@ -2857,9 +2857,9 @@
       "title": "Denials & Appeals Response",
       "what": "A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.",
       "by": "Microsoft",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/denials_appeals_response_agent.py": "e7108ef26bc6420365a92573a9a95a53e91c61eccc5d3c1b57057bc9cf687ac9"
+        "agents/@cat-agent-skills/denials_appeals_response_agent.py": "102c2ee82b2993d36f329f7855224862949858f24323d3e1e1d003ba86c246f4"
       },
       "seed_aliases": [
         "27698277339917724354"
@@ -2875,9 +2875,9 @@
       "title": "Discharge Transition Packet",
       "what": "The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
       "by": "Microsoft",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/discharge_care_transition_agent.py": "6a26a600eacb21db7f41928f06d61925762f1b0facd6b606aded2bd1e01093e9"
+        "agents/@cat-agent-skills/discharge_care_transition_agent.py": "8a3f112be168d5f6dd39d06d8e0563b56dd6b9d5dcacb4b95c2316c6ea194e6a"
       },
       "seed_aliases": [
         "20265545317095322243"
@@ -2893,9 +2893,9 @@
       "title": "Universal Document Converter",
       "what": "Convert documents between Markdown, HTML, PDF, Word, PowerPoint, Excel/CSV and text — fully offline, using only the libraries already in the agent sandbox.",
       "by": "Andreas Adner",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/doc_format_converter_agent.py": "f4717f434448dedb4118c9bac67f91897994ccf3a9cee2ebed68021661ec4131"
+        "agents/@cat-agent-skills/doc_format_converter_agent.py": "2c8a6d97ae769cfbef6da58c1016e5cade28009ce8b4287d6f44cbd28de37bda"
       },
       "seed_aliases": [
         "18875157703004267969"
@@ -2911,9 +2911,9 @@
       "title": "Education",
       "what": "Helps education teams with teaching, governance, and institution workflows.",
       "by": "Microsoft",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/education_for_cowork_agent.py": "09aebdc73bf5d2693b9c9cd7b755a288e81df00f2dfbefcc0404ed12c24657d7"
+        "agents/@cat-agent-skills/education_for_cowork_agent.py": "c421d72cc3f68fed8b7ca7574fc1d0ad3122f2a5fa5d69720b308df97937b892"
       },
       "seed_aliases": [
         "22957062920438426653"
@@ -2929,9 +2929,9 @@
       "title": "Closeout Knowledge Harvest",
       "what": "Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice rev",
       "by": "Microsoft",
-      "version": "3.0.5",
+      "version": "3.0.6",
       "files": {
-        "agents/@cat-agent-skills/engagement_closeout_knowledge_harvest_agent.py": "7672d9f5d72f69b82ee44ad6d64b156058b08902d4588f4c0ffaab23dc143938"
+        "agents/@cat-agent-skills/engagement_closeout_knowledge_harvest_agent.py": "f01d0cff72f477db065bf82d7d2bda53e4a47c1582272b60a47674483ddf5038"
       },
       "seed_aliases": [
         "28951148660674805469"
@@ -2947,9 +2947,9 @@
       "title": "Engagement Mobilization Pack",
       "what": "A cited onboarding pack for a new engagement joiner: digest the SOW scope, separate confirmed from proposed staff, match only released prior knowledge, apply the ethical-wall register and draft least-privilege access requests and a first-week plan.",
       "by": "Microsoft",
-      "version": "3.0.7",
+      "version": "3.0.8",
       "files": {
-        "agents/@cat-agent-skills/engagement_mobilization_onboarding_pack_agent.py": "4d8a8cdcaff441599fb55e217aa4af62b6c1e7589cbd17268db106cc05d78230"
+        "agents/@cat-agent-skills/engagement_mobilization_onboarding_pack_agent.py": "c1f516c7424eb72d4060621f0c1ef47711475ff927bfb9a27598b98d030ea975"
       },
       "seed_aliases": [
         "32806279282288240403"
@@ -2965,9 +2965,9 @@
       "title": "Staffing & Bench Match",
       "what": "A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.",
       "by": "Microsoft",
-      "version": "3.1.14",
+      "version": "3.1.15",
       "files": {
-        "agents/@cat-agent-skills/engagement_staffing_bench_match_agent.py": "afdd2e1acc2f0b8907d6cbb7e9c2cc474292e7e4ce4133369cc914a34c22233d"
+        "agents/@cat-agent-skills/engagement_staffing_bench_match_agent.py": "251427ef9ff8794c1af47c781db7447464afae6f257c2e2b34acca31d5133587"
       },
       "seed_aliases": [
         "33723127780587872397"
@@ -2983,9 +2983,9 @@
       "title": "Enterprise Agent Design Authority (EADA)",
       "what": "An enterprise design review framework that helps architects build secure, scalable, governable, and production-ready Microsoft Copilot Studio agents.",
       "by": "Faride Ilanda",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/enterprise_agent_design_authority_agent.py": "4b5321c8bc9c9f1b4b5796650d54bc2e0d8503f8d957409875fc1ee01ce01a1b"
+        "agents/@cat-agent-skills/enterprise_agent_design_authority_agent.py": "981d0a7ef8a5b5887919c6d7e8d17c0f5135ad87b3e5a0fe6e0b731b07ab74c8"
       },
       "seed_aliases": [
         "70206976244623097772"
@@ -3001,9 +3001,9 @@
       "title": "EU Greenwashing Analysis",
       "what": "Detect greenwashing in product descriptions, marketing copy, and catalog entries against EU Directive 2024/825 and the Green Claims Directive. Returns a structured per-claim findings report with risk levels, regulation references, and recommended corrections.",
       "by": "Remi Dyon",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/eu_greenwashing_analysis_agent.py": "6200a163f12cc7b5b12ef9742949a0bfe927e668231f5965e68fcd1f77cb7238"
+        "agents/@cat-agent-skills/eu_greenwashing_analysis_agent.py": "f3c2704b39c7ac89feb9f06ed197b4136cbe8492e1a7a8cd4aa328022eb81ef8"
       },
       "seed_aliases": [
         "22731412081755305821"
@@ -3019,9 +3019,9 @@
       "title": "Exam Prep Learning Plan Builder",
       "what": "Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time.",
       "by": "Michael Heath",
-      "version": "4.0.3",
+      "version": "4.0.4",
       "files": {
-        "agents/@cat-agent-skills/exam_prep_learning_plan_builder_agent.py": "bd985899fe983b4f68a0f915ee19628c54d774f79167fafef7a7e2866cbe7fdb"
+        "agents/@cat-agent-skills/exam_prep_learning_plan_builder_agent.py": "f8eb6a903f23e4573ab5540262b731e4355c05df45980fc01dee4f5b3196a9d5"
       },
       "seed_aliases": [
         "26441555241911858729"
@@ -3037,9 +3037,9 @@
       "title": "Explainer Video",
       "what": "Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.",
       "by": "Damien Bird",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/explainer_video_agent.py": "9686a832209ed4f3e113bf25dc1f2bbd172540b760616a84fc96b45fc3d87f52"
+        "agents/@cat-agent-skills/explainer_video_agent.py": "00a0778f37716a4dee788bcb27312bc57bba061d5a55466b754f17aaee35d76c"
       },
       "seed_aliases": [
         "58500491637519036813"
@@ -3055,9 +3055,9 @@
       "title": "Finance",
       "what": "Finance close, review prep, audits, and three-statement, DCF and LBO models.",
       "by": "Microsoft",
-      "version": "3.0.7",
+      "version": "3.0.8",
       "files": {
-        "agents/@cat-agent-skills/finance_for_cowork_agent.py": "dea73ae33346360abd869ff6a66deaa96a62a25b4236c16f39284f75e0c75152"
+        "agents/@cat-agent-skills/finance_for_cowork_agent.py": "7d8bafa66211178ab4c050b5127b8d1bacf0a440864eae09210c34be1fb7bbba"
       },
       "seed_aliases": [
         "25718235745025927395"
@@ -3073,9 +3073,9 @@
       "title": "Financial Statement Spreading & Analysis",
       "what": "Spread and analyse published annual or interim financial statements (PDF, OCR text, XLSX or CSV) for any entity type, including banks and insurers: map the three statements into a standard spread, run accounting tie-outs, compute auditable ratios and trends, and deliver a formula-driven Excel workbo",
       "by": "sgshaji",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/financial_statement_spreading_agent.py": "effdfc7dfa22d88ffcd8b042030a3ac51f5a5a204007d688b478dd703049c06a"
+        "agents/@cat-agent-skills/financial_statement_spreading_agent.py": "018b375b2e685ac01736ac1bcf030a789a8f4486337e518e0430b70d89a3e56e"
       },
       "seed_aliases": [
         "27618950728043739999"
@@ -3091,9 +3091,9 @@
       "title": "Asset Management",
       "what": "RFP and DDQ drafting, investment commentary, research briefs, peer product comparisons, client review prep, and consultant database refreshes for institutional asset managers.",
       "by": "Microsoft",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "files": {
-        "agents/@cat-agent-skills/fsi_asset_management_agent.py": "b12274990e3ecbaa522cd4cfd2a2e0f4ab7b72826b41e66600f63f5671110308"
+        "agents/@cat-agent-skills/fsi_asset_management_agent.py": "6fa476c6b94ad76ea5039be8d7b45080feaf0c97ba8bae71fa421872523e815a"
       },
       "seed_aliases": [
         "26688052129501427424"
@@ -3109,9 +3109,9 @@
       "title": "Commercial Banking",
       "what": "Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
       "by": "Microsoft",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "files": {
-        "agents/@cat-agent-skills/fsi_commercial_banking_agent.py": "0c65cbb57dc132b7b41f9becac8e6610ac11f3fab1e30b6d16e05ab5674ef2fc"
+        "agents/@cat-agent-skills/fsi_commercial_banking_agent.py": "fdd4f4be4929a87432ef5c5e32a6bb15972a4af32c5bd22818b56a3ccc12c91c"
       },
       "seed_aliases": [
         "36461112905739943466"
@@ -3127,9 +3127,9 @@
       "title": "Risk and Compliance",
       "what": "Cited working papers for compliance, risk, and audit teams: regulatory change triage, policy gap tables, exam request trackers, enforcement read-across, vendor SOC 2 reviews, and KYC research records.",
       "by": "Microsoft",
-      "version": "3.0.29",
+      "version": "3.0.30",
       "files": {
-        "agents/@cat-agent-skills/fsi_risk_and_compliance_agent.py": "879f3ff81edc4018783997f6f625b28fc8ca4a32f80c3e8e58daa76409aa5be9"
+        "agents/@cat-agent-skills/fsi_risk_and_compliance_agent.py": "f58d082fe3a38b6b3a821fd490448ce7aafbf9482efa8c61bd75b1c0acd17d03"
       },
       "seed_aliases": [
         "35107881548100810777"
@@ -3145,9 +3145,9 @@
       "title": "Gantt Chart Builder",
       "what": "Generate clean, consistently-styled matplotlib Gantt charts from a schedule CSV or DataFrame — with group colours, completion overlays, and a today line.",
       "by": "Nazish Qasim",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/gantt_chart_generator_agent.py": "061ce3cfa4ea2f9aa26ffd7d11a22e3555748d5b254ca6ce2d6eb091b2c48a3a"
+        "agents/@cat-agent-skills/gantt_chart_generator_agent.py": "d17de576e4d1792dbca5ff0d351355942ede22b41b601c2fd283a7148034d69a"
       },
       "seed_aliases": [
         "22083193072740218293"
@@ -3163,9 +3163,9 @@
       "title": "Podcast Script Generator",
       "what": "Turn a topic or a pile of source material — a newsletter, news digest, or set of articles — into a two-host, NotebookLM-style podcast episode, with multi-voice SSML and optional Azure Text-to-Speech audio.",
       "by": "Remi Dyon",
-      "version": "3.1.2",
+      "version": "3.1.3",
       "files": {
-        "agents/@cat-agent-skills/generating_podcast_script_agent.py": "088f3508f57592e23049713c53ec4dbbe00dba83ce2fe83bef96a6e98a3aed17"
+        "agents/@cat-agent-skills/generating_podcast_script_agent.py": "cff2750f901c300399a635eded262076a53d362e5158e3b205d386850349e558"
       },
       "seed_aliases": [
         "22514433129985097461"
@@ -3181,9 +3181,9 @@
       "title": "Global Greenwashing Claim Auditor",
       "what": "Audit environmental claims in CSV, XLSX, DOCX, PPTX, conversational text, and public websites with separate ANY, CA, EU, and UK findings.",
       "by": "Chris Garty",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/global_greenwashing_claim_auditor_agent.py": "7e0ac1c1c0852d3418f1bf9f90892ca2f4598397294b05a12aa62e7d541ed7b3"
+        "agents/@cat-agent-skills/global_greenwashing_claim_auditor_agent.py": "1478e29d985a4c020a992e226c3897a298c5b591c0a2477f12532308d43ab58a"
       },
       "seed_aliases": [
         "23978027438796975146"
@@ -3199,9 +3199,9 @@
       "title": "Grab My Files",
       "what": "One-tap way to bundle every file your Copilot Studio agent produced in a session into a single timestamped .zip and hand it back as a download.",
       "by": "Rafael Alcaraz",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/grab_my_files_agent.py": "4e061e2a8f91902cfcee4405227ad8e5b37c9e36652786af4f49858348569b10"
+        "agents/@cat-agent-skills/grab_my_files_agent.py": "83d29451ff0f007faa3e21f90eef0c9cff5e5ae6e2f81a9b867519510f626719"
       },
       "seed_aliases": [
         "29416481463118475464"
@@ -3217,9 +3217,9 @@
       "title": "Hebrew-English Bidi",
       "what": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
       "by": "Ofir Gavish",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "files": {
-        "agents/@cat-agent-skills/hebrew_english_bidi_agent.py": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464"
+        "agents/@cat-agent-skills/hebrew_english_bidi_agent.py": "cde15c88920c4c27ce1b9cee6d0e3f6769901a3c794f84d6ae4afcb0ce17c0df"
       },
       "seed_aliases": [
         "34796893252577142471"
@@ -3235,9 +3235,9 @@
       "title": "Holiday Recap",
       "what": "Catch up after annual leave in one pass — a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions.",
       "by": "Suparna Banerjee",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/holiday_recap_agent.py": "0b187c270dc5fe3382fefdb070aeb9946a808706a8dce261c598b2bb9883407b"
+        "agents/@cat-agent-skills/holiday_recap_agent.py": "a4c2175843265e5b8f24be54fe1129e35d10f097991646a39a99b0dcc31d16cf"
       },
       "seed_aliases": [
         "28458080474902835255"
@@ -3253,9 +3253,9 @@
       "title": "Idea Refiner",
       "what": "Refines an existing plan, decision, or draft through relentless, branch-by-branch questioning. Grouped in batches of 2-5 with recommended answers, pulling facts from Work IQ where possible, until every part has been fully thought through.",
       "by": "Mathias Salomonsen",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/idea_refiner_agent.py": "48843aa159ca7a02aebbc259496476dc6c4e7aeb87efc227372c9fd55711cd84"
+        "agents/@cat-agent-skills/idea_refiner_agent.py": "4301439aca611c354eae7d355090de66f64b635e834e87e33b822a909cb937e9"
       },
       "seed_aliases": [
         "24012288088108313025"
@@ -3271,9 +3271,9 @@
       "title": "Inbox Triage",
       "what": "Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from.",
       "by": "Jagmeet Chabra (Microsoft)",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/inbox_triage_agent.py": "a4a35cacf1163b1c4218913d597cfe306b584f6294a70c6afec0b4d80bcac2ca"
+        "agents/@cat-agent-skills/inbox_triage_agent.py": "048367890d4997ec717b36aa213b02aa6736ee205f8be3d8f7394739a1c5edcc"
       },
       "seed_aliases": [
         "31072050970576561391"
@@ -3289,9 +3289,9 @@
       "title": "Institutional Knowledge Archivist",
       "what": "Preserve a departing senior leader's institutional knowledge — decisions, rationale, relationships, and tribal knowledge — by mining their M365 signals into a structured, multi-phase archive a successor can ground on.",
       "by": "Srinivas Varukala",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/institutional_knowledge_agent.py": "489ff33a6d36e72d27f064145f456dd7ae0a8cc8194bfbc704bd650b013ea9c7"
+        "agents/@cat-agent-skills/institutional_knowledge_agent.py": "66023058cff87f4546254a66bc069e036704cd3105566b2b22c2a59b8d6cb431"
       },
       "seed_aliases": [
         "34811813518126233199"
@@ -3307,9 +3307,9 @@
       "title": "Iterative File Editing",
       "what": "In Copilot Studio, re-sending an edited file under the same name fails to deliver it — the change is made but never reaches the user. This skill gives each iteration a new version-numbered filename (report_v1.docx, report_v2.docx…) so every update actually lands in the chat as its own attachment.",
       "by": "Adi Leibowitz",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/iterative_file_editing_agent.py": "2250fc38fc33af9fc658a7a03db2db27ddcde3a4f9263e061f0a01561369a12e"
+        "agents/@cat-agent-skills/iterative_file_editing_agent.py": "f0b771bcadeb96d662a962faa1864b9b076f0d326ee5b7fe1bcab97bc730c29b"
       },
       "seed_aliases": [
         "25659239176717608482"
@@ -3325,9 +3325,9 @@
       "title": "Knowledge Corpus Curator",
       "what": "Review uploaded knowledge-source files for duplication, redundancy, staleness, overlap, and potentially conflicting guidance, then produce an evidence-based curation backlog.",
       "by": "Doug Bellingeri",
-      "version": "2.8.2",
+      "version": "2.8.3",
       "files": {
-        "agents/@cat-agent-skills/knowledge_corpus_curator_agent.py": "10ffef6ab60d115b4c4de25df5f583e6259ff262bdee6283a7524c223c70ebf1"
+        "agents/@cat-agent-skills/knowledge_corpus_curator_agent.py": "9cd40dd4196e7747c1e08f1bc3fcae8a65f0e62d27d02e2012de238e30599e22"
       },
       "seed_aliases": [
         "21614544198994635773"
@@ -3343,9 +3343,9 @@
       "title": "Knowledge Source Router",
       "what": "Route country-specific SharePoint questions through Country metadata first, then search only the complete set of matching documents.",
       "by": "Adi Leibowitz",
-      "version": "4.0.2",
+      "version": "4.0.3",
       "files": {
-        "agents/@cat-agent-skills/knowledge_source_router_agent.py": "28de060ce9e856846c1ed608ec2cee0367fb8584d3b8b16ad583db18d97fe305"
+        "agents/@cat-agent-skills/knowledge_source_router_agent.py": "db7a12215fc7ed6b13914f1f00b453d9d99b5e5097b23aaa6f89c1b8faecdbc0"
       },
       "seed_aliases": [
         "25181189838727687357"
@@ -3361,9 +3361,9 @@
       "title": "KQL Grounded Queries",
       "what": "Writes KQL for Sentinel, Log Analytics and Defender XDR without inventing table or column names — checks every identifier against its real source, Microsoft documentation or your own tenant's schema, and stops instead of guessing.",
       "by": "Shashank Raina",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/kql_grounded_queries_agent.py": "80953402d9764c860c4865c2476d08cc6f8eb14f6ad58ec7f6638a644664d822"
+        "agents/@cat-agent-skills/kql_grounded_queries_agent.py": "7daf485d3c33b538d95d4729ff6740ef000e421ca7157dc83ab530de115ab03a"
       },
       "seed_aliases": [
         "20759835425073276757"
@@ -3379,9 +3379,9 @@
       "title": "Lab Column Mapper",
       "what": "When a health system's lab results ingestion pipeline hits an unknown column header, this skill semantically matches the source column against the canonical clinical schema (LOINC-anchored), scoped by lab and clinical domain, and writes a suggested mapping to a Dataverse review queue for a clinical ",
       "by": "Rafsan Huseynov",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/lab_column_mapper_agent.py": "0287bd0110c25b87219dd922e473ed65e8c5fec0e6ef39071b21a2d0aa8239d7"
+        "agents/@cat-agent-skills/lab_column_mapper_agent.py": "c6fa47c74b40bd1f18d535db7a37dc0567a722b718b5aad03c7afdc3ed319ae3"
       },
       "seed_aliases": [
         "33297216966344323960"
@@ -3397,9 +3397,9 @@
       "title": "Legal",
       "what": "Understand, organize, review, and prepare legal documents.",
       "by": "Microsoft",
-      "version": "3.0.10",
+      "version": "3.0.11",
       "files": {
-        "agents/@cat-agent-skills/legal_for_cowork_agent.py": "8e782bba6f4b099eca5534ed8cc20560614ed10a4c3f146ab2b14a0cb3a13767"
+        "agents/@cat-agent-skills/legal_for_cowork_agent.py": "55fe8728e3e7d0cd344b024adcda31de89a431642dceb65e1e6c47267f5f36e6"
       },
       "seed_aliases": [
         "21536326011442310102"
@@ -3415,9 +3415,9 @@
       "title": "LinkedIn Content System",
       "what": "Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/linkedin_content_system_agent.py": "354dcb11218d125b0d047e466c38e3923af74d37dfc7bcd9a47de2e742b84fab"
+        "agents/@cat-agent-skills/linkedin_content_system_agent.py": "4e44f9e7632bf4d517cc5039fffb186d21d87c45d9639c914a79bb779276efb5"
       },
       "seed_aliases": [
         "29852130918456245647"
@@ -3433,9 +3433,9 @@
       "title": "LinkedIn Content Writer",
       "what": "Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence.",
       "by": "Becky Still, Digital Boop Ltd",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/linkedin_content_writer_agent.py": "a6d7fa21211ae1f4b734b11aded5d0278fb3c47fd78e3c763bf630ebaacf691f"
+        "agents/@cat-agent-skills/linkedin_content_writer_agent.py": "5bb8b8019d027b5455a9524045a675cf0208d4088654d3788fa00573e682312f"
       },
       "seed_aliases": [
         "30314931047807594889"
@@ -3451,9 +3451,9 @@
       "title": "Dataverse Table Lookup",
       "what": "Search any Microsoft Dataverse table, browse matching records, and drill into full record details — sourced live via the Dataverse MCP Server.",
       "by": "Chris Garty",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/lookup_dataverse_table_agent.py": "8b0277b43675440ff607ba85c746d410d864d62ddc5682363f111737c00be4c4"
+        "agents/@cat-agent-skills/lookup_dataverse_table_agent.py": "36bd01137abc42f250f6ddc541941377b8fbdf8e8ef16d3d91f27c267f0d73ed"
       },
       "seed_aliases": [
         "27560453582994681207"
@@ -3469,9 +3469,9 @@
       "title": "Maintenance Triage",
       "what": "Move a fault forward: read the fault note, alarm codes and asset history, rank the likely failure modes against OEM manuals and past work orders, prioritise by asset criticality and downtime cost, and draft the work-order update with a recommended action.",
       "by": "Microsoft",
-      "version": "3.3.1",
+      "version": "3.3.2",
       "files": {
-        "agents/@cat-agent-skills/maintenance_triage_agent.py": "0018356dbab912fc1d3ebe935c0bf7420d3ff43d5aa6cab455c98c6f0437899a"
+        "agents/@cat-agent-skills/maintenance_triage_agent.py": "4b6313c5d9be6efce6fbd9b06aa83049c651ab48141bab8a464b45c767831bf6"
       },
       "seed_aliases": [
         "28026171021788454961"
@@ -3487,9 +3487,9 @@
       "title": "MCT Excellence IQ",
       "what": "An AI-powered Instructional Intelligence Skill that helps Microsoft Certified Trainers design, deliver, assess, localize, and continuously improve world-class Microsoft learning experiences across Azure, Business Applications, Data & AI, Modern Work, and Security.",
       "by": "Faride Ilanda",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/mct_excellence_iq_agent.py": "5e72826d7dd23ae3dcbfa497f3d675289e23afbf850393f02b749d5e46912e14"
+        "agents/@cat-agent-skills/mct_excellence_iq_agent.py": "4852bb090336712fc8acec7660fd97ffc4d9dd9451cb4f8947244af1c636d822"
       },
       "seed_aliases": [
         "31138013546594443793"
@@ -3505,9 +3505,9 @@
       "title": "Meeting Analyzer",
       "what": "Analyzes meeting content pasted as text or provided as audio/video transcripts. Delivers a structured intelligence report: explicit decisions and action items, participant persona profiles, and — most importantly — hidden insights: unspoken tensions, implicit risks, unresolved topics, and signals th",
       "by": "Michael Ferro Pereira",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/meeting_analyzer_agent.py": "9b13ab416edb7d4f7013b1e210c393170b136d2b21efd1b02702ef7abccfc95d"
+        "agents/@cat-agent-skills/meeting_analyzer_agent.py": "9c35426fc8f91ad6066e86219e7ec300b9d290eed0877638bf21e43d3670fbb4"
       },
       "seed_aliases": [
         "64472069468328966982"
@@ -3523,9 +3523,9 @@
       "title": "Meeting Moments Library Builder for Cowork",
       "what": "Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
       "by": "Sandra Boucenna",
-      "version": "3.2.0",
+      "version": "3.2.1",
       "files": {
-        "agents/@cat-agent-skills/meeting_moments_library_builder_cowork_agent.py": "c056dbcf5638f42d31ce1342feae13b1d1d8dc3c22c05e43b1f94a4a055234cc"
+        "agents/@cat-agent-skills/meeting_moments_library_builder_cowork_agent.py": "707905b7527e5dbc981c5dbe67ec1719b854500cc90099b92e7f7695d16e755e"
       },
       "seed_aliases": [
         "29499106850360795802"
@@ -3541,9 +3541,9 @@
       "title": "Microsoft AI Platform Advisor",
       "what": "Guides a customer through a discovery interview, recommends the right Microsoft AI platform (M365 Copilot, Agent Builder, Copilot Studio, Foundry, Foundry Agent Service, Windows AI Foundry, or Agent 365 as the governance layer), scores technical complexity and risk, and plots them on a 2x2 quadrant ",
       "by": "Rafsan Huseynov",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/microsoft_ai_platform_advisor_agent.py": "7f2dc23f9d0ed9d385011b60976185e5cb7f1869b13f07b4f02e7dec0e229e38"
+        "agents/@cat-agent-skills/microsoft_ai_platform_advisor_agent.py": "1aec873ffd9736c33607685e81cfa55c6787e85c09aacf038396de5d72e9e507"
       },
       "seed_aliases": [
         "21958476100631803304"
@@ -3559,9 +3559,9 @@
       "title": "Missed-Meeting Recovery",
       "what": "When you miss or decline a calendar meeting, pulls the transcript, meeting chat, or event details and produces a recap with the decisions made and the action items assigned to you, then sends it to you by email and Teams chat.",
       "by": "Payal Awasthi",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "files": {
-        "agents/@cat-agent-skills/missed_meeting_recovery_agent.py": "7907051e160e11af4f40300a8a1e0d152a6a9c51535ca1521fa0398ad778f848"
+        "agents/@cat-agent-skills/missed_meeting_recovery_agent.py": "409dbc8d3c523377ffa00ebc3ef521263b237fe024ce008a0c13d0a9147990a0"
       },
       "seed_aliases": [
         "33021943943749576079"
@@ -3577,9 +3577,9 @@
       "title": "Monte Carlo Analysis",
       "what": "Run Monte Carlo simulations from natural-language risk inputs — triangular, normal, uniform, or log-normal — and return percentiles, a histogram PNG, optional interactive HTML, and a downloadable results spreadsheet.",
       "by": "Nazish Qasim",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/monte_carlo_analysis_agent.py": "f49b373bef4d20968b986d891cefaaffae7ff569a1388820214f144147ed06d5"
+        "agents/@cat-agent-skills/monte_carlo_analysis_agent.py": "47920a483e731d52add0a22303d86a98c3f717d31791edc54e99beb1375a80f9"
       },
       "seed_aliases": [
         "24127525053766057459"
@@ -3595,9 +3595,9 @@
       "title": "Nudge for Response",
       "what": "Every weekday at 9:00 AM, finds sent emails with an ask that has gone unanswered for 3+ business days, saves brief polite nudge replies as drafts for manual review, and posts a Teams summary. Never sends mail.",
       "by": "Payal Awasthi",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "files": {
-        "agents/@cat-agent-skills/nudge_for_response_agent.py": "f78269f2edbec3b41e3765bd8554fdabf33ed058cce93b524dc5e8614d77d16e"
+        "agents/@cat-agent-skills/nudge_for_response_agent.py": "e427b4b346de94d91120598c87e97f1b7307aea5fdbe779247cab893a8749ca8"
       },
       "seed_aliases": [
         "33429427875035884229"
@@ -3613,9 +3613,9 @@
       "title": "Own Voice Builder",
       "what": "Mines your sent emails to extract your real writing voice — languages, tone modes, structure, vocabulary, taboo phrases — and generates a personal voice skill that makes every email and Teams draft sound like you.",
       "by": "Marcel",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/own_voice_builder_agent.py": "119badda228da2db2f7f2f54e60355d7fa9a424acd2f954acb659a9e41b4b498"
+        "agents/@cat-agent-skills/own_voice_builder_agent.py": "c2e8654e6ce1d06494448be2ef3a1e6552ca3951577c7b4b28220f5a51796065"
       },
       "seed_aliases": [
         "19976748481783804083"
@@ -3631,9 +3631,9 @@
       "title": "Pattern Radar",
       "what": "Scans your recent Microsoft 365 signals to surface recurring patterns worth productizing — things you keep explaining (blog candidates) or multi-step tasks you keep doing by hand (automation candidates).",
       "by": "Srinivas Varukala",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/pattern_radar_agent.py": "90a634b339d0eba2c582866b47bb51b2256d8ec11182e3503bebd5486dbe1d1b"
+        "agents/@cat-agent-skills/pattern_radar_agent.py": "24ee0eca80e51b2ffdec5e9e13eb119ab6c333a6c496d2c37f8d56968d441c87"
       },
       "seed_aliases": [
         "35591970846606636651"
@@ -3649,9 +3649,9 @@
       "title": "Pattern Radar (Scheduled)",
       "what": "Twice a week, scans your recent Microsoft 365 signals and posts a Teams summary of recurring patterns worth productizing — things you keep explaining (blog candidates) and multi-step tasks you keep doing by hand (automation candidates). Read-only and privacy-aware.",
       "by": "Srinivas Varukala",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/pattern_radar_automation_agent.py": "319cb185009cc709612e02345f0c748a7e79856f0213477ae666fd0287f20ad2"
+        "agents/@cat-agent-skills/pattern_radar_automation_agent.py": "ebf98f34af392520aac948ac4d8d1dd8e92f7cb247fcead99bccbbc4e0d1ee1f"
       },
       "seed_aliases": [
         "22125439694198809109"
@@ -3667,9 +3667,9 @@
       "title": "PDF Table Data Conversion",
       "what": "Extract tables from a PDF document (e.g. contract rebate or pricing schedules) and convert them into a clean, workable Excel spreadsheet or CSV.",
       "by": "Lewis Baybutt",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/pdf_table_data_conversion_agent.py": "c2f7ffba47f5e99eb59ff6fe2453844e159de3085d334c9748b900508c361d04"
+        "agents/@cat-agent-skills/pdf_table_data_conversion_agent.py": "b40c530e10e5d1bb8c2fe73319b664cfac933d81d0e19a10cc741a5be02f4a43"
       },
       "seed_aliases": [
         "19375988763041610974"
@@ -3685,9 +3685,9 @@
       "title": "Persona Reaction Panel",
       "what": "Pre-test an internal launch, comms, or enablement artefact against your own role-based personas before it ships — surfaces blackspots, domain gaps, credible-detractor risks, and concrete edits. Bring your own personas file.",
       "by": "Olivia Zhang",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/persona_reaction_panel_agent.py": "df0ee4b0cb412b509cf0dd8f9eb98c6373665213472e3b933a078379eab7b0f7"
+        "agents/@cat-agent-skills/persona_reaction_panel_agent.py": "6b0c994c3fa9f4d9fcefae50e86d80f0ebdd94cbe987eca8262991f0148dab34"
       },
       "seed_aliases": [
         "24445699646156318360"
@@ -3703,9 +3703,9 @@
       "title": "PHI De-identifier",
       "what": "Redact the 18 HIPAA Safe Harbor identifiers from clinical text (or produce a Limited Data Set) with consistent pseudonym tokens and an audit manifest of what was removed.",
       "by": "Rafael Lopez Alcaraz",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "files": {
-        "agents/@cat-agent-skills/phi_deidentifier_agent.py": "77b48fe098a6dec2baf3dcc034e398f412505f61d6996ffd77a77d54ce38e7c7"
+        "agents/@cat-agent-skills/phi_deidentifier_agent.py": "ef5b3fe4eec01a06d52c029ceeccf96da077ce0534f163599d00f0fb79dd75df"
       },
       "seed_aliases": [
         "24418072315665856344"
@@ -3721,9 +3721,9 @@
       "title": "POV Line Generator",
       "what": "Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/pov_line_generator_agent.py": "a44620f4c73e4333235c8caf48c5f63607e423bd181878e3a813b3c995c1e3d0"
+        "agents/@cat-agent-skills/pov_line_generator_agent.py": "8ea95f0160c6c084b113da7b1c893c09332c2b5479e8b63edc63bac461c60965"
       },
       "seed_aliases": [
         "26216556370724534078"
@@ -3739,9 +3739,9 @@
       "title": "Power Automate Desktop Assessment",
       "what": "Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance.",
       "by": "Ricardo Calejo",
-      "version": "3.1.2",
+      "version": "3.1.3",
       "files": {
-        "agents/@cat-agent-skills/power_automate_desktop_assessment_agent.py": "6c1fa43efa6dfc4b2812aa7a445ddbbd121f75290f2dbfee020c30425e347d3b"
+        "agents/@cat-agent-skills/power_automate_desktop_assessment_agent.py": "631123141f87a01b36c47f3018934f3615a8c26d465e5417e82d6aeaaa115d38"
       },
       "seed_aliases": [
         "68788066229896752167"
@@ -3757,9 +3757,9 @@
       "title": "Power Automate Documentation",
       "what": "Turns a Power Automate solution .zip into a clean markdown reference for every flow inside it: trigger, plain-English process, connection references, and a read/write/delete table for everything it touches. Maps which flows call each other and unresolved connections automatically.",
       "by": "Mathias Salomonsen",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/power_automate_documentation_agent.py": "3344a86f74a0583dbd4ef3455746795bec78b962fa22169be50ad5f5e6094454"
+        "agents/@cat-agent-skills/power_automate_documentation_agent.py": "0ebd4585afc321f16c2b575616611f89f309ca9c326f6c57621b0058de42b3e4"
       },
       "seed_aliases": [
         "27194302278272561951"
@@ -3775,9 +3775,9 @@
       "title": "Power BI Model Review",
       "what": "Review a Power BI or Analysis Services semantic model (TMDL, BIM/JSON, or a pasted table/measure list) for relationship, DAX, date-handling, and naming issues, with corrected DAX for anything flagged.",
       "by": "Tim Karlsson",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/power_bi_model_review_agent.py": "d2a0cd620bbd24235f28f89f5f7fcdb1ebf7791ea5aaba31cf09e001caf52e86"
+        "agents/@cat-agent-skills/power_bi_model_review_agent.py": "1d595d7c646f207b30bd882acf67c918b793dd6b4a13e3cf059ff8489796c400"
       },
       "seed_aliases": [
         "26512115128794364099"
@@ -3793,9 +3793,9 @@
       "title": "Power Platform Solution Compare",
       "what": "Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.",
       "by": "Arindam Choudhury",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/power_platform_solution_compare_agent.py": "4e04a599a3550cd6b7f7a6d29e89b703ad74272a43d2afd1b9fcd285c7191d71"
+        "agents/@cat-agent-skills/power_platform_solution_compare_agent.py": "9b09833189c2528e4f619340663ed6f7bccdb6fee36a2999de755a8a0c730558"
       },
       "seed_aliases": [
         "33717564766543556617"
@@ -3811,9 +3811,9 @@
       "title": "PowerPoint Deck Designer",
       "what": "Creates polished PowerPoint decks from a JSON specification using python-pptx. Designed as a Copilot Studio Skill that runs natively inside the agent's Python container (no Azure Function or custom connector required). Supports 8 layouts plus native charts (bar, column, line, pie, donut with stacked",
       "by": "Ferran Chopo",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/powerpoint_deck_designer_agent.py": "b9c8aa7b2f3052164205c19ea8e9ca9271e45709807145a51465b9618f906336"
+        "agents/@cat-agent-skills/powerpoint_deck_designer_agent.py": "c2a8088fcfd36aea6f1e0bbb02fba7eb41e6462d7307e00043e1b32ee1aa033e"
       },
       "seed_aliases": [
         "35365894427884665309"
@@ -3829,9 +3829,9 @@
       "title": "PowerPoint Template Applier",
       "what": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
       "by": "Manuela Pichler",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/pptx_template_applier_agent.py": "63c99789634297ffacc4e1d09a3b0e9078c2f9052ecd6ffcdd5cb31b2b222dee"
+        "agents/@cat-agent-skills/pptx_template_applier_agent.py": "7c3697f19cb1a3197874df266cfacb437ded5fcb66d9806abb69c9ff19f98ff2"
       },
       "seed_aliases": [
         "31014766105649360329"
@@ -3847,9 +3847,9 @@
       "title": "Presentation Talk Track Builder",
       "what": "Writes natural, first-person spoken presenter scripts for the slides in a deck. Treats existing speaker notes as authoritative when they contradict slide text. Calibrates length to a target duration and speaking pace and returns a timing table. Never modifies visible slide content.",
       "by": "Jagmeet Chabra",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/presentation_talk_track_builder_agent.py": "f164a6beb6d907f4b605378966693ea50532a14d39c7bb7d8b1c5a66e65a2794"
+        "agents/@cat-agent-skills/presentation_talk_track_builder_agent.py": "00a450ded03c4c5c7030b5bcdc3cf6f3985eed874a10ea77e5b146f851e6584a"
       },
       "seed_aliases": [
         "27638400058365977093"
@@ -3865,9 +3865,9 @@
       "title": "Prior Authorization Packet",
       "what": "A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.",
       "by": "Microsoft",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/prior_auth_assist_agent.py": "ed4d636aba1daf43909e5bef29ce3f49ae779abc2d7d6f949a75f2ca32e73a7d"
+        "agents/@cat-agent-skills/prior_auth_assist_agent.py": "6a5dd0d3737360e3fd62ab81564412ad92f29add9ecc2786903d51df52863a18"
       },
       "seed_aliases": [
         "23213607729448627908"
@@ -3883,9 +3883,9 @@
       "title": "Process & SOP Architect",
       "what": "Turn process notes and transcripts into an editable SOP, process map, RACI, control register, improvement backlog, and polished PowerPoint briefing.",
       "by": "Parag Dessai",
-      "version": "3.1.2",
+      "version": "3.1.3",
       "files": {
-        "agents/@cat-agent-skills/process_sop_architect_agent.py": "c3e86bfb91394e7c5d71411fab845e334b0ee2dd85a93e1fbaad9fe40ba07bc4"
+        "agents/@cat-agent-skills/process_sop_architect_agent.py": "0b72c45158c8c0eec8548ed801b6d255d43b6280ae5a38ccb325c0fb5bc97649"
       },
       "seed_aliases": [
         "22920043961592200025"
@@ -3901,9 +3901,9 @@
       "title": "Product Content & Catalog Enrichment",
       "what": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
       "by": "Microsoft",
-      "version": "3.0.5",
+      "version": "3.0.6",
       "files": {
-        "agents/@cat-agent-skills/product_content_catalog_enrichment_agent.py": "0dd13446eaca883e995514efbb40460fcf680f38bd096b6c102c3a595bdf8ac7"
+        "agents/@cat-agent-skills/product_content_catalog_enrichment_agent.py": "d2ba04e6ad2c9a8264b4725a4b79744a4378be01f3db515581a2a30a65218a2b"
       },
       "seed_aliases": [
         "30410093096174628055"
@@ -3919,9 +3919,9 @@
       "title": "Project Planning",
       "what": "Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.",
       "by": "Andrew Hess",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/project_planning_cowork_agent.py": "fda97432aa0e7429c9d2ad51296f40f984228907447ef92a9d48f29e87a9d73b"
+        "agents/@cat-agent-skills/project_planning_cowork_agent.py": "5b5506988fb38b5e88e875636c5426f75a4cb19c864c1ef912041028bee74e10"
       },
       "seed_aliases": [
         "35784811313558596157"
@@ -3937,9 +3937,9 @@
       "title": "Prompt to Set Agenda",
       "what": "Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.",
       "by": "Payal Awasthi",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/prompt_to_set_agenda_agent.py": "b0dc69f230e4795bec5dd26c6effa3eb45de5e4f36605176b832645506412a24"
+        "agents/@cat-agent-skills/prompt_to_set_agenda_agent.py": "716fbe10c0d2fa32c1aea069fae09f7cee58884a07b9550605038fdc0bff09e2"
       },
       "seed_aliases": [
         "27320475399098349084"
@@ -3955,9 +3955,9 @@
       "title": "QR Code Builder",
       "what": "Make branded, scannable QR codes (PNG, SVG, PDF, JPG, WEBP) for a link, Wi-Fi, contact card, email, SMS, phone, map, or event, with optional shapes, colors, logo, caption, and outer frame.",
       "by": "Bobby Chang",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/qr_code_builder_agent.py": "70f4a27d7f9b5af194a0f49f4c7bc11e90c12b8ad6fa85051c63ccb67f6ab02a"
+        "agents/@cat-agent-skills/qr_code_builder_agent.py": "4ec83cb370d4145721b369b4404e4f1db4bd5134a66a665c1d9cec7474c6f193"
       },
       "seed_aliases": [
         "65343909488461625636"
@@ -3973,9 +3973,9 @@
       "title": "Quality Inspection & Nonconformance",
       "what": "Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
       "by": "Microsoft",
-      "version": "5.1.1",
+      "version": "5.1.2",
       "files": {
-        "agents/@cat-agent-skills/quality_inspection_agent.py": "03fc93e8ddb40eae8434a85b5e851f8ab672b7e89e41eff1bee14979cf9dfc54"
+        "agents/@cat-agent-skills/quality_inspection_agent.py": "debcd68567e84bd57ada06ee1cd2478fa0ad64b09ace2640d035f1f9076de34f"
       },
       "seed_aliases": [
         "23412948521878039744"
@@ -3991,9 +3991,9 @@
       "title": "Redlining Content",
       "what": "Redlines a document based on changes from a template with Track Changes.",
       "by": "AndrewHessMSFT",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/redlining_content_agent.py": "23f87285631370ceeebed84404c33b157dde7837d12fcffb70a243232f687688"
+        "agents/@cat-agent-skills/redlining_content_agent.py": "05a9a2ab6afdabadc3fe3c8893251d47c0eabeaf0e3095e4318ec49416612b9e"
       },
       "seed_aliases": [
         "33359225728461453626"
@@ -4009,9 +4009,9 @@
       "title": "Reg Submission Authoring",
       "what": "A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.",
       "by": "Microsoft",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/reg_submission_authoring_agent.py": "eadd7e534e5d9d03d6827c81eaae309e6653d361f6e0ec33fc8861b0e8271105"
+        "agents/@cat-agent-skills/reg_submission_authoring_agent.py": "3f1035fa4ea92afb5522cd8350e6813a05460780ef32aae8ccf4690a7393bd7b"
       },
       "seed_aliases": [
         "25162400005549208278"
@@ -4027,9 +4027,9 @@
       "title": "Regulation Monitor",
       "what": "Configure once, then on a schedule sweeps a locked list of authoritative sources (auto-discovered at setup, confirmed by the user) plus any user-supplied seeds. Classifies each item, flags items relevant to the user's team using a light WorkIQ-derived profile, and renders a self-contained HTML dashb",
       "by": "Jagmeet Chabra",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/regulation_monitor_agent.py": "ce654fcd227627fd462961af89fec4cb8c416bc90754779e76bfa97cde0fbd2b"
+        "agents/@cat-agent-skills/regulation_monitor_agent.py": "90b6858f31a2665cee3f137beae2d72a099c19a55400085857fca8a491d0dbb9"
       },
       "seed_aliases": [
         "57388571475478980522"
@@ -4045,9 +4045,9 @@
       "title": "Reschedule Declined 1:1",
       "what": "When a one-on-one meeting is declined — by you or by the other person — finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
       "by": "Payal Awasthi",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "files": {
-        "agents/@cat-agent-skills/reschedule_declined_1_1_agent.py": "e7588d05e100211470d8c7263502d86c3d7db716e7e46d8a012181b83dd9b470"
+        "agents/@cat-agent-skills/reschedule_declined_1_1_agent.py": "a25b2bf15e512c8dd01d1b38d2d411cb3ac91867b9530a1c377a4ea4be1a1474"
       },
       "seed_aliases": [
         "35055224797896127495"
@@ -4063,9 +4063,9 @@
       "title": "Returns & Refund Case",
       "what": "Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
       "by": "Microsoft",
-      "version": "3.0.4",
+      "version": "3.0.5",
       "files": {
-        "agents/@cat-agent-skills/returns_refund_case_agent.py": "fee378020df3aa13d05a6870b795aecdd90557a888f7749bf02e12c213bceb95"
+        "agents/@cat-agent-skills/returns_refund_case_agent.py": "78afbcd94aea44309ee8937787dc4b8a8b4f6cdaa163fde7203d6cce292e839c"
       },
       "seed_aliases": [
         "19618406123323532016"
@@ -4081,9 +4081,9 @@
       "title": "Rich HTML Presentation",
       "what": "Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components.",
       "by": "Henry Jammes",
-      "version": "3.2.2",
+      "version": "3.2.3",
       "files": {
-        "agents/@cat-agent-skills/rich_html_presentation_agent.py": "840d0228ff9167063d5c04517549c9a9b64c22fa85f9e8a8da393481809fb956"
+        "agents/@cat-agent-skills/rich_html_presentation_agent.py": "746ecd6f7745ec401ec466ba77ee9bdd63a505745f4403e38ccdeff3226e9696"
       },
       "seed_aliases": [
         "27509182213346962530"
@@ -4099,9 +4099,9 @@
       "title": "Root Cause Analysis",
       "what": "Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.",
       "by": "Nayananshu Garai",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/root_cause_analysis_agent.py": "83fd58afdc1fd986488ab7a8ceac4cd9d9d09d1d0d98f75207490e6e644142a2"
+        "agents/@cat-agent-skills/root_cause_analysis_agent.py": "3dcddc303b368398a31313b59fed372ca3e5e681e7f738d75ba360f6b49ddb6e"
       },
       "seed_aliases": [
         "58970270689277914334"
@@ -4117,9 +4117,9 @@
       "title": "Route Map Visualizer",
       "what": "Visualize routes and locations on a map. Accepts pre-ordered stops with coordinates from upstream connectors (Azure Maps, Bing Maps, Dataverse, CRM) plus optional road geometry, leg distances, and durations. Produces PNG, interactive HTML (Leaflet/OSM), GeoJSON, KML, deep links, and QR codes. Fully ",
       "by": "Nazish Qasim",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/route_map_visualizer_agent.py": "2f00ce5f28aaef338a2dcf9c25b34c562518cbee5d91d999961a8254e22a5115"
+        "agents/@cat-agent-skills/route_map_visualizer_agent.py": "5e06441d2e84b0c3fe3091c34dd3ad2537bf66c95f482d586430516104951663"
       },
       "seed_aliases": [
         "30079006195894466956"
@@ -4135,9 +4135,9 @@
       "title": "Safety Incident Assist",
       "what": "Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
       "by": "Microsoft",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "files": {
-        "agents/@cat-agent-skills/safety_incident_assist_agent.py": "d8e565af6fbca16137e2e1543ac7bcc2b7b8a5eebde5ef029171f6b9f71a1c19"
+        "agents/@cat-agent-skills/safety_incident_assist_agent.py": "9ce6bc9815fc0408e57a36987388f8a94060a4140e85e8366bc32c47420b7601"
       },
       "seed_aliases": [
         "29659748333806826515"
@@ -4153,9 +4153,9 @@
       "title": "Sales",
       "what": "Delegate sales work and turn customer context into action with Copilot Cowork.",
       "by": "Microsoft",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "files": {
-        "agents/@cat-agent-skills/sales_for_cowork_agent.py": "fe2c3f84f518ad1c4f9bc373e17ea9dd459db038187ca23d47ffa3b9698e9aa4"
+        "agents/@cat-agent-skills/sales_for_cowork_agent.py": "53a76c145e2eb06e11f81026bd723d2621ecc9366954c391ed4b9b52f0096910"
       },
       "seed_aliases": [
         "23611350524382160207"
@@ -4171,9 +4171,9 @@
       "title": "SAP–Power Platform Integration Architect",
       "what": "Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform — connector, gateway, API layer, single sign-on — with a sha",
       "by": "César Calvo Cobo",
-      "version": "2.3.1",
+      "version": "2.3.2",
       "files": {
-        "agents/@cat-agent-skills/sap_power_platform_integration_architect_agent.py": "337d93f902647476a5cfd3c27cac2d1db528d0f4529c158cd0bb3e206ac7f56d"
+        "agents/@cat-agent-skills/sap_power_platform_integration_architect_agent.py": "d860fa39b60431a65a605ae7bd7c8f3fd5906e6585fb4a8bacc9f913aa3ebb48"
       },
       "seed_aliases": [
         "31346670389192307425"
@@ -4189,9 +4189,9 @@
       "title": "Scrollytelling Data",
       "what": "Turns data into a scroll-driven HTML story.",
       "by": "AndrewHessMSFT",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/scrollytelling_data_agent.py": "6f807e260a523b863fa68d29d0842a44b896e321b4ead0fe36cb7bb773d713d4"
+        "agents/@cat-agent-skills/scrollytelling_data_agent.py": "cf30fd1c44a02e706b070376c24615dd437407f7c6b35f7288aa1e04e1be9184"
       },
       "seed_aliases": [
         "27841089851242328124"
@@ -4207,9 +4207,9 @@
       "title": "Semantic PDF Image Extractor",
       "what": "Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.",
       "by": "Bas",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/semantic_pdf_image_extractor_agent.py": "3f973579b7bafacbdde97a663687ba40253fde9de78c4ab312cd4ef5f6832644"
+        "agents/@cat-agent-skills/semantic_pdf_image_extractor_agent.py": "1ac123c0eabe36f330224b9de62efd443d4301683b66c0abf5fb62db01cdaea5"
       },
       "seed_aliases": [
         "28462060698539270268"
@@ -4225,9 +4225,9 @@
       "title": "Service",
       "what": "Investigate, respond, and resolve customer needs faster.",
       "by": "Microsoft",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "files": {
-        "agents/@cat-agent-skills/service_for_cowork_agent.py": "7df81f600fed922b7be3fcaecbdf33a67105dc2d36d28b0a8ea5dd69c46289cb"
+        "agents/@cat-agent-skills/service_for_cowork_agent.py": "8236b9da7cf699a7d7449e51b10a8638ca39a8f15bfc56f5d088025b261edf9d"
       },
       "seed_aliases": [
         "29515687520067009732"
@@ -4243,9 +4243,9 @@
       "title": "SharePoint File Creation",
       "what": "Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.",
       "by": "Lewis Baybutt",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "files": {
-        "agents/@cat-agent-skills/sharepoint_file_creation_agent.py": "7b1b57ea4ab72f3c0ace2cf44f0e8811a9663c551a7892be3a7a9357464e5248"
+        "agents/@cat-agent-skills/sharepoint_file_creation_agent.py": "4884885dcf1128cc24ea5a2ad2abcf796496dce0b4d3b2bb98012c6efb0229c6"
       },
       "seed_aliases": [
         "33877282570447109626"
@@ -4261,9 +4261,9 @@
       "title": "SharePoint List Formatter",
       "what": "Turns any SharePoint list data into a clean, consistent markdown table. Dynamic columns based on list type and query, plus a one-click Open link for every row.",
       "by": "Mathias Salomonsen",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/sharepoint_list_formatter_agent.py": "8d46667639bcef5592415180941620139a0b843fe27c8f605456fb68a5316ced"
+        "agents/@cat-agent-skills/sharepoint_list_formatter_agent.py": "a0bf73f409e4d9c379fe230bda3829e23a769c452b840a9fd750a926a7204b50"
       },
       "seed_aliases": [
         "26600462447276603397"
@@ -4279,9 +4279,9 @@
       "title": "SharePoint List Insight Report Generator",
       "what": "Automatically discovers and validates a SharePoint list within a connected knowledge source, analyzes its structure and data, identifies key business insights, and generates a downloadable interactive HTML report. The report includes dynamic filters, interactive charts, sortable and searchable table",
       "by": "Marco Rocca",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/sharepoint_list_insight_report_generator_agent.py": "29a7c49ea3bc92bfb00f7b609f89aff2c1d0b85e5e6323b8e64c38353388513e"
+        "agents/@cat-agent-skills/sharepoint_list_insight_report_generator_agent.py": "e95243b27ef1d9dff4fc9fc6287342061d00ed6d10580ef2c99f512c90c68166"
       },
       "seed_aliases": [
         "28781562456426821886"
@@ -4297,9 +4297,9 @@
       "title": "SharePoint Site Kit",
       "what": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
       "by": "Manuela Pichler",
-      "version": "3.3.0",
+      "version": "3.3.1",
       "files": {
-        "agents/@cat-agent-skills/sharepoint_site_kit_agent.py": "2bf5842773e984109d376ae54e49fe78dc007e6284205a9b0b8b83fb11b3d8af"
+        "agents/@cat-agent-skills/sharepoint_site_kit_agent.py": "5a0654ef24aed3c87439ddb0da5004c27f5de95d941d05b99398de0cbb50e7e3"
       },
       "seed_aliases": [
         "27888478149581747348"
@@ -4315,9 +4315,9 @@
       "title": "Skill Authoring Coach",
       "what": "Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.",
       "by": "Simon Owen",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/skill_authoring_coach_agent.py": "d87d562cb6ff69f03c5fbe70ec218c4a216e2f3a22cb4aa2055fdc360addc454"
+        "agents/@cat-agent-skills/skill_authoring_coach_agent.py": "a60a4d9f25c687360546b3838533429beb065784872cb5cc19ca4b2c5e12194e"
       },
       "seed_aliases": [
         "34457608329729024132"
@@ -4333,9 +4333,9 @@
       "title": "Spend More Time With Friends & Family",
       "what": "While you're out of office, watches a group chat and answers questions from your local knowledge docs (clearly marked AI-generated), logs anything it can't answer for later, and pings you on Teams if its setup is incomplete.",
       "by": "Adi Leibowitz",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/spend_more_time_with_friends_and_family_agent.py": "4743e9c8b7ee1fa73e987d108f61e04136cdc16eea4ee7d16d01fd4db0d6984d"
+        "agents/@cat-agent-skills/spend_more_time_with_friends_and_family_agent.py": "b2db0472d14698a58182887a8548f7c112a281a94db591c986d978b2c0b4e1af"
       },
       "seed_aliases": [
         "32874899832773812574"
@@ -4351,9 +4351,9 @@
       "title": "Stoic Negotiator",
       "what": "A principled negotiation intelligence skill that combines Stoic decision disciplines with evidence-backed research to help individuals, executives, and analyst agents prepare, analyze, and execute high-quality negotiations. Supports interactive scoping workflows, Deep Research sourcing (citations an",
       "by": "Faride Ilanda",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/stoic_negotiator_agent.py": "c74fb9856ed7018e68218cddcd1930ac99ccd995855c5106c6feb4cab241d398"
+        "agents/@cat-agent-skills/stoic_negotiator_agent.py": "a44533d48aa105091ed908d568a4ed31501917f50092f2fa62b27639f5d5f610"
       },
       "seed_aliases": [
         "30226545718965838833"
@@ -4369,9 +4369,9 @@
       "title": "Store Associate Assist",
       "what": "The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
       "by": "Microsoft",
-      "version": "3.0.9",
+      "version": "3.0.10",
       "files": {
-        "agents/@cat-agent-skills/store_associate_assist_agent.py": "9060e24fd8ccb773cb27d458f7eedd84f5df9f7ccbeec95ac277f63daaa5a642"
+        "agents/@cat-agent-skills/store_associate_assist_agent.py": "0342fe0b14c32fdd74d9930b509437dab6515016f6cc6c2f37e0c4e3d401db5c"
       },
       "seed_aliases": [
         "29201752533330834450"
@@ -4387,9 +4387,9 @@
       "title": "Store Task & Promotion Execution",
       "what": "Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief.",
       "by": "Microsoft",
-      "version": "3.0.5",
+      "version": "3.0.6",
       "files": {
-        "agents/@cat-agent-skills/store_task_promotion_execution_agent.py": "73cb9ffc8f3bfb09d23ee6d00e82f85be36781d028d3b5ecaaf4ea1027a41335"
+        "agents/@cat-agent-skills/store_task_promotion_execution_agent.py": "03bce191acb234aa39d215bf002f59aefeb80d62f3bff630a3fdd1c85e1727bb"
       },
       "seed_aliases": [
         "18486987634477115989"
@@ -4405,9 +4405,9 @@
       "title": "Study Flashcards",
       "what": "Turn your notes, slides, PDFs, or pasted text into source-grounded flashcards and a practice quiz — delivered as a self-contained interactive HTML study app with spaced repetition.",
       "by": "Bobby Chang",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/study_flashcards_agent.py": "6329ae44d614efea3b477907f5c686598a60a6dffd2d6fe9205f20f1ca774204"
+        "agents/@cat-agent-skills/study_flashcards_agent.py": "fbab90e3fa311f56374a243db181437209818dfaa287d0a702f28cd3c13029fe"
       },
       "seed_aliases": [
         "30730511168288864031"
@@ -4423,9 +4423,9 @@
       "title": "Communication Style Analyzer",
       "what": "Analyzes your Teams chats and emails to build a reusable profile of your writing voice — greetings, tone, length, punctuation, sign-offs, common phrases, and quirks — and saves it to memory for other assistants to use.",
       "by": "Srinivas Varukala",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/style_analyzer_agent.py": "1363ed8c46022859bf6dc1a2b7e0d09752f35890797cdc99d9530e2af2965880"
+        "agents/@cat-agent-skills/style_analyzer_agent.py": "edb65a375fcd6e60487c56eae59f685efe7bdff03675e47930a935e8a6591d32"
       },
       "seed_aliases": [
         "25243945169274548848"
@@ -4441,9 +4441,9 @@
       "title": "Supplier Disruption Assist",
       "what": "Get ahead of a supply problem: take a late PO, shipment delay or supplier notice, map the shortage through BOM where-used to the affected products, lines, open orders and at-risk dates, recommend expedite / substitute / reschedule, and draft both the supplier follow-up and the internal escalation br",
       "by": "Microsoft",
-      "version": "3.4.3",
+      "version": "3.4.4",
       "files": {
-        "agents/@cat-agent-skills/supplier_disruption_agent.py": "ce1a0c957ba5c52907213eb24b35cf9eb59e1fe0ba0db5238a2bc4b25e003e1e"
+        "agents/@cat-agent-skills/supplier_disruption_agent.py": "ba3e333ec62c23f0fbc504c1f406ea49eea8b13656fbb29892a49c0c27842788"
       },
       "seed_aliases": [
         "25107775696600316203"
@@ -4459,9 +4459,9 @@
       "title": "Template-Based Document Generation",
       "what": "Populate an existing Word template from supplied data while preserving branding, repeating table rows, and reporting missing values and changes for review.",
       "by": "sgshaji",
-      "version": "5.8.0",
+      "version": "5.8.1",
       "files": {
-        "agents/@cat-agent-skills/template_based_document_generation_agent.py": "9b59a07ed7400e0600cafa8841edca99719bc5a37b30c5ed535f4ddc81c8567d"
+        "agents/@cat-agent-skills/template_based_document_generation_agent.py": "f30c4c31c0fcff620c787b2b154aed9a0490182d48520c6c31a462e02ea3ebf5"
       },
       "seed_aliases": [
         "25580640054893357356"
@@ -4477,9 +4477,9 @@
       "title": "Time & Expense Narrative Check",
       "what": "Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only.",
       "by": "Microsoft",
-      "version": "3.0.13",
+      "version": "3.0.14",
       "files": {
-        "agents/@cat-agent-skills/time_expense_narrative_compliance_agent.py": "2fcfdd99d6c67c1207ab2bb5cc2679a20d6c617de57d1df463ebd2f18a1f920e"
+        "agents/@cat-agent-skills/time_expense_narrative_compliance_agent.py": "23c97310ed9988dd0d0c08c0ae660531fc7b8a6282546755adbf7793ca875178"
       },
       "seed_aliases": [
         "22464313464491617863"
@@ -4495,9 +4495,9 @@
       "title": "Tool Tracer",
       "what": "On-demand tool/action trace for Copilot Studio runs (`/special-debug tool-trace` → `tool_trace.json`).",
       "by": "Rafael Lopez Alcaraz",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/tool_tracer_agent.py": "795258346e89a87dcd4972fa952b9f58ed8e728ee53155c36f30dc0ff307ef89"
+        "agents/@cat-agent-skills/tool_tracer_agent.py": "548ad93d258aa179bccb7d7b5e2f702c058ffdcecbdc6e569ebb11da8daf2107"
       },
       "seed_aliases": [
         "25850552073942087361"
@@ -4513,9 +4513,9 @@
       "title": "Travel Cost Estimator",
       "what": "Price a business trip from live fares in your corporate booking tool, benchmark the non-bookable lines against your own approved expense reports, and produce an estimate a manager can approve — with a hard guardrail that never enters the booking funnel.",
       "by": "Al Macey",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/travel_cost_estimator_agent.py": "183b5866237d0c907e5fea7feb4e9813add71493a2cf7499a273dbcd08e9989a"
+        "agents/@cat-agent-skills/travel_cost_estimator_agent.py": "fe9a7d9a1de7f28f54cd7eb29460cee7669b548e5b2197a3b60aa92abbc30c6d"
       },
       "seed_aliases": [
         "20013808337493436524"
@@ -4531,9 +4531,9 @@
       "title": "Vacation Urgent Forwarder",
       "what": "A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.",
       "by": "Giorgio Ughini",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/vacation_urgent_forwarder_agent.py": "c4a04ec663c7617f56de6dfe01f5dff6d5ee25a69d631c6e6d25f66d513f1024"
+        "agents/@cat-agent-skills/vacation_urgent_forwarder_agent.py": "ba1ce24cd4c2a8a9a44e1afb578b1816d389bb987b676a8131537c43a9d33f74"
       },
       "seed_aliases": [
         "29376800221766889788"
@@ -4549,9 +4549,9 @@
       "title": "Vendor Contract Risk Review",
       "what": "First-pass review of a vendor contract or SOW for the clauses that commonly cause problems (auto-renewal, liability caps, termination, IP ownership), flagged by risk level to prepare for legal review, not replace it.",
       "by": "Tim Karlsson",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/vendor_contract_risk_review_agent.py": "5da2d82c01864eb2ad6792ec0fe9535f2dffe88c3229432f661aef0e99efad33"
+        "agents/@cat-agent-skills/vendor_contract_risk_review_agent.py": "6ed753358caccedbfff3d12f1dd5b53ba2ec19e3b9ca6b6687fa1993a87d26ff"
       },
       "seed_aliases": [
         "34248029653787487289"
@@ -4567,9 +4567,9 @@
       "title": "Video Analysis Studio",
       "what": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
       "by": "Rocky Quach",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/video_analysis_studio_agent.py": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f"
+        "agents/@cat-agent-skills/video_analysis_studio_agent.py": "045f616db819752465da7fa37ee8f026e7779fff1224e9b620caf4b2b3f552ef"
       },
       "seed_aliases": [
         "60591999101422155722"
@@ -4585,9 +4585,9 @@
       "title": "WCAG 2.1 for Web Apps & Power Platform",
       "what": "Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.",
       "by": "Mark Christie",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/wcag_power_platform_agent.py": "fcd22c913fc835ae83ff41a7ab8e9bd01ea977e290a401462651c622c0ae156c"
+        "agents/@cat-agent-skills/wcag_power_platform_agent.py": "c6c2c92475beaef178b06e340275f83b608adf86da9ea48812e8d98bd9773d2d"
       },
       "seed_aliases": [
         "30336937773038055076"
@@ -4603,9 +4603,9 @@
       "title": "What to Use When",
       "what": "Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work.",
       "by": "Gaurav Mahajan",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/what_to_use_when_agent.py": "de37690c140876aa9124ffc85a7712d4c93d0a5423e25cc6814416fcaba0e993"
+        "agents/@cat-agent-skills/what_to_use_when_agent.py": "0681bcf815474bf1535938ca3741ef9ac89d53ad47207df51108022b2f8d3f0a"
       },
       "seed_aliases": [
         "33682846751230797175"
@@ -4621,9 +4621,9 @@
       "title": "Whiteboard to Infographic",
       "what": "Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container.",
       "by": "Andy Zehr",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "files": {
-        "agents/@cat-agent-skills/whiteboard_to_infographic_agent.py": "0d39d06f2819bbe36cb4e09d6d08401cba0232f23a379f9af09035cb7ba4af4b"
+        "agents/@cat-agent-skills/whiteboard_to_infographic_agent.py": "1a876911c9a3f8b332dc9ec34aa40986dd658671e183162f80ff4e7d2d2de13a"
       },
       "seed_aliases": [
         "36019019243102020823"
@@ -4639,9 +4639,9 @@
       "title": "Wikipedia Human Style Writing",
       "what": "Rewrite or draft prose so it avoids the tell-tale signs of AI writing, using Wikipedia's 'Signs of AI writing' field guide.",
       "by": "Chris Garty",
-      "version": "2.1.2",
+      "version": "2.1.3",
       "files": {
-        "agents/@cat-agent-skills/wikipedia_human_style_writing_agent.py": "ec40d454b5af83d585e82045cc3a98514cf04def8ec70f25a3e94f819abe8bf2"
+        "agents/@cat-agent-skills/wikipedia_human_style_writing_agent.py": "0c3a304fcdf181ec2ff4698e05899929cb6bbf8b8dbef8c63b93b56e0d21579c"
       },
       "seed_aliases": [
         "23448475821218345692"
@@ -4657,9 +4657,9 @@
       "title": "Wild Fonts Showcase",
       "what": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
       "by": "Adi Leibowitz",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/wild_fonts_showcase_agent.py": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86"
+        "agents/@cat-agent-skills/wild_fonts_showcase_agent.py": "8737180f5c0c696bcb4e3f31ccf440c51660d733a95aed4b7202f6b95b57d20d"
       },
       "seed_aliases": [
         "57998220694410240837"
@@ -4675,9 +4675,9 @@
       "title": "Work Brief",
       "what": "A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.",
       "by": "Allan De Castro",
-      "version": "2.4.2",
+      "version": "2.4.3",
       "files": {
-        "agents/@cat-agent-skills/work_brief_agent.py": "3b957309d4ac4c7c604387d0814fd917c04feedd0f453bd24b110ea15152f1d2"
+        "agents/@cat-agent-skills/work_brief_agent.py": "a9152652d050b5930383b1bc7f219ebde4ba3d08fcb8aa9b6ca23466e8ba0f1b"
       },
       "seed_aliases": [
         "31155959096643829744"
@@ -4693,9 +4693,9 @@
       "title": "Work IQ Signalboard",
       "what": "Turn four weeks of Calendar, Mail, and Teams chat activity into a colorful dashboard of reconciled Work IQ counts.",
       "by": "Andreas Adner",
-      "version": "4.0.2",
+      "version": "4.0.3",
       "files": {
-        "agents/@cat-agent-skills/work_iq_signalboard_agent.py": "5c8656fd0619330356b42a88ac5ec7cdf57ad539fe5f8f82863bfbf9618e1a43"
+        "agents/@cat-agent-skills/work_iq_signalboard_agent.py": "67add967cdead50b73d9ff01e2346b7fee335d4f44a0c1aeeb0f8ec5f399e6f8"
       },
       "seed_aliases": [
         "34653850475019641510"
@@ -4711,9 +4711,9 @@
       "title": "Work IQ Sphere",
       "what": "Turn your Microsoft 365 work into an interactive 3D Work IQ sphere, a customer-safe view, and a matching PowerPoint slide.",
       "by": "raemone",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "files": {
-        "agents/@cat-agent-skills/work_iq_sphere_agent.py": "488cd90b7178e9e2f0ad5358a2bc92e8357f7ddcf7049612bfa2633912fb6608"
+        "agents/@cat-agent-skills/work_iq_sphere_agent.py": "261d50ca70ad33a78976bfeb6ebeef3c1e85ca5a5ba8649df5dde9491474d31f"
       },
       "seed_aliases": [
         "18945770637849409093"
@@ -4729,9 +4729,9 @@
       "title": "Work Order Assistant",
       "what": "Everything a technician or planner needs for a work order in one place: asset context, the relevant SOPs and OEM manuals, the most similar past jobs ranked, a parts-readiness check against the storeroom and supersession table, and clean drafted notes with the next best action.",
       "by": "Microsoft",
-      "version": "6.0.1",
+      "version": "6.0.2",
       "files": {
-        "agents/@cat-agent-skills/work_order_assist_agent.py": "2958936c1579ed3672e0dbd00ef3791d17f6ba027ff6453069f3b9c888b11843"
+        "agents/@cat-agent-skills/work_order_assist_agent.py": "1b547105680577d5e67c7219b9c0024fdc63737fce58f32baae64805950c7e38"
       },
       "seed_aliases": [
         "23333098242140023251"
@@ -4747,9 +4747,9 @@
       "title": "Workshop Pack Builder",
       "what": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
       "by": "Manuela Pichler",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "files": {
-        "agents/@cat-agent-skills/workshop_pack_builder_agent.py": "a6c782717cf457449e79df572d7b3a8b735f4a4a7f7559cb0a58ef5d2090205b"
+        "agents/@cat-agent-skills/workshop_pack_builder_agent.py": "49ae27f02a0bd40028de89bfdeba8d338c217dd88baf19522b884b14def38b81"
       },
       "seed_aliases": [
         "21954389022587366516"

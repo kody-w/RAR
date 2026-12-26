@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-26"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/wikipedia_human_style_writing",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "0c3a304fcdf181ec2ff4698e05899929cb6bbf8b8dbef8c63b93b56e0d21579c"
+ },
+ "canonical_path": "agents/@cat-agent-skills/wikipedia_human_style_writing_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-26T19:03:11.096528+00:00",
+ "id": "rar_57e1cda90c3dd926458049bcc872dc5c697cfe31809a5716f3521e8931aeef62",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "ec40d454b5af83d585e82045cc3a98514cf04def8ec70f25a3e94f819abe8bf2",
+  "receipt": "rar_7a337a3feeda698f23242d1892dfba82a350caff1ede187ad2043bbe5ac94896",
+  "version": "2.1.2"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_57e1cda90c3dd926458049bc",
+ "revision_id": "57e1cda90c3dd926458049bcc872dc5c697cfe31809a5716f3521e8931aeef62",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "2.1.3"
+}

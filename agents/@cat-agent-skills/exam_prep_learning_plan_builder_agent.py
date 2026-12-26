@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#exam-prep-learning-plan-builder
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/exam-prep-learning-plan-builder/
   Upstream author: Michael Heath
   Upstream version: 2.0.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/exam_prep_learning_plan_builder',
-    "version": '4.0.3',
+    "version": '4.0.4',
     "display_name": 'Exam Prep Learning Plan Builder',
     "description": 'Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time.',
     "author": 'Michael Heath',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'exam-prep-learning-plan-builder',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#exam-prep-learning-plan-builder',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/exam-prep-learning-plan-builder/',
         "upstream_version": '2.0.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'afe330883bb69ced',
+        "content_digest": '95d74accd9a2e34a',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

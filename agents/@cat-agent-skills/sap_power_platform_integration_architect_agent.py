@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/sap-power-platform-integration-architect/
   Upstream author: César Calvo Cobo
   Upstream version: 0.3.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/sap_power_platform_integration_architect',
-    "version": '2.3.1',
+    "version": '2.3.2',
     "display_name": 'SAP–Power Platform Integration Architect',
     "description": 'Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform — connector, gateway, API layer, single sign-on — with a shareable HTML architecture report.',
     "author": 'César Calvo Cobo',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'sap-power-platform-integration-architect',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/sap-power-platform-integration-architect/',
         "upstream_version": '0.3.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'c38a8fbd0012599b',
+        "content_digest": 'fb8e4045fa36ac05',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

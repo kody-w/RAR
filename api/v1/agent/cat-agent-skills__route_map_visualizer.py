@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#route-map-visualizer
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/route-map-visualizer/
   Upstream author: Nazish Qasim
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/route_map_visualizer',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Route Map Visualizer',
     "description": 'Visualize routes and locations on a map. Accepts pre-ordered stops with coordinates from upstream connectors (Azure Maps, Bing Maps, Dataverse, CRM) plus optional road geometry, leg distances, and durations. Produces PNG, interactive HTML (Leaflet/OSM), GeoJSON, KML, deep links, and QR codes. Fully offline Python engine — road geometry rendered directly when provided, or OSRM used browser-side as…',
     "author": 'Nazish Qasim',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'route-map-visualizer',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#route-map-visualizer',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/route-map-visualizer/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'f6e86f5cfd0f8994',
+        "content_digest": '0f5d69923c4a5e4c',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#work-iq-sphere
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/work-iq-sphere/
   Upstream author: raemone
   Upstream version: 2.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/work_iq_sphere',
-    "version": '4.0.0',
+    "version": '4.0.1',
     "display_name": 'Work IQ Sphere',
     "description": 'Turn your Microsoft 365 work into an interactive 3D Work IQ sphere, a customer-safe view, and a matching PowerPoint slide.',
     "author": 'raemone',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'work-iq-sphere',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#work-iq-sphere',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/work-iq-sphere/',
         "upstream_version": '2.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '9f966e540c50d880',
+        "content_digest": '4a98c25ca97a133b',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

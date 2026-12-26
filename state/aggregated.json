@@ -3228,7 +3228,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-26T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#accessibility-pass",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/accessibility-pass/",
       "source_signal": {
         "downloads": 0
       }
@@ -3253,7 +3253,7 @@
       "version": "1.0.2",
       "created_at": "2026-10-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#accounting-for-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/accounting-for-cowork/",
       "source_signal": {
         "downloads": 0
       }
@@ -3280,7 +3280,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-22T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#acroform-writer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/acroform-writer/",
       "source_signal": {
         "downloads": 0
       }
@@ -3310,7 +3310,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-19T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#action-items-todo",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/action-items-todo/",
       "source_signal": {
         "downloads": 0
       }
@@ -3337,7 +3337,7 @@
       "version": "1.5.5",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-consolidation-planner/",
       "source_signal": {
         "downloads": 0
       }
@@ -3364,7 +3364,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-23T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agent-evaluation-designer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-evaluation-designer/",
       "source_signal": {
         "downloads": 0
       }
@@ -3394,7 +3394,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-14T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agent-harness-explorer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-harness-explorer/",
       "source_signal": {
         "downloads": 198,
         "rating": 6,
@@ -3427,7 +3427,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agent-performance-triage",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-performance-triage/",
       "source_signal": {
         "downloads": 0
       }
@@ -3454,7 +3454,7 @@
       "version": "1.0.0",
       "created_at": "2026-10-15T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agent-rai-impact-assessment",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-rai-impact-assessment/",
       "source_signal": {
         "downloads": 0
       }
@@ -3485,7 +3485,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agent-red-team",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-red-team/",
       "source_signal": {
         "downloads": 0
       }
@@ -3516,7 +3516,7 @@
       "version": "1.1.0",
       "created_at": "2026-11-15T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agentic-company-verification",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/agentic-company-verification/",
       "source_signal": {
         "downloads": 0
       }
@@ -3545,7 +3545,7 @@
       "version": "1.0.0",
       "created_at": "2026-11-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#agentic-transformation-advisor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/agentic-transformation-advisor/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -3574,7 +3574,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#ai-demo-assistant",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-demo-assistant/",
       "source_signal": {
         "downloads": 0
       }
@@ -3600,7 +3600,7 @@
       "version": "2.1.1",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#ai-first-process-redesign",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-first-process-redesign/",
       "source_signal": {
         "downloads": 0
       }
@@ -3631,7 +3631,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#ai-usecase-assessment",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-usecase-assessment/",
       "source_signal": {
         "downloads": 157,
         "rating": 4
@@ -3662,7 +3662,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#anonymised-case-study-writer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/anonymised-case-study-writer/",
       "source_signal": {
         "downloads": 0
       }
@@ -3691,7 +3691,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-27T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#awaiting-reply",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/awaiting-reply/",
       "source_signal": {
         "downloads": 0
       }
@@ -3721,7 +3721,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#b2b-outreach-suite",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/b2b-outreach-suite/",
       "source_signal": {
         "downloads": 0
       }
@@ -3747,7 +3747,7 @@
       "version": "0.1.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#bc-dimensions-policy-designer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/bc-dimensions-policy-designer/",
       "source_signal": {
         "downloads": 0
       }
@@ -3773,7 +3773,7 @@
       "version": "0.1.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#bc-posting-setup-troubleshooter",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/bc-posting-setup-troubleshooter/",
       "source_signal": {
         "downloads": 0
       }
@@ -3798,7 +3798,7 @@
       "version": "1.0.0",
       "created_at": "2026-11-04T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/bc-user-story-discovery/",
       "source_signal": {
         "downloads": 0
       }
@@ -3828,7 +3828,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#blog-content-auditor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/blog-content-auditor/",
       "source_signal": {
         "downloads": 0
       }
@@ -3858,7 +3858,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#blog-post-structure-pass",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/blog-post-structure-pass/",
       "source_signal": {
         "downloads": 0
       }
@@ -3887,7 +3887,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-04T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#booth-loop-video",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/booth-loop-video/",
       "source_signal": {
         "downloads": 0
       }
@@ -3915,7 +3915,7 @@
       "version": "1.2.0",
       "created_at": "2026-07-16T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#brand-template-enforcer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/brand-template-enforcer/",
       "source_signal": {
         "downloads": 113,
         "rating": 4
@@ -3945,7 +3945,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#brand-voice-pass",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/brand-voice-pass/",
       "source_signal": {
         "downloads": 0
       }
@@ -3974,7 +3974,7 @@
       "version": "1.1.1",
       "created_at": "2026-07-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#breathing-room",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/breathing-room/",
       "source_signal": {
         "downloads": 0
       }
@@ -4003,7 +4003,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-04T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#browser-uat-analyst",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/browser-uat-analyst/",
       "source_signal": {
         "downloads": 0
       }
@@ -4032,7 +4032,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#business-os",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/business-os/",
       "source_signal": {
         "downloads": 0
       }
@@ -4060,7 +4060,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#call-for-speakers-digest",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/call-for-speakers-digest/",
       "source_signal": {
         "downloads": 0
       }
@@ -4087,7 +4087,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-09T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#campaign-deck-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/campaign-deck-builder/",
       "source_signal": {
         "downloads": 0,
         "rating": 2
@@ -4114,7 +4114,7 @@
       "version": "1.0.7",
       "created_at": "2026-10-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#capital-markets-for-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/capital-markets-for-cowork/",
       "source_signal": {
         "downloads": 0
       }
@@ -4142,7 +4142,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-14T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#chart-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/chart-builder/",
       "source_signal": {
         "downloads": 321,
         "rating": 5,
@@ -4169,7 +4169,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-22T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#classic-text-adventure",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/classic-text-adventure/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -4198,7 +4198,7 @@
       "version": "1.0.3",
       "created_at": "2026-10-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#clinical-documentation-companion",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/clinical-documentation-companion/",
       "source_signal": {
         "downloads": 0
       }
@@ -4228,7 +4228,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-21T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#clipchamp-video",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/clipchamp-video/",
       "source_signal": {
         "downloads": 0
       }
@@ -4262,7 +4262,7 @@
       "version": "",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#clt-hr-assistant",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/clt-hr-assistant/",
       "source_signal": {
         "downloads": 0
       }
@@ -4287,7 +4287,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-08T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#commenting-content",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/commenting-content/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -4313,7 +4313,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#competitive-battlecard-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/competitive-battlecard-builder/",
       "source_signal": {
         "downloads": 0
       }
@@ -4340,7 +4340,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-22T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#conditional-chat-reminder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/conditional-chat-reminder/",
       "source_signal": {
         "downloads": 0,
         "rating": 1,
@@ -4372,7 +4372,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#conference-session-abstract-pack",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/conference-session-abstract-pack/",
       "source_signal": {
         "downloads": 0
       }
@@ -4402,7 +4402,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#content-quality-auditor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/content-quality-auditor/",
       "source_signal": {
         "downloads": 0
       }
@@ -4431,7 +4431,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-04T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-agent-advisor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-agent-advisor/",
       "source_signal": {
         "downloads": 0
       }
@@ -4460,7 +4460,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-18T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-agents-news-scout",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-agents-news-scout/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -4490,7 +4490,7 @@
       "version": "1.0.0",
       "created_at": "2026-11-25T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-api-plugin-readiness",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-api-plugin-readiness/",
       "source_signal": {
         "downloads": 0
       }
@@ -4518,7 +4518,7 @@
       "version": "1.0.0",
       "created_at": "2026-09-03T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-adaptive-card-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-adaptive-card-builder/",
       "source_signal": {
         "downloads": 0
       }
@@ -4551,7 +4551,7 @@
       "version": "1.0.0",
       "created_at": "2026-10-16T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-inventory-audit",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-inventory-audit/",
       "source_signal": {
         "downloads": 0
       }
@@ -4579,7 +4579,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-10T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-test",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-test/",
       "source_signal": {
         "downloads": 0
       }
@@ -4608,7 +4608,7 @@
       "version": "1.1.0",
       "created_at": "2026-08-04T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-harness-picker",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-harness-picker/",
       "source_signal": {
         "downloads": 0,
         "rating": 2
@@ -4639,7 +4639,7 @@
       "version": "1.0.0",
       "created_at": "2026-06-22T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-knowledge-readiness",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-knowledge-readiness/",
       "source_signal": {
         "downloads": 0
       }
@@ -4668,7 +4668,7 @@
       "version": "1.0.1",
       "created_at": "2026-09-03T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-mcp-readiness",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-mcp-readiness/",
       "source_signal": {
         "downloads": 0
       }
@@ -4694,7 +4694,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-18T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-test-planner",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-test-planner/",
       "source_signal": {
         "downloads": 0
       }
@@ -4723,7 +4723,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-18T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-topic-blueprint",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-topic-blueprint/",
       "source_signal": {
         "downloads": 0
       }
@@ -4753,7 +4753,7 @@
       "version": "1.0.0",
       "created_at": "2026-09-14T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#cowork-consumption-advisor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-consumption-advisor/",
       "source_signal": {
         "downloads": 0
       }
@@ -4783,7 +4783,7 @@
       "version": "1.1.0",
       "created_at": "2026-08-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#cowork-plugin-engineer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-plugin-engineer/",
       "source_signal": {
         "downloads": 0
       }
@@ -4811,7 +4811,7 @@
       "version": "1.0.1",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#cowork-use-case-one-pager",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-use-case-one-pager/",
       "source_signal": {
         "downloads": 0
       }
@@ -4839,7 +4839,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-05T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#create-copilot-adoption-dashboard",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/create-copilot-adoption-dashboard/",
       "source_signal": {
         "downloads": 0
       }
@@ -4867,7 +4867,7 @@
       "version": "1.0.4",
       "created_at": "2026-09-05T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#customer-service-order-support",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/customer-service-order-support/",
       "source_signal": {
         "downloads": 0
       }
@@ -4901,7 +4901,7 @@
       "version": "1.0.0",
       "created_at": "2026-12-04T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#d365-fo-batch-job-health",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/d365-fo-batch-job-health/",
       "source_signal": {
         "downloads": 0
       }
@@ -4929,7 +4929,7 @@
       "version": "1.0.0",
       "created_at": "2026-12-03T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#dataverse-schema-reviewer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/dataverse-schema-reviewer/",
       "source_signal": {
         "downloads": 0
       }
@@ -4957,7 +4957,7 @@
       "version": "1.0.9",
       "created_at": "2026-11-06T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#deliverable-review-quality-gate",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/deliverable-review-quality-gate/",
       "source_signal": {
         "downloads": 0
       }
@@ -4985,7 +4985,7 @@
       "version": "1.0.3",
       "created_at": "2026-10-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#denials-appeals-response",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/denials-appeals-response/",
       "source_signal": {
         "downloads": 0
       }
@@ -5013,7 +5013,7 @@
       "version": "1.0.3",
       "created_at": "2026-10-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#discharge-care-transition",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/discharge-care-transition/",
       "source_signal": {
         "downloads": 0
       }
@@ -5041,7 +5041,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-16T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#doc-format-converter",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/doc-format-converter/",
       "source_signal": {
         "downloads": 211,
         "rating": 5,
@@ -5068,7 +5068,7 @@
       "version": "1.0.0",
       "created_at": "2026-10-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#education-for-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/education-for-cowork/",
       "source_signal": {
         "downloads": 0
       }
@@ -5096,7 +5096,7 @@
       "version": "1.0.5",
       "created_at": "2026-11-06T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#engagement-closeout-knowledge-harvest",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/engagement-closeout-knowledge-harvest/",
       "source_signal": {
         "downloads": 0
       }
@@ -5124,7 +5124,7 @@
       "version": "1.0.7",
       "created_at": "2026-11-06T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#engagement-mobilization-onboarding-pack",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/engagement-mobilization-onboarding-pack/",
       "source_signal": {
         "downloads": 0
       }
@@ -5152,7 +5152,7 @@
       "version": "1.1.14",
       "created_at": "2026-11-06T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#engagement-staffing-bench-match",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/engagement-staffing-bench-match/",
       "source_signal": {
         "downloads": 0
       }
@@ -5181,7 +5181,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-22T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#enterprise-agent-design-authority",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/enterprise-agent-design-authority/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -5212,7 +5212,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-21T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#eu-greenwashing-analysis",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/eu-greenwashing-analysis/",
       "source_signal": {
         "downloads": 0,
         "rating": 1,
@@ -5239,7 +5239,7 @@
       "version": "2.0.1",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#exam-prep-learning-plan-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/exam-prep-learning-plan-builder/",
       "source_signal": {
         "downloads": 0
       }
@@ -5265,7 +5265,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-20T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#explainer-video",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/explainer-video/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -5291,7 +5291,7 @@
       "version": "1.0.7",
       "created_at": "2026-10-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#finance-for-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/finance-for-cowork/",
       "source_signal": {
         "downloads": 0
       }
@@ -5324,7 +5324,7 @@
       "version": "1.0.0",
       "created_at": "2026-10-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#financial-statement-spreading",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/financial-statement-spreading/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -5352,7 +5352,7 @@
       "version": "1.0.1",
       "created_at": "2026-10-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#fsi-asset-management",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/fsi-asset-management/",
       "source_signal": {
         "downloads": 0
       }
@@ -5379,7 +5379,7 @@
       "version": "1.0.1",
       "created_at": "2026-10-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#fsi-commercial-banking",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/fsi-commercial-banking/",
       "source_signal": {
         "downloads": 0
       }
@@ -5406,7 +5406,7 @@
       "version": "1.0.29",
       "created_at": "2026-10-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#fsi-risk-and-compliance",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/fsi-risk-and-compliance/",
       "source_signal": {
         "downloads": 0
       }
@@ -5434,7 +5434,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-23T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#gantt-chart-generator",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/gantt-chart-generator/",
       "source_signal": {
         "downloads": 0
       }
@@ -5462,7 +5462,7 @@
       "version": "1.1.0",
       "created_at": "2026-07-28T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#generating-podcast-script",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/generating-podcast-script/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -5497,7 +5497,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-26T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#global-greenwashing-claim-auditor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/global-greenwashing-claim-auditor/",
       "source_signal": {
         "downloads": 0
       }
@@ -5524,7 +5524,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-24T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#grab-my-files",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/grab-my-files/",
       "source_signal": {
         "downloads": 0
       }
@@ -5553,7 +5553,7 @@
       "version": "1.0.1",
       "created_at": "2026-10-26T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#hebrew-english-bidi",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/hebrew-english-bidi/",
       "source_signal": {
         "downloads": 0
       }
@@ -5583,7 +5583,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#holiday-recap",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/holiday-recap/",
       "source_signal": {
         "downloads": 0
       }
@@ -5610,7 +5610,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-18T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#idea-refiner",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/idea-refiner/",
       "source_signal": {
         "downloads": 0
       }
@@ -5639,7 +5639,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-06T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#inbox-triage",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/inbox-triage/",
       "source_signal": {
         "downloads": 0
       }
@@ -5669,7 +5669,7 @@
       "version": "1.0.1",
       "created_at": "2026-07-26T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#institutional-knowledge",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/institutional-knowledge/",
       "source_signal": {
         "downloads": 0
       }
@@ -5696,7 +5696,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-21T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#iterative-file-editing",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/iterative-file-editing/",
       "source_signal": {
         "downloads": 0,
         "rating": 2,
@@ -5727,7 +5727,7 @@
       "version": "0.8.0",
       "created_at": "2026-07-21T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#knowledge-corpus-curator",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/knowledge-corpus-curator/",
       "source_signal": {
         "downloads": 0
       }
@@ -5754,7 +5754,7 @@
       "version": "2.0.0",
       "created_at": "2026-06-23T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#knowledge-source-router",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/knowledge-source-router/",
       "source_signal": {
         "downloads": 0,
         "rating": 3,
@@ -5787,7 +5787,7 @@
       "version": "1.0.0",
       "created_at": "2026-09-15T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#kql-grounded-queries",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/kql-grounded-queries/",
       "source_signal": {
         "downloads": 0
       }
@@ -5821,7 +5821,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-18T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#lab-column-mapper",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/lab-column-mapper/",
       "source_signal": {
         "downloads": 0
       }
@@ -5846,7 +5846,7 @@
       "version": "1.0.10",
       "created_at": "2026-10-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#legal-for-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/legal-for-cowork/",
       "source_signal": {
         "downloads": 0
       }
@@ -5875,7 +5875,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#linkedin-content-system",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-system/",
       "source_signal": {
         "downloads": 0
       }
@@ -5901,7 +5901,7 @@
       "version": "1.0.1",
       "created_at": "2026-07-14T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#linkedin-content-writer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-writer/",
       "source_signal": {
         "downloads": 72,
         "rating": 2
@@ -5929,7 +5929,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-18T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#lookup-dataverse-table",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/lookup-dataverse-table/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -5958,7 +5958,7 @@
       "version": "1.3.1",
       "created_at": "2026-08-01T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#maintenance-triage",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/maintenance-triage/",
       "source_signal": {
         "downloads": 0,
         "rating": 1,
@@ -5995,7 +5995,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-25T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#mct-excellence-iq",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/mct-excellence-iq/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -6026,7 +6026,7 @@
       "version": "",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#meeting-analyzer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/meeting-analyzer/",
       "source_signal": {
         "downloads": 0
       }
@@ -6054,7 +6054,7 @@
       "version": "1.2.0",
       "created_at": "2026-09-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#meeting-moments-library-builder-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/meeting-moments-library-builder-cowork/",
       "source_signal": {
         "downloads": 0
       }
@@ -6087,7 +6087,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-18T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#microsoft-ai-platform-advisor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/microsoft-ai-platform-advisor/",
       "source_signal": {
         "downloads": 0
       }
@@ -6116,7 +6116,7 @@
       "version": "1.1.0",
       "created_at": "2026-10-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#missed-meeting-recovery",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/missed-meeting-recovery/",
       "source_signal": {
         "downloads": 0
       }
@@ -6146,7 +6146,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#monte-carlo-analysis",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/monte-carlo-analysis/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -6176,7 +6176,7 @@
       "version": "1.1.0",
       "created_at": "2026-10-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#nudge-for-response",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/nudge-for-response/",
       "source_signal": {
         "downloads": 0
       }
@@ -6205,7 +6205,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#own-voice-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/own-voice-builder/",
       "source_signal": {
         "downloads": 0
       }
@@ -6234,7 +6234,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-26T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#pattern-radar",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/pattern-radar/",
       "source_signal": {
         "downloads": 0
       }
@@ -6262,7 +6262,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-26T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#pattern-radar-automation",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/pattern-radar-automation/",
       "source_signal": {
         "downloads": 0
       }
@@ -6291,7 +6291,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-16T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#pdf-table-data-conversion",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/pdf-table-data-conversion/",
       "source_signal": {
         "downloads": 0
       }
@@ -6319,7 +6319,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#persona-reaction-panel",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/persona-reaction-panel/",
       "source_signal": {
         "downloads": 0
       }
@@ -6351,7 +6351,7 @@
       "version": "1.1.0",
       "created_at": "2026-07-19T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#phi-deidentifier",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/phi-deidentifier/",
       "source_signal": {
         "downloads": 0,
         "featured": true
@@ -6381,7 +6381,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#pov-line-generator",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/pov-line-generator/",
       "source_signal": {
         "downloads": 0
       }
@@ -6409,7 +6409,7 @@
       "version": "1.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#power-automate-desktop-assessment",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/power-automate-desktop-assessment/",
       "source_signal": {
         "downloads": 0
       }
@@ -6437,7 +6437,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-19T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#power-automate-documentation",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/power-automate-documentation/",
       "source_signal": {
         "downloads": 0
       }
@@ -6467,7 +6467,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-26T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#power-bi-model-review",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/power-bi-model-review/",
       "source_signal": {
         "downloads": 0
       }
@@ -6497,7 +6497,7 @@
       "version": "1.0.0",
       "created_at": "2026-10-16T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#power-platform-solution-compare",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/power-platform-solution-compare/",
       "source_signal": {
         "downloads": 0
       }
@@ -6523,7 +6523,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#powerpoint-deck-designer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/powerpoint-deck-designer/",
       "source_signal": {
         "downloads": 142
       }
@@ -6552,7 +6552,7 @@
       "version": "1.0.0",
       "created_at": "2026-11-25T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#pptx-template-applier",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/pptx-template-applier/",
       "source_signal": {
         "downloads": 0
       }
@@ -6581,7 +6581,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-16T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#presentation-talk-track-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/presentation-talk-track-builder/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -6610,7 +6610,7 @@
       "version": "1.0.3",
       "created_at": "2026-10-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#prior-auth-assist",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/prior-auth-assist/",
       "source_signal": {
         "downloads": 0
       }
@@ -6637,7 +6637,7 @@
       "version": "1.1.0",
       "created_at": "2026-07-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#process-sop-architect",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/process-sop-architect/",
       "source_signal": {
         "downloads": 0
       }
@@ -6665,7 +6665,7 @@
       "version": "1.0.5",
       "created_at": "2026-09-05T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#product-content-catalog-enrichment",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/product-content-catalog-enrichment/",
       "source_signal": {
         "downloads": 0
       }
@@ -6692,7 +6692,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#project-planning-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/project-planning-cowork/",
       "source_signal": {
         "downloads": 0,
         "rating": 2
@@ -6722,7 +6722,7 @@
       "version": "1.0.0",
       "created_at": "2026-10-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/prompt-to-set-agenda/",
       "source_signal": {
         "downloads": 0
       }
@@ -6749,7 +6749,7 @@
       "version": "1.0.0",
       "created_at": "2026-09-29T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#qr-code-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/qr-code-builder/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -6778,7 +6778,7 @@
       "version": "3.1.1",
       "created_at": "2026-08-01T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#quality-inspection",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/quality-inspection/",
       "source_signal": {
         "downloads": 0,
         "featured": true
@@ -6804,7 +6804,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-08T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#redlining-content",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/redlining-content/",
       "source_signal": {
         "downloads": 109,
         "rating": 3,
@@ -6834,7 +6834,7 @@
       "version": "1.0.3",
       "created_at": "2026-10-28T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#reg-submission-authoring",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/reg-submission-authoring/",
       "source_signal": {
         "downloads": 0
       }
@@ -6862,7 +6862,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-23T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#regulation-monitor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/regulation-monitor/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -6893,7 +6893,7 @@
       "version": "1.1.0",
       "created_at": "2026-10-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#reschedule-declined-1-1",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/reschedule-declined-1-1/",
       "source_signal": {
         "downloads": 0
       }
@@ -6921,7 +6921,7 @@
       "version": "1.0.4",
       "created_at": "2026-09-05T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#returns-refund-case",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/returns-refund-case/",
       "source_signal": {
         "downloads": 0
       }
@@ -6949,7 +6949,7 @@
       "version": "1.2.0",
       "created_at": "2026-07-21T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#rich-html-presentation",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/rich-html-presentation/",
       "source_signal": {
         "downloads": 142,
         "rating": 5
@@ -6979,7 +6979,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-04T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#root-cause-analysis",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/root-cause-analysis/",
       "source_signal": {
         "downloads": 0
       }
@@ -7013,7 +7013,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-10T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#route-map-visualizer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/route-map-visualizer/",
       "source_signal": {
         "downloads": 0
       }
@@ -7040,7 +7040,7 @@
       "version": "2.0.0-rc.7",
       "created_at": "2026-11-10T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#safety-incident-assist",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/safety-incident-assist/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -7067,7 +7067,7 @@
       "version": "1.0.3",
       "created_at": "2026-10-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#sales-for-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/sales-for-cowork/",
       "source_signal": {
         "downloads": 0
       }
@@ -7098,7 +7098,7 @@
       "version": "0.3.1",
       "created_at": "2026-10-21T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/sap-power-platform-integration-architect/",
       "source_signal": {
         "downloads": 0
       }
@@ -7124,7 +7124,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-21T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#scrollytelling-data",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/scrollytelling-data/",
       "source_signal": {
         "downloads": 0,
         "rating": 10
@@ -7152,7 +7152,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/semantic-pdf-image-extractor/",
       "source_signal": {
         "downloads": 0
       }
@@ -7177,7 +7177,7 @@
       "version": "1.0.1",
       "created_at": "2026-10-31T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#service-for-cowork",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/service-for-cowork/",
       "source_signal": {
         "downloads": 0
       }
@@ -7203,7 +7203,7 @@
       "version": "1.0.1",
       "created_at": "2026-09-14T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-file-creation",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-file-creation/",
       "source_signal": {
         "downloads": 0
       }
@@ -7232,7 +7232,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-list-formatter",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-formatter/",
       "source_signal": {
         "downloads": 0
       }
@@ -7259,7 +7259,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-24T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-list-insight-report-generator",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-insight-report-generator/",
       "source_signal": {
         "downloads": 0
       }
@@ -7290,7 +7290,7 @@
       "version": "1.3.0",
       "created_at": "2026-11-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-site-kit",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-site-kit/",
       "source_signal": {
         "downloads": 0
       }
@@ -7319,7 +7319,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-17T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#skill-authoring-coach",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/skill-authoring-coach/",
       "source_signal": {
         "downloads": 124
       }
@@ -7345,7 +7345,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-14T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#spend-more-time-with-friends-and-family",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/spend-more-time-with-friends-and-family/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -7379,7 +7379,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-04T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#stoic-negotiator",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/stoic-negotiator/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -7408,7 +7408,7 @@
       "version": "1.0.9",
       "created_at": "2026-09-05T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#store-associate-assist",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/store-associate-assist/",
       "source_signal": {
         "downloads": 0,
         "featured": true
@@ -7437,7 +7437,7 @@
       "version": "1.0.5",
       "created_at": "2026-09-05T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#store-task-promotion-execution",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/store-task-promotion-execution/",
       "source_signal": {
         "downloads": 0
       }
@@ -7465,7 +7465,7 @@
       "version": "1.0.0",
       "created_at": "2026-09-29T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#study-flashcards",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/study-flashcards/",
       "source_signal": {
         "downloads": 0
       }
@@ -7494,7 +7494,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-26T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#style-analyzer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/style-analyzer/",
       "source_signal": {
         "downloads": 0
       }
@@ -7522,7 +7522,7 @@
       "version": "1.4.3",
       "created_at": "2026-08-01T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#supplier-disruption",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/supplier-disruption/",
       "source_signal": {
         "downloads": 0
       }
@@ -7550,7 +7550,7 @@
       "version": "3.8.0",
       "created_at": "2026-09-30T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#template-based-document-generation",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/template-based-document-generation/",
       "source_signal": {
         "downloads": 0,
         "rating": 3
@@ -7579,7 +7579,7 @@
       "version": "1.0.13",
       "created_at": "2026-11-06T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#time-expense-narrative-compliance",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/time-expense-narrative-compliance/",
       "source_signal": {
         "downloads": 0
       }
@@ -7608,7 +7608,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-22T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#tool-tracer",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/tool-tracer/",
       "source_signal": {
         "downloads": 0
       }
@@ -7636,7 +7636,7 @@
       "version": "1.0.0",
       "created_at": "2026-08-04T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#travel-cost-estimator",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/travel-cost-estimator/",
       "source_signal": {
         "downloads": 0
       }
@@ -7662,7 +7662,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-16T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#vacation-urgent-forwarder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/vacation-urgent-forwarder/",
       "source_signal": {
         "downloads": 0
       }
@@ -7691,7 +7691,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-27T00:00:00.000Z",
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#vendor-contract-risk-review",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/vendor-contract-risk-review/",
       "source_signal": {
         "downloads": 0
       }
@@ -7720,7 +7720,7 @@
       "version": "1.0.0",
       "created_at": "2026-12-22T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#video-analysis-studio",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/video-analysis-studio/",
       "source_signal": {
         "downloads": 0
       }
@@ -7750,7 +7750,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-23T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#wcag-power-platform",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/wcag-power-platform/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -7777,7 +7777,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": false,
-      "url": "https://microsoft.github.io/cat-agent-skills/#what-to-use-when",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/what-to-use-when/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -7807,7 +7807,7 @@
       "version": "1.0.0",
       "created_at": "2026-07-22T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#whiteboard-to-infographic",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/whiteboard-to-infographic/",
       "source_signal": {
         "downloads": 0
       }
@@ -7838,7 +7838,7 @@
       "version": "0.1.0",
       "created_at": "2026-07-20T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#wikipedia-human-style-writing",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/wikipedia-human-style-writing/",
       "source_signal": {
         "downloads": 0,
         "rating": 2
@@ -7865,7 +7865,7 @@
       "version": "1.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/wild-fonts-showcase/",
       "source_signal": {
         "downloads": 0
       }
@@ -7894,7 +7894,7 @@
       "version": "0.4.0",
       "created_at": "2026-07-25T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#work-brief",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/work-brief/",
       "source_signal": {
         "downloads": 0,
         "rating": 2,
@@ -7924,7 +7924,7 @@
       "version": "2.0.0",
       "created_at": "2026-08-10T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#work-iq-signalboard",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/work-iq-signalboard/",
       "source_signal": {
         "downloads": 0
       }
@@ -7953,7 +7953,7 @@
       "version": "2.0.0",
       "created_at": null,
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#work-iq-sphere",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/work-iq-sphere/",
       "source_signal": {
         "downloads": 0,
         "rating": 1
@@ -7982,7 +7982,7 @@
       "version": "4.0.1",
       "created_at": "2026-08-01T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#work-order-assist",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/work-order-assist/",
       "source_signal": {
         "downloads": 0
       }
@@ -8011,7 +8011,7 @@
       "version": "1.0.0",
       "created_at": "2026-11-24T00:00:00.000Z",
       "has_bundle": true,
-      "url": "https://microsoft.github.io/cat-agent-skills/#workshop-pack-builder",
+      "url": "https://microsoft.github.io/cat-agent-skills/skills/workshop-pack-builder/",
       "source_signal": {
         "downloads": 0
       }

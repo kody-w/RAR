@@ -3,7 +3,7 @@
 When you miss or decline a calendar meeting, pulls the transcript, meeting chat, or event details and produces a recap with the decisions made and the action items assigned to you, then sends it to you by email and Teams chat.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#missed-meeting-recovery
+The real one: https://microsoft.github.io/cat-agent-skills/skills/missed-meeting-recovery/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

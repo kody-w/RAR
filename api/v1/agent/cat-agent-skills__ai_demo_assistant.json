@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__ai_demo_assistant",
   "name": "AI Demo Assistant",
   "rar_name": "@cat-agent-skills/ai_demo_assistant",
-  "rappid": "rappid:@cat-agent-skills/ai_demo_assistant:0afe37bb65d27eb4f42a062550e8e141021a9404a01374e743860437ddf8f022",
-  "_migrated_from": "rappid:@cat-agent-skills/ai_demo_assistant:5c71c3d0c8523f0266f9481cb146ba58dfdfbd2761d3bffca4ae288b694a3fca",
+  "rappid": "rappid:@cat-agent-skills/ai_demo_assistant:5766c315e36693133f5a7b35a60640661b44ad05060e9a50f876942cde005fe3",
+  "_migrated_from": "rappid:@cat-agent-skills/ai_demo_assistant:0afe37bb65d27eb4f42a062550e8e141021a9404a01374e743860437ddf8f022",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/ai_demo_assistant:e83aa49781ba13ee79f91dbbb240de49330efbb1d8af9012044d5f89650c77df",
-    "rappid:@cat-agent-skills/ai_demo_assistant:5c71c3d0c8523f0266f9481cb146ba58dfdfbd2761d3bffca4ae288b694a3fca"
+    "rappid:@cat-agent-skills/ai_demo_assistant:5c71c3d0c8523f0266f9481cb146ba58dfdfbd2761d3bffca4ae288b694a3fca",
+    "rappid:@cat-agent-skills/ai_demo_assistant:0afe37bb65d27eb4f42a062550e8e141021a9404a01374e743860437ddf8f022"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -30,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 13.6,
-  "sha256": "81d3ff99c254c9028c88fe4f843eb0a271892a3a97fac80c6b6a2340a0acb687",
+  "sha256": "2e8144519f9b253ce2ef5c25e3e84f8ab5225fde8cc8cfe792674070efbb4f8a",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

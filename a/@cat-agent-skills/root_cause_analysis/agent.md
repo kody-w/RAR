@@ -3,7 +3,7 @@
 Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.
 
 It was made for Microsoft Cowork, Copilot Studio and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#root-cause-analysis
+The real one: https://microsoft.github.io/cat-agent-skills/skills/root-cause-analysis/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

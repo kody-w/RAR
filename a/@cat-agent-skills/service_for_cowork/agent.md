@@ -3,7 +3,7 @@
 Investigate, respond, and resolve customer needs faster.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#service-for-cowork
+The real one: https://microsoft.github.io/cat-agent-skills/skills/service-for-cowork/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

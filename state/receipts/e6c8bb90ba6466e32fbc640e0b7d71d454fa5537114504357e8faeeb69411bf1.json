@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-26"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/clinical_documentation_companion",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "0dd7b10c4d479dcc5350c0804a8c67b10753791f372d94f2ee3e6fc7eb509016"
+ },
+ "canonical_path": "agents/@cat-agent-skills/clinical_documentation_companion_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-26T19:03:11.096528+00:00",
+ "id": "rar_e6c8bb90ba6466e32fbc640e0b7d71d454fa5537114504357e8faeeb69411bf1",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "e205f7550bed27bf4527e60b9be0dec047a976c1de773f5c6bc2208d15798c9c",
+  "receipt": "rar_3523fccb9cc06facd791e19e7d31b991e9832b6f64fff0b05896c4fb5db2ac13",
+  "version": "3.0.3"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_e6c8bb90ba6466e32fbc640e",
+ "revision_id": "e6c8bb90ba6466e32fbc640e0b7d71d454fa5537114504357e8faeeb69411bf1",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

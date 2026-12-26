@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__engagement_closeout_knowledge_harvest",
   "name": "Closeout Knowledge Harvest",
   "rar_name": "@cat-agent-skills/engagement_closeout_knowledge_harvest",
-  "rappid": "rappid:@cat-agent-skills/engagement_closeout_knowledge_harvest:459e8cafa8d5c3686d7be97778971432b9f8141b5b04ca94b28391db34f9dfc7",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.5",
+  "rappid": "rappid:@cat-agent-skills/engagement_closeout_knowledge_harvest:5eb7e81bac16e0d06b05b946853ea7e3d4ec82f3b72d1a06933ad9420b96c625",
+  "_migrated_from": "rappid:@cat-agent-skills/engagement_closeout_knowledge_harvest:459e8cafa8d5c3686d7be97778971432b9f8141b5b04ca94b28391db34f9dfc7",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/engagement_closeout_knowledge_harvest:459e8cafa8d5c3686d7be97778971432b9f8141b5b04ca94b28391db34f9dfc7"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.6",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 14.2,
-  "sha256": "7672d9f5d72f69b82ee44ad6d64b156058b08902d4588f4c0ffaab23dc143938",
+  "sha256": "f01d0cff72f477db065bf82d7d2bda53e4a47c1582272b60a47674483ddf5038",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-26"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/exam_prep_learning_plan_builder",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "f8eb6a903f23e4573ab5540262b731e4355c05df45980fc01dee4f5b3196a9d5"
+ },
+ "canonical_path": "agents/@cat-agent-skills/exam_prep_learning_plan_builder_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-26T19:03:11.096528+00:00",
+ "id": "rar_8f7a76c6ea737e84dc9617c587e0bd0e9be2770f07cb467658c06f9593becb20",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "bd985899fe983b4f68a0f915ee19628c54d774f79167fafef7a7e2866cbe7fdb",
+  "receipt": "rar_fdad94b1484e265cb44b353ee9233301d39d0fc560467eee899cf4742ddbf2e8",
+  "version": "4.0.3"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_8f7a76c6ea737e84dc9617c5",
+ "revision_id": "8f7a76c6ea737e84dc9617c587e0bd0e9be2770f07cb467658c06f9593becb20",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "4.0.4"
+}

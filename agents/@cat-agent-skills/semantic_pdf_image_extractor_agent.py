@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/semantic-pdf-image-extractor/
   Upstream author: Bas
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/semantic_pdf_image_extractor',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Semantic PDF Image Extractor',
     "description": 'Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.',
     "author": 'Bas',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'semantic-pdf-image-extractor',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/semantic-pdf-image-extractor/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '43d5f038aff424d2',
+        "content_digest": 'ba1c21beaaeb8412',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

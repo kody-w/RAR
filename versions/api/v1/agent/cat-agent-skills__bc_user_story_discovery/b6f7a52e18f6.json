@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__bc_user_story_discovery",
+  "name": "Business Central User Story Discovery",
+  "rar_name": "@cat-agent-skills/bc_user_story_discovery",
+  "rappid": "rappid:@cat-agent-skills/bc_user_story_discovery:b523790b4ff11736850fb723d02da2752e7428d9544ffec48c7a494a79fe4f33",
+  "_migrated_from": "rappid:@cat-agent-skills/bc_user_story_discovery:851e65d4d7fe9a952e12bf3c9cb6f8bcac155957bc9cef9041f51418834f19a8",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/bc_user_story_discovery:851e65d4d7fe9a952e12bf3c9cb6f8bcac155957bc9cef9041f51418834f19a8"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "business_central",
+    "requirements",
+    "productivity"
+  ],
+  "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+  "author": "Fernando Artigas Alfonso",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.6,
+  "sha256": "9f31cfdde9b97e22b27f0d596941ee05ea30230d5ba9ef86913fc595264e675a",
+  "has_card": false,
+  "added_at": "2026-12-26T00:19:23Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__bc_user_story_discovery.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/bc_user_story_discovery_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_user_story_discovery.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_user_story_discovery.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/bc_user_story_discovery_agent.py"
+}

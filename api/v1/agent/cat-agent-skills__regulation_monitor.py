@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#regulation-monitor
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/regulation-monitor/
   Upstream author: Jagmeet Chabra
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/regulation_monitor',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Regulation Monitor',
     "description": "Configure once, then on a schedule sweeps a locked list of authoritative sources (auto-discovered at setup, confirmed by the user) plus any user-supplied seeds. Classifies each item, flags items relevant to the user's team using a light WorkIQ-derived profile, and renders a self-contained HTML dashboard. A tightly-bounded fallback web search is used only when a locked source is silent in the wind…",
     "author": 'Jagmeet Chabra',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'regulation-monitor',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#regulation-monitor',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/regulation-monitor/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '455a25cb3f6e394c',
+        "content_digest": 'bf976219510823a3',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

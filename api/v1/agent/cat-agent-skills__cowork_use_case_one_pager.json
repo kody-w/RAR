@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__cowork_use_case_one_pager",
   "name": "Cowork Use Case One-Pager",
   "rar_name": "@cat-agent-skills/cowork_use_case_one_pager",
-  "rappid": "rappid:@cat-agent-skills/cowork_use_case_one_pager:227520c7b01c9dc3a7ef88a88288c655ce3466898e3fbb727e7b8d96ef9ab72a",
-  "_migrated_from": "rappid:@cat-agent-skills/cowork_use_case_one_pager:4b41d75df81d43734e29f9b9d49b2866300127925c73e1ab2a4c5d0025031a39",
+  "rappid": "rappid:@cat-agent-skills/cowork_use_case_one_pager:42f51818d822ee5ca8eab1343eb5459a37bf758b323f73dbbdcd219127e2906f",
+  "_migrated_from": "rappid:@cat-agent-skills/cowork_use_case_one_pager:227520c7b01c9dc3a7ef88a88288c655ce3466898e3fbb727e7b8d96ef9ab72a",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/cowork_use_case_one_pager:64fd1a2953512a32e65f6b179f528a8eddb58e58da11ca89cbefba2e14eddb74",
-    "rappid:@cat-agent-skills/cowork_use_case_one_pager:4b41d75df81d43734e29f9b9d49b2866300127925c73e1ab2a4c5d0025031a39"
+    "rappid:@cat-agent-skills/cowork_use_case_one_pager:4b41d75df81d43734e29f9b9d49b2866300127925c73e1ab2a4c5d0025031a39",
+    "rappid:@cat-agent-skills/cowork_use_case_one_pager:227520c7b01c9dc3a7ef88a88288c655ce3466898e3fbb727e7b8d96ef9ab72a"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -30,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 13.5,
-  "sha256": "ea74002cbb93d2e5d5d336f091b9f4b6d89012e4669548ce3057b6443d09d75f",
+  "sha256": "c4a26da6954bf9500e32d8468462a3289ea0148ec72b102c29e62bd23e2597a3",
   "has_card": true,
   "added_at": "2026-08-17T18:03:09-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

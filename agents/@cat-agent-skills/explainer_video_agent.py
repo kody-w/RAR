@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#explainer-video
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/explainer-video/
   Upstream author: Damien Bird
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/explainer_video',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Explainer Video',
     "description": 'Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.',
     "author": 'Damien Bird',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'explainer-video',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#explainer-video',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/explainer-video/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '3922dbf6d24c64ac',
+        "content_digest": 'e1b7b2fae05c523e',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

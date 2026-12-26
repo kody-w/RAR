@@ -3,7 +3,7 @@
 Turn process notes and transcripts into an editable SOP, process map, RACI, control register, improvement backlog, and polished PowerPoint briefing.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#process-sop-architect
+The real one: https://microsoft.github.io/cat-agent-skills/skills/process-sop-architect/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

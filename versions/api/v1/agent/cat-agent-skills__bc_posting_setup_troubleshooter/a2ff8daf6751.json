@@ -1,0 +1,41 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__bc_posting_setup_troubleshooter",
+  "name": "BC Posting Setup Troubleshooter",
+  "rar_name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+  "rappid": "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:eae96386f5e935ad569d886bd6302cd7a498a717d7c76a99b1e1bd3fcdd06b55",
+  "_migrated_from": "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:c91d7bd29e26952f11a4be43a6ae30a458e5eb6d7f557f95a4818485a06599c6",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:c91d7bd29e26952f11a4be43a6ae30a458e5eb6d7f557f95a4818485a06599c6"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "2.1.1",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "business_central",
+    "finance",
+    "posting_groups",
+    "troubleshooting"
+  ],
+  "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+  "author": "Fernando Artigas",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.7,
+  "sha256": "0952d3ff1d74cfe94d21b9716f18b3d146b47eaa458d5e7390077a002a4af3a7",
+  "has_card": false,
+  "added_at": "2026-12-26T00:19:23Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__bc_posting_setup_troubleshooter.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_posting_setup_troubleshooter.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__bc_posting_setup_troubleshooter.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py"
+}

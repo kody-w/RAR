@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#competitive-battlecard-builder
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/competitive-battlecard-builder/
   Upstream author: Michael Heath
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/competitive_battlecard_builder',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Competitive Battlecard Builder',
     "description": 'Build an interactive comparison app, either a sales battlecard advocating for your product against named competitors, or a neutral, unbiased comparison across two or more peer items with no side taken. Filterable by item and category, with live search, a compact scorecard, and copy-to-clipboard talking points. Every claim is tagged verified or unverified so nothing invented ends up in front of a…',
     "author": 'Michael Heath',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'competitive-battlecard-builder',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#competitive-battlecard-builder',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/competitive-battlecard-builder/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'd2d932cf8ec2e523',
+        "content_digest": '341b726bd6b3bda5',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

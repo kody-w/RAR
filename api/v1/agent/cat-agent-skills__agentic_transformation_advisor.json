@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__agentic_transformation_advisor",
   "name": "Agentic Transformation Advisor",
   "rar_name": "@cat-agent-skills/agentic_transformation_advisor",
-  "rappid": "rappid:@cat-agent-skills/agentic_transformation_advisor:661bc7df9fcdf58a729033eaae591cf0f8f7ab9767da5b542b0a33b6e607cd55",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/agentic_transformation_advisor:1d380e79d0d4031052358c211b955d7f6bf2faf3e724386a6c78e48be8f90872",
+  "_migrated_from": "rappid:@cat-agent-skills/agentic_transformation_advisor:661bc7df9fcdf58a729033eaae591cf0f8f7ab9767da5b542b0a33b6e607cd55",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/agentic_transformation_advisor:661bc7df9fcdf58a729033eaae591cf0f8f7ab9767da5b542b0a33b6e607cd55"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -28,7 +30,7 @@
   ],
   "lines": 272,
   "size_kb": 13.7,
-  "sha256": "c5afccc7f2e97a24113cba5db54d9bf7648de040909d6cd1ea4d59d6ac8cacba",
+  "sha256": "09ebe5ba2a3f51f2bb247232c08822f32de450ab72f94f59877eb9d849f9bb7f",
   "has_card": true,
   "added_at": "2026-12-02T07:18:43Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

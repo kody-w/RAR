@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/bc-user-story-discovery/
   Upstream author: Fernando Artigas Alfonso
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/bc_user_story_discovery',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Business Central User Story Discovery',
     "description": 'Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.',
     "author": 'Fernando Artigas Alfonso',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'bc-user-story-discovery',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/bc-user-story-discovery/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '5a62308bc02bf93b',
+        "content_digest": 'fdcb66d3e16521eb',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

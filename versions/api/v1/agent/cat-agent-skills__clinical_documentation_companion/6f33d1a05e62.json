@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__clinical_documentation_companion",
+  "name": "Clinical Docs Companion",
+  "rar_name": "@cat-agent-skills/clinical_documentation_companion",
+  "rappid": "rappid:@cat-agent-skills/clinical_documentation_companion:27340b52c26d8e537ca9186d90a15304fc5dac346e6b34084abbfeb8d72053f3",
+  "_migrated_from": "rappid:@cat-agent-skills/clinical_documentation_companion:6101e0d376c263e989a0232724879d5099bdc26557a632fb746d60bdb711bcee",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/clinical_documentation_companion:6101e0d376c263e989a0232724879d5099bdc26557a632fb746d60bdb711bcee"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.4",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "healthcare",
+    "clinical_documentation",
+    "referral",
+    "after_visit_summary",
+    "quality_measures",
+    "coding"
+  ],
+  "description": "The documents that follow a signed visit note: draft the referral letter, after-visit summary and clinician handoff, build the coding rationale for codes already on the claim and check quality measures, each cited to a line of the note.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.0,
+  "sha256": "0dd7b10c4d479dcc5350c0804a8c67b10753791f372d94f2ee3e6fc7eb509016",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__clinical_documentation_companion.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/clinical_documentation_companion_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__clinical_documentation_companion.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__clinical_documentation_companion.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/clinical_documentation_companion_agent.py"
+}

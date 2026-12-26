@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__returns_refund_case",
+  "name": "Returns & Refund Case",
+  "rar_name": "@cat-agent-skills/returns_refund_case",
+  "rappid": "rappid:@cat-agent-skills/returns_refund_case:42f1d38d8ef7fa0113b387f973c59150e9e4685523036fcc51fc968b92063daa",
+  "_migrated_from": "rappid:@cat-agent-skills/returns_refund_case:fb578befb8b00680ced837c477a9e0a0dac8c7ccbfeae55d6f18aed3bacba074",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/returns_refund_case:fb578befb8b00680ced837c477a9e0a0dac8c7ccbfeae55d6f18aed3bacba074"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.5",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "retailer",
+    "returns",
+    "refund",
+    "reverse_commerce",
+    "eligibility",
+    "fraud_signals"
+  ],
+  "description": "Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 14.0,
+  "sha256": "78afbcd94aea44309ee8937787dc4b8a8b4f6cdaa163fde7203d6cce292e839c",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__returns_refund_case.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/returns_refund_case_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__returns_refund_case.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__returns_refund_case.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/returns_refund_case_agent.py"
+}

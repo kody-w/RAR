@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__discharge_care_transition",
   "name": "Discharge Transition Packet",
   "rar_name": "@cat-agent-skills/discharge_care_transition",
-  "rappid": "rappid:@cat-agent-skills/discharge_care_transition:33b5ed3678c21366924915afc0a871edaf8822cb2353a27d4bb9b551fa2a8f6f",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.3",
+  "rappid": "rappid:@cat-agent-skills/discharge_care_transition:ef583f80ecb2b4f52b1a91ce4ab9d09dd0947d3ea50df3dfdba7223c18c2bbc5",
+  "_migrated_from": "rappid:@cat-agent-skills/discharge_care_transition:33b5ed3678c21366924915afc0a871edaf8822cb2353a27d4bb9b551fa2a8f6f",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/discharge_care_transition:33b5ed3678c21366924915afc0a871edaf8822cb2353a27d4bb9b551fa2a8f6f"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 13.8,
-  "sha256": "6a26a600eacb21db7f41928f06d61925762f1b0facd6b606aded2bd1e01093e9",
+  "sha256": "8a3f112be168d5f6dd39d06d8e0563b56dd6b9d5dcacb4b95c2316c6ea194e6a",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

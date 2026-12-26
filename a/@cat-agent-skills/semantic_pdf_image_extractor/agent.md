@@ -3,7 +3,7 @@
 Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor
+The real one: https://microsoft.github.io/cat-agent-skills/skills/semantic-pdf-image-extractor/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

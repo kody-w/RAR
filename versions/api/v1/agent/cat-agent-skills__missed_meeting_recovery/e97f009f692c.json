@@ -1,0 +1,44 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__missed_meeting_recovery",
+  "name": "Missed-Meeting Recovery",
+  "rar_name": "@cat-agent-skills/missed_meeting_recovery",
+  "rappid": "rappid:@cat-agent-skills/missed_meeting_recovery:f3936813bfe3e0ff973bbab56e86e24885cb4f68a3de55986f5ef955bf9d7c67",
+  "_migrated_from": "rappid:@cat-agent-skills/missed_meeting_recovery:22077ec1ae4337c3f7a574a08025a5267b11fa18cb0d6a24c5728b9ca8b56282",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/missed_meeting_recovery:22077ec1ae4337c3f7a574a08025a5267b11fa18cb0d6a24c5728b9ca8b56282"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "automation",
+    "meetings",
+    "calendar",
+    "transcripts",
+    "action_items",
+    "email",
+    "teams"
+  ],
+  "description": "When you miss or decline a calendar meeting, pulls the transcript, meeting chat, or event details and produces a recap with the decisions made and the action items assigned to you, then sends it to you by email and Teams chat.",
+  "author": "Payal Awasthi",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.9,
+  "sha256": "409dbc8d3c523377ffa00ebc3ef521263b237fe024ce008a0c13d0a9147990a0",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__missed_meeting_recovery.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/missed_meeting_recovery_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__missed_meeting_recovery.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__missed_meeting_recovery.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/missed_meeting_recovery_agent.py"
+}

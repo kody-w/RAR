@@ -3,7 +3,7 @@
 Route country-specific SharePoint questions through Country metadata first, then search only the complete set of matching documents.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#knowledge-source-router
+The real one: https://microsoft.github.io/cat-agent-skills/skills/knowledge-source-router/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

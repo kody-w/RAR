@@ -3,7 +3,7 @@
 Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#sharepoint-site-kit
+The real one: https://microsoft.github.io/cat-agent-skills/skills/sharepoint-site-kit/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

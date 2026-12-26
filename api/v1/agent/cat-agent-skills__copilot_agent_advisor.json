@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__copilot_agent_advisor",
   "name": "Copilot Agent Advisor",
   "rar_name": "@cat-agent-skills/copilot_agent_advisor",
-  "rappid": "rappid:@cat-agent-skills/copilot_agent_advisor:a395a2e78d5bf6a5942070a55aae637417dfde20c83c416a41f325414ad203c5",
-  "_migrated_from": "rappid:@cat-agent-skills/copilot_agent_advisor:4e97545233655e8a6265597898dd6c4a47c1a4a2dfe27c4da50bdae8566ae5aa",
+  "rappid": "rappid:@cat-agent-skills/copilot_agent_advisor:9c6b17faccad1f013c8975d95f5309d986e902b97cbcb6c8521b7976a1a25d71",
+  "_migrated_from": "rappid:@cat-agent-skills/copilot_agent_advisor:a395a2e78d5bf6a5942070a55aae637417dfde20c83c416a41f325414ad203c5",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/copilot_agent_advisor:11b9ecd1478cc6cf25001b057bb6849b5c1481cad6eded1a781f45714c081fd5",
-    "rappid:@cat-agent-skills/copilot_agent_advisor:4e97545233655e8a6265597898dd6c4a47c1a4a2dfe27c4da50bdae8566ae5aa"
+    "rappid:@cat-agent-skills/copilot_agent_advisor:4e97545233655e8a6265597898dd6c4a47c1a4a2dfe27c4da50bdae8566ae5aa",
+    "rappid:@cat-agent-skills/copilot_agent_advisor:a395a2e78d5bf6a5942070a55aae637417dfde20c83c416a41f325414ad203c5"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -28,8 +29,8 @@
     "@rapp/basic_agent"
   ],
   "lines": 272,
-  "size_kb": 13.8,
-  "sha256": "cf82b12d57ab776f1e9e989e305df5f5cb1acbf749e45dc601841f6e62d83b2d",
+  "size_kb": 13.9,
+  "sha256": "bd4be284158b4a084334a3b41a72822cd3ab1eb4498b9b90575f9de5b74347c5",
   "has_card": true,
   "added_at": "2026-08-18T18:26:12-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

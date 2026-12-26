@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__deliverable_review_quality_gate",
   "name": "Deliverable Quality Gate",
   "rar_name": "@cat-agent-skills/deliverable_review_quality_gate",
-  "rappid": "rappid:@cat-agent-skills/deliverable_review_quality_gate:d9ffb41e8cf28acd0938ca3fa796de7f82737307ed692329a92ae2bfe4066bdf",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.9",
+  "rappid": "rappid:@cat-agent-skills/deliverable_review_quality_gate:21c526390714b9fb68c47c94cc4f9417fc25343d0cdf143ce680f067c89b71cd",
+  "_migrated_from": "rappid:@cat-agent-skills/deliverable_review_quality_gate:d9ffb41e8cf28acd0938ca3fa796de7f82737307ed692329a92ae2bfe4066bdf",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/deliverable_review_quality_gate:d9ffb41e8cf28acd0938ca3fa796de7f82737307ed692329a92ae2bfe4066bdf"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.10",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 14.0,
-  "sha256": "86c63d347336741c8b851f89ed96485dcbf28aa0e6301bcf229973bdac0d62db",
+  "sha256": "b26ba40afa019a86a540ad745e55d4ec7a09f3c479a9743d70e609f8e9798aec",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

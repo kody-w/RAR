@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#hebrew-english-bidi
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/hebrew-english-bidi/
   Upstream author: Ofir Gavish
   Upstream version: 1.0.1
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/hebrew_english_bidi',
-    "version": '3.0.1',
+    "version": '3.0.2',
     "display_name": 'Hebrew-English Bidi',
     "description": 'Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.',
     "author": 'Ofir Gavish',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'hebrew-english-bidi',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#hebrew-english-bidi',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/hebrew-english-bidi/',
         "upstream_version": '1.0.1',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '70255b52fb7785cf',
+        "content_digest": 'ced04362355d23a2',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

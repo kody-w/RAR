@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__root_cause_analysis",
+  "name": "Root Cause Analysis",
+  "rar_name": "@cat-agent-skills/root_cause_analysis",
+  "rappid": "rappid:@cat-agent-skills/root_cause_analysis:d4192e89099133e658c81fd2fd4ea933a0830aa34e4c442eb1e85dfa8a9e15ca",
+  "_migrated_from": "rappid:@cat-agent-skills/root_cause_analysis:f33cdf5a534b78fa2d30583430f8b59bbdfb083e358a6094256da175dda002e7",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/root_cause_analysis:f33cdf5a534b78fa2d30583430f8b59bbdfb083e358a6094256da175dda002e7"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "analysis",
+  "tags": [
+    "problem_solving",
+    "analysis",
+    "decision_making",
+    "investigation",
+    "debugging"
+  ],
+  "description": "Diagnose the true cause of a problem \u2014 not just its symptoms \u2014 using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.",
+  "author": "Nayananshu Garai",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.5,
+  "sha256": "3dcddc303b368398a31313b59fed372ca3e5e681e7f738d75ba360f6b49ddb6e",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__root_cause_analysis.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/root_cause_analysis_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__root_cause_analysis.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__root_cause_analysis.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/root_cause_analysis_agent.py"
+}

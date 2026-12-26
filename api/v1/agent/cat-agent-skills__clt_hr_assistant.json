@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__clt_hr_assistant",
   "name": "Assistente CLT para RH",
   "rar_name": "@cat-agent-skills/clt_hr_assistant",
-  "rappid": "rappid:@cat-agent-skills/clt_hr_assistant:f751e186b84f95291e799ba2cb4cdf8756d2dcde34cba5b97a444e5f94c4c3b3",
-  "_migrated_from": "rappid:@cat-agent-skills/clt_hr_assistant:666314f9542a54e0617a72e696c31b314dfb8d20f40a9d47f4bad46d0f523b30",
+  "rappid": "rappid:@cat-agent-skills/clt_hr_assistant:23df2857d7697a0b4a3d9d80dbcdabd43bc34284854f933d3076b62ecb81acfb",
+  "_migrated_from": "rappid:@cat-agent-skills/clt_hr_assistant:f751e186b84f95291e799ba2cb4cdf8756d2dcde34cba5b97a444e5f94c4c3b3",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/clt_hr_assistant:4244fb494f33341f2cb84c053f11ff8db33b14bf22d14554b94b53b86417d78d",
-    "rappid:@cat-agent-skills/clt_hr_assistant:666314f9542a54e0617a72e696c31b314dfb8d20f40a9d47f4bad46d0f523b30"
+    "rappid:@cat-agent-skills/clt_hr_assistant:666314f9542a54e0617a72e696c31b314dfb8d20f40a9d47f4bad46d0f523b30",
+    "rappid:@cat-agent-skills/clt_hr_assistant:f751e186b84f95291e799ba2cb4cdf8756d2dcde34cba5b97a444e5f94c4c3b3"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -32,7 +33,7 @@
   ],
   "lines": 272,
   "size_kb": 13.4,
-  "sha256": "f009d97229e7ac098108d20b4188d705620dfaebc5f359b00ec2bd747bbe2eea",
+  "sha256": "c3ab2caac937bf3d929e977dc562a4bda5c524f310e19089585994b3cf4adc66",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

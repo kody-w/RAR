@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#wcag-power-platform
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/wcag-power-platform/
   Upstream author: Mark Christie
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/wcag_power_platform',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'WCAG 2.1 for Web Apps & Power Platform',
     "description": 'Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.',
     "author": 'Mark Christie',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'wcag-power-platform',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#wcag-power-platform',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/wcag-power-platform/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'df1198a270713293',
+        "content_digest": '958e1274b7c575d3',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

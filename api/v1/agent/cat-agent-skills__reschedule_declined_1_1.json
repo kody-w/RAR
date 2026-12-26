@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__reschedule_declined_1_1",
   "name": "Reschedule Declined 1:1",
   "rar_name": "@cat-agent-skills/reschedule_declined_1_1",
-  "rappid": "rappid:@cat-agent-skills/reschedule_declined_1_1:f7414057d1a19d9fa352351560f8114f7eae704a7d1628db1dfbc022aeca2ad8",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.1.0",
+  "rappid": "rappid:@cat-agent-skills/reschedule_declined_1_1:dde97b5857fe152b9220d145104473c8b03229be10b9773531ba7b0fd67b44fd",
+  "_migrated_from": "rappid:@cat-agent-skills/reschedule_declined_1_1:f7414057d1a19d9fa352351560f8114f7eae704a7d1628db1dfbc022aeca2ad8",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/reschedule_declined_1_1:f7414057d1a19d9fa352351560f8114f7eae704a7d1628db1dfbc022aeca2ad8"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -29,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 13.9,
-  "sha256": "e7588d05e100211470d8c7263502d86c3d7db716e7e46d8a012181b83dd9b470",
+  "sha256": "a25b2bf15e512c8dd01d1b38d2d411cb3ac91867b9530a1c377a4ea4be1a1474",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

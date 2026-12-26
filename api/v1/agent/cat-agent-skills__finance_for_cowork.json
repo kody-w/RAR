@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__finance_for_cowork",
   "name": "Finance",
   "rar_name": "@cat-agent-skills/finance_for_cowork",
-  "rappid": "rappid:@cat-agent-skills/finance_for_cowork:ff9dee02ca14a213f29439093f93b18c0a29c3be08f21fbdbc6d0b3af97d2f64",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.7",
+  "rappid": "rappid:@cat-agent-skills/finance_for_cowork:690f82d60db6c2481ad356b011680324ccfcb3888cc4f25b02f3e86c9c8f4023",
+  "_migrated_from": "rappid:@cat-agent-skills/finance_for_cowork:ff9dee02ca14a213f29439093f93b18c0a29c3be08f21fbdbc6d0b3af97d2f64",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/finance_for_cowork:ff9dee02ca14a213f29439093f93b18c0a29c3be08f21fbdbc6d0b3af97d2f64"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.8",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -24,7 +26,7 @@
   ],
   "lines": 272,
   "size_kb": 13.2,
-  "sha256": "dea73ae33346360abd869ff6a66deaa96a62a25b4236c16f39284f75e0c75152",
+  "sha256": "7d8bafa66211178ab4c050b5127b8d1bacf0a440864eae09210c34be1fb7bbba",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

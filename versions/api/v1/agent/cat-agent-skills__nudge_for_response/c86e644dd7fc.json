@@ -1,0 +1,44 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__nudge_for_response",
+  "name": "Nudge for Response",
+  "rar_name": "@cat-agent-skills/nudge_for_response",
+  "rappid": "rappid:@cat-agent-skills/nudge_for_response:b21203a24147fc95d8d582c7d42c22e0b4eb81c4e9d8eae79a58a79b42d68c8f",
+  "_migrated_from": "rappid:@cat-agent-skills/nudge_for_response:c4346b84b3d7d92038caaae13db16c0c1e647fcbf7966c97c379beb826f4c317",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/nudge_for_response:c4346b84b3d7d92038caaae13db16c0c1e647fcbf7966c97c379beb826f4c317"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "automation",
+    "email",
+    "follow_up",
+    "drafts",
+    "teams",
+    "workiq",
+    "productivity"
+  ],
+  "description": "Every weekday at 9:00 AM, finds sent emails with an ask that has gone unanswered for 3+ business days, saves brief polite nudge replies as drafts for manual review, and posts a Teams summary. Never sends mail.",
+  "author": "Payal Awasthi",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.8,
+  "sha256": "e427b4b346de94d91120598c87e97f1b7307aea5fdbe779247cab893a8749ca8",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__nudge_for_response.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/nudge_for_response_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__nudge_for_response.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__nudge_for_response.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/nudge_for_response_agent.py"
+}

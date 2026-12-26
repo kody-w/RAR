@@ -3,7 +3,7 @@
 An enterprise design review framework that helps architects build secure, scalable, governable, and production-ready Microsoft Copilot Studio agents.
 
 It was made for Microsoft Copilot Studio and Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#enterprise-agent-design-authority
+The real one: https://microsoft.github.io/cat-agent-skills/skills/enterprise-agent-design-authority/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

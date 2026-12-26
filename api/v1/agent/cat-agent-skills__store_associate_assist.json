@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__store_associate_assist",
   "name": "Store Associate Assist",
   "rar_name": "@cat-agent-skills/store_associate_assist",
-  "rappid": "rappid:@cat-agent-skills/store_associate_assist:27592ed3be26b7340a2790b14ecc29c4e73073115cc92147ba8d73ad530cfa99",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.9",
+  "rappid": "rappid:@cat-agent-skills/store_associate_assist:7ea082933e608dfcfd215be4ddb7f990ad891120d0a7758672e440cfce3c1240",
+  "_migrated_from": "rappid:@cat-agent-skills/store_associate_assist:27592ed3be26b7340a2790b14ecc29c4e73073115cc92147ba8d73ad530cfa99",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/store_associate_assist:27592ed3be26b7340a2790b14ecc29c4e73073115cc92147ba8d73ad530cfa99"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.10",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 13.3,
-  "sha256": "9060e24fd8ccb773cb27d458f7eedd84f5df9f7ccbeec95ac277f63daaa5a642",
+  "sha256": "0342fe0b14c32fdd74d9930b509437dab6515016f6cc6c2f37e0c4e3d401db5c",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

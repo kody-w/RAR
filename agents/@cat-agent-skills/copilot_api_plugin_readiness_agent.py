@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#copilot-api-plugin-readiness
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/copilot-api-plugin-readiness/
   Upstream author: Elliot Margot
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/copilot_api_plugin_readiness',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Copilot API Plugin Readiness',
     "description": 'Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.',
     "author": 'Elliot Margot',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'copilot-api-plugin-readiness',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#copilot-api-plugin-readiness',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/copilot-api-plugin-readiness/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '95d8b7f742bde4ba',
+        "content_digest": '30f69cc8f0081629',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

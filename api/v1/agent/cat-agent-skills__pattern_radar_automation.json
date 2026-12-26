@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__pattern_radar_automation",
   "name": "Pattern Radar (Scheduled)",
   "rar_name": "@cat-agent-skills/pattern_radar_automation",
-  "rappid": "rappid:@cat-agent-skills/pattern_radar_automation:c4da27722c28318c03154f3ee96787c61a45388e2b31b872f56f0fc8571e47a1",
-  "_migrated_from": "rappid:@cat-agent-skills/pattern_radar_automation:21b3bfc556af429f0ab44154cf1d410bdb361d6c62dce2e44f8ea2300bdba1b0",
+  "rappid": "rappid:@cat-agent-skills/pattern_radar_automation:20c8ac4efedcd0e199cc356c77bece976bec6cad151f331521361400468f312b",
+  "_migrated_from": "rappid:@cat-agent-skills/pattern_radar_automation:c4da27722c28318c03154f3ee96787c61a45388e2b31b872f56f0fc8571e47a1",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/pattern_radar_automation:e65289cf1a3d622a36fab6f8f53812ee081105f23a544dfe2ddd437fe7ba96c0",
-    "rappid:@cat-agent-skills/pattern_radar_automation:21b3bfc556af429f0ab44154cf1d410bdb361d6c62dce2e44f8ea2300bdba1b0"
+    "rappid:@cat-agent-skills/pattern_radar_automation:21b3bfc556af429f0ab44154cf1d410bdb361d6c62dce2e44f8ea2300bdba1b0",
+    "rappid:@cat-agent-skills/pattern_radar_automation:c4da27722c28318c03154f3ee96787c61a45388e2b31b872f56f0fc8571e47a1"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -30,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 13.8,
-  "sha256": "319cb185009cc709612e02345f0c748a7e79856f0213477ae666fd0287f20ad2",
+  "sha256": "ebf98f34af392520aac948ac4d8d1dd8e92f7cb247fcead99bccbbc4e0d1ee1f",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

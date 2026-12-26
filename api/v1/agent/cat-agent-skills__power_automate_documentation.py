@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#power-automate-documentation
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/power-automate-documentation/
   Upstream author: Mathias Salomonsen
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/power_automate_documentation',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Power Automate Documentation',
     "description": 'Turns a Power Automate solution .zip into a clean markdown reference for every flow inside it: trigger, plain-English process, connection references, and a read/write/delete table for everything it touches. Maps which flows call each other and unresolved connections automatically.',
     "author": 'Mathias Salomonsen',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'power-automate-documentation',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#power-automate-documentation',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/power-automate-documentation/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '4c5eb6e7dd7c2d70',
+        "content_digest": '409d6c26962f4e0f',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#iterative-file-editing
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/iterative-file-editing/
   Upstream author: Adi Leibowitz
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/iterative_file_editing',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Iterative File Editing',
     "description": 'In Copilot Studio, re-sending an edited file under the same name fails to deliver it — the change is made but never reaches the user. This skill gives each iteration a new version-numbered filename (report_v1.docx, report_v2.docx…) so every update actually lands in the chat as its own attachment.',
     "author": 'Adi Leibowitz',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'iterative-file-editing',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#iterative-file-editing',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/iterative-file-editing/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'fe1e0e3d17cbdfee',
+        "content_digest": 'e1644f6beeca3d75',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__cowork_plugin_engineer",
   "name": "Copilot Cowork Plugin Engineer",
   "rar_name": "@cat-agent-skills/cowork_plugin_engineer",
-  "rappid": "rappid:@cat-agent-skills/cowork_plugin_engineer:f79f0e21e73cf09a5d5092eb5a703058436df4cfbaa1593754d097b25cbae561",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.1.0",
+  "rappid": "rappid:@cat-agent-skills/cowork_plugin_engineer:26699274d2c14573fcd6d54e9f040e160f22886410072ccd734a3cd26070a304",
+  "_migrated_from": "rappid:@cat-agent-skills/cowork_plugin_engineer:f79f0e21e73cf09a5d5092eb5a703058436df4cfbaa1593754d097b25cbae561",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/cowork_plugin_engineer:f79f0e21e73cf09a5d5092eb5a703058436df4cfbaa1593754d097b25cbae561"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
   "publisher": "@cat-agent-skills",
   "category": "integrations",
   "tags": [
@@ -29,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 13.8,
-  "sha256": "373c8520f35831c16ddd52b1c9ab7d127314a108a159699f259b63d400535519",
+  "sha256": "5de6abc7e24a624db6d46580f6df8f1b43ba11bd65cd5b8511d1f53216cee979",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

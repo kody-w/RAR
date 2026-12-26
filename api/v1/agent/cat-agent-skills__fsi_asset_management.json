@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__fsi_asset_management",
   "name": "Asset Management",
   "rar_name": "@cat-agent-skills/fsi_asset_management",
-  "rappid": "rappid:@cat-agent-skills/fsi_asset_management:08a19863d5bdeedd36c427f6589e85f982d4a949925c05af4a70c02a128d4162",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.1",
+  "rappid": "rappid:@cat-agent-skills/fsi_asset_management:7535960db4f1e312b92fb72b71e74c10cb63c993486409a4995c48932e9041d3",
+  "_migrated_from": "rappid:@cat-agent-skills/fsi_asset_management:08a19863d5bdeedd36c427f6589e85f982d4a949925c05af4a70c02a128d4162",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/fsi_asset_management:08a19863d5bdeedd36c427f6589e85f982d4a949925c05af4a70c02a128d4162"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -26,7 +28,7 @@
   ],
   "lines": 272,
   "size_kb": 13.8,
-  "sha256": "b12274990e3ecbaa522cd4cfd2a2e0f4ab7b72826b41e66600f63f5671110308",
+  "sha256": "6fa476c6b94ad76ea5039be8d7b45080feaf0c97ba8bae71fa421872523e815a",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

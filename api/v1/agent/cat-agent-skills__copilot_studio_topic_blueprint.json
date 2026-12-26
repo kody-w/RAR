@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__copilot_studio_topic_blueprint",
   "name": "Copilot Studio Topic Blueprint",
   "rar_name": "@cat-agent-skills/copilot_studio_topic_blueprint",
-  "rappid": "rappid:@cat-agent-skills/copilot_studio_topic_blueprint:1224b4010b03bbedbcfb017b933889f3ca6102753ee046cda0844d012bdd57df",
-  "_migrated_from": "rappid:@cat-agent-skills/copilot_studio_topic_blueprint:c5b7f42cbfca5eca541466369732343acc07f3518703eabd96a4212c412f6e9e",
+  "rappid": "rappid:@cat-agent-skills/copilot_studio_topic_blueprint:bd6f6c98f2d8b73c59869ef98f3afbb250e8efdc2e5cc9462e70ad4abe2f9069",
+  "_migrated_from": "rappid:@cat-agent-skills/copilot_studio_topic_blueprint:1224b4010b03bbedbcfb017b933889f3ca6102753ee046cda0844d012bdd57df",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/copilot_studio_topic_blueprint:14590e86c6d2eaa522d4e8d5b0f1046369e818954c5311011ef6dcc4682974c1",
-    "rappid:@cat-agent-skills/copilot_studio_topic_blueprint:c5b7f42cbfca5eca541466369732343acc07f3518703eabd96a4212c412f6e9e"
+    "rappid:@cat-agent-skills/copilot_studio_topic_blueprint:c5b7f42cbfca5eca541466369732343acc07f3518703eabd96a4212c412f6e9e",
+    "rappid:@cat-agent-skills/copilot_studio_topic_blueprint:1224b4010b03bbedbcfb017b933889f3ca6102753ee046cda0844d012bdd57df"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "creative",
   "tags": [
@@ -31,7 +32,7 @@
   ],
   "lines": 272,
   "size_kb": 13.9,
-  "sha256": "e2024d790e12876be0154250bf26a90cee1e959d35146d58c5a4107b9f58ce36",
+  "sha256": "06ac8f30679ccaba8144aa10c8f7e1b3e7e99e076c0c208dd59fc4077f29ed51",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

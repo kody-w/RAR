@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__sap_power_platform_integration_architect",
   "name": "SAP\u2013Power Platform Integration Architect",
   "rar_name": "@cat-agent-skills/sap_power_platform_integration_architect",
-  "rappid": "rappid:@cat-agent-skills/sap_power_platform_integration_architect:a56f06d3fc98428ade8079fe66d2a2459b6af21d8033a08b838f86970ac5812d",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "2.3.1",
+  "rappid": "rappid:@cat-agent-skills/sap_power_platform_integration_architect:1d23b4ce9f7c831da4ca6456f82ccc2632e487c226b9110a7d3be1d58e555467",
+  "_migrated_from": "rappid:@cat-agent-skills/sap_power_platform_integration_architect:a56f06d3fc98428ade8079fe66d2a2459b6af21d8033a08b838f86970ac5812d",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/sap_power_platform_integration_architect:a56f06d3fc98428ade8079fe66d2a2459b6af21d8033a08b838f86970ac5812d"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "2.3.2",
   "publisher": "@cat-agent-skills",
   "category": "integrations",
   "tags": [
@@ -29,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 14.2,
-  "sha256": "337d93f902647476a5cfd3c27cac2d1db528d0f4529c158cd0bb3e206ac7f56d",
+  "sha256": "d860fa39b60431a65a605ae7bd7c8f3fd5906e6585fb4a8bacc9f913aa3ebb48",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

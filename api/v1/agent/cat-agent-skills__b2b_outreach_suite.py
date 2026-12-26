@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#b2b-outreach-suite
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/b2b-outreach-suite/
   Upstream author: Marcel
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/b2b_outreach_suite',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'B2B Outreach Suite',
     "description": 'A six-playbook toolkit for agentic B2B sales outreach: prospect research briefings, cold emails, LinkedIn/social DMs, follow-up cadences, ad copywriting, and objection handling. Configurable via a company profile template, works for any industry, market, and language.',
     "author": 'Marcel',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'b2b-outreach-suite',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#b2b-outreach-suite',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/b2b-outreach-suite/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'b6d141c5052aba20',
+        "content_digest": '09ebf86743178819',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

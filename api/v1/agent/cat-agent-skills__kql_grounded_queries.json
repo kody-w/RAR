@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__kql_grounded_queries",
   "name": "KQL Grounded Queries",
   "rar_name": "@cat-agent-skills/kql_grounded_queries",
-  "rappid": "rappid:@cat-agent-skills/kql_grounded_queries:d651b05397ea614da2f5194389382a41c845d3b32a97f40dfc51033687144fd0",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@cat-agent-skills/kql_grounded_queries:65549300717c35b799be6f49b500370973ab5fd78bcb3e8ed1152b930b1f21b6",
+  "_migrated_from": "rappid:@cat-agent-skills/kql_grounded_queries:d651b05397ea614da2f5194389382a41c845d3b32a97f40dfc51033687144fd0",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/kql_grounded_queries:d651b05397ea614da2f5194389382a41c845d3b32a97f40dfc51033687144fd0"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -29,7 +31,7 @@
   ],
   "lines": 272,
   "size_kb": 14.0,
-  "sha256": "80953402d9764c860c4865c2476d08cc6f8eb14f6ad58ec7f6638a644664d822",
+  "sha256": "7daf485d3c33b538d95d4729ff6740ef000e421ca7157dc83ab530de115ab03a",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

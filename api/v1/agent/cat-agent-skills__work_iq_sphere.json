@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__work_iq_sphere",
   "name": "Work IQ Sphere",
   "rar_name": "@cat-agent-skills/work_iq_sphere",
-  "rappid": "rappid:@cat-agent-skills/work_iq_sphere:12007ec9b94bfd3bfe8913f6e4bce94ef3c778d24cbbe5917399f501a35227eb",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "4.0.0",
+  "rappid": "rappid:@cat-agent-skills/work_iq_sphere:7e3e3734acf5546d2d73ab3df9d2b477be51e58ccf25d1f825bdb736eb2f7fed",
+  "_migrated_from": "rappid:@cat-agent-skills/work_iq_sphere:12007ec9b94bfd3bfe8913f6e4bce94ef3c778d24cbbe5917399f501a35227eb",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/work_iq_sphere:12007ec9b94bfd3bfe8913f6e4bce94ef3c778d24cbbe5917399f501a35227eb"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "4.0.1",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -26,7 +28,7 @@
   ],
   "lines": 272,
   "size_kb": 13.4,
-  "sha256": "488cd90b7178e9e2f0ad5358a2bc92e8357f7ddcf7049612bfa2633912fb6608",
+  "sha256": "261d50ca70ad33a78976bfeb6ebeef3c1e85ca5a5ba8649df5dde9491474d31f",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

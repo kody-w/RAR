@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__engagement_mobilization_onboarding_pack",
   "name": "Engagement Mobilization Pack",
   "rar_name": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
-  "rappid": "rappid:@cat-agent-skills/engagement_mobilization_onboarding_pack:4c9127d1a6631b4c74162125e995a44779dcc9b625b12235816ae61cef86f11a",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.7",
+  "rappid": "rappid:@cat-agent-skills/engagement_mobilization_onboarding_pack:64c678e8f41222df94271ebda070b694aaeabe8bcc8c54c1895175c2359f996f",
+  "_migrated_from": "rappid:@cat-agent-skills/engagement_mobilization_onboarding_pack:4c9127d1a6631b4c74162125e995a44779dcc9b625b12235816ae61cef86f11a",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/engagement_mobilization_onboarding_pack:4c9127d1a6631b4c74162125e995a44779dcc9b625b12235816ae61cef86f11a"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.8",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -27,7 +29,7 @@
   ],
   "lines": 272,
   "size_kb": 13.9,
-  "sha256": "4d8a8cdcaff441599fb55e217aa4af62b6c1e7589cbd17268db106cc05d78230",
+  "sha256": "c1f516c7424eb72d4060621f0c1ef47711475ff927bfb9a27598b98d030ea975",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

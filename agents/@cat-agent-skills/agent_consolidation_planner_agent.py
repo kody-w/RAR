@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/agent-consolidation-planner/
   Upstream author: Alex Clark
   Upstream version: 1.5.5
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/agent_consolidation_planner',
-    "version": '3.5.5',
+    "version": '3.5.6',
     "display_name": 'Agent Consolidation Planner',
     "description": 'Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.',
     "author": 'Alex Clark',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'agent-consolidation-planner',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/agent-consolidation-planner/',
         "upstream_version": '1.5.5',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '5305fdbe48b7dc56',
+        "content_digest": '8c715cb94be62b59',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

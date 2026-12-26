@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#prior-auth-assist
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/prior-auth-assist/
   Upstream author: Microsoft
   Upstream version: 1.0.3
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/prior_auth_assist',
-    "version": '3.0.3',
+    "version": '3.0.4',
     "display_name": 'Prior Authorization Packet',
     "description": 'A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.',
     "author": 'Microsoft',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'prior-auth-assist',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#prior-auth-assist',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/prior-auth-assist/',
         "upstream_version": '1.0.3',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '9e3083e1e7e3e1c2',
+        "content_digest": 'baa2c1cf8d5a4d56',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

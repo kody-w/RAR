@@ -3,14 +3,15 @@
   "id": "cat-agent-skills__agent_performance_triage",
   "name": "Agent Performance Triage",
   "rar_name": "@cat-agent-skills/agent_performance_triage",
-  "rappid": "rappid:@cat-agent-skills/agent_performance_triage:c657a3961697ac9808e8d03f3497694a458cf85cb991d32ad601e0511206c670",
-  "_migrated_from": "rappid:@cat-agent-skills/agent_performance_triage:8398c0fe7b1f09ce0b168ac3b75df0d08be705b6f7a9c56508c4689e286dccdc",
+  "rappid": "rappid:@cat-agent-skills/agent_performance_triage:78fd736c4475ed7f411880f4e019cb9a70f2f1f4c6715a2556fb65804c915a12",
+  "_migrated_from": "rappid:@cat-agent-skills/agent_performance_triage:c657a3961697ac9808e8d03f3497694a458cf85cb991d32ad601e0511206c670",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/agent_performance_triage:a9092a1a103f6eba8187fd939a6ec2e47a3444c13b96d69bb2798d1ba7d59ab6",
-    "rappid:@cat-agent-skills/agent_performance_triage:8398c0fe7b1f09ce0b168ac3b75df0d08be705b6f7a9c56508c4689e286dccdc"
+    "rappid:@cat-agent-skills/agent_performance_triage:8398c0fe7b1f09ce0b168ac3b75df0d08be705b6f7a9c56508c4689e286dccdc",
+    "rappid:@cat-agent-skills/agent_performance_triage:c657a3961697ac9808e8d03f3497694a458cf85cb991d32ad601e0511206c670"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "analysis",
   "tags": [
@@ -32,7 +33,7 @@
   ],
   "lines": 272,
   "size_kb": 13.5,
-  "sha256": "c733f72d68b4a9d519b6a7ff701c963143d0a361037a576be6f8f298fe17ca82",
+  "sha256": "3c576e2c8b675310500718c5f909bbc67116ea75f1eb3f8c6594c44f306fa07f",
   "has_card": true,
   "added_at": "2026-08-28T04:52:39Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

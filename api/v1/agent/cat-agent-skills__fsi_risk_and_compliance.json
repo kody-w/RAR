@@ -3,11 +3,13 @@
   "id": "cat-agent-skills__fsi_risk_and_compliance",
   "name": "Risk and Compliance",
   "rar_name": "@cat-agent-skills/fsi_risk_and_compliance",
-  "rappid": "rappid:@cat-agent-skills/fsi_risk_and_compliance:2b110c2ac3f9ae7489574461de86cabd468eac62a6b344181d7502b698b99e6f",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.29",
+  "rappid": "rappid:@cat-agent-skills/fsi_risk_and_compliance:561bea0484d0897631e09e953386168f504ef55f93a3cb58aef6963924d8bb35",
+  "_migrated_from": "rappid:@cat-agent-skills/fsi_risk_and_compliance:2b110c2ac3f9ae7489574461de86cabd468eac62a6b344181d7502b698b99e6f",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/fsi_risk_and_compliance:2b110c2ac3f9ae7489574461de86cabd468eac62a6b344181d7502b698b99e6f"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.30",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -26,7 +28,7 @@
   ],
   "lines": 272,
   "size_kb": 13.9,
-  "sha256": "879f3ff81edc4018783997f6f625b28fc8ca4a32f80c3e8e58daa76409aa5be9",
+  "sha256": "f58d082fe3a38b6b3a821fd490448ce7aafbf9482efa8c61bd75b1c0acd17d03",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

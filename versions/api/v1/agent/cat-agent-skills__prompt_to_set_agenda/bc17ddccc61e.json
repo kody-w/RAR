@@ -1,0 +1,44 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__prompt_to_set_agenda",
+  "name": "Prompt to Set Agenda",
+  "rar_name": "@cat-agent-skills/prompt_to_set_agenda",
+  "rappid": "rappid:@cat-agent-skills/prompt_to_set_agenda:f8aa57307e63ed43dd0f0d5cc913eda2f5a43324d168e15e2a7951b2a7de552b",
+  "_migrated_from": "rappid:@cat-agent-skills/prompt_to_set_agenda:9220c95e2bc802d82c9d16452deb76e230b0dc72bcfeabcc63211cf54c9e715a",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/prompt_to_set_agenda:9220c95e2bc802d82c9d16452deb76e230b0dc72bcfeabcc63211cf54c9e715a"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@cat-agent-skills",
+  "category": "integrations",
+  "tags": [
+    "automation",
+    "meetings",
+    "agenda",
+    "calendar",
+    "outlook",
+    "teams",
+    "productivity"
+  ],
+  "description": "Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.",
+  "author": "Payal Awasthi",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 272,
+  "size_kb": 13.8,
+  "sha256": "716fbe10c0d2fa32c1aea069fae09f7cee58884a07b9550605038fdc0bff09e2",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__prompt_to_set_agenda.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/prompt_to_set_agenda_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__prompt_to_set_agenda.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__prompt_to_set_agenda.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/prompt_to_set_agenda_agent.py"
+}

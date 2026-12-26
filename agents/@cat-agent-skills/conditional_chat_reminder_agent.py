@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#conditional-chat-reminder
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/conditional-chat-reminder/
   Upstream author: Giorgio Ughini
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/conditional_chat_reminder',
-    "version": '3.0.2',
+    "version": '3.0.3',
     "display_name": 'Conditional Chat Reminder',
     "description": 'Schedule a Teams reminder that sends only when the expected person has not already posted a relevant update.',
     "author": 'Giorgio Ughini',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'conditional-chat-reminder',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#conditional-chat-reminder',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/conditional-chat-reminder/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": 'a519bd3119d92722',
+        "content_digest": '168a1a1effb715e7',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

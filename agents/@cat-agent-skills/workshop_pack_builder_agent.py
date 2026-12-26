@@ -22,7 +22,7 @@ we index. The upstream library remains the authority for its own instructions;
 this agent is callable on its own terms and links home for the source.
 
   Source library : CAT Agent Skills (microsoft)
-  Upstream entry : https://microsoft.github.io/cat-agent-skills/#workshop-pack-builder
+  Upstream entry : https://microsoft.github.io/cat-agent-skills/skills/workshop-pack-builder/
   Upstream author: Manuela Pichler
   Upstream version: 1.0.0
   Licence        : unverified (unverified — indexed, never republished)
@@ -34,7 +34,7 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@cat-agent-skills/workshop_pack_builder',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Workshop Pack Builder',
     "description": 'Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.',
     "author": 'Manuela Pichler',
@@ -51,11 +51,11 @@ __manifest__ = {
         "source_name": 'CAT Agent Skills',
         "source_url": 'https://microsoft.github.io/cat-agent-skills/',
         "upstream_slug": 'workshop-pack-builder',
-        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/#workshop-pack-builder',
+        "upstream_url": 'https://microsoft.github.io/cat-agent-skills/skills/workshop-pack-builder/',
         "upstream_version": '1.0.0',
         "license": 'unverified',
         "license_verified": False,
-        "content_digest": '74eac3ff3fce3fe0',
+        "content_digest": '5a8724fd295873f3',
     },
     # The platforms the upstream entry targets. First-class and queryable, not
     # buried in prose: this is what lets the registry answer "what can I launch

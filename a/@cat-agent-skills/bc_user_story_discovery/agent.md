@@ -3,7 +3,7 @@
 Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery
+The real one: https://microsoft.github.io/cat-agent-skills/skills/bc-user-story-discovery/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

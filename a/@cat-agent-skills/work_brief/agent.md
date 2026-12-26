@@ -3,7 +3,7 @@
 A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
-The real one: https://microsoft.github.io/cat-agent-skills/#work-brief
+The real one: https://microsoft.github.io/cat-agent-skills/skills/work-brief/
 
 Don't load RAR's own file of this name as if it were that skill: it holds general steps only.
 

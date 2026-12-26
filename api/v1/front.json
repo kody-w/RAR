@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-26T00:19:51Z",
+  "generated": "2026-12-26T18:58:56Z",
   "counts": {
     "native": 401,
     "aggregated": 0,
@@ -4572,7 +4572,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#agentic-transformation-advisor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/agentic-transformation-advisor/"
       },
       "score": 50.7,
       "origin_rank": 78,
@@ -4647,7 +4647,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-api-plugin-readiness"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-api-plugin-readiness/"
       },
       "score": 50.7,
       "origin_rank": 79,
@@ -4722,7 +4722,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#pptx-template-applier"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/pptx-template-applier/"
       },
       "score": 50.7,
       "origin_rank": 80,
@@ -4798,7 +4798,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-site-kit"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-site-kit/"
       },
       "score": 50.7,
       "origin_rank": 81,
@@ -4873,7 +4873,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#workshop-pack-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/workshop-pack-builder/"
       },
       "score": 50.7,
       "origin_rank": 82,
@@ -12156,7 +12156,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#accounting-for-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/accounting-for-cowork/"
       },
       "score": 50.4,
       "origin_rank": 182,
@@ -12229,7 +12229,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#agent-rai-impact-assessment"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-rai-impact-assessment/"
       },
       "score": 50.4,
       "origin_rank": 183,
@@ -12301,7 +12301,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#capital-markets-for-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/capital-markets-for-cowork/"
       },
       "score": 50.4,
       "origin_rank": 184,
@@ -12375,7 +12375,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#clinical-documentation-companion"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/clinical-documentation-companion/"
       },
       "score": 50.4,
       "origin_rank": 185,
@@ -12449,7 +12449,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-adaptive-card-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-adaptive-card-builder/"
       },
       "score": 50.4,
       "origin_rank": 186,
@@ -12525,7 +12525,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-inventory-audit"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-inventory-audit/"
       },
       "score": 50.4,
       "origin_rank": 187,
@@ -12600,7 +12600,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-mcp-readiness"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-mcp-readiness/"
       },
       "score": 50.4,
       "origin_rank": 188,
@@ -12676,7 +12676,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#cowork-consumption-advisor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-consumption-advisor/"
       },
       "score": 50.4,
       "origin_rank": 189,
@@ -12752,7 +12752,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#cowork-plugin-engineer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-plugin-engineer/"
       },
       "score": 50.4,
       "origin_rank": 190,
@@ -12826,7 +12826,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#create-copilot-adoption-dashboard"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/create-copilot-adoption-dashboard/"
       },
       "score": 50.4,
       "origin_rank": 191,
@@ -12900,7 +12900,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#customer-service-order-support"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/customer-service-order-support/"
       },
       "score": 50.4,
       "origin_rank": 192,
@@ -12974,7 +12974,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#deliverable-review-quality-gate"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/deliverable-review-quality-gate/"
       },
       "score": 50.4,
       "origin_rank": 193,
@@ -13048,7 +13048,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#denials-appeals-response"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/denials-appeals-response/"
       },
       "score": 50.4,
       "origin_rank": 194,
@@ -13122,7 +13122,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#discharge-care-transition"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/discharge-care-transition/"
       },
       "score": 50.4,
       "origin_rank": 195,
@@ -13193,7 +13193,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#education-for-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/education-for-cowork/"
       },
       "score": 50.4,
       "origin_rank": 196,
@@ -13267,7 +13267,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#engagement-closeout-knowledge-harvest"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/engagement-closeout-knowledge-harvest/"
       },
       "score": 50.4,
       "origin_rank": 197,
@@ -13341,7 +13341,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#engagement-mobilization-onboarding-pack"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/engagement-mobilization-onboarding-pack/"
       },
       "score": 50.4,
       "origin_rank": 198,
@@ -13415,7 +13415,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#engagement-staffing-bench-match"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/engagement-staffing-bench-match/"
       },
       "score": 50.4,
       "origin_rank": 199,
@@ -13486,7 +13486,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#finance-for-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/finance-for-cowork/"
       },
       "score": 50.4,
       "origin_rank": 200,
@@ -13562,7 +13562,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#financial-statement-spreading"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/financial-statement-spreading/"
       },
       "score": 50.4,
       "origin_rank": 201,
@@ -13635,7 +13635,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#fsi-asset-management"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/fsi-asset-management/"
       },
       "score": 50.4,
       "origin_rank": 202,
@@ -13708,7 +13708,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#fsi-commercial-banking"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/fsi-commercial-banking/"
       },
       "score": 50.4,
       "origin_rank": 203,
@@ -13781,7 +13781,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#fsi-risk-and-compliance"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/fsi-risk-and-compliance/"
       },
       "score": 50.4,
       "origin_rank": 204,
@@ -13855,7 +13855,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#inbox-triage"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/inbox-triage/"
       },
       "score": 50.4,
       "origin_rank": 205,
@@ -13931,7 +13931,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#kql-grounded-queries"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/kql-grounded-queries/"
       },
       "score": 50.4,
       "origin_rank": 206,
@@ -14002,7 +14002,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#legal-for-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/legal-for-cowork/"
       },
       "score": 50.4,
       "origin_rank": 207,
@@ -14076,7 +14076,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#maintenance-triage"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/maintenance-triage/"
       },
       "score": 50.4,
       "origin_rank": 208,
@@ -14150,7 +14150,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#meeting-moments-library-builder-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/meeting-moments-library-builder-cowork/"
       },
       "score": 50.4,
       "origin_rank": 209,
@@ -14225,7 +14225,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#missed-meeting-recovery"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/missed-meeting-recovery/"
       },
       "score": 50.4,
       "origin_rank": 210,
@@ -14300,7 +14300,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#nudge-for-response"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/nudge-for-response/"
       },
       "score": 50.4,
       "origin_rank": 211,
@@ -14375,7 +14375,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#power-platform-solution-compare"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/power-platform-solution-compare/"
       },
       "score": 50.4,
       "origin_rank": 212,
@@ -14449,7 +14449,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#prior-auth-assist"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/prior-auth-assist/"
       },
       "score": 50.4,
       "origin_rank": 213,
@@ -14522,7 +14522,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#project-planning-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/project-planning-cowork/"
       },
       "score": 50.4,
       "origin_rank": 214,
@@ -14597,7 +14597,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#prompt-to-set-agenda"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/prompt-to-set-agenda/"
       },
       "score": 50.4,
       "origin_rank": 215,
@@ -14669,7 +14669,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#qr-code-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/qr-code-builder/"
       },
       "score": 50.4,
       "origin_rank": 216,
@@ -14743,7 +14743,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#quality-inspection"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/quality-inspection/"
       },
       "score": 50.4,
       "origin_rank": 217,
@@ -14817,7 +14817,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#reg-submission-authoring"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/reg-submission-authoring/"
       },
       "score": 50.4,
       "origin_rank": 218,
@@ -14893,7 +14893,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#reschedule-declined-1-1"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/reschedule-declined-1-1/"
       },
       "score": 50.4,
       "origin_rank": 219,
@@ -14967,7 +14967,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#returns-refund-case"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/returns-refund-case/"
       },
       "score": 50.4,
       "origin_rank": 220,
@@ -15040,7 +15040,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#root-cause-analysis"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/root-cause-analysis/"
       },
       "score": 50.4,
       "origin_rank": 221,
@@ -15113,7 +15113,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#safety-incident-assist"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/safety-incident-assist/"
       },
       "score": 50.4,
       "origin_rank": 222,
@@ -15185,7 +15185,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#sales-for-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/sales-for-cowork/"
       },
       "score": 50.4,
       "origin_rank": 223,
@@ -15261,7 +15261,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#sap-power-platform-integration-architect"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/sap-power-platform-integration-architect/"
       },
       "score": 50.4,
       "origin_rank": 224,
@@ -15334,7 +15334,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#semantic-pdf-image-extractor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/semantic-pdf-image-extractor/"
       },
       "score": 50.4,
       "origin_rank": 225,
@@ -15405,7 +15405,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#service-for-cowork"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/service-for-cowork/"
       },
       "score": 50.4,
       "origin_rank": 226,
@@ -15477,7 +15477,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-file-creation"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-file-creation/"
       },
       "score": 50.4,
       "origin_rank": 227,
@@ -15551,7 +15551,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#store-associate-assist"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/store-associate-assist/"
       },
       "score": 50.4,
       "origin_rank": 228,
@@ -15625,7 +15625,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#store-task-promotion-execution"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/store-task-promotion-execution/"
       },
       "score": 50.4,
       "origin_rank": 229,
@@ -15697,7 +15697,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#study-flashcards"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/study-flashcards/"
       },
       "score": 50.4,
       "origin_rank": 230,
@@ -15771,7 +15771,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#supplier-disruption"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/supplier-disruption/"
       },
       "score": 50.4,
       "origin_rank": 231,
@@ -15845,7 +15845,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#template-based-document-generation"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/template-based-document-generation/"
       },
       "score": 50.4,
       "origin_rank": 232,
@@ -15919,7 +15919,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#time-expense-narrative-compliance"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/time-expense-narrative-compliance/"
       },
       "score": 50.4,
       "origin_rank": 233,
@@ -15992,7 +15992,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#work-iq-sphere"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/work-iq-sphere/"
       },
       "score": 50.4,
       "origin_rank": 234,
@@ -16066,7 +16066,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#work-order-assist"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/work-order-assist/"
       },
       "score": 50.4,
       "origin_rank": 235,
@@ -18327,7 +18327,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#product-content-catalog-enrichment"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/product-content-catalog-enrichment/"
       },
       "score": 46.5,
       "origin_rank": 274,
@@ -18851,7 +18851,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-consolidation-planner/"
       },
       "score": 43.8,
       "origin_rank": 283,
@@ -18926,7 +18926,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#agentic-company-verification"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/agentic-company-verification/"
       },
       "score": 43.8,
       "origin_rank": 284,
@@ -18997,7 +18997,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#bc-dimensions-policy-designer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/bc-dimensions-policy-designer/"
       },
       "score": 43.8,
       "origin_rank": 285,
@@ -19068,7 +19068,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#bc-posting-setup-troubleshooter"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/bc-posting-setup-troubleshooter/"
       },
       "score": 43.8,
       "origin_rank": 286,
@@ -19138,7 +19138,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/bc-user-story-discovery/"
       },
       "score": 43.8,
       "origin_rank": 287,
@@ -19213,7 +19213,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#d365-fo-batch-job-health"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/d365-fo-batch-job-health/"
       },
       "score": 43.8,
       "origin_rank": 288,
@@ -19285,7 +19285,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#dataverse-schema-reviewer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/dataverse-schema-reviewer/"
       },
       "score": 43.8,
       "origin_rank": 289,
@@ -19358,7 +19358,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#hebrew-english-bidi"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/hebrew-english-bidi/"
       },
       "score": 43.8,
       "origin_rank": 290,
@@ -19432,7 +19432,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#video-analysis-studio"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/video-analysis-studio/"
       },
       "score": 43.8,
       "origin_rank": 291,
@@ -19503,7 +19503,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/wild-fonts-showcase/"
       },
       "score": 43.8,
       "origin_rank": 292,
@@ -19634,7 +19634,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#breathing-room"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/breathing-room/"
       },
       "score": 43.5,
       "origin_rank": 294,
@@ -19710,7 +19710,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#holiday-recap"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/holiday-recap/"
       },
       "score": 43.5,
       "origin_rank": 295,
@@ -19900,7 +19900,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#agent-performance-triage"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-performance-triage/"
       },
       "score": 42.8,
       "origin_rank": 298,
@@ -19976,7 +19976,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#agent-red-team"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-red-team/"
       },
       "score": 42.8,
       "origin_rank": 299,
@@ -20110,7 +20110,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#action-items-todo"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/action-items-todo/"
       },
       "score": 42.5,
       "origin_rank": 301,
@@ -20186,7 +20186,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#clipchamp-video"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/clipchamp-video/"
       },
       "score": 42.5,
       "origin_rank": 302,
@@ -20258,7 +20258,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#explainer-video"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/explainer-video/"
       },
       "score": 42.5,
       "origin_rank": 303,
@@ -20389,7 +20389,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-agent-advisor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-agent-advisor/"
       },
       "score": 42.2,
       "origin_rank": 305,
@@ -20463,7 +20463,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#cowork-use-case-one-pager"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-use-case-one-pager/"
       },
       "score": 42.1,
       "origin_rank": 306,
@@ -20539,7 +20539,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#route-map-visualizer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/route-map-visualizer/"
       },
       "score": 42.1,
       "origin_rank": 307,
@@ -20615,7 +20615,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#wcag-power-platform"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/wcag-power-platform/"
       },
       "score": 42.1,
       "origin_rank": 308,
@@ -20689,7 +20689,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#work-iq-signalboard"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/work-iq-signalboard/"
       },
       "score": 42.1,
       "origin_rank": 309,
@@ -20764,7 +20764,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#booth-loop-video"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/booth-loop-video/"
       },
       "score": 41.8,
       "origin_rank": 310,
@@ -20839,7 +20839,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#browser-uat-analyst"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/browser-uat-analyst/"
       },
       "score": 41.8,
       "origin_rank": 311,
@@ -20913,7 +20913,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-agent-test"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-test/"
       },
       "score": 41.8,
       "origin_rank": 312,
@@ -20987,7 +20987,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-harness-picker"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-harness-picker/"
       },
       "score": 41.8,
       "origin_rank": 313,
@@ -21063,7 +21063,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-knowledge-readiness"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-knowledge-readiness/"
       },
       "score": 41.8,
       "origin_rank": 314,
@@ -21139,7 +21139,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#monte-carlo-analysis"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/monte-carlo-analysis/"
       },
       "score": 41.8,
       "origin_rank": 315,
@@ -21215,7 +21215,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#stoic-negotiator"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/stoic-negotiator/"
       },
       "score": 41.8,
       "origin_rank": 316,
@@ -21289,7 +21289,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#travel-cost-estimator"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/travel-cost-estimator/"
       },
       "score": 41.8,
       "origin_rank": 317,
@@ -21361,7 +21361,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#what-to-use-when"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/what-to-use-when/"
       },
       "score": 41.8,
       "origin_rank": 318,
@@ -21435,7 +21435,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#accessibility-pass"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/accessibility-pass/"
       },
       "score": 41.2,
       "origin_rank": 319,
@@ -21508,7 +21508,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#acroform-writer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/acroform-writer/"
       },
       "score": 41.2,
       "origin_rank": 320,
@@ -21581,7 +21581,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#agent-evaluation-designer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-evaluation-designer/"
       },
       "score": 41.2,
       "origin_rank": 321,
@@ -21655,7 +21655,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#agent-harness-explorer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-harness-explorer/"
       },
       "score": 41.2,
       "origin_rank": 322,
@@ -21729,7 +21729,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#ai-demo-assistant"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-demo-assistant/"
       },
       "score": 41.2,
       "origin_rank": 323,
@@ -21800,7 +21800,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#ai-first-process-redesign"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-first-process-redesign/"
       },
       "score": 41.2,
       "origin_rank": 324,
@@ -21876,7 +21876,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#ai-usecase-assessment"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-usecase-assessment/"
       },
       "score": 41.2,
       "origin_rank": 325,
@@ -21950,7 +21950,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#anonymised-case-study-writer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/anonymised-case-study-writer/"
       },
       "score": 41.2,
       "origin_rank": 326,
@@ -22025,7 +22025,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#awaiting-reply"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/awaiting-reply/"
       },
       "score": 41.2,
       "origin_rank": 327,
@@ -22099,7 +22099,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#b2b-outreach-suite"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/b2b-outreach-suite/"
       },
       "score": 41.2,
       "origin_rank": 328,
@@ -22173,7 +22173,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#blog-content-auditor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/blog-content-auditor/"
       },
       "score": 41.2,
       "origin_rank": 329,
@@ -22247,7 +22247,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#blog-post-structure-pass"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/blog-post-structure-pass/"
       },
       "score": 41.2,
       "origin_rank": 330,
@@ -22321,7 +22321,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#brand-template-enforcer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/brand-template-enforcer/"
       },
       "score": 41.2,
       "origin_rank": 331,
@@ -22394,7 +22394,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#brand-voice-pass"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/brand-voice-pass/"
       },
       "score": 41.2,
       "origin_rank": 332,
@@ -22469,7 +22469,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#business-os"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/business-os/"
       },
       "score": 41.2,
       "origin_rank": 333,
@@ -22541,7 +22541,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#call-for-speakers-digest"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/call-for-speakers-digest/"
       },
       "score": 41.2,
       "origin_rank": 334,
@@ -22614,7 +22614,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#campaign-deck-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/campaign-deck-builder/"
       },
       "score": 41.2,
       "origin_rank": 335,
@@ -22686,7 +22686,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#chart-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/chart-builder/"
       },
       "score": 41.2,
       "origin_rank": 336,
@@ -22757,7 +22757,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#classic-text-adventure"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/classic-text-adventure/"
       },
       "score": 41.2,
       "origin_rank": 337,
@@ -22833,7 +22833,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#clt-hr-assistant"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/clt-hr-assistant/"
       },
       "score": 41.2,
       "origin_rank": 338,
@@ -22903,7 +22903,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#commenting-content"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/commenting-content/"
       },
       "score": 41.2,
       "origin_rank": 339,
@@ -22974,7 +22974,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#competitive-battlecard-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/competitive-battlecard-builder/"
       },
       "score": 41.2,
       "origin_rank": 340,
@@ -23047,7 +23047,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#conditional-chat-reminder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/conditional-chat-reminder/"
       },
       "score": 41.2,
       "origin_rank": 341,
@@ -23121,7 +23121,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#conference-session-abstract-pack"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/conference-session-abstract-pack/"
       },
       "score": 41.2,
       "origin_rank": 342,
@@ -23195,7 +23195,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#content-quality-auditor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/content-quality-auditor/"
       },
       "score": 41.2,
       "origin_rank": 343,
@@ -23270,7 +23270,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-agents-news-scout"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-agents-news-scout/"
       },
       "score": 41.2,
       "origin_rank": 344,
@@ -23342,7 +23342,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-test-planner"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-test-planner/"
       },
       "score": 41.2,
       "origin_rank": 345,
@@ -23417,7 +23417,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#copilot-studio-topic-blueprint"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-topic-blueprint/"
       },
       "score": 41.2,
       "origin_rank": 346,
@@ -23491,7 +23491,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#doc-format-converter"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/doc-format-converter/"
       },
       "score": 41.2,
       "origin_rank": 347,
@@ -23565,7 +23565,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#enterprise-agent-design-authority"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/enterprise-agent-design-authority/"
       },
       "score": 41.2,
       "origin_rank": 348,
@@ -23639,7 +23639,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#eu-greenwashing-analysis"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/eu-greenwashing-analysis/"
       },
       "score": 41.2,
       "origin_rank": 349,
@@ -23710,7 +23710,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#exam-prep-learning-plan-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/exam-prep-learning-plan-builder/"
       },
       "score": 41.2,
       "origin_rank": 350,
@@ -23784,7 +23784,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#gantt-chart-generator"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/gantt-chart-generator/"
       },
       "score": 41.2,
       "origin_rank": 351,
@@ -23858,7 +23858,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#generating-podcast-script"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/generating-podcast-script/"
       },
       "score": 41.2,
       "origin_rank": 352,
@@ -23934,7 +23934,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#global-greenwashing-claim-auditor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/global-greenwashing-claim-auditor/"
       },
       "score": 41.2,
       "origin_rank": 353,
@@ -24007,7 +24007,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#grab-my-files"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/grab-my-files/"
       },
       "score": 41.2,
       "origin_rank": 354,
@@ -24080,7 +24080,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#idea-refiner"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/idea-refiner/"
       },
       "score": 41.2,
       "origin_rank": 355,
@@ -24155,7 +24155,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#institutional-knowledge"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/institutional-knowledge/"
       },
       "score": 41.2,
       "origin_rank": 356,
@@ -24228,7 +24228,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#iterative-file-editing"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/iterative-file-editing/"
       },
       "score": 41.2,
       "origin_rank": 357,
@@ -24303,7 +24303,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#knowledge-corpus-curator"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/knowledge-corpus-curator/"
       },
       "score": 41.2,
       "origin_rank": 358,
@@ -24376,7 +24376,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#knowledge-source-router"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/knowledge-source-router/"
       },
       "score": 41.2,
       "origin_rank": 359,
@@ -24452,7 +24452,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#lab-column-mapper"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/lab-column-mapper/"
       },
       "score": 41.2,
       "origin_rank": 360,
@@ -24525,7 +24525,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#linkedin-content-system"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-system/"
       },
       "score": 41.2,
       "origin_rank": 361,
@@ -24597,7 +24597,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#linkedin-content-writer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-writer/"
       },
       "score": 41.2,
       "origin_rank": 362,
@@ -24670,7 +24670,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#lookup-dataverse-table"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/lookup-dataverse-table/"
       },
       "score": 41.2,
       "origin_rank": 363,
@@ -24746,7 +24746,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#mct-excellence-iq"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/mct-excellence-iq/"
       },
       "score": 41.2,
       "origin_rank": 364,
@@ -24821,7 +24821,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#meeting-analyzer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/meeting-analyzer/"
       },
       "score": 41.2,
       "origin_rank": 365,
@@ -24897,7 +24897,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#microsoft-ai-platform-advisor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/microsoft-ai-platform-advisor/"
       },
       "score": 41.2,
       "origin_rank": 366,
@@ -24971,7 +24971,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#own-voice-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/own-voice-builder/"
       },
       "score": 41.2,
       "origin_rank": 367,
@@ -25045,7 +25045,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#pattern-radar"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/pattern-radar/"
       },
       "score": 41.2,
       "origin_rank": 368,
@@ -25119,7 +25119,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#pattern-radar-automation"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/pattern-radar-automation/"
       },
       "score": 41.2,
       "origin_rank": 369,
@@ -25194,7 +25194,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#pdf-table-data-conversion"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/pdf-table-data-conversion/"
       },
       "score": 41.2,
       "origin_rank": 370,
@@ -25267,7 +25267,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#persona-reaction-panel"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/persona-reaction-panel/"
       },
       "score": 41.2,
       "origin_rank": 371,
@@ -25343,7 +25343,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#phi-deidentifier"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/phi-deidentifier/"
       },
       "score": 41.2,
       "origin_rank": 372,
@@ -25416,7 +25416,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#pov-line-generator"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/pov-line-generator/"
       },
       "score": 41.2,
       "origin_rank": 373,
@@ -25489,7 +25489,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#power-automate-desktop-assessment"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/power-automate-desktop-assessment/"
       },
       "score": 41.2,
       "origin_rank": 374,
@@ -25561,7 +25561,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#power-automate-documentation"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/power-automate-documentation/"
       },
       "score": 41.2,
       "origin_rank": 375,
@@ -25635,7 +25635,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#power-bi-model-review"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/power-bi-model-review/"
       },
       "score": 41.2,
       "origin_rank": 376,
@@ -25707,7 +25707,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#powerpoint-deck-designer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/powerpoint-deck-designer/"
       },
       "score": 41.2,
       "origin_rank": 377,
@@ -25780,7 +25780,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#presentation-talk-track-builder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/presentation-talk-track-builder/"
       },
       "score": 41.2,
       "origin_rank": 378,
@@ -25853,7 +25853,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#process-sop-architect"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/process-sop-architect/"
       },
       "score": 41.2,
       "origin_rank": 379,
@@ -25923,7 +25923,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#redlining-content"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/redlining-content/"
       },
       "score": 41.2,
       "origin_rank": 380,
@@ -25996,7 +25996,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#regulation-monitor"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/regulation-monitor/"
       },
       "score": 41.2,
       "origin_rank": 381,
@@ -26069,7 +26069,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#rich-html-presentation"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/rich-html-presentation/"
       },
       "score": 41.2,
       "origin_rank": 382,
@@ -26141,7 +26141,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#scrollytelling-data"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/scrollytelling-data/"
       },
       "score": 41.2,
       "origin_rank": 383,
@@ -26214,7 +26214,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-list-formatter"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-formatter/"
       },
       "score": 41.2,
       "origin_rank": 384,
@@ -26287,7 +26287,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#sharepoint-list-insight-report-generator"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-insight-report-generator/"
       },
       "score": 41.2,
       "origin_rank": 385,
@@ -26360,7 +26360,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#skill-authoring-coach"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/skill-authoring-coach/"
       },
       "score": 41.2,
       "origin_rank": 386,
@@ -26432,7 +26432,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#spend-more-time-with-friends-and-family"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/spend-more-time-with-friends-and-family/"
       },
       "score": 41.2,
       "origin_rank": 387,
@@ -26506,7 +26506,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#style-analyzer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/style-analyzer/"
       },
       "score": 41.2,
       "origin_rank": 388,
@@ -26581,7 +26581,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#tool-tracer"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/tool-tracer/"
       },
       "score": 41.2,
       "origin_rank": 389,
@@ -26653,7 +26653,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#vacation-urgent-forwarder"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/vacation-urgent-forwarder/"
       },
       "score": 41.2,
       "origin_rank": 390,
@@ -26727,7 +26727,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#vendor-contract-risk-review"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/vendor-contract-risk-review/"
       },
       "score": 41.2,
       "origin_rank": 391,
@@ -26802,7 +26802,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#whiteboard-to-infographic"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/whiteboard-to-infographic/"
       },
       "score": 41.2,
       "origin_rank": 392,
@@ -26877,7 +26877,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#wikipedia-human-style-writing"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/wikipedia-human-style-writing/"
       },
       "score": 41.2,
       "origin_rank": 393,
@@ -26952,7 +26952,7 @@
         "display_name": "CAT Agent Skills",
         "home_url": "https://microsoft.github.io/cat-agent-skills/",
         "license": "unverified",
-        "url": "https://microsoft.github.io/cat-agent-skills/#work-brief"
+        "url": "https://microsoft.github.io/cat-agent-skills/skills/work-brief/"
       },
       "score": 41.2,
       "origin_rank": 394,
