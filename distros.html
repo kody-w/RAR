@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Stacks — RAR</title>
-<!-- Every RAR stack as a gallery card: name, two facts, a big icon, tags, one button.
-     "View Details" holds the rest: what it is, its 7-word chant, a QR code (drawn in the browser, never sent to a
-     QR service; unverified stacks get none), the summon link, and "Rip it open" (the pack reveal: one card at a time).
-     A thin view over registry.json and each stacks/<name>/pack.json. Layout after the UTM gallery (Kody, 2026-11-04). -->
+<!-- Every RAR stack as a gallery tile: an icon, its name, what it is for, how many agents it adds, and a button that says
+     what happens (Add, Play, Open or Read it). "Rip it open" is the pack reveal, one card at a time; its last card has the
+     7-word chant and a QR code (drawn in the browser, never sent to a QR service; unverified stacks get none).
+     A thin view over registry.json, and over a stack's pack.json once it is ripped. Layout after the UTM gallery (Kody, 2026-11-04). -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"
         integrity="sha384-mZT2gIty7ZDdOGkxfP6joZcYdMW1Jvj9dRlfpTmaJAKKXTqzygtB22k7FLe+KZC1"
         crossorigin="anonymous"></script>
@@ -18,54 +18,39 @@
   main { max-width: 1500px; margin: 0 auto; }
   header { text-align: center; margin-bottom: 26px; }
   h1 { margin: 0 0 6px; font-size: 32px; font-weight: 600; }
-  .sub { color: #6c757d; margin: 0 auto; max-width: 720px; line-height: 1.5; }
-  .sub a { color: #0d6efd; }
-  .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-  @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
-  .tile { border: 1px solid #dee2e6; border-radius: 6px; display: flex; flex-direction: column; background: #fff; }
-  .tile .body { padding: 20px 16px 18px; text-align: center; flex: 1; display: flex; flex-direction: column; align-items: center; }
-  .tile h2 { margin: 0 0 8px; font-size: 28px; font-weight: 500; word-break: break-word; }
-  .facts { display: flex; gap: 18px; justify-content: center; color: #212529; font-size: 18px; margin-bottom: 18px; flex-wrap: wrap; }
-  .facts span { display: inline-flex; align-items: center; gap: 7px; }
-  .facts svg { width: 18px; height: 18px; }
-  .minipack { position: relative; width: 190px; height: 260px; border-radius: 12px; margin: 4px 0 18px; cursor: pointer; overflow: hidden;
-          background: linear-gradient(160deg, #0f3d2e 0%, #1a5a44 40%, #0b2a20 100%); color: #f3e9c8;
-          box-shadow: 0 14px 30px rgba(0,0,0,.25), inset 0 0 0 2px rgba(255,215,120,.45);
-          display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px; transition: transform .15s; }
-  .minipack:hover { transform: translateY(-4px) rotate(-1deg); }
-  .minipack::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 6px, transparent 6px 14px); }
-  .minipack::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.3) 50%, transparent 65%);
-          transform: translateX(-120%); animation: foil 3.2s ease-in-out infinite; }
-  .minipack .crimp { position: absolute; top: 0; left: 0; right: 0; height: 30px; border-bottom: 2px dashed rgba(255,215,120,.6); }
-  .minipack .brand { font-size: 10px; letter-spacing: .3em; text-transform: uppercase; opacity: .85; margin-top: 18px; position: relative; }
-  .minipack .art { width: 104px; height: 104px; background: rgba(255,255,255,.92); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 12px 0; position: relative; }
-  .minipack .art svg { width: 76px; height: 76px; }
-  .minipack .count { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; opacity: .9; position: relative; }
-  .minipack .seal { font-size: 10px; letter-spacing: .2em; text-transform: uppercase; opacity: .75; position: relative; }
-  @media (prefers-reduced-motion: reduce) { .minipack::after { animation: none; } .minipack:hover { transform: none; } }
+  .sub { color: #56606a; margin: 0 auto; max-width: 620px; line-height: 1.5; font-size: 17px; }
+  .sub a, .fine a, .fine button { color: #0a58ca; }
+  h2 { font-size: 22px; font-weight: 600; margin: 34px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+  .tile { border: 1px solid #dee2e6; border-radius: 12px; background: #fff; padding: 18px; display: grid;
+          grid-template-columns: 52px 1fr; grid-template-rows: auto 1fr auto; column-gap: 14px; }
+  .tile .icon { grid-row: 1 / 3; } .tile .icon svg { width: 52px; height: 52px; }
+  .tile h3 { margin: 0 0 4px; font-size: 18px; font-weight: 600; word-break: break-word; }
+  .tile p { margin: 0; line-height: 1.45; font-size: 15px; }
+  .tile .count { color: #56606a; font-size: 14px; margin-left: auto; }
+  .tile .do { grid-column: 1 / 3; display: flex; gap: 10px; align-items: center; margin-top: 14px; }
+  .tile .btn { font-size: 16px; min-height: 44px; padding: 9px 18px; }
+  .tile .rip { background: none; border: 0; color: #0a58ca; font-size: 15px; min-height: 44px; padding: 0 8px; cursor: pointer; text-decoration: underline; }
+  .fine { color: #56606a; font-size: 15px; margin-top: 28px; }
+  .fine button { background: none; border: 0; font: inherit; padding: 12px 0; cursor: pointer; text-decoration: underline; }
   .summon .qr { background: #fff; border-radius: 8px; padding: 6px; align-self: center; }
   .summon .qr img { width: 120px; height: 120px; image-rendering: pixelated; display: block; }
-  .tags { display: flex; gap: 5px; justify-content: center; flex-wrap: wrap; margin-top: auto; }
-  .pill { border-radius: 999px; padding: 3px 9px; font-size: 14px; font-weight: 700; color: #fff; }
-  .pill.blue { background: #0d6efd; } .pill.green { background: #198754; } .pill.gold { background: #ffc107; color: #212529; }
-  .pill.gray { background: #6c757d; }
-  .tile .foot { background: #f8f9fa; border-top: 1px solid #dee2e6; padding: 10px; text-align: center; border-radius: 0 0 6px 6px; }
   .btn { background: #0d6efd; color: #fff; border: 0; border-radius: 6px; padding: 9px 16px; font-size: 19px; cursor: pointer; text-decoration: none; display: inline-block; }
   .btn:hover { background: #0b5ed7; }
   .btn.ghost { background: #fff; color: #0d6efd; border: 1px solid #0d6efd; }
-  .pick { display: inline-flex; align-items: center; gap: 7px; font-size: 16px; margin-top: 12px; cursor: pointer; user-select: none; }
-  .pick input { width: 18px; height: 18px; accent-color: #0d6efd; }
   .tile.chosen { border-color: #0d6efd; box-shadow: 0 0 0 3px rgba(13,110,253,.25); }
-  .incl, .retirement { font-size: 13px; color: #6c757d; margin-top: 6px; }
-  .shelves { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
-  .shelves button { font-size: 15px; padding: 8px 14px; border-radius: 999px; border: 1px solid #ced4da; background: #fff; color: #212529; cursor: pointer; }
-  .shelves button.on { background: #212529; color: #fff; border-color: #212529; }
+  .retirement { font-size: 13px; color: #56606a; }
   .cart { position: fixed; left: 0; right: 0; bottom: 0; background: #212529; color: #fff; padding: 12px 16px; display: none;
           align-items: center; gap: 12px; justify-content: center; flex-wrap: wrap; z-index: 50; box-shadow: 0 -6px 20px rgba(0,0,0,.2); }
   .cart.on { display: flex; }
-  .cart code { background: #000; color: #9ef0b0; padding: 8px 10px; border-radius: 6px; font-size: 13px; max-width: 70vw; overflow-x: auto; white-space: nowrap; }
-  .cart .btn { font-size: 15px; padding: 7px 14px; }
+  .cart code { display: block; background: #000; color: #9ef0b0; padding: 8px 10px; border-radius: 6px; font-size: 13px; max-width: 86vw; overflow-x: auto; white-space: nowrap; margin-bottom: 8px; }
+  .cart .btn { font-size: 16px; min-height: 44px; padding: 9px 16px; }
+  .cart .btn.ghost { background: none; color: #fff; border-color: #8b949e; }
+  .cart details, .cart small { font-size: 14px; } .cart summary { cursor: pointer; min-height: 44px; line-height: 44px; }
+  .cart small { flex-basis: 100%; text-align: center; }
+  .cart [hidden] { display: none; }
+  @media (hover: none) and (pointer: coarse) { .cart details { display: none; } .cart .btn { padding: 9px 12px; }
+    .cart.on { display: grid; grid-template-columns: 1fr auto; gap: 8px; padding: 10px 14px; } #cartclear { grid-area: 1 / 2; border: 0; text-decoration: underline; } .cart small { grid-column: 1 / 3; } }
   .keep { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #e6edf3; margin-top: 4px; cursor: pointer; }
   .keep input { width: 18px; height: 18px; accent-color: #3fb950; }
   .card.dropped { opacity: .45; filter: grayscale(.8); }
@@ -73,27 +58,6 @@
   .sumlist { font-size: 12px; line-height: 1.5; max-height: 150px; overflow: auto; color: #c9d1d9; }
   .sumlist s { color: #8b949e; }
   body { padding-bottom: 90px; }
-  .pager { display: flex; justify-content: center; margin-top: 32px; }
-  .pager button { border: 1px solid #dee2e6; background: #fff; color: #0d6efd; min-width: 40px; height: 40px; font-size: 17px; cursor: pointer; margin-left: -1px; }
-  .pager button:first-child { border-radius: 6px 0 0 6px; } .pager button:last-child { border-radius: 0 6px 6px 0; }
-  .pager button.on { background: #0d6efd; color: #fff; border-color: #0d6efd; }
-  .pager button:disabled { color: #adb5bd; cursor: default; }
-  /* ---- View Details ---- */
-  .detail { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: none; align-items: center; justify-content: center; z-index: 90; padding: 16px; }
-  .detail.open { display: flex; }
-  .sheet { background: #fff; border-radius: 8px; max-width: 640px; width: 100%; max-height: 92vh; overflow: auto; }
-  .sheet .top { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid #dee2e6; }
-  .sheet .top h3 { margin: 0; font-size: 22px; font-weight: 500; }
-  .sheet .x { background: none; border: 0; font-size: 26px; cursor: pointer; color: #6c757d; line-height: 1; }
-  .sheet .mid { padding: 20px; display: flex; gap: 20px; align-items: flex-start; }
-  .sheet .mid p { margin: 0 0 12px; line-height: 1.5; }
-  .sheet .chant { font-size: 13px; color: #6c757d; letter-spacing: .02em; } .sheet .chant b { color: #212529; }
-  .sheet .qr { width: 156px; height: 156px; flex: none; border: 1px solid #dee2e6; border-radius: 6px; padding: 7px; display: flex; align-items: center; justify-content: center; }
-  .sheet .qr img { width: 140px; height: 140px; image-rendering: pixelated; }
-  .sheet .off { width: 156px; flex: none; text-align: center; color: #b02a37; font-size: 14px; }
-  .sheet .bot { display: flex; gap: 10px; justify-content: flex-end; padding: 14px 20px; background: #f8f9fa; border-top: 1px solid #dee2e6; flex-wrap: wrap; }
-  .sheet .bot .btn { font-size: 16px; }
-  @media (max-width: 560px) { .sheet .mid { flex-direction: column; align-items: center; } }
   /* ---- Rip it open: the pack reveal (one card at a time) ---- */
   .veil, .veil .card { color: #e6edf3; }
   .veil { position: fixed; inset: 0; background: rgba(2,6,12,.86); display: none; align-items: center;
@@ -174,23 +138,22 @@
 <main>
   <header>
     <h1>Stacks</h1>
-    <p class="sub">A stack is a few agents for one job, sealed in one pack. Rip it open, keep the cards you want, and they go
-      into your own Brainstem, all or nothing. <b>Want several? Add them to the cart and rip them together.</b> A starter fills
-      the cart for you. The last card in every pack is its summon card, with a QR code and a chant you can say at <a href="s.html">s.html</a>.</p>
+    <p class="sub">A stack is a few agents that belong together. Add one, and your Brainstem has them all.
+      Not sure which? <a href="index.html">Say what you need done.</a></p>
   </header>
-  <div class="grid" id="list">Loading…</div>
-  <nav class="pager" id="pager" aria-label="Pages"></nav>
-  <div class="cart" id="cart" role="region" aria-label="Selected packs"><span id="cartn"></span><button type="button" class="btn" id="cartrip">Rip them all</button><code id="cartcmd"></code>
-    <button type="button" class="btn ghost" id="cartcopy">Copy</button><button type="button" class="btn ghost" id="cartai" title="Copies a plain sentence for GitHub Copilot Chat (Agent mode) or any AI that can run commands">Do it with an AI</button><button type="button" class="btn ghost" id="cartclear">Clear</button>
-    <small id="cartaihint" hidden>Copied. 1) <a href="https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md" download="SKILL.md">Download this skill</a> and drag it into GitHub Copilot Chat in Agent mode (or any AI that runs commands). 2) Paste and send. It installs, tests and tells you what passed.</small></div>
+  <div id="list">Loading…</div>
+  <div class="cart" id="cart" role="region" aria-label="What you picked"><span id="cartn"></span>
+    <button type="button" class="btn" id="cartget">Get them</button><button type="button" class="btn ghost" id="cartrip">Rip them open</button><button type="button" class="btn ghost" id="cartclear">Clear</button>
+    <details><summary>One line for the terminal</summary><code id="cartcmd"></code><button type="button" class="btn ghost" id="cartcopy">Copy</button></details>
+    <small id="cartsaid" role="status" hidden></small></div>
 </main>
-<div class="detail" id="detail" role="dialog" aria-modal="true" aria-label="Stack details"></div>
 <div class="veil" id="veil" role="dialog" aria-modal="true" aria-label="Pack reveal"></div>
 <script>
 (function () {
   "use strict";
   var PAGE = "https://kody-w.github.io/RAR/s.html#";
-  var PER_PAGE = 9;
+  var EASY = "https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md";
+  var ON_PHONE = window.matchMedia && window.matchMedia("(hover: none) and (pointer: coarse)").matches;
   var REDUCED = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var RARITY = { kernel: "mythic", layer: "rare", agent: "uncommon", sense: "uncommon", page: "uncommon", notes: "common", file: "common" };
   var GLYPH = { kernel: "⬡", layer: "☰", agent: "⚙", sense: "◉", page: "▤", notes: "✉", file: "⬚", summon: "✨" };
@@ -203,7 +166,7 @@
     return q.createImgTag(4, 0);
   }
   function wait(ms) { return new Promise(function (res) { setTimeout(res, REDUCED ? 0 : ms); }); }
-  function size(n) { return n >= 1048576 ? (n / 1048576).toFixed(2) + " MB" : n >= 1024 ? Math.round(n / 1024) + " KB" : n + " B"; }
+  function many(n, one) { return n + " " + one + (n === 1 ? "" : "s"); }
 
   // One big icon per stack (drawn here, no image requests). Unknown names get the plain monitor.
   var ICON = {
@@ -228,14 +191,15 @@
     "starter-hobby": '<circle cx="75" cy="75" r="56" fill="#fd7e14"/><path d="M75 35 L86 64 H117 L92 82 L101 112 L75 94 L49 112 L58 82 L33 64 H64Z" fill="#fff"/>',
     "summon": '<rect x="18" y="18" width="46" height="46" rx="4" fill="none" stroke="#212529" stroke-width="8"/><rect x="31" y="31" width="20" height="20" fill="#212529"/><rect x="86" y="18" width="46" height="46" rx="4" fill="none" stroke="#212529" stroke-width="8"/><rect x="99" y="31" width="20" height="20" fill="#212529"/><rect x="18" y="86" width="46" height="46" rx="4" fill="none" stroke="#212529" stroke-width="8"/><rect x="31" y="99" width="20" height="20" fill="#212529"/><path d="M110 82 l7 18 18 7 -18 7 -7 18 -7 -18 -18 -7 18 -7Z" fill="#ffc107"/>'
   };
-  var MONITOR = '<rect x="16" y="16" width="118" height="84" rx="10" fill="none" stroke="#000" stroke-width="9"/><path d="M16 82 H134" stroke="#000" stroke-width="9"/><circle cx="75" cy="91" r="5" fill="#000"/><path d="M62 100 L56 128 M88 100 L94 128 M44 130 H106" stroke="#000" stroke-width="9" stroke-linecap="round"/>';
   // OpenRappter set-ups (stacks named openrappter-*): the creature's mark, so they read apart from Brainstem packs.
   var RAPPTER = '<circle cx="75" cy="75" r="62" fill="#6f42c1"/><path d="M38 98 C40 70 58 46 88 44 C104 43 116 50 120 60 L106 64 L118 70 C112 82 98 88 84 88 L74 108 L64 92 C56 96 48 98 38 98Z" fill="#fff"/><circle cx="96" cy="58" r="5" fill="#6f42c1"/><path d="M66 50 L58 34 L74 44 M80 45 L78 28 L90 43" fill="#fff"/>';
   function isRappter(name) { return /^openrappter-/.test(name); }
-  function logo(name) { return '<svg viewBox="0 0 150 150" aria-hidden="true">' + (ICON[name] || (isRappter(name) ? RAPPTER : MONITOR)) + "</svg>"; }
-  var I_FILES = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 0h5.5L14 4.5V14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2zm5 1v3.5A1.5 1.5 0 0 0 10.5 6H13v8a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h5z"/></svg>';
-  var I_SIZE = '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.5 11a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1zM3 10.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0z"/><path d="M16 11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V9.51c0-.418.105-.83.305-1.197l2.472-4.531A1.5 1.5 0 0 1 4.094 3h7.812a1.5 1.5 0 0 1 1.317.782l2.472 4.53c.2.368.305.78.305 1.198V11zM3.655 4.26 1.592 8.043C1.724 8.014 1.86 8 2 8h12c.14 0 .276.014.408.042L12.345 4.26a.5.5 0 0 0-.439-.26H4.094a.5.5 0 0 0-.44.26zM1 10v1a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1z"/></svg>';
-
+  // A stack without a picture of its own gets its first letter, in a colour of its own.
+  function letter(name) {
+    var hue = 0, i; for (i = 0; i < name.length; i++) hue = (hue * 31 + name.charCodeAt(i)) % 360;
+    return '<rect x="12" y="12" width="126" height="126" rx="30" fill="hsl(' + hue + ',55%,38%)"/><text x="75" y="103" font-size="82" font-weight="700" text-anchor="middle" fill="#fff" font-family="system-ui">' + esc(name.charAt(0).toUpperCase()) + "</text>";
+  }
+  function logo(name) { return '<svg viewBox="0 0 150 150" aria-hidden="true">' + (ICON[name] || (isRappter(name) ? RAPPTER : letter(name))) + "</svg>"; }
   // The cards a pack holds: parts (publisher-scoped, 1.2+) first, then every other file. The summon card is last.
   function cardsFor(p, pack) {
     var cards = [], seen = {};
@@ -322,74 +286,32 @@
     };
   }
 
-  var detail = document.getElementById("detail");
-  function closeDetail() { detail.classList.remove("open"); detail.innerHTML = ""; }
-  detail.addEventListener("click", function (e) { if (e.target === detail) closeDetail(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && detail.classList.contains("open") && !veil.classList.contains("open")) closeDetail(); });
-
-  function openDetail(p, link, pj) {
-    var parts = (pj && pj.install && pj.install.parts) || [];
-    var layers = parts.filter(function (x) { return !pj.install.seed || pj.install.seed.indexOf(x.id) >= 0; });
-    detail.innerHTML = "<div class='sheet'><div class='top'><h3>" + esc(p.display_name) + " <small style='color:#6c757d;font-size:15px'>" +
-      esc((pj && pj.version) || p.version || "") + "</small></h3><button type='button' class='x' aria-label='Close'>×</button></div>" +
-      "<div class='mid'><div style='flex:1;min-width:0'><p>" + esc(p.purpose) + "</p>" +
-      (layers.length ? "<p><b>Runs on the unchanged grail with:</b> " + layers.map(function (x) { return esc(x.id); }).join(", ") + "</p>" : "") +
-      (p._incantation ? "<div class='chant'>Chant: <b>" + esc(p._incantation) + "</b></div>" : "") + "</div>" +
-      (link ? "<div class='qr' title='" + esc(link) + "'>" + (qrImg(link) || "") + "</div>" : "<div class='off'>Not verified yet, so it can't be summoned.</div>") +
-      "</div><div class='bot'><button type='button' class='btn ghost' data-rip>Rip it open</button>" +
-      (link ? "<a class='btn' href='" + esc(link) + "'>Summon it</a>" : "") + "</div></div>";
-    detail.classList.add("open");
-    detail.querySelector(".x").onclick = closeDetail;
-    detail.querySelector("[data-rip]").onclick = function () { rip(p, link); };
+  // What the button does. A stack that puts nothing into a Brainstem never says Add.
+  function opens(p) {
+    return p.files["play.html"] ? ["Play", "cards/decks/index.html"] : p.files["player.html"] ? ["Open", p.path + "/player.html"]
+      : ["Read it", "https://github.com/kody-w/RAR/tree/main/" + p.path + "#readme"];
   }
-
   function cardFor(p) {
-    var ok = p._verified === true && p._seed;
-    var link = ok ? PAGE + p._seed : null;
-    var n = (p.files && Object.keys(p.files).length) || 0;
-    var el = document.createElement("div"); el.className = "tile";
-    el.innerHTML = "<div class='body'><h2>" + esc(p.display_name) + "</h2>" +
-      "<div class='facts'><span>" + I_FILES + "Files: " + n + "</span><span class='sz'>" + I_SIZE + "Size: …</span></div>" +
-      "<div class='minipack' role='button' tabindex='0' aria-label='Rip open the " + esc(p.display_name) + " pack'><div class='crimp'></div>" +
-      "<div class='brand'>RAR</div><div class='art'>" + logo(p.name) + "</div><div class='seal'>Sealed pack</div>" +
-      "<div class='count'>" + n + " card" + (n === 1 ? "" : "s") + " \u00b7 1 summon card</div></div><div class='tags'><span class='pill blue'>RAR</span>" +
-      (/^starter-/.test(p.name) ? "<span class='pill green'>starter</span>" : "") +
-      (isRappter(p.name) ? "<span class='pill' style='background:#6f42c1;color:#fff'>OpenRappter</span>" : "") +
-      (p.status === "retired" ? "<span class='pill gray'>retired</span>" : "") +
-      (ok ? "" : "<span class='pill gray'>unverified</span>") + "</div></div>" +
-      (p.status === "retired" ? "<p class='retirement'>Retired " + esc(p.retired.since) + ": " + esc(p.retired.reason) +
-        (p.retired.replacement ? " Use " + esc(p.retired.replacement) + " instead." : "") + "</p>" : "") +
-      "<label class='pick'><input type='checkbox'" + (chosen[p.name] ? " checked" : "") + "> Add to cart</label>" +
-      "<div class='incl'></div>" +
-      "<div class='foot'><button type='button' class='btn'>Rip it open</button></div>";
-    if (chosen[p.name]) el.classList.add("chosen");
-    el.querySelector(".pick input").onchange = function (e) {
-      if (e.target.checked) chosen[p.name] = true; else delete chosen[p.name];
-      el.classList.toggle("chosen", e.target.checked); cart();
+    var link = p._verified === true && p._seed ? PAGE + p._seed : null, gone = p.status === "retired";
+    var el = document.createElement("div"); el.className = "tile" + (chosen[p.name] ? " chosen" : "");
+    el.innerHTML = "<div class='icon'>" + logo(p.name) + "</div><h3>" + esc(p.display_name) + "</h3><div>" +
+      (gone ? "<p class='retirement'>Retired " + esc(p.retired.since) + ": " + esc(p.retired.reason) +
+        (p.retired.replacement ? " Use " + esc(p.retired.replacement) + " instead." : "") + "</p>" : "<p>" + esc(p.say || p.purpose) + "</p>") +
+      "</div>" +
+      "<div class='do'>" + (p.adds ? "<button type='button' class='btn add' aria-pressed='" + !!chosen[p.name] + "'>" + (chosen[p.name] ? "Added" : "Add") + "</button>"
+        : "<a class='btn' href='" + esc(opens(p)[1]) + "'>" + opens(p)[0] + "</a>") +
+      "<button type='button' class='rip' aria-label='Rip open " + esc(p.display_name) + "'>Rip it open</button>" + (p.adds ? "<span class='count'>" + many(p.adds, "agent") + "</span>" : "") + "</div>";
+    var add = el.querySelector(".add");
+    if (add) add.onclick = function () {
+      if (chosen[p.name]) delete chosen[p.name]; else chosen[p.name] = true;
+      el.classList.toggle("chosen", !!chosen[p.name]); add.textContent = chosen[p.name] ? "Added" : "Add";
+      add.setAttribute("aria-pressed", String(!!chosen[p.name])); cart();
     };
-    var pj = null;
-    // The pack's own pack.json: total size, and whether grail layers ride with it.
-    fetch(p.path + "/pack.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.text().then(parseExact) : null; })
-      .catch(function () { return null; }).then(function (j) {
-        pj = j;
-        var total = 0;
-        Object.keys((j && j.files) || {}).forEach(function (f) { total += (j.files[f] && j.files[f].size) || 0; });
-        el.querySelector(".sz").innerHTML = I_SIZE + "Size: " + (total ? size(total) : "—");
-        var inc = (j && j.install && j.install.includes) || [];
-        if (inc.length) el.querySelector(".incl").textContent = "Includes: " + inc.join(", ");
-        if (j && j.install && j.install.parts && j.install.parts.length) {
-          el.querySelector(".tags").insertAdjacentHTML("beforeend", "<span class='pill gold'>layered</span>");
-        }
-      });
-    var go = function () { rip(p, link); };
-    el.querySelector(".btn").onclick = go;
-    var mp = el.querySelector(".minipack");
-    mp.onclick = go;
-    mp.onkeydown = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } };
+    el.querySelector(".rip").onclick = function () { rip(p, link); };
     return el;
   }
 
-  var packs = [], page = 1, chosen = {};
+  var packs = [], chosen = {};
   var ADD = "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- ";
   // One cart for all of RAR: the store page and this page share it. Names starting with @ are catalog agents.
   function shared() { try { return JSON.parse(localStorage.getItem("rar_cart") || "[]"); } catch (e) { return []; } }
@@ -399,18 +321,25 @@
     var agents = shared().filter(function (n) { return n.charAt(0) === "@"; });
     try { localStorage.setItem("rar_cart", JSON.stringify(agents.concat(names.sort()))); } catch (e) {}
     bar.classList.toggle("on", names.length + agents.length > 0);
-    document.getElementById("cartn").textContent = names.length + " pack" + (names.length === 1 ? "" : "s") +
-      (agents.length ? " and " + agents.length + " agent" + (agents.length === 1 ? "" : "s") + " from the store" : "") + " in your cart";
+    document.getElementById("cartn").textContent = [names.length ? many(names.length, "stack") : "", agents.length ? many(agents.length, "agent") : ""].filter(Boolean).join(" and ") + " picked";
+    document.getElementById("cartget").textContent = ON_PHONE ? "Send to my computer" : names.length + agents.length === 1 ? "Get it" : "Get them";
+    document.getElementById("cartrip").hidden = !names.length;
+    document.getElementById("cartsaid").hidden = true;
     document.getElementById("cartcmd").textContent = ADD + names.sort().concat(agents.sort()).join(" ");
   }
-  document.getElementById("cartcopy").onclick = function () {
-    var t = document.getElementById("cartcmd").textContent, b = this;
-    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500); });
-  };
-  document.getElementById("cartai").onclick = function () {
+  function copy(t, done) {
+    var said = document.getElementById("cartsaid");
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { said.textContent = done; }, function () { said.textContent = t; })
+      .then(function () { said.hidden = false; });
+  }
+  document.getElementById("cartcopy").onclick = function () { copy(document.getElementById("cartcmd").textContent, "Copied. Paste it into the terminal of a Mac or Linux computer."); };
+  // Skills go in on a computer. From a phone, the address brings what was picked there.
+  document.getElementById("cartget").onclick = function () {
     var names = Object.keys(chosen).sort().concat(shared().filter(function (n) { return n.charAt(0) === "@"; }).sort());
-    var t = "Give me " + names.join(" ") + " using RAR Easy Mode and test it for me", b = this;
-    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { b.textContent = "Copied"; document.getElementById("cartaihint").hidden = false; setTimeout(function () { b.textContent = "Do it with an AI"; }, 1500); });
+    if (!ON_PHONE) return copy("Follow " + EASY + " and give me " + names.join(" ") + ". Test " + (names.length === 1 ? "it" : "them") + " for me.",
+      "Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex.");
+    var url = location.href.split("#")[0] + "#pick=" + names.join(",");
+    if (navigator.share) navigator.share({ title: "RAR: " + names.join(", "), url: url }).catch(function () {}); else copy(url, "Link copied. Open it on your computer.");
   };
   document.getElementById("cartrip").onclick = function () { ripCart(Object.keys(chosen).sort()); };
 
@@ -506,53 +435,45 @@
     };
   }
   document.getElementById("cartclear").onclick = function () { chosen = {}; cart(); render(); };
-  var shelf = "all", showRetired = false;
-  function visiblePacks() {
-    return packs.filter(function (p) { return showRetired || p.status !== "retired"; });
-  }
-  var SHELVES = [["all", "Everything"], ["starter", "Starters"], ["pack", "Packs that look after you"], ["app", "Apps"]];
-  function shelfBar() {
-    var bar = document.getElementById("shelves");
-    if (!bar) { bar = document.createElement("div"); bar.id = "shelves"; bar.className = "shelves";
-      document.getElementById("list").parentNode.insertBefore(bar, document.getElementById("list")); }
-    bar.innerHTML = SHELVES.map(function (x) {
-      var n = x[0] === "all" ? visiblePacks().length : visiblePacks().filter(function (p) { return (p.shelf || "pack") === x[0]; }).length;
-      return "<button type='button' data-s='" + x[0] + "'" + (shelf === x[0] ? " class='on' aria-pressed='true'" : " aria-pressed='false'") + ">" + x[1] + " (" + n + ")</button>";
-    }).join("");
-    Array.prototype.forEach.call(bar.querySelectorAll("button"), function (b) {
-      b.onclick = function () { shelf = b.getAttribute("data-s"); page = 1; render(); };
-    });
-    var retiredCount = packs.filter(function (p) { return p.status === "retired"; }).length;
-    if (retiredCount) {
-      var toggle = document.createElement("label");
-      toggle.className = "pick";
-      toggle.innerHTML = "<input id='show-retired' type='checkbox'" + (showRetired ? " checked" : "") + "> Show retired (" + retiredCount + ")";
-      toggle.querySelector("input").onchange = function (e) { showRetired = e.target.checked; page = 1; render(); };
-      bar.appendChild(toggle);
-    }
+  var showRetired = false;
+  // The starters come first, and of them the one for a person's own life: somebody new needs one, not 63 others.
+  var FIRST = ["starter-personal", "starter-business", "starter-hobby"];
+  function rank(p) { var i = FIRST.indexOf(p.name); return i < 0 ? FIRST.length : i; }
+  function groups() {
+    var live = packs.filter(function (p) { return p.status !== "retired"; });
+    return [["Start here", live.filter(function (p) { return p.shelf === "starter"; }).sort(function (a, b) { return rank(a) - rank(b); })],
+            ["All the others", live.filter(function (p) { return p.shelf !== "starter"; })],
+            ["Retired", showRetired ? packs.filter(function (p) { return p.status === "retired"; }) : []]]
+      .filter(function (g) { return g[1].length; });
   }
   function render() {
-    var list = document.getElementById("list"), pager = document.getElementById("pager");
-    shelfBar();
-    var shown = visiblePacks().filter(function (p) { return shelf === "all" || (p.shelf || "pack") === shelf; });
-    var pages = Math.max(1, Math.ceil(shown.length / PER_PAGE));
-    page = Math.min(Math.max(1, page), pages);
+    var list = document.getElementById("list"), retired = packs.filter(function (p) { return p.status === "retired"; }).length;
     list.innerHTML = "";
-    shown.slice((page - 1) * PER_PAGE, page * PER_PAGE).forEach(function (p) { list.appendChild(cardFor(p)); });
-    var b = "<button type='button' data-go='" + (page - 1) + "'" + (page === 1 ? " disabled" : "") + " aria-label='Previous'>«</button>";
-    for (var i = 1; i <= pages; i++) b += "<button type='button' data-go='" + i + "'" + (i === page ? " class='on' aria-current='page'" : "") + ">" + i + "</button>";
-    b += "<button type='button' data-go='" + (page + 1) + "'" + (page === pages ? " disabled" : "") + " aria-label='Next'>»</button>";
-    pager.innerHTML = b;
-    Array.prototype.forEach.call(pager.querySelectorAll("button"), function (x) {
-      x.onclick = function () { page = +x.getAttribute("data-go"); render(); window.scrollTo(0, 0); };
+    groups().forEach(function (g) {
+      var h = document.createElement("h2"), grid = document.createElement("div");
+      h.textContent = g[0]; grid.className = "grid";
+      g[1].forEach(function (p) { grid.appendChild(cardFor(p)); });
+      list.appendChild(h); list.appendChild(grid);
     });
+    if (!retired) return;
+    var fine = document.createElement("p"), b = document.createElement("button");
+    fine.className = "fine"; b.type = "button"; b.id = "show-retired";
+    b.textContent = showRetired ? "Hide the retired ones" : "Show the " + retired + " retired ones";
+    b.onclick = function () { showRetired = !showRetired; render(); };
+    fine.appendChild(b); list.appendChild(fine);
   }
 
   fetch("registry.json", { cache: "no-cache" }).then(function (r) { return r.text(); }).then(parseExact).then(function (reg) {
     packs = (reg.stack_packs || []).slice().sort(function (a, b) {
-      var sa = /^starter-/.test(a.name), sb = /^starter-/.test(b.name);
-      return (b._verified === true) - (a._verified === true) || sb - sa || String(a.display_name).localeCompare(b.display_name);
+      return (b._verified === true) - (a._verified === true) || String(a.display_name).localeCompare(b.display_name);
     });
+    var sent = /^#pick=([\w@\/.,-]+)$/.exec(location.hash.replace(/%40/g, "@").replace(/%2[cC]/g, ",").replace(/%2[fF]/g, "/"));
+    if (sent) {   // picked on a phone, opened here: only names that RAR has
+      var names = sent[1].split(","), known = (reg.agents || []).filter(function (a) { return names.indexOf(a.name) >= 0; }).map(function (a) { return a.name; });
+      packs.forEach(function (p) { if (p.adds && names.indexOf(p.name) >= 0) chosen[p.name] = true; });
+      try { localStorage.setItem("rar_cart", JSON.stringify(shared().filter(function (n) { return known.indexOf(n) < 0; }).concat(known))); } catch (e) {}
+      history.replaceState(null, "", location.pathname + location.search);
+    }
     if (!packs.length) { document.getElementById("list").textContent = "No stacks yet."; return; }
     render(); cart();  // show what is already in the shared cart (from this page or the store page)
   }).catch(function () { document.getElementById("list").textContent = "Couldn't load the registry."; });

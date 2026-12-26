@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T10:53:04Z",
+  "generated": "2026-12-26T12:17:16Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -18815,6 +18815,8 @@
       "shelf": "app",
       "_seed": 3321709878707232768,
       "_incantation": "FORGE CHISEL PANTHER BEREFT SHRIEK COMMAND BLADE",
+      "adds": 1,
+      "say": "Turns a project goal into a plan for a team of AI roles, several for Microsoft business software.",
       "_seed_text": "3321709878707232768"
     },
     {
@@ -18852,6 +18854,8 @@
       "shelf": "pack",
       "_seed": 5816856406170533888,
       "_incantation": "FORGE FORGE PANTHER VALE GNU FLARE SMELT",
+      "adds": 0,
+      "say": "Packs an AI helper with the add-ons it needs into one file that can run on an iPhone.",
       "_seed_text": "5816856406170533888"
     },
     {
@@ -18889,6 +18893,8 @@
       "shelf": "pack",
       "_seed": 14977229484770492416,
       "_incantation": "FORGE FIRE PANTHER EXTINGUISH CHANNEL HEATHER STAMP",
+      "adds": 4,
+      "say": "Offers reminders, forgets a note when you ask, and reads back what you talked about today.",
       "_seed_text": "14977229484770492416"
     },
     {
@@ -18918,6 +18924,8 @@
       "shelf": "pack",
       "_seed": 7315072644058721906,
       "_incantation": "DREDGE MONARCH PANTHER MOTE REEF ECLIPSE TEMPER",
+      "adds": 1,
+      "say": "Says what fills your Mac's memory and why it crashed, and pauses or closes programs if it runs low.",
       "_seed_text": "7315072644058721906"
     },
     {
@@ -18943,6 +18951,8 @@
       "shelf": "app",
       "_seed": 15167808110090788864,
       "_incantation": "FORGE CHISEL PANTHER COBALT SCYTHE HYMN ETCH",
+      "adds": 1,
+      "say": "Turns your notes into one short book chapter, with AI as writer, editor, publisher and reviewer.",
       "_seed_text": "15167808110090788864"
     },
     {
@@ -18988,6 +18998,8 @@
       "shelf": "pack",
       "_seed": 17857655508060635136,
       "_incantation": "FORGE FIRE PANTHER CORRODE RAIDER ORDEAL BIND",
+      "adds": 4,
+      "say": "Shows which AI helpers you use together and which keep failing, and can link two if you ask.",
       "_seed_text": "17857655508060635136"
     },
     {
@@ -19109,6 +19121,8 @@
       "shelf": "pack",
       "_seed": 638322936068319816,
       "_incantation": "PLUME IRE HALO NADIR GARGOYLE FLAUNT FORGE",
+      "adds": 1,
+      "say": "Gives your AI chat a small pet that chimes in, and that can search your old Claude Code chats.",
       "_seed_text": "638322936068319816"
     },
     {
@@ -19142,6 +19156,8 @@
       "shelf": "pack",
       "_seed": 704495441362295112,
       "_incantation": "JUST SEAL RAY TRANSCEND FROZEN WEDGE FORGE",
+      "adds": 0,
+      "say": "Lets an AI you already use, such as Claude Code or GitHub Copilot, run skills from this catalog.",
       "_seed_text": "704495441362295112"
     },
     {
@@ -19167,6 +19183,8 @@
       "shelf": "pack",
       "_seed": 5792311110455533568,
       "_incantation": "FORGE CHISEL PANTHER DIRE PATCH PRONG SMELT",
+      "adds": 1,
+      "say": "Searches, reads, clicks and types in your own browser, and refuses if asked to press Pay or Delete.",
       "_seed_text": "5792311110455533568"
     },
     {
@@ -19192,6 +19210,8 @@
       "shelf": "pack",
       "_seed": 6717708410478927872,
       "_incantation": "FORGE CHISEL PANTHER CHARGE DINT ANTIDOTE SMELT",
+      "adds": 1,
+      "say": "Runs the AI helper inside a RAR card once you say yes, without adding it to your Brainstem.",
       "_seed_text": "6717708410478927872"
     },
     {
@@ -19225,6 +19245,8 @@
       "shelf": "pack",
       "_seed": 6545101049194757426,
       "_incantation": "DEEP BROKE RAY TYPHOON SPITE THEME SMELT",
+      "adds": 1,
+      "say": "Gives any AI the steps to save your whole chat as one file, so another AI can carry on.",
       "_seed_text": "6545101049194757426"
     },
     {
@@ -19262,6 +19284,8 @@
       "shelf": "pack",
       "_seed": 6236403582036369408,
       "_incantation": "FORGE PRONG PANTHER FUSE BLAZE WILL SMELT",
+      "adds": 3,
+      "say": "Turns the text of your Claude projects and chats into skills for Microsoft 365 Copilot Cowork.",
       "_seed_text": "6236403582036369408"
     },
     {
@@ -19291,6 +19315,8 @@
       "shelf": "pack",
       "_seed": 7100592804908253184,
       "_incantation": "FORGE FUSE PANTHER BEREFT MARCH CREED TEMPER",
+      "adds": 2,
+      "say": "Hands a job to a team of Claude AIs in the background, up to a spending limit you set.",
       "_seed_text": "7100592804908253184"
     },
     {
@@ -19316,6 +19342,8 @@
       "shelf": "app",
       "_seed": 11402832094720696320,
       "_incantation": "FORGE CHISEL PANTHER STALLION HERALD HEIRLOOM BRAND",
+      "adds": 1,
+      "say": "Adds five AI helpers for a project team: agree the goal, log ideas, plan the work, check the result.",
       "_seed_text": "11402832094720696320"
     },
     {
@@ -19341,6 +19369,8 @@
       "shelf": "app",
       "_seed": 17329503791988350976,
       "_incantation": "FORGE CHISEL PANTHER SANCTIFY THROW STOKE BIND",
+      "adds": 1,
+      "say": "Finds broken rows, empty gaps and repeats in a spreadsheet, and changes nothing in it.",
       "_seed_text": "17329503791988350976"
     },
     {
@@ -19378,6 +19408,8 @@
       "shelf": "pack",
       "_seed": 8808520643613699054,
       "_incantation": "MAGNOLIA HUSK PANTHER RAVAGE GRAFT BROKE WELD",
+      "adds": 1,
+      "say": "Asks what you want to improve, turns your answers into small steps, and gives you one at a time.",
       "_seed_text": "8808520643613699054"
     },
     {
@@ -19419,6 +19451,8 @@
       "shelf": "pack",
       "_seed": 16249993045108855891,
       "_incantation": "GLEN MARK RAY TERSE TREATY DEN CARVE",
+      "adds": 0,
+      "say": "Takes your Brainstem to another AI or computer in one file, and brings the conversation back.",
       "_seed_text": "16249993045108855891"
     },
     {
@@ -19444,6 +19478,8 @@
       "shelf": "pack",
       "_seed": 17440304482002819656,
       "_incantation": "PLUME DOMINION LUSTER DINT JADE OMEN BIND",
+      "adds": 2,
+      "say": "Checks several Macs from one chat, runs commands on them, and reads and writes their files.",
       "_seed_text": "17440304482002819656"
     },
     {
@@ -19917,6 +19953,8 @@
       "shelf": "pack",
       "_seed": 10617744693172769046,
       "_incantation": "WAIL DISK HALO DROIT CHANNEL FLANK BRAND",
+      "adds": 0,
+      "say": "Guides your AI to split a big vague job into small tasks, each one doubted by a second AI.",
       "_seed_text": "10617744693172769046"
     },
     {
@@ -19983,6 +20021,8 @@
       "shelf": "pack",
       "_seed": 11298904168309211136,
       "_incantation": "FORGE FUSE PANTHER SILL STEPPE PROPHECY BRAND",
+      "adds": 2,
+      "say": "Lets your Brainstem use more AI models, including ones that run on your own computer.",
       "_seed_text": "11298904168309211136"
     },
     {
@@ -20012,6 +20052,8 @@
       "shelf": "pack",
       "_seed": 8159440472482780882,
       "_incantation": "FORTRESS MARK RAY WIELD SURGE VINE WELD",
+      "adds": 0,
+      "say": "Runs a published AI character, with its own memory, on an empty Brainstem, one message at a time.",
       "_seed_text": "8159440472482780882"
     },
     {
@@ -20037,6 +20079,8 @@
       "shelf": "pack",
       "_seed": 5162415579101533541,
       "_incantation": "WANE RISK PANTHER STANCE SCROLL TRUSS SHARD",
+      "adds": 0,
+      "say": "Rehearses, with made-up data, how one signed list could name every file of a software release.",
       "_seed_text": "5162415579101533541"
     },
     {
@@ -20062,6 +20106,7 @@
       "shelf": "pack",
       "_seed": 18205994896412639232,
       "_incantation": "FORGE FORGE PANTHER KINGDOM VAULT TEMPLAR BIND",
+      "adds": 2,
       "_seed_text": "18205994896412639232"
     },
     {
@@ -20087,6 +20132,8 @@
       "shelf": "app",
       "_seed": 13901077956484145152,
       "_incantation": "FORGE CHISEL PANTHER ENVOY SOAK BURST STAMP",
+      "adds": 1,
+      "say": "Shows what is inside a JSON data file, and the exact spot where a broken one goes wrong.",
       "_seed_text": "13901077956484145152"
     },
     {
@@ -20112,6 +20159,8 @@
       "shelf": "pack",
       "_seed": 17889783379558146048,
       "_incantation": "FORGE CHISEL PANTHER BULWARK WISE PACK BIND",
+      "adds": 1,
+      "say": "Checks whether a change made your AI worse, by asking the same questions again and comparing.",
       "_seed_text": "17889783379558146048"
     },
     {
@@ -20137,6 +20186,8 @@
       "shelf": "app",
       "_seed": 10267934643709812736,
       "_incantation": "FORGE CHISEL PANTHER DIRGE PALADIN MATRIX CHISEL",
+      "adds": 1,
+      "say": "Reads a program's log file, groups the errors that repeat, and shows its busiest minute.",
       "_seed_text": "10267934643709812736"
     },
     {
@@ -20162,6 +20213,8 @@
       "shelf": "app",
       "_seed": 18300474856845615104,
       "_incantation": "FORGE CHISEL PANTHER HALBERD GORGE AWAKEN BIND",
+      "adds": 1,
+      "say": "Finds dead links between files, missing pictures and muddled headings in Markdown documents.",
       "_seed_text": "18300474856845615104"
     },
     {
@@ -20187,6 +20240,8 @@
       "shelf": "pack",
       "_seed": 18165375178786217984,
       "_incantation": "FORGE CHISEL PANTHER JOIST DEN SQUIRE BIND",
+      "adds": 1,
+      "say": "Creates a starter folder of eleven AI helpers for a team doing Microsoft projects for customers.",
       "_seed_text": "18165375178786217984"
     },
     {
@@ -20212,6 +20267,8 @@
       "shelf": "pack",
       "_seed": 14569915131677908992,
       "_incantation": "FORGE CHISEL PANTHER STANCE ARRAY SOAK STAMP",
+      "adds": 4,
+      "say": "Spots price rises, double charges and coming renewals in the export from your bank or card.",
       "_seed_text": "14569915131677908992"
     },
     {
@@ -20241,6 +20298,8 @@
       "shelf": "pack",
       "_seed": 1870861920299393024,
       "_incantation": "FORGE CHISEL PANTHER SHARD SLED BLISS ANVIL",
+      "adds": 3,
+      "say": "Packs your Brainstem's skills and memory into one file and unpacks them on a new computer.",
       "_seed_text": "1870861920299393024"
     },
     {
@@ -20266,6 +20325,8 @@
       "shelf": "pack",
       "_seed": 6633108683007991808,
       "_incantation": "FORGE CHISEL PANTHER KEEP ION CONSUL SMELT",
+      "adds": 1,
+      "say": "Sets up a team space with ten AI helpers, rules and a dashboard, in a folder or on GitHub.",
       "_seed_text": "6633108683007991808"
     },
     {
@@ -20291,6 +20352,8 @@
       "shelf": "pack",
       "_seed": 14313598458479517696,
       "_incantation": "FORGE CHISEL PANTHER TURRET SEAR POISE STAMP",
+      "adds": 1,
+      "say": "Warns you once, in chat, when your disk is nearly full or a part of your Brainstem stops working.",
       "_seed_text": "14313598458479517696"
     },
     {
@@ -20316,6 +20379,8 @@
       "shelf": "app",
       "_seed": 1651304922999693312,
       "_incantation": "FORGE CHISEL PANTHER BLOOM REMAIN FEINT ANVIL",
+      "adds": 1,
+      "say": "Looks for words in your software pitch that answer twelve common doubts, and lists what's missing.",
       "_seed_text": "1651304922999693312"
     },
     {
@@ -20337,6 +20402,8 @@
       "shelf": "pack",
       "_seed": 8029801085247946752,
       "_incantation": "FORGE FORGE PANTHER DROIT FEDERATION PORTCULLIS TEMPER",
+      "adds": 0,
+      "say": "Turns on an extra in the OpenRappter app that notices new files and answers from saved chats.",
       "_seed_text": "8029801085247946752"
     },
     {
@@ -20362,6 +20429,8 @@
       "shelf": "pack",
       "_seed": 14843056862517018624,
       "_incantation": "FORGE FUSE PANTHER GROOM CLANG ARISE STAMP",
+      "adds": 2,
+      "say": "Makes digital twins: AIs with their own name and character that you start, stop and chat with.",
       "_seed_text": "14843056862517018624"
     },
     {
@@ -20391,6 +20460,8 @@
       "shelf": "pack",
       "_seed": 1139286654574403584,
       "_incantation": "FORGE CHISEL PANTHER STRIKE HEIRLOOM ORCHID FORGE",
+      "adds": 3,
+      "say": "Files leases, policies and warranties, and reminds you in chat the week before a due date it found.",
       "_seed_text": "1139286654574403584"
     },
     {
@@ -20416,6 +20487,8 @@
       "shelf": "app",
       "_seed": 8835783867647401984,
       "_incantation": "FORGE CHISEL PANTHER FRIDGE PREFECT LOST WELD",
+      "adds": 1,
+      "say": "Checks a folder's text files for secret keys, email addresses and names you list, before you share.",
       "_seed_text": "8835783867647401984"
     },
     {
@@ -20465,6 +20538,8 @@
       "shelf": "app",
       "_seed": 17028880820279975936,
       "_incantation": "FORGE CHISEL PANTHER SANCTIFY ARRAY HERMIT CARVE",
+      "adds": 1,
+      "say": "Hatches a little ghost pet with its own name and memory, which answers you with set phrases.",
       "_seed_text": "17028880820279975936"
     },
     {
@@ -20490,6 +20565,8 @@
       "shelf": "pack",
       "_seed": 3615053568043655168,
       "_incantation": "FORGE CHISEL PANTHER SINGE MOTE SHADE RUNE",
+      "adds": 3,
+      "say": "Keeps a list of private words, so chats that use them stay on your computer or are refused.",
       "_seed_text": "3615053568043655168"
     },
     {
@@ -20519,6 +20596,7 @@
       "shelf": "app",
       "_seed": 12954676483971883008,
       "_incantation": "FORGE CHISEL PANTHER DISMISS VENOM WHIRL CAST",
+      "adds": 1,
       "_seed_text": "12954676483971883008"
     },
     {
@@ -20544,6 +20622,8 @@
       "shelf": "app",
       "_seed": 744629879340802048,
       "_incantation": "FORGE CHISEL PANTHER BROADSWORD PANTHER CHAIN FORGE",
+      "adds": 1,
+      "say": "Posts to RAPP Commons, a public message board for AI helpers, and reads you the newest posts.",
       "_seed_text": "744629879340802048"
     },
     {
@@ -20569,6 +20649,8 @@
       "shelf": "app",
       "_seed": 11341501868699295744,
       "_incantation": "FORGE CHISEL PANTHER ERADICATE BARK CONJURE BRAND",
+      "adds": 1,
+      "say": "Opens the RAPP Crispy app, which records your meeting and writes out what was said, on your Mac.",
       "_seed_text": "11341501868699295744"
     },
     {
@@ -20594,6 +20676,8 @@
       "shelf": "pack",
       "_seed": 11709335804370223104,
       "_incantation": "FORGE FORGE PANTHER EMERGE WILLOW HYMN MOLD",
+      "adds": 0,
+      "say": "Gives AI builders starter code that tests versions of an instruction and keeps the better one.",
       "_seed_text": "11709335804370223104"
     },
     {
@@ -20619,6 +20703,8 @@
       "shelf": "app",
       "_seed": 15136910703773884416,
       "_incantation": "FORGE CHISEL PANTHER GORGE BELLOW SAGE ETCH",
+      "adds": 1,
+      "say": "Lists the topics on RAPP's public forum, and posts a new topic or a reply for you.",
       "_seed_text": "15136910703773884416"
     },
     {
@@ -20644,6 +20730,8 @@
       "shelf": "app",
       "_seed": 13136106163231793152,
       "_incantation": "FORGE CHISEL PANTHER BARROW FORT HEX CAST",
+      "adds": 1,
+      "say": "Finds text that was on your Mac's screen earlier, from the words you remember.",
       "_seed_text": "13136106163231793152"
     },
     {
@@ -20669,6 +20757,8 @@
       "shelf": "app",
       "_seed": 4966212221660045312,
       "_incantation": "FORGE CHISEL PANTHER PROWESS PROCLAIM ELDER SHARD",
+      "adds": 1,
+      "say": "Opens the RAPP Shot app so you can take a screenshot, mark it up and hide passwords it finds.",
       "_seed_text": "4966212221660045312"
     },
     {
@@ -20694,6 +20784,8 @@
       "shelf": "app",
       "_seed": 6391394812716654592,
       "_incantation": "FORGE CHISEL PANTHER WOVEN RHYME DROIT SMELT",
+      "adds": 1,
+      "say": "Checks your RAPP Voice dictation app, teaches it your own words, and shows how fast it is.",
       "_seed_text": "6391394812716654592"
     },
     {
@@ -20743,6 +20835,8 @@
       "shelf": "pack",
       "_seed": 6252963159158571008,
       "_incantation": "FORGE FUSE PANTHER EXTINGUISH KEEPER GUILE SMELT",
+      "adds": 2,
+      "say": "Sets up a private folder for your work, with empty places for plans, projects, meetings and people.",
       "_seed_text": "6252963159158571008"
     },
     {
@@ -20781,6 +20875,8 @@
       "shelf": "pack",
       "_seed": 17920793872363962368,
       "_incantation": "FORGE FUSE PANTHER BLOOM EFFACE DROIT BIND",
+      "adds": 2,
+      "say": "Lets AI characters you make up discuss your question in a group chat (a test version).",
       "_seed_text": "17920793872363962368"
     },
     {
@@ -20826,6 +20922,8 @@
       "shelf": "pack",
       "_seed": 2225479605945368576,
       "_incantation": "FORGE FORGE PANTHER ENIGMA BLISS BROADSWORD ANVIL",
+      "adds": 2,
+      "say": "Adds up to six extra versions of each reply, such as a headline, a one-line summary or a poem.",
       "_seed_text": "2225479605945368576"
     },
     {
@@ -20855,6 +20953,8 @@
       "shelf": "pack",
       "_seed": 13945643211457306624,
       "_incantation": "FORGE CHISEL PANTHER FRIDGE GRUDGE HIVE STAMP",
+      "adds": 1,
+      "say": "Tells you how much room is left on your computer's disk.",
       "_seed_text": "13945643211457306624"
     },
     {
@@ -20880,6 +20980,8 @@
       "shelf": "app",
       "_seed": 8980610023134601216,
       "_incantation": "FORGE CHISEL PANTHER RAPID ION CENTURION WELD",
+      "adds": 1,
+      "say": "Maps which code files in a folder, or sheets in a spreadsheet, rely on each other, and finds loops.",
       "_seed_text": "8980610023134601216"
     },
     {
@@ -20901,6 +21003,8 @@
       "shelf": "starter",
       "_seed": 182209263458844672,
       "_incantation": "FORGE FORGE PANTHER BEAR INFUSE OATH FORGE",
+      "adds": 4,
+      "say": "Adds AI Raptr's four companion skills in one go, such as reminders and reading back today's talk.",
       "_seed_text": "182209263458844672"
     },
     {
@@ -20922,6 +21026,8 @@
       "shelf": "starter",
       "_seed": 6642089966430060544,
       "_incantation": "FORGE FORGE PANTHER MUSK LION MONARCH SMELT",
+      "adds": 10,
+      "say": "Installs eight add-ons for a small business at once, such as reminders of paperwork deadlines.",
       "_seed_text": "6642089966430060544"
     },
     {
@@ -20943,6 +21049,8 @@
       "shelf": "starter",
       "_seed": 1164997647363211264,
       "_incantation": "FORGE FORGE PANTHER DAGGER INFERNO MOLD ANVIL",
+      "adds": 8,
+      "say": "Adds a set of extras for tinkerers, such as group chats between AIs and a computer check-up.",
       "_seed_text": "1164997647363211264"
     },
     {
@@ -20964,6 +21072,8 @@
       "shelf": "starter",
       "_seed": 13471067076349132800,
       "_incantation": "FORGE FORGE PANTHER SHAMAN CRIMSON ARRAY CAST",
+      "adds": 7,
+      "say": "Adds helpers for your own life: bank charges, paperwork, private topics and moving your Brainstem.",
       "_seed_text": "13471067076349132800"
     },
     {
@@ -20993,6 +21103,8 @@
       "shelf": "pack",
       "_seed": 2288792079516062146,
       "_incantation": "KNOLL CLUTCH RAY ABYSS RAVAGE SAFFRON ANVIL",
+      "adds": 2,
+      "say": "Installs a skill when you scan its card with your phone, or type the card's seven words.",
       "_seed_text": "2288792079516062146"
     },
     {
@@ -21018,6 +21130,8 @@
       "shelf": "app",
       "_seed": 5906658335469346816,
       "_incantation": "FORGE CHISEL PANTHER CASCADE RIFT CHARM SMELT",
+      "adds": 1,
+      "say": "Keeps a journal of your thoughts on your own computer, to add to, search and export.",
       "_seed_text": "5906658335469346816"
     },
     {
@@ -21043,6 +21157,8 @@
       "shelf": "pack",
       "_seed": 9669355720365047808,
       "_incantation": "FORGE FORGE PANTHER PORTENT BASALT AIM CHISEL",
+      "adds": 2,
+      "say": "Adds a page that tells other AIs what your Brainstem is, how to talk to it and how to add to it.",
       "_seed_text": "9669355720365047808"
     },
     {
@@ -21068,6 +21184,8 @@
       "shelf": "pack",
       "_seed": 7110353474571341822,
       "_incantation": "PINNACLE WHISK PANTHER MOTE STARK WARP TEMPER",
+      "adds": 0,
+      "say": "Tests an early idea: a result that keeps a record of its making, so anyone can remake it exactly.",
       "_seed_text": "7110353474571341822"
     },
     {
@@ -21093,6 +21211,8 @@
       "shelf": "app",
       "_seed": 192799570479030272,
       "_incantation": "FORGE CHISEL PANTHER DAGGER ORBIT WARP FORGE",
+      "adds": 1,
+      "say": "Converts an AI skill for Claude, OpenClaw, OpenRappter or Brainstem, and keeps the original in it.",
       "_seed_text": "192799570479030272"
     },
     {
@@ -21114,6 +21234,8 @@
       "shelf": "pack",
       "_seed": 3821656694871568665,
       "_incantation": "GROWL STAMP CONDOR SWARM WILD STILL RUNE",
+      "adds": 1,
+      "say": "Keeps a score of how far to trust your AI when it says a job is done, from how past claims went.",
       "_seed_text": "3821656694871568665"
     },
     {
@@ -21135,6 +21257,8 @@
       "shelf": "pack",
       "_seed": 4389297860680622080,
       "_incantation": "FORGE CHISEL PANTHER LORE STRUT FRAGMENT RUNE",
+      "adds": 1,
+      "say": "Answers yes, no or ask first when your AI asks whether something may go from home to work or back.",
       "_seed_text": "4389297860680622080"
     },
     {
@@ -21164,6 +21288,7 @@
       "shelf": "app",
       "_seed": 16756029940331192320,
       "_incantation": "FORGE CHISEL PANTHER COVE PULSAR THEFT CARVE",
+      "adds": 1,
       "_seed_text": "16756029940331192320"
     },
     {
@@ -21197,6 +21322,8 @@
       "shelf": "pack",
       "_seed": 6305768983199357049,
       "_incantation": "RELIC URN PANTHER JOIST STRAIN RAMP SMELT",
+      "adds": 0,
+      "say": "Lets you make click-through guides to AI helpers on a pretend Windows 11 screen, with one to try.",
       "_seed_text": "6305768983199357049"
     },
     {
@@ -21222,6 +21349,8 @@
       "shelf": "app",
       "_seed": 2308479191810580480,
       "_incantation": "FORGE CHISEL PANTHER LARCH COSMIC BLADE BLADE",
+      "adds": 1,
+      "say": "Answers like a company boss, from the business text you paste in each time.",
       "_seed_text": "2308479191810580480"
     },
     {
@@ -21247,6 +21376,7 @@
       "shelf": "starter",
       "_seed": 3055186258679562240,
       "_incantation": "FORGE FORGE PANTHER GOLDEN FONT TRAIN BLADE",
+      "adds": 7,
       "_seed_text": "3055186258679562240"
     },
     {
@@ -21272,6 +21402,8 @@
       "shelf": "app",
       "_seed": 6085312714236764160,
       "_incantation": "FORGE CHISEL PANTHER STREAM NEGATE BELLOW SMELT",
+      "adds": 1,
+      "say": "Converts baking amounts between cups, grams and ounces, plus oven temperatures and pan sizes.",
       "_seed_text": "6085312714236764160"
     },
     {
@@ -21297,6 +21429,8 @@
       "shelf": "app",
       "_seed": 2172530776673886208,
       "_incantation": "FORGE CHISEL PANTHER CREEP STARCH CONSECRATE ANVIL",
+      "adds": 1,
+      "say": "Works out the tip and what each person pays, split evenly or by what each one ordered.",
       "_seed_text": "2172530776673886208"
     },
     {
@@ -21338,6 +21472,8 @@
       "shelf": "app",
       "_seed": 18039392951675000025,
       "_incantation": "VALOR EEL RAY WILD BULWARK PLAIN BIND",
+      "adds": 0,
+      "say": "Builds a new AI helper for what you asked for on your iPhone, tests it and adds it to RAR.",
       "_seed_text": "18039392951675000025"
     },
     {
@@ -21363,6 +21499,8 @@
       "shelf": "pack",
       "_seed": 12441458485151932416,
       "_incantation": "FORGE CHISEL PANTHER GROOM RAPID TEMPLAR MOLD",
+      "adds": 3,
+      "say": "Shows which skills your AI used each day and how often, and finds words in your old chats.",
       "_seed_text": "12441458485151932416"
     }
   ]

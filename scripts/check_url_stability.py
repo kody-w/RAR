@@ -9,7 +9,8 @@ them. So a published path may never be renamed, moved, or deleted.
 
 This script is the machine check behind that promise.
 
-    state/published_paths.json   append-only ledger of every agent path (paths) and every page (pages) ever published
+    state/published_paths.json   append-only ledger of everything ever published: every agent (paths), every page (pages),
+                                 and every file of every stack, deck and swarm (files)
     check  (default)             fail if any ledger entry vanished or was renamed
     --update                     record newly published agents into the ledger
 
@@ -20,6 +21,9 @@ Usage:
 
 Pages are kept too, since 26 December 2026, when four of them were found dead. A page may move, because a browser can be
 handed over and an installer can't: then 404.html has to know where it went, and what it points to has to be there.
+
+Files are kept since the same day, when a trial took away a stack, a deck and a swarm and this check still said OK. What is
+in a file may change. Its address may not go.
 
 Design notes:
   * Manifests are read via AST, never imported — same posture as build_registry.py.
@@ -99,6 +103,13 @@ def discover_pages() -> list[str]:
         if folder.is_dir() and folder.name not in skip and not folder.name.startswith("."):
             pages += folder.rglob("*.html")
     return sorted(p.relative_to(REPO_ROOT).as_posix() for p in pages)
+
+
+def discover_files() -> list[str]:
+    """Every file of every stack and swarm; a deck is a folder in a stack. Leaves out what a computer makes for itself."""
+    made = {"__pycache__", "node_modules", ".pytest_cache", ".DS_Store"}
+    return sorted(p.relative_to(REPO_ROOT).as_posix() for folder in ("stacks", "swarms") for p in (REPO_ROOT / folder).rglob("*")
+                  if p.is_file() and p.suffix != ".pyc" and not made & set(p.relative_to(REPO_ROOT).parts))
 
 
 def moved_pages() -> dict[str, str]:
@@ -186,6 +197,11 @@ def do_update(ledger: dict) -> tuple[int, list[str]]:
     pages += new_pages
     added += new_pages
 
+    files = ledger.setdefault("files", [])
+    new_files = sorted(set(discover_files()) - set(files))
+    files += new_files
+    added += new_files
+
     return len(added), added
 
 
@@ -230,6 +246,8 @@ def do_check(ledger: dict) -> dict:
     dead_pages = [{"page": page, "handed_to": moved.get(page)} for page in ledger.get("pages", [])
                   if not (REPO_ROOT / page).is_file() and not (page in moved and (REPO_ROOT / moved[page]).is_file())]
 
+    dead_files = [name for name in ledger.get("files", []) if not (REPO_ROOT / name).is_file()]
+
     return {
         "checked": len(paths),
         "on_disk": len(on_disk),
@@ -238,7 +256,9 @@ def do_check(ledger: dict) -> dict:
         "unrecorded": unrecorded,
         "pages": len(ledger.get("pages", [])),
         "dead_pages": dead_pages,
-        "ok": not missing and not renamed_manifest and not dead_pages,
+        "files": len(ledger.get("files", [])),
+        "dead_files": dead_files,
+        "ok": not missing and not renamed_manifest and not dead_pages and not dead_files,
     }
 
 
@@ -250,6 +270,7 @@ def report(result: dict) -> None:
     print(f"  ledger entries : {result['checked']}")
     print(f"  agents on disk : {result['on_disk']}")
     print(f"  pages          : {result['pages']}")
+    print(f"  stack files    : {result['files']}")
 
     if result["missing"]:
         print()
@@ -285,6 +306,12 @@ def report(result: dict) -> None:
             print(f"    {d['page']}" + (f": 404.html hands it to {d['handed_to']}, which isn't there" if d["handed_to"]
                                        else ": put it back, or write in 404.html where it went"))
 
+    if result["dead_files"]:
+        print()
+        print(f"  ✗ {len(result['dead_files'])} FILE(S) OF A STACK, DECK OR SWARM ARE GONE")
+        for name in result["dead_files"]:
+            print(f"    {name}: put it back. It may say that it is retired, but it has to answer")
+
     if result["unrecorded"]:
         print()
         print(f"  · {len(result['unrecorded'])} new agent(s) not yet in the ledger "
@@ -296,7 +323,7 @@ def report(result: dict) -> None:
 
     print()
     if result["ok"]:
-        print("  ✓ OK — every published agent URL still resolves, and every page answers.")
+        print("  ✓ OK — every published agent URL still resolves, and every page, stack, deck and swarm answers.")
     else:
         print("  ✗ FAIL — the permanent URL contract is broken. See above.")
 

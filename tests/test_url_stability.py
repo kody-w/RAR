@@ -218,6 +218,27 @@ def test_a_page_that_goes_has_to_be_handed_over(sandbox):
 
 
 @pytest.mark.integrity
+def test_a_stack_a_deck_and_a_swarm_stay_where_they_are(sandbox):
+    """On 26 December 2026 a trial took one of each away, and the check still said OK."""
+    mod, agents_dir = sandbox
+    root = agents_dir.parent
+    kept = ["stacks/night-watch/pack.json", "stacks/table/decks/openings/deck.json", "swarms/@probe/swarm.py"]
+    for name in [*kept, "stacks/night-watch/__pycache__/made.pyc"]:
+        (root / name).parent.mkdir(parents=True, exist_ok=True)
+        (root / name).write_text("{}", encoding="utf-8")
+    ledger = mod.load_ledger()
+    assert mod.do_update(ledger)[1] == kept, "what a computer makes for itself is not published"
+    mod.save_ledger(ledger)
+
+    (root / kept[0]).write_text('{"version": "2"}', encoding="utf-8")
+    assert mod.do_check(mod.load_ledger())["ok"], "what is in a file may change"
+    for name in kept:
+        (root / name).unlink()
+    result = mod.do_check(mod.load_ledger())
+    assert not result["ok"] and result["dead_files"] == kept
+
+
+@pytest.mark.integrity
 def test_the_not_found_page_hands_over_every_page_that_ever_moved():
     """The four that died before anybody looked, and the two that were moved that day."""
     spec = importlib.util.spec_from_file_location("_url_pages", SCRIPT)

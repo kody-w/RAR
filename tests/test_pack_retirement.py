@@ -135,42 +135,56 @@ def _node(script):
     assert result.returncode == 0, result.stderr
 
 
-def test_distros_hide_retired_by_default_and_toggle_counts_and_cards():
-    page = (ROOT / "distros.html").read_text()
-    js = page[page.index('  var shelf = "all"'):page.index('  fetch("registry.json"')]
-    _node("""
+DOM = """
 const assert = require('node:assert/strict');
 function element() {
-  return {innerHTML: '', children: [], appendChild(x) { this.children.push(x); },
-          querySelectorAll() { return []; }};
+  return {innerHTML: '', textContent: '', children: [], appendChild(x) { this.children.push(x); },
+          querySelector() { return element(); }, setAttribute() {}, classList: {toggle() {}}};
 }
-const elements = {shelves: element(), list: element(), pager: element()};
-const document = {
-  getElementById(id) { return elements[id]; },
-  createElement() {
-    const el = element(), input = {};
-    el.querySelector = () => input;
-    return el;
-  }
-};
-const packs = [
-  {name: 'current', shelf: 'pack'},
-  {name: 'old', shelf: 'app', status: 'retired'}
-];
-let page = 1;
-const PER_PAGE = 9, cardFor = p => p.name;
-""" + js + """
+"""
+
+
+def test_the_stacks_page_hides_retired_stacks_until_asked():
+    page = (ROOT / "distros.html").read_text()
+    js = page[page.index("  var showRetired = false;"):page.index('  fetch("registry.json"')]
+    _node(DOM + """
+const list = element(), document = {getElementById: () => list, createElement: element};
+const packs = [{name: 'starter-hobby', shelf: 'starter'}, {name: 'starter-personal', shelf: 'starter'},
+               {name: 'current', shelf: 'pack'}, {name: 'old', shelf: 'app', status: 'retired'}];
+const cardFor = p => p.name;
+const shown = () => list.children.filter(x => x.className === 'grid').map(x => x.children);
+const button = () => list.children.at(-1).children[0];
+""" + js.replace('list.innerHTML = "";', 'list.children = [];') + """
 render();
-assert.deepEqual(elements.list.children, ['current']);
-assert.match(elements.shelves.innerHTML, /Everything \\(1\\)/);
-assert.match(elements.shelves.children[0].innerHTML, /Show retired \\(1\\)/);
-elements.list.children = [];
-elements.shelves.children[0].querySelector('input').onchange({target: {checked: true}});
-assert.deepEqual(elements.list.children, ['current', 'old']);
-assert.match(elements.shelves.innerHTML, /Everything \\(2\\)/);
-elements.list.children = [];
-elements.shelves.children.at(-1).querySelector('input').onchange({target: {checked: false}});
-assert.deepEqual(elements.list.children, ['current']);
+assert.deepEqual(shown(), [['starter-personal', 'starter-hobby'], ['current']], 'starters first, the one for your own life before all');
+assert.equal(button().textContent, 'Show the 1 retired ones');
+button().onclick();
+assert.deepEqual(shown().at(-1), ['old']);
+button().onclick();
+assert.equal(shown().length, 2);
+""")
+
+
+def test_a_stack_that_brings_no_agent_never_says_add():
+    """Until 26 December 2026 all 67 said "Add to cart", and 11 of them put nothing into a Brainstem."""
+    page = (ROOT / "distros.html").read_text()
+    js = page[page.index("  function many("):page.index("  // One big icon per stack")] + page[page.index("  function opens(p)"):page.index("  var packs = [], chosen = {};")]
+    stacks = json.loads((ROOT / "registry.json").read_text())["stack_packs"]
+    for stack in stacks:
+        own = [f for f in stack["files"] if f.endswith("_agent.py") and "/" not in f]
+        assert stack["adds"] >= len(own), stack["name"]
+        if stack["status"] == "current":
+            assert stack["say"] and len(stack["say"]) <= 110, f"{stack['name']} has to say what it is for"
+    _node(DOM + f"const packs = {json.dumps(stacks)}, chosen = {{}}, PAGE = '';" + """
+const document = {createElement: element}, esc = x => String(x), logo = () => '';
+""" + js + """
+for (const p of packs) {
+  const tile = cardFor(p).innerHTML, adds = />Add</.test(tile);
+  assert.equal(adds, p.adds > 0, p.name);
+  if (!adds) assert.match(tile, />(Play|Open|Read it)</, p.name);
+  if (p.status === 'current') assert.ok(tile.includes(p.say), p.name + ' has to say what it is for');
+}
+assert.match(cardFor(packs.find(p => p.name === 'ghost-deck')).innerHTML, />Play</);
 """)
 
 

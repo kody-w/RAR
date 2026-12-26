@@ -620,6 +620,10 @@ def build_stack_packs(taken_seeds: set, root: Path = Path("stacks")) -> list[dic
     Seeds come from the same permanent forge as agent seeds,
     keyed on "@stacks/<name>"; a seed that would collide with an agent seed is
     withheld rather than reused.
+    `adds` is how many agents a stack puts into a Brainstem, those of the stacks
+    it includes counted in, by the installer's own rule (a file right in the
+    stack that ends in _agent.py). With 0 a page must not offer to add it.
+    `say` is one plain sentence on what it is for, from state/asks.json.
     """
     import hashlib
     sources = {}
@@ -670,6 +674,22 @@ def build_stack_packs(taken_seeds: set, root: Path = Path("stacks")) -> list[dic
             entry["_incantation"] = seed_to_words(seed)  # the stack's 7-word summon chant
             taken_seeds.add(seed)
         packs.append(entry)
+
+    own = {p["name"]: {f for f in p["files"] if f.endswith("_agent.py") and "/" not in f} for p in packs}
+    includes = {pack.get("name") or path.parent.name: (pack.get("install") or {}).get("includes") or []
+                for path, pack in sources.items()}
+
+    def agents_of(name: str, seen: tuple = ()) -> set:
+        if name in seen:
+            return set()
+        return own.get(name, set()).union(*(agents_of(n, (*seen, name)) for n in includes.get(name, [])))
+
+    words = Path("state/asks.json")
+    said = json.loads(words.read_text(encoding="utf-8"))["cards"] if words.is_file() else {}
+    for entry in packs:
+        entry["adds"] = len(agents_of(entry["name"]))
+        if said.get(entry["name"], {}).get("say"):
+            entry["say"] = said[entry["name"]]["say"]
     return packs
 
 
