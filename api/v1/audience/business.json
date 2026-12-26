@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-26T20:52:04Z",
+  "generated": "2026-12-26T21:41:53Z",
   "count": 397,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -18185,7 +18185,7 @@
       "name": "@rapp/vibe_builder_agent",
       "display_name": "VibeBuilder",
       "description": "Builds a complete rapplication (agent + service) from a natural language description.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "publisher": "@rapp",
       "author": "RAPP",
       "category": "platform",
@@ -18202,17 +18202,17 @@
         "path": "agents/@rapp/vibe_builder_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/vibe_builder_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@rapp/vibe_builder_agent.py",
-        "sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
+        "sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
         "pages": "https://kody-w.github.io/RAR/agents/@rapp/vibe_builder_agent.py",
         "version": {
-          "sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
-          "sha8": "c5e273a8c24b",
-          "path": "versions/@rapp/vibe_builder_agent/c5e273a8c24b.py"
+          "sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
+          "sha8": "808acd679277",
+          "path": "versions/@rapp/vibe_builder_agent/808acd679277.py"
         }
       },
       "stats": {
-        "lines": 542,
-        "size_kb": 21.4,
+        "lines": 566,
+        "size_kb": 22.9,
         "added_at": "2026-04-27T21:15:33Z"
       }
     },

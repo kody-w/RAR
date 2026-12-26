@@ -21803,15 +21803,15 @@
       "version": "1.1.3"
     },
     "@rapp/vibe_builder_agent": {
-      "canonical_path": "agents/@rapp/vibe_builder_agent.py",
-      "latest_receipt": "rar_ebe489e27236dc28879a66e971a1647c781ae850c920709111183b5852faf0a1",
+      "status": "active",
+      "version": "1.0.2",
+      "quality_tier": "official",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "official",
-      "sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.1"
+      "canonical_path": "agents/@rapp/vibe_builder_agent.py",
+      "sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
+      "latest_receipt": "rar_2bbfe11e623084269a7865e57681e5d5ddec97d2fd6f8354e09b9eb624cd3ccc",
+      "updated_at": "2026-12-26T21:45:09.155621+00:00"
     },
     "@rapter/hive_census_agent": {
       "canonical_path": "agents/@rapter/hive_census_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-26T21:31:49.968516+00:00"
+  "updated_at": "2026-12-26T21:45:09.155621+00:00"
 }

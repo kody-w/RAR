@@ -7065,9 +7065,9 @@
       "title": "VibeBuilder",
       "what": "Builds a complete rapplication (agent + service) from a natural language description.",
       "by": "RAPP",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "files": {
-        "agents/@rapp/vibe_builder_agent.py": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b"
+        "agents/@rapp/vibe_builder_agent.py": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d"
       },
       "seed_aliases": [
         "55242556522092698942"

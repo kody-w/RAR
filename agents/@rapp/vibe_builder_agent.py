@@ -31,7 +31,7 @@ from agents.basic_agent import BasicAgent
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@rapp/vibe_builder_agent",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "display_name": "VibeBuilder",
     "description": "Builds a complete rapplication (agent + service) from a natural language description.",
     "author": "RAPP",
@@ -87,10 +87,11 @@ class VibeBuilderAgent(BasicAgent):
         if name_override:
             spec["entity_name"] = self._to_snake_case(name_override)
             spec["display_name"] = name_override.replace("_", " ").title()
+        spec = self._tidy(spec)
 
         name = spec["entity_name"]
         display = spec["display_name"]
-        class_name = display.replace(" ", "") + "Agent"
+        class_name = spec["code_name"] + "Agent"
 
         # 2. Check for collisions
         agent_path = self.agents_dir / f"{name}_agent.py"
@@ -109,13 +110,19 @@ class VibeBuilderAgent(BasicAgent):
 
         # 5. Hot-load the agent
         load_result = self._hot_load_agent(agent_path, class_name)
+        if not load_result["success"]:
+            agent_path.unlink()
+            service_path.unlink()
+            return json.dumps({"status": "error", "summary": f"That didn't work: the skill I wrote doesn't start ({load_result['error']}). "
+                                                             "I took it away again. Ask once more in other words."})
 
         summary = (
             f'Built rapplication "{display}"!\n'
             f"  Agent: agents/{name}_agent.py (loaded: {load_result.get('success', False)})\n"
-            f"  Service: services/{name}_service.py (auto-discovers next request)\n"
+            f"  Service: services/{name}_service.py (only for a host that serves services/; the skill works without it)\n"
             f"  Storage: .brainstem_data/{name}.json\n\n"
             f'Try: "{spec.get("example_call", f"Use the {display}")}"'
+            + spec.get("note", "")
         )
 
         return json.dumps({
@@ -208,7 +215,24 @@ class VibeBuilderAgent(BasicAgent):
             ],
             "actions": ["create", "list", "update", "delete"],
             "id_prefix": name[:2],
+            "note": "\n\nThe AI didn't answer, so this is the plain version: a name, a description and a status. "
+                    "Delete the two files and ask again to get one made from your words.",
         }
+
+    def _tidy(self, spec):
+        """The AI's words end up inside Python code, and the engine takes only letters, digits, _ and - in a name."""
+        spec = {k: " ".join(v.replace("\\", "/").replace('"', "'").split()) if isinstance(v, str) else v
+                for k, v in spec.items()}
+        spec["entity_name"] = self._to_snake_case(spec["entity_name"]) or "item"
+        code = spec["display_name"].replace(" ", "")
+        if not (code.isascii() and code.isidentifier()):
+            code = "".join(word.title() for word in spec["entity_name"].split("_"))
+        spec["code_name"] = code if code.isidentifier() else "My" + code
+        for f in spec["fields"]:
+            f["name"] = self._to_snake_case(f["name"])
+            if f.get("type") not in ("string", "number", "boolean", "array"):
+                f["type"] = "string"
+        return spec
 
     # ── Agent code generation ────────────────────────────────────────────
 
@@ -216,7 +240,7 @@ class VibeBuilderAgent(BasicAgent):
         name = spec["entity_name"]
         plural = spec.get("entity_plural", name + "s")
         display = spec["display_name"]
-        class_name = display.replace(" ", "") + "Agent"
+        class_name = spec["code_name"] + "Agent"
         data_key = spec.get("default_data_key", plural)
         desc = spec.get("description", f"A {name} manager you can talk to.")
         category = spec.get("category", "general")
@@ -241,6 +265,8 @@ class VibeBuilderAgent(BasicAgent):
         }
         for f in fields:
             params[f["name"]] = {"type": f.get("type", "string"), "description": f.get("description", "")}
+            if f.get("type") == "array":
+                params[f["name"]]["items"] = {"type": "string"}
         params_json = json.dumps({"type": "object", "properties": params, "required": ["action"]}, indent=12)
 
         # Build perform body
@@ -302,7 +328,7 @@ def _write(data):
 
 class {class_name}(BasicAgent):
     def __init__(self):
-        self.name = "{display}"
+        self.name = "{spec["code_name"]}"
         self.metadata = {{
             "name": self.name,
             "description": (
@@ -336,13 +362,10 @@ class {class_name}(BasicAgent):
         lines = []
 
         if "create" in actions:
-            extract_lines = []
             item_dict_lines = []
             for f in fields:
-                extract_lines.append(f'            {f["name"]} = kwargs.get("{f["name"]}", "")')
-                item_dict_lines.append(f'                "{f["name"]}": {f["name"]},')
+                item_dict_lines.append(f'                "{f["name"]}": kwargs.get("{f["name"]}", ""),')
             lines.append(f"""        if action == "create":
-{chr(10).join(extract_lines)}
             tid = str(uuid.uuid4())[:8]
             data["{data_key}"][tid] = {{
 {chr(10).join(item_dict_lines)}
@@ -519,6 +542,7 @@ def handle(method, path, body):
             if call_copilot is None:
                 return None
             resp = call_copilot([{"role": "user", "content": prompt}])
+            resp = resp[0] if isinstance(resp, tuple) else resp  # (the answer, the name of the model)
             choice = (resp.get("choices") or [{}])[0]
             content = (choice.get("message") or {}).get("content") or ""
             return content.strip() or None

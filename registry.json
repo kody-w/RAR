@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T21:37:43Z",
+  "generated_at": "2026-12-26T21:41:53Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -26842,7 +26842,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@rapp/vibe_builder_agent",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "display_name": "VibeBuilder",
       "description": "Builds a complete rapplication (agent + service) from a natural language description.",
       "author": "RAPP",
@@ -26857,27 +26857,31 @@
       "example_call": "Build me a bookmark manager",
       "_file": "agents/@rapp/vibe_builder_agent.py",
       "_install_filename": "rar_rapp_vibe_builder_agent.py",
-      "_sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
+      "_sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
       "_lifecycle": "notarized",
-      "_receipt": "rar_ebe489e27236dc28879a66e971a1647c781ae850c920709111183b5852faf0a1",
+      "_receipt": "rar_2bbfe11e623084269a7865e57681e5d5ddec97d2fd6f8354e09b9eb624cd3ccc",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1977,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 55242556522092698942,
-      "_size_kb": 21.4,
-      "_lines": 542,
+      "_size_kb": 22.9,
+      "_lines": 566,
       "_has_card": true,
       "_added_at": "2026-04-27T21:15:33Z",
       "_first_commit_sha": "8a19c70962f7e44dbdd6a09117eee1cf57d3da0e",
@@ -26885,9 +26889,9 @@
       "_card_sha256": "284f4a011a0231309359e598fec1a3f875d39b07e099f7749b8c662fc1ebd64c",
       "_seed_text": "55242556522092698942",
       "_version": {
-        "sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
-        "sha8": "c5e273a8c24b",
-        "path": "versions/@rapp/vibe_builder_agent/c5e273a8c24b.py"
+        "sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
+        "sha8": "808acd679277",
+        "path": "versions/@rapp/vibe_builder_agent/808acd679277.py"
       }
     },
     {
