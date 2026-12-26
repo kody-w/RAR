@@ -561,6 +561,23 @@ class TestFederation:
         assert (tmp_path / "agents" / "@alice").exists()
 
     @pytest.mark.federation
+    def test_a_new_copy_of_rar_saves_only_what_is_there(self, tmp_path, monkeypatch):
+        """git stops at the first name it can't find, and a new copy then keeps nothing. It asked for binder/,
+        which never existed, so nobody's own RAR finished its set-up before 26 December 2026."""
+        sys.path.insert(0, str(REPO_ROOT / "scripts"))
+        import setup_instance as si
+        workflow = (REPO_ROOT / ".github" / "workflows" / "template_setup.yml").read_text(encoding="utf-8")
+        asked = [name for line in re.findall(r"^\s*git add (.+)$", workflow, re.M) for name in line.split()]
+        assert "rar.config.json" in asked
+        monkeypatch.setattr(si, "REPO_ROOT", tmp_path)
+        monkeypatch.setattr(si, "CONFIG_FILE", tmp_path / "rar.config.json")
+        monkeypatch.setattr(si, "STAGING_DIR", tmp_path / "staging")
+        monkeypatch.setenv("GITHUB_REPOSITORY", "alice/my-agents")
+        si.main()
+        for name in asked:
+            assert (REPO_ROOT / name).exists() or (tmp_path / name).exists(), f"{name} is not there, and nothing makes it"
+
+    @pytest.mark.federation
     def test_setup_skips_main_repo(self, tmp_path, monkeypatch):
         sys.path.insert(0, str(REPO_ROOT / "scripts"))
         import setup_instance as si
