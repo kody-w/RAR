@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "2be5157051502f22c57c748cdaa1c01d5cb66e20854021c998f69ea587b988a8",
+    "scout_catalog": "baeebfd9631d44c90d15c1a0af193a25a8018b53a4763b01ca18cec4daefe352",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -43091,18 +43091,18 @@
       ],
       "slug": "rar-rapp-vibe-builder",
       "source": {
-        "artifact_sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
+        "artifact_sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
         "entrypoint": "scout/bundles/native-16/skills/rar-rapp-vibe-builder/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-16/skills/rar-rapp-vibe-builder/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-16/skills/rar-rapp-vibe-builder/SKILL.md",
-            "sha256": "2cbf57588a08eb5ef5f2e9473562138266d30bbf9350cbb5b5a73fec3f4df213",
+            "sha256": "6ec241c8610f838ffd072f01512e4458e18777d1f5141d76504755d92ef2905d",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-16/skills/rar-rapp-vibe-builder/SKILL.md"
           },
           {
             "path": "scout/bundles/native-16/skills/rar-rapp-vibe-builder/rapp/agent.lock.json",
-            "sha256": "71584a308b275349d801f9f944c466a29722474f6c2331b5b8580768403872f7",
+            "sha256": "91b5ae33760b7c59864f63125ea9738ed3253391bf848cd20978d1697afa83f8",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-16/skills/rar-rapp-vibe-builder/rapp/agent.lock.json"
           },
           {
@@ -43112,12 +43112,12 @@
           },
           {
             "path": "scout/bundles/native-16/skills/rar-rapp-vibe-builder/vibe_builder_agent.py",
-            "sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
+            "sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-16/skills/rar-rapp-vibe-builder/vibe_builder_agent.py"
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "c2c8dffb7668acd99a918c02ef2d37195d377ffd",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -43131,7 +43131,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "artifact_type": "skill",

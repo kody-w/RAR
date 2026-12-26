@@ -256,7 +256,7 @@
       ]
     },
     {
-      "bytes": 733422,
+      "bytes": 737558,
       "channel": "native",
       "files": 32,
       "id": "native-16",
@@ -29307,12 +29307,12 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "2cbf57588a08eb5ef5f2e9473562138266d30bbf9350cbb5b5a73fec3f4df213",
+          "sha256": "6ec241c8610f838ffd072f01512e4458e18777d1f5141d76504755d92ef2905d",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-16/skills/rar-rapp-vibe-builder/SKILL.md"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "71584a308b275349d801f9f944c466a29722474f6c2331b5b8580768403872f7",
+          "sha256": "91b5ae33760b7c59864f63125ea9738ed3253391bf848cd20978d1697afa83f8",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-16/skills/rar-rapp-vibe-builder/rapp/agent.lock.json"
         },
         {
@@ -29322,7 +29322,7 @@
         },
         {
           "path": "vibe_builder_agent.py",
-          "sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
+          "sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-16/skills/rar-rapp-vibe-builder/vibe_builder_agent.py"
         }
       ],
@@ -29347,11 +29347,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-rapp-vibe-builder",
-      "skill_sha256": "2cbf57588a08eb5ef5f2e9473562138266d30bbf9350cbb5b5a73fec3f4df213",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "6ec241c8610f838ffd072f01512e4458e18777d1f5141d76504755d92ef2905d",
+      "source_commit": "c2c8dffb7668acd99a918c02ef2d37195d377ffd",
       "source_kind": "rar-agent",
-      "source_sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
-      "version": "1.0.1"
+      "source_sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
+      "version": "1.0.2"
     },
     {
       "bundle": "native-16",

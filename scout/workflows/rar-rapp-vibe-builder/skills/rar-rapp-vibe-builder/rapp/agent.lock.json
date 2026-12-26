@@ -1,7 +1,7 @@
 {
   "agent": "@rapp/vibe_builder_agent",
   "agent_file": "vibe_builder_agent.py",
-  "agent_sha256": "c5e273a8c24b444d326c42dc45bba66e933b3a759893bc4ed1b20776ccb0539b",
+  "agent_sha256": "808acd679277037e78db06ac92ce5c9cab01475c969e53962fbafd888420cb3d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "VibeBuilderAgent",
   "host_dependencies": [],
@@ -20,7 +20,7 @@
       "builder",
       "rapplication"
     ],
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "runtime_name": "VibeBuilder",
   "schema": "rapp-agent-lock/1.0",
@@ -40,5 +40,5 @@
     ],
     "type": "object"
   },
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
