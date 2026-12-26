@@ -1,4 +1,4 @@
-// Is this deck standard play, version 2, and is it worth watching? node check.js cards.json [matches, 1000]     The rules are in PLAY.md.
+// Is this deck standard play, version 2, and is it worth watching? node check.js cards.json [matches, 1000] [the same deck tuned for staying on one card]     The rules are in PLAY.md.
 const fs = require("fs"), E = require("./engine.js"), D = JSON.parse(fs.readFileSync(process.argv[2])), N = +(process.argv[3] || 1000), C = D.cards, mine = D.me, ids = Object.keys(mine), OFF = 3000000; let bad = 0; delete D.style;   // the deck itself is checked; its own style is one of the five below
 const stage = c => c.cost < 4 ? "early" : c.cost < 7 ? "mid" : "late", pc = x => Math.round(100 * x) + "%", all = o => Object.values(o).reduce((a, b) => a + b, 0), most = o => Math.max(...Object.values(o)), sum = f => ids.reduce((a, i) => a + (f(C[i]) ? mine[i] : 0), 0);
 const rule = (ok, name, got, must) => { if (!ok) bad++; console.log(`${ok ? "ok  " : "FAIL"} ${name}: ${got}${ok ? "" : `   (must be ${must})`}`); };
@@ -19,4 +19,9 @@ const st = Object.keys(E.STYLES).map(k => { let w = 0; for (let i = 1; i <= 500;
 rule(st.filter(x => x[1] >= .35 && x[1] <= .8).length >= 3 && st.every(x => x[1] >= .2 && x[1] <= .9), "Five ways to play it", st.map(x => `${x[0]} ${pc(x[1])}`).join(", "), "three or more from 35 to 80%, none under 20 or over 90%");
 const whole = go(mine, 2400), d = ids.map(i => { const o = { ...mine }; delete o[i]; C.blank = { ...C[i], id: "blank", power: 0, stay: C[i].stay ? 1 : 0, back: 0, draw: 0 }; o.blank = mine[i]; return [C[i].name, go(o, 2400) - whole]; }).sort((a, b) => a[1] - b[1]);
 rule(d[0][1] >= -.15, "The card that matters most", `${d[0][0]}, ${Math.round(-100 * d[0][1])} points`, "15 or fewer"); const l = d[d.length - 1]; rule(l[1] <= .05, "The card that helps least", `${l[0]}, ${Math.round(-100 * l[1])} points`, "no worse than -5");
+if (process.argv[4]) {   // at the keyboard you name one card and stay on it. That is harder, so `deal` sets other numbers, and those must be fair too
+  const A = JSON.parse(fs.readFileSync(process.argv[4])), r = []; let w = 0, same = 0; for (let i = 1; i <= N; i++) { const g = E.stay(E.start(A, (i + OFF) * 7919)); w += g.over.won ? 1 : 0; r.push(g.round); same += E.stay(E.start(D, (i + OFF) * 7919)).over.won ? 1 : 0; }
+  r.sort((a, b) => a - b); console.log(`     The same deck, staying on the one card you name (deal, day). At the table of play.html that would win ${pc(same / N)}`);
+  rule(w / N >= .5 && w / N <= .65, "I win, staying on one card", pc(w / N), "50 to 65%"); rule(r[N >> 1] >= 9 && r[N >> 1] <= 15, "Rounds, staying on one card", r[N >> 1], "9 to 15");
+}
 console.log(bad ? `\nNot standard yet: ${bad} rule${bad > 1 ? "s" : ""} broken.` : "\nStandard play, version 2."); process.exit(bad ? 1 : 0);

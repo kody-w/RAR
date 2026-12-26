@@ -41,6 +41,20 @@ class Round(unittest.TestCase):
         for c in k["improve"][1:]: c["done"] = {"proof": "seen and tried twice", "ran": "", "on": "2026-12-25"}
         (self.d / "deck.json").write_text(json.dumps(k)); self.assertIn("Built already", self.run_("next")); self.run_("done", i, "stood at the gate and read it"); self.assertIn("Every card is closed", self.run_("next"))
 
+    def test_a_look_closes_a_built_card_or_sends_it_back(self):
+        sys.path.insert(0, str(H)); import ghostdeck as G; load = lambda: json.loads((self.d / "deck.json").read_text()); i, j = [c["id"] for c in load()["improve"]][:2]; was = G.cards(load())["cards"][i]["weight"]
+        self.assertIn("Only a card that is built", self.run_("looked", i, "no", "nobody can read the sign", code=1)); self.run_("built", i, "the sign hangs on the gate"); self.run_("looked", i, "maybe", "nobody can read the sign", code=1); self.run_("looked", i, "no", "hm", code=1)
+        self.assertLess(G.cards(load())["cards"][i]["weight"], was); self.assertIn("1 looked at and sent back", self.run_("looked", i, "no", "nobody can read the sign at dusk")); k = load(); c = k["improve"][0]
+        self.assertEqual(was, G.cards(k)["cards"][i]["weight"], "its full weight again"); self.assertNotIn("built", c); self.assertNotIn("done", c); self.assertIn("nobody can read the sign at dusk", G.known(c), "Ghost is told")
+        for x in k["improve"][1:]: x["done"] = {"proof": "seen and tried twice", "ran": "", "on": "2026-12-25"}
+        (self.d / "deck.json").write_text(json.dumps(k)); self.assertIn("sent back on", self.run_("next")); self.run_("built", i, "a lamp hangs over the sign"); self.assertIn("Built already", self.run_("next")); self.assertIn("0 looked at and sent back", self.run_("looked", i, "yes", "read it from the road at dusk"))
+        self.assertIn("Every card is closed", self.run_("next")); self.assertEqual([x["right"] for x in load()["improve"][0]["looks"]], [False, True]); self.run_("check")
+        self.deck(lambda k: k["improve"][1].update(done=None, red={"run": "false", "in": "."})); self.run_("built", j, "something with a command"); self.assertIn("Close it with done", self.run_("looked", j, "yes", "it looks right to me", code=1))
+
+    def test_a_mistake_is_never_twice_on_one_table(self):
+        sys.path.insert(0, str(H)); import ghostdeck as G; k = json.loads((self.d / "deck.json").read_text())
+        for g in G.GHOST: names = [m["name"] for m in G.table_for(G.read_({**k, "mistakes": [{**g, "id": "mine", "size": 3}]}))[2]]; self.assertEqual((16, 16), (len(names), len(set(names))), g["name"])
+
     def test_a_match_is_played_to_the_end_and_drawn(self):
         self.run_("deal"); self.run_("check")  # checking in the middle must not spoil the match
         for _ in range(60):

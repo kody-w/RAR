@@ -67,6 +67,7 @@ Played by a plain player on shuffles that were **not** used to set the numbers:
 | The five styles? | three or more win 35 to 80%, none under 20 or over 90% |
 | One stage only, 40 cards of it? | at least 10 points under the whole deck |
 | Any one card made blank? | costs at most 15 points, and never helps by more than 5 |
+| **Staying on the one card you name** (`deal`, `day`)? | 50 to 65% too, and 9 to 15 rounds |
 
 `ghostdeck.py versus DECK OTHER` plays two decks against each other in two legs: your forty against their Ghost, then theirs
 against yours. `play.html` is the table: tap to play, or watch.
@@ -78,6 +79,8 @@ against yours. `play.html` is the table: tap to play, or watch.
   (`ghostdeck.py day DECK "your words" CARD`). `deal DECK CARD ...` puts your cards among the six. A match dealt this way is tuned for
   somebody who stays on one card. When nothing is answered, he tells how much is left, and what would prove it.
 - **Built is not done.** `ghostdeck.py built DECK CARD "what was built"` keeps it open until somebody has looked at it. It is half as heavy.
+- **Somebody looks.** `ghostdeck.py looked DECK CARD yes|no "what I saw"`: yes closes the card, no puts it back at its full weight, and what was
+  seen stays on it for Ghost and for whoever builds it next.
 - Playing a card with a command does not run it. Running it is real work, and is written down.
 - Ghost doubts, and admits a good answer. Ghost never makes up facts.
 - Lore, jokes and pictures are free. Costs, numbers and mistakes are not.
