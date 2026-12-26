@@ -4,8 +4,8 @@
   "policy": "Append-only. Every path listed here has been published on main and must resolve forever. Add freely. Edit in place. Deprecate with a label. Never move, never rename, never delete.",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
-  "generated": "2026-12-26T00:05:18Z",
-  "count": 2020,
+  "generated": "2026-12-26T00:15:42Z",
+  "count": 2030,
   "paths": {
     "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py": {
       "name": "@aibast-agents-library/account_intelligence",
@@ -8086,6 +8086,46 @@
     "agents/@kody-w/the_lantern_agent.py": {
       "name": "@kody-w/the_lantern_agent",
       "first_seen": "2026-12-24T23:12:14Z"
+    },
+    "agents/@cat-agent-skills/agent_consolidation_planner_agent.py": {
+      "name": "@cat-agent-skills/agent_consolidation_planner",
+      "first_seen": "2026-12-26T00:15:41Z"
+    },
+    "agents/@cat-agent-skills/agentic_company_verification_agent.py": {
+      "name": "@cat-agent-skills/agentic_company_verification",
+      "first_seen": "2026-12-26T00:15:41Z"
+    },
+    "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py": {
+      "name": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "first_seen": "2026-12-26T00:15:41Z"
+    },
+    "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py": {
+      "name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "first_seen": "2026-12-26T00:15:41Z"
+    },
+    "agents/@cat-agent-skills/bc_user_story_discovery_agent.py": {
+      "name": "@cat-agent-skills/bc_user_story_discovery",
+      "first_seen": "2026-12-26T00:15:41Z"
+    },
+    "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py": {
+      "name": "@cat-agent-skills/d365_fo_batch_job_health",
+      "first_seen": "2026-12-26T00:15:41Z"
+    },
+    "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py": {
+      "name": "@cat-agent-skills/dataverse_schema_reviewer",
+      "first_seen": "2026-12-26T00:15:41Z"
+    },
+    "agents/@cat-agent-skills/hebrew_english_bidi_agent.py": {
+      "name": "@cat-agent-skills/hebrew_english_bidi",
+      "first_seen": "2026-12-26T00:15:41Z"
+    },
+    "agents/@cat-agent-skills/video_analysis_studio_agent.py": {
+      "name": "@cat-agent-skills/video_analysis_studio",
+      "first_seen": "2026-12-26T00:15:42Z"
+    },
+    "agents/@cat-agent-skills/wild_fonts_showcase_agent.py": {
+      "name": "@cat-agent-skills/wild_fonts_showcase",
+      "first_seen": "2026-12-26T00:15:42Z"
     }
   }
 }

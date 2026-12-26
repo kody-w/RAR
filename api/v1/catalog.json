@@ -1,8 +1,8 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-25T23:41:23Z",
-  "count": 391,
+  "generated": "2026-12-26T00:13:39Z",
+  "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
     {
@@ -4700,6 +4700,52 @@
         "status": "not_assessed",
         "evidence": []
       },
+      "id": "cat-agent-skills__agent_consolidation_planner",
+      "name": "@cat-agent-skills/agent_consolidation_planner",
+      "display_name": "Agent Consolidation Planner",
+      "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+      "version": "3.5.5",
+      "publisher": "@cat-agent-skills",
+      "author": "Alex Clark",
+      "category": "general",
+      "tags": [
+        "agent_inventory",
+        "governance",
+        "consolidation",
+        "agent_discovery",
+        "csv"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/agent_consolidation_planner_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agent_consolidation_planner_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/agent_consolidation_planner_agent.py",
+        "sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/agent_consolidation_planner_agent.py",
+        "version": {
+          "sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+          "sha8": "6495e4966188",
+          "path": "versions/@cat-agent-skills/agent_consolidation_planner/6495e4966188.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
       "id": "cat-agent-skills__agent_evaluation_designer",
       "name": "@cat-agent-skills/agent_evaluation_designer",
       "display_name": "Agent Evaluation Designer",
@@ -4928,6 +4974,55 @@
         "lines": 272,
         "size_kb": 13.7,
         "added_at": "2026-08-28T04:52:39Z"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "cat-agent-skills__agentic_company_verification",
+      "name": "@cat-agent-skills/agentic_company_verification",
+      "display_name": "agentic-company-verification",
+      "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+      "version": "3.1.0",
+      "publisher": "@cat-agent-skills",
+      "author": "Suneetha Akula",
+      "category": "general",
+      "tags": [
+        "companies_house",
+        "uk",
+        "company_verification",
+        "kyc",
+        "due_diligence",
+        "sic_code",
+        "dataverse",
+        "dynamics_365"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/agentic_company_verification_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agentic_company_verification_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/agentic_company_verification_agent.py",
+        "sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/agentic_company_verification_agent.py",
+        "version": {
+          "sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
+          "sha8": "1e76aa339014",
+          "path": "versions/@cat-agent-skills/agentic_company_verification/1e76aa339014.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.9,
+        "added_at": null
       }
     },
     {
@@ -5258,6 +5353,140 @@
         "lines": 272,
         "size_kb": 13.7,
         "added_at": "2026-07-31T22:43:16-04:00"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "cat-agent-skills__bc_dimensions_policy_designer",
+      "name": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "display_name": "BC Dimensions Policy Designer",
+      "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+      "version": "2.1.0",
+      "publisher": "@cat-agent-skills",
+      "author": "Fernando Artigas",
+      "category": "general",
+      "tags": [
+        "business_central",
+        "finance",
+        "dimensions",
+        "configuration"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py",
+        "sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py",
+        "version": {
+          "sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
+          "sha8": "f965846fba1c",
+          "path": "versions/@cat-agent-skills/bc_dimensions_policy_designer/f965846fba1c.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "cat-agent-skills__bc_posting_setup_troubleshooter",
+      "name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "display_name": "BC Posting Setup Troubleshooter",
+      "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+      "version": "2.1.0",
+      "publisher": "@cat-agent-skills",
+      "author": "Fernando Artigas",
+      "category": "general",
+      "tags": [
+        "business_central",
+        "finance",
+        "posting_groups",
+        "troubleshooting"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py",
+        "sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py",
+        "version": {
+          "sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
+          "sha8": "537bb3a34eec",
+          "path": "versions/@cat-agent-skills/bc_posting_setup_troubleshooter/537bb3a34eec.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.7,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "cat-agent-skills__bc_user_story_discovery",
+      "name": "@cat-agent-skills/bc_user_story_discovery",
+      "display_name": "Business Central User Story Discovery",
+      "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+      "version": "3.0.0",
+      "publisher": "@cat-agent-skills",
+      "author": "Fernando Artigas Alfonso",
+      "category": "general",
+      "tags": [
+        "business_central",
+        "requirements",
+        "productivity"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/bc_user_story_discovery_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/bc_user_story_discovery_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/bc_user_story_discovery_agent.py",
+        "sha256": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/bc_user_story_discovery_agent.py",
+        "version": {
+          "sha256": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e",
+          "sha8": "80efd9c837e4",
+          "path": "versions/@cat-agent-skills/bc_user_story_discovery/80efd9c837e4.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.6,
+        "added_at": null
       }
     },
     {
@@ -7004,6 +7233,101 @@
         "status": "not_assessed",
         "evidence": []
       },
+      "id": "cat-agent-skills__d365_fo_batch_job_health",
+      "name": "@cat-agent-skills/d365_fo_batch_job_health",
+      "display_name": "D365 F&O Batch Job Health",
+      "description": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
+      "version": "3.0.0",
+      "publisher": "@cat-agent-skills",
+      "author": "Brandon Ward",
+      "category": "devtools",
+      "tags": [
+        "dynamics_365",
+        "finance_and_operations",
+        "erp",
+        "batch_jobs",
+        "performance",
+        "monitoring",
+        "diagnostics",
+        "operations"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py",
+        "sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py",
+        "version": {
+          "sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
+          "sha8": "ec341e6fea24",
+          "path": "versions/@cat-agent-skills/d365_fo_batch_job_health/ec341e6fea24.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.9,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "cat-agent-skills__dataverse_schema_reviewer",
+      "name": "@cat-agent-skills/dataverse_schema_reviewer",
+      "display_name": "Dataverse Schema Reviewer",
+      "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+      "version": "3.0.0",
+      "publisher": "@cat-agent-skills",
+      "author": "sapanpatel1230",
+      "category": "general",
+      "tags": [
+        "dataverse",
+        "power_platform",
+        "schema",
+        "data_modeling",
+        "architecture"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py",
+        "sha256": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py",
+        "version": {
+          "sha256": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d",
+          "sha8": "8b0fca3cb829",
+          "path": "versions/@cat-agent-skills/dataverse_schema_reviewer/8b0fca3cb829.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.8,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
       "id": "cat-agent-skills__deliverable_review_quality_gate",
       "name": "@cat-agent-skills/deliverable_review_quality_gate",
       "display_name": "Deliverable Quality Gate",
@@ -7971,6 +8295,53 @@
         "lines": 272,
         "size_kb": 13.5,
         "added_at": "2026-07-31T22:43:16-04:00"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "cat-agent-skills__hebrew_english_bidi",
+      "name": "@cat-agent-skills/hebrew_english_bidi",
+      "display_name": "Hebrew-English Bidi",
+      "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+      "version": "3.0.1",
+      "publisher": "@cat-agent-skills",
+      "author": "Ofir Gavish",
+      "category": "productivity",
+      "tags": [
+        "hebrew",
+        "english",
+        "rtl",
+        "bidi",
+        "documents",
+        "productivity"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/hebrew_english_bidi_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/hebrew_english_bidi_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/hebrew_english_bidi_agent.py",
+        "sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/hebrew_english_bidi_agent.py",
+        "version": {
+          "sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
+          "sha8": "bd03de5af6fd",
+          "path": "versions/@cat-agent-skills/hebrew_english_bidi/bd03de5af6fd.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.5,
+        "added_at": null
       }
     },
     {
@@ -11443,6 +11814,54 @@
         "status": "not_assessed",
         "evidence": []
       },
+      "id": "cat-agent-skills__video_analysis_studio",
+      "name": "@cat-agent-skills/video_analysis_studio",
+      "display_name": "Video Analysis Studio",
+      "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+      "version": "3.0.0",
+      "publisher": "@cat-agent-skills",
+      "author": "Rocky Quach",
+      "category": "creative",
+      "tags": [
+        "video",
+        "demo",
+        "talk_track",
+        "narration",
+        "dubbing",
+        "editing",
+        "ffmpeg"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/video_analysis_studio_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/video_analysis_studio_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/video_analysis_studio_agent.py",
+        "sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/video_analysis_studio_agent.py",
+        "version": {
+          "sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
+          "sha8": "a72d0c787461",
+          "path": "versions/@cat-agent-skills/video_analysis_studio/a72d0c787461.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.6,
+        "added_at": null
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
       "id": "cat-agent-skills__wcag_power_platform",
       "name": "@cat-agent-skills/wcag_power_platform",
       "display_name": "WCAG 2.1 for Web Apps & Power Platform",
@@ -11624,6 +12043,51 @@
         "lines": 272,
         "size_kb": 13.6,
         "added_at": "2026-07-31T22:43:16-04:00"
+      }
+    },
+    {
+      "artifact_type": "agent",
+      "protocol_conformance": {
+        "profile": null,
+        "status": "not_assessed",
+        "evidence": []
+      },
+      "id": "cat-agent-skills__wild_fonts_showcase",
+      "name": "@cat-agent-skills/wild_fonts_showcase",
+      "display_name": "Wild Fonts Showcase",
+      "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+      "version": "3.0.0",
+      "publisher": "@cat-agent-skills",
+      "author": "Adi Leibowitz",
+      "category": "creative",
+      "tags": [
+        "pdf",
+        "typography",
+        "design",
+        "fonts"
+      ],
+      "quality_tier": "frontier",
+      "audience": "both",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "path": "agents/@cat-agent-skills/wild_fonts_showcase_agent.py",
+        "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/wild_fonts_showcase_agent.py",
+        "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@cat-agent-skills/wild_fonts_showcase_agent.py",
+        "sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+        "pages": "https://kody-w.github.io/RAR/agents/@cat-agent-skills/wild_fonts_showcase_agent.py",
+        "version": {
+          "sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+          "sha8": "53d7f725ee5d",
+          "path": "versions/@cat-agent-skills/wild_fonts_showcase/53d7f725ee5d.py"
+        }
+      },
+      "stats": {
+        "lines": 272,
+        "size_kb": 13.5,
+        "added_at": null
       }
     },
     {

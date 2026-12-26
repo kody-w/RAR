@@ -1,12 +1,12 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-25T23:41:23Z",
+  "generated_at": "2026-12-26T00:13:39Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "stats": {
-    "total_agents": 391,
+    "total_agents": 401,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,
@@ -7626,6 +7626,74 @@
     },
     {
       "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/agent_consolidation_planner",
+      "version": "3.5.5",
+      "display_name": "Agent Consolidation Planner",
+      "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+      "author": "Alex Clark",
+      "tags": [
+        "agent_inventory",
+        "governance",
+        "consolidation",
+        "agent_discovery",
+        "csv"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "agent-consolidation-planner",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agent-consolidation-planner",
+        "upstream_version": "1.5.5",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "5305fdbe48b7dc56"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/agent_consolidation_planner_agent.py",
+      "_install_filename": "rar_cat_agent_skills_agent_consolidation_planner_agent.py",
+      "_sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_aa06926dd0d916f6fc6b8df98d3ad418f59844e541f0389144082a9c278e3335",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 34612226744296029160,
+      "_size_kb": 13.8,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "6495e4966188dc553684564bc61d81a79bd533615ee4efcb777e8c75a1c97f79",
+        "sha8": "6495e4966188",
+        "path": "versions/@cat-agent-skills/agent_consolidation_planner/6495e4966188.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
       "name": "@cat-agent-skills/agent_evaluation_designer",
       "version": "3.0.2",
       "display_name": "Agent Evaluation Designer",
@@ -7978,6 +8046,77 @@
         "sha256": "5f01b98ad41cd2a57a431bb9af01f063d2fd645d67d6548a58d36a10b3686317",
         "sha8": "5f01b98ad41c",
         "path": "versions/@cat-agent-skills/agent_red_team/5f01b98ad41c.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/agentic_company_verification",
+      "version": "3.1.0",
+      "display_name": "agentic-company-verification",
+      "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+      "author": "Suneetha Akula",
+      "tags": [
+        "companies_house",
+        "uk",
+        "company_verification",
+        "kyc",
+        "due_diligence",
+        "sic_code",
+        "dataverse",
+        "dynamics_365"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "agentic-company-verification",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#agentic-company-verification",
+        "upstream_version": "1.1.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "c7ee4f602a977a94"
+      },
+      "platforms": [
+        "Copilot Studio"
+      ],
+      "_file": "agents/@cat-agent-skills/agentic_company_verification_agent.py",
+      "_install_filename": "rar_cat_agent_skills_agentic_company_verification_agent.py",
+      "_sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_0795313c392b58c4fc82e85a28a869209f73100ed43710cf103cefb1bd47e040",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 26231165912335004378,
+      "_size_kb": 13.9,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "1e76aa33901445ff347941ee0556bc7d232d397d8683c01ac4340e9a3f1b25bf",
+        "sha8": "1e76aa339014",
+        "path": "versions/@cat-agent-skills/agentic_company_verification/1e76aa339014.py"
       }
     },
     {
@@ -8475,6 +8614,206 @@
         "sha256": "8cc4246e1e7974a219004eefc17de83bb2b40c83523cc4f89c47d14275832397",
         "sha8": "8cc4246e1e79",
         "path": "versions/@cat-agent-skills/b2b_outreach_suite/8cc4246e1e79.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/bc_dimensions_policy_designer",
+      "version": "2.1.0",
+      "display_name": "BC Dimensions Policy Designer",
+      "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+      "author": "Fernando Artigas",
+      "tags": [
+        "business_central",
+        "finance",
+        "dimensions",
+        "configuration"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "bc-dimensions-policy-designer",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#bc-dimensions-policy-designer",
+        "upstream_version": "0.1.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "4c9cf60f7af14012"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py",
+      "_install_filename": "rar_cat_agent_skills_bc_dimensions_policy_designer_agent.py",
+      "_sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_47bdd9a1ba77cb4275c3cf47b3d2fc27684b35bf8082b76eee451529696dba0b",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 26211861284275108435,
+      "_size_kb": 13.7,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "f965846fba1c72e4eab7ff10c898ac8500835486ec23fdc6a72b0de5260a61cf",
+        "sha8": "f965846fba1c",
+        "path": "versions/@cat-agent-skills/bc_dimensions_policy_designer/f965846fba1c.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
+      "version": "2.1.0",
+      "display_name": "BC Posting Setup Troubleshooter",
+      "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+      "author": "Fernando Artigas",
+      "tags": [
+        "business_central",
+        "finance",
+        "posting_groups",
+        "troubleshooting"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "bc-posting-setup-troubleshooter",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#bc-posting-setup-troubleshooter",
+        "upstream_version": "0.1.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "09c8192a1d75eb5e"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py",
+      "_install_filename": "rar_cat_agent_skills_bc_posting_setup_troubleshooter_agent.py",
+      "_sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_2048ea51fb99d7e33e4c884970733bef22d75e73d067ca2f98605389c7496b40",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 32293109661979648539,
+      "_size_kb": 13.7,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "537bb3a34eec2b96527abac47e254eb5d15ccf4cde7f7d6f8c7af2f0cd48aa2e",
+        "sha8": "537bb3a34eec",
+        "path": "versions/@cat-agent-skills/bc_posting_setup_troubleshooter/537bb3a34eec.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/bc_user_story_discovery",
+      "version": "3.0.0",
+      "display_name": "Business Central User Story Discovery",
+      "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+      "author": "Fernando Artigas Alfonso",
+      "tags": [
+        "business_central",
+        "requirements",
+        "productivity"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "bc-user-story-discovery",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#bc-user-story-discovery",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "5a62308bc02bf93b"
+      },
+      "platforms": [
+        "Copilot Studio"
+      ],
+      "_file": "agents/@cat-agent-skills/bc_user_story_discovery_agent.py",
+      "_install_filename": "rar_cat_agent_skills_bc_user_story_discovery_agent.py",
+      "_sha256": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_c563b0ae4d06ff423ab22f56c05f2b3085b63ea9ded1e1ff77cc1f8d5e7feff0",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 29548091326033440440,
+      "_size_kb": 13.6,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "80efd9c837e4487ccce40a3a5e663640bb0c3c4d5d9a2dbe090290cc11bda63e",
+        "sha8": "80efd9c837e4",
+        "path": "versions/@cat-agent-skills/bc_user_story_discovery/80efd9c837e4.py"
       }
     },
     {
@@ -11089,6 +11428,148 @@
     },
     {
       "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/d365_fo_batch_job_health",
+      "version": "3.0.0",
+      "display_name": "D365 F&O Batch Job Health",
+      "description": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers.",
+      "author": "Brandon Ward",
+      "tags": [
+        "dynamics_365",
+        "finance_and_operations",
+        "erp",
+        "batch_jobs",
+        "performance",
+        "monitoring",
+        "diagnostics",
+        "operations"
+      ],
+      "category": "devtools",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "d365-fo-batch-job-health",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#d365-fo-batch-job-health",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "b33aa58c638ee9de"
+      },
+      "platforms": [
+        "Copilot Studio",
+        "Cowork",
+        "Scout"
+      ],
+      "_file": "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py",
+      "_install_filename": "rar_cat_agent_skills_d365_fo_batch_job_health_agent.py",
+      "_sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_c2fcffd56b74d67944d270685db67c31ad80807ee343755db99e7a32c454386c",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 20757419393830363918,
+      "_size_kb": 13.9,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "ec341e6fea2489808a9d528b96d8553578f9de7e17d14a21b9f871cabf7a403c",
+        "sha8": "ec341e6fea24",
+        "path": "versions/@cat-agent-skills/d365_fo_batch_job_health/ec341e6fea24.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/dataverse_schema_reviewer",
+      "version": "3.0.0",
+      "display_name": "Dataverse Schema Reviewer",
+      "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+      "author": "sapanpatel1230",
+      "tags": [
+        "dataverse",
+        "power_platform",
+        "schema",
+        "data_modeling",
+        "architecture"
+      ],
+      "category": "general",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "dataverse-schema-reviewer",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#dataverse-schema-reviewer",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "6a6b833b774448fe"
+      },
+      "platforms": [
+        "Copilot Studio",
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py",
+      "_install_filename": "rar_cat_agent_skills_dataverse_schema_reviewer_agent.py",
+      "_sha256": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_a8e5d5a517f4cebf408c39d19f73566262b8057fa87fb1a6921ce0a653997b0f",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 20560241547383811014,
+      "_size_kb": 13.8,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "8b0fca3cb829acd67a56c4cbeb37a021b83954709ead23dbe64adf4b6dec281d",
+        "sha8": "8b0fca3cb829",
+        "path": "versions/@cat-agent-skills/dataverse_schema_reviewer/8b0fca3cb829.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
       "name": "@cat-agent-skills/deliverable_review_quality_gate",
       "version": "3.0.9",
       "display_name": "Deliverable Quality Gate",
@@ -12550,6 +13031,76 @@
         "sha256": "4e061e2a8f91902cfcee4405227ad8e5b37c9e36652786af4f49858348569b10",
         "sha8": "4e061e2a8f91",
         "path": "versions/@cat-agent-skills/grab_my_files/4e061e2a8f91.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/hebrew_english_bidi",
+      "version": "3.0.1",
+      "display_name": "Hebrew-English Bidi",
+      "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+      "author": "Ofir Gavish",
+      "tags": [
+        "hebrew",
+        "english",
+        "rtl",
+        "bidi",
+        "documents",
+        "productivity"
+      ],
+      "category": "productivity",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "hebrew-english-bidi",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#hebrew-english-bidi",
+        "upstream_version": "1.0.1",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "70255b52fb7785cf"
+      },
+      "platforms": [
+        "Cowork",
+        "Copilot Studio"
+      ],
+      "_file": "agents/@cat-agent-skills/hebrew_english_bidi_agent.py",
+      "_install_filename": "rar_cat_agent_skills_hebrew_english_bidi_agent.py",
+      "_sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_81396894b20730e36ae3957a917cea3f062db8d760a928280ce821a6793febea",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 34796893252577142471,
+      "_size_kb": 13.5,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "bd03de5af6fd1e4a696b561178fefde24d418c6233f20e64a2ef572c4309a464",
+        "sha8": "bd03de5af6fd",
+        "path": "versions/@cat-agent-skills/hebrew_english_bidi/bd03de5af6fd.py"
       }
     },
     {
@@ -17756,6 +18307,76 @@
     },
     {
       "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/video_analysis_studio",
+      "version": "3.0.0",
+      "display_name": "Video Analysis Studio",
+      "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+      "author": "Rocky Quach",
+      "tags": [
+        "video",
+        "demo",
+        "talk_track",
+        "narration",
+        "dubbing",
+        "editing",
+        "ffmpeg"
+      ],
+      "category": "creative",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "video-analysis-studio",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#video-analysis-studio",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "963c9b3ed6046b8e"
+      },
+      "platforms": [
+        "Cowork"
+      ],
+      "_file": "agents/@cat-agent-skills/video_analysis_studio_agent.py",
+      "_install_filename": "rar_cat_agent_skills_video_analysis_studio_agent.py",
+      "_sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_bb6b305ac8c125471e326c34d89211858cebb93fa519af5d8ccfcd3d550772e0",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 60591999101422155722,
+      "_size_kb": 13.6,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "a72d0c787461a8304d971992085b426b415ef631cddf2bc2302e69001f12740f",
+        "sha8": "a72d0c787461",
+        "path": "versions/@cat-agent-skills/video_analysis_studio/a72d0c787461.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
       "name": "@cat-agent-skills/wcag_power_platform",
       "version": "3.0.2",
       "display_name": "WCAG 2.1 for Web Apps & Power Platform",
@@ -18036,6 +18657,73 @@
         "sha256": "ec40d454b5af83d585e82045cc3a98514cf04def8ec70f25a3e94f819abe8bf2",
         "sha8": "ec40d454b5af",
         "path": "versions/@cat-agent-skills/wikipedia_human_style_writing/ec40d454b5af.py"
+      }
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@cat-agent-skills/wild_fonts_showcase",
+      "version": "3.0.0",
+      "display_name": "Wild Fonts Showcase",
+      "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+      "author": "Adi Leibowitz",
+      "tags": [
+        "pdf",
+        "typography",
+        "design",
+        "fonts"
+      ],
+      "category": "creative",
+      "quality_tier": "frontier",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "source": {
+        "aggregated": true,
+        "source_id": "cat-agent-skills",
+        "source_name": "CAT Agent Skills",
+        "source_url": "https://microsoft.github.io/cat-agent-skills/",
+        "upstream_slug": "wild-fonts-showcase",
+        "upstream_url": "https://microsoft.github.io/cat-agent-skills/#wild-fonts-showcase",
+        "upstream_version": "1.0.0",
+        "license": "unverified",
+        "license_verified": false,
+        "content_digest": "85cb0a63afa42a5e"
+      },
+      "platforms": [
+        "Copilot Studio"
+      ],
+      "_file": "agents/@cat-agent-skills/wild_fonts_showcase_agent.py",
+      "_install_filename": "rar_cat_agent_skills_wild_fonts_showcase_agent.py",
+      "_sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+      "_lifecycle": "notarized",
+      "_receipt": "rar_3d4ca2cddbcdfa304c0940dbc50f983bc92c45a86a153b10a0c0528874a69174",
+      "_controller": {
+        "github_id": 1735900,
+        "github_login": "kody-w"
+      },
+      "_provenance": {
+        "issue": null,
+        "submitted_by": "kody-w",
+        "accepted_by": "kody-w",
+        "checks": [
+          "manifest",
+          "content_sha256",
+          "registry_build",
+          "full_test_suite"
+        ]
+      },
+      "_seed": 57998220694410240837,
+      "_size_kb": 13.5,
+      "_lines": 272,
+      "_has_card": false,
+      "_added_at": null,
+      "_first_commit_sha": null,
+      "_latest_commit_sha": null,
+      "_version": {
+        "sha256": "53d7f725ee5d0b8c3623afea22c5512386db63313bcd67e978981edb58029e86",
+        "sha8": "53d7f725ee5d",
+        "path": "versions/@cat-agent-skills/wild_fonts_showcase/53d7f725ee5d.py"
       }
     },
     {
@@ -28981,7 +29669,7 @@
     "upstream": null
   },
   "summary": {
-    "total_agents": 391,
+    "total_agents": 401,
     "total_swarms": 2,
     "total_stubs": 2,
     "publishers": 11,

@@ -1,7 +1,7 @@
 {
   "schema": "rar-audience-map/1.0",
   "description": "Compact audience verdict per agent, for clients that already have the registry and only need to filter it. b=business, c=consumer, x=both. Absent means both.",
-  "generated": "2026-12-24T23:09:12Z",
+  "generated": "2026-12-26T00:13:39Z",
   "legend": {
     "b": "business",
     "c": "consumer",
@@ -10,9 +10,9 @@
   "counts": {
     "business_only": 80,
     "consumer_only": 4,
-    "both": 307,
-    "in_business_mode": 387,
-    "in_consumer_mode": 311
+    "both": 317,
+    "in_business_mode": 397,
+    "in_consumer_mode": 321
   },
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/map.json",
   "map": {
@@ -117,11 +117,13 @@
     "@cat-agent-skills/accounting_for_cowork": "x",
     "@cat-agent-skills/acroform_writer": "x",
     "@cat-agent-skills/action_items_todo": "x",
+    "@cat-agent-skills/agent_consolidation_planner": "x",
     "@cat-agent-skills/agent_evaluation_designer": "x",
     "@cat-agent-skills/agent_harness_explorer": "x",
     "@cat-agent-skills/agent_performance_triage": "x",
     "@cat-agent-skills/agent_rai_impact_assessment": "x",
     "@cat-agent-skills/agent_red_team": "b",
+    "@cat-agent-skills/agentic_company_verification": "x",
     "@cat-agent-skills/agentic_transformation_advisor": "x",
     "@cat-agent-skills/ai_demo_assistant": "x",
     "@cat-agent-skills/ai_first_process_redesign": "x",
@@ -129,6 +131,9 @@
     "@cat-agent-skills/anonymised_case_study_writer": "x",
     "@cat-agent-skills/awaiting_reply": "x",
     "@cat-agent-skills/b2b_outreach_suite": "x",
+    "@cat-agent-skills/bc_dimensions_policy_designer": "x",
+    "@cat-agent-skills/bc_posting_setup_troubleshooter": "x",
+    "@cat-agent-skills/bc_user_story_discovery": "x",
     "@cat-agent-skills/blog_content_auditor": "x",
     "@cat-agent-skills/blog_post_structure_pass": "x",
     "@cat-agent-skills/booth_loop_video": "x",
@@ -166,6 +171,8 @@
     "@cat-agent-skills/cowork_use_case_one_pager": "x",
     "@cat-agent-skills/create_copilot_adoption_dashboard": "x",
     "@cat-agent-skills/customer_service_order_support": "x",
+    "@cat-agent-skills/d365_fo_batch_job_health": "x",
+    "@cat-agent-skills/dataverse_schema_reviewer": "x",
     "@cat-agent-skills/deliverable_review_quality_gate": "x",
     "@cat-agent-skills/denials_appeals_response": "b",
     "@cat-agent-skills/discharge_care_transition": "x",
@@ -187,6 +194,7 @@
     "@cat-agent-skills/generating_podcast_script": "x",
     "@cat-agent-skills/global_greenwashing_claim_auditor": "b",
     "@cat-agent-skills/grab_my_files": "x",
+    "@cat-agent-skills/hebrew_english_bidi": "x",
     "@cat-agent-skills/holiday_recap": "b",
     "@cat-agent-skills/idea_refiner": "x",
     "@cat-agent-skills/inbox_triage": "x",
@@ -261,10 +269,12 @@
     "@cat-agent-skills/travel_cost_estimator": "x",
     "@cat-agent-skills/vacation_urgent_forwarder": "x",
     "@cat-agent-skills/vendor_contract_risk_review": "b",
+    "@cat-agent-skills/video_analysis_studio": "x",
     "@cat-agent-skills/wcag_power_platform": "x",
     "@cat-agent-skills/what_to_use_when": "x",
     "@cat-agent-skills/whiteboard_to_infographic": "x",
     "@cat-agent-skills/wikipedia_human_style_writing": "x",
+    "@cat-agent-skills/wild_fonts_showcase": "x",
     "@cat-agent-skills/work_brief": "x",
     "@cat-agent-skills/work_iq_signalboard": "x",
     "@cat-agent-skills/work_iq_sphere": "x",
@@ -813,6 +823,10 @@
       "b": 3.0,
       "c": 1.5
     },
+    "@cat-agent-skills/agent_consolidation_planner": {
+      "b": 2.1,
+      "c": 0.0
+    },
     "@cat-agent-skills/agent_evaluation_designer": {
       "b": 0.0,
       "c": 0.0
@@ -831,6 +845,10 @@
     },
     "@cat-agent-skills/agent_red_team": {
       "b": 5.5,
+      "c": 0.0
+    },
+    "@cat-agent-skills/agentic_company_verification": {
+      "b": 1.5,
       "c": 0.0
     },
     "@cat-agent-skills/agentic_transformation_advisor": {
@@ -860,6 +878,18 @@
     "@cat-agent-skills/b2b_outreach_suite": {
       "b": 1.5,
       "c": 1.5
+    },
+    "@cat-agent-skills/bc_dimensions_policy_designer": {
+      "b": 2.1,
+      "c": 0.0
+    },
+    "@cat-agent-skills/bc_posting_setup_troubleshooter": {
+      "b": 1.5,
+      "c": 0.0
+    },
+    "@cat-agent-skills/bc_user_story_discovery": {
+      "b": 0.0,
+      "c": 0.0
     },
     "@cat-agent-skills/blog_content_auditor": {
       "b": 2.1,
@@ -1009,6 +1039,14 @@
       "b": 1.2,
       "c": 0.0
     },
+    "@cat-agent-skills/d365_fo_batch_job_health": {
+      "b": 1.5,
+      "c": 0.0
+    },
+    "@cat-agent-skills/dataverse_schema_reviewer": {
+      "b": 0.6,
+      "c": 0.0
+    },
     "@cat-agent-skills/deliverable_review_quality_gate": {
       "b": 0.0,
       "c": 0.0
@@ -1092,6 +1130,10 @@
     "@cat-agent-skills/grab_my_files": {
       "b": 0.0,
       "c": 0.0
+    },
+    "@cat-agent-skills/hebrew_english_bidi": {
+      "b": 1.5,
+      "c": 1.5
     },
     "@cat-agent-skills/holiday_recap": {
       "b": 4.5,
@@ -1389,6 +1431,10 @@
       "b": 8.4,
       "c": 0.0
     },
+    "@cat-agent-skills/video_analysis_studio": {
+      "b": 0.0,
+      "c": 0.0
+    },
     "@cat-agent-skills/wcag_power_platform": {
       "b": 0.0,
       "c": 0.0
@@ -1402,6 +1448,10 @@
       "c": 1.5
     },
     "@cat-agent-skills/wikipedia_human_style_writing": {
+      "b": 0.0,
+      "c": 0.0
+    },
+    "@cat-agent-skills/wild_fonts_showcase": {
       "b": 0.0,
       "c": 0.0
     },
