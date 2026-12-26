@@ -240,7 +240,7 @@ header p{color:var(--dim);font-size:15px}
     <div class="answer">
       <p>Yes. Three levels of offline:</p>
       <p><strong>1. Seed resolution</strong> — always works offline. It's pure math. Type a seed number, see a card. No network ever.</p>
-      <p><strong>2. Cached store</strong> — tap "Cache" once while you have signal. The entire registry and card database is stored in localStorage. Now you can browse all 133 agents in the woods with no signal.</p>
+      <p><strong>2. Cached store</strong> — tap "Cache" once while you have signal. The entire registry and card database is stored in localStorage. Now you can browse every agent in the woods with no signal.</p>
       <p><strong>3. Git clone</strong> — <code>git clone</code> the repo and open <code>index.html</code> from your filesystem. Everything works from <code>file://</code>. No server. No internet. You have the entire registry.</p>
     </div>
   </details>
@@ -445,9 +445,8 @@ header p{color:var(--dim);font-size:15px}
   <details>
     <summary>What's a rapp egg?</summary>
     <div class="answer">
-      <p>An egg is an entire Brainstem environment compressed to seeds. Each agent is a 64-bit integer. 20 agents = 217 characters. Fits in a QR code.</p>
-      <p><code>python rapp_sdk.py egg forge @kody/deal_desk @borg/borg_agent</code> → compact string. Text it to someone. They run <code>egg hatch</code>. Their client resolves every seed, downloads the agents, reconstructs the environment. Done.</p>
-      <p>This is sneakernet AI trading. Two people in a room with no internet exchange entire AI environments by scanning a QR code. The egg carries seeds. Seeds carry cards. Cards carry agents. Agents carry intelligence.</p>
+      <p>Your whole Brainstem in one file, your own things included: its agents, its words and its memory. <a href="https://github.com/kody-w/RAR/tree/main/stacks/egg-hatch#readme">Egg hatch</a> makes one, and wakes it up again on another computer or inside another AI. Keep that file to yourself.</p>
+      <p>There is a small one too, a line of text that names some agents: <code>python rapp_sdk.py egg forge @kody-w/pdf_reader_agent @kody-w/github_agent_library_agent</code>. Send it to somebody. They run <code>egg hatch</code> on it and have the same agents. Only the agents: your settings, your words and your memory stay with you.</p>
     </div>
   </details>
 </div>

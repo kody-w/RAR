@@ -590,7 +590,7 @@ Industry verticals: `b2b_sales`, `b2c_sales`, `energy`, `federal_government`, `f
 
 ## Agent Manifest — Current Inventory
 
-> This is a partial, hand-maintained sample. For the complete, current inventory (180 agents across 8 publishers), fetch `registry.json` — its `agents` array is the ground truth.
+> This is a partial, hand-maintained sample. For the complete, current inventory, fetch `registry.json` — its `agents` array is the ground truth.
 
 ### @kody-w
 | Name | Slug | Category | Description |
@@ -736,9 +736,6 @@ by this placeholder.
 registry_schema: rapp-registry/1.1
 agent_schema: rapp-agent/1.0
 card_types: 7 (LOGIC, DATA, SOCIAL, SHIELD, CRAFT, HEAL, WEALTH)
-agents: 180
-publishers: 8
-test_count: 1144
 egg_protocol: rapp-egg/1.0
 ```
 

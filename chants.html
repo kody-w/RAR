@@ -73,7 +73,7 @@
   }
 
   fetch("registry.json", { cache: "no-cache" }).then(function (r) { return r.text(); }).then(parseExact).then(function (reg) {
-    var packs = (reg.stack_packs || []).filter(function (p) { return p._verified === true && p._incantation; });
+    var packs = (reg.stack_packs || []).filter(function (p) { return p._verified === true && p._incantation && p.status !== "retired"; });
     var list = document.getElementById("list");
     if (!packs.length) { list.textContent = "No stacks to summon yet."; return; }
     list.innerHTML = "";

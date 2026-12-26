@@ -269,12 +269,11 @@ footer { border-top: 1px solid var(--border); margin-top: 46px; padding-top: 20p
         tracking and never double-counts.
       </p>
       <p class="note" style="margin-top:10px">
-        <b>On downloads.</b> The headline figure adds repository clones, CDN file hits and release asset
-        downloads. Be aware that GitHub counts every <code>actions/checkout</code> as a clone, and this
+        <b>On downloads.</b> The first number is the narrow one, because it is the one to trust. "All downloads
+        together" adds repository clones, CDN file hits and release asset downloads. Be aware that GitHub counts every <code>actions/checkout</code> as a clone, and this
         repository runs a dozen scheduled and push-triggered workflows — so clones, the largest component,
         are substantially self-generated. The estimated CI baseline is published as
         <code>ci_clone_estimate</code> alongside <code>clones_excluding_ci_estimate</code> in the snapshot.
-        <b>Agent file fetches</b> is the narrowest and most trustworthy number on this page.
       </p>
       <p class="note" style="margin-top:10px">
         <b>On reviews and votes.</b> Only real user reviews from <code>state/reviews.json</code> — submitted through the
@@ -385,8 +384,8 @@ function render() {
 function renderKPIs() {
   const t = M.totals, r = M.repo || {};
   const cards = [
-    { hero: true, label: 'Total downloads', value: num(t.downloads), sub: `${num(t.clones)} repository clones (includes this repo's own CI) · ${num(t.cdn_hits)} CDN hits · ${num(t.release_downloads)} release assets` },
-    { label: 'Agent file fetches', value: num(t.agent_file_downloads), sub: 'individual agent files pulled from the CDN — the cleanest signal here' },
+    { hero: true, label: 'Agent files fetched', value: num(t.agent_file_downloads), sub: 'one agent at a time, from the CDN. The cleanest signal here' },
+    { label: 'All downloads together', value: num(t.downloads), sub: `${num(t.clones)} copies of the whole repository, most of them by RAR's own robots, because GitHub counts those too · ${num(t.cdn_hits)} CDN hits · ${num(t.release_downloads)} release assets` },
     { label: 'Unique cloners', value: num(t.clone_uniques_14d), sub: `last 14 days · ${num(t.clone_uniques_daily_sum)} daily-unique sum since ${t.tracking_since || '—'}` },
     { label: 'Agents', value: num(t.agents), sub: `${num(t.publishers)} publishers · ${num(t.categories)} categories` },
     { label: 'Reviews', value: num(t.reviews), sub: t.reviews ? `${num(t.agents_reviewed)} agents · ★ ${t.avg_rating} avg` : 'no user reviews yet' },
