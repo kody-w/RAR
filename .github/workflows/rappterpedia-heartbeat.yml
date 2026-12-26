@@ -127,4 +127,5 @@ jobs:
           git config user.email "dream-catcher@users.noreply.github.com"
           git add rappterpedia/ state/
           git diff --cached --quiet || git commit -m "Dream Catcher frame ${{ needs.get-frame.outputs.frame }}: fleet content merge [skip ci]"
-          git push
+          # Another robot may have saved in the meantime. The same file changed twice still stops here.
+          for i in 1 2 3; do git pull -q --rebase origin main && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done; exit 1

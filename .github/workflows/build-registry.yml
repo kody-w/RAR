@@ -224,7 +224,8 @@ jobs:
           git add -A tools/plugins .claude-plugin/marketplace.json
           python scripts/tombstone.py --list | while IFS= read -r stub; do git add -- "$stub"; done
           git diff --cached --quiet || git commit -m "Auto-build registry.json [skip ci]"
-          git push
+          # Another robot may have saved in the meantime. The same file changed twice still stops here.
+          for i in 1 2 3; do git pull -q --rebase origin main && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done; exit 1
 
       # An agent's signal surface is provisioned the moment it enters the
       # registry — its Discussion thread plus every marker comment in
