@@ -1523,6 +1523,12 @@ def build_registry():
     if stack_packs:
         registry["stack_packs"] = stack_packs
 
+    # A browser rounds whole numbers above 2^53 and SQLite refuses them from 2^63, so every seed also
+    # stands here as text (issue 1810). The number stays as it is.
+    for entry in [*agents, *stack_packs]:
+        if "_seed" in entry:
+            entry["_seed_text"] = str(entry["_seed"])
+
     # ─── Release ledger ───────────────────────────────────────────────
     # The release workflow used to append its record straight into
     # registry.json. This function rebuilds that file from scratch on every
