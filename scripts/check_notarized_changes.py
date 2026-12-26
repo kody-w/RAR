@@ -174,6 +174,44 @@ def _previous_content(repo_root: Path, base: str, path: str) -> bytes | None:
     return result.stdout if result.returncode == 0 else None
 
 
+# What a pull request may change in the built list. A stack pack has to bring its own
+# line along, or the pack isn't verified; everything else in there is the notary's.
+REGISTRY_FREE = {"generated_at", "stack_packs", "stats", "summary"}
+# Read from git's history at each build, so the next build on main writes them again.
+AGENT_STAMPS = {"_added_at", "_first_commit_sha", "_latest_commit_sha"}
+
+
+def registry_change_errors(before: bytes | None, after: bytes | None) -> list[str]:
+    """What a pull request changed in registry.json that only the notary may."""
+    if before is None or after is None:
+        return ["registry.json: the list is missing before or after this change"]
+    try:
+        old, new = json.loads(before), json.loads(after)
+        old_agents, new_agents = (
+            {
+                agent["name"]: {k: v for k, v in agent.items() if k not in AGENT_STAMPS}
+                for agent in registry["agents"]
+            }
+            for registry in (old, new)
+        )
+        repeated = len(new_agents) != len(new["agents"])
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return ["registry.json: the list can't be read"]
+    errors = [
+        f"registry.json: the entry of {name} was changed"
+        for name in sorted(set(old_agents) | set(new_agents))
+        if old_agents.get(name) != new_agents.get(name)
+    ]
+    if repeated:
+        errors.append("registry.json: an agent is listed twice")
+    errors += [
+        f"registry.json: {key} was changed"
+        for key in sorted((set(old) | set(new)) - REGISTRY_FREE - {"agents"})
+        if old.get(key) != new.get(key)
+    ]
+    return errors
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base", required=True)
@@ -215,7 +253,6 @@ def main() -> int:
                         path.startswith("skills/@")
                         and path.endswith("/manifest.json")
                     )
-                    or path == "registry.json"
                     or path.startswith("staging/requests/")
                     or path.startswith("staging/skill-requests/")
                     or path == "state/agent_lifecycle.json"
@@ -225,10 +262,17 @@ def main() -> int:
                     or path.startswith("state/skill-requests/")
                 ):
                     protected.append(path)
-        if protected:
-            for path in sorted(set(protected)):
+        errors = sorted(set(protected))
+        if any("registry.json" in line.split("\t")[1:] for line in all_changes.splitlines()):
+            built = repo_root / "registry.json"
+            errors += registry_change_errors(
+                _previous_content(repo_root, base, "registry.json"),
+                built.read_bytes() if built.is_file() else None,
+            )
+        if errors:
+            for error in errors:
                 print(
-                    f"ERROR {path}: canonical notarized state must use "
+                    f"ERROR {error}: canonical notarized state must use "
                     "the GitHub Issue notarization workflow, not a pull request"
                 )
             return 1

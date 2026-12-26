@@ -805,7 +805,9 @@ class TestWorkflowSyntax:
         workflow = (
             REPO_ROOT / ".github" / "workflows" / "notary-policy.yml"
         ).read_text()
-        assert "pull_request_target" in workflow
+        # GitHub doesn't start pull_request_target on a public repository any more.
+        assert "\n  pull_request:\n" in workflow and "\n  pull_request_target:" not in workflow
+        assert workflow.count("--base HEAD^1") == 2
         assert "Check out trusted validator" in workflow
         assert "persist-credentials: false" in workflow
         assert "--pull-request" in workflow

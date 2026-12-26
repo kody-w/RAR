@@ -206,3 +206,54 @@ def test_worktree_mode_checks_uncommitted_stub_bytes(tmp_path, monkeypatch, caps
     artifact.write_bytes(SOURCE + b"# tampered\n")
     assert check.main() == 1
     assert "digest does not match" in capsys.readouterr().out
+
+
+def _registry(**changes):
+    registry = {
+        "generated_at": "2026-12-01",
+        "agents": [{"name": "@a/one", "_sha256": "11", "_added_at": "x"}, {"name": "@a/two", "_sha256": "22"}],
+        "lifecycle": {"deleted": 0},
+        "stack_packs": [{"name": "deck", "version": "1"}],
+    }
+    return json.dumps({**registry, **changes}).encode()
+
+
+def test_a_pull_request_may_bring_the_line_of_its_own_pack():
+    after = _registry(
+        generated_at="2026-12-02",
+        stack_packs=[{"name": "deck", "version": "2"}],
+        agents=[{"name": "@a/two", "_sha256": "22"}, {"name": "@a/one", "_sha256": "11", "_added_at": "y"}],
+    )
+    assert check.registry_change_errors(_registry(), after) == []
+
+
+def test_a_pull_request_may_not_change_what_the_notary_wrote():
+    one, two = {"name": "@a/one", "_sha256": "11"}, {"name": "@a/two", "_sha256": "22"}
+    def errors(**changes):
+        return check.registry_change_errors(_registry(), _registry(**changes))
+    assert errors(agents=[{**one, "_sha256": "99"}, two]) == ["registry.json: the entry of @a/one was changed"]
+    assert errors(agents=[one]) == ["registry.json: the entry of @a/two was changed"]
+    assert errors(agents=[one, two, {"name": "@b/new"}]) == ["registry.json: the entry of @b/new was changed"]
+    assert errors(agents=[{**one, "_sha256": "99"}, one, two]) == ["registry.json: an agent is listed twice"]
+    assert errors(lifecycle={"deleted": 1}) == ["registry.json: lifecycle was changed"]
+    assert errors(raw_base="https://example.com") == ["registry.json: raw_base was changed"]
+    assert check.registry_change_errors(_registry(), None)
+    assert check.registry_change_errors(_registry(), b"[]")
+
+
+def test_the_pull_request_check_as_a_command(tmp_path):
+    import subprocess
+    def git(*args):
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *args], cwd=tmp_path, check=True, capture_output=True)
+    def run():
+        git("add", "-A"); git("commit", "-qm", "change")
+        r = subprocess.run([sys.executable, str(REPO_ROOT / "scripts" / "check_notarized_changes.py"), "--repo-root", str(tmp_path), "--base", "HEAD^1", "--pull-request"], capture_output=True, text=True)
+        return r.returncode, r.stdout
+    git("init", "-q")
+    (tmp_path / "registry.json").write_bytes(_registry()); git("add", "-A"); git("commit", "-qm", "main")
+    (tmp_path / "registry.json").write_bytes(_registry(stack_packs=[]))
+    assert run()[0] == 0
+    (tmp_path / "registry.json").write_bytes(_registry(stack_packs=[], lifecycle={}))
+    code, said = run(); assert code == 1 and "lifecycle" in said
+    (tmp_path / "agents" / "@a").mkdir(parents=True); (tmp_path / "agents" / "@a" / "one_agent.py").write_text("x = 1\n")
+    code, said = run(); assert code == 1 and "agents/@a/one_agent.py" in said

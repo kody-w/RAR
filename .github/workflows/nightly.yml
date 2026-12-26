@@ -41,6 +41,7 @@ jobs:
       # — always 0. The full test suite, this check's headline, could not fail
       # the workflow; PIPESTATUS was captured into an output nothing read.
       - name: Full test suite
+        id: tests
         shell: bash
         run: pytest -v --tb=short 2>&1 | tee /tmp/test_output.txt
 
@@ -49,10 +50,12 @@ jobs:
       # admission steps in a throwaway copy and fails if approval would leave a built file uncommitted.
       # It publishes nothing: no issue is opened and nothing is pushed.
       - name: Rehearse a brand-new agent's first publish
+        id: first_publish
         shell: bash
         run: python scripts/rehearse_first_publish.py 2>&1 | tee -a /tmp/test_output.txt
 
       - name: Rebuild registry (integrity check)
+        id: rebuild
         shell: bash
         run: python build_registry.py 2>&1 | tee -a /tmp/test_output.txt
 
@@ -64,6 +67,7 @@ jobs:
       # build-registry.yml commits the rebuild moments after an agent push, and
       # a gate that races that bot would be red for a reason nobody can act on.
       - name: Committed registry matches agents/
+        id: in_sync
         shell: bash
         run: |
           python - <<'PY' 2>&1 | tee -a /tmp/test_output.txt
@@ -114,6 +118,7 @@ jobs:
           PY
 
       - name: SHA256 integrity audit
+        id: hashes
         run: |
           python -c "
           import hashlib, json, sys
@@ -141,6 +146,7 @@ jobs:
           "
 
       - name: Security scan
+        id: security
         run: |
           python -c "
           import re, json, sys
@@ -180,6 +186,7 @@ jobs:
       # log, and into the log the failure issue quotes only when it trips, so
       # an OK summary never crowds another step's failure out of that excerpt.
       - name: RAPP/1 bounded-scan budget
+        id: scan_budget
         if: ${{ !cancelled() }}
         shell: bash
         run: |
@@ -190,18 +197,10 @@ jobs:
             exit 1
           fi
 
-      - name: Open issue on failure
-        if: failure()
-        uses: actions/github-script@v7
-        with:
-          script: |
-            const fs = require('fs');
-            let output = '';
-            try { output = fs.readFileSync('/tmp/test_output.txt', 'utf8'); } catch(e) {}
-            await github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title: `🔴 Nightly health check failed — ${new Date().toISOString().split('T')[0]}`,
-              body: `The nightly health check detected failures.\n\n\`\`\`\n${output.slice(-2000)}\n\`\`\`\n\nTriggered by: ${context.workflow}`,
-              labels: ['nightly-failure', 'automated']
-            });
+      # One issue for each check that fails, not one for each night: 37 were open at once.
+      - name: One alarm for each check
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STEPS: ${{ toJSON(steps) }}
+        run: python scripts/nightly_alarm.py /tmp/test_output.txt
