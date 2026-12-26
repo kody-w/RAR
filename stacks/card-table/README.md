@@ -33,6 +33,7 @@ Copy `card_table_agent.py` into your Brainstem's `agents/`. It's there with your
 ## What it doesn't do yet
 
 - No rules of a match. It plays cards; it doesn't count points.
+- 438 of the 472 cards RAR has today can be read by it. The others carry no agent, or more than one.
 - A card with more than one agent, or one that needs the network, a key or an extra Python package, won't work on it.
 - A card gets at most 60 seconds, 20 files and 20 MB. In that time nothing limits its memory,
   or how much it writes into its own folder, which is deleted afterwards.

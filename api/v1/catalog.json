@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T04:01:17Z",
+  "generated": "2026-12-26T04:18:15Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -19172,18 +19172,18 @@
     {
       "name": "card-table",
       "display_name": "Card Table",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/card-table",
       "purpose": "Play a RAR card, and the agent.py inside the card does the work. One agent in your Brainstem, however many cards lie on the table. You say yes before a card's code first runs, on a page on your own computer. On a Mac the card runs shut in, with no network and only copies of the files it was given.",
       "files": {
         "card_table_agent.py": {
-          "sha256": "50ed46fb8b4791ff73537f11436a91b681df95bc3690c8d00f4a465e6723a3b0",
+          "sha256": "73982478e310492e662943a411acd09b0c0da03095c26359f1b9c4095e7af54b",
           "verified": true
         },
         "README.md": {
-          "sha256": "bd6bfd88bd2e5ad501f03eb5b370344877c12bea4e488e4066eddd75f1a90372",
+          "sha256": "fc3161a2db3365fecf3cf19d9f2a10eddab806aa6c7160b818a5453f97a6a34b",
           "verified": true
         }
       },

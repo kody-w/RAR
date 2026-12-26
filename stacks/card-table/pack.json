@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "card-table",
   "display_name": "Card Table",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "maturity": "staging",
   "purpose": "Play a RAR card, and the agent.py inside the card does the work. One agent in your Brainstem, however many cards lie on the table. You say yes before a card's code first runs, on a page on your own computer. On a Mac the card runs shut in, with no network and only copies of the files it was given.",
   "install": {
@@ -16,13 +16,13 @@
   "files": {
     "card_table_agent.py": {
       "purpose": "The table: lists the cards, asks the person, runs the agent inside a card apart from the Brainstem, and writes down what ran.",
-      "size": 21037,
-      "sha256": "50ed46fb8b4791ff73537f11436a91b681df95bc3690c8d00f4a465e6723a3b0"
+      "size": 21113,
+      "sha256": "73982478e310492e662943a411acd09b0c0da03095c26359f1b9c4095e7af54b"
     },
     "README.md": {
       "purpose": "How to play a card, what the table promises and what it does not do yet.",
-      "size": 2593,
-      "sha256": "bd6bfd88bd2e5ad501f03eb5b370344877c12bea4e488e4066eddd75f1a90372"
+      "size": 2694,
+      "sha256": "fc3161a2db3365fecf3cf19d9f2a10eddab806aa6c7160b818a5453f97a6a34b"
     }
   }
 }
