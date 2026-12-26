@@ -6021,9 +6021,9 @@
       "title": "Plant Seed",
       "what": "Creates a grail-complete public seed repo (neighborhood or twin) via the gh CLI, showing the full file plan first with dry-run on by default.",
       "by": "kody-w",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "files": {
-        "agents/@kody-w/ecosystem-grail-stack/plant_seed_agent.py": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06"
+        "agents/@kody-w/ecosystem-grail-stack/plant_seed_agent.py": "b735aa7f9743de5f6196b2f70f43c1b27fa3ddcb913d84918ee06f74919a94b1"
       },
       "seed_aliases": [
         "37238134152071358347"

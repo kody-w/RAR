@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T22:48:14Z",
+  "generated_at": "2026-12-26T22:52:39Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -21835,7 +21835,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/plant_seed_agent",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "display_name": "Plant Seed",
       "description": "Creates a grail-complete public seed repo (neighborhood or twin) via the gh CLI, showing the full file plan first with dry-run on by default.",
       "author": "kody-w",
@@ -21856,21 +21856,25 @@
       ],
       "_file": "agents/@kody-w/ecosystem-grail-stack/plant_seed_agent.py",
       "_install_filename": "rar_kody_w_plant_seed_agent.py",
-      "_sha256": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06",
+      "_sha256": "b735aa7f9743de5f6196b2f70f43c1b27fa3ddcb913d84918ee06f74919a94b1",
       "_lifecycle": "notarized",
-      "_receipt": "rar_ccfb4867589c45bf9129c4c9ac361f439913bbf4709bfea754e2d995259c82d6",
+      "_receipt": "rar_6b681798d75a7cfe3d41c9e4862cb3b9e2156f7ce99bbe5b084b5bae3a76eb91",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1981,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
@@ -21884,9 +21888,9 @@
       "_card_sha256": "d9fb84ac224eeb736ff6c26b37f594841e65fdd78f531edf60f4f0da43fe47d7",
       "_seed_text": "37238134152071358347",
       "_version": {
-        "sha256": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06",
-        "sha8": "9a7f94b94615",
-        "path": "versions/@kody-w/plant_seed_agent/9a7f94b94615.py"
+        "sha256": "b735aa7f9743de5f6196b2f70f43c1b27fa3ddcb913d84918ee06f74919a94b1",
+        "sha8": "b735aa7f9743",
+        "path": "versions/@kody-w/plant_seed_agent/b735aa7f9743.py"
       }
     },
     {

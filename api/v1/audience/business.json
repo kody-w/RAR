@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-26T22:40:08Z",
+  "generated": "2026-12-26T22:52:39Z",
   "count": 397,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -15513,7 +15513,7 @@
       "name": "@kody-w/plant_seed_agent",
       "display_name": "Plant Seed",
       "description": "Creates a grail-complete public seed repo (neighborhood or twin) via the gh CLI, showing the full file plan first with dry-run on by default.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "publisher": "@kody-w",
       "author": "kody-w",
       "category": "platform",
@@ -15536,12 +15536,12 @@
         "path": "agents/@kody-w/ecosystem-grail-stack/plant_seed_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/ecosystem-grail-stack/plant_seed_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/ecosystem-grail-stack/plant_seed_agent.py",
-        "sha256": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06",
+        "sha256": "b735aa7f9743de5f6196b2f70f43c1b27fa3ddcb913d84918ee06f74919a94b1",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/ecosystem-grail-stack/plant_seed_agent.py",
         "version": {
-          "sha256": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06",
-          "sha8": "9a7f94b94615",
-          "path": "versions/@kody-w/plant_seed_agent/9a7f94b94615.py"
+          "sha256": "b735aa7f9743de5f6196b2f70f43c1b27fa3ddcb913d84918ee06f74919a94b1",
+          "sha8": "b735aa7f9743",
+          "path": "versions/@kody-w/plant_seed_agent/b735aa7f9743.py"
         }
       },
       "stats": {

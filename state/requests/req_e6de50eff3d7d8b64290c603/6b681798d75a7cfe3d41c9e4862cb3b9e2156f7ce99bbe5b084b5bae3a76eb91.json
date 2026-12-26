@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@kody-w/plant_seed_agent",
+  "applied_at": "2026-12-26T22:56:10.144032+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "rar_ccfb4867589c45bf9129c4c9ac361f439913bbf4709bfea754e2d995259c82d6",
   "base_lifecycle_sha256": "9a7f94b9461517e0bf9a6c4fdb12c8450d53b34307ce36dac3bae576ed178a06",
   "base_lifecycle_version": "1.0.4",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-26T22:50:31Z",
   "publisher": "@kody-w",
   "reason": "",
+  "receipt": "rar_6b681798d75a7cfe3d41c9e4862cb3b9e2156f7ce99bbe5b084b5bae3a76eb91",
   "repository_id": 1200565697,
   "request_id": "req_e6de50eff3d7d8b64290c603",
   "revision_id": "6b681798d75a7cfe3d41c9e4862cb3b9e2156f7ce99bbe5b084b5bae3a76eb91",
@@ -29,5 +35,5 @@
   "slug": "plant_seed_agent",
   "source_body_sha256": "d44fe7e328413caf0d108975cb848a09d05b0b381e80a6bf82304058ef88b842",
   "source_url": "",
-  "status": "pending_review"
+  "status": "applied"
 }
