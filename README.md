@@ -8,7 +8,8 @@ RAPP/1 · **New to RAPP?** [Start here: get your Brainstem →](https://github.c
 > **Spec:** `rapp-registry/1.0` — the canonical agent registry + minting authority (peer to RAPP_Store/RAPP_Sense_Store).
 
 **What do you need done?** Say it at [kody-w.github.io/RAR](https://kody-w.github.io/RAR/), and RAR gives your AI the skill to do it.
-Every agent is one `.py` file you can read first. What RAR only points to, in somebody else's library, says so.
+An **agent** is one `.py` file you can read first. A **[stack](https://kody-w.github.io/RAR/distros.html)** is a few of them that go in together.
+What RAR only points to, in somebody else's library, says so.
 
 How many there are today: [`api/v1/status.json`](api/v1/status.json).
 
@@ -22,7 +23,7 @@ usage, public first-use evidence, and legal-registration handoff.
 
 **[Install Brainstem](https://github.com/kody-w/rapp-installer)** | **[Try vSandbox](https://kody-w.github.io/RAR/virtual-brainstem.html)** | **[Agent Store](https://kody-w.github.io/RAR/)** | **[Skills Store](https://kody-w.github.io/RAR/skills.html)** | **[FAQ](https://kody-w.github.io/RAR/faq.html)** | **[Whitepaper](https://kody-w.github.io/RAR/whitepaper.html)**
 
-> **Need a bundled rapplication** (agent + UI / service / state) **rather than a single file?** Browse **[kody-w/RAPP_Store](https://kody-w.github.io/RAPP_Store/)** — the catalog of packaged rapplications. Per [Constitution Article XXVII](https://github.com/kody-w/RAPP/blob/main/CONSTITUTION.md#article-xxvii--rar-holds-files-the-rapp-store-holds-bundles): bare agents live here in RAR; bundles live in the rapp store.
+> **Need a bundled rapplication** (agent + UI / service / state) **rather than a single file?** Browse **[kody-w/RAPP_Store](https://kody-w.github.io/RAPP_Store/)** — the catalog of packaged rapplications. Most of them are here as [stacks](https://kody-w.github.io/RAR/distros.html) too. Per [Constitution Article XXVII](https://github.com/kody-w/RAPP/blob/main/CONSTITUTION.md#article-xxvii--rar-holds-files-the-rapp-store-holds-bundles): bare agents live here in RAR; bundles live in the rapp store.
 
 ---
 

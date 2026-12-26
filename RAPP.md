@@ -27,8 +27,8 @@ publish to it. This page is the summary; where it and a linked spec disagree, th
    keep the version, file bytes, hashes, seeds, ticket pages and raw URLs unchanged so exact pins still resolve.
    `registry.json` and `api/v1/catalog.json` retain retired packs and their metadata under `stack_packs`.
    Stacks (`distros.html`) and the full store's installable Packs list hide them unless **Show retired (N)** is enabled;
-   collectible booster packs are separate. A starter (name `starter-*` or shelf `starter`) must not include
-   a retired pack, directly or transitively. `build_registry.py` validates this and the retirement fields in CI.
+   collectible booster packs are separate. A stack must not include
+   a retired one, directly or transitively. `build_registry.py` validates this and the retirement fields in CI.
 
 ## 2. The parts you can ship (all in RAR, the one store: https://kody-w.github.io/RAR/)
 | Part | File | Goes to | What it does |
@@ -37,8 +37,8 @@ publish to it. This page is the summary; where it and a linked spec disagree, th
 | layer | `grail-layer/1` Python with `apply()` | applied in memory by the supervisor | serves every user (providers, journal); declares `TOUCHES` (exclusive) or `WRAPS` (composable) and `PROVEN_GRAIL` shas |
 | sense | `*_sense.py` (`name, delimiter, response_key, system_prompt`) | `~/.brainstem/senses/` | one extra field beside each plain `/chat` reply (headline, tl;dr). Senses and pages hot-load like agents: no restart; only a new layer restarts once |
 | page | `*_page.py` (`name, handle(method, path, body)`) | `~/.brainstem/pages/` | a local read-only page (GET) at `/api/<name>/`; a convenience with no RAPP semantics; changes go through `/chat`. `organ` is an alias of page |
-| pack | `stacks/<name>/pack.json` (`rapp-rar-stack/1.2`) | the cart | a list of the parts above, sha-pinned, with optional `includes` (other packs). A starter or distro is a pack |
-| egg | rapp/1 §9 ZIP (`organism`, `rapplication`, ...) | anywhere | a pack plus your data: a whole Brainstem you can move or hatch |
+| stack | `stacks/<name>/pack.json` (`rapp-rar-stack/1.2`) | the cart | a few of the parts above that go in together, sha-pinned, with optional `includes` (other stacks). Pack, starter, distro and app are older words for one |
+| egg | rapp/1 §9 ZIP (`organism`, `rapplication`, ...) | anywhere | a whole Brainstem in one file, its owner's own data included: move it or hatch it, never publish it |
 
 **Write or install a layer:** [LAYERS.md](https://kody-w.github.io/RAR/LAYERS.md) contains the
 author/AI contract, generated part facts, engine proof, gate, fallback and zero-gap handover rules.
