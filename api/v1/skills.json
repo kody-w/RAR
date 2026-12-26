@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "872a574d929ed2d4d4006a954accb21d683dfd1226db3b61ca31cef3e5d9add0",
+    "scout_catalog": "aef50d3e753c3788d3b5c29daefe4f1831f360a3ebd076a397ddde626e38af7a",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -32711,23 +32711,23 @@
       ],
       "slug": "rar-kody-w-bakeoff-factory",
       "source": {
-        "artifact_sha256": "61263e01de638d1c43e7ef6af8352ba219cf101d7b109118c36aaca34b2f502b",
+        "artifact_sha256": "349e5825b38a2c62fe59957246c161473b559f4da50aeebc45f8975369f5039d",
         "entrypoint": "scout/bundles/native-04/skills/rar-kody-w-bakeoff-factory/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-bakeoff-factory/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-04/skills/rar-kody-w-bakeoff-factory/SKILL.md",
-            "sha256": "47f49b0440a8438cf059f46aa707e1a8b4eb74d565a4c4c86e56dc65b95e3746",
+            "sha256": "69a38f8c7680fdd9b58d8e22f0990e468a3adc01b2a750f5184ee7526bda2ca2",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-bakeoff-factory/SKILL.md"
           },
           {
             "path": "scout/bundles/native-04/skills/rar-kody-w-bakeoff-factory/bakeoff_factory_agent.py",
-            "sha256": "61263e01de638d1c43e7ef6af8352ba219cf101d7b109118c36aaca34b2f502b",
+            "sha256": "349e5825b38a2c62fe59957246c161473b559f4da50aeebc45f8975369f5039d",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-bakeoff-factory/bakeoff_factory_agent.py"
           },
           {
             "path": "scout/bundles/native-04/skills/rar-kody-w-bakeoff-factory/rapp/agent.lock.json",
-            "sha256": "658703ddbfdf563284df7742ef56f1aea128950ecb0150b024f09c5c57b7ddfb",
+            "sha256": "34bc87b6b02fd4982450ac992c2cc6f99dc2d92e1131303efca0f08bb7c326a3",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-bakeoff-factory/rapp/agent.lock.json"
           },
           {
@@ -32737,7 +32737,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "d30a55478ef6158b33f25ec2b01504b76fb0bbab",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -32751,7 +32751,7 @@
         "projection",
         "scout"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     {
       "artifact_type": "skill",
