@@ -47,8 +47,8 @@ def check(what, true):
         sys.exit(1)
 
 
-def run_line(script=None, url=None):
-    """Start the line the way it is pasted, wait until a Brainstem answers, and give back the running thing."""
+def run_line(script=None, url=None, until=None):
+    """Start the line the way it is pasted, wait until a Brainstem answers (or the line is through), and give back the running thing."""
     log = open(LOG, "wb")
     if WINDOWS:
         command = ["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-Command", f"Get-Content -Raw '{script}' | Invoke-Expression"]
@@ -59,12 +59,15 @@ def run_line(script=None, url=None):
         running = subprocess.Popen(["bash"], stdin=open(script, "rb"), stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
     began = time.time()
     while time.time() - began < 1200:
-        found = health()
+        found = until() if until else health()
+        if found is True:
+            print(f"      the line was through after {time.time() - began:.0f} s", flush=True)
+            return running, None
         if found:
             print(f"      a Brainstem answered after {time.time() - began:.0f} s: version {found.get('version')}, {len(found.get('agents') or [])} agents", flush=True)
             return running, found
         time.sleep(3)
-    check("a Brainstem answers", False)
+    check("the line comes to its end" if until else "a Brainstem answers", False)
 
 
 def stop(running):
@@ -111,13 +114,11 @@ def old_address():
 
 
 def with_parts():
-    run_line(url="https://kody-w.github.io/grail-layers/install.sh")
-    for _ in range(100):  # the parts come after the engine first answers
-        if (SRC.parent / "layers" / "parts.json").is_file() and b"Done." in LOG.read_bytes():
-            break
-        time.sleep(3)
+    # Don't wait for a Brainstem here: the line starts the engine, stops it again a second later and then adds the parts.
+    run_line(url="https://kody-w.github.io/grail-layers/install.sh", until=lambda: b"Done." in LOG.read_bytes())
     said = LOG.read_text(encoding="utf-8", errors="replace")
-    check("the parts are there, the one for models on this computer among them", "@kody-w/providers" in said)
+    check("the parts are there, the one for models on this computer among them",
+          (SRC.parent / "layers" / "parts.json").is_file() and "@kody-w/providers" in said)
     if sys.platform != "darwin":  # on Linux it ends by saying how to start it
         line = said.split("Start it with: ")[1].splitlines()[0].removesuffix("\033[0m")
         subprocess.Popen(line, shell=True, stdout=open(LOG, "ab"), stderr=subprocess.STDOUT, start_new_session=True)
