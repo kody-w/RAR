@@ -23,13 +23,24 @@ private-rar-template/
 ├── rar.config.json                 # instance config (role: "private")
 ├── build_local_registry.py         # scan your agents, build private-registry.json
 ├── submit_to_public_rar.md         # how to publish stubs to public RAR
+├── AGENTS.md                       # how AI assistants use RarKeeper here
+├── orphans/index.json              # agents RarKeeper filed (starts empty)
 ├── agents/
 │   └── @yourname/
 │       ├── .gitkeep
-│       └── sample_private_agent.py # example
+│       ├── sample_private_agent.py # example
+│       └── rar_keeper_agent.py     # lets your Brainstem call RarKeeper
 └── .github/workflows/
     └── build-private-registry.yml  # auto-rebuild on push
 ```
+
+## RarKeeper keeps it whole
+
+Your private RAR is your own AI: its agents, their cards, and anything you made along the way. Install
+[RarKeeper](https://github.com/kody-w/rar-keeper) and point it at this repo (`rar-keeper init --home-rar <owner>/<repo>`):
+it files every agent it finds on your computer into `orphans/` here (copied exactly as found, logged, undoable),
+keeps cards on them, and can carry the whole RAR to a new computer. `agents/@yourname/rar_keeper_agent.py` lets your
+Brainstem call it; rename it with the rest of `@yourname`. For AI assistants, see `AGENTS.md`.
 
 ## Quickstart
 

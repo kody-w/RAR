@@ -1,0 +1,55 @@
+{
+  "schema": "rapp-registry/1.1",
+  "role": "private",
+  "generated_at": "2026-12-14T13:54:15.146840+00:00",
+  "stats": {
+    "total_agents": 2
+  },
+  "agents": [
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@yourname/rar_keeper_agent",
+      "version": "1.0.0",
+      "display_name": "RarKeeper",
+      "description": "Files every agent and Brainstem on this computer in your RAR, looks after your Brainstem, and answers what you have and what changed.",
+      "author": "yourname",
+      "tags": [
+        "rar",
+        "registry",
+        "keeper",
+        "brainstem",
+        "organize"
+      ],
+      "category": "core",
+      "quality_tier": "community",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "_file": "agents/@yourname/rar_keeper_agent.py",
+      "_sha256": "75cd6ab4386d1a1c9160378477945dd3bdf962648c0cebb0a4caa3d3c9c68f43",
+      "_size_kb": 3.7
+    },
+    {
+      "schema": "rapp-agent/1.0",
+      "name": "@yourname/sample_private",
+      "version": "1.0.0",
+      "display_name": "SamplePrivate",
+      "description": "Replace me. Demonstrates the private agent layout.",
+      "author": "Your Name",
+      "tags": [
+        "sample",
+        "private"
+      ],
+      "category": "productivity",
+      "quality_tier": "private",
+      "requires_env": [],
+      "dependencies": [
+        "@rapp/basic_agent"
+      ],
+      "_file": "agents/@yourname/sample_private_agent.py",
+      "_sha256": "140ccda0de3944c00dcfd6dc7f1d1962aa8a09ba54e242bfc45b4780ba7aebaf",
+      "_size_kb": 1.8
+    }
+  ]
+}
