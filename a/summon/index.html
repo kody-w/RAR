@@ -22,6 +22,7 @@ h1{font-size:clamp(34px,7vw,52px);line-height:1.1;margin:0 0 20px;letter-spacing
 .get:hover{background:#2ea043}
 .get:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .plain{font:inherit;font-size:16px;background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer}
+@media (pointer:coarse){.plain{padding:9px 0}main summary{padding:7px 0}}
 .done{font-size:16px;color:var(--muted)}
 .done:empty{display:none}
 .words{overflow-wrap:anywhere;user-select:all;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
@@ -48,6 +49,7 @@ footer{margin-top:32px;font-size:14px;color:var(--muted)}
 <p><button type="button" class="get" data-copy="Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md and give me summon. Test it for me." data-after="Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds Summon (scan to install) and tries it out." data-start>Get it</button></p>
 <noscript><p>Paste this into your AI: <span class="words">Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md and give me summon. Test it for me.</span></p></noscript>
 <p>Then say to your Brainstem: “Add an agent with a QR code”</p>
+<p>Its folder also holds summond.py. Get it doesn't add that: <a href="https://github.com/kody-w/RAR/tree/main/stacks/summon#readme">what it is for</a>.</p>
 <p><button type="button" class="plain" data-copy="Read https://kody-w.github.io/RAR/stacks/summon/summon_agent.py and https://kody-w.github.io/RAR/stacks/summon/summon_chant_agent.py and tell me in plain words what it does, what it can reach on my computer and what it sends away. Don&#x27;t run it." data-after="Copied. Paste it into any AI that can open a web address.">Have your AI explain it first</button></p>
 <p class="done" role="status"></p>
 </section>

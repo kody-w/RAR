@@ -4,7 +4,7 @@
   "policy": "Append-only. Every path listed here has been published on main and must resolve forever. Add freely. Edit in place. Deprecate with a label. Never move, never rename, never delete.",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
-  "generated": "2026-12-26T14:35:30Z",
+  "generated": "2026-12-26T18:25:21Z",
   "count": 2030,
   "paths": {
     "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py": {
@@ -8219,7 +8219,8 @@
     "virtual-brainstem.html",
     "whitepaper.html",
     "docs/pitch.html",
-    "docs/stats.html"
+    "docs/stats.html",
+    "blog/posts/016-deck-first-design.html"
   ],
   "files": [
     "stacks/agent-team/.from-rapp-store",
