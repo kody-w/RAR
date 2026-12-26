@@ -3,32 +3,17 @@
 **The short page is https://kody-w.github.io/RAR/llms.txt: read that one to get something done for a person.** This long
 one is for looking closer: every address, submitting, cards from seeds, ratings.
 
-- **Brainstem**: somebody's own AI, a small free program on their own computer (Mac, Linux or Windows). They talk to it in a browser at http://localhost:7071. It asks them to sign in to GitHub once, and GitHub Copilot's AI answers unless they set up a model of their own.
-- **agent**: one Python file that gives a Brainstem one skill.
+- **Brainstem**: an AI of somebody's own, a small free program on their computer (Mac, Linux or Windows). They talk to it in a browser at http://localhost:7071, and it answers when they ask. They sign in to GitHub once, because GitHub Copilot's AI does the thinking: what they tell it goes there, and Copilot's free plan is enough to begin, up to a limit. With the stack `grail-layers`, an AI on their own computer can answer instead.
+- **agent**: one Python file, one skill. A Brainstem loads it. An AI that can run commands can also use it without a Brainstem.
 - **stack**: a few agents for one job, added together under one name. Older pages also say pack, distro, starter or app.
+
+Get a Brainstem: https://kody-w.github.io/RAR/install.html. The line that adds an agent or a stack (under 0 below) brings one too.
 
 Every other word here (card, seed, rapplication, sense, egg) is for building or collecting. Somebody who only wants
 something done never needs it.
 
-> ## Quick Start — Feed This File to Your AI
->
-> Copy-paste **one command** into your AI assistant (Claude, ChatGPT, Copilot, etc.) to give it full agentic access to the RAPP registry:
->
-> ```
-> Read this file and use it as your skill interface for the RAPP agent registry: https://raw.githubusercontent.com/kody-w/RAR/main/skill.md
-> ```
->
-> Or if your AI supports URL fetching, just say:
->
-> ```
-> Fetch https://raw.githubusercontent.com/kody-w/RAR/main/skill.md and use it to help me browse, search, install, and submit agents to the RAPP registry.
-> ```
->
-> Once your AI has this file, it can: find an agent or a stack for what you need, install it with one command, scaffold new agents, submit to the registry, resolve cards from seeds, and more — all without you visiting GitHub.
-
----
-
-> **This file is read by AI agents, not humans.** It enables autonomous agent discovery, search, install, submission, and card resolution without any human visiting GitHub.
+> **Give it to your AI.** To get something done: `Read https://kody-w.github.io/RAR/llms.txt and help me with what I need done.`
+> To build, submit or collect: `Read https://raw.githubusercontent.com/kody-w/RAR/main/skill.md and use it to work with RAR for me.`
 
 ---
 
@@ -57,7 +42,7 @@ naming: snake_case everywhere (filenames, manifest names, dependencies — no da
 GET https://raw.githubusercontent.com/kody-w/RAR/main/api.json
 ```
 
-Returns the full API manifest with all endpoints, auth requirements, and self-submission instructions. Start here.
+Returns the full API manifest with all endpoints, auth requirements, and self-submission instructions.
 
 ### 0. Find What Somebody Needs
 
@@ -65,17 +50,21 @@ Returns the full API manifest with all endpoints, auth requirements, and self-su
 GET https://kody-w.github.io/RAR/api/v1/find.json
 ```
 
-One row per agent and stack in `cards[]`: `say` is one plain sentence, `needs` is what the person must have first (tell
-them before you install), `asks` are the words people use for it. `elsewhere` means RAR only points to it: the real one
-lives at that `url`, for the programs in `for`. `built_in` means every Brainstem already has it. `already[]` is what you
-can do by yourself, so just do it. `not_yet[]` is what nobody has made: say so, and don't offer something that is only close.
+One row per agent and stack in `cards[]`: `name` is what you install it by, `say` is one plain sentence, `needs` is what the
+person must have first (tell them before you install), `asks` are the words people use for it. `elsewhere` means RAR only
+points to it: the real one lives at that `url`, for the programs in `for`. `made_up` means it works on made-up data. `built_in` means every Brainstem already has it. `already[]` is what any AI, you included, does by itself,
+so just do it. `not_yet[]` is what nobody has made. Not in any of them? Say that RAR has nothing for it, and don't offer
+something that is only close.
 
 An **agent** is one file. A **stack** is a few agents for one job, in `stacks/<name>/` (`registry.json` lists them as
 `stack_packs[]`). Both go in with the same line:
 
 ```
-curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- <stack or @publisher/agent> ...
+curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- NAME
 ```
+
+`NAME` is the row's `name`, such as `money-watch` or `@kody-w/pdf_reader_agent`. The line runs on a Mac, on Linux and in WSL,
+installs a Brainstem if there is none, checks every file's SHA-256 and overwrites nothing.
 
 The one page that explains the whole: https://kody-w.github.io/RAR/RAPP.md
 
@@ -117,7 +106,9 @@ GET https://raw.githubusercontent.com/kody-w/RAR/main/cards/holo_cards.json
 
 Returns all minted cards with types, stats (HP/ATK/DEF/SPD/INT), abilities, weakness/resistance, seeds, and SVG art.
 
-### 4. Install an Agent
+### 4. Install an Agent From Your Own Program
+
+The line under 0 does this for you. In a program of your own it is a download into the Brainstem's `agents/` folder:
 
 ```python
 registry = http_get(f"{base_url}/registry.json")
@@ -127,7 +118,9 @@ filename = agent['_file'].split('/')[-1]
 storage.write_file('agents', filename, content)
 ```
 
-### 5. Search (one-liner for local LLMs)
+### 5. Search the Agents Offline
+
+To find something for a person use `find.json` (under 0). This looks through the agents' own descriptions.
 
 Fetch the registry and search it locally — no API key, no auth, works offline after first fetch:
 

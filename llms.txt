@@ -1,22 +1,23 @@
 # RAR: skills for your own AI
 
-> A person says what they need done. RAR has the skill, and their own AI can do it from then on. RAR is free, and there is nothing to sign up for here.
+> RAR (the RAPP Agent Repository) is a free public library of skills for AIs. A person says what they need done, RAR has the skill, and their AI can do it. There is nothing to sign up for here.
 
 ## Four words, and you know them all
-- **Brainstem**: somebody's own AI, a small free program on their own computer (Mac, Linux or Windows). They talk to it in a browser at http://localhost:7071. It asks them to sign in to GitHub once, and GitHub Copilot's AI answers unless they set up a model of their own.
-- **agent**: one Python file that gives a Brainstem one skill.
+- **Brainstem**: an AI of somebody's own, a small free program on their computer (Mac, Linux or Windows). They talk to it in a browser at http://localhost:7071, and it answers when they ask. They sign in to GitHub once, because GitHub Copilot's AI does the thinking: what they tell it goes there, and Copilot's free plan is enough to begin, up to a limit. With the stack `grail-layers`, an AI on their own computer can answer instead.
+- **agent**: one Python file, one skill. A Brainstem loads it. An AI that can run commands can also use it without a Brainstem.
 - **stack**: a few agents for one job, added together under one name. Older pages also say pack, distro, starter or app.
-- **deck**: cards to read or to play, about what a product promises and what is still broken. Nothing to install.
+- **deck**: cards about one product, what it promises and what is still broken. People read it or play it. It adds nothing to an AI.
 
 ## Do it for the person
-1. Find it: https://kody-w.github.io/RAR/api/v1/find.json (explained under Jobs). Tell them what they need to have first.
-2. If you can run commands on their computer (Mac, Linux, or Windows with WSL), follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md. It installs the Brainstem if there is none, adds agents and stacks without overwriting anything, and tests them. They only have to say "Give me <names> and test it for me", or "Show me RAR".
-3. They don't want a Brainstem? Every public agent is also a skill for you alone. In https://kody-w.github.io/RAR/api/v1/skills.json take the entry whose relationships[].name is that agent, fetch each of its source.files[], check the sha256, and run it as its SKILL.md says.
-4. You can't run commands? Say so, and give them the one line under Jobs to paste into a terminal.
+1. Find it in https://kody-w.github.io/RAR/api/v1/find.json (explained under Jobs). Before you add anything, say in one sentence what it does and what they need to have first.
+2. If you can run commands on their computer (Mac, Linux, or Windows with WSL, which is Linux inside Windows), follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md. It installs the Brainstem if there is none, adds agents and stacks without overwriting anything, and tests them. They only have to say "Give me <names> and test it for me".
+3. They don't want a Brainstem? Then run the agent yourself, as a skill. In https://kody-w.github.io/RAR/api/v1/skills.json take the entry whose relationships[] says projection_of and that agent's name. Fetch every source.files[].url into one folder, laid out as in its path, check each sha256, and do what its SKILL.md says.
+4. You can't run commands? Say so, and give them the one line under Jobs for a terminal. It brings the Brainstem too if there is none. On Windows without WSL, or when they would rather press buttons, send them to https://kody-w.github.io/RAR/install.html.
+5. RAR has nothing for it? Say so, and don't offer something that is only close. You can make them an agent from https://kody-w.github.io/RAR/template_agent.py.
 
 The whole on one page (rapp/1, agents, stacks, how to take part): https://kody-w.github.io/RAR/RAPP.md
 
-## Fetch these first (two fetches answer almost everything)
+## Look something up (two fetches answer almost everything)
 1. One agent: https://kody-w.github.io/RAR/a/{publisher}/{name}/agent.md (publisher has the @, e.g. @bill/neuron_agent). Plain text: dependencies, required env vars, three load steps. A browser link https://kody-w.github.io/RAR/#agent/@pub/name rewrites to this (no JavaScript needed).
 2. Everything else: https://kody-w.github.io/RAR/registry.json. Parse it; it is large. Fields:
    - agents[]: name, description, tags, category, quality_tier, requires_env, dependencies, _sha256, _version.path.
@@ -25,16 +26,21 @@ The whole on one page (rapp/1, agents, stacks, how to take part): https://kody-w
    - stats.total_agents, generated_at: live count and build time.
 
 ## Jobs
-- Somebody says what they need, in their own words: https://kody-w.github.io/RAR/api/v1/find.json. cards[] has agents and stacks, each with say (one plain sentence), needs (what the person must have first: tell them before you install) and asks (how people put it). elsewhere: RAR only points to it; the real one lives at that url, for the programs named there. made_up: it works on made-up data. built_in: every Brainstem already has it. already[]: any AI does this by itself, so just do it. not_yet[]: nobody has made it; say so, don't offer something that is only close.
+- Somebody says what they need, in their own words: https://kody-w.github.io/RAR/api/v1/find.json. cards[] is the list of agents and stacks. Each has name (what you install it by), say (one plain sentence), needs (what the person must have first) and asks (how people put it). A card may be marked: elsewhere (RAR only points to it; the real one lives at that url, for the programs listed in for), made_up (it works on made-up data, so not on theirs), built_in (every Brainstem already has it). Two more lists: already[] is what any AI does by itself, so just do it; not_yet[] is what nobody has made.
 - Look by category: search agents[].description, tags, category. https://kody-w.github.io/RAR/api/v1/match.json has ready use cases with ranked agents (use_cases[].matches); https://kody-w.github.io/RAR/api/v1/taxonomy.json lists categories, publishers, tiers, tags.
-- Install an agent or a stack: curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- <stack or @publisher/agent> ...
-  Stack names are stack_packs[].name ("pack" in file names means the same). People choose them at https://kody-w.github.io/RAR/distros.html
+- Install an agent or a stack: curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- NAME
+  NAME is the card's name in find.json, such as money-watch or @kody-w/pdf_reader_agent; several work too. ("pack" in file names means stack.) People choose them at https://kody-w.github.io/RAR/distros.html
 - Check a file is genuine: SHA-256 of the downloaded bytes must equal agents[]._sha256. Immutable copy: https://kody-w.github.io/RAR/ plus agents[]._version.path. For a pack file, compare stack_packs[].files[file].sha256.
 - What an agent needs: requires_env, dependencies (or its agent.md).
 - Verified, retired, removed: quality_tier is the verification tier; retired packs keep their entry with a reason and replacement; lifecycle.tombstones holds deleted agents; superseded.rules holds withheld publishers.
 - What a stack contains: stack_packs[].files and purpose. Files live under https://kody-w.github.io/RAR/stacks/{name}/ (pack.json there has install.agents).
 - Decks of cards (what a product promises, what is broken, and matches to play): https://kody-w.github.io/RAR/stacks/ghost-deck/decks/index.json lists every one; people see it at https://kody-w.github.io/RAR/cards/decks/
-- Write an agent or a layer: template https://kody-w.github.io/RAR/template_agent.py and https://kody-w.github.io/RAR/LAYERS.md (contract, parts/proven engines, add/check/remove).
+
+# For builders
+Nobody who only wants something done needs anything below this line.
+
+## Make something
+- Write an agent: start from https://kody-w.github.io/RAR/template_agent.py. Write a layer (a part around the Brainstem itself): https://kody-w.github.io/RAR/LAYERS.md (contract, parts/proven engines, add/check/remove).
 - A running Brainstem with the ticket-page pack explains itself at GET http://localhost:7071/api/ticket
 
 ## Other addresses
