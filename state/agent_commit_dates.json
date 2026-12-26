@@ -916,6 +916,10 @@
    "added": "2026-08-23T23:29:43Z",
    "updated": "2026-11-04T15:05:48-05:00"
   },
+  "agents/@cat-agent-skills/agent_consolidation_planner_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
+  },
   "agents/@cat-agent-skills/agent_evaluation_designer_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
@@ -935,6 +939,10 @@
   "agents/@cat-agent-skills/agent_red_team_agent.py": {
    "added": "2026-08-28T04:52:39Z",
    "updated": "2026-11-04T15:05:48-05:00"
+  },
+  "agents/@cat-agent-skills/agentic_company_verification_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
   },
   "agents/@cat-agent-skills/agentic_transformation_advisor_agent.py": {
    "added": "2026-12-02T07:18:43Z",
@@ -963,6 +971,18 @@
   "agents/@cat-agent-skills/b2b_outreach_suite_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
+  },
+  "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
+  },
+  "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
+  },
+  "agents/@cat-agent-skills/bc_user_story_discovery_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
   },
   "agents/@cat-agent-skills/blog_content_auditor_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
@@ -1112,6 +1132,14 @@
    "added": "2026-11-29T16:42:59Z",
    "updated": "2026-11-29T16:42:59Z"
   },
+  "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
+  },
+  "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
+  },
   "agents/@cat-agent-skills/deliverable_review_quality_gate_agent.py": {
    "added": "2026-11-29T16:42:59Z",
    "updated": "2026-11-29T16:42:59Z"
@@ -1195,6 +1223,10 @@
   "agents/@cat-agent-skills/grab_my_files_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
+  },
+  "agents/@cat-agent-skills/hebrew_english_bidi_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
   },
   "agents/@cat-agent-skills/holiday_recap_agent.py": {
    "added": "2026-09-08T16:38:03-04:00",
@@ -1492,6 +1524,10 @@
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
   },
+  "agents/@cat-agent-skills/video_analysis_studio_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
+  },
   "agents/@cat-agent-skills/wcag_power_platform_agent.py": {
    "added": "2026-08-17T18:03:09-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
@@ -1507,6 +1543,10 @@
   "agents/@cat-agent-skills/wikipedia_human_style_writing_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
    "updated": "2026-11-04T15:05:48-05:00"
+  },
+  "agents/@cat-agent-skills/wild_fonts_showcase_agent.py": {
+   "added": "2026-12-26T00:19:23Z",
+   "updated": "2026-12-26T00:19:23Z"
   },
   "agents/@cat-agent-skills/work_brief_agent.py": {
    "added": "2026-07-31T22:43:16-04:00",
