@@ -1,0 +1,19 @@
+{
+  "name": "card-table",
+  "version": "0.1.0",
+  "description": "Play a RAR card, and the agent.py inside the card does the work. One agent in your Brainstem, however many cards lie on the table. You say yes before a card's code first runs, on a page on your own computer. On a Mac the card runs shut in, with no network and only copies of the files it was given.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "mcpServers": {
+    "rar-card-table": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server.py"
+      ]
+    }
+  }
+}

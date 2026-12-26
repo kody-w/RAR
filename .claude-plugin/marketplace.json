@@ -134,6 +134,19 @@
       ]
     },
     {
+      "name": "card-table",
+      "description": "Play a RAR card, and the agent.py inside the card does the work. One agent in your Brainstem, however many cards lie on the table. You say yes before a card's code first runs, on a page on your own computer. On a Mac the card runs shut in, with no network and only copies of the files it was given.",
+      "source": "./tools/plugins/card-table",
+      "version": "0.1.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
       "name": "chat-cartridge",
       "description": "Take your chat with you. One SKILL.md any AI can read: 'wrap up' writes the chat as one plain file you own (the Brainstem chat export shape, with three next jobs after |||NEXT|||), and 'carry on' starts from that file in any other AI. An AI that carries on writes only its new turns; a small tool joins the files so nothing said earlier can change. STAGING: one relay across three vendors on one...",
       "source": "./tools/plugins/chat-cartridge",

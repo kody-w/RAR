@@ -1,6 +1,6 @@
 {
   "schema": "rar-plugins/1.0",
-  "count": 42,
+  "count": 43,
   "plugins": {
     "agent-team": "0.1.0",
     "blackbox": "0.2.0",
@@ -8,6 +8,7 @@
     "brain": "0.1.1",
     "brainstem-buddy": "0.14.0",
     "browser": "0.1.0",
+    "card-table": "0.1.0",
     "chat-cartridge": "0.2.0",
     "rar-claude-to-cowork": "1.0.0",
     "coe-starter-kit": "1.0.0",
@@ -87,6 +88,13 @@
       "about": "Staging (proven on one Mac). Use your own signed-in browser by page labels: open, search, read, outline, click, type, back, new tabs. Refuses pay/delete/allow/sign-in buttons and never types passwords; writes a plain-words receipt of every step. Needs the rapp-copilot-in-chrome browser link.",
       "version": "0.1.0",
       "sha256": "52813dd40f7077d402e37478506d639b52a0011f0ef0e7134cc4c914b36d20a4"
+    },
+    "card-table": {
+      "folder": "card-table",
+      "title": "Card Table",
+      "about": "Play a RAR card, and the agent.py inside the card does the work. One agent in your Brainstem, however many cards lie on the table. You say yes before a card's code first runs, on a page on your own computer. On a Mac the card runs shut in, with no network and only copies of the files it was given.",
+      "version": "0.1.0",
+      "sha256": "5670f758b7266f77be72f431a175076ea5f3dd3791f3f728823d987b20a21589"
     },
     "chat-cartridge": {
       "folder": "chat-cartridge",

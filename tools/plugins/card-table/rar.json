@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "card-table",
+  "version": "0.1.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/card-table",
+  "agents": {
+    "card_table_agent.py": "50ed46fb8b4791ff73537f11436a91b681df95bc3690c8d00f4a465e6723a3b0"
+  },
+  "also": {}
+}
