@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read   # to ask when each robot last ended well
   contents: read
   issues: write
 
@@ -177,6 +178,16 @@ jobs:
               sys.exit(1)
           print('✓ Security scan passed')
           "
+
+      # A robot that stops says nothing. aggregate.yml, which fills RAR's list, failed 247 times in a row
+      # from 11 September to 29 November 2026, and refresh-ratings.yml 29 times; people noticed, no check did.
+      - name: Every robot with a clock still ends well
+        id: robots
+        if: ${{ !cancelled() }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/nightly_alarm.py robots 2>&1 | tee -a /tmp/test_output.txt
 
       # The RAPP/1 bounded-scan budget (docs/RAPP1-CONFORMANCE.md). The Test
       # Suite checks it on every pull request and push, but the commits bots

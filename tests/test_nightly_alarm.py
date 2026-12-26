@@ -1,6 +1,7 @@
 """A fault that lasts ten nights is one open issue, and it closes itself."""
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,3 +43,22 @@ def test_every_check_of_the_night_has_an_alarm():
     assert [re.search(r"^        id: (\w+)$", s, re.M).group(1) for s in checks] == list(alarm.CHECKS)
     last = steps[-1]
     assert "STEPS: ${{ toJSON(steps) }}" in last and "if: ${{ !cancelled() }}" in last and "nightly_alarm.py" in last
+
+
+def test_a_robot_that_stops_is_said(tmp_path):
+    """aggregate.yml failed 247 times in a row, and the list stood still for 79 days."""
+    for name, clock in {"often": "40 3,9,15,21 * * *", "weekly": "0 12 * * 1", "never": "0 7 * * *", "nightly": "0 6 * * *"}.items():
+        (tmp_path / f"{name}.yml").write_text(f"on:\n  schedule:\n    - cron: '{clock}'\n")
+    (tmp_path / "by_hand.yml").write_text("on:\n  workflow_dispatch:\n")
+    good = {"often.yml": "2026-12-24T09:40:00Z", "weekly.yml": "2026-12-21T12:00:00Z"}
+    said = lambda day: alarm.late(tmp_path.glob("*.yml"), lambda name: good.get(name, ""), datetime(2026, 12, day, 6, tzinfo=timezone.utc))
+    assert said(26) == ["never.yml last ended well: never"]
+    assert said(27) == ["never.yml last ended well: never", "often.yml last ended well: 2026-12-24T09:40:00Z"]
+    assert said(30)[-1] == "weekly.yml last ended well: 2026-12-21T12:00:00Z"
+
+
+def test_every_clock_in_the_repo_is_read():
+    clocks = [p.name for p in (ROOT / ".github" / "workflows").glob("*.yml") if re.search(r"^\s+- cron:", p.read_text(encoding="utf-8"), re.M)]
+    said = alarm.late((ROOT / ".github" / "workflows").glob("*.yml"), lambda name: "", datetime.now(timezone.utc))
+    assert {s.split()[0] for s in said} == set(clocks) - {"nightly.yml"} and "aggregate.yml" in clocks
+    assert "actions: read" in WORKFLOW.split("jobs:")[0]

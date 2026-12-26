@@ -5,7 +5,7 @@
   "note": "A floor, not a total: raw.githubusercontent.com fetches are not counted. Report as 'release downloads', never 'installs'.",
   "agents": {
     "@aibast-library/account_intelligence": {
-      "downloads": 1,
+      "downloads": 2,
       "file": "agent-downloads/rar_aibast_library_account_intelligence__c955403b6e7d_agent.py"
     },
     "@aibast-library/account_intelligence_orchestrator": {
@@ -414,7 +414,7 @@
       "file": "agent-downloads/rar_cat_agent_skills_action_items_todo__e25f86131c9f_agent.py"
     },
     "@cat-agent-skills/agent_consolidation_planner": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_agent_consolidation_planner__6495e4966188_agent.py"
     },
     "@cat-agent-skills/agent_evaluation_designer": {
@@ -442,7 +442,7 @@
       "file": "agent-downloads/rar_cat_agent_skills_agent_red_team__5f01b98ad41c_agent.py"
     },
     "@cat-agent-skills/agentic_company_verification": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_agentic_company_verification__1e76aa339014_agent.py"
     },
     "@cat-agent-skills/agentic_transformation_advisor": {
@@ -480,15 +480,15 @@
       "file": "agent-downloads/rar_cat_agent_skills_b2b_outreach_suite__8cc4246e1e79_agent.py"
     },
     "@cat-agent-skills/bc_dimensions_policy_designer": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_bc_dimensions_policy_designer__f965846fba1c_agent.py"
     },
     "@cat-agent-skills/bc_posting_setup_troubleshooter": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_bc_posting_setup_troubleshooter__537bb3a34eec_agent.py"
     },
     "@cat-agent-skills/bc_user_story_discovery": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_bc_user_story_discovery__80efd9c837e4_agent.py"
     },
     "@cat-agent-skills/blog_content_auditor": {
@@ -667,11 +667,11 @@
       "file": "agent-downloads/rar_cat_agent_skills_customer_service_order_support__eced82c56cae_agent.py"
     },
     "@cat-agent-skills/d365_fo_batch_job_health": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_d365_fo_batch_job_health__ec341e6fea24_agent.py"
     },
     "@cat-agent-skills/dataverse_schema_reviewer": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_dataverse_schema_reviewer__8b0fca3cb829_agent.py"
     },
     "@cat-agent-skills/deliverable_review_quality_gate": {
@@ -768,7 +768,7 @@
       "file": "agent-downloads/rar_cat_agent_skills_grab_my_files__4e061e2a8f91_agent.py"
     },
     "@cat-agent-skills/hebrew_english_bidi": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_hebrew_english_bidi__bd03de5af6fd_agent.py"
     },
     "@cat-agent-skills/holiday_recap": {
@@ -1110,7 +1110,7 @@
       "file": "agent-downloads/rar_cat_agent_skills_vendor_contract_risk_review__5da2d82c0186_agent.py"
     },
     "@cat-agent-skills/video_analysis_studio": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_video_analysis_studio__a72d0c787461_agent.py"
     },
     "@cat-agent-skills/wcag_power_platform": {
@@ -1134,7 +1134,7 @@
       "file": "agent-downloads/rar_cat_agent_skills_wikipedia_human_style_writing__ec40d454b5af_agent.py"
     },
     "@cat-agent-skills/wild_fonts_showcase": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_cat_agent_skills_wild_fonts_showcase__53d7f725ee5d_agent.py"
     },
     "@cat-agent-skills/work_brief": {
@@ -1378,12 +1378,12 @@
       "file": "agent-downloads/rar_kody_w_ez_sharpen__066d314a2131_agent.py"
     },
     "@kody-w/factory": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_factory_agent.py",
       "file": "agent-downloads/rar_kody_w_factory__72dc8b72531a_agent.py"
     },
     "@kody-w/first_hour_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_first_hour_agent.py",
       "file": "agent-downloads/rar_kody_w_first_hour__c9db0320a031_agent.py"
     },
@@ -1393,7 +1393,7 @@
       "file": "agent-downloads/rar_kody_w_flight_recorder__f07d76a30266_agent.py"
     },
     "@kody-w/fragments_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_kody_w_fragments__4d13906d0277_agent.py"
     },
     "@kody-w/full_rapp_leviathan": {
@@ -1402,7 +1402,7 @@
       "file": "agent-downloads/rar_kody_w_full_rapp_leviathan__5f9093cc6020_agent.py"
     },
     "@kody-w/git_warehouse_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_git_warehouse_agent.py",
       "file": "agent-downloads/rar_kody_w_git_warehouse__eb7b05da0183_agent.py"
     },
@@ -1412,12 +1412,12 @@
       "file": "agent-downloads/rar_kody_w_github_agent_library__b9bd6d0f8708_agent.py"
     },
     "@kody-w/hello_world_agent": {
-      "downloads": 8,
+      "downloads": 9,
       "asset": "rar_kody_w_hello_world_agent.py",
       "file": "agent-downloads/rar_kody_w_hello_world__dacc1cacd807_agent.py"
     },
     "@kody-w/herd_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_kody_w_herd__191f55630cef_agent.py"
     },
     "@kody-w/hologram_dogg": {
@@ -1426,21 +1426,21 @@
       "file": "agent-downloads/rar_kody_w_hologram_dogg__d4ad3769e2ef_agent.py"
     },
     "@kody-w/host_compat_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_host_compat_agent.py",
       "file": "agent-downloads/rar_kody_w_host_compat__284c111aa88d_agent.py"
     },
     "@kody-w/install_rappter_distro_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_install_rappter_distro_agent.py",
       "file": "agent-downloads/rar_kody_w_install_rappter_distro__91f2128926d6_agent.py"
     },
     "@kody-w/journal_recall_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_kody_w_journal_recall__f6358978b97b_agent.py"
     },
     "@kody-w/keeper_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_kody_w_keeper__06e45d3960d8_agent.py"
     },
     "@kody-w/kody2day_agent": {
@@ -1449,7 +1449,7 @@
       "file": "agent-downloads/rar_kody_w_kody2day__3c0814050b74_agent.py"
     },
     "@kody-w/kody2day_studio_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_kody2day_studio_agent.py",
       "file": "agent-downloads/rar_kody_w_kody2day_studio__d20355f26593_agent.py"
     },
@@ -1459,12 +1459,12 @@
       "file": "agent-downloads/rar_kody_w_launch_to_public__15f570244d28_agent.py"
     },
     "@kody-w/manage_memory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_manage_memory_agent.py",
       "file": "agent-downloads/rar_kody_w_manage_memory__a37beaa2ab52_agent.py"
     },
     "@kody-w/matrix_arena_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_matrix_arena_agent.py",
       "file": "agent-downloads/rar_kody_w_matrix_arena__1d1c4fe07594_agent.py"
     },
@@ -1484,7 +1484,7 @@
       "file": "agent-downloads/rar_kody_w_parallel_dimensions__d1e6ed9c0a69_agent.py"
     },
     "@kody-w/pdf_reader_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_kody_w_pdf_reader__aead7efc9eca_agent.py"
     },
     "@kody-w/perpetual_loop_factory": {
@@ -1498,17 +1498,17 @@
       "file": "agent-downloads/rar_kody_w_plant_seed__9a7f94b94615_agent.py"
     },
     "@kody-w/play_youtube_video_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_play_youtube_video_agent.py",
       "file": "agent-downloads/rar_kody_w_play_youtube_video__ba4da935eaca_agent.py"
     },
     "@kody-w/power_apps_code_app_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_power_apps_code_app_agent.py",
       "file": "agent-downloads/rar_kody_w_power_apps_code_app__b080f45c3105_agent.py"
     },
     "@kody-w/predictive_asset_maintenance_intelligence": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_predictive_asset_maintenance_intelligence_agent.py",
       "file": "agent-downloads/rar_kody_w_predictive_asset_maintenance_intelligence__0d74c48db5b6_agent.py"
     },
@@ -1518,12 +1518,12 @@
       "file": "agent-downloads/rar_kody_w_project_tracker__0a9452444854_agent.py"
     },
     "@kody-w/prompt_extractor": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_prompt_extractor_agent.py",
       "file": "agent-downloads/rar_kody_w_prompt_extractor__ece05fd7f282_agent.py"
     },
     "@kody-w/prototype_lock_factory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_prototype_lock_factory_agent.py",
       "file": "agent-downloads/rar_kody_w_prototype_lock_factory__eb9308df4af3_agent.py"
     },
@@ -1533,22 +1533,22 @@
       "file": "agent-downloads/rar_kody_w_rapp_leviathan_factory__ec4a05f14e21_agent.py"
     },
     "@kody-w/rapp_projects": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_rapp_projects_agent.py",
       "file": "agent-downloads/rar_kody_w_rapp_projects__f4102700cea9_agent.py"
     },
     "@kody-w/rapp_sdk_builder": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_rapp_sdk_builder_agent.py",
       "file": "agent-downloads/rar_kody_w_rapp_sdk_builder__eaf3bf3a686d_agent.py"
     },
     "@kody-w/rapp_sentinel_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_rapp_sentinel_agent.py",
       "file": "agent-downloads/rar_kody_w_rapp_sentinel__21c1590863a7_agent.py"
     },
     "@kody-w/rapp_skill_bridge_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_rapp_skill_bridge_agent.py",
       "file": "agent-downloads/rar_kody_w_rapp_skill_bridge__52bac89841d9_agent.py"
     },
@@ -1563,7 +1563,7 @@
       "file": "agent-downloads/rar_kody_w_rappter_engine__4d532a0027f1_agent.py"
     },
     "@kody-w/rappterbook_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_rappterbook_agent.py",
       "file": "agent-downloads/rar_kody_w_rappterbook__e890cb23948e_agent.py"
     },
@@ -1573,12 +1573,12 @@
       "file": "agent-downloads/rar_kody_w_rappterpedia__078d5bbb37e9_agent.py"
     },
     "@kody-w/rar_installer_troubleshooter_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_rar_installer_troubleshooter_agent.py",
       "file": "agent-downloads/rar_kody_w_rar_installer_troubleshooter__2d4a3f1b82ee_agent.py"
     },
     "@kody-w/rar_remote_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_rar_remote_agent.py",
       "file": "agent-downloads/rar_kody_w_rar_remote__c4743a86ee97_agent.py"
     },
@@ -1597,21 +1597,21 @@
       "file": "agent-downloads/rar_kody_w_second_life__e67740d2ab1a_agent.py"
     },
     "@kody-w/self_building_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_kody_w_self_building__d10314ea7e0e_agent.py"
     },
     "@kody-w/self_compact_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_self_compact_agent.py",
       "file": "agent-downloads/rar_kody_w_self_compact__4e3d29f41ac8_agent.py"
     },
     "@kody-w/skill_toaster_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_skill_toaster_agent.py",
       "file": "agent-downloads/rar_kody_w_skill_toaster__48aea57c434c_agent.py"
     },
     "@kody-w/source_capture_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "agent-downloads/rar_kody_w_source_capture__89d785bcb732_agent.py"
     },
     "@kody-w/the_lantern_agent": {
@@ -1619,7 +1619,7 @@
       "file": "agent-downloads/rar_kody_w_the_lantern__612f00d5242d_agent.py"
     },
     "@kody-w/thread_tracker_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_thread_tracker_agent.py",
       "file": "agent-downloads/rar_kody_w_thread_tracker__c6768a7a25c2_agent.py"
     },
@@ -1633,17 +1633,17 @@
       "file": "agent-downloads/rar_kody_w_turn_limit__6e063eddc8ff_agent.py"
     },
     "@kody-w/twin_egg_hatcher": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_twin_egg_hatcher_agent.py",
       "file": "agent-downloads/rar_kody_w_twin_egg_hatcher__300dd7302be5_agent.py"
     },
     "@kody-w/twin_me": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_twin_me_agent.py",
       "file": "agent-downloads/rar_kody_w_twin_me__821f3c97589a_agent.py"
     },
     "@kody-w/vibe_coding_loop": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_vibe_coding_loop_agent.py",
       "file": "agent-downloads/rar_kody_w_vibe_coding_loop__c0329a49a1dc_agent.py"
     },
@@ -1653,37 +1653,37 @@
       "file": "agent-downloads/rar_kody_w_windows_vm_install_lab__fc726fa63a72_agent.py"
     },
     "@kody-w/workiq": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_workiq_agent.py",
       "file": "agent-downloads/rar_kody_w_workiq__7f6de288bc1e_agent.py"
     },
     "@kody-w/wp_publish_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_kody_w_wp_publish_agent.py",
       "file": "agent-downloads/rar_kody_w_wp_publish__0d2e51f233ad_agent.py"
     },
     "@rapp/basic_agent": {
-      "downloads": 19,
+      "downloads": 20,
       "asset": "rar_rapp_basic_agent.py",
       "file": "agent-downloads/rar_rapp_basic__84809dbeb5a5_agent.py"
     },
     "@rapp/commons_post": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_commons_post_agent.py",
       "file": "agent-downloads/rar_rapp_commons_post__04f13fff1a7a_agent.py"
     },
     "@rapp/drift": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_drift_agent.py",
       "file": "agent-downloads/rar_rapp_drift__b40ed2f9d3cd_agent.py"
     },
     "@rapp/drift_watcher": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_drift_watcher_agent.py",
       "file": "agent-downloads/rar_rapp_drift_watcher__0d87442bbc43_agent.py"
     },
     "@rapp/egg_hatcher": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_egg_hatcher_agent.py",
       "file": "agent-downloads/rar_rapp_egg_hatcher__c4b31f7bb445_agent.py"
     },
@@ -1698,7 +1698,7 @@
       "file": "agent-downloads/rar_rapp_exec_brief__6a532d455185_agent.py"
     },
     "@rapp/fleet_commander": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_fleet_commander_agent.py",
       "file": "agent-downloads/rar_rapp_fleet_commander__2352d839c614_agent.py"
     },
@@ -1708,52 +1708,52 @@
       "file": "agent-downloads/rar_rapp_forge_provenance__9698949e8248_agent.py"
     },
     "@rapp/hacker_news": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_hacker_news_agent.py",
       "file": "agent-downloads/rar_rapp_hacker_news__1dd72a3c109f_agent.py"
     },
     "@rapp/learn_new": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_learn_new_agent.py",
       "file": "agent-downloads/rar_rapp_learn_new__dc62184c0c37_agent.py"
     },
     "@rapp/moment_factory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_moment_factory_agent.py",
       "file": "agent-downloads/rar_rapp_moment_factory__57786378d57c_agent.py"
     },
     "@rapp/ping_agent": {
-      "downloads": 20,
+      "downloads": 21,
       "asset": "rar_rapp_ping_agent.py",
       "file": "agent-downloads/rar_rapp_ping__bcd367fbb317_agent.py"
     },
     "@rapp/pitch_deck_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_pitch_deck_agent.py",
       "file": "agent-downloads/rar_rapp_pitch_deck__515d8cf7589e_agent.py"
     },
     "@rapp/rapp": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_rapp_agent.py",
       "file": "agent-downloads/rar_rapp_rapp__827cc0797668_agent.py"
     },
     "@rapp/rapp_dogg_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_rapp_dogg_agent.py",
       "file": "agent-downloads/rar_rapp_rapp_dogg__6a2309f2838a_agent.py"
     },
     "@rapp/rapp_publish_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_rapp_publish_agent.py",
       "file": "agent-downloads/rar_rapp_rapp_publish__838117db87ab_agent.py"
     },
     "@rapp/rapplication_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_rapplication_agent.py",
       "file": "agent-downloads/rar_rapp_rapplication__c7bbf9955cd9_agent.py"
     },
     "@rapp/rar_steward": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_rar_steward_agent.py",
       "file": "agent-downloads/rar_rapp_rar_steward__e02083e45e07_agent.py"
     },
@@ -1767,27 +1767,27 @@
       "file": "agent-downloads/rar_rapp_store_navigator__909f0778d6d9_agent.py"
     },
     "@rapp/swarm_factory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_swarm_factory_agent.py",
       "file": "agent-downloads/rar_rapp_swarm_factory__54ef914e46c1_agent.py"
     },
     "@rapp/twin_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_twin_agent.py",
       "file": "agent-downloads/rar_rapp_twin__ca59d24cc598_agent.py"
     },
     "@rapp/vibe_builder_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapp_vibe_builder_agent.py",
       "file": "agent-downloads/rar_rapp_vibe_builder__c5e273a8c24b_agent.py"
     },
     "@rapter/hive_census_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapter_hive_census_agent.py",
       "file": "agent-downloads/rar_rapter_hive_census__0cfcf32f07e2_agent.py"
     },
     "@rapter/hive_shape_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rapter_hive_shape_agent.py",
       "file": "agent-downloads/rar_rapter_hive_shape__a1c3e6b99c86_agent.py"
     },
@@ -1797,22 +1797,22 @@
       "file": "agent-downloads/rar_rapter_rapp_dogg__1a0d63eea1f8_agent.py"
     },
     "@rarbookworld/bookfactory": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rarbookworld_bookfactory_agent.py",
       "file": "agent-downloads/rar_rarbookworld_bookfactory__d7d3f8984757_agent.py"
     },
     "@rarbookworld/momentfactory": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_rarbookworld_momentfactory_agent.py",
       "file": "agent-downloads/rar_rarbookworld_momentfactory__7c0330f8e2a5_agent.py"
     },
     "@wildhaven/bellows_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_wildhaven_bellows_agent.py",
       "file": "agent-downloads/rar_wildhaven_bellows__b80d52b3ed24_agent.py"
     },
     "@wildhaven/ceo_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "asset": "rar_wildhaven_ceo_agent.py",
       "file": "agent-downloads/rar_wildhaven_ceo__9bc2697ed4ed_agent.py"
     },
@@ -2228,7 +2228,7 @@
       "file": "card-downloads/cat-agent-skills-action_items_todo__aeb85755a02e.card.html"
     },
     "@cat-agent-skills/agent_consolidation_planner": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-agent_consolidation_planner__755274a5f457.card.html"
     },
     "@cat-agent-skills/agent_evaluation_designer": {
@@ -2252,7 +2252,7 @@
       "file": "card-downloads/cat-agent-skills-agent_red_team__81c2ebfe04a9.card.html"
     },
     "@cat-agent-skills/agentic_company_verification": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-agentic_company_verification__c8d56f58ff3a.card.html"
     },
     "@cat-agent-skills/agentic_transformation_advisor": {
@@ -2284,15 +2284,15 @@
       "file": "card-downloads/cat-agent-skills-b2b_outreach_suite__00939db526fd.card.html"
     },
     "@cat-agent-skills/bc_dimensions_policy_designer": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-bc_dimensions_policy_designer__40d6345cfa9d.card.html"
     },
     "@cat-agent-skills/bc_posting_setup_troubleshooter": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-bc_posting_setup_troubleshooter__8409b0992a67.card.html"
     },
     "@cat-agent-skills/bc_user_story_discovery": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-bc_user_story_discovery__2dab0e96f1d0.card.html"
     },
     "@cat-agent-skills/blog_content_auditor": {
@@ -2444,11 +2444,11 @@
       "file": "card-downloads/cat-agent-skills-customer_service_order_support__c8c093133a93.card.html"
     },
     "@cat-agent-skills/d365_fo_batch_job_health": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-d365_fo_batch_job_health__7b7b40291a56.card.html"
     },
     "@cat-agent-skills/dataverse_schema_reviewer": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-dataverse_schema_reviewer__cc4a3911e305.card.html"
     },
     "@cat-agent-skills/deliverable_review_quality_gate": {
@@ -2536,7 +2536,7 @@
       "file": "card-downloads/cat-agent-skills-grab_my_files__d228183b31a7.card.html"
     },
     "@cat-agent-skills/hebrew_english_bidi": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-hebrew_english_bidi__9d678e7ce212.card.html"
     },
     "@cat-agent-skills/holiday_recap": {
@@ -2700,987 +2700,991 @@
       "file": "card-downloads/cat-agent-skills-prompt_to_set_agenda__29af72fad755.card.html"
     },
     "@cat-agent-skills/qr_code_builder": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-qr_code_builder__c86e25b1955e.card.html"
     },
     "@cat-agent-skills/quality_inspection": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-quality_inspection__8b4b6140f144.card.html"
     },
     "@cat-agent-skills/redlining_content": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-redlining_content__14a211299e85.card.html"
     },
     "@cat-agent-skills/reg_submission_authoring": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-reg_submission_authoring__5b6b46086d94.card.html"
     },
     "@cat-agent-skills/regulation_monitor": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-regulation_monitor__f93a36f85851.card.html"
     },
     "@cat-agent-skills/reschedule_declined_1_1": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-reschedule_declined_1_1__ea4c838fea18.card.html"
     },
     "@cat-agent-skills/returns_refund_case": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-returns_refund_case__0ceea94b97a4.card.html"
     },
     "@cat-agent-skills/rich_html_presentation": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-rich_html_presentation__c89f9cfcdbee.card.html"
     },
     "@cat-agent-skills/root_cause_analysis": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-root_cause_analysis__0ed89068f71d.card.html"
     },
     "@cat-agent-skills/route_map_visualizer": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-route_map_visualizer__aa8bdf3c117f.card.html"
     },
     "@cat-agent-skills/safety_incident_assist": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-safety_incident_assist__11115e0f2669.card.html"
     },
     "@cat-agent-skills/sales_for_cowork": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-sales_for_cowork__594dda1a3828.card.html"
     },
     "@cat-agent-skills/sap_power_platform_integration_architect": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-sap_power_platform_integration_architect__2dee67301471.card.html"
     },
     "@cat-agent-skills/scrollytelling_data": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-scrollytelling_data__6651f2d3d395.card.html"
     },
     "@cat-agent-skills/semantic_pdf_image_extractor": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-semantic_pdf_image_extractor__aa83693f6ae3.card.html"
     },
     "@cat-agent-skills/service_for_cowork": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-service_for_cowork__55553881a04f.card.html"
     },
     "@cat-agent-skills/sharepoint_file_creation": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-sharepoint_file_creation__89b3491979e7.card.html"
     },
     "@cat-agent-skills/sharepoint_list_formatter": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-sharepoint_list_formatter__1a174b9d6c11.card.html"
     },
     "@cat-agent-skills/sharepoint_list_insight_report_generator": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-sharepoint_list_insight_report_generator__e1d4c9498e56.card.html"
     },
     "@cat-agent-skills/sharepoint_site_kit": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-sharepoint_site_kit__072cc197889b.card.html"
     },
     "@cat-agent-skills/skill_authoring_coach": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-skill_authoring_coach__c187a5c168fc.card.html"
     },
     "@cat-agent-skills/spend_more_time_with_friends_and_family": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-spend_more_time_with_friends_and_family__704adb965d51.card.html"
     },
     "@cat-agent-skills/stoic_negotiator": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-stoic_negotiator__0097b2b73d11.card.html"
     },
     "@cat-agent-skills/store_associate_assist": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-store_associate_assist__cb417aee09ea.card.html"
     },
     "@cat-agent-skills/store_task_promotion_execution": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-store_task_promotion_execution__4cbf47bafb08.card.html"
     },
     "@cat-agent-skills/study_flashcards": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-study_flashcards__8a4a259be7ea.card.html"
     },
     "@cat-agent-skills/style_analyzer": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-style_analyzer__130763487f79.card.html"
     },
     "@cat-agent-skills/supplier_disruption": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-supplier_disruption__60c3878e0b69.card.html"
     },
     "@cat-agent-skills/template_based_document_generation": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-template_based_document_generation__17e251f41fbd.card.html"
     },
     "@cat-agent-skills/time_expense_narrative_compliance": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-time_expense_narrative_compliance__4d5159bb7d74.card.html"
     },
     "@cat-agent-skills/tool_tracer": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-tool_tracer__bcc339ce723a.card.html"
     },
     "@cat-agent-skills/travel_cost_estimator": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-travel_cost_estimator__71984f614945.card.html"
     },
     "@cat-agent-skills/vacation_urgent_forwarder": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-vacation_urgent_forwarder__db2fcdca97c9.card.html"
     },
     "@cat-agent-skills/vendor_contract_risk_review": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-vendor_contract_risk_review__fbafc209cd0f.card.html"
     },
     "@cat-agent-skills/video_analysis_studio": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-video_analysis_studio__7fe065482402.card.html"
     },
     "@cat-agent-skills/wcag_power_platform": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-wcag_power_platform__fdf0fdf784ec.card.html"
     },
     "@cat-agent-skills/what_to_use_when": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-what_to_use_when__e846d9b6cb76.card.html"
     },
     "@cat-agent-skills/whiteboard_to_infographic": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-whiteboard_to_infographic__b374dd3de575.card.html"
     },
     "@cat-agent-skills/wikipedia_human_style_writing": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-wikipedia_human_style_writing__cae33f74c380.card.html"
     },
     "@cat-agent-skills/wild_fonts_showcase": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-wild_fonts_showcase__b86060da143e.card.html"
     },
     "@cat-agent-skills/work_brief": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-work_brief__af0f75aabeb8.card.html"
     },
     "@cat-agent-skills/work_iq_signalboard": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-work_iq_signalboard__2f7bfd4741f0.card.html"
     },
     "@cat-agent-skills/work_iq_sphere": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-work_iq_sphere__70197db787a4.card.html"
     },
     "@cat-agent-skills/work_order_assist": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-work_order_assist__a1544fbaa09d.card.html"
     },
     "@cat-agent-skills/workshop_pack_builder": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/cat-agent-skills-workshop_pack_builder__1fb8b377f1fb.card.html"
     },
     "@discreetRappers/agent_generator_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-agent_generator_agent__c802d0cb745e.card.html"
     },
     "@discreetRappers/agent_transpiler_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-agent_transpiler_agent__204d6cc258b9.card.html"
     },
     "@discreetRappers/architecture_diagram_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-architecture_diagram_agent__693a91bf31cf.card.html"
     },
     "@discreetRappers/copilot_studio_transpiler_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-copilot_studio_transpiler_agent__d67c3e1a6855.card.html"
     },
     "@discreetRappers/demo_script_generator_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-demo_script_generator_agent__494eec0b1945.card.html"
     },
     "@discreetRappers/dynamics_crud_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-dynamics_crud_agent__a5cd787bd02b.card.html"
     },
     "@discreetRappers/email_drafting_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-email_drafting_agent__0a01af2b8c3e.card.html"
     },
     "@discreetRappers/powerpoint_generator_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-powerpoint_generator_agent__c3b64c496a2e.card.html"
     },
     "@discreetRappers/project_tracker_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-project_tracker_agent__268ff1049e58.card.html"
     },
     "@discreetRappers/rapp_pipeline_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-rapp_pipeline_agent__473cd0bd1d44.card.html"
     },
     "@discreetRappers/sales_assistant_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-sales_assistant_agent__3f531f90e2e3.card.html"
     },
     "@discreetRappers/scripted_demo_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-scripted_demo_agent__061231fd058c.card.html"
     },
     "@discreetRappers/sharepoint_contract_analysis_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/discreetRappers-sharepoint_contract_analysis_agent__4a72329695de.card.html"
     },
     "@howardh/cardsmith_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/howardh-cardsmith_agent__2f7f37099c79.card.html"
     },
     "@howardh/chief_of_staff_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/howardh-chief_of_staff_agent__3524fbc15d4e.card.html"
     },
     "@howardh/markdown_to_slides_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/howardh-markdown_to_slides_agent__0f5ae461a919.card.html"
     },
     "@howardh/prompt_to_video_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/howardh-prompt_to_video_agent__f8c7ba3da7c4.card.html"
     },
     "@howardh/recon_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/howardh-recon_agent__c42f909db762.card.html"
     },
     "@howardh/training_quest_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/howardh-training_quest_agent__330e59d12ffe.card.html"
     },
     "@howardh/tuftelove_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/howardh-tuftelove_agent__c2d5b3c38251.card.html"
     },
     "@howardh/vaultmind_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/howardh-vaultmind_agent__204f670cc1cc.card.html"
     },
     "@kody-w/agent_organizer_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-agent_organizer_agent__883ade63254a.card.html"
     },
     "@kody-w/agent_team_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-agent_team_agent__efa3e33646b4.card.html"
     },
     "@kody-w/agent_workbench": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-agent_workbench__8042957a5150.card.html"
     },
     "@kody-w/arena_compete_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-arena_compete_agent__da0359f58269.card.html"
     },
     "@kody-w/art_generator_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-art_generator_agent__f9741c713697.card.html"
     },
     "@kody-w/articulation_trainer_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-articulation_trainer_agent__ecebeddbacf0.card.html"
     },
     "@kody-w/bakeoff_factory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-bakeoff_factory__c79d1d09b3b0.card.html"
     },
     "@kody-w/bond_rhythm_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-bond_rhythm_agent__fdb057db9147.card.html"
     },
     "@kody-w/buzzsaw": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-buzzsaw__d3c9ed2cb73a.card.html"
     },
     "@kody-w/chain_composer_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-chain_composer_agent__39c9e098fa62.card.html"
     },
     "@kody-w/commons_life_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-commons_life_agent__290fed729ae1.card.html"
     },
     "@kody-w/commons_show_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-commons_show_agent__037fb47ac2fb.card.html"
     },
     "@kody-w/connected_solution_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-connected_solution_agent__a4c48a049d75.card.html"
     },
     "@kody-w/context_memory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-context_memory_agent__0c98b25c74a5.card.html"
     },
     "@kody-w/copilot_studio_deploy_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-copilot_studio_deploy_agent__c8879e94349b.card.html"
     },
     "@kody-w/copilot_studio_forge_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-copilot_studio_forge_agent__84b60753774b.card.html"
     },
     "@kody-w/copilot_studio_parity_deploy": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-copilot_studio_parity_deploy__267e303f6f8c.card.html"
     },
     "@kody-w/copilot_studio_probe_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-copilot_studio_probe_agent__88a875bf1cf0.card.html"
     },
     "@kody-w/deal_desk_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-deal_desk_agent__10def0fbd312.card.html"
     },
     "@kody-w/double_jump_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-double_jump_agent__d8bd7cc3ec85.card.html"
     },
     "@kody-w/education_shorts_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-education_shorts_agent__531cddaf4e80.card.html"
     },
     "@kody-w/estate_factory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-estate_factory__8d5d296f2f2a.card.html"
     },
     "@kody-w/ez_sharpen_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-ez_sharpen_agent__7a78b5ceeb26.card.html"
     },
     "@kody-w/factory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-factory__bccc1b72d2b6.card.html"
     },
     "@kody-w/first_hour_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-first_hour_agent__16a82a7f4520.card.html"
     },
     "@kody-w/flight_recorder": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-flight_recorder__0f190daee631.card.html"
     },
     "@kody-w/fragments_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-fragments_agent__b8ee44a23e46.card.html"
     },
     "@kody-w/full_rapp_leviathan": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-full_rapp_leviathan__6ec285e4031c.card.html"
     },
     "@kody-w/git_warehouse_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-git_warehouse_agent__880f9700d730.card.html"
     },
     "@kody-w/github_agent_library_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-github_agent_library_agent__2b42483ee4c7.card.html"
     },
     "@kody-w/hello_world_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-hello_world_agent__d65f6f1f1a75.card.html"
     },
     "@kody-w/herd_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-herd_agent__42ad0d7909f6.card.html"
     },
     "@kody-w/hologram_dogg": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-hologram_dogg__ec11fbae58bf.card.html"
     },
     "@kody-w/host_compat_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-host_compat_agent__a0fdbe3fdb64.card.html"
     },
     "@kody-w/install_rappter_distro_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-install_rappter_distro_agent__74f37d1dcac1.card.html"
     },
     "@kody-w/journal_recall_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-journal_recall_agent__820179a55304.card.html"
     },
     "@kody-w/keeper_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-keeper_agent__caa318496529.card.html"
     },
     "@kody-w/kody2day_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-kody2day_agent__420fd5e8f60e.card.html"
     },
     "@kody-w/kody2day_studio_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-kody2day_studio_agent__4d2a8ff37850.card.html"
     },
     "@kody-w/launch_to_public_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-launch_to_public_agent__c4296db328e2.card.html"
     },
     "@kody-w/manage_memory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-manage_memory_agent__1661859e9539.card.html"
     },
     "@kody-w/matrix_arena_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-matrix_arena_agent__5eeac18d31a2.card.html"
     },
     "@kody-w/microsoft_deck_studio_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-microsoft_deck_studio_agent__3563157ddd8a.card.html"
     },
     "@kody-w/neuron_swarm": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-neuron_swarm__cc827946a134.card.html"
     },
     "@kody-w/parallel_dimensions_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-parallel_dimensions_agent__dd18e77a3697.card.html"
     },
     "@kody-w/pdf_reader_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-pdf_reader_agent__d2ff16352069.card.html"
     },
     "@kody-w/perpetual_loop_factory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-perpetual_loop_factory__62272b34d946.card.html"
     },
     "@kody-w/plant_seed_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-plant_seed_agent__080c11c3920f.card.html"
     },
     "@kody-w/play_youtube_video_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-play_youtube_video_agent__b43d8215389d.card.html"
     },
     "@kody-w/power_apps_code_app_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-power_apps_code_app_agent__364e0e5a097e.card.html"
     },
     "@kody-w/predictive_asset_maintenance_intelligence": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-predictive_asset_maintenance_intelligence__eeadebba9913.card.html"
     },
     "@kody-w/project_tracker_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-project_tracker_agent__7af870ff1e74.card.html"
     },
     "@kody-w/prompt_extractor": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-prompt_extractor__3b372735a74b.card.html"
     },
     "@kody-w/prototype_lock_factory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-prototype_lock_factory_agent__e11bdc063036.card.html"
     },
     "@kody-w/rapp_leviathan_factory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rapp_leviathan_factory__96fc08606f3d.card.html"
     },
     "@kody-w/rapp_projects": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rapp_projects__a5280a904039.card.html"
     },
     "@kody-w/rapp_sdk_builder": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rapp_sdk_builder__bdffeb530f2a.card.html"
     },
     "@kody-w/rapp_sentinel_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rapp_sentinel_agent__dd75db38ab52.card.html"
     },
     "@kody-w/rapp_skill_bridge_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rapp_skill_bridge_agent__cfbb4bb4ae4d.card.html"
     },
     "@kody-w/rapp_x_notary_canary_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rapp_x_notary_canary_agent__75766f984ea4.card.html"
     },
     "@kody-w/rappter_engine_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rappter_engine_agent__e106bb053b60.card.html"
     },
     "@kody-w/rappterbook_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rappterbook_agent__b078f2257d46.card.html"
     },
     "@kody-w/rappterpedia_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rappterpedia_agent__13f54e6a68b4.card.html"
     },
     "@kody-w/rar_installer_troubleshooter_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rar_installer_troubleshooter_agent__08cf6fe07cd6.card.html"
     },
     "@kody-w/rar_remote_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-rar_remote_agent__226a3d02c8ef.card.html"
     },
     "@kody-w/recon_deck_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-recon_deck_agent__fbb4f219cd6b.card.html"
     },
     "@kody-w/replay_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-replay_agent__86e38b1c3484.card.html"
     },
     "@kody-w/second_life_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-second_life_agent__ddf96427e7b5.card.html"
     },
     "@kody-w/self_building_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-self_building_agent__738905b0caf9.card.html"
     },
     "@kody-w/self_compact_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-self_compact_agent__f0d811981794.card.html"
     },
     "@kody-w/skill_toaster_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-skill_toaster_agent__d4ee7abfdba3.card.html"
     },
     "@kody-w/source_capture_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-source_capture_agent__8f953cff8d0d.card.html"
     },
     "@kody-w/the_lantern_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-the_lantern_agent__eaa7e2212c4d.card.html"
     },
     "@kody-w/thread_tracker_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-thread_tracker_agent__54bf1f4aadd9.card.html"
     },
     "@kody-w/transcript2prototype": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-transcript2prototype__ac7e360fe69a.card.html"
     },
     "@kody-w/turn_limit_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-turn_limit_agent__bf2b5d0e123f.card.html"
     },
     "@kody-w/twin_egg_hatcher": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-twin_egg_hatcher__53522a7a2697.card.html"
     },
     "@kody-w/twin_me": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-twin_me__3b057c497853.card.html"
     },
     "@kody-w/vibe_coding_loop": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-vibe_coding_loop__ccf6f30678b9.card.html"
     },
     "@kody-w/windows_vm_install_lab_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-windows_vm_install_lab_agent__f682a4fd5e3c.card.html"
     },
     "@kody-w/workiq": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-workiq__f82db201962d.card.html"
     },
     "@kody-w/wp_publish_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/kody-w-wp_publish_agent__c2eb4f8e4df7.card.html"
     },
     "@rapp/basic_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-basic_agent__be7c7434cc86.card.html"
     },
     "@rapp/commons_post": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-commons_post__43e169efe8b6.card.html"
     },
     "@rapp/drift": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-drift__a48fb8a29d10.card.html"
     },
     "@rapp/drift_watcher": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-drift_watcher__b0d7a9025cd8.card.html"
     },
     "@rapp/egg_hatcher": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-egg_hatcher__27ffda3710be.card.html"
     },
     "@rapp/estate_outbound": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-estate_outbound__9c0541c53010.card.html"
     },
     "@rapp/exec_brief_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-exec_brief_agent__21c556b33a3d.card.html"
     },
     "@rapp/fleet_commander": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-fleet_commander__0ea77fefefdc.card.html"
     },
     "@rapp/forge_provenance_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-forge_provenance_agent__e62cb5bc14c1.card.html"
     },
     "@rapp/hacker_news": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-hacker_news__0cae5b97142c.card.html"
     },
     "@rapp/learn_new": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-learn_new__2340fef83439.card.html"
     },
     "@rapp/moment_factory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-moment_factory_agent__cbb3ae7d2e50.card.html"
     },
     "@rapp/ping_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-ping_agent__7848682977da.card.html"
     },
     "@rapp/pitch_deck_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-pitch_deck_agent__be453981c49f.card.html"
     },
     "@rapp/rapp": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-rapp__b87b5758392a.card.html"
     },
     "@rapp/rapp_dogg_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-rapp_dogg_agent__3fdf5c1c0a22.card.html"
     },
     "@rapp/rapp_publish_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-rapp_publish_agent__4aa7dcee15d8.card.html"
     },
     "@rapp/rapplication_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-rapplication_agent__5b6f16323f16.card.html"
     },
     "@rapp/rar_steward": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-rar_steward__f16fd3f37a44.card.html"
     },
     "@rapp/start_brainstem_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-start_brainstem_agent__38c292f55de1.card.html"
     },
     "@rapp/store_navigator_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-store_navigator_agent__e4f05c794a53.card.html"
     },
     "@rapp/swarm_factory_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-swarm_factory_agent__0c2041497d23.card.html"
     },
     "@rapp/twin_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-twin_agent__666464e85591.card.html"
     },
     "@rapp/vibe_builder_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-vibe_builder_agent__ff10454baf7f.card.html"
     },
     "@rapter/hive_census_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapter-hive_census_agent__92121f8dc31c.card.html"
     },
     "@rapter/hive_shape_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapter-hive_shape_agent__226c71de9d25.card.html"
     },
     "@rapter/rapp_dogg_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapter-rapp_dogg_agent__aba16d4543f3.card.html"
     },
     "@rarbookworld/bookfactory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rarbookworld-bookfactory__4866a34caaf7.card.html"
     },
     "@rarbookworld/momentfactory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rarbookworld-momentfactory__aef94cbae5dd.card.html"
     },
     "@wildhaven/bellows_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/wildhaven-bellows_agent__71cd346c9c6a.card.html"
     },
     "@wildhaven/ceo_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/wildhaven-ceo_agent__69168308b87a.card.html"
     },
     "@wildhaven/penumbra_agent": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/wildhaven-penumbra_agent__09973113179a.card.html"
     },
     "agent-team": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/agent-team__377f97727016.card.html"
     },
     "agentcard-bundles": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/agentcard-bundles__caa064af393d.card.html"
     },
     "ai-raptr-companion": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/ai-raptr-companion__f63d49a4d6f1.card.html"
     },
     "blackbox": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/blackbox__aa998c1262cf.card.html"
     },
     "bookfactory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/bookfactory__af29092bae83.card.html"
     },
     "brain": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/brain__af466cea98b2.card.html"
     },
     "brainstem-buddy": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/brainstem-buddy__6252f12602f0.card.html"
     },
     "brainstem-skill": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/brainstem-skill__39ff86fe0773.card.html"
     },
     "browser": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/browser__d8dc98971523.card.html"
     },
-    "chat-cartridge": {
+    "card-table": {
       "downloads": 0,
+      "file": "card-downloads/card-table__bb2db1e59f49.card.html"
+    },
+    "chat-cartridge": {
+      "downloads": 1,
       "file": "card-downloads/chat-cartridge__08750a35d9bc.card.html"
     },
     "claude-to-cowork": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/claude-to-cowork__3db4f605bf7a.card.html"
     },
     "claude-workflows": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/claude-workflows__05c0a140efb7.card.html"
     },
     "coe-starter-kit": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/coe-starter-kit__a4b14f3a45b8.card.html"
     },
     "csv-surgeon": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/csv-surgeon__94d7667d95fe.card.html"
     },
     "deck-builder": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/deck-builder__c77e41cf9eae.card.html"
     },
     "egg-hatch": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/egg-hatch__2e1392cd208b.card.html"
     },
     "fleet-management": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/fleet-management__8bf3c77a49ed.card.html"
     },
     "ghost-deck": {
-      "downloads": 0,
-      "file": "card-downloads/ghost-deck__1563823d2087.card.html"
+      "downloads": 1,
+      "file": "card-downloads/ghost-deck__b09e430da76e.card.html"
     },
     "grail-layers": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/grail-layers__075d254c7c9a.card.html"
     },
     "guid-memory": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/guid-memory__2bf742c83352.card.html"
     },
     "hive-release-rehearsal": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/hive-release-rehearsal__57e1b9a77fcb.card.html"
     },
     "json-doctor": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/json-doctor__44c2da7a3cb9.card.html"
     },
     "judge": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/judge__c9cc1b4f8296.card.html"
     },
     "log-detective": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/log-detective__d4e7b66ae913.card.html"
     },
     "markdown-medic": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/markdown-medic__b8b3c035a439.card.html"
     },
     "microsoft-365-team": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/microsoft-365-team__6a512bf48c27.card.html"
     },
     "money-watch": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/money-watch__76b34bce0114.card.html"
     },
     "moving-day": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/moving-day__02b9dc64425f.card.html"
     },
     "neighborhood-starter": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/neighborhood-starter__ea01b1e084f4.card.html"
     },
     "night-watch": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/night-watch__89333dc9cc2a.card.html"
     },
     "novell": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/novell__4260fc6491dd.card.html"
     },
     "openrappter-homeowner": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/openrappter-homeowner__a78d03104c5c.card.html"
     },
     "organism-lifecycle": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/organism-lifecycle__b9f66b0f17f0.card.html"
     },
     "paperwork-desk": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/paperwork-desk__08aa67312809.card.html"
     },
     "pii-scout": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/pii-scout__a2213723ae60.card.html"
     },
     "pocket-herd": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/pocket-herd__636018064aef.card.html"
     },
     "private-mode": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/private-mode__266e19e4f6d0.card.html"
     },
     "rapp-commons": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-commons__7b27a3ceeb67.card.html"
     },
     "rapp-crispy": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-crispy__f5e20e801bf3.card.html"
     },
     "rapp-frames": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-frames__45d1420f7fad.card.html"
     },
     "rapp-god-forum": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-god-forum__bfacd2d56091.card.html"
     },
     "rapp-rewind": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-rewind__c4e3de8ef76f.card.html"
     },
     "rapp-shot": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-shot__89a58d55a808.card.html"
     },
     "rapp-voice": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-voice__c33e611ab3c9.card.html"
     },
     "rapp-workspace-starter": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rapp-workspace-starter__aac5dfc76e26.card.html"
     },
     "rooms": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/rooms__39fc872a6e0c.card.html"
     },
     "senses": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/senses__08a284e370e5.card.html"
     },
     "space-check": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/space-check__5bc1e749771e.card.html"
     },
     "spine-dag": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/spine-dag__2d9a57febd19.card.html"
     },
     "starter-ai-raptr": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/starter-ai-raptr__d92455f3b00b.card.html"
     },
     "starter-business": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/starter-business__17d963042be2.card.html"
     },
     "starter-hobby": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/starter-hobby__f282d8bb1199.card.html"
     },
     "starter-personal": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/starter-personal__d706bb4874d4.card.html"
     },
     "summon": {
-      "downloads": 0,
-      "file": "card-downloads/summon__33742ca3846c.card.html"
+      "downloads": 1,
+      "file": "card-downloads/summon__600474c58e4c.card.html"
     },
     "thoughtbox": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/thoughtbox__49b884f4e801.card.html"
     },
     "ticket-page": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/ticket-page__fee787d03ae6.card.html"
     },
     "tile-lineage": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/tile-lineage__1835dc58f9e0.card.html"
     },
     "toaster": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/toaster__1b48c46d29db.card.html"
     },
     "trust-gate": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/trust-gate__53279f2c001d.card.html"
     },
     "two-worlds": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/two-worlds__ce245f0de370.card.html"
     },
     "walkthroughs": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/walkthroughs__6815ab9f889c.card.html"
     },
     "wildhaven-ceo": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/wildhaven-ceo__ad9589245d0f.card.html"
     },
     "wish-baking-unit-converter": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/wish-baking-unit-converter__1ec5cf6e7459.card.html"
     },
     "wish-tip-splitter": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/wish-tip-splitter__9b1fba7f6ee9.card.html"
     },
     "wish-well": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/wish-well__84df0d6896ac.card.html"
     },
     "work-receipts": {
-      "downloads": 0,
+      "downloads": 1,
       "file": "card-downloads/work-receipts__726b9d643c3e.card.html"
     }
   },
@@ -3691,12 +3695,12 @@
     }
   },
   "totals": {
-    "downloads": 616,
-    "card_downloads": 211,
+    "downloads": 958,
+    "card_downloads": 465,
     "stack_downloads": 3,
-    "attributed_downloads": 384,
-    "unattributed_downloads": 18,
-    "assets_published": 1101,
-    "agents_with_downloads": 331
+    "attributed_downloads": 456,
+    "unattributed_downloads": 34,
+    "assets_published": 1121,
+    "agents_with_downloads": 399
   }
 }

@@ -5,11 +5,17 @@ A step that fails opens an issue, or writes into the one that is open for it.
 A step that is good again closes its issue. A step that didn't run says nothing.
 
     STEPS='{"tests": {"outcome": "failure"}}' python scripts/nightly_alarm.py output.txt
+
+And one check of its own: does every robot with a clock still end well?
+
+    python scripts/nightly_alarm.py robots
 """
 import json
 import os
+import re
 import subprocess
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 LABEL = "nightly-failure"
@@ -21,6 +27,7 @@ CHECKS = {
     "in_sync": "the committed registry matches the agents",
     "hashes": "the agents' fingerprints",
     "security": "the security scan",
+    "robots": "a robot with a clock has stopped",
     "scan_budget": "the RAPP/1 scan budget",
 }
 
@@ -52,6 +59,27 @@ def gh(*args):
     return subprocess.run(["gh", *args], check=True, capture_output=True, text=True).stdout
 
 
+def late(workflows, last_good, now):
+    """The robots with a clock that haven't ended well for two days, or for eight when they run once a week."""
+    said = []
+    for path in sorted(workflows):
+        clocks = re.findall(r"""cron:\s*['"]([^'"]+)""", path.read_text(encoding="utf-8"))
+        if not clocks or path.name == "nightly.yml":   # one red night, and nightly itself could never turn green again
+            continue
+        days, good = (8 if all(c.split()[4] != "*" for c in clocks) else 2), last_good(path.name)
+        if not good or now - datetime.fromisoformat(good.replace("Z", "+00:00")) > timedelta(days=days):
+            said.append(f"{path.name} last ended well: {good or 'never'}")
+    return said
+
+
+def robots():
+    last_good = lambda name: gh("run", "list", "--workflow", name, "--branch", "main", "--status", "success", "--limit", "1",
+                                "--json", "createdAt", "--jq", '.[0].createdAt // ""').strip()
+    said = late(Path(".github/workflows").glob("*.yml"), last_good, datetime.now(timezone.utc))
+    print("\n".join(said) or "Every robot with a clock ended well lately.")
+    return 1 if said else 0
+
+
 def main(output):
     issues = json.loads(gh("issue", "list", "--label", LABEL, "--state", "open", "--limit", "200", "--json", "number,title"))
     run = f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
@@ -70,4 +98,4 @@ def main(output):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    sys.exit(robots() if sys.argv[1] == "robots" else main(sys.argv[1]))
