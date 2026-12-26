@@ -1,5 +1,12 @@
 [
   {
+    "slug": "016-deck-first-design",
+    "date": "2026-12-26",
+    "title": "Deck-First Design",
+    "excerpt": "Make a small deck of cards before you make the thing: your promises, your rivals and your work. Somebody else doubts them first, and only proof closes a card. The definition, seven rules and a first quarter of an hour.",
+    "tags": ["deck-first-design", "cards", "method", "product", "ghost-deck"]
+  },
+  {
     "slug": "015-dream-catcher-pattern",
     "date": "2026-04-05",
     "title": "The Dream Catcher Pattern: Scaling AI Content Without Losing a Word",
