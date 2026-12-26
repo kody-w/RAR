@@ -6133,18 +6133,7 @@ document.addEventListener('keydown', e => {
 let allDecks = JSON.parse(localStorage.getItem('rar_decks') || '{}');
 // Migrate or initialize with starter decks
 if (!Object.keys(allDecks).length) {
-  const old = JSON.parse(localStorage.getItem('rar_deck') || '[]');
-  if (old.length) {
-    allDecks = { 'My Deck': old };
-  } else {
-    // Curated starter decks — stack decks from registry get merged in syncStackDecks()
-    allDecks = {
-      'Core Toolkit': ['@rapp/basic-agent', '@kody/rar_remote_agent', '@kody/agent_workbench', '@kody/github_agent_library', '@kody/manage_memory'],
-      'Sales Suite': ['@discreetRappers/sales_assistant', '@discreetRappers/demo_script_generator', '@discreetRappers/email_drafting', '@discreetRappers/dynamics_crud'],
-      'Builder Stack': ['@kody/agent_workbench', '@discreetRappers/agent_generator', '@discreetRappers/agent_transpiler', '@borg/cardsmith_agent', '@discreetRappers/rapp_pipeline'],
-      'Creative Studio': ['@borg/cardsmith_agent', '@discreetRappers/powerpoint_generator', '@discreetRappers/architecture_diagram', '@discreetRappers/demo_script_generator', '@discreetRappers/scripted_demo'],
-    };
-  }
+  allDecks = { 'My Deck': JSON.parse(localStorage.getItem('rar_deck') || '[]') };
   localStorage.setItem('rar_decks', JSON.stringify(allDecks));
 }
 let currentDeckName = localStorage.getItem('rar_current_deck') || Object.keys(allDecks)[0] || 'My Deck';
