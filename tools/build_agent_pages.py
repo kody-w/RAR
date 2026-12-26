@@ -263,10 +263,6 @@ def stack_page_contents(pack: dict, titles: dict[str, str]) -> dict[str, str]:
     if beside and "data-copy=" in body:
         body += (f'<p>Its folder also holds {", ".join(map(escape, beside))}. Get it doesn\'t add {"that" if len(beside) == 1 else "those"}: '
                  f'<a href="{readme}">what {"it is" if len(beside) == 1 else "they are"} for</a>.</p>\n')
-    about = ROOT / pack["path"] / "README.md"
-    app = re.search(r"https://kody-w\.github\.io/RAPP_Store/#[\w-]+", about.read_text(encoding="utf-8")) if "app" in said.get("needs", "") and about.is_file() else None
-    if app:
-        body += f'<p><a href="{escape(re.sub(r"#(?!rapp=)", "#rapp=", app[0]), quote=True)}">Get the app</a></p>\n'
     more = "" if pack.get("opens", [None, None])[1] == readme else f'<a href="{readme}">More about it</a>'
     return {"index.html": page(name, pack["display_name"], said.get("say") or first_sentence(pack["purpose"]), said.get("needs", ""),
                                body, [f"{pack['path']}/{f}" for f in files], more, f"{SITE}/a/{name}/", f"{pack['path']}/pack.json")}

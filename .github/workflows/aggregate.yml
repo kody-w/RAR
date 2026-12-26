@@ -154,7 +154,9 @@ jobs:
           steps.legacy.outputs.changed == 'true'
         run: |
           python security_scan.py
-          python -m pytest -q --ignore=tests/test_scout_rapp_skill.py
+          # The three examples on the front page can change when another library adds a skill. That is for a person: every pull request and the nightly run test it.
+          python -m pytest -q --ignore=tests/test_scout_rapp_skill.py \
+            --deselect tests/test_find.py::test_the_examples_on_the_front_page_are_answered
 
       # Unconditional, and so is the commit below. This is the step that used
       # to be gated: build-registry.yml rebuilt the static API behind
