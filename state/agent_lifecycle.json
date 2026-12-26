@@ -20835,15 +20835,15 @@
       "version": "1.0.0"
     },
     "@kody-w/estate_factory": {
-      "canonical_path": "agents/@kody-w/estate_factory_agent.py",
-      "latest_receipt": "rar_56f663b24475582adba71c292941910933734bb4762f1e9055060c904dbb81a0",
+      "status": "active",
+      "version": "0.1.3",
+      "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "community",
-      "sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "0.1.2"
+      "canonical_path": "agents/@kody-w/estate_factory_agent.py",
+      "sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
+      "latest_receipt": "rar_23e1b807be5f3c2d5181f96083aa6bdf0db154eec45c5082b019671de57df945",
+      "updated_at": "2026-12-26T23:30:40.355154+00:00"
     },
     "@kody-w/example_private": {
       "canonical_path": "agents/@kody-w/private/example_private_agent.py.stub",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-26T22:56:10.144032+00:00"
+  "updated_at": "2026-12-26T23:30:40.355154+00:00"
 }

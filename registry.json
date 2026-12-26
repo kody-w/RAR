@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T23:00:54Z",
+  "generated_at": "2026-12-26T23:27:21Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -21965,7 +21965,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/estate_factory",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "display_name": "EstateFactory",
       "description": "Generates a complete digital estate from an intent \u2014 org tree, factory agent stubs, souls, HTML dashboard \u2014 via brainstem or LLM APIs when available.",
       "author": "kody-w",
@@ -21992,27 +21992,31 @@
       },
       "_file": "agents/@kody-w/estate_factory_agent.py",
       "_install_filename": "rar_kody_w_estate_factory_agent.py",
-      "_sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
+      "_sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
       "_lifecycle": "notarized",
-      "_receipt": "rar_56f663b24475582adba71c292941910933734bb4762f1e9055060c904dbb81a0",
+      "_receipt": "rar_23e1b807be5f3c2d5181f96083aa6bdf0db154eec45c5082b019671de57df945",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1982,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 50747398167468974816,
-      "_size_kb": 38.5,
-      "_lines": 944,
+      "_size_kb": 38.6,
+      "_lines": 936,
       "_has_card": true,
       "_added_at": "2026-05-16T16:30:24-04:00",
       "_first_commit_sha": "32a7596bb445e172dbea1704702d8b094e8bcedc",
@@ -22020,9 +22024,9 @@
       "_card_sha256": "9a6e1a62900dde9cecc7edf0c2d026475b07764a3090eac67f08a9c0f32cb52f",
       "_seed_text": "50747398167468974816",
       "_version": {
-        "sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
-        "sha8": "46b070177e96",
-        "path": "versions/@kody-w/estate_factory/46b070177e96.py"
+        "sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
+        "sha8": "45f0d7cf80cf",
+        "path": "versions/@kody-w/estate_factory/45f0d7cf80cf.py"
       }
     },
     {

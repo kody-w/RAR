@@ -5521,9 +5521,9 @@
       "title": "EstateFactory",
       "what": "Generates a complete digital estate from an intent — org tree, factory agent stubs, souls, HTML dashboard — via brainstem or LLM APIs when available.",
       "by": "kody-w",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "files": {
-        "agents/@kody-w/estate_factory_agent.py": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3"
+        "agents/@kody-w/estate_factory_agent.py": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce"
       },
       "seed_aliases": [
         "50747398167468974816"

@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-26T22:52:39Z",
+  "generated": "2026-12-26T23:27:21Z",
   "count": 397,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -14204,7 +14204,7 @@
       "name": "@kody-w/estate_factory",
       "display_name": "EstateFactory",
       "description": "Generates a complete digital estate from an intent — org tree, factory agent stubs, souls, HTML dashboard — via brainstem or LLM APIs when available.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "publisher": "@kody-w",
       "author": "kody-w",
       "category": "meta",
@@ -14226,17 +14226,17 @@
         "path": "agents/@kody-w/estate_factory_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/estate_factory_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/estate_factory_agent.py",
-        "sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
+        "sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/estate_factory_agent.py",
         "version": {
-          "sha256": "46b070177e96da94f21bacbd45bfb0fa19f01d9aa79af7727bf1ff8aadd8e7b3",
-          "sha8": "46b070177e96",
-          "path": "versions/@kody-w/estate_factory/46b070177e96.py"
+          "sha256": "45f0d7cf80cfb2deaf3ccaabf4f99a935225e87aa59e08eb934dd8c21f2e89ce",
+          "sha8": "45f0d7cf80cf",
+          "path": "versions/@kody-w/estate_factory/45f0d7cf80cf.py"
         }
       },
       "stats": {
-        "lines": 944,
-        "size_kb": 38.5,
+        "lines": 936,
+        "size_kb": 38.6,
         "added_at": "2026-05-16T16:30:24-04:00"
       }
     },
