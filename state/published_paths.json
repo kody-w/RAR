@@ -4,7 +4,7 @@
   "policy": "Append-only. Every path listed here has been published on main and must resolve forever. Add freely. Edit in place. Deprecate with a label. Never move, never rename, never delete.",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
-  "generated": "2026-12-26T12:19:15Z",
+  "generated": "2026-12-26T12:44:50Z",
   "count": 2030,
   "paths": {
     "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py": {
@@ -8663,6 +8663,27 @@
     "stacks/work-receipts/pack.json",
     "stacks/work-receipts/work_receipts_agent.py",
     "swarms/@rapp/bookfactory_agent.py",
-    "swarms/@rapp/momentfactory_agent.py"
+    "swarms/@rapp/momentfactory_agent.py",
+    "stacks/ghost-deck/decks/ai-village-rival/match.json",
+    "stacks/ghost-deck/decks/ai-village-rival/rival.json",
+    "stacks/ghost-deck/decks/ai-village-rival/table.json",
+    "stacks/ghost-deck/decks/animal-crossing-rival/match.json",
+    "stacks/ghost-deck/decks/animal-crossing-rival/rival.json",
+    "stacks/ghost-deck/decks/animal-crossing-rival/table.json",
+    "stacks/ghost-deck/decks/living-world/deck.json",
+    "stacks/ghost-deck/decks/living-world/match.json",
+    "stacks/ghost-deck/decks/living-world/table.json",
+    "stacks/ghost-deck/decks/minecraft-rival/match.json",
+    "stacks/ghost-deck/decks/minecraft-rival/rival.json",
+    "stacks/ghost-deck/decks/minecraft-rival/table.json",
+    "stacks/ghost-deck/decks/rappterverse-rival/deck.json",
+    "stacks/ghost-deck/decks/rappterverse-rival/match.json",
+    "stacks/ghost-deck/decks/rappterverse-rival/table.json",
+    "stacks/ghost-deck/decks/rappterverse/deck.json",
+    "stacks/ghost-deck/decks/rappterverse/match.json",
+    "stacks/ghost-deck/decks/rappterverse/table.json",
+    "stacks/ghost-deck/decks/rimworld-rival/match.json",
+    "stacks/ghost-deck/decks/rimworld-rival/rival.json",
+    "stacks/ghost-deck/decks/rimworld-rival/table.json"
   ]
 }
