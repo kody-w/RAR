@@ -70,6 +70,18 @@ def test_the_hand_tells_a_changed_card_from_a_good_one(table):
     assert "somebody changed it" in table.call(card="changed", input={})["why"]
 
 
+def test_code_with_the_line_ends_of_windows_keeps_its_fingerprint(table):
+    code = b"class OneAgent:\r\n    def perform(self, **kwargs): return 'played'\r\n"
+    print_ = hashlib.sha256(code).hexdigest()
+    card = {"title": "One", "files": {"one_agent.py": print_}}
+    text = f'<pre data-file="one_agent.py" data-sha256="{print_}">{html.escape(code.decode())}</pre><script type="application/json" id="rar-card">{json.dumps(card)}</script>'
+    (table.folder() / "one.card.html").write_bytes(text.encode())
+    assert table.read_card(table.folder() / "one.card.html")["code"] == code
+    table.listed[print_] = "@test/one"
+    press(table.call(card="one", input={})["waiting_for_the_person"])
+    assert table.call(card="one", input={})["found"] == "played"
+
+
 def test_looking_at_a_card_runs_nothing(table, tmp_path):
     put(table, "one", before=f"open({str(tmp_path / 'ran')!r}, 'w').write('x')")
     seen = table.call(card="One")

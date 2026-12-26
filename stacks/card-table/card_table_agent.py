@@ -29,7 +29,7 @@ except ImportError:
             def __init__(self, name=None, metadata=None): self.name, self.metadata = name, metadata
 
 __manifest__ = {
-    "schema": "rapp-agent/1.0", "name": "@rapp/card-table", "version": "0.1.0", "display_name": "Card Table",
+    "schema": "rapp-agent/1.0", "name": "@rapp/card-table", "version": "0.1.1", "display_name": "Card Table",
     "description": "Play a RAR card, and the agent.py inside the card does the work.",
     "author": "RAR", "tags": ["cards", "decks", "sandbox"], "category": "general", "requires_env": [], "dependencies": ["@rapp/basic_agent"],
 }
@@ -84,7 +84,7 @@ def save(path, value):
 def read_card(path):
     """{title, what, by, name, code}. The code is the text anybody sees on the card, and it has to match its fingerprint."""
     if path.stat().st_size > BYTES: raise ValueError("this file is too big for a card")
-    text = path.read_text(encoding="utf-8")
+    text = path.read_bytes().decode("utf-8")   # not read_text: that turns line ends round, and the fingerprint is lost
     found = re.findall(r'<script type="application/json" id="rar-card">(.*?)</script>', text, re.S)
     if len(found) != 1: raise ValueError("this isn't a RAR card file")
     card = json.loads(found[0]); files = card.get("files") if isinstance(card, dict) else None
