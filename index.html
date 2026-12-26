@@ -352,6 +352,7 @@ header {
 }
 .agent-prompt-links, .agent-prompt-status { font-size: .78rem; color: var(--text-dim); margin-top: 10px; }
 .agent-prompt-status:empty { margin: 0; }
+.other-ai { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
 .agent-env-warning { color: #d29922; font-size: .82rem; margin-top: 10px; overflow-wrap: anywhere; }
 .agent-alternatives { margin-bottom: 16px; }
 .agent-alternatives > summary { cursor: pointer; color: var(--text-dim); padding: 10px 0; }
@@ -1239,6 +1240,7 @@ function openAgent(name) {
     || allAgents.find(x => x.name === name + '_agent');
   if (!a) return;
   if (a.stack) { location.href = 'cards/index.html#p/' + a._incantation.trim().split(/\s+/).join('-'); return; }
+  promptGoesTo = 'GitHub Copilot in Agent mode';
   const isStub = a.type === 'stub';
   const rawUrl = a._file && !isStub ? RAW + '/' + a._file : null;
   const ghUrl = a._file ? `https://github.com/${OWNER}/${REPO_NAME}/blob/main/${a._file}` : null;
@@ -1286,13 +1288,13 @@ function openAgent(name) {
       <button type="button" class="copy-agent-prompt" id="copy-agent-prompt" onclick="copyAgentPrompt()">Copy prompt</button>
       <p class="agent-prompt-status" id="agent-prompt-status" role="status" aria-live="polite"></p>
       <p class="agent-prompt-links">No VS Code? <a href="https://code.visualstudio.com/download">Get it</a> &middot;
-        <a href="a/${esc(a.name)}/agent.md">Any other AI: copy the agent ticket</a></p>
+        <button type="button" class="other-ai" onclick="otherAI('${esc(a.name)}')">Use it in another AI</button></p>
     </section>` : ''}
     ${stubSection}
     <details class="agent-alternatives">
     <summary>Other ways to get it</summary>
     <div class="section">
-      <a href="a/${esc(a.name)}/">Agent ticket and load steps</a>
+      <a href="a/${esc(a.name)}/">Agent ticket and load steps</a> &middot; <a href="a/${esc(a.name)}/agent.md">the same as plain text for an AI</a>
       <button class="get-btn" onclick="shareAgent('${esc(a.name)}')">Copy Link</button>
     </div>
     ${rawUrl ? `<div class="section">
@@ -1325,6 +1327,24 @@ function closeModal() {
   history.replaceState(null, '', location.pathname + location.search);
 }
 
+// RAR also keeps every agent as a skill of its own, for an AI without a Brainstem (scout/). One folder, and nothing else comes along.
+let promptGoesTo = 'GitHub Copilot in Agent mode';
+async function otherAI(name) {
+  const status = document.getElementById('agent-prompt-status');
+  status.textContent = 'One moment.';
+  try {
+    const response = await fetch('api/v1/skills.json');
+    if (!response.ok) throw new Error('the list did not load (' + response.status + ')');
+    const skill = (await response.json()).skills.find(s => (s.relationships || []).some(r => r.type === 'projection_of' && r.name === name));
+    if (!skill) throw new Error('RAR has this one only for the Brainstem');
+    const folder = `https://github.com/${OWNER}/${REPO_NAME}/tree/main/` + skill.source.entrypoint.replace(/\/SKILL\.md$/, '');
+    document.getElementById('agent-prompt').value = `Add this one skill to yourself: ${folder} (the whole folder, and nothing else from there; its SKILL.md says how to run it). Then use it once and show me what it does.`;
+    promptGoesTo = 'any AI that can run commands on your computer';
+    document.getElementById('agent-prompt-title').textContent = 'Paste into ' + promptGoesTo;
+    status.textContent = 'It works without a Brainstem, in Claude Code or Codex for example. Press Copy.';
+  } catch (error) { status.textContent = 'Not this time: ' + error.message + '.'; }
+}
+
 async function shareAgent(name) {
   const url = new URL('a/' + name + '/', location.href);
   try {
@@ -1340,7 +1360,7 @@ async function copyAgentPrompt() {
   const status = document.getElementById('agent-prompt-status');
   try {
     await navigator.clipboard.writeText(prompt.value);
-    status.textContent = 'Prompt copied. Paste it into GitHub Copilot in Agent mode.';
+    status.textContent = `Prompt copied. Paste it into ${promptGoesTo}.`;
   } catch (error) {
     prompt.focus();
     prompt.select();

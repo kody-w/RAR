@@ -203,11 +203,11 @@
   var RAPPTER = '<circle cx="75" cy="75" r="62" fill="#6f42c1"/><path d="M38 98 C40 70 58 46 88 44 C104 43 116 50 120 60 L106 64 L118 70 C112 82 98 88 84 88 L74 108 L64 92 C56 96 48 98 38 98Z" fill="#fff"/><circle cx="96" cy="58" r="5" fill="#6f42c1"/><path d="M66 50 L58 34 L74 44 M80 45 L78 28 L90 43" fill="#fff"/>';
   function isRappter(name) { return /^openrappter-/.test(name); }
   // A stack without a picture of its own gets its first letter, in a colour of its own.
-  function letter(name) {
+  function letter(name, title) {
     var hue = 0, i; for (i = 0; i < name.length; i++) hue = (hue * 31 + name.charCodeAt(i)) % 360;
-    return '<rect x="12" y="12" width="126" height="126" rx="30" fill="hsl(' + hue + ',55%,38%)"/><text x="75" y="103" font-size="82" font-weight="700" text-anchor="middle" fill="#fff" font-family="system-ui">' + esc(name.charAt(0).toUpperCase()) + "</text>";
+    return '<rect x="12" y="12" width="126" height="126" rx="30" fill="hsl(' + hue + ',55%,38%)"/><text x="75" y="103" font-size="82" font-weight="700" text-anchor="middle" fill="#fff" font-family="system-ui">' + esc(title.charAt(0).toUpperCase()) + "</text>";
   }
-  function logo(name) { return '<svg viewBox="0 0 150 150" aria-hidden="true">' + (ICON[name] || (isRappter(name) ? RAPPTER : letter(name))) + "</svg>"; }
+  function logo(name, title) { return '<svg viewBox="0 0 150 150" aria-hidden="true">' + (ICON[name] || (isRappter(name) ? RAPPTER : letter(name, title))) + "</svg>"; }
   // The cards a pack holds: parts (publisher-scoped, 1.2+) first, then every other file. The summon card is last.
   function cardsFor(p, pack) {
     var cards = [], seen = {};
@@ -302,7 +302,7 @@
   function cardFor(p) {
     var link = p._verified === true && p._seed ? PAGE + p._seed : null, gone = p.status === "retired";
     var el = document.createElement("div"); el.className = "tile" + (chosen[p.name] ? " chosen" : "");
-    el.innerHTML = "<div class='icon'>" + logo(p.name) + "</div><h3>" + esc(p.display_name) + "</h3><div>" +
+    el.innerHTML = "<div class='icon'>" + logo(p.name, p.display_name) + "</div><h3>" + esc(p.display_name) + "</h3><div>" +
       (gone ? "<p class='retirement'>Retired " + esc(p.retired.since) + ": " + esc(p.retired.reason) +
         (p.retired.replacement ? " Use " + esc(p.retired.replacement) + " instead." : "") + "</p>" : "<p>" + esc(p.say || p.purpose) + "</p>") +
       "</div>" +
