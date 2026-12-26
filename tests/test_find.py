@@ -194,7 +194,7 @@ def test_asks_in_peoples_own_words():
     assert len(invented) <= INVENTED, f"answers what RAR has nothing for: {invented}"
 
 
-# On 26 December 2026 it was sure 27 times and right 27 times, had the right one on the screen for 79 of 98 and invented nothing.
+# On 26 December 2026 it was sure 25 times and right 25 times, had the right one on the screen for 79 of 98 and invented nothing.
 # The floor is a little lower: a new agent moves things a little, and its maker can't change that.
 RIGHT_WHEN_CLAIMED, SHOWN, LOST, INVENTED = .92, 76, 3, 1
 
