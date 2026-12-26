@@ -679,7 +679,7 @@ async function boot() {
     $('src').innerHTML =
       `${esc(ENDPOINTS.catalog)}<br>${esc(ENDPOINTS.match)}`;
     $('hint').textContent =
-      `${cat.count} agents ready · ${Object.keys(INDEX).length.toLocaleString()} indexed terms`;
+      `${cat.count} agents · ${Object.keys(INDEX).length.toLocaleString()} indexed terms`;
 
     out.innerHTML = '';
     seedExamples();

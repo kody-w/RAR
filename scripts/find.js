@@ -182,6 +182,9 @@
     var said = set(tokens(text)).sort(), key = said.join(" "), one = function (list) { return said.some(function (w) { return list[w]; }); }, points = one(POINTS);
     if (!said.length || !index.about || index.exact[key] || (!index.about.exact[key] && (TASK.test(String(text)) || (one(MAKE) && !points)))) return null;
     var hit = index.about.exact[key] ? { card: index.about.exact[key], score: 1 } : words(text).length ? rank(index.about, text)[0] : { card: index.about.cards[0].card, score: 1 };
+    /* "My heating isn't working" names a thing that RAR's own answers never speak of, so it is about that thing. */
+    if (!index.about.exact[key] && /\b(my|our|this|the|a)\b/i.test(text) && parts(index.about, text).some(function (p) {
+      return !p.to.length && !p.own.some(function (w) { return index.about.known[w]; }) && p.own.some(function (w) { return index.known[w]; }); })) return null;
     return hit && hit.score >= 0.6 && hit.score + (points ? 0.3 : 0) >= best ? { kind: "rar", card: hit.card, cards: [] } : null;
   }
 

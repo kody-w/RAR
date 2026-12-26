@@ -231,3 +231,20 @@ def test_there_is_one_list_and_everything_is_in_it():
     assert "federation.json" not in page
     stacks = {p["name"] for p in REGISTRY["stack_packs"] if p["status"] == "current"}
     assert stacks <= {c["name"] for c in FIND["cards"]}
+
+
+def test_something_broken_at_home_is_not_about_rar():
+    """"It doesn't work" is about the line somebody pasted. "My heating isn't working" is about the heating."""
+    here = ["it doesn't work", "it isn't working", "it won't work", "nothing happened"]
+    home = ["my heating isn't working", "my bike isn't working", "my key doesn't work", "my door won't open", "this jar won't open", "my car won't start"]
+    kinds = [kind for kind, _ in ask(*here, *home)]
+    assert kinds[:len(here)] == ["rar"] * len(here)
+    assert "rar" not in kinds[len(here):]
+
+
+def test_rars_own_questions_can_be_picked_by_hand():
+    """The finder knows words, not what somebody means: "does it have malware" finds no answer. One press shows every question RAR answers."""
+    page = (ROOT / "index.html").read_text(encoding="utf-8")
+    assert "Is it about RAR itself?" in page and "index.about.cards.map(" in page
+    firsts = [r["asks"][0] for r in FIND["rar"]]
+    assert all(kind == "rar" for kind, _ in ask(*firsts))
