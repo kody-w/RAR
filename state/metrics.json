@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-26T03:40:49Z",
+ "generated_at": "2026-12-26T11:46:54Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -10,26 +10,26 @@
   "forks": 1,
   "watchers": 0,
   "open_issues": 18,
-  "size_kb": 200046,
+  "size_kb": 202083,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-26T03:40:25Z",
+  "pushed_at": "2026-12-26T11:06:40Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 27366,
-  "clones": 24922,
+  "downloads": 29229,
+  "clones": 26785,
   "cdn_hits": 1268,
   "release_downloads": 1176,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 18938,
-  "ci_clone_estimate": 5984,
-  "page_views": 443,
-  "clone_uniques_14d": 478,
-  "view_uniques_14d": 21,
-  "clone_uniques_daily_sum": 4481,
-  "view_uniques_daily_sum": 225,
-  "days_tracked": 136,
+  "clones_excluding_ci_estimate": 20757,
+  "ci_clone_estimate": 6028,
+  "page_views": 449,
+  "clone_uniques_14d": 511,
+  "view_uniques_14d": 25,
+  "clone_uniques_daily_sum": 4587,
+  "view_uniques_daily_sum": 231,
+  "days_tracked": 137,
   "tracking_since": "2026-07-14",
   "agents": 401,
   "swarms": 2,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-26",
-   "clones": 1381,
-   "clone_uniques": 77,
-   "views": 0,
-   "cdn": 6
-  },
   {
    "date": "2026-09-27",
    "clones": 486,
@@ -677,6 +670,13 @@
    "clone_uniques": 36,
    "views": 5,
    "cdn": 343
+  },
+  {
+   "date": "2026-12-25",
+   "clones": 1863,
+   "clone_uniques": 106,
+   "views": 6,
+   "cdn": 0
   }
  ],
  "traffic": {
@@ -684,14 +684,20 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 14,
+    "count": 13,
     "uniques": 4
+   },
+   {
+    "path": "/kody-w/RAR/tree/main/stacks/fleet-management",
+    "title": "/tree/main/stacks/fleet-management",
+    "count": 3,
+    "uniques": 3
    },
    {
     "path": "/kody-w/RAR/blob/main/docs/FIELD-REQUIREMENTS.md",
     "title": "/blob/main/docs/FIELD-REQUIREMENTS.md",
-    "count": 3,
-    "uniques": 3
+    "count": 2,
+    "uniques": 2
    },
    {
     "path": "/kody-w/RAR/blob/main/RAPP.md",
@@ -724,12 +730,6 @@
     "uniques": 1
    },
    {
-    "path": "/kody-w/RAR/discussions/1687",
-    "title": "/discussions/1687",
-    "count": 1,
-    "uniques": 1
-   },
-   {
     "path": "/kody-w/RAR/discussions/1754",
     "title": "/discussions/1754",
     "count": 1,
@@ -744,30 +744,30 @@
   ],
   "referrers": [
    {
-    "referrer": "github.com",
-    "count": 7,
-    "uniques": 6
-   },
-   {
     "referrer": "Bing",
     "count": 7,
     "uniques": 2
    },
    {
-    "referrer": "Google",
-    "count": 2,
-    "uniques": 2
+    "referrer": "github.com",
+    "count": 5,
+    "uniques": 4
    },
    {
     "referrer": "kody-w.github.io",
     "count": 2,
     "uniques": 2
+   },
+   {
+    "referrer": "Google",
+    "count": 1,
+    "uniques": 1
    }
   ],
-  "clones_14d": 3628,
-  "views_14d": 42,
+  "clones_14d": 5315,
+  "views_14d": 44,
   "live": true,
-  "as_of": "2026-12-26T03:40:49Z"
+  "as_of": "2026-12-26T11:46:54Z"
  },
  "cdn": {
   "total_hits": 1268,
@@ -1556,6 +1556,16 @@
       "name": "browser__d8dc98971523.card.html",
       "downloads": 1,
       "size": 279478
+     },
+     {
+      "name": "card-table__3179741e6836.card.html",
+      "downloads": 0,
+      "size": 293827
+     },
+     {
+      "name": "card-table__bb2db1e59f49.card.html",
+      "downloads": 0,
+      "size": 294236
      },
      {
       "name": "cat-agent-skills-accessibility_pass__0066415996db.card.html",
@@ -2518,6 +2528,16 @@
       "size": 5200653
      },
      {
+      "name": "ghost-deck__9b7a594699f2.card.html",
+      "downloads": 0,
+      "size": 5222495
+     },
+     {
+      "name": "ghost-deck__de58d25ff14a.card.html",
+      "downloads": 0,
+      "size": 5223320
+     },
+     {
       "name": "grail-layers__075d254c7c9a.card.html",
       "downloads": 1,
       "size": 511250
@@ -3291,6 +3311,11 @@
       "name": "summon__33742ca3846c.card.html",
       "downloads": 1,
       "size": 383993
+     },
+     {
+      "name": "summon__600474c58e4c.card.html",
+      "downloads": 0,
+      "size": 385098
      },
      {
       "name": "thoughtbox__49b884f4e801.card.html",
@@ -5404,6 +5429,16 @@
       "size": 351019
      },
      {
+      "name": "cards-and-decks-bd9a823f.card.html",
+      "downloads": 0,
+      "size": 352492
+     },
+     {
+      "name": "cards-and-decks-d32d4e91.card.html",
+      "downloads": 0,
+      "size": 352223
+     },
+     {
       "name": "emergence-c905584f.card.html",
       "downloads": 0,
       "size": 324524
@@ -5439,6 +5474,11 @@
       "size": 325332
      },
      {
+      "name": "public-rar-6bcb2208.card.html",
+      "downloads": 0,
+      "size": 337987
+     },
+     {
       "name": "public-rar-aab75bcf.card.html",
       "downloads": 0,
       "size": 338319
@@ -5447,6 +5487,11 @@
       "name": "public-rar-rival-2cd324cd.card.html",
       "downloads": 0,
       "size": 329519
+     },
+     {
+      "name": "public-rar-rival-b4643189.card.html",
+      "downloads": 0,
+      "size": 330679
      },
      {
       "name": "rapp-trinity-29e35349.card.html",
@@ -6645,7 +6690,7 @@
    {
     "deck": "cards-and-decks",
     "downloads": 0,
-    "versions": 1
+    "versions": 3
    },
    {
     "deck": "emergence",
@@ -6655,12 +6700,12 @@
    {
     "deck": "public-rar",
     "downloads": 0,
-    "versions": 1
+    "versions": 2
    },
    {
     "deck": "public-rar-rival",
     "downloads": 0,
-    "versions": 1
+    "versions": 2
    }
   ]
  },
