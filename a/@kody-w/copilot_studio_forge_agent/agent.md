@@ -18,6 +18,5 @@ Required environment variables: DATAVERSE_ENVIRONMENT_URL, AZURE_TENANT_ID, COPI
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/copilot_studio_forge_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/copilot_studio_forge_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/copilot_studio_forge_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/copilot_studio_forge_agent/agent.md

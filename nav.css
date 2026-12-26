@@ -118,16 +118,23 @@ body.rar-install { padding-top: 0; }
 }
 @media (max-width: 640px) {
   #rar-nav {
-    flex-wrap: nowrap;
+    flex-wrap: wrap;   /* one line from 360 pixels on; a second one for a smaller phone or larger letters */
     padding: 10px 12px;
     gap: 2px;
   }
   #rar-nav a,
   #rar-nav summary { padding: 6px 5px; }
-  #rar-nav .rar-primary { flex-wrap: nowrap; gap: 0; margin-left: auto; }
+  #rar-nav .rar-primary { flex-wrap: wrap; gap: 0; margin-left: auto; }
   #rar-nav > .rar-brand { margin: 0; gap: 7px; font-size: 15px; }
   #rar-nav .rar-long { display: none; }
   #rar-nav .rar-short { display: inline; }
+  .rar-store > #rar-nav .rar-short { display: none; }   /* five words and a cart: the R alone says whose page it is */
   #rar-nav .rar-more { position: static; }
   #rar-nav .rar-more-content { right: 12px; }
+}
+/* What is brought into view ends up below the bar, not under it. */
+html { scroll-padding-top: calc(var(--rar-nav-height, 72px) + 8px); }
+/* Somebody asked their computer for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }

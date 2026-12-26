@@ -18,6 +18,5 @@ Required environment variables: AZURE_FILES_SHARE_NAME, AZURE_OPENAI_API_VERSION
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@discreetRappers/sharepoint_contract_analysis_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@discreetRappers/sharepoint_contract_analysis_agent
 Page: https://kody-w.github.io/RAR/a/@discreetRappers/sharepoint_contract_analysis_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@discreetRappers/sharepoint_contract_analysis_agent/agent.md

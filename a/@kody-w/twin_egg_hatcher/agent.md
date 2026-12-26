@@ -17,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/twin_egg_hatcher_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/twin_egg_hatcher
 Page: https://kody-w.github.io/RAR/a/@kody-w/twin_egg_hatcher/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/twin_egg_hatcher/agent.md

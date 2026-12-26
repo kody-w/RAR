@@ -18,6 +18,5 @@ Required environment variables: AI_PROJECT_CONNECTION_STRING
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@discreetRappers/agent_transpiler_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@discreetRappers/agent_transpiler_agent
 Page: https://kody-w.github.io/RAR/a/@discreetRappers/agent_transpiler_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@discreetRappers/agent_transpiler_agent/agent.md

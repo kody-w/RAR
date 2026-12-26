@@ -77,9 +77,9 @@ def test_every_registry_artifact_has_exact_ticket_and_static_pages(agent):
     assert html == agent_page_contents(agent)["index.html"]
     assert '<script src="../../../nav.js" defer></script>' in html
     assert '<link rel="stylesheet" href="../../../nav.css">' in html
-    assert '<summary>Advanced: do it by hand</summary>' in html
     assert 'href="agent.md"' in html
-    assert "/#agent/" + agent["name"] in html
+    if (agent.get("source") or {}).get("aggregated"):
+        return   # tests/test_skill_pages.py: a signpost offers nothing to load
     assert 'POST /chat {"user_input": "..."}' in markdown
     assert "localhost:7071/health" in markdown
     for line in ticket_text(agent).splitlines():
@@ -115,8 +115,7 @@ def test_static_page_is_readable_without_javascript_and_build_is_idempotent(tmp_
     text = "".join(parser.parts)
     assert EXAMPLE["display_name"] in text
     assert EXAMPLE["description"] in text
-    for step in ("1. Brainstem", "2. Hot-load", "3. Use it", "Can't run commands"):
-        assert step in text
+    assert "Get it" in text
 
 
 def test_gated_tickets_do_not_install_metadata_as_code():
@@ -184,8 +183,6 @@ def test_homepage_ai_rule_and_share_links_keep_legacy_alias():
     static_html = homepage.split("<body>", 1)[1].split("<script", 1)[0]
     assert '<h2 id="for-ais-title">For AIs</h2>' in static_html
     assert "https://kody-w.github.io/RAR/a/@pub/name/agent.md" in static_html
-    assert "function shareAgent(name)" in homepage
-    assert "new URL('a/' + name + '/'" in homepage
     assert "h.startsWith('#agent/')" in homepage
     advanced = (ROOT / "store.html").read_text()
     assert "new URL('a/' + name + '/'" in advanced

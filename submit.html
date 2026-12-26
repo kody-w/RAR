@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Submit Agent — RAPP</title>
+<title>Add yours - RAR</title>
 <style>
 :root {
   --bg: #0d1117;
@@ -158,26 +158,15 @@ h1 { font-size: 1.5rem; font-weight: 800; margin-bottom: 8px; }
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="skills.html">Skills</a><a href="front.html">Ranking</a><a href="store.html">Full store</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="discover.html">For work</a><a href="store.html">Full store</a><a href="submit.html">Add yours</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
-<details class="rar-more"><summary>More</summary><div class="rar-more-content">
-  <a href="metrics.html">Metrics</a>
-  <a href="discover.html">For Work</a>
-</div></details>
+<details class="rar-more"><summary>More</summary><div class="rar-more-content"></div></details>
 </nav>
 
-<header class="rar-page-header">
-  <a class="logo" href="index.html">
-    <div class="logo-mark">R</div>
-    <span>RAPP</span>
-  </a>
-  <div class="header-right">
-    <div id="user-area"></div>
-  </div>
-</header>
+<header class="rar-page-header"><div id="user-area"></div></header>
 
 <div class="container">
-  <h1>Submit Your Agent</h1>
+  <h1>Add yours</h1>
   <p class="subtitle">Build an agent with any LLM, drop the <code>.py</code> file here. We handle the rest.</p>
 
   <div id="auth-gate">
@@ -238,6 +227,7 @@ h1 { font-size: 1.5rem; font-weight: 800; margin-bottom: 8px; }
       <div id="submissions-list"></div>
     </div>
   </div>
+  <p style="margin-top:32px;font-size:.84rem">For maintainers: <a href="admin.html">Admin</a></p>
 </div>
 
 <script>

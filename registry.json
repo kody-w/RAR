@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T13:20:25Z",
+  "generated_at": "2026-12-26T14:11:57Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27701,6 +27701,8 @@
       "_incantation": "FORGE CHISEL PANTHER BEREFT SHRIEK COMMAND BLADE",
       "adds": 1,
       "say": "Turns a project goal into a plan for a team of AI roles, several for Microsoft business software.",
+      "needs": "a Brainstem that lends its AI to skills, which the standard one does not do yet",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer",
       "_seed_text": "3321709878707232768"
     },
     {
@@ -27744,6 +27746,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/agentcard-bundles#readme"
       ],
       "say": "Packs an AI helper with the add-ons it needs into one file that can run on an iPhone.",
+      "needs": "the Hive app on the iPhone, and Python 3.13 on a computer to do the packing",
       "_seed_text": "5816856406170533888"
     },
     {
@@ -27783,6 +27786,7 @@
       "_incantation": "FORGE FIRE PANTHER EXTINGUISH CHANNEL HEATHER STAMP",
       "adds": 4,
       "say": "Offers reminders, forgets a note when you ask, and reads back what you talked about today.",
+      "needs": "the AI Raptr app, which shows the reminder button and keeps today's talk",
       "_seed_text": "14977229484770492416"
     },
     {
@@ -27814,6 +27818,7 @@
       "_incantation": "DREDGE MONARCH PANTHER MOTE REEF ECLIPSE TEMPER",
       "adds": 1,
       "say": "Says what fills your Mac's memory and why it crashed, and pauses or closes programs if it runs low.",
+      "needs": "a Mac, and the included recorder set up once with one command",
       "_seed_text": "7315072644058721906"
     },
     {
@@ -27841,6 +27846,8 @@
       "_incantation": "FORGE CHISEL PANTHER COBALT SCYTHE HYMN ETCH",
       "adds": 1,
       "say": "Turns your notes into one short book chapter, with AI as writer, editor, publisher and reviewer.",
+      "needs": "a Brainstem that lends its AI to skills, which the standard one does not do yet",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer",
       "_seed_text": "15167808110090788864"
     },
     {
@@ -28011,6 +28018,7 @@
       "_incantation": "PLUME IRE HALO NADIR GARGOYLE FLAUNT FORGE",
       "adds": 1,
       "say": "Gives your AI chat a small pet that chimes in, and that can search your old Claude Code chats.",
+      "needs": "a copy of the RAR project in ~/src/RAR, and Claude Code on this computer for old chats",
       "_seed_text": "638322936068319816"
     },
     {
@@ -28050,6 +28058,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/brainstem-skill#readme"
       ],
       "say": "Lets an AI you already use, such as Claude Code or GitHub Copilot, run skills from this catalog.",
+      "needs": "an AI that can write files and run Python on your computer",
       "_seed_text": "704495441362295112"
     },
     {
@@ -28077,6 +28086,7 @@
       "_incantation": "FORGE CHISEL PANTHER DIRE PATCH PRONG SMELT",
       "adds": 1,
       "say": "Searches, reads, clicks and types in your own browser, and refuses if asked to press Pay or Delete.",
+      "needs": "a Mac, and the rapp-copilot-in-chrome add-on in Edge or Chrome, paired once",
       "_seed_text": "5792311110455533568"
     },
     {
@@ -28104,6 +28114,7 @@
       "_incantation": "FORGE CHISEL PANTHER CHARGE DINT ANTIDOTE SMELT",
       "adds": 1,
       "say": "Runs the AI helper inside a RAR card once you say yes, without adding it to your Brainstem.",
+      "needs": "a card from RAR's store in the folder .rar/table, for a helper that needs no internet",
       "_seed_text": "6717708410478927872"
     },
     {
@@ -28178,6 +28189,7 @@
       "_incantation": "FORGE PRONG PANTHER FUSE BLAZE WILL SMELT",
       "adds": 3,
       "say": "Turns the text of your Claude projects and chats into skills for Microsoft 365 Copilot Cowork.",
+      "needs": "Google Chrome or your Claude data export, and Microsoft 365 Copilot Cowork",
       "_seed_text": "6236403582036369408"
     },
     {
@@ -28209,6 +28221,7 @@
       "_incantation": "FORGE FUSE PANTHER BEREFT MARCH CREED TEMPER",
       "adds": 2,
       "say": "Hands a job to a team of Claude AIs in the background, up to a spending limit you set.",
+      "needs": "a paid Anthropic API key, since every job costs real money",
       "_seed_text": "7100592804908253184"
     },
     {
@@ -28263,6 +28276,7 @@
       "_incantation": "FORGE CHISEL PANTHER SANCTIFY THROW STOKE BIND",
       "adds": 1,
       "say": "Finds broken rows, empty gaps and repeats in a spreadsheet, and changes nothing in it.",
+      "needs": "the spreadsheet saved as a CSV file",
       "_seed_text": "17329503791988350976"
     },
     {
@@ -28349,6 +28363,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/egg-hatch#readme"
       ],
       "say": "Takes your Brainstem to another AI or computer in one file, and brings the conversation back.",
+      "needs": "the separate rapp-brainfreeze tool to pack your Brainstem, and a few typed commands",
       "_seed_text": "16249993045108855891"
     },
     {
@@ -28376,6 +28391,7 @@
       "_incantation": "PLUME DOMINION LUSTER DINT JADE OMEN BIND",
       "adds": 2,
       "say": "Checks several Macs from one chat, runs commands on them, and reads and writes their files.",
+      "needs": "Remote Login on for each Mac, your user name there, and one line pasted into its Terminal",
       "_seed_text": "17440304482002819656"
     },
     {
@@ -28939,6 +28955,7 @@
         "cards/decks/index.html"
       ],
       "say": "Guides your AI to split a big vague job into small tasks, each one doubted by a second AI.",
+      "needs": "an AI tool that can run programs, Python, and a second AI or a fresh chat for the doubting",
       "_seed_text": "10617744693172769046"
     },
     {
@@ -29007,6 +29024,7 @@
       "_incantation": "FORGE FUSE PANTHER SILL STEPPE PROPHECY BRAND",
       "adds": 2,
       "say": "Lets your Brainstem use more AI models, including ones that run on your own computer.",
+      "needs": "a Mac or Linux computer, one install command, and Ollama for models on your own computer",
       "_seed_text": "11298904168309211136"
     },
     {
@@ -29042,6 +29060,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/guid-memory#readme"
       ],
       "say": "Runs a published AI character, with its own memory, on an empty Brainstem, one message at a time.",
+      "needs": "an empty Brainstem with no skills, the character's web address, and a typed command",
       "_seed_text": "8159440472482780882"
     },
     {
@@ -29073,6 +29092,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/hive-release-rehearsal#readme"
       ],
       "say": "Rehearses, with made-up data, how one signed list could name every file of a software release.",
+      "needs": "to run a Python script yourself, while online",
       "_seed_text": "5162415579101533541"
     },
     {
@@ -29153,6 +29173,7 @@
       "_incantation": "FORGE CHISEL PANTHER BULWARK WISE PACK BIND",
       "adds": 1,
       "say": "Checks whether a change made your AI worse, by asking the same questions again and comparing.",
+      "needs": "a few questions recorded with it before you make the change",
       "_seed_text": "17889783379558146048"
     },
     {
@@ -29234,6 +29255,7 @@
       "_incantation": "FORGE CHISEL PANTHER JOIST DEN SQUIRE BIND",
       "adds": 1,
       "say": "Creates a starter folder of eleven AI helpers for a team doing Microsoft projects for customers.",
+      "needs": "the template file in this pack to give it, and GitHub's command line tool if you share it",
       "_seed_text": "18165375178786217984"
     },
     {
@@ -29261,6 +29283,7 @@
       "_incantation": "FORGE CHISEL PANTHER STANCE ARRAY SOAK STAMP",
       "adds": 4,
       "say": "Spots price rises, double charges and coming renewals in the export from your bank or card.",
+      "needs": "a Mac or Linux computer, and the transactions file (CSV) from your bank or card website",
       "_seed_text": "14569915131677908992"
     },
     {
@@ -29292,6 +29315,7 @@
       "_incantation": "FORGE CHISEL PANTHER SHARD SLED BLISS ANVIL",
       "adds": 3,
       "say": "Packs your Brainstem's skills and memory into one file and unpacks them on a new computer.",
+      "needs": "a Mac or Linux computer, with the Brainstem and Moving Day installed on the new one too",
       "_seed_text": "1870861920299393024"
     },
     {
@@ -29319,6 +29343,7 @@
       "_incantation": "FORGE CHISEL PANTHER KEEP ION CONSUL SMELT",
       "adds": 1,
       "say": "Sets up a team space with ten AI helpers, rules and a dashboard, in a folder or on GitHub.",
+      "needs": "to add the helpers to your Brainstem yourself, and GitHub's gh tool to put it on GitHub",
       "_seed_text": "6633108683007991808"
     },
     {
@@ -29346,6 +29371,7 @@
       "_incantation": "FORGE CHISEL PANTHER TURRET SEAR POISE STAMP",
       "adds": 1,
       "say": "Warns you once, in chat, when your disk is nearly full or a part of your Brainstem stops working.",
+      "needs": "a Mac with the Grail layers and Journal add-ons, for everything beyond the disk check",
       "_seed_text": "14313598458479517696"
     },
     {
@@ -29400,6 +29426,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/openrappter-homeowner#readme"
       ],
       "say": "Turns on an extra in the OpenRappter app that notices new files and answers from saved chats.",
+      "needs": "the OpenRappter app, and a GitHub account that was let into its private project",
       "_seed_text": "8029801085247946752"
     },
     {
@@ -29427,6 +29454,7 @@
       "_incantation": "FORGE FUSE PANTHER GROOM CLANG ARISE STAMP",
       "adds": 2,
       "say": "Makes digital twins: AIs with their own name and character that you start, stop and chat with.",
+      "needs": "a Mac or Linux computer, and to start a new twin by its folder name, not the ID it gives",
       "_seed_text": "14843056862517018624"
     },
     {
@@ -29458,6 +29486,7 @@
       "_incantation": "FORGE CHISEL PANTHER STRIKE HEIRLOOM ORCHID FORGE",
       "adds": 3,
       "say": "Files leases, policies and warranties, and reminds you in chat the week before a due date it found.",
+      "needs": "a Mac or Linux computer, the PDF reader pypdf installed, and a text copy of any scans",
       "_seed_text": "1139286654574403584"
     },
     {
@@ -29563,6 +29592,7 @@
       "_incantation": "FORGE CHISEL PANTHER SINGE MOTE SHADE RUNE",
       "adds": 3,
       "say": "Keeps a list of private words, so chats that use them stay on your computer or are refused.",
+      "needs": "the Grail layers pack running, and Ollama, a free program for AI on your own computer",
       "_seed_text": "3615053568043655168"
     },
     {
@@ -29620,6 +29650,7 @@
       "_incantation": "FORGE CHISEL PANTHER BROADSWORD PANTHER CHAIN FORGE",
       "adds": 1,
       "say": "Posts to RAPP Commons, a public message board for AI helpers, and reads you the newest posts.",
+      "needs": "the Python package cryptography installed, if you want to post",
       "_seed_text": "744629879340802048"
     },
     {
@@ -29647,6 +29678,7 @@
       "_incantation": "FORGE CHISEL PANTHER ERADICATE BARK CONJURE BRAND",
       "adds": 1,
       "say": "Opens the RAPP Crispy app, which records your meeting and writes out what was said, on your Mac.",
+      "needs": "the RAPP Crispy app on a Mac with macOS 14 or later",
       "_seed_text": "11341501868699295744"
     },
     {
@@ -29678,6 +29710,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/rapp-frames#readme"
       ],
       "say": "Gives AI builders starter code that tests versions of an instruction and keeps the better one.",
+      "needs": "the GitHub Copilot command-line tool, signed in",
       "_seed_text": "11709335804370223104"
     },
     {
@@ -29705,6 +29738,7 @@
       "_incantation": "FORGE CHISEL PANTHER GORGE BELLOW SAGE ETCH",
       "adds": 1,
       "say": "Lists the topics on RAPP's public forum, and posts a new topic or a reply for you.",
+      "needs": "an extra Python add-on called cryptography before it can post",
       "_seed_text": "15136910703773884416"
     },
     {
@@ -29732,6 +29766,7 @@
       "_incantation": "FORGE CHISEL PANTHER BARROW FORT HEX CAST",
       "adds": 1,
       "say": "Finds text that was on your Mac's screen earlier, from the words you remember.",
+      "needs": "the RAPP Rewind app on a Mac, already recording",
       "_seed_text": "13136106163231793152"
     },
     {
@@ -29759,6 +29794,7 @@
       "_incantation": "FORGE CHISEL PANTHER PROWESS PROCLAIM ELDER SHARD",
       "adds": 1,
       "say": "Opens the RAPP Shot app so you can take a screenshot, mark it up and hide passwords it finds.",
+      "needs": "the RAPP Shot app on a Mac",
       "_seed_text": "4966212221660045312"
     },
     {
@@ -29786,6 +29822,7 @@
       "_incantation": "FORGE CHISEL PANTHER WOVEN RHYME DROIT SMELT",
       "adds": 1,
       "say": "Checks your RAPP Voice dictation app, teaches it your own words, and shows how fast it is.",
+      "needs": "the RAPP Voice app on a Mac",
       "_seed_text": "6391394812716654592"
     },
     {
@@ -29837,6 +29874,7 @@
       "_incantation": "FORGE FUSE PANTHER EXTINGUISH KEEPER GUILE SMELT",
       "adds": 2,
       "say": "Sets up a private folder for your work, with empty places for plans, projects, meetings and people.",
+      "needs": "to fill in the pages, and an AI that opens folders, like Claude Code, to work with them",
       "_seed_text": "6252963159158571008"
     },
     {
@@ -29877,6 +29915,7 @@
       "_incantation": "FORGE FUSE PANTHER BLOOM EFFACE DROIT BIND",
       "adds": 2,
       "say": "Lets AI characters you make up discuss your question in a group chat (a test version).",
+      "needs": "the Summon skill on a Mac or Linux computer, and a Brainstem of version 0.6.16",
       "_seed_text": "17920793872363962368"
     },
     {
@@ -29924,6 +29963,7 @@
       "_incantation": "FORGE FORGE PANTHER ENIGMA BLISS BROADSWORD ANVIL",
       "adds": 2,
       "say": "Adds up to six extra versions of each reply, such as a headline, a one-line summary or a poem.",
+      "needs": "Grail layers from this catalog, and an app that shows the extras, as the chat page doesn't",
       "_seed_text": "2225479605945368576"
     },
     {
@@ -29982,6 +30022,7 @@
       "_incantation": "FORGE CHISEL PANTHER RAPID ION CENTURION WELD",
       "adds": 1,
       "say": "Maps which code files in a folder, or sheets in a spreadsheet, rely on each other, and finds loops.",
+      "needs": "the Python add-on openpyxl, if you want to look at a spreadsheet",
       "_seed_text": "8980610023134601216"
     },
     {
@@ -30005,6 +30046,7 @@
       "_incantation": "FORGE FORGE PANTHER BEAR INFUSE OATH FORGE",
       "adds": 4,
       "say": "Adds AI Raptr's four companion skills in one go, such as reminders and reading back today's talk.",
+      "needs": "the AI Raptr app",
       "_seed_text": "182209263458844672"
     },
     {
@@ -30028,6 +30070,7 @@
       "_incantation": "FORGE FORGE PANTHER MUSK LION MONARCH SMELT",
       "adds": 10,
       "say": "Adds helpers for a small business, such as reminders of paperwork deadlines.",
+      "needs": "a Mac or Linux computer, and for some parts Ollama, an Anthropic key or Microsoft 365",
       "_seed_text": "6642089966430060544"
     },
     {
@@ -30051,6 +30094,7 @@
       "_incantation": "FORGE FORGE PANTHER DAGGER INFERNO MOLD ANVIL",
       "adds": 8,
       "say": "Adds a set of extras for tinkerers, such as group chats between AIs and a computer check-up.",
+      "needs": "to paste one install command into your computer's terminal",
       "_seed_text": "1164997647363211264"
     },
     {
@@ -30074,6 +30118,7 @@
       "_incantation": "FORGE FORGE PANTHER SHAMAN CRIMSON ARRAY CAST",
       "adds": 7,
       "say": "Adds helpers for your own life: bank charges, paperwork, private topics and moving your Brainstem.",
+      "needs": "to run one command in Terminal, Ollama for private topics, and pypdf to read PDF papers",
       "_seed_text": "13471067076349132800"
     },
     {
@@ -30105,6 +30150,7 @@
       "_incantation": "KNOLL CLUTCH RAY ABYSS RAVAGE SAFFRON ANVIL",
       "adds": 2,
       "say": "Installs a skill when you scan its card with your phone, or type the card's seven words.",
+      "needs": "the Tailscale app on your computer and phone, and to pair them once, if you want to scan",
       "_seed_text": "2288792079516062146"
     },
     {
@@ -30159,6 +30205,7 @@
       "_incantation": "FORGE FORGE PANTHER PORTENT BASALT AIM CHISEL",
       "adds": 2,
       "say": "Adds a page that tells other AIs what your Brainstem is, how to talk to it and how to add to it.",
+      "needs": "the Grail Layers add-on, which its install command brings along",
       "_seed_text": "9669355720365047808"
     },
     {
@@ -30190,6 +30237,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/tile-lineage#readme"
       ],
       "say": "Tests an early idea: a result that keeps a record of its making, so anyone can remake it exactly.",
+      "needs": "to run a Python script yourself, while online",
       "_seed_text": "7110353474571341822"
     },
     {
@@ -30240,6 +30288,7 @@
       "_incantation": "GROWL STAMP CONDOR SWARM WILD STILL RUNE",
       "adds": 1,
       "say": "Keeps a score of how far to trust your AI when it says a job is done, from how past claims went.",
+      "needs": "someone to mark each claim right or wrong within a day, as it doesn't check them itself",
       "_seed_text": "3821656694871568665"
     },
     {
@@ -30263,6 +30312,7 @@
       "_incantation": "FORGE CHISEL PANTHER LORE STRUT FRAGMENT RUNE",
       "adds": 1,
       "say": "Answers yes, no or ask first when your AI asks whether something may go from home to work or back.",
+      "needs": "to tell it first which folders, accounts and clients belong to which part of your life",
       "_seed_text": "4389297860680622080"
     },
     {
@@ -30332,6 +30382,7 @@
         "stacks/walkthroughs/player.html"
       ],
       "say": "Lets you make click-through guides to AI helpers on a pretend Windows 11 screen, with one to try.",
+      "needs": "to write the steps yourself, with Python and a copy of RAR's files",
       "_seed_text": "6305768983199357049"
     },
     {
@@ -30359,6 +30410,8 @@
       "_incantation": "FORGE CHISEL PANTHER LARCH COSMIC BLADE BLADE",
       "adds": 1,
       "say": "Answers like a company boss, from the business text you paste in each time.",
+      "needs": "a Brainstem with the extra part (utils.llm) that lets a skill use the AI model itself",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer",
       "_seed_text": "2308479191810580480"
     },
     {
@@ -30486,6 +30539,7 @@
         "https://github.com/kody-w/RAR/tree/main/stacks/wish-well#readme"
       ],
       "say": "Builds a new AI helper for what you asked for on your iPhone, tests it and adds it to RAR.",
+      "needs": "the right to change RAR itself, and a Mac with Claude Code, gh, OpenRappter and AI Raptr",
       "_seed_text": "18039392951675000025"
     },
     {
@@ -30513,6 +30567,7 @@
       "_incantation": "FORGE CHISEL PANTHER GROOM RAPID TEMPLAR MOLD",
       "adds": 3,
       "say": "Shows which skills your AI used each day and how often, and finds words in your old chats.",
+      "needs": "the Brainstem Journal and Grail layers add-ons, which keep the record it reads",
       "_seed_text": "12441458485151932416"
     }
   ],

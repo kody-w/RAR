@@ -2459,26 +2459,13 @@
 <link rel="stylesheet" href="nav.css">
 <script src="nav.js" defer></script>
 </head>
-<body>
+<body class="rar-store">
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="skills.html">Skills</a><a href="front.html">Ranking</a><a href="store.html">Full store</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="discover.html">For work</a><a href="store.html">Full store</a><a href="submit.html">Add yours</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
-<details class="rar-more"><summary>More</summary><div class="rar-more-content">
-  <a href="metrics.html">Metrics</a>
-  <a href="rappterpedia/">Wiki</a>
-  <button class="nav-btn" onclick="startTour()">Tour</button>
-  <button class="nav-btn" onclick="switchTab('leaderboard')">Leaderboard</button>
-  <button class="nav-btn" onclick="switchTab('cards')">Cards</button>
-  <button class="nav-btn" onclick="switchTab('packs')">Packs</button>
-  <button class="nav-btn" onclick="switchTab('stream')">Stream</button>
-  <button class="nav-btn" onclick="switchTab('swarms')">Swarms</button>
-  <button class="nav-btn" onclick="switchTab('ecosystem')">Ecosystem</button>
-  <button class="nav-btn" onclick="switchTab('market')">Market</button>
-  <button class="nav-btn" onclick="switchTab('workbench')">Workbench</button>
-  <button class="nav-btn" onclick="switchTab('submit')">Submit</button>
-</div></details>
+<details class="rar-more"><summary>More</summary><div class="rar-more-content"></div></details>
 </nav>
 
 <header class="rar-page-header">
@@ -2560,6 +2547,7 @@
     <div style="margin-top:16px" id="agents-container">
       <div class="loading"><div class="spinner"></div><br>Loading registry...</div>
     </div>
+  <p style="margin:32px 0 0;color:var(--text-dim);font-size:.84rem">Also: <a href="front.html">Ranking</a> &middot; <a href="metrics.html">Metrics</a> &middot; <a href="skills.html">Skills for other AIs</a> &middot; <a href="rappterpedia/index.html">Rappterpedia</a> &middot; <a href="#" onclick="startTour(); return false">Take the tour</a></p>
   </div>
 
   <!-- Leaderboard -->

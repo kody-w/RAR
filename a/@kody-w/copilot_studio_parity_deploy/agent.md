@@ -17,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/copilot_studio_parity_deploy_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/copilot_studio_parity_deploy
 Page: https://kody-w.github.io/RAR/a/@kody-w/copilot_studio_parity_deploy/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/copilot_studio_parity_deploy/agent.md

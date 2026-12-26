@@ -21,6 +21,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/buzzsaw.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/buzzsaw
 Page: https://kody-w.github.io/RAR/a/@kody-w/buzzsaw/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/buzzsaw/agent.md

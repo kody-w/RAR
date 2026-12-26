@@ -4,12 +4,12 @@
  "set": "2026-11-10",
  "limits": {
   "root_files": {
-   "limit": 62,
-   "ruling": "lowered 2026-12-26: two pages that nothing led to moved into folders, and 404.html came in to answer for every address that is gone"
+   "limit": 60,
+   "ruling": "lowered 2026-12-26: four pages that nothing led to moved into folders, and 404.html hands their old addresses over"
   },
   "root_pages": {
-   "limit": 22,
-   "ruling": "lowered 2026-12-26: two pages that nothing led to moved into folders, and 404.html came in to answer for every address that is gone"
+   "limit": 20,
+   "ruling": "lowered 2026-12-26: four pages that nothing led to moved into folders, and 404.html hands their old addresses over"
   },
   "top_folders": {
    "limit": 24,

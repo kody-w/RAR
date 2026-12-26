@@ -7,9 +7,9 @@
     ['Stacks', 'distros.html'],
     ['Decks', 'cards/decks/index.html'],
     ['Install', 'install.html'],
-    ['Skills', 'skills.html'],
-    ['Ranking', 'front.html'],
+    ['For work', 'discover.html'],
     ['Full store', 'store.html'],
+    ['Add yours', 'submit.html'],
     ['For AIs', 'llms.txt'],
   ];
   // The tab wears the same R as the bar.
@@ -56,7 +56,7 @@
   if (cart) {
     cart.setAttribute('role', 'button');
     cart.setAttribute('tabindex', '0');
-    cart.setAttribute('aria-label', 'Agent Cart');
+    cart.setAttribute('aria-label', cart.title || 'What you picked');
     cart.addEventListener('keydown', event => {
       if (event.key === 'Enter' || event.key === ' ') {
         event.preventDefault();
@@ -64,6 +64,13 @@
       }
     });
     nav.appendChild(cart);
+  }
+
+  // More closes with Escape, and with a press anywhere else.
+  const box = nav.querySelector('.rar-more');
+  if (box) {
+    document.addEventListener('keydown', event => { if (event.key === 'Escape' && box.open) { box.open = false; box.querySelector('summary').focus(); } });
+    document.addEventListener('click', event => { if (!box.contains(event.target)) box.open = false; });
   }
 
   const updateHeight = () => {

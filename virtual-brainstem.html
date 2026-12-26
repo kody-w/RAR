@@ -1062,7 +1062,7 @@ function toggleTheme() {
 function useStarter(text) {
   const inp = document.getElementById('chatInput');
   if (!inp) return;
-  if (inp.disabled) { handleGHAuth(); return; } // not signed in → prompt sign-in
+  if (inp.disabled) { showLogin(); return; } // not signed in: say what it is for, and let them start it
   inp.value = text;
   sendChat();
 }
@@ -1103,17 +1103,6 @@ function trackOptedOut() {
 function syncTrackOptOut() {
   const el = document.getElementById('trackOptOut');
   if (el) el.checked = trackOptedOut();
-}
-function showLoginIfNeeded() {
-  // Show the (dismissible) sign-in card once, only when not signed in.
-  let dismissed = false;
-  try { dismissed = localStorage.getItem('vb_login_dismissed') === '1'; } catch (_) {}
-  const o = document.getElementById('login-overlay');
-  if (!o) return;
-  if ((typeof chatToken !== 'undefined' && chatToken) || dismissed) { o.style.display = 'none'; return; }
-  setLoginStep(1);
-  syncTrackOptOut();
-  o.style.display = 'flex';
 }
 // Clear the current chat (transcript + rendered messages), restore the welcome tour.
 function clearChat() {
@@ -7183,8 +7172,7 @@ window.rapp.neighborhood = {
   }
   updateGHPill();
 
-  // Sign-in is optional: show the dismissible login card only when not signed in.
-  showLoginIfNeeded();
+  // Sign-in is optional, and asked for only when somebody wants an answer (useStarter).
 
   // Restore agents from VFS (persisted across sessions)
   restoreVFSAgents();

@@ -2,6 +2,8 @@
 
 Fetches the top N stories from Hacker News.
 
+Every Brainstem already has this.
+
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
@@ -14,6 +16,5 @@ Can't run commands (a web chat AI)? Give your person these steps. Page: https://
 Only load code you trust. If that filename already exists, keep a backup and inspect it before replacing it. Configure any required environment variables and dependencies before use.
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/hacker_news_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/hacker_news
 Page: https://kody-w.github.io/RAR/a/@rapp/hacker_news/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/hacker_news/agent.md

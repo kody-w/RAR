@@ -18,6 +18,5 @@ Required environment variables: AZURE_OPENAI_API_VERSION, AZURE_OPENAI_DEPLOYMEN
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@discreetRappers/demo_script_generator_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@discreetRappers/demo_script_generator_agent
 Page: https://kody-w.github.io/RAR/a/@discreetRappers/demo_script_generator_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@discreetRappers/demo_script_generator_agent/agent.md

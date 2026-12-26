@@ -17,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapter/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapter/hive_census_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapter/hive_census_agent
 Page: https://kody-w.github.io/RAR/a/@rapter/hive_census_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapter/hive_census_agent/agent.md

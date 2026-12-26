@@ -1,6 +1,7 @@
 /* RAR's one answer to "What do you need done?"
 
-   Find.load(data) reads api/v1/find.json once. Find.ask(index, words) answers with one of six honest kinds:
+   Find.load(data) reads api/v1/find.json once. Find.ask(index, words) answers with one of seven honest kinds:
+     rar       a question about RAR itself: is it free, is it safe, how do I take a skill out again
      does      a card in RAR does this
      maybe     something close: up to three names and a question, no claim
      already   any AI does this by itself: just ask it
@@ -17,6 +18,10 @@
    "get got let make makes made making give gives use using able about up out over under some something someone somebody anything thing things " +
    "every really very also too more most much many lot now again only own ai agent agents tool app way go going keep im ive id dont cant wont doesnt isnt " +
    "thats whats theres lets").split(" ").forEach(function (w) { STOP[w] = 1; });
+
+  var POINTS = { "this": 1, it: 1, these: 1, them: 1, you: 1, your: 1, rar: 1, here: 1 };
+  var MAKE = { make: 1, build: 1, create: 1, write: 1 };
+  var TASK = /^\W*((please|can you|could you|help me|i want to|i need to|i have to|let me)\W+)*(make|build|create|write)\b/i;   // "write this up" is work, "who wrote this" is a question about RAR
 
   /* Words that mean the same to somebody who asks. The first one stands for all of them. */
   var SAME = {};
@@ -61,11 +66,13 @@
 
   /* data.say is the bridge from the catalog's words to everyday ones: { "refund": ["money back", "reimburse"] }. */
   function load(data) {
-    var index = { cards: [], known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, plain: .55, firm: .7, like: .8, missed: .25, close: .8, same: .6, away: .95, made: .85, extra: .98 } };
+    var index = { cards: [], exact: {}, about: data.rar && load({ cards: data.rar }), known: {}, means: {}, P: { via: .8, strange: 1, body: .55, lone: .6, sure: .3, plain: .55, firm: .7, like: .8, missed: .25, close: .8, same: .6, away: .95, made: .85, extra: .98 } };
+    data.cards.forEach(function (c) { Object.assign(c, (data.words || {})[c.name]); });
     index.cards = data.cards.map(function (c) { return { card: c, kind: c.stuck ? "stuck" : "does" }; })
       .concat((data.already || []).map(function (c) { return { card: c, kind: "already" }; }), (data.not_yet || []).map(function (c) { return { card: c, kind: "not_yet" }; }));
     index.cards.forEach(function (c) {
       var k = c.card, said = {}, title = words(k.title);
+      (k.asks || []).concat(k.title || []).forEach(function (a) { var key = set(tokens(a)).sort().join(" "); index.exact[key] = index.exact[key] || k; });
       c.lines = (k.asks || []).concat(k.say || k.what || [], (k.words || "").split(" ")).map(function (a) { return set(words(a)); });
       c.lines.forEach(function (l) { l.forEach(function (w) { said[w] = 1; }); });
       /* Egg Hatcher has nothing to do with eggs: a word that stands only in the title counts for less. */
@@ -85,6 +92,7 @@
     index.cards.forEach(function (c) {
       c.lines = c.lines.map(function (l) { return { has: l.reduce(function (h, w) { h[w] = 1; return h; }, {}), size: Math.sqrt(l.reduce(function (n, w) { return n + Math.pow(rare(index, w), 2); }, 0)) }; });
     });
+    if (index.about) index.about.whole = index;   // "contracts" is a word of its own here, not "contact" with a slip
     return index;
   }
   function rare(index, w) { return Math.log(1 + index.cards.length / (1 + (index.known[w] || 0))); }
@@ -98,7 +106,7 @@
       if (n < 2) {
         n = 1; key = seq[i];
         if (STOP[key] || key.length < 2) { i++; continue; }
-        if (!index.known[key] && !index.means[key] && key.length > 4) key = nearest(index, key);
+        if (!index.known[key] && !index.means[key] && key.length > 4 && !(index.whole && index.whole.known[key])) key = nearest(index, key);
       }
       var own = key.split(" ").filter(function (w) { return !STOP[w]; }), to = Object.keys(index.means[key] || {});
       /* A word weighs what it weighs itself. A phrase weighs what it means: "money back" is as rare as refund. */
@@ -147,34 +155,56 @@
     }).filter(function (h) { return h.score > 0; }).sort(function (a, b) { return b.score - a.score; });
   }
 
-  /* Somebody who types its name gets it, or hears that it can't run. */
+  /* Somebody who types its name gets it, or hears that it can't run. "To Do" is only little words, so letter by letter counts too.
+     The words of a name may come in any form and order, but "do I need an account" is not Accounting: one word has to be that very word. */
   function named(index, text) {
-    var said = String(text || "").trim().toLowerCase(), it = set(words(text)).sort().join();   // "To Do" is only little words, so letter by letter counts too
+    var said = String(text || "").trim().toLowerCase(), it = form(said);
     return said ? index.cards.filter(function (c) {
-      return (c.kind === "does" || c.kind === "stuck") && [c.card.title, c.card.name, String(c.card.name).split("/").pop()].some(function (n) { return n.toLowerCase() === said || (it && set(words(n)).sort().join() === it); });
+      if (c.kind !== "does" && c.kind !== "stuck") return false;
+      c.names = c.names || [c.card.title, c.card.name, String(c.card.name).split("/").pop()].map(function (n) { return [n.toLowerCase(), form(n)]; });
+      return c.names.some(function (n) { return n[0] === said || (it && n[1] === it); });
     }) : [];
+  }
+  function form(name) { var w = set(words(name)); return (w.length > 1 ? w.sort() : tokens(name).filter(function (t) { return !STOP[t]; })).join(); }
+
+  /* A question about RAR itself. Its answers are a small list of their own, so they change nothing about the skills.
+     "Is this private" points at the page, "is this email private" at an email: small words like this and it count for RAR,
+     and any word its answers don't know counts against. What somebody already asks a skill, word for word, stays with that skill,
+     and "make me a website" asks for a website, not what this one is. */
+  function itself(index, text, best) {
+    var said = set(tokens(text)).sort(), key = said.join(" "), one = function (list) { return said.some(function (w) { return list[w]; }); }, points = one(POINTS);
+    if (!said.length || !index.about || index.exact[key] || (!index.about.exact[key] && (TASK.test(String(text)) || (one(MAKE) && !points)))) return null;
+    var hit = index.about.exact[key] ? { card: index.about.exact[key], score: 1 } : words(text).length ? rank(index.about, text)[0] : { card: index.about.cards[0].card, score: 1 };
+    return hit && hit.score >= 0.6 && hit.score + (points ? 0.3 : 0) >= best ? { kind: "rar", card: hit.card, cards: [] } : null;
+  }
+
+  /* A wrong "Get it" costs more than one press. So a card is a fit only when the ask is really like one thing people say for it:
+     on the bench 18 of 18 such answers are right. Not when the card knows nothing of a quarter of what was said ("get a small
+     business loan" is not Business starter), and not with one word to go by: of 129 everyday words, 86 had a sure answer, and 25
+     of those were about something else. */
+  function fits(index, text, h) {
+    var P = index.P;
+    return h.score >= P.firm && h.near >= P.like && h.missed <= P.missed && parts(index, text).length > 1;
   }
 
   function ask(index, text) {
     var own = named(index, text), able = own.filter(function (c) { return c.kind === "does"; });
     if (able.length) return { kind: "does", named: true, cards: able.slice(0, 3).map(function (c) { return { kind: "does", card: c.card, near: 1, score: 1 }; }) };
     if (own.length) return { kind: "stuck", named: true, card: own[0].card, cards: [] };
-    var hits = rank(index, text), P = index.P, runs = hits.filter(function (h) { return h.kind !== "stuck"; });
+    var hits = rank(index, text), P = index.P, about = itself(index, text, hits[0] ? hits[0].score : 0);
+    if (about) return about;
+    var runs = hits.filter(function (h) { return h.kind !== "stuck"; });
     // Made, but it can't run: something else that surely does it comes first.
     if (parts(index, text).length < 2) hits = runs;   // one word is not enough to say so
     else if (runs[0] && runs[0].score >= (runs[0].kind === "already" ? P.plain : P.firm) && runs[0].missed <= P.missed) hits = runs;
     var top = hits[0], does = hits.filter(function (h) { return h.kind === "does"; });
     // "Any AI does that" has to be meant: "mow my lawn" isn't, though any AI knows about gardens.
     if (!top || top.score < (top.kind === "already" ? P.plain : P.sure)) return { kind: "unsure", cards: [], near: does.filter(function (h) { return h.score >= P.sure; }).slice(0, 3) };
-    // A wrong "Get it" costs more than one press. So the page names one answer only when the ask is really like one thing people say
-    // for it: on the bench 18 of 18 such answers are right. Below that it asks, and also when the card knows nothing of a quarter of
-    // what was said: "get a small business loan" is not Business starter.
-    // And when there is one word to go by: of 129 everyday words, 86 had a sure answer, and 25 of those were about something else.
-    if (top.kind === "does" && (top.score < P.firm || top.near < P.like || top.missed > P.missed || parts(index, text).length < 2)) return { kind: "maybe", cards: does.filter(function (h) { return h.score >= top.score * P.same; }).slice(0, 3) };
+    if (top.kind === "does" && !fits(index, text, top)) return { kind: "maybe", cards: does.filter(function (h) { return h.score >= top.score * P.same; }).slice(0, 3) };
     var sure = does.filter(function (h) { return h.score >= P.sure && h.score >= top.score * P.close; }).slice(0, 3);
     return top.kind === "does" ? { kind: "does", cards: sure } : { kind: top.kind, card: top.card, cards: sure };
   }
 
-  var Find = { words: words, load: load, parts: parts, rank: rank, ask: ask };
+  var Find = { words: words, load: load, parts: parts, rank: rank, fits: fits, ask: ask };
   if (typeof module === "object" && module.exports) module.exports = Find; else root.RarFind = Find;
 })(typeof self === "object" ? self : this);

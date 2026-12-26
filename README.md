@@ -145,7 +145,7 @@ the receiving application owns and constrains execution.
 
 The store (`index.html`) is a single HTML file. Open it in any browser.
 
-- **Ask** — say what you need done in your own words, and get one honest answer: this does it, your AI can do that already, or nobody has made it yet. [`scripts/find.js`](scripts/find.js) answers in the page from [`api/v1/find.json`](api/v1/find.json); nothing you type leaves it
+- **Ask** — say what you need done in your own words, and get one honest answer: this does it, is it one of these, ask your AI first, or RAR doesn't have that yet. [`scripts/find.js`](scripts/find.js) answers in the page from [`api/v1/find.json`](api/v1/find.json); nothing you type leaves it
 - **Browse** — everything, behind one press
 - **Cards** — every agent is a collectible card with types, stats, abilities, and art
 - **Decks** — collect agents into named decks, present as slideshows

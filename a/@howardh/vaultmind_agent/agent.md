@@ -18,6 +18,5 @@ Required environment variables: OBSIDIAN_VAULT
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@howardh/vaultmind_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@howardh/vaultmind_agent
 Page: https://kody-w.github.io/RAR/a/@howardh/vaultmind_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@howardh/vaultmind_agent/agent.md

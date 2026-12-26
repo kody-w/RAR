@@ -31,6 +31,7 @@ OWNED = (
 def checkout(tmp_path):
     for relative in (
         "scripts/build_static_api.py", "scripts/static_api.py", "scripts/build_find.py", "state/asks.json",
+        "tools/build_agent_pages.py", "tools/stamp_ticket.py",
         "registry.json", "marketplaces.json", "api/v1/skills.json",
         "cards/rar_card.py", "rapp_sdk.py",
         *OWNED,

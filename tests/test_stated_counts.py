@@ -42,3 +42,19 @@ def test_a_stated_count_is_the_real_one(page):
         if int(found[1].replace(",", "")) not in true[found[2].lower()]:
             wrong.append(text[max(0, found.start() - 40):found.end() + 30])
     assert not wrong, f"{page.name} states a count that isn't RAR's: {wrong}"
+
+
+REFUSES = ("RAR refuses a file that calls os.system(), opens the computer's own password or settings files (/etc, /proc, .env, .ssh, passwd), "
+           "or has a password or key written into it. It allows eval(), exec() and starting other programs.")
+
+
+@pytest.mark.parametrize("page", ["faq.html", "CONTRIBUTING.md"])
+def test_a_page_says_what_the_builder_really_refuses(page):
+    """On 26 December 2026 both pages said that RAR refuses eval, exec and subprocess. It allowed them, and 43 of
+    its own 137 agents call subprocess. Who changes DANGEROUS_PATTERNS changes this sentence, here and on both pages."""
+    from build_registry import CAPABILITY_PATTERNS, DANGEROUS_PATTERNS
+    text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>|`", "", (ROOT / page).read_text(encoding="utf-8")))
+    assert text.count(REFUSES) == 1
+    refused = ["os.system('x')", "open('/etc/passwd')", "password = 'abcdefgh'"]
+    assert [sum(bool(re.search(p, code)) for p, _ in DANGEROUS_PATTERNS) for code in refused] == [1, 1, 1] and len(DANGEROUS_PATTERNS) == 3
+    assert all(any(re.search(p, code) for p, _ in CAPABILITY_PATTERNS) for code in ("exec('x')", "eval('x')"))

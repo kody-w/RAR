@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>RAPP Agent Repository</title>
+<title>RAR: what do you need done?</title>
 <link rel="help" href="https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md" title="Guide for AIs: RAR Easy Mode">
 <link rel="alternate" type="application/json" href="registry.json" title="Catalog (JSON)">
-<meta name="description" content="Browse single-file AI agents. Every agent is one Python file.">
-<meta property="og:title" content="RAPP Agent Repository">
-<meta property="og:description" content="Browse single-file AI agents. Every agent is one Python file.">
+<meta name="description" content="Say what you need done. RAR gives your AI the skill to do it.">
+<meta property="og:title" content="RAR: what do you need done?">
+<meta property="og:description" content="Say what you need done. RAR gives your AI the skill to do it.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kody-w.github.io/RAR/">
 <script type="application/ld+json">
@@ -17,7 +17,7 @@
   "@type": "WebApplication",
   "name": "RAPP Agent Repository",
   "url": "https://kody-w.github.io/RAR/",
-  "description": "Browse single-file AI agents. Every agent is one Python file.",
+  "description": "Say what you need done. RAR gives your AI the skill to do it.",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "Any",
   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
@@ -33,7 +33,7 @@
   --border-hover: #484f58;
   --text: #e6edf3;
   --text-dim: #8b949e;
-  --text-muted: #656d76;
+  --text-muted: #8b949e;
   --accent: #58a6ff;
   --green: #3fb950;
   --radius: 10px;
@@ -217,7 +217,7 @@ header {
   z-index: 60; transition: right .3s ease, visibility .3s; visibility: hidden; display: flex; flex-direction: column;
   box-shadow: -4px 0 30px rgba(0,0,0,.4);
 }
-.cart-sidebar.open { right: 0; visibility: visible; }
+.cart-sidebar.open { right: 0; visibility: visible; transition: right .3s ease, visibility 0s; }
 .cart-header {
   padding: 20px 24px; border-bottom: 1px solid var(--border);
   display: flex; align-items: center; justify-content: space-between;
@@ -255,7 +255,7 @@ header {
   display: flex; align-items: center; justify-content: center; gap: 8px;
 }
 .cart-btn:hover { opacity: .9; }
-.cart-btn.primary { background: linear-gradient(135deg, var(--accent), #d2a8ff); color: #fff; }
+.cart-btn.primary { background: #238636; color: #fff; }
 .cart-btn.secondary { background: var(--surface2); border: 1px solid var(--border); color: var(--text); }
 .cart-btn.danger { background: none; border: 1px solid var(--border); color: #f85149; font-weight: 400; font-size: .82rem; }
 .share-box {
@@ -293,70 +293,6 @@ header {
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-/* Detail modal */
-.modal-overlay {
-  display: none; position: fixed; inset: 0; z-index: 100;
-  background: rgba(0,0,0,.6); backdrop-filter: blur(4px);
-  align-items: flex-start; justify-content: center; padding: 60px 20px;
-  overflow-y: auto;
-}
-.modal-overlay.open { display: flex; }
-.modal {
-  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-  max-width: 640px; width: 100%; padding: 28px; position: relative;
-}
-.modal-close {
-  position: absolute; top: 12px; right: 16px; background: none; border: none;
-  color: var(--text-muted); font-size: 1.2rem; cursor: pointer;
-}
-.modal-close:hover { color: var(--text); }
-.modal h2 { font-size: 1.3rem; margin-bottom: 4px; }
-.modal .meta { color: var(--text-muted); font-size: .82rem; margin-bottom: 16px; }
-.modal .desc { color: var(--text-dim); font-size: .95rem; line-height: 1.6; margin-bottom: 20px; }
-.modal .section { margin-bottom: 16px; }
-.modal .section h3 { font-size: .88rem; color: var(--text-muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 1px; }
-.modal .install-block {
-  background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
-  padding: 14px; font-family: 'SF Mono', Consolas, monospace; font-size: .82rem;
-  color: var(--text-dim); word-break: break-all;
-}
-.modal .install-block a { color: var(--accent); }
-.modal .get-btn {
-  display: inline-block; margin-top: 12px; padding: 10px 24px; border-radius: 8px;
-  background: var(--accent); color: #fff; font-weight: 600; font-size: .9rem;
-  border: none; cursor: pointer; transition: opacity .15s;
-}
-.modal .get-btn:hover { opacity: .85; text-decoration: none; }
-.modal .env-list { display: flex; flex-wrap: wrap; gap: 6px; }
-.modal .env-tag {
-  background: rgba(210,153,34,.1); color: #d29922; padding: 3px 10px;
-  border-radius: 6px; font-family: monospace; font-size: .82rem;
-}
-.copilot-agent {
-  padding: 20px; margin-bottom: 16px; border: 2px solid #238636; border-radius: 12px;
-  background: var(--surface);
-}
-.copilot-agent h3 { font-size: 1.05rem; line-height: 1.4; }
-.agent-prompt {
-  width: 100%; resize: vertical; margin: 12px 0; padding: 14px; display: block;
-  background: var(--bg); color: var(--text); border: 1px solid var(--border);
-  border-radius: 8px; font: inherit; font-size: .88rem; line-height: 1.5;
-}
-.copy-agent-prompt {
-  width: 100%; min-height: 48px; padding: 12px 20px; background: #238636;
-  color: #fff; border: 0; border-radius: 8px; font: inherit; font-weight: 600; cursor: pointer;
-}
-.copy-agent-prompt:hover { background: #2ea043; }
-a.copy-agent-prompt { display: block; margin-top: 12px; text-align: center; text-decoration: none; }
-.copy-agent-prompt:focus-visible, .agent-prompt:focus-visible, .agent-alternatives > summary:focus-visible {
-  outline: 2px solid var(--accent); outline-offset: 4px;
-}
-.agent-prompt-links, .agent-prompt-status { font-size: .78rem; color: var(--text-dim); margin-top: 10px; }
-.agent-prompt-status:empty { margin: 0; }
-.other-ai { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
-.agent-env-warning { color: #d29922; font-size: .82rem; margin-top: 10px; overflow-wrap: anywhere; }
-.agent-alternatives { margin-bottom: 16px; }
-.agent-alternatives > summary { cursor: pointer; color: var(--text-dim); padding: 10px 0; }
 .ai-footer { margin-top: 32px; border-top: 1px solid var(--border); padding-top: 16px; color: var(--text-dim); font-size: .78rem; overflow-wrap: anywhere; }
 .ai-footer h2 { font-size: .85rem; margin-bottom: 8px; }
 .ai-footer p + p { margin-top: 8px; }
@@ -443,6 +379,17 @@ a.copy-agent-prompt { display: block; margin-top: 12px; text-align: center; text
 .away p { color: var(--text-dim); margin: 0 0 16px; }
 .see-all { text-align: center; margin: 24px 0 14vh; font-size: .95rem; }
 .see-all button { font-weight: 600; }
+.cart-btn, .cart-close, .cart-item-remove, .add-cart-btn, .share-box .copy-btn, .found .do .plain { min-height: 40px; min-width: 40px; }
+#everything:not([hidden]) { min-height: 100vh; }   /* so that it can come into view before the list is loaded */
+/* The whole card leads to its page, and its name is the link. So a keyboard finds it too. */
+.agent-card, .ra-card { position: relative; }
+.card-name a, .ra-title a { color: inherit; }
+.card-name a::after, .ra-title a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+.card-name a:focus-visible, .ra-title a:focus-visible { outline: none; }
+.card-name a:focus-visible::after, .ra-title a:focus-visible::after { outline: 3px solid var(--accent); }
+.agent-card .add-cart-btn, .agent-card .card-footer a { position: relative; z-index: 1; }
+.pill, .modeopt { font-family: inherit; }
+.modeopt:not(.active) { background: none; }
 
 @media (max-width: 640px) {
   .ask { padding-top: 7vh; }
@@ -450,56 +397,32 @@ a.copy-agent-prompt { display: block; margin-top: 12px; text-align: center; text
   header { padding: 12px 16px; }
   .container { padding: 20px 16px; }
   .agents-grid { grid-template-columns: minmax(0, 1fr); }
-  .modal-overlay { padding: 16px 10px; }
-  .modal { padding: 24px 16px; }
-  .copilot-agent { padding: 14px; }
 }
 </style>
 <link rel="stylesheet" href="nav.css">
 <script src="nav.js" defer></script>
-<script src="scripts/find.js"></script>
+<script src="scripts/find.js" defer></script>
+<script src="scripts/get.js" defer></script>
 </head>
 <body>
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="skills.html">Skills</a><a href="front.html">Ranking</a><a href="store.html">Full store</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="discover.html">For work</a><a href="store.html">Full store</a><a href="submit.html">Add yours</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
-<details class="rar-more"><summary>More</summary><div class="rar-more-content">
-  <a href="virtual-brainstem.html">Get Started</a>
-  <a href="discover.html">For Work</a>
-  <a href="metrics.html">Metrics</a>
-  <a href="submit.html">Submit</a>
-  <a href="admin.html">Admin</a>
-</div></details>
+<details class="rar-more"><summary>More</summary><div class="rar-more-content"></div></details>
 </nav>
 
-<header class="rar-page-header">
-  <div class="logo">
-    <div class="logo-mark">R</div>
-    <span>RAPP Agent Repository</span>
-  </div>
-  <div class="header-right">
-    <a class="get-started" href="virtual-brainstem.html">Get Started</a>
-    <a class="adv-link" href="front.html">Front Page</a>
-    <a class="adv-link" href="discover.html">For Work</a>
-    <a class="adv-link" href="skills.html">Skills</a>
-    <a class="adv-link" href="metrics.html">Metrics</a>
-    <a class="adv-link" href="submit.html">Submit</a>
-    <a class="adv-link" href="admin.html">Admin</a>
-    <a class="adv-link" href="store.html">Advanced</a>
-    <div class="cart-toggle" onclick="toggleCart()" id="cart-toggle" title="What you picked">
+<header class="rar-page-header"><div class="cart-toggle" onclick="toggleCart()" id="cart-toggle" title="What you picked">
       <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" style="vertical-align:middle"><path d="M0,2 l2,0 l3,14 h12 l3,-10 h-15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="7" cy="19" r="2" fill="currentColor" opacity="0.5"/><circle cx="18" cy="19" r="2" fill="currentColor" opacity="0.5"/></svg>
       <span class="cart-badge" id="cart-badge" style="display:none">0</span>
-    </div>
-  </div>
-</header>
+    </div></header>
 
 <!-- Cart Sidebar -->
 <div class="cart-sidebar" id="cart-sidebar">
   <div class="cart-header">
     <h3><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" style="display:inline-block;vertical-align:middle;margin-right:6px"><path d="M0,2 l2,0 l3,14 h12 l3,-10 h-15" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>What you picked (<span id="cart-count">0</span>)</h3>
-    <button class="cart-close" onclick="toggleCart()">&#10005;</button>
+    <button class="cart-close" onclick="toggleCart()" aria-label="Close">&#10005;</button>
   </div>
   <div class="cart-body" id="cart-body">
     <div class="cart-empty">Nothing yet. Press <strong>+</strong> on anything you want.</div>
@@ -525,9 +448,9 @@ a.copy-agent-prompt { display: block; margin-top: 12px; text-align: center; text
       <input type="text" id="ask-words" aria-labelledby="ask-title" placeholder="In your own words" autocomplete="off" enterkeyhint="search">
       <button type="submit">Find it</button>
     </form>
-    <p class="try" id="try" aria-label="Examples"><button type="button">read me a PDF</button> <button type="button">did they charge me twice?</button> <button type="button">slides for tomorrow</button></p>
+    <p class="try" id="try" aria-label="Examples"><button type="button">read me a PDF</button> <button type="button">did they charge me twice?</button> <button type="button">what is this?</button></p>
     <div id="answer" aria-live="polite"></div>
-    <noscript><p class="try">This page needs JavaScript to answer. Without it, the plain list is at the bottom of this page.</p></noscript>
+    <noscript><p class="try">This page needs JavaScript to answer. Without it, <a href="https://github.com/kody-w/RAR/tree/main/agents">look through the agents on GitHub</a>.</p></noscript>
   </section>
   <p class="see-all"><button type="button" id="see-all" aria-expanded="false" aria-controls="everything">See everything</button></p>
   <section id="everything" hidden>
@@ -544,7 +467,7 @@ a.copy-agent-prompt { display: block; margin-top: 12px; text-align: center; text
     </button>
     <div class="ai-tip-body">
       <div>Paste this into any AI assistant, such as Claude, ChatGPT or Copilot, and say what you need done:</div>
-      <div class="ai-tip-cmd" onclick="copyTip(this)" title="Click to copy">
+      <div class="ai-tip-cmd" onclick="copyTip(this)" onkeydown="if (event.key === 'Enter') copyTip(this)" role="button" tabindex="0" title="Click to copy">
         Read https://kody-w.github.io/RAR/llms.txt and help me with what I need done.
         <span class="copy-hint">click to copy</span>
       </div>
@@ -554,9 +477,9 @@ a.copy-agent-prompt { display: block; margin-top: 12px; text-align: center; text
   <div class="modebar" id="modebar">
     <span class="ml">Showing</span>
     <div class="modeopts">
-      <span class="modeopt active" data-mode="all"      onclick="setMode('all')">Everything</span>
-      <span class="modeopt"        data-mode="business" onclick="setMode('business')">For work</span>
-      <span class="modeopt"        data-mode="consumer" onclick="setMode('consumer')">Personal</span>
+      <button type="button" class="modeopt active" data-mode="all"      onclick="setMode('all')">Everything</button>
+      <button type="button" class="modeopt"        data-mode="business" onclick="setMode('business')">For work</button>
+      <button type="button" class="modeopt"        data-mode="consumer" onclick="setMode('consumer')">Personal</button>
     </div>
     <span class="modenote" id="modenote"></span>
   </div>
@@ -581,9 +504,6 @@ a.copy-agent-prompt { display: block; margin-top: 12px; text-align: center; text
   </details>
 </div>
 
-<div class="modal-overlay" id="modal" onclick="if(event.target===this)closeModal()">
-  <div class="modal" id="modal-content"></div>
-</div>
 
 <script>
 let OWNER = 'kody-w', REPO_NAME = 'RAR';
@@ -608,6 +528,11 @@ function showAll(open = true) {
   button.textContent = open ? 'Hide everything' : 'See everything';
   updateCartUI();
   if (open) loadAll();
+}
+// Pressed: the shelf comes into view. Without that, on most screens only the button's own words change.
+function pressAll() {
+  showAll(document.getElementById('everything').hidden);
+  if (!document.getElementById('everything').hidden) document.getElementById('everything').scrollIntoView();
 }
 
 let currentCat = 'all';
@@ -726,7 +651,7 @@ async function init() {
       author: 'RAR', category: 'stacks', tags: ['stacks distros packs starters apps rapplications senses', p.purpose] }));   // the old words still find them
     allAgents = [...allStacks, ...agents];
     const plain = new Map((await words).cards.map(c => [c.card.name, c.card]));
-    allAgents.forEach(a => { const c = plain.get(a.name) || {}; a.say = c.say; a.needs = c.needs; a.stuck = c.stuck; });
+    allAgents.forEach(a => { const c = plain.get(a.name) || {}; a.say = c.say; a.needs = c.needs; a.stuck = c.stuck; a.built_in = c.built_in; });
 
     const publishers = new Set(agents.map(pubOf)).size;
     document.getElementById('stats-bar').style.display = 'flex';
@@ -745,6 +670,7 @@ async function init() {
     // _added_at field (which is only updated when build_registry.py runs).
     refreshLiveAddedDates().then(() => render()).catch(e => console.warn('live-dates fetch failed:', e));
   } catch (e) {
+    allLoaded = false; forAll.push(init);   // opening the shelf again tries again
     document.getElementById('grid').innerHTML =
       '<div class="empty">Failed to load registry. <a href="store.html">Try the full store</a>.</div>';
   }
@@ -778,22 +704,22 @@ function buildPills() {
   const visibleAgents = allAgents.filter(a => (showGated || a.type !== 'stub') && inMode(a));
   visibleAgents.forEach(a => { counts[a.category] = (counts[a.category] || 0) + 1; });
   const cats = Object.keys(counts).sort();
-  let h = `<span class="pill ${currentCat === 'all' ? 'active' : ''}" onclick="setCat('all',this)">All <span class="ct">${visibleAgents.length}</span></span>`;
+  let h = `<button type="button" class="pill ${currentCat === 'all' ? 'active' : ''}" onclick="setCat('all',this)">All <span class="ct">${visibleAgents.length}</span></button>`;
   cats.forEach(c => {
-    h += `<span class="pill ${currentCat === c ? 'active' : ''}" onclick="setCat('${c}',this)">${c.replace(/_/g, ' ')} <span class="ct">${counts[c]}</span></span>`;
+    h += `<button type="button" class="pill ${currentCat === c ? 'active' : ''}" onclick="setCat('${c}',this)">${c.replace(/_/g, ' ')} <span class="ct">${counts[c]}</span></button>`;
   });
   const gatedCount = allAgents.filter(a => a.type === 'stub' && inMode(a)).length;
   if (gatedCount > 0) {
-    h += `<span class="pill ${showGated ? 'active' : ''}" onclick="toggleGated()" title="Gated agents are hosted in private repos and require auth to install." style="border-color:rgba(188,140,255,.35);color:#bc8cff">${LOCK_SVG}${showGated ? 'Hide' : 'Show'} gated <span class="ct">${gatedCount}</span></span>`;
+    h += `<button type="button" class="pill ${showGated ? 'active' : ''}" onclick="toggleGated()" title="Gated agents are hosted in private repos and require auth to install." style="border-color:rgba(188,140,255,.35);color:#bc8cff">${LOCK_SVG}${showGated ? 'Hide' : 'Show'} gated <span class="ct">${gatedCount}</span></button>`;
   }
   document.getElementById('pills').innerHTML = h;
 
   const pubCounts = {};
   allAgents.filter(inMode).forEach(a => { const p = pubOf(a); pubCounts[p] = (pubCounts[p] || 0) + 1; });
   const pubs = Object.keys(pubCounts).sort();
-  let ph = `<span class="pill pub-pill ${currentPub === 'all' ? 'active' : ''}" onclick="setPub('all',this)">All Publishers</span>`;
+  let ph = `<button type="button" class="pill pub-pill ${currentPub === 'all' ? 'active' : ''}" onclick="setPub('all',this)">All Publishers</button>`;
   pubs.forEach(p => {
-    ph += `<span class="pill pub-pill ${currentPub === p ? 'active' : ''}" onclick="setPub('${p}',this)">${p} <span class="ct">${pubCounts[p]}</span></span>`;
+    ph += `<button type="button" class="pill pub-pill ${currentPub === p ? 'active' : ''}" onclick="setPub('${p}',this)">${p} <span class="ct">${pubCounts[p]}</span></button>`;
   });
   document.getElementById('publisher-pills').innerHTML = ph;
 }
@@ -851,8 +777,8 @@ function renderRecentlyAdded() {
         ${recent.map(a => {
           const t = addedTs(a);
           const ago = t ? timeAgo(t) : '';
-          return `<div class="ra-card" onclick="openAgent('${esc(a.name)}')">
-            <div class="ra-title">${esc(a.display_name)}</div>
+          return `<div class="ra-card">
+            <div class="ra-title"><a href="a/${esc(a.name)}/">${esc(a.display_name)}</a></div>
             <div class="ra-desc">${esc(a.say || a.description)}</div>
             <div class="ra-meta">
               <span class="cat-badge">${(a.category || '').replace(/_/g,' ')}</span>
@@ -866,7 +792,7 @@ function renderRecentlyAdded() {
 
 function elsewhere(a) { return !!(a.source && a.source.aggregated); }
 // What one paste can bring: not what is locked, lives elsewhere or can't run yet, and no stack that puts nothing in.
-function canGet(a) { return a.type !== 'stub' && !elsewhere(a) && !a.stuck && (!a.stack || a.adds > 0); }
+function canGet(a) { return a.type !== 'stub' && !elsewhere(a) && !a.stuck && !a.built_in && (!a.stack || a.adds > 0); }
 function pubOf(a) { return a.stack ? 'RAR' : a.name.split('/')[0]; }
 
 function render() {
@@ -906,8 +832,9 @@ function render() {
   }
 
   // First what RAR hands over. What it only points to stands behind one line that says so.
-  const here = filtered.filter(a => !elsewhere(a)), away = filtered.filter(elsewhere);
-  const narrowed = q || currentCat !== 'all' || currentPub !== 'all';
+  const same = a => q && (a.display_name || '').toLowerCase() === q;
+  const here = filtered.filter(a => !elsewhere(a) || same(a)).sort((a, b) => same(b) - same(a)), away = filtered.filter(a => elsewhere(a) && !same(a));
+  const narrowed = q || currentCat !== 'all' || currentPub !== 'all' || document.querySelector('#grid details.away')?.open;
   document.getElementById('grid').innerHTML = (here.length ? `<div class="agents-grid">${here.map(card).join('')}</div>` : '') +
     (away.length ? `<details class="away"${narrowed ? ' open' : ''}><summary>${away.length} more that live elsewhere</summary>
       <p>Made for other programs, in other people's libraries. RAR knows where each one is, and takes you there.</p>
@@ -932,16 +859,12 @@ later(() => fetch(RAW + '/state/discussion_ratings.json')
 // (Automated reviews — the critic panel and engine "curator notes" — were
 //  retired 2026-08-18. RAR shows human reviews and upvotes only.)
 let agentMetrics = {};
-let userReviews = {};    // real user reviews (state/reviews.json)
 
 // votes.json keys some agents with dashed slugs while registry.json uses
 // snake_case. Normalize before matching.
 const normKey = s => String(s || '').toLowerCase().replace(/[-\s]+/g, '_');
 function metricsFor(name) {
   return agentMetrics[name] || agentMetrics[normKey(name)] || null;
-}
-function userReviewsFor(name) {
-  return userReviews[name] || userReviews[normKey(name)] || [];
 }
 
 later(() => fetch(RAW + '/state/metrics.json?t=' + Date.now())
@@ -953,19 +876,6 @@ later(() => fetch(RAW + '/state/metrics.json?t=' + Date.now())
   })
   .catch(() => {}));
 
-later(() => fetch(RAW + '/state/reviews.json?t=' + Date.now())
-  .then(r => r.ok ? r.json() : null)
-  .then(d => {
-    if (!d || !d.agents) return;
-    for (const [k, v] of Object.entries(d.agents)) userReviews[normKey(k)] = v;
-    if (allAgents.length) render();
-  })
-  .catch(() => {}));
-
-const STAR = '&#9733;';
-// Reviews are hidden for now — upvotes only, to keep it simple. Flip to true to bring the review UI back.
-const SHOW_REVIEWS = false;
-
 // Compact metric strip shown on every browse card.
 function metricBadges(a) {
   const m = metricsFor(a.name);
@@ -974,11 +884,6 @@ function metricBadges(a) {
   const bits = [];
   if (m.d) bits.push(`<span title="${m.d} download${m.d === 1 ? '' : 's'} through the jsDelivr CDN">&#8595; ${m.d}</span>`);
   if (m.u) bits.push(`<span title="${m.u} upvote${m.u === 1 ? '' : 's'}">&#9650; ${m.u}</span>`);
-  const userRevs = SHOW_REVIEWS && m.r ? m.r : 0;
-  if (userRevs) {
-    const rt = m.rt ? m.rt : 0;
-    bits.push(`<a href="#reviews/${encodeURIComponent(a.name)}" onclick="event.stopPropagation();openReviews('${esc(a.name)}');return false" title="Read all ${userRevs} user review${userRevs === 1 ? '' : 's'}" style="color:var(--accent);text-decoration:none">${STAR} ${rt || '–'} (${userRevs})</a>`);
-  }
   if (!bits.length) return '';
   return `<span class="metric-strip">${bits.join('<span class="metric-sep">&middot;</span>')}</span>`;
 }
@@ -990,15 +895,15 @@ function card(a) {
     : '';
   const inCart = cart.has(a.name);
   const cartBtn = !canGet(a) ? ''
-    : `<button class="add-cart-btn ${inCart ? 'in-cart' : ''}" onclick="event.stopPropagation();toggleCartItem('${esc(a.name)}')" title="${inCart ? 'Picked' : 'Pick it'}">${inCart ? '&#10003;' : '+'}</button>`;
+    : `<button class="add-cart-btn ${inCart ? 'in-cart' : ''}" onclick="toggleCartItem('${esc(a.name)}')" data-pick="${esc(a.name)}" title="${inCart ? 'Picked' : 'Pick it'}" aria-label="${inCart ? 'Take out' : 'Pick'} ${esc(a.display_name)}">${inCart ? '&#10003;' : '+'}</button>`;
   return `
-    <div class="agent-card" onclick="openAgent('${esc(a.name)}')">
-      <div class="card-name">${lockBadge}${esc(a.display_name)}</div>
+    <div class="agent-card">
+      <div class="card-name">${lockBadge}<a href="a/${esc(a.name)}/">${esc(a.display_name)}</a></div>
       <div class="card-desc">${esc(a.say || a.description)}</div>
       ${metricBadges(a)}
       <div class="card-footer">
         <span style="display:flex;gap:8px;align-items:center;min-width:0">
-          <span class="cat-badge">${elsewhere(a) ? 'lives elsewhere' : a.stack ? 'stack' : (a.category || '').replace(/_/g, ' ')}</span>${a.stack && a.adds ? `<span style="white-space:nowrap">${a.adds} agent${a.adds === 1 ? '' : 's'}</span>` : ''}
+          <span class="cat-badge">${elsewhere(a) ? 'lives elsewhere' : a.built_in ? 'in every Brainstem' : a.stuck ? 'can\u2019t run yet' : a.stack ? 'stack' : (a.category || '').replace(/_/g, ' ')}</span>${a.stack && a.adds ? `<span style="white-space:nowrap">${a.adds} agent${a.adds === 1 ? '' : 's'}</span>` : ''}
           <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">by ${esc(a.author)}</span>
         </span>
         ${((ghRatings.agents?.[a.name]?.upvotes || 0) > 0 || (ghRatings.agents?.[a.name]?.downloads || 0) > 0) ? `<a href="${esc(ghRatings.agents[a.name].url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="cat-badge" style="text-decoration:none;display:inline-flex;align-items:center;gap:3px" title="GitHub Discussion — thumbs-up the post to upvote; ⬇ = unique installers">${(ghRatings.agents[a.name].upvotes || 0) > 0 ? `${THUMB_SVG} ${ghRatings.agents[a.name].upvotes}` : ''}${(ghRatings.agents[a.name].downloads || 0) > 0 ? `${(ghRatings.agents[a.name].upvotes || 0) > 0 ? ' &middot; ' : ''}&#8595;${ghRatings.agents[a.name].downloads}` : ''}</a>` : ''}
@@ -1008,16 +913,19 @@ function card(a) {
 }
 
 // ─── Cart (ported from store.html, trimmed to essentials) ─────
-let cart = new Set(JSON.parse(localStorage.getItem('rar_cart') || '[]'));
+// Names come from links too, and end up in the sentence that somebody pastes into their AI. So only a name counts as a name.
+const NAME = /^(@[\w-]+\/)?[\w.-]+$/;
+let cart = (() => { try { return new Set(JSON.parse(localStorage.getItem('rar_cart') || '[]').filter(n => NAME.test(n))); } catch (e) { return new Set(); } })();   // no storage: it just isn't remembered
 
 function saveCart() {
-  localStorage.setItem('rar_cart', JSON.stringify([...cart]));
+  try { localStorage.setItem('rar_cart', JSON.stringify([...cart])); } catch (e) {}
 }
 function toggleCartItem(name) {
   if (cart.has(name)) cart.delete(name); else cart.add(name);
   saveCart();
   render();
   updateCartUI();
+  document.querySelector(`#grid [data-pick="${name}"]`)?.focus({ preventScroll: true });
 }
 function clearCart() {
   cart.clear();
@@ -1027,21 +935,22 @@ function clearCart() {
 }
 function toggleCart() {
   loadAll();   // the cart needs each agent's file name
-  document.getElementById('cart-sidebar').classList.toggle('open');
+  const open = document.getElementById('cart-sidebar').classList.toggle('open');
   updateCartUI();
+  document.querySelector(open ? '.cart-close' : '#cart-toggle').focus();
 }
 // An old list or an old link can name what RAR can't give any more. It keeps its row, and the number and the sentence leave it out.
-function picked() { return [...cart].filter(name => !allAgents.length || allAgents.some(a => a.name === name && canGet(a))); }
+function picked() { return [...cart].filter(name => allAgents.some(a => a.name === name && canGet(a))); }
 function updateCartUI() {
   const badge = document.getElementById('cart-badge');
-  const names = picked(), n = names.length;
+  const names = picked(), n = allAgents.length ? names.length : cart.size;
   badge.style.display = n > 0 ? 'flex' : 'none';
   // An empty cart is one more thing to press. It comes with the shelf, or with something in it.
   document.getElementById('cart-toggle').style.display = n > 0 || !document.getElementById('everything').hidden ? '' : 'none';
   badge.textContent = n;
   document.getElementById('cart-count').textContent = n;
 
-  const show = n > 0 ? '' : 'none';
+  const show = names.length ? '' : 'none';   // before RAR's list is here, nothing can be handed over
   document.getElementById('download-cart-btn').style.display = show;
   document.getElementById('get-cart-btn').style.display = show;
   document.getElementById('get-cart-btn').textContent = onPhone ? 'Send to my computer' : n === 1 ? 'Get it' : 'Get them';
@@ -1057,13 +966,13 @@ function updateCartUI() {
   }
   body.innerHTML = [...cart].map(name => {
     const a = allAgents.find(x => x.name === name);
-    const not = names.includes(name) ? '' : !a ? 'RAR doesn\u2019t have this one.' : elsewhere(a) ? `Lives in ${a.source.source_name}. Take it from there.` : a.stuck ? 'Can\u2019t run yet.' : a.stack ? 'Nothing to add: open it instead.' : 'Locked.';
+    const not = names.includes(name) || !allAgents.length ? '' : !a ? 'RAR doesn\u2019t have this one.' : elsewhere(a) ? `Lives in ${a.source.source_name}. Take it from there.` : a.stuck ? 'Can\u2019t run yet.' : a.built_in ? 'Every Brainstem already has it.' : a.stack ? 'Nothing to add: open it instead.' : 'Locked.';
     return `<div class="cart-item"${not ? ' style="opacity:.65"' : ''}>
       <div class="cart-item-info">
         <div class="cart-item-name">${esc(a ? a.display_name : name)}</div>
         <div class="cart-item-ns">${not ? esc(not) : esc(name)}</div>
       </div>
-      <button class="cart-item-remove" onclick="toggleCartItem('${esc(name)}')">&#10005;</button>
+      <button class="cart-item-remove" onclick="toggleCartItem('${esc(name)}')" aria-label="Take out ${esc(a ? a.display_name : name)}">&#10005;</button>
     </div>`;
   }).join('');
   // A stack is more than one file: it goes in with one line, not as a download.
@@ -1082,13 +991,15 @@ function cartToast(msg) {
 // The same sentence for one thing or ten, agents and stacks alike. From a phone the list goes to the computer first.
 async function getCart() {
   const names = picked().sort(), note = document.getElementById('cart-note');
+  if (!names.length) return;
   const say = `Follow ${EASY} and give me ${names.join(' ')}. Test ${names.length === 1 ? 'it' : 'them'} for me.`;
   const url = new URL('distros.html#pick=' + names.join(','), location.href).href;
+  let said = onPhone ? 'Open it on your computer:' : 'Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex.';
   try {
     if (onPhone && navigator.share) await navigator.share({ title: 'RAR: ' + names.join(', '), url });
     else await navigator.clipboard.writeText(onPhone ? url : say);
-    note.textContent = onPhone ? 'Open it on your computer.' : 'Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex.';
-  } catch (error) { if (error.name === 'AbortError') return; note.textContent = onPhone ? url : say; }
+  } catch (error) { if (error.name === 'AbortError') return; said = 'Your browser did not let me copy. Copy these words yourself:'; }
+  note.innerHTML = `${esc(said)}<br><span class="words">${esc(onPhone ? url : say)}</span>`;
   note.hidden = false;
 }
 
@@ -1149,22 +1060,22 @@ function shareCart() {
   const url = `${window.location.origin}${window.location.pathname}?agents=${agents}`;
   document.getElementById('share-url').value = url;
   document.getElementById('share-box').style.display = 'flex';
-  navigator.clipboard.writeText(url);
-  cartToast('Link copied');
+  copyShareUrl();
 }
-function copyShareUrl() {
+async function copyShareUrl() {
   const el = document.getElementById('share-url');
   el.select();
-  navigator.clipboard.writeText(el.value);
-  cartToast('Copied');
+  try { await navigator.clipboard.writeText(el.value); cartToast('Link copied'); }
+  catch (error) { cartToast('Your browser did not let me copy. The link is selected: copy it yourself.'); }
 }
 
 function loadSharedCart() {
   const params = new URLSearchParams(window.location.search);
   const agents = params.get('agents');
   if (!agents) return;
-  const names = agents.split(',').map(a => decodeURIComponent(a)).filter(Boolean);
+  const names = agents.split(',').map(plainly).filter(name => NAME.test(name));
   window.history.replaceState({}, '', window.location.pathname + window.location.hash);
+  if (!names.length) return;
   names.forEach(a => cart.add(a));
   saveCart();
   // Show the cart so the user sees what was loaded.
@@ -1177,259 +1088,17 @@ function loadSharedCart() {
 
 window.addEventListener('load', () => { updateCartUI(); loadSharedCart(); });
 
-// Per-agent metrics panel inside the detail modal.
-function metricsSection(a) {
-  const m = metricsFor(a.name);
-  if (!m) return '';
-  const userRevs = m.r ? m.r : 0;
-  const cells = [
-    ['Downloads', m.d ? m.d : 0, 'CDN file fetches'],
-    ['Upvotes', m.u || 0, 'distinct people'],
-    ...(SHOW_REVIEWS ? [['User reviews', userRevs, userRevs && m.rt ? `${STAR} ${m.rt} average` : 'none yet']] : [])
-  ].filter(([, v]) => v);  // main page never shows a zero — no upvotes means no upvote tile
-  if (!cells.length) return '';
-  return `<div class="section">
-      <h3>Metrics</h3>
-      <div style="display:flex;gap:10px;flex-wrap:wrap">
-        ${cells.map(([l, v, s]) => `<div style="flex:1;min-width:110px;background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:11px 13px">
-            <div style="font-size:.66rem;text-transform:uppercase;letter-spacing:.08em;color:var(--text-muted);font-weight:700">${l}</div>
-            <div style="font-size:1.35rem;font-weight:800;margin-top:2px">${v}</div>
-            <div style="font-size:.7rem;color:var(--text-muted)">${s}</div>
-          </div>`).join('')}
-      </div>
-      <div style="margin-top:10px;font-size:.8rem">
-        <a href="metrics.html" target="_blank">See the full registry dashboard &rarr;</a>
-      </div>
-    </div>`;
-}
-
-// Full review list — this is what the card's star badge links to.
-function reviewCard(r) {
-  const stars = Math.max(0, Math.min(5, Math.round(Number(r.rating) || 0)));
-  return `<div style="border:1px solid var(--border);border-radius:8px;padding:12px 14px;margin-bottom:8px;background:var(--surface2)">
-      <div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap">
-        <strong style="font-size:.86rem">${esc(r.user || 'anonymous')}</strong>
-        <span style="font-size:.78rem;color:#d29922">${STAR.repeat(stars)}<span style="color:var(--border-hover)">${'\u2606'.repeat(5 - stars)}</span></span>
-      </div>
-      <div style="font-size:.85rem;color:var(--text-dim);margin-top:6px">${esc(r.text || '')}</div>
-      <div style="font-size:.7rem;color:var(--text-muted);margin-top:6px">
-        ${r.angle ? esc(String(r.angle).replace(/_/g, ' ')) + ' &middot; ' : ''}${esc(String(r.timestamp || '').slice(0, 10))}
-      </div>
-    </div>`;
-}
-
-const REVIEW_ISSUE = name => `https://github.com/${OWNER}/${REPO_NAME}/issues/new?title=${encodeURIComponent('[RAR] review')}&body=${encodeURIComponent('```json\n{"action":"review","payload":{"agent":"' + name + '","rating":5,"text":"Your review"}}\n```')}`;
-
-function reviewsSection(a) {
-  if (!SHOW_REVIEWS) return '';
-  const userRevs = userReviewsFor(a.name);
-  const byDate = list => [...list].sort((x, y) => String(y.timestamp || '').localeCompare(String(x.timestamp || '')));
-  const userBlock = `<div class="section" id="reviews-section">
-      <h3>User reviews (${userRevs.length})</h3>
-      ${userRevs.length
-        ? byDate(userRevs).map(reviewCard).join('')
-        : `<div style="border:1px dashed var(--border);border-radius:8px;padding:14px;color:var(--text-muted);font-size:.85rem">
-             No user reviews yet. <a href="${REVIEW_ISSUE(a.name)}" target="_blank">Be the first &rarr;</a>
-           </div>`}
-      <div style="font-size:.8rem;margin-top:8px"><a href="${REVIEW_ISSUE(a.name)}" target="_blank">Leave a review</a></div>
-    </div>`;
-  return userBlock;
-}
-
-// Open an agent straight to its reviews (card star badge, #reviews/<name>).
-function openReviews(name) {
-  openAgent(name);
-  setTimeout(() => {
-    const el = document.getElementById('reviews-section');
-    if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }, 60);
-}
-
-function openAgent(name) {
-  const a = allAgents.find(x => x.name === name)
-    || allAgents.find(x => x.name === name + '_agent');
-  if (!a) return;
-  if (a.stack) { location.href = 'cards/index.html#p/' + a._incantation.trim().split(/\s+/).join('-'); return; }
-  promptGoesTo = CAN_RUN;
-  const isStub = a.type === 'stub';
-  const rawUrl = a._file && !isStub ? RAW + '/' + a._file : null;
-  const ghUrl = a._file ? `https://github.com/${OWNER}/${REPO_NAME}/blob/main/${a._file}` : null;
-  const envHtml = (a.requires_env || []).length
-    ? a.requires_env.map(e => `<span class="env-tag">${esc(e)}</span>`).join('')
-    : '<span style="color:var(--green)">None required</span>';
-  const away = elsewhere(a) ? a.source : null;
-  const prompt = rawUrl && !away && !a.stuck
-    ? `Follow https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md and give me ${a.name}. Test it for me.`
-    : '';
-  const src = a._source || {};
-  const stubGhUrl = isStub && src.repo && src.path
-    ? `https://github.com/${src.repo}/blob/${src.ref || 'main'}/${src.path}`
-    : null;
-  const publisher = (src.repo || '').split('/')[0];
-  const issueTitle = `request: access to ${a.name}`;
-  const issueBody =
-    `Hi @${publisher},\n\n` +
-    `I'd like access to **${a.display_name}** (\`${a.name}\`).\n\n` +
-    `Source: \`${src.repo || '?'}/${src.path || '?'}\`\n\n` +
-    `If granted, please add me as a read collaborator on \`${src.repo || '?'}\` so the brainstem can resolve the bytes on install.\n\n` +
-    `_Use case (optional): describe how you'd use this agent._\n`;
-  const issueUrl = isStub
-    ? `https://github.com/${OWNER}/${REPO_NAME}/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}&labels=request-access`
-    : null;
-  const stubSection = isStub ? `<div class="section">
-      <h3>${LOCK_SVG}Gated agent</h3>
-      <div class="install-block">
-        <div style="margin-bottom:8px;color:var(--text-muted)">The listing is public, but the source is hosted in a private repo. Install via the brainstem requires read access to:</div>
-        <a href="${esc(stubGhUrl || '#')}" target="_blank">${esc(src.repo || '?')}/${esc(src.path || '?')}</a>
-        <div style="margin-top:10px;color:var(--text-muted);font-size:.85rem">From your brainstem: <code>rar install ${esc(a.name)}</code> &mdash; it will use your <code>gh auth</code> token to resolve the bytes.</div>
-      </div>
-      <a href="${esc(issueUrl)}" target="_blank" class="get-btn" style="display:inline-block;text-decoration:none;background:rgba(188,140,255,.15);border:1px solid rgba(188,140,255,.4);color:#bc8cff;margin-top:8px">${LOCK_SVG}Request access</a>
-      <div style="color:var(--text-muted);font-size:.78rem;margin-top:6px">Opens a pre-filled GitHub issue that @-mentions <code>@${esc(publisher)}</code>.</div>
-    </div>` : '';
-
-  document.getElementById('modal-content').innerHTML = `
-    <button class="modal-close" onclick="closeModal()">&times;</button>
-    <h2>${esc(a.display_name)}</h2>
-    <div class="meta">${esc(a.category.replace(/_/g, ' '))} &middot; v${esc(a.version)} &middot; by ${esc(a.author)}</div>
-    <div class="desc">${esc(a.say || a.description)}${a.needs ? ` You'll need ${esc(a.needs)}.` : ''}</div>
-    ${a.stuck ? `<section class="copilot-agent"><h3>Made, but it can't run yet</h3>
-      <p>In today's Brainstem it can't work: ${esc(a.stuck)}.</p></section>` : ''}
-    ${away ? `<section class="copilot-agent"><h3>Lives in ${esc(away.source_name)}</h3>
-      <p>RAR only shows the way. Take it from there.</p>
-      <a class="copy-agent-prompt" href="${esc(away.upstream_url)}">Open it there</a></section>` : ''}
-    ${prompt ? `<section class="copilot-agent" aria-labelledby="agent-prompt-title">
-      <h3 id="agent-prompt-title">Give your AI this line</h3>
-      ${(a.requires_env || []).length ? `<p class="agent-env-warning">Requires environment variables: ${a.requires_env.map(esc).join(', ')}</p>` : ''}
-      <textarea class="agent-prompt" id="agent-prompt" aria-label="The line for your AI" readonly rows="4">${esc(prompt)}</textarea>
-      <button type="button" class="copy-agent-prompt" id="copy-agent-prompt" onclick="copyAgentPrompt()">Copy</button>
-      <p class="agent-prompt-status" id="agent-prompt-status" role="status" aria-live="polite"></p>
-      <p class="agent-prompt-links">It goes into your Brainstem, the AI on your own computer. If you have none, your AI sets one up first.
-        <button type="button" class="other-ai" onclick="otherAI('${esc(a.name)}')">Use it in another AI, without a Brainstem</button></p>
-    </section>` : ''}
-    ${stubSection}
-    <details class="agent-alternatives">
-    <summary>Other ways to get it</summary>
-    <div class="section">
-      <a href="a/${esc(a.name)}/">Agent ticket and load steps</a> &middot; <a href="a/${esc(a.name)}/agent.md">the same as plain text for an AI</a>
-      <button class="get-btn" onclick="shareAgent('${esc(a.name)}')">Copy Link</button>
-    </div>
-    ${rawUrl ? `<div class="section">
-      <h3>Get this agent</h3>
-      <div class="install-block">
-        <div style="margin-bottom:8px;color:var(--text-muted)">Download the single .py file and drop it into your agents folder:</div>
-        <a href="${esc(rawUrl)}" target="_blank">${esc(a._file)}</a>
-      </div>
-      <button class="get-btn" onclick="download('${esc(a.name)}')">Download agent.py</button>
-    </div>` : ''}
-    <div class="section">
-      <h3>Environment Variables</h3>
-      <div class="env-list">${envHtml}</div>
-    </div>
-    ${ghUrl ? `<div class="section"><a href="${esc(ghUrl)}" target="_blank" style="font-size:.85rem">View source on GitHub</a></div>` : ''}
-    </details>
-    ${metricsSection(a)}
-    ${reviewsSection(a)}
-  `;
-  document.getElementById('modal').classList.add('open');
-  document.body.style.overflow = 'hidden';
-  // Permalink: reflect the open agent in the URL hash so the page
-  // can be copy-shared. Same pattern as store.html#agent/<name>.
-  history.replaceState(null, '', '#agent/' + encodeURIComponent(name));
-}
-
-function closeModal() {
-  if (!document.getElementById('modal').classList.contains('open')) return;
-  document.getElementById('modal').classList.remove('open');
-  document.body.style.overflow = '';
-  // The question stays in the address for as long as its answer is on the page.
-  const said = document.getElementById('answer').innerHTML && document.getElementById('ask-words').value.trim();
-  history.replaceState(null, '', location.pathname + location.search + (said ? '#ask=' + encodeURIComponent(said) : ''));
-}
-
-// RAR also keeps every agent as a skill of its own, for an AI without a Brainstem (scout/). One folder, and nothing else comes along.
-const CAN_RUN = 'an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex';
-let promptGoesTo = CAN_RUN;
-async function otherAI(name) {
-  const status = document.getElementById('agent-prompt-status');
-  status.textContent = 'One moment.';
-  try {
-    const response = await fetch('api/v1/skills.json');
-    if (!response.ok) throw new Error('the list did not load (' + response.status + ')');
-    const skill = (await response.json()).skills.find(s => (s.relationships || []).some(r => r.type === 'projection_of' && r.name === name));
-    if (!skill) throw new Error('RAR has this one only for the Brainstem');
-    const folder = `https://github.com/${OWNER}/${REPO_NAME}/tree/main/` + skill.source.entrypoint.replace(/\/SKILL\.md$/, '');
-    document.getElementById('agent-prompt').value = `Add this one skill to yourself: ${folder} (the whole folder, and nothing else from there; its SKILL.md says how to run it). Then use it once and show me what it does.`;
-    promptGoesTo = 'the AI that should have it: Claude Code, Codex or another that can run commands';
-    document.getElementById('agent-prompt-title').textContent = 'Give this line to the other AI';
-    status.textContent = 'This one works without a Brainstem. Press Copy.';
-  } catch (error) { status.textContent = 'Not this time: ' + error.message + '.'; }
-}
-
-async function shareAgent(name) {
-  const url = new URL('a/' + name + '/', location.href);
-  try {
-    await navigator.clipboard.writeText(url.href);
-    cartToast('Link copied');
-  } catch (error) {
-    cartToast('Could not copy link: ' + error.message);
-  }
-}
-
-async function copyAgentPrompt() {
-  const prompt = document.getElementById('agent-prompt');
-  const status = document.getElementById('agent-prompt-status');
-  try {
-    await navigator.clipboard.writeText(prompt.value);
-    status.textContent = `Copied. Paste it into ${promptGoesTo}.`;
-  } catch (error) {
-    prompt.focus();
-    prompt.select();
-    status.textContent = 'Your browser didn\'t let me copy. The line is selected, copy it by hand: ' + error.message;
-  }
-}
-
-// On page load (and on hash changes from back/forward), open the
-// agent named in the URL hash. The agents list may not be loaded
-// yet, so retry briefly until it's populated.
+// Addresses that were given out: #agent/<name> leads to that skill's own page.
 function handleAgentHash() {
   const h = location.hash;
   if (h === '#everything') return showAll();
   if (h.startsWith('#ask=')) return askedInAddress();
   if (!h.startsWith('#agent/')) return;
-  loadAll();
-  const name = decodeURIComponent(h.slice('#agent/'.length));
-  let tries = 0;
-  const tick = setInterval(() => {
-    if (allAgents.length) {
-      clearInterval(tick);
-      openAgent(name);
-    } else if (++tries > 40) {
-      clearInterval(tick);
-    }
-  }, 200);
+  const name = plainly(h.slice('#agent/'.length)), full = /_agent$/.test(name) ? name : name + '_agent';
+  if (NAME.test(name)) fetch(`a/${name}/`, { method: 'HEAD' }).then(r => r.ok, () => true).then(ok => location.replace(`a/${ok ? name : full}/`));
 }
 window.addEventListener('hashchange', handleAgentHash);
 window.addEventListener('load', handleAgentHash);
-
-async function download(name) {
-  const a = allAgents.find(x => x.name === name);
-  if (!a?._file) return;
-  try {
-    const res = await fetch(RAW + '/' + a._file + '?t=' + Date.now());
-    if (!res.ok) throw new Error(res.status);
-    const blob = await res.blob();
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.href = url;
-    link.download = a._file.split('/').pop();
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
-    URL.revokeObjectURL(url);
-  } catch {
-    alert('Download failed. Try the direct link.');
-  }
-}
 
 function copyTip(el) {
   const text = el.textContent.replace('click to copy', '').trim();
@@ -1440,11 +1109,11 @@ function copyTip(el) {
       el.classList.remove('copied');
       el.querySelector('.copy-hint').textContent = 'click to copy';
     }, 2000);
-  });
+  }).catch(() => { el.querySelector('.copy-hint').textContent = 'select it and copy it yourself'; });
 }
 
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') closeModal();
+  if (e.key === 'Escape' && document.getElementById('cart-sidebar').classList.contains('open')) toggleCart();
   if (e.key === '/' && !/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)) {
     e.preventDefault();
     document.getElementById(document.getElementById('everything').hidden ? 'ask-words' : 'search').focus();
@@ -1456,17 +1125,20 @@ later(init);
 // ─── The one question ─────────────────────────────────────────────────────
 // scripts/find.js answers from api/v1/find.json, here in the page: nothing typed leaves it.
 let finder = null;
+const ready = new Promise(done => document.addEventListener('DOMContentLoaded', done));   // find.js comes after the page, so that the page never waits for it
 function findData() {
   return finder || (finder = fetch('api/v1/find.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error('find.json ' + r.status); return r.json(); })
-    .then(RarFind.load).catch(e => { finder = null; throw e; }));
+    .then(async data => { await ready; return RarFind.load(data); }).catch(e => { finder = null; throw e; }));
 }
 // A button that copies. What it copies is shown too, so it can be read first, and copied by hand if the browser says no.
 function copies(label, text, after, plain = false, start = false) {
   return `<button type="button" class="${plain ? 'plain' : 'get'}" data-copy="${esc(text).replace(/"/g, '&quot;')}" data-after="${esc(after)}"${start ? ' data-start' : ''}>${esc(label)}</button>`;
 }
 function answerFor(r, said) {
-  const mine = plain => copies('Copy my words', said, 'Copied. Paste it into the chat with your AI.', plain);
+  const mine = (plain, look = '') => copies('Copy my words', said + look, 'Copied. Paste it into the chat with your AI.', plain);
+  // An AI understands what somebody means. So where the finder isn't sure, the words also say where RAR's list is.
+  const LOOK = '\n\nIf you need a skill for that, look in RAR: https://kody-w.github.io/RAR/llms.txt';
   const made = `Read https://kody-w.github.io/RAR/template_agent.py and make me one agent file like it that does this: ${said}. Test it, show me what it does, then put it in my Brainstem's agents folder. If I don't have a Brainstem yet, install it first: follow ${EASY}.`;
   const make = plain => copies('Have your AI make it', made, 'Copied. Paste it into an AI that can run commands on your computer.', plain, true);
   const makeToo = onPhone ? '' : ' ' + make(true);
@@ -1481,25 +1153,27 @@ function answerFor(r, said) {
     const c = r.cards[0].card, also = list(r.cards.slice(1), 'Also close');
     if (c.built_in) return box(esc(c.title), `${esc(c.say || c.what)} Every <a href="install.html">Brainstem</a>, the AI on your own computer, already has this. Just ask it.`, mine()) + also;
     if (c.elsewhere) {
-      const at = c.elsewhere, where = c.made_up ? `It shows the idea on made-up data and lives in the ${esc(at.at)}.`
-        : `It was made for Microsoft ${esc(at.for.join(', ').replace(/, ([^,]*)$/, ' and $1'))}, not for a Brainstem, and lives in ${esc(at.at)}.`;
-      return box(esc(c.title), esc(c.say || c.what), `<a class="get" href="${esc(at.url)}">Open it there</a> <a class="plain" href="${esc(c.page)}">What RAR knows about it</a>`, `<p class="note">${where} RAR only shows the way.</p>${ifNot}`) + also;
+      return box(esc(c.title), esc(c.say || c.what), `<a class="get" href="${esc(c.elsewhere.url)}">Open it there</a>`, `<p class="note">${esc(c.elsewhere.say)}</p>${ifNot}`) + also;
     }
     const needs = c.needs ? ` <span class="needs">You'll need ${esc(c.needs)}.</span>` : '';
     // A few stacks put nothing into a Brainstem. Their button says what it does instead.
     if (c.opens) return box(esc(c.title), esc(c.say || c.what) + needs, `<a class="get" href="${esc(c.opens[1])}">${esc(c.opens[0])}</a>${c.opens[1] === c.page ? '' : ` <a class="plain" href="${esc(c.page)}">Read it first</a>`}`, ifNot) + also;
     // What was asked goes along, so that one paste is enough. Somebody who typed only its name has asked for nothing yet.
     const asked = r.named ? '' : ` Then use it for this: ${said}`;
-    const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}, tries it out${asked ? ', and then tries what you asked' : ''}.`, false, true);
+    const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}${asked ? ', tries it out, and then tries what you asked' : ' and tries it out'}.`, false, true);
     return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get)} <a class="plain" href="${esc(c.page)}">Read it first</a>`, ifNot) + also;
   }
+  if (r.kind === 'rar') {
+    const c = r.card;
+    return box(esc(c.title), esc(c.say), (c.copy ? copies(c.copy[0], c.copy[1], 'Copied. Paste it into the chat with your AI.') : '') + (c.go ? ` <a class="plain" href="${esc(c.go[1])}">${esc(c.go[0])}</a>` : ''));
+  }
   if (r.kind === 'maybe') {
-    return `<div class="found"><h2>${r.cards.length > 1 ? 'Is it one of these?' : 'Is it this?'}</h2><ul class="also">${r.cards.map(one).join('')}</ul><p class="try">If not, ask your AI. It may know how, and if it doesn't, it can make you an agent for it.</p><p class="do">${mine()}${makeToo}</p><p class="done note" role="status"></p></div>`;
+    return `<div class="found"><h2>${r.cards.length > 1 ? 'Is it one of these?' : 'Is it this?'}</h2><ul class="also">${r.cards.map(one).join('')}</ul><p class="try">If not, ask your AI. It may know how, and if it doesn't, it can make you an agent for it.</p><p class="do">${mine(false, LOOK)}${makeToo}</p><p class="done note" role="status"></p></div>`;
   }
   if (r.kind === 'already') return box('Ask your AI', `Any AI can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}, with nothing added. If that\u2019s what you meant, just ask it.`, mine());
-  if (r.kind === 'stuck') return box('Made, but it can\u2019t run yet', `${esc(r.card.title)} is meant for this. In today\u2019s Brainstem it can\u2019t work: ${esc(r.card.stuck)}. Your AI can try to make one.`, `${onComputer(make())} <a class="plain" href="${esc(r.card.page)}">Read it</a>`, ifNot);
-  if (r.kind === 'not_yet') return box('Nobody has made that yet', `RAR has nothing yet that can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}. Your AI can try to make it.`, onComputer(make()));
-  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine() + makeToo)
+  if (r.kind === 'stuck') return box('Made, but it can\u2019t run yet', `${esc(r.card.title)} is meant for this. In today\u2019s Brainstem it can\u2019t work: ${esc(r.card.stuck)}. Your AI can try to make one.`, `${onComputer(make())} <a class="plain" href="${esc(r.card.page)}">Read it</a>`, ifNot) + list(r.cards, 'Also close');
+  if (r.kind === 'not_yet') return box('RAR doesn\u2019t have that yet', `Nothing in it can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}. Your AI can try to make it.`, onComputer(make())) + list(r.cards, 'Close, but maybe not it');
+  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine(false, LOOK) + makeToo)
     + list(r.near || [], 'Close, but maybe not it');
 }
 function answer(said) {
@@ -1508,13 +1182,14 @@ function answer(said) {
   // The question stands in the address, after the #: going back or reloading brings the answer again, and no server sees it.
   history.replaceState(history.state, '', location.pathname + (said ? '#ask=' + encodeURIComponent(said) : ''));
   if (!said) { out.innerHTML = ''; return; }
-  return findData().then(index => { out.innerHTML = answerFor(RarFind.ask(index, said), said); })
+  out.innerHTML = '<p class="try">Looking\u2026</p>';   // on a slow line the list takes a moment
+  return findData().then(index => { out.innerHTML = answerFor(RarFind.ask(index, said), said); out.firstElementChild.scrollIntoView({ block: 'nearest' }); })
     .catch(e => { out.innerHTML = `<div class="found"><h2>RAR can't answer right now</h2><p>Its list didn't load (${esc(e.message)}). Try again, or see everything below.</p></div>`; });
 }
+// Piece by piece, so that a link cut in half still brings the part that arrived.
+function plainly(text) { return text.replace(/(%[0-9a-f]{2})+/gi, part => { try { return decodeURIComponent(part); } catch (error) { return ''; } }).replace(/%[0-9a-f]?$/i, ''); }
 function askedInAddress() {
-  let words = location.hash.slice('#ask='.length);
-  // Piece by piece, so that a link cut in half still brings the part that arrived.
-  words = words.replace(/(%[0-9a-f]{2})+/gi, part => { try { return decodeURIComponent(part); } catch (error) { return ''; } }).replace(/%[0-9a-f]?$/i, '');
+  const words = plainly(location.hash.slice('#ask='.length));
   if (words === document.getElementById('ask-words').value.trim() && document.getElementById('answer').innerHTML) return;
   document.getElementById('ask-words').value = words;
   answer(words);
@@ -1526,28 +1201,15 @@ document.getElementById('try').addEventListener('click', e => {
   document.getElementById('ask-words').value = e.target.textContent;
   answer(e.target.textContent);
 });
+// "Is it this?" A name that is pressed gives that skill's own answer. Copying and sending are scripts/get.js.
 document.getElementById('answer').addEventListener('click', async e => {
-  const send = e.target.closest('[data-send]'), button = e.target.closest('[data-copy]'), one = e.target.closest('[data-this]');
-  if (one) {
-    const card = (await findData()).cards.find(c => c.kind === 'does' && c.card.name === one.dataset.this);
-    document.getElementById('answer').innerHTML = answerFor({ kind: 'does', cards: [{ card: card.card, score: .6 }] }, document.getElementById('ask-words').value.trim());
-    document.querySelector('#answer h2').focus();
-    return;
-  }
-  if (send) {
-    try {
-      if (navigator.share) await navigator.share({ title: 'RAR: ' + document.getElementById('ask-words').value.trim(), url: location.href });
-      else { await navigator.clipboard.writeText(location.href); send.textContent = 'Link copied'; }
-    } catch (error) { if (error.name !== 'AbortError') send.closest('.found').querySelector('.done').textContent = location.href; }
-  }
-  if (!button) return;
-  const done = button.closest('.found').querySelector('.done'), text = button.dataset.copy;
-  let ok = true;
-  try { await navigator.clipboard.writeText(text); } catch (error) { ok = false; }
-  const start = 'start' in button.dataset ? ` <a href="install.html">None of these yet? Start here.</a>${/Windows/.test(navigator.userAgent) ? ' On Windows this needs WSL, which is Linux inside Windows.' : ''}` : '';
-  done.innerHTML = `${esc(ok ? button.dataset.after : 'Your browser did not let me copy. Copy these words yourself:')}${start}<br><span class="words">${esc(text)}</span>`;
+  const one = e.target.closest('[data-this]');
+  if (!one) return;
+  const card = (await findData()).cards.find(c => c.kind === 'does' && c.card.name === one.dataset.this);
+  document.getElementById('answer').innerHTML = answerFor({ kind: 'does', cards: [{ card: card.card, score: .6 }] }, document.getElementById('ask-words').value.trim());
+  document.querySelector('#answer h2').focus();
 });
-document.getElementById('see-all').addEventListener('click', () => showAll(document.getElementById('everything').hidden));
+document.getElementById('see-all').addEventListener('click', pressAll);
 (() => {
   const asked = new URLSearchParams(location.search);
   if (asked.get('mode') || location.hash === '#everything') showAll();

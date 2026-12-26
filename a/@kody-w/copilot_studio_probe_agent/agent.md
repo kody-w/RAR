@@ -18,6 +18,5 @@ Required environment variables: COPILOT_DIRECTLINE_TOKEN_ENDPOINT, COPILOT_DIREC
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/copilot_studio_probe_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/copilot_studio_probe_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/copilot_studio_probe_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/copilot_studio_probe_agent/agent.md

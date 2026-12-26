@@ -19,6 +19,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/perpetual_loop_factory_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/perpetual_loop_factory
 Page: https://kody-w.github.io/RAR/a/@kody-w/perpetual_loop_factory/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/perpetual_loop_factory/agent.md

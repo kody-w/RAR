@@ -16,6 +16,5 @@ Can't run commands (a web chat AI)? Give your person these steps. Page: https://
 Only load code you trust. If that filename already exists, keep a backup and inspect it before replacing it. Configure any required environment variables and dependencies before use.
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/exec_brief_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/exec_brief_agent
 Page: https://kody-w.github.io/RAR/a/@rapp/exec_brief_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/exec_brief_agent/agent.md

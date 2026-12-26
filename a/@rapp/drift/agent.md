@@ -15,6 +15,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/drift_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/drift
 Page: https://kody-w.github.io/RAR/a/@rapp/drift/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/drift/agent.md

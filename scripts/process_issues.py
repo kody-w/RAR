@@ -1124,7 +1124,7 @@ def handle_review(payload: dict, user: str) -> dict:
         return {"error": err}
     if not isinstance(rating, (int, float)) or not (1 <= rating <= 5):
         return {"error": "Rating must be a number between 1 and 5"}
-    if not text or not text.strip():
+    if not text or text.strip().rstrip(":") in ("", "Your review"):  # the form's own words, sent back unchanged
         return {"error": "Review text is required"}
     if len(text) > 2000:
         return {"error": "Review text must be under 2000 characters"}

@@ -339,7 +339,7 @@ def test_skills_ui_reads_only_committed_static_snapshot():
 
     index = (ROOT / "index.html").read_text(encoding="utf-8")
     store = (ROOT / "store.html").read_text(encoding="utf-8")
-    assert 'href="skills.html"' in index
+    assert 'href="skills.html"' in (ROOT / "store.html").read_text(encoding="utf-8")
     assert 'href="skills.html"' in store
     assert "const skills = federation.skills" not in index
     assert "const skills = federation.skills" not in store

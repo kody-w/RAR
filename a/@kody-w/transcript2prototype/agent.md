@@ -15,6 +15,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/transcript2prototype_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/transcript2prototype
 Page: https://kody-w.github.io/RAR/a/@kody-w/transcript2prototype/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/transcript2prototype/agent.md

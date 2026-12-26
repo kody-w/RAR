@@ -20,6 +20,5 @@ Required environment variables: AZURE_OPENAI_ENDPOINT, AZURE_OPENAI_API_KEY, AZU
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rarbookworld/momentfactory_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rarbookworld/momentfactory
 Page: https://kody-w.github.io/RAR/a/@rarbookworld/momentfactory/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rarbookworld/momentfactory/agent.md

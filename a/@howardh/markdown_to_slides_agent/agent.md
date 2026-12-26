@@ -17,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@howardh/markdown_to_slides_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@howardh/markdown_to_slides_agent
 Page: https://kody-w.github.io/RAR/a/@howardh/markdown_to_slides_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@howardh/markdown_to_slides_agent/agent.md

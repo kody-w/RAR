@@ -675,8 +675,7 @@ def build_stack_packs(taken_seeds: set, root: Path = Path("stacks")) -> list[dic
             entry["opens"] = (["Play", "cards/decks/index.html"] if "play.html" in entry["files"]
                               else ["Open", entry["path"] + "/player.html"] if "player.html" in entry["files"]
                               else ["Read it", f"https://github.com/kody-w/RAR/tree/main/{entry['path']}#readme"])
-        if said.get(entry["name"], {}).get("say"):
-            entry["say"] = said[entry["name"]]["say"]
+        entry.update({key: said[entry["name"]][key] for key in ("say", "needs", "stuck") if said.get(entry["name"], {}).get(key)})
     return packs
 
 
@@ -1563,7 +1562,7 @@ def build_registry():
     if duplicates:
         return 1
 
-    changed_pages = build_agent_pages(agents)
+    changed_pages = build_agent_pages(agents, stacks=[p for p in stack_packs if p.get("_verified")])
     print(f"  Agent ticket pages: {len(agents)} ({changed_pages} files changed)")
     return 0
 

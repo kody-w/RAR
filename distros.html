@@ -18,12 +18,13 @@
   .sub { color: #56606a; margin: 0 auto; max-width: 620px; line-height: 1.5; font-size: 17px; }
   .sub a, .fine a, .fine button { color: #0a58ca; }
   h2 { font-size: 22px; font-weight: 600; margin: 34px 0 14px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 16px; }
   .tile { border: 1px solid #dee2e6; border-radius: 12px; background: #fff; padding: 18px; display: grid;
           grid-template-columns: 52px 1fr; grid-template-rows: auto 1fr auto; column-gap: 14px; }
   .tile .icon { grid-row: 1 / 3; } .tile .icon svg { width: 52px; height: 52px; }
   .tile h3 { margin: 0 0 4px; font-size: 18px; font-weight: 600; word-break: break-word; }
-  .tile p { margin: 0; line-height: 1.45; font-size: 15px; }
+  .tile h3 a { color: inherit; }
+  .tile p { margin: 0; line-height: 1.45; font-size: 15px; } .tile p.needs { margin-top: 6px; color: #56606a; font-size: 14px; }
   .tile .count { color: #56606a; font-size: 14px; margin-left: auto; }
   .tile .do { grid-column: 1 / 3; display: flex; gap: 10px; align-items: center; margin-top: 14px; }
   .tile .btn { font-size: 16px; min-height: 44px; padding: 9px 18px; }
@@ -64,7 +65,8 @@
   .veil .cap b { color: #ffd33d; }
   .veil .note { color: #8b949e; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; }
   .veil button.x { background: #161b22; color: #e6edf3; border: 1px solid #30363d; border-radius: 8px;
-                   padding: 6px 14px; cursor: pointer; font-size: 13px; }
+                   padding: 6px 14px; min-height: 44px; cursor: pointer; font-size: 13px; }
+  .veil .pack:focus-visible, .veil .card:focus-visible { outline: 3px solid #a5d6ff; outline-offset: 4px; }
   .veil button.x:hover { border-color: #484f58; }
   .pack { position: relative; width: 240px; height: 340px; border-radius: 14px; cursor: pointer;
           background: linear-gradient(160deg, #0f3d2e 0%, #1a5a44 40%, #0b2a20 100%);
@@ -125,12 +127,9 @@
 <nav id="rar-nav" aria-label="Primary">
 <a class="rar-brand" href="index.html"><span class="rar-brand-mark">R</span>RAPP Agent Repository</a>
 <span class="rar-primary"><noscript><span class="rar-nav-fallback">
-  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="skills.html">Skills</a><a href="front.html">Ranking</a><a href="store.html">Full store</a><a href="llms.txt">For AIs</a>
+  <a href="index.html">Find</a><a href="distros.html">Stacks</a><a href="cards/decks/index.html">Decks</a><a href="install.html">Install</a><a href="discover.html">For work</a><a href="store.html">Full store</a><a href="submit.html">Add yours</a><a href="llms.txt">For AIs</a>
 </span></noscript></span>
-<details class="rar-more"><summary>More</summary><div class="rar-more-content">
-  <a href="metrics.html">Metrics</a>
-  <a href="submit.html">Submit</a>
-</div></details>
+<details class="rar-more"><summary>More</summary><div class="rar-more-content"></div></details>
 </nav>
 <main>
   <header>
@@ -154,7 +153,7 @@
   var REDUCED = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var RARITY = { kernel: "mythic", layer: "rare", agent: "uncommon", sense: "uncommon", page: "uncommon", notes: "common", file: "common" };
   var GLYPH = { kernel: "⬡", layer: "☰", agent: "⚙", sense: "◉", page: "▤", notes: "✉", file: "⬚", summon: "✨" };
-  function esc(s) { var d = document.createElement("div"); d.textContent = String(s == null ? "" : s); return d.innerHTML; }
+  function esc(s) { var d = document.createElement("div"); d.textContent = String(s == null ? "" : s); return d.innerHTML.replace(/'/g, "&#39;").replace(/"/g, "&quot;"); }
   // 64-bit seeds lose precision as JS numbers: quote them before parsing.
   function parseExact(t) { return JSON.parse(t.replace(/("_seed"\s*:\s*)(\d+)/g, '$1"$2"')); }
   // What draws the QR code comes when somebody rips a stack open. Looking at RAR asks nobody else for anything.
@@ -171,7 +170,7 @@
   function qrImg(link) {
     if (typeof qrcode !== "function") return null;
     var q = qrcode(0, "M"); q.addData(link); q.make();
-    return q.createImgTag(4, 0);
+    return q.createImgTag(4, 0, "QR code that opens this stack on your phone");
   }
   function wait(ms) { return new Promise(function (res) { setTimeout(res, REDUCED ? 0 : ms); }); }
   function many(n, one) { return n + " " + one + (n === 1 ? "" : "s"); }
@@ -253,7 +252,14 @@
   }
 
   var veil = document.getElementById("veil");
-  function closeVeil() { veil.classList.remove("open"); veil.innerHTML = ""; }
+  var before = null, behind = [document.getElementById("rar-nav"), document.querySelector("main")];
+  function openVeil() { before = document.activeElement; behind.forEach(function (x) { if (x) x.inert = true; }); veil.classList.add("open"); reach(veil.querySelector(".pack")); }
+  function closeVeil() { veil.classList.remove("open"); veil.innerHTML = ""; behind.forEach(function (x) { if (x) x.inert = false; }); if (before) before.focus(); }
+  // What a click does on the pack and on each card, Enter does too.
+  function reach(el) {
+    el.tabIndex = 0; el.focus();
+    el.addEventListener("keydown", function (e) { if (e.target === el && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); el.click(); } });
+  }
   veil.addEventListener("click", function (e) { if (e.target === veil) closeVeil(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && veil.classList.contains("open")) closeVeil(); });
 
@@ -264,7 +270,7 @@
       "<div class='count'>" + count + " card" + (count === 1 ? "" : "s") + " · 1 summon card</div></div>" +
       "<div class='cap' id='cap'>Click the pack to rip it</div><div class='note'>Read from " + esc(p.path) + "/pack.json</div>" +
       "<div><button type='button' class='x' id='skip'>Skip to the end</button> <button type='button' class='x' id='close'>Close</button></div>";
-    veil.classList.add("open");
+    openVeil();
     var pack = veil.querySelector(".pack"), cap = veil.querySelector("#cap");
     var state = { cards: null, pj: null, i: -1, ripped: false, skipped: false };
     veil.querySelector("#close").onclick = closeVeil;
@@ -279,6 +285,7 @@
       cap.innerHTML = (i + 1) + " / " + total + " · <b>" + (c ? c.rarity : "summon") + "</b>" +
         (i + 1 < total ? " · click for next card" : " · that is the whole pack");
       el.onclick = function () { if (i + 1 < total) show(i + 1); };
+      reach(el);
       state.i = i;
     }
     veil.querySelector("#skip").onclick = function () {
@@ -298,11 +305,12 @@
   function cardFor(p) {
     var link = p._verified === true && p._seed ? PAGE + p._seed : null, gone = p.status === "retired";
     var el = document.createElement("div"); el.className = "tile" + (chosen[p.name] ? " chosen" : "");
-    el.innerHTML = "<div class='icon'>" + logo(p.name, p.display_name) + "</div><h3>" + esc(p.display_name) + "</h3><div>" +
+    el.innerHTML = "<div class='icon'>" + logo(p.name, p.display_name) + "</div><h3>" + (gone ? esc(p.display_name) : "<a href='a/" + esc(p.name) + "/'>" + esc(p.display_name) + "</a>") + "</h3><div>" +
       (gone ? "<p class='retirement'>Retired " + esc(p.retired.since) + ": " + esc(p.retired.reason) +
-        (p.retired.replacement ? " Use " + esc(p.retired.replacement) + " instead." : "") + "</p>" : "<p>" + esc(p.say || p.purpose) + "</p>") +
+        (p.retired.replacement ? " Use " + esc(p.retired.replacement) + " instead." : "") + "</p>" : "<p>" + esc(p.say || p.purpose) + "</p>" +
+          (p.stuck ? "<p class='needs'>It can&#39;t run yet. In today&#39;s Brainstem it can&#39;t work: " + esc(p.stuck) + ".</p>" : p.needs ? "<p class='needs'>You&#39;ll need " + esc(p.needs) + ".</p>" : "")) +
       "</div>" +
-      "<div class='do'>" + (p.adds ? "<button type='button' class='btn add' aria-pressed='" + !!chosen[p.name] + "'>" + (chosen[p.name] ? "Added" : "Add") + "</button>"
+      "<div class='do'>" + (p.stuck ? "" : p.adds ? "<button type='button' class='btn add' aria-pressed='" + !!chosen[p.name] + "'>" + (chosen[p.name] ? "Added" : "Add") + "</button>"
         : "<a class='btn' href='" + esc(p.opens[1]) + "'>" + esc(p.opens[0]) + "</a>") +
       "<button type='button' class='rip' aria-label='Rip open " + esc(p.display_name) + "'>Rip it open</button>" + (p.adds ? "<span class='count'>" + many(p.adds, "agent") + "</span>" : "") + "</div>";
     var add = el.querySelector(".add");
@@ -320,7 +328,8 @@
   var packs = [], chosen = {}, has = null;   // has: what one paste can bring. An old list or link can name what RAR no longer has.
   var ADD = "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- ";
   // One cart for all of RAR: the store page and this page share it. Names starting with @ are catalog agents.
-  function shared() { try { return JSON.parse(localStorage.getItem("rar_cart") || "[]"); } catch (e) { return []; } }
+  // They also come from links, and end up in the line that somebody pastes into their AI. So only a name counts as a name.
+  function shared() { try { return JSON.parse(localStorage.getItem("rar_cart") || "[]").filter(function (n) { return /^(@[\w-]+\/)?[\w.-]+$/.test(n); }); } catch (e) { return []; } }
   shared().forEach(function (n) { if (n.charAt(0) !== "@") chosen[n] = true; });
   function can(n) { return !has || has[n]; }
   function agentsPicked() { return shared().filter(function (n) { return n.charAt(0) === "@"; }); }
@@ -337,9 +346,11 @@
   }
   function copy(t, done) {
     var said = document.getElementById("cartsaid");
-    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { said.textContent = done; }, function () { said.textContent = t; })
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { said.textContent = done + " " + t; }, function () { said.textContent = "Your browser did not let me copy. Copy these words yourself: " + t; })
       .then(function () { said.hidden = false; });
   }
+  // The bar grows and shrinks. The page always ends above it.
+  if (window.ResizeObserver) new ResizeObserver(function () { document.body.style.paddingBottom = document.getElementById("cart").offsetHeight + 24 + "px"; }).observe(document.getElementById("cart"));
   document.getElementById("cartcopy").onclick = function () { copy(document.getElementById("cartcmd").textContent, "Copied. Paste it into the terminal of a Mac or Linux computer."); };
   // Skills go in on a computer. From a phone, the address brings what was picked there.
   document.getElementById("cartget").onclick = function () {
@@ -347,7 +358,7 @@
     if (!ON_PHONE) return copy("Follow " + EASY + " and give me " + names.join(" ") + ". Test " + (names.length === 1 ? "it" : "them") + " for me.",
       "Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex.");
     var url = location.href.split("#")[0] + "#pick=" + names.join(",");
-    if (navigator.share) navigator.share({ title: "RAR: " + names.join(", "), url: url }).catch(function () {}); else copy(url, "Link copied. Open it on your computer.");
+    if (navigator.share) navigator.share({ title: "RAR: " + names.join(", "), url: url }).catch(function (e) { if (e.name !== "AbortError") copy(url, "Link copied. Open it on your computer."); }); else copy(url, "Link copied. Open it on your computer.");
   };
   document.getElementById("cartrip").onclick = function () { ripCart(Object.keys(chosen).filter(can).sort()); };
 
@@ -377,7 +388,7 @@
       "<div class='name'>" + (names.length > 1 ? many(names.length, "stack") : esc(packs.find(function (p) { return p.name === names[0]; }).display_name)) + "</div><div class='star'>\u2726</div>" +
       "<div class='count'>" + esc(names.join(" \u00b7 ")) + "</div></div><div class='cap' id='cap'>Click to rip them all</div>" +
       "<div><button type='button' class='x' id='skip'>Skip to the end</button> <button type='button' class='x' id='close'>Close</button></div>";
-    veil.classList.add("open");
+    openVeil();
     veil.querySelector("#close").onclick = closeVeil;
     var cap = veil.querySelector("#cap"), bundle = veil.querySelector(".pack"), st = { cards: [], keep: {}, ripped: false };
     var loaded = resolveCart(names).then(function (list) {
@@ -410,7 +421,7 @@
         "<div class='foot'><a class='go' href='#' id='copyline'>Copy the line</a></div>";
       el.querySelector("#copyline").onclick = function (e) {
         e.preventDefault(); var b = this;
-        if (navigator.clipboard) navigator.clipboard.writeText(line()).then(function () { b.textContent = "Copied"; });
+        (navigator.clipboard ? navigator.clipboard.writeText(line()) : Promise.reject()).then(function () { b.textContent = "Copied"; }, function () { b.textContent = "Not copied. Select the line above."; });
       };
       return el;
     }
@@ -434,6 +445,7 @@
         el = summary();
       }
       veil.insertBefore(el, cap);
+      reach(el);
       cap.innerHTML = (i + 1) + " / " + total + (i < st.cards.length ? " \u00b7 <b>" + st.cards[i].rarity + "</b> \u00b7 click for next card" : " \u00b7 <b>everything you kept</b>");
     }
     veil.querySelector("#skip").onclick = function () { loaded.then(function () { show(st.cards.length); }); };
@@ -477,7 +489,7 @@
     });
     has = {};
     (reg.agents || []).forEach(function (a) { if (a.type !== "stub" && !(a.source && a.source.aggregated)) has[a.name] = 1; });
-    packs.forEach(function (p) { if (p.adds && p.status !== "retired") has[p.name] = 1; });
+    packs.forEach(function (p) { if (p.adds && !p.stuck && p.status !== "retired") has[p.name] = 1; });
     var sent = /^#pick=([\w@\/.,-]+)$/.exec(location.hash.replace(/%40/g, "@").replace(/%2[cC]/g, ",").replace(/%2[fF]/g, "/"));
     if (sent) {   // picked on a phone, opened here: only names that RAR has
       var known = sent[1].split(",").filter(function (n) { return has[n] && n.charAt(0) === "@"; });

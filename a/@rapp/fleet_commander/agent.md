@@ -17,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/fleet_commander_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/fleet_commander
 Page: https://kody-w.github.io/RAR/a/@rapp/fleet_commander/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/fleet_commander/agent.md

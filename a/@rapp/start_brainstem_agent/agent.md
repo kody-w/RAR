@@ -17,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/start_brainstem_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/start_brainstem_agent
 Page: https://kody-w.github.io/RAR/a/@rapp/start_brainstem_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/start_brainstem_agent/agent.md

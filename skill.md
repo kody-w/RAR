@@ -50,10 +50,10 @@ Returns the full API manifest with all endpoints, auth requirements, and self-su
 GET https://kody-w.github.io/RAR/api/v1/find.json
 ```
 
-One row per agent and stack in `cards[]`: `name` is what you install it by, `say` is one plain sentence, `needs` is what the
-person must have first (tell them before you install), `asks` are the words people use for it. `elsewhere` means RAR only
-points to it: the real one lives at that `url`, for the programs in `for`. `made_up` means it works on made-up data. `built_in` means every Brainstem already has it. `already[]` is what any AI, you included, does by itself,
-so just do it. `not_yet[]` is what nobody has made. Not in any of them? Say that RAR has nothing for it, and don't offer
+One row per agent and stack in `cards[]`, RAR's own first: `name` is what you install it by, `say` is one plain sentence, `needs` is what the
+person must have first (tell them before you install). `words`, at the end, has `asks` by name: the words people use for it. `elsewhere` means RAR only
+points to it: the real one lives at that `url`, for the programs in `for`. `made_up` means it works on made-up data. `built_in` means every Brainstem already has it. `stuck` means it can't run in today's Brainstem, and why: say so, and don't add it. `already[]` is what any AI, you included, does by itself,
+so just do it. `not_yet[]` is what people asked for and RAR doesn't have yet. Not in any of them? Say that RAR has nothing for it, and don't offer
 something that is only close.
 
 An **agent** is one file. A **stack** is one or more of them that go in together, in `stacks/<name>/` (`registry.json` lists them as

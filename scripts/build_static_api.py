@@ -680,7 +680,7 @@ def main() -> int:
     sys.path.insert(0, str(REPO_ROOT / "cards"))
     import rar_card
     cards = stable_output(API_DIR / "cards.json", rar_card.catalog_from_registry(registry, f"{OWNER}/{REPO}"))
-    find = stable_output(API_DIR / "find.json", build_find(registry, cards["cards"]))
+    find = stable_output(API_DIR / "find.json", build_find(registry))
     business_doc = stable_output(AUDIENCE_DIR / "business.json", business_doc)
     consumer_doc = stable_output(AUDIENCE_DIR / "consumer.json", consumer_doc)
     audience_map = stable_output(AUDIENCE_DIR / "map.json", audience_map)
@@ -800,8 +800,8 @@ def main() -> int:
                 "description": (
                     "What somebody can ask for in their own words, and what answers: one row "
                     "per agent and stack with the words people use for it, and with "
-                    "elsewhere, made_up and built_in where they apply. already[] is what any AI "
-                    "does by itself; not_yet[] is what nobody has made."
+                    "elsewhere, made_up, built_in and stuck where they apply. already[] is what any AI "
+                    "does by itself; not_yet[] is what people asked for and RAR doesn't have yet."
                 ),
             },
             "taxonomy": {

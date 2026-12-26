@@ -15,6 +15,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@howardh/cardsmith_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@howardh/cardsmith_agent
 Page: https://kody-w.github.io/RAR/a/@howardh/cardsmith_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@howardh/cardsmith_agent/agent.md

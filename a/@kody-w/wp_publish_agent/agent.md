@@ -18,6 +18,5 @@ Required environment variables: WP_URL, WP_USER, WP_APP_PASSWORD
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/wp_publish_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/wp_publish_agent
 Page: https://kody-w.github.io/RAR/a/@kody-w/wp_publish_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/wp_publish_agent/agent.md

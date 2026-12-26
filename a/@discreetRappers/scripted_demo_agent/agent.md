@@ -17,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@discreetRappers/scripted_demo_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@discreetRappers/scripted_demo_agent
 Page: https://kody-w.github.io/RAR/a/@discreetRappers/scripted_demo_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@discreetRappers/scripted_demo_agent/agent.md

@@ -21,6 +21,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@kody-w/prompt_extractor.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@kody-w/prompt_extractor
 Page: https://kody-w.github.io/RAR/a/@kody-w/prompt_extractor/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@kody-w/prompt_extractor/agent.md

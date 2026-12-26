@@ -18,6 +18,5 @@ Required environment variables: AZURE_TENANT_ID, COPILOT_STUDIO_CLIENT_ID, DATAV
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@discreetRappers/copilot_studio_transpiler_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@discreetRappers/copilot_studio_transpiler_agent
 Page: https://kody-w.github.io/RAR/a/@discreetRappers/copilot_studio_transpiler_agent/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@discreetRappers/copilot_studio_transpiler_agent/agent.md

@@ -17,6 +17,5 @@ Only load code you trust. If that filename already exists, keep a backup and ins
 Dependencies: @rapp/basic_agent
 
 Raw file: https://kody-w.github.io/RAR/agents/@rapp/estate_outbound_agent.py
-Browse in RAR: https://kody-w.github.io/RAR/#agent/@rapp/estate_outbound
 Page: https://kody-w.github.io/RAR/a/@rapp/estate_outbound/
 Plain text for AIs: https://kody-w.github.io/RAR/a/@rapp/estate_outbound/agent.md
