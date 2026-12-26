@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import sys
 import urllib.error
 from pathlib import Path
@@ -286,6 +287,20 @@ def test_nothing_is_staged_by_wildcard():
 
 
 # ─── Fail loudly ─────────────────────────────────────────────────────────
+
+def test_the_refresh_commits_every_file_the_static_api_builder_owns():
+    """A rebuilt file that is not staged stops `git pull --rebase`, and with it the whole refresh.
+
+    That happened on 2026-12-25: api/v1/cards.json was rebuilt but not listed. It only shows on a day
+    when a source brings something new, so the list is held against the builder's own.
+    """
+    builder = _load("build_static_api_for_aggregate", REPO_ROOT / "scripts" / "build_static_api.py")
+    commit = next(s for s in _steps(AGGREGATE, "aggregate") if s.get("id") == "commit")["run"]
+    listed = re.search(r'FILES="(.*?)"', commit, re.S).group(1).replace("\\\n", " ").split()
+    owned = [str(Path(p).relative_to(REPO_ROOT)) if Path(p).is_absolute() else str(p) for p in builder.OWNED_PATHS]
+    missing = [p for p in owned if not any(p == f or p.startswith(f + "/") for f in listed)]
+    assert "api/v1/cards.json" in owned and missing == []
+
 
 def test_the_scheduled_crawl_runs_strict():
     bodies = _bodies(_steps(AGGREGATE, "aggregate"))
