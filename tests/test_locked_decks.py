@@ -24,6 +24,17 @@ def test_the_full_stack_is_locked_and_nobody_changed_it():
     assert said.returncode == 0, said.stdout
 
 
+@pytest.mark.parametrize("name, cards", [
+    ("cards-and-decks", ["one-file", "reads-itself", "card-is-agent", "any-table", "proves-itself", "one-game", "your-folder", "earned", "howards-base"]),
+    ("public-rar", ["one-agent-one-file", "address-forever", "your-name", "you-can-read-it", "no-account", "your-own-rar", "only-tidier"]),
+])
+def test_rar_and_its_cards_are_locked_and_nobody_changed_them(name, cards):
+    deck = json.loads((KIT / "decks" / name / "deck.json").read_text(encoding="utf-8"))
+    assert [c["id"] for c in deck["improve"] if c["who"] == "locked"] == cards
+    said = tool("check", KIT / "decks" / name, "--public")
+    assert said.returncode == 0 and "a locked card was changed" not in said.stdout, said.stdout
+
+
 @pytest.mark.parametrize("change, held", [
     (lambda d: d["improve"][0].update(better="The AI lives in our cloud."), True),
     (lambda d: d["improve"].pop(1), True),

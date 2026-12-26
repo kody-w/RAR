@@ -23,6 +23,9 @@ idea out. A promise that is broken today comes before anything new.
 
 **Working on any of the five layers?** Read the eight locked cards in `decks/full-stack/STACK.md` first. They say what the whole product is, and an idea that bends one stops there. **On AI Raptr, or unsure which layer an idea belongs in?** Read `decks/ai-raptr-product/PRODUCT.md`, or `decks/full-stack/STACK.md` for all five layers.
 
+**Working on RAR itself?** Read `decks/public-rar/` first, and `decks/public-rar-rival/` before you add a list, a page or a copy of anything. **On cards or decks?** Read the nine locked
+cards in `decks/cards-and-decks/`. An idea that bends a locked card stops there.
+
 **Is somebody already using another product?** Put what it does well in a `rival.json` (see `decks/tolan-rival/`), every card with a public page and the
 day you read it, and run `attack` on that folder. Look up each answer in the real thing, then put what you learned into your own deck's tests.
 

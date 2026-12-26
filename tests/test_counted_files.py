@@ -66,7 +66,7 @@ def test_only_what_is_missing_is_made_and_a_changed_file_is_refused(tmp_path, mo
 def test_versions_add_up_and_only_the_one_of_today_is_offered():
     now, card = cf.agent_file(AGENT), cf.card_file(CARD)
     old = now.replace("abababababab", "000000000000")
-    d = fetch.build_snapshot([release("v2.0.0", **{"rar_one_two_agent.py": 5}), release("agent-downloads", **{old: 7, "rar_gone__000000000000_agent.py": 2}),
+    d = fetch.build_snapshot([release("v3.0.0", **{"rar_one_two_agent.py": 5}), release("agent-downloads", **{old: 7, "rar_gone__000000000000_agent.py": 2}),
                               release("agent-downloads-2", **{now: 1}), release("card-downloads", **{card: 4}), release("deck-downloads", **{"x-0a1b2c3d.card.html": 9})],
                              {"rar_one_two_agent.py": "@one/two_agent"}, {}, {"agents": {now: "@one/two_agent"}, "cards": {card: "@one/two_agent"}})
     assert d["agents"]["@one/two_agent"] == {"downloads": 13, "asset": "rar_one_two_agent.py", "file": f"agent-downloads-2/{now}"}
@@ -114,3 +114,11 @@ def test_a_real_card_is_pressed_and_opens(tmp_path):
     card = next(c for c in json.loads((ROOT / "api/v1/cards.json").read_text(encoding="utf-8"))["cards"] if c["kind"] == "agent")
     html = cf.press(card, (ROOT / "cards/index.html").read_text(encoding="utf-8"))
     assert html.startswith(b"<!") and len(html) < 5_000_000
+
+
+def test_our_own_check_is_not_a_download():
+    import fetch_download_counts as fdc
+    asset = lambda n, c: {"name": n, "download_count": c}
+    rel = [{"tag_name": "v2.0.0", "assets": [asset("a_agent.py", 1), asset("b_agent.py", 4), asset("rar-stack-x.zip", 2)]}, {"tag_name": "v1.0.0", "assets": [asset("b_agent.py", 2)]}]
+    snap = fdc.build_snapshot(rel, {"a_agent.py": "@p/a", "b_agent.py": "@p/b"}, {"rar-stack-x.zip": "x"})
+    assert snap["agents"].get("@p/a", {"downloads": 0})["downloads"] == 0 and snap["agents"]["@p/b"]["downloads"] == 5 and snap["stacks"]["x"]["downloads"] == 2

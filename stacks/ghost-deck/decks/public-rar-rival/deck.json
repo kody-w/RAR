@@ -1,0 +1,678 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "RAR and Its Copies",
+ "mark": "🪞",
+ "by": "RAR",
+ "license": "MIT",
+ "made": "2026-12-25",
+ "cap": "The rival is the second copy",
+ "about": "RAR's hardest rival isn't another library. It is the second copy of everything it has: lists, pictures, pages, helpers and agents. Each card is one thing that is there more than once, counted on 25 December 2026, with the one that should stay.",
+ "head": "What is here more than once, and which one stays",
+ "lead": "Nothing here is deleted. Every published address keeps answering. What changes is how many things a person has to mend when one of them is wrong. Several cards touch the same builder, so they are done one after the other, from the top.",
+ "hand_name": "How two become one",
+ "hand_line": "Most of these are in RAR already: the census, the twin finder, the ratchet, the note at the old address. A copy that is made by a builder and compared by a test is fine. The rival is the one that nobody compares.",
+ "ask": "First ask whether this makes one thing out of two, or a third thing. If it is a third, the answer is no. Then name the card it closes, the one that stays, what the other one can do that must move over, and what happens at every old address. If another maker owns it, say who is asked.",
+ "final": "One of Everything",
+ "groups": [
+  {
+   "id": "now",
+   "name": "It costs something today",
+   "line": "These stop work, hide faults or fill the house. In this order."
+  },
+  {
+   "id": "one",
+   "name": "One source is enough",
+   "line": "Nobody has to decide anything. One is the source, and the others are made from it or point to it."
+  },
+  {
+   "id": "ask",
+   "name": "Only the owner can say",
+   "line": "Which one stays is a choice, or it belongs to somebody else. Ask first."
+  }
+ ],
+ "left_out": [
+  "Deleting a published file or address. Ever.",
+  "A big clean-up in one go. One kind of copy at a time, with a way back.",
+  "Joining agents of different makers without asking them.",
+  "A new list that lists the lists.",
+  "Moving things only because it would look nicer.",
+  "The five things called a deck. The deck about cards and decks has that one."
+ ],
+ "parts": [
+  {
+   "id": "weight",
+   "name": "The Weight",
+   "mark": "⚖️",
+   "size": 5,
+   "what": "What fills the house, and how fast does it grow?"
+  },
+  {
+   "id": "lists",
+   "name": "The Lists",
+   "mark": "📇",
+   "size": 3,
+   "what": "Does every list say the same, and who wins when they don't?"
+  },
+  {
+   "id": "pages",
+   "name": "The Pages",
+   "mark": "🪟",
+   "size": 3,
+   "what": "Does a person or an AI find one place, or three?"
+  },
+  {
+   "id": "shelves",
+   "name": "The Shelves",
+   "mark": "📚",
+   "size": 3,
+   "what": "Is there one thing for one job?"
+  },
+  {
+   "id": "rules",
+   "name": "The Robots",
+   "mark": "🤖",
+   "size": 3,
+   "what": "Do they all know the same, or does each have its own list?"
+  }
+ ],
+ "improve": [
+  {
+   "id": "whole-list-again",
+   "name": "The Whole List, Again",
+   "mark": "🗃️",
+   "part": "weight",
+   "who": "now",
+   "size": 6,
+   "harm": 3,
+   "wrong": "Each time one agent changes, RAR keeps a whole new copy of every list. That is 429 of its 706 MB. It grew by 113 MB in five days, and GitHub stops a website at 1 GB.",
+   "better": "RAR can grow for ten years without running into the wall.",
+   "fix": "First take the old lists off the website. They stay in the repository, and open pull request 1927 does it. Then stop making whole copies: keep each agent's entry once under its fingerprint, which RAR does already, and let the kept list be only the fingerprints. Old copies stay where they are.",
+   "test": "Change one agent and build. What is new and kept is smaller than 100 KB. Put the whole list together again from it, to the letter. Hide one entry: the build stops. One old list from each month still opens at its address in the repository.",
+   "place": "scripts/build_static_api.py; versions/api, versions/registry; pull request 1927",
+   "ghost": [
+    [
+     "What does somebody get who saved the website's address of an old list?",
+     "Nothing any more on the website, and the same file at the repository's address, which is the one that was promised. No page of RAR names the website's one. Somebody outside might."
+    ],
+    [
+     "A list of fingerprints weighs the same whether the entries are still there or not.",
+     "Right. So a new list has to be taken apart and put together again."
+    ]
+   ]
+  },
+  {
+   "id": "one-picture",
+   "name": "One Picture, Three Times",
+   "mark": "🖼️",
+   "part": "weight",
+   "who": "now",
+   "size": 4,
+   "harm": 2,
+   "wrong": "The cards' pictures are in the repository three times, with 72, 73 and 74 MB. On the website that is a third of everything.",
+   "better": "A picture is kept once, and everybody looks it up there.",
+   "fix": "The list of pictures points to the one in cards/faces. The address in the API is made from it when the site is put together, and isn't kept in the repository. A picture's old version is kept only when the picture changed, not the text around it.",
+   "test": "Change one card's picture and build: one picture file is new in the repository, and both addresses show it. Change only a card's words: no picture is new.",
+   "place": "cards/faces, api/v1/faces, versions/api/v1/faces",
+   "ghost": [
+    [
+     "If the old address gets nothing new, doesn't a reader there get an old picture?",
+     "Yes, so it can't just stand still."
+    ],
+    [
+     "Change only the words on a card. Is a new picture kept then?",
+     "Not looked at. The picture's own fingerprint has to decide."
+    ]
+   ]
+  },
+  {
+   "id": "one-alarm",
+   "name": "One Fault, 37 Alarms",
+   "mark": "🔔",
+   "part": "rules",
+   "who": "now",
+   "size": 1,
+   "harm": 2,
+   "wrong": "The nightly check opens a new issue each time. 37 are open, the newest from a fault that is mended. Whoever looks at the list sees nothing else.",
+   "better": "One open alarm means one thing is wrong now.",
+   "fix": "The check names the step that failed, and writes into the alarm that is open for that step. It closes it when that step was good. Close the 37 with one word about what each was.",
+   "test": "On a copy, let one check fail twice, let another fail once, and let the first pass. There were two alarms, and one is still open.",
+   "place": ".github/workflows/nightly.yml:201",
+   "ghost": [
+    [
+     "If a second fault starts while the first alarm is open, does it vanish?",
+     "It would. One alarm for each fault, not one for everything."
+    ]
+   ]
+  },
+  {
+   "id": "who-saves-what",
+   "name": "Thirteen Lists of What to Save",
+   "mark": "🧾",
+   "part": "rules",
+   "who": "now",
+   "size": 3,
+   "harm": 3,
+   "wrong": "13 workflows each carry their own list of files to save after a build. One was missing one file, and nothing new came in for two days.",
+   "better": "A new kind of file is named once, and every robot saves it.",
+   "fix": "The builder knows what it makes. Let it write that list, and let every workflow save that. A test compares them, so nobody can forget.",
+   "test": "Add a made-up file to what the builder makes. All 13 save it, and nobody touched them.",
+   "place": ".github/workflows, git add",
+   "ghost": [
+    [
+     "There are three builders. If a workflow runs only one, is the list half?",
+     "It is right then: it holds what that run made. Each builder adds what it wrote, and the list starts empty with every run."
+    ]
+   ]
+  },
+  {
+   "id": "one-catalog",
+   "name": "Five Lists of the Same Agents",
+   "mark": "📇",
+   "part": "lists",
+   "who": "one",
+   "size": 5,
+   "harm": 2,
+   "wrong": "The same agents are listed in full in five files of 250 KB to 1 MB: the registry, the catalog, the index, the front page and the cards. Each has its own names for the same thing.",
+   "better": "A program that learned one list knows them all.",
+   "fix": "The registry is the source. The others are made from it when the site is put together, with the names their readers know, and are not kept in the repository a second time. Their addresses stay.",
+   "test": "Change one description. One file changes in the repository, and all five addresses show it.",
+   "place": "registry.json; api/v1/catalog.json, index.json, front.json, cards.json",
+   "real": {
+    "n": 5,
+    "unit": "full lists of the same agents",
+    "from": "counted on 25 December 2026 by prove_rar.py"
+   },
+   "ghost": [
+    [
+     "If the others hold only what is theirs, what do outside readers of the catalog get?",
+     "What they get today. The short forms are made from the registry when the site is put together. One file is edited and kept, the others are made and not kept."
+    ]
+   ]
+  },
+  {
+   "id": "one-runner",
+   "name": "One Helper, 450 Times",
+   "mark": "🏃",
+   "part": "weight",
+   "who": "one",
+   "size": 3,
+   "harm": 1,
+   "wrong": "The same little program, run_agent.py, lies in 450 folders of the Scout export. All 450 are the same to the letter.",
+   "better": "It is mended once and is mended everywhere.",
+   "fix": "Scout needs a file in each folder it installs. So make the folders when they are published, as files of a release, and keep only the recipe here.",
+   "test": "The repository has it once. A Scout that installs a skill still finds it.",
+   "place": "scripts/build_scout_exports.py:521",
+   "ghost": [
+    [
+     "The release sat unchanged for two months. What keeps this one fresh?",
+     "A name that holds the fingerprint, as the counted files have, and a robot that puts up what is missing. The 450 addresses stay: they are made with the site."
+    ]
+   ]
+  },
+  {
+   "id": "agent-many-files",
+   "name": "Twenty Files for One",
+   "mark": "🧬",
+   "part": "weight",
+   "who": "one",
+   "size": 4,
+   "harm": 2,
+   "wrong": "One agent.py brings about 20 files with it: copies, pages, pictures, exports and their old versions. A letter changed in one place means twenty new files.",
+   "better": "One new agent is one new file, and the rest is made when it is needed.",
+   "fix": "Count who reads each of the twenty. What nobody reads isn't made any more. What a page can work out for itself, it works out. Every published address stays.",
+   "test": "Change one letter in one agent and build. At most six files are new in the repository, its old version included.",
+   "place": "build_registry.py; scripts/build_static_api.py; scripts/build_scout_exports.py",
+   "ghost": [
+    [
+     "The fault is that a changed letter makes twenty new files. The test only adds an agent.",
+     "Right."
+    ]
+   ]
+  },
+  {
+   "id": "one-browser-brainstem",
+   "name": "Two Brainstems in the Browser",
+   "mark": "🧠",
+   "part": "pages",
+   "who": "one",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Two pages are a Brainstem in the browser. 99 of 100 lines are the same, and the second is linked from nowhere.",
+   "better": "A mended fault stays mended on both.",
+   "fix": "The second page becomes a pointer to the first, with a mark that opens it ready for a summoned agent.",
+   "test": "Save a chat on the second page, then make it the pointer. Open its address: you are on the first page, what was summoned is there, and so is the chat.",
+   "place": "virtual-brainstem-summon.html",
+   "real": {
+    "n": 2,
+    "unit": "pages with the same 5,000 lines",
+    "from": "counted on 25 December 2026 by prove_rar.py"
+   },
+   "ghost": [
+    [
+     "Do both pages keep a visitor's things under the same names?",
+     "Not looked at yet. That is the first thing to do."
+    ]
+   ]
+  },
+  {
+   "id": "one-card-page",
+   "name": "The Same Page in Two Pages",
+   "mark": "🪞",
+   "part": "pages",
+   "who": "one",
+   "size": 3,
+   "harm": 1,
+   "wrong": "84 of 100 lines of the page that makes cards are in the page that shows them too. It has a reason: each has to work alone and offline.",
+   "better": "The shared part is written once.",
+   "fix": "It is put in by the builder already. Do the same with what is still written twice by hand, and say at the top which part is made.",
+   "test": "Change one shared line in its own file. Both pages have it after a build, and nobody edited them.",
+   "place": "cards/index.html, cards/press.html; cards/rar_card.py, build_page()"
+  },
+  {
+   "id": "one-skill-file",
+   "name": "Three Files Called Skill",
+   "mark": "📚",
+   "part": "pages",
+   "who": "one",
+   "size": 2,
+   "harm": 2,
+   "wrong": "skill.md, rapp_skill.md and rapp_skills.md lie side by side. Two are the same except for their first lines. The census of 10 November put this first. It is still so.",
+   "better": "An AI that comes here is told one thing, once.",
+   "fix": "skill.md is the one. The other two addresses stay and say in one line where it is, or are made from it when others need their exact form.",
+   "test": "Ask three different AIs to use RAR. All read the same file, and none asks which.",
+   "place": "skill.md, rapp_skill.md, rapp_skills.md; docs/CENSUS-2026-11-10.md",
+   "real": {
+    "n": 3,
+    "unit": "files that explain the same",
+    "from": "counted on 25 December 2026 by prove_rar.py"
+   }
+  },
+  {
+   "id": "one-file-name",
+   "name": "Two Names for One File",
+   "mark": "🏷️",
+   "part": "lists",
+   "who": "one",
+   "size": 2,
+   "harm": 3,
+   "wrong": "For 387 of 389 agents the list and the agent's own page give two different names for the installed file. Install it both ways, and your Brainstem has the same agent twice.",
+   "better": "However you install it, there is one copy, and an update replaces it.",
+   "fix": "The list's name wins, because it holds the maker's name. The page says the same one. An installer that finds the other name takes its place, after asking.",
+   "test": "A Brainstem has the agent under both names, one changed by hand. Update it. One is loaded, and the changed one is still there to read.",
+   "place": "a/<maker>/<agent>/agent.md; registry.json, _install_filename; issue 1604",
+   "ghost": [
+    [
+     "What happens where both names are already there, one of them changed by its owner?",
+     "The changed one is kept beside the new one under a name that isn't loaded, and the person is told."
+    ]
+   ]
+  },
+  {
+   "id": "one-size",
+   "name": "How Many Agents?",
+   "mark": "🔢",
+   "part": "lists",
+   "who": "one",
+   "size": 1,
+   "harm": 2,
+   "wrong": "RAR lists 391 agents. Its README says 1,798, twice, and the file for AIs says more than 180.",
+   "better": "Whoever asks gets one number, and it is right.",
+   "fix": "No text says a number by hand. The builder writes it in, or the text points to the list. A test looks for numbers in front of the word agents.",
+   "test": "Add an agent. Every text that says how many is right without anybody editing it.",
+   "place": "README.md:12, README.md:145, skill.md:17",
+   "real": {
+    "n": 3,
+    "unit": "numbers for one thing",
+    "from": "counted on 25 December 2026 by prove_rar.py"
+   },
+   "ghost": [
+    [
+     "Do 1,798 and 391 count the same thing?",
+     "No. The sentence is from 28 August. Since then 1,585 copies from two other libraries were taken out of the list, and new ones came in. It still says it about today."
+    ]
+   ]
+  },
+  {
+   "id": "one-shop-window",
+   "name": "Four Shop Windows",
+   "mark": "🪟",
+   "part": "pages",
+   "who": "ask",
+   "size": 5,
+   "harm": 3,
+   "wrong": "Four pages are for finding an agent: the front page, the store, the ranked list and the one where you say what you need. Each has its own search and its own look.",
+   "better": "There is one place to look, and it is good.",
+   "fix": "Choose the one that people finish on. It takes over what only the others can do, piece by piece. The old addresses lead to it.",
+   "test": "Before the change and after it, five people look for an agent for one job. More of them find the right one, and an old link with a search in it still shows its results.",
+   "place": "index.html, store.html, front.html, discover.html",
+   "real": {
+    "n": 4,
+    "unit": "pages for finding an agent",
+    "from": "counted on 25 December 2026 by prove_rar.py"
+   },
+   "ghost": [
+    [
+     "If the three old addresses lead there, all five use it by force.",
+     "Then it shows nothing. What they find has to be right."
+    ]
+   ]
+  },
+  {
+   "id": "twins",
+   "name": "Agents That Do the Same",
+   "mark": "👯",
+   "part": "shelves",
+   "who": "ask",
+   "size": 4,
+   "harm": 2,
+   "wrong": "RAR's own check finds 8 groups of agents that do nearly the same, 21 agents in all. The largest is about Copilot Studio, with seven. A plan from July to go from six to three still waits for one maker's answer.",
+   "better": "For one job there is one agent that people are sent to.",
+   "fix": "For each group, name the one that others point to. The others stay at their address and say so. What another maker owns is asked, not decided.",
+   "test": "Submit an agent that does what one of the 8 groups does. RAR names the one that is there and asks for the difference before it is listed.",
+   "place": "scripts/check_near_duplicates.py; issues 175, 958, 632",
+   "ghost": [
+    [
+     "What stops a group from growing back, as it did since July?",
+     "The check runs when somebody submits. It has to name the agent that others are sent to, and ask why this one is needed."
+    ]
+   ]
+  },
+  {
+   "id": "same-name",
+   "name": "One Name, Four Contents",
+   "mark": "🎭",
+   "part": "shelves",
+   "who": "ask",
+   "size": 3,
+   "harm": 2,
+   "wrong": "82 file names stand for more than one content. email_drafting_agent.py exists in four versions, in three places.",
+   "better": "When two people say a name, they mean the same file.",
+   "fix": "Where one is the source, the copies are made from it, as the plugins are: 50 copies, all the same. Where they really differ, one of them gets its own name for new use, and the old address stays.",
+   "test": "Take the ten names that are used most. Each has one source, and a test compares the copies.",
+   "place": "agents/, stacks/, scout/; scripts/build_plugins.py"
+  },
+  {
+   "id": "lodgers",
+   "name": "Six Lodgers",
+   "mark": "🏘️",
+   "part": "shelves",
+   "who": "ask",
+   "size": 5,
+   "harm": 2,
+   "wrong": "2,061 files belong to six other products that live in RAR: Scout's export, a blog, an encyclopedia and others. In November it was 1,375.",
+   "better": "Whoever opens RAR sees a library of agents.",
+   "fix": "The owner says for each whether it gets a home of its own. It moves whole, with its robot, and leaves a pointer at every address. One at a time, the biggest first.",
+   "test": "One of the six has moved. An installer that uses an old address gets the same bytes, and RAR builds without it.",
+   "place": "scout, orappter, blog, rappterpedia, incubator, private-rar-template; docs/CENSUS-2026-11-10.md",
+   "ghost": [
+    [
+     "What does a program get where it expects a file and finds a pointer?",
+     "It breaks. For a file the old address has to give the file, not a page about it."
+    ]
+   ]
+  },
+  {
+   "id": "done-branches",
+   "name": "107 Finished Branches",
+   "mark": "🌿",
+   "part": "rules",
+   "who": "ask",
+   "size": 1,
+   "harm": 1,
+   "wrong": "129 branches lie beside the main one. The work of 107 was merged long ago. Whoever looks for what is being worked on finds the past.",
+   "better": "A branch means that somebody is working on it.",
+   "fix": "Let GitHub remove a branch when its work is merged. It is one switch, and a removed one can be brought back. The 107 go once the owner has said yes to the list.",
+   "test": "Look at the branches. Each is younger than a month, or somebody can say whose it is.",
+   "place": "The repository's settings, “delete head branches”",
+   "ghost": [
+    [
+     "Does an open pull request or a link still read from one of the 107?",
+     "The five open pull requests have branches of their own, and they aren't among the 107. Links from outside weren't looked for."
+    ]
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "rx-one-forgot",
+   "name": "One of Thirteen Forgot",
+   "mark": "🧾",
+   "size": 5,
+   "effect": "ask",
+   "what": "Thirteen say the same, and one doesn't know it.",
+   "seen": "24 and 25 December 2026: the refresh stopped because its own list of files lacked one that the builder had made since 13 December."
+  },
+  {
+   "id": "rx-old-copy",
+   "name": "The Copy Nobody Updated",
+   "mark": "📦",
+   "size": 5,
+   "effect": "trust",
+   "what": "The copy is what people get, and nobody looks at it.",
+   "seen": "From 24 October to 25 December 2026: the files on the release stayed as they were while 221 agents changed."
+  },
+  {
+   "id": "rx-wall",
+   "name": "113 MB in Five Days",
+   "mark": "🧱",
+   "size": 5,
+   "effect": "grow",
+   "what": "It is slow, and then it is a wall.",
+   "seen": "20 to 25 December 2026: RAR went from 592 to 705 MB. GitHub stops a website at 1,000."
+  },
+  {
+   "id": "rx-census",
+   "name": "Counted, and Left",
+   "mark": "📋",
+   "size": 4,
+   "effect": "tired",
+   "what": "Everybody agrees, and nobody moves the first one.",
+   "seen": "10 November 2026: a census named the three skill files as the first thing to join. Six weeks later there are still three, and the lodgers have 686 files more."
+  },
+  {
+   "id": "rx-cried",
+   "name": "The 37th Alarm",
+   "mark": "🔔",
+   "size": 3,
+   "effect": "focus",
+   "what": "The real one looks like all the others.",
+   "seen": "From 13 to 24 December 2026: the nightly check opened 12 issues for one missing package."
+  },
+  {
+   "id": "rx-six-to-three",
+   "name": "Seven Again",
+   "mark": "👯",
+   "size": 4,
+   "effect": "ask",
+   "what": "The group was joined once, and it grew again.",
+   "seen": "7 July 2026, issue 175: three agents took the place of six. Four of the six are gone from the list. On 25 December the group had seven again, from four makers."
+  },
+  {
+   "id": "rx-two-answers",
+   "name": "Two Right Answers",
+   "mark": "🏷️",
+   "size": 3,
+   "effect": "send",
+   "what": "Two people read two pages, and both are right.",
+   "seen": "10 November 2026, issue 1604: two strangers were asked for an agent's file name. Each gave another one, and both had read it on RAR."
+  }
+ ],
+ "hand": [
+  {
+   "in": "s-tracker",
+   "id": "rr-census",
+   "name": "November's Census",
+   "mark": "📋",
+   "what": "It counted all this once. Compare before you count again.",
+   "play": "read docs/CENSUS-2026-11-10.md"
+  },
+  {
+   "in": "s-drift",
+   "id": "rr-which-first",
+   "name": "Which One Came First?",
+   "mark": "🧭",
+   "what": "The source is the one that a person writes. The rest is made.",
+   "play": "look who edits it: a person or a robot"
+  },
+  {
+   "in": "s-ping",
+   "id": "rr-who-reads",
+   "name": "Does Anybody Read It?",
+   "mark": "🏓",
+   "what": "Search for its name. No reader, no reason.",
+   "play": "git grep the file's name"
+  },
+  {
+   "in": "s-recall",
+   "id": "rr-why-two",
+   "name": "Why Are There Two?",
+   "mark": "📖",
+   "what": "The change that made the second one says why.",
+   "play": "git log --follow on the second file"
+  },
+  {
+   "in": "m-look-up",
+   "id": "rr-address",
+   "name": "Who Has the Address?",
+   "mark": "📍",
+   "what": "If it was published, it stays. Only what is behind it may change.",
+   "play": "look in state/published_paths.json"
+  },
+  {
+   "in": "m-goal-card",
+   "id": "rr-pointer",
+   "name": "Leave a Pointer",
+   "mark": "👉",
+   "what": "The old place says where the new one is.",
+   "play": "one line, and the old address still answers"
+  },
+  {
+   "in": "m-person-can",
+   "id": "rr-on-purpose",
+   "name": "A Copy on Purpose",
+   "mark": "✅",
+   "what": "A copy that is made and compared is fine.",
+   "play": "python3 scripts/build_plugins.py --check"
+  },
+  {
+   "in": "s-threads",
+   "id": "rr-aliases",
+   "name": "The List of Other Names",
+   "mark": "🏷️",
+   "what": "One thing may have two names, if one list says so.",
+   "play": "read aliases.json"
+  },
+  {
+   "in": "s-logs",
+   "id": "rr-size",
+   "name": "Weigh It",
+   "mark": "⚖️",
+   "what": "What is big, what grows, and how fast?",
+   "play": "python3 prove_rar.py"
+  },
+  {
+   "in": "m-two-strikes",
+   "id": "rr-one-at-a-time",
+   "name": "One at a Time",
+   "mark": "☝️",
+   "what": "Two moved together, and nobody knows which one broke it.",
+   "play": "one kind of copy in one change"
+  },
+  {
+   "in": "s-scout",
+   "id": "rr-superseded",
+   "name": "Kept, but Not Shown",
+   "mark": "🫥",
+   "what": "Old copies answer at their address, and no search finds them.",
+   "play": "read state/superseded.json"
+  },
+  {
+   "in": "m-red",
+   "id": "rr-test-first",
+   "name": "Two That Must Match",
+   "mark": "🔴",
+   "what": "First the test that compares them. Then make one out of them.",
+   "play": "write the test, and see it fail"
+  },
+  {
+   "in": "m-fence",
+   "id": "rr-not-yours",
+   "name": "Not Yours to Merge",
+   "mark": "🙅",
+   "what": "Another maker's agent is asked about, not changed.",
+   "play": "write to its maker"
+  },
+  {
+   "in": "s-workbench",
+   "id": "rr-builder",
+   "name": "Let the Builder Do It",
+   "mark": "🏗️",
+   "what": "What is made can't be forgotten.",
+   "play": "python3 build_registry.py"
+  },
+  {
+   "in": "m-one-stays",
+   "id": "rr-winner",
+   "name": "The Winner Takes It Over",
+   "mark": "🥇",
+   "what": "The one that stays gets what only the other could do.",
+   "play": "list what only the loser can, and move it"
+  },
+  {
+   "in": "s-judge",
+   "id": "rr-near",
+   "name": "The Twin Finder",
+   "mark": "👯",
+   "what": "It reads every agent, and says who is nearly the same.",
+   "play": "python3 scripts/check_near_duplicates.py --report"
+  },
+  {
+   "in": "s-learn",
+   "id": "rr-release",
+   "name": "Out of the House",
+   "mark": "📤",
+   "what": "A big file goes to a release. GitHub keeps it and counts it.",
+   "play": "python3 scripts/counted_files.py, on its own branch"
+  },
+  {
+   "in": "s-gate",
+   "id": "rr-ratchet",
+   "name": "It Can't Come Back",
+   "mark": "⚙️",
+   "what": "Lower the limit the same day, and it stays gone.",
+   "play": "python3 scripts/check_ratchet.py --tighten"
+  },
+  {
+   "in": "s-receipts",
+   "id": "rr-tombstone",
+   "name": "The Note at the Grave",
+   "mark": "🪦",
+   "what": "Retired, with a word about who does it now.",
+   "play": "python3 scripts/tombstone.py"
+  },
+  {
+   "in": "s-swarm",
+   "id": "rr-git",
+   "name": "Git Remembers",
+   "mark": "🌳",
+   "what": "Every old version is in the history. It doesn't need a copy.",
+   "play": "git log -p on the file"
+  },
+  {
+   "in": "m-show",
+   "id": "rr-fewer",
+   "name": "Show What Is Gone",
+   "mark": "👀",
+   "what": "Somebody who knows RAR finds everything they used before.",
+   "play": "ask one person who used the old way"
+  },
+  {
+   "in": "s-lock",
+   "id": "rr-forever",
+   "name": "Every Address Still Answers",
+   "mark": "🔒",
+   "what": "2,020 of 2,020, after each move.",
+   "play": "python3 scripts/check_url_stability.py"
+  }
+ ]
+}

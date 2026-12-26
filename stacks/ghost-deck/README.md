@@ -57,6 +57,11 @@ locked. All are still open: each needs its test passed on a real phone. The page
 [The full stack](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=full-stack) says what the whole product is in eight locked cards, and `python3 prove_stack.py` tries them. It goes from AI Raptr through OpenRappter, the Brainstem and
 agent.py to RAPP, and holds only what happens between them. [STACK.md](decks/full-stack/STACK.md) says which one an idea belongs in.
 
+**RAR itself:** [the public RAR](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=public-rar) is seven laws and what isn't true yet.
+Its rival is no other library: [RAR and its copies](https://kody-w.github.io/RAR/stacks/ghost-deck/match.html?deck=public-rar-rival) is everything RAR has more than once, and which
+one stays. [Cards and decks](https://kody-w.github.io/RAR/stacks/ghost-deck/product.html?deck=cards-and-decks) locks what a card is: one file with a real agent in it, that any Brainstem can play.
+`python3 prove_rar.py` and `python3 prove_cards.py` count and try them again. How playing could work with the real agents is in [REDRAW.md](decks/cards-and-decks/REDRAW.md).
+
 **Play against another product:** in `match.html?deck=tolan-rival` Ghost holds what Tolan, another app, does well, each card with its public page
 and the day it was read. They stand in the place of the deck's own mistakes. For your own, make a folder with a `rival.json`: `rival` is its name, `against` is
 the path to your deck, and `strengths` are the cards. Then `check`, `attack`, `deal`, `day` and `page` as always. Your deck is only read. Write
