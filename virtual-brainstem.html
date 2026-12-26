@@ -3511,6 +3511,13 @@ const VFS = {
   }
 };
 
+// Agent files, cards and model replies are other people's text: escape before innerHTML.
+function escHtml(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+}
+// A string argument inside an inline onclick="..." attribute.
+function jsArg(s) { return escHtml(JSON.stringify(String(s))); }
+
 const vm = {
   registry: null,
   env: null,
@@ -3859,7 +3866,7 @@ function populateAgentList(agents) {
   // Populate category pills
   const catContainer = document.getElementById('catPills');
   catContainer.innerHTML = '<span class="bs-cat-pill active" onclick="filterCategory(null)">All</span>' +
-    [...cats].sort().map(c => `<span class="bs-cat-pill" onclick="filterCategory('${c}')">${c}</span>`).join('');
+    [...cats].sort().map(c => `<span class="bs-cat-pill" onclick="filterCategory(${jsArg(c)})">${escHtml(c)}</span>`).join('');
 
   renderAgentList(agents);
 }
@@ -3877,10 +3884,10 @@ function renderAgentList(agents) {
   });
 
   list.innerHTML = filtered.map((a, i) => `
-    <div class="bs-agent-item" data-idx="${i}" onclick="selectAgent('${a.name.replace(/'/g,"\\'")}')">
-      <div class="bs-agent-name">${a.display_name || a.name}</div>
-      <div class="bs-agent-cat">${a.category || ''} &middot; v${a.version || '?'}</div>
-      <div class="bs-agent-desc">${a.description || ''}</div>
+    <div class="bs-agent-item" data-idx="${i}" onclick="selectAgent(${jsArg(a.name)})">
+      <div class="bs-agent-name">${escHtml(a.display_name || a.name)}</div>
+      <div class="bs-agent-cat">${escHtml(a.category || '')} &middot; v${escHtml(a.version || '?')}</div>
+      <div class="bs-agent-desc">${escHtml(a.description || '')}</div>
     </div>
   `).join('');
 }
@@ -3951,7 +3958,7 @@ function showInfoBar(entry, result) {
 
   const select = document.getElementById('opSelect');
   const ops = result.operations || [];
-  select.innerHTML = ops.map(op => `<option value="${op}">${op.replace(/_/g, ' ')}</option>`).join('');
+  select.innerHTML = ops.map(op => `<option value="${escHtml(op)}">${escHtml(op.replace(/_/g, ' '))}</option>`).join('');
 }
 
 function selectOp() {
@@ -4076,6 +4083,7 @@ function renderMarkdown(text) {
 }
 
 function renderInlineMarkdown(text) {
+  text = escHtml(text);
   // Bold
   text = text.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   // Code
@@ -5080,7 +5088,14 @@ async function decryptJSON(blob, pass) {
 let _secrets = null;     // decrypted { KEY: VALUE } once unlocked; null = locked
 let _vaultPass = null;   // session passphrase — memory only, never written anywhere
 
-function getSessionEnv() { return _secrets || {}; }
+// A key that arrived inside a shared agent's card is stored as "<slug>::KEY": only that agent sees it.
+function getSessionEnv() {
+  return Object.fromEntries(Object.entries(_secrets || {}).filter(([k]) => !k.includes('::')));
+}
+function getSharedEnv(slug) {
+  const own = slug + '::';
+  return Object.fromEntries(Object.entries(_secrets || {}).filter(([k]) => k.startsWith(own)).map(([k, v]) => [k.slice(own.length), v]));
+}
 
 // Unlock (or initialize) the vault with a passphrase. Throws on wrong passphrase.
 async function unlockVault(pass) {
@@ -5172,7 +5187,6 @@ function updateSecretsState() {
 function renderSecretsList() {
   const ul = document.getElementById('secrets-list');
   if (!ul) return;
-  const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
   if (_secrets == null) {
     ul.innerHTML = '<div class="secrets-empty">Unlock the vault to view secrets.</div>';
     updateSecretsState();
@@ -5184,8 +5198,8 @@ function renderSecretsList() {
   } else {
     // Values are always masked — never render or log the real value.
     ul.innerHTML = keys.map(k => {
-      const s = k.replace(/'/g, "\\'");
-      return `<li><span class="sk-key">${esc(k)}</span><span class="sk-mask">••••••</span><button class="sk-del" onclick="doRemoveSecret('${s}')" title="Remove secret">×</button></li>`;
+      const [owner, key] = k.includes('::') ? k.split('::') : [null, k];
+      return `<li><span class="sk-key">${escHtml(key)}${owner ? ` <small>only for ${escHtml(owner)}</small>` : ''}</span><span class="sk-mask">••••••</span><button class="sk-del" onclick="doRemoveSecret(${jsArg(k)})" title="Remove secret">×</button></li>`;
     }).join('');
   }
   updateSecretsState();
@@ -5265,6 +5279,86 @@ async function runAgentInPyodide(source, displayName, request) {
   return JSON.parse(resJson);
 }
 
+// ── Shared agents: someone else's code, from a link, a card or a holocard ──
+// They run in a sandboxed frame with an origin of its own, so they cannot reach this page's
+// GitHub sign-in, storage, saved keys or files. The frame's replies are treated as plain text.
+const SHARED_START_MS = 60000, SHARED_RUN_MS = 300000;
+const SHARED_FRAME_HTML = `<!doctype html><meta charset="utf-8">
+<script src="https://cdn.jsdelivr.net/pyodide/${PYODIDE_VERSION}/full/pyodide.js"><\/script>
+<script>
+let booting;
+addEventListener('message', async e => {
+  if (e.source !== parent) return;
+  const m = e.data, reply = { id: m.id };
+  try {
+    booting = booting || loadPyodide({ indexURL: 'https://cdn.jsdelivr.net/pyodide/${PYODIDE_VERSION}/full/' }).then(py => {
+      py.FS.mkdirTree('/brainstem/agents'); py.FS.mkdirTree('/brainstem/data');
+      py.runPython(m.runner); py.runPython("import os; os.chdir('/brainstem')");
+      return py;
+    });
+    const py = await booting;
+    py.globals.set('_src', m.source); py.globals.set('_name', m.name);
+    py.globals.set('_req', m.request); py.globals.set('_env', m.env);
+    py.runPython('import os, json; os.environ.update(json.loads(_env))');
+    reply.json = await py.runPythonAsync('_rapp_run(_src, _name, _req)');
+  } catch (err) { reply.error = String((err && err.message) || err); }
+  parent.postMessage(reply, '*');
+});
+parent.postMessage({ ready: true }, '*');
+<\/script>`;
+let _sharedFrame = null, _sharedQueue = Promise.resolve();
+
+function _dropSharedFrame() {
+  if (_sharedFrame) _sharedFrame.el.remove();
+  _sharedFrame = null;
+}
+
+function _sharedReply(el, matches, ms, what) {
+  return new Promise((resolve, reject) => {
+    const done = () => { clearTimeout(timer); removeEventListener('message', on); };
+    const on = e => { if (e.source === el.contentWindow && e.data && matches(e.data)) { done(); resolve(e.data); } };
+    const timer = setTimeout(() => { done(); reject(new Error(what)); }, ms);
+    addEventListener('message', on);
+  });
+}
+
+async function _runSharedNow(slug, request) {
+  const { source, manifest } = hotLoadedAgents[slug];
+  // One frame at a time, never handed from one shared agent to another.
+  if (!_sharedFrame || _sharedFrame.slug !== slug) {
+    _dropSharedFrame();
+    const el = document.createElement('iframe');
+    el.setAttribute('sandbox', 'allow-scripts');
+    el.referrerPolicy = 'no-referrer';
+    el.title = 'Shared agent'; el.hidden = true;
+    el.srcdoc = SHARED_FRAME_HTML;
+    document.body.appendChild(el);
+    _sharedFrame = { slug, el };
+    await _sharedReply(el, m => m.ready === true, SHARED_START_MS, 'the shared agent could not start');
+  }
+  const { el } = _sharedFrame, id = crypto.randomUUID();
+  const reply = _sharedReply(el, m => m.id === id, SHARED_RUN_MS, 'the shared agent took too long and was stopped');
+  el.contentWindow.postMessage({ id, source, name: manifest.display_name, request: String(request || ''),
+    env: JSON.stringify(getSharedEnv(slug)), runner: PYODIDE_RUNNER_SRC }, '*');
+  const m = await reply;
+  if (m.error) return { error: String(m.error) };
+  const got = JSON.parse(String(m.json)) || {}, clean = {};
+  for (const k of ['output', 'error', 'trace', 'ran_class']) if (got[k] != null) clean[k] = String(got[k]);
+  return clean;
+}
+
+function runSharedAgent(slug, request) {
+  const run = _sharedQueue.then(() => _runSharedNow(slug, request))
+    .catch(e => { _dropSharedFrame(); return { error: e.message }; });
+  _sharedQueue = run;
+  return run;
+}
+
+// The one place that decides where an agent runs.
+function runAgentSource(agent, source, request) {
+  return agent._shared ? runSharedAgent(agent.name, request) : runAgentInPyodide(source, agent.display_name, request);
+}
+
 async function executeRegistryAgent(args) {
   const slug = args.agent_slug;
   const agent = availableAgents.find(a => a.name === slug);
@@ -5272,7 +5366,7 @@ async function executeRegistryAgent(args) {
   if (!enabledAgents.has(slug)) return { error: `Agent not enabled: ${slug}` };
 
   // Detect LearnNewAgent — route to create_agent handler
-  const isLearnNew = /learn.?new/i.test(slug) || /learn.?new/i.test(agent.display_name);
+  const isLearnNew = !agent._shared && (/learn.?new/i.test(slug) || /learn.?new/i.test(agent.display_name));
   if (isLearnNew) {
     return await executeCreateAgent({ description: args.request });
   }
@@ -5295,7 +5389,7 @@ async function executeRegistryAgent(args) {
     // perform(), same as the local brainstem. This is the primary path.
     try {
       setStatus('loading', 'Running agent in Python (pyodide)…');
-      const pyres = await runAgentInPyodide(source, agent.display_name, args.request);
+      const pyres = await runAgentSource(agent, source, args.request);
       setStatus('ready', 'Ready');
       if (pyres && pyres.output != null && pyres.error == null) {
         const fullOut = typeof pyres.output === 'string' ? pyres.output : JSON.stringify(pyres.output);
@@ -5558,7 +5652,7 @@ function addChatActivity(text) {
   const container = document.getElementById('chatMessages');
   const div = document.createElement('div');
   div.className = 'chat-activity';
-  div.innerHTML = `<span class="chat-activity-pill"><span class="chat-activity-dot"></span>${text}</span>`;
+  div.innerHTML = `<span class="chat-activity-pill"><span class="chat-activity-dot"></span>${escHtml(text)}</span>`;
   container.appendChild(div);
   container.scrollTop = container.scrollHeight;
   return div;
@@ -5586,11 +5680,11 @@ function finishChatActivity(el, agentName, args, result) {
     const name = result && result.agent ? result.agent : args.agent_slug;
     detail = `routed to ${name}`;
   } else {
-    detail = JSON.stringify(result).slice(0, 80);
+    detail = String(JSON.stringify(result)).slice(0, 80);
   }
 
   // Replace the spinning dot with a check, keep it visible
-  pill.innerHTML = `<span style="color:var(--green)">&#10003;</span> <strong>${name}</strong> &mdash; ${detail}`;
+  pill.innerHTML = `<span style="color:var(--green)">&#10003;</span> <strong>${escHtml(name)}</strong> &mdash; ${escHtml(detail)}`;
   pill.style.borderStyle = 'solid';
   pill.style.borderColor = 'var(--green)';
   pill.style.color = 'var(--text-dim)';
@@ -5608,7 +5702,7 @@ function finishChatActivity(el, agentName, args, result) {
     if (raw) {
       let pretty = raw;
       try { pretty = JSON.stringify(JSON.parse(raw), null, 2); } catch (e) {}
-      const ranClass = result.ran_class ? ` &middot; <span style="color:var(--green)">${result.ran_class}</span>` : '';
+      const ranClass = result.ran_class ? ` &middot; <span style="color:var(--green)">${escHtml(result.ran_class)}</span>` : '';
       const out = document.createElement('div');
       out.className = 'vb-agent-output';
       out.style.cssText = 'max-width:760px;margin:4px auto 0;width:100%';
@@ -5655,11 +5749,11 @@ function removeTypingIndicator() {
 
 function renderChatMarkdown(text) {
   // Bold
-  let html = text.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+  let html = escHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
   // Inline code
   html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
   // Links
-  html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  html = html.replace(/\[([^\]]+)\]\(((?:https?:\/\/|mailto:)[^)\s]+)\)/gi, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   // Headers
   html = html.replace(/^### (.+)$/gm, '<strong style="font-size:.9rem">$1</strong>');
   html = html.replace(/^## (.+)$/gm, '<strong style="font-size:.95rem">$1</strong>');
@@ -5753,7 +5847,7 @@ async function sendChat() {
 
   } catch(e) {
     removeTypingIndicator();
-    addChatMsg('assistant', `<span style="color:var(--red)">Error: ${e.message}</span>`);
+    addChatMsg('assistant', `<span style="color:var(--red)">Error: ${escHtml(e.message)}</span>`);
   }
 
   chatBusy = false;
@@ -5965,7 +6059,8 @@ async function loadRegistryForChat() {
   try {
     const resp = await fetch(REGISTRY_URL);
     const data = await resp.json();
-    availableAgents = (data.agents || []).filter(a => a._file);
+    const loaded = availableAgents.filter(a => a._hot_loaded), names = new Set(loaded.map(a => a.name));
+    availableAgents = loaded.concat((data.agents || []).filter(a => a._file && !names.has(a.name)));
     populateAgentDropdown();
     updateEnabledPills();
   } catch(e) {
@@ -5992,13 +6087,13 @@ function populateAgentDropdown(filter) {
 
   list.innerHTML = agents.map(a => {
     const on = enabledAgents.has(a.name);
-    return `<div class="agent-dropdown-item ${on ? 'enabled' : ''}" onclick="toggleAgent('${a.name.replace(/'/g, "\\'")}')">
+    return `<div class="agent-dropdown-item ${on ? 'enabled' : ''}" onclick="toggleAgent(${jsArg(a.name)})">
       <div class="agent-check">${on ? '&#10003;' : ''}</div>
       <div class="agent-dropdown-item-info">
-        <div class="agent-dropdown-item-name">${a.display_name}</div>
-        <div class="agent-dropdown-item-desc">${a.description}</div>
+        <div class="agent-dropdown-item-name">${escHtml(a.display_name)}</div>
+        <div class="agent-dropdown-item-desc">${escHtml(a.description)}</div>
       </div>
-      <button class="agent-dl-btn" onclick="event.stopPropagation();downloadAgent('${a.name.replace(/'/g, "\\'")}')" title="Download .py">&#8615;</button>
+      <button class="agent-dl-btn" onclick="event.stopPropagation();downloadAgent(${jsArg(a.name)})" title="Download .py">&#8615;</button>
     </div>`;
   }).join('');
 }
@@ -6027,7 +6122,7 @@ function updateEnabledPills() {
     for (const slug of enabledAgents) {
       const agent = availableAgents.find(a => a.name === slug);
       if (agent) {
-        html += `<span class="agent-enabled-pill" onclick="toggleAgent('${slug.replace(/'/g, "\\'")}')" title="Click to disable">${agent.display_name}</span>`;
+        html += `<span class="agent-enabled-pill" onclick="toggleAgent(${jsArg(slug)})" title="Click to disable">${escHtml(agent.display_name)}</span>`;
       }
     }
     pillsEl.innerHTML = html;
@@ -6040,7 +6135,7 @@ function updateEnabledPills() {
     for (const slug of enabledAgents) {
       const agent = availableAgents.find(a => a.name === slug);
       if (agent) {
-        whtml += `<span class="agent-enabled-pill" style="cursor:default">${agent.display_name}</span>`;
+        whtml += `<span class="agent-enabled-pill" style="cursor:default">${escHtml(agent.display_name)}</span>`;
       }
     }
     welcomePills.innerHTML = whtml;
@@ -6063,7 +6158,7 @@ function toggleAgentsPanel(e) {
 function renderEnabledAgentsList() {
   const ul = document.getElementById('agent-list-ul');
   if (!ul) return;
-  const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const esc = escHtml;
   let html = '';
   // Always-on built-in agents (memory + Hacker News) — listed, not removable.
   const builtinMeta = {
@@ -6079,14 +6174,14 @@ function renderEnabledAgentsList() {
   for (const slug of enabledAgents) {
     const agent = availableAgents.find(a => a.name === slug) || { display_name: slug, name: slug };
     const file = (agent._file ? agent._file.split('/').pop() : flatAgentName(slug));
-    const s = slug.replace(/'/g, "\\'");
+    const s = jsArg(slug);
     html += `<li>
       <div class="agent-name"><div class="agent-title">${esc(agent.display_name)}</div><div class="agent-file">${esc(file)}</div></div>
       <div class="agent-controls">
-        <button class="export-btn" onclick="shareAgentBySlug('${s}')" title="Share — the agent rides inside a link &amp; QR (private, nothing server-side)">Share</button>
-        <button class="export-btn" onclick="downloadAgent('${s}')" title="Download .py">Export</button>
-        <button class="export-btn" onclick="exportHolocard('${s}')" title="Export .rappid holocard (agent + encrypted secrets)">&#128230;</button>
-        <button class="export-btn del-btn" onclick="toggleAgent('${s}')" title="Disable agent">Remove</button>
+        <button class="export-btn" onclick="shareAgentBySlug(${s})" title="Share — the agent rides inside a link &amp; QR (private, nothing server-side)">Share</button>
+        <button class="export-btn" onclick="downloadAgent(${s})" title="Download .py">Export</button>
+        <button class="export-btn" onclick="exportHolocard(${s})" title="Export .rappid holocard (agent + encrypted secrets)">&#128230;</button>
+        <button class="export-btn del-btn" onclick="toggleAgent(${s})" title="Disable agent">Remove</button>
       </div>
     </li>`;
   }
@@ -6193,18 +6288,13 @@ function _parseAgentLink(url){                                // returns {payloa
   const m = String(url).match(/[#?&]a=([A-Za-z0-9\-_]+)/);
   if (!m) return null;
   const n = String(url).match(/[#?&]n=([^&\s]+)/);
-  return { payload: m[1], name: n ? decodeURIComponent(n[1]) : null };
+  let name = null; try { if (n) name = decodeURIComponent(n[1]); } catch (e) {}
+  return { payload: m[1], name };
 }
 async function encodeAgentLink(source, name){
   let u = location.origin + location.pathname + '#a=' + (await _encPayload(source));
   if (name) u += '&n=' + encodeURIComponent(name);
   return u;
-}
-// A share-sheet link: opening it lands on share.html (the agent's package page with a draggable
-// link + QR). Dropping it onto a vBrainstem still installs (the drop handler matches #a= anywhere).
-function _shareSheetURL(payload, name){
-  const dir = location.pathname.replace(/[^/]*$/, '');
-  return location.origin + dir + 'share.html#a=' + payload + (name ? '&n=' + encodeURIComponent(name) : '');
 }
 // One-click share for an agent in the panel: resolve its source (hot-loaded → VFS → registry).
 async function shareAgentBySlug(slug){
@@ -6219,7 +6309,7 @@ async function shareAgentBySlug(slug){
 async function installAgentFromLink(url){
   const p = _parseAgentLink(url); if (!p) return false;
   let src; try { src = await _decPayload(p.payload); } catch (e) { try { showToast('Could not decode the shared agent link', true); } catch(_){} return false; }
-  hotLoadAgent((p.name || 'shared_agent').replace(/\.py$/,'') + '.py', src);   // same install path as a dropped file
+  await addSharedAgent(p.name, src);
   return true;
 }
 // Consent banner for arriving via a link (not a drop): show name + Add/Dismiss.
@@ -6227,11 +6317,11 @@ function _offerSharedAgent(name, source){
   if (document.getElementById('shared-agent-offer')) return;
   const o = document.createElement('div'); o.id = 'shared-agent-offer';
   o.style.cssText = 'position:fixed;left:50%;top:18px;transform:translateX(-50%);z-index:99999;background:#161b22;border:1px solid #30363d;border-radius:12px;padding:14px 18px;box-shadow:0 16px 50px rgba(0,0,0,.5);font:14px -apple-system,sans-serif;color:#e6edf3;max-width:92vw;text-align:center';
-  o.innerHTML = '🪁 <b>Shared agent:</b> ' + (name||'agent') + '<div style="color:#8b949e;font-size:12.5px;margin:6px 0 10px">It rode here inside the link — runs in your browser sandbox. Add it to your vBrainstem?</div>'
+  o.innerHTML = '🪁 <b>Shared agent:</b> ' + escHtml(name||'agent') + '<div style="color:#8b949e;font-size:12.5px;margin:6px 0 10px">Someone shared this with you. It runs on its own, away from your GitHub sign-in and saved keys. Add it?</div>'
     + '<button id="sa-add" style="background:#238636;border:0;color:#fff;border-radius:8px;padding:7px 16px;font-weight:600;cursor:pointer;margin-right:8px">Add agent</button>'
     + '<button id="sa-no" style="background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:8px;padding:7px 14px;cursor:pointer">Dismiss</button>';
   document.body.appendChild(o);
-  o.querySelector('#sa-add').onclick = () => { hotLoadAgent((name||'shared_agent').replace(/\.py$/,'') + '.py', source); o.remove(); };
+  o.querySelector('#sa-add').onclick = () => { o.remove(); addSharedAgent(name, source); };
   o.querySelector('#sa-no').onclick = () => o.remove();
 }
 function _loadQRLib(){ return new Promise((res,rej)=>{ if(window.qrcode) return res(); const s=document.createElement('script'); s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js'; s.onload=res; s.onerror=rej; document.head.appendChild(s); }); }
@@ -6239,7 +6329,7 @@ async function _showShareQR(link, name){
   let o = document.getElementById('agent-share-qr'); if (o) o.remove();
   o = document.createElement('div'); o.id = 'agent-share-qr';
   o.style.cssText = 'position:fixed;right:16px;top:60px;z-index:9600;background:#161b22;border:1px solid #30363d;border-radius:12px;padding:16px;text-align:center;box-shadow:0 16px 50px rgba(0,0,0,.5);font:12px -apple-system,sans-serif;color:#e6edf3;max-width:280px';
-  o.innerHTML = '<div style="font-weight:700;font-size:14px">🪁 Share agent: ' + (name||'agent') + '</div>'
+  o.innerHTML = '<div style="font-weight:700;font-size:14px">🪁 Share agent: ' + escHtml(name||'agent') + '</div>'
     + '<div style="color:#8b949e;margin:4px 0 10px">the agent is <b>inside</b> this link — <b>copied</b>. Drag it onto a vBrainstem, or scan it below.</div>'
     + '<div id="asq" style="background:#fff;border-radius:8px;padding:8px;display:inline-block;min-width:180px;min-height:60px;line-height:0"></div>'
     + '<div style="margin-top:8px"><button onclick="this.closest(\'#agent-share-qr\').remove()" style="background:#21262d;border:1px solid #30363d;color:#8b949e;border-radius:6px;padding:4px 12px;cursor:pointer">close</button></div>';
@@ -6261,7 +6351,7 @@ window.addEventListener('load', () => setTimeout(async () => {
         const r = (window.VFS && VFS.read) ? VFS.read(path) : null; if (r) { src = r; if (!nm) nm = path.split('/').pop().replace(/\.py$/,''); } } catch (e) {}
     }
     if (!nm) nm = (src.match(/["']display_name["']\s*:\s*["']([^"']+)["']/) || [])[1] || 'shared_agent';
-    const link = _shareSheetURL(await _encPayload(src), nm);
+    const link = await encodeAgentLink(src, nm);
     try { await navigator.clipboard.writeText(link); } catch (e) {}
     _showShareQR(link, nm);
     console.log('🪁 share link (copied — drag it onto any vBrainstem):', link);
@@ -6275,7 +6365,7 @@ window.addEventListener('load', () => setTimeout(async () => {
 }, 1500));
 
 // ── RAR card files (cards/CARDS.md §7): a .card.html carries its agent; every file is checked against the card's
-// own fingerprints before anything loads. Same install path as a dropped .py.
+// own fingerprints before anything loads. It runs as a shared agent (addSharedAgent).
 async function hotLoadCardFile(name, text) {
   try {
     const doc = new DOMParser().parseFromString(text, 'text/html');
@@ -6291,7 +6381,7 @@ async function hotLoadCardFile(name, text) {
         const bytes = Uint8Array.from(atob(doc.getElementById('rapp-html-file-' + pi + '-' + fi).textContent.trim()), c => c.charCodeAt(0));
         const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)), b => b.toString(16).padStart(2, '0')).join('');
         if (!card.files || card.files[path] !== hash) { showToast(path + " doesn't match the card's fingerprint: not loaded", true); continue; }
-        hotLoadAgent(path.split('/').pop(), new TextDecoder().decode(bytes)); loaded++;
+        await addSharedAgent(path.split('/').pop(), new TextDecoder().decode(bytes)); loaded++;
       }
     }
     if (!loaded) showToast((card.title || name) + ' carries no agent to load');
@@ -6300,7 +6390,28 @@ async function hotLoadCardFile(name, text) {
 }
 window.hotLoadCardFile = hotLoadCardFile;
 
-function hotLoadAgent(filename, source) {
+// Add an agent someone else shared. The exact file RAR already carries is simply enabled from RAR;
+// anything else is kept apart under shared/ and runs in the sandboxed frame. Returns its slug.
+async function addSharedAgent(name, source) {
+  const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(source));
+  const sha = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, '0')).join('');
+  const known = availableAgents.find(a => a._sha256 === sha && !a._hot_loaded);
+  if (known) {
+    enabledAgents.add(known.name);
+    localStorage.setItem('vb_enabled_agents', JSON.stringify([...enabledAgents]));
+    populateAgentDropdown(); updateEnabledPills();
+    showToast(`${known.display_name} is the copy RAR carries: enabled`);
+    return known.name;
+  }
+  const base = String(name || 'shared_agent').replace(/\.py$/, '').toLowerCase()
+    .replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 60) || 'shared_agent';
+  let stem = base;
+  for (let n = 2; VFS.exists(`shared/${stem}.py`) && VFS.read(`shared/${stem}.py`) !== source; n++) stem = `${base}_${n}`;
+  hotLoadAgent(stem + '.py', source, true);
+  return `@shared/${stem}`;
+}
+
+function hotLoadAgent(filename, source, shared = false) {
   // Extract docstring (used for description fallback)
   const docMatch = source.match(/^(?:"""([\s\S]*?)"""|'''([\s\S]*?)''')/m);
   const docstring = (docMatch && (docMatch[1] || docMatch[2]) || '').trim();
@@ -6348,18 +6459,28 @@ function hotLoadAgent(filename, source) {
     };
   }
 
+  // A shared agent never chooses its own slug, so it cannot stand in for a RAR agent or one of yours.
+  if (shared) {
+    const list = v => (Array.isArray(v) ? v.map(String) : []);
+    manifest = { ...manifest, name: '@shared/' + filename.replace(/\.py$/, ''),
+      display_name: String(manifest.display_name).slice(0, 80),
+      description: String(manifest.description || '').replace(/\s+/g, ' ').slice(0, 300),
+      category: String(manifest.category || 'general'), version: String(manifest.version || '0.0.0'),
+      author: String(manifest.author || 'Shared'), tags: list(manifest.tags), requires_env: list(manifest.requires_env) };
+  }
+
   const slug = manifest.name;
   const doc = docstring || manifest.description || '';
 
   // Store the hot-loaded agent in memory and VFS
   hotLoadedAgents[slug] = { manifest, source, doc: doc.trim() };
-  VFS.write(`agents/${filename}`, source);
+  VFS.write(`${shared ? 'shared' : 'agents'}/${filename}`, source);
 
   // Add to availableAgents if not already there
   const existing = availableAgents.findIndex(a => a.name === slug);
   const entry = {
     name: slug,
-    display_name: manifest.display_name,
+    display_name: manifest.display_name + (shared ? ' (shared)' : ''),
     description: manifest.description || '',
     category: manifest.category || 'general',
     version: manifest.version || '1.0.0',
@@ -6368,7 +6489,8 @@ function hotLoadAgent(filename, source) {
     quality_tier: 'local',
     requires_env: manifest.requires_env || [],
     _file: filename,
-    _hot_loaded: true
+    _hot_loaded: true,
+    _shared: shared
   };
   if (existing >= 0) {
     availableAgents[existing] = entry;
@@ -6386,10 +6508,13 @@ function hotLoadAgent(filename, source) {
 
   if (!_silentRestore) {
     showToast(`${manifest.display_name} hot-loaded and enabled`);
-    if (hadManifest) {
-      addChatMsg('assistant', `<strong>${manifest.display_name}</strong> has been hot-loaded from <code>${filename}</code>. I can now route requests to this agent.`);
+    const title = `<strong>${escHtml(entry.display_name)}</strong>`, file = `<code>${escHtml(filename)}</code>`;
+    if (shared) {
+      const needs = manifest.requires_env.length
+        ? ` It asks for ${escHtml(manifest.requires_env.join(', '))}, and shared agents can't see your saved keys. If you trust it, use Export and drop the file back in to run it as your own.` : '';
+      addChatMsg('assistant', `${title} is ready. It runs on its own, away from your GitHub sign-in, saved keys and files.${needs}`);
     } else {
-      addChatMsg('assistant', `<strong>${manifest.display_name}</strong> has been hot-loaded from <code>${filename}</code> (no manifest — inferred from source). I can now route requests to this agent.`);
+      addChatMsg('assistant', `${title} has been hot-loaded from ${file}${hadManifest ? '' : ' (no manifest — inferred from source)'}. I can now route requests to this agent.`);
     }
   }
 }
@@ -6524,7 +6649,7 @@ async function exportHolocard(slug) {
 
     // Collect env values: from the unlocked vault, else prompt (blank = omit).
     const envObj = {};
-    const sessionEnv = getSessionEnv();
+    const sessionEnv = agent._shared ? getSharedEnv(slug) : getSessionEnv();
     for (const key of env_keys) {
       let val = sessionEnv[key];
       if (val == null || val === '') {
@@ -6579,11 +6704,9 @@ async function importHolocard(obj) {
     const source = ag.source;
     if (!source) { showToast('Holocard has no agent source', true); return; }
 
-    // Load + enable the agent via the existing hot-load path (dropdown + FS).
-    const slug = manifest.name || '@local/imported';
-    const base = flatAgentName(slug);
-    hotLoadAgent(base, source);
-    const displayName = (hotLoadedAgents[slug] && hotLoadedAgents[slug].manifest.display_name) || manifest.display_name || base;
+    const slug = await addSharedAgent(flatAgentName(manifest.name || '@local/imported'), String(source));
+    const isShared = slug.startsWith('@shared/');
+    const displayName = availableAgents.find(a => a.name === slug)?.display_name || slug;
 
     // Merge any attached secrets into the vault. Wrong passphrase → still load agent.
     let added = 0;
@@ -6603,7 +6726,11 @@ async function importHolocard(obj) {
             }
           }
           if (_secrets == null) _secrets = {};
-          for (const [k, v] of Object.entries(dec)) { _secrets[k] = v; added++; }
+          for (const [k, v] of Object.entries(dec)) {
+            const key = isShared ? `${slug}::${k}` : k;
+            if (!isShared && _secrets[k] != null && _secrets[k] !== v && !confirm(`Replace your saved ${k} with the one in this card?`)) continue;
+            _secrets[key] = v; added++;
+          }
           await persistVault();
         } catch (e) {
           alert('Wrong passphrase — the agent was loaded, but its secrets could not be unlocked.');
@@ -6684,14 +6811,12 @@ function handleChatImport(event) {
 let _silentRestore = false;
 
 function restoreVFSAgents() {
-  const agentFiles = VFS.listAgents();
-  if (agentFiles.length === 0) return;
   _silentRestore = true;
-  for (const path of agentFiles) {
+  for (const path of [...VFS.listAgents(), ...VFS.list('shared/')]) {
     const source = VFS.read(path);
     if (!source) continue;
     const filename = path.split('/').pop();   // flat basename only
-    hotLoadAgent(filename, source);
+    hotLoadAgent(filename, source, path.startsWith('shared/'));
   }
   _silentRestore = false;
 }
@@ -6709,7 +6834,7 @@ function showSummonToast(addedNames, registry) {
     return a?.display_name || slug;
   };
   if (addedNames.length === 1) {
-    t.innerHTML = `Summoned <b>${display(addedNames[0])}</b> &middot; ready in agent dropdown`;
+    t.innerHTML = `Summoned <b>${escHtml(display(addedNames[0]))}</b> &middot; ready in agent dropdown`;
   } else {
     t.innerHTML = `Summoned <b>${addedNames.length} agents</b> &middot; ready in agent dropdown`;
   }
@@ -6773,12 +6898,12 @@ window.rapp = {
   },
   async run(slug, request, args) {                             // = POST /run {slug,request,args}
     const a = (availableAgents || []).find(x => x.name === slug)
-           || (availableAgents || []).find(x => x.name.split('/').pop() === String(slug).split('/').pop());
+           || (availableAgents || []).find(x => !x._shared && x.name.split('/').pop() === String(slug).split('/').pop());
     if (!a) return { executed: false, error: 'agent not found: ' + slug };
     let source;
     try { source = (typeof hotLoadedAgents !== 'undefined' && hotLoadedAgents[a.name]) ? hotLoadedAgents[a.name].source : await fetchAgent(a); }
     catch (e) { return { executed: false, error: 'fetch failed: ' + (e.message || e) }; }
-    const res = await runAgentInPyodide(source, a.display_name, request);
+    const res = await runAgentSource(a, source, request);
     return Object.assign({ agent: a.display_name, slug: a.name }, res);
   },
   async eval(code) {                                           // = POST /eval {code}
