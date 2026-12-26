@@ -11,7 +11,7 @@ Everything is ready on the next message. Nothing in the Brainstem kernel changes
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/summon_chant_agent",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "display_name": "Summon by chant",
     "description": "Say a card's seven-word chant (or its seed or @publisher/name) and the agent, or the whole stack, is installed into this Brainstem, fingerprint-checked, ready on the next message.",
     "author": "kody-w",
@@ -109,6 +109,12 @@ def parse(text):
     return "seed", chant_to_seed(t)
 
 
+def card_seed(kind, name):
+    """The number behind the seven words printed on a card. It is made from the card's kind and name
+    (cards/CARDS.md, section 1), so no list has to carry it. The older numbers in the registry still work."""
+    return str(int.from_bytes(hashlib.sha256(f"rar/2 public\0{kind}\0{name}".encode()).digest(), "big") >> 186)
+
+
 def catalog():
     return json.loads(_get(f"{RAR_BASE}/registry.json", keep="registry.json"))
 
@@ -118,7 +124,8 @@ def in_catalog(kind, key):
     for e in catalog().get("agents", []):
         if kind == "name" and e.get("name", "").replace("-", "_") in (key_, key_ + "_agent"):
             return e
-        if kind == "seed" and (str(e.get("_seed")) == key or key in [str(s) for s in e.get("_seed_aliases", [])]):
+        if kind == "seed" and key in (card_seed("agent", e.get("name", "")), str(e.get("_seed")),
+                                      *map(str, e.get("_seed_aliases", []))):
             return e
     return None
 
@@ -140,7 +147,8 @@ def install(filename, payload, sha):
 
 def in_stacks(kind, key):
     for p in catalog().get("stack_packs", []):
-        if (kind == "seed" and str(p.get("_seed")) == key) or (kind == "name" and p.get("name") == key.lstrip("@").split("/")[-1]):
+        if (kind == "seed" and key in (card_seed("stack", p.get("name", "")), str(p.get("_seed")))) or (
+                kind == "name" and p.get("name") == key.lstrip("@").split("/")[-1]):
             return p
     return None
 

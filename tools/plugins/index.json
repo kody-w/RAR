@@ -36,7 +36,7 @@
     "rapp-voice": "1.1.1",
     "space-check": "0.1.0",
     "spine-dag": "1.0.0",
-    "summon": "1.1.0",
+    "summon": "1.1.1",
     "thoughtbox": "1.0.1",
     "toaster": "1.0.0",
     "trust-gate": "0.1.0",
@@ -289,8 +289,8 @@
       "folder": "summon",
       "title": "Summon (scan to install)",
       "about": "Scan a RAR card's QR code with your phone and it installs into your own Brainstem. One agent starts a small sidecar beside the unchanged kernel; it listens only on this Mac and its Tailscale address, and installs through the Brainstem's own /agents/import, which checks every fingerprint.",
-      "version": "1.1.0",
-      "sha256": "d60748787cbb12645bb6b903d0ca7e2331d41b30be0e8cae4a6883a168dd6c3f"
+      "version": "1.1.1",
+      "sha256": "db98448e9fc4d986fe91ea35582fceb0835ab45a11486e6caa0ecc2dd4354fef"
     },
     "thoughtbox": {
       "folder": "thoughtbox",

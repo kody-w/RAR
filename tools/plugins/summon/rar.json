@@ -1,11 +1,11 @@
 {
   "schema": "rar-plugin/1.0",
   "name": "summon",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "source": "https://github.com/kody-w/RAR/tree/main/stacks/summon",
   "agents": {
     "summon_agent.py": "a57e473a727ec5407e23f9692e7cc1e4423bd7650b5fdb15ec4670f07b126e64",
-    "summon_chant_agent.py": "a93631e3ea44dc257e40c2a78a3dbf7a6c33fc008b964ae53a94bc6ab8438294"
+    "summon_chant_agent.py": "409c7c9e0eaeae6376ffabd14f4d4631916452ad8b6406ccfbfc3371158b247d"
   },
   "also": {}
 }

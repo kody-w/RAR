@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T04:18:15Z",
+  "generated_at": "2026-12-26T10:53:04Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -29853,7 +29853,7 @@
     {
       "name": "summon",
       "display_name": "Summon (scan to install)",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/summon",
@@ -29868,7 +29868,7 @@
           "verified": true
         },
         "summon_chant_agent.py": {
-          "sha256": "a93631e3ea44dc257e40c2a78a3dbf7a6c33fc008b964ae53a94bc6ab8438294",
+          "sha256": "409c7c9e0eaeae6376ffabd14f4d4631916452ad8b6406ccfbfc3371158b247d",
           "verified": true
         }
       },
