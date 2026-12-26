@@ -32,17 +32,18 @@ const A=JSON.parse(require('fs').readFileSync(0));console.log(JSON.stringify(A.m
 
 
 def test_every_live_agent_and_stack_can_be_found_and_no_other():
-    live = {a["name"] for a in REGISTRY["agents"] if a.get("type") != "stub"} | {p["name"] for p in REGISTRY["stack_packs"] if p.get("status") != "retired"}
+    live = {a["name"] for a in REGISTRY["agents"] if a.get("type") != "stub" and not (a.get("source") or {}).get("upstream_removed")} | {p["name"] for p in REGISTRY["stack_packs"] if p.get("status") != "retired"}
     assert {c["name"] for c in FIND["cards"]} == live
     # The robot that takes an agent out at its owner's wish runs this test too, and never touches asks.json.
     gone = {n for n, a in json.loads((ROOT / "state/agent_lifecycle.json").read_text(encoding="utf-8"))["agents"].items() if a["status"] != "active"} \
-        | {p["name"] for p in REGISTRY["stack_packs"] if p.get("status") == "retired"}
+        | {p["name"] for p in REGISTRY["stack_packs"] if p.get("status") == "retired"} \
+        | {a["name"] for a in REGISTRY["agents"] if (a.get("source") or {}).get("upstream_removed")}
     assert set(ASKS["cards"]) <= live | gone, "state/asks.json names something that was never in RAR"
 
 
 def test_a_signpost_says_so():
     """RAR only points to these. Offering "Get it" would hand somebody a list of steps under a big name."""
-    points = {a["name"] for a in REGISTRY["agents"] if (a.get("source") or {}).get("aggregated")}
+    points = {a["name"] for a in REGISTRY["agents"] if (a.get("source") or {}).get("aggregated") and not a["source"].get("upstream_removed")}
     assert points == {c["name"] for c in FIND["cards"] if "elsewhere" in c}
     assert all(c["elsewhere"]["url"].startswith("https://") for c in FIND["cards"] if "elsewhere" in c)
     page = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -216,7 +217,7 @@ def test_a_question_about_rar_is_answered_by_rar():
 console.log(JSON.stringify(JSON.parse(process.argv[3]).map(a=>{const r=F.ask(I,a);return r.kind==='rar'?r.card.title:r.kind})))"""
     got = json.loads(subprocess.run(["node", "-e", program, str(ROOT / "scripts/find.js"), str(ROOT / "api/v1/find.json"), json.dumps([a for _, a in asks])],
                                     capture_output=True, text=True, check=True).stdout)
-    assert not [(a, title, g) for (title, a), g in zip(asks, got) if g != title]
+    assert not [(a, title, g) for (title, a), g in zip(asks, got) if g != title], "the name of a skill is one of the questions about RAR itself, or close to one: give it another name"
     others = [a for c in FIND["cards"] for a in c.get("asks", [])] + [b["ask"] for b in BENCH]
     others += ["contracts", "write this up", "summarize this", "translate this", "is this email a scam", "paint my house", "check this file for viruses"]
     assert not [a for a, (kind, _) in zip(others, ask(*others)) if kind == "rar"]

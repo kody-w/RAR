@@ -1,17 +1,30 @@
-# RAR — RAPP Agent Registry
-**[Agent Store](https://kody-w.github.io/RAR/)**
+# RAR: skills for your own AI
+
+**What do you need done?** Say it at **[kody-w.github.io/RAR](https://kody-w.github.io/RAR/)**, and RAR gives your AI the skill to do it.
+It is a free public library without accounts. What runs the skills is a [Brainstem](https://kody-w.github.io/RAR/install.html), your own AI on your own computer. It is free too, and asks you to sign in to GitHub once.
+
+- **Get a skill your AI lacks.** Ask in your own words. You get the skill, or an honest no.
+- **Take one that a friend sent you.** Their link opens the skill's own page: what it does, what you need first, and the file itself.
+- **Share one you made.** [Send it in](https://kody-w.github.io/RAR/submit.html), and somebody at RAR approves it.
+
+Two words to know: an **agent** is one `.py` file you can read first. A **[stack](https://kody-w.github.io/RAR/distros.html)** is one or more of them that go in together.
+What RAR only points to, in somebody else's library, says so. How many there are today: [`api/v1/status.json`](api/v1/status.json).
+
+**[Find](https://kody-w.github.io/RAR/)** | **[Stacks](https://kody-w.github.io/RAR/distros.html)** | **[Decks](https://kody-w.github.io/RAR/cards/decks/)** | **[Install](https://kody-w.github.io/RAR/install.html)** | **[FAQ](https://kody-w.github.io/RAR/faq.html)** | **[Whitepaper](https://kody-w.github.io/RAR/whitepaper.html)** | **[Try it in the browser](https://kody-w.github.io/RAR/virtual-brainstem.html)**
+
+Everything below is for people who build with RAR.
+
+---
+
+## Where RAR belongs
+
+RAR is the RAPP Agent Registry. You can use it without knowing the rest of RAPP.
 
 <!-- rapp1:network-header:start -->
 RAPP/1 · **New to RAPP?** [Start here: get your Brainstem →](https://github.com/kody-w/rapp-installer#start-here) · **Already have an AI?** [Say one sentence to it →](https://kody-w.github.io/RAR/install.html#second-door)
 <!-- rapp1:network-header:end -->
 
 > **Spec:** `rapp-registry/1.0` — the canonical agent registry + minting authority (peer to RAPP_Store/RAPP_Sense_Store).
-
-**What do you need done?** Say it at [kody-w.github.io/RAR](https://kody-w.github.io/RAR/), and RAR gives your AI the skill to do it.
-An **agent** is one `.py` file you can read first. A **[stack](https://kody-w.github.io/RAR/distros.html)** is one or more of them that go in together.
-What RAR only points to, in somebody else's library, says so.
-
-How many there are today: [`api/v1/status.json`](api/v1/status.json).
 
 **RAPP + X™** is the headless collaboration pattern behind the ecosystem:
 `X` may be a person, AI, twin, rapplication, Brainstem, or neighborhood peer.
@@ -20,8 +33,6 @@ optional client, never a requirement.
 
 See [`TRADEMARKS.md`](TRADEMARKS.md) for the mark definition, correct `™`
 usage, public first-use evidence, and legal-registration handoff.
-
-**[Install Brainstem](https://github.com/kody-w/rapp-installer)** | **[Try vSandbox](https://kody-w.github.io/RAR/virtual-brainstem.html)** | **[Agent Store](https://kody-w.github.io/RAR/)** | **[Skills Store](https://kody-w.github.io/RAR/skills.html)** | **[FAQ](https://kody-w.github.io/RAR/faq.html)** | **[Whitepaper](https://kody-w.github.io/RAR/whitepaper.html)**
 
 > **Need a bundled rapplication** (agent + UI / service / state) **rather than a single file?** Browse **[kody-w/RAPP_Store](https://kody-w.github.io/RAPP_Store/)** — the catalog of packaged rapplications. Most of them are here as [stacks](https://kody-w.github.io/RAR/distros.html) too. Per [Constitution Article XXVII](https://github.com/kody-w/RAPP/blob/main/CONSTITUTION.md#article-xxvii--rar-holds-files-the-rapp-store-holds-bundles): bare agents live here in RAR; bundles live in the rapp store.
 
@@ -148,7 +159,7 @@ The store (`index.html`) is a single HTML file. Open it in any browser.
 - **Ask** — say what you need done in your own words, and get one honest answer: this does it, is it one of these, ask your AI first, or RAR doesn't have that yet. [`scripts/find.js`](scripts/find.js) answers in the page from [`api/v1/find.json`](api/v1/find.json); nothing you type leaves it
 - **Browse** — everything, behind one press
 - **Cards** — every agent is a collectible card with types, stats, abilities, and art
-- **Decks** — collect agents into named decks, present as slideshows
+- **[Decks](https://kody-w.github.io/RAR/cards/decks/)** — cards about one product: what it promises and what is still broken. How we work with them: [Deck-First Design](https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html)
 - **Workbench** — write agents in the browser, validate, preview as card
 - **Submit** — publish through the UI or the SDK
 

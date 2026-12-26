@@ -39,6 +39,7 @@ h1{font-size:clamp(34px,7vw,52px);line-height:1.1;margin:0 0 20px;letter-spacing
 .get:hover{background:#2ea043}
 .get:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
 .plain{font:inherit;font-size:16px;background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;cursor:pointer}
+@media (pointer:coarse){.plain{padding:9px 0}main summary{padding:7px 0}}
 .done{font-size:16px;color:var(--muted)}
 .done:empty{display:none}
 .words{overflow-wrap:anywhere;user-select:all;font:14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
@@ -53,6 +54,12 @@ footer{margin-top:32px;font-size:14px;color:var(--muted)}
 
 # Every one of this library's 95 agents says in its own file that its data is made up (read on 26 December 2026).
 ALL_MADE_UP = {"aibast-agents-library"}
+
+
+def needs_of(agent, said):
+    """What somebody will need: in plain words from state/asks.json, or at least the names of the settings the file asks for."""
+    env = agent.get("requires_env") or []
+    return said.get("needs") or (f"{' and '.join(env)} set in your Brainstem's settings" if env and agent["name"] not in SAID else "")
 
 
 def first_sentence(text, most=150):
@@ -89,8 +96,8 @@ def agent_markdown(agent: dict) -> str:
     said = SAID.get(agent["name"], {})   # the same words as on the page for people
     if agent["name"] in BUILT_IN:
         text += "Every Brainstem already has this.\n\n"
-    if said.get("needs"):
-        text += f"Needs {said['needs']}.\n\n"
+    if needs_of(agent, said):
+        text += f"Needs {needs_of(agent, said)}.\n\n"
     if said.get("stuck"):
         text += f"Can't run in today's Brainstem: {said['stuck']}. The steps below will not get it to work.\n\n"
     if agent.get("type") == "stub":
@@ -157,12 +164,14 @@ def page(name: str, title: str, say: str, needs: str, body: str, files: list[str
         ask = f"Read {urls} and tell me in plain words what it does, what it can reach on my computer and what it sends away. Don't run it."
         body += (f'<p><button type="button" class="plain" data-copy="{escape(ask, quote=True)}" '
                  'data-after="Copied. Paste it into any AI that can open a web address.">Have your AI explain it first</button>')
-        if name in FOLDERS and name not in BUILT_IN:
+        if name in FOLDERS and name not in BUILT_IN and "RAR doesn't have" not in SAID.get(name, {}).get("stuck", ""):
             add = (f"Add this one skill to yourself: https://github.com/kody-w/RAR/tree/main/{FOLDERS[name]} (the whole folder, and nothing else "
                    "from there; its SKILL.md says how to run it). Then use it once and show me what it does.")
             body += (f' &middot; <button type="button" class="plain" data-copy="{escape(add, quote=True)}" data-after="Copied. Paste it into an AI that '
                      'can run commands on your computer, like Claude Code or Codex. It needs no Brainstem.">Use it without a Brainstem</button>')
-        body += '</p>\n<p class="done" role="status"></p>\n'
+        body += '</p>\n'
+    if "data-copy=" in body:
+        body += '<p class="done" role="status"></p>\n'
     read = "".join(
         f'<details class="file"><summary>Read {escape("the file" if len(files) == 1 else f.rsplit("/", 1)[-1])}</summary>'
         f'<pre data-file="{escape(f, quote=True)}"><a href="https://github.com/kody-w/RAR/blob/main/{escape(quote(f, safe="@/"), quote=True)}">'
@@ -209,6 +218,8 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
         files, body = [], (
             "<p>Its maker keeps this file private. You need to be let in, and your own GitHub sign-in.</p>\n"
             f'<p><a class="get" href="{escape("https://github.com/" + agent["_source"]["repo"], quote=True)}">See who makes it</a></p>\n')
+    elif (agent.get("source") or {}).get("upstream_removed"):
+        files, body = [], f"<p>{escape(agent['source']['source_name'])}, where it lived, has taken it away. There is nothing to get here any more.</p>\n"
     elif elsewhere(agent):
         files, body = [], (f"<p>{escape(where(agent))}</p>\n"
                            f'<p><a class="get" href="{escape(agent["source"]["upstream_url"], quote=True)}">Open it there</a></p>\n')
@@ -219,7 +230,7 @@ def agent_page_contents(agent: dict) -> dict[str, str]:
     else:
         body = take(name, agent["display_name"])
     return {"agent.md": agent_markdown(agent),
-            "index.html": page(name, agent["display_name"], said.get("say") or first_sentence(agent["description"]), said.get("needs", ""),
+            "index.html": page(name, agent["display_name"], said.get("say") or first_sentence(agent["description"]), needs_of(agent, said),
                                body, files, f'Made by {escape(agent.get("author") or name.split("/")[0])} | <a href="agent.md">Plain text for AIs</a>', page_url(agent))}
 
 
@@ -248,15 +259,29 @@ def stack_page_contents(pack: dict, titles: dict[str, str]) -> dict[str, str]:
         along = [f'<a href="../{quote(n)}/">{escape(titles[n])}</a>' for n in install.get("includes") or [] if n in titles]
         if along:
             body += f'<p>It brings along {" and ".join([", ".join(along[:-1]), along[-1]] if len(along) > 1 else along)}.</p>\n'
+    beside = [f for f in sorted(pack["files"]) if re.search(r"\.(py|js|sh)$", f) and f not in files]
+    if beside and "data-copy=" in body:
+        body += (f'<p>Its folder also holds {", ".join(map(escape, beside))}. Get it doesn\'t add {"that" if len(beside) == 1 else "those"}: '
+                 f'<a href="{readme}">what {"it is" if len(beside) == 1 else "they are"} for</a>.</p>\n')
     more = "" if pack.get("opens", [None, None])[1] == readme else f'<a href="{readme}">More about it</a>'
     return {"index.html": page(name, pack["display_name"], said.get("say") or first_sentence(pack["purpose"]), said.get("needs", ""),
                                body, [f"{pack['path']}/{f}" for f in files], more, f"{SITE}/a/{name}/", f"{pack['path']}/pack.json")}
 
 
+def gone_page_contents(name: str) -> dict[str, str]:
+    """Its address was given out, so it still answers. It says that there is nothing to get here any more."""
+    say = "This one was taken out of RAR. There is nothing to get here any more."
+    return {"agent.md": f"# {name}\n\n{say}\n",
+            "index.html": page(name, name, say, "", '<p><a class="get" href="../../../index.html">Look for another</a></p>\n', [], "", f"{SITE}/a/{name}/")}
+
+
 def build_agent_pages(agents: list[dict], root: Path = Path("."), stacks: list[dict] = ()) -> int:
     changed = 0
     titles = {p["name"]: p["display_name"] for p in stacks}
-    for thing, contents in [(a, agent_page_contents(a)) for a in agents] + [(p, stack_page_contents(p, titles)) for p in stacks]:
+    life = root / "state" / "agent_lifecycle.json"
+    gone = [n for n, a in json.loads(life.read_text(encoding="utf-8"))["agents"].items() if a["status"] != "active"] if life.exists() else []
+    for thing, contents in [(a, agent_page_contents(a)) for a in agents] + [(p, stack_page_contents(p, titles)) for p in stacks] \
+            + [({"name": n}, gone_page_contents(n)) for n in gone if (root / "a" / n).is_dir()]:
         directory = root / "a" / thing["name"]
         if thing.get("status") == "retired" and not directory.is_dir():
             continue   # it was gone before stacks had pages

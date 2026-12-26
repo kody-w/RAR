@@ -575,11 +575,11 @@ function card(group, best) {
 
 async function render(query) {
   const out = $('results');
-  if (query && !ACTIVE_FACET) FIND = await finder();
+  if (query && !ACTIVE_FACET) { if (!FIND) out.innerHTML = '<div class="empty" role="status">Looking\u2026</div>'; FIND = await finder(); }
   const groups = rank(query);
 
   if (!groups.length) {
-    out.innerHTML = `<div class="empty">
+    out.innerHTML = `<div class="empty" role="status">
       RAR has nothing for work that surely does that. Your AI may be able to do it by itself: ask it first.
       You can also <a href="index.html#ask=${encodeURIComponent(query)}">look in all of RAR</a>.
     </div>`;
@@ -659,7 +659,7 @@ async function boot() {
 
   try {
     const [catRes, matchRes, scoresRes] = await Promise.all([
-      fetch(ENDPOINTS.catalog), fetch(ENDPOINTS.match), fetch(ENDPOINTS.audienceMap)
+      fetch(ENDPOINTS.catalog), fetch(ENDPOINTS.match), fetch(ENDPOINTS.audienceMap).catch(() => ({ ok: false }))
     ]);
     if (!catRes.ok || !matchRes.ok) throw new Error('HTTP ' + catRes.status + '/' + matchRes.status);
 

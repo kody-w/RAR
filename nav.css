@@ -132,6 +132,8 @@ body.rar-install { padding-top: 0; }
   #rar-nav .rar-more { position: static; }
   #rar-nav .rar-more-content { right: 12px; }
 }
+/* A finger needs more room than a pointer. */
+@media (pointer: coarse) { #rar-nav a, #rar-nav summary { padding-block: 9px; } }
 /* What is brought into view ends up below the bar, not under it. */
 html { scroll-padding-top: calc(var(--rar-nav-height, 72px) + 8px); }
 /* Somebody asked their computer for less motion. */

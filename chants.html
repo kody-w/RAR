@@ -38,7 +38,7 @@
 (function () {
   "use strict";
   var synth = window.speechSynthesis;
-  function esc(s) { var d = document.createElement("div"); d.textContent = String(s == null ? "" : s); return d.innerHTML; }
+  function esc(s) { var d = document.createElement("div"); d.textContent = String(s == null ? "" : s); return d.innerHTML.replace(/"/g, '&quot;'); }
   function parseExact(t) { return JSON.parse(t.replace(/("_seed"\s*:\s*)(\d+)/g, '$1"$2"')); }
 
   // Best available English voice: Siri-quality "Enhanced"/"Premium" first, then Samantha.

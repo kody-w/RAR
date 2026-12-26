@@ -34,7 +34,7 @@ The whole on one page (rapp/1, agents, stacks, how to take part): https://kody-w
 - What an agent needs: requires_env, dependencies (or its agent.md).
 - Verified, retired, removed: quality_tier is the verification tier; retired packs keep their entry with a reason and replacement; lifecycle.tombstones holds deleted agents; superseded.rules holds withheld publishers.
 - What a stack contains: stack_packs[].files and purpose. Files live under https://kody-w.github.io/RAR/stacks/{name}/ (pack.json there has install.agents).
-- Decks of cards (what a product promises, what is broken, and matches to play): https://kody-w.github.io/RAR/stacks/ghost-deck/decks/index.json lists every one; people see it at https://kody-w.github.io/RAR/cards/decks/
+- Decks of cards (what a product promises, what is broken, and matches to play): https://kody-w.github.io/RAR/stacks/ghost-deck/decks/index.json lists every one; people see it at https://kody-w.github.io/RAR/cards/decks/ How to make one: https://kody-w.github.io/RAR/blog/posts/016-deck-first-design.html
 
 # For builders
 Nobody who only wants something done needs anything below this line.

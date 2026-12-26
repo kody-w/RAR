@@ -13,7 +13,7 @@
   --border-hover: #484f58;
   --text: #e6edf3;
   --text-dim: #8b949e;
-  --text-muted: #656d76;
+  --text-muted: #8b949e;
   --accent: #58a6ff;
   --green: #3fb950;
   --red: #f85149;
@@ -360,7 +360,7 @@ function clearFile() {
   hideResult();
 }
 
-function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; }
+function esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML.replace(/"/g, '&quot;'); }
 
 function parsePreview() {
   const preview = document.getElementById('preview');

@@ -14,7 +14,7 @@ import json
 import re
 from pathlib import Path
 
-from tools.build_agent_pages import ALL_MADE_UP, first_sentence, where
+from tools.build_agent_pages import ALL_MADE_UP, first_sentence, needs_of, where
 
 ROOT = Path(__file__).resolve().parent.parent
 ASKS = ROOT / "state" / "asks.json"
@@ -30,8 +30,12 @@ def rows(registry, asks):
         if a.get("type") == "stub":
             continue
         source = a.get("source") or {}
+        if source.get("upstream_removed"):
+            continue
         row = {"name": a["name"], "kind": "agent", "title": a["display_name"], "what": first_sentence(a["description"]),
                "does": a["description"], "tags": a.get("tags", []), "page": f"a/{a['name']}/", **said(a["name"])}
+        if needs_of(a, row):
+            row["needs"] = needs_of(a, row)
         if source.get("aggregated"):
             row["elsewhere"] = {"at": source["source_name"], "url": source["upstream_url"], "for": a.get("platforms", []), "say": where(a)}
         if source.get("source_id") in ALL_MADE_UP or MADE_UP.search(a["description"]):

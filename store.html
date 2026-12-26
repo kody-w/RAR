@@ -3244,8 +3244,10 @@ let showGated = (() => {
 })();
 let ghUser = null;
 // Shared auth with RAPPterBook — check rb_access_token first, then gh_token
-let ghToken = localStorage.getItem('rb_access_token') || localStorage.getItem('gh_token');
-let cart = new Set(JSON.parse(localStorage.getItem('rar_cart') || '[]'));
+let ghToken = (() => { try { return localStorage.getItem('rb_access_token') || localStorage.getItem('gh_token'); } catch (e) { return null; } })();
+// Names also come from links, and end up in a line for the terminal. So only a name counts as a name.
+const NAME = /^(@[\w-]+\/)?[\w.-]+$/;
+let cart = (() => { try { return new Set(JSON.parse(localStorage.getItem('rar_cart') || '[]').filter(n => typeof n === 'string' && NAME.test(n))); } catch (e) { return new Set(); } })();
 
 // ═══════════════════════════════════════════════════════
 // Local-First: IndexedDB for local agents
@@ -6001,7 +6003,7 @@ function loadSharedCart() {
   const params = new URLSearchParams(window.location.search);
   const agents = params.get('agents');
   if (agents) {
-    const names = agents.split(',').map(a => decodeURIComponent(a)).filter(Boolean);
+    const names = agents.split(',').map(a => decodeURIComponent(a)).filter(n => NAME.test(n));
     window.history.replaceState({}, '', window.location.pathname);
     if (names.length === 1) {
       // Single agent — open directly in-app
@@ -6025,7 +6027,7 @@ function loadSharedCart() {
 // ═══════════════════════════════════════════════════════
 // Utils
 // ═══════════════════════════════════════════════════════
-function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = String(s); return d.innerHTML; }
+function esc(s) { if (!s) return ''; const d = document.createElement('div'); d.textContent = String(s); return d.innerHTML.replace(/"/g, '&quot;'); }
 function copyEl(id) { navigator.clipboard.writeText(document.getElementById(id)?.value || document.getElementById(id)?.textContent?.trim()); showToast('Copied!', 'success'); }
 function shareAgent(name) {
   const url = new URL('a/' + name + '/', window.location.href).href;

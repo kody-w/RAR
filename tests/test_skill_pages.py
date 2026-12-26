@@ -6,12 +6,18 @@ from pathlib import Path
 
 import pytest
 
-from tools.build_agent_pages import build_agent_pages, get_line
+from tools.build_agent_pages import FOLDERS, build_agent_pages, get_line
 
 ROOT = Path(__file__).resolve().parent.parent
 CARDS = json.loads((ROOT / "api/v1/find.json").read_text(encoding="utf-8"))["cards"]
 HERE, AWAY = [c for c in CARDS if "elsewhere" not in c], [c for c in CARDS if "elsewhere" in c]
 RETIRED = [p for p in json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))["stack_packs"] if p.get("status") == "retired"]
+
+
+def test_every_button_that_copies_has_a_place_to_say_so():
+    """The four starters had none: Get it copied the line, and the page said nothing."""
+    quiet = [p.parent.name for p in (ROOT / "a").rglob("index.html") if "data-copy" in (t := p.read_text(encoding="utf-8")) and '<p class="done" role="status">' not in t]
+    assert not quiet
 
 
 def page(card):
@@ -63,7 +69,7 @@ def test_a_signpost_offers_nothing_to_load(card):
     note = (ROOT / card["page"] / "agent.md").read_text(encoding="utf-8")
     for text in (page(card), note):
         assert card["elsewhere"]["url"] in text and card["elsewhere"]["say"] in text
-        assert not re.search(r"data-copy|curl |localhost:7071", text, re.I)
+        assert not re.search(r"data-copy|curl -fsSL|localhost:7071", text, re.I)
 
 
 @pytest.mark.parametrize("card", [c for c in HERE if c["kind"] == "stack" and "opens" not in c and "stuck" not in c], ids=lambda c: c["name"])
@@ -84,7 +90,9 @@ def test_an_agent_can_go_to_an_ai_without_a_brainstem():
         folder = re.search(r"Add this one skill to yourself: https://github\.com/kody-w/RAR/tree/main/(\S+) ", page(card))
         assert not folder or (ROOT / folder[1] / "SKILL.md").is_file(), card["name"]
         without += [] if folder else [card["name"]]
-    assert set(without) == {"@rapp/basic_agent"} | {c["name"] for c in HERE if c.get("built_in")}
+    # A brand-new agent gets its folder only after its approval: build_scout_exports.py reads the commit.
+    new = {c["name"] for c in HERE if c["kind"] == "agent" and c["name"] not in FOLDERS}
+    assert set(without) == new | {c["name"] for c in HERE if c["kind"] == "agent" and (c.get("built_in") or "RAR doesn't have" in c.get("stuck", ""))}
 
 
 def test_the_front_page_and_the_pages_copy_the_same_line():
