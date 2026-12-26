@@ -113,7 +113,7 @@ except ModuleNotFoundError:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/bakeoff_factory",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "display_name": "BakeoffFactory",
     "description": (
         "Runs a persistent tournament where prompt variants compete on a text task, an LLM judge scores outputs, and the worst variant mutates toward the best."
@@ -226,7 +226,7 @@ def _llm_call(system: str, user: str, timeout: int = 120, retries: int = 3) -> s
             {"Content-Type": "application/json",
              "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]},
         )
-    return "(no LLM configured)"
+    raise RuntimeError("The AI can't be reached. Start your Brainstem, sign in at http://localhost:7071, then ask again.")
 
 
 def _post(url, body, headers):
@@ -238,9 +238,9 @@ def _post(url, body, headers):
         choices = j.get("choices") or []
         return (choices[0]["message"].get("content") or "") if choices else ""
     except urllib.error.HTTPError as e:
-        return f"(LLM HTTP {e.code}: {e.read().decode('utf-8')[:200]})"
+        raise RuntimeError(f"The AI answered with an error (HTTP {e.code}: {e.read().decode('utf-8')[:200]}). Check your key, then ask again.")
     except urllib.error.URLError as e:
-        return f"(LLM network error: {e})"
+        raise RuntimeError(f"The AI can't be reached ({e}). Check your connection, then ask again.")
 
 
 # ─── SOUL constants — the personas the loop calls ───────────────────────────
@@ -551,9 +551,9 @@ class BakeoffFactoryAgent(BasicAgent):
 
     # ── action: spawn ─────────────────────────────────────────────────────
 
-    def _spawn(self, name, task_description, input_pool, variants,
-               rubric_axes, control_system, rounds_per_mutation,
-               round_interval_s, task_template, **_):
+    def _spawn(self, name=None, task_description=None, input_pool=None, variants=None,
+               rubric_axes=None, control_system=None, rounds_per_mutation=None,
+               round_interval_s=None, task_template=None, **_):
         if not name:
             return json.dumps({"status": "error", "message": "name required"})
         if not task_description:
@@ -616,6 +616,9 @@ class BakeoffFactoryAgent(BasicAgent):
                 "message": f"bakeoff '{name}' not initialized. Call action='spawn' first."})
         lin = _load_json(_lineage_path(ws), {"generations": [], "mutations": []})
         record = _run_one_round(ws, cfg)
+        if all(r.get("error") for r in record["results"].values()):
+            return json.dumps({"status": "error", "action": "round", "name": name,
+                               "message": record["results"]["control"]["error"]})
         gen_num = len(lin["generations"]) + 1
         record["gen"] = gen_num
         lin["generations"].append(record)
@@ -795,7 +798,7 @@ class BakeoffFactoryAgent(BasicAgent):
             "import os, time, sys, json, datetime, urllib.request\n"
             f"from pathlib import Path\n"
             f"sys.path.insert(0, '{os.path.dirname(os.path.abspath(__file__))}')\n"
-            "import bakeoff_factory_agent as bf\n"
+            f"import importlib; bf = importlib.import_module({pathlib.Path(__file__).stem!r})\n"  # whatever name this file was saved under
             f"name = {json.dumps(name)}\n"
             f"max_rounds = {repr(max_rounds)}\n"
             "agent = bf.BakeoffFactoryAgent()\n"
@@ -862,8 +865,3 @@ class BakeoffFactoryAgent(BasicAgent):
                 "message": f"unknown action '{action}'."})
         except Exception as e:
             return json.dumps({"status": "error", "exception": str(e)})
-
-
-# Discovery alias — brainstem's *Agent loader picks this up.
-class BakeoffFactory(BakeoffFactoryAgent):
-    pass

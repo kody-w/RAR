@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@kody-w/bakeoff_factory",
+  "applied_at": "2026-12-26T22:43:39.671499+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "rar_ef8c2524e9b5e199f6bd7fa5e4c12a2ea029bb23f145dd35b730571106130451",
   "base_lifecycle_sha256": "61263e01de638d1c43e7ef6af8352ba219cf101d7b109118c36aaca34b2f502b",
   "base_lifecycle_version": "0.1.1",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-26T22:37:46Z",
   "publisher": "@kody-w",
   "reason": "",
+  "receipt": "rar_a2201238ec817d47afa693fbf1325813256bcb73e6ebb2fa649e2c8826a8fbcb",
   "repository_id": 1200565697,
   "request_id": "req_4072e531e2df59d4d982d3c6",
   "revision_id": "a2201238ec817d47afa693fbf1325813256bcb73e6ebb2fa649e2c8826a8fbcb",
@@ -29,5 +35,5 @@
   "slug": "bakeoff_factory_agent",
   "source_body_sha256": "118d164185455495bccd9ed2d037f3a8dcfecdc5fc647f3d3e7aa085d4001880",
   "source_url": "",
-  "status": "pending_review"
+  "status": "applied"
 }

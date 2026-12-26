@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T22:26:55Z",
+  "generated": "2026-12-26T22:40:08Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -13617,7 +13617,7 @@
       "name": "@kody-w/bakeoff_factory",
       "display_name": "BakeoffFactory",
       "description": "Runs a persistent tournament where prompt variants compete on a text task, an LLM judge scores outputs, and the worst variant mutates toward the best.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "publisher": "@kody-w",
       "author": "kody-w",
       "category": "pipeline",
@@ -13640,17 +13640,17 @@
         "path": "agents/@kody-w/bakeoff_factory_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/bakeoff_factory_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/bakeoff_factory_agent.py",
-        "sha256": "61263e01de638d1c43e7ef6af8352ba219cf101d7b109118c36aaca34b2f502b",
+        "sha256": "349e5825b38a2c62fe59957246c161473b559f4da50aeebc45f8975369f5039d",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/bakeoff_factory_agent.py",
         "version": {
-          "sha256": "61263e01de638d1c43e7ef6af8352ba219cf101d7b109118c36aaca34b2f502b",
-          "sha8": "61263e01de63",
-          "path": "versions/@kody-w/bakeoff_factory/61263e01de63.py"
+          "sha256": "349e5825b38a2c62fe59957246c161473b559f4da50aeebc45f8975369f5039d",
+          "sha8": "349e5825b38a",
+          "path": "versions/@kody-w/bakeoff_factory/349e5825b38a.py"
         }
       },
       "stats": {
-        "lines": 870,
-        "size_kb": 37.4,
+        "lines": 868,
+        "size_kb": 37.8,
         "added_at": "2026-05-16T16:03:13-04:00"
       }
     },

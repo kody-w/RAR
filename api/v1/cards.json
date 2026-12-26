@@ -5251,9 +5251,9 @@
       "title": "BakeoffFactory",
       "what": "Runs a persistent tournament where prompt variants compete on a text task, an LLM judge scores outputs, and the worst variant mutates toward the best.",
       "by": "kody-w",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "files": {
-        "agents/@kody-w/bakeoff_factory_agent.py": "61263e01de638d1c43e7ef6af8352ba219cf101d7b109118c36aaca34b2f502b"
+        "agents/@kody-w/bakeoff_factory_agent.py": "349e5825b38a2c62fe59957246c161473b559f4da50aeebc45f8975369f5039d"
       },
       "seed_aliases": [
         "6615244234692637790"

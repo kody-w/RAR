@@ -20659,15 +20659,15 @@
       "version": "1.1.0"
     },
     "@kody-w/bakeoff_factory": {
-      "canonical_path": "agents/@kody-w/bakeoff_factory_agent.py",
-      "latest_receipt": "rar_ef8c2524e9b5e199f6bd7fa5e4c12a2ea029bb23f145dd35b730571106130451",
+      "status": "active",
+      "version": "0.1.2",
+      "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "community",
-      "sha256": "61263e01de638d1c43e7ef6af8352ba219cf101d7b109118c36aaca34b2f502b",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "0.1.1"
+      "canonical_path": "agents/@kody-w/bakeoff_factory_agent.py",
+      "sha256": "349e5825b38a2c62fe59957246c161473b559f4da50aeebc45f8975369f5039d",
+      "latest_receipt": "rar_a2201238ec817d47afa693fbf1325813256bcb73e6ebb2fa649e2c8826a8fbcb",
+      "updated_at": "2026-12-26T22:43:39.671499+00:00"
     },
     "@kody-w/bond_rhythm_agent": {
       "canonical_path": "agents/@kody-w/ecosystem-grail-stack/bond_rhythm_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-26T22:30:02.176735+00:00"
+  "updated_at": "2026-12-26T22:43:39.671499+00:00"
 }
