@@ -91,6 +91,19 @@ def test_word_list_is_the_catalogs_and_round_trips(sc):
         assert sc.seed_to_chant(seed) == chant(seed)
 
 
+def test_the_words_printed_on_every_card_bring_that_card(sc, monkeypatch):
+    """The cards of 13 December 2026 print other words than the registry holds. Until 26 December none of 472 answered to them."""
+    reg = json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))
+    monkeypatch.setattr(sc, "catalog", lambda: reg)
+    cards = json.loads((ROOT / "api/v1/cards.json").read_text(encoding="utf-8"))["cards"]
+    assert len(cards) > 400
+    for c in cards:
+        for said in (c["chant"], *map(sc.seed_to_chant, c["seed_aliases"])):   # today's words, and every older set
+            kind, key = sc.parse(said)
+            hit = sc.in_catalog(kind, key) or sc.in_stacks(kind, key)
+            assert hit and hit["name"] == c["name"], f"{c['name']} doesn't answer to {said}"
+
+
 def test_chant_brings_one_notarized_agent(sc):
     r = sc.summon(chant(111111111))
     assert r["ok"] and r["kind"] == "agent"

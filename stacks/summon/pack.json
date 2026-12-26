@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "summon",
   "display_name": "Summon (scan to install)",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "maturity": "staging",
   "purpose": "Scan a RAR card's QR code with your phone and it installs into your own Brainstem. One agent starts a small sidecar beside the unchanged kernel; it listens only on this Mac and its Tailscale address, and installs through the Brainstem's own /agents/import, which checks every fingerprint.",
   "files": {
@@ -18,8 +18,8 @@
     },
     "summon_chant_agent.py": {
       "purpose": "Drop into a Brainstem's agents/. Say a card's seven-word chant (or sing a verse that brings one) and the agent installs, fingerprint-checked, ready on the next message. No phone, no sidecar.",
-      "size": 28713,
-      "sha256": "a93631e3ea44dc257e40c2a78a3dbf7a6c33fc008b964ae53a94bc6ab8438294"
+      "size": 29184,
+      "sha256": "409c7c9e0eaeae6376ffabd14f4d4631916452ad8b6406ccfbfc3371158b247d"
     }
   },
   "capabilities": [

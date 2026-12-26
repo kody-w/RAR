@@ -14,7 +14,7 @@ Drop `summon_chant_agent.py` into your Brainstem's `agents/`. Then say a card's 
 
 > Summon by chant: SAGE ZAP SENTINEL PIVOT CRUX EXTINGUISH BIND
 
-The seven words are the card's seed. The agent looks the seed up in this catalog, checks every sha256, and
+The words printed on a card work, and so does every older set of words it ever had. The agent looks them up in this catalog, checks every sha256, and
 installs through the Brainstem's own `/agents/import`. Everything is ready on the next message.
 
 One chant, three sizes:
