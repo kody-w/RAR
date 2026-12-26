@@ -482,7 +482,7 @@ header {
     <a class="adv-link" href="submit.html">Submit</a>
     <a class="adv-link" href="admin.html">Admin</a>
     <a class="adv-link" href="store.html">Advanced</a>
-    <div class="cart-toggle" onclick="toggleCart()" id="cart-toggle" title="Agent Cart">
+    <div class="cart-toggle" onclick="toggleCart()" id="cart-toggle" title="What you picked">
       <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" style="vertical-align:middle"><path d="M0,2 l2,0 l3,14 h12 l3,-10 h-15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="7" cy="19" r="2" fill="currentColor" opacity="0.5"/><circle cx="18" cy="19" r="2" fill="currentColor" opacity="0.5"/></svg>
       <span class="cart-badge" id="cart-badge" style="display:none">0</span>
     </div>
@@ -492,20 +492,22 @@ header {
 <!-- Cart Sidebar -->
 <div class="cart-sidebar" id="cart-sidebar">
   <div class="cart-header">
-    <h3><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" style="display:inline-block;vertical-align:middle;margin-right:6px"><path d="M0,2 l2,0 l3,14 h12 l3,-10 h-15" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>Agent Cart (<span id="cart-count">0</span>)</h3>
+    <h3><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 20 20" style="display:inline-block;vertical-align:middle;margin-right:6px"><path d="M0,2 l2,0 l3,14 h12 l3,-10 h-15" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>What you picked (<span id="cart-count">0</span>)</h3>
     <button class="cart-close" onclick="toggleCart()">&#10005;</button>
   </div>
   <div class="cart-body" id="cart-body">
-    <div class="cart-empty">Your cart is empty. Browse agents and click <strong>+</strong> to add them.</div>
+    <div class="cart-empty">Nothing yet. Press <strong>+</strong> on anything you want.</div>
   </div>
   <div class="cart-footer">
     <div class="share-box" id="share-box" style="display:none">
       <input type="text" id="share-url" readonly>
       <button class="copy-btn" onclick="copyShareUrl()">Copy</button>
     </div>
-    <button class="cart-btn primary" onclick="downloadCart()" id="download-cart-btn" style="display:none">Download All (.zip)</button>
-    <button class="cart-btn secondary" onclick="shareCart()" id="share-cart-btn" style="display:none">Share Collection</button>
-    <button class="cart-btn danger" onclick="clearCart()" id="clear-cart-btn" style="display:none">Clear cart</button>
+    <div class="cart-empty" id="cart-note" role="status" hidden></div>
+    <button class="cart-btn primary" onclick="getCart()" id="get-cart-btn" style="display:none">Get them</button>
+    <button class="cart-btn secondary" onclick="downloadCart()" id="download-cart-btn" style="display:none">Download the agent files</button>
+    <button class="cart-btn secondary" onclick="shareCart()" id="share-cart-btn" style="display:none">Share this list</button>
+    <button class="cart-btn danger" onclick="clearCart()" id="clear-cart-btn" style="display:none">Clear</button>
   </div>
 </div>
 
@@ -525,7 +527,7 @@ header {
   <section id="everything" hidden>
   <div class="search-box">
     <span class="si"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 20 20"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="2" opacity="0.6"/><line x1="12" y1="12" x2="17" y2="17" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/></svg></span>
-    <input type="text" id="search" placeholder="Search agents..." oninput="render()">
+    <input type="text" id="search" placeholder="Search agents and stacks..." oninput="render()">
   </div>
   <div id="stats-bar" class="stats-bar" style="display:none"></div>
   <div class="ai-tip" id="ai-tip">
@@ -558,9 +560,6 @@ header {
   <div id="grid">
     <div class="loading"><div class="spinner"></div>Loading agents...</div>
   </div>
-  <!-- Ecosystem — federated peer stores (rapplications and senses)
-       browsed here, hosted in their home repos; state/federation.json -->
-  <div id="ecosystem-section" style="display:none;margin-top:36px"></div>
   </section>
   <details class="ai-footer-wrap" style="margin-top:28px"><summary style="cursor:pointer;color:var(--text-muted)">For developers and AI assistants</summary>
   <section class="ai-footer" aria-labelledby="for-ais-title">
@@ -582,8 +581,10 @@ header {
 
 <script>
 let OWNER = 'kody-w', REPO_NAME = 'RAR';
+const EASY = 'https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md';
+const onPhone = matchMedia('(hover: none) and (pointer: coarse)').matches;
 let RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO_NAME}/main`;
-let allAgents = [], allStacks = [];
+let allAgents = [], allStacks = [];   // allAgents is the one list: every agent and every stack
 
 // The first screen is one question. The whole shelf, its numbers and its reviews load when somebody wants them.
 const forAll = [];
@@ -653,7 +654,7 @@ function setMode(mode) {
 function updateModeNote() {
   const el = document.getElementById('modenote');
   if (!el || !audienceMap) return;
-  const shown = allAgents.filter(a => inMode(a) && (showGated || a.type !== 'stub')).length;
+  const shown = allAgents.filter(a => !a.stack && inMode(a) && (showGated || a.type !== 'stub')).length;
   if (currentMode === 'all') {
     el.innerHTML = 'Pick one to hide what is not for you.';
   } else if (currentMode === 'business') {
@@ -713,14 +714,17 @@ async function init() {
     const res = await fetch(RAW + '/registry.json?t=' + Date.now());
     if (!res.ok) throw new Error(res.status);
     const reg = await res.json();
-    allAgents = reg.agents || [];
-    allStacks = reg.stack_packs || [];
+    const agents = reg.agents || [];
+    allStacks = (reg.stack_packs || []).filter(p => p.status !== 'retired').map(p => ({ ...p, stack: true, description: p.say || p.purpose,
+      author: 'RAR', category: 'stacks', tags: ['stacks distros packs starters apps rapplications senses', p.purpose] }));   // the old words still find them
+    allAgents = [...allStacks, ...agents];
 
-    const publishers = new Set(allAgents.map(a => a.name.split('/')[0])).size;
+    const publishers = new Set(agents.map(pubOf)).size;
     document.getElementById('stats-bar').style.display = 'flex';
     document.getElementById('stats-bar').innerHTML =
-      `<div class="stat"><strong>${allAgents.filter(a => a.type !== 'stub' && !elsewhere(a)).length}</strong> Agents here</div>` +
-      `<div class="stat"><strong>${allAgents.filter(elsewhere).length}</strong> More that live elsewhere</div>` +
+      `<div class="stat"><strong>${agents.filter(a => a.type !== 'stub' && !elsewhere(a)).length}</strong> Agents here</div>` +
+      `<div class="stat"><strong>${allStacks.length}</strong> Stacks</div>` +
+      `<div class="stat"><strong>${agents.filter(elsewhere).length}</strong> More that live elsewhere</div>` +
       `<div class="stat"><strong>${publishers}</strong> Publishers</div>`;
 
     buildPills();
@@ -776,7 +780,7 @@ function buildPills() {
   document.getElementById('pills').innerHTML = h;
 
   const pubCounts = {};
-  allAgents.filter(inMode).forEach(a => { const p = a.name.split('/')[0]; pubCounts[p] = (pubCounts[p] || 0) + 1; });
+  allAgents.filter(inMode).forEach(a => { const p = pubOf(a); pubCounts[p] = (pubCounts[p] || 0) + 1; });
   const pubs = Object.keys(pubCounts).sort();
   let ph = `<span class="pill pub-pill ${currentPub === 'all' ? 'active' : ''}" onclick="setPub('all',this)">All Publishers</span>`;
   pubs.forEach(p => {
@@ -852,6 +856,7 @@ function renderRecentlyAdded() {
 }
 
 function elsewhere(a) { return !!(a.source && a.source.aggregated); }
+function pubOf(a) { return a.stack ? 'RAR' : a.name.split('/')[0]; }
 
 function render() {
   const q = document.getElementById('search').value.toLowerCase().trim();
@@ -859,9 +864,9 @@ function render() {
     if (a.type === 'stub' && !showGated) return false;
     if (!inMode(a)) return false;
     if (currentCat !== 'all' && a.category !== currentCat) return false;
-    if (currentPub !== 'all' && !a.name.startsWith(currentPub + '/')) return false;
+    if (currentPub !== 'all' && pubOf(a) !== currentPub) return false;
     if (!q) return true;
-    const hay = [a.display_name, a.description, a.category?.replace(/_/g, ' '), ...(a.tags || []), a.author || '', a.name.split('/')[0]].join(' ').toLowerCase();
+    const hay = [a.display_name, a.description, a.category?.replace(/_/g, ' '), ...(a.tags || []), a.author || '', pubOf(a)].join(' ').toLowerCase();
     return q.split(/\s+/).some(w => w.length > 1 && hay.includes(w));
   });
 
@@ -885,7 +890,6 @@ function render() {
   if (!filtered.length) {
     document.getElementById('grid').innerHTML = '<div class="empty">No agents found.</div>';
     renderRecentlyAdded();
-    renderEcosystemIndex();
     return;
   }
 
@@ -897,7 +901,6 @@ function render() {
       <p>Made for other programs, in other people's libraries. RAR knows where each one is, and takes you there.</p>
       <div class="agents-grid">${away.map(card).join('')}</div></details>` : '');
   renderRecentlyAdded();
-  renderEcosystemIndex();
 }
 
 const LOCK_SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 20 20" style="display:inline-block;vertical-align:middle;margin-right:3px"><rect x="3" y="8" width="14" height="11" rx="2" fill="none" stroke="#bc8cff" stroke-width="1.6" opacity="0.7"/><path d="M6 8 v-4 a4 4 0 0 1 8 0 v4" fill="none" stroke="#bc8cff" stroke-width="1.5" opacity="0.6"/><circle cx="10" cy="13" r="1.5" fill="#bc8cff" opacity="0.7"/><line x1="10" y1="13" x2="10" y2="16" stroke="#bc8cff" stroke-width="1.5" opacity="0.7"/></svg>';
@@ -910,91 +913,6 @@ later(() => fetch(RAW + '/state/discussion_ratings.json')
   .then(r => r.ok ? r.json() : null)
   .then(d => { if (d && d.agents) { ghRatings = d; if (allAgents.length) render(); } })
   .catch(() => {}));
-
-// Federated peer-store catalog (rapplications and senses) —
-// one storefront, content stays in its home repo. Same snapshot the
-// full store's Ecosystem tab reads.
-let federation = null;
-later(() => fetch(RAW + '/state/federation.json')
-  .then(r => r.ok ? r.json() : null)
-  .then(d => { if (d) { federation = d; renderEcosystemIndex(); } })
-  .catch(() => {}));
-
-function copyFedUrl(url, btn) {
-  navigator.clipboard.writeText(url).then(() => {
-    const prev = btn.textContent; btn.textContent = '✓ copied';
-    setTimeout(() => { btn.textContent = prev; }, 1200);
-  }).catch(() => {});
-}
-
-function renderEcosystemIndex() {
-  const el = document.getElementById('ecosystem-section');
-  if (!federation) { el.style.display = 'none'; return; }
-  const q = (document.getElementById('search')?.value || '').toLowerCase().trim();
-  const words = q.split(/\s+/).filter(w => w.length > 1);
-  const matches = t => !words.length || words.some(w => t.toLowerCase().includes(w));
-
-  const rapps = (federation.rapplications || []).filter(r => matches([r.name, r.summary, r.category, ...(r.tags||[])].join(' ')));
-  const senses = (federation.senses || []).filter(s => matches([s.name, s.description, ...(s.surfaces||[])].join(' ')));
-  if (!rapps.length && !senses.length) { el.style.display = 'none'; return; }
-
-  const section = (title, subtitle, homeUrl, cards) => cards ? `
-    <div style="margin-bottom:24px">
-      <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;flex-wrap:wrap">
-        <span style="font-size:1rem;font-weight:700">${title}</span>
-        <span style="color:var(--text-muted);font-size:.76rem">${subtitle}</span>
-        <a href="${esc(homeUrl)}" target="_blank" rel="noopener" style="color:var(--accent);font-size:.74rem;margin-left:auto">home repo &#8599;</a>
-      </div>
-      <div class="agents-grid">${cards}</div>
-    </div>` : '';
-
-  const rappCards = rapps.map(r => `
-    <div class="agent-card" style="cursor:default">
-      <div class="card-name">${esc(r.name)} ${r.access === 'private' ? '<span class="cat-badge" style="background:rgba(188,140,255,.12);color:#bc8cff;border-color:rgba(188,140,255,.3)">GATED</span>' : `<span class="cat-badge">v${esc(r.version)}</span>`}</div>
-      <div class="card-desc">${esc(r.summary)}</div>
-      <div class="card-footer">
-        <span style="display:flex;gap:8px;align-items:center;min-width:0">
-          <span class="cat-badge">rapplication</span>
-          <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc((r.category || 'general').replace(/_/g,' '))}</span>
-        </span>
-        <span style="display:flex;gap:6px">
-          ${r.singleton_url && r.access !== 'private' ? `<button class="add-cart-btn" onclick="copyFedUrl('${esc(r.singleton_url)}', this)" title="Copy singleton .py URL">copy .py</button>` : ''}
-          <a class="add-cart-btn" style="text-decoration:none" href="${esc(r.store_url)}#${esc(r.id)}" target="_blank" rel="noopener" title="Open in the rapplication store">&#8599;</a>
-        </span>
-      </div>
-    </div>`).join('');
-
-  const senseCards = senses.map(s => `
-    <div class="agent-card" style="cursor:default">
-      <div class="card-name">${esc(s.name)} <span class="cat-badge">v${esc(s.version)}</span></div>
-      <div class="card-desc">${esc(s.description)}</div>
-      <div class="card-footer">
-        <span style="display:flex;gap:8px;align-items:center;min-width:0">
-          <span class="cat-badge">sense</span>
-          <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc((s.surfaces || []).join(', '))}</span>
-        </span>
-        <span style="display:flex;gap:6px">
-          ${s.url ? `<button class="add-cart-btn" onclick="copyFedUrl('${esc(s.url)}', this)" title="Copy sense .py URL">copy .py</button>` : ''}
-          <a class="add-cart-btn" style="text-decoration:none" href="${esc(s.repo_url)}" target="_blank" rel="noopener" title="Open the sense store">&#8599;</a>
-        </span>
-      </div>
-    </div>`).join('');
-
-  el.style.display = 'block';
-  el.innerHTML = `
-    <div style="border-top:1px solid var(--border);padding-top:20px">
-      <div style="text-align:center;margin-bottom:16px">
-        <div style="color:var(--text-muted);font-size:.72rem;text-transform:uppercase;letter-spacing:2px">One Storefront, Every Store</div>
-        <div style="font-size:1.15rem;font-weight:800;margin-top:2px">From the RAPP Ecosystem</div>
-      </div>
-      ${section(`Rapplications (${rapps.length})`, 'bundled agent + UI / service / state', 'https://github.com/kody-w/RAPP_Store', rappCards)}
-      ${section(`Senses (${senses.length})`, 'per-channel output overlays', 'https://github.com/kody-w/RAPP_Sense_Store', senseCards)}
-      <div style="text-align:center;color:var(--text-dim);font-size:.82rem">
-        Portable skills have a separate artifact catalog:
-        <a href="skills.html">open the RAR Skills Store</a>.
-      </div>
-    </div>`;
-}
 
 // Registry metrics (state/metrics.json) — per-agent downloads, upvotes and
 // review counts — plus the human reviews themselves. Both are snapshots
@@ -1059,8 +977,8 @@ function card(a) {
     ? `<span class="cat-badge" style="background:rgba(188,140,255,.12);color:#bc8cff;border-color:rgba(188,140,255,.3)" title="Gated agent — bytes hosted in ${esc(a._source?.repo || 'a private repo')}. Install requires access.">${LOCK_SVG}LOCKED</span>`
     : '';
   const inCart = cart.has(a.name);
-  const cartBtn = isStub
-    ? '' // Stubs can't be batch-downloaded — the bytes live in a private repo.
+  const cartBtn = isStub || (a.stack && !a.adds)
+    ? '' // A stub's bytes live in a private repo; and a stack that brings no agent is opened, not added.
     : `<button class="add-cart-btn ${inCart ? 'in-cart' : ''}" onclick="event.stopPropagation();toggleCartItem('${esc(a.name)}')" title="${inCart ? 'In cart' : 'Add to cart'}">${inCart ? '&#10003;' : '+'}</button>`;
   return `
     <div class="agent-card" onclick="openAgent('${esc(a.name)}')">
@@ -1069,7 +987,7 @@ function card(a) {
       ${metricBadges(a)}
       <div class="card-footer">
         <span style="display:flex;gap:8px;align-items:center;min-width:0">
-          <span class="cat-badge">${elsewhere(a) ? 'lives elsewhere' : (a.category || '').replace(/_/g, ' ')}</span>
+          <span class="cat-badge">${elsewhere(a) ? 'lives elsewhere' : a.stack ? 'stack' + (a.adds ? ` of ${a.adds}` : '') : (a.category || '').replace(/_/g, ' ')}</span>
           <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">by ${esc(a.author)}</span>
         </span>
         ${((ghRatings.agents?.[a.name]?.upvotes || 0) > 0 || (ghRatings.agents?.[a.name]?.downloads || 0) > 0) ? `<a href="${esc(ghRatings.agents[a.name].url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()" class="cat-badge" style="text-decoration:none;display:inline-flex;align-items:center;gap:3px" title="GitHub Discussion — thumbs-up the post to upvote; ⬇ = unique installers">${(ghRatings.agents[a.name].upvotes || 0) > 0 ? `${THUMB_SVG} ${ghRatings.agents[a.name].upvotes}` : ''}${(ghRatings.agents[a.name].downloads || 0) > 0 ? `${(ghRatings.agents[a.name].upvotes || 0) > 0 ? ' &middot; ' : ''}&#8595;${ghRatings.agents[a.name].downloads}` : ''}</a>` : ''}
@@ -1112,19 +1030,20 @@ function updateCartUI() {
 
   const show = n > 0 ? '' : 'none';
   document.getElementById('download-cart-btn').style.display = show;
+  document.getElementById('get-cart-btn').style.display = show;
+  document.getElementById('get-cart-btn').textContent = onPhone ? 'Send to my computer' : n === 1 ? 'Get it' : 'Get them';
+  document.getElementById('cart-note').hidden = true;
   document.getElementById('share-cart-btn').style.display = show;
   document.getElementById('clear-cart-btn').style.display = show;
 
   const body = document.getElementById('cart-body');
   if (n === 0) {
-    body.innerHTML = '<div class="cart-empty">Your cart is empty. Browse agents and click <strong>+</strong> to add them.</div>';
+    body.innerHTML = '<div class="cart-empty">Nothing yet. Press <strong>+</strong> on anything you want.</div>';
     document.getElementById('share-box').style.display = 'none';
     return;
   }
-  // The Stacks page keeps its picks in this same cart. They go in with one line, from there.
-  const stacks = [...cart].filter(name => allStacks.some(p => p.name === name));
   body.innerHTML = [...cart].map(name => {
-    const a = allAgents.find(x => x.name === name) || allStacks.find(x => x.name === name);
+    const a = allAgents.find(x => x.name === name);
     if (!a) return allAgents.length ? '' : `<div class="cart-item"><div class="cart-item-info"><div class="cart-item-ns">${esc(name)}</div></div></div>`;
     return `<div class="cart-item">
       <div class="cart-item-info">
@@ -1133,8 +1052,9 @@ function updateCartUI() {
       </div>
       <button class="cart-item-remove" onclick="toggleCartItem('${esc(name)}')">&#10005;</button>
     </div>`;
-  }).join('') + (stacks.length ? `<p class="cart-empty"><a href="distros.html">${stacks.length === 1 ? 'The stack goes' : 'The ' + stacks.length + ' stacks go'} in from the Stacks page</a></p>` : '');
-  if (stacks.length === n) document.getElementById('download-cart-btn').style.display = 'none';
+  }).join('');
+  // A stack is more than one file: it goes in with one line, not as a download.
+  if ([...cart].every(name => name[0] !== '@')) document.getElementById('download-cart-btn').style.display = 'none';
 }
 
 function cartToast(msg) {
@@ -1144,6 +1064,19 @@ function cartToast(msg) {
   t.textContent = msg;
   document.body.appendChild(t);
   setTimeout(() => t.remove(), 3500);
+}
+
+// The same sentence for one thing or ten, agents and stacks alike. From a phone the list goes to the computer first.
+async function getCart() {
+  const names = [...cart].sort(), note = document.getElementById('cart-note');
+  const say = `Follow ${EASY} and give me ${names.join(' ')}. Test ${names.length === 1 ? 'it' : 'them'} for me.`;
+  const url = new URL('distros.html#pick=' + names.join(','), location.href).href;
+  try {
+    if (onPhone && navigator.share) await navigator.share({ title: 'RAR: ' + names.join(', '), url });
+    else await navigator.clipboard.writeText(onPhone ? url : say);
+    note.textContent = onPhone ? 'Open it on your computer.' : 'Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex.';
+  } catch (error) { if (error.name === 'AbortError') return; note.textContent = onPhone ? url : say; }
+  note.hidden = false;
 }
 
 async function downloadCart() {
@@ -1303,6 +1236,7 @@ function openAgent(name) {
   const a = allAgents.find(x => x.name === name)
     || allAgents.find(x => x.name === name + '_agent');
   if (!a) return;
+  if (a.stack) { location.href = 'cards/index.html#p/' + a._incantation.trim().split(/\s+/).join('-'); return; }
   const isStub = a.type === 'stub';
   const rawUrl = a._file && !isStub ? RAW + '/' + a._file : null;
   const ghUrl = a._file ? `https://github.com/${OWNER}/${REPO_NAME}/blob/main/${a._file}` : null;
@@ -1479,7 +1413,6 @@ later(init);
 
 // ─── The one question ─────────────────────────────────────────────────────
 // scripts/find.js answers from api/v1/find.json, here in the page: nothing typed leaves it.
-const EASY = 'https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md';
 let finder = null;
 function findData() {
   return finder || (finder = fetch('api/v1/find.json', { cache: 'no-cache' })
@@ -1495,8 +1428,7 @@ function answerFor(r, said) {
   const made = `Read https://kody-w.github.io/RAR/template_agent.py and make me one agent file like it that does this: ${said}. Test it, show me what it does, then put it in my Brainstem's agents folder.`;
   const make = copies('Have your AI make it', made, 'Copied. Paste it into an AI that can run commands on your computer.');
   // A skill is added on a computer. From a phone, the address brings this very answer there.
-  const phone = matchMedia('(hover: none) and (pointer: coarse)').matches;
-  const onComputer = button => phone ? '<button type="button" class="get" data-send>Send this to my computer</button>' : button;
+  const onComputer = button => onPhone ? '<button type="button" class="get" data-send>Send this to my computer</button>' : button;
   const box = (title, text, buttons, small = '') => `<div class="found"><h2>${title}</h2><p>${text}</p><p class="do">${buttons}</p><p class="done note" role="status"></p>${small}</div>`;
   const list = (cards, lead) => cards.length ? `<p class="try">${lead}</p><ul class="also">${cards.map(h => `<li><a href="${esc(h.card.page)}">${esc(h.card.title)}</a><span>${esc(h.card.say || h.card.what)}${h.card.elsewhere ? ' Lives elsewhere.' : ''}</span></li>`).join('')}</ul>` : '';
   if (r.kind === 'does') {
@@ -1516,7 +1448,7 @@ function answerFor(r, said) {
   if (r.kind === 'already') return box('Your AI can do that already', `Any AI can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}, with nothing added. Just ask it.`, mine.html);
   if (r.kind === 'stuck') return box('Made, but it can\u2019t run yet', `${esc(r.card.title)} is meant for this. In today\u2019s Brainstem it can\u2019t work: ${esc(r.card.stuck)}. Your AI can try to make one.`, `${onComputer(make.html)} <a class="plain" href="${esc(r.card.page)}">Read it</a>`);
   if (r.kind === 'not_yet') return box('Nobody has made that yet', `RAR has nothing yet that can ${esc(r.card.what.charAt(0).toLowerCase() + r.card.what.slice(1))}. Your AI can try to make it.`, onComputer(make.html));
-  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine.html + (phone ? '' : ` <button type="button" class="plain" data-copy="${esc(made).replace(/"/g, '&quot;')}" data-after="${esc('Copied. Paste it into an AI that can run commands on your computer.')}">Have your AI make it</button>`))
+  return box('RAR has nothing that surely does that', 'Ask your AI first, it may know how. If not, it can make you an agent for it.', mine.html + (onPhone ? '' : ` <button type="button" class="plain" data-copy="${esc(made).replace(/"/g, '&quot;')}" data-after="${esc('Copied. Paste it into an AI that can run commands on your computer.')}">Have your AI make it</button>`))
     + list(r.near || [], 'Close, but maybe not it');
 }
 function answer(said) {

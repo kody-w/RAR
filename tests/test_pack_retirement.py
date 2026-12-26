@@ -75,16 +75,18 @@ def test_inconsistent_status_is_rejected(tmp_path, fields):
 @pytest.mark.parametrize("name,extra", [
     ("starter-test", {}),
     ("custom-starter", {"shelf": "starter"}),
+    ("card-table", {}),   # until 26 December 2026 only starters were asked, and 48 of the 67 stacks were checked by nobody
 ])
 @pytest.mark.parametrize("transitive", [False, True])
-def test_starter_cannot_include_retired_pack(tmp_path, name, extra, transitive):
+def test_no_stack_brings_in_a_retired_one(tmp_path, name, extra, transitive):
     _pack(tmp_path, "old", status="retired", retired=RETIRED)
     includes = ["old"]
     if transitive:
         _pack(tmp_path, "bridge", install={"includes": includes})
         includes = ["bridge"]
     _pack(tmp_path, name, install={"includes": includes}, **extra)
-    with pytest.raises(ValueError, match=f"{name}: install.includes reaches retired pack:"):
+    by = "bridge" if transitive else name
+    with pytest.raises(ValueError, match=f"{by}: install.includes reaches retired pack: {by} -> old"):
         build_registry.build_stack_packs(set(), tmp_path)
 
 

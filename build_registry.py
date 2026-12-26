@@ -464,22 +464,6 @@ def scan_capabilities(py_path: Path) -> list:
     return sorted(tags)
 
 
-def extract_stack_info(file_path: Path) -> tuple:
-    """Extract stack name and vertical from file path.
-    Pattern: agents/@publisher/VERTICAL_stacks/NAME_stack/agent.py
-    Maps directly to the AI Agent Templates stack structure —
-    each stack becomes a deck, each agent.py becomes a card.
-    Returns (stack_name, vertical) or (None, None) if not in a stack.
-    """
-    parts = file_path.parts
-    for i, part in enumerate(parts):
-        if part.endswith('_stacks') and i + 1 < len(parts) and parts[i + 1].endswith('_stack'):
-            vertical = part[:-7]   # strip '_stacks'
-            stack = parts[i + 1][:-6]  # strip '_stack'
-            return stack, vertical
-    return None, None
-
-
 def canonical_file_bytes(file_path: Path) -> bytes:
     """Return repository-canonical bytes regardless of checkout line endings."""
     return file_path.read_bytes().replace(b"\r\n", b"\n")
@@ -546,7 +530,7 @@ def compute_seed(name: str, category: str, tier: str, tags: list, deps: list) ->
 
 
 def validate_stack_pack_status(packs: dict[str, dict]) -> None:
-    """Validate retirement metadata and keep retired packs out of starter includes."""
+    """Validate retirement metadata: no stack brings in a retired one."""
     for name, pack in packs.items():
         status = pack.get("status", "current")
         if status not in ("current", "retired"):
@@ -604,9 +588,8 @@ def validate_stack_pack_status(packs: dict[str, dict]) -> None:
         for child in includes:
             walk(child, trail + [child], seen)
 
-    for name, pack in packs.items():
-        if name.startswith("starter-") or pack.get("shelf") == "starter":
-            walk(name, [name], set())
+    for name in packs:
+        walk(name, [name], set())
 
 
 def build_stack_packs(taken_seeds: set, root: Path = Path("stacks")) -> list[dict]:
@@ -1143,12 +1126,6 @@ def build_registry():
         manifest["_file"] = serialized_path
         manifest["_install_filename"] = install_filename(name)
 
-        # Extract stack membership from directory structure
-        # (maps AI Agent Templates stacks -> deck groupings)
-        stack_name, stack_vertical = extract_stack_info(py_path)
-        if stack_name:
-            manifest["_stack"] = stack_name
-            manifest["_stack_vertical"] = stack_vertical
         manifest["_sha256"] = sha256
         # stacks/agentcard-bundles (status: staging): an .agentcard that carries what this agent needs
         # (pure-Python wheels, sibling files) so it can run on a phone. Absent for most agents.
@@ -1415,49 +1392,6 @@ def build_registry():
     # Detect duplicate display_names (different manifest names, same user-facing name)
     duplicates = _duplicate_display_names(agents)
 
-    # ─── Build stacks index (backward compat) ──────────────���─────────
-    stacks = {}
-    for a in agents:
-        s = a.get("_stack")
-        if not s:
-            continue
-        if s not in stacks:
-            stacks[s] = {
-                "name": s,
-                "display_name": s.replace("_", " ").title(),
-                "vertical": a.get("_stack_vertical", ""),
-                "agents": [],
-            }
-        stacks[s]["agents"].append(a["name"])
-
-    # ─── Promote stacks to swarms (type: stack) ──────────────────────
-    stack_swarms = []
-    for stack_name, stack_data in stacks.items():
-        agent_files = []
-        total_size = 0
-        total_lines = 0
-        for agent_entry in agents:
-            if agent_entry.get("_stack") == stack_name:
-                agent_files.append(agent_entry["_file"])
-                total_size += agent_entry.get("_size_kb", 0)
-                total_lines += agent_entry.get("_lines", 0)
-
-        stack_swarms.append({
-            "type": "stack",
-            "name": f"@{stack_data['vertical']}/{stack_name}",
-            "display_name": stack_data["display_name"],
-            "vertical": stack_data["vertical"],
-            "category": stack_data["vertical"],
-            "agent_count": len(stack_data["agents"]),
-            "agents": stack_data["agents"],
-            "agent_files": agent_files,
-            "_size_kb": round(total_size, 1),
-            "_lines": total_lines,
-        })
-
-    # Combine all swarms
-    all_swarms = converged_swarms + stack_swarms
-
     # ─── Superseded copies: kept at their paths, withheld from lookups ─
     # state/superseded.json names publishers/agents whose current version now
     # lives in an outside channel (sources.json). The files stay (Article
@@ -1478,16 +1412,8 @@ def build_registry():
         def _names(members):
             return [str(m if isinstance(m, str) else (m or {}).get("name", "")) for m in (members or [])]
         # swarms: drop any that reference a withheld agent (a swarm with a dark member is not runnable)
-        all_swarms = [sw for sw in all_swarms
-                      if not any(n in withheld_names for n in _names(sw.get("agents") or sw.get("members")))]
-        # stacks index: dict of name -> {"agents": [names]}; drop stacks that go fully dark, trim the rest
-        if stacks:
-            kept = {}
-            for st_name, st in stacks.items():
-                remaining = [n for n in _names(st.get("agents")) if n not in withheld_names]
-                if remaining:
-                    kept[st_name] = {**st, "agents": remaining}
-            stacks = kept
+        converged_swarms = [sw for sw in converged_swarms
+                            if not any(n in withheld_names for n in _names(sw.get("agents") or sw.get("members")))]
         publishers = {a.get("_publisher") or str(a.get("name", "")).split("/")[0] for a in agents}
         categories = {a.get("category") for a in agents if a.get("category")}
 
@@ -1502,7 +1428,7 @@ def build_registry():
         "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
         "stats": {
             "total_agents": len(agents),
-            "total_swarms": len(all_swarms),
+            "total_swarms": len(converged_swarms),
             "total_stubs": sum(1 for a in agents if a.get("type") == "stub"),
             "publishers": len(publishers),
             "categories": len(categories),
@@ -1511,7 +1437,7 @@ def build_registry():
         },
         "duplicates": [{"display_name": dn, "agents": [a1, a2]} for dn, a1, a2 in duplicates],
         "agents": agents,
-        "swarms": all_swarms,
+        "swarms": converged_swarms,
         "lifecycle": {
             "schema": LIFECYCLE_SCHEMA,
             "receipt_schema": RECEIPT_SCHEMA,
@@ -1524,9 +1450,6 @@ def build_registry():
             "note": "withheld agents remain at their published paths; they are omitted from every lookup",
         },
     }
-
-    if stacks:
-        registry["stacks"] = stacks
 
     # ─── Stack packs (stacks/<name>/pack.json) ────────────────────────
     # Additive projection so a stack can be summoned by seed (scan a QR → the
@@ -1615,7 +1538,7 @@ def build_registry():
     os.replace(tmp, REGISTRY_FILE)
 
     print(f"OK Registry built: {len(agents)} agents from {len(publishers)} publishers")
-    print(f"  Swarms: {len(converged_swarms)} converged + {len(stack_swarms)} stacks = {len(all_swarms)} total")
+    print(f"  Swarms: {len(converged_swarms)}")
     print(f"  Categories: {', '.join(sorted(categories))}")
     print(f"  Publishers: {', '.join(sorted(publishers))}")
 
