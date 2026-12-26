@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T21:48:55Z",
+  "generated_at": "2026-12-26T21:52:35Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -20615,7 +20615,7 @@
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/agent_team_agent",
       "display_name": "AgentTeam",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "description": "Turns a project goal into an outcome frame, persona route, and paste-ready GitHub issue body for the Agent Team Starter Kit in one LLM call.",
       "author": "@kody-w",
       "tags": [
@@ -20642,27 +20642,31 @@
       },
       "_file": "agents/@kody-w/agent_team_agent.py",
       "_install_filename": "rar_kody_w_agent_team_agent.py",
-      "_sha256": "60321dac590b9a80b2bcf85de9dea49e1617b00a6dbed28f4dcaf69d06ca40f4",
+      "_sha256": "5da3b3f1eced222dc967b5a9164a9e2937091fc5261dc6c614d945b0841b38f0",
       "_lifecycle": "notarized",
-      "_receipt": "rar_fe7785576594e6339c7d85f263a66a35952e5819c103e38a7fc0e8238c7fcc0a",
+      "_receipt": "rar_075da93e2000f097fa0dbfae62da88d33d2051da3e36da90440c5de7688a9532",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1978,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 14143365278193295497,
-      "_size_kb": 16.9,
-      "_lines": 400,
+      "_size_kb": 17.8,
+      "_lines": 419,
       "_has_card": true,
       "_added_at": "2026-05-05T10:49:27-04:00",
       "_first_commit_sha": "f6a8cc9a544a2f17e1365fe4cb19efa3e85cd89e",
@@ -20670,9 +20674,9 @@
       "_card_sha256": "4b0b9fb61dfd10eb195c8bffff18a772fe482f415e892e6e84a56b2bbca6893c",
       "_seed_text": "14143365278193295497",
       "_version": {
-        "sha256": "60321dac590b9a80b2bcf85de9dea49e1617b00a6dbed28f4dcaf69d06ca40f4",
-        "sha8": "60321dac590b",
-        "path": "versions/@kody-w/agent_team_agent/60321dac590b.py"
+        "sha256": "5da3b3f1eced222dc967b5a9164a9e2937091fc5261dc6c614d945b0841b38f0",
+        "sha8": "5da3b3f1eced",
+        "path": "versions/@kody-w/agent_team_agent/5da3b3f1eced.py"
       }
     },
     {

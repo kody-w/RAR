@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-26T21:41:53Z",
+  "generated": "2026-12-26T21:52:35Z",
   "counts": {
     "native": 401,
     "aggregated": 0,
@@ -18812,6 +18812,65 @@
     },
     {
       "rank": 280,
+      "ref": "@kody-w/agent_team_agent",
+      "title": "AgentTeam",
+      "description": "Turns a project goal into an outcome frame, persona route, and paste-ready GitHub issue body for the Agent Team Starter Kit in one LLM call.",
+      "origin": "native",
+      "category": "productivity",
+      "tags": [
+        "rapplication",
+        "agent-team",
+        "persona-routing",
+        "outcome-first",
+        "github-issues",
+        "azure",
+        "planning"
+      ],
+      "audience": "both",
+      "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fagent_team_agent",
+      "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/agent_team_agent.py",
+      "source": null,
+      "score": 47.0,
+      "origin_rank": 280,
+      "origin_size": 401,
+      "components": {
+        "community": 0.2958,
+        "depth": 0.8939,
+        "freshness": 0.2582,
+        "tier": 0.55
+      },
+      "scores_on": [
+        "community",
+        "depth",
+        "freshness",
+        "tier"
+      ],
+      "scored_at_median": [
+        "community"
+      ],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": "community",
+          "age_days": 234,
+          "lines": 419,
+          "has_card": true
+        },
+        "source": null
+      },
+      "why": [
+        "no community feedback yet - scored at the population median",
+        "community tier",
+        "added 234 days ago",
+        "419 lines",
+        "has a rendered card"
+      ]
+    },
+    {
+      "rank": 281,
       "ref": "@kody-w/commons_show_agent",
       "title": "Commons Show",
       "description": "Captures staged shows in the live RAPP Commons via Playwright and renders narrated MP4 episodes with TTS, rsvg-convert, and ffmpeg.",
@@ -18829,7 +18888,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/commons_show_agent.py",
       "source": null,
       "score": 46.9,
-      "origin_rank": 280,
+      "origin_rank": 281,
       "origin_size": 401,
       "components": {
         "community": 0.2958,
@@ -18868,7 +18927,7 @@
       ]
     },
     {
-      "rank": 281,
+      "rank": 282,
       "ref": "@rapp/ping_agent",
       "title": "Ping",
       "description": "Returns 'pong'. The smallest possible agent — useful as a smoke test that the brainstem can discover, load, and dispatch a tool call end-to-end.",
@@ -18884,7 +18943,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@rapp/ping_agent.py",
       "source": null,
       "score": 46.9,
-      "origin_rank": 281,
+      "origin_rank": 282,
       "origin_size": 401,
       "components": {
         "community": 0.2958,
@@ -18923,7 +18982,7 @@
       ]
     },
     {
-      "rank": 282,
+      "rank": 283,
       "ref": "@kody-w/first_hour_agent",
       "title": "FirstHour",
       "description": "Walks you through your first hour with your Brainstem, one step at a time.",
@@ -18939,7 +18998,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/first_hour_agent.py",
       "source": null,
       "score": 46.8,
-      "origin_rank": 282,
+      "origin_rank": 283,
       "origin_size": 401,
       "components": {
         "community": 0.2958,
@@ -18978,7 +19037,7 @@
       ]
     },
     {
-      "rank": 283,
+      "rank": 284,
       "ref": "@bill/neuron_agent",
       "title": "Neuron",
       "description": "Injects a compact Knowledge Base block of hardcoded Copilot Studio and Dataverse lessons into the brainstem prompt at session start.",
@@ -19000,7 +19059,7 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@bill/neuron_agent.py",
       "source": null,
       "score": 46.6,
-      "origin_rank": 283,
+      "origin_rank": 284,
       "origin_size": 401,
       "components": {
         "community": 0.2958,
@@ -19039,7 +19098,7 @@
       ]
     },
     {
-      "rank": 284,
+      "rank": 285,
       "ref": "@cat-agent-skills/product_content_catalog_enrichment",
       "title": "Product Content & Catalog Enrichment",
       "description": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
@@ -19064,7 +19123,7 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/product-content-catalog-enrichment/"
       },
       "score": 46.5,
-      "origin_rank": 284,
+      "origin_rank": 285,
       "origin_size": 401,
       "components": {
         "community": 0.1867,
@@ -19107,65 +19166,6 @@
         "frontier tier",
         "added 26 days ago",
         "272 lines",
-        "has a rendered card"
-      ]
-    },
-    {
-      "rank": 285,
-      "ref": "@kody-w/agent_team_agent",
-      "title": "AgentTeam",
-      "description": "Turns a project goal into an outcome frame, persona route, and paste-ready GitHub issue body for the Agent Team Starter Kit in one LLM call.",
-      "origin": "native",
-      "category": "productivity",
-      "tags": [
-        "rapplication",
-        "agent-team",
-        "persona-routing",
-        "outcome-first",
-        "github-issues",
-        "azure",
-        "planning"
-      ],
-      "audience": "both",
-      "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fagent_team_agent",
-      "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/agent_team_agent.py",
-      "source": null,
-      "score": 46.5,
-      "origin_rank": 285,
-      "origin_size": 401,
-      "components": {
-        "community": 0.2958,
-        "depth": 0.869,
-        "freshness": 0.2582,
-        "tier": 0.55
-      },
-      "scores_on": [
-        "community",
-        "depth",
-        "freshness",
-        "tier"
-      ],
-      "scored_at_median": [
-        "community"
-      ],
-      "signals": {
-        "rar": {
-          "upvotes": 0,
-          "comments": 0,
-          "engagement": 0,
-          "channels": {},
-          "tier": "community",
-          "age_days": 234,
-          "lines": 400,
-          "has_card": true
-        },
-        "source": null
-      },
-      "why": [
-        "no community feedback yet - scored at the population median",
-        "community tier",
-        "added 234 days ago",
-        "400 lines",
         "has a rendered card"
       ]
     },
