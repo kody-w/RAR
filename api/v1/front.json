@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-26T23:27:21Z",
+  "generated": "2026-12-26T23:41:26Z",
   "counts": {
     "native": 401,
     "aggregated": 0,
@@ -18661,7 +18661,7 @@
       "origin_size": 401,
       "components": {
         "community": 0.2958,
-        "depth": 0.8337,
+        "depth": 0.835,
         "freshness": 0.3497,
         "tier": 0.55
       },
@@ -18682,7 +18682,7 @@
           "channels": {},
           "tier": "community",
           "age_days": 182,
-          "lines": 373,
+          "lines": 374,
           "has_card": true
         },
         "source": null
@@ -18691,7 +18691,7 @@
         "no community feedback yet - scored at the population median",
         "community tier",
         "added 182 days ago",
-        "373 lines",
+        "374 lines",
         "has a rendered card"
       ]
     },

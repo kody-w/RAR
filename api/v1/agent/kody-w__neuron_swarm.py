@@ -31,7 +31,7 @@ Companion to the ebook "RAPP and the Art of Brainstemming".
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/neuron_swarm",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "display_name": "NeuronSwarm",
     "description": (
         "Fans a task out across parallel expert 'neuron' prompts using the host brainstem's own LLM call, then reconciles them into one converged answer."
@@ -202,6 +202,7 @@ class NeuronSwarmAgent(BasicAgent):
         except Exception as e:
             return None, "llm error: %s" % e
         try:
+            resp = resp[0] if isinstance(resp, tuple) else resp  # (the answer, the name of the model)
             choice = (resp.get("choices") or [{}])[0]
             text = (choice.get("message", {}).get("content") or "").strip()
             return (text or None), (None if text else "empty response")

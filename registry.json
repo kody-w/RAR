@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T23:36:28Z",
+  "generated_at": "2026-12-26T23:41:26Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -23271,7 +23271,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/neuron_swarm",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "display_name": "NeuronSwarm",
       "description": "Fans a task out across parallel expert 'neuron' prompts using the host brainstem's own LLM call, then reconciles them into one converged answer.",
       "author": "Kody Wildfeuer",
@@ -23292,27 +23292,31 @@
       ],
       "_file": "agents/@kody-w/neuron_swarm_agent.py",
       "_install_filename": "rar_kody_w_neuron_swarm_agent.py",
-      "_sha256": "271579577537088ee30aa14aa9bc28887d9f564cda195bdeb777d5a0da897815",
+      "_sha256": "005dd703acaeb6853bbf55e8e4f95beaff3dc5dd49b7c30df6e3bf2da3333d46",
       "_lifecycle": "notarized",
-      "_receipt": "rar_aecf5e8074627b1ba6bcf3105d8faf422acfd47d496cd4c55c932fe1ebb1be1d",
+      "_receipt": "rar_74702a287922cc4829c4adf4a61c6c500e2cc5fdd017fd737125dae80c0a1e1d",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1983,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 17637454415722852404,
-      "_size_kb": 19.9,
-      "_lines": 373,
+      "_size_kb": 20.0,
+      "_lines": 374,
       "_has_card": true,
       "_added_at": "2026-06-26T23:08:53-04:00",
       "_first_commit_sha": "2d3ff59c24ab9bab9ad09d02bcc07ec95a3d5caf",
@@ -23320,9 +23324,9 @@
       "_card_sha256": "8dec4e2140d8b7b95689190ea2c40e301fa06208fb5194bb0df4b15dd4103a38",
       "_seed_text": "17637454415722852404",
       "_version": {
-        "sha256": "271579577537088ee30aa14aa9bc28887d9f564cda195bdeb777d5a0da897815",
-        "sha8": "271579577537",
-        "path": "versions/@kody-w/neuron_swarm/271579577537.py"
+        "sha256": "005dd703acaeb6853bbf55e8e4f95beaff3dc5dd49b7c30df6e3bf2da3333d46",
+        "sha8": "005dd703acae",
+        "path": "versions/@kody-w/neuron_swarm/005dd703acae.py"
       }
     },
     {

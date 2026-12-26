@@ -5949,9 +5949,9 @@
       "title": "NeuronSwarm",
       "what": "Fans a task out across parallel expert 'neuron' prompts using the host brainstem's own LLM call, then reconciles them into one converged answer.",
       "by": "Kody Wildfeuer",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "files": {
-        "agents/@kody-w/neuron_swarm_agent.py": "271579577537088ee30aa14aa9bc28887d9f564cda195bdeb777d5a0da897815"
+        "agents/@kody-w/neuron_swarm_agent.py": "005dd703acaeb6853bbf55e8e4f95beaff3dc5dd49b7c30df6e3bf2da3333d46"
       },
       "seed_aliases": [
         "17637454415722852404"
