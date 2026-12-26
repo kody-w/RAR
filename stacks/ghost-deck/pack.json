@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.16.0",
+  "version": "0.16.1",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -13,8 +13,8 @@
     },
     "README.md": {
       "purpose": "For a person: what it is, how to make a deck, how to share one.",
-      "size": 13623,
-      "sha256": "b0a746755874ecb78cb43cb8d8017c3c313c3ad223ad0e2b7182b2065554def0"
+      "size": 13701,
+      "sha256": "c16d8e5dd076a612bbc37adac78739a676c426dc7e8ac4fd7f84cb2e5c3ef77d"
     },
     "SKILL.md": {
       "purpose": "For any AI: how to build a deck, play it, and then do the work one proven card at a time.",
@@ -93,18 +93,18 @@
     },
     "decks/cards-and-decks/REDRAW.md": {
       "purpose": "A suggestion: how cards and decks could be played with the real agents in them, step by step.",
-      "size": 4716,
-      "sha256": "a61cf35caeaa13bef6e07c8574bbad04bd6c3ec598e9f85f1a446f09df19fdc2"
+      "size": 4802,
+      "sha256": "e38f813ebb13daa93c4e6f0fdf01d494a72baeef1d5a8ecf8bb5193c1cdfd91f"
     },
     "decks/cards-and-decks/deck.json": {
       "purpose": "A product deck: nine locked cards that say what a RAR card and deck are, and what isn't true yet.",
-      "size": 32918,
-      "sha256": "d32d4e9183a1283dd9ca5d3ab9450b2ff4439d1a5fae117e8e85fcc0762f770f"
+      "size": 33545,
+      "sha256": "bd9a823f5a5566e5bf80880d0596a0613d5ef7b04764074b26542e8dd99d8e47"
     },
     "decks/cards-and-decks/match.json": {
       "purpose": "Its match. Claude Opus 5.6 spoke for RAR with the words on the cards, another Opus was Ghost.",
-      "size": 78963,
-      "sha256": "246f60860479f13a90b43d7376207122d7f8bdfa5c36fa0928dfc958d1bf30ca"
+      "size": 78979,
+      "sha256": "98a1892d2c4daa2298fb0d355f8ac654442a86858d49175e70896cf436663105"
     },
     "decks/cards-and-decks/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
@@ -244,7 +244,7 @@
     "decks/index.json": {
       "purpose": "Every deck of RAR in one list, made by ghostdeck.py list. The game, product.html and RAR's page of decks read it.",
       "size": 8372,
-      "sha256": "ceb6b79654d50e8e1f9f3583bf397722ba876960668e9516467d66049ceae6f5"
+      "sha256": "25ae7959f64ba178f8b84ff0ce2ca7460485f8ad36bb6072a40a064de1eb3136"
     },
     "decks/lemonade-stand/deck.json": {
       "purpose": "An invented starter deck.",
@@ -553,8 +553,8 @@
     },
     "prove_cards.py": {
       "purpose": "Tries what the deck of cards and decks says in a fresh Brainstem, and plays one card with its own agent.",
-      "size": 12242,
-      "sha256": "29dc1cb6f4034b4b940031507bfc4d8980d8148f9d34165211be8314b1b01297"
+      "size": 12065,
+      "sha256": "40766fc14e4099cc8a485280c94ea066c7559f2d4d06c41e2edd3ae9a039c350"
     },
     "prove_rar.py": {
       "purpose": "Counts what the decks about the public RAR say: what holds, and what is there more than once.",

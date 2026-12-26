@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T03:54:36Z",
+  "generated_at": "2026-12-26T04:01:17Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -28054,6 +28054,31 @@
       "_seed_text": "5792311110455533568"
     },
     {
+      "name": "card-table",
+      "display_name": "Card Table",
+      "version": "0.1.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/card-table",
+      "purpose": "Play a RAR card, and the agent.py inside the card does the work. One agent in your Brainstem, however many cards lie on the table. You say yes before a card's code first runs, on a page on your own computer. On a Mac the card runs shut in, with no network and only copies of the files it was given.",
+      "files": {
+        "card_table_agent.py": {
+          "sha256": "50ed46fb8b4791ff73537f11436a91b681df95bc3690c8d00f4a465e6723a3b0",
+          "verified": true
+        },
+        "README.md": {
+          "sha256": "bd6bfd88bd2e5ad501f03eb5b370344877c12bea4e488e4066eddd75f1a90372",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 6717708410478927872,
+      "_incantation": "FORGE CHISEL PANTHER CHARGE DINT ANTIDOTE SMELT",
+      "_seed_text": "6717708410478927872"
+    },
+    {
       "name": "chat-cartridge",
       "display_name": "Chat cartridge (any AI)",
       "version": "0.2.0",
@@ -28308,7 +28333,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.16.0",
+      "version": "0.16.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -28319,7 +28344,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "b0a746755874ecb78cb43cb8d8017c3c313c3ad223ad0e2b7182b2065554def0",
+          "sha256": "c16d8e5dd076a612bbc37adac78739a676c426dc7e8ac4fd7f84cb2e5c3ef77d",
           "verified": true
         },
         "SKILL.md": {
@@ -28383,15 +28408,15 @@
           "verified": true
         },
         "decks/cards-and-decks/REDRAW.md": {
-          "sha256": "a61cf35caeaa13bef6e07c8574bbad04bd6c3ec598e9f85f1a446f09df19fdc2",
+          "sha256": "e38f813ebb13daa93c4e6f0fdf01d494a72baeef1d5a8ecf8bb5193c1cdfd91f",
           "verified": true
         },
         "decks/cards-and-decks/deck.json": {
-          "sha256": "d32d4e9183a1283dd9ca5d3ab9450b2ff4439d1a5fae117e8e85fcc0762f770f",
+          "sha256": "bd9a823f5a5566e5bf80880d0596a0613d5ef7b04764074b26542e8dd99d8e47",
           "verified": true
         },
         "decks/cards-and-decks/match.json": {
-          "sha256": "246f60860479f13a90b43d7376207122d7f8bdfa5c36fa0928dfc958d1bf30ca",
+          "sha256": "98a1892d2c4daa2298fb0d355f8ac654442a86858d49175e70896cf436663105",
           "verified": true
         },
         "decks/cards-and-decks/table.json": {
@@ -28503,7 +28528,7 @@
           "verified": true
         },
         "decks/index.json": {
-          "sha256": "ceb6b79654d50e8e1f9f3583bf397722ba876960668e9516467d66049ceae6f5",
+          "sha256": "25ae7959f64ba178f8b84ff0ce2ca7460485f8ad36bb6072a40a064de1eb3136",
           "verified": true
         },
         "decks/lemonade-stand/deck.json": {
@@ -28751,7 +28776,7 @@
           "verified": true
         },
         "prove_cards.py": {
-          "sha256": "29dc1cb6f4034b4b940031507bfc4d8980d8148f9d34165211be8314b1b01297",
+          "sha256": "40766fc14e4099cc8a485280c94ea066c7559f2d4d06c41e2edd3ae9a039c350",
           "verified": true
         },
         "prove_rar.py": {

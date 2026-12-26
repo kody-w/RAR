@@ -34,7 +34,8 @@ Copy `card_table_agent.py` into your Brainstem's `agents/`. It's there with your
 
 - No rules of a match. It plays cards; it doesn't count points.
 - A card with more than one agent, or one that needs the network, a key or an extra Python package, won't work on it.
-- A card gets at most 60 seconds, 20 files and 20 MB. Nothing limits its memory in that time.
+- A card gets at most 60 seconds, 20 files and 20 MB. In that time nothing limits its memory,
+  or how much it writes into its own folder, which is deleted afterwards.
 - What a card answers goes to your AI. Don't give a card a file whose content your AI shouldn't see.
 - An AI that can also use your browser could press the button for you. The table can't tell.
 
