@@ -1,7 +1,7 @@
 {
   "schema": "rar-find/1.0",
   "about": "What somebody can ask RAR for, and what answers. find.js reads this file; so can any AI.",
-  "generated": "2026-12-26T12:44:01Z",
+  "generated": "2026-12-26T13:01:55Z",
   "cards": [
     {
       "name": "@aibast-library/account_intelligence",
@@ -13277,7 +13277,7 @@
       "does": "For a small business: the grail with every model, Night Watch, Private Mode for client matters, a Microsoft 365 agent team, Claude workflows and a regression judge for your agents.",
       "tags": [],
       "page": "cards/index.html#p/JOT-LOFT-LANCE-CONQUER-GLOOM-SCIMITAR-BLIGHT",
-      "say": "Installs eight add-ons for a small business at once, such as reminders of paperwork deadlines.",
+      "say": "Adds helpers for a small business, such as reminders of paperwork deadlines.",
       "needs": "a Mac or Linux computer, and for some parts Ollama, an Anthropic key or Microsoft 365",
       "asks": [
         "office bundle",

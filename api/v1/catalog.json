@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T12:44:01Z",
+  "generated": "2026-12-26T13:01:55Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -21111,7 +21111,7 @@
       "_seed": 6642089966430060544,
       "_incantation": "FORGE FORGE PANTHER MUSK LION MONARCH SMELT",
       "adds": 10,
-      "say": "Installs eight add-ons for a small business at once, such as reminders of paperwork deadlines.",
+      "say": "Adds helpers for a small business, such as reminders of paperwork deadlines.",
       "_seed_text": "6642089966430060544"
     },
     {

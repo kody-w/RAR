@@ -124,7 +124,8 @@ def test_summon_page_decodes_chants_from_the_one_word_list():
 
 def test_distros_page_draws_qr_locally_with_integrity_and_exact_seeds():
     page = (ROOT / "distros.html").read_text()
-    assert 'integrity="sha384-' in page, "the QR library must be pinned with Subresource Integrity"
+    assert page.count("cdnjs.cloudflare.com") == 1 and re.search(r'cdnjs[^\n]+\n\s*s\.integrity = "sha384-[A-Za-z0-9+/=]{64}"', page), \
+        "the QR library must be pinned with Subresource Integrity"
     assert "qrserver" not in page and "chart.googleapis" not in page, "never send links to a QR service"
     assert "parseExact" in page and "r.json()" not in page, "64-bit seeds read as text"
     assert "_verified === true" in page, "unverified stacks get no QR"

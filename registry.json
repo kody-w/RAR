@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T12:44:01Z",
+  "generated_at": "2026-12-26T13:01:55Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -29995,7 +29995,7 @@
       "_seed": 6642089966430060544,
       "_incantation": "FORGE FORGE PANTHER MUSK LION MONARCH SMELT",
       "adds": 10,
-      "say": "Installs eight add-ons for a small business at once, such as reminders of paperwork deadlines.",
+      "say": "Adds helpers for a small business, such as reminders of paperwork deadlines.",
       "_seed_text": "6642089966430060544"
     },
     {
