@@ -190,3 +190,10 @@ def test_homepage_ai_rule_and_share_links_keep_legacy_alias():
     advanced = (ROOT / "store.html").read_text()
     assert "new URL('a/' + name + '/'" in advanced
     assert "hash.startsWith('#agent/')" in advanced
+
+
+def test_shared_links_carry_a_safe_preview():
+    agent = {**EXAMPLE, "display_name": 'A "quoted" <b>name</b>'}
+    html = agent_page_contents(agent)["index.html"]
+    assert '<meta property="og:title" content="A &quot;quoted&quot; &lt;b&gt;name&lt;/b&gt;">' in html
+    assert f'<meta property="og:url" content="{page_url(agent)}">' in html
