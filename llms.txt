@@ -33,6 +33,6 @@
 
 ## Build notes (only if you maintain RAR)
 - Build everything offline: `python3 build_registry.py` (inputs: agent manifests, stack packs, marketplace metadata); `--registry-only` is the low-level registry build.
-- `_version` holds sha256, a 12-character sha8 and the immutable `versions/<name>/<sha8><ext>` path.
+- `_version` holds sha256, a 12-character sha8 and the immutable `versions/<name>/<sha8><ext>` path. Read `versions/api/…` and `versions/registry/…` at https://raw.githubusercontent.com/kody-w/RAR/main/, not at kody-w.github.io.
 - Frames are append-only: a changed input adds one; none is deleted or overwritten; a collision or corrupted frame fails the build. Timestamps come from git commit time (or SOURCE_DATE_EPOCH); rebuilds are byte-identical.
 - Full rapp-static-api/1.1 conformance is pending Kody's decision on existing browser GitHub API calls, cache bypasses and workflow concurrency. No browser feature is removed to clear lint.
