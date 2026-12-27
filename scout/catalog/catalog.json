@@ -154,7 +154,7 @@
       ]
     },
     {
-      "bytes": 968130,
+      "bytes": 968150,
       "channel": "native",
       "files": 32,
       "id": "native-10",
@@ -25316,17 +25316,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "4b9c0fb1c6956f54bd32a1e13eb73bf89b921083d2ffb5feb9464e8477831f90",
+          "sha256": "94195528574c7331184e44a2ad2b5679440482f1e31a6074d7d93a1c9c08eb68",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/SKILL.md"
         },
         {
           "path": "prompt_extractor_agent.py",
-          "sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
+          "sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/prompt_extractor_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "abbc99b3316d3d0a7d6a8408cdeae34fb66a92cd8243dd3544b2988852e46500",
+          "sha256": "765933356eaee5ee4e7020d56ffb492c7e1205e1183be4febd81d3a3f847dc22",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/rapp/agent.lock.json"
         },
         {
@@ -25368,11 +25368,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-prompt-extractor",
-      "skill_sha256": "4b9c0fb1c6956f54bd32a1e13eb73bf89b921083d2ffb5feb9464e8477831f90",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "94195528574c7331184e44a2ad2b5679440482f1e31a6074d7d93a1c9c08eb68",
+      "source_commit": "79468fc5fe74b41383edbe4c197e7221cf11cc08",
       "source_kind": "rar-agent",
-      "source_sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
-      "version": "1.0.1"
+      "source_sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
+      "version": "1.0.2"
     },
     {
       "bundle": "native-10",

@@ -3,7 +3,7 @@
 # 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
 #      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
 # 2. Hot-load, no restart: save this file into the Brainstem's agents folder:
-#      curl -fsSL https://kody-w.github.io/RAR/agents/@kody-w/prompt_extractor.py -o ~/.brainstem/src/rapp_brainstem/agents/prompt_extractor.py
+#      curl -fsSL https://kody-w.github.io/RAR/agents/@kody-w/prompt_extractor.py -o ~/.brainstem/src/rapp_brainstem/agents/prompt_extractor_agent.py
 #    The next chat message can use it.
 # 3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
 # Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@kody-w/prompt_extractor/
@@ -23,7 +23,7 @@ from __future__ import annotations
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/prompt_extractor",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "display_name": "Prompt Extractor",
     "description": "Extract the prompts shown on screen in a video by OCRing it frame by frame, merging scrolled and repeated views into one entry each, so prompts demoed in a screen recording do not have to be transcribed by hand.",
     "author": "Kody Wildfeuer",

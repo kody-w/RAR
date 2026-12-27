@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/prompt_extractor",
   "agent_file": "prompt_extractor_agent.py",
-  "agent_sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
+  "agent_sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PromptExtractorAgent",
   "host_dependencies": [],
@@ -24,7 +24,7 @@
       "extraction",
       "vision"
     ],
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "runtime_name": "ExtractPrompts",
   "schema": "rapp-agent-lock/1.0",
@@ -56,5 +56,5 @@
     ],
     "type": "object"
   },
-  "version": "1.0.1"
+  "version": "1.0.2"
 }

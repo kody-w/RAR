@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "022db63587c351439e01f67dce633acc813e2604a1fc909760b6ba747a04bdaa",
+    "scout_catalog": "323fce7866da739453aff7a3efe330be3ee694c495ada02b391c30ba9b8dbc51",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -37604,23 +37604,23 @@
       ],
       "slug": "rar-kody-w-prompt-extractor",
       "source": {
-        "artifact_sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
+        "artifact_sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
         "entrypoint": "scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/SKILL.md",
-            "sha256": "4b9c0fb1c6956f54bd32a1e13eb73bf89b921083d2ffb5feb9464e8477831f90",
+            "sha256": "94195528574c7331184e44a2ad2b5679440482f1e31a6074d7d93a1c9c08eb68",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/SKILL.md"
           },
           {
             "path": "scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/prompt_extractor_agent.py",
-            "sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
+            "sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/prompt_extractor_agent.py"
           },
           {
             "path": "scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/rapp/agent.lock.json",
-            "sha256": "abbc99b3316d3d0a7d6a8408cdeae34fb66a92cd8243dd3544b2988852e46500",
+            "sha256": "765933356eaee5ee4e7020d56ffb492c7e1205e1183be4febd81d3a3f847dc22",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-10/skills/rar-kody-w-prompt-extractor/rapp/agent.lock.json"
           },
           {
@@ -37630,7 +37630,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "79468fc5fe74b41383edbe4c197e7221cf11cc08",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -37644,7 +37644,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "artifact_type": "skill",
