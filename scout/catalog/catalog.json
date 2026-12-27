@@ -52,7 +52,7 @@
       ]
     },
     {
-      "bytes": 566680,
+      "bytes": 566720,
       "channel": "native",
       "files": 32,
       "id": "native-04",
@@ -22019,17 +22019,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "cf4b1e8573b098b95920f10c8eed04f6b2b4940bbb8ee778a8e3cd1a66d029f0",
+          "sha256": "2046c71912ff5fb748ae8c062c76bf4425d5ba93a44207d67c599b8ae82c0736",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-buzzsaw/SKILL.md"
         },
         {
           "path": "buzzsaw_agent.py",
-          "sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
+          "sha256": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-buzzsaw/buzzsaw_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "090b19008a71b1343ae163c8b0de6d9b03aa2f4f4e9d24d896c531fe226e1e3d",
+          "sha256": "5d02812dcfba5150d0bae1b06a560abfbd5d5e3c13bf2a423197cc815c11f8a4",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-04/skills/rar-kody-w-buzzsaw/rapp/agent.lock.json"
         },
         {
@@ -22071,11 +22071,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-buzzsaw",
-      "skill_sha256": "cf4b1e8573b098b95920f10c8eed04f6b2b4940bbb8ee778a8e3cd1a66d029f0",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "2046c71912ff5fb748ae8c062c76bf4425d5ba93a44207d67c599b8ae82c0736",
+      "source_commit": "9c62ece3461538f02231dded5b30fc5e35804d28",
       "source_kind": "rar-agent",
-      "source_sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
-      "version": "1.0.0"
+      "source_sha256": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e",
+      "version": "1.0.1"
     },
     {
       "bundle": "native-04",

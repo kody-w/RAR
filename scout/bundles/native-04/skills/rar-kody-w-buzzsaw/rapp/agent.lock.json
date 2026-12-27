@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/buzzsaw",
   "agent_file": "buzzsaw_agent.py",
-  "agent_sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
+  "agent_sha256": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BuzzsawAgent",
   "host_dependencies": [],
@@ -25,7 +25,7 @@
       "determinism",
       "ark"
     ],
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "runtime_name": "Buzzsaw",
   "schema": "rapp-agent-lock/1.0",
@@ -57,5 +57,5 @@
     ],
     "type": "object"
   },
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
