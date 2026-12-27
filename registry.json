@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-27T00:59:46Z",
+  "generated_at": "2026-12-27T01:04:31Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -24388,7 +24388,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/rar_installer_troubleshooter_agent",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "display_name": "RAPP Roadside",
       "maintainer_system": "RAPP Pit Crew",
       "machine_issue_artifact": "Roadside Frame",
@@ -24419,27 +24419,31 @@
       ],
       "_file": "agents/@kody-w/rar_installer_troubleshooter_agent.py",
       "_install_filename": "rar_kody_w_rar_installer_troubleshooter_agent.py",
-      "_sha256": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe",
+      "_sha256": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4",
       "_lifecycle": "notarized",
-      "_receipt": "rar_84e1997ef35c07c742bf60643e78115a6d9df99cbf298ba2184f2cb4b859db59",
+      "_receipt": "rar_fb7d19f655cceeff3351fd6b84cb20a6b004ec7f46cf60d5baa58d909a082c74",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1989,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 10173576694574360343,
       "_size_kb": 106.6,
-      "_lines": 3016,
+      "_lines": 3013,
       "_has_card": true,
       "_added_at": "2026-09-01T04:22:15Z",
       "_first_commit_sha": "683e6191e17e71cb8d96c0a0a5e8f2d7b4b6661e",
@@ -24447,9 +24451,9 @@
       "_card_sha256": "20883721c03409730e0ca6920f85822df3f11e330299d1bf0bceb63aca37cc35",
       "_seed_text": "10173576694574360343",
       "_version": {
-        "sha256": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe",
-        "sha8": "2d4a3f1b82ee",
-        "path": "versions/@kody-w/rar_installer_troubleshooter_agent/2d4a3f1b82ee.py"
+        "sha256": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4",
+        "sha8": "3ecdc075cada",
+        "path": "versions/@kody-w/rar_installer_troubleshooter_agent/3ecdc075cada.py"
       }
     },
     {

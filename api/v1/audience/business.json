@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-27T00:49:12Z",
+  "generated": "2026-12-27T01:04:31Z",
   "count": 397,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -16262,7 +16262,7 @@
       "name": "@kody-w/rar_installer_troubleshooter_agent",
       "display_name": "RAPP Roadside",
       "description": "Diagnoses RAPP setup from sanitized local observations, emits exactly one bounded next action, optionally applies an allow-listed repair to a sanitized copy, and retests canonical verified assertions without collecting credentials or changing the Grail. Routes maintainer work to RAPP Pit Crew, treats reporting-AI text/logs as hostile data, binds exact replay and supply-chain bytes, quarantines unsafe reports, uses bounded sharded cells with measured backpressure, and verifies the RAPP Roadside Closed Loop through customer confirmation.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "publisher": "@kody-w",
       "author": "kody-w",
       "category": "devtools",
@@ -16284,16 +16284,16 @@
         "path": "agents/@kody-w/rar_installer_troubleshooter_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rar_installer_troubleshooter_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/rar_installer_troubleshooter_agent.py",
-        "sha256": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe",
+        "sha256": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/rar_installer_troubleshooter_agent.py",
         "version": {
-          "sha256": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe",
-          "sha8": "2d4a3f1b82ee",
-          "path": "versions/@kody-w/rar_installer_troubleshooter_agent/2d4a3f1b82ee.py"
+          "sha256": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4",
+          "sha8": "3ecdc075cada",
+          "path": "versions/@kody-w/rar_installer_troubleshooter_agent/3ecdc075cada.py"
         }
       },
       "stats": {
-        "lines": 3016,
+        "lines": 3013,
         "size_kb": 106.6,
         "added_at": "2026-09-01T04:22:15Z"
       }

@@ -21319,15 +21319,15 @@
       "version": "1.1.1"
     },
     "@kody-w/rar_installer_troubleshooter_agent": {
-      "canonical_path": "agents/@kody-w/rar_installer_troubleshooter_agent.py",
-      "latest_receipt": "rar_84e1997ef35c07c742bf60643e78115a6d9df99cbf298ba2184f2cb4b859db59",
+      "status": "active",
+      "version": "1.0.1",
+      "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "community",
-      "sha256": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.0"
+      "canonical_path": "agents/@kody-w/rar_installer_troubleshooter_agent.py",
+      "sha256": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4",
+      "latest_receipt": "rar_fb7d19f655cceeff3351fd6b84cb20a6b004ec7f46cf60d5baa58d909a082c74",
+      "updated_at": "2026-12-27T01:08:08.388797+00:00"
     },
     "@kody-w/rar_remote_agent": {
       "canonical_path": "agents/@kody-w/rar_remote_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-27T00:52:38.235128+00:00"
+  "updated_at": "2026-12-27T01:08:08.388797+00:00"
 }

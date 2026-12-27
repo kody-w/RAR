@@ -6309,9 +6309,9 @@
       "title": "RAPP Roadside",
       "what": "Diagnoses RAPP setup from sanitized local observations, emits exactly one bounded next action, optionally applies an allow-listed repair to a sanitized copy, and retests canonical verified assertions without collecting credentials or changing the Grail. Routes maintainer work to RAPP Pit Crew, treat",
       "by": "kody-w",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "files": {
-        "agents/@kody-w/rar_installer_troubleshooter_agent.py": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe"
+        "agents/@kody-w/rar_installer_troubleshooter_agent.py": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4"
       },
       "seed_aliases": [
         "10173576694574360343"
