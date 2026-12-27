@@ -15,17 +15,17 @@
  "groups": [
   {
    "id": "early",
-   "name": "Early game",
+   "name": "First",
    "line": "See what is true, and say it the same everywhere."
   },
   {
    "id": "mid",
-   "name": "Mid game",
+   "name": "Then",
    "line": "Make the dino itself better."
   },
   {
    "id": "late",
-   "name": "Late game",
+   "name": "Before it goes to others",
    "line": "Prove it on somebody new."
   },
   {
@@ -89,11 +89,11 @@
    "who": "early",
    "size": 1,
    "harm": 3,
-   "wrong": "Versions 4.37 to 4.50 list printed calendars, photo cards, slides, tables, films and subtitles. Not one names what it makes truer about OpenRappter.",
+   "wrong": "Since 4.58.0 a check fails when a version's notes name no card, or nothing to try. But the newest download is 4.27.0, so somebody who didn't build it can't try what the notes promise.",
    "better": "Every version makes the dino better, not only its list longer.",
-   "fix": "Each new version in the change list begins with the locked card it serves. No card: the idea waits. The line also says how somebody sees it.",
+   "fix": "Bring out a download of the newest version. Then somebody who didn't build it can try each line of the change list.",
    "test": "A check reads the newest version in CHANGELOG.md and fails unless it names a card of this deck and one thing to try. Somebody who didn't build it tries that thing. The check fails on 4.50.0.",
-   "place": "branch one of kody-w/openrappter: CHANGELOG.md, 4.37.0 to 4.50.0",
+   "place": "branch one of kody-w/openrappter: CHANGELOG.md; scripts/docs_check.py",
    "ghost": [
     [
      "Could it pass with a card's name pasted on top, and who says the card really got truer?",
@@ -109,11 +109,11 @@
    "who": "early",
    "size": 2,
    "harm": 2,
-   "wrong": "PRODUCT.md says holding a key to talk is not built in this app. README.md says hold Option and Space. TRAY.md says there is never a full window, and docs/opening.md describes one.",
+   "wrong": "Fifteen places disagreed, and by the change list 4.58.0 made them tell one story. Two gaps are left: the privacy page names none of the four places that a web search or the weather can ask, and PRODUCT.md still says that on Windows one only types.",
    "better": "Whoever builds next, person or AI, starts from what is true.",
    "fix": "Make PRODUCT.md and TRAY.md say what the installed app does today. The installed app is right, and every page follows it.",
    "test": "A fresh AI reads all pages in docs/ and the four named here, and is asked for two lines that disagree. It names those today and finds none after.",
-   "place": "branch one of kody-w/openrappter: PRODUCT.md line 29, README.md line 17, TRAY.md part 1, docs/opening.md",
+   "place": "branch one of kody-w/openrappter: PRODUCT.md lines 20 and 30, docs/privacy.md, README.md, TRAY.md",
    "ghost": [
     [
      "What about the quickstart, the roadmap and the claims? They tell the same story.",
@@ -129,7 +129,7 @@
    "who": "early",
    "size": 2,
    "harm": 2,
-   "wrong": "The product page promises an answer in under two seconds. No page says how long it takes. On 25 December 2026 one short question, asked three times on one Mac, took 3.5, 1.4 and 1.6 seconds. Later that day, version 4.51.0 took 2.0 seconds twice.",
+   "wrong": "Timed on one Mac, with 4.59.0: of 20 short questions, 11 were answered in under two seconds. The one in the middle took 1.7, the slowest 4.3.",
    "better": "The promise is a number somebody can check.",
    "fix": "Time 20 short questions for each release, the first one after a rest apart, and write them down. Give the first question a number of its own, and name the computer and the account.",
    "test": "docs/claims.md holds both numbers for this version. The middle one of 20 is under two seconds, and the first after a rest is under four.",
@@ -149,10 +149,10 @@
    "who": "early",
    "size": 3,
    "harm": 2,
-   "wrong": "Interrupting as rarely as possible is half of what the product page calls success. Nobody counts it.",
+   "wrong": "By the change list, since 4.59.0 it counts each time it came by itself, and tells you when you ask. On 26 December 2026 we found no page that shows a week counted along by hand.",
    "better": "Quiet is measured, so it can't get lost.",
    "fix": "Count, only on the person's own computer, each time it opened, spoke or showed a card that nobody asked for. Write each one into the Record.",
-   "test": "\"How often did you interrupt me this week?\" gives the number that a hand count of that week gives.",
+   "test": "“How often did you interrupt me this week?” gives the number that a hand count of that week gives.",
    "place": "branch one of kody-w/openrappter: PRODUCT.md, Product Purpose and Product Principles 2",
    "ghost": [
     [
@@ -169,11 +169,11 @@
    "who": "early",
    "size": 2,
    "harm": 2,
-   "wrong": "The window says \"New raptr\" and \"Every raptr here has these\", under a T. rex, a brontosaurus and a triceratops.",
+   "wrong": "The window says “New raptr” and “Every raptr here has these”, under a T. rex, a brontosaurus and a triceratops.",
    "better": "The words fit what people see: a herd of dinos.",
    "fix": "Say dino in every sentence a person reads. File names and codes inside stay as they are. Change what the abilities tell it as well.",
-   "test": "A check reads every sentence the window and the app can show and finds no \"raptr\"; it finds them today. Asked \"what are you, and who else is here?\" five times, it says dino each time.",
-   "place": "branch one of kody-w/openrappter: ui/chat.html lines 853 and 987; src/herd.rs line 238",
+   "test": "A check reads every sentence the window and the app can show and finds no “raptr”; it finds them today. Asked “what are you, and who else is here?” five times, it says dino each time.",
+   "place": "branch one of kody-w/openrappter: ui/chat.html; src/herd.rs",
    "ghost": [
     [
      "The dino itself can say the word in chat, and that stands in no file.",
@@ -194,7 +194,7 @@
    "who": "early",
    "size": 2,
    "harm": 2,
-   "wrong": "Since 4.52.0, \"where do I turn on subtitles?\" puts a green mark on the button, and you press it. That was tried in one made-up window, not in the programs people have open.",
+   "wrong": "Since 4.52.0, “where do I turn on subtitles?” puts a green mark on the button, and you press it. That was tried in one made-up window, not in the programs people have open.",
    "better": "You are shown the button instead of being told about it.",
    "fix": "Try it in ten programs people really use, among them a browser, a mail program and a video call. Where a program hides its buttons, say so plainly.",
    "test": "Ten programs, one question each: the mark is on the right button, or the dino says why there is none. One mark on a wrong button and the card stays open.",
@@ -226,7 +226,7 @@
    "better": "You know who is who at a glance.",
    "fix": "Draw more kinds, and give a newborn one that nobody in the herd has yet. When all kinds are taken, the color tells them apart, as today.",
    "test": "Hatch until there are six: six different kinds in the row, told apart also in black and white, and each keeps its own after a restart.",
-   "place": "branch one of kody-w/openrappter: src/herd.rs line 51; ui/chat.html line 792",
+   "place": "branch one of kody-w/openrappter: src/herd.rs; ui/chat.html",
    "ghost": [
     [
      "And the one hatched before, that already looks like Rex? And when all looks are taken?",
@@ -247,11 +247,11 @@
    "who": "mid",
    "size": 3,
    "harm": 3,
-   "wrong": "Hold Option, Shift and Space, and it takes a picture of the window in front. It uses only the words in it. A chart, a photo or a red light is lost.",
-   "better": "\"What's wrong here?\" also works for things that aren't words.",
+   "wrong": "By the change list, since 4.53.0 the question about the window in front takes its picture along, so you can ask about a chart or a photo. We read that, and didn't try it.",
+   "better": "“What's wrong here?” also works for things that aren't words.",
    "fix": "Hand the picture along the way a dropped photo goes, for this one question, and never keep it. The words in it decide first whether it may leave the computer.",
    "test": "Over a chart without numbers: which bar is the tallest? Over a window with a made-up password: no picture goes out. Afterwards none is on the disk, in the logs or in the temp folder.",
-   "place": "branch one of kody-w/openrappter: native/Senses.swift line 217",
+   "place": "branch one of kody-w/openrappter: native/Senses.swift",
    "ghost": [
     [
      "A chart has no words. What decides whether that picture may leave?",
@@ -271,11 +271,11 @@
    "who": "mid",
    "size": 7,
    "harm": 3,
-   "wrong": "It does your work, but it can't press a button in another program. A job ends at \"now press Export\".",
+   "wrong": "By the change list, since 4.55.0 it presses a button in another window, and asks first unless it is a harmless one. But only for somebody who is there. A planned job still ends at “now press Export”.",
    "better": "The job is done, and you kept your mouse.",
    "fix": "Press one button by its name, without moving the mouse. It comes with its three guards or not at all: it asks unless the button is known to be harmless, it looks again right before, and Escape ends it from anywhere.",
    "test": "In a made-up window with Pay, OK, Kaufen, a picture without a name, and Next page: only the last is pressed without a card. Swap two buttons, or select another row, after the yes: nothing is pressed. Escape after the second of five: the third never comes, and it says two of five. The window in front stays in front.",
-   "place": "branch one of kody-w/openrappter: native/Senses.swift line 158 types today; pressing goes beside native/Show.swift",
+   "place": "branch one of kody-w/openrappter: src/press.rs; native/Show.swift",
    "ghost": [
     [
      "Close can throw away unsaved work, and Next can be the last step of a checkout. Who writes the harmless list?",
@@ -303,14 +303,14 @@
    "who": "mid",
    "size": 2,
    "harm": 2,
-   "wrong": "\"Open my downloads\" goes to an AI like any other question. Without internet and without the Mac's own AI, nothing happens.",
+   "wrong": "By the change list, “open my downloads” has needed no AI and no internet since 4.54.0. We read that, and didn't try it.",
    "better": "The simplest things are instant.",
-   "fix": "A short list that the computer does alone: open a folder or a program, scroll, a picture of the screen. The rest goes on as before.",
-   "test": "Without internet: \"open downloads\" shows the folder in under a second, and something it doesn't know gets one honest sentence.",
+   "fix": "Turn the internet off on a Mac and say “open my downloads”. Write down how long it took, and what it said to something it didn't know.",
+   "test": "Without internet: “open downloads” shows the folder in under a second, and something it doesn't know gets one honest sentence.",
    "place": "branch one of kody-w/openrappter: src/builtins.rs",
    "ghost": [
     [
-     "\"Downloads öffnen\": does it wait for an AI that isn't there?",
+     "“Downloads öffnen”: does it wait for an AI that isn't there?",
      "It would. What isn't on the list has to say at once that it needs an AI."
     ],
     [
@@ -327,18 +327,18 @@
    "who": "mid",
    "size": 2,
    "harm": 3,
-   "wrong": "Since 4.51.0 it asks again with fewer pictures, and says that they didn't get through instead of \"I can only read words\". But if that goes on all week, it says \"just now\" for ever.",
+   "wrong": "Since 4.51.0 it asks again with fewer pictures, and says that they didn't get through instead of “I can only read words”. But if that goes on all week, it says “just now” for ever.",
    "better": "It never says something untrue about itself.",
    "fix": "Ask again with fewer pictures. If that fails too, say that it didn't get through just now. Tell it which pictures it did not get, so that it says so. The third time in a day, it says that something is wrong and offers a report.",
-   "test": "A stand-in that sends nothing for three pictures and an answer for two: the person gets the answer, and hears which picture was not looked at. One that always sends nothing: \"takes only words\" is never said. Broken three times in a day: it says that something is wrong.",
-   "place": "branch one of kody-w/openrappter: synapse/worker.py line 848",
+   "test": "A stand-in that sends nothing for three pictures and an answer for two: the person gets the answer, and hears which picture was not looked at. One that always sends nothing: “takes only words” is never said. Broken three times in a day: it says that something is wrong.",
+   "place": "branch one of kody-w/openrappter: synapse/worker.py",
    "ghost": [
     [
      "Does asking with fewer pictures quietly drop the rest?",
      "It would, unless it is told which ones are missing."
     ],
     [
-     "If it stays broken all week, does it say \"just now\" for ever?",
+     "If it stays broken all week, does it say “just now” for ever?",
      "It would."
     ]
    ]
@@ -351,9 +351,9 @@
    "who": "mid",
    "size": 3,
    "harm": 3,
-   "wrong": "A script presses seven lines of the menu. It is run by hand: no release check runs it, and no page says it exists.",
+   "wrong": "By the change list, a script has chosen every line of the menu at every push since 4.56.0, and a release for the Mac waits for it since 4.58.0. The newest download is 4.27.0, so none has gone through it yet.",
    "better": "Nobody clicks and wonders.",
-   "fix": "Make it part of every release, and let it find the lines by itself, so a new one is pressed too. Each line says what it must show. A release waits until the script has run to its end.",
+   "fix": "Bring out the next download only after the script has run to its end, and put the list of what it pressed beside it.",
    "test": "Break one line in a copy: the release stops and names it. Let one open the wrong card: it stops too. Add a line: it is pressed without a change to the script. With somebody at the mouse the whole time, no release goes out.",
    "place": "branch one of kody-w/openrappter: scripts/try-menu.sh",
    "ghost": [
@@ -375,11 +375,11 @@
    "who": "mid",
    "size": 3,
    "harm": 3,
-   "wrong": "The dino promises never to take the keyboard. No test types in another program while a card or an answer comes in.",
+   "wrong": "By the change list, since 4.56.0 only something you asked for may take the keyboard, and a test holds it. We read that, and didn't try it.",
    "better": "You can work beside it all day.",
    "fix": "Put a small program in front, type into it, and let a card, an answer and an update arrive.",
    "test": "Every letter lands in that program. In a copy that takes the front on purpose, the test fails.",
-   "place": "branch one of kody-w/openrappter: TRAY.md part 4; src/mac_face.rs lines 350 and 1263",
+   "place": "branch one of kody-w/openrappter: TRAY.md part 4; src/mac_face.rs; tests/keyboard.rs",
    "ghost": [
     [
      "It Took the Keyboard really happened. Which card looks at it?",
@@ -395,11 +395,11 @@
    "who": "mid",
    "size": 2,
    "harm": 3,
-   "wrong": "Once it said it was signed out beside a Brainstem that was signed in. That was mended in 4.4.0. A search of the tests finds none that looks for it.",
+   "wrong": "Once it said it was signed out beside a Brainstem that was signed in. That was mended in 4.4.0, and tests check it at every change, beside a made-up Brainstem, also with a stale sign-in. We found no page that shows a stale one tried beside a real Brainstem.",
    "better": "Nobody signs in twice on one computer.",
    "fix": "Try it at every release: an empty home beside a signed-in Brainstem answers at once. Try a stale one too.",
    "test": "It answers with no question asked. Take the Brainstem's sign-in away: it asks, and doesn't pretend. With a stale one it says so and asks.",
-   "place": "branch one of kody-w/openrappter: src/brainstem.rs line 113; the folder tests",
+   "place": "branch one of kody-w/openrappter: src/brainstem.rs; tests/one_mind.rs",
    "ghost": [
     [
      "Signed Out, Beside a Sign-In was mended in 4.4.0. Does it still hold?",
@@ -419,9 +419,9 @@
    "who": "mid",
    "size": 8,
    "harm": 2,
-   "wrong": "\"Talk over it\" is marked Mac only. On Windows one types.",
+   "wrong": "By the change list you can talk to it on Windows since 4.60.0. The newest download is 4.27.0, so nobody who downloads it can.",
    "better": "The same dino on every computer.",
-   "fix": "Hold the same keys on Windows: it listens, answers, and stops when you speak. Do the same there, and say plainly when the microphone is refused.",
+   "fix": "Put the Windows file with the voice up for download. One person tries it on their own PC, also with the microphone refused.",
    "test": "On a Windows PC: hold the keys, ask for the time, hear it, and cut it off halfway.",
    "place": "branch one of kody-w/openrappter: README.md, What it does, line 42",
    "ghost": [
@@ -439,9 +439,9 @@
    "who": "late",
    "size": 4,
    "harm": 3,
-   "wrong": "README.md says a fresh copy must pass the Brainstem's five-minute interview. No file here asks its questions.",
-   "better": "\"It works\" means the same on every computer.",
-   "fix": "One command asks them through /chat in an empty home and says what passed. Tell it one thing in another home first, and ask for it here.",
+   "wrong": "Since 4.59.0 one command asks a fresh copy the Brainstem's first questions, and it has to fail when the memory is taken away. We read that on 26 December 2026, and didn't run it.",
+   "better": "“It works” means the same on every computer.",
+   "fix": "Run the command on the newest version, once as it is and once with the memory taken away. Put both results on a page.",
    "test": "It passes on this version, does not know the thing from the other home, and fails when memory is taken away.",
    "place": "branch one of kody-w/openrappter: README.md line 48",
    "ghost": [
@@ -459,11 +459,11 @@
    "who": "late",
    "size": 5,
    "harm": 3,
-   "wrong": "The last number for how easy it is to use is 50 out of 100, from version 3.10, given by eight people played by an AI. 68 is usual.",
+   "wrong": "No real person has been asked, only people played by an AI. On 4.66.0 two of the four kept aside reached their goal, and one gave it 65 of 100. On 4.68.0 the last two both did, and one gave it 67.5. The aim is 68 from each.",
    "better": "It is easy, and not only full of things.",
    "fix": "Give the same eight the newest version, and mend what stopped them, not what is missing. Keep four of the eight aside, and look at them only at the end.",
    "test": "All eight reach their goal and the score is 68 or more, also for the four kept aside, in docs/claims.md.",
-   "place": "branch one of kody-w/openrappter: docs/claims.md, 3.10.0 candidate",
+   "place": "branch one of kody-w/openrappter: docs/claims.md, Would they keep it?",
    "ghost": [
     [
      "You could mend it for just those eight.",
@@ -587,7 +587,7 @@
    "size": 3,
    "effect": "ask",
    "what": "A setting nobody chose holds everything up.",
-   "seen": "On 23 December 2026 \"ready\" waited for one AI model that was only a default."
+   "seen": "On 23 December 2026 “ready” waited for one AI model that was only a default."
   },
   {
    "id": "took-the-keyboard",
@@ -614,7 +614,7 @@
    "size": 4,
    "effect": "trust",
    "what": "It explains a hiccup with something untrue.",
-   "seen": "On 25 December 2026 an empty reply from an AI account became \"I can't look at pictures\"."
+   "seen": "On 25 December 2026 an empty reply from an AI account became “I can't look at pictures”."
   },
   {
    "id": "words-without-hands",
@@ -623,7 +623,7 @@
    "size": 3,
    "effect": "ask",
    "what": "The promise is there, and the thing behind it isn't.",
-   "seen": "On 24 December 2026 the new opening asked for permission to \"click and type\". It could only type. Mended in 4.52.0."
+   "seen": "On 24 December 2026 the new opening asked for permission to “click and type”. It could only type. Mended in 4.52.0."
   }
  ],
  "hand": [

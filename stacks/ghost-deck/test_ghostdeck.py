@@ -4,7 +4,8 @@ from pathlib import Path
 H = Path(__file__).resolve().parent; T = [sys.executable, "-B", str(H / "ghostdeck.py")]
 
 
-D_ALL = sorted(p.name for p in (H / "decks").iterdir() if (p / "deck.json").is_file() or (p / "rival.json").is_file())
+sys.path.insert(0, str(H)); import ghostdeck as _K
+AT = {p.name: p for p in _K.homes()}; D_ALL = sorted(AT)   # every deck, in whichever stack it lives
 
 class Round(unittest.TestCase):
     def setUp(self):
@@ -119,15 +120,23 @@ class Round(unittest.TestCase):
     def test_every_example_is_standard_play(self):
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(4) as pool:
-            for name, r in zip(D_ALL, pool.map(lambda n: subprocess.run([sys.executable, "-B", str(H / "ghostdeck.py"), "fair", str(H / "decks" / n)], capture_output=True, text=True), D_ALL)): self.assertIn("Standard play, version 2.", r.stdout, name + r.stdout + r.stderr)
+            for name, r in zip(D_ALL, pool.map(lambda n: subprocess.run([sys.executable, "-B", str(H / "ghostdeck.py"), "fair", str(AT[n])], capture_output=True, text=True), D_ALL)): self.assertIn("Standard play, version 2.", r.stdout, name + r.stdout + r.stderr)
 
     def test_every_offered_deck_fits_on_its_card(self):
         import ghostdeck as K
         self.assertEqual("One. Two?", K.line("One. Two? " + "x" * 300)); self.assertEqual(300, len(K.line("y" * 500))); self.assertEqual("Short.", K.line("Short."))
-        for f in sorted((H / "decks").glob("*/deck.json")): self.assertLessEqual(len(K.line(json.loads(f.read_text(encoding="utf-8")).get("about") or "x")), 300, f)
-        for f in sorted((H / "decks").glob("*/match.json")):
+        for f in sorted(d / "deck.json" for d in AT.values() if (d / "deck.json").is_file()): self.assertLessEqual(len(K.line(json.loads(f.read_text(encoding="utf-8")).get("about") or "x")), 300, f)
+        for f in sorted(m for d in AT.values() for m in [d / "match.json"] if m.is_file()):
             card = json.loads(f.read_text(encoding="utf-8")).get("card")
             if card: self.assertEqual(K.card_file(f.parent), card, f"{f.parent.name}: the page offers another version than the deck. Run page again.")
+
+    def test_a_deck_may_live_in_a_stack_of_its_own(self):
+        with tempfile.TemporaryDirectory() as t:
+            t = Path(t) / "stacks"; kit = t / "ghost-deck"; shutil.copytree(H, kit, ignore=shutil.ignore_patterns("decks", "play", "__pycache__", "cards")); (kit / "decks").mkdir()
+            for home, name in ((kit, "lemonade-stand"), (t / "corner-shop", "lemonade-two")): shutil.copytree(H / "decks/lemonade-stand", home / "decks" / name)
+            go = lambda: subprocess.run([sys.executable, "-B", str(kit / "ghostdeck.py"), "list"], capture_output=True, text=True); self.assertEqual(0, go().returncode)
+            L = {d["id"]: d.get("stack") for d in json.loads((kit / "decks/index.json").read_text(encoding="utf-8"))["decks"]}; self.assertEqual({"lemonade-stand": None, "lemonade-two": "corner-shop"}, L)
+            shutil.copytree(H / "decks/lemonade-stand", t / "corner-shop/decks/lemonade-stand"); r = go(); self.assertNotEqual(0, r.returncode); self.assertIn("two decks are called lemonade-stand", r.stderr)
 
     def test_a_number_comes_from_a_count(self):
         import ghostdeck as K
@@ -150,7 +159,7 @@ class Round(unittest.TestCase):
         L = json.loads((H / "decks/index.json").read_text(encoding="utf-8")); now, ids = K.shelf(), lambda x: {d["id"] for d in x["decks"]}; self.assertEqual([], sorted(ids(now) ^ ids(L)), "these decks came or went: run ghostdeck.py list again"); self.assertEqual(now, L, "run ghostdeck.py list again"); self.assertEqual(D_ALL, sorted(d["id"] for d in L["decks"] if d.get("play")))
         for f in ("play.html", "product.html"): t = (H / f).read_text(encoding="utf-8"); self.assertIn("'decks/index.json'", t); self.assertFalse([n for n in D_ALL if f"'{n}'" in t and n not in ("brainstem", "full-stack")], f + " keeps a list of its own")
         for n in D_ALL:
-            t = json.loads((H / "decks" / n / "table.json").read_text(encoding="utf-8")); now = K.cards(K.read(H / "decks" / n)); self.assertEqual((40, 40, 6), (sum(t["me"].values()), sum(t["ghost"].values()), len(t["things"])), n)
+            t = json.loads((AT[n] / "table.json").read_text(encoding="utf-8")); now = K.cards(K.read(AT[n])); self.assertEqual((40, 40, 6), (sum(t["me"].values()), sum(t["ghost"].values()), len(t["things"])), n)
             same = lambda D: {i: [D["cards"][i].get(q) for q in ("name", "what", "seen", "fact", "record", *([] if t["cards"][i]["kind"] == "part" else ["cost"]))] for i in now["cards"] if i in t["cards"]}
             self.assertEqual(same(now), same(t), n + ": run ghostdeck.py table again"); self.assertEqual(now["style"], t["style"], n)
 
@@ -176,7 +185,7 @@ class Round(unittest.TestCase):
 
     @unittest.skipUnless((H.parents[1] / "cards/rar_card.py").is_file(), "not inside RAR")
     def test_every_card_on_the_page_has_its_name(self):
-        for f in sorted((H / "decks").glob("*/match.json")):
+        for f in sorted(m for d in AT.values() for m in [d / "match.json"] if m.is_file()):
             m = json.loads(f.read_text(encoding="utf-8")); self.assertEqual([], [n["id"] for n in m["needs"] if not n.get("name") and n["id"] not in m["cards"]], f.parent.name)
 
     def test_the_whole_deck_is_one_card_that_knows_it(self):

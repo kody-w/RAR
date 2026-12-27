@@ -1,0 +1,410 @@
+{
+  "deck": "ghost-deck/1",
+  "title": "RAR, Honed",
+  "mark": "🗡️",
+  "by": "Rappter",
+  "license": "MIT",
+  "made": "2026-12-26",
+  "product": {
+    "line": "What do you need done? RAR gives your AI the skill to do it.",
+    "who": "Whoever changes RAR next, person or AI.",
+    "promise": "No change gives you more to learn, or makes you wait longer for your first skill."
+  },
+  "cap": "Two things to take, three things to do",
+  "about": "RAR is a free library of skills for your own AI. An agent is one file that does one job. A stack is one or more agents that go in together. A few stacks only give you something to read or play, and their button says so. There is nothing else to take.",
+  "head": "What keeps RAR simple and sharp",
+  "lead": "On 26 December 2026 we went through every kind of thing RAR has a name for, and asked what a person would lose without that name. Three cards are locked: what RAR is for, how you come in, and how little you have to learn. The others say what is still in the way, and what has been mended.",
+  "ask": "Ask first what a newcomer would meet: which word, which button, which page. Then ask what goes away when this comes in. If nothing goes away, say so. If a word needs a page that explains it, take the word away and leave the page unwritten.",
+  "final": "Two Minutes, One Newcomer",
+  "groups": [
+    {
+      "id": "locked",
+      "name": "Locked",
+      "line": "The owner decided these on 26 December 2026. Only they change them, and say why."
+    },
+    {
+      "id": "breaks",
+      "name": "Broken today",
+      "line": "Tried on 26 December 2026. Mend these before anything new."
+    },
+    {
+      "id": "open",
+      "name": "Not proven yet",
+      "line": "It takes somebody who had no part in making it."
+    },
+    {
+      "id": "keeps",
+      "name": "Kept today",
+      "line": "Mended, and tried again. New work must not cost it."
+    }
+  ],
+  "left_out": [
+    "A page that explains a word. We take the word away.",
+    "A new kind of thing with a shelf of its own. It is an agent or a stack, or it waits.",
+    "One word for both. Before you press, you should know whether one thing goes in, or ten.",
+    "A button that adds a deck of cards. You play a deck, and your AI learns nothing from it.",
+    "New names for old files and addresses. Nobody sees them, and old links have to work.",
+    "Filling a shelf to look bigger than we are."
+  ],
+  "parts": [
+    {
+      "id": "use",
+      "name": "What It's For",
+      "mark": "🎯",
+      "size": 5,
+      "what": "Which job do you come with, and how soon is it done?"
+    },
+    {
+      "id": "door",
+      "name": "The Ways In",
+      "mark": "🚪",
+      "size": 5,
+      "what": "Wherever you come in, do you know what to press?"
+    },
+    {
+      "id": "words",
+      "name": "The Words",
+      "mark": "💬",
+      "size": 4,
+      "what": "What do you have to learn before you can take something?"
+    },
+    {
+      "id": "shelf",
+      "name": "The Shelf",
+      "mark": "📚",
+      "size": 4,
+      "what": "Is each thing there once, in its newest form, and does it work?"
+    }
+  ],
+  "improve": [
+    {
+      "id": "stays-simple",
+      "name": "RAR Stays Simple",
+      "mark": "🪶",
+      "part": "words",
+      "who": "locked",
+      "size": 5,
+      "harm": 3,
+      "wrong": "On 26 December 2026 the pages in RAR's menu had 16 words for things: agent, stack, card, deck, distro, skill, rapplication, sense, swarm, pack, starter, app, set-up, chant, ticket and companion. To take something, you need two.",
+      "better": "You learn two words, agent and stack, and you know everything there is to take.",
+      "fix": "What comes in is an agent or a stack. If it is neither, it is a part of one, or it waits. Where one thing has two names, the one that people use stays.",
+      "test": "Somebody new looks at RAR for one minute. Asked what they can take there, they say agents and stacks, and can say what each one is.",
+      "place": "kody-w.github.io/RAR, every page in the menu"
+    },
+    {
+      "id": "sharp-at-three",
+      "name": "Sharp at Three Things",
+      "mark": "🗡️",
+      "part": "use",
+      "who": "locked",
+      "size": 5,
+      "harm": 3,
+      "wrong": "RAR's first page now asks what you need done. But nobody has settled what RAR is best at, and no use of it has a time beside it. Looked for on 26 December 2026.",
+      "better": "What you came for is done before you had to learn anything about RAR.",
+      "fix": "Three uses, a first draft: get your AI a skill it lacks, take one that a friend sent you, share one that you made. The owner keeps, changes or drops each. Every use has a time, from the first look to done. The time may only get shorter.",
+      "test": "Five new people, each with an AI that is ready, do all three while a clock runs. The middle time for each use stands on one page with its date. After the first run, no middle time is ever longer than the last one.",
+      "place": "kody-w.github.io/RAR"
+    },
+    {
+      "id": "every-way-in",
+      "name": "We Obsess Over Every Way In",
+      "mark": "🚪",
+      "part": "door",
+      "who": "locked",
+      "size": 5,
+      "harm": 3,
+      "wrong": "RAR has six ways in: its first page, one agent's page, a card somebody sent, an old link, the install page, and your own AI. Until 26 December 2026 an old link ended in an error page, and the line on the install page led to another program.",
+      "better": "Wherever you come in, you see one thing to do, and it works.",
+      "fix": "Every way in has one sentence and one main button. Before a change goes out, somebody walks all six on a phone and on a Mac, as if for the first time, and writes down where they stopped.",
+      "test": "For each way in that is a page, hand a phone to somebody new and say nothing. Within ten seconds they press the right thing, and it does what it said. For the sixth, an AI that has never seen RAR is asked to get one agent, and does.",
+      "place": "kody-w.github.io/RAR: first page, /a/, /s.html, any dead address, /install.html, /skill.md"
+    },
+    {
+      "id": "deck-lives-there",
+      "name": "A Deck Lives Where It Belongs",
+      "mark": "🃏",
+      "part": "shelf",
+      "who": "breaks",
+      "size": 3,
+      "harm": 2,
+      "wrong": "Card decks have a shelf of their own and a word in the menu. 33 of the 42 lie in one folder, the game's, whatever they are about. No deck's own file says which stack it is about.",
+      "better": "You find the game beside the thing it is about.",
+      "fix": "A deck says which stack it is about, and that stack gets a Play button. Then the word Decks can leave the menu. Every old address keeps answering.",
+      "test": "Every deck's file names a stack that is in RAR: today 0 of 42. And three people who were told nothing start on RAR's first page. Within a minute, two of them play something.",
+      "place": "kody-w.github.io/RAR/cards/decks"
+    },
+    {
+      "id": "any-ai",
+      "name": "One Skill, Any AI",
+      "mark": "🔌",
+      "part": "words",
+      "who": "breaks",
+      "size": 3,
+      "harm": 2,
+      "wrong": "Since 26 December 2026 any AI can use a skill from RAR without a Brainstem, and the page of each of RAR's own agents has a button for it. But the store's window has none, and on the Skills page 419 skills share 54 links. You ask for one and can get eight.",
+      "better": "You find it once, then choose: my Brainstem, or another AI.",
+      "fix": "The store's window gets the same button, with the link to this skill alone. On the Skills page each link brings one skill. Then the word Skills can leave the store's menu, and the page stays for the AIs that read it.",
+      "test": "Open any agent in the store, and give it to another AI from its window alone. It works, and nothing else comes along.",
+      "place": "kody-w.github.io/RAR/store.html; RAR/skills.html"
+    },
+    {
+      "id": "stays-picked",
+      "name": "What You Picked Stays Picked",
+      "mark": "🧺",
+      "part": "door",
+      "who": "breaks",
+      "size": 3,
+      "harm": 2,
+      "wrong": "The first page and the page of stacks now share one list of what you picked. The store and the cards keep five more: My Deck twice, Collection, Trophy Case and Your Cards.",
+      "better": "What you picked is there on every page, and one line puts all of it in.",
+      "fix": "One list for everything you want to take, the same on every page. Cards that you keep are files of your own, so they need no list.",
+      "test": "Pick two things on one page and open the others. Both are there on each, and one line takes both.",
+      "place": "kody-w.github.io/RAR/store.html; RAR/cards"
+    },
+    {
+      "id": "newest-one",
+      "name": "You Get the Newest One",
+      "mark": "🌱",
+      "part": "shelf",
+      "who": "breaks",
+      "size": 3,
+      "harm": 3,
+      "wrong": "BookFactory is in RAR's list three times: as an agent, a stack and a swarm. The agent is the newest, and today's Brainstem refuses it. It can't load the swarm either.",
+      "better": "One name, one thing: the newest one that works.",
+      "fix": "The others keep their addresses and say which one to take. Whoever looks for the name gets the newest one that works.",
+      "test": "List every name that is in RAR more than once. Type each one on every page that has a search. Each time one thing comes up, and it runs.",
+      "place": "kody-w.github.io/RAR/grail.html; github.com/kody-w/RAR, the folder swarms"
+    },
+    {
+      "id": "done-means-done",
+      "name": "Done Means Something Went In",
+      "mark": "✅",
+      "part": "door",
+      "who": "breaks",
+      "size": 3,
+      "harm": 3,
+      "wrong": "Some stacks put nothing into a Brainstem. RAR's page no longer offers to add them. The program that installs, asked for one by name, now says that nothing new was added, and where to read what it is for. But its last word is still “Done”.",
+      "better": "When it says Done, your AI can do something it couldn't do before.",
+      "fix": "When nothing went in, it says so, and says what the thing is for instead: play it, or read it.",
+      "test": "Ask for Ghost Deck by name. It says that nothing was added and where to play, and it doesn't say “Done”.",
+      "place": "github.com/kody-w/grail-layers, the program that installs"
+    },
+    {
+      "id": "one-way-to-make",
+      "name": "One Way to Make One",
+      "mark": "📜",
+      "part": "words",
+      "who": "breaks",
+      "size": 2,
+      "harm": 1,
+      "wrong": "58 lines of RAR's own rules describe a second way to make an agent, with another ending and another folder. Nobody ever made one, and the Brainstem wouldn't load it.",
+      "better": "You read the rules, make one, and it works.",
+      "fix": "One line in place of the 58: an agent is one file, and a stack is one or more that go in together. It needs the owner's yes.",
+      "test": "Do what the rules say, word by word. The Brainstem loads every file they told you to make.",
+      "place": "github.com/kody-w/RAR, CONSTITUTION.md, lines 82 to 139"
+    },
+    {
+      "id": "somebody-new",
+      "name": "Somebody New Tried It",
+      "mark": "⏱️",
+      "part": "use",
+      "who": "open",
+      "size": 5,
+      "harm": 3,
+      "wrong": "On 26 December 2026 the first page became one question, and 16 more agents and stacks work when you get them. Programs and AIs tried all of it. No person who is new to RAR has.",
+      "better": "You came with a job, and two minutes later your AI does it.",
+      "fix": "Hand it to five people who never saw RAR, one job each, and a clock. Change only what stopped them. Nothing new goes in before that.",
+      "test": "Each of the five has an AI that is ready. Within two minutes, for four of them, the AI has done the job they came with, and nobody helped.",
+      "place": "kody-w.github.io/RAR, on a phone and on a Mac"
+    },
+    {
+      "id": "ai-says-two",
+      "name": "Your AI Explains It in Two Words",
+      "mark": "🤖",
+      "part": "words",
+      "who": "keeps",
+      "size": 3,
+      "harm": 2,
+      "wrong": "Until 26 December 2026 the file that RAR gives to your AI never said the word stack. Your AI couldn't know that there are 67 of them.",
+      "better": "You ask your AI what you can get there, and it tells you in one breath.",
+      "fix": "The files for AIs begin with the same two lines: what an agent is, and what a stack is. Then how to take one. Parts and layers come later, for those who build.",
+      "test": "Give an AI that has never seen RAR nothing but that file, and ask what you can take there. It says agents and stacks, and what each one is.",
+      "place": "kody-w.github.io/RAR/skill.md, /RAPP.md, /llms.txt",
+      "done": {
+        "proof": "An AI got only skill.md and the question what one can take there. It said: an agent, which is one Python file with one skill, or a stack, which is one or more agents under one name.",
+        "ran": "",
+        "on": "2026-12-26"
+      }
+    },
+    {
+      "id": "pack-of-cards",
+      "name": "A Pack Has Cards in It",
+      "mark": "🎴",
+      "part": "words",
+      "who": "keeps",
+      "size": 2,
+      "harm": 1,
+      "wrong": "Until 26 December 2026 the card game's page of packs listed 67 stacks to install, and one pack of cards.",
+      "better": "You get what the word says.",
+      "fix": "The stacks left that page, they have one of their own. A pack is for cards, a stack is for your AI.",
+      "test": "Open that page: only packs of cards stand there, and one line leads to the stacks.",
+      "place": "kody-w.github.io/RAR/store.html, Card game, Packs",
+      "done": {
+        "proof": "The page was opened in a browser. One pack stands there, the pack of cards, and one line leads to the page of stacks. A test in RAR looks again with every change.",
+        "ran": "",
+        "on": "2026-12-26"
+      }
+    },
+    {
+      "id": "one-list",
+      "name": "One List, One Search",
+      "mark": "🔎",
+      "part": "shelf",
+      "who": "keeps",
+      "size": 4,
+      "harm": 3,
+      "wrong": "Until 26 December 2026 the first page searched only agents. 48 of 67 stacks could not be found by their own name, and a second shelf below had older copies of some.",
+      "better": "You type its name, and there it is.",
+      "fix": "Agents and stacks stand in one list, with one search and one way to get them.",
+      "test": "Type the name of every agent and every stack on the first page. Each one comes up first.",
+      "place": "kody-w.github.io/RAR",
+      "done": {
+        "proof": "Every name was typed into the list on the first page: 399 agents and 67 stacks. All 466 came up first. The two private placeholders stay out, as they should.",
+        "ran": "",
+        "on": "2026-12-26"
+      }
+    },
+    {
+      "id": "button-says",
+      "name": "The Button Says What Happens",
+      "mark": "👆",
+      "part": "door",
+      "who": "keeps",
+      "size": 4,
+      "harm": 3,
+      "wrong": "Until 26 December 2026 all 67 stacks had the same button, “Add to cart”. 11 of them put nothing into a Brainstem.",
+      "better": "Add gives your AI something new. Everything else says Play, Read or Open.",
+      "fix": "RAR counts the agents that a stack brings, and the button follows the number. Nobody sets it by hand.",
+      "test": "Ask the installer for its plan for every stack that says Add. Each one brings at least one agent.",
+      "place": "kody-w.github.io/RAR/distros.html",
+      "done": {
+        "proof": "The installer was asked for its plan for all 56 stacks that bring an agent. Every plan had at least one in it. 53 of them say Add. The other three can't run yet, and say so.",
+        "ran": "",
+        "on": "2026-12-26"
+      }
+    },
+    {
+      "id": "called-a-stack",
+      "name": "A Stack Is Called a Stack",
+      "mark": "🏷️",
+      "part": "words",
+      "who": "keeps",
+      "size": 3,
+      "harm": 2,
+      "wrong": "Until 26 December 2026 the 67 stacks had five labels: pack, app, starter, distro and set-up. The menu said Distros on 411 pages, and by RAR's own rule that fits two of them.",
+      "better": "You read what it does, and how many agents go in.",
+      "fix": "One word, the same in the menu, on the page and for your AI. In place of a label stands what it does.",
+      "test": "Read the page of stacks aloud. No label and no button calls a stack anything else. A stack's own name may keep an older word, such as Starter.",
+      "place": "kody-w.github.io/RAR/distros.html",
+      "done": {
+        "proof": "The page was read by a program. The five labels are gone from the stacks and from the buttons. “Starter” is left in the names of a few stacks.",
+        "ran": "",
+        "on": "2026-12-26"
+      }
+    },
+    {
+      "id": "whole-promise",
+      "name": "Every Address, Not Only Agents",
+      "mark": "⛓️",
+      "part": "shelf",
+      "who": "keeps",
+      "size": 4,
+      "harm": 3,
+      "wrong": "RAR promises that a published address never dies. Until 26 December 2026 its check knew only agents. A stack, a deck or a whole page could vanish, and it said OK.",
+      "better": "What you saved from RAR still opens, whatever we tidy.",
+      "fix": "The check knows every published page and every file of every stack and deck. That list can only grow.",
+      "test": "In a copy of RAR, take away a stack, a deck, a page, and one single file of another stack. The check stops and names all four.",
+      "place": "github.com/kody-w/RAR, scripts/check_url_stability.py",
+      "done": {
+        "proof": "In a copy of RAR all four were taken away. The check stopped and named each of them.",
+        "ran": "",
+        "on": "2026-12-26"
+      }
+    },
+    {
+      "id": "word-for-word",
+      "name": "One Word In, One Word Out",
+      "mark": "⚖️",
+      "part": "words",
+      "who": "keeps",
+      "size": 3,
+      "harm": 2,
+      "wrong": "On 25 December 2026 the menu got a seventh word. None went out, and nothing asked why.",
+      "better": "The menu never gets longer. One word in, one word out.",
+      "fix": "A check counts the words in the menu, and its limit can only go down. A new word gets in when an old one leaves.",
+      "test": "Put one more word into the menu of a copy. The check stops and says which count went up.",
+      "place": "github.com/kody-w/RAR, scripts/ratchet.json",
+      "done": {
+        "proof": "In a copy of RAR the menu got more words than its limit of four. The check stopped and said which count went up.",
+        "ran": "",
+        "on": "2026-12-26"
+      }
+    }
+  ],
+  "mistakes": [
+    {
+      "id": "wrong-one",
+      "name": "You Typed Its Name",
+      "mark": "🔎",
+      "size": 3,
+      "effect": "drop",
+      "what": "You type a name, and something else comes up.",
+      "seen": "RAR's first page on 26 December 2026: “Money Watch” brought up the Drift Watcher. 48 of its 67 stacks could not be found by name."
+    },
+    {
+      "id": "empty-drawer",
+      "name": "Two Things, and an Empty Drawer",
+      "mark": "🗃️",
+      "size": 2,
+      "effect": "ask",
+      "what": "It counts what you picked, and then it can't show it.",
+      "seen": "On 26 December 2026 two stacks were picked on one page. The first page said 2, showed nothing, and had no files to download."
+    },
+    {
+      "id": "said-clean",
+      "name": "The Old One Said It Was Clean",
+      "mark": "🧼",
+      "size": 4,
+      "effect": "trust",
+      "what": "An older copy stands beside the good one, and you get the old one.",
+      "seen": "RAR's first page on 26 December 2026. An old privacy checker called a file clean that it couldn't open. The newer one, also in RAR, says the check isn't complete."
+    },
+    {
+      "id": "never-were",
+      "name": "Nineteen That Never Were",
+      "mark": "👻",
+      "size": 3,
+      "effect": "tired",
+      "what": "The list looks ready to use, and nothing on it exists.",
+      "seen": "RAR's store on 26 December 2026. A newcomer found four ready-made lists with 19 agents. None of the 19 was in RAR."
+    },
+    {
+      "id": "three-names",
+      "name": "Three Names for Seven Words",
+      "mark": "🗣️",
+      "size": 2,
+      "effect": "ask",
+      "what": "The same thing is called something else on each page.",
+      "seen": "The seven words on a card were a chant on one page, an incantation in the README and a seed in the FAQ. Counted on 26 December 2026."
+    },
+    {
+      "id": "other-door",
+      "name": "The Line Led Somewhere Else",
+      "mark": "🪤",
+      "size": 3,
+      "effect": "napall",
+      "what": "You do what the page says and end up in another program.",
+      "seen": "RAR's install page on 26 December 2026. Its main line started another program and ended in an error."
+    }
+  ]
+}

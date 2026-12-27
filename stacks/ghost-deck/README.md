@@ -48,7 +48,7 @@ OpenRappter's deck above has three neighbours. Each says what its product promis
 In these three each card is a promise to a person: kept, not proven, or broken today. The hand is 24 questions to take an idea through,
 early to late. An idea that makes no promise truer is left out.
 
-`python3 prove.py` tries 19 of the promises on throwaway copies and says where a deck is out of date. The AI's replies in
+`python3 prove.py` tries 17 of the promises on throwaway copies and says where a deck is out of date. The AI's replies in
 it are stand-ins, and promises that need people aren't tried. In the matches, one AI spoke for the product from what is on
 the cards, and another was Ghost.
 

@@ -335,7 +335,12 @@
      "Do 1,798 and 391 count the same thing?",
      "No. The sentence is from 28 August. Since then 1,585 copies from two other libraries were taken out of the list, and new ones came in. It still says it about today."
     ]
-   ]
+   ],
+   "done": {
+    "proof": "RAR's own texts no longer say a number of agents by hand. prove_rar.py looks again.",
+    "ran": "",
+    "on": "2026-12-26"
+   }
   },
   {
    "id": "one-shop-window",

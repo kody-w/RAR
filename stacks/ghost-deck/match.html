@@ -8,7 +8,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 "Zen Maru Gothic",ui-rounded,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,.big{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(28px,4.4vw,44px)}p{margin:0}code{font:600 .9em ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+h2{font-size:clamp(28px,4.4vw,44px)}p,h2,h3,li,a{overflow-wrap:anywhere}p{margin:0}code{font:600 .9em ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
 button,select{font:700 16px/1 "Zen Maru Gothic",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2.5px solid var(--line);border-radius:12px;min-height:46px;padding:0 16px;cursor:pointer}
 button:hover{background:var(--wash)}:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .wrap{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
@@ -176,6 +176,7 @@ $('stage').onclick=e=>{const c=e.target.closest('[data-card]');if(!c)return step
 $('dlg').onclick=e=>{if(e.target.tagName=='BUTTON'||e.target==$('dlg'))$('dlg').close()};
 addEventListener('keydown',e=>{if(/INPUT|SELECT/.test(e.target.tagName)||e.target.id=='log'||$('dlg').open||!M)return;if(e.key=='ArrowRight')step(1);else if(e.key=='ArrowLeft')step(-1);else if(e.key==' '&&e.target.tagName!='BUTTON'){e.preventDefault();play(!on)}});
 const Q=new URLSearchParams(location.search),deck=Q.get('deck')||'',ONE=/^[a-z0-9-]+$/.test(Q.get('match')||'')?Q.get('match'):'';
-fetch(deck.replace(/^([a-z0-9-]+)$/,'decks/$1/')+(ONE?`match-${ONE}.json`:'match.json')).then(r=>r.json()).then(m=>{M=m;start()}).catch(()=>{$('st').textContent='No match here yet. Run ghostdeck.py page on your deck, then open this page from a web server.'});
+const where=/^[a-z0-9-]+$/.test(deck)?fetch('decks/index.json').then(r=>r.json()).then(({decks})=>{const d=decks.find(d=>d.id==deck);return d&&d.stack?`../${d.stack}/decks/${deck}/`:`decks/${deck}/`}).catch(()=>`decks/${deck}/`):Promise.resolve(deck);   // a deck lives in its own stack, or here
+where.then(home=>fetch(home+(ONE?`match-${ONE}.json`:'match.json'))).then(r=>r.json()).then(m=>{M=m;start()}).catch(()=>{$('st').textContent='No match here yet. Run ghostdeck.py page on your deck, then open this page from a web server.'});
 }
 </script></body></html>

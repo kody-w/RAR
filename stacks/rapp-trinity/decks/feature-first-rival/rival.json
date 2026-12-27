@@ -1,0 +1,173 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "The Feature List",
+ "against": "../product-first",
+ "by": "Rappter",
+ "license": "MIT",
+ "about": "Another way to build is to keep a list, and add one more thing every week. Here it brings its eight best arguments, each from a public page. Our own rule is the opposite: a few uses, and you are in one within ten seconds. Where we have no answer, our rule is only a nice sentence.",
+ "cap": "Eight good arguments for one more thing",
+ "head": "Product First, beside the Feature List",
+ "lead": "Every argument was read on its page on 26 December 2026. Under each of our cards stands the question it raises, and what we found when we looked. The makers named here have no part in this.",
+ "strengths": [
+  {
+   "id": "f-longer",
+   "name": "Most People Pick the Longer List",
+   "mark": "🛒",
+   "size": 8,
+   "effect": "trust",
+   "what": "On the day you choose, more looks better.",
+   "seen": "In a study on digital video players, 66 of 100 people preferred the model with the most features, before they had used one.",
+   "source": "https://www.rhsmith.umd.edu/news/feature-fatigue-research-proves-simpler-products-are-better-manufacturers-advised-lose-extra",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "f-ten-million",
+   "name": "Ten Million in Three Days",
+   "mark": "🚀",
+   "size": 7,
+   "effect": "grow",
+   "what": "One big addition can become the reason to have the thing.",
+   "seen": "In July 2008 a phone got a store for apps. Apple counted more than 10 million apps taken in the first three days.",
+   "source": "https://apple.com/newsroom/2008/07/14iPhone-App-Store-Downloads-Top-10-Million-in-First-Weekend/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "f-hundred",
+   "name": "A Hundred at Once, Gladly",
+   "mark": "📋",
+   "size": 6,
+   "effect": "ask3",
+   "what": "The one small thing you missed every day is suddenly there.",
+   "seen": "In March 2009 Apple announced over 100 new features for its phone. Cut, copy and paste came first in its list.",
+   "source": "https://apple.com/newsroom/2009/03/17Apple-Previews-Developer-Beta-of-iPhone-OS-3-0/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "f-by-name",
+   "name": "They Ask for It by Name",
+   "mark": "🗳️",
+   "size": 6,
+   "effect": "ask",
+   "what": "Nobody has to guess. People say what they want, and vote.",
+   "seen": "VS Code, an editor for programmers, keeps its wishes in public. Several folders in one window was asked for in November 2015, got 2,618 votes, and was there in November 2017.",
+   "source": "https://github.com/microsoft/vscode/issues/396",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "f-many-hands",
+   "name": "Everybody Can Bring One",
+   "mark": "🤲",
+   "size": 6,
+   "effect": "grow",
+   "what": "Thousands of people each add the thing they know best.",
+   "seen": "Obsidian, an app for notes, counts more than 12,200 additions and 1,180 looks on its own page, made by the people who use it.",
+   "source": "https://community.obsidian.md/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "f-new-today",
+   "name": "Something New Today",
+   "mark": "📆",
+   "size": 5,
+   "effect": "tired",
+   "what": "You can see that it is alive, and that somebody listens.",
+   "seen": "OpenClaw, a free AI helper, put out 31 versions between 10 and 25 December 2026, trial versions included.",
+   "source": "https://github.com/openclaw/openclaw/releases",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "f-done",
+   "name": "You Know When It's Done",
+   "mark": "✅",
+   "size": 5,
+   "effect": "focus",
+   "what": "A feature works or it doesn't. Better is never finished.",
+   "seen": "The Agile Manifesto is a page of rules that software makers wrote for themselves. It measures progress by software that works, and asks for some every couple of weeks to every couple of months.",
+   "source": "https://agilemanifesto.org/principles.html",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "f-never-the-same",
+   "name": "Never the Same Few",
+   "mark": "🔑",
+   "size": 8,
+   "effect": "drop",
+   "what": "Nobody uses all of it. The part you would leave out is why somebody else came.",
+   "seen": "Microsoft counted it in Word 2003. The five most used commands were about 32 in 100 of all use. Past the first ten there were “a lot of different ways of using the product”.",
+   "source": "https://learn.microsoft.com/en-us/archive/blogs/jensenh/no-distaste-for-paste-why-the-ui-part-7",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "A winner. None is declared. Both ways have made things that people use every day.",
+  "What speaks against the longer list. This deck is about our own weak places.",
+  "Anybody's private plans. Only public pages were read.",
+  "Money. Nobody here sells a feature."
+ ],
+ "asked": {
+  "promise-not-feature": [
+   [
+    "Pick your last ten changes. Which promise did each one make truer?",
+    "We can't show it. Read on 26 December 2026: the texts of RAR's last ten accepted changes say what was built and tested. None says which promise it makes truer. To do: start with the next one."
+   ]
+  ],
+  "one-thing": [
+   [
+    "My tools don't fit together either, and I get along. Why spend a month on the joints?",
+    "We think that is where people stop, but nobody has counted. What anybody can see: a skill's page on RAR has you paste a text into another program before the Brainstem on your Mac has it. To do: watch five new people do it, and write down where they stop."
+   ]
+  ],
+  "mac-and-iphone-first": [
+   [
+    "I found you on my iPhone. What can I do there now?",
+    "Very little. Tried at the size of a phone on 26 December 2026: you can look for skills, read, and play the decks. The one page with a helper in it asks for a GitHub account at the first question, also after Skip. To do: one answer on the phone before any account."
+   ],
+   [
+    "I have a Windows PC. Did you just send me away?",
+    "No, but you come second. RAR opens in any browser, and the Brainstem's page has a line for Windows. OpenRappter's Windows file comes out with its Mac one, but in the one you can get today you only type. To do: say how long Windows waits."
+   ]
+  ],
+  "first-ten-seconds": [
+   [
+    "Two of three people pick the longer list in the shop. Your first screen shows them less. How do you win them?",
+    "By letting them use it before they choose. Among other people, who had used one first, 56 of 100 preferred a simpler one. So the first screen has to be a use. On 26 December 2026 ours changed from a list into one question. To do: watch five new people ask it."
+   ]
+  ],
+  "sharp-for-a-few": [
+   [
+    "In Word, the five most used commands were only 32 in 100. Whose three uses did you pick?",
+    "Nobody's yet. The three decide what the first ten seconds show, not all it can do. For everything else there is RAR, and you take only what you need. To do: the owner picks the three, and somebody times them."
+   ]
+  ],
+  "less-not-more": [
+   [
+    "You take a name away, and somebody's bookmark points at it. Then what?",
+    "It should still open. That has been a rule since 1 August 2026, and all 2,030 skill files on its list answered on 26 December 2026. But 226 that were gone before the rule don't. To do: leave a line at each of those addresses that says where the thing is now."
+   ]
+  ],
+  "four-doors": [
+   [
+    "Each page speaks to other people. Why should a builder and a baker read the same first line?",
+    "They can read different first lines. But only one of the four pages leads to another, so nobody can tell that they belong together. To do: the same sentence on all four, with a link to the other three."
+   ]
+  ],
+  "one-press": [
+   [
+    "A list of steps works in every AI. Your button works in one. Isn't that less?",
+    "The steps stay for every other AI. The button is for the one that is already on your Mac. Without one, it leads to getting it. To do: let the link carry one skill."
+   ]
+  ],
+  "no-terminal": [
+   [
+    "People who install an AI helper can paste a line. Who is this for?",
+    "For everybody else. A Mac file exists, below the line. But macOS stops it the first time, because Apple hasn't checked it, and you have to allow it in System Settings. To do: have Apple check the file."
+   ]
+  ],
+  "best-door": [
+   [
+    "People like to look around a shop. Will you hide the shelves?",
+    "They stay one press behind the question. We don't know how many people look around first, because RAR's own pages count no visits. To do: ask five people, and watch."
+   ]
+  ]
+ }
+}

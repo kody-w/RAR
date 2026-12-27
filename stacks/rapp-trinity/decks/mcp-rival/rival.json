@@ -1,0 +1,158 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "MCP",
+ "against": "../rapp-1",
+ "by": "Rappter",
+ "license": "MIT",
+ "about": "MCP connects an AI to your programs and files. rapp/1 says how AIs write things down, so any other AI can read them later. They meet where somebody asks: “Why should I need yours, too?” Ghost, the other player in this card game, holds what MCP does well, to find our weak places.",
+ "cap": "Five open promises, eight strengths",
+ "head": "rapp/1, beside MCP",
+ "lead": "What our open promises have to answer when somebody already has MCP.",
+ "strengths": [
+  {
+   "id": "m-already-there",
+   "name": "It's Already in Your AI",
+   "mark": "🏠",
+   "size": 8,
+   "effect": "trust",
+   "what": "You don't switch to anything. The AI you like has it.",
+   "seen": "Its first page names Claude, ChatGPT, Visual Studio Code and Cursor among the many that support it.",
+   "source": "https://modelcontextprotocol.io/docs/getting-started/intro",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "m-every-week",
+   "name": "98 Million in a Week",
+   "mark": "📈",
+   "size": 8,
+   "effect": "grow",
+   "what": "Fourteen million times a day, a computer somewhere fetches it.",
+   "seen": "npm, where JavaScript builders get their parts, counted 98,513,663 downloads of its JavaScript kit from 19 to 25 December 2026.",
+   "source": "https://api.npmjs.org/downloads/point/last-week/@modelcontextprotocol/sdk",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "m-no-rule-untested",
+   "name": "No New Rule Without a Test",
+   "mark": "🧪",
+   "size": 7,
+   "effect": "focus",
+   "what": "When a rule is finished, there is already a way to check that you follow it.",
+   "seen": "Its rules for changes say that a new rule about how programs behave is final only once a test for it is in the public test set.",
+   "source": "https://modelcontextprotocol.io/seps/2484-conformance-tests-required-for-final-seps",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "m-one-picture",
+   "name": "One Picture Says It",
+   "mark": "🔌",
+   "size": 6,
+   "effect": "ask3",
+   "what": "You hear it once, and you can explain it to somebody else.",
+   "seen": "Its first page says: “Think of MCP like a USB-C port for AI applications.”",
+   "source": "https://modelcontextprotocol.io/docs/getting-started/intro",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "m-many-hands",
+   "name": "2,500 People Built It",
+   "mark": "🤝",
+   "size": 6,
+   "effect": "send",
+   "what": "It belongs to a foundation, and people from everywhere keep it going.",
+   "seen": "Its second birthday post, 24 November 2026, counts more than 2,500 contributors, and says it joined the Agentic AI Foundation under the Linux Foundation.",
+   "source": "https://blog.modelcontextprotocol.io/posts/mcp-turns-two/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "m-ten-languages",
+   "name": "Ten Programming Languages",
+   "mark": "🧰",
+   "size": 5,
+   "effect": "ask",
+   "what": "You build in the programming language you already know, with the hard part done.",
+   "seen": "Its page lists ten official kits with a grade beside each. Seven have the top grade, Tier 1.",
+   "source": "https://modelcontextprotocol.io/docs/sdk",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "m-a-year",
+   "name": "A Year to Get Ready",
+   "mark": "🗓️",
+   "size": 5,
+   "effect": "nap",
+   "what": "Nothing you built on is pulled away overnight.",
+   "seen": "Its policy says that a part on its way out stays, as a rule, for at least twelve months, and that the way to move on has to be written down.",
+   "source": "https://modelcontextprotocol.io/community/feature-lifecycle",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "m-name-proved",
+   "name": "You Prove the Name Is Yours",
+   "mark": "🪪",
+   "size": 4,
+   "effect": "drop",
+   "what": "Nobody can put something in its list under your name.",
+   "seen": "Its public list ties every name to a GitHub account or a web address, and asks for proof before anything is published.",
+   "source": "https://modelcontextprotocol.io/registry/about",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "A winner. The two do different work, and one person can use both. A match finds questions. It proves nothing about either.",
+  "MCP's own voice. Its makers have no part in this, and nobody asked them.",
+  "People. A download is not a person, because programs fetch it too. rapp/1 has no such number to hold beside it.",
+  "What it's like to use MCP. We read its public pages and one public counter. We didn't test its apps or its kits.",
+  "Its weak spots. We didn't look for any, because this deck is about ours.",
+  "Other rules for how AIs talk to each other. Each would need a deck of its own."
+ ],
+ "asked": {
+  "works-with-yours": [
+   [
+    "I have MCP. Why should I need yours, too?",
+    "No page of rapp/1 says it. Looked on 26 December 2026: none of them names MCP. What we would say is this: MCP connects your AI to your programs and files. rapp/1 writes down what was said, so that another AI can read it later. To do: put those two sentences on the home page."
+   ],
+   [
+    "Can your side use the MCP tools I have?",
+    "Yes, if the tool still knows the old way. Tried on 26 December 2026: a file in RAR, our own library, called two small MCP tools that we wrote for this. One answered. The other knows only MCP's rules of July 2026, and gave no answer: the file opens with a greeting that those rules have dropped. To do: teach the file the new way."
+   ]
+  ],
+  "who-said-it": [
+   [
+    "MCP's list shows that a name belongs to its owner. How do I see who wrote a record in yours?",
+    "You can't yet. Counted on 26 December 2026: none of the 97 public records is signed, so nobody can prove who wrote one. The way to sign is written, and its tests pass. To do: the owner signs the public records."
+   ]
+  ],
+  "ten-seconds": [
+   [
+    "With MCP I ask about my own calendar. What of mine can I put into yours?",
+    "Nothing yet. Opened on 26 December 2026: the home page has no place to type, and its first steps are texts to paste into another AI. The one page that lets you change a letter shows a helper of ours, called Tidy. To do: a box on the home page, for a line that you type yourself."
+   ],
+   [
+    "MCP is a plug. What picture do I get from you?",
+    "None. Looked on 26 December 2026: the home page starts with a wire and five building parts. The page on GitHub compares it to HTTP, JSON and git, and a baker knows none of them. To do: one picture of something people have held, such as the lid of a jar. If somebody opened it before you, you can tell."
+   ]
+  ],
+  "clean-machine": [
+   [
+    "MCP's check takes one command and looks at my program. Does yours look at mine, or only at itself?",
+    "The one on our page looks only at itself. Another file, rapp_check.py, looks at yours. Tried on 26 December 2026 with only Python: it read a public history of 94 records and answered in less than a second. The first steps on the page never name it. To do: name it there, before the others."
+   ],
+   [
+    "While your weekly check was down for three weeks, what did your home page tell me?",
+    "That all was well. Opened on 26 December 2026: it still shows zero differences, and says that it looks again every week. The newest day it gives is 26 August. To do: next to that zero, put the day of the last look that really compared something."
+   ]
+  ],
+  "second-maker": [
+   [
+    "MCP shows ten kits and a grade for each. If I build one of yours, where will anybody see it?",
+    "Hardly anywhere. Looked on 26 December 2026: there is a list, deep inside the project, on the page about the engine test. It has three entries, and all three are our own. To do: say on the page for people who want to help how a new one gets on that list."
+   ],
+   [
+    "At MCP a new rule waits for its test. Does yours test the way people really use it?",
+    "No. Counted on 26 December 2026: 22 of the 25 cases ask at the one address, and none asks at the second one, where the answer comes word by word. The engine's own page asks there first. An engine could be broken at exactly that place and still get 25 of 25. To do: the owner says whether that second address may stay. If it may, the test asks there too."
+   ]
+  ]
+ },
+ "missing": []
+}

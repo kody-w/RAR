@@ -1,14 +1,16 @@
-"""python3 prove.py: which promises of the three product decks hold today?
+"""python3 prove.py: which promises of the product decks hold today?
 
-Downloads the public Brainstem, the rapp/1 standard and the RAR catalog into a temporary folder, starts two throwaway
-Brainstems there, and tries the promises. Your own Brainstem is never touched. The AI's replies are stand-ins; everything
-around them is real. Needs git, and a Python that has flask and requests (your Brainstem's own has both).
+Downloads the public Brainstem, rapp/1, one public history and the RAR catalog into a temporary folder, and two files of
+another public library's engine. It starts throwaway Brainstems there and tries the promises. Your own Brainstem is never
+touched. The AI's replies are stand-ins; everything around them is real. Needs git, and a Python that has flask and requests
+(your Brainstem's own has both).
 Each line names a card: brainstem/next-message. It changes no deck. Promises that need people aren't tried here."""
-import ast, hashlib, json, os, re, shutil, socket, subprocess, sys, tempfile, threading, time, urllib.request
+import ast, difflib, hashlib, json, os, re, shutil, socket, subprocess, sys, tempfile, threading, time, urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 HUB = "https://github.com/kody-w/"
+OTHER = "https://raw.githubusercontent.com/microsoft/aibast-agents-library/main/rapp_brainstem/"   # another library, with an engine and a number of its own
 HELLO = '''from agents.basic_agent import BasicAgent
 class HelloAgent(BasicAgent):
     def __init__(self):
@@ -100,22 +102,49 @@ def brainstem(T, src, ai):
     say("brainstem/page-is-true", has or not says, "the front page promises a Sources panel" + (", and it is there." if has else ", and there is none.") if says else "the front page promises no Sources panel.")
 
 
-def trinity(T, src, std, rar, reg, ai):
-    listed = [a for a in reg["agents"] if a.get("_sha256")]; same = sum(sha((rar / a["_file"]).read_bytes()) == a["_sha256"] for a in listed)
-    say("rapp-trinity/fingerprints", same == len(listed), f"{same} of {len(listed)} catalog files with a fingerprint match it.")
-    old = json.loads(get("https://raw.githubusercontent.com/kody-w/RAR/main/state/published_paths.json"))["paths"]; there = sum((rar / p).is_file() for p in old); say("rapp-trinity/old-links", there == len(old), f"{there} of {len(old)} agent addresses ever published are still there.")
-    e = next(a for a in listed if a["name"] == "@cat-agent-skills/action_items_todo"); raw = get(f"https://raw.githubusercontent.com/kody-w/RAR/main/{e['_file']}"); x, y = T / "x", T / "y"
+def contract(std, src, what, *args):
+    """rapp/1's own test of an engine, held against the public one: how many answers are the same, out of how many. It brings its own AI, its own folder and its own addresses."""
+    r = subprocess.run([sys.executable, "-B", f"conformance/grail/{what}.py", *args], cwd=std, env={**os.environ, "GRAIL_DIR": str(src), "GRAIL_PYTHON": sys.executable}, capture_output=True, text=True)
+    m = re.search(r"(\d+) of (\d+) (?:scenarios identical|mutants caught)", r.stdout); return (int(m[1]), int(m[2])) if m else (0, 0)
+
+
+def trinity(T, src, std, reg, ai):
+    e = next(a for a in reg["agents"] if a["name"] == "@cat-agent-skills/action_items_todo"); raw = get(f"https://raw.githubusercontent.com/kody-w/RAR/main/{e['_file']}"); x, y = T / "x", T / "y"
     shutil.copytree(src, x); shutil.copytree(src, y); (x / "agents/ask_other_agent.py").write_text(ASK); (y / "agents" / Path(e["_file"]).name).write_bytes(raw); X, Y = Brainstem(x, ai), Brainstem(y, ai)
     try:
         r = X.chat("call AskOther " + json.dumps({"where": Y.at, "say": "call ActionItemsTodo {}"}))["response"]
-        say("rapp-trinity/strangers", sha(raw) == e["_sha256"] and "ActionItemsTodo" not in X.health()["agents"] and "Procedure:" in r, "one Brainstem asked another it had never met, which used a file from the catalog, and the answer came back.")
+        say("rapp-trinity/strangers", sha(raw) == e["_sha256"] and "ActionItemsTodo" not in X.health()["agents"] and "Procedure:" in r, "one Brainstem asked another it had never met, which used a file from RAR, and the answer came back.")
     finally: X.stop(); Y.stop()
-    pin = json.loads((std / "conformance/grail/kernel.json").read_text())["kernel_blob"]; code = (src / "brainstem.py").read_bytes()
-    say("rapp-trinity/one-engine", hashlib.sha1(b"blob %d\0" % len(code) + code).hexdigest() == pin, "the engine people install is byte for byte the one the standard names.")
-    bare = lambda *a: subprocess.run([sys.executable, "-S", *a], cwd=std, capture_output=True, text=True); r = bare("examples/01_hello_frame.py"); say("rapp-trinity/stands-alone", "verify: OK" in r.stdout, "the standard's first example ran with Python and nothing else.")
-    r = bare("conformance.py"); say("rapp-trinity/clean-machine", r.returncode == 0, "the standard's own check, with Python and nothing else, ended with " + ((r.stdout + r.stderr).strip().splitlines() or ["nothing"])[-1])
-    m = re.search(r"([\d,]+) notarized agents\. (\d+) publishers\. (\d+) categories", get("https://raw.githubusercontent.com/kody-w/RAR/main/README.md").decode()); s = reg["stats"]; now = [s["total_agents"], s["publishers"], s["categories"]]; told = [int(g.replace(",", "")) for g in m.groups()] if m else now
-    say("rapp-trinity/true-count", told == now, f"the catalog's front page says {told}, its list says {now} (agents, publishers, categories).")
+    other = T / "other"; shutil.copytree(src, other)
+    try: [(other / f).write_bytes(get(OTHER + f)) for f in ("brainstem.py", "VERSION")]
+    except OSError as why: print(f"not tried  rapp-trinity/one-engine: the other library's engine couldn't be fetched ({why}).", flush=True)
+    else:
+        a, b = [(d / "brainstem.py").read_text(encoding="utf-8").splitlines() for d in (src, other)]; lines = sum(l[:1] in "+-" and l[:3] not in ("+++", "---") for l in difflib.unified_diff(a, b, n=0, lineterm=""))
+        same, of = contract(std, src, "run", "--candidate", f"grail:{other}"); caught, one = contract(std, src, "mutants", "--only", "session-id")   # that one forgets which chat it is in
+        (other / "agents" / Path(e["_file"]).name).write_bytes(raw); o = Brainstem(other, ai)
+        try: works = "Procedure:" in o.chat("call ActionItemsTodo {}")["response"]
+        finally: o.stop()
+        say("rapp-trinity/one-engine", 0 < of == same and works and 0 < one == caught, f"another library's engine, numbered {(other / 'VERSION').read_text().strip()} and different in {lines} lines, gave the same answer in {same} of {of} cases, and a skill from RAR {'worked' if works else 'did not work'} in it. One broken on purpose was {'refused' if caught else 'let through'}.")
+    r = bare(std, "examples/01_hello_frame.py"); say("rapp-trinity/stands-alone", "verify: OK" in r.stdout, "the first example of rapp/1 ran with Python and nothing else.")
+
+
+def bare(std, *a): return subprocess.run([sys.executable, "-S", "-B", *map(str, a)], cwd=std, env={**os.environ, "PYTHONIOENCODING": "utf-8"}, capture_output=True, encoding="utf-8")   # Python, and nothing that was added to it
+def one_letter(x):
+    """Changes one letter in the first text it finds."""
+    for k, v in x.items() if isinstance(x, dict) else enumerate(x):
+        m = re.search("[a-y]", v) if isinstance(v, str) else None
+        if m: x[k] = v[:m.start()] + chr(ord(m[0]) + 1) + v[m.end():]; return True
+        if isinstance(v, (dict, list)) and one_letter(v): return True
+    return False
+
+
+def rapp1(T, std):
+    clone("rapp-body", T / "body"); look = lambda: bare(std, "rapp_check.py", T / "body"); L = sorted((T / "body/frames").glob("[0-9]*.json")); f = L[len(L) // 2]; before = look(); d = json.loads(f.read_text(encoding="utf-8"))
+    one_letter(d["payload"]); f.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8"); after = look(); no = [l for l in after.stdout.splitlines() if "✗" in l]
+    fine = before.returncode == 0 and f"{len(L)} frames conform" in before.stdout; shows = after.returncode != 0 and len(no) == 1 and f"frames/{f.name}" in no[0]
+    say("rapp-1/it-shows", fine and shows, f"a public history of {len(L)} records {'passed' if fine else 'did not pass'} the check. With one letter changed in one of them, the check {'refused that one and named it' if shows else 'did not name that one'}.")
+    first = re.search(r"```bash\n(git clone .*?)```", (std / "README.md").read_text(encoding="utf-8"), re.S); told = bool(first) and "rapp_check.py" in first[1]; r = bare(std, "conformance.py")
+    say("rapp-1/clean-machine", before.returncode == 0 and told and r.returncode == 0, f"with Python and nothing else, the check for your own files {'answered' if before.returncode == 0 else 'failed'}, and the first steps on the page {'name it' if told else 'never name it'}. The standard's own check ended with " + ((r.stdout + r.stderr).strip().splitlines() or ["nothing"])[-1])
 
 
 def agent_py(T, rar, reg):
@@ -137,10 +166,10 @@ def main():
     with tempfile.TemporaryDirectory() as t:
         T = Path(t).resolve(); ai = ThreadingHTTPServer(("127.0.0.1", 0), AI); threading.Thread(target=ai.serve_forever, daemon=True).start()
         clone("rapp-installer", T / "grail"); clone("rapp-1", T / "std"); clone("RAR", T / "rar", "agents"); src = T / "grail/rapp_brainstem"; reg = json.loads((T / "rar/registry.json").read_text(encoding="utf-8")); port = ai.server_port
-        brainstem(T, src, port); trinity(T, src, T / "std", T / "rar", reg, port); agent_py(T, T / "rar", reg)
+        brainstem(T, src, port); trinity(T, src, T / "std", reg, port); rapp1(T, T / "std"); agent_py(T, T / "rar", reg)
     kept = sum(h for _, h in said); print(f"\n{kept} of {len(said)} promises tried here hold today.")
-    want = {f"{d}/{c['id']}": bool(c.get("done")) for d in ("brainstem", "rapp-trinity", "agent-py") for c in json.loads((Path(__file__).resolve().parent / "decks" / d / "deck.json").read_text(encoding="utf-8"))["improve"]}
-    off = [f"{c}: the deck says {'it holds' if want.get(c) else 'it is open'}" for c, h in said if want.get(c) != h]; print("The decks say the same." if not off else "The decks need a change:\n- " + "\n- ".join(off)); return bool(off)
+    here = Path(__file__).resolve().parent; want = {f"{d.name}/{c['id']}": bool(c.get("done")) for d in (here / "decks/brainstem", here / "decks/rapp-trinity", here / "decks/agent-py", here.parent / "rapp-trinity/decks/rapp-1") for c in json.loads((d / "deck.json").read_text(encoding="utf-8"))["improve"]}
+    off = [f"{c}: " + ("no deck has this card" if c not in want else f"the deck says {'it holds' if want[c] else 'it is open'}") for c, h in said if want.get(c) != h]; print("The decks say the same." if not off else "The decks need a change:\n- " + "\n- ".join(off)); return bool(off)
 
 
 if __name__ == "__main__": sys.exit(main())

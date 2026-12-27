@@ -1,0 +1,450 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "rapp/1",
+ "mark": "✍️",
+ "by": "Rappter",
+ "license": "MIT",
+ "made": "2026-12-26",
+ "product": {
+  "line": "What one AI writes, any other can read. Change a letter, and it shows.",
+  "who": "Anybody who wants to keep what they and their AI wrote, and anybody who builds an AI that has to work with one it has never met.",
+  "promise": "What you write today can still be read and checked in ten years, by an AI that nobody has built yet."
+ },
+ "cap": "Change a letter, and it shows",
+ "about": "rapp/1 is a set of rules for how AIs write things down, say who they are and talk to each other. The promise: what one writes, any other can read. Follow it, and your AI can work with one it has never met.",
+ "head": "What rapp/1 promises",
+ "lead": "rapp/1 is not an app. It's a set of rules for how AIs write things down, say who they are and talk to each other. The sentence at the top is half proven. Change a letter in a public record, and it shows: we tried it with 97. That any other AI can read them, nobody we know of has tried. Five cards are locked. An idea belongs here only if two AIs that have never met both need it. Everything else is built on top.",
+ "hand_name": "Before you write a rule",
+ "hand_line": "Take an idea through these, from the top. Most should stop early, and that is a good day.",
+ "ask": "If the idea is on the left-out list, say so first, and stop there. If it bends one of the five locked cards in to_improve, say which one: the answer is no. Then ask who needs it. If it isn't two AIs that have never met, it is built on top and not in here. If it is, name the one promise it makes truer, and what a person would see. No promise, no change: the idea waits.",
+ "final": "Two Strangers, First Try",
+ "groups": [
+  {
+   "id": "locked",
+   "name": "Locked",
+   "line": "Four stand in its constitution, one in its log of decisions. Only the owner changes them, and only there."
+  },
+  {
+   "id": "breaks",
+   "name": "Broken today",
+   "line": "Seen on 26 December 2026, each at the place it names. These go before anything new."
+  },
+  {
+   "id": "open",
+   "name": "Not proven yet",
+   "line": "It takes somebody who had no part in making it."
+  },
+  {
+   "id": "keeps",
+   "name": "Kept today",
+   "line": "Tried on real records. Whatever comes next, this stays."
+  }
+ ],
+ "left_out": [
+  "A second door. Whatever is new goes behind the one there is.",
+  "A new meaning for rapp/1. Something new gets a new name.",
+  "A rule for a need that nobody has had yet. First it has to be used twice, outside the standard.",
+  "A special rule for one company. It can keep a list of its own, without touching this one.",
+  "An account, a fee, or our yes before somebody may use it.",
+  "Doing what MCP does. It connects an AI to your programs and files, and does that well."
+ ],
+ "parts": [
+  {
+   "id": "page",
+   "name": "The Page",
+   "mark": "📃",
+   "size": 4,
+   "what": "Can somebody follow it without asking anybody?"
+  },
+  {
+   "id": "record",
+   "name": "The Record",
+   "mark": "🧾",
+   "size": 4,
+   "what": "Is it still what was written, and who wrote it?"
+  },
+  {
+   "id": "door",
+   "name": "The Door",
+   "mark": "🚪",
+   "size": 3,
+   "what": "Can an AI you've never met ask yours, and get an answer?"
+  },
+  {
+   "id": "check",
+   "name": "The Check",
+   "mark": "✅",
+   "size": 5,
+   "what": "Can you run it yourself, and understand its answer?"
+  }
+ ],
+ "missing": [],
+ "improve": [
+  {
+   "id": "one-door",
+   "name": "One Door",
+   "mark": "🚪",
+   "part": "door",
+   "who": "locked",
+   "size": 2,
+   "harm": 2,
+   "wrong": "Most programs have their own way in, and each needs its own plug. Today: the rule is one address. But the Brainstem, our program that runs an AI, has a second, where the answer comes word by word, and its page asks there first. Only the owner can settle that.",
+   "better": "If you can ask one AI, you can ask them all.",
+   "fix": "You ask in words and get an answer in words, always at the same address. A new ability goes behind that door. A second door is never built beside it.",
+   "test": "Start a Brainstem and ask it something at the address /chat. Then put in an agent, a file that teaches it something new, and ask for that at /chat again, in the words you'd use with a person. Both answer there. It fails if the new ability needs an address, a page or a button of its own.",
+   "place": "rapp-1: CONSTITUTION.md, article 4; SPEC.md, section 8"
+  },
+  {
+   "id": "same-everywhere",
+   "name": "The Same Everywhere",
+   "mark": "🌐",
+   "part": "record",
+   "who": "locked",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Two programs write the same thing in two ways, and neither can check the other. Today the rule holds where we looked: the project's program and a few lines in another language gave ten odd records the same fingerprint, a short code made from every letter.",
+   "better": "Your computer and a stranger's come to the same answer, to the last letter.",
+   "fix": "There is exactly one way to write a thing down. Whoever copies the program, or builds it in another language, proves that theirs does the same.",
+   "test": "Give the project's list of known answers, conformance/vectors.json, to somebody who has never seen its program, or to an AI in a fresh chat. They write their own in another language. It makes every fingerprint on the list, letter for letter, and refuses the four things that the list says to refuse, a number that is too long among them. Change one letter in a record, and its fingerprint no longer fits.",
+   "place": "rapp-1: SPEC.md, section 1; CONSTITUTION.md, article 10"
+  },
+  {
+   "id": "true-label",
+   "name": "Still Good in Ten Years",
+   "mark": "🏷️",
+   "part": "record",
+   "who": "locked",
+   "size": 2,
+   "harm": 2,
+   "wrong": "If one name can mean two things, every check is a guess. Today: the rules are frozen since 2 September 2026, and their text was corrected twice after that. 64 public records from before that day carry the same label, and today's check refuses them.",
+   "better": "If it says rapp/1 today, it can still be checked in ten years.",
+   "fix": "rapp/1 means one thing and never another. Whoever changes a rule gives the new thing a new name, and the old one stays good.",
+   "test": "Fetch rapp-body, a public history, and run rapp_check.py on it: its 54 records from before the freeze still pass. Then change one word of a rule in a copy of SPEC.md and run anchor/materialize_spec.py --check SPEC.md. It ends with an error: the page is no longer the one that was published.",
+   "place": "rapp-1: CONSTITUTION.md, articles 2 and 18; SPEC.md, section 12; the 64 records: twin/objects (39) and rapp-map/brain (25)"
+  },
+  {
+   "id": "given-once",
+   "name": "Only One of You",
+   "mark": "🪪",
+   "part": "record",
+   "who": "locked",
+   "size": 2,
+   "harm": 2,
+   "wrong": "If who you are is worked out from your name, everybody who picks that name is you. It was done that way here, in ten places, until somebody looked. Today the rule forbids it. Whether it was really Rosa who wrote something is another card: You Know Who Said It.",
+   "better": "Two AIs can both be called Rosa, and nobody mixes them up.",
+   "fix": "An identity is given once, by chance or from a key of its own. It is never worked out from a name.",
+   "test": "In a copy of the project, run python3 examples/03_identity.py twice. The line “keyless” shows the same name and a new identity each time. The line “FORBIDDEN” works it out from the name, and gives the same one both times. That is what failing looks like.",
+   "place": "rapp-1: CONSTITUTION.md, article 7; SPEC.md, section 6.2"
+  },
+  {
+   "id": "one-hour",
+   "name": "An Hour to Learn",
+   "mark": "⏳",
+   "part": "page",
+   "who": "locked",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Each rule was added for a good reason, and in the end nobody can learn them all. Today: nobody has timed it. The standard has 12,234 words, about an hour of reading alone. Its program began with about 140 lines, and four pages still say so. Now it has 1,425.",
+   "better": "An hour from now you understand it, and you've written your first record.",
+   "fix": "It stays teachable in one hour, to the least technical person in the room. Whatever a learner would meet has to take the place of something else.",
+   "test": "Three people who have never seen it get a computer, the address rapp1.si, one hour and no help. Each writes a record that rapp_check.py accepts, and says in their own words what it's for. Write down where each one stopped.",
+   "place": "rapp-1: DECISIONS.md, 5 November 2026"
+  },
+  {
+   "id": "clean-machine",
+   "name": "Check Yours in a Minute",
+   "mark": "⏱️",
+   "part": "check",
+   "who": "breaks",
+   "size": 2,
+   "harm": 3,
+   "wrong": "A check for your own files needs only Python and answers at once, but the first steps on the page never name it. They name the check of the standard itself. With only Python, that one stops after 23 tests, because the next wants an extra package.",
+   "better": "You can check your own files in a minute, without asking anybody.",
+   "fix": "First on the page: the one line that checks your own files. In the standard's own check, the test that needs the package says it was skipped, and why, and the rest still counts. A skipped test never counts as passed. Don't add an install step.",
+   "test": "On a computer with only Python, somebody who has never seen the project checks a folder of their own within a minute, by the first line on the page. The standard's own check ends there without an error, and says what it skipped. Where the project runs that check itself, the package is there, and nothing is skipped.",
+   "place": "rapp-1: README.md, the first steps; rapp_check.py; conformance.py, line 507, and test_rapp_succession.py, line 14",
+   "ghost": [
+    [
+     "If the test is skipped everywhere, who would know that it's broken?",
+     "It has to run somewhere, so the project's own check keeps the package and must not skip."
+    ]
+   ]
+  },
+  {
+   "id": "ten-seconds",
+   "name": "See It in Ten Seconds",
+   "mark": "👆",
+   "part": "page",
+   "who": "breaks",
+   "size": 3,
+   "harm": 3,
+   "wrong": "The home page calls it a wire, a programming language and a set of rules, and you can't try it there. On a phone set to dark, its part in plain words can hardly be read. One page has a button that turns a changed letter red, but no front page leads there.",
+   "better": "You change one letter, it turns red, and you know what this is for.",
+   "fix": "First on the home page: one sentence, and under it a short message in a box. Change a letter, and it turns red, or write your own first. No account, nothing to install, and nothing is sent. It says that a change shows, and says nothing about who wrote it until records are signed. “Programming language” comes off the front.",
+   "test": "Open the home page on a phone and hand it to five people who have never heard of it. Within ten seconds each has changed a letter and seen it turn red. Four can say in their own words what it's good for, and nobody asks whether they'd have to learn to program.",
+   "place": "rapp1.si, the home page; rapp-1: index.html and README.md, the first screen of each; protocols/rapp-html/1/demo.html"
+  },
+  {
+   "id": "who-said-it",
+   "name": "You Know Who Said It",
+   "mark": "🖋️",
+   "part": "record",
+   "who": "breaks",
+   "size": 5,
+   "harm": 3,
+   "wrong": "Change a letter, and it shows. But none of the 97 public records is signed, so nobody can prove who wrote one.",
+   "better": "You see who wrote it, with the proof beside the name.",
+   "fix": "The way to sign is written, and its tests pass. The owner signs every public record, and today's text of the standard: the one they signed is from 2 September 2026, and it has changed twice since. Nobody needs a signature just to write something down.",
+   "test": "On a stranger's computer, fetch a public history and ask who wrote each record. Each one gets a name, and the proof beside it. Today none has a proof, because none is signed. Then change one letter in one of them: its proof no longer fits.",
+   "place": "rapp-1: README.md, “Trust anchor”; SPEC.md, section 10; rapp-map: ecosystem-spec.json",
+   "real": {
+    "n": 97,
+    "unit": "public records without a signature",
+    "from": "the two public histories, checked on 26 December 2026"
+   }
+  },
+  {
+   "id": "works-with-yours",
+   "name": "It Works With the AI You Have",
+   "mark": "🔌",
+   "part": "door",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Claude, ChatGPT and many others share one plug for your programs and files, called MCP. No page here names it, though a file in RAR, our own library, lets our AI program use it too. We found no trace of three different AIs reading the same record.",
+   "better": "The AI you already use can read it. You don't have to switch.",
+   "fix": "Put two sentences on the home page: “MCP connects your AI to your programs and files. rapp/1 writes down what was said, so that another AI can read it later.” Point to the file that joins them. Then offer the check as one skill that any app with that plug can use. The standard itself stays as it is.",
+   "test": "Paste the same two records into three AI apps from three companies, as people have them at home, with nothing added but the one skill that this card asks for. One record has a letter changed. Each app says what is written in both, and which one was changed. Swap the two and ask again in a fresh chat: it still names the right one.",
+   "place": "rapp-1: every page, searched for MCP; RAR: host_compat_agent.py"
+  },
+  {
+   "id": "second-maker",
+   "name": "Somebody Else Builds One",
+   "mark": "🧑‍🔧",
+   "part": "page",
+   "who": "open",
+   "size": 5,
+   "harm": 3,
+   "wrong": "An AI built an engine, the program that runs an AI, from our tests alone, and its page says it passes all 25. But we had it built, and had a hand in every other one we know of. And our tests let through 3 of 16 engines that were broken on purpose.",
+   "better": "A stranger can build a program that fits, and never needs to talk to us.",
+   "fix": "First mend our own test, so that it catches the three it let through. Then give the page to somebody and answer nothing. Each question they would have asked is a hole in the page. No rule is added for it.",
+   "test": "First our own engine passes all 25 on this computer: if it doesn't start here, nothing counts. Then the same test catches all 16 that were broken on purpose, and three of four new ones broken by somebody who hasn't seen it. Then somebody outside builds an engine from the page alone, and it answers all 25 as the real one does.",
+   "place": "rapp-1: SPEC.md, the part called The Wire; conformance/grail/README.md, “Does the suite have teeth?”; brainstem-go: README.md",
+   "ghost": [
+    [
+     "If an engine that ignores its owner can pass, what does 25 of 25 prove?",
+     "Less than it says. So our own test is mended first."
+    ]
+   ]
+  },
+  {
+   "id": "it-shows",
+   "name": "Change It and It Shows",
+   "mark": "🔴",
+   "part": "record",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Without this, you'd have to believe whoever handed it to you.",
+   "better": "Somebody changes one letter of what you wrote, and it shows.",
+   "fix": "Every letter of a record stays under the check. Nothing is ever added that it doesn't cover.",
+   "test": "Fetch rapp-body, a public history of 94 records, and run rapp_check.py on it: all of them pass. Change one letter in one, and run it again: it refuses that one and names it.",
+   "place": "rapp-1: rapp_check.py; examples/02_build_a_chain.py",
+   "done": {
+    "proof": "97 records in two public histories, rapp-body and twin, and all 97 check out. With one letter changed in each, all 97 were refused. Who wrote them is another matter: see You Know Who Said It.",
+    "ran": "",
+    "on": "2026-12-26"
+   }
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "says-both",
+   "name": "It Said Both",
+   "mark": "🪞",
+   "size": 3,
+   "effect": "ask",
+   "what": "Two builders read the same page and build two different things.",
+   "seen": "4 August 2026, issue 2: one chapter of the standard said an identity is worked out from its content. Another chapter forbade exactly that."
+  },
+  {
+   "id": "red-for-weeks",
+   "name": "Red for Three Weeks",
+   "mark": "🚨",
+   "size": 4,
+   "effect": "focus",
+   "what": "An alarm everybody has learned to walk past.",
+   "seen": "7, 15 and 21 December 2026, issue 88: every week a check looks at what is really published. It failed three times in a row, for the same missing package, and stayed that way.",
+   "real": {
+    "n": 3,
+    "unit": "weeks in a row that it was red",
+    "from": "the runs of 7, 15 and 21 December 2026"
+   }
+  },
+  {
+   "id": "same-name",
+   "name": "Same Name, Same Person",
+   "mark": "👯",
+   "size": 6,
+   "effect": "trust",
+   "what": "Whoever picks your name becomes you.",
+   "seen": "15 July 2026, the sweep of all public projects: ten places worked out who somebody is from their name. One of them was the main project's own tool. The standard forbade it already.",
+   "real": {
+    "n": 10,
+    "unit": "places that had to be mended",
+    "from": "ESTATE-DRIFT-SWEEP-2026-07-15.md"
+   }
+  },
+  {
+   "id": "teacher-wrong",
+   "name": "The Teacher Was Wrong",
+   "mark": "🧑‍🏫",
+   "size": 7,
+   "effect": "grow",
+   "what": "Everybody follows the book, except the one who wrote it.",
+   "seen": "28 September 2026, proposal 46: five programs built from the page alone agreed with each other. The project's own, the one to copy from, was the odd one out in 13 places.",
+   "real": {
+    "n": 13,
+    "unit": "places where it broke its own rules",
+    "from": "proposal 46 of rapp-1"
+   }
+  },
+  {
+   "id": "never-built",
+   "name": "A Rule for Nothing",
+   "mark": "👻",
+   "size": 5,
+   "effect": "drop",
+   "what": "The page describes something that has never existed.",
+   "seen": "7 October 2026, proposal 47: the chapter about the door described answers that no program had ever given. It had been frozen five weeks before. By the letter, the real engine would have been turned away."
+  },
+  {
+   "id": "clean-unread",
+   "name": "All Clean, Nothing Read",
+   "mark": "🧽",
+   "size": 5,
+   "effect": "nap",
+   "what": "A check that couldn't look says that all is well.",
+   "seen": "5 November 2026, proposal 61: with no internet, or with a broken file, the check still said “clean”. Five of its six new tests failed before it was mended.",
+   "real": {
+    "n": 5,
+    "unit": "of its six new tests failed before the mending",
+    "from": "proposal 61 of rapp-1"
+   }
+  }
+ ],
+ "hand": [
+  {
+   "in": "m-goal-card",
+   "id": "ru-years-from-now",
+   "name": "Years From Now",
+   "mark": "🔭",
+   "what": "Somebody wrote it. Somebody else reads it, and can't ask them.",
+   "play": "say who writes it, who reads it, and what the reader can't know"
+  },
+  {
+   "in": "m-look-up",
+   "id": "ru-two-need-it",
+   "name": "Do Two Need It?",
+   "mark": "👥",
+   "what": "If only one needs it, it isn't a rule.",
+   "play": "name the second one, and what breaks for them without it"
+  },
+  {
+   "in": "s-tracker",
+   "id": "ru-try-without",
+   "name": "Try It Without",
+   "mark": "🫥",
+   "what": "Most things work without a new rule.",
+   "play": "do it with what is there today; if it works, stop here"
+  },
+  {
+   "in": "s-ping",
+   "id": "ru-read-one",
+   "name": "Read One",
+   "mark": "👓",
+   "what": "A record is plain text. You can read it yourself.",
+   "play": "run python3 examples/01_hello_frame.py"
+  },
+  {
+   "in": "s-drift",
+   "id": "ru-who-changes",
+   "name": "Who Has to Change?",
+   "mark": "🧮",
+   "what": "A new rule is work for everybody who followed the old one.",
+   "play": "count the programs that would have to be changed"
+  },
+  {
+   "in": "m-person-can",
+   "id": "ru-see-for-yourself",
+   "name": "See for Yourself",
+   "mark": "🙌",
+   "what": "Before, you had to believe it.",
+   "play": "finish it: “since today, anybody can see for themselves that…”"
+  },
+  {
+   "in": "s-threads",
+   "id": "ru-tell-a-baker",
+   "name": "Tell It to a Baker",
+   "mark": "🥐",
+   "what": "If it needs our words, it isn't ready.",
+   "play": "explain it without one word out of the standard"
+  },
+  {
+   "in": "m-same-questions",
+   "id": "ru-same-letters",
+   "name": "Same Letters?",
+   "mark": "🔤",
+   "what": "Two programs, one record, one fingerprint.",
+   "play": "write it with both, and compare letter for letter"
+  },
+  {
+   "in": "m-contract",
+   "id": "ru-what-goes",
+   "name": "What Goes Out?",
+   "mark": "🪑",
+   "what": "The hour is full. Something new takes somebody's seat.",
+   "play": "name the sentence that leaves the page for this one"
+  },
+  {
+   "in": "s-look",
+   "id": "ru-one-letter",
+   "name": "Change One Letter",
+   "mark": "🔴",
+   "what": "Does anybody notice?",
+   "play": "run python3 examples/02_build_a_chain.py"
+  },
+  {
+   "in": "s-workbench",
+   "id": "ru-outside-first",
+   "name": "Outside First",
+   "mark": "🏕️",
+   "what": "Outside, a mistake costs an afternoon. Inside, it stays.",
+   "play": "build it as a file on top, and let two people use it for real"
+  },
+  {
+   "in": "s-judge",
+   "id": "ru-not-ours",
+   "name": "Ask One We Didn't Build",
+   "mark": "🧑‍⚖️",
+   "what": "If only our own program says yes, that proves nothing.",
+   "play": "give it to a program that somebody else wrote"
+  },
+  {
+   "in": "s-gate",
+   "id": "ru-say-no",
+   "name": "Make It Say No",
+   "mark": "🛑",
+   "what": "A check that has never said no may be asleep.",
+   "play": "break it on purpose, and see whether it turns red"
+  },
+  {
+   "in": "s-lock",
+   "id": "ru-forever",
+   "name": "Forever Is Long",
+   "mark": "🧊",
+   "what": "Once it's in, somebody builds on it.",
+   "play": "read it as somebody in ten years who can't ask you"
+  }
+ ]
+}

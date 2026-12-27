@@ -34,6 +34,8 @@ Design notes:
     from a failing state. Everything published from this point forward is bound.
 """
 
+from __future__ import annotations
+
 import argparse
 import ast
 import json

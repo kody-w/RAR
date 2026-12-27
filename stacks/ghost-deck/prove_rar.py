@@ -25,7 +25,7 @@ def runs(*a): return subprocess.run([sys.executable, *a], cwd=R, capture_output=
 def what_it_is(reg):
     A = [a for a in reg["agents"] if a.get("_sha256") and not a.get("_stub_sha256")]; n = len(A)
     one = sum(a["_file"].endswith((".py", ".py.card")) and (R / a["_file"]).is_file() for a in A); say("one-agent-one-file", one == n, f"{one} of {n} agents in the list are one file with Python in it.")
-    r = runs("scripts/check_url_stability.py"); m = re.search(r"ledger entries : (\d+)", r.stdout); say("address-forever", r.returncode == 0, f"RAR's own check: {m[1] if m else '?'} addresses were ever published, and " + ("every one still answers." if r.returncode == 0 else "not every one answers."))
+    r = runs("scripts/check_url_stability.py"); m = re.search(r"ledger entries : (\d+)", r.stdout); say("address-forever", r.returncode == 0, f"RAR's own check: {m[1] if m else '?'} addresses are promised since 1 August 2026, and " + ("every one still answers." if r.returncode == 0 else "not every one answers."))
     r = runs("scripts/check_ratchet.py"); say("only-tidier", r.returncode == 0, f"{r.stdout.count('[ok]')} counts of clutter may only go down, and " + ("none went up." if r.returncode == 0 else "one went up."))
     ok = sum(hashlib.sha256((R / a["_file"]).read_bytes()).hexdigest() == a["_sha256"] for a in A); say("what-was-checked", ok == n, f"{ok} of {n} agent files have the fingerprint that the list says.")
     t = text("store.html"); live = "releases/latest/download" not in t and "api/v1/stats/downloads.json" in t; say("right-file", live, "the store looks up which file is published." if live else "the store's download button takes whatever the newest seasonal release holds, and nothing checks that it is there.")

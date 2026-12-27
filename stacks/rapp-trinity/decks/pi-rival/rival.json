@@ -1,0 +1,158 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "Pi",
+ "against": "../../../ghost-deck/decks/brainstem",
+ "by": "Rappter",
+ "license": "MIT",
+ "about": "Pi is a small program that puts an AI to work on your own computer, and other products are built on it. The Brainstem, ours, is one too. Ghost, the other player in this card game, holds what Pi does well, to find our own weak places. Pi's makers have no part in it.",
+ "cap": "Eight strengths, eight hard questions",
+ "head": "The Brainstem, beside Pi",
+ "lead": "What our open promises have to answer when somebody already has Pi.",
+ "strengths": [
+  {
+   "id": "p-builds",
+   "name": "It Makes What It Lacks",
+   "mark": "🛠️",
+   "size": 8,
+   "effect": "ask3",
+   "what": "Ask it for a new tool, and it builds one into itself while you keep working.",
+   "seen": "Its home page says that Pi adds a command, a tool or a new look when you ask for it.",
+   "source": "https://pi.dev",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "p-plans",
+   "name": "Bring the AI You Pay For",
+   "mark": "🔌",
+   "size": 8,
+   "effect": "ask3",
+   "what": "The plan you already have gets you in, and you can change your mind later.",
+   "seen": "Its guide lists ten plans people already pay for that get you in, ChatGPT and GitHub Copilot among them. Its home page, pi.dev, says that it works with more than 40 AI providers.",
+   "source": "https://docs.earendil.com/pi/latest/subscriptions",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "p-continue",
+   "name": "Yesterday Is Still Open",
+   "mark": "🔖",
+   "size": 7,
+   "effect": "grow",
+   "what": "Close it, come back, and go on from the same sentence, or from an earlier one.",
+   "seen": "Its guide says every talk is saved without asking, one command opens the last one, and going back to an earlier point erases nothing.",
+   "source": "https://docs.earendil.com/pi/latest/sessions",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "p-packages",
+   "name": "Somebody Already Made It",
+   "mark": "📦",
+   "size": 7,
+   "effect": "grow",
+   "what": "What you need is often there already, made by somebody else.",
+   "seen": "Its package page counted more than 5,300 packages on 26 December 2026. The most used one had 2,998,580 downloads in a month.",
+   "source": "https://pi.dev/packages",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "p-week",
+   "name": "Nine Million in a Week",
+   "mark": "📈",
+   "size": 6,
+   "effect": "trust",
+   "what": "More than a million times a day, a computer somewhere fetches it.",
+   "seen": "npm, where builders of programs get their parts, counted 9,000,689 downloads for 19 to 25 December 2026.",
+   "source": "https://api.npmjs.org/downloads/point/2026-12-19:2026-12-25/@earendil-works/pi-coding-agent",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "p-products",
+   "name": "Real Products Stand on It",
+   "mark": "🏗️",
+   "size": 6,
+   "effect": "trust",
+   "what": "Build your own product on it, and you are not the first.",
+   "seen": "Its front page offers a kit for building apps on Pi, and points to OpenClaw as a real one. On GitHub, where people keep the code of their programs, Pi had nearly 130,000 stars on 26 December 2026. A star is how somebody there says that they like it.",
+   "source": "https://github.com/earendil-works/pi",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "p-no",
+   "name": "It Says What It Left Out",
+   "mark": "✂️",
+   "size": 5,
+   "effect": "focus",
+   "what": "It stays small, and the rest is yours to add.",
+   "seen": "Its guide names two things that Pi leaves out, smaller helpers and a planning mode. Whoever misses something, it says, asks Pi to make it or installs a package.",
+   "source": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/README.md",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "p-door",
+   "name": "The Same Line Lets You Leave",
+   "mark": "🚪",
+   "size": 5,
+   "effect": "send",
+   "what": "You paste one line to install it. The same line takes it off, and leaves your things alone.",
+   "seen": "Its quickstart has one line for Mac and Linux and one for Windows. Run it again to uninstall: settings, sign-ins and saved talks stay.",
+   "source": "https://docs.earendil.com/pi/latest/quickstart",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "Pi's two newer products, Pi Roam and Pi Durable. They deserve a deck of their own.",
+  "The kind words from well-known people on its home page. We can't try those.",
+  "Which of the two answers better. They were not given the same job, and Pi was not installed. Only its own pages and public counters were read.",
+  "Pi's weak spots. This deck is about ours.",
+  "Pi's makers. They have no part in this deck and did not ask for it.",
+  "People. A download is not a person, and one person can make many.",
+  "A winner. A match finds questions. It proves nothing about either engine."
+ ],
+ "asked": {
+  "page-is-true": [
+   [
+    "I uninstall Pi, and my settings and talks stay. What does your uninstall line take?",
+    "Everything. The one line on the front page deletes the whole folder, and in it are the page that says who your AI is, the files you put in and what it remembers. The front page doesn't say so. Read on 26 December 2026, not run. To do: one sentence above that line, saying what to copy first."
+   ],
+   [
+    "I ask Pi for a new tool and it writes one. I ask yours. Who writes it?",
+    "Nobody, on the first day. Run on 26 December 2026: a plain Brainstem comes with three files that let it do things, and none of them makes another. The page that says who it is promises that the building happens for you. The guided tour sends you to RAR, our library, for a file that can, called LearnNew. To do: name that file on the front page."
+   ]
+  ],
+  "one-line": [
+   [
+    "Pi needs one thing under it, and its line can bring it. What does your line bring onto a bare Mac?",
+    "Four things, if they are missing: Homebrew, Python, Git and GitHub's own command tool. Read in the installer on 26 December 2026, not run. The sign-in that follows uses a code in the browser and never touches that last one. To do: try the line without it, and find out whether three are enough."
+   ]
+  ],
+  "ten-minutes": [
+   [
+    "I pay for ChatGPT, not for Copilot. Pi takes that. What does yours say to my first message?",
+    "That your account has no Copilot, with a link to turn it on. Run on 26 December 2026, with a small program of ours that said no in GitHub's place. The front page starts with Copilot's name but says all you need is a GitHub account. That it runs on your Copilot subscription comes only further down, after the line people paste. To do: say that first, above that line."
+   ]
+  ],
+  "back-again": [
+   [
+    "I close the window tonight. Pi opens my last talk with one command. What does yours show me tomorrow?",
+    "The welcome for new people. Run on 26 December 2026: one message sent, the page opened again, and the talk was gone. Facts you asked it to remember do stay, and Export saves a talk if you think of it in time. To do: on day eight, see whether the five go looking for their first talk."
+   ]
+  ],
+  "plain-trouble": [
+   [
+    "When a package won't install, Pi warns me, skips it and goes on. When yours skips my file, where do I read that?",
+    "Nowhere on the page. Run on 26 December 2026: a file that can't be read and one whose skill has a space in its name both stood in the list of installed agents, with no word of trouble. An address meant for other programs, /health, named only the second. To do: one file you put in, that looks through the folder and says which one is out, and why."
+   ]
+  ],
+  "safe-update": [
+   [
+    "You took a release back, and I already had it. What does your one line tell me?",
+    "That you are up to date on 0.6.20, although it shows 0.6.16 as the public version one line above. Then a later step quietly puts 0.6.16 in. The page that says who the AI is, which we had changed, was still there after it. Those two steps of the installer were run on a copy on 26 December 2026, not the whole of it. To do: when the two numbers differ, it must say in words what happens next, and which one you end on."
+   ]
+  ],
+  "small-enough": [
+   [
+    "Would I notice, reading it, that it can fetch and install other people's code by itself?",
+    "Only if you get to line 1,810. Run on 26 December 2026: a file we put in needed a part that wasn't there, and the program fetched and installed it without asking. The front page says so in one short sentence. To do: make this one of the ten questions."
+   ]
+  ]
+ }
+}

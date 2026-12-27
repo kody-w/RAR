@@ -6,14 +6,14 @@
  "license": "MIT",
  "made": "2026-12-25",
  "product": {
-  "line": "A library of AI agents. Each one is a single file that you can read, take and trust.",
-  "who": "Anybody whose AI can't do something yet, and anybody who made an agent that others could use.",
-  "promise": "Say what you need. A minute later you have the agent for it, the right version, and you know who made it."
+  "line": "A library of skills for your AI. Each one is a single file that you can read before you take it.",
+  "who": "Anybody whose AI can't do something yet, and anybody who made something that others could use.",
+  "promise": "Say what you need. A minute later you have the skill for it, the right version, and you know who made it."
  },
- "cap": "Seven laws, and the shop has to work",
- "about": "What the public RAR is, and what isn't true yet. The seven locked cards stand in its constitution. Every number was counted on 25 December 2026, and prove_rar.py counts them again.",
- "head": "What RAR is, and what isn't true yet",
- "lead": "The locked cards are law here already. The others are where the library doesn't keep its word, or where nobody has looked.",
+ "cap": "One file, one new skill, no account",
+ "about": "RAR is a public library of skills for your AI. We call each one an agent, and it is a single file. Read it first, see who made it, and take it without an account.",
+ "head": "What RAR promises",
+ "lead": "An agent is one file that gives your AI one new skill. Each one also has a small card of its own to pass on, like a trading card. Of the cards in this deck, seven are locked: they are RAR's own law, and only its owner changes them, with a reason. Most of the others aren't true yet, or nobody has gone to see, and each says what somebody who has just found RAR would run into. Anybody can have the numbers counted again.",
  "hand_name": "What RAR can do already",
  "hand_line": "Each of these is there and runs today. An idea that needs something new should first say which of them isn't enough.",
  "ask": "First read the locked cards in to_improve: if this idea bends one, say which, and the answer is no. Then name the one promise it makes truer, and who would notice. If there is none, say so: the idea waits. If it is on the left-out list, say that first.",
@@ -21,22 +21,22 @@
  "groups": [
   {
    "id": "locked",
-   "name": "Locked, what RAR is",
-   "line": "From the constitution. They change only there, with the owner's reason."
+   "name": "Locked",
+   "line": "Six are from the constitution, one from the limits in ratchet.json. They change only there, with the owner's reason."
   },
   {
    "id": "breaks",
-   "name": "Not true today",
+   "name": "Broken today",
    "line": "Counted, with the place where it is wrong. Mend these before anything new."
   },
   {
    "id": "open",
-   "name": "Nobody has proven it",
+   "name": "Not proven yet",
    "line": "Each needs a person or an AI who wasn't there when it was made."
   },
   {
    "id": "keeps",
-   "name": "True today",
+   "name": "Kept today",
    "line": "Counted too. New work must not cost it."
   }
  ],
@@ -88,7 +88,7 @@
    "who": "locked",
    "size": 2,
    "harm": 3,
-   "wrong": "Most tools need a project, a package and an install. Today: true for all 389 agents whose code is here.",
+   "wrong": "Most tools need a project, a package and an install. Today: all 399 agents whose code is here are one file. On 26 December 2026 each went alone into a Brainstem, the program they are made for: all but ten were taken, and eight of the ten carry one name twice.",
    "better": "You take one file, and you have the agent.",
    "fix": "An agent is one Python file: what it is, what it needs and what it does. Nothing else has to come with it.",
    "test": "Copy one agent's file, and nothing else, into a Brainstem's agents folder. It answers.",
@@ -102,15 +102,15 @@
    "who": "locked",
    "size": 3,
    "harm": 3,
-   "wrong": "Links on the internet rot, and whoever used one finds out last. Today: true. All 2,020 addresses that were ever published still answer.",
+   "wrong": "Links on the internet rot, and whoever used one finds out last. Today: true since it became a rule, on 1 August 2026: all 2,030 addresses it covers still answer. But 226 files that were gone before that don't.",
    "better": "What you installed from here once can be fetched again in ten years.",
    "fix": "A published agent is never renamed, moved or deleted. A retired one leaves a note at its old address.",
-   "test": "RAR's own check goes through every address ever published. None is missing.",
+   "test": "RAR's own check goes through every address it has promised to keep. None is missing.",
    "place": "CONSTITUTION.md, article XXIII; scripts/check_url_stability.py",
    "ghost": [
     [
      "Seven names in the votes file aren't in the list any more. Did an address die?",
-     "No. Those were names in the list, not addresses. The check goes through the addresses, and all 2,020 answer."
+     "For two of them, yes: their files were taken away in April and May 2026, before it was a rule. Two were retired, and a note stands there. The other three only changed their name in the list."
     ]
    ]
   },
@@ -122,7 +122,7 @@
    "who": "locked",
    "size": 2,
    "harm": 2,
-   "wrong": "In a big library somebody takes your name, and people get the wrong thing. Today: true by rule. Two pairs of agents still carry the same title from two publishers.",
+   "wrong": "In a big library somebody takes your name, and people get the wrong thing. Today: true by rule. Two short names, project_tracker_agent and rapp_dogg_agent, are each used by two publishers, each under their own name.",
    "better": "Nobody else can publish under your name.",
    "fix": "Every agent lives under its maker's name. A slug only has to be free under that name, not in the whole world.",
    "test": "Somebody else tries to publish under your name. RAR says no, and says why.",
@@ -156,11 +156,11 @@
    "who": "locked",
    "size": 3,
    "harm": 3,
-   "wrong": "A shop asks who you are first. Today: true for looking and taking. RAR's own description still names a few pages that ask GitHub while you look.",
+   "wrong": "A shop asks who you are first. Today: true for looking and taking. On 26 December 2026 four pages never asked GitHub's own service for anything. Only a pack of cards or your collection asks another company, for the price of bitcoin.",
    "better": "Anybody can look and take, a thousand at once, without signing in.",
    "fix": "What a page shows is a file that was made before. It asks no service while you look. Signing in is only for giving something.",
    "test": "Open the store with GitHub's own service blocked. It shows every agent.",
-   "place": "CONSTITUTION.md, article XXIV; manifest.json, needs_kody"
+   "place": "CONSTITUTION.md, article XXIV; manifest.json"
   },
   {
    "id": "your-own-rar",
@@ -170,7 +170,7 @@
    "who": "locked",
    "size": 2,
    "harm": 2,
-   "wrong": "One library that everybody depends on is one that can say no to you. Today: true. A template and a role in a small file make a RAR of your own.",
+   "wrong": "One library that everybody depends on is one that can say no to you. Today: a template and a role in a small file make a RAR of your own. Until 26 December 2026 a new copy lost its set-up at the last step. That is mended, but the whole way wasn't tried again.",
    "better": "A school, a company or a family has its own RAR, and it still knows this one.",
    "fix": "RAR is a template. Your copy keeps your agents, can take from here and can offer something back. It needs no permission.",
    "test": "Make a copy, add one agent, build and press download. The file comes from the copy, and nobody here had to do anything.",
@@ -190,7 +190,7 @@
    "who": "locked",
    "size": 3,
    "harm": 2,
-   "wrong": "Everything that grows collects things nobody takes away. Today: true for six counts, and none of them went up since November. The size of it all isn't one of them.",
+   "wrong": "Everything that grows collects things nobody takes away. Today: true. None of the counts went up since November. The size of it all isn't one of them.",
    "better": "Next year there is less to understand, not more.",
    "fix": "The number of files, pages, folders and shelves at the top may go down and never up. Who wants to raise one writes down why, and the owner decides.",
    "test": "Add one page at the top. The build stops and says which count went up.",
@@ -201,10 +201,10 @@
    "name": "You Get What You See",
    "mark": "📥",
    "part": "front",
-   "who": "breaks",
+   "who": "keeps",
    "size": 4,
    "harm": 3,
-   "wrong": "The store's download button goes to a release from 24 October. 170 of 391 agents aren't in it: the page is an error. The other 221 are an older file than the one RAR lists. The Python kit installs that older file and says nothing.",
+   "wrong": "Until 25 December 2026 the download button led to files from October. For 170 of 391 agents there was none, and people got an error page. The other 221 were older than what RAR lists. The Python kit installed those and said nothing.",
    "better": "You press download, and you have the version you were looking at.",
    "fix": "The page looks up which file is published and goes there only when it holds the version shown. If not, it takes the file from RAR itself.",
    "test": "Press download for one agent that is new and one that changed since October, and install both with the kit. All four files have the fingerprint that the page shows.",
@@ -212,7 +212,7 @@
    "ghost": [
     [
      "What does the Python kit do for somebody who has October's file already?",
-     "The written fix gives the listed version from then on. Nobody who has the old one is told. That is still open."
+     "Since 25 December 2026 it gives the listed version. Nobody who has the old one is told. That is still open."
     ]
    ],
    "looks": [
@@ -231,15 +231,15 @@
   },
   {
    "id": "every-download-counts",
-   "name": "Every Take Is Counted",
+   "name": "You See How Often It's Taken",
    "mark": "🔢",
    "part": "trust",
    "who": "breaks",
    "size": 4,
    "harm": 2,
-   "wrong": "GitHub counts a file only on a release. 221 agents have such a file, from October. New agents and all 461 cards have none, so nobody knows what is used.",
+   "wrong": "GitHub counts a file only in a release, a set of finished files. Since 25 December 2026 each agent and nearly each card is in one. But a robot took nearly each of them once, so a 1 can mean nobody, and no page shows GitHub's number for one agent.",
    "better": "For every agent and every card you see how often it was taken.",
-   "fix": "As in the AIBAST library: each agent and each card is a file on a rolling release, one for each version, and GitHub counts it. The site only looks up where it is. It takes no room on the site and asks nobody who they are.",
+   "fix": "As another library does with its agents: each agent and each card is also a file in a release, one for each version, and GitHub counts it. The site only looks up where it is. It takes no room here and asks nobody who they are.",
    "test": "Take one card and one agent. The next day their numbers are one higher, and the page shows it.",
    "place": "scripts/fetch_download_counts.py; the release agent-downloads of microsoft/aibast-agents-library",
    "ghost": [
@@ -253,11 +253,11 @@
     ],
     [
      "Is it people who take them?",
-     "Not only. Within the hour after they went up, 456 of the new files were taken exactly once each, one after the other. That is a robot, and GitHub doesn't say whose. So one can mean nobody. The page should say so."
+     "Not only. On the morning of 26 December 2026, 857 of the 873 new files had been taken exactly once each. That is a robot, and GitHub doesn't say whose. So one can mean nobody. The page should say so."
     ]
    ],
    "built": {
-    "what": "399 of 401 agents and 465 cards have such a file. Some robot took nearly each of them once, so a 1 can mean nobody.",
+    "what": "All 399 agents whose code is here have such a file, and so have nearly all of the 472 cards. Still to come: a page that shows GitHub's number for one agent, and one real take that is seen there the next day.",
     "on": "2026-12-25"
    }
   },
@@ -269,24 +269,24 @@
    "who": "breaks",
    "size": 2,
    "harm": 3,
-   "wrong": "The work that brings in new agents from other libraries ended in an error in five of its last six runs. Ten new agents wait. One file it makes isn't on its list of files to save.",
+   "wrong": "The robot that brings in new agents failed 246 times in a row from 11 September to 29 November 2026, and 29 times from 16 to 25 December. Ten agents waited. They are in now, and its next three runs ended well, but had nothing new to bring.",
    "better": "An agent that came out this morning is here tonight.",
-   "fix": "Put the missing file on the list, and let a test compare the list with what is made.",
-   "test": "Three runs on the clock in a row end well, the ten are in the store, and the next new agent comes in by itself.",
+   "fix": "The last time, one file wasn't on the robot's list. It is now, and a test should compare the list with what is made. And when a run fails, somebody is told the same day, not after two.",
+   "test": "Three runs by itself in a row end well, and the next new agent comes in by itself. Then one run is made to fail on purpose, and an open issue says so the same day.",
    "place": ".github/workflows/aggregate.yml",
    "real": {
-    "n": 5,
-    "unit": "failed runs out of six",
-    "from": "gh run list of aggregate.yml on 25 December 2026"
+    "n": 275,
+    "unit": "failed runs by itself since 11 September",
+    "from": "gh run list of aggregate.yml, 11 September to 25 December 2026: 246 and 29"
    },
    "ghost": [
     [
-     "One of the last six runs ended well, and the fault was still there. How do you know it isn't luck again?",
-     "One good run shows nothing. The test that compares the list with what is made was seen to fail first, with the file taken off the list."
+     "In early December 24 runs in a row ended well, and then 29 failed. What will three good ones show?",
+     "Little. So a run that fails has to tell somebody the same day. Since 26 December the nightly check opens an issue, but only when two days have passed without a good run."
     ]
    ],
    "built": {
-    "what": "The file is on the list. One run by hand brought in the ten that were waiting. Three runs by themselves are still to come.",
+    "what": "The file is on the list. One run by hand brought in the ten that were waiting, and its first three runs by itself ended well. Still to come: a new agent that comes in by itself.",
     "on": "2026-12-25"
    }
   },
@@ -298,7 +298,7 @@
    "who": "breaks",
    "size": 5,
    "harm": 3,
-   "wrong": "8 of 389 agents are marked as verified. There is one review, and its words are “Your review”, the example text of the form.",
+   "wrong": "8 of 401 agents are marked as verified. There is one review, and its words are “Your review”, the example text of the form.",
    "better": "Among three agents that do the same, you see which one held for others.",
    "fix": "Show what somebody really knows: how often it was taken, when it last ran in a check, and who said it helped, with their own words. No stars out of nothing.",
    "test": "Ten people choose between two agents for one job, five with the facts and five without. The five with them choose the one that held for others more often.",
@@ -318,7 +318,7 @@
    "who": "breaks",
    "size": 3,
    "harm": 3,
-   "wrong": "137 of 389 agents don't say where they run. You find out when it fails.",
+   "wrong": "139 of 401 agents don't say where they run. You find out when it fails.",
    "better": "Before you take it, you know whether it works on your computer or your phone.",
    "fix": "One line at the top of each agent says where it runs. The check asks new ones for it. For old ones, a real try in a Brainstem writes it.",
    "test": "Take ten agents without knowing them. Each says where it runs, and it does.",
@@ -332,9 +332,9 @@
    "who": "breaks",
    "size": 3,
    "harm": 2,
-   "wrong": "175 of 389 agents are on the shelf “general”, and three shelves hold one agent each.",
+   "wrong": "181 of 401 agents are on the shelf “general”, and three shelves hold one agent each.",
    "better": "The shelf tells you what is on it.",
-   "fix": "Put the 175 where somebody would look for them, by the job they do. The shelves with one agent go into a neighbor. No new shelves.",
+   "fix": "Put the 181 where somebody would look for them, by the job they do. The shelves with one agent go into a neighbor. No new shelves.",
    "test": "Name five jobs to somebody new. They go to the right shelf each time. Then let the other libraries be read again, and nothing has slid back.",
    "place": "The category line of the manifest; scripts/ratchet.json",
    "ghost": [
@@ -352,7 +352,7 @@
    "who": "breaks",
    "size": 2,
    "harm": 2,
-   "wrong": "126 of 389 agents need more than one line to say what they do.",
+   "wrong": "127 of 401 agents need more than one line to say what they do.",
    "better": "You read one line and know whether it is for you.",
    "fix": "The first line says what you have afterwards. What belongs to the AI that calls it goes below.",
    "test": "Read twenty of the changed lines aloud to somebody. They can say for each whether they want it. Ask a Brainstem for the same twenty jobs before and after: it calls the same agent.",
@@ -360,7 +360,7 @@
    "ghost": [
     [
      "After the line is shorter, does the AI still call the right agent?",
-     "Nobody has looked. Both have to be tried."
+     "Nobody has looked. For most of the 127 the AI reads the very same text, so shortening one shortens the other. Both have to be tried."
     ]
    ]
   },
@@ -372,9 +372,9 @@
    "who": "breaks",
    "size": 2,
    "harm": 2,
-   "wrong": "Every card has a number, and a browser rounds all 389 of them without a word. Two different programs then see two different cards.",
+   "wrong": "Every agent's card has a number so long that a browser rounds it without a word, all 401 of them. The list now has each number as text too, and that one is right everywhere. But no page and no tool in RAR reads it yet.",
    "better": "The number of a card is the same wherever you read it.",
-   "fix": "Write the number as words in quotes next to the old one, and let every reader take that. The old one stays for those who use it.",
+   "fix": "Each number now stands beside the old one as text. Let every page and every tool read that one. The old one stays for those who use it.",
    "test": "Read the list in a browser and in Python. All numbers are the same.",
    "place": "build_registry.py, _seed; issue 1810"
   },
@@ -386,9 +386,9 @@
    "who": "breaks",
    "size": 4,
    "harm": 2,
-   "wrong": "Of 66 stacks 65 are on trial, and one has come out of it. Two people who take it are enough, but the count of who takes it is broken.",
+   "wrong": "A stack is a set of files that belong together. Of 67 stacks 66 are on trial, and one has come out. Two takes are enough by RAR's rule. GitHub counts a card for each of the 66, but the check looks for another file, and only one stack has that.",
    "better": "A stack that people use is easy to tell from one that nobody has tried.",
-   "fix": "Mend the count first. Two takes and one word from somebody who used it move a stack up. What nobody wants after a season goes to the back.",
+   "fix": "Let the check read the count of each stack's card. Two takes and one word from somebody who used it move a stack up. What nobody wants after a season goes to the back.",
    "test": "A month after the count works, somebody can name three stacks that came out, and why.",
    "place": "scripts/graduate_staging.py",
    "ghost": [
@@ -407,7 +407,7 @@
    "size": 4,
    "harm": 3,
    "wrong": "Finding, taking and starting were each tried. Nobody new was watched doing all three.",
-   "better": "You say what you need, and a minute later it is done for you.",
+   "better": "From your question to a working answer takes a minute.",
    "fix": "Watch three people with a Brainstem and one job each. Change only what stopped them.",
    "test": "Three people who weren't among the ones you watched, no help. Each has an agent working within a minute, and the job they came with is done.",
    "place": "discover.html, install.html",
@@ -460,7 +460,7 @@
    "who": "open",
    "size": 5,
    "harm": 2,
-   "wrong": "252 of 391 agents come from two libraries that RAR reads, and most of the others from the owner. Eight names have three agents or more.",
+   "wrong": "262 of 401 agents only stand in for a skill that lives in one of two other libraries. Of the 139 others, 84 carry the owner's name. Eight names have three agents or more.",
    "better": "A stranger's agent is the one you use every day.",
    "fix": "Show each maker what their agent did: how often it was taken and what was said. Ask three people who use RAR what they made for themselves.",
    "test": "Three people who had nothing here on 25 December 2026 brought in an agent, and changed it later because somebody used it.",
@@ -486,14 +486,14 @@
    "test": "Compare every agent file with its fingerprint in the list. All match.",
    "place": "registry.json, _sha256",
    "done": {
-    "proof": "389 of 389 agent files have the fingerprint that the list says. prove_rar.py looks again.",
+    "proof": "399 of 399 agent files have the fingerprint that the list says. prove_rar.py looks again.",
     "ran": "",
-    "on": "2026-12-25"
+    "on": "2026-12-26"
    },
    "ghost": [
     [
      "Does any reader compare, or does the list only match the files?",
-     "The skill for AIs compares and refuses. The store and the Python kit didn't until the written fix. The proof here is about the list and the files."
+     "Where you say a card's seven words, yes: the file is compared, and refused if it doesn't match. The store picks the file by its fingerprint and doesn't look inside. The Python kit compares the counted file only. The proof here is about the list and the files."
     ]
    ]
   },
@@ -513,7 +513,7 @@
    "done": {
     "proof": "13 of 13 agents that need a setting name it on their page. In November that was missing (issue 1605).",
     "ran": "",
-    "on": "2026-12-25"
+    "on": "2026-12-26"
    }
   }
  ],
@@ -534,16 +534,16 @@
    "size": 5,
    "effect": "grow",
    "what": "New things pile up behind one step that fails.",
-   "seen": "24 and 25 December 2026: five of six runs that refresh the catalog ended in an error, over one file that wasn't on a list."
+   "seen": "From 11 September to 29 November 2026 the robot that refreshes the catalog ran 246 times by itself, and from 16 to 25 December 29 times. Every one of those runs ended in an error. The last two stopped over one file that wasn't on a list."
   },
   {
-   "id": "px-red-night",
-   "name": "Red Every Night",
-   "mark": "🔴",
+   "id": "px-seven-words",
+   "name": "Seven Words, and Nobody Came",
+   "mark": "🔇",
    "size": 4,
-   "effect": "tired",
-   "what": "An alarm that is always on is no alarm.",
-   "seen": "From 13 to 24 December 2026 the nightly check raised 12 alarms because a package wasn't installed where the tests run. Mended on the 24th, and green on the 25th."
+   "effect": "send",
+   "what": "The card tells you what to say. You say it, and nothing happens.",
+   "seen": "From 13 to 26 December 2026: not one of RAR's 472 cards came when somebody said the seven words printed on it. Since then all 472 do."
   },
   {
    "id": "px-your-review",
@@ -564,22 +564,13 @@
    "seen": "10 November 2026, issue 1613: six things that were hard. One of them meant that an approval couldn't pass at all."
   },
   {
-   "id": "px-old-votes",
-   "name": "Votes for Nobody",
-   "mark": "🗳️",
-   "size": 3,
-   "effect": "drop",
-   "what": "Something was renamed, and what people said about it stayed behind.",
-   "seen": "25 December 2026: the file with votes holds nine names. Seven of them aren't in the list of agents any more."
-  },
-  {
    "id": "px-dead-link",
-   "name": "The Promise With Two Holes",
+   "name": "The Promise With Holes in It",
    "mark": "🕳️",
    "size": 4,
    "effect": "nap",
-   "what": "Two removed agents left an error where the promise says there is always an answer.",
-   "seen": "10 November 2026, issue 1605: two published addresses gave an error. Both have a note there now."
+   "what": "Agents that were taken away left an error where the promise says there is always an answer.",
+   "seen": "10 November 2026, issue 1605: the addresses of two agents gave an error. Both have a note there now. 226 files that went before them, from April to July, still have none."
   }
  ],
  "hand": [
@@ -604,7 +595,7 @@
    "id": "pr-hello",
    "name": "Hello, World",
    "mark": "👋",
-   "what": "The smallest agent. Does it load at all?",
+   "what": "One of the smallest agents. Does it load at all?",
    "play": "run agents/@kody-w/hello_world_agent.py"
   },
   {
@@ -612,7 +603,7 @@
    "id": "pr-old",
    "name": "It Was Here Before",
    "mark": "🕰️",
-   "what": "Every version of an agent is still there.",
+   "what": "Since 5 November 2026 every version of an agent in the list is kept.",
    "play": "look in versions/@maker/agent"
   },
   {
@@ -660,7 +651,7 @@
    "id": "pr-one-path",
    "name": "One Way In",
    "mark": "🚪",
-   "what": "Agents go through the notary, stacks through a pull request.",
+   "what": "An agent you send has one way in, a stack has another. Both wait for a person's yes.",
    "play": "python3 rapp_sdk.py submit"
   },
   {
@@ -676,7 +667,7 @@
    "id": "pr-rehearse",
    "name": "The Rehearsal",
    "mark": "🎭",
-   "what": "A made-up agent is published every night, and nothing is.",
+   "what": "Every night a made-up agent goes the whole way, and nothing is published.",
    "play": "read the nightly run"
   },
   {
@@ -708,7 +699,7 @@
    "id": "pr-notary",
    "name": "The Notary",
    "mark": "🧑‍⚖️",
-   "what": "Checks, signs and lists. It never signs what it hasn't read.",
+   "what": "Checks an agent, writes a receipt for it and lists it. No checks, no receipt.",
    "play": "label the submission approved"
   },
   {
@@ -732,7 +723,7 @@
    "id": "pr-receipt",
    "name": "The Receipt",
    "mark": "🧾",
-   "what": "Who published what, and when, signed.",
+   "what": "Who published what, and when, and which checks it passed.",
    "play": "open state/receipts"
   },
   {
@@ -756,7 +747,7 @@
    "id": "pr-forever",
    "name": "Two Thousand Addresses",
    "mark": "📍",
-   "what": "Each one still answers.",
+   "what": "Each one that the rule covers still answers.",
    "play": "run scripts/check_url_stability.py"
   }
  ],

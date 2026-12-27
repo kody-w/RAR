@@ -1,0 +1,182 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "skills.sh",
+ "against": "../../../ghost-deck/decks/public-rar",
+ "by": "Rappter",
+ "license": "MIT",
+ "about": "skills.sh is a list of skills: instructions that teach your AI one more thing. You paste one line, and your AI has it. RAR is our own library of that kind. Ghost, the other player in this card game, holds what skills.sh does well. Its makers have no part in it.",
+ "cap": "Eight strengths, thirteen hard questions",
+ "head": "RAR, beside skills.sh",
+ "lead": "What our open promises have to answer when somebody already has skills.sh.",
+ "strengths": [
+  {
+   "id": "sk-one-line",
+   "name": "One Line, and It's in Your AI",
+   "mark": "⌨️",
+   "size": 8,
+   "effect": "ask3",
+   "what": "One line puts a skill into the AI you already use.",
+   "seen": "Its README names four AI tools and counts 74 more. Tried on 26 December 2026, with its command already here: one line gave us the PDF skill, ready to use, in a second or two.",
+   "source": "https://github.com/vercel-labs/skills",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "sk-board",
+   "name": "A Number Beside Every Name",
+   "mark": "📈",
+   "size": 7,
+   "effect": "grow",
+   "what": "You see how often each one was installed, and the most used stand on top.",
+   "seen": "On 26 December 2026 the first had 4.9 million installs and the twenty-sixth 1.0 million. npm counted 3,949,612 downloads of its command from 19 to 25 December.",
+   "source": "https://www.skills.sh/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "sk-finder",
+   "name": "Your AI Goes and Looks",
+   "mark": "🔎",
+   "size": 7,
+   "effect": "ask3",
+   "what": "You say what you need, your AI finds a skill for it, and it waits for your yes.",
+   "seen": "The most installed skill of all finds others: 4.9 million installs since 26 January 2026. Its text tells the AI never to install without your yes.",
+   "source": "https://www.skills.sh/vercel-labs/skills/find-skills",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "sk-makers",
+   "name": "From the People Who Made It",
+   "mark": "🏭",
+   "size": 6,
+   "effect": "trust",
+   "what": "The maker of a product teaches your AI how to use it.",
+   "seen": "The Official page lists 103 makers, among them AWS, Figma, NVIDIA, Shopify and Stripe.",
+   "source": "https://www.skills.sh/official",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "sk-no-form",
+   "name": "You Need Nobody's Yes",
+   "mark": "🚪",
+   "size": 6,
+   "effect": "grow",
+   "what": "You put a skill in a public folder of your own, and anybody can install it.",
+   "seen": "Its page of questions says a skill comes onto the board by itself, once people install it. There is nothing to send in.",
+   "source": "https://www.skills.sh/docs/faq",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "sk-three-look",
+   "name": "Three Companies Check It",
+   "mark": "🛡️",
+   "size": 5,
+   "effect": "trust",
+   "what": "Three security companies check a skill, and you can read what each one found.",
+   "seen": "The audits page shows what Gen, Socket and Snyk found, skill by skill. Each result opens, with the day it was made.",
+   "source": "https://www.skills.sh/audits",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "sk-knows-old",
+   "name": "It Tells You What Changed",
+   "mark": "🔄",
+   "size": 5,
+   "effect": "ask",
+   "what": "One word tells you which of yours changed, and one more brings the new ones.",
+   "seen": "Its list of commands has two for this: “check” changes nothing and links to what is different, and “update” brings the new ones.",
+   "source": "https://github.com/vercel-labs/skills/blob/main/docs/commands.md",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "sk-one-link",
+   "name": "One Line for the Whole Set",
+   "mark": "🎒",
+   "size": 4,
+   "effect": "send",
+   "what": "You put several skills in a pack, and a friend has them all with one line.",
+   "seen": "The page on packs says one can hold public skills and your own files, and that installing it needs no sign-in.",
+   "source": "https://www.skills.sh/docs/packs",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "A winner. None is declared. A match finds questions, and proves nothing about either of the two.",
+  "skills.sh and the people who make it. They have no part in this deck and haven't approved it.",
+  "How many people stand behind the numbers. An install isn't a person.",
+  "Whether a skill there is good. We read what others found, and judged none.",
+  "The seconds, side by side. Ours were taken by hand, without an AI, so they can't be compared.",
+  "Three more things it does well: a setting that makes a fresh change wait some days, a lock file any program can check, and private repositories. Eight cards are enough.",
+  "What other sites say. We read its own pages, its README and npm's counter, and tried two of its commands."
+ ],
+ "asked": {
+  "in-a-minute": [
+   [
+    "On skills.sh I give the line any repository. What happens when I give it yours?",
+    "It brings some of RAR's skills, and no page of ours says so. Tried on 26 December 2026: it brought RAR's own finder in 11 seconds, complete, and that found the PDF Reader. The line reaches 47 of our skills, but 43 come without the program they run, because that lies outside the folder it takes. To do: put it inside, then print that line on our pages."
+   ],
+   [
+    "On skills.sh I type one line, and my AI can read a PDF. What do I type for yours?",
+    "The PDF Reader's page has a line for Copilot in VS Code, and that sets up a whole Brainstem first. Our install page knows a shorter way: a folder that your AI keeps its new tools in. Done by hand on 26 December 2026: the folder took about a second, and the PDF Reader another, by the seven words printed on its card. Then it stopped, because a part called pypdf was missing. With that added, it read our PDF. To do: put the seven words, and what it needs, on each agent's page."
+   ]
+  ],
+  "runs-on-mine": [
+   [
+    "My AI is Claude Code. Which of your 401 can I use?",
+    "Nobody could have told you. No agent names Claude Code as a place it runs, and 139 of the 401 name no place at all. On 26 December 2026 each was loaded alone, with the network off. The small Brainstem that an AI like yours can hold took 376 of the 399 whose code is here. A whole one took all but ten, and eight of the ten carry one name twice. Loading isn't doing the job. To do: run this every night, and write the answer on each agent's page."
+   ]
+  ],
+  "which-is-good": [
+   [
+    "On skills.sh the number beside a name is how often it was installed. What is the number beside yours?",
+    "How new it is, how long it is, and the rank it was given. Opened RAR's Front page on 26 December 2026: the first of 401 has 65.1 points. It was a day old, had 1,288 lines and had been taken once. For 397 of them nobody has said anything yet, and each row says so. To do: put the count of takes there."
+   ],
+   [
+    "On skills.sh I read what three security companies found before I take it. Where do I read what your own check found?",
+    "Nowhere. Opened the PDF Reader's page on 26 December 2026: it tells you to load only code you trust. The list behind it names eight checks this file passed. RAR's own scan, run again that day, passed 2,030 files and marked 8 agents that can run code they make on the spot. No page shows either. To do: put both on the agent's page."
+   ]
+  ],
+  "your-ai-shops": [
+   [
+    "With skills.sh my AI looks for a skill, and says so when nothing fits. Does yours?",
+    "Hardly ever, only when not one word of the wish is found. Typed ten everyday wishes into RAR's finder on 26 December 2026, such as “plan my week” and “write a cover letter”. By our own reading it had the right agent for two. For the other eight it still gave a list. To do: let it say so whenever nothing fits, and write the wish down. That is the list of what to make next."
+   ],
+   [
+    "The finder on skills.sh tells my AI never to install without my yes. What does yours tell it?",
+    "To load the one that fits, and no more than you need. Read the text that comes with RAR's finder on 26 December 2026: it never says to ask you first. RAR's guide for makers leaves that to the AI tool around it. The test on this card wants you asked all ten times. To do: one line that says so."
+   ]
+  ],
+  "every-download-counts": [
+   [
+    "On skills.sh an install counts by itself. When my AI fetches one of yours, do you see it?",
+    "No. Read the code on 26 December 2026. The store's button, the card page and the Python kit take the file that GitHub counts. The seven words of a card, and the line on each agent's page, take one that nobody counts. So we don't see the very way we ask an AI to use. The most taken agent stands at 20. To do: let the seven words take the counted file."
+   ]
+  ],
+  "whats-new-arrives": [
+   [
+    "On skills.sh the search reads the board as it is now. Does the search inside my Brainstem?",
+    "No. Ran the Brainstem's own search on 26 December 2026. On purpose it reads one checked copy of RAR, from 9 July. There “pdf” finds 1 agent, and in today's list 12. That program stays as it is. LearnNew, one file from RAR, reads today's list, but a Brainstem comes without it. To do: name it where people get a Brainstem."
+   ],
+   [
+    "On skills.sh one word tells me which of mine are old. What tells me here?",
+    "Nothing. Read all 15 commands of the Python kit on 26 December 2026, and none compares. LearnNew already writes down the fingerprint of every file it brings. To do: give it one more word, that holds those against today's list."
+   ]
+  ],
+  "first-one-in": [
+   [
+    "With skills.sh I put it in my own repository and it's out. Who says yes here, and how long do I wait?",
+    "One person, every time. Looked on GitHub on 26 December 2026: the last agent from somebody other than the owner was in 6 hours and 38 minutes after it was sent, on 28 April. The page where you send it says that it waits for review, and not how long. To do: write the time there, and keep to it."
+   ]
+  ],
+  "others-build-it": [
+   [
+    "On skills.sh the makers bring their own. When did somebody you don't know last bring you one?",
+    "On 28 April 2026, if anybody counts who isn't the owner. One more was sent on 2 May, but it was a copy, to the letter, of an agent that was here already. Looked on GitHub on 26 December 2026. 262 of the 401 come from two Microsoft libraries that RAR reads by itself. To do: ask one maker, by name, for one agent for their own product."
+   ]
+  ],
+  "a-real-shelf": [
+   [
+    "On skills.sh I open a topic and see 5 to 21 skills. What do I see on your biggest shelf?",
+    "181 of 401 agents, under the name “general”. Counted on 26 December 2026. The list asks every agent for a shelf, so whatever fits nowhere ends up there. To do: choose five for each shelf that has a real name, and leave the rest to the search."
+   ]
+  ]
+ }
+}

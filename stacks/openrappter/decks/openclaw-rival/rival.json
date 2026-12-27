@@ -1,0 +1,154 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "OpenClaw",
+ "against": "../../../ghost-deck/decks/openrappter",
+ "by": "Rappter",
+ "license": "MIT",
+ "about": "OpenClaw is a free assistant that answers in the chats you already use. OpenRappter, ours, is a small dinosaur at the top of your screen that does your work and asks first. It is built on our engine, the Brainstem. Ghost, the other player, holds what OpenClaw does well.",
+ "cap": "Nineteen open promises, eight strengths",
+ "head": "OpenRappter, beside OpenClaw",
+ "lead": "What our open promises have to answer when somebody already has OpenClaw.",
+ "strengths": [
+  {
+   "id": "oc-chats",
+   "name": "It Is in Your Chats Already",
+   "mark": "💬",
+   "size": 8,
+   "effect": "ask3",
+   "what": "You write to it where you write to everybody else.",
+   "seen": "Its channel page lists 33 ways to reach it, among them WhatsApp, iMessage, Telegram, Slack, Signal and SMS.",
+   "source": "https://docs.openclaw.ai/channels",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "oc-phone",
+   "name": "The Phone in Your Pocket",
+   "mark": "📱",
+   "size": 8,
+   "effect": "send",
+   "what": "Away from your desk, you still talk to it and still say yes.",
+   "seen": "The App Store page lists chat, talking and approvals from an iPhone. It runs on iPad and Apple Watch too.",
+   "source": "https://apps.apple.com/app/openclaw-ai-that-does-things/id6780396132",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "oc-hands",
+   "name": "It Uses the Computer for You",
+   "mark": "🖱️",
+   "size": 7,
+   "effect": "ask3",
+   "what": "You say what you want done, and leave.",
+   "seen": "Its home page says: “OpenClaw uses a computer so you don't have to.” It works in your browser, your files and your apps, also while you are away.",
+   "source": "https://openclaw.ai",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "oc-people",
+   "name": "People Show What It Did",
+   "mark": "📣",
+   "size": 7,
+   "effect": "grow",
+   "what": "Strangers tell other strangers what it did for them.",
+   "seen": "Its showcase links to people's own posts: a year of family meals planned, a fix made by voice on a dog walk, 10,000 emails cleared.",
+   "source": "https://openclaw.ai/showcase",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "oc-stars",
+   "name": "A Crowd Behind It",
+   "mark": "⭐",
+   "size": 6,
+   "effect": "trust",
+   "what": "Nearly 400,000 stars in its first thirteen months.",
+   "seen": "On GitHub, where people keep the code of their programs, it had more than 396,800 stars on 26 December 2026. A star is how somebody there says that they like it. The project's page began on 24 November 2025.",
+   "source": "https://api.github.com/repos/openclaw/openclaw",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "oc-five",
+   "name": "A First Chat in Five Minutes",
+   "mark": "⏱️",
+   "size": 5,
+   "effect": "focus",
+   "what": "You know before you begin how long it takes.",
+   "seen": "Its first guide says about 5 minutes from installing to a working chat. On the way, OpenClaw tries out your AI and waits for a real answer.",
+   "source": "https://docs.openclaw.ai/start/getting-started",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "oc-minds",
+   "name": "Any AI, or Your Own",
+   "mark": "🧠",
+   "size": 5,
+   "effect": "drop",
+   "what": "You change the AI behind it, and everything else stays.",
+   "seen": "Its page on GitHub says you can swap the AI behind it, be it Claude, Codex or one on your own computer, without changing anything else.",
+   "source": "https://github.com/openclaw/openclaw",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "oc-owner",
+   "name": "A Foundation Looks After It",
+   "mark": "🏛️",
+   "size": 4,
+   "effect": "nap",
+   "what": "No one company decides what becomes of it.",
+   "seen": "The foundation says that it keeps OpenClaw free, open and independent, and out of any one company's hands.",
+   "source": "https://openclaw.org",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "A winner. None is declared. A match finds questions and proves nothing about either product.",
+  "OpenClaw's own view. OpenClaw has no part in this deck and has not approved it.",
+  "How it feels to use. We didn't install OpenClaw. We read its public pages and one public counter, all on 26 December 2026.",
+  "What only its makers can know: how many people use it each day, and how many stay.",
+  "Memory in plain files on your own computer. Both promise it, so it asks nothing new of us.",
+  "Its skills. They belong beside RAR, our library of skills, which has a rival of its own.",
+  "What our deck beside Opensky, another helper, already asks, such as the warning a Mac shows at the first start.",
+  "Its lobster, its pictures and its words. Nothing is copied here but one short sentence, in quotation marks."
+ ],
+ "asked": {
+  "which-card": [
+   [
+    "I paste your one line today. Do I get the dino your change list talks about?",
+    "No. Looked on 26 December 2026: the change list is at 4.71.0, and the newest download is 4.27.0. The 44 versions since then can't be had that way, and nobody new can try what they promise. To do: bring out a download before the next version."
+   ]
+  ],
+  "front-page": [
+   [
+    "A friend told me about OpenRappter. I look it up on GitHub. Where is the dino?",
+    "Opened it on 26 December 2026. The page begins with a Copilot subscription, Python and Node, and its line installs the older version. A dinosaur in the menu bar first comes up on line 137. The line that gets this app isn't on the page at all. To do: put the dino, one sentence and that line first."
+   ]
+  ],
+  "stranger": [
+   [
+    "OpenClaw tells me about five minutes to a first chat. What is your number?",
+    "We have two promises and no time. Read the pages on 26 December 2026: one says under five minutes, the roadmap wants under two, and none says how long a real person took. To do: time one person, and put that number beside the line they paste, even if it is bad."
+   ]
+  ],
+  "would-they-keep-it": [
+   [
+    "People post what OpenClaw did for them. Who has posted what the dino did?",
+    "We found nobody. Everybody counted in the project's own list of claims is played by an AI, and its page about the product says that it has no words from real users yet. To do: get the next number from one real person, with work of their own, on two days."
+   ]
+  ],
+  "same-story": [
+   [
+    "OpenClaw lists what it sends about my computer. Does your privacy page name every place my words can go?",
+    "No. Looked in the code on 26 December 2026: a web search can go to Bing, Wikipedia or OpenAlex, and the weather comes from Open-Meteo. The table on the privacy page names none of them, and the project's own check of its pages said ok. To do: name all four on that page, and let the check fail when one is missing."
+   ]
+  ],
+  "first-press": [
+   [
+    "OpenClaw works in a browser of its own while I'm away. Will the dino press the buttons on a website while I'm out?",
+    "No, and on purpose. Read on 26 December 2026: by its change list it presses only for the person who asks at this computer, never in a planned job. The card promises that the job is done. To do: say first which step waits until you are back."
+   ],
+   [
+    "I'm on the bus, and I think of something. How do I tell the dino?",
+    "You can't. Looked on 26 December 2026: by the change list, since 4.61.0 a reminder can ring on your iPhone, but we found no way to write back or say yes from there. One of the dino's locked cards promises that a yes counts from anywhere, and no open card looks at the phone. To do: begin with that one yes."
+   ]
+  ]
+ },
+ "missing": []
+}
