@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "36dde006f5755943ab13263df75791f7ea746f9405110099dd11011031905a87",
+    "scout_catalog": "53ed2190a87c7b6a5bf5ebc8a64f52481da6a18d6334edb930759e6ca3ab78d6",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -40115,18 +40115,18 @@
       ],
       "slug": "rar-kody-w-twin-egg-hatcher",
       "source": {
-        "artifact_sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
+        "artifact_sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
         "entrypoint": "scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/SKILL.md",
-            "sha256": "2d79ffaf749e0505bed34a271b3054f034d89075fad54e226652743cf0e34daa",
+            "sha256": "f9fa04d7aeec43f7f45ca460b78f63c47577e283884120427c3b1406e7223a44",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/SKILL.md"
           },
           {
             "path": "scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/rapp/agent.lock.json",
-            "sha256": "e6e5cef78aa615270cfd072ff8149e78223e47fe6ab573da16f908df0433bf63",
+            "sha256": "63e2ee57f3e8c02ce916744bc630580c7203afb50968b5f077c5db48b7805082",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/rapp/agent.lock.json"
           },
           {
@@ -40136,12 +40136,12 @@
           },
           {
             "path": "scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/twin_egg_hatcher_agent.py",
-            "sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
+            "sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/twin_egg_hatcher_agent.py"
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "83093c4c798a24eba936bf58cb93850cae7e71e5",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -40155,7 +40155,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "artifact_type": "skill",

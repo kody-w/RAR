@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/twin_egg_hatcher",
   "agent_file": "twin_egg_hatcher_agent.py",
-  "agent_sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
+  "agent_sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "HatchTwinEggAgent",
   "host_dependencies": [],
@@ -29,7 +29,7 @@
       "single-file",
       "rapp"
     ],
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "runtime_name": "HatchTwinEgg",
   "schema": "rapp-agent-lock/1.0",
@@ -77,5 +77,5 @@
     "required": [],
     "type": "object"
   },
-  "version": "1.1.0"
+  "version": "1.1.1"
 }

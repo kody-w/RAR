@@ -205,7 +205,7 @@
       ]
     },
     {
-      "bytes": 731743,
+      "bytes": 732921,
       "channel": "native",
       "files": 32,
       "id": "native-13",
@@ -27121,12 +27121,12 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "2d79ffaf749e0505bed34a271b3054f034d89075fad54e226652743cf0e34daa",
+          "sha256": "f9fa04d7aeec43f7f45ca460b78f63c47577e283884120427c3b1406e7223a44",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/SKILL.md"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "e6e5cef78aa615270cfd072ff8149e78223e47fe6ab573da16f908df0433bf63",
+          "sha256": "63e2ee57f3e8c02ce916744bc630580c7203afb50968b5f077c5db48b7805082",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/rapp/agent.lock.json"
         },
         {
@@ -27136,7 +27136,7 @@
         },
         {
           "path": "twin_egg_hatcher_agent.py",
-          "sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
+          "sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-13/skills/rar-kody-w-twin-egg-hatcher/twin_egg_hatcher_agent.py"
         }
       ],
@@ -27189,11 +27189,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-twin-egg-hatcher",
-      "skill_sha256": "2d79ffaf749e0505bed34a271b3054f034d89075fad54e226652743cf0e34daa",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "f9fa04d7aeec43f7f45ca460b78f63c47577e283884120427c3b1406e7223a44",
+      "source_commit": "83093c4c798a24eba936bf58cb93850cae7e71e5",
       "source_kind": "rar-agent",
-      "source_sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
-      "version": "1.1.0"
+      "source_sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
+      "version": "1.1.1"
     },
     {
       "bundle": "native-13",
