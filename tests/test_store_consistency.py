@@ -220,6 +220,15 @@ def test_a_swarm_opens_in_a_window_the_page_has():
     for one in ids:
         assert f'id="{one}"' in html, one
 
+def test_every_part_of_the_store_is_on_one_of_three_pages():
+    """Twelve entries in one row became five. Each part has its panel, its button and exactly one page."""
+    groups = html[html.index("const TAB_GROUPS"):]
+    listed = re.findall(r"'(\w+)'", groups[:groups.index("};")])
+    assert len(listed) == len(set(listed))
+    assert set(listed) == set(re.findall(r'id="panel-(\w+)"', html)) == set(re.findall(r'data-tab="(\w+)"', html))
+    menu = html[html.index('<nav id="main-nav"'):]
+    assert len(re.findall(r'class="nav-btn', menu[:menu.index("</nav>")])) == 5
+
 def test_store_offers_no_packs_that_dont_exist():
     """"Open as Pack" on a swarm found no pack and did nothing; the catalog has no `stacks` to build them from."""
     assert "stacks" not in registry
