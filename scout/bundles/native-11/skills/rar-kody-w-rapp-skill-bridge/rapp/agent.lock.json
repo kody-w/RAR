@@ -4,11 +4,7 @@
   "agent_sha256": "52bac89841d98a5d1218c0e665e2fdd6dd44ddd6d7d5aa52bbe4cf676141aae4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RappSkillBridge",
-  "host_dependencies": [
-    "azure.functions",
-    "utils.azure_file_storage",
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "kody-w",
     "category": "pipeline",
@@ -33,6 +29,9 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "RappSkillBridge",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

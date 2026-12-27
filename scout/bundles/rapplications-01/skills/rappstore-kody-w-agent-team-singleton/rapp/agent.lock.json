@@ -4,7 +4,9 @@
   "agent_sha256": "c950b295557f7d25471aeff87b5caac9b51cf49633d9f71108c6e80d24db947f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentTeamAgent",
-  "host_dependencies": [],
+  "host_dependencies": [
+    "utils.llm"
+  ],
   "manifest": {
     "author": "@kody-w",
     "based_on": "billwhalenmsft/agent-team-starter-kit",
@@ -35,6 +37,9 @@
     ],
     "version": "0.1.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "AgentTeam",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

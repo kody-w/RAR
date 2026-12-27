@@ -37,6 +37,13 @@
     ],
     "version": "1.2.0"
   },
+  "model_settings": [
+    "OPENAI_API_KEY"
+  ],
+  "programs": [
+    "pac"
+  ],
+  "python_modules": [],
   "runtime_name": "CopilotStudioDeploy",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

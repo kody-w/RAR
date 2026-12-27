@@ -34,10 +34,82 @@
     ],
     "version": "1.1.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "ArticulationTrainer",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "action": {
+        "description": "Default: session. To open the trainer, use app.",
+        "enum": [
+          "session",
+          "sounds",
+          "lesson",
+          "check",
+          "log",
+          "progress",
+          "app",
+          "save",
+          "import",
+          "reset"
+        ],
+        "type": "string"
+      },
+      "confirm": {
+        "description": "reset: leave out at first. The answer names a number; send it only after the person then says yes.",
+        "type": "integer"
+      },
+      "correct": {
+        "description": "log: tries that sounded right.",
+        "type": "integer"
+      },
+      "data": {
+        "description": "import: the text copied from the trainer page.",
+        "type": "string"
+      },
+      "heard": {
+        "description": "check: the dictation transcript, unedited.",
+        "type": "string"
+      },
+      "level": {
+        "description": "Default: the next level from the log.",
+        "enum": [
+          "syllables",
+          "words",
+          "phrases",
+          "sentences",
+          "twister"
+        ],
+        "type": "string"
+      },
+      "minutes": {
+        "description": "Session length, 3 to 30. Default 5.",
+        "type": "integer"
+      },
+      "position": {
+        "description": "Where the sound sits in a word.",
+        "enum": [
+          "initial",
+          "medial",
+          "final"
+        ],
+        "type": "string"
+      },
+      "sound": {
+        "description": "One of: . th is think, dh is this. Use endings for mumbling or general clarity. log: the sound just practiced in this chat.",
+        "type": "string"
+      },
+      "target": {
+        "description": "check: the line the person meant to say.",
+        "type": "string"
+      },
+      "total": {
+        "description": "log: tries in all.",
+        "type": "integer"
+      }
+    },
     "required": [],
     "type": "object"
   },

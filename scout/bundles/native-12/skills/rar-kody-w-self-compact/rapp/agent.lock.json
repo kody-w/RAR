@@ -33,10 +33,28 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "flask"
+  ],
   "runtime_name": "SelfCompact",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "action": {
+        "description": "save (default) or view",
+        "enum": [
+          "save",
+          "view"
+        ],
+        "type": "string"
+      },
+      "note_to_self": {
+        "description": "For save: up to 4000 characters. Merge your previous note (if any) and cover: the user's goal, what is DONE (exact names, values, results), what is IN PROGRESS, key decisions and preferences, and the exact NEXT step last.",
+        "type": "string"
+      }
+    },
     "required": [],
     "type": "object"
   },

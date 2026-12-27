@@ -4,7 +4,9 @@
   "agent_sha256": "eccacfa46c364f51633aa347d029686ff88380f1095ed288d5f57d19a2675fa7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ExecBrief",
-  "host_dependencies": [],
+  "host_dependencies": [
+    "utils.index_card"
+  ],
   "manifest": {
     "author": "@rapp",
     "category": "analysis",
@@ -32,6 +34,12 @@
     ],
     "version": "1.2.3"
   },
+  "model_settings": [
+    "OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "ExecBrief",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

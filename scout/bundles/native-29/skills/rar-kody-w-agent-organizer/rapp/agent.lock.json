@@ -30,6 +30,11 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [
+    "git"
+  ],
+  "python_modules": [],
   "runtime_name": "AgentOrganizer",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

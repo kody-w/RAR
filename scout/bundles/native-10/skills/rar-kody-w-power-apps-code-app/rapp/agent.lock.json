@@ -31,10 +31,100 @@
     ],
     "version": "1.1.1"
   },
+  "model_settings": [],
+  "programs": [
+    "npm",
+    "pac"
+  ],
+  "python_modules": [],
   "runtime_name": "PowerAppsCodeApp",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "accent_color": {
+        "description": "Hex accent color for the app theme, e.g. '#4F46E5'.",
+        "type": "string"
+      },
+      "app_name": {
+        "description": "Display name of the app, e.g. 'Field Service Tracker'. Required for generate/deploy/full.",
+        "type": "string"
+      },
+      "app_tsx": {
+        "description": "OPTIONAL full custom src/App.tsx source (React+TS, default export). Overrides the generated UI when the user needs a bespoke experience beyond the standard record-management UI.",
+        "type": "string"
+      },
+      "data_entities": {
+        "description": "The record types the app manages, derived from the user's needs. Each: {name, fields:[{name, type, options?}]}. Field types: text, number, date, boolean, choice, email, currency. 'choice' fields may include an options array.",
+        "items": {
+          "properties": {
+            "fields": {
+              "items": {
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "options": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "type": {
+                    "enum": [
+                      "text",
+                      "number",
+                      "date",
+                      "boolean",
+                      "choice",
+                      "email",
+                      "currency"
+                    ],
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "name"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            },
+            "name": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "type": "object"
+        },
+        "type": "array"
+      },
+      "description": {
+        "description": "One-line description of what the app does, shown in the app header.",
+        "type": "string"
+      },
+      "environment": {
+        "description": "Power Platform environment URL or GUID to deploy into. Omit to use the PAC auth profile's currently selected environment.",
+        "type": "string"
+      },
+      "operation": {
+        "description": "status=readiness report; generate=scaffold only; deploy=build+push an existing app; full=generate then deploy (default); list=show generated apps; package=produce shareable zips for other Power Platform environments (portable source zip always; plus an ALM solution .zip when solution_name is set).",
+        "enum": [
+          "status",
+          "generate",
+          "deploy",
+          "full",
+          "list",
+          "package"
+        ],
+        "type": "string"
+      },
+      "solution_name": {
+        "description": "Dataverse solution unique name (no spaces, e.g. 'UnderwriterReferralWorkbench'). With operation=package, associates the code app via `pac code push --solutionName` and exports that solution as an importable .zip. Also honored by deploy/full to push into the solution.",
+        "type": "string"
+      }
+    },
     "required": [],
     "type": "object"
   },

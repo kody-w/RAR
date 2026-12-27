@@ -4,7 +4,10 @@
   "agent_sha256": "396da3af57b237a0b36dcca2adb1520220be5b65813dd89d09ae59d3d26a9aa2",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentGeneratorAgent",
-  "host_dependencies": [],
+  "host_dependencies": [
+    "utils.copilot_studio_api",
+    "utils.mcs_generator"
+  ],
   "manifest": {
     "author": "Bill Whalen",
     "category": "pipeline",
@@ -25,6 +28,9 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "AgentGenerator",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

@@ -8,6 +8,9 @@ import hashlib
 import importlib.util
 import inspect
 import json
+import os
+import platform
+import shutil
 import sys
 import types
 from pathlib import Path
@@ -95,6 +98,95 @@ def install_shims():
                 },
             }
 
+    class Name(str):
+        """A file name in the store. A Brainstem on Azure lists objects with a .name, so this has one as well."""
+
+        name = property(str)
+
+    class Storage:
+        """The store that a Brainstem gives its agents, kept in ~/.rapp/storage on this computer.
+
+        A Brainstem on your own computer takes "folder/name" in one piece, one on Azure takes folder and name apart.
+        Both ways work here: a skill that used the second one said "saved" and had lost what it was given."""
+
+        def __init__(self, share_name=None, **_):
+            self.base = (Path.home() / ".rapp" / "storage").resolve()
+            if str(share_name or "").strip():
+                self.base /= "share-" + hashlib.sha256(str(share_name).strip().lower().encode()).hexdigest()[:16]
+            self.set_memory_context()
+
+        def set_memory_context(self, user_guid=None):
+            whole = user_guid in (None, "", "c0p110t0-aaaa-bbbb-cccc-123456789abc")
+            self.current_guid = None if whole else str(user_guid)
+            self.memory_file = "shared_memories/memory.json" if whole else f"memory/{user_guid}/user_memory.json"
+            self.path(self.memory_file)
+            return True
+
+        def path(self, name=None, inside=None):
+            found = (self.base / str(name or self.memory_file) / str(inside or "")).resolve()
+            if self.base != found and self.base not in found.parents:
+                raise ValueError(f"outside the store: {name}")
+            return found
+
+        def read_file(self, file_path, name=None):
+            found = self.path(file_path, name)
+            if not found.is_file():
+                return None
+            kept = found.read_bytes()
+            try:
+                return kept.decode("utf-8")
+            except UnicodeDecodeError:
+                return kept   # a picture or a PDF
+
+        def write_file(self, file_path, content, *more):
+            name, content = (content, more[0]) if more else (None, content)
+            found = self.path(file_path, name)
+            found.parent.mkdir(parents=True, exist_ok=True)
+            found.write_bytes(content if isinstance(content, bytes) else str(content).encode("utf-8"))
+            return True
+
+        def read_json(self, file_path=None):
+            try:
+                return json.loads(self.read_file(file_path) or "{}")
+            except ValueError:
+                return {}
+
+        def write_json(self, data, file_path=None):
+            return self.write_file(file_path, json.dumps(data, indent=2, default=str))
+
+        def update_json(self, update_fn, file_path=None):
+            data = update_fn(json.loads(self.read_file(file_path) or "{}"))
+            self.write_json(data, file_path)
+            return data
+
+        def list_files(self, directory="", *_):
+            found = self.path(directory or ".")
+            return [Name(name) for name in sorted(entry.name for entry in found.iterdir())] if found.is_dir() else []
+
+        def ensure_directory_exists(self, directory, *_):
+            self.path(directory).mkdir(parents=True, exist_ok=True)
+            return True
+
+        def delete_file(self, file_path, name=None):
+            found = self.path(file_path, name)
+            return found.is_file() and found.unlink() is None
+
+        def file_exists(self, file_path, name=None):
+            return self.path(file_path, name).exists()
+
+    utils = types.ModuleType("utils")
+    utils.__path__ = []
+    sys.modules.setdefault("utils", utils)
+    for name, attribute, value in (
+        ("azure_file_storage", "AzureFileStorageManager", Storage),
+        ("dynamics_storage", "DynamicsStorageManager", Storage),
+        ("storage_factory", "get_storage_manager", Storage),
+    ):
+        module = types.ModuleType("utils." + name)
+        setattr(module, attribute, value)
+        setattr(utils, name, module)
+        sys.modules.setdefault("utils." + name, module)
+
     package = types.ModuleType("agents")
     package.__path__ = []
     module = types.ModuleType("agents.basic_agent")
@@ -123,7 +215,9 @@ def load_agent(lock, path):
             f"RAPP_UNAVAILABLE:host-dependency-missing ({error.name})",
         )
     except Exception as error:
-        fail(5, f"RAPP_UNAVAILABLE:agent-import-failed ({error})")
+        python = platform.python_version()
+        hint = f"; this is Python {python}, a newer one may help" if isinstance(error, (SyntaxError, TypeError)) else ""
+        fail(5, f"RAPP_UNAVAILABLE:agent-import-failed ({error}{hint})")
 
     class_name = str(lock["entry_class"])
     agent_class = getattr(module, class_name, None)
@@ -179,12 +273,29 @@ def main(argv=None):
     verify(lock, path)
 
     if "--preflight" in argv:
-        dependencies = lock.get("host_dependencies") or []
-        print(
-            "RAPP_DEGRADED:host-dependencies=" + ",".join(dependencies)
-            if dependencies
-            else "RAPP_READY"
-        )
+        dependencies = [
+            name
+            for name in lock.get("host_dependencies") or []
+            if not (name.startswith("env:") and os.environ.get(name[4:]))
+        ]
+        modules = [
+            name
+            for name in lock.get("python_modules") or []
+            if importlib.util.find_spec(name) is None
+        ]
+        programs = [name for name in lock.get("programs") or [] if not shutil.which(name)]
+        model = lock.get("model_settings") or []
+        missing = [
+            label + "=" + ",".join(names)
+            for label, names in (
+                ("host-dependencies", dependencies),
+                ("python-modules-missing", modules),
+                ("programs-missing", programs),
+                ("ai-model-wants-one-of", [] if any(map(os.environ.get, model)) else model),
+            )
+            if names
+        ]
+        print("RAPP_DEGRADED:" + ";".join(missing) if missing else "RAPP_READY")
         return 0
     if "--tool" in argv:
         print(json.dumps({

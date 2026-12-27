@@ -4,7 +4,9 @@
   "agent_sha256": "63ba8bea6a3fa294de04fcc385a257e24c6a14e768ed6e9546fe32a22a594d22",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WildhavenCeoAgent",
-  "host_dependencies": [],
+  "host_dependencies": [
+    "utils.llm"
+  ],
   "manifest": {
     "author": "@wildhaven",
     "category": "productivity",
@@ -34,6 +36,9 @@
     ],
     "version": "0.1.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "WildhavenCEO",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

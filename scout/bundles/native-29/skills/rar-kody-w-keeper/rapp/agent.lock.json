@@ -32,6 +32,11 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "local_storage"
+  ],
   "runtime_name": "Keeper",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

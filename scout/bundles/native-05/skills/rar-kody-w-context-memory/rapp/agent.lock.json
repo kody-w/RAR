@@ -4,9 +4,7 @@
   "agent_sha256": "66c3a78c7dd9d6705e49ea4e6505103ddf5666e30ec4054874056bd05424d081",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ContextMemoryAgent",
-  "host_dependencies": [
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "Kody Wildfeuer",
     "category": "core",
@@ -27,6 +25,9 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "ContextMemory",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

@@ -27,6 +27,9 @@
     ],
     "version": "2.0.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "SkillToaster",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

@@ -4,7 +4,9 @@
   "agent_sha256": "3c49a6cb033ecdc343190e57d36476840b11af4eb7500eb5638df5f9d5fccf91",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "NovellAgent",
-  "host_dependencies": [],
+  "host_dependencies": [
+    "utils.llm"
+  ],
   "manifest": {
     "agent": "singleton/novell_agent.py",
     "category": "analysis",
@@ -24,11 +26,87 @@
     "ui": "ui/index.html",
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "Novell",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "action": {
+        "description": "The action to perform.",
+        "enum": [
+          "roast",
+          "gate",
+          "score",
+          "lenses",
+          "defend",
+          "add_lens",
+          "export",
+          "import_json",
+          "policy"
+        ],
+        "type": "string"
+      },
+      "artifact": {
+        "description": "The text under review (pitch, README, architecture claim, demo script).",
+        "type": "string"
+      },
+      "asks": {
+        "description": "add_lens: the real question.",
+        "type": "string"
+      },
+      "barb": {
+        "description": "add_lens: the one-liner.",
+        "type": "string"
+      },
+      "blob": {
+        "description": "import_json: exported lens JSON.",
+        "type": "string"
+      },
+      "evidence": {
+        "description": "defend: the evidence you actually have.",
+        "type": "string"
+      },
+      "id": {
+        "description": "add_lens: snake_case id.",
+        "type": "string"
+      },
+      "killed_by": {
+        "description": "add_lens: the evidence that closes it.",
+        "type": "string"
+      },
+      "lenses": {
+        "description": "Optional subset of lens ids to apply.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "name": {
+        "description": "add_lens: display name.",
+        "type": "string"
+      },
+      "objection": {
+        "description": "defend: the lens id you are answering.",
+        "type": "string"
+      },
+      "threshold": {
+        "description": "gate: max acceptable Novell score (default 25).",
+        "type": "integer"
+      },
+      "voice": {
+        "description": "roast: render prose via the host LLM if available (default true). Findings are always returned regardless.",
+        "type": "boolean"
+      },
+      "weight": {
+        "description": "add_lens: severity 1-20 (default 5).",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "action"
+    ],
     "type": "object"
   },
   "version": "1.0.0"

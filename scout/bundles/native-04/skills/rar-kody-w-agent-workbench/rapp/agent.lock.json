@@ -4,9 +4,7 @@
   "agent_sha256": "3be732c0ccab1272d1d89163183de4ec1d4cd30e80139223bc9cca1384be48a8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentWorkbenchAgent",
-  "host_dependencies": [
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "RAPP Core Team",
     "category": "devtools",
@@ -29,6 +27,9 @@
     ],
     "version": "1.1.3"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "AgentWorkbench",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

@@ -45,6 +45,9 @@
     ],
     "version": "2.1.3"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "WikipediaHumanStyleWriting",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

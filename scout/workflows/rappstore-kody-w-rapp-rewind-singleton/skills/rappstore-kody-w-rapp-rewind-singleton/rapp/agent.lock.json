@@ -24,6 +24,11 @@
     ],
     "version": "1.2.1"
   },
+  "model_settings": [],
+  "programs": [
+    "rewind"
+  ],
+  "python_modules": [],
   "runtime_name": "RappRewind",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

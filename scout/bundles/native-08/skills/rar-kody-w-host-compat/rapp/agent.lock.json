@@ -31,6 +31,12 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [
+    "git",
+    "node"
+  ],
+  "python_modules": [],
   "runtime_name": "HostCompat",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

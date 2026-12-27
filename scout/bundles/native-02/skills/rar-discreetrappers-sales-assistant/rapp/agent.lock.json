@@ -4,9 +4,7 @@
   "agent_sha256": "806446e21316d4362938d86ea3be72fe0281167ec2d0e0d0167c04ff1a61e9a9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SalesAssistantAgent",
-  "host_dependencies": [
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "Bill Whalen",
     "category": "integrations",
@@ -27,6 +25,9 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "SalesAssistant",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

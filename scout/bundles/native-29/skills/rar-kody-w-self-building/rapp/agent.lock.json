@@ -26,6 +26,12 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [
+    "git",
+    "openrappter"
+  ],
+  "python_modules": [],
   "runtime_name": "SelfBuilding",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

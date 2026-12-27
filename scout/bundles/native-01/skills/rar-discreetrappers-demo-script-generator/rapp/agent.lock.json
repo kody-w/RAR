@@ -7,8 +7,7 @@
   "host_dependencies": [
     "env:AZURE_OPENAI_API_VERSION",
     "env:AZURE_OPENAI_DEPLOYMENT_NAME",
-    "env:AZURE_OPENAI_ENDPOINT",
-    "utils.storage_factory"
+    "env:AZURE_OPENAI_ENDPOINT"
   ],
   "manifest": {
     "author": "Bill Whalen",
@@ -35,6 +34,14 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "programs": [],
+  "python_modules": [
+    "azure",
+    "openai"
+  ],
   "runtime_name": "DemoScriptGenerator",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

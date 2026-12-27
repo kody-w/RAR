@@ -29,10 +29,36 @@
     ],
     "version": "1.1.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "Bellows",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "context": {
+        "description": "The topic to escalate.",
+        "type": "string"
+      },
+      "kill": {
+        "description": "List of {title, reason} dicts to log as kills.",
+        "type": "array"
+      },
+      "level": {
+        "description": "Tier 1-5. Default 3.",
+        "type": "integer"
+      },
+      "mode": {
+        "description": "loop: build the LLM prompt (default) | soul: personality | info: stat block | history: kill log",
+        "enum": [
+          "loop",
+          "soul",
+          "info",
+          "history"
+        ],
+        "type": "string"
+      }
+    },
     "required": [],
     "type": "object"
   },

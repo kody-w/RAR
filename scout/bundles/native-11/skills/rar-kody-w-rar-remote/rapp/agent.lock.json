@@ -4,9 +4,7 @@
   "agent_sha256": "c4743a86ee97d68c37ecacd7a811e98452ad49f092baa1ee83150fb3a036eac3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RARRemoteAgent",
-  "host_dependencies": [
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "RAPP Core Team",
     "category": "core",
@@ -30,6 +28,11 @@
     ],
     "version": "1.8.0"
   },
+  "model_settings": [],
+  "programs": [
+    "gh"
+  ],
+  "python_modules": [],
   "runtime_name": "RARRemoteAgent",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

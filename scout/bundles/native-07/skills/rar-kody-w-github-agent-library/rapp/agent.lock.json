@@ -4,9 +4,7 @@
   "agent_sha256": "b9bd6d0f87082877c37cca17be3a1d5ba873dcf736ce9805538eb8affcfadbab",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GitHubAgentLibraryManager",
-  "host_dependencies": [
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "Kody Wildfeuer",
     "category": "core",
@@ -27,6 +25,11 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "requests"
+  ],
   "runtime_name": "GitHubAgentLibrary",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

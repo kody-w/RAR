@@ -28,6 +28,12 @@
     ],
     "version": "1.0.3"
   },
+  "model_settings": [
+    "OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "PitchDeck",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

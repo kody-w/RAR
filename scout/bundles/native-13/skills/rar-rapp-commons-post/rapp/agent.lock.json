@@ -36,11 +36,52 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "PostToCommons",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "body": {
+        "description": "Freeform text. Markdown allowed. Max 2048 chars.",
+        "type": "string"
+      },
+      "in_reply_to": {
+        "description": "Optional filename of the event being replied to (only used when kind='reply').",
+        "type": "string"
+      },
+      "kind": {
+        "description": "Event kind. 'hello' for introductions, 'reply' to respond to another post (set in_reply_to), 'walk' to update virtual position only, 'leave' to remove yourself from active member list.",
+        "enum": [
+          "hello",
+          "reply",
+          "walk",
+          "leave"
+        ],
+        "type": "string"
+      },
+      "operator_rappid": {
+        "description": "Operator's v2-format rappid. If omitted, the agent reads ~/.brainstem/rappid.json.",
+        "type": "string"
+      },
+      "pos": {
+        "description": "Optional virtual coordinates within the commons town-square. Bounds: x ∈ [-100,100], y ∈ [-100,100]. Omitted = no position change.",
+        "properties": {
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          }
+        },
+        "type": "object"
+      }
+    },
+    "required": [
+      "kind",
+      "body"
+    ],
     "type": "object"
   },
   "version": "1.0.1"

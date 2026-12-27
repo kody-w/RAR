@@ -26,6 +26,17 @@
     ],
     "version": "1.0.2"
   },
+  "model_settings": [],
+  "programs": [
+    "ffmpeg",
+    "swiftc",
+    "tesseract",
+    "yt-dlp"
+  ],
+  "python_modules": [
+    "PIL",
+    "numpy"
+  ],
   "runtime_name": "ExtractPrompts",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

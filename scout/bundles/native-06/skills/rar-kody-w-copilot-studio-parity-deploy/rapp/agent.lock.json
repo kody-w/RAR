@@ -4,10 +4,7 @@
   "agent_sha256": "503f23d3431603a245dd5b43bbe140a986fc626764cbd57e03f481d279794484",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioDeployAgent",
-  "host_dependencies": [
-    "utils.azure_file_storage",
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "kody-w",
     "category": "pipeline",
@@ -29,6 +26,11 @@
     ],
     "version": "1.0.6"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "yaml"
+  ],
   "runtime_name": "CopilotStudioDeploy",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

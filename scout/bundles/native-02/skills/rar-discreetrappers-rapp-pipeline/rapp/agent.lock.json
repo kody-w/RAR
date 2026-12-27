@@ -8,7 +8,7 @@
     "env:AZURE_OPENAI_API_VERSION",
     "env:AZURE_OPENAI_DEPLOYMENT_NAME",
     "env:AZURE_OPENAI_ENDPOINT",
-    "utils.storage_factory"
+    "utils.rapp_report_generator"
   ],
   "manifest": {
     "author": "Bill Whalen",
@@ -35,6 +35,14 @@
     ],
     "version": "1.0.2"
   },
+  "model_settings": [
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "programs": [],
+  "python_modules": [
+    "azure",
+    "openai"
+  ],
   "runtime_name": "RAPP",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

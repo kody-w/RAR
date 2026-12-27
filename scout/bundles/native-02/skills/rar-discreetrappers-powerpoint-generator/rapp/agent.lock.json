@@ -4,9 +4,7 @@
   "agent_sha256": "e1c71838845673ea756b0fea8afa04d3c9014964423cdaf354547df96af9a7e6",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerPointGeneratorAgentV2",
-  "host_dependencies": [
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "Bill Whalen",
     "category": "productivity",
@@ -28,6 +26,11 @@
     ],
     "version": "1.0.2"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "pptx"
+  ],
   "runtime_name": "PowerPointGeneratorV2",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
