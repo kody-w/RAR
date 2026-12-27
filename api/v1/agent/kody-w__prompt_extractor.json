@@ -3,13 +3,14 @@
   "id": "kody-w__prompt_extractor",
   "name": "Prompt Extractor",
   "rar_name": "@kody-w/prompt_extractor",
-  "rappid": "rappid:@kody-w/prompt_extractor:8b93fa21db33933fb9a1dcdba91f35c65cd48ce0c8c83fe93ea49cd756aaea56",
-  "_migrated_from": "rappid:@kody-w/prompt_extractor:734516f78c0d665d2aa07e18f4f6bfae514893aa0d5c0047fa94fa6768dbe4fb",
+  "rappid": "rappid:@kody-w/prompt_extractor:2171c0136a6fa629827278b7cb4417df3493f0df183d08ed73235fb19002f58e",
+  "_migrated_from": "rappid:@kody-w/prompt_extractor:8b93fa21db33933fb9a1dcdba91f35c65cd48ce0c8c83fe93ea49cd756aaea56",
   "_migrated_from_all": [
-    "rappid:@kody-w/prompt_extractor:734516f78c0d665d2aa07e18f4f6bfae514893aa0d5c0047fa94fa6768dbe4fb"
+    "rappid:@kody-w/prompt_extractor:734516f78c0d665d2aa07e18f4f6bfae514893aa0d5c0047fa94fa6768dbe4fb",
+    "rappid:@kody-w/prompt_extractor:8b93fa21db33933fb9a1dcdba91f35c65cd48ce0c8c83fe93ea49cd756aaea56"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "@kody-w",
   "category": "productivity",
   "tags": [
@@ -28,7 +29,7 @@
   ],
   "lines": 745,
   "size_kb": 28.8,
-  "sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
+  "sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
   "has_card": true,
   "added_at": "2026-08-03T09:47:21-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

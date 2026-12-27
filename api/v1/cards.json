@@ -6111,9 +6111,9 @@
       "title": "Prompt Extractor",
       "what": "Extract the prompts shown on screen in a video by OCRing it frame by frame, merging scrolled and repeated views into one entry each, so prompts demoed in a screen recording do not have to be transcribed by hand.",
       "by": "Kody Wildfeuer",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "files": {
-        "agents/@kody-w/prompt_extractor.py": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d"
+        "agents/@kody-w/prompt_extractor.py": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d"
       },
       "seed_aliases": [
         "12848396680882170249"

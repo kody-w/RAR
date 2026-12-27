@@ -21198,15 +21198,15 @@
       "version": "1.0.0"
     },
     "@kody-w/prompt_extractor": {
-      "canonical_path": "agents/@kody-w/prompt_extractor.py",
-      "latest_receipt": "rar_ac791a2dce80ec0242c74196d780b25d420eb0654e6b48e7b7beefffb14810a4",
+      "status": "active",
+      "version": "1.0.2",
+      "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "community",
-      "sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.1"
+      "canonical_path": "agents/@kody-w/prompt_extractor.py",
+      "sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
+      "latest_receipt": "rar_0e5a3e3e136c27f77f3ffd27cc097d5a435fd0e97d7dd3926768a4f5078ad94a",
+      "updated_at": "2026-12-27T02:02:30.726712+00:00"
     },
     "@kody-w/prototype_lock_factory_agent": {
       "canonical_path": "agents/@kody-w/prototype_lock_factory_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-27T01:51:19.029385+00:00"
+  "updated_at": "2026-12-27T02:02:30.726712+00:00"
 }

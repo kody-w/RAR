@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-27T01:55:20Z",
+  "generated_at": "2026-12-27T01:59:48Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -23756,7 +23756,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/prompt_extractor",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "display_name": "Prompt Extractor",
       "description": "Extract the prompts shown on screen in a video by OCRing it frame by frame, merging scrolled and repeated views into one entry each, so prompts demoed in a screen recording do not have to be transcribed by hand.",
       "author": "Kody Wildfeuer",
@@ -23775,21 +23775,25 @@
       ],
       "_file": "agents/@kody-w/prompt_extractor.py",
       "_install_filename": "rar_kody_w_prompt_extractor_agent.py",
-      "_sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
+      "_sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
       "_lifecycle": "notarized",
-      "_receipt": "rar_ac791a2dce80ec0242c74196d780b25d420eb0654e6b48e7b7beefffb14810a4",
+      "_receipt": "rar_0e5a3e3e136c27f77f3ffd27cc097d5a435fd0e97d7dd3926768a4f5078ad94a",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1992,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
@@ -23803,9 +23807,9 @@
       "_card_sha256": "085b4ac2784c839df37f33b1f548d0bc500303c1ae5ba0099e54cf258c696748",
       "_seed_text": "12848396680882170249",
       "_version": {
-        "sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
-        "sha8": "ece05fd7f282",
-        "path": "versions/@kody-w/prompt_extractor/ece05fd7f282.py"
+        "sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
+        "sha8": "cdf2f1c52337",
+        "path": "versions/@kody-w/prompt_extractor/cdf2f1c52337.py"
       }
     },
     {

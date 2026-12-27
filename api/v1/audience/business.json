@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-27T01:48:18Z",
+  "generated": "2026-12-27T01:59:48Z",
   "count": 397,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -15751,7 +15751,7 @@
       "name": "@kody-w/prompt_extractor",
       "display_name": "Prompt Extractor",
       "description": "Extract the prompts shown on screen in a video by OCRing it frame by frame, merging scrolled and repeated views into one entry each, so prompts demoed in a screen recording do not have to be transcribed by hand.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "publisher": "@kody-w",
       "author": "Kody Wildfeuer",
       "category": "productivity",
@@ -15772,12 +15772,12 @@
         "path": "agents/@kody-w/prompt_extractor.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/prompt_extractor.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/prompt_extractor.py",
-        "sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
+        "sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/prompt_extractor.py",
         "version": {
-          "sha256": "ece05fd7f282eb9dc85f002df0fd03cd09ba82cfcb8c2acb1a54eaf83279747d",
-          "sha8": "ece05fd7f282",
-          "path": "versions/@kody-w/prompt_extractor/ece05fd7f282.py"
+          "sha256": "cdf2f1c523377f4c32468b22091eb805216ed13ee99a87f7cae750676348cd0d",
+          "sha8": "cdf2f1c52337",
+          "path": "versions/@kody-w/prompt_extractor/cdf2f1c52337.py"
         }
       },
       "stats": {
