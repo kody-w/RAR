@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-27T01:59:48Z",
+  "generated": "2026-12-27T03:12:34Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -19509,7 +19509,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.17.0",
+      "version": "0.18.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -19520,7 +19520,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "915f977336a75de06ac216f239608046481414a8cdc056e3842ab99365d30c84",
+          "sha256": "12a23dc9f2c982499bc4a001dd51f0872826181312a611edb5372866493fcf83",
           "verified": true
         },
         "SKILL.md": {
@@ -19572,15 +19572,15 @@
           "verified": true
         },
         "decks/brainstem/deck.json": {
-          "sha256": "6081be74ee56e4b77220bb852e70d002c152874f916eda0c3d1058c2ca4ea24d",
+          "sha256": "9c1f227ea68f20654d8851e10d55d09c3549615d7722c8a62e38eba274de0887",
           "verified": true
         },
         "decks/brainstem/match.json": {
-          "sha256": "e5a9d107677628bdb22c2f0c584faf9d0433b61f9ffec451291f050151c437b8",
+          "sha256": "09289144f092e4e1118f7d806afdea8c8b1dc2f62db16501ad929377d89e8180",
           "verified": true
         },
         "decks/brainstem/table.json": {
-          "sha256": "417c8b0cd74e79d32f301c2adf3afdd96ac56245a31717f761249c87af149445",
+          "sha256": "4f24129041270836f10ac93e5ab854bef7ceae744811b49315d816b52731b3f9",
           "verified": true
         },
         "decks/cards-and-decks/REDRAW.md": {
@@ -19704,7 +19704,7 @@
           "verified": true
         },
         "decks/index.json": {
-          "sha256": "f9c28a137aeacde508f65305a7cee62341e51e651fc5e8ea34a5dc656e3f85ee",
+          "sha256": "b3f3dad4df0317c6e855f8f81b5e427af94f4131be43d385c2e5ade5494938e5",
           "verified": true
         },
         "decks/lemonade-stand/deck.json": {
@@ -19796,11 +19796,11 @@
           "verified": true
         },
         "decks/openrappter/deck.json": {
-          "sha256": "e1cbdbaeae07f0f88e34fe20f9ac36b821f67a713b7710f512a05810636e1ebf",
+          "sha256": "467bc9046f001da0531c23ccbce461fea820d3e40439b68d20edf8a0674ef72d",
           "verified": true
         },
         "decks/openrappter/match.json": {
-          "sha256": "56fe1fe524ae586d65e3fe812ee41f8d5f5d3abde478ace02d62906ae2f14b0e",
+          "sha256": "b8fcf707059a2332a8c73c1cc7ab8d44393a61c4e1d4c2f2049f8c3613d1ed36",
           "verified": true
         },
         "decks/openrappter/picture.jpg": {
@@ -19808,7 +19808,7 @@
           "verified": true
         },
         "decks/openrappter/table.json": {
-          "sha256": "deb8aa589d759611886e5f3a826beeebcc50c7aac6c5822fc9a0a068cab5ebc1",
+          "sha256": "aad2249df9c06ac6a159cb8e31e16dd2d1be53ab886f06bdc0d9e26b03f368fd",
           "verified": true
         },
         "decks/project-sid-rival/match.json": {
@@ -19824,11 +19824,11 @@
           "verified": true
         },
         "decks/public-rar-rival/deck.json": {
-          "sha256": "b464318907c4e4266f096dc9e598a942d0b02a2b4132f5772a74f030abc904d7",
+          "sha256": "be28f182646c2b168c4c4040c51876d3b7111e6b1d114b7fc7c4229ec00a4b1c",
           "verified": true
         },
         "decks/public-rar-rival/match.json": {
-          "sha256": "0c3150237c6dbba390ce0fe6674a3f83c3f187bdbb6176fd1b2904e97dc9ab19",
+          "sha256": "ac405d1be700b2b0110434d817c718baef7b91f6c9b6dbddafa3bafdf014746e",
           "verified": true
         },
         "decks/public-rar-rival/table.json": {
@@ -19836,27 +19836,27 @@
           "verified": true
         },
         "decks/public-rar/deck.json": {
-          "sha256": "6bcb220858fb1505706cb4e372015926003b725adb715d81480f8861896b2ad0",
+          "sha256": "e3c91e368430a3a63d5e2175bcd31b0a182374219d06257885b2cef5ca28bdef",
           "verified": true
         },
         "decks/public-rar/match.json": {
-          "sha256": "0d9b9e7fbe8f62215b655e837a19ccd80f265c258cd6e3870bba960b515fe965",
+          "sha256": "07f70e1c7182407d1dc714acba7f0d07a26234a2cb3cbaab38a920b8a49f1239",
           "verified": true
         },
         "decks/public-rar/table.json": {
-          "sha256": "28bb313faf8753b721dd8f1584cd4bab88a903ff686fe03f0132f474d2448bc2",
+          "sha256": "944f822da6ddd2cf46dcecced5fe0904a8d2dc37a33abcbed87eca28795772ed",
           "verified": true
         },
         "decks/rapp-trinity/deck.json": {
-          "sha256": "29e353491a86b052098acf3f0f71968a89d52ff3469b914507ab7144826e6ae2",
+          "sha256": "5d264344076308764f73ac9bf81892ed61fddac370b4272d8135b5537417d36c",
           "verified": true
         },
         "decks/rapp-trinity/match.json": {
-          "sha256": "43b3e17b69245653324e9d7012af1e4d6f1c5606c07934b0f664842c40930293",
+          "sha256": "855ac77945c98d3c49e3269d95758c6bdebd1fc24c8a52eda3e5445312b4b4cc",
           "verified": true
         },
         "decks/rapp-trinity/table.json": {
-          "sha256": "87eef89a046c76a44a10f3aa5af8f52f24f542feb39807eb87b8dedf90145635",
+          "sha256": "591adf11da34dad61eb16afe5cb6417bc198bc8a885d8220ac68c5e772c7b8aa",
           "verified": true
         },
         "decks/rappterbook-rival/deck.json": {
@@ -19928,7 +19928,7 @@
           "verified": true
         },
         "ghostdeck.py": {
-          "sha256": "510022bc6adacab3f6ec032cc82994c4bf12f62401d2810d1b061f2c8fb37c2f",
+          "sha256": "1883142d369285bb1901b94b168e30c0aedb75a439396d3924f55c3de1b612cf",
           "verified": true
         },
         "helpers.json": {
@@ -19936,19 +19936,19 @@
           "verified": true
         },
         "match.html": {
-          "sha256": "0632fa9af1df1d257b7762fe450a708e0f91d0960aaf0df0af5711c0fec5ce9c",
+          "sha256": "c445e7d15acb4d044e43a77f23af6d75432972a416b36e588c2356398fab19c3",
           "verified": true
         },
         "play.html": {
-          "sha256": "d08d3c47505adf88f46c213f8ec55899da68822aff7505736a01186e3e04af34",
+          "sha256": "16a74a6a00c0b987820b1f8867e7abb5226eca3fdba1b7434da361f4320af58f",
           "verified": true
         },
         "product.html": {
-          "sha256": "2abcb651b2acae6cfa9d1df42daf6d5149c5fe234749ad3dffca725a84152d9b",
+          "sha256": "a5dfbe8e25d1272f7c6ec84d7994f5816e85f37c9d237715e490826a2574bb99",
           "verified": true
         },
         "prove.py": {
-          "sha256": "67fbff0470aad95c2642f9306c79cdc4dc3f9370761ea0877ec18c7ee8d67e12",
+          "sha256": "ee9ebaa15b2fbbc87035cff480de04b131997d8046e7060aac47ed8dedb0324b",
           "verified": true
         },
         "prove_cards.py": {
@@ -19956,7 +19956,7 @@
           "verified": true
         },
         "prove_rar.py": {
-          "sha256": "edcab08996cda159eca71e0f98623e9e4952a839cc86ee2bc253c34d6c251df2",
+          "sha256": "61dfff1d6f8cff9643876c8db208de528869f3a650936c390b0ff4252774eb43",
           "verified": true
         },
         "prove_stack.py": {
@@ -19968,7 +19968,7 @@
           "verified": true
         },
         "test_ghostdeck.py": {
-          "sha256": "485ed23d74222eb6c0c1d7ae0f885d619bb63b0551b3d9c9dc19ddeb72b26c52",
+          "sha256": "784400739765421b6d23cd47b1accb3d5789ac1227949386d4a81b3d559dcf3a",
           "verified": true
         },
         "decks/rappterverse/deck.json": {
