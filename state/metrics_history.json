@@ -22,7 +22,8 @@
   "2026-12-21": 16,
   "2026-12-22": 2,
   "2026-12-23": 3,
-  "2026-12-24": 343
+  "2026-12-24": 343,
+  "2026-12-25": 59
  },
  "clones": {
   "2026-07-14": {
@@ -572,15 +573,19 @@
   "2026-12-25": {
    "count": 1863,
    "uniques": 106
+  },
+  "2026-12-26": {
+   "count": 1396,
+   "uniques": 155
   }
  },
  "last_known": {
-  "at": "2026-12-26T18:57:49Z",
-  "clone_uniques_14d": 511,
-  "clones_14d": 5315,
+  "at": "2026-12-27T11:53:58Z",
+  "clone_uniques_14d": 593,
+  "clones_14d": 6521,
   "paths": [
    {
-    "count": 13,
+    "count": 8,
     "path": "/kody-w/RAR",
     "title": "Overview",
     "uniques": 4
@@ -598,6 +603,12 @@
     "uniques": 2
    },
    {
+    "count": 2,
+    "path": "/kody-w/RAR/issues/1910",
+    "title": "/issues/1910",
+    "uniques": 2
+   },
+   {
     "count": 1,
     "path": "/kody-w/RAR/blob/main/RAPP.md",
     "title": "/blob/main/RAPP.md",
@@ -605,32 +616,8 @@
    },
    {
     "count": 1,
-    "path": "/kody-w/RAR/blob/main/a/@kody-w/herd_agent/agent.md",
-    "title": "/blob/main/a/@kody-w/herd_agent/agent.md",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/blob/main/agents/@aibast-library/procurement_agent_agent.py",
-    "title": "/blob/main/agents/@aibast-library/procurement_agent_agent.py",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/blob/main/agents/@kody-w/agent_team_agent.py",
-    "title": "/blob/main/agents/@kody-w/agent_team_agent.py",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/blob/main/store.html",
-    "title": "/blob/main/store.html",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/discussions/1754",
-    "title": "/discussions/1754",
+    "path": "/kody-w/RAR/commit/2503bafdbbd79123c4accde42316270813fc3d3b",
+    "title": "/commit/2503bafdbbd79123c4accde42316270813fc3d3b",
     "uniques": 1
    },
    {
@@ -638,18 +625,36 @@
     "path": "/kody-w/RAR/discussions/1756",
     "title": "/discussions/1756",
     "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/kody-w/RAR/discussions/451",
+    "title": "/discussions/451",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/kody-w/RAR/forks",
+    "title": "/forks",
+    "uniques": 1
+   },
+   {
+    "count": 1,
+    "path": "/kody-w/RAR/issues/132",
+    "title": "/issues/132",
+    "uniques": 1
    }
   ],
   "referrers": [
    {
-    "count": 7,
-    "referrer": "Bing",
-    "uniques": 2
+    "count": 8,
+    "referrer": "github.com",
+    "uniques": 7
    },
    {
-    "count": 5,
-    "referrer": "github.com",
-    "uniques": 4
+    "count": 3,
+    "referrer": "Bing",
+    "uniques": 2
    },
    {
     "count": 2,
@@ -662,8 +667,8 @@
     "uniques": 1
    }
   ],
-  "view_uniques_14d": 25,
-  "views_14d": 44
+  "view_uniques_14d": 32,
+  "views_14d": 41
  },
  "snapshots": [
   {
@@ -2795,6 +2800,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 231,
    "views_all_time": 449
+  },
+  {
+   "at": "2026-12-27T11:53:58Z",
+   "cdn_all_time": 1327,
+   "clone_uniques_all_time": 4742,
+   "clones_all_time": 28181,
+   "days_tracked": 138,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 240,
+   "views_all_time": 461
   }
  ],
  "views": {
@@ -3345,6 +3360,10 @@
   "2026-12-25": {
    "count": 6,
    "uniques": 6
+  },
+  "2026-12-26": {
+   "count": 12,
+   "uniques": 9
   }
  }
 }
