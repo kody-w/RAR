@@ -3,13 +3,14 @@
   "id": "kody-w__buzzsaw",
   "name": "Buzzsaw",
   "rar_name": "@kody-w/buzzsaw",
-  "rappid": "rappid:@kody-w/buzzsaw:04c92ef583616b3eac16bedb339201f7dbb626dc4af8638511fa8975fa08be43",
-  "_migrated_from": "rappid:@kody-w/buzzsaw:df3830025e278cd24833c7e6eb740ee6ff447ecdb4dcd877c0cf7f45e2bf6001",
+  "rappid": "rappid:@kody-w/buzzsaw:a2be9f6bd27f85102571830320d6048732067ef276fffeae1b729b1c412e9d41",
+  "_migrated_from": "rappid:@kody-w/buzzsaw:04c92ef583616b3eac16bedb339201f7dbb626dc4af8638511fa8975fa08be43",
   "_migrated_from_all": [
-    "rappid:@kody-w/buzzsaw:df3830025e278cd24833c7e6eb740ee6ff447ecdb4dcd877c0cf7f45e2bf6001"
+    "rappid:@kody-w/buzzsaw:df3830025e278cd24833c7e6eb740ee6ff447ecdb4dcd877c0cf7f45e2bf6001",
+    "rappid:@kody-w/buzzsaw:04c92ef583616b3eac16bedb339201f7dbb626dc4af8638511fa8975fa08be43"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "@kody-w",
   "category": "workflow",
   "tags": [
@@ -29,7 +30,7 @@
   ],
   "lines": 309,
   "size_kb": 16.5,
-  "sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
+  "sha256": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e",
   "has_card": true,
   "added_at": "2026-08-02T22:38:06-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

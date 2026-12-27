@@ -3,7 +3,7 @@
 # 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
 #      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
 # 2. Hot-load, no restart: save this file into the Brainstem's agents folder:
-#      curl -fsSL https://kody-w.github.io/RAR/agents/@kody-w/buzzsaw.py -o ~/.brainstem/src/rapp_brainstem/agents/buzzsaw.py
+#      curl -fsSL https://kody-w.github.io/RAR/agents/@kody-w/buzzsaw.py -o ~/.brainstem/src/rapp_brainstem/agents/buzzsaw_agent.py
 #    The next chat message can use it.
 # 3. Use it: open http://localhost:7071, or POST /chat {"user_input": "..."}; the reply is in "response".
 # Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@kody-w/buzzsaw/
@@ -30,7 +30,7 @@ from __future__ import annotations
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/buzzsaw",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "display_name": "Buzzsaw",
     "description": "Set up an adversarial build-and-verify loop: seed prompt, disjoint region split for parallel builders, harsh read-only critic brief, and an acceptance gate that defines when to stop.",
     "author": "Kody Wildfeuer",

@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-27T01:37:54Z",
+  "generated_at": "2026-12-27T01:48:18Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -21021,7 +21021,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/buzzsaw",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "display_name": "Buzzsaw",
       "description": "Set up an adversarial build-and-verify loop: seed prompt, disjoint region split for parallel builders, harsh read-only critic brief, and an acceptance gate that defines when to stop.",
       "author": "Kody Wildfeuer",
@@ -21041,21 +21041,25 @@
       ],
       "_file": "agents/@kody-w/buzzsaw.py",
       "_install_filename": "rar_kody_w_buzzsaw_agent.py",
-      "_sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
+      "_sha256": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e",
       "_lifecycle": "notarized",
-      "_receipt": "rar_45fdeb86b89acd23c3df45140cd6e627cd9e2dfe319e335d532c835631f2896d",
+      "_receipt": "rar_1822b92948e931476c3ef26c19e92fb2e8862a6463b41c9e6f2b1fd4949e0e8d",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1991,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
@@ -21069,9 +21073,9 @@
       "_card_sha256": "934199e0e60c20847d1b9a98e42ca3558f6ffd7a9359e8fe6599d264eb9371bc",
       "_seed_text": "49045478717696779312",
       "_version": {
-        "sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
-        "sha8": "b14a4f23984f",
-        "path": "versions/@kody-w/buzzsaw/b14a4f23984f.py"
+        "sha256": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e",
+        "sha8": "129844ca5eb3",
+        "path": "versions/@kody-w/buzzsaw/129844ca5eb3.py"
       }
     },
     {

@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "consumer",
   "description": "Agents appropriate for an individual audience. Enterprise-only agents are excluded.",
-  "generated": "2026-12-27T01:04:31Z",
+  "generated": "2026-12-27T01:48:18Z",
   "count": 321,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/consumer.json",
   "agents": [
@@ -10156,7 +10156,7 @@
       "name": "@kody-w/buzzsaw",
       "display_name": "Buzzsaw",
       "description": "Set up an adversarial build-and-verify loop: seed prompt, disjoint region split for parallel builders, harsh read-only critic brief, and an acceptance gate that defines when to stop.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "publisher": "@kody-w",
       "author": "Kody Wildfeuer",
       "category": "workflow",
@@ -10178,12 +10178,12 @@
         "path": "agents/@kody-w/buzzsaw.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/buzzsaw.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/buzzsaw.py",
-        "sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
+        "sha256": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/buzzsaw.py",
         "version": {
-          "sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
-          "sha8": "b14a4f23984f",
-          "path": "versions/@kody-w/buzzsaw/b14a4f23984f.py"
+          "sha256": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e",
+          "sha8": "129844ca5eb3",
+          "path": "versions/@kody-w/buzzsaw/129844ca5eb3.py"
         }
       },
       "stats": {

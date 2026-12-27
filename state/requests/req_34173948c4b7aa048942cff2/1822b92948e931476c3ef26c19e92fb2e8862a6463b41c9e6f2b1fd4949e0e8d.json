@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@kody-w/buzzsaw",
+  "applied_at": "2026-12-27T01:51:19.029385+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "rar_45fdeb86b89acd23c3df45140cd6e627cd9e2dfe319e335d532c835631f2896d",
   "base_lifecycle_sha256": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663",
   "base_lifecycle_version": "1.0.0",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-27T01:47:42Z",
   "publisher": "@kody-w",
   "reason": "",
+  "receipt": "rar_1822b92948e931476c3ef26c19e92fb2e8862a6463b41c9e6f2b1fd4949e0e8d",
   "repository_id": 1200565697,
   "request_id": "req_34173948c4b7aa048942cff2",
   "revision_id": "1822b92948e931476c3ef26c19e92fb2e8862a6463b41c9e6f2b1fd4949e0e8d",
@@ -29,5 +35,5 @@
   "slug": "buzzsaw_agent",
   "source_body_sha256": "d1b72982d833835cce381b915bb060c346da759e33f4eade9a3aa2ab50e04b0c",
   "source_url": "",
-  "status": "pending_review"
+  "status": "applied"
 }

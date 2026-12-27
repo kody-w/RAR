@@ -5287,9 +5287,9 @@
       "title": "Buzzsaw",
       "what": "Set up an adversarial build-and-verify loop: seed prompt, disjoint region split for parallel builders, harsh read-only critic brief, and an acceptance gate that defines when to stop.",
       "by": "Kody Wildfeuer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "files": {
-        "agents/@kody-w/buzzsaw.py": "b14a4f23984fbc61acc1bde61ae592e16e8732ba287a78134d71361130011663"
+        "agents/@kody-w/buzzsaw.py": "129844ca5eb340374f8104d99d08d3bf86217133accc6e5b7dd8566b9b76708e"
       },
       "seed_aliases": [
         "49045478717696779312"
