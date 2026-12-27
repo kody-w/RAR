@@ -7619,7 +7619,7 @@
       "title": "Ghost Deck",
       "what": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
       "by": "RAR",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "files": {
         "stacks/ghost-deck/PLAY.md": "8c4f70727a6b65207be087814f575ab555316a6370927bbdd49b31221e228d5e",
         "stacks/ghost-deck/README.md": "12a23dc9f2c982499bc4a001dd51f0872826181312a611edb5372866493fcf83",
@@ -7674,7 +7674,7 @@
         "stacks/ghost-deck/decks/grok-bot-rival/match.json": "77094a4fa910d9546d32ab3bcebfea16f6afbe55adaf13e4467005f9ef950f6a",
         "stacks/ghost-deck/decks/grok-bot-rival/rival.json": "b7b96dfb777910ff56dc67dc5835634f14744e55d29e1092eb1179dfc1f70eb0",
         "stacks/ghost-deck/decks/grok-bot-rival/table.json": "e485a0204c4299c26ba4141070b1a3942ad449539e9f0309a354806febaecbf7",
-        "stacks/ghost-deck/decks/index.json": "b3f3dad4df0317c6e855f8f81b5e427af94f4131be43d385c2e5ade5494938e5",
+        "stacks/ghost-deck/decks/index.json": "bf7c0066a38ccf1ff01e14630719a19df369e9296ab314faf84779d94fa78673",
         "stacks/ghost-deck/decks/lemonade-stand/deck.json": "33cd1e5e4d7f7e807b6687b298d0d3e4d03a6fd6529284f3251207365febcaf5",
         "stacks/ghost-deck/decks/lemonade-stand/match.json": "e3b874b93757fa3ff28111f0e93bc2f25ad10526294444af0448120619d80801",
         "stacks/ghost-deck/decks/lemonade-stand/table.json": "9f2ec303dce5d946459e559175199750f7760f8d55b9609fb55cee24667516c0",

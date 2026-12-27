@@ -1,0 +1,314 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "Works the First Time",
+ "mark": "🔑",
+ "by": "Rappter",
+ "license": "MIT",
+ "made": "2026-12-26",
+ "product": {
+  "line": "Somebody you will never meet takes your skill, and it works.",
+  "who": "Whoever makes a skill for an AI, and the AI that helps them.",
+  "promise": "The first try works, or one sentence says what is missing."
+ },
+ "cap": "Twelve lessons from mending nineteen skills",
+ "about": "On 26 December 2026 we mended 19 skills in RAR, our free library of skills for your own AI. A skill is one file, called an agent. Most of these had worked for whoever made them. These cards hold what went wrong, and what to try before you share yours.",
+ "head": "Before you share a skill",
+ "lead": "Your AI runs a skill inside a Brainstem, a small program on your own computer. Eight of the 19 never got in: six were refused, and two had a name it doesn't look at. The others got in and still had something to mend. RAR checks five of these lessons in its own files, one of them in part. The rest is yours to try.",
+ "ask": "First ask who takes this skill, and what their computer doesn't have. Then ask what they see when it fails. If the answer is a wrong result that looks right, that comes before everything else.",
+ "final": "A Stranger's First Try",
+ "groups": [
+  {
+   "id": "breaks",
+   "name": "Yours to try",
+   "line": "No check in RAR looks for these in every skill yet. Looked at on 26 December 2026."
+  },
+  {
+   "id": "open",
+   "name": "Not proven yet",
+   "line": "It takes a real AI, or a person who had no part in making it."
+  },
+  {
+   "id": "keeps",
+   "name": "Checked for you",
+   "line": "RAR's tests look at these with every change. To check your own file first, put it into a copy of RAR and run them."
+  }
+ ],
+ "left_out": [
+  "How to have a good idea. These cards begin when the skill exists.",
+  "Whose skills they were. What went wrong can happen to anybody.",
+  "A mark for quality. A skill that passes all twelve can still be useless.",
+  "Anything that only looks nicer. Each card here stopped somebody, or would have."
+ ],
+ "parts": [
+  {
+   "id": "door",
+   "name": "Getting In",
+   "mark": "🚪",
+   "size": 4,
+   "what": "Does the Brainstem find it, and let it in?"
+  },
+  {
+   "id": "answer",
+   "name": "The Answer",
+   "mark": "💬",
+   "size": 5,
+   "what": "Can you tell a real answer from a failure?"
+  },
+  {
+   "id": "stranger",
+   "name": "A Stranger's Computer",
+   "mark": "🖥️",
+   "size": 5,
+   "what": "What did you have that they don't?"
+  },
+  {
+   "id": "page",
+   "name": "What You Say About It",
+   "mark": "📄",
+   "size": 3,
+   "what": "Is what the page says true on this computer, today?"
+  }
+ ],
+ "improve": [
+  {
+   "id": "every-part",
+   "name": "Every Part Comes Along",
+   "mark": "🧩",
+   "part": "stranger",
+   "who": "breaks",
+   "size": 5,
+   "harm": 3,
+   "wrong": "14 of the 466 things in RAR's list can't run today. Seven of them call a script or a program that RAR doesn't have. It may well have been there on the maker's own computer, where nobody would notice.",
+   "better": "What you take is complete, or its page names what is missing.",
+   "fix": "Send every part along with your skill. If you can't, name it on the page, before anybody takes it.",
+   "test": "On a computer that never saw your other work, put only the shared file into a new Brainstem, and run its example. Nothing is missing that the page doesn't name.",
+   "place": "kody-w.github.io/RAR/api/v1/find.json, the word “stuck”"
+  },
+  {
+   "id": "whole-job",
+   "name": "Mended Means the Whole Job",
+   "mark": "🏁",
+   "part": "stranger",
+   "who": "breaks",
+   "size": 4,
+   "harm": 3,
+   "wrong": "One skill sets up a second Brainstem. Its dead address was mended, and it still can't finish: 7 of the 50 files on its list have changed since, and it refuses them. Its page says so.",
+   "better": "When it's called mended, you get what it promised.",
+   "fix": "After a repair, run the whole job, from the first question to the finished thing. Only then call it mended.",
+   "test": "Write down the one thing that must exist at the end. Run the skill in an empty home folder, and look for that thing.",
+   "place": "github.com/kody-w/RAR, issue 1987"
+  },
+  {
+   "id": "no-fake-answer",
+   "name": "A Failure Never Looks Like One",
+   "mark": "🎭",
+   "part": "answer",
+   "who": "breaks",
+   "size": 5,
+   "harm": 3,
+   "wrong": "With no AI in reach, some skills handed back a note like “no LLM configured” as if the AI had written it. The next step used it. These are mended. Of the others, we found a check for this only in BookFactory.",
+   "better": "You get an answer, or one sentence about what is wrong.",
+   "fix": "If the AI can't be reached, stop. Say in one sentence what is wrong, and what to do next.",
+   "test": "Run the skill with no key and no network. It never says that it worked, and it leaves no finished-looking file behind.",
+   "place": "github.com/kody-w/RAR, issues 1974, 1975, 1976, 1977, 1980 and 1982"
+  },
+  {
+   "id": "read-it-back",
+   "name": "Saved Means You Can Read It Back",
+   "mark": "💾",
+   "part": "answer",
+   "who": "breaks",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Five skills kept the name of a thing, lost the thing itself, and said it was saved. That was in RAR's helper for other AIs, and is mended. In a Brainstem on your computer, one project list still can't save, and its page says it can't work.",
+   "better": "What you gave it is still there tomorrow.",
+   "fix": "After saving, read it back. Only then say that it was saved.",
+   "test": "Save a rare word through the skill. Start everything again and ask for it. The word comes back.",
+   "place": "github.com/kody-w/RAR, tests/test_scout_rapp_skill.py and state/asks.json"
+  },
+  {
+   "id": "address-alive",
+   "name": "Every Address Still Answers",
+   "mark": "🔗",
+   "part": "page",
+   "who": "breaks",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Three skills gave people an address for an installer, and nothing was there. One of them wrote it into the slides it makes. They are mended. We found no check in RAR that opens the addresses inside a skill.",
+   "better": "Every address it gives you leads somewhere.",
+   "fix": "Before you share it, open every address in your file, and every address in what your file writes.",
+   "test": "Collect them all and ask each one if it is there. None says “not found”. Never run what an installer's address sends.",
+   "place": "github.com/kody-w/RAR, issues 1975, 1981 and 1987"
+  },
+  {
+   "id": "real-ai",
+   "name": "It Uses the AI That's There",
+   "mark": "🧠",
+   "part": "answer",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "Several skills asked for the AI in a way that a new Brainstem doesn't know, or only with a paid key. Mended, they use the AI around them. We tried that with a stand-in that sends a fixed text, never with a real AI.",
+   "better": "It works with the AI you already have.",
+   "fix": "Use the AI of the program your skill runs in. Never count on a helper that a new copy of that program lacks.",
+   "test": "In a new Brainstem with a real AI and no other keys, ask for the skill in plain words. What comes back answers what you asked.",
+   "place": "github.com/kody-w/RAR, issues 1974, 1975, 1976 and 1978"
+  },
+  {
+   "id": "strangers-first-try",
+   "name": "Somebody Else Tried It First",
+   "mark": "🙋",
+   "part": "stranger",
+   "who": "open",
+   "size": 5,
+   "harm": 3,
+   "wrong": "We mended 19 skills and tried them ourselves, with programs and other AIs. Nobody who takes one for the first time has used any of the 19 while we watched.",
+   "better": "Somebody like you has used it before you, and it worked.",
+   "fix": "Give it to one person who doesn't know it. Say what it is for, then nothing. Mend what stopped them.",
+   "test": "One new person per skill, with their own AI. They get what its page promises on the first try, and nobody helped.",
+   "place": "kody-w.github.io/RAR, the page of each skill"
+  },
+  {
+   "id": "one-name",
+   "name": "One File, One Skill",
+   "mark": "🏷️",
+   "part": "door",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "In six of the 19 files the same skill stood twice under one name, five times because somebody wanted to be sure it was found. A Brainstem that sees a name twice takes neither.",
+   "better": "You add it, and it is there.",
+   "fix": "One skill in each file for everybody to see. Whatever else is in there gets a name that starts with an underscore.",
+   "test": "Put a second name for the same skill into a copy of the file, and run RAR's tests for agents. The check stops, and names both.",
+   "place": "github.com/kody-w/RAR, tests/test_agent_contract.py",
+   "done": {
+    "proof": "The check looked at the six files as they were before, and refused all six. It let all six in as they are now.",
+    "ran": "",
+    "on": "2026-12-26"
+   }
+  },
+  {
+   "id": "saved-right",
+   "name": "Saved Under the Right Name",
+   "mark": "📛",
+   "part": "door",
+   "who": "keeps",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Two good skills came with a line to paste that saved them under a name the Brainstem never looks at. The download worked, the skill never showed up, and nothing said why.",
+   "better": "You paste the line, and your AI has it.",
+   "fix": "The line you hand out saves the file under a name that ends in _agent.py.",
+   "test": "Change that name in a copy of the line, and run RAR's tests for agents. The check stops, and shows the name it found.",
+   "place": "github.com/kody-w/RAR, tests/test_agent_contract.py",
+   "done": {
+    "proof": "The check refused both files as they were before, and let both in as they are now. One skill in today's list, Borg, still has the old line and is let through as an exception.",
+    "ran": "",
+    "on": "2026-12-26"
+   }
+  },
+  {
+   "id": "answers-at-once",
+   "name": "It Answers When It's Asked",
+   "mark": "⚡",
+   "part": "door",
+   "who": "keeps",
+   "size": 3,
+   "harm": 2,
+   "wrong": "A tool for making skills never answered: it promised to come back later, and the Brainstem doesn't wait. Its templates did the same, so each skill made from them would have failed too.",
+   "better": "You ask, and the answer comes.",
+   "fix": "The part that does the work returns the finished text itself, not a promise to send it later. In Python, don't write “async” before it. The same goes for every template you give to others.",
+   "test": "Write “async” before that part in a copy of the file, and run RAR's tests for agents. The check stops, and says so.",
+   "place": "github.com/kody-w/RAR, tests/test_agent_contract.py",
+   "done": {
+    "proof": "The check refused the old file and let the new one in. No agent and no stack in RAR has an async one left.",
+    "ran": "",
+    "on": "2026-12-26"
+   }
+  },
+  {
+   "id": "one-example",
+   "name": "One Example That Really Runs",
+   "mark": "🧪",
+   "part": "page",
+   "who": "keeps",
+   "size": 4,
+   "harm": 2,
+   "wrong": "The example on the pages for other AIs was an empty request. 459 skills had such a page, and 373 of them refused it. Counted separately, 33 skills never said what they take.",
+   "better": "You copy the example, and something happens.",
+   "fix": "Put one request on the page that a stranger can copy, and that works. Say what the skill takes.",
+   "test": "Rename one field in an example: the check stops. Whether the example really runs, you still have to try.",
+   "place": "github.com/kody-w/RAR, tests/test_scout_rapp_skill.py",
+   "done": {
+    "proof": "419 examples were run once, without a network. 412 answered, and 7 said that something was missing. The check that runs with every change only compares an example with what the skill takes.",
+    "ran": "",
+    "on": "2026-12-26"
+   }
+  },
+  {
+   "id": "ready-looks",
+   "name": "Ready Means It Looked",
+   "mark": "🔦",
+   "part": "page",
+   "who": "keeps",
+   "size": 4,
+   "harm": 2,
+   "wrong": "RAR's helper for other AIs called the PDF Reader ready. Then the skill said that the part which reads PDFs wasn't there. The helper had only read out a list made long before.",
+   "better": "Ready means ready on your computer.",
+   "fix": "Say what the skill needs, sends and keeps. Look for what it needs on this computer, then say ready.",
+   "test": "Add a part that doesn't exist to a skill's list of needs. The helper names it, and doesn't say ready.",
+   "place": "github.com/kody-w/RAR, tests/test_scout_rapp_skill.py",
+   "done": {
+    "proof": "A part that doesn't exist was put on the list. The helper named it, and didn't say ready.",
+    "ran": "",
+    "on": "2026-12-26"
+   }
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "too-sure",
+   "name": "Said Twice, to Be Sure",
+   "mark": "👯",
+   "size": 3,
+   "effect": "nap",
+   "what": "It was named twice so that it would surely be found. So nobody got it.",
+   "seen": "Five of the 19 files mended in RAR on 26 December 2026 gave their skill a second name for that reason."
+  },
+  {
+   "id": "worked-here",
+   "name": "It Worked on Mine",
+   "mark": "🏠",
+   "size": 4,
+   "effect": "drop",
+   "what": "The missing part was on the maker's computer all along.",
+   "seen": "On 26 December 2026 seven skills in RAR called a script or a program that RAR doesn't have."
+  },
+  {
+   "id": "sample-slides",
+   "name": "Slides About Something Else",
+   "mark": "🖼️",
+   "size": 4,
+   "effect": "trust",
+   "what": "It couldn't reach an AI, so it used its own sample and said nothing.",
+   "seen": "A slide maker in RAR filled the deck with its built-in example. Mended on 26 December 2026, issue 1975: now it says so."
+  },
+  {
+   "id": "dead-door",
+   "name": "The Address Was Gone",
+   "mark": "🚧",
+   "size": 3,
+   "effect": "ask",
+   "what": "It sends you somewhere, and nothing is there.",
+   "seen": "On 26 December 2026 three skills in RAR still gave out an installer's address that answers “not found”."
+  },
+  {
+   "id": "one-line-fixed",
+   "name": "One Line Fixed, Not the Job",
+   "mark": "🩹",
+   "size": 4,
+   "effect": "grow",
+   "what": "The first fault is gone, and the second one was behind it.",
+   "seen": "RAR, issue 1987, 26 December 2026: the address works again, and the new Brainstem still stays unfinished."
+  }
+ ]
+}

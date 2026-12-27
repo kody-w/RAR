@@ -1,0 +1,158 @@
+{
+ "deck": "ghost-rival/1",
+ "rival": "the App Store",
+ "against": "../rar-honed",
+ "by": "Rappter",
+ "license": "MIT",
+ "about": "The App Store is where an iPhone gets its apps: you press Get, and it's there. RAR is our own free library of skills for your AI. Ghost, the other player in this card game, holds what the App Store does well. Apple has no part in it.",
+ "cap": "Eight strengths, eight hard questions",
+ "head": "RAR, beside the App Store",
+ "lead": "What a library of 401 agents, our word for single skills, has to answer when everybody knows how getting an app feels.",
+ "strengths": [
+  {
+   "id": "as-one-press",
+   "name": "One Press: Get",
+   "mark": "👆",
+   "size": 8,
+   "effect": "ask3",
+   "what": "You press Get, the phone may ask for your face, and it's there.",
+   "seen": "Apple's iPhone guide: a free app has a Get button, a paid one shows what it costs. An app you already had costs nothing the second time.",
+   "source": "https://support.apple.com/guide/iphone/get-apps-iphc90580097/ios",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "as-before-you-take",
+   "name": "You Know Before You Take It",
+   "mark": "🔎",
+   "size": 6,
+   "effect": "ask",
+   "what": "Pictures, size, age, languages and ratings stand on one page.",
+   "seen": "Apple's iPhone guide lists 11 kinds of detail to look at before you get an app.",
+   "source": "https://support.apple.com/guide/iphone/get-apps-iphc90580097/ios",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "as-somebody-looked",
+   "name": "Somebody Tried It First",
+   "mark": "🧑‍⚖️",
+   "size": 7,
+   "effect": "grow",
+   "what": "An app is looked at before you ever see it.",
+   "seen": "Apple's report for 2025: 9,100,620 submissions looked at, 2,093,244 turned away. One app can be in there more than once.",
+   "source": "https://www.apple.com/legal/app-store/transparency/2025/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "as-must-work",
+   "name": "It Has to Be Finished",
+   "mark": "✅",
+   "size": 6,
+   "effect": "ask",
+   "what": "Makers are asked to test on a real device first, and to hand over a login if the app needs one.",
+   "seen": "Rule 2.1 asks for both. On average, more than 40 in 100 unresolved issues fall under that rule, which also covers crashes and missing information.",
+   "source": "https://developer.apple.com/distribute/app-review/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "as-what-it-collects",
+   "name": "What It Knows About You",
+   "mark": "🕵️",
+   "size": 5,
+   "effect": "trust",
+   "what": "Each app's page names some of what it may collect, and says if that is tied to you.",
+   "seen": "Without these answers a maker can't send in a new app or an update. The answers are the makers' own, and they have to keep them right.",
+   "source": "https://developer.apple.com/app-store/app-privacy-details/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "as-off-again",
+   "name": "Off Again From Its Icon",
+   "mark": "🗑️",
+   "size": 5,
+   "effect": "send",
+   "what": "You hold the icon, tap three times, and it's gone.",
+   "seen": "Apple's iPhone guide: Remove App, Delete App, Delete. What it kept in iCloud stays.",
+   "source": "https://support.apple.com/guide/iphone/remove-or-delete-apps-iph248b543ca/ios",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "as-new-by-itself",
+   "name": "The Newest One, by Itself",
+   "mark": "🔄",
+   "size": 6,
+   "effect": "ask3",
+   "what": "On an iPhone or iPad, an app keeps itself up to date unless you change that.",
+   "seen": "In an average week of 2025 about 46.6 billion updates came by themselves, and 0.7 billion by hand.",
+   "source": "https://www.apple.com/legal/app-store/transparency/2025/",
+   "read": "2026-12-26"
+  },
+  {
+   "id": "as-ten-thousand",
+   "name": "Many Can Try It First",
+   "mark": "🧪",
+   "size": 4,
+   "effect": "focus",
+   "what": "A maker can let real people try an app before it comes out.",
+   "seen": "With TestFlight a maker can ask up to 100 people from the team and 10,000 others, by email or a link.",
+   "source": "https://developer.apple.com/testflight/",
+   "read": "2026-12-26"
+  }
+ ],
+ "left_out": [
+  "A winner. None is declared. A match finds questions, and proves nothing about either of the two.",
+  "Apple and the people who work there. They have no part in this deck and haven't approved it.",
+  "What speaks against it: what makers pay, what is turned away, and that one company decides. This deck is about our own weak places.",
+  "What can't be compared. An app is made by a maker and run by a phone. A skill is a file that you can read, run by your own AI.",
+  "Getting your money back. Everything in RAR is free."
+ ],
+ "asked": {
+  "sharp-at-three": [
+   [
+    "On the App Store I press Get, and it's there. How many presses is it with you?",
+    "More than one, and nobody has counted them with a new person. Get it copies a line, and you give that line to your AI. A phone that you paired with your Brainstem first has a button that puts a card's skill in, but pairing is a job of its own. To do: count the steps for each of the three uses, and let the number only get smaller."
+   ]
+  ],
+  "every-way-in": [
+   [
+    "When a friend sends me an app, the link opens its page, and there is one button. What does your link open?",
+    "The page of that one skill. On 26 December 2026, 175 of 466 such pages had a button called Get it, and 262 had one that opens the skill where it lives. Neither is one press: you still carry a line to your AI. To do: watch somebody new open a link that a friend sent, on a phone, and write down where they stop."
+   ]
+  ],
+  "somebody-new": [
+   [
+    "Up to 10,000 strangers can try an app before it comes out. How many tried yours?",
+    "None that we watched. Programs, other AIs and we ourselves did. To do: five people, one job each, one clock. The deck Five Strangers, One Clock says how, and the first five are still to be found."
+   ]
+  ],
+  "newest-one": [
+   [
+    "My apps are up to date by themselves. Is a skill from you?",
+    "No. What you took stays as it was until you take it again. That has a good side: nothing changes behind your back. But you don't hear that a better one is there. And BookFactory is in our list three times, with only one of them the newest. To do: one name, one thing. Then say it when something newer is there."
+   ]
+  ],
+  "done-means-done": [
+   [
+    "I delete an app from its icon. How do I get your skill out again?",
+    "An agent is one file in the Brainstem's folder. Take the file out, and the skill is gone. What it has saved may stay. The folder we give to other AIs says what a skill keeps, where we have checked: 94 of 157 skills. The skill's own page doesn't say it yet. To do: put that there, with how to take it out."
+   ]
+  ],
+  "any-ai": [
+   [
+    "I see what an app collects before I take it. Do I see what your skill sends away?",
+    "Not on its page. By 26 December 2026 we had checked 157 skills: 135 say what they need, 54 what they send, 94 what they keep. What is sent and kept stands only in the folder for AIs. To do: put it on the page a person opens, and say plainly when nobody has looked yet."
+   ]
+  ],
+  "one-way-to-make": [
+   [
+    "Apple tells a maker what usually goes wrong, before they send it in. Do you?",
+    "Since 26 December 2026, yes: the deck Works the First Time holds twelve lessons from mending 19 skills. RAR checks five of them by itself, one only in part. But RAR's own rules still spend 58 lines on a second way to make an agent, and that way never worked. To do: replace those 58 lines with one that names the way that works."
+   ]
+  ],
+  "stays-simple": [
+   [
+    "Everybody knows what an app is. What is an agent?",
+    "One file that gives your AI one new skill. A stack is one or more that go in together. RAR's first page says so if you ask “what is this?”, but there it calls an agent a skill. And our menu had 16 words for things on 26 December 2026. To do: ask somebody new after one minute. If they can't say it back, the words are wrong, not the person."
+   ]
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-27T03:12:34Z",
+  "generated_at": "2026-12-27T03:52:32Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -28479,7 +28479,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -28674,7 +28674,7 @@
           "verified": true
         },
         "decks/index.json": {
-          "sha256": "b3f3dad4df0317c6e855f8f81b5e427af94f4131be43d385c2e5ade5494938e5",
+          "sha256": "bf7c0066a38ccf1ff01e14630719a19df369e9296ab314faf84779d94fa78673",
           "verified": true
         },
         "decks/lemonade-stand/deck.json": {
