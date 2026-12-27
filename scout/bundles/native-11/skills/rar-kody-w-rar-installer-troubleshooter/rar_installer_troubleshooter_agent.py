@@ -55,7 +55,7 @@ except ImportError:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/rar_installer_troubleshooter_agent",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "display_name": "RAPP Roadside",
     "maintainer_system": "RAPP Pit Crew",
     "machine_issue_artifact": "Roadside Frame",
@@ -2971,9 +2971,6 @@ class RappRoadsideAgent(BasicAgent):
                     "grail_modified": False,
                 }
             )
-
-
-RarInstallerTroubleshooterAgent = RappRoadsideAgent
 
 
 def main(argv=None):

@@ -1,6 +1,6 @@
 {
   "name": "fleet-management",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Drop-in pack that turns one brainstem into a fleet controller for a network of Mac-mini brainstems. Two files: fleet_agent.py (the SSH-driven fleet adapter — discover, authorize, exec, read, write, tail, chat any twin on any peer, mesh-exec, mesh-chat, plus brainstem-aware actions like provision_brainstem / install_agent / hatch_egg / boot_federation; AND escape-hatch actions custom / extend /...",
   "author": {
     "name": "RAPP Agent Registry"

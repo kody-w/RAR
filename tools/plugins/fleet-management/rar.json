@@ -1,11 +1,11 @@
 {
   "schema": "rar-plugin/1.0",
   "name": "fleet-management",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "source": "https://github.com/kody-w/RAR/tree/main/stacks/fleet-management",
   "agents": {
     "fleet_agent.py": "abf5f9d78da5fa58e804f8770fb4eb8462fcf67bdd5e1ec49c107e898e07a9fa",
-    "twin_egg_hatcher_agent.py": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2"
+    "twin_egg_hatcher_agent.py": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3"
   },
   "also": {}
 }

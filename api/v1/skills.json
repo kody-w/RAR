@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "1e71c995d0e6039f3014aeec65be237c1055200542caab0b7fa64a28fcf33074",
+    "scout_catalog": "588e862b64552e95bb580648f64da0cfcaaadcd697e62861a7bfc8a50bce5a7b",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -38718,23 +38718,23 @@
       ],
       "slug": "rar-kody-w-rar-installer-troubleshooter",
       "source": {
-        "artifact_sha256": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe",
+        "artifact_sha256": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4",
         "entrypoint": "scout/bundles/native-11/skills/rar-kody-w-rar-installer-troubleshooter/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-11/skills/rar-kody-w-rar-installer-troubleshooter/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-11/skills/rar-kody-w-rar-installer-troubleshooter/SKILL.md",
-            "sha256": "34ccc3e019c9ba12009c85163f610170a56347802643531c9cef3e39aa6fcfb6",
+            "sha256": "6bbf7515ada7f5bcc81bfe3c4955744f9d0f42b8ce00701068dd7690759d4372",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-11/skills/rar-kody-w-rar-installer-troubleshooter/SKILL.md"
           },
           {
             "path": "scout/bundles/native-11/skills/rar-kody-w-rar-installer-troubleshooter/rapp/agent.lock.json",
-            "sha256": "3a5bd80c7dbc3d83dcb80fe22fbfb628598c1dd86851c5a1d646eebe76c62d0b",
+            "sha256": "943c0f26469ca1df80e03a158ed7b7ab508b42b275c3a162d45e01c17abc5121",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-11/skills/rar-kody-w-rar-installer-troubleshooter/rapp/agent.lock.json"
           },
           {
             "path": "scout/bundles/native-11/skills/rar-kody-w-rar-installer-troubleshooter/rar_installer_troubleshooter_agent.py",
-            "sha256": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe",
+            "sha256": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-11/skills/rar-kody-w-rar-installer-troubleshooter/rar_installer_troubleshooter_agent.py"
           },
           {
@@ -38744,7 +38744,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "05ebd0454cee5c8e3ec265d0f74e79b7eb866004",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -38758,7 +38758,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "artifact_type": "skill",
