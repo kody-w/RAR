@@ -39,11 +39,42 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "programs": [],
+  "python_modules": [
+    "azure",
+    "requests"
+  ],
   "runtime_name": "ArtGenerator",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "description": {
+        "description": "A detailed text prompt describing the original image to generate.",
+        "maxLength": 4000,
+        "type": "string"
+      },
+      "open_in_browser": {
+        "default": true,
+        "description": "Open the saved image in the local default browser.",
+        "type": "boolean"
+      },
+      "quality": {
+        "default": "medium",
+        "description": "Generation quality and cost level.",
+        "type": "string"
+      },
+      "size": {
+        "default": "1024x1024",
+        "description": "Dimensions of the generated image.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "description"
+    ],
     "type": "object"
   },
   "version": "1.0.0"

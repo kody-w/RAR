@@ -4,9 +4,7 @@
   "agent_sha256": "5ecb7c5df541c3659764417cb7cc0122fec1954583390881e4e9fee7bea60e3a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DynamicsCRUDAgent",
-  "host_dependencies": [
-    "utils.storage_factory"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "Bill Whalen",
     "category": "integrations",
@@ -28,6 +26,11 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "azure"
+  ],
   "runtime_name": "DynamicsCRUD",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

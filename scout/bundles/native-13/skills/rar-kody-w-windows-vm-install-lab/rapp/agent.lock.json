@@ -36,11 +36,53 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "WindowsVmInstallLab",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "action": {
+        "description": "Lab operation to start or inspect.",
+        "enum": [
+          "build_base",
+          "cleanup",
+          "download_iso",
+          "full",
+          "setup",
+          "status",
+          "test"
+        ],
+        "type": "string"
+      },
+      "older_than_days": {
+        "description": "Retention threshold for cleanup. Default 14.",
+        "maximum": 365,
+        "minimum": 1,
+        "type": "integer"
+      },
+      "run_id": {
+        "description": "Run ID returned by a prior operation. Used by status.",
+        "type": "string"
+      },
+      "scenarios": {
+        "description": "Optional scenario subset for test or full.",
+        "items": {
+          "enum": [
+            "fresh",
+            "preinstalled",
+            "rerun",
+            "upgrade"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "required": [
+      "action"
+    ],
     "type": "object"
   },
   "version": "1.0.0"

@@ -24,6 +24,11 @@
     ],
     "version": "1.5.1"
   },
+  "model_settings": [],
+  "programs": [
+    "ffmpeg"
+  ],
+  "python_modules": [],
   "runtime_name": "RappCrispy",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

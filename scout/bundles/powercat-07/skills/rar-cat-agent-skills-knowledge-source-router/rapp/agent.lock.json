@@ -41,6 +41,9 @@
     ],
     "version": "4.0.3"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "KnowledgeSourceRouter",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

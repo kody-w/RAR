@@ -23,6 +23,7 @@ import importlib.util
 import json
 import os
 import re
+import shlex
 import shutil
 import stat
 import subprocess
@@ -93,7 +94,7 @@ DEFAULT_SCHEDULE = {
 }
 
 
-def _read(request, tries=5):
+def _download(request, tries=5):
     """Fetch a file. A busy server (429, 5xx) or a dropped line gets another chance, after 2, 4, 8 and 16 seconds.
 
     Until 26 December 2026 one 503 among dozens of files ended the whole run. What arrives is still checked against its fingerprint."""
@@ -184,7 +185,7 @@ def _load_toaster():
             headers={"User-Agent": "rar-scout-export/1.0"},
         )
         try:
-            data = _read(request)
+            data = _download(request)
         except urllib.error.URLError as error:
             raise RuntimeError(f"could not fetch pinned RAPP Toaster: {error}") from error
         temporary = tempfile.NamedTemporaryFile(
@@ -223,7 +224,7 @@ def _installer_bytes(filename):
             headers={"User-Agent": "rar-scout-export/1.0"},
         )
         try:
-            data = _read(request)
+            data = _download(request)
         except urllib.error.URLError as error:
             raise RuntimeError(
                 f"could not fetch pinned {filename}: {error}"
@@ -290,6 +291,67 @@ def _resolve_registry_source(entry, source_path):
 
 def _normalized_identifier(value):
     return re.sub(r"[^a-z0-9]+", "", str(value).lower())
+
+
+class _Unreadable(ValueError):
+    """This value only exists once the agent runs."""
+
+
+def _read(node, env):
+    """What a node of the agent's source says, without running it: list(KINDS), "a, " + X and f"up to {MAX}" too."""
+    if isinstance(node, ast.Constant):
+        return node.value
+    if isinstance(node, ast.Name) and node.id in env:
+        return env[node.id]
+    if isinstance(node, ast.Attribute) and isinstance(node.value, ast.Name) and node.attr in env:
+        return env[node.attr]
+    if isinstance(node, (ast.List, ast.Tuple, ast.Set)):
+        return [_read(item, env) for item in node.elts]
+    if isinstance(node, ast.Dict):
+        found = {}
+        for key, value in zip(node.keys, node.values):
+            try:
+                found.update(_read(value, env) if key is None else {_read(key, env): _read(value, env)})
+            except _Unreadable:
+                pass
+        return found
+    if isinstance(node, ast.JoinedStr):
+        return "".join(str(_read(part.value if isinstance(part, ast.FormattedValue) else part, env)) for part in node.values)
+    try:
+        if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Add):
+            return _read(node.left, env) + _read(node.right, env)
+        if isinstance(node, ast.Subscript):
+            return _read(node.value, env)[_read(node.slice, env)]
+        if isinstance(node, ast.Call) and len(node.args) == 1 and not node.keywords:
+            if isinstance(node.func, ast.Name) and node.func.id in ("list", "tuple", "sorted"):
+                return (sorted if node.func.id == "sorted" else list)(_read(node.args[0], env))
+            if isinstance(node.func, ast.Attribute) and node.func.attr == "join":
+                return _read(node.func.value, env).join(_read(node.args[0], env))
+    except (AttributeError, IndexError, KeyError, TypeError) as error:
+        raise _Unreadable(str(error)) from error
+    raise _Unreadable(type(node).__name__)
+
+
+def _parameters_in_source(tree, class_name):
+    """An agent's parameters where the Toaster could not read them: 33 of 459 skills never said what they take."""
+    env = {}
+    entry = next((n for n in tree.body if isinstance(n, ast.ClassDef) and n.name == class_name), None)
+    for node in [*tree.body, *(entry.body if entry else [])]:
+        if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+            try:
+                env[node.targets[0].id] = _read(node.value, env)
+            except _Unreadable:
+                pass
+    for scope in filter(None, (entry, tree)):
+        for node in ast.walk(scope):
+            if not isinstance(node, ast.Dict):
+                continue
+            for key, value in zip(node.keys, node.values):
+                if isinstance(key, ast.Constant) and key.value == "parameters" and isinstance(value, ast.Dict):
+                    found = _read(value, env)
+                    if isinstance(found.get("properties"), dict) and found["properties"]:
+                        return found
+    return None
 
 
 def _public_agent_contract(toaster, raw, manifest):
@@ -385,8 +447,12 @@ def _public_agent_contract(toaster, raw, manifest):
         key=lambda item: item[0],
     )
     parameters = metadata.get("parameters")
-    if not isinstance(parameters, dict):
-        parameters = {"type": "object", "properties": {}, "required": []}
+    if not isinstance(parameters, dict) or not parameters.get("properties"):
+        parameters = (
+            _parameters_in_source(tree, node.name)
+            or parameters
+            or {"type": "object", "properties": {}, "required": []}
+        )
     return {
         "name": (
             runtime_name
@@ -405,42 +471,140 @@ def _public_agent_contract(toaster, raw, manifest):
 
 
 def _host_dependencies(source, manifest):
-    dependencies = []
-    for module in (
-        "utils.azure_file_storage",
-        "utils.storage_factory",
-        "azure.functions",
-    ):
-        if re.search(rf"\b{re.escape(module)}\b", source):
-            dependencies.append(module)
-    dependencies.extend(
-        f"env:{name}" for name in manifest.get("requires_env", []) if name
-    )
-    return sorted(set(dependencies))
+    """What only the program around the agent could bring. The runner brings a Brainstem's store, and no more."""
+    brought = {"azure_file_storage", "dynamics_storage", "storage_factory"}
+    wanted = {
+        f"utils.{name}"
+        for name in re.findall(r"^\s*(?:from|import)\s+utils\.(\w+)", source, re.MULTILINE)
+        if name not in brought
+    }
+    wanted.update(f"env:{name}" for name in manifest.get("requires_env", []) if name)
+    return sorted(wanted)
 
 
-def _scout_instructions(identity, linked_name, original):
-    preface = f"""## Microsoft Scout runtime
+def _python_modules(source):
+    """What the agent imports that neither Python nor the runner brings. Only the runner knows whether it is there."""
+    brought = {"agents", "basic_agent", "utils", "openrappter", "pyodide", "js", "__future__"}
+    wanted = set()
+    for node in ast.walk(ast.parse(source)):
+        if isinstance(node, ast.Import):
+            wanted.update(alias.name.split(".")[0] for alias in node.names)
+        elif isinstance(node, ast.ImportFrom) and not node.level and node.module:
+            wanted.add(node.module.split(".")[0])
+    return sorted(wanted - brought - set(sys.stdlib_module_names))
 
-This is the reversible Scout projection of `{identity}`. The original RAPP
-agent is preserved byte-for-byte in `{linked_name}` and in the RCI capsule.
 
-When Scout can execute local files, resolve this skill directory and run:
+def _programs(source):
+    """Programs the agent starts by name, but for those that every computer has."""
+    everywhere = {"bash", "caffeinate", "codesign", "curl", "ditto", "hdiutil", "open", "pac.cmd", "powershell", "ps",
+                  "python3", "screencapture", "ssh", "sysctl", "tar", "taskkill"}
+    found = set()
+    for node in ast.walk(ast.parse(source)):
+        if not isinstance(node, ast.Call) or not node.args:
+            continue
+        called = node.func.attr if isinstance(node.func, ast.Attribute) else getattr(node.func, "id", "")
+        first = node.args[0]
+        if called in ("run", "Popen", "call", "check_call", "check_output") and isinstance(first, ast.List) and first.elts:
+            first = first.elts[0]
+        elif called != "which":
+            continue
+        if isinstance(first, ast.Constant) and isinstance(first.value, str) and "/" not in first.value:
+            found.add(first.value)
+    return sorted(found - everywhere)
+
+
+def _model_settings(source):
+    """The settings an agent looks at to find an AI model. Without one of them it has nobody to ask."""
+    return [
+        name
+        for name in ("RAPP_BRAINSTEM_URL", "OPENAI_API_KEY", "AZURE_OPENAI_ENDPOINT", "ANTHROPIC_API_KEY")
+        if re.search(rf"[\"']{name}[\"']", source)
+    ]
+
+
+def _example(schema, *given):
+    """Arguments to try it with: the first given ones that it takes, or what it can't do without, in < >."""
+    fields = schema.get("properties") or {}
+    required = schema.get("required") or []
+    for arguments in given:
+        if arguments and set(required) <= set(arguments) and (not fields or set(arguments) <= set(fields)):
+            return arguments
+    example = {}
+    for name in required:
+        field = fields.get(name) if isinstance(fields.get(name), dict) else {}
+        kind = field.get("type")
+        example[name] = (
+            field["enum"][0] if field.get("enum")
+            else field["default"] if "default" in field
+            else {"integer": 1, "number": 1, "boolean": True, "array": [], "object": {}}.get(kind, f"<{name.replace('_', ' ')}>")
+        )
+    return example
+
+
+def _notes(identity):
+    """What people wrote down about a skill: what it does in plain words, what it needs, what to try first."""
+    global _NOTES
+    if _NOTES is None:
+        asks = json.loads((ROOT / "state" / "asks.json").read_text(encoding="utf-8"))
+        _NOTES = (asks.get("cards") or {}, asks.get("skills") or {})
+    cards, skills = _NOTES
+    return {**{key: value for key, value in cards.get(identity, {}).items() if key in ("say", "needs")}, **skills.get(identity, {})}
+
+
+_NOTES = None
+
+
+def _skill_page(toasted, identity, linked_name, version, manifest, schema, words, example):
+    """The SKILL.md an AI reads each time it uses the skill: what it does, what it needs, how to run it.
+
+    The Toaster's own page carries the whole agent twice, as code and as a capsule. Half of those pages were longer
+    than 29,000 characters, and an AI that had never seen RAR was cut off in the middle of how to run it. That page
+    is still in the folder, as rapp/toasted.md."""
+    home = manifest.get("source") or {}
+    home = home if home.get("aggregated") else {}
+    notes = _notes(identity)
+    say = " ".join(str(notes.get("say") or manifest.get("description") or "").split())
+    line = json.dumps(example, ensure_ascii=False)
+    fill_in = " Put the real thing in place of the words in `< >`." if re.search(r"<[^<>]+>", line) else ""
+    parts = [f"# {str(manifest.get('display_name') or linked_name.removesuffix('.py')).strip()}", say]
+    if home:
+        parts.append(
+            f"**This skill lives in {home['source_name']}: <{home['upstream_url']}>. Take it from there.** This folder is "
+            "RAR's signpost to it, with a short checklist of RAR's own for this kind of work."
+        )
+    facts = [f"- **{label}:** {notes[label.lower()]}" for label in ("Needs", "Sends", "Keeps") if notes.get(label.lower())]
+    if facts:
+        parts.append("\n".join(facts))
+    parts.append(f"""## Run it
+
+In this folder, with Python 3:
 
 ```bash
 python3 scripts/run_agent.py --preflight
-echo '{{}}' | python3 scripts/run_agent.py
+python3 scripts/run_agent.py {shlex.quote(line)}
 ```
 
-Pass the real JSON arguments instead of `{{}}`. The runner verifies the linked
-agent SHA-256 before importing it. If preflight reports a host dependency that
-Scout cannot satisfy, use the `brainstem_chat` MCP tool to run the canonical
-agent in the user's Brainstem. Never paraphrase the factory or agent into a new
-implementation. The generic direct-file commands in the generated Toaster
-section are recovery guidance; Scout should prefer the verified runner.
+The first line says `RAPP_READY`, or `RAPP_DEGRADED` and what is missing here; a part of it may work all the same. The
+second is an example that really runs, so first change the JSON to what the person wants.{fill_in}
 
-"""
-    return preface + original.strip()
+- What went wrong stands in the answer itself, so read the answer.
+- One call may do only a part of the job. If a word on this page isn't clear, look in `{linked_name}`: it is the whole skill.
+- Ask the person before you install anything, and before you send or publish anything.
+- If it can't do the job here, say so and do the job your own way. Don't rewrite the agent and call it this skill.
+- If you have a tool called `brainstem_chat`, the person's own Brainstem can run it as well.
+
+To keep this skill, put the whole folder where your AI keeps its skills, for example in `~/.claude/skills/`.""")
+    if (schema or {}).get("properties"):
+        parts.append("## What it takes\n\n```json\n" + json.dumps(schema, indent=2, sort_keys=True, ensure_ascii=False) + "\n```")
+    words = str(words or "").strip()
+    if words and not home and " ".join(words.split()) != say:
+        parts.append("## From its maker\n\n" + words)
+    parts.append(f"""## In this folder
+
+`{linked_name}` is `{identity}` {version} from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
+tools that turn a skill back into an agent; you don't need to read it.""")
+    return toasted[: toasted.index("\n---\n", 4) + 5] + "\n" + "\n\n".join(parts) + "\n"
 
 
 def _write_skill_bundle(
@@ -480,6 +644,12 @@ def _write_skill_bundle(
             "perform": public_contract["perform"],
         }
 
+    example_call = manifest.get("example_call")
+    example_args = (
+        example_call.get("args") or {}
+        if isinstance(example_call, dict)
+        else {}
+    )
     rci["slug"] = scout_name
     platform = dict(rci.get("platform") or {})
     metadata = dict(platform.get("metadata") or {})
@@ -492,32 +662,40 @@ def _write_skill_bundle(
     })
     platform["metadata"] = metadata
     rci["platform"] = platform
-    rci["instructions"] = _scout_instructions(
+    toasted = toaster.write_skill(rci)
+    schema = rci.get("parameters") or {"type": "object", "properties": {}}
+    version = str(manifest.get("version") or rci.get("version") or "0.0.0")
+    skill_bytes = _skill_page(
+        toasted.decode("utf-8"),
         identity,
         virtual_filename,
-        rci.get("instructions") or rci.get("description") or "",
-    )
-
-    skill_bytes = toaster.write_skill(rci)
+        version,
+        manifest,
+        schema,
+        rci.get("instructions"),
+        _example(schema, _notes(identity).get("try"), example_args),
+    ).encode("utf-8")
     skill_dir = destination / "skills" / scout_name
-    skill_dir.mkdir(parents=True, exist_ok=True)
+    lock_dir = skill_dir / "rapp"
+    lock_dir.mkdir(parents=True)
     (skill_dir / "SKILL.md").write_bytes(skill_bytes)
     (skill_dir / virtual_filename).write_bytes(raw)
+    (lock_dir / "toasted.md").write_bytes(toasted)
 
     source_text = raw.decode("utf-8")
     lock = {
         "schema": LOCK_SCHEMA,
         "agent": identity,
-        "version": str(manifest.get("version") or rci.get("version") or "0.0.0"),
+        "version": version,
         "agent_file": virtual_filename,
         "agent_sha256": actual,
         "digest_algorithm": "sha256-lf-v1",
         "manifest": manifest,
-        "tool_schema": rci.get("parameters") or {
-            "type": "object",
-            "properties": {},
-        },
+        "tool_schema": schema,
         "host_dependencies": _host_dependencies(source_text, manifest),
+        "python_modules": _python_modules(source_text),
+        "programs": _programs(source_text),
+        "model_settings": _model_settings(source_text),
         "runtime_name": rci.get("name"),
         "entry_class": (
             public_contract["class_name"]
@@ -525,8 +703,6 @@ def _write_skill_bundle(
             else (rci.get("impl") or {}).get("class")
         ),
     }
-    lock_dir = skill_dir / "rapp"
-    lock_dir.mkdir()
     (lock_dir / "agent.lock.json").write_text(
         _json(lock),
         encoding="utf-8",
@@ -538,12 +714,6 @@ def _write_skill_bundle(
     runner.write_text(runner_template, encoding="utf-8", newline="\n")
     runner.chmod(runner.stat().st_mode | stat.S_IXUSR | stat.S_IXGRP | stat.S_IXOTH)
 
-    example_call = manifest.get("example_call")
-    example_args = (
-        example_call.get("args") or {}
-        if isinstance(example_call, dict)
-        else {}
-    )
     return {
         "identity": identity,
         "skill_name": scout_name,
@@ -556,7 +726,7 @@ def _write_skill_bundle(
         "description": rci.get("description") or "",
         "parameters": rci.get("parameters") or {},
         "example_args": example_args,
-        "version": str(manifest.get("version") or rci.get("version") or "0.0.0"),
+        "version": version,
         "channel": channel,
         "_skill_dir": str(skill_dir),
     }
@@ -679,7 +849,7 @@ def _fetch_federated(entry):
         headers={"User-Agent": "rar-scout-export/1.0"},
     )
     try:
-        raw = _read(request)
+        raw = _download(request)
     except urllib.error.URLError as error:
         raise RuntimeError(f"{entry['id']}: fetch failed: {error}") from error
     actual = _sha256(_lf(raw))

@@ -40,6 +40,9 @@
     ],
     "version": "4.1.4"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "AiFirstProcessRedesign",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

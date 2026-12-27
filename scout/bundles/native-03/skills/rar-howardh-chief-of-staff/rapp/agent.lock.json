@@ -28,6 +28,12 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [
+    "npx",
+    "workiq"
+  ],
+  "python_modules": [],
   "runtime_name": "ChiefOfStaff",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

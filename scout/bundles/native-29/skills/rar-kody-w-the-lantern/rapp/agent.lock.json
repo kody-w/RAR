@@ -26,6 +26,13 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [
+    "blender"
+  ],
+  "python_modules": [
+    "certifi"
+  ],
   "runtime_name": "TheLantern",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

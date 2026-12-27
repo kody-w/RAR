@@ -27,6 +27,11 @@
     ],
     "version": "1.0.2"
   },
+  "model_settings": [],
+  "programs": [
+    "git"
+  ],
+  "python_modules": [],
   "runtime_name": "RappterEngine",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

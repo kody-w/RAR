@@ -27,11 +27,34 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "ChainComposer",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "dry_run": {
+        "default": true,
+        "description": "Cosmetic — composer never auto-runs regardless. Always True.",
+        "type": "boolean"
+      },
+      "out_dir": {
+        "description": "Where to write the plan JSON + executable script.",
+        "type": "string"
+      },
+      "timeout_s": {
+        "default": 120,
+        "type": "integer"
+      },
+      "user_prompt": {
+        "description": "The operator's natural-language request to be composed into a chain.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "user_prompt"
+    ],
     "type": "object"
   },
   "version": "1.0.1"

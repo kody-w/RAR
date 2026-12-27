@@ -38,6 +38,18 @@
     ],
     "version": "1.0.2"
   },
+  "model_settings": [
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "programs": [],
+  "python_modules": [
+    "PyPDF2",
+    "azure",
+    "docx",
+    "openai",
+    "pypdf",
+    "reportlab"
+  ],
   "runtime_name": "ContractAnalysis",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

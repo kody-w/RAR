@@ -26,6 +26,13 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [
+    "ffmpeg",
+    "ffprobe",
+    "rsvg-convert"
+  ],
+  "python_modules": [],
   "runtime_name": "CommonsShow",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

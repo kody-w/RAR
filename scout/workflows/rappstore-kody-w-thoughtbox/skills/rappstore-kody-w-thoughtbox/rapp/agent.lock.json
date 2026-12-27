@@ -23,11 +23,62 @@
     "ui": "ui/index.html",
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "Thoughtbox",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "action": {
+        "description": "The action to perform.",
+        "enum": [
+          "append",
+          "list",
+          "search",
+          "tag",
+          "export",
+          "import_json",
+          "stats",
+          "delete"
+        ],
+        "type": "string"
+      },
+      "blob": {
+        "description": "JSON string to import (for import_json).",
+        "type": "string"
+      },
+      "id": {
+        "description": "Entry ID (for delete).",
+        "type": "string"
+      },
+      "limit": {
+        "description": "Cap on results (default 50, max 1000).",
+        "type": "integer"
+      },
+      "query": {
+        "description": "Substring to search for in entry text.",
+        "type": "string"
+      },
+      "tag": {
+        "description": "Tag to filter by (for tag action).",
+        "type": "string"
+      },
+      "tags": {
+        "description": "Optional tags for the new entry.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "text": {
+        "description": "Body of a new entry (for append).",
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
     "type": "object"
   },
   "version": "1.0.0"

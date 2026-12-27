@@ -26,11 +26,45 @@
     ],
     "version": "1.0.3"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "install_rappter_distro",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "action": {
+        "description": "'check'   = source kernel discovered? where will target land? (read-only). 'status'  = state at source_home and target_home. 'dry-run' = walk both phases, write nothing. 'hatch'   = copy kernel + lay distro. Requires confirm=true.",
+        "enum": [
+          "check",
+          "status",
+          "dry-run",
+          "hatch"
+        ],
+        "type": "string"
+      },
+      "branch": {
+        "default": "main",
+        "description": "Git branch of kody-w/rappter-distro to install from. Defaults to 'main'.",
+        "type": "string"
+      },
+      "confirm": {
+        "default": false,
+        "description": "Required true for action='hatch'. Without it, hatch refuses and returns a dry-run preview instead.",
+        "type": "boolean"
+      },
+      "source_home": {
+        "description": "Path to the canonical grail brainstem install. Defaults to $BRAINSTEM_HOME or ~/.brainstem. Read-only — never modified.",
+        "type": "string"
+      },
+      "target_home": {
+        "description": "Where to hatch the rappter organism. Defaults to $RAPPTER_HOME or ~/.brainstem-rappter. Created if missing; kernel + distro files land here.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
     "type": "object"
   },
   "version": "1.0.3"

@@ -53,6 +53,13 @@
     ],
     "version": "0.1.2"
   },
+  "model_settings": [
+    "RAPP_BRAINSTEM_URL",
+    "OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "BakeoffFactory",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

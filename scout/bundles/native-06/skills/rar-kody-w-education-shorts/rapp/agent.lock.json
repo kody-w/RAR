@@ -40,10 +40,84 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [
+    "copilot",
+    "git",
+    "hyperframes",
+    "npx"
+  ],
+  "python_modules": [
+    "eshorts"
+  ],
   "runtime_name": "EducationShorts",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "action": {
+        "description": "What to do. Default: status.",
+        "enum": [
+          "setup",
+          "brief",
+          "once",
+          "script",
+          "compose",
+          "check",
+          "render",
+          "status",
+          "list",
+          "verify"
+        ],
+        "type": "string"
+      },
+      "audience": {
+        "description": "Who it is for, e.g. 'curious teens'.",
+        "type": "string"
+      },
+      "notes": {
+        "description": "Anything the writer must include or avoid.",
+        "type": "string"
+      },
+      "quality": {
+        "description": "Render quality. Default high.",
+        "enum": [
+          "draft",
+          "high"
+        ],
+        "type": "string"
+      },
+      "script": {
+        "description": "A rapp-education-short/1.0 script object (from action='brief'): title, topic, chip, scenes[] with kind/heading/lines/visual/emphasis. If given, YOU are the writer.",
+        "type": "object"
+      },
+      "skip_render": {
+        "description": "Stop after compose + check (no MP4).",
+        "type": "boolean"
+      },
+      "slug": {
+        "description": "Short id, e.g. 'why-sky-blue' (lowercase, hyphens).",
+        "type": "string"
+      },
+      "theme": {
+        "description": "Palette. Default: hashed from slug.",
+        "enum": [
+          "midnight",
+          "ember",
+          "forest",
+          "paper",
+          "ocean"
+        ],
+        "type": "string"
+      },
+      "tone": {
+        "description": "e.g. 'clear, warm, a little playful'.",
+        "type": "string"
+      },
+      "topic": {
+        "description": "What the Short teaches (one sentence).",
+        "type": "string"
+      }
+    },
     "required": [],
     "type": "object"
   },

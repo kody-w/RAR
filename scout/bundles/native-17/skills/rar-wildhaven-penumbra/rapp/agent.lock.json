@@ -28,10 +28,27 @@
     ],
     "version": "1.0.2"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "Penumbra",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "context": {
+        "description": "Any input you want Penumbra to read for subtext.",
+        "type": "string"
+      },
+      "mode": {
+        "description": "read: heuristic subtext read (default) | soul: return personality prompt for LLM use | info: print the daemon's stat block.",
+        "enum": [
+          "read",
+          "soul",
+          "info"
+        ],
+        "type": "string"
+      }
+    },
     "required": [],
     "type": "object"
   },

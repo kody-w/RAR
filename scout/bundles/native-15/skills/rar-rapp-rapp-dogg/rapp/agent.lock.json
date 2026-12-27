@@ -31,6 +31,9 @@
     ],
     "version": "1.0.4"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "rapp_dogg",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

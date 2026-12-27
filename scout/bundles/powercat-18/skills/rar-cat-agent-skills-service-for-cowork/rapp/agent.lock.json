@@ -39,6 +39,9 @@
     ],
     "version": "3.0.2"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "ServiceForCowork",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

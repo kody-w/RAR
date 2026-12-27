@@ -10,6 +10,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shlex
 import shutil
 import subprocess
 import sys
@@ -195,7 +196,7 @@ def test_every_primary_skill_is_reversible_and_exactly_pinned():
 
         skill = skill_path.read_text(encoding="utf-8")
         lock = json.loads(lock_path.read_text())
-        capsule = capsule_of(skill)
+        capsule = capsule_of((directory / "rapp" / "toasted.md").read_text(encoding="utf-8"))
         preserved = capsule["preserved"]["agent"]
         linked = directory / preserved["filename"]
 
@@ -463,6 +464,162 @@ def test_bookfactory_tamper_refusal(tmp_path):
     )
     assert after.returncode == 3
     assert "RAPP_UNAVAILABLE:integrity-mismatch" in after.stderr
+
+
+def run_line(skill_text: str) -> str:
+    """The one line of a SKILL.md that uses the skill."""
+    lines = [
+        line
+        for line in skill_text.splitlines()
+        if line.startswith("python3 scripts/run_agent.py ") and " --" not in line[:32]
+    ]
+    assert len(lines) == 1, lines
+    return lines[0]
+
+
+def all_skill_pages():
+    return sorted(SCOUT.glob("*/*/skills/*/SKILL.md")) + sorted(SCOUT.glob("starter/skills/*/SKILL.md"))
+
+
+def test_every_skill_can_be_used_as_it_says():
+    """On 26 December 2026 four AIs that had never seen RAR each got one skill. The example they were given, {}, was refused
+    by 373 of 459 skills, 33 never said what they take, and half of the pages were longer than 29,000 characters, because each
+    carried its agent twice. An example is one the skill takes now, and the page holds what an AI needs to run it, no more."""
+    from scripts import scout_run_agent
+
+    silent = []
+    for path in all_skill_pages():
+        skill = path.read_text(encoding="utf-8")
+        lock = json.loads((path.parent / "rapp" / "agent.lock.json").read_text(encoding="utf-8"))
+        scout_run_agent.validate(json.loads(shlex.split(run_line(skill))[2]), lock["tool_schema"])
+        assert skill.count("\n## Run it\n") == 1 and "--preflight" in skill, path
+        assert not CAPSULE.search(skill), f"{path} carries the capsule again"
+        assert "class " + lock["entry_class"] + "(" not in skill, f"{path} carries its code again"
+        if not lock["tool_schema"].get("properties"):
+            silent.append(lock["agent"])
+        assert len(skill) < 20_000, f"{path} is too long to read each time"
+        home = lock["manifest"].get("source") or {}
+        if home.get("aggregated"):
+            assert f"**This skill lives in {home['source_name']}: <{home['upstream_url']}>." in skill, path
+    assert set(silent) <= {"@rapp/ping_agent", "@kody-w/rapp_x_notary_canary_agent"}, "says nothing about what it takes"
+
+
+def test_the_check_names_what_is_missing_here(tmp_path):
+    """The PDF reader's check said ready, and then the reader said pypdf was not there."""
+    record = next(entry for entry in CATALOG["skills"] if entry["identity"] == "@kody-w/pdf_reader_agent")
+    bundle = tmp_path / "reader"
+    shutil.copytree(primary_skill_dir(record), bundle)
+    lock_path = bundle / "rapp" / "agent.lock.json"
+    lock = json.loads(lock_path.read_text(encoding="utf-8"))
+    assert lock["python_modules"] == ["pypdf"]
+
+    def check(**env):
+        return subprocess.run(
+            [sys.executable, str(bundle / "scripts" / "run_agent.py"), "--preflight"],
+            capture_output=True, text=True, timeout=30, env={**os.environ, **env},
+        ).stdout.strip()
+
+    lock.update(
+        python_modules=["json", "no_such_module_anywhere"],
+        host_dependencies=["env:RAR_TEST_KEY"],
+        programs=["no-such-program-anywhere"],
+        model_settings=["RAR_TEST_MODEL", "RAR_TEST_OTHER_MODEL"],
+    )
+    lock_path.write_text(json.dumps(lock), encoding="utf-8")
+    assert check() == (
+        "RAPP_DEGRADED:host-dependencies=env:RAR_TEST_KEY;python-modules-missing=no_such_module_anywhere"
+        ";programs-missing=no-such-program-anywhere;ai-model-wants-one-of=RAR_TEST_MODEL,RAR_TEST_OTHER_MODEL"
+    )
+    assert check(RAR_TEST_KEY="set", RAR_TEST_OTHER_MODEL="set") == (
+        "RAPP_DEGRADED:python-modules-missing=no_such_module_anywhere;programs-missing=no-such-program-anywhere"
+    )
+    lock.update(python_modules=["json"], programs=[], model_settings=[])
+    lock_path.write_text(json.dumps(lock), encoding="utf-8")
+    assert check(RAR_TEST_KEY="set") == "RAPP_READY"
+
+
+def test_what_a_skill_takes_is_read_without_running_it():
+    source = '''
+KINDS = ("note", "photo")
+MAX = 40
+class PostAgent(BasicAgent):
+    LEVELS = {"b", "a"}
+    def __init__(self):
+        self.metadata = {"name": self.name, "parameters": {"type": "object", "properties": {
+            "kind": {"type": "string", "enum": list(KINDS), "description": "One of: " + ", ".join(KINDS)},
+            "level": {"type": "string", "enum": sorted(self.LEVELS)},
+            "text": {"type": "string", "description": f"Up to {MAX} letters.", "default": open("x").read()},
+        }, "required": ["kind"]}}
+'''
+    found = build_scout_exports._parameters_in_source(build_scout_exports.ast.parse(source), "PostAgent")
+    assert found == {"type": "object", "required": ["kind"], "properties": {
+        "kind": {"type": "string", "enum": ["note", "photo"], "description": "One of: note, photo"},
+        "level": {"type": "string", "enum": ["a", "b"]},
+        "text": {"type": "string", "description": "Up to 40 letters."},
+    }}
+
+
+def test_what_a_skill_wants_from_the_computer_is_read_without_running_it():
+    source = '''
+import subprocess, shutil, requests
+from utils.llm import call_llm
+from utils.storage_factory import get_storage_manager
+def go():
+    subprocess.run(["ffmpeg", "-i", "x"]); subprocess.run(["/usr/bin/say", "x"]); subprocess.run(["bash", "-c", "x"])
+    return shutil.which("node") or os.environ.get("OPENAI_API_KEY")
+'''
+    assert build_scout_exports._programs(source) == ["ffmpeg", "node"]
+    assert build_scout_exports._model_settings(source) == ["OPENAI_API_KEY"]
+    assert build_scout_exports._host_dependencies(source, {"requires_env": ["A_KEY"]}) == ["env:A_KEY", "utils.llm"]
+
+
+def test_an_example_that_a_skill_no_longer_takes_is_left_out():
+    schema = {"properties": {"action": {"enum": ["list", "add"]}, "name": {"type": "string"}}, "required": ["action"]}
+    ours, theirs = {"action": "add", "nme": "x"}, {"action": "list"}
+    assert build_scout_exports._example(schema, ours, theirs) == theirs
+    assert build_scout_exports._example(schema, {**ours, "name": "x"}, None) == {"action": "list"}
+    assert build_scout_exports._example({**schema, "required": ["name"]}, None) == {"name": "<name>"}
+
+
+def test_the_runner_brings_the_store_that_a_brainstem_brings(tmp_path):
+    """Nine skills, both memory skills among them, stopped with "No module named 'utils'" everywhere but in a Brainstem."""
+    keep = primary_skill_dir(next(entry for entry in CATALOG["skills"] if entry["identity"] == "@kody-w/manage_memory_agent"))
+    recall = primary_skill_dir(next(entry for entry in CATALOG["skills"] if entry["identity"] == "@kody-w/context_memory_agent"))
+
+    def run(directory, **arguments):
+        return subprocess.run(
+            [sys.executable, str(directory / "scripts" / "run_agent.py"), json.dumps(arguments)],
+            capture_output=True, text=True, timeout=30,
+            env={**os.environ, "HOME": str(tmp_path), "USERPROFILE": str(tmp_path)},
+        ).stdout
+
+    run(keep, memory_type="fact", content="The bakery opens at six")
+    assert "The bakery opens at six" in run(recall)
+    assert "The bakery" not in run(recall, user_guid="somebody-else")
+    assert [path.name for path in (tmp_path / ".rapp" / "storage").iterdir()] == ["shared_memories"]
+    outside = run(recall, user_guid="../../../elsewhere")
+    assert "The bakery" not in outside
+
+
+def test_the_store_takes_folder_and_name_in_one_piece_or_apart(tmp_path):
+    """Until 26 December 2026 five skills said "saved" here, and the file held only its own name."""
+    program = """
+import sys; sys.path.insert(0, sys.argv[1]); import scout_run_agent; scout_run_agent.install_shims()
+from utils.storage_factory import get_storage_manager
+store = get_storage_manager()
+store.write_file("cakes", "rosa.json", "two tiers"); store.write_file("cakes/ben.json", "one tier"); store.write_file("cakes", "photo.png", b"\\x89PNG")
+assert store.read_file("cakes/rosa.json") == store.read_file("cakes", "rosa.json") == "two tiers" and store.read_file("cakes", "ben.json") == "one tier"
+assert store.read_file("cakes", "photo.png") == b"\\x89PNG" and store.read_file("cakes", "nobody.json") is None
+assert store.list_files("cakes") == [entry.name for entry in store.list_files("cakes")] == ["ben.json", "photo.png", "rosa.json"]
+assert store.delete_file("cakes", "ben.json") and not store.file_exists("cakes", "ben.json") and store.file_exists("cakes/rosa.json")
+for folder, name in (("cakes", "/etc/hosts"), ("cakes", "../../../x"), ("..", "x")):
+    try: store.write_file(folder, name, "x")
+    except ValueError: continue
+    raise SystemExit(f"left the store: {folder} {name}")
+"""
+    done = subprocess.run([sys.executable, "-B", "-c", program, str(ROOT / "scripts")], capture_output=True, text=True, timeout=30,
+                          env={**os.environ, "HOME": str(tmp_path), "USERPROFILE": str(tmp_path)})
+    assert done.returncode == 0, done.stderr or done.stdout
 
 
 def test_runner_awaits_async_agent_perform():
@@ -1019,12 +1176,12 @@ def test_a_busy_server_gets_another_chance(monkeypatch):
     monkeypatch.setattr(build_scout_exports.urllib.request, "urlopen", urlopen)
     monkeypatch.setattr(build_scout_exports.time, "sleep", waits.append)
     answers[:] = [503, 429, b"here"]
-    assert build_scout_exports._read("request") == b"here" and waits == [2, 4]
+    assert build_scout_exports._download("request") == b"here" and waits == [2, 4]
     answers[:] = [404, b"never asked for"]
     with pytest.raises(urllib.error.HTTPError):
-        build_scout_exports._read("request")
+        build_scout_exports._download("request")
     assert len(answers) == 1
     answers[:] = [503] * 6
     with pytest.raises(urllib.error.HTTPError):
-        build_scout_exports._read("request")
+        build_scout_exports._download("request")
     assert len(answers) == 1

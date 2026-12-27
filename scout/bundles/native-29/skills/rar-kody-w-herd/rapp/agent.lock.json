@@ -30,11 +30,63 @@
     ],
     "version": "1.1.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "Herd",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "action": {
+        "enum": [
+          "setup",
+          "check",
+          "show",
+          "read",
+          "start",
+          "tell",
+          "stop"
+        ],
+        "type": "string"
+      },
+      "folder": {
+        "description": "For start: the folder it works in, like ~/src/app.",
+        "type": "string"
+      },
+      "kind": {
+        "description": "For start: which helper.",
+        "enum": [
+          "amp",
+          "claude",
+          "cline",
+          "codex",
+          "copilot",
+          "cursor",
+          "devin",
+          "droid",
+          "gemini",
+          "grok",
+          "kilo",
+          "kimi",
+          "kiro",
+          "opencode",
+          "pi",
+          "qwen"
+        ],
+        "type": "string"
+      },
+      "who": {
+        "description": "For read and tell: the helper's name, like claude-1.",
+        "type": "string"
+      },
+      "words": {
+        "description": "For start (optional) and tell: the work, in the person's words.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
     "type": "object"
   },
   "version": "1.1.0"

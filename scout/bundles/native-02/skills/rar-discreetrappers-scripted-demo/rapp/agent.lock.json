@@ -5,7 +5,7 @@
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ScriptedDemoAgent",
   "host_dependencies": [
-    "utils.storage_factory"
+    "utils.agent_manager"
   ],
   "manifest": {
     "author": "Bill Whalen",
@@ -28,6 +28,11 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "requests"
+  ],
   "runtime_name": "ScriptedDemo",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

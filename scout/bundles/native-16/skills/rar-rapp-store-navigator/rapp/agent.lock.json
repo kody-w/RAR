@@ -4,7 +4,9 @@
   "agent_sha256": "909f0778d6d9066e668adffc72f75be4d55de9552ab781df337afe6fd54e0d03",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StoreNavigatorAgent",
-  "host_dependencies": [],
+  "host_dependencies": [
+    "utils.llm"
+  ],
   "manifest": {
     "author": "RAPP",
     "category": "platform",
@@ -32,6 +34,9 @@
     ],
     "version": "0.1.4"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "StoreNavigator",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

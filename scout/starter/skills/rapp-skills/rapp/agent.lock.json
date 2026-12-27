@@ -29,6 +29,11 @@
     ],
     "version": "1.3.2"
   },
+  "model_settings": [
+    "RAPP_BRAINSTEM_URL"
+  ],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "RappSkill",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

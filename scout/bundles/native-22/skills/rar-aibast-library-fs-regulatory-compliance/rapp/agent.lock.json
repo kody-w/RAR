@@ -49,6 +49,9 @@
     ],
     "version": "4.1.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "FsRegulatoryCompliance",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

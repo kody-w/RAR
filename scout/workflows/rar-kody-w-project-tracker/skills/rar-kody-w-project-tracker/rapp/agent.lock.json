@@ -33,11 +33,135 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "ProjectTracker",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "action": {
+        "description": "What to do.",
+        "enum": [
+          "add_project",
+          "update_project",
+          "set_mvp",
+          "attach_agents",
+          "add_agent",
+          "list_projects",
+          "get_project",
+          "stats",
+          "export_tracker",
+          "import_tracker"
+        ],
+        "type": "string"
+      },
+      "agent_category": {
+        "description": "Custom agent category (add_agent). Default 'other'.",
+        "enum": [
+          "contract",
+          "analysis",
+          "workflow",
+          "integration",
+          "other"
+        ],
+        "type": "string"
+      },
+      "agent_description": {
+        "description": "Custom agent description (add_agent).",
+        "type": "string"
+      },
+      "agent_name": {
+        "description": "Custom agent name (add_agent).",
+        "type": "string"
+      },
+      "agent_status": {
+        "description": "Custom agent status (add_agent). Default 'new'.",
+        "enum": [
+          "existing",
+          "new",
+          "required"
+        ],
+        "type": "string"
+      },
+      "agents": {
+        "description": "Agent names to attach to the project (attach_agents / add_project).",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "competing_solution": {
+        "description": "Competing solution (e.g. Google/AWS).",
+        "type": "string"
+      },
+      "contract_details": {
+        "description": "Contract/commercial details.",
+        "type": "string"
+      },
+      "customer_name": {
+        "description": "Customer name. Required for add_project; usable as a lookup key elsewhere.",
+        "type": "string"
+      },
+      "description": {
+        "description": "Project description.",
+        "type": "string"
+      },
+      "mvp_description": {
+        "description": "The MVP statement (paragraphs).",
+        "type": "string"
+      },
+      "mvp_timeline": {
+        "description": "MVP timeline text.",
+        "type": "string"
+      },
+      "mvp_use_case": {
+        "description": "One-line MVP use case.",
+        "type": "string"
+      },
+      "notes": {
+        "description": "Free-form notes.",
+        "type": "string"
+      },
+      "path": {
+        "description": "File path for export_tracker (output) / import_tracker (input).",
+        "type": "string"
+      },
+      "project_id": {
+        "description": "Target project id (update/get/set_mvp/attach_agents).",
+        "type": "string"
+      },
+      "stakeholders": {
+        "description": "Key stakeholders (free text).",
+        "type": "string"
+      },
+      "status": {
+        "description": "Project status. Default 'planning'.",
+        "enum": [
+          "planning",
+          "poc",
+          "active",
+          "production",
+          "completed"
+        ],
+        "type": "string"
+      },
+      "type": {
+        "description": "Project type. Default 'other'.",
+        "enum": [
+          "legal",
+          "hr",
+          "it",
+          "compliance",
+          "customer-service",
+          "other"
+        ],
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
     "type": "object"
   },
   "version": "1.0.0"

@@ -4,7 +4,9 @@
   "agent_sha256": "7419619b65eacd27dbfa418f391ba755b9d30fffbf084be211cfa011286b73d9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BookFactory",
-  "host_dependencies": [],
+  "host_dependencies": [
+    "utils.llm"
+  ],
   "manifest": {
     "delegates_to_inlined": [
       "@rapp/persona-writer",
@@ -38,6 +40,9 @@
     "trust": "community",
     "version": "0.3.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "BookFactory",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

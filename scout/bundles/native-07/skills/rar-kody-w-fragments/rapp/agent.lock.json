@@ -4,9 +4,7 @@
   "agent_sha256": "4d13906d0277d672c4b54489527e7fc8042c54ae6a32c2024fec407b0ee6d381",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FragmentsAgent",
-  "host_dependencies": [
-    "utils.azure_file_storage"
-  ],
+  "host_dependencies": [],
   "manifest": {
     "author": "kody-w",
     "category": "memory",
@@ -28,6 +26,9 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "Fragments",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

@@ -28,6 +28,12 @@
     ],
     "version": "1.0.5"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "front_door_specs",
+    "holo_card_generator"
+  ],
   "runtime_name": "PlantSeed",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

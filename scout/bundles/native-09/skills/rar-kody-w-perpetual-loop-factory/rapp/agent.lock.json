@@ -28,11 +28,62 @@
     ],
     "version": "1.0.4"
   },
+  "model_settings": [],
+  "programs": [
+    "git"
+  ],
+  "python_modules": [],
   "runtime_name": "PerpetualLoopFactory",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "action": {
+        "description": "spawn|list|stop|status|help.",
+        "enum": [
+          "spawn",
+          "list",
+          "stop",
+          "status",
+          "help"
+        ],
+        "type": "string"
+      },
+      "artifact_path": {
+        "description": "File the chain mutates (relative to the loop's git worktree). Default 'artifact.md'.",
+        "type": "string"
+      },
+      "branch_name": {
+        "description": "Git branch (default <loop_name>-loop).",
+        "type": "string"
+      },
+      "description": {
+        "description": "One-paragraph statement of what the loop is producing. Required for spawn.",
+        "type": "string"
+      },
+      "loop_name": {
+        "description": "kebab-case (e.g. 'infinite-poem'). Required for spawn/stop/status.",
+        "type": "string"
+      },
+      "num_rotators": {
+        "description": "Number of rotating twin seats (2-5; default 3).",
+        "type": "integer"
+      },
+      "open_dashboard": {
+        "description": "Try to open the dashboard URL after spawn (macOS only).",
+        "type": "boolean"
+      },
+      "poll_interval_s": {
+        "description": "Diversity pulse / pump idle threshold in seconds (default 60).",
+        "type": "integer"
+      },
+      "use_diversity_monk": {
+        "description": "Add a sidecar diversity referee twin (default true).",
+        "type": "boolean"
+      }
+    },
+    "required": [
+      "action"
+    ],
     "type": "object"
   },
   "version": "1.0.4"

@@ -40,6 +40,9 @@
     ],
     "version": "3.0.8"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "CapitalMarketsForCowork",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

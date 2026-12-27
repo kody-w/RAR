@@ -34,10 +34,36 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "flask"
+  ],
   "runtime_name": "FlightRecorder",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "action": {
+        "description": "What to do: 'status' (is it recording, where, how many) | 'stats' (counts by day and caller) | 'search' (find conversations containing 'query') | 'tail' (the most recent conversations) | 'export' (write a readable HTML transcript to disk) | 'pause' (stop recording) | 'resume' (start recording) | 'where' (the storage path) | 'wipe' (delete recordings -- requires confirm=true). Default: status.",
+        "type": "string"
+      },
+      "confirm": {
+        "description": "For 'wipe': must be true to actually delete. Deleting is permanent -- this is the user's data and only they can erase it.",
+        "type": "boolean"
+      },
+      "limit": {
+        "description": "For 'search'/'tail': how many conversations to return. Default 10.",
+        "type": "integer"
+      },
+      "path": {
+        "description": "For 'export': the file path to write the HTML transcript to. Default: a timestamped file on the Desktop.",
+        "type": "string"
+      },
+      "query": {
+        "description": "For 'search'/'wipe': text to match within either side of a conversation (case-insensitive). For 'wipe', leave empty to target everything.",
+        "type": "string"
+      }
+    },
     "required": [],
     "type": "object"
   },

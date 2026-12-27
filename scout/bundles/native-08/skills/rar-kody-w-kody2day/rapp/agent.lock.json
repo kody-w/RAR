@@ -37,10 +37,66 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "Kody2day",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "action": {
+        "description": "Default: today.",
+        "enum": [
+          "today",
+          "day",
+          "catchup",
+          "repo",
+          "days",
+          "links",
+          "impact",
+          "build",
+          "note"
+        ],
+        "type": "string"
+      },
+      "code_dir": {
+        "description": "build/note: a local checkout of kody-w/kody2day (default ~/Documents/GitHub/kody2day).",
+        "type": "string"
+      },
+      "date": {
+        "description": "day/build/note: YYYY-MM-DD (UTC).",
+        "type": "string"
+      },
+      "days": {
+        "description": "catchup/repo: how many recent days (default 3, max 30).",
+        "type": "integer"
+      },
+      "hours": {
+        "description": "build: window length in hours (default 24).",
+        "type": "integer"
+      },
+      "per_repo": {
+        "description": "How many of Kody's commit subjects to return per repo (default 5).",
+        "type": "integer"
+      },
+      "repo": {
+        "description": "repo: repository name, e.g. 'rapp-sentinel'.",
+        "type": "string"
+      },
+      "text": {
+        "description": "note: the editor's note to save (markdown).",
+        "type": "string"
+      },
+      "window": {
+        "description": "impact: which window to expand (default last_7d).",
+        "enum": [
+          "last_7d",
+          "last_30d",
+          "all_time"
+        ],
+        "type": "string"
+      }
+    },
     "required": [],
     "type": "object"
   },

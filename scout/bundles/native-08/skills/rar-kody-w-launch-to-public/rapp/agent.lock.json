@@ -27,6 +27,11 @@
     ],
     "version": "1.0.5"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "bond"
+  ],
   "runtime_name": "Launch",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

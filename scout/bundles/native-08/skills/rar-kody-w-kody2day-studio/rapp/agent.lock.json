@@ -43,10 +43,66 @@
     ],
     "version": "1.0.0"
   },
+  "model_settings": [],
+  "programs": [
+    "git"
+  ],
+  "python_modules": [],
   "runtime_name": "Kody2dayStudio",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
+    "properties": {
+      "action": {
+        "description": "Default: status.",
+        "enum": [
+          "run",
+          "status",
+          "episode",
+          "log",
+          "queue",
+          "episodes",
+          "curriculum",
+          "setup"
+        ],
+        "type": "string"
+      },
+      "code_dir": {
+        "description": "A kody2day checkout to use (default ~/.rapp/kody2day-studio/code, cloned on first use).",
+        "type": "string"
+      },
+      "date": {
+        "description": "Digest day YYYY-MM-DD (UTC). Default: yesterday for run; latest otherwise.",
+        "type": "string"
+      },
+      "lines": {
+        "description": "log: how many tail lines (default 40).",
+        "type": "integer"
+      },
+      "quality": {
+        "description": "run: render quality (default high).",
+        "enum": [
+          "draft",
+          "high"
+        ],
+        "type": "string"
+      },
+      "shorts": {
+        "description": "run: how many byte-sized Shorts (default 3).",
+        "type": "integer"
+      },
+      "skip_render": {
+        "description": "run: stop after the scripts pass refute (no MP4).",
+        "type": "boolean"
+      },
+      "tts": {
+        "description": "run: narration engine (default vibevoice).",
+        "enum": [
+          "vibevoice",
+          "none"
+        ],
+        "type": "string"
+      }
+    },
     "required": [],
     "type": "object"
   },

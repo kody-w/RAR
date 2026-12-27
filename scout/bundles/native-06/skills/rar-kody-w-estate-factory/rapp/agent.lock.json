@@ -34,6 +34,13 @@
     ],
     "version": "0.1.3"
   },
+  "model_settings": [
+    "RAPP_BRAINSTEM_URL",
+    "OPENAI_API_KEY",
+    "AZURE_OPENAI_ENDPOINT"
+  ],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "EstateFactory",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

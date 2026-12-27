@@ -33,6 +33,12 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [
+    "copilot",
+    "github-copilot-cli"
+  ],
+  "python_modules": [],
   "runtime_name": "FleetCommander",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

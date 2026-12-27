@@ -29,11 +29,97 @@
     ],
     "version": "1.1.4"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "Twin",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
-    "properties": {},
-    "required": [],
+    "properties": {
+      "action": {
+        "description": "Which lifecycle action.",
+        "enum": [
+          "summon",
+          "hatch",
+          "boot",
+          "stop",
+          "list",
+          "update_identity",
+          "update_soul",
+          "lay_egg",
+          "overview",
+          "inspect",
+          "eggs",
+          "history",
+          "lineage",
+          "chat"
+        ],
+        "type": "string"
+      },
+      "brainstem_url": {
+        "description": "Used by chat. Explicit base URL of the peer brainstem to chat with (e.g. http://192.168.1.50:7071 on LAN, https://my-tunnel.example.com over the public internet). Omit when the peer is a same-machine twin — chat resolves the URL from the local port file via rappid_uuid.",
+        "type": "string"
+      },
+      "description": {
+        "description": "One-line description woven into soul.md (summon).",
+        "type": "string"
+      },
+      "egg_path": {
+        "description": "Absolute path to a local .egg file (hatch). One of egg_path or egg_url is required.",
+        "type": "string"
+      },
+      "egg_url": {
+        "description": "URL to a remote .egg file (hatch). Downloads to a temp file, then unpacks. Use for hatching eggs from rapp-egg-hub: 'https://raw.githubusercontent.com/kody-w/rapp-egg-hub/main/eggs/grandma-rose.egg'.",
+        "type": "string"
+      },
+      "expect_sha256": {
+        "description": "Optional sha256 hex digest the egg must match before unpacking (hatch). Refuses to hatch if the local egg's hash doesn't match. Use when hatching from URLs you don't fully trust — combined with auto-fetched hub sidecars, gives content-integrity verification.",
+        "type": "string"
+      },
+      "kind": {
+        "description": "Kind of twin for summon.",
+        "enum": [
+          "personal",
+          "pre-founder",
+          "memorial",
+          "project",
+          "place",
+          "custom"
+        ],
+        "type": "string"
+      },
+      "message": {
+        "description": "Used by chat. The user_input to POST to the peer brainstem's /chat endpoint.",
+        "type": "string"
+      },
+      "new_soul": {
+        "description": "The new soul.md content (markdown). Used by 'update_soul'. The previous soul.md is backed up to .brainstem_data/soul_history/ before being replaced. Twins adapt — this is how their voice grows.",
+        "type": "string"
+      },
+      "port": {
+        "description": "Optional port for boot. Auto-allocates from 7081-7200 if omitted.",
+        "type": "integer"
+      },
+      "rappid_uuid": {
+        "description": "Twin identifier for boot/stop. Use 'list' first if unsure.",
+        "type": "string"
+      },
+      "reason": {
+        "description": "Optional human-readable reason for an update_soul edit. Recorded in the backup filename for future-you to know why each version exists.",
+        "type": "string"
+      },
+      "timeout_s": {
+        "description": "Used by chat. How long to wait for the peer's response in seconds (default 90).",
+        "type": "integer"
+      },
+      "twin_name": {
+        "description": "Slug for summon. Examples: 'grandma-rose', 'cofounder-bot'.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "action"
+    ],
     "type": "object"
   },
   "version": "1.1.4"

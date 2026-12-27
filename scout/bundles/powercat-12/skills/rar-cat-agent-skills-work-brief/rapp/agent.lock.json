@@ -43,6 +43,9 @@
     ],
     "version": "2.4.3"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
   "runtime_name": "WorkBrief",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

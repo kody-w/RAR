@@ -30,6 +30,11 @@
     ],
     "version": "1.0.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "pptx"
+  ],
   "runtime_name": "MicrosoftDeckStudio",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {

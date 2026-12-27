@@ -4,7 +4,9 @@
   "agent_sha256": "c4b31f7bb445324c13b54bac009d2bb4f34de8212a3c6ca60757602254b348cf",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EggHatcherAgent",
-  "host_dependencies": [],
+  "host_dependencies": [
+    "utils.bond"
+  ],
   "manifest": {
     "author": "RAPP",
     "category": "core",
@@ -35,6 +37,11 @@
     ],
     "version": "1.2.1"
   },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [
+    "door_address"
+  ],
   "runtime_name": "HatchEgg",
   "schema": "rapp-agent-lock/1.0",
   "tool_schema": {
