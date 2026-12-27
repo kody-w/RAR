@@ -142,7 +142,8 @@ def _publisher_safe_text(text: str, role: str) -> str:
 
     for match in re.finditer(
         r"https://raw\.githubusercontent\.com/kody-w/"
-        r"[A-Za-z0-9_.-]+/[^\s\"'<>]+",
+        r"[A-Za-z0-9_.-]+/[^\s\"'<>]+"
+        r"|https://kody-w\.github\.io/RAR/(?=[)\s])",  # where the skill comes from
         text,
     ):
         spans.append(match.span())
@@ -165,7 +166,7 @@ def scan_public_text(label: str, text: str, role: str = "content") -> list[str]:
 
     publisher_checked = _publisher_safe_text(text, role)
     if re.search(r"(?<![A-Za-z0-9-])kody-w(?![A-Za-z0-9-])", publisher_checked):
-        add("publisher identity", "kody-w is outside manifest metadata or a raw URL")
+        add("publisher identity", "kody-w is outside manifest metadata, a raw URL or RAR's own address")
 
     for pattern, platform in (
         (r"(?<![\w<{}])/(?:Users|home)/([^/\s\"']+)", "POSIX"),
@@ -345,6 +346,7 @@ def publication_documents() -> list[tuple[str, str, str]]:
         ("generated skill", skill_root / "SKILL.md", "skill"),
         ("generated agent copy", skill_root / SOURCE.name, "source"),
         ("generated lock", skill_root / "rapp" / "agent.lock.json", "metadata"),
+        ("generated whole skill", skill_root / "rapp" / "toasted.md", "skill"),
         (
             "workflow descriptor",
             WORKFLOW_ROOT / f"workflow--{SKILL_NAME}.json",
@@ -352,6 +354,7 @@ def publication_documents() -> list[tuple[str, str, str]]:
         ),
         ("workflow README", WORKFLOW_ROOT / "README.md", "content"),
         ("workflow skill copy", workflow_skill / "SKILL.md", "skill"),
+        ("workflow whole skill copy", workflow_skill / "rapp" / "toasted.md", "skill"),
         ("workflow agent copy", workflow_skill / SOURCE.name, "source"),
         (
             "workflow lock copy",

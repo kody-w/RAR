@@ -44,7 +44,7 @@ def primary_skill_dir(record: dict) -> Path:
 
 def restore_toaster_agent(skill: bytes) -> bytes:
     matches = CAPSULE.findall(skill.decode("utf-8"))
-    assert matches, "generated SKILL.md is missing its Toaster capsule"
+    assert matches, "rapp/toasted.md is missing its Toaster capsule"
     capsule = json.loads(gzip.decompress(base64.b64decode(matches[-1])))
     preserved = capsule["preserved"]["agent"]
     restored = gzip.decompress(base64.b64decode(preserved["b64"]))
@@ -87,13 +87,14 @@ def test_rapp_projects_scout_projection():
     skill_bytes = skill_path.read_bytes()
     linked_bytes = linked_agent.read_bytes()
     assert linked_bytes == source_bytes
-    assert b"## Parameters" in skill_bytes
+    assert b"## What it takes" in skill_bytes
     assert re.search(
         rf'^name:\s*"{re.escape(SKILL_NAME)}"$',
         skill_bytes.decode("utf-8"),
         re.MULTILINE,
     )
-    assert restore_toaster_agent(skill_bytes) == source_bytes
+    toasted = skill_dir / "rapp" / "toasted.md"
+    assert restore_toaster_agent(toasted.read_bytes()) == source_bytes
 
     lock = json.loads(lock_path.read_text(encoding="utf-8"))
     source_digest = sha256(lf(source_bytes))
@@ -157,6 +158,7 @@ def test_rapp_projects_scout_projection():
     assert (workflow_skill / "rapp" / "agent.lock.json").read_bytes() == (
         lock_path.read_bytes()
     )
+    assert (workflow_skill / "rapp" / "toasted.md").read_bytes() == toasted.read_bytes()
     assert (workflow_skill / "scripts" / "run_agent.py").read_bytes() == (
         runner.read_bytes()
     )

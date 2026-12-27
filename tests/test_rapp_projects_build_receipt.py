@@ -303,8 +303,11 @@ def test_ten_frame_build_receipt_is_exact_and_linked():
             ),
         }
         assert payload == expected
-        assert payload["evidence"]["rapp_skill_version"] != (
-            before["payload"]["evidence"]["rapp_skill_version"]
+        # A frame needs something to bind: a new version, or the same version with another file or page
+        # (December 2026: the page's words changed at 1.3.2). The advance script asks the same.
+        assert any(
+            payload["evidence"][key] != before["payload"]["evidence"][key]
+            for key in binding_keys
         )
 
 
