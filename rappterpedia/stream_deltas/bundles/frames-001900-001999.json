@@ -1,0 +1,64 @@
+{
+  "schema": "rappterpedia-delta-bundle/1.0",
+  "first_frame": 1900,
+  "last_frame": 1999,
+  "file_bytes": "json.dumps(delta, indent=2) as UTF-8, no trailing newline; sha256 is over those bytes",
+  "deltas": {
+    "frame-1900-alpha.json": {
+      "frame": 1900,
+      "stream_id": "alpha",
+      "completed_at": "2026-12-27T03:46:26Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1900-bravo.json": {
+      "frame": 1900,
+      "stream_id": "bravo",
+      "completed_at": "2026-12-27T03:46:24Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1900-charlie.json": {
+      "frame": 1900,
+      "stream_id": "charlie",
+      "completed_at": "2026-12-27T03:46:39Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1900-delta.json": {
+      "frame": 1900,
+      "stream_id": "delta",
+      "completed_at": "2026-12-27T03:46:29Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1900-echo.json": {
+      "frame": 1900,
+      "stream_id": "echo",
+      "completed_at": "2026-12-27T03:46:45Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    },
+    "frame-1900-refill.json": {
+      "frame": 1900,
+      "stream_id": "refill",
+      "completed_at": "2026-12-27T03:47:15Z",
+      "articles_created": [],
+      "threads_created": [],
+      "reviews_created": []
+    }
+  },
+  "sha256": {
+    "frame-1900-alpha.json": "f920d2ff073f398a21a7cdac34c5c61c7dc715beab97b9f72c2dd6a6b4b91bc5",
+    "frame-1900-bravo.json": "060b41ed51a70c9e35d8adb3a5e73f292ee323a0b42177eb3eaa2e031b89d43e",
+    "frame-1900-charlie.json": "3519a65a22a5dbf9977a74a2e3b6aee54f9fadb3028518f5bb30b4065ababd13",
+    "frame-1900-delta.json": "a4413d56e66e5e4cfbb82dfc66f4c2f4b393ed652c29dde2383c8ec9f0328b4a",
+    "frame-1900-echo.json": "b57daafec7e4a54656972a6ec9f6d438a9469fd4a62a953b93189a482e066c26",
+    "frame-1900-refill.json": "b5786975ddb0068e6b998c54d6f119a7a5c1492122c183af0364a40443bfa6dc"
+  }
+}
