@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T23:41:26Z",
+  "generated": "2026-12-26T23:54:27Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -15600,7 +15600,7 @@
       "name": "@kody-w/perpetual_loop_factory",
       "display_name": "PerpetualLoopFactory",
       "description": "Spawns a self-running loop of local twin brainstems that take turns appending frames to a git-tracked artifact, with audit and dashboard daemons.",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "publisher": "@kody-w",
       "author": "claude-opus-4.7-1m-internal (Copilot CLI)",
       "category": "core",
@@ -15623,17 +15623,17 @@
         "path": "agents/@kody-w/perpetual_loop_factory_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/perpetual_loop_factory_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/perpetual_loop_factory_agent.py",
-        "sha256": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d",
+        "sha256": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/perpetual_loop_factory_agent.py",
         "version": {
-          "sha256": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d",
-          "sha8": "0d2ef9275392",
-          "path": "versions/@kody-w/perpetual_loop_factory/0d2ef9275392.py"
+          "sha256": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff",
+          "sha8": "593afffb3b6c",
+          "path": "versions/@kody-w/perpetual_loop_factory/593afffb3b6c.py"
         }
       },
       "stats": {
-        "lines": 1362,
-        "size_kb": 55.5,
+        "lines": 1363,
+        "size_kb": 55.6,
         "added_at": "2026-05-05T08:57:33-04:00"
       }
     },

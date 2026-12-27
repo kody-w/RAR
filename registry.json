@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-26T23:50:17Z",
+  "generated_at": "2026-12-26T23:54:27Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -23451,7 +23451,7 @@
       "display_name": "PerpetualLoopFactory",
       "description": "Spawns a self-running loop of local twin brainstems that take turns appending frames to a git-tracked artifact, with audit and dashboard daemons.",
       "author": "claude-opus-4.7-1m-internal (Copilot CLI)",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "tags": [
         "meta",
         "factory",
@@ -23469,27 +23469,31 @@
       ],
       "_file": "agents/@kody-w/perpetual_loop_factory_agent.py",
       "_install_filename": "rar_kody_w_perpetual_loop_factory_agent.py",
-      "_sha256": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d",
+      "_sha256": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff",
       "_lifecycle": "notarized",
-      "_receipt": "rar_ba62141e3c6ceb4402749b0de200c987be95641a5f8704f30e880cd3853e0b57",
+      "_receipt": "rar_c57efca7f8e934e9dc918012eeda41ffde23f379bd3f8c204bc6b3350dc798bc",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1984,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 18392963094647028862,
-      "_size_kb": 55.5,
-      "_lines": 1362,
+      "_size_kb": 55.6,
+      "_lines": 1363,
       "_has_card": true,
       "_added_at": "2026-05-05T08:57:33-04:00",
       "_first_commit_sha": "c635bc0699a1dc0fbdcd425cddd4b6d087dfeb68",
@@ -23497,9 +23501,9 @@
       "_card_sha256": "71f9b14c35a708d142e4e78e6e6065e48c9eb794fdde0664372705d562ea2fd0",
       "_seed_text": "18392963094647028862",
       "_version": {
-        "sha256": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d",
-        "sha8": "0d2ef9275392",
-        "path": "versions/@kody-w/perpetual_loop_factory/0d2ef9275392.py"
+        "sha256": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff",
+        "sha8": "593afffb3b6c",
+        "path": "versions/@kody-w/perpetual_loop_factory/593afffb3b6c.py"
       }
     },
     {

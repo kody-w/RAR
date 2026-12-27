@@ -6003,9 +6003,9 @@
       "title": "PerpetualLoopFactory",
       "what": "Spawns a self-running loop of local twin brainstems that take turns appending frames to a git-tracked artifact, with audit and dashboard daemons.",
       "by": "claude-opus-4.7-1m-internal (Copilot CLI)",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "files": {
-        "agents/@kody-w/perpetual_loop_factory_agent.py": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d"
+        "agents/@kody-w/perpetual_loop_factory_agent.py": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff"
       },
       "seed_aliases": [
         "18392963094647028862"

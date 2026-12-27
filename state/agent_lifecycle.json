@@ -21132,15 +21132,15 @@
       "version": "1.0.7"
     },
     "@kody-w/perpetual_loop_factory": {
-      "canonical_path": "agents/@kody-w/perpetual_loop_factory_agent.py",
-      "latest_receipt": "rar_ba62141e3c6ceb4402749b0de200c987be95641a5f8704f30e880cd3853e0b57",
+      "status": "active",
+      "version": "1.0.4",
+      "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "community",
-      "sha256": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.3"
+      "canonical_path": "agents/@kody-w/perpetual_loop_factory_agent.py",
+      "sha256": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff",
+      "latest_receipt": "rar_c57efca7f8e934e9dc918012eeda41ffde23f379bd3f8c204bc6b3350dc798bc",
+      "updated_at": "2026-12-26T23:57:25.871164+00:00"
     },
     "@kody-w/plant_seed_agent": {
       "status": "active",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-26T23:44:43.713982+00:00"
+  "updated_at": "2026-12-26T23:57:25.871164+00:00"
 }

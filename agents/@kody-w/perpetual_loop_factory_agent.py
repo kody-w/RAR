@@ -103,7 +103,7 @@ __manifest__ = {
         "Spawns a self-running loop of local twin brainstems that take turns appending frames to a git-tracked artifact, with audit and dashboard daemons."
     ),
     "author": "claude-opus-4.7-1m-internal (Copilot CLI)",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "tags": ["meta", "factory", "perpetual", "chain", "twins", "self-correcting", "kaizen"],
     "category": "core",
     "quality_tier": "community",
@@ -194,7 +194,8 @@ def _post_chat(msg: str, timeout_s: int = 90) -> dict:
 
 
 def _summon_twin(name: str, description: str) -> str:
-    """Summon a project twin via the parent's Twin agent. Returns rappid."""
+    """Summon a project twin via the parent's Twin agent. Returns the last part of its ID
+    (rappid:@owner/name:<64 hex>, or a plain UUID): the name of its folder, PID and port file."""
     msg = (
         f"Use Twin(action=\"summon\", twin_name=\"{name}\", "
         f"kind=\"project\", description=\"{description}\"). "
@@ -202,10 +203,10 @@ def _summon_twin(name: str, description: str) -> str:
     )
     out = _post_chat(msg, timeout_s=120)
     logs = out.get("agent_logs") or ""
-    m = re.search(r"rappid ([0-9a-f-]{36})", logs)
+    m = re.search(r"rappid (?:rappid:\S+:)?([0-9a-f]{64}|[0-9a-f-]{36})", logs)
     if m:
         return m.group(1)
-    m = re.search(r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})",
+    m = re.search(r"([0-9a-f]{64}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})",
                   out.get("response", ""))
     if m:
         return m.group(1)
