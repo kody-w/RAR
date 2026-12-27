@@ -63,7 +63,7 @@ from agents.basic_agent import BasicAgent
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@rapp/twin_agent",
-    "version": "1.1.3",
+    "version": "1.1.4",
     "display_name": "Twin",
     "description": "Manages the local digital-twin lifecycle \u2014 summon, hatch eggs, boot each twin as its own brainstem, stop, chat, inspect \u2014 under ~/.rapp/twins/.",
     "author": "RAPP",
@@ -281,6 +281,27 @@ def _twins_dir():
     return os.path.join(_rapp_home(), "twins")
 
 
+def _key(rappid):
+    """What a twin's folder, its PID and port file and its folder of eggs are called: the last part of its ID,
+    as `summon` does it. (The whole ID has a slash in it.) Any other name stays as it is."""
+    m = re.search(r":([0-9a-f]{64})$|:([0-9a-f]{32})@", rappid)
+    return (m[1] or m[2]) if m else rappid.replace(":", "_").replace("@", "").replace("/", "_")
+
+
+def _workspace(rappid, twins=None):
+    """A twin's folder. `hatch` used to make two, one inside the other, from the whole ID: those are still found."""
+    twins = pathlib.Path(twins or _twins_dir())
+    older = twins / rappid.replace(":", "_").replace("@", "")
+    return older if older.is_dir() and not (twins / _key(rappid)).is_dir() else twins / _key(rappid)
+
+
+def _twin_folders(twins):
+    """The names of all twins' folders; an older one (see _workspace) is a folder inside a folder."""
+    for entry in sorted(os.listdir(twins)):
+        inner = sorted(pathlib.Path(twins, entry).glob("*/rappid.json")) if entry.startswith("rappid_") else []
+        yield from [os.path.join(entry, p.parent.name) for p in inner] or [entry]
+
+
 def _pids_dir():
     return os.path.join(_rapp_home(), "pids")
 
@@ -354,11 +375,11 @@ def _allocate_port():
 # ── PID tracking ────────────────────────────────────────────────────────
 
 def _pid_file(rappid):
-    return os.path.join(_pids_dir(), f"{rappid}.pid")
+    return os.path.join(_pids_dir(), f"{_key(rappid)}.pid")
 
 
 def _port_file(rappid):
-    return os.path.join(_ports_dir(), f"{rappid}.port")
+    return os.path.join(_ports_dir(), f"{_key(rappid)}.port")
 
 
 def _read_pid(rappid):
@@ -546,22 +567,25 @@ def _unpack_egg(blob, host_root):
         if not rappid_uuid:
             raise ValueError("egg manifest missing rappid_uuid")
 
-        # Egg-rappid format strings (rappid:twin:@pub/slug:entropy) → use the
-        # entropy + slug as the workspace name. UUID4 strings → use directly.
-        if rappid_uuid.startswith("rappid:"):
-            ws_name = rappid_uuid.replace(":", "_").replace("@", "")
-        else:
-            ws_name = rappid_uuid
-
         os.makedirs(host_root, exist_ok=True)
-        workspace = os.path.join(host_root, ws_name)
+        workspace = _workspace(rappid_uuid, host_root)
+        if ".." in workspace.parts or pathlib.Path(host_root) not in workspace.parents:
+            raise ValueError(f"this is no twin's ID: {rappid_uuid}")
+        workspace = str(workspace)
+        manifest["kept"] = ""
+        if os.path.exists(os.path.join(workspace, "rappid.json")):
+            # This twin lives here already: keep it as it is now, before the egg's files are written over it.
+            kept = pathlib.Path(_eggs_dir()) / _key(rappid_uuid) / time.strftime("%Y-%m-%dT%H-%M-%SZ-before-hatch.egg", time.gmtime())
+            kept.parent.mkdir(parents=True, exist_ok=True)
+            kept.write_bytes(_pack_workspace(workspace)[0])
+            manifest["kept"] = str(kept)
         os.makedirs(workspace, exist_ok=True)
 
         for name in z.namelist():
             if name.endswith("/") or name == "manifest.json":
                 continue
             # Path safety
-            if ".." in name.split("/") or name.startswith("/"):
+            if ".." in name.split("/") or "//" in name or name.startswith("/"):
                 continue
 
             if name.startswith("repo/"):
@@ -589,7 +613,7 @@ def _scan_twins():
     twins_dir = _twins_dir()
     if not os.path.isdir(twins_dir):
         return out
-    for entry in sorted(os.listdir(twins_dir)):
+    for entry in _twin_folders(twins_dir):
         full = os.path.join(twins_dir, entry)
         if not os.path.isdir(full):
             continue
@@ -678,8 +702,8 @@ def _scan_twin_full(rappid_dir):
     rappid = rj.get("rappid") or rappid_dir.name
     name = rj.get("name") or rappid_dir.name[:8]
 
-    pid = _read_int_file(os.path.join(_pids_dir(), f"{rappid}.pid"))
-    port = _read_int_file(os.path.join(_ports_dir(), f"{rappid}.port"))
+    pid = _read_int_file(_pid_file(rappid))
+    port = _read_int_file(_port_file(rappid))
     running = _pid_alive(pid) if pid else False
     healthy = _probe_health(port) if (running and port) else False
 
@@ -702,7 +726,7 @@ def _scan_twin_full(rappid_dir):
 
     egg_count = 0
     egg_total_bytes = 0
-    eggs_for_rappid = pathlib.Path(_eggs_dir()) / rappid
+    eggs_for_rappid = pathlib.Path(_eggs_dir()) / _key(rappid)
     if eggs_for_rappid.exists():
         for e in eggs_for_rappid.glob("*.egg"):
             egg_count += 1
@@ -739,7 +763,7 @@ def _scan_all_full():
     twins_dir = _twins_dir()
     if not os.path.isdir(twins_dir):
         return out
-    for entry in sorted(os.listdir(twins_dir)):
+    for entry in _twin_folders(twins_dir):
         full = os.path.join(twins_dir, entry)
         if os.path.isdir(full):
             out.append(_scan_twin_full(full))
@@ -1228,6 +1252,7 @@ class TwinAgent(BasicAgent):
             f"Hatched twin '{twin_name}' (rappid {rappid}) — {viability}."
             f"{verify_msg}\n"
             f"  Workspace:  {workspace}\n"
+            + (f"  It lived here already; as it was before: {manifest['kept']}\n" if manifest["kept"] else "") +
             f"  Source:     {source_label}\n"
             f"  To talk to it: invoke me again with action='boot', "
             f"rappid_uuid='{rappid}'"
@@ -1240,8 +1265,7 @@ class TwinAgent(BasicAgent):
         if not rappid:
             return "Error: rappid_uuid required for boot. Use action='list' first."
 
-        ws_name = rappid.replace(":", "_").replace("@", "") if rappid.startswith("rappid:") else rappid
-        workspace = pathlib.Path(_twins_dir()) / ws_name
+        workspace = _workspace(rappid)
         if not workspace.is_dir():
             return f"Error: workspace not found at {workspace}. Did you summon or hatch first?"
 
@@ -1378,8 +1402,8 @@ class TwinAgent(BasicAgent):
             return ("Error: rappid_uuid required for update_identity. "
                     "Use action='list' first to find the rappid.")
 
-        ws_name = rappid.replace(":", "_").replace("@", "") if rappid.startswith("rappid:") else rappid
-        workspace = pathlib.Path(_twins_dir()) / ws_name
+        workspace = _workspace(rappid)
+        ws_name = workspace.name
         if not workspace.is_dir():
             return f"Error: workspace not found at {workspace}"
 
@@ -1448,8 +1472,8 @@ class TwinAgent(BasicAgent):
             return ("Error: rappid_uuid required for lay_egg. "
                     "Use action='list' first to find the rappid.")
 
-        ws_name = rappid.replace(":", "_").replace("@", "") if rappid.startswith("rappid:") else rappid
-        workspace = pathlib.Path(_twins_dir()) / ws_name
+        workspace = _workspace(rappid)
+        ws_name = workspace.name
         if not workspace.is_dir():
             return f"Error: workspace not found at {workspace}"
 
@@ -1462,7 +1486,7 @@ class TwinAgent(BasicAgent):
         twin_name = (manifest.get("source") or {}).get("name") or ws_name
         kind = json.loads((workspace / "rappid.json").read_text()).get("kind", "?")
 
-        out_dir = pathlib.Path(_rapp_home()) / "eggs" / rappid
+        out_dir = pathlib.Path(_rapp_home()) / "eggs" / _key(rappid)
         out_dir.mkdir(parents=True, exist_ok=True)
         ts = time.strftime("%Y-%m-%dT%H-%M-%SZ", time.gmtime())
         out_path = out_dir / f"{ts}.egg"
@@ -1534,8 +1558,8 @@ class TwinAgent(BasicAgent):
         if not new_soul.strip():
             return "Error: new_soul required for update_soul (the new soul.md content)."
 
-        ws_name = rappid.replace(":", "_").replace("@", "") if rappid.startswith("rappid:") else rappid
-        workspace = pathlib.Path(_twins_dir()) / ws_name
+        workspace = _workspace(rappid)
+        ws_name = workspace.name
         if not workspace.is_dir():
             return f"Error: workspace not found at {workspace}"
 

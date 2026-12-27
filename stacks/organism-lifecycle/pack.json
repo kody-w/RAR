@@ -10,7 +10,7 @@
       "purpose": "Full digital-twin lifecycle in one drop-in agent. Source: agents/@rapp/twin_agent.py.",
       "source": "agents/@rapp/twin_agent.py",
       "size": 73629,
-      "sha256": "ca59d24cc598580225532ed9cbe5932dcc37957f77325d2dfccbe78a92826460"
+      "sha256": "2ff3a9ce91ea45d371877f98c192f59976338f2fb41aecc29e3adde398b41997"
     },
     "egg_hatcher_agent.py": {
       "purpose": "Universal .egg cartridge router. Source: agents/@rapp/egg_hatcher_agent.py.",
