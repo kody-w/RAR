@@ -125,18 +125,6 @@ def agent_markdown(agent: dict) -> str:
     else:
         lines = ticket_text(agent).splitlines()[1:-1]
         text += "\n".join(line.removeprefix("# ") for line in lines) + "\n"
-        if path.name.endswith(".py.card"):
-            text += (
-                "\nThis download is a Python .py.card package. Before chatting, "
-                f"rename {path.name} to {path.name.removesuffix('.card')} "
-                "in the agents folder so the Python loader discovers it.\n"
-            )
-        elif not path.name.endswith("_agent.py"):
-            filename = agent.get("_install_filename") or f"{path.stem}_agent.py"
-            text += (
-                f"\nBefore chatting, rename {path.name} to {filename} in the "
-                "agents folder so the Python loader discovers its _agent.py suffix.\n"
-            )
     text += (
         "\nOnly load code you trust. If that filename already exists, keep a backup "
         "and inspect it before replacing it. Configure any required environment "
@@ -263,6 +251,9 @@ def stack_page_contents(pack: dict, titles: dict[str, str]) -> dict[str, str]:
     if beside and "data-copy=" in body:
         body += (f'<p>Its folder also holds {", ".join(map(escape, beside))}. Get it doesn\'t add {"that" if len(beside) == 1 else "those"}: '
                  f'<a href="{readme}">what {"it is" if len(beside) == 1 else "they are"} for</a>.</p>\n')
+    about = ROOT / pack["path"] / "README.md"
+    if re.search(r"\bapp\b", said.get("needs", "")) and about.is_file() and re.search(r"https://\S+/#rapp=", about.read_text(encoding="utf-8")):
+        body += f'<p><a href="{readme}">Where to get the app</a></p>\n'
     more = "" if pack.get("opens", [None, None])[1] == readme else f'<a href="{readme}">More about it</a>'
     return {"index.html": page(name, pack["display_name"], said.get("say") or first_sentence(pack["purpose"]), said.get("needs", ""),
                                body, [f"{pack['path']}/{f}" for f in files], more, f"{SITE}/a/{name}/", f"{pack['path']}/pack.json")}

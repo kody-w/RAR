@@ -1031,7 +1031,7 @@ async function downloadCart() {
     try {
       const res = await fetch(`${RAW}/${a._file}?t=${Date.now()}`);
       if (res.ok) {
-        files.push({ name: a._file.split('/').pop(), content: await res.text(), agent: a });
+        files.push({ name: saveName(a), content: await res.text(), agent: a });
       }
     } catch {}
   }
@@ -1118,6 +1118,9 @@ function handleAgentHash() {
 }
 window.addEventListener('hashchange', handleAgentHash);
 window.addEventListener('load', handleAgentHash);
+
+// A Brainstem only loads *_agent.py; three older files are called otherwise.
+const saveName = a => a._file.split('/').pop().replace(/(_agent)?\.py(\.card)?$/, '_agent.py');
 
 function copyTip(el) {
   const text = el.textContent.replace('click to copy', '').trim();

@@ -21,8 +21,9 @@ Five workflow actions, each tuned to the patterns documented in
   * quarterly_review — summarize against targets in workspace_context
 
 LLM dispatch goes through `from utils.llm import call_llm` (host-provided
-shim — works in Tier 1 brainstem, the cloud vBrainstem's Pyodide mount,
-and Tier 2/3 swarm runners). No vendor lock-in in this file.
+shim: the cloud vBrainstem's Pyodide mount, Tier 2/3 swarm runners). A host
+without it, such as the standard Brainstem, answers with its own AI. No
+vendor lock-in in this file.
 
 Inspired by kody-w/wildhaven-ceo. Published under @wildhaven.
 """
@@ -30,6 +31,7 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 
 try:
     from agents.basic_agent import BasicAgent
@@ -44,7 +46,7 @@ __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@wildhaven/wildhaven_ceo",
     "display_name": "WildhavenCEO",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": (
         "CEO prompt wrapper using text supplied in workspace_context. "
         "No retrieval: no file reads, URL fetching, vault indexing or persistent memory. "
@@ -199,6 +201,24 @@ def _user_prompt(action: str, question: str | None, asker: str | None) -> str:
 
 # ─── BasicAgent ──────────────────────────────────────────────────────────
 
+def _brainstem_ai(messages):
+    """Ask the AI of the Brainstem this skill runs in. (`python brainstem.py` runs the engine as __main__.)"""
+    why = "there is no Brainstem here"
+    for host in ("__main__", "brainstem"):
+        ask = getattr(sys.modules.get(host), "call_copilot", None)
+        if ask:
+            try:
+                answer = ask(messages)  # (the answer, the name of the model)
+                answer = answer[0] if isinstance(answer, tuple) else answer
+                text = answer["choices"][0]["message"].get("content")
+                if (text or "").strip():
+                    return text
+                why = "it gave an empty answer"
+            except Exception as e:
+                why = str(e)
+    raise RuntimeError(f"The AI can't be reached ({why}). Check that this runs in a Brainstem you are signed in to, then ask again.")
+
+
 class WildhavenCeoAgent(BasicAgent):
     def __init__(self):
         self.name = "WildhavenCEO"
@@ -270,8 +290,8 @@ class WildhavenCeoAgent(BasicAgent):
 
         try:
             from utils.llm import call_llm
-        except Exception as e:
-            return f"(LLM dispatch unavailable: {e})"
+        except Exception:
+            call_llm = _brainstem_ai  # the standard Brainstem has no utils.llm
 
         messages = [
             {"role": "system", "content": system},

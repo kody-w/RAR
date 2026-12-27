@@ -26,8 +26,8 @@
       "sha256": "d3133031a2e4ffc3be0ed282c2df7b73ca49e46e07b259dc704539904aaefe74"
     },
     "README.md": {
-      "size": 672,
-      "sha256": "1b1c12e835a842ae311b279e3ccf72aa94b8d499c57d06aff291c1373dfba988"
+      "size": 677,
+      "sha256": "615309ea5a572a53605c3f00f6b725b62c724f00af95dd9e71f76593151c5f91"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp-crispy/29fcb581a6a9d10c20fdbd96d5867c27ede0d3c9/rapp_crispy/ui/index.html"

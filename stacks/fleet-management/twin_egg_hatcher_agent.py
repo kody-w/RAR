@@ -83,7 +83,7 @@ from __future__ import annotations
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/twin_egg_hatcher",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "distinct_from": {"@rapp/egg_hatcher": "egg_hatcher routes any .egg to a handler by its manifest type; this hatcher materializes a twin workspace from a checkout, repo or egg at every scale"},
     "display_name": "HatchTwinEgg",
     "description": (
@@ -122,7 +122,7 @@ from typing import Any, Dict, List, Optional, Tuple
 # Constants
 # ---------------------------------------------------------------------------
 
-HATCHER_VERSION = "1.1.0"  # 1.1.0: multi-scale eggs (neighborhood / swarm / industry / estate)
+HATCHER_VERSION = "1.1.1"  # 1.1.0: multi-scale eggs (neighborhood / swarm / industry / estate)
 HATCH_RECEIPT_NAME = "HATCH_RECEIPT.json"
 EGG_SCHEMA = "rapp-egg/2.0"
 
@@ -242,8 +242,16 @@ def _hash_from_rappid(rappid: str) -> str:
     return rappid
 
 
+def _inside(folder: Path, name: str) -> Path:
+    """folder/name, refused if that is not in the folder: an egg can come from a stranger."""
+    path = folder / name
+    if ".." in Path(name).parts or folder not in path.parents:
+        raise ValueError(f"this points outside the twin's own folder: {name}")
+    return path
+
+
 def _workspace_for(rappid: str) -> Path:
-    return TWINS_DIR / _hash_from_rappid(rappid)
+    return _inside(TWINS_DIR, _hash_from_rappid(rappid))
 
 
 def brainstem_src() -> Path:
@@ -280,8 +288,9 @@ def _read_int(path: Path) -> Optional[int]:
 
 
 def _twin_runtime(rappid: str) -> Dict[str, Any]:
-    pid = _read_int(PIDS_DIR / f"{_safe(rappid)}.pid") or 0
-    port = _read_int(PORTS_DIR / f"{_safe(rappid)}.port") or 0
+    name = _safe(_hash_from_rappid(rappid))  # as the Twin agent (and Fleet) names them: like the twin's folder
+    pid = _read_int(PIDS_DIR / f"{name}.pid") or 0
+    port = _read_int(PORTS_DIR / f"{name}.port") or 0
     alive = bool(pid) and _pid_alive(pid)
     return {
         "pid": pid if alive else None,
@@ -596,7 +605,7 @@ def _hatch_neighborhood_egg(egg_path: Path, manifest: Dict[str, Any]) -> Dict[st
         return {"ok": False, "scale": "neighborhood", "error": "manifest.members must be a list"}
 
     n_hash = manifest.get("hash") or _hash_from_rappid(manifest.get("rappid", "")) or "neighborhood"
-    n_dir = NEIGHBORHOODS_DIR / n_hash
+    n_dir = _inside(NEIGHBORHOODS_DIR, n_hash)
     n_dir.mkdir(parents=True, exist_ok=True)
 
     extracted_per_twin: Dict[str, int] = {}
@@ -608,7 +617,7 @@ def _hatch_neighborhood_egg(egg_path: Path, manifest: Dict[str, Any]) -> Dict[st
             mhash = member.get("hash")
             if not mhash:
                 continue
-            ws = TWINS_DIR / mhash
+            ws = _inside(TWINS_DIR, mhash)
             ws.mkdir(parents=True, exist_ok=True)
             (ws / "agents").mkdir(exist_ok=True)
             (ws / ".brainstem_data").mkdir(exist_ok=True)
@@ -622,9 +631,9 @@ def _hatch_neighborhood_egg(egg_path: Path, manifest: Dict[str, Any]) -> Dict[st
                     continue
                 if rel.endswith("/.keep"):
                     # Re-create empty dir, skip placeholder file
-                    (ws / rel[:-len("/.keep")]).mkdir(parents=True, exist_ok=True)
+                    _inside(ws, rel[:-len("/.keep")]).mkdir(parents=True, exist_ok=True)
                     continue
-                target = ws / rel
+                target = _inside(ws, rel)
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(z.read(n))
                 count += 1
@@ -711,7 +720,7 @@ def _hatch_container_egg(egg_path: Path, manifest: Dict[str, Any], scale: str) -
     root = SCALE_ROOTS[scale]
     root.mkdir(parents=True, exist_ok=True)
     chash = manifest.get("hash") or _hash_from_rappid(manifest.get("rappid", "")) or scale
-    wdir = root / chash
+    wdir = _inside(root, chash)
     wdir.mkdir(parents=True, exist_ok=True)
 
     written: List[str] = []
@@ -719,7 +728,7 @@ def _hatch_container_egg(egg_path: Path, manifest: Dict[str, Any], scale: str) -
         for name in z.namelist():
             if name.endswith("/"):
                 continue
-            target = wdir / name
+            target = _inside(wdir, name)
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(z.read(name))
             written.append(name)

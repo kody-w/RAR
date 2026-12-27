@@ -26,8 +26,8 @@
       "sha256": "5d3b06228dddc510fb3a84a30b1e3517387d52388cdf66e6879e4be9e5c7a81f"
     },
     "README.md": {
-      "size": 375,
-      "sha256": "d5bdd371b364a36ce76cecbf26cc7962e1d7836d1313579aba8d102abf8dd370"
+      "size": 380,
+      "sha256": "465ade2dbfb92f6349fe9c5f8132925e6cea186a4260dff4cbb8c95545b52b04"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp_store/main/apps/@rapp/log_detective/ui/index.html"

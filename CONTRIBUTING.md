@@ -313,11 +313,11 @@ another review.
 1. **Single file** — everything in one `.py`
 2. **snake_case** — filenames, names, dependencies (no dashes)
 3. **Inherits BasicAgent** — the only hard dependency
-4. **Returns a string** — `perform()` always returns `str`
+4. **Returns a string** — `perform()` always returns `str`, and is never `async`: a Brainstem doesn't wait for it
 5. **No secrets in code** — use `os.environ.get()`, declare in `requires_env`
 6. **Works offline** — handle missing env vars gracefully
 7. **No network calls in `__init__`** — keep constructor fast
-8. **Tool-safe runtime name** — `self.name` and `metadata["name"]` must match `^[A-Za-z0-9_-]+$`; keep spaces and punctuation in `display_name`
+8. **Tool-safe runtime name** — `self.name` and `metadata["name"]` must match `^[A-Za-z0-9_-]+$`; keep spaces and punctuation in `display_name`. One name, one public class: a Brainstem refuses a file where two say the same
 
 Official self-bootstrapping infrastructure agents may perform bounded,
 idempotent, hash-verified local setup at module load only when the behavior is

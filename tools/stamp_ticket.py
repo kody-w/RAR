@@ -43,6 +43,13 @@ def page_url(agent: dict) -> str:
     return f"{SITE}/a/{quote(agent['name'], safe='@/')}/"
 
 
+def save_name(path: PurePosixPath) -> str:
+    """The name to save the file under: a Brainstem only loads files that end in _agent.py."""
+    if path.name.endswith(".stub"):  # a listing without code: there is nothing to load
+        return path.name
+    return path.name.removesuffix(".card").removesuffix(".py").removesuffix("_agent") + "_agent.py"
+
+
 def ticket_text(agent: dict) -> str:
     path = agent_path(agent)
     return f"""# ── RAPP ticket ── this file is a RAPP agent: one whole AI skill in one Python file. ─────────────
@@ -50,7 +57,7 @@ def ticket_text(agent: dict) -> str:
 # 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
 #      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
 # 2. Hot-load, no restart: save this file into the Brainstem's agents folder:
-#      curl -fsSL {SITE}/{path} -o ~/.brainstem/src/rapp_brainstem/agents/{path.name}
+#      curl -fsSL {SITE}/{path} -o ~/.brainstem/src/rapp_brainstem/agents/{save_name(path)}
 #    The next chat message can use it.
 # 3. Use it: open http://localhost:7071, or POST /chat {{"user_input": "..."}}; the reply is in "response".
 # Can't run commands (a web chat AI)? Give your person these steps. Page: {page_url(agent)}
@@ -80,8 +87,13 @@ def ticket_bytes(source: bytes, agent: dict) -> bytes:
 def strip_ticket(source: bytes, agent: dict) -> bytes:
     offset = ticket_position(source)
     block = ticket_bytes(source, agent)
-    if source[offset:offset + len(block)] == block:
-        return source[:offset] + source[offset + len(block):]
+    path, folder = agent_path(agent), b"-o ~/.brainstem/src/rapp_brainstem/agents/"
+    # The ticket used to save every file under its own name, also where a Brainstem doesn't
+    # look at that name. What was published with that line keeps it until its next version.
+    older = block.replace(folder + save_name(path).encode(), folder + path.name.encode())
+    for ticket in (block, older):
+        if source[offset:offset + len(ticket)] == ticket:
+            return source[:offset] + source[offset + len(ticket):]
     return source
 
 

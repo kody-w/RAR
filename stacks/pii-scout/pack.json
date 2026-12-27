@@ -26,8 +26,8 @@
       "sha256": "9f0292b1bd30239c6bd56f36e9ec6c7a4edafcb0411c7f1a9ca7969135e67def"
     },
     "README.md": {
-      "size": 649,
-      "sha256": "d17ff67989ac08e32cdaebc7ac4eadf6c611e2d95cab9e97208088bb1c01fde4"
+      "size": 654,
+      "sha256": "b8ac74a3c02f7fa65417e0fb72eadbe463475a5ab915aa2bc0dd32c602736ab6"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp_store/main/apps/@rapp/pii_scout/ui/index.html"

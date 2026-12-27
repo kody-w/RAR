@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/rar_installer_troubleshooter_agent",
   "agent_file": "rar_installer_troubleshooter_agent.py",
-  "agent_sha256": "2d4a3f1b82eec87bee381b89ca81f6ddc33d1466b94d4c5ec53b4bd588269dbe",
+  "agent_sha256": "3ecdc075cadabd055c099b9397012b2f2db2e02cd104924f23200ef2560bc2b4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RappRoadsideAgent",
   "host_dependencies": [],
@@ -36,7 +36,7 @@
       "toasted"
     ],
     "telemetry": false,
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "runtime_name": "RappRoadside",
   "schema": "rapp-agent-lock/1.0",
@@ -89,5 +89,5 @@
     ],
     "type": "object"
   },
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

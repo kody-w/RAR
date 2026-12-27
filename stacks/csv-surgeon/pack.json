@@ -26,8 +26,8 @@
       "sha256": "4d500fd77ebdc677d2860167748f06d1280bfd10de365f759e3b0e9a682b4076"
     },
     "README.md": {
-      "size": 345,
-      "sha256": "b9478104df1249f766474d34d6ef4baec674bfe709e13c8b4bafe787421e9891"
+      "size": 350,
+      "sha256": "4d528391c5ed6960c9ac1f57feca31c10673d474197332143d523dc36f249b17"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp_store/main/apps/@rapp/csv_surgeon/ui/index.html"

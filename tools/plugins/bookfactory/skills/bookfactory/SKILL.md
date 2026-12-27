@@ -1,11 +1,11 @@
 ---
 name: bookfactory
-description: "Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer). Requires host LLM dispatch; returns a chapter on success or an explicit incomplete report on failure."
+description: "Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer). Writes with your Brainstem's AI; returns a chapter on success or an explicit incomplete report on failure."
 ---
 
 # BookFactory
 
-Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer). Requires host LLM dispatch; returns a chapter on success or an explicit incomplete report on failure.
+Five-persona content pipeline (Writer → Editor → CEO → Publisher → Reviewer). Writes with your Brainstem's AI; returns a chapter on success or an explicit incomplete report on failure.
 
 This plugin is the RAR pack `bookfactory`, unchanged. Its tools come from the `rar-bookfactory` MCP server: use them for what they say they do,
 and give the person what they return.

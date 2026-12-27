@@ -11,7 +11,7 @@ The canonical starter pack for planting your own RAPP neighborhood. Two files:
 
 1. Get a brainstem running locally (one-time):
    ```bash
-   curl -fsSL https://kody-w.github.io/RAPP/installer/install.sh | bash
+   curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash
    ```
 
 2. Drop `factory_agent.py` into your brainstem's `agents/` directory.

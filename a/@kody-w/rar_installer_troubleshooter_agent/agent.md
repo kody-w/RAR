@@ -4,8 +4,6 @@ Diagnoses RAPP setup from sanitized local observations, emits exactly one bounde
 
 Needs the RAPP Roadside files from GitHub, which write the fact sheet it reads and run its steps.
 
-Can't run in today's Brainstem: it refuses the file. The steps below will not get it to work.
-
 If your person asked you to load it, any AI (or person) can, in three steps:
 1. Brainstem (free, local, macOS/Linux; Windows: WSL). If http://localhost:7071/health does not answer:
      curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash

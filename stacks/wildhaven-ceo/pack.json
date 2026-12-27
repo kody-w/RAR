@@ -2,9 +2,9 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "wildhaven-ceo",
   "display_name": "WildhavenCEO",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "maturity": "staging",
-  "purpose": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Requires host LLM dispatch.",
+  "purpose": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Answers with your Brainstem's AI.",
   "kind_label": "rapplication",
   "install": {
     "type": "agent_pack",
@@ -22,12 +22,12 @@
   },
   "files": {
     "wildhaven_ceo_agent.py": {
-      "size": 12427,
-      "sha256": "f8417b78c6fa35caff4b9484611aff2818f2b31b67733a6854a56e4bab3c8362"
+      "size": 13368,
+      "sha256": "b2dd64ca2522e54cd56dcdc1adb0fd45ce6d885bd6048b1afbde565cffa5dceb"
     },
     "README.md": {
-      "size": 1034,
-      "sha256": "d3ba4361a6f1ee4acd4629585bf756c0448ac86267458f5ea0fddb8d33a3eae2"
+      "size": 1062,
+      "sha256": "f976437234c64d19370d43e2fd7de3733d529ff018582d97c9c748b7e8bd9b34"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp_store/main/apps/@wildhaven/wildhaven_ceo/ui/index.html"

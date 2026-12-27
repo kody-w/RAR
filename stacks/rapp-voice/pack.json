@@ -26,8 +26,8 @@
       "sha256": "39028adae65b34b524fc615ca4bb7a135d4bf5720c7a5bccb51328891f52b398"
     },
     "README.md": {
-      "size": 352,
-      "sha256": "5140dbde2acc6e16099e8a96550f6f5ba23db4f80cf9ca68a388dafdd1a5c9f3"
+      "size": 357,
+      "sha256": "d75589293ac9b4af7c2eb16936362804664f64b1028369a46786a2cbfff22a78"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp-voice/c9be9f1936dd848030cf5f5833b1e7cb5e6b1c2b/rapp_voice/ui/index.html"

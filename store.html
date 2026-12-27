@@ -4732,7 +4732,7 @@ function buildInstallBlock(a, rawUrl, repo) {
     + '<button onclick="downloadAgentPy(\'' + esc(a.name) + '\')" style="display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:8px;background:var(--accent);color:#fff;border:none;cursor:pointer;font-size:.85rem;font-weight:600">&#11015; agent.py</button>'
     + '<button class="copy-btn" onclick="copyEl(\'install-cmd\')" style="padding:6px 14px;border-radius:8px;font-size:.82rem">Copy one-liner</button>'
     + '</div>'
-    + '<code id="install-cmd" style="display:none">curl -sO ' + rawUrl + '</code>'
+    + '<code id="install-cmd" style="display:none">curl -s ' + rawUrl + ' -o ' + esc(fileName.replace(/(_agent)?\.py(\.card)?$/, '_agent.py')) + '</code>'
     + '</div>';
 }
 
@@ -5484,6 +5484,7 @@ function wbGenerateCode() {
 
   const slug = displayName.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
   const className = displayName.replace(/[^a-zA-Z0-9 ]/g, '').split(/\s+/).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join('') + 'Agent';
+  const toolName = className.slice(0, -5) || className;   // what the AI calls it: a Brainstem refuses a name with a space in it
 
   const needsOs = wbEnvVars.length > 0 || (customLogic && customLogic.includes('os.environ'));
   const imports = [needsOs ? 'import os' : null, 'from agents.basic_agent import BasicAgent'].filter(Boolean);
@@ -5543,7 +5544,7 @@ __manifest__ = {
 
 class ${className}(BasicAgent):
     def __init__(self):
-        self.name = "${displayName}"
+        self.name = "${toolName}"
         self.metadata = {
             "name": self.name,
             "description": __manifest__["description"],
@@ -5557,7 +5558,7 @@ ${propsStr}
         }
         super().__init__(self.name, self.metadata)
 
-    async def perform(self, **kwargs):
+    def perform(self, **kwargs):
 ${performBody}
 `;
 }
@@ -5619,10 +5620,10 @@ function wbDownload() {
   const code = document.getElementById('wb-code').value
   if (!code.trim()) { alert('Build your agent first'); return }
   const manifest = wbExtractManifest(code)
-  let filename = 'agent.py'
+  let filename = 'my_agent.py'   // a Brainstem only loads *_agent.py
   if (manifest && manifest.name) {
     const slug = manifest.name.split('/')[1] || 'agent'
-    filename = slug + '.py'
+    filename = slug.replace(/_agent$/, '') + '_agent.py'
   }
   const blob = new Blob([code], { type: 'text/x-python' })
   const a = document.createElement('a')
