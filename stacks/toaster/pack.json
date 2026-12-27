@@ -26,8 +26,8 @@
       "sha256": "d4d540104c288152b2761b7890aaf263e58af286acaf702d09422b6f3f198e16"
     },
     "README.md": {
-      "size": 378,
-      "sha256": "c344265fa5d14981aee7220207bd614729b4c6f8b1174cc38f1bb5ff2ed97e06"
+      "size": 383,
+      "sha256": "0eb5ed32e875025fcbbd8f66d9edc05d543be5c52cc248384da474afbe562116"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp_store/main/apps/@rapp/toaster/ui/index.html"

@@ -26,8 +26,8 @@
       "sha256": "68c349d82161b59278bb31dbbafad199f23d1cabba2487c9d0d79f0dfc68882f"
     },
     "README.md": {
-      "size": 339,
-      "sha256": "8c4aa98fda4e0b32dfd8db04c30bf9415c338d5c1f5d47be321f2567c0c26275"
+      "size": 344,
+      "sha256": "6243a8c8e2237767a53368d8e97e8d92751a4f49031e83e4c2639de0587b463b"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp_store/main/apps/@rapp/markdown_medic/ui/index.html"

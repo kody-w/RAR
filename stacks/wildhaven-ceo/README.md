@@ -9,7 +9,7 @@ documents between calls. A folder path or link does not provide its contents. Wi
 prompt tells the model to disclose in the first line that it is making generic operator-style inferences.
 Grounding is a prompt instruction, not independently verified evidence.
 
-Requires the host-provided `utils.llm.call_llm` shim and a working model provider. Context is sent to that
+Answers with the AI of the Brainstem it runs in, or with the host's `utils.llm.call_llm` if there is one. Context is sent to that
 provider; this wrapper does not add privacy routing or a local-only guarantee.
 
-Moved here from the RAPP Store (now an alias of RAR); the original page keeps working: https://kody-w.github.io/RAPP_Store/#wildhaven_ceo
+Moved here from the RAPP Store (now an alias of RAR); the original page keeps working: https://kody-w.github.io/RAPP_Store/#rapp=wildhaven_ceo

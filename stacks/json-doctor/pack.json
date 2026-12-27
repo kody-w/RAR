@@ -26,8 +26,8 @@
       "sha256": "05b7aa1d4325ba038b890c0747889b7f942e7830facf0527909cd8dac127739f"
     },
     "README.md": {
-      "size": 616,
-      "sha256": "3509ba048b1ab06d267aa13767ca6af148e9c87310059c4eea0a6b68e21a6d08"
+      "size": 621,
+      "sha256": "728bf9077b18dcb152bdd688f174feebdc344b461c5114a1fbddc87ad4dcaff8"
     }
   },
   "ui_url": "https://raw.githubusercontent.com/kody-w/rapp_store/main/apps/@rapp/json_doctor/ui/index.html"

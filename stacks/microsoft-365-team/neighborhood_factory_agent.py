@@ -52,7 +52,7 @@ except ImportError:
 
 _DEFAULT_TEMPLATE_URL = (
     "https://raw.githubusercontent.com/kody-w/RAR/main/"
-    "stacks/neighborhood-starter/neighborhood-starter.egg"
+    "stacks/microsoft-365-team/microsoft-365-team.egg"
 )
 
 
@@ -149,6 +149,8 @@ def _substitute_tokens(files: dict[str, bytes], tokens: dict[str, str]) -> dict[
                 text = body.decode("utf-8")
                 for k, v in tokens.items():
                     text = text.replace("{{" + k + "}}", v)
+                # the installer has moved since the template was packed
+                text = text.replace("kody-w.github.io/RAPP/installer/install.sh", "kody-w.github.io/rapp-installer/install.sh")
                 out[path] = text.encode("utf-8")
             except UnicodeDecodeError:
                 out[path] = body

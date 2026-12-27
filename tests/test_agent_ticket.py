@@ -8,7 +8,6 @@ import random
 import subprocess
 import sys
 from html.parser import HTMLParser
-from pathlib import Path
 from urllib.parse import urlsplit
 
 import pytest
@@ -127,17 +126,25 @@ def test_gated_tickets_do_not_install_metadata_as_code():
             assert f"curl -fsSL {SITE}/{agent['_file']}" not in markdown
 
 
-def test_card_page_explains_python_loader_filename():
-    for agent in AGENTS:
-        if agent["_file"].endswith(".py.card"):
-            assert "rename" in agent_markdown(agent)
-            assert Path(agent["_file"]).name.removesuffix(".card") in agent_markdown(agent)
+@pytest.mark.parametrize("file,saved", [
+    ("example_agent.py", "example_agent.py"),
+    ("example.py", "example_agent.py"),
+    ("example_agent.py.card", "example_agent.py"),
+])
+def test_the_pasted_line_saves_a_name_that_a_brainstem_loads(file, saved):
+    agent = {**EXAMPLE, "_file": f"agents/@test/{file}"}
+    line = f"curl -fsSL {SITE}/agents/@test/{file} -o ~/.brainstem/src/rapp_brainstem/agents/{saved}\n"
+    assert line in ticket_text(agent) and line in agent_markdown(agent)
+    assert "rename" not in agent_markdown(agent)
 
-def test_legacy_filename_pages_explain_python_loader_suffix():
-    for agent in AGENTS:
-        if agent["_file"].endswith(".py") and not agent["_file"].endswith("_agent.py"):
-            assert "rename" in agent_markdown(agent)
-            assert agent["_install_filename"] in agent_markdown(agent)
+
+def test_a_file_published_with_the_older_line_counts_as_stamped_until_its_next_version():
+    agent = {**EXAMPLE, "_file": "agents/@test/example.py"}
+    source = b"VALUE = 1\n"
+    older = stamp_source(source, agent).replace(b"/example_agent.py\n", b"/example.py\n")
+    assert older != stamp_source(source, agent)
+    assert strip_ticket(older, agent) == source
+    assert strip_ticket(older.replace(b"/example.py\n", b"/other.py\n"), agent) != source
 
 
 def test_check_cli_is_read_only():
