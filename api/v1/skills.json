@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "53ed2190a87c7b6a5bf5ebc8a64f52481da6a18d6334edb930759e6ca3ab78d6",
+    "scout_catalog": "5d1f89f88acee179cab7fa90284029fabfa83317a3b323141205416bbf45258e",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -35658,23 +35658,23 @@
       ],
       "slug": "rar-kody-w-install-rappter-distro",
       "source": {
-        "artifact_sha256": "91f2128926d613cc537ff4b3e5327a35b0268d0eabd548a828d5009af956b803",
+        "artifact_sha256": "4726c64035f3349a2a3798133b590789585ee1265c304e405b06f58251defefa",
         "entrypoint": "scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/SKILL.md",
-            "sha256": "76e1521914355f71cb10c76c27799226863df0d1931062b456d8bfa311aeae54",
+            "sha256": "e72974dd6064f7e111966397c602978e51c6baf7a1b9082ae2fe166d740ecbd8",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/SKILL.md"
           },
           {
             "path": "scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/install_rappter_distro_agent.py",
-            "sha256": "91f2128926d613cc537ff4b3e5327a35b0268d0eabd548a828d5009af956b803",
+            "sha256": "4726c64035f3349a2a3798133b590789585ee1265c304e405b06f58251defefa",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/install_rappter_distro_agent.py"
           },
           {
             "path": "scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/rapp/agent.lock.json",
-            "sha256": "e1e541ed06c7ecaafa5440c393667347efcff4828dd620c798a278193ba1f717",
+            "sha256": "a62a750cde541e073b7739d2ce35201daa435c0ea2365176bfc65d7ed4a13e9e",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/rapp/agent.lock.json"
           },
           {
@@ -35684,7 +35684,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "83d02905abcb28884e4e244829dbb172a4f83df7",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -35698,7 +35698,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.2"
+      "version": "1.0.3"
     },
     {
       "artifact_type": "skill",

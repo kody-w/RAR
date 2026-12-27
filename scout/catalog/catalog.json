@@ -120,7 +120,7 @@
       ]
     },
     {
-      "bytes": 671392,
+      "bytes": 671372,
       "channel": "native",
       "files": 32,
       "id": "native-08",
@@ -24093,17 +24093,17 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "76e1521914355f71cb10c76c27799226863df0d1931062b456d8bfa311aeae54",
+          "sha256": "e72974dd6064f7e111966397c602978e51c6baf7a1b9082ae2fe166d740ecbd8",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/SKILL.md"
         },
         {
           "path": "install_rappter_distro_agent.py",
-          "sha256": "91f2128926d613cc537ff4b3e5327a35b0268d0eabd548a828d5009af956b803",
+          "sha256": "4726c64035f3349a2a3798133b590789585ee1265c304e405b06f58251defefa",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/install_rappter_distro_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "e1e541ed06c7ecaafa5440c393667347efcff4828dd620c798a278193ba1f717",
+          "sha256": "a62a750cde541e073b7739d2ce35201daa435c0ea2365176bfc65d7ed4a13e9e",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-08/skills/rar-kody-w-install-rappter-distro/rapp/agent.lock.json"
         },
         {
@@ -24122,11 +24122,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-install-rappter-distro",
-      "skill_sha256": "76e1521914355f71cb10c76c27799226863df0d1931062b456d8bfa311aeae54",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "e72974dd6064f7e111966397c602978e51c6baf7a1b9082ae2fe166d740ecbd8",
+      "source_commit": "83d02905abcb28884e4e244829dbb172a4f83df7",
       "source_kind": "rar-agent",
-      "source_sha256": "91f2128926d613cc537ff4b3e5327a35b0268d0eabd548a828d5009af956b803",
-      "version": "1.0.2"
+      "source_sha256": "4726c64035f3349a2a3798133b590789585ee1265c304e405b06f58251defefa",
+      "version": "1.0.3"
     },
     {
       "bundle": "native-08",
