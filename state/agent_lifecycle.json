@@ -20989,15 +20989,15 @@
       "version": "1.0.1"
     },
     "@kody-w/install_rappter_distro_agent": {
-      "canonical_path": "agents/@kody-w/install_rappter_distro_agent.py",
-      "latest_receipt": "rar_f0dc2673740ef0bc873d6e19175da9a8139aa10446c3cbc797dc82ac2014f9db",
+      "status": "active",
+      "version": "1.0.3",
+      "quality_tier": "official",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "official",
-      "sha256": "91f2128926d613cc537ff4b3e5327a35b0268d0eabd548a828d5009af956b803",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.2"
+      "canonical_path": "agents/@kody-w/install_rappter_distro_agent.py",
+      "sha256": "4726c64035f3349a2a3798133b590789585ee1265c304e405b06f58251defefa",
+      "latest_receipt": "rar_7640627aafc53bee7a751c85c80b6ef42505915c9d0f1d3602273d84412d40d0",
+      "updated_at": "2026-12-27T00:38:03.671707+00:00"
     },
     "@kody-w/journal_recall_agent": {
       "canonical_path": "agents/@kody-w/journal_recall_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-27T00:27:00.407948+00:00"
+  "updated_at": "2026-12-27T00:38:03.671707+00:00"
 }

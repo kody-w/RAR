@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-27T00:31:29Z",
+  "generated_at": "2026-12-27T00:35:12Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -22790,7 +22790,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/install_rappter_distro_agent",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "display_name": "Install Rappter Distro",
       "description": "Installs the full rappter-distro over a bare kernel by fetching files from raw.githubusercontent.com with per-file sha256 verification.",
       "author": "Kody Wildfeuer",
@@ -22809,21 +22809,25 @@
       ],
       "_file": "agents/@kody-w/install_rappter_distro_agent.py",
       "_install_filename": "rar_kody_w_install_rappter_distro_agent.py",
-      "_sha256": "91f2128926d613cc537ff4b3e5327a35b0268d0eabd548a828d5009af956b803",
+      "_sha256": "4726c64035f3349a2a3798133b590789585ee1265c304e405b06f58251defefa",
       "_lifecycle": "notarized",
-      "_receipt": "rar_f0dc2673740ef0bc873d6e19175da9a8139aa10446c3cbc797dc82ac2014f9db",
+      "_receipt": "rar_7640627aafc53bee7a751c85c80b6ef42505915c9d0f1d3602273d84412d40d0",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1987,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
@@ -22837,9 +22841,9 @@
       "_card_sha256": "a75a9cf7516a8079f3007a1def9708b96281514b20983d8df506d0c46199c7d9",
       "_seed_text": "17771338021313587479",
       "_version": {
-        "sha256": "91f2128926d613cc537ff4b3e5327a35b0268d0eabd548a828d5009af956b803",
-        "sha8": "91f2128926d6",
-        "path": "versions/@kody-w/install_rappter_distro_agent/91f2128926d6.py"
+        "sha256": "4726c64035f3349a2a3798133b590789585ee1265c304e405b06f58251defefa",
+        "sha8": "4726c64035f3",
+        "path": "versions/@kody-w/install_rappter_distro_agent/4726c64035f3.py"
       }
     },
     {

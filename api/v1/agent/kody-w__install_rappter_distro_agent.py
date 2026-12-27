@@ -68,7 +68,7 @@ from typing import Callable, Optional
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/install_rappter_distro_agent",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "display_name": "Install Rappter Distro",
     "description": (
         "Installs the full rappter-distro over a bare kernel by fetching files from raw.githubusercontent.com with per-file sha256 verification."
@@ -198,7 +198,7 @@ def _verify_kernel_present(source_home: str) -> tuple[bool, str, Optional[str]]:
         return False, (
             f"no grail brainstem found under {source_home}. "
             "install the kernel first: "
-            "curl -fsSL https://kody-w.github.io/RAPP/installer/install.sh | bash"
+            "curl -fsSL https://kody-w.github.io/rapp-installer/install.sh | bash"
         ), None
     return True, f"found grail brainstem src at {kernel_src}", kernel_src
 

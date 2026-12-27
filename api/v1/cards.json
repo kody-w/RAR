@@ -5771,9 +5771,9 @@
       "title": "Install Rappter Distro",
       "what": "Installs the full rappter-distro over a bare kernel by fetching files from raw.githubusercontent.com with per-file sha256 verification.",
       "by": "Kody Wildfeuer",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "files": {
-        "agents/@kody-w/install_rappter_distro_agent.py": "91f2128926d613cc537ff4b3e5327a35b0268d0eabd548a828d5009af956b803"
+        "agents/@kody-w/install_rappter_distro_agent.py": "4726c64035f3349a2a3798133b590789585ee1265c304e405b06f58251defefa"
       },
       "seed_aliases": [
         "17771338021313587479"
