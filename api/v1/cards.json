@@ -6543,9 +6543,9 @@
       "title": "HatchTwinEgg",
       "what": "Generic single-file hatcher for any RAPP digital-organism twin. Loads identity from cwd auto-detect, --source REPO (raw GitHub), or --egg PATH (zip), then materializes ~/.rapp/twins/<hash>/. The global brainstem's built-in Twin agent boots/chats with it immediately.",
       "by": "Kody Wildfeuer",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "files": {
-        "agents/@kody-w/twin_egg_hatcher_agent.py": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2"
+        "agents/@kody-w/twin_egg_hatcher_agent.py": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3"
       },
       "seed_aliases": [
         "8075652905997056003"

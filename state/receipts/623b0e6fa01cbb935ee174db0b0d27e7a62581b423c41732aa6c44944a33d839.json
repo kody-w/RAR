@@ -1,0 +1,50 @@
+{
+  "acceptance": {
+    "checks": [
+      "manifest",
+      "namespace",
+      "content_sha256",
+      "base_precondition",
+      "security_scan",
+      "registry_build",
+      "card_forge",
+      "full_test_suite"
+    ],
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "policy": "rar-notary/1.0",
+    "workflow_run": "52031333753"
+  },
+  "action": "agent.update",
+  "agent": "@kody-w/twin_egg_hatcher",
+  "artifact": {
+    "algorithm": "sha256-lf-v1",
+    "digest": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3"
+  },
+  "canonical_path": "agents/@kody-w/twin_egg_hatcher_agent.py",
+  "controller": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
+  "created_at": "2026-12-27T00:27:00.407948+00:00",
+  "id": "rar_623b0e6fa01cbb935ee174db0b0d27e7a62581b423c41732aa6c44944a33d839",
+  "issuer": "github:kody-w/RAR",
+  "previous": {
+    "digest": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
+    "receipt": "rar_a1f26925211d971476671d750e73bfa611cc48c62ada4a77cb26ea36ac5d24d8",
+    "version": "1.1.0"
+  },
+  "quality_tier": "community",
+  "request_id": "req_e0720072465fbaf4407470e5",
+  "revision_id": "623b0e6fa01cbb935ee174db0b0d27e7a62581b423c41732aa6c44944a33d839",
+  "schema": "rar-receipt/1.0",
+  "status": "notarized",
+  "submission": {
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "issue_node_id": "I_kwDOR48twc8AAAABsyfCiQ",
+    "issue_number": 1986,
+    "source_body_sha256": "6515009087df1e669fdc7206249f3b347c1abd4e701014e5dd50eb875473643f"
+  },
+  "version": "1.1.1"
+}

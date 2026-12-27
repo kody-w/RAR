@@ -21462,15 +21462,15 @@
       "version": "1.0.0"
     },
     "@kody-w/twin_egg_hatcher": {
-      "canonical_path": "agents/@kody-w/twin_egg_hatcher_agent.py",
-      "latest_receipt": "rar_a1f26925211d971476671d750e73bfa611cc48c62ada4a77cb26ea36ac5d24d8",
+      "status": "active",
+      "version": "1.1.1",
+      "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "community",
-      "sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.1.0"
+      "canonical_path": "agents/@kody-w/twin_egg_hatcher_agent.py",
+      "sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
+      "latest_receipt": "rar_623b0e6fa01cbb935ee174db0b0d27e7a62581b423c41732aa6c44944a33d839",
+      "updated_at": "2026-12-27T00:27:00.407948+00:00"
     },
     "@kody-w/twin_me": {
       "canonical_path": "agents/@kody-w/twin_me_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-27T00:11:00.971814+00:00"
+  "updated_at": "2026-12-27T00:27:00.407948+00:00"
 }

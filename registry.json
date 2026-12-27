@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-27T00:16:51Z",
+  "generated_at": "2026-12-27T00:21:30Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -25167,7 +25167,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/twin_egg_hatcher",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "distinct_from": {
         "@rapp/egg_hatcher": "egg_hatcher routes any .egg to a handler by its manifest type; this hatcher materializes a twin workspace from a checkout, repo or egg at every scale"
       },
@@ -25191,27 +25191,31 @@
       ],
       "_file": "agents/@kody-w/twin_egg_hatcher_agent.py",
       "_install_filename": "rar_kody_w_twin_egg_hatcher_agent.py",
-      "_sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
+      "_sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
       "_lifecycle": "notarized",
-      "_receipt": "rar_a1f26925211d971476671d750e73bfa611cc48c62ada4a77cb26ea36ac5d24d8",
+      "_receipt": "rar_623b0e6fa01cbb935ee174db0b0d27e7a62581b423c41732aa6c44944a33d839",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 1986,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 8075652905997056003,
-      "_size_kb": 44.5,
-      "_lines": 1177,
+      "_size_kb": 45.0,
+      "_lines": 1186,
       "_has_card": true,
       "_added_at": "2026-05-24T21:45:25-04:00",
       "_first_commit_sha": "fd516f31dfe3dc22441098daa43af4b5af84e047",
@@ -25219,9 +25223,9 @@
       "_card_sha256": "e20fcc72d17171a6c0428997d449dc7ec1420f673a25ca894b91898806fb8e6a",
       "_seed_text": "8075652905997056003",
       "_version": {
-        "sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
-        "sha8": "300dd7302be5",
-        "path": "versions/@kody-w/twin_egg_hatcher/300dd7302be5.py"
+        "sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
+        "sha8": "b387ad727b7f",
+        "path": "versions/@kody-w/twin_egg_hatcher/b387ad727b7f.py"
       }
     },
     {
