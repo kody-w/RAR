@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-27T01:33:14Z",
+  "generated_at": "2026-12-27T01:14:14Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27757,18 +27757,18 @@
     {
       "name": "agent-team",
       "display_name": "AgentTeam",
-      "version": "0.1.1",
+      "version": "0.1.0",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/agent-team",
       "purpose": "The persona-routing brain of Bill Whalen's Agent Team Starter Kit, ported to a single rapplication. Given a project goal, returns the outcome frame, persona route, paste-ready GitHub issue body, and the needs-you questions the team would surface.",
       "files": {
         "agent_team_agent.py": {
-          "sha256": "b7f5942651169969fdaa90c8b0a14b97362312fdee36e4bb9a7d4e2676a48982",
+          "sha256": "c950b295557f7d25471aeff87b5caac9b51cf49633d9f71108c6e80d24db947f",
           "verified": true
         },
         "README.md": {
-          "sha256": "911fd243512721d60f1a8680e0dafcf8e8118f7879396e13e5c08be11e9647c4",
+          "sha256": "ebf00177f15ce0d9fb22f5c14eaf5a9be93d15f2674d69f7fb3461d67677fd20",
           "verified": true
         }
       },
@@ -27779,6 +27779,8 @@
       "_incantation": "FORGE CHISEL PANTHER BEREFT SHRIEK COMMAND BLADE",
       "adds": 1,
       "say": "Turns a project goal into a plan for a team of AI roles, several for Microsoft business software.",
+      "needs": "a Brainstem that lends its AI to skills, which the standard one does not do yet",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer",
       "_seed_text": "3321709878707232768"
     },
     {
@@ -27900,18 +27902,18 @@
     {
       "name": "bookfactory",
       "display_name": "BookFactory",
-      "version": "0.3.2",
+      "version": "0.3.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/bookfactory",
-      "purpose": "Five-persona content pipeline (Writer \u2192 Editor \u2192 CEO \u2192 Publisher \u2192 Reviewer). Writes with your Brainstem's AI; returns a chapter on success or an explicit incomplete report on failure.",
+      "purpose": "Five-persona content pipeline (Writer \u2192 Editor \u2192 CEO \u2192 Publisher \u2192 Reviewer). Requires host LLM dispatch; returns a chapter on success or an explicit incomplete report on failure.",
       "files": {
         "bookfactory_agent.py": {
-          "sha256": "99fe241946d4ea88d1b17dbd3b6d0dd2a76910ad3392f844dc0fdd8e14280794",
+          "sha256": "2678db00b7586e5946996bb8689f48ffd50b07fb9788b0442228cdd2767c0c0f",
           "verified": true
         },
         "README.md": {
-          "sha256": "60a3059b46cfbc5e5d36ba8e1cad1dede9957eb083a16cd827a6a8c0895a792a",
+          "sha256": "c11b21956976b7eee024c88209543ed70f5a8ef29211e99a11d3d97c9f248d94",
           "verified": true
         }
       },
@@ -27922,6 +27924,8 @@
       "_incantation": "FORGE CHISEL PANTHER COBALT SCYTHE HYMN ETCH",
       "adds": 1,
       "say": "Turns your notes into one short book chapter, with AI as writer, editor, publisher and reviewer.",
+      "needs": "a Brainstem that lends its AI to skills, which the standard one does not do yet",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer",
       "_seed_text": "15167808110090788864"
     },
     {
@@ -28312,7 +28316,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "90237dec51ec4242fcbcd79cd185db7afc6b91fda736f480c8319d8f4bc7fbd0",
+          "sha256": "c5543a295b6d0675f71f3b1ea82322f17d17b03fd861252c3b69ceaf8b27d122",
           "verified": true
         }
       },
@@ -28339,7 +28343,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "4d528391c5ed6960c9ac1f57feca31c10673d474197332143d523dc36f249b17",
+          "sha256": "b9478104df1249f766474d34d6ef4baec674bfe709e13c8b4bafe787421e9891",
           "verified": true
         }
       },
@@ -28443,7 +28447,7 @@
     {
       "name": "fleet-management",
       "display_name": "Fleet Management",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "schema": "rapp-rar-stack/1.0",
       "status": "current",
       "path": "stacks/fleet-management",
@@ -28454,7 +28458,7 @@
           "verified": true
         },
         "twin_egg_hatcher_agent.py": {
-          "sha256": "b387ad727b7f5fc3d0f753bcdb3fb52d176b89f29809165a83d19a67b8399fc3",
+          "sha256": "300dd7302be574e2460c2ccd873c930fb9a6f07057078afbe3da114c84b23ef2",
           "verified": true
         }
       },
@@ -29209,7 +29213,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "728bf9077b18dcb152bdd688f174feebdc344b461c5114a1fbddc87ad4dcaff8",
+          "sha256": "3509ba048b1ab06d267aa13767ca6af148e9c87310059c4eea0a6b68e21a6d08",
           "verified": true
         }
       },
@@ -29264,7 +29268,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "465ade2dbfb92f6349fe9c5f8132925e6cea186a4260dff4cbb8c95545b52b04",
+          "sha256": "d5bdd371b364a36ce76cecbf26cc7962e1d7836d1313579aba8d102abf8dd370",
           "verified": true
         }
       },
@@ -29291,7 +29295,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "6243a8c8e2237767a53368d8e97e8d92751a4f49031e83e4c2639de0587b463b",
+          "sha256": "8c4aa98fda4e0b32dfd8db04c30bf9415c338d5c1f5d47be321f2567c0c26275",
           "verified": true
         }
       },
@@ -29307,14 +29311,14 @@
     {
       "name": "microsoft-365-team",
       "display_name": "Microsoft 365 Team Starter",
-      "version": "1.1.1",
+      "version": "1.1.0",
       "schema": "rapp-rar-stack/1.0",
       "status": "current",
       "path": "stacks/microsoft-365-team",
       "purpose": "Drop-in pack for Microsoft Solution Engineers. Two files: factory_agent.py (plants new MS-themed neighborhoods under your GitHub handle in 4 modes: local/private/public/egg) + microsoft-365-team.egg (the canonical content \u2014 11 agents including WorkIQ for M365 access, MS-stack-shaped Twin with field ",
       "files": {
         "neighborhood_factory_agent.py": {
-          "sha256": "6a12f83455f1dc8e9585cbfa6675f09e11c25b0efb862046b7048d3fa51f70b9",
+          "sha256": "79010b3038bca259d6e584da4e494eee71ae5b9f9140a1d8c470e6b0c36c6980",
           "verified": true
         },
         "microsoft-365-team.egg": {
@@ -29329,7 +29333,7 @@
       "_incantation": "FORGE CHISEL PANTHER JOIST DEN SQUIRE BIND",
       "adds": 1,
       "say": "Creates a starter folder of eleven AI helpers for a team doing Microsoft projects for customers.",
-      "needs": "GitHub's command line tool if you share it",
+      "needs": "the template file in this pack to give it, and GitHub's command line tool if you share it",
       "_seed_text": "18165375178786217984"
     },
     {
@@ -29395,14 +29399,14 @@
     {
       "name": "neighborhood-starter",
       "display_name": "Neighborhood Starter Stack",
-      "version": "1.1.1",
+      "version": "1.1.0",
       "schema": "rapp-rar-stack/1.0",
       "status": "current",
       "path": "stacks/neighborhood-starter",
       "purpose": "The canonical starter pack for planting a new RAPP neighborhood. Two files: factory_agent.py (drops into your local brainstem; the meta-agent that plants neighborhoods) + neighborhood-starter.egg (the template content, parameterized for the user's choices). Supports four modes: local-only on-device,",
       "files": {
         "neighborhood_factory_agent.py": {
-          "sha256": "47c9f7e32c7d1a7c60f47c2249b4fc2d23b978af2c9213bff317de1cca84ac0c",
+          "sha256": "79010b3038bca259d6e584da4e494eee71ae5b9f9140a1d8c470e6b0c36c6980",
           "verified": true
         },
         "neighborhood-starter.egg": {
@@ -29462,7 +29466,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "54e1ca32d4bd5439c6c0c43fad3844176a279a402eecad8c029f7f37b3c5691e",
+          "sha256": "82f22bf71e4def9a5c5929f20ee6afc0aaf50c7b2eb54f45866884a774f2ddd8",
           "verified": true
         }
       },
@@ -29528,7 +29532,7 @@
       "_incantation": "FORGE FUSE PANTHER GROOM CLANG ARISE STAMP",
       "adds": 2,
       "say": "Makes digital twins: AIs with their own name and character that you start, stop and chat with.",
-      "needs": "a Mac or Linux computer",
+      "needs": "a Mac or Linux computer, and to start a new twin by its folder name, not the ID it gives",
       "_seed_text": "14843056862517018624"
     },
     {
@@ -29577,7 +29581,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "b8ac74a3c02f7fa65417e0fb72eadbe463475a5ab915aa2bc0dd32c602736ab6",
+          "sha256": "d17ff67989ac08e32cdaebc7ac4eadf6c611e2d95cab9e97208088bb1c01fde4",
           "verified": true
         }
       },
@@ -29683,7 +29687,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "0a225d22f6c793547b1c00f24cc4010dca1ca6b707024e5c5807681988927322",
+          "sha256": "baa619cab351b04da83866e1bf17539eddad02e3cc99ed968732a5d41b8ce16e",
           "verified": true
         }
       },
@@ -29713,7 +29717,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "2ab29e69fce63e90417c6259b4101fbb8de588d4ec9eed641a42d91b012c5c21",
+          "sha256": "9f783b837181b9002de8aed0400048ff722441122ec002ad11ce9ed389d65ba0",
           "verified": true
         }
       },
@@ -29742,7 +29746,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "615309ea5a572a53605c3f00f6b725b62c724f00af95dd9e71f76593151c5f91",
+          "sha256": "1b1c12e835a842ae311b279e3ccf72aa94b8d499c57d06aff291c1373dfba988",
           "verified": true
         }
       },
@@ -29802,7 +29806,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "9d88fb7b81b5c4aea2cd9498e6aa718429c01dc935381ed9892d57c210e52b60",
+          "sha256": "9432c05451ad296fc0c69583d16656ae8b8b845cc490b2698d0cc5d2d7f60d72",
           "verified": true
         }
       },
@@ -29831,7 +29835,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "3e3667a265c8c0bbf49b8b9dfb92c7b7b5b852af14632979f67d18c0265a8401",
+          "sha256": "bffee8cb6fd775efcd711175b49b71e72814ae1f4e204e222a4f67c7fef3f3b9",
           "verified": true
         }
       },
@@ -29859,7 +29863,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "7dfbb69d3086c545447e9695e78557c999a02c91179aadf03e3d9d69c37de893",
+          "sha256": "66e06ce6d226ec39dc26dd1f7c1291c642f7960107edfcbf88e01a9d470a3c5f",
           "verified": true
         }
       },
@@ -29887,7 +29891,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "d75589293ac9b4af7c2eb16936362804664f64b1028369a46786a2cbfff22a78",
+          "sha256": "5140dbde2acc6e16099e8a96550f6f5ba23db4f80cf9ca68a388dafdd1a5c9f3",
           "verified": true
         }
       },
@@ -30087,7 +30091,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "fce77142e5dc40d35820bb0c5fb4b8fb53fb4f513d25e04753c6b641347426b2",
+          "sha256": "72a8a4357e504f693f69add35bcef9dfd0adadb4f56d3166f7d3ecc365fdbb6b",
           "verified": true
         }
       },
@@ -30243,7 +30247,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "60bce8e7373ff99b1f1db1601d91390fd8f5016e844356aaf7f02aee9cb12605",
+          "sha256": "6752bd1f198eb6fe4cdd0141069a08268e0631eec075716be23d3ac8d28882ce",
           "verified": true
         }
       },
@@ -30330,7 +30334,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "0eb5ed32e875025fcbbd8f66d9edc05d543be5c52cc248384da474afbe562116",
+          "sha256": "c344265fa5d14981aee7220207bd614729b4c6f8b1174cc38f1bb5ff2ed97e06",
           "verified": true
         }
       },
@@ -30405,7 +30409,7 @@
           "verified": true
         },
         "README.md": {
-          "sha256": "983b1bbdb15f035313f945c5b071d4d1eb1344f8508dca946ea3380a591c9ff0",
+          "sha256": "7acc956721a469f7890355a9547422571157ef3338fa6ad15c57c7fb2cdf4321",
           "verified": true
         }
       },
@@ -30464,18 +30468,18 @@
     {
       "name": "wildhaven-ceo",
       "display_name": "WildhavenCEO",
-      "version": "0.1.2",
+      "version": "0.1.1",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/wildhaven-ceo",
-      "purpose": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Answers with your Brainstem's AI.",
+      "purpose": "CEO prompt wrapper for relevant text supplied in workspace_context on each call. No retrieval: no file reads, URL fetching, vault indexing or retained documents. Without context, responses are generic operator-style inferences. Requires host LLM dispatch.",
       "files": {
         "wildhaven_ceo_agent.py": {
-          "sha256": "b2dd64ca2522e54cd56dcdc1adb0fd45ce6d885bd6048b1afbde565cffa5dceb",
+          "sha256": "f8417b78c6fa35caff4b9484611aff2818f2b31b67733a6854a56e4bab3c8362",
           "verified": true
         },
         "README.md": {
-          "sha256": "f976437234c64d19370d43e2fd7de3733d529ff018582d97c9c748b7e8bd9b34",
+          "sha256": "d3ba4361a6f1ee4acd4629585bf756c0448ac86267458f5ea0fddb8d33a3eae2",
           "verified": true
         }
       },
@@ -30486,6 +30490,8 @@
       "_incantation": "FORGE CHISEL PANTHER LARCH COSMIC BLADE BLADE",
       "adds": 1,
       "say": "Answers like a company boss, from the business text you paste in each time.",
+      "needs": "a Brainstem with the extra part (utils.llm) that lets a skill use the AI model itself",
+      "stuck": "this skill asks for its AI in a way that it doesn't offer",
       "_seed_text": "2308479191810580480"
     },
     {
