@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "7021b21ecbc0365115aad0ab9e18b90acf114532d4dae996df6218a9a70ff0c9",
+    "scout_catalog": "36dde006f5755943ab13263df75791f7ea746f9405110099dd11011031905a87",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -38418,23 +38418,23 @@
       ],
       "slug": "rar-kody-w-rappter-engine",
       "source": {
-        "artifact_sha256": "4d532a0027f1424511d571af7f1c8e31d2fb73cfc00b10320d119e94dc00422e",
+        "artifact_sha256": "21b6691e55f6bdd2694dff09a07f289ad2a550de400b6696dc94a2cc3ecdb7f1",
         "entrypoint": "scout/bundles/native-11/skills/rar-kody-w-rappter-engine/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-11/skills/rar-kody-w-rappter-engine/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-11/skills/rar-kody-w-rappter-engine/SKILL.md",
-            "sha256": "77f15ef68bade5c7c013da477e69c2c343a6f657d44de4987a8dd25170713d4e",
+            "sha256": "dbefea83a989b97789a1cf5f8a8c920659d8e904d0fe965039df8eb0035ed4f3",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-11/skills/rar-kody-w-rappter-engine/SKILL.md"
           },
           {
             "path": "scout/bundles/native-11/skills/rar-kody-w-rappter-engine/rapp/agent.lock.json",
-            "sha256": "2f68e665d7fffc6fb0decb16f104cfaf95ace368b8ff1e25be5fc287f8481d0c",
+            "sha256": "64f582ea838b99f6c249d496ac899e43eb3bdb0f171f668d008fda98217f30a2",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-11/skills/rar-kody-w-rappter-engine/rapp/agent.lock.json"
           },
           {
             "path": "scout/bundles/native-11/skills/rar-kody-w-rappter-engine/rappter_engine_agent.py",
-            "sha256": "4d532a0027f1424511d571af7f1c8e31d2fb73cfc00b10320d119e94dc00422e",
+            "sha256": "21b6691e55f6bdd2694dff09a07f289ad2a550de400b6696dc94a2cc3ecdb7f1",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-11/skills/rar-kody-w-rappter-engine/rappter_engine_agent.py"
           },
           {
@@ -38444,7 +38444,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "565ea37a66c8874ea892042e3ab6bb122811815d",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -38458,7 +38458,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     },
     {
       "artifact_type": "skill",

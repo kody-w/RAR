@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/rappter_engine_agent",
   "agent_file": "rappter_engine_agent.py",
-  "agent_sha256": "4d532a0027f1424511d571af7f1c8e31d2fb73cfc00b10320d119e94dc00422e",
+  "agent_sha256": "21b6691e55f6bdd2694dff09a07f289ad2a550de400b6696dc94a2cc3ecdb7f1",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RappterEngine",
   "host_dependencies": [],
@@ -25,7 +25,7 @@
       "rules-as-data",
       "heartbeat"
     ],
-    "version": "1.0.1"
+    "version": "1.0.2"
   },
   "runtime_name": "RappterEngine",
   "schema": "rapp-agent-lock/1.0",
@@ -52,5 +52,5 @@
     ],
     "type": "object"
   },
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
