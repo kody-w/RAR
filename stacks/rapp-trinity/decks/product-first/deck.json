@@ -1,0 +1,264 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "Product First",
+ "mark": "🎯",
+ "by": "Rappter",
+ "license": "MIT",
+ "made": "2026-12-26",
+ "product": {
+  "line": "Whatever we make, you're using it before you have decided whether to try it.",
+  "who": "Whoever is about to add one more thing, person or AI.",
+  "promise": "What comes next makes somebody's day better, or it waits."
+ },
+ "cap": "Six rules, and the first ten seconds decide",
+ "about": "We make your own AI helper, kept in files on your computer. These cards say what may go in. A feature is what a thing has. A product is what changes for you. In a study, 66 of 100 chose the thing with the most features. Of people who had used one, 56 of 100 chose a simpler one.",
+ "head": "How we decide what gets made",
+ "lead": "This is about four things. The Brainstem runs an AI, rapp/1 is how AIs understand each other, and RAR is where their skills are shared. OpenRappter, a helper at the top of your screen, is built on these three. The locked cards hold for all four. An idea that makes none of them truer waits.",
+ "ask": "First ask whose day gets better, and how that person would notice. Then ask what goes away when this comes in. If the answer is a thing it has, and not something a person can now do, say that it is a feature, and what would make it a promise. Never argue from what somebody else has.",
+ "final": "Somebody Else Says What It Is",
+ "groups": [
+  {
+   "id": "locked",
+   "name": "Locked",
+   "line": "How everything here gets made. Only the owner changes one of these, and says why."
+  },
+  {
+   "id": "breaks",
+   "name": "Broken today",
+   "line": "Looked at on 26 December 2026. Mend these before anything new."
+  },
+  {
+   "id": "open",
+   "name": "Not proven yet",
+   "line": "It takes somebody who had no part in making it."
+  }
+ ],
+ "left_out": [
+  "A feature because somebody else has it.",
+  "A setting, where we could decide it well ourselves.",
+  "A second way to do the same thing.",
+  "A new word, where one we have will do.",
+  "Something half ready, to keep up the pace.",
+  "Shutting anybody out. iPhone and Mac come first, and the files stay plain files on every computer.",
+  "Taking away what somebody uses. An old address keeps answering."
+ ],
+ "parts": [
+  {
+   "id": "choice",
+   "name": "What Gets Made",
+   "mark": "🧭",
+   "size": 4,
+   "what": "Does it help somebody, or only make the list longer?"
+  },
+  {
+   "id": "door",
+   "name": "The Way In",
+   "mark": "🚪",
+   "size": 5,
+   "what": "Have you used it, or only read about it?"
+  },
+  {
+   "id": "fit",
+   "name": "How It Fits Together",
+   "mark": "🧩",
+   "size": 5,
+   "what": "Do you notice where one part ends and the next begins?"
+  },
+  {
+   "id": "words",
+   "name": "What We Call Things",
+   "mark": "💬",
+   "size": 3,
+   "what": "Can you say what it is, in one sentence?"
+  }
+ ],
+ "improve": [
+  {
+   "id": "promise-not-feature",
+   "name": "A Promise, Not a Feature",
+   "mark": "🧭",
+   "part": "choice",
+   "who": "locked",
+   "size": 5,
+   "harm": 3,
+   "wrong": "On 25 and 26 December 2026 RAR accepted 33 changes in 26 hours. 23 went into its card decks and the game that plays them. One touched the page where somebody new comes in, and it added a word to the menu.",
+   "better": "What comes next is what helps you, not what was next on a list.",
+   "fix": "Before work starts, write down the promise it makes truer, in the words of the person it is for. No promise: the idea waits, however good it is.",
+   "test": "Take the last ten accepted changes. Each one names a promise, and somebody who didn't make it agrees that it got truer.",
+   "place": "github.com/kody-w/RAR, the changes accepted between number 1918 and number 1963"
+  },
+  {
+   "id": "one-thing",
+   "name": "It Works as One Thing",
+   "mark": "🧩",
+   "part": "fit",
+   "who": "locked",
+   "size": 5,
+   "harm": 3,
+   "wrong": "Not yet. Each part works. Getting from one to the next is still your job: a text you copy here and paste there, or an address you have to find yourself. Seen on 26 December 2026.",
+   "better": "You don't notice where one part ends and the next begins.",
+   "fix": "What one part shows, the next takes in one press. Each part stays whole without the others.",
+   "test": "Hand the whole thing to somebody new and watch. They never ask which part they are in, and never carry anything from one to the other by hand.",
+   "place": "kody-w.github.io/RAR, any skill's own page: the button Get it"
+  },
+  {
+   "id": "mac-and-iphone-first",
+   "name": "Your iPhone and Mac First",
+   "mark": "🍎",
+   "part": "fit",
+   "who": "locked",
+   "size": 4,
+   "harm": 2,
+   "wrong": "None of our four front pages offers a helper for an iPhone. RAR has one that runs in the browser, but none of its first pages leads there. After Skip, the box for your question says: Sign in with GitHub. Tried on 26 December 2026.",
+   "better": "On your iPhone and your Mac, you open it and it works. There is nothing to set up.",
+   "fix": "Every step is made and tried on an iPhone and a Mac first. Other computers come next, and lose nothing they have.",
+   "test": "Before a change to a first page goes out, somebody does the first useful thing on a real iPhone and a real Mac. The change says how long each took.",
+   "place": "kody-w.github.io/RAR/virtual-brainstem.html"
+  },
+  {
+   "id": "first-ten-seconds",
+   "name": "The First Ten Seconds",
+   "mark": "⏱️",
+   "part": "door",
+   "who": "locked",
+   "size": 5,
+   "harm": 3,
+   "wrong": "Until 26 December 2026 RAR's first screen on a phone had 102 words and 19 things to press, and the page was 94 screens long. Now it is one screen with one question, “What do you need done?”, about 40 words and 12 things to press. Nobody new has tried it.",
+   "better": "You're using it before you have decided whether to try it.",
+   "fix": "Every way in has one sentence and one thing to do. Everything else waits until you ask for it.",
+   "test": "Hand somebody new the phone, say nothing, and start a clock. Within ten seconds they have done the first thing, and something came back. Then they say what it is for. The screen has at most 40 words and one main button.",
+   "place": "kody-w.github.io/RAR, on a phone, 390 by 844"
+  },
+  {
+   "id": "sharp-for-a-few",
+   "name": "Sharp for a Few Uses",
+   "mark": "🗡️",
+   "part": "choice",
+   "who": "locked",
+   "size": 4,
+   "harm": 3,
+   "wrong": "OpenRappter's page lists 28 things it does today, all in the same size. None is marked as the best, and none says how long it takes. Counted on 26 December 2026.",
+   "better": "You know the few things it is best at, and so do we.",
+   "fix": "Three uses, a first draft: sort this month's bills and say what is due. Write the sign for my shop door. Answer this customer, and let me read it first. The owner keeps, changes or drops each. Time each one from the first tap to done. The time may only get shorter.",
+   "test": "The three stand on one page, each with its time and the day it was taken. Somebody who didn't build it does all three, and the times hold.",
+   "place": "kody-w.github.io/openrappter, “What it does today”"
+  },
+  {
+   "id": "less-not-more",
+   "name": "Fewer Things",
+   "mark": "✂️",
+   "part": "words",
+   "who": "locked",
+   "size": 4,
+   "harm": 2,
+   "wrong": "RAR is meant to be simple. On 26 December 2026 its menu led to 13 pages, and one of them gave one kind of thing five names: pack, app, starter, distro and set-up.",
+   "better": "You learn a few words once, and they mean the same everywhere.",
+   "fix": "Something new comes in only when something old goes. What stays has one name, the same everywhere. Old addresses keep answering.",
+   "test": "Count the pages in the menu, and the names between the first page and one working skill. Each time they are counted, neither is more, and one is fewer.",
+   "place": "kody-w.github.io/RAR, the menu; RAR/distros.html"
+  },
+  {
+   "id": "four-doors",
+   "name": "Four Doors, Four Stories",
+   "mark": "🪧",
+   "part": "words",
+   "who": "breaks",
+   "size": 3,
+   "harm": 3,
+   "wrong": "Four front pages, four first lines: “What do you need done?”, “The wire that carries agents”, “RAPP Brainstem”, “The AI that eats other AIs”. Of the twelve ways from one page to another, one has a link. Counted on 26 December 2026.",
+   "better": "Whichever door you come in by, you hear the same story.",
+   "fix": "What you can do first stays different on each. Below it stand two sentences, the same on all four: “Your AI lives on your device, follows you to every other, and eats whatever comes out next.” “The Brainstem runs an AI, rapp/1 is how AIs understand each other, RAR is where their skills are shared, and OpenRappter puts it at the top of your screen.” Each name is a link. The Brainstem's page waits for its owner.",
+   "test": "Two people read the four pages in a different order. Asked what the whole is, both say the same sentence.",
+   "place": "kody-w.github.io/RAR, /rapp-1, /rapp-installer, /openrappter"
+  },
+  {
+   "id": "one-press",
+   "name": "Press, Say Yes, Done",
+   "mark": "👆",
+   "part": "fit",
+   "who": "breaks",
+   "size": 5,
+   "harm": 3,
+   "wrong": "To take one skill from RAR, you copy a text, open another program, paste it there and press Enter. A link on RAR can already reach OpenRappter, once you let it in from its menu. But it takes only a whole set of skills. A single one is turned away.",
+   "better": "You find a skill, press its button, say yes, and your AI can do it.",
+   "fix": "The link that RAR and OpenRappter already share learns to carry one skill. The AI on that Mac comes up, says in one line what it does, and asks. Where there is no AI yet, the button gets you one.",
+   "test": "On a Mac with OpenRappter: from the skill's page to its first answer in two presses, and no other program opens. It fails today.",
+   "place": "RAR: any skill's own page, the button Get it; kody-w/openrappter, branch one: src/summon.rs"
+  },
+  {
+   "id": "no-terminal",
+   "name": "No Line to Paste, No Account First",
+   "mark": "⌨️",
+   "part": "door",
+   "who": "breaks",
+   "size": 5,
+   "harm": 2,
+   "wrong": "The Brainstem's page and OpenRappter's begin with a line for Terminal, where you type commands. RAR's install page begins with a text for VS Code. Two of the three need a GitHub account. Seen on 26 December 2026. Until that changes, the one line has to work.",
+   "better": "You open one file, and it answers. You haven't signed in to anything.",
+   "fix": "On a Mac the big button is a file you open, checked by Apple. It answers first with the AI that is already on the Mac. An account comes only when you want more. The line stays below, for those who like it.",
+   "test": "Somebody who has never seen Terminal and has no GitHub account gets from the page to a first answer on a Mac. They never see a line to paste, and sign in to nothing.",
+   "place": "kody-w.github.io/openrappter, /rapp-installer and /RAR/install.html, first screens"
+  },
+  {
+   "id": "best-door",
+   "name": "Say What You Need",
+   "mark": "🛎️",
+   "part": "door",
+   "who": "open",
+   "size": 4,
+   "harm": 3,
+   "wrong": "The page that asked what you need stood under More. On 26 December 2026 we asked it ten things for a bakery. One first answer came close, and nine were called a strong fit. Since then the question stands on RAR's first page. Nobody new has tried its answers.",
+   "better": "You say what you need. You get it, or an honest no.",
+   "fix": "The first page asks one thing and gives one answer with one button: this does it, your AI can do that already, or nobody has made it yet. The long list stays, one press behind it.",
+   "test": "Open RAR on a phone. Somebody new asks ten everyday things, five of which RAR has nothing for. Each answer fits and has one button, or says plainly that there is nothing.",
+   "place": "kody-w.github.io/RAR, first screen"
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "one-more-word",
+   "name": "One More Word in the Menu",
+   "mark": "🗂️",
+   "size": 4,
+   "effect": "grow",
+   "what": "There was a new page, so the menu got one word longer.",
+   "seen": "On 25 December 2026 Decks came into RAR's menu. It then had 13 entries, seven in the bar and six under More. None went out."
+  },
+  {
+   "id": "three-counts",
+   "name": "Three Counts, Two Pages",
+   "mark": "🔢",
+   "size": 3,
+   "effect": "ask",
+   "what": "The same thing is counted three ways, side by side.",
+   "seen": "On 26 December 2026 RAR's front page said 401 agents, its word for skills. Lower down it said 399, and the page for work said 397."
+  },
+  {
+   "id": "empty-box",
+   "name": "A Box With Nothing in It",
+   "mark": "📦",
+   "size": 4,
+   "effect": "trust",
+   "what": "You take it, and nothing is different.",
+   "seen": "In a rehearsal of the installer on 26 December 2026, 11 of RAR's 67 sets of skills put nothing into a Brainstem. The page offered them like the others."
+  },
+  {
+   "id": "phone-vscode",
+   "name": "It Told a Phone to Open VS Code",
+   "mark": "📱",
+   "size": 4,
+   "effect": "nap",
+   "what": "The page doesn't see who is looking.",
+   "seen": "RAR's install page at the size of a phone, on 26 December 2026. Its first line was for a program that phones don't have. Since later that day, the first line on a phone says to do the rest on a computer."
+  },
+  {
+   "id": "long-page",
+   "name": "Two Hundred Screens Long",
+   "mark": "📜",
+   "size": 4,
+   "effect": "drop",
+   "what": "Everything is on the page, so nothing is.",
+   "seen": "RAR's page called “Front page” was 220 phone screens long on 26 December 2026."
+  }
+ ]
+}

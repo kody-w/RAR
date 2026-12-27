@@ -41,11 +41,11 @@
    "mark": "🧠",
    "by": "Rappter",
    "kind": "is",
-   "line": "Your own AI, on your own computer.",
+   "line": "Your own AI, kept in files on your own computer.",
    "read": true,
    "play": true,
    "watch": true,
-   "card": "brainstem-6081be74.card.html"
+   "card": "brainstem-9c1f227e.card.html"
   },
   {
    "id": "openrappter",
@@ -57,7 +57,20 @@
    "read": true,
    "play": true,
    "watch": true,
-   "card": "openrappter-e1cbdbae.card.html"
+   "card": "openrappter-467bc904.card.html"
+  },
+  {
+   "id": "product-first",
+   "stack": "rapp-trinity",
+   "title": "Product First",
+   "mark": "🎯",
+   "by": "Rappter",
+   "kind": "is",
+   "line": "Whatever we make, you're using it before you have decided whether to try it.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "product-first-6cf56a5f.card.html"
   },
   {
    "id": "public-rar",
@@ -65,11 +78,11 @@
    "mark": "📚",
    "by": "RAR",
    "kind": "is",
-   "line": "A library of AI agents. Each one is a single file that you can read, take and trust.",
+   "line": "A library of skills for your AI. Each one is a single file that you can read before you take it.",
    "read": true,
    "play": true,
    "watch": true,
-   "card": "public-rar-6bcb2208.card.html"
+   "card": "public-rar-e3c91e36.card.html"
   },
   {
    "id": "rapp-trinity",
@@ -77,11 +90,24 @@
    "mark": "🔱",
    "by": "Rappter",
    "kind": "is",
-   "line": "An engine, a standard and a catalog. Three things only.",
+   "line": "Two strangers' AIs can work together, and nobody is in charge.",
    "read": true,
    "play": true,
    "watch": true,
-   "card": "rapp-trinity-29e35349.card.html"
+   "card": "rapp-trinity-3a489ab0.card.html"
+  },
+  {
+   "id": "rapp-1",
+   "stack": "rapp-trinity",
+   "title": "rapp/1",
+   "mark": "✍️",
+   "by": "Rappter",
+   "kind": "is",
+   "line": "What one AI writes, any other can read. Change a letter, and it shows.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "rapp-1-56e5674d.card.html"
   },
   {
    "id": "rappterbook",
@@ -118,6 +144,19 @@
    "play": true,
    "watch": true,
    "card": "cards-and-decks-bd9a823f.card.html"
+  },
+  {
+   "id": "rar-honed",
+   "stack": "rapp-trinity",
+   "title": "RAR, Honed",
+   "mark": "🗡️",
+   "by": "Rappter",
+   "kind": "is",
+   "line": "What do you need done? RAR gives your AI the skill to do it.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "rar-honed-b8e94045.card.html"
   },
   {
    "id": "flatmates-ledger",
@@ -213,7 +252,7 @@
    "line": "RAR's hardest rival isn't another library. It is the second copy of everything it has: lists, pictures, pages, helpers and agents.",
    "play": true,
    "watch": true,
-   "card": "public-rar-rival-b4643189.card.html"
+   "card": "public-rar-rival-be28f182.card.html"
   },
   {
    "id": "ten-second-shorts",
@@ -242,6 +281,17 @@
    "by": "Wildhaven Homes LLC",
    "kind": "against",
    "line": "Tolan is a friendly alien you talk to, made by Portola. Here Ghost plays what Tolan does well, against the ten promises of AI Raptr.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "pi-rival",
+   "stack": "rapp-trinity",
+   "title": "The Brainstem against Pi",
+   "mark": "⚔️",
+   "by": "Rappter",
+   "kind": "against",
+   "line": "Pi is a small program that puts an AI to work on your own computer, and other products are built on it. The Brainstem, ours, is one too.",
    "play": true,
    "watch": true
   },
@@ -344,6 +394,50 @@
    "by": "Rappterverse",
    "kind": "against",
    "line": "RimWorld is a game by Tynan Sylvester's Ludeon Studios.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "openclaw-rival",
+   "stack": "openrappter",
+   "title": "OpenRappter against OpenClaw",
+   "mark": "⚔️",
+   "by": "Rappter",
+   "kind": "against",
+   "line": "OpenClaw is a free assistant that answers in the chats you already use.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "feature-first-rival",
+   "stack": "rapp-trinity",
+   "title": "Product First against The Feature List",
+   "mark": "⚔️",
+   "by": "Rappter",
+   "kind": "against",
+   "line": "Another way to build is to keep a list, and add one more thing every week. Here it brings its eight best arguments, each from a public page.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "skills-rival",
+   "stack": "rapp-trinity",
+   "title": "The Public RAR against skills.sh",
+   "mark": "⚔️",
+   "by": "Rappter",
+   "kind": "against",
+   "line": "skills.sh is a list of skills: instructions that teach your AI one more thing. You paste one line, and your AI has it. RAR is our own library of that kind.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "mcp-rival",
+   "stack": "rapp-trinity",
+   "title": "rapp/1 against MCP",
+   "mark": "⚔️",
+   "by": "Rappter",
+   "kind": "against",
+   "line": "MCP connects an AI to your programs and files. rapp/1 says how AIs write things down, so any other AI can read them later.",
    "play": true,
    "watch": true
   },

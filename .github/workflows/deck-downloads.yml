@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - 'stacks/ghost-deck/**'
+      - 'stacks/*/decks/**'
       - '.github/workflows/deck-downloads.yml'
   workflow_dispatch:
 
@@ -32,7 +33,7 @@ jobs:
       - name: Press every deck that is offered as a file
         run: |
           mkdir -p dist/decks
-          for deck in stacks/ghost-deck/decks/*/; do
+          for deck in stacks/*/decks/*/; do
             card=$(python -c "import json,sys; print(json.load(open(sys.argv[1])).get('card') or '')" "$deck/match.json" 2>/dev/null || true)
             [ -n "$card" ] || continue
             python stacks/ghost-deck/ghostdeck.py check "$deck" --public

@@ -171,20 +171,27 @@ def rival(d, k, a, get=news):
         print(f"\n{show(x.get('tag_name'))}, {show(x.get('published_at'))[:10]}")
         print("\n".join("  " + show(l).strip()[:200] for l in [l for l in str(x.get("body") or "").splitlines() if l.strip()][:12]))
     print(f"\n{len(new)} new since {r.get('seen')}. For each thing a person can now do there: is it on a card? Then give its test to both again. Is it new? `add` a card, or write under left_out why not.\nThen: ghostdeck.py rival DECK seen {show(new[0].get('tag_name'))}"); return 0
+def homes():
+    """Every folder that holds a deck: Ghost Deck's own, and the decks/ folder of any other stack beside it. A deck belongs to its stack; this kit only plays it."""
+    out = {}
+    for d in sorted((H / "decks").iterdir()) + (sorted(H.parent.glob("*/decks/*/")) if H.parent.name == "stacks" else []):
+        if not ((d / "deck.json").is_file() or (d / "rival.json").is_file()) or out.get(d.name) == d: continue
+        if d.name in out: raise SystemExit(f"two decks are called {d.name}: {out[d.name].parent.parent.name} and {d.parent.parent.name}. Give one another name")
+        out[d.name] = d
+    return [out[n] for n in sorted(out)]
 def shelf():
     """Every deck of RAR in one list, made from the folders. The game, product.html and RAR's page of decks read it."""
     out, order = [], ["is", "work", "against", "collect"]
-    for d in sorted((H / "decks").iterdir()):
+    for d in homes():
         foe = (d / "rival.json").is_file()
-        if not foe and not (d / "deck.json").is_file(): continue
         k = read(d); raw = json.loads((d / ("rival.json" if foe else "deck.json")).read_text(encoding="utf-8")); card = json.loads((d / "match.json").read_text(encoding="utf-8")).get("card") if (d / "match.json").is_file() else None
         told = bool(raw.get("product") or raw.get("hand_name") == "What is locked" or foe and all(c.get("eat") for c in raw["strengths"]))   # product.html can tell this one
-        out.append({"id": d.name, "title": k["title"], "mark": raw.get("mark") or ("⚔️" if foe else "🃏"), "by": raw.get("by") or "", "kind": "against" if foe else "is" if told else "work",
+        out.append({"id": d.name, **({} if d.parent == H / "decks" else {"stack": d.parent.parent.name}), "title": k["title"], "mark": raw.get("mark") or ("⚔️" if foe else "🃏"), "by": raw.get("by") or "", "kind": "against" if foe else "is" if told else "work",
                     "line": line((raw.get("product") or {}).get("line") or raw.get("about") or k["title"], 170), **({"read": True} if told else {}), **({"play": True} if (d / "table.json").is_file() else {}), **({"watch": True} if (d / "match.json").is_file() else {}), **({"card": card} if card else {})})
     base = H.parents[1] / "cards/decks/index.json"   # the decks for collecting. A copy of this pack on its own has none
     for i, x in (json.loads(base.read_text(encoding="utf-8")).get("decks", {}) if base.is_file() else {}).items(): out.append({"id": i, "title": x["title"], "mark": "🖼️", "by": x.get("by") or "", "kind": "collect", "line": "Cards to look at and to collect.", "at": x["page"]})
     return {"decks": sorted(out, key=lambda x: (order.index(x["kind"]), x["id"] != "full-stack", x["title"].lower().removeprefix("the ")))}
-def write_shelf(d): (d.parent == H / "decks") and (H / "decks/index.json").write_text(json.dumps(shelf(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+def write_shelf(d): (d.parent == H / "decks" or d in homes()) and (H / "decks/index.json").write_text(json.dumps(shelf(), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 def main(a):
     if a[:1] == ["list"]: write_shelf(H / "decks" / "any"); print(f"{len(shelf()['decks'])} decks are in decks/index.json."); return 0
     if len(a) < 2: print(__doc__); return 1
