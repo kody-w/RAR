@@ -1,7 +1,7 @@
 {
   "agent": "@kody-w/perpetual_loop_factory",
   "agent_file": "perpetual_loop_factory_agent.py",
-  "agent_sha256": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d",
+  "agent_sha256": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PerpetualLoopFactoryAgent",
   "host_dependencies": [],
@@ -26,7 +26,7 @@
       "self-correcting",
       "kaizen"
     ],
-    "version": "1.0.3"
+    "version": "1.0.4"
   },
   "runtime_name": "PerpetualLoopFactory",
   "schema": "rapp-agent-lock/1.0",
@@ -35,5 +35,5 @@
     "required": [],
     "type": "object"
   },
-  "version": "1.0.3"
+  "version": "1.0.4"
 }

@@ -1,6 +1,6 @@
 {
   "createdAt": "2026-05-05T12:57:33.000Z",
-  "description": "Disabled Scout workflow projected from @kody-w/perpetual_loop_factory (1.0.3). Edit inputs or schedule before enabling.",
+  "description": "Disabled Scout workflow projected from @kody-w/perpetual_loop_factory (1.0.4). Edit inputs or schedule before enabling.",
   "enabled": false,
   "id": "0873c03fbe9e79ea",
   "lastExecutedAt": null,

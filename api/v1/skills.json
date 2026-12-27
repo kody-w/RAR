@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "4b228189fc1b6e5ae0a57b882389d1df5cc4e1388b57f42316e576f7706a3b9d",
+    "scout_catalog": "7021b21ecbc0365115aad0ab9e18b90acf114532d4dae996df6218a9a70ff0c9",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -36944,23 +36944,23 @@
       ],
       "slug": "rar-kody-w-perpetual-loop-factory",
       "source": {
-        "artifact_sha256": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d",
+        "artifact_sha256": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff",
         "entrypoint": "scout/bundles/native-09/skills/rar-kody-w-perpetual-loop-factory/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-perpetual-loop-factory/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-09/skills/rar-kody-w-perpetual-loop-factory/SKILL.md",
-            "sha256": "6cf945e9594c91886a2ec571f8a626fa88907c76e0afeeba2085022acad66cfb",
+            "sha256": "d1f617fd4d1aa4e626a1d3a1f9322f27c9a1b5ecc421c27cc1424ce92ed46498",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-perpetual-loop-factory/SKILL.md"
           },
           {
             "path": "scout/bundles/native-09/skills/rar-kody-w-perpetual-loop-factory/perpetual_loop_factory_agent.py",
-            "sha256": "0d2ef9275392dd839e64c7140ef5f57fbb9a108e5ee0ee619d4c77d29811616d",
+            "sha256": "593afffb3b6c0cfc50fca0fbf489a5fcc9f0b2dde654e4c5444feab4c780a9ff",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-perpetual-loop-factory/perpetual_loop_factory_agent.py"
           },
           {
             "path": "scout/bundles/native-09/skills/rar-kody-w-perpetual-loop-factory/rapp/agent.lock.json",
-            "sha256": "b3d2680a62e92cf391cba7c78ef9088b0df82f92d4f032e1f8069dc1e3d124fa",
+            "sha256": "b61ae2a3a749a411e0ca55215d107b57894ee7e31a217ba23d8ec6dfb7cc85c9",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-perpetual-loop-factory/rapp/agent.lock.json"
           },
           {
@@ -36970,7 +36970,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+        "input_revision": "c9422b7825f68d17e3e906ae88b72e1a880522bb",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -36984,7 +36984,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     {
       "artifact_type": "skill",
