@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-26T23:54:27Z",
+  "generated": "2026-12-27T00:07:16Z",
   "counts": {
     "native": 401,
     "aggregated": 0,
@@ -1308,12 +1308,12 @@
       "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Frappter_engine_agent",
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rappter_engine_agent.py",
       "source": null,
-      "score": 59.3,
+      "score": 59.4,
       "origin_rank": 22,
       "origin_size": 401,
       "components": {
         "community": 0.2958,
-        "depth": 0.9856,
+        "depth": 0.9895,
         "freshness": 0.2889,
         "tier": 1.0
       },
@@ -1334,7 +1334,7 @@
           "channels": {},
           "tier": "official",
           "age_days": 215,
-          "lines": 489,
+          "lines": 492,
           "has_card": true
         },
         "source": null
@@ -1343,7 +1343,7 @@
         "no community feedback yet - scored at the population median",
         "official tier",
         "added 215 days ago",
-        "489 lines",
+        "492 lines",
         "has a rendered card"
       ]
     },

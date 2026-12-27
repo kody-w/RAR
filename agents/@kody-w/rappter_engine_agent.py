@@ -22,7 +22,8 @@ your own engine in minutes.
 
 == QUICK START ==
 
-    from rappter_engine_agent import RappterEngine
+    import random
+    from rappter_engine_agent import RappterEngine  # this file, saved under that name next to yours
 
     class MyEngine(RappterEngine):
         ENGINE_NAME = "My Engine"
@@ -56,7 +57,7 @@ Operations:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/rappter_engine_agent",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "display_name": "RappterEngine",
     "description": "Provides a base class for rules-as-data content engines \u2014 subclass it, override tick(), and run it as a CLI or brainstem tool.",
     "author": "Kody Wildfeuer",
@@ -114,6 +115,8 @@ class RappterEngine(BasicAgent):
 
     def __init__(self):
         self.name = __manifest__["display_name"]
+        if type(self) is not RappterEngine:  # an engine of your own answers to its own name
+            self.name = type(self).__name__
         self.metadata = {
             "name": self.name,
             "description": __manifest__["description"],
@@ -434,7 +437,7 @@ class RappterEngine(BasicAgent):
 # EXAMPLE: Minimal engine (also serves as a test)
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-class ExampleEngine(RappterEngine):
+class _ExampleEngine(RappterEngine):
     """
     Minimal example engine for testing and demonstration.
     Generates 'hello world' style content from rules.
@@ -482,7 +485,7 @@ class ExampleEngine(RappterEngine):
 
 # ── Standalone execution ─────────────────────────────
 if __name__ == "__main__":
-    engine = ExampleEngine()
+    engine = _ExampleEngine()
     print(engine.perform(operation="describe"))
     print()
     print(engine.perform(operation="run_tick"))

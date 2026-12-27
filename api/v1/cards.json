@@ -6255,9 +6255,9 @@
       "title": "RappterEngine",
       "what": "Provides a base class for rules-as-data content engines — subclass it, override tick(), and run it as a CLI or brainstem tool.",
       "by": "Kody Wildfeuer",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "files": {
-        "agents/@kody-w/rappter_engine_agent.py": "4d532a0027f1424511d571af7f1c8e31d2fb73cfc00b10320d119e94dc00422e"
+        "agents/@kody-w/rappter_engine_agent.py": "21b6691e55f6bdd2694dff09a07f289ad2a550de400b6696dc94a2cc3ecdb7f1"
       },
       "seed_aliases": [
         "18299495556831787817"

@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-26T23:54:27Z",
+  "generated": "2026-12-27T00:07:16Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -16256,7 +16256,7 @@
       "name": "@kody-w/rappter_engine_agent",
       "display_name": "RappterEngine",
       "description": "Provides a base class for rules-as-data content engines — subclass it, override tick(), and run it as a CLI or brainstem tool.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "publisher": "@kody-w",
       "author": "Kody Wildfeuer",
       "category": "devtools",
@@ -16278,17 +16278,17 @@
         "path": "agents/@kody-w/rappter_engine_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rappter_engine_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/rappter_engine_agent.py",
-        "sha256": "4d532a0027f1424511d571af7f1c8e31d2fb73cfc00b10320d119e94dc00422e",
+        "sha256": "21b6691e55f6bdd2694dff09a07f289ad2a550de400b6696dc94a2cc3ecdb7f1",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/rappter_engine_agent.py",
         "version": {
-          "sha256": "4d532a0027f1424511d571af7f1c8e31d2fb73cfc00b10320d119e94dc00422e",
-          "sha8": "4d532a0027f1",
-          "path": "versions/@kody-w/rappter_engine_agent/4d532a0027f1.py"
+          "sha256": "21b6691e55f6bdd2694dff09a07f289ad2a550de400b6696dc94a2cc3ecdb7f1",
+          "sha8": "21b6691e55f6",
+          "path": "versions/@kody-w/rappter_engine_agent/21b6691e55f6.py"
         }
       },
       "stats": {
-        "lines": 489,
-        "size_kb": 18.6,
+        "lines": 492,
+        "size_kb": 18.8,
         "added_at": "2026-05-24T21:45:25-04:00"
       }
     },

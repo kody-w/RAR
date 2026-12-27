@@ -1,0 +1,50 @@
+{
+  "acceptance": {
+    "checks": [
+      "manifest",
+      "namespace",
+      "content_sha256",
+      "base_precondition",
+      "security_scan",
+      "registry_build",
+      "card_forge",
+      "full_test_suite"
+    ],
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "policy": "rar-notary/1.0",
+    "workflow_run": "52029624673"
+  },
+  "action": "agent.update",
+  "agent": "@kody-w/rappter_engine_agent",
+  "artifact": {
+    "algorithm": "sha256-lf-v1",
+    "digest": "21b6691e55f6bdd2694dff09a07f289ad2a550de400b6696dc94a2cc3ecdb7f1"
+  },
+  "canonical_path": "agents/@kody-w/rappter_engine_agent.py",
+  "controller": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
+  "created_at": "2026-12-27T00:11:00.971814+00:00",
+  "id": "rar_bd420ff962059845881d49cc9c04f60485e402197740f48eb826dccba46b3795",
+  "issuer": "github:kody-w/RAR",
+  "previous": {
+    "digest": "4d532a0027f1424511d571af7f1c8e31d2fb73cfc00b10320d119e94dc00422e",
+    "receipt": "rar_b4f78a264ce83977d9ac7aa6ee545088803c521dfc0d6641407af2f62f0f8574",
+    "version": "1.0.1"
+  },
+  "quality_tier": "official",
+  "request_id": "req_ab45b1bdc659f66d60dae8e4",
+  "revision_id": "bd420ff962059845881d49cc9c04f60485e402197740f48eb826dccba46b3795",
+  "schema": "rar-receipt/1.0",
+  "status": "notarized",
+  "submission": {
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "issue_node_id": "I_kwDOR48twc8AAAABsyUA3A",
+    "issue_number": 1985,
+    "source_body_sha256": "13a638d3189b65be8c07db4537b9171372f3d634e03d9936034df985f6fd0a3d"
+  },
+  "version": "1.0.2"
+}

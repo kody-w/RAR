@@ -21286,15 +21286,15 @@
       "version": "1.2.0"
     },
     "@kody-w/rappter_engine_agent": {
-      "canonical_path": "agents/@kody-w/rappter_engine_agent.py",
-      "latest_receipt": "rar_b4f78a264ce83977d9ac7aa6ee545088803c521dfc0d6641407af2f62f0f8574",
+      "status": "active",
+      "version": "1.0.2",
+      "quality_tier": "official",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "official",
-      "sha256": "4d532a0027f1424511d571af7f1c8e31d2fb73cfc00b10320d119e94dc00422e",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.1"
+      "canonical_path": "agents/@kody-w/rappter_engine_agent.py",
+      "sha256": "21b6691e55f6bdd2694dff09a07f289ad2a550de400b6696dc94a2cc3ecdb7f1",
+      "latest_receipt": "rar_bd420ff962059845881d49cc9c04f60485e402197740f48eb826dccba46b3795",
+      "updated_at": "2026-12-27T00:11:00.971814+00:00"
     },
     "@kody-w/rappterbook_agent": {
       "canonical_path": "agents/@kody-w/rappterbook_agent.py",
@@ -22134,5 +22134,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-26T23:57:25.871164+00:00"
+  "updated_at": "2026-12-27T00:11:00.971814+00:00"
 }
