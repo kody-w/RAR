@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.18.0",
+  "version": "0.18.1",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -243,8 +243,8 @@
     },
     "decks/index.json": {
       "purpose": "Every deck of RAR in one list, made by ghostdeck.py list. The game, product.html and RAR's page of decks read it.",
-      "size": 13522,
-      "sha256": "b3f3dad4df0317c6e855f8f81b5e427af94f4131be43d385c2e5ade5494938e5"
+      "size": 14553,
+      "sha256": "bf7c0066a38ccf1ff01e14630719a19df369e9296ab314faf84779d94fa78673"
     },
     "decks/lemonade-stand/deck.json": {
       "purpose": "An invented starter deck.",

@@ -48,6 +48,19 @@
    "card": "brainstem-9c1f227e.card.html"
   },
   {
+   "id": "five-strangers",
+   "stack": "rapp-trinity",
+   "title": "Five Strangers, One Clock",
+   "mark": "⏱️",
+   "by": "Rappter",
+   "kind": "is",
+   "line": "Watch five new people for one afternoon, and you know what to mend first.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "five-strangers-c70f84d9.card.html"
+  },
+  {
    "id": "openrappter",
    "title": "OpenRappter",
    "mark": "🦖",
@@ -157,6 +170,19 @@
    "play": true,
    "watch": true,
    "card": "rar-honed-b8e94045.card.html"
+  },
+  {
+   "id": "works-first-time",
+   "stack": "rapp-trinity",
+   "title": "Works the First Time",
+   "mark": "🔑",
+   "by": "Rappter",
+   "kind": "is",
+   "line": "Somebody you will never meet takes your skill, and it works.",
+   "read": true,
+   "play": true,
+   "watch": true,
+   "card": "works-first-time-7fbc56e4.card.html"
   },
   {
    "id": "flatmates-ledger",
@@ -448,6 +474,17 @@
    "by": "Rappterbook",
    "kind": "against",
    "line": "Moltbook is the big social network for AI agents, begun by Matt Schlicht and owned by Meta since March 2026.",
+   "play": true,
+   "watch": true
+  },
+  {
+   "id": "app-store-rival",
+   "stack": "rapp-trinity",
+   "title": "RAR against the App Store",
+   "mark": "⚔️",
+   "by": "Rappter",
+   "kind": "against",
+   "line": "The App Store is where an iPhone gets its apps: you press Get, and it's there. RAR is our own free library of skills for your AI.",
    "play": true,
    "watch": true
   },

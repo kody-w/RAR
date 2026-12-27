@@ -1,0 +1,262 @@
+{
+ "deck": "ghost-deck/1",
+ "title": "Five Strangers, One Clock",
+ "mark": "⏱️",
+ "by": "Rappter",
+ "license": "MIT",
+ "made": "2026-12-26",
+ "product": {
+  "line": "Watch five new people for one afternoon, and you know what to mend first.",
+  "who": "Whoever made something, and is about to say that it's easy.",
+  "promise": "What you mend next is what really stopped somebody."
+ },
+ "cap": "Ten steps, five people, and you say nothing",
+ "about": "A plan for one afternoon. Five people who never saw your product each do one job with it while a clock runs. You watch and keep quiet. The cards say what to do before, during and after. RAR, our free library of skills for your AI, is the example.",
+ "head": "Watch five people use it",
+ "lead": "RAR's pages were tried by programs and by other AIs. No person who is new to it has tried them while we watched, so every card here is open. Take the cards in their order: before they come, while they try, when they have gone. A card closes when it was really done, with real people.",
+ "ask": "Ask what the person did, never what they thought of it. If somebody was helped, that try doesn't count as done. If the plan needs more than five people or one afternoon, make it smaller.",
+ "final": "Mended, and Watched Again",
+ "groups": [
+  {
+   "id": "before",
+   "name": "Before they come",
+   "line": "Ask the five a week before. The day before takes you an hour."
+  },
+  {
+   "id": "during",
+   "name": "While they try",
+   "line": "Your only job is to watch."
+  },
+  {
+   "id": "after",
+   "name": "Afterwards",
+   "line": "The report the same evening, the repair in the days after."
+  }
+ ],
+ "left_out": [
+  "A percentage of happy people. Five are enough to find trouble, and too few to measure it.",
+  "Asking whether they like it. People are kind.",
+  "Filming anybody. A clock and a sheet of paper are enough.",
+  "Friends who helped to make it. They know where to press.",
+  "Anything new. Nothing gets added until what stopped people is mended."
+ ],
+ "parts": [
+  {
+   "id": "people",
+   "name": "The Five",
+   "mark": "🧑‍🤝‍🧑",
+   "size": 4,
+   "what": "Would they really use this, and have they never seen it?"
+  },
+  {
+   "id": "job",
+   "name": "The Job",
+   "mark": "📋",
+   "size": 4,
+   "what": "Is it something they want done, in their own words?"
+  },
+  {
+   "id": "quiet",
+   "name": "Your Silence",
+   "mark": "🤫",
+   "size": 5,
+   "what": "Can you watch somebody struggle, and say nothing?"
+  },
+  {
+   "id": "sheet",
+   "name": "What You Write Down",
+   "mark": "✍️",
+   "size": 4,
+   "what": "Did you write what they did, or what you think of it?"
+  }
+ ],
+ "improve": [
+  {
+   "id": "really-new",
+   "name": "Five Who Never Saw It",
+   "mark": "🧑‍🤝‍🧑",
+   "part": "people",
+   "who": "before",
+   "size": 4,
+   "harm": 3,
+   "wrong": "On 26 December 2026 RAR's pages were tried by programs, by us and by AIs that didn't know them. An AI doesn't get tired, and doesn't mind looking foolish.",
+   "better": "The next thing to be mended comes from people like you.",
+   "fix": "Ask five people who might need it and never saw it. Each brings their own phone or Mac, with an AI they already use. Write down which one. Ask a helper too, who will count how often you speak.",
+   "test": "Before you begin, each of the five says in one sentence what they think it is. Nobody has seen it before.",
+   "place": "kody-w.github.io/RAR, or your own first page"
+  },
+  {
+   "id": "their-own-job",
+   "name": "A Job, Not a Tour",
+   "mark": "📋",
+   "part": "job",
+   "who": "before",
+   "size": 4,
+   "harm": 3,
+   "wrong": "“Have a look around” shows you what people look at, not whether they can use it. RAR has a draft of three jobs, and none of them was ever given to a new person.",
+   "better": "You came to get something done, and that is what gets tested.",
+   "fix": "Give all five the same job on paper, in everyday words: “You have a long PDF. Have your AI tell you what's in it.” Use no word that stands on your buttons. Another job is for another day.",
+   "test": "Read the job aloud to somebody. They can say what they'd do, and the paper holds no word from your menu.",
+   "place": "RAR, Honed, the card Sharp at Three Things"
+  },
+  {
+   "id": "done-is-written",
+   "name": "What Done Means",
+   "mark": "🏁",
+   "part": "job",
+   "who": "before",
+   "size": 3,
+   "harm": 2,
+   "wrong": "Without a line drawn beforehand, everybody finished somehow. RAR's own goal is written down: the AI has done the job, within two minutes, for four of five, and nobody helped.",
+   "better": "Finished means the same for everybody.",
+   "fix": "Write one sentence before the first person comes: what must exist at the end, and by when.",
+   "test": "Two people read the sentence and watch the same try. They agree whether it was done.",
+   "place": "RAR, Honed, the card Somebody New Tried It"
+  },
+  {
+   "id": "not-you",
+   "name": "It's Not You We're Testing",
+   "mark": "🫶",
+   "part": "quiet",
+   "who": "during",
+   "size": 3,
+   "harm": 3,
+   "wrong": "When something doesn't work, people blame themselves. Those who watch others for a living say it at the start, and warn that it is soon forgotten.",
+   "better": "You can get stuck and still feel fine.",
+   "fix": "Say it in your own words, such as: “If something goes wrong today, the page is to blame.” Say it again when somebody struggles. Then ask them to say aloud what they are looking for, as they go.",
+   "test": "Afterwards, ask how it went. Nobody says that it was their fault, or that they are bad with computers.",
+   "place": "nngroup.com, “Try to Be a Test User Sometime”"
+  },
+  {
+   "id": "say-nothing",
+   "name": "Ten Seconds of Nothing",
+   "mark": "🤫",
+   "part": "quiet",
+   "who": "during",
+   "size": 5,
+   "harm": 3,
+   "wrong": "Makers want to take over and show the way. Even “try it” gives something away. But a hint you give today isn't there for the next person.",
+   "better": "What you see is what happens when nobody is there to help.",
+   "fix": "Before you speak, count to ten. If they ask for help, ask back: “What would you do if you were alone?” Whoever else is watching stays silent.",
+   "test": "Your helper marks each time you spoke. No mark stands for a hint, and nobody else touched the phone or the mouse.",
+   "place": "nngroup.com, “Talking with Participants During a Usability Test”"
+  },
+  {
+   "id": "one-clock",
+   "name": "One Clock, One Start",
+   "mark": "⏱️",
+   "part": "sheet",
+   "who": "during",
+   "size": 3,
+   "harm": 2,
+   "wrong": "RAR's page was meant to take a minute. No new person has been timed, so nobody can say how long it really takes.",
+   "better": "“In a minute” is a time that somebody took.",
+   "fix": "Plan half an hour for each person. Start the clock at the first look. Stop it when the job is done, when they give up, or after ten minutes. Write down what they pressed first, and when.",
+   "test": "Every try has a start, an end and a first press on paper. The page says how many of the five finished, and the times of those who did, with the date.",
+   "place": "kody-w.github.io/RAR"
+  },
+  {
+   "id": "where-stopped",
+   "name": "Where They Stopped",
+   "mark": "✋",
+   "part": "sheet",
+   "who": "during",
+   "size": 4,
+   "harm": 3,
+   "wrong": "“It was confusing” mends nothing. The place where somebody stopped, and what they said there, does.",
+   "better": "What stopped you gets mended, not what we guessed.",
+   "fix": "At each stop write three things: the page, what they said they were looking for, and their exact words. Not your reason for it.",
+   "test": "Somebody who wasn't there reads the sheet, and finds the exact spot on the page.",
+   "place": "a sheet of paper"
+  },
+  {
+   "id": "four-words",
+   "name": "Four Words, No Average",
+   "mark": "🗒️",
+   "part": "sheet",
+   "who": "after",
+   "size": 3,
+   "harm": 2,
+   "wrong": "“Seven out of ten” hides who failed. And if four of five finish, the true share is most likely anywhere between about 36 and 98 in 100. That is how little five people can measure.",
+   "better": "You read how it went, without a number that sounds too sure.",
+   "fix": "One word for each try. Done: no stop. Small stumble: went on within a minute. Big stumble: took longer, but finished. Not done: gave up, ran out of time, or was helped. Work out no average.",
+   "test": "Your report shows five words and five times. It has no percentage, and no sentence that says what everybody does.",
+   "place": "nngroup.com, “Success Rate: The Simplest Usability Metric”; Sauro and Lewis, 2005, for the range"
+  },
+  {
+   "id": "mend-what-stopped",
+   "name": "Mend the Stop, Add Nothing",
+   "mark": "🔧",
+   "part": "job",
+   "who": "after",
+   "size": 4,
+   "harm": 3,
+   "wrong": "After a hard afternoon it's tempting to add a hint, a tour or a new page. On 25 and 26 December 2026 RAR took in 42 changes. Four of them touched the page where new people come in.",
+   "better": "It gets easier because something went away.",
+   "fix": "Take the stop that most of the five had. Mend that one first, best by taking something out. New ideas wait.",
+   "test": "The change names the stop it mends, and who was stopped. The page has no more words on it than before.",
+   "place": "the page where most of them stopped"
+  },
+  {
+   "id": "again",
+   "name": "Five More, Another Day",
+   "mark": "🔁",
+   "part": "people",
+   "who": "after",
+   "size": 4,
+   "harm": 3,
+   "wrong": "One round finds a lot, never everything: in a study from 2003 some groups of five found nearly every problem, others little more than half. And nobody knows if the repair worked until somebody new has tried it.",
+   "better": "It isn't called mended until somebody new got through.",
+   "fix": "The same evening, set a day for five other people. Mend the worst stop before that day. Three rounds of five beat one round of fifteen, because you mend in between.",
+   "test": "A second round took place with five other people. Nobody stopped where the first five did.",
+   "place": "nngroup.com, “Why You Only Need to Test with 5 Users”; the study: pubmed.ncbi.nlm.nih.gov/14587545"
+  }
+ ],
+ "mistakes": [
+  {
+   "id": "ai-for-person",
+   "name": "An AI Stood In for a Person",
+   "mark": "🤖",
+   "size": 4,
+   "effect": "trust",
+   "what": "It found everything it was asked for. It never sighed, and never left.",
+   "seen": "On 26 December 2026 four AIs that didn't know RAR each got one skill to use. All four did the job. But one skill couldn't run, and its AI read the PDF by itself. No new person has tried."
+  },
+  {
+   "id": "half-of-it",
+   "name": "This Five Saw Only Half",
+   "mark": "🌗",
+   "size": 3,
+   "effect": "ask3",
+   "what": "Everything they found is mended. The other half is still there.",
+   "seen": "A study from 2003 took groups of five out of 60 people. The best found 99 in 100 of the problems, the worst 55."
+  },
+  {
+   "id": "breaks-in",
+   "name": "Somebody Explains the Idea",
+   "mark": "🗣️",
+   "size": 4,
+   "effect": "napall",
+   "what": "Whoever made it can't stay quiet, and the person starts being polite.",
+   "seen": "NN/g, a firm that watches people use things, wrote on 29 May 2016 that it had seen observers break in to argue for their idea."
+  },
+  {
+   "id": "gone-already",
+   "name": "Gone in Ten Seconds",
+   "mark": "🚶",
+   "size": 4,
+   "effect": "drop",
+   "what": "They looked, didn't see what it's for, and left.",
+   "seen": "A Microsoft study of 205,873 web pages, told by NN/g on 11 September 2011: people are most likely to leave in the first ten seconds, and still quite likely in the twenty after that."
+  },
+  {
+   "id": "your-words",
+   "name": "It Was Our Word, Not Theirs",
+   "mark": "🏷️",
+   "size": 3,
+   "effect": "ask",
+   "what": "They searched for what they wanted. The page called it something else.",
+   "seen": "On 26 December 2026 the pages in RAR's menu had 16 words for things. To take something, you need two."
+  }
+ ]
+}
