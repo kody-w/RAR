@@ -199,7 +199,7 @@
       "title": "Organism Lifecycle",
       "about": "Two agents that turn a vanilla brainstem into a full organism host: Twin (summon/hatch/boot/stop/list/inspect — full digital-twin lifecycle) + EggHatcher (universal .egg cartridge router that introspects manifest.schema/type and dispatches to organism / rapplication / session / neighborhood / estate). Both were kernel-shipped through 2026-05-10; relocated to RAR so the base install stays minimal and operators opt in when they're ready to host sub-twins or take in eggs. Drop both files into your brainstem's agents/ and restart.",
       "version": "1.0.0",
-      "sha256": "056198617548d0a650c96e759814470f9d96521883afd60dc3c42e8021c6def5"
+      "sha256": "420fef6ffb34392f7195d49bf522a27fb5670b57327ca49332d172ecca28b4b9"
     },
     "paperwork-desk": {
       "folder": "paperwork-desk",
