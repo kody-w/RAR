@@ -97,6 +97,9 @@
     border-radius: 6px; cursor: pointer; font-size: .9rem; font-weight: 500; transition: all .15s;
   }
   .nav-btn:hover { color: var(--text); background: var(--surface); }
+  .nav-btn[hidden] { display: none; }
+  #sub-nav { background: none; border-radius: 0; padding: 4px 24px; flex-wrap: wrap; }
+  body:not(.rar-loaded) #sub-nav { display: none; }
   .nav-btn.active { color: var(--text); background: var(--surface); box-shadow: 0 1px 3px rgba(0,0,0,.3); }
   .header-actions { display: flex; align-items: center; gap: 10px; }
   .gh-login {
@@ -2473,20 +2476,24 @@
     <div class="logo-mark">R</div><span id="logo-text">RAPP Agent Repository</span>
   </div>
   </header>
-  <nav id="main-nav" aria-label="Store tabs">
+  <nav id="main-nav" aria-label="Store">
+    <button class="nav-btn active" data-group="agents" onclick="switchTab(TAB_GROUPS.agents[0])">All agents</button>
+    <button class="nav-btn" data-group="game" onclick="switchTab(TAB_GROUPS.game[0])">Card game</button>
+    <button class="nav-btn" data-group="yours" onclick="switchTab(TAB_GROUPS.yours[0])">Add yours</button>
+    <a class="nav-btn" href="skills.html" style="text-decoration:none">Skills</a>
+    <a class="nav-btn" href="rappterpedia/" style="text-decoration:none">Wiki</a>
+  </nav>
+  <nav id="sub-nav" aria-label="Parts of this page">
     <button class="nav-btn active" data-tab="browse" onclick="switchTab('browse')">Browse</button>
-    <button class="nav-btn" data-tab="leaderboard" onclick="switchTab('leaderboard')">Leaderboard</button>
-    <button class="nav-btn" data-tab="cards" onclick="switchTab('cards')">Cards</button>
-    <button class="nav-btn" data-tab="packs" onclick="switchTab('packs')">Packs</button>
-    <button class="nav-btn" data-tab="stream" onclick="switchTab('stream')">Stream</button>
     <button class="nav-btn" data-tab="swarms" onclick="switchTab('swarms')">Swarms</button>
     <button class="nav-btn" data-tab="ecosystem" onclick="switchTab('ecosystem')">Ecosystem</button>
-    <a class="nav-btn" href="skills.html" style="text-decoration:none">Skills</a>
-    <button class="nav-btn" data-tab="market" onclick="switchTab('market')">Market</button>
-
-    <button class="nav-btn" data-tab="workbench" onclick="switchTab('workbench')">Workbench</button>
-    <button class="nav-btn" data-tab="submit" onclick="switchTab('submit')">Submit</button>
-    <a class="nav-btn" href="rappterpedia/" style="text-decoration:none">Wiki</a>
+    <button class="nav-btn" data-tab="cards" hidden onclick="switchTab('cards')">Cards</button>
+    <button class="nav-btn" data-tab="packs" hidden onclick="switchTab('packs')">Packs</button>
+    <button class="nav-btn" data-tab="market" hidden onclick="switchTab('market')">Market</button>
+    <button class="nav-btn" data-tab="leaderboard" hidden onclick="switchTab('leaderboard')">Leaderboard</button>
+    <button class="nav-btn" data-tab="submit" hidden onclick="switchTab('submit')">Submit</button>
+    <button class="nav-btn" data-tab="workbench" hidden onclick="switchTab('workbench')">Workbench</button>
+    <button class="nav-btn" data-tab="stream" hidden onclick="switchTab('stream')">Stream</button>
   </nav>
 <div hidden>
   <div class="header-actions" id="header-actions">
@@ -2962,11 +2969,7 @@
       <p style="color:var(--text-dim);font-size:.88rem;max-width:540px;margin:8px auto 0">Open packs to mint unique, graded agent cards. Every card has a serial number, visual variations, and a condition score that changes over time.</p>
     </div>
 
-    <h3 style="font-size:.9rem;font-weight:700;margin-bottom:12px;color:var(--text-dim)">Installable Packs</h3>
-    <label id="store-retired-toggle" hidden style="font-size:.78rem;color:var(--text-dim)">
-      <input id="store-show-retired" type="checkbox" onchange="renderInstallablePacks()"> Show retired (<span id="store-retired-count">0</span>)
-    </label>
-    <div id="installable-packs" style="display:flex;flex-wrap:wrap;gap:12px;margin:12px 0 24px"></div>
+    <p style="text-align:center;font-size:.88rem;color:var(--text-dim);margin-bottom:24px">Looking for skills that go in together? They are on the page for <a href="distros.html">stacks</a>.</p>
     <h3 style="font-size:.9rem;font-weight:700;margin-bottom:12px;color:var(--text-dim)">Available Booster Packs</h3>
     <div class="pack-shelf" id="pack-shelf"></div>
 
@@ -3657,13 +3660,6 @@ async function init() {
   if (reg) {
     allAgents = (reg.agents || []).map(a => ({ ...a, _source: 'local' }));
     allSwarms = (reg.swarms || []);
-    // Sync stack decks — maps AI Agent Templates stacks to browsable decks
-    _registryStacks = reg.stacks || null;
-    syncStackDecks(reg);
-    // Build vertical packs — each vertical = a pack bundling its decks
-    buildVerticalPacks(reg);
-    installablePacks = reg.stack_packs || [];
-    renderInstallablePacks();
   }
   if (v) votes = v;
   if (r) reviews = r;
@@ -4011,8 +4007,16 @@ function renderUserPill() {
 // ═══════════════════════════════════════════════════════
 // Navigation
 // ═══════════════════════════════════════════════════════
+// Ten parts on three pages: what there is, the card game, and adding your own. The first part of each opens with it.
+const TAB_GROUPS = {
+  agents: ['browse', 'swarms', 'ecosystem'],
+  game: ['cards', 'packs', 'market', 'leaderboard'],
+  yours: ['submit', 'workbench', 'stream'],
+};
 function switchTab(tab) {
-  document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+  const group = Object.keys(TAB_GROUPS).find(g => TAB_GROUPS[g].includes(tab));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.group ? b.dataset.group === group : b.dataset.tab === tab));
+  document.querySelectorAll('#sub-nav .nav-btn').forEach(b => { b.hidden = !TAB_GROUPS[group]?.includes(b.dataset.tab); });
   document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === `panel-${tab}`));
   localStorage.setItem('rar_tab', tab);
   if (tab === 'leaderboard') renderLeaderboard();
@@ -4072,9 +4076,6 @@ function swarmCard(s) {
   const dlBtn = isConverged
     ? `<button class="btn-sm" onclick="event.stopPropagation();downloadSwarmPy('${esc(s._file)}','${esc(s.name)}')">Download .py</button>`
     : `<button class="btn-sm" onclick="event.stopPropagation();downloadSwarmZip(${JSON.stringify(s.agent_files||[]).replace(/"/g,'&quot;')},'${esc(s.display_name)}')">Download ZIP</button>`;
-  const swarmId = isConverged ? (s._swarm?.id || s.name) : s.name.replace(/[^a-z0-9]/gi, '_');
-  const packId = isConverged ? `swarm-${swarmId}` : `swarm-stack-${swarmId}`;
-  const packBtn = `<button class="btn-sm" style="background:var(--bg-card);border:1px solid var(--border)" onclick="event.stopPropagation();openSwarmAsPack('${esc(packId)}')">Open Pack</button>`;
 
   return `
   <div class="agent-card" onclick="openSwarmDetail(${allSwarms.indexOf(s)})" style="cursor:pointer;border-left:3px solid ${isConverged ? 'var(--purple)' : 'var(--green)'}">
@@ -4089,7 +4090,7 @@ function swarmCard(s) {
       ${lines ? `<span>${lines}</span>` : ''}
       ${category ? `<span style="background:var(--bg-card);padding:1px 5px;border-radius:3px">${esc(category)}</span>` : ''}
     </div>
-    <div style="display:flex;gap:6px">${dlBtn}${packBtn}</div>
+    <div style="display:flex;gap:6px">${dlBtn}</div>
   </div>`;
 }
 
@@ -4164,13 +4165,6 @@ function openSwarmDetail(idx) {
     html += `</div>`;
   }
 
-  // Open as Pack
-  const swarmId = isConverged ? (sw.id || s.name) : s.name.replace(/[^a-z0-9]/gi, '_');
-  const packId = isConverged ? `swarm-${swarmId}` : `swarm-stack-${swarmId}`;
-  html += `<h3 style="font-size:.9rem;margin:16px 0 8px">Cards</h3>`;
-  html += `<p style="font-size:.82rem;color:var(--text-dim);margin-bottom:8px">Open this swarm as a pack of agent cards.</p>`;
-  html += `<button class="btn-sm" style="background:linear-gradient(135deg,${isConverged ? '#7c3aed,#5b21b6' : '#22c55e,#15803d'});color:#fff;border:none;margin-bottom:16px" onclick="openSwarmAsPack('${esc(packId)}')">Open as Pack</button>`;
-
   // Install
   html += `<h3 style="font-size:.9rem;margin:16px 0 8px">Install</h3>`;
   if (isConverged) {
@@ -4184,24 +4178,9 @@ function openSwarmDetail(idx) {
 
   html += `</div>`;
 
-  // Show in modal
-  const overlay = document.getElementById('agent-overlay');
-  const detail = document.getElementById('agent-detail');
-  if (overlay && detail) {
-    detail.innerHTML = html;
-    overlay.classList.add('open');
-  }
-}
-
-function openSwarmAsPack(packId) {
-  // Close the detail modal
-  const overlay = document.getElementById('agent-overlay');
-  if (overlay) overlay.classList.remove('open');
-  // Switch to packs tab and open this pack
-  switchTab('packs');
-  setTimeout(() => {
-    if (typeof openPack === 'function') openPack(packId);
-  }, 300);
+  document.getElementById('modal-content').innerHTML = `<button class="close-modal" onclick="closeModal()" aria-label="Close">&#10005;</button>` + html;
+  document.getElementById('modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
 }
 
 // ═══════════════════════════════════════════════════════
@@ -4805,7 +4784,6 @@ function openAgent(name) {
           <div class="badges" style="margin-top:6px">
             ${sealHtml}
             <span class="cat-badge">${a.category.replace(/_/g,' ')}</span>
-            ${a._stack ? `<span style="font-size:.72rem;background:rgba(88,166,255,.1);color:var(--accent);padding:2px 8px;border-radius:4px;border:1px solid rgba(88,166,255,.2);font-weight:600">${a._stack.replace(/_/g,' ').replace(/\b\w/g,c=>c.toUpperCase())} Stack</span>` : ''}
             <span style="color:var(--text-muted);font-size:.82rem">${a._size_kb} KB &middot; ${a._lines} lines &middot; by ${esc(a.author)}</span>
             ${SHOW_REVIEWS && avg ? `<span style="color:var(--yellow);font-size:.85rem">&#9733; ${avg} (${ar.length})</span>` : ''}
           </div>
@@ -6072,136 +6050,12 @@ function saveDecks() {
   localStorage.setItem('rar_current_deck', currentDeckName);
 }
 
-// ── Stack-to-deck sync — maps AI Agent Templates stacks to decks ──
-// Multi-agent stacks become their own deck. Single-agent stacks roll up
-// into a vertical-level deck (e.g. "B2C Sales", "Healthcare").
-// Runs after registry loads. Non-destructive: only adds decks not already present.
-let _stackDeckNames = new Set();  // track which decks came from stacks (for grouping)
-let _registryStacks = null;       // populated on registry load
-
-function syncStackDecks(reg) {
-  if (!reg || !reg.stacks) return;
-  let changed = false;
-
-  // First pass: figure out which decks the registry WANTS to create
-  const wantedDecks = {};          // deckName -> [agent names]
-  const verticalRollup = {};       // vertical -> [agent names]
-  for (const [slug, stack] of Object.entries(reg.stacks)) {
-    if (stack.agents.length >= 2) {
-      wantedDecks[stack.display_name] = [...stack.agents];
-    } else {
-      const vert = stack.vertical || 'general';
-      if (!verticalRollup[vert]) verticalRollup[vert] = [];
-      verticalRollup[vert].push(...stack.agents);
-    }
-  }
-  // Roll up single-agent stacks into vertical decks
-  for (const [vert, agents] of Object.entries(verticalRollup)) {
-    const deckName = VERTICAL_LABELS[vert] || vert.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
-    if (wantedDecks[deckName]) {
-      // Vertical name collides with a multi-agent stack — merge into it
-      agents.forEach(a => { if (!wantedDecks[deckName].includes(a)) wantedDecks[deckName].push(a); });
-    } else {
-      wantedDecks[deckName] = agents;
-    }
-  }
-
-  // Remove any deck with only 1 card — fold its agent into General Purpose
-  const tooSmall = Object.entries(wantedDecks).filter(([_, a]) => a.length < 2);
-  for (const [name, agents] of tooSmall) {
-    delete wantedDecks[name];
-    if (!wantedDecks['General Purpose']) wantedDecks['General Purpose'] = [];
-    agents.forEach(a => { if (!wantedDecks['General Purpose'].includes(a)) wantedDecks['General Purpose'].push(a); });
-  }
-
-  // Record all wanted deck names for grouping in the selector
-  for (const name of Object.keys(wantedDecks)) _stackDeckNames.add(name);
-
-  // Clean up stale stack decks from previous syncs that are no longer wanted
-  // (e.g. old single-agent decks from a prior version)
-  for (const name of Object.keys(allDecks)) {
-    // Only touch decks we previously created (don't delete user's custom decks)
-    // A deck is stale if it existed as a stack deck name but isn't in the new wanted set
-    // Heuristic: if every agent in the deck is a registry agent with _stack, it's a stack deck
-    const agents = allDecks[name] || [];
-    if (wantedDecks[name]) continue;  // still wanted, keep it
-    if (['Core Toolkit','Sales Suite','Builder Stack','Creative Studio','My Deck'].includes(name)) continue;
-    const allFromStacks = agents.length > 0 && agents.every(n => {
-      const a = allAgents.find(x => x.name === n);
-      return a && a._stack;
-    });
-    if (allFromStacks) {
-      delete allDecks[name];
-      changed = true;
-    }
-  }
-
-  // Add wanted decks that don't exist yet
-  for (const [deckName, agents] of Object.entries(wantedDecks)) {
-    if (!allDecks[deckName]) {
-      allDecks[deckName] = agents;
-      changed = true;
-    }
-  }
-
-  if (changed) {
-    // If current deck was deleted, switch to first available
-    if (!allDecks[currentDeckName]) {
-      currentDeckName = Object.keys(allDecks)[0] || 'My Deck';
-      deck = new Set(allDecks[currentDeckName] || []);
-    }
-    localStorage.setItem('rar_decks', JSON.stringify(allDecks));
-    renderDeckSelect();
-  }
-}
-
-// Vertical display labels
-const VERTICAL_LABELS = {
-  b2b_sales: 'B2B Sales', b2c_sales: 'B2C Sales', energy: 'Energy',
-  federal_government: 'Federal Gov', financial_services: 'Financial Services',
-  general: 'General Purpose', healthcare: 'Healthcare', human_resources: 'HR',
-  it_management: 'IT Management', manufacturing: 'Manufacturing',
-  professional_services: 'Professional Services', retail_cpg: 'Retail & CPG',
-  slg_government: 'State/Local Gov', software_dp: 'Software & Digital',
-};
-
 function renderDeckSelect() {
   const sel = document.getElementById('deck-select');
   if (!sel) return;
-  // Split into user/curated decks vs stack decks
-  const userDecks = [];
-  const stacksByVertical = {};
-  for (const name of Object.keys(allDecks)) {
-    if (_stackDeckNames.has(name)) {
-      // Look up vertical from registry stacks
-      const entry = _registryStacks && Object.values(_registryStacks).find(s => s.display_name === name);
-      const vert = entry ? entry.vertical : 'other';
-      if (!stacksByVertical[vert]) stacksByVertical[vert] = [];
-      stacksByVertical[vert].push(name);
-    } else {
-      userDecks.push(name);
-    }
-  }
-  let html = '';
-  // User/curated decks first
-  if (userDecks.length) {
-    html += `<optgroup label="Your Decks">`;
-    html += userDecks.map(n =>
-      `<option value="${esc(n)}" ${n === currentDeckName ? 'selected' : ''}>${esc(n)} (${(allDecks[n] || []).length})</option>`
-    ).join('');
-    html += `</optgroup>`;
-  }
-  // Stack decks grouped by vertical
-  const verticals = Object.keys(stacksByVertical).sort();
-  for (const v of verticals) {
-    const label = VERTICAL_LABELS[v] || v.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
-    html += `<optgroup label="${esc(label)} Stacks">`;
-    html += stacksByVertical[v].sort().map(n =>
-      `<option value="${esc(n)}" ${n === currentDeckName ? 'selected' : ''}>${esc(n)} (${(allDecks[n] || []).length})</option>`
-    ).join('');
-    html += `</optgroup>`;
-  }
-  sel.innerHTML = html;
+  sel.innerHTML = Object.keys(allDecks).map(n =>
+    `<option value="${esc(n)}" ${n === currentDeckName ? 'selected' : ''}>${esc(n)} (${(allDecks[n] || []).length})</option>`
+  ).join('');
 }
 
 function switchDeck(name) {
@@ -8505,158 +8359,14 @@ async function shareDeck() {
 // ═══════════════════════════════════════════════════════
 
 // ── Seasonal Sets ──
-// ── Pack generation — each vertical = a pack bundling its decks ──
-// Packs are built dynamically from registry stacks after load.
-// Fallback set shown before registry arrives.
 let PACK_SETS = [
   {
     id: 'core', name: 'Core', sub: 'Foundation — tools, memory, workbench',
     cssClass: 'pack-genesis', get icon() { return svgIcon('brain', '#d2a8ff', 48); }, cards: 5,
     desc: 'Core toolkit and infrastructure agents.',
-    filter: a => !a._stack,
+    filter: () => true,
   },
 ];
-
-// Color palette per vertical
-const VERTICAL_PACK_COLORS = {
-  b2b_sales:             { bg1: '#1a1040', bg2: '#2d1b69', border: '#7c3aed', accent: '#d2a8ff' },
-  b2c_sales:             { bg1: '#0a1a2a', bg2: '#0d2a4a', border: '#3b82f6', accent: '#93c5fd' },
-  energy:                { bg1: '#1a1a00', bg2: '#3a3a0a', border: '#eab308', accent: '#fde68a' },
-  federal_government:    { bg1: '#0a1a2a', bg2: '#0a2a3a', border: '#0ea5e9', accent: '#7dd3fc' },
-  financial_services:    { bg1: '#0a2a1a', bg2: '#0d4a2a', border: '#10b981', accent: '#6ee7b7' },
-  general:               { bg1: '#1a1a2a', bg2: '#2a2a3a', border: '#6366f1', accent: '#a5b4fc' },
-  healthcare:            { bg1: '#2a0a1a', bg2: '#4a0a2a', border: '#ec4899', accent: '#f9a8d4' },
-  human_resources:       { bg1: '#1a1a2a', bg2: '#2d2a3a', border: '#8b5cf6', accent: '#c4b5fd' },
-  it_management:         { bg1: '#0a1a1a', bg2: '#0a2a2a', border: '#14b8a6', accent: '#5eead4' },
-  manufacturing:         { bg1: '#1a1a0a', bg2: '#2a2a0a', border: '#f59e0b', accent: '#fcd34d' },
-  professional_services: { bg1: '#1a0a1a', bg2: '#2a0a2a', border: '#a855f7', accent: '#d8b4fe' },
-  retail_cpg:            { bg1: '#2a0a0a', bg2: '#4a1a0a', border: '#ef4444', accent: '#fca5a5' },
-  slg_government:        { bg1: '#0a1a2a', bg2: '#0a2a3a', border: '#0284c7', accent: '#7dd3fc' },
-  software_dp:           { bg1: '#0a2a1a', bg2: '#0a3a2a', border: '#22c55e', accent: '#86efac' },
-};
-
-let installablePacks = [];
-function renderInstallablePacks() {
-  const el = document.getElementById('installable-packs');
-  const retiredCount = installablePacks.filter(p => p.status === 'retired').length;
-  document.getElementById('store-retired-toggle').hidden = !retiredCount;
-  document.getElementById('store-retired-count').textContent = retiredCount;
-  const showRetired = document.getElementById('store-show-retired').checked;
-  el.innerHTML = installablePacks.filter(p => showRetired || p.status !== 'retired').map(p => {
-    const retired = p.status === 'retired';
-    const note = retired ? `Retired ${p.retired.since}: ${p.retired.reason}${p.retired.replacement ? ` Use ${p.retired.replacement} instead.` : ''}` : p.purpose;
-    return `<a href="s.html#stack=${encodeURIComponent(p.name)}" title="${esc(note).replace(/"/g, '&quot;')}">${esc(p.display_name)}${retired ? ' (retired)' : ''}</a>`;
-  }).join('');
-}
-
-function buildVerticalPacks(reg) {
-  if (!reg || !reg.stacks) return;
-  // Group stacks by vertical
-  const verticals = {};
-  for (const [slug, stack] of Object.entries(reg.stacks)) {
-    const v = stack.vertical || 'general';
-    if (!verticals[v]) verticals[v] = { stackNames: [], agents: new Set() };
-    verticals[v].stackNames.push(stack.display_name);
-    stack.agents.forEach(a => verticals[v].agents.add(a));
-  }
-  // Core pack for non-stack agents
-  const packs = [{
-    id: 'core', name: 'Core', sub: 'Foundation — tools, memory, workbench',
-    cssClass: 'pack-genesis', get icon() { return svgIcon('brain', '#d2a8ff', 48); }, cards: 5,
-    desc: 'Core toolkit and infrastructure agents.',
-    filter: a => !a._stack,
-  }];
-  // One pack per vertical
-  for (const [v, data] of Object.entries(verticals).sort((a, b) => a[0].localeCompare(b[0]))) {
-    if (data.agents.size < 2) continue;
-    const label = VERTICAL_LABELS[v] || v.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
-    const colors = VERTICAL_PACK_COLORS[v] || VERTICAL_PACK_COLORS.general;
-    const glyph = CAT_TO_GLYPH[v] || 'gear';
-    const deckCount = data.stackNames.length;
-    const agentCount = data.agents.size;
-    const vert = v;  // capture for closure
-    packs.push({
-      id: vert,
-      name: label,
-      sub: `${deckCount} stack${deckCount !== 1 ? 's' : ''} \u00b7 ${agentCount} agents`,
-      cssClass: '',
-      _inlineStyle: `background:linear-gradient(135deg,${colors.bg1},${colors.bg2},${colors.bg1});border:2px solid ${colors.border}`,
-      get icon() { return svgIcon(glyph, colors.accent, 48); },
-      cards: Math.min(5, agentCount),
-      desc: `${agentCount} agents from ${label} industry stacks.`,
-      filter: a => a._stack_vertical === vert,
-    });
-  }
-  // Add swarm packs — each swarm (converged or stack) becomes an openable pack
-  buildSwarmPacks(packs);
-  PACK_SETS = packs;
-  renderPackShelf();
-}
-
-function buildSwarmPacks(packs) {
-  if (!allSwarms || allSwarms.length === 0) return;
-
-  // Converged swarms — specialists map to cards in the pool
-  const converged = allSwarms.filter(s => s.type === 'converged');
-  for (const sw of converged) {
-    const swMeta = sw._swarm || {};
-    const specialists = swMeta.produced_by?.specialists || [];
-    if (specialists.length < 2) continue;
-
-    // Find which specialists have matching agent entries in allAgents
-    const matchedNames = new Set();
-    for (const spec of specialists) {
-      const match = allAgents.find(a =>
-        a.name === spec ||
-        a.name === spec.replace(/-/g, '_') ||
-        a.name.endsWith('/' + spec.split('/').pop()?.replace(/-/g, '_'))
-      );
-      if (match) matchedNames.add(match.name);
-    }
-
-    // If we have agent matches, use those as the pool; otherwise use a name-based filter
-    const packId = `swarm-${swMeta.id || sw.name}`;
-    packs.push({
-      id: packId,
-      name: sw.display_name || sw.name,
-      sub: `${specialists.length} specialists \u00b7 converged swarm`,
-      cssClass: 'pack-frontier',
-      _inlineStyle: 'background:linear-gradient(135deg,#2d1f4e,#1a1035,#2d1f4e);border:2px solid #7c3aed',
-      get icon() { return svgIcon('zap', '#a78bfa', 48); },
-      cards: Math.min(5, matchedNames.size || specialists.length),
-      desc: swMeta.summary || sw.description || '',
-      filter: matchedNames.size > 0
-        ? (a => matchedNames.has(a.name))
-        : (a => (a.tags || []).some(t => (sw.tags || []).includes(t))),
-      _isSwarm: true,
-      _swarmType: 'converged',
-    });
-  }
-
-  // Stack swarms — each multi-agent stack is also an openable pack
-  const stackSwarms = allSwarms.filter(s => s.type === 'stack' && s.agent_count >= 3);
-  for (const sw of stackSwarms) {
-    const agentNames = new Set(sw.agents || []);
-    const packId = `swarm-stack-${sw.name.replace(/[^a-z0-9]/gi, '_')}`;
-    // Skip if a vertical pack already covers this (avoid duplication)
-    const alreadyCovered = packs.some(p => p.id === sw.vertical);
-    if (alreadyCovered && sw.agent_count < 5) continue;
-
-    packs.push({
-      id: packId,
-      name: sw.display_name,
-      sub: `${sw.agent_count} agents \u00b7 ${sw.vertical?.replace(/_/g, ' ') || 'stack'} swarm`,
-      cssClass: '',
-      _inlineStyle: 'background:linear-gradient(135deg,#1f3d2d,#102a1a,#1f3d2d);border:2px solid #22c55e',
-      get icon() { return svgIcon('layers', '#4ade80', 48); },
-      cards: Math.min(5, sw.agent_count),
-      desc: `${sw.agent_count} specialist agents from the ${sw.display_name} stack.`,
-      filter: a => agentNames.has(a.name),
-      _isSwarm: true,
-      _swarmType: 'stack',
-    });
-  }
-}
 
 // ── Collection (IndexedDB) ──
 const COLL_DB = 'rar_collection';

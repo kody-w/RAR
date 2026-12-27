@@ -192,30 +192,12 @@ assert.match(cardFor(packs.find(p => p.name === 'ghost-deck')).innerHTML, />Play
 """)
 
 
-def test_store_installable_packs_hide_retired_until_toggle():
+def test_the_store_leaves_stacks_to_their_own_page():
+    """It listed them all a second time, as "Installable Packs", in the middle of the card game."""
     page = (ROOT / "store.html").read_text()
-    js = page[page.index("let installablePacks = []"):page.index("function buildVerticalPacks(reg)")]
-    _node("""
-const assert = require('node:assert/strict');
-const elements = Object.fromEntries(
-  ['installable-packs', 'store-retired-toggle', 'store-retired-count', 'store-show-retired']
-  .map(id => [id, {checked: false}]));
-const document = {getElementById: id => elements[id]};
-const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-""" + js + f"""
-installablePacks = [
-  {{name: 'current', display_name: 'Current'}},
-  {{name: 'old', display_name: 'Old pack', status: 'retired', retired: {json.dumps(RETIRED)}}}
-];
-renderInstallablePacks();
-assert.doesNotMatch(elements['installable-packs'].innerHTML, /Old pack/);
-assert.equal(elements['store-retired-count'].textContent, 1);
-assert.equal(elements['store-retired-toggle'].hidden, false);
-elements['store-show-retired'].checked = true;
-renderInstallablePacks();
-assert.match(elements['installable-packs'].innerHTML, /Old pack \\(retired\\)/);
-assert.match(elements['installable-packs'].innerHTML, /@kody-w\\/vibe_coding_loop/);
-""")
+    assert "stack_packs" not in page and "Installable Packs" not in page
+    packs = page[page.index('id="panel-packs"'):page.index('id="pack-shelf"')]
+    assert 'href="distros.html"' in packs
 
 
 GRADUATED = {"since": "2026-11-29", "reason": "Used by a real newcomer and on two hosts."}
