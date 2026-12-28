@@ -27,6 +27,7 @@ SITE = "https://kody-w.github.io/RAR/"
 LABEL, A_DAY = "keep-going", 1
 DECKS = ("rapp-trinity/decks/rar-honed", "ghost-deck/decks/public-rar", "ghost-deck/decks/public-rar-rival")
 ROBOTS = ("build-registry.yml", "build-scout-exports.yml", "counted-files.yml", "deck-downloads.yml", "test.yml")
+DEPLOY = "pages.yml"  # after them, or the site stays as it was: what a workflow's own token starts sets off nothing else
 PAGES = ("", "store.html", "distros.html", "install.html", "skills.html", "cards/decks/", "skill.md", "llms.txt")
 # These wait for the owner, whatever the checks say.
 WAITS = (
@@ -118,14 +119,34 @@ def site():
     return bad
 
 
+def stale(files):
+    """Changed pages that the live site doesn't show as main has them."""
+    run("git", "fetch", "-q", "origin", "main")
+    bad = []
+    for how, f in files:
+        if how != "D" and f.endswith(".html"):
+            try:
+                with urllib.request.urlopen(f"{SITE}{f}?look={int(time.time())}", timeout=40) as r:
+                    shown = r.read().decode("utf-8")
+            except Exception as e:
+                shown = str(e)
+            if shown.split() != run("git", "show", f"origin/main:{f}").split():
+                bad.append(f"the site doesn't show the new {f}")
+    return bad
+
+
 def robots(since):
-    """Start what a push by a person would start, wait, and name those that failed."""
-    for w in ROBOTS:
+    """Start what a push by a person would start, then put the site out. Name those that failed."""
+    return start(ROBOTS, since) + start((DEPLOY,), utc())
+
+
+def start(which, since):
+    for w in which:
         gh("workflow", "run", w, "--ref", "main")
     for _ in range(40):
         time.sleep(60)
         runs = [r for r in json.loads(gh("run", "list", "--branch", "main", "--event", "workflow_dispatch", "--limit", "30", "--json", "name,status,conclusion,createdAt")) if r["createdAt"] >= since]
-        if len(runs) >= len(ROBOTS) and all(r["status"] == "completed" for r in runs):
+        if len(runs) >= len(which) and all(r["status"] == "completed" for r in runs):
             return [r["name"] for r in runs if r["conclusion"] == "failure"]
     return ["one that didn't end"]
 
@@ -175,12 +196,14 @@ def tick(on):
     print(f"#{n} went in as {merged[:9]}.")
     lame = robots(utc())
     time.sleep(300)
-    bad = site()
+    bad = site() or stale(files)
     if bad:
         time.sleep(300)
-        bad = site()
+        bad = site() or stale(files)
     if not lame and not bad:
-        return print("Main's robots ended well, and the site answers.")
+        for i in json.loads(gh("pr", "view", n, "--json", "closingIssuesReferences"))["closingIssuesReferences"]:
+            gh("issue", "close", i["number"], "--comment", f"Done with #{n}, and it is on the site.")  # a merge by a workflow leaves it open
+        return print("Main's robots ended well, and the site shows what went in.")
     said = "; ".join([f"these robots failed: {', '.join(lame)}"] * bool(lame) + bad)
     try:
         put_back(files, merged, n)
