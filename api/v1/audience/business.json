@@ -2,7 +2,7 @@
   "schema": "rar-catalog/1.0",
   "audience": "business",
   "description": "Agents appropriate for an enterprise audience. Consumer-only agents (games, collectibles, novelty) are excluded so a host application can surface this slice directly without curating it again.",
-  "generated": "2026-12-28T06:35:00Z",
+  "generated": "2026-12-28T06:51:40Z",
   "count": 398,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/audience/business.json",
   "agents": [
@@ -16686,7 +16686,7 @@
       "name": "@kody-w/this_computer_agent",
       "display_name": "This computer",
       "description": "Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "publisher": "@kody-w",
       "author": "kody-w",
       "category": "devtools",
@@ -16706,18 +16706,18 @@
         "path": "agents/@kody-w/this_computer_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/this_computer_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/this_computer_agent.py",
-        "sha256": "f7924e3d532ea4872a0ef8da8ee73cda0b6fda6791d67018db1c35c2f977e81b",
+        "sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/this_computer_agent.py",
         "version": {
-          "sha256": "f7924e3d532ea4872a0ef8da8ee73cda0b6fda6791d67018db1c35c2f977e81b",
-          "sha8": "f7924e3d532e",
-          "path": "versions/@kody-w/this_computer_agent/f7924e3d532e.py"
+          "sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
+          "sha8": "6437184b3ab6",
+          "path": "versions/@kody-w/this_computer_agent/6437184b3ab6.py"
         }
       },
       "stats": {
-        "lines": 160,
-        "size_kb": 8.9,
-        "added_at": null
+        "lines": 169,
+        "size_kb": 9.6,
+        "added_at": "2026-12-28T06:41:10Z"
       }
     },
     {

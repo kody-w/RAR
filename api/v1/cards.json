@@ -6489,9 +6489,9 @@
       "title": "This computer",
       "what": "Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.",
       "by": "kody-w",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "files": {
-        "agents/@kody-w/this_computer_agent.py": "f7924e3d532ea4872a0ef8da8ee73cda0b6fda6791d67018db1c35c2f977e81b"
+        "agents/@kody-w/this_computer_agent.py": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a"
       },
       "seed_aliases": [
         "17896264188721377286"

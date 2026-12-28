@@ -1,0 +1,12 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/index.json",
+"sha256": "8e9b89d6fcde14f5d1f106d543758e2c67d2448c04fbca5df5a1dc50f9b63179",
+"rows": ["6fa09742d369", "602a9072a09e", "cc3b59b7b171", "3e096bf9ee10", "73516856bbe6", "bfeec75419d4", "b24de62947f4", "bbf91b162016", "4260c90ada8b", "e8ed5e337209", "04b17e4f0445", "cfc5550ad481", "f36567056016", "f44a9a5bf89c", "fb1d46402a95", "dfc7d55b3fd8", "ee86c22928d5", "a040c0318d2b", "520b87f609bf", "8d2d1ec6b9c3", "79d0631f6587", "6940b3c908d0", "942e022d7f73", "c460ae24dba5"],
+"new": {
+"dca299f8b814": "  \"generated_at\": \"2026-12-28T06:51:40Z\",\n",
+"edf94adb0b1e": "    {\n      \"id\": \"kody-w__this_computer_agent\",\n      \"name\": \"This computer\",\n      \"rar_name\": \"@kody-w/this_computer_agent\",\n      \"publisher\": \"@kody-w\",\n      \"category\": \"devtools\",\n      \"version\": \"1.1.0\",\n      \"has_card\": true,\n      \"url\": \"https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__this_computer_agent.json\",\n      \"sprite\": \"https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/kody-w__this_computer_agent.svg\",\n      \"py\": \"https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__this_computer_agent.py\",\n      \"card\": null\n    },\n",
+"6fa09742d369": ["c527dd8cd4c4", "632356280f88", "758ed9d42bcb", "0cb95ae8ba8f", "dca299f8b814", "d08053693432", "913aba4ff5f9", "e68ae6efec01", "88c908907b7a", "4e5ba7efdd4a", "95abf7b32548", "b40069831af9", "fd95af2bb274", "a7567b2914ae", "b5f093e43b45", "9f6a98f441ef", "de0bd01d36f9", "84b4c64c1a4a", "715de28b0178", "9194c2b33a78", "b43719726dc3", "b89fb7bfc32c", "97c353e0cf37", "ccdbe7665b62", "84ef9a016c24", "f4fa717e66a8", "bd0643abab95", "2e5d20208f04", "7e2db65f4bcb", "4f76e0e50e4c", "629f32d4a6a1", "6b6ac49a52af", "2eecf420eba6", "fd15a96a4f8a", "ba25c1e3de86", "a5322e6bc813", "9fabdb8f8383", "37d5d17d3044", "da2e7dd079a2", "b7004f631e6d", "95317bb20622", "8ed906330c2b", "3a70eb1376dd", "28f0e07270a0"],
+"79d0631f6587": ["282f024db595", "3058c39a9448", "435fb63a8ecd", "087f6dc3d2bf", "edf94adb0b1e", "9e5e32d85091", "648a44f6ee1c", "19f1596019a0"]
+}
+}

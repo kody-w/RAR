@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@kody-w/this_computer_agent",
+  "applied_at": "2026-12-28T06:54:47.490734+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "rar_dfd38de6a9ab286919d8f569b475350edc673f3196ff981523559a058c8f4724",
   "base_lifecycle_sha256": "f7924e3d532ea4872a0ef8da8ee73cda0b6fda6791d67018db1c35c2f977e81b",
   "base_lifecycle_version": "1.0.0",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-28T06:50:53Z",
   "publisher": "@kody-w",
   "reason": "",
+  "receipt": "rar_6cdc25ea26739f637c2eb62e8a8ad7a8132d36af207305d06f2afc439b6e7f88",
   "repository_id": 1200565697,
   "request_id": "req_cceea085264036259ea8a39f",
   "revision_id": "6cdc25ea26739f637c2eb62e8a8ad7a8132d36af207305d06f2afc439b6e7f88",
@@ -29,5 +35,5 @@
   "slug": "this_computer_agent",
   "source_body_sha256": "76ebbedf5269492a96cfabd15d78d0a1506237d40c342626d7f050a18631074e",
   "source_url": "",
-  "status": "pending_review"
+  "status": "applied"
 }

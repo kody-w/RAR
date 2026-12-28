@@ -1,0 +1,10 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/cards.json",
+"sha256": "d39bb65d341b6f58caa51fa0e129052474da1ca8d9b30adfbc8b6487516129d2",
+"rows": ["78357a4736b2", "005123001ad3", "1a044bef5d8d", "be81689a2ab5", "e7764835ca40", "3bcd4b9ede0c", "19f97f16efc8", "30f974b1f172", "a1cd1f204f94", "50d87b776aad", "d5d2ede41947", "ae205744ef4f", "3bcc89f6950c", "782186f00ac7", "237a6c72a49d", "cab08d9c639f", "5f73dc5f2081", "4e8c43d7db8c", "8d9ffba80ae7", "5f735789c497", "0cb4c9b2c4d1", "2f4cf059f5fc", "263446965a24", "ec441616ae8e", "d4843952feef", "dfc9efcdcac2", "3d3518d04fea", "5afcf57f07ea", "d5b670ea1f44", "ef0a896af2c3"],
+"new": {
+"d9cd52e06cf4": "    {\n      \"card\": \"rar/2\",\n      \"kind\": \"agent\",\n      \"seed\": \"1041520192223520072531\",\n      \"chant\": \"COMPOUND MATCH GLANCE GLANCE PALADIN MARE PROCLAIM\",\n      \"name\": \"@kody-w/this_computer_agent\",\n      \"title\": \"This computer\",\n      \"what\": \"Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.\",\n      \"by\": \"kody-w\",\n      \"version\": \"1.1.0\",\n      \"files\": {\n        \"agents/@kody-w/this_computer_agent.py\": \"6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a\"\n      },\n      \"seed_aliases\": [\n        \"17896264188721377286\"\n      ],\n      \"verified\": true\n    },\n",
+"0cb4c9b2c4d1": ["e1e4ec2d937d", "05a28a8532d4", "80cf4d5c9ddf", "3197a52dd7fd", "c9fcea97afa3", "b933cae123e1", "215d57ad3bd8", "9aa24805ca16", "769afd430679", "9b0c21e1a1ed", "4dc057d971a3", "3b38a9e93b38", "1084365c2f88", "2df22b581c7d", "ea5e2be976d2", "aa1c061c180f", "eed82786c738", "21e2767a5c6a", "f72fb3c960dc", "083fbc8e2f3d", "d9cd52e06cf4", "1660fa0ff28b", "0c2ce795b3ab", "6acd0afae815", "ba6b9f0656dc", "638b2374160d", "85a016ef7424", "c3820d3cc593", "5a6e95382447", "5cfeaf01cdc0"]
+}
+}

@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-28T06:35:00Z",
+  "generated_at": "2026-12-28T06:51:40Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -24997,7 +24997,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/this_computer_agent",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "display_name": "This computer",
       "description": "Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.",
       "author": "kody-w",
@@ -25016,15 +25016,15 @@
       "example_call": "Which of my computers has the most memory?",
       "_file": "agents/@kody-w/this_computer_agent.py",
       "_install_filename": "rar_kody_w_this_computer_agent.py",
-      "_sha256": "f7924e3d532ea4872a0ef8da8ee73cda0b6fda6791d67018db1c35c2f977e81b",
+      "_sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
       "_lifecycle": "notarized",
-      "_receipt": "rar_dfd38de6a9ab286919d8f569b475350edc673f3196ff981523559a058c8f4724",
+      "_receipt": "rar_6cdc25ea26739f637c2eb62e8a8ad7a8132d36af207305d06f2afc439b6e7f88",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": 2004,
+        "issue": 2006,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
@@ -25039,18 +25039,18 @@
         ]
       },
       "_seed": 17896264188721377286,
-      "_size_kb": 8.9,
-      "_lines": 160,
+      "_size_kb": 9.6,
+      "_lines": 169,
       "_has_card": true,
-      "_added_at": null,
-      "_first_commit_sha": null,
-      "_latest_commit_sha": null,
-      "_card_sha256": "eea0bf7b330ecc85ba74b51ae89de7132c2740084124da78fc0e814115cec07c",
+      "_added_at": "2026-12-28T06:41:10Z",
+      "_first_commit_sha": "46fd20e3db3f5b8a1640ecc3d28b6ca5253113c6",
+      "_latest_commit_sha": "46fd20e3db3f5b8a1640ecc3d28b6ca5253113c6",
+      "_card_sha256": "45560d814155c7af8c1798d0b015b1545c258622fcc8dec4400396e4195be6a9",
       "_seed_text": "17896264188721377286",
       "_version": {
-        "sha256": "f7924e3d532ea4872a0ef8da8ee73cda0b6fda6791d67018db1c35c2f977e81b",
-        "sha8": "f7924e3d532e",
-        "path": "versions/@kody-w/this_computer_agent/f7924e3d532e.py"
+        "sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
+        "sha8": "6437184b3ab6",
+        "path": "versions/@kody-w/this_computer_agent/6437184b3ab6.py"
       }
     },
     {

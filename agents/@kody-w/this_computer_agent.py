@@ -9,7 +9,7 @@
 # Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@kody-w/this_computer_agent/
 # ───────────────────────────────────────────────────────────────────────────────────────────────
 """This computer: what it is and has, looked up and never guessed. All of it is in this one file, so any Brainstem on any of the person's
-computers can use it, with or without OpenRappter. It only looks, takes no words, and names no person and no file, so it needs no yes.
+computers can use it, with or without OpenRappter. It only looks, and names no person and no file, so it needs no yes.
 Standard library only.
 """
 import datetime
@@ -34,7 +34,7 @@ except ImportError:
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/this_computer_agent",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "display_name": "This computer",
     "description": "Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.",
     "author": "kody-w",
@@ -46,6 +46,7 @@ __manifest__ = {
     "example_call": "Which of my computers has the most memory?",
 }
 
+FACTS = ["system", "chip", "cores", "memory_gb", "graphics", "programs", "tools", "up_minutes", "free_gb", "clock"]
 # Programs people know by name. What isn't on this list isn't said.
 PROGRAMS = ["Xcode", "Visual Studio Code", "Docker", "Blender", "Microsoft Excel", "Microsoft Word", "Microsoft PowerPoint", "Microsoft Outlook", "Microsoft Teams", "Final Cut Pro", "Logic Pro", "Keynote", "Numbers", "Pages", "Google Chrome", "Microsoft Edge", "Firefox", "Screen Studio", "OBS", "DaVinci Resolve", "Figma", "Slack", "Steam", "Unity Hub", "Tailscale"]
 # One look for all of it: each start of PowerShell takes a second.
@@ -147,12 +148,20 @@ class ThisComputerAgent(BasicAgent):
                 "What this computer itself is and has, on a Mac and on a Windows PC: system, chip, cores, memory, graphics, free disk space, its clock with seconds, how long it is up, "
                 "which well-known programs are there, and the versions of git and Xcode. Use it for every such question, also from another computer: it only looks and needs no yes. "
                 "`programs` is a list of known names, so a program that isn't in it may still be there. What is missing in the answer could not be found out: say that, and guess nothing."),
-            "parameters": {"type": "object", "properties": {}, "required": []},
+            "parameters": {"type": "object", "properties": {
+                "only": {"type": "array", "items": {"type": "string", "enum": FACTS}, "description": "Only these facts, when the question is about them alone. Left out: all of them."},
+            }, "required": []},
         }
         super().__init__(name=self.name, metadata=self.metadata)
 
-    def perform(self, **kwargs):
-        return json.dumps({"status": "success", "this_computer": look()}, ensure_ascii=False)
+    def perform(self, only=None, **kwargs):
+        it, only = look(), [only] if isinstance(only, str) else [k for k in only if isinstance(k, str)] if isinstance(only, (list, tuple)) else []
+        wanted = [k for k in only if k in FACTS]
+        said = {"status": "success", "this_computer": {k: v for k, v in it.items() if k in wanted} if wanted else it}
+        missing = [k for k in wanted if k not in it]
+        if missing:
+            said["not_found_out"] = missing
+        return json.dumps(said, ensure_ascii=False)
 
 
 if __name__ == "__main__":
