@@ -58,7 +58,7 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
-from scripts.static_api import commit_timestamp, publish_frame, write_json
+from scripts.static_api import commit_timestamp, write_json
 
 REGISTRY = REPO_ROOT / "registry.json"
 DISCUSSION = REPO_ROOT / "state" / "discussion_ratings.json"
@@ -709,9 +709,7 @@ def write(payload: dict) -> int:
     resolved = OUT_FILE.resolve()
     if resolved not in OWNED_PATHS:
         raise RuntimeError(f"refusing to write {OUT_FILE} — not an owned path")
-    size = write_json(OUT_FILE, payload)
-    publish_frame("api/v1/front", ".json", OUT_FILE.read_bytes())
-    return size
+    return write_json(OUT_FILE, payload)
 
 
 def comparable(payload: dict) -> str:

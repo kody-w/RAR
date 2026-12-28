@@ -36,7 +36,7 @@ from pathlib import Path
 from datetime import datetime
 from tools.build_agent_pages import build_agent_pages
 from tools.stamp_ticket import strip_ticket
-from scripts.static_api import commit_timestamp, publish_frame, stable_document
+from scripts.static_api import commit_timestamp, publish_frame, publish_list, stable_document
 
 AGENTS_DIR = Path("agents")
 SWARMS_DIR = Path("swarms")
@@ -1568,6 +1568,16 @@ def build_registry():
     return 0
 
 
+def keep_lists() -> None:
+    """Keep every list but those that build_static_api.py has kept already, and front.json: that is the ranking of
+    one day, every row in it ages overnight, and nothing names an old one."""
+    from scripts.build_static_api import OWNED_PATHS
+    done = {*OWNED_PATHS, Path("api/v1/front.json").resolve()}
+    for path in [REGISTRY_FILE, *sorted(Path("api/v1").rglob("*.json"))]:
+        if path.resolve() not in done:
+            publish_list(path.with_suffix("").as_posix(), path.suffix, path.read_bytes())
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--registry-only", action="store_true",
@@ -1585,6 +1595,5 @@ if __name__ == "__main__":
             if result:
                 break
     if result == 0 and not args.registry_only:
-        for path in [REGISTRY_FILE, Path("manifest.json"), *sorted(Path("api/v1").rglob("*.json"))]:
-            publish_frame(path.with_suffix("").as_posix(), path.suffix, path.read_bytes())
+        keep_lists()
     sys.exit(result)
