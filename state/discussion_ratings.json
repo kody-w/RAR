@@ -5403,6 +5403,21 @@
       "url": "https://github.com/kody-w/RAR/discussions/1921",
       "number": 1921
     },
+    "@kody-w/this_computer_agent": {
+      "upvotes": 0,
+      "downloads": 0,
+      "score": 0,
+      "comments": 0,
+      "signals": {
+        "worked": 0,
+        "regular_use": 0,
+        "shipped": 0,
+        "want_to_try": 0,
+        "saved_time": 0
+      },
+      "url": "https://github.com/kody-w/RAR/discussions/2007",
+      "number": 2007
+    },
     "@kody-w/thread_tracker_agent": {
       "upvotes": 0,
       "downloads": 0,

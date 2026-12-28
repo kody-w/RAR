@@ -1618,6 +1618,10 @@
       "downloads": 1,
       "file": "agent-downloads/rar_kody_w_the_lantern__612f00d5242d_agent.py"
     },
+    "@kody-w/this_computer_agent": {
+      "downloads": 0,
+      "file": "agent-downloads/rar_kody_w_this_computer__6437184b3ab6_agent.py"
+    },
     "@kody-w/thread_tracker_agent": {
       "downloads": 1,
       "asset": "rar_kody_w_thread_tracker_agent.py",
@@ -3255,6 +3259,10 @@
       "downloads": 1,
       "file": "card-downloads/kody-w-the_lantern_agent__eaa7e2212c4d.card.html"
     },
+    "@kody-w/this_computer_agent": {
+      "downloads": 0,
+      "file": "card-downloads/kody-w-this_computer_agent__c7eaa7aaf679.card.html"
+    },
     "@kody-w/thread_tracker_agent": {
       "downloads": 1,
       "file": "card-downloads/kody-w-thread_tracker_agent__54bf1f4aadd9.card.html"
@@ -3493,7 +3501,7 @@
     },
     "ghost-deck": {
       "downloads": 1,
-      "file": "card-downloads/ghost-deck__b20326a5f8e4.card.html"
+      "file": "card-downloads/ghost-deck__7359a3d8bf79.card.html"
     },
     "grail-layers": {
       "downloads": 1,
@@ -3700,7 +3708,7 @@
     "stack_downloads": 3,
     "attributed_downloads": 456,
     "unattributed_downloads": 34,
-    "assets_published": 1518,
+    "assets_published": 1531,
     "agents_with_downloads": 399
   }
 }
