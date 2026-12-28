@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-27T11:53:58Z",
+ "generated_at": "2026-12-28T14:32:39Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -10,33 +10,33 @@
   "forks": 1,
   "watchers": 0,
   "open_issues": 18,
-  "size_kb": 211317,
+  "size_kb": 217578,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-27T10:58:35Z",
+  "pushed_at": "2026-12-28T09:09:51Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 30687,
-  "clones": 28181,
-  "cdn_hits": 1327,
+  "downloads": 32042,
+  "clones": 29493,
+  "cdn_hits": 1370,
   "release_downloads": 1179,
   "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 22109,
-  "ci_clone_estimate": 6072,
-  "page_views": 461,
-  "clone_uniques_14d": 593,
-  "view_uniques_14d": 32,
-  "clone_uniques_daily_sum": 4742,
-  "view_uniques_daily_sum": 240,
-  "days_tracked": 138,
+  "clones_excluding_ci_estimate": 23377,
+  "ci_clone_estimate": 6116,
+  "page_views": 469,
+  "clone_uniques_14d": 667,
+  "view_uniques_14d": 37,
+  "clone_uniques_daily_sum": 4928,
+  "view_uniques_daily_sum": 248,
+  "days_tracked": 139,
   "tracking_since": "2026-07-14",
-  "agents": 401,
+  "agents": 402,
   "swarms": 2,
   "publishers": 11,
   "categories": 14,
-  "total_lines": 193477,
-  "total_kb": 9377.1,
+  "total_lines": 193646,
+  "total_kb": 9386.7,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-28",
-   "clones": 84,
-   "clone_uniques": 9,
-   "views": 6,
-   "cdn": 0
-  },
   {
    "date": "2026-09-29",
    "clones": 61,
@@ -676,6 +669,13 @@
    "clones": 1396,
    "clone_uniques": 155,
    "views": 12,
+   "cdn": 43
+  },
+  {
+   "date": "2026-12-27",
+   "clones": 1312,
+   "clone_uniques": 186,
+   "views": 8,
    "cdn": 0
   }
  ],
@@ -684,7 +684,7 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 8,
+    "count": 7,
     "uniques": 4
    },
    {
@@ -706,20 +706,14 @@
     "uniques": 2
    },
    {
-    "path": "/kody-w/RAR/blob/main/RAPP.md",
-    "title": "/blob/main/RAPP.md",
+    "path": "/kody-w/RAR/blob/main/front.html",
+    "title": "/blob/main/front.html",
     "count": 1,
     "uniques": 1
    },
    {
     "path": "/kody-w/RAR/commit/2503bafdbbd79123c4accde42316270813fc3d3b",
     "title": "/commit/2503bafdbbd79123c4accde42316270813fc3d3b",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/discussions/1756",
-    "title": "/discussions/1756",
     "count": 1,
     "uniques": 1
    },
@@ -740,17 +734,23 @@
     "title": "/issues/132",
     "count": 1,
     "uniques": 1
+   },
+   {
+    "path": "/kody-w/RAR/issues/14",
+    "title": "/issues/14",
+    "count": 1,
+    "uniques": 1
    }
   ],
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 8,
-    "uniques": 7
+    "count": 10,
+    "uniques": 9
    },
    {
     "referrer": "Bing",
-    "count": 3,
+    "count": 2,
     "uniques": 2
    },
    {
@@ -764,20 +764,20 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 6521,
-  "views_14d": 41,
+  "clones_14d": 7537,
+  "views_14d": 46,
   "live": true,
-  "as_of": "2026-12-27T11:53:58Z"
+  "as_of": "2026-12-28T14:32:39Z"
  },
  "cdn": {
-  "total_hits": 1327,
-  "bandwidth": 40375235,
-  "rank": 540857,
+  "total_hits": 1370,
+  "bandwidth": 41069094,
+  "rank": 529912,
   "agent_hits": 32,
   "files": [
    {
     "file": "/registry.json",
-    "hits": 51,
+    "hits": 53,
     "agent": null,
     "kind": "registry"
    },
@@ -806,10 +806,64 @@
     "kind": "agent"
    },
    {
+    "file": "/aliases.json",
+    "hits": 4,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/api.json",
+    "hits": 4,
+    "agent": null,
+    "kind": "registry"
+   },
+   {
     "file": "/api/v1/agent/rapp__hacker_news.py",
     "hits": 4,
     "agent": null,
     "kind": "asset"
+   },
+   {
+    "file": "/build_registry.py",
+    "hits": 4,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/CLAUDE.md",
+    "hits": 4,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/llms.txt",
+    "hits": 4,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/manifest.json",
+    "hits": 4,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/marketplaces.json",
+    "hits": 4,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/nav.js",
+    "hits": 4,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/peers.json",
+    "hits": 4,
+    "agent": null,
+    "kind": "registry"
    },
    {
     "file": "/.github/ISSUE_TEMPLATE/config.yml",
@@ -957,60 +1011,6 @@
    },
    {
     "file": "/agents/@cowork-cookbook/configure_analyze_and_segment_goods_and_services_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_analyze_fixed_assets_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_analyze_product_quality_data_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_analyze_revenue_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_analyze_service_profitability_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_analyze_sourcing_market_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_analyze_supply_purchase_plan_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_budget_asset_maintenance_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_budget_fixed_assets_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_cancel_supplier_payments_agent.py",
     "hits": 3,
     "agent": null,
     "kind": "asset"
@@ -3381,6 +3381,11 @@
       "name": "ghost-deck__3ca62138c7e1.card.html",
       "downloads": 0,
       "size": 5202477
+     },
+     {
+      "name": "ghost-deck__7359a3d8bf79.card.html",
+      "downloads": 0,
+      "size": 6084254
      },
      {
       "name": "ghost-deck__7f0ab4b4f51a.card.html",
@@ -7409,6 +7414,11 @@
       "size": 318051
      },
      {
+      "name": "brainstem-9c1f227e.card.html",
+      "downloads": 0,
+      "size": 328065
+     },
+     {
       "name": "brainstem-a804df42.card.html",
       "downloads": 3,
       "size": 311772
@@ -7434,6 +7444,11 @@
       "size": 324524
      },
      {
+      "name": "five-strangers-c70f84d9.card.html",
+      "downloads": 0,
+      "size": 289339
+     },
+     {
       "name": "full-stack-70e8cc86.card.html",
       "downloads": 2,
       "size": 403847
@@ -7454,6 +7469,11 @@
       "size": 443349
      },
      {
+      "name": "openrappter-467bc904.card.html",
+      "downloads": 0,
+      "size": 449714
+     },
+     {
       "name": "openrappter-e1cbdbae.card.html",
       "downloads": 1,
       "size": 443587
@@ -7469,6 +7489,11 @@
       "size": 325332
      },
      {
+      "name": "product-first-6cf56a5f.card.html",
+      "downloads": 0,
+      "size": 297193
+     },
+     {
       "name": "public-rar-6bcb2208.card.html",
       "downloads": 0,
       "size": 337987
@@ -7477,6 +7502,11 @@
       "name": "public-rar-aab75bcf.card.html",
       "downloads": 0,
       "size": 338319
+     },
+     {
+      "name": "public-rar-e3c91e36.card.html",
+      "downloads": 0,
+      "size": 346351
      },
      {
       "name": "public-rar-rival-2cd324cd.card.html",
@@ -7489,6 +7519,16 @@
       "size": 330679
      },
      {
+      "name": "public-rar-rival-be28f182.card.html",
+      "downloads": 0,
+      "size": 333102
+     },
+     {
+      "name": "rapp-1-56e5674d.card.html",
+      "downloads": 0,
+      "size": 326698
+     },
+     {
       "name": "rapp-trinity-29e35349.card.html",
       "downloads": 3,
       "size": 314582
@@ -7497,6 +7537,11 @@
       "name": "rapp-trinity-3391b289.card.html",
       "downloads": 3,
       "size": 308770
+     },
+     {
+      "name": "rapp-trinity-5d264344.card.html",
+      "downloads": 0,
+      "size": 302539
      },
      {
       "name": "rappterbook-a085be56.card.html",
@@ -7517,6 +7562,16 @@
       "name": "rappterverse-rival-2e2076d1.card.html",
       "downloads": 1,
       "size": 307848
+     },
+     {
+      "name": "rar-honed-b8e94045.card.html",
+      "downloads": 0,
+      "size": 321696
+     },
+     {
+      "name": "works-first-time-7fbc56e4.card.html",
+      "downloads": 0,
+      "size": 299919
      }
     ]
    },
@@ -8660,12 +8715,12 @@
    {
     "deck": "brainstem",
     "downloads": 6,
-    "versions": 2
+    "versions": 3
    },
    {
     "deck": "rapp-trinity",
     "downloads": 6,
-    "versions": 2
+    "versions": 3
    },
    {
     "deck": "full-stack",
@@ -8675,7 +8730,7 @@
    {
     "deck": "openrappter",
     "downloads": 3,
-    "versions": 3
+    "versions": 4
    },
    {
     "deck": "rappterbook",
@@ -8718,14 +8773,39 @@
     "versions": 1
    },
    {
+    "deck": "five-strangers",
+    "downloads": 0,
+    "versions": 1
+   },
+   {
+    "deck": "product-first",
+    "downloads": 0,
+    "versions": 1
+   },
+   {
     "deck": "public-rar",
     "downloads": 0,
-    "versions": 2
+    "versions": 3
    },
    {
     "deck": "public-rar-rival",
     "downloads": 0,
-    "versions": 2
+    "versions": 3
+   },
+   {
+    "deck": "rapp-1",
+    "downloads": 0,
+    "versions": 1
+   },
+   {
+    "deck": "rar-honed",
+    "downloads": 0,
+    "versions": 1
+   },
+   {
+    "deck": "works-first-time",
+    "downloads": 0,
+    "versions": 1
    }
   ]
  },
@@ -9125,6 +9205,23 @@
   ],
   "newest": [
    {
+    "name": "@kody-w/this_computer_agent",
+    "display_name": "This computer",
+    "publisher": "@kody-w",
+    "category": "devtools",
+    "tier": "community",
+    "downloads": 0,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 169,
+    "size_kb": 9.6,
+    "added_at": "2026-12-28T06:41:10Z",
+    "file": "agents/@kody-w/this_computer_agent.py",
+    "description": "Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools."
+   },
+   {
     "name": "@cat-agent-skills/agent_consolidation_planner",
     "display_name": "Agent Consolidation Planner",
     "publisher": "@cat-agent-skills",
@@ -9361,23 +9458,6 @@
     "added_at": "2026-12-11T15:59:36Z",
     "file": "agents/@kody-w/herd_agent.py",
     "description": "Every coding helper on this computer (Claude Code, Codex, Copilot CLI, Gemini and more), run, watched and steered from OpenRappter. A digest of herdr."
-   },
-   {
-    "name": "@kody-w/agent_organizer_agent",
-    "display_name": "Agent Organizer",
-    "publisher": "@kody-w",
-    "category": "core",
-    "tier": "community",
-    "downloads": 0,
-    "up": 0,
-    "score": 0,
-    "reviews": 0,
-    "rating": 0.0,
-    "lines": 714,
-    "size_kb": 32.1,
-    "added_at": "2026-12-11T14:12:36Z",
-    "file": "agents/@kody-w/agent_organizer_agent.py",
-    "description": "Automatically files agents into folders and keeps Brainstem's flat AGENTS_PATH in sync via hardlinks."
    }
   ],
   "publishers": [
@@ -9401,11 +9481,11 @@
    },
    {
     "name": "@kody-w",
-    "agents": 84,
+    "agents": 85,
     "downloads": 4,
     "score": 1,
     "reviews": 1,
-    "lines": 74964,
+    "lines": 75133,
     "rating": 5.0
    },
    {
@@ -9505,7 +9585,7 @@
    },
    {
     "name": "devtools",
-    "agents": 33,
+    "agents": 34,
     "downloads": 0,
     "score": 0,
     "reviews": 1
@@ -9583,7 +9663,7 @@
   ],
   "tiers": {
    "frontier": 262,
-   "community": 83,
+   "community": 84,
    "official": 46,
    "verified": 8,
    "private": 2
