@@ -2461,6 +2461,7 @@
 </style>
 <link rel="stylesheet" href="nav.css">
 <script src="nav.js" defer></script>
+<script src="scripts/get.js" defer></script>
 </head>
 <body class="rar-store">
 <nav id="rar-nav" aria-label="Primary">
@@ -4715,6 +4716,25 @@ function buildInstallBlock(a, rawUrl, repo) {
     + '</div>';
 }
 
+async function addOtherAiButton(name, target) {
+  if (!/^@[a-zA-Z0-9_-]+\/[a-z0-9_]+$/.test(name)) return;
+  try {
+    const response = await fetch(`a/${name}/`);
+    if (!response.ok) return;
+    const page = new DOMParser().parseFromString(await response.text(), 'text/html');
+    const original = [...page.querySelectorAll('button.plain[data-copy]')]
+      .find(button => button.textContent === 'Use it without a Brainstem');
+    if (!original || !target.isConnected) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'copy-btn';
+    button.textContent = original.textContent;
+    button.dataset.copy = original.dataset.copy;
+    button.dataset.after = original.dataset.after;
+    target.appendChild(button);
+  } catch {}
+}
+
 function openAgent(name) {
   const a = allAgents.find(x => x.name === name);
   if (!a) return;
@@ -4836,6 +4856,7 @@ function openAgent(name) {
         <div id="modal-install">${isLocalDevice
           ? '<div style="color:var(--green);font-size:.88rem"><span class="local-badge" style="font-size:.75rem;padding:3px 10px">LOCAL AGENT</span> Loaded from your device. Not published to any registry.</div>'
           : buildInstallBlock(a, rawUrl, sourceRepo)}</div>
+        <div class="found" style="margin-top:10px;font-size:.88rem"><span id="modal-other-ai"></span><p class="done" role="status" style="overflow-wrap:anywhere;user-select:all"></p></div>
       </div>
       <div class="modal-section"><h3>Environment Variables</h3><div>${env}</div></div>
       <div class="modal-section"><h3>Tags</h3><div class="card-tags">${(a.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div></div>
@@ -4928,6 +4949,7 @@ function openAgent(name) {
         ${!isLocalDevice ? `<a href="#" onclick="event.preventDefault();streamAgent('${esc(a.name)}')" style="color:var(--purple);font-size:.9rem">${svgIcon('lightning','#d2a8ff',32)} Stream into Memory</a>` : ''}
       </div>
     </div>`;
+  if (!isLocalDevice) addOtherAiButton(a.name, document.getElementById('modal-other-ai'));
   document.getElementById('modal').classList.add('open');
   document.body.style.overflow = 'hidden';
   // Update URL hash so the address bar becomes a shareable deep link
