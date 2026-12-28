@@ -477,9 +477,9 @@
       ]
     },
     {
-      "bytes": 877489,
+      "bytes": 923951,
       "channel": "native",
-      "files": 35,
+      "files": 40,
       "id": "native-29",
       "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
       "skills": [
@@ -489,6 +489,7 @@
         "rar-kody-w-keeper",
         "rar-kody-w-self-building",
         "rar-kody-w-the-lantern",
+        "rar-kody-w-this-computer",
         "rar-kody-w-turn-limit"
       ]
     },
@@ -29792,6 +29793,74 @@
       "source_kind": "rar-agent",
       "source_sha256": "612f00d5242d500677f623a4bc9c8d89d531175b4659167a1697e4c64b8c7fcd",
       "version": "1.0.0"
+    },
+    {
+      "bundle": "native-29",
+      "channel": "native",
+      "description": "What this computer itself is and has, on a Mac and on a Windows PC: system, chip, cores, memory, graphics, free disk space, its clock with seconds, how long it is up, which well-known programs are there, and the versions of git and Xcode. Use it for every such question, also from another computer: it only looks and needs no yes. `programs` is a list of known names, so a program that isn't in it may still be there. What is missing in the answer could not be found out: say that, and guess nothing.",
+      "example_args": {},
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "407a8c708b9838fa95abe5c2e45f277f6cf1efe603bb9466485eb36dcc27a086",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/SKILL.md"
+        },
+        {
+          "path": "rapp/agent.lock.json",
+          "sha256": "166aa3f49cfd32dc865cb6f1c003f9a54f0b432887fdc598c503d8fdb3ac5b3d",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/rapp/agent.lock.json"
+        },
+        {
+          "path": "rapp/toasted.md",
+          "sha256": "6051efbde1e6bdbb3eb6aeb47269bbfdea2679e5f016635320df16925c644fdf",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/rapp/toasted.md"
+        },
+        {
+          "path": "scripts/run_agent.py",
+          "sha256": "ceb52e03bd7587efe6116088720451b951444c02f0d5b891aaed9734d5fb2863",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/scripts/run_agent.py"
+        },
+        {
+          "path": "this_computer_agent.py",
+          "sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
+          "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/this_computer_agent.py"
+        }
+      ],
+      "identity": "@kody-w/this_computer_agent",
+      "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+      "linked_agent": "this_computer_agent.py",
+      "parameters": {
+        "properties": {
+          "only": {
+            "description": "Only these facts, when the question is about them alone. Left out: all of them.",
+            "items": {
+              "enum": [
+                "system",
+                "chip",
+                "cores",
+                "memory_gb",
+                "graphics",
+                "programs",
+                "tools",
+                "up_minutes",
+                "free_gb",
+                "clock"
+              ],
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [],
+        "type": "object"
+      },
+      "requires_env": [],
+      "skill_name": "rar-kody-w-this-computer",
+      "skill_sha256": "407a8c708b9838fa95abe5c2e45f277f6cf1efe603bb9466485eb36dcc27a086",
+      "source_commit": "8b399ce58c0934d8d26abcd58c5ef38a54d49faf",
+      "source_kind": "rar-agent",
+      "source_sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
+      "version": "1.1.0"
     },
     {
       "bundle": "native-12",

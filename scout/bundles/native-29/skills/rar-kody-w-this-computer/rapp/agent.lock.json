@@ -1,0 +1,60 @@
+{
+  "agent": "@kody-w/this_computer_agent",
+  "agent_file": "this_computer_agent.py",
+  "agent_sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
+  "digest_algorithm": "sha256-lf-v1",
+  "entry_class": "ThisComputerAgent",
+  "host_dependencies": [],
+  "manifest": {
+    "author": "kody-w",
+    "category": "devtools",
+    "dependencies": [
+      "@rapp/basic_agent"
+    ],
+    "description": "Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.",
+    "display_name": "This computer",
+    "example_call": "Which of my computers has the most memory?",
+    "name": "@kody-w/this_computer_agent",
+    "quality_tier": "community",
+    "requires_env": [],
+    "schema": "rapp-agent/1.0",
+    "tags": [
+      "computer",
+      "hardware",
+      "pack",
+      "look-only"
+    ],
+    "version": "1.1.0"
+  },
+  "model_settings": [],
+  "programs": [],
+  "python_modules": [],
+  "runtime_name": "ThisComputer",
+  "schema": "rapp-agent-lock/1.0",
+  "tool_schema": {
+    "properties": {
+      "only": {
+        "description": "Only these facts, when the question is about them alone. Left out: all of them.",
+        "items": {
+          "enum": [
+            "system",
+            "chip",
+            "cores",
+            "memory_gb",
+            "graphics",
+            "programs",
+            "tools",
+            "up_minutes",
+            "free_gb",
+            "clock"
+          ],
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    "required": [],
+    "type": "object"
+  },
+  "version": "1.1.0"
+}

@@ -1,9 +1,9 @@
 {
   "artifact_type": "skill-catalog",
   "counts": {
-    "generated_projections": 419,
+    "generated_projections": 420,
     "reviewed_submissions": 2,
-    "total": 421
+    "total": 422
   },
   "description": "Static catalog of reviewed portable skills and generated Scout projections. Skill artifact kind is independent from protocol conformance; catalog admission never implies runtime or authenticated RAPP/1 compliance.",
   "hashing": {
@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "332464a9ce12878ad59054f59abe1634afd0cd3fbd2a3198139161ea1c08ff0b",
+    "scout_catalog": "11023768de9f992b167fd5aed6c1ec91f2d9b4c8e1af3bb02b341791c3bc2947",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -41632,6 +41632,121 @@
         "scout"
       ],
       "version": "1.0.0"
+    },
+    {
+      "artifact_type": "skill",
+      "author": "RAR Scout projection",
+      "catalog_origin": "generated-projection",
+      "category": "projection",
+      "compatibility": {},
+      "description": "What this computer itself is and has, on a Mac and on a Windows PC: system, chip, cores, memory, graphics, free disk space, its clock with seconds, how long it is up, which well-known programs are there, and the versions of git and Xcode. Use it for every such question, also from another computer: it only looks and needs no yes. `programs` is a list of known names, so a program that isn't in it may still be there. What is missing in the answer could not be found out: say that, and guess nothing.",
+      "display_name": "rar-kody-w-this-computer",
+      "install": {
+        "bundle": "native-29",
+        "entrypoint": "SKILL.md",
+        "import_url": "https://github.com/kody-w/RAR/tree/main/scout/bundles/native-29",
+        "skill_name": "rar-kody-w-this-computer",
+        "strategy": "scout-import",
+        "verify": "sha256-before-use"
+      },
+      "license": "",
+      "manifest": null,
+      "name": "@rar-scout/rar-kody-w-this-computer",
+      "namespace": "@rar-scout",
+      "protocol_conformance": {
+        "evidence": [],
+        "profile": null,
+        "status": "not_assessed"
+      },
+      "relationships": [
+        {
+          "artifact_type": "agent",
+          "name": "@kody-w/this_computer_agent",
+          "type": "projection_of"
+        }
+      ],
+      "search_terms": [
+        "rar",
+        "kody",
+        "computer",
+        "agent",
+        "what",
+        "itself",
+        "is",
+        "has",
+        "on",
+        "mac",
+        "windows",
+        "pc",
+        "system",
+        "chip",
+        "cores",
+        "memory",
+        "graphics",
+        "free",
+        "disk",
+        "space",
+        "clock",
+        "seconds",
+        "how",
+        "long",
+        "it",
+        "up",
+        "which",
+        "well",
+        "known",
+        "programs",
+        "there",
+        "versions"
+      ],
+      "slug": "rar-kody-w-this-computer",
+      "source": {
+        "artifact_sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
+        "entrypoint": "scout/bundles/native-29/skills/rar-kody-w-this-computer/SKILL.md",
+        "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/SKILL.md",
+        "files": [
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-this-computer/SKILL.md",
+            "sha256": "407a8c708b9838fa95abe5c2e45f277f6cf1efe603bb9466485eb36dcc27a086",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/SKILL.md"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-this-computer/rapp/agent.lock.json",
+            "sha256": "166aa3f49cfd32dc865cb6f1c003f9a54f0b432887fdc598c503d8fdb3ac5b3d",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/rapp/agent.lock.json"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-this-computer/rapp/toasted.md",
+            "sha256": "6051efbde1e6bdbb3eb6aeb47269bbfdea2679e5f016635320df16925c644fdf",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/rapp/toasted.md"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-this-computer/scripts/run_agent.py",
+            "sha256": "ceb52e03bd7587efe6116088720451b951444c02f0d5b891aaed9734d5fb2863",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/scripts/run_agent.py"
+          },
+          {
+            "path": "scout/bundles/native-29/skills/rar-kody-w-this-computer/this_computer_agent.py",
+            "sha256": "6437184b3ab601d6678cb5f690ce68032657335972c8b3bee28a86ee2f48e21a",
+            "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-this-computer/this_computer_agent.py"
+          }
+        ],
+        "hash_algorithm": "sha256",
+        "input_revision": "8b399ce58c0934d8d26abcd58c5ef38a54d49faf",
+        "projection_generator": {
+          "schema": "rar-scout/1.0",
+          "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
+        },
+        "repository": "kody-w/RAR",
+        "revision": null,
+        "source_kind": "rar-agent"
+      },
+      "tags": [
+        "native",
+        "projection",
+        "scout"
+      ],
+      "version": "1.1.0"
     },
     {
       "artifact_type": "skill",
