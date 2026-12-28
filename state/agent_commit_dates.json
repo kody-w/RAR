@@ -7896,6 +7896,10 @@
    "added": "2026-12-24T23:16:27Z",
    "updated": "2026-12-24T23:16:27Z"
   },
+  "agents/@kody-w/this_computer_agent.py": {
+   "added": "2026-12-28T06:41:10Z",
+   "updated": "2026-12-28T06:59:24Z"
+  },
   "agents/@kody-w/thread_tracker_agent.py": {
    "added": "2026-10-24T04:09:13Z",
    "updated": "2026-11-04T15:05:48-05:00"
