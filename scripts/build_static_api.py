@@ -53,7 +53,7 @@ from tempfile import TemporaryDirectory
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT))
 from scripts.build_find import build as build_find
-from scripts.static_api import commit_timestamp, json_bytes, publish_frame, stable_document, write_json
+from scripts.static_api import commit_timestamp, json_bytes, publish_frame, publish_list, stable_document, write_json
 
 REGISTRY = REPO_ROOT / "registry.json"
 API_DIR = REPO_ROOT / "api" / "v1"
@@ -890,6 +890,9 @@ def main() -> int:
         (API_DIR / "badge.json", badge),
     ]
 
+    # status.json names a whole copy of each of these (version_path). The others are kept row by row.
+    pinned = {API_DIR / f"{endpoint['name']}.json" for endpoint in status["endpoints"]}
+
     print(f"{'Checking' if args.check else 'Building'} headless static API")
     print(f"  agents     : {len(records)}")
     print(f"  audience   : {counts.get('business', 0)} business / "
@@ -910,7 +913,7 @@ def main() -> int:
                     drift.append(f"different: {relative.as_posix()}")
             else:
                 size = write(path, payload)
-                publish_frame(
+                (publish_frame if path in pinned else publish_list)(
                     relative.with_suffix("").as_posix(),
                     path.suffix, path.read_bytes(),
                 )

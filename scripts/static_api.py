@@ -3,7 +3,9 @@
 import hashlib
 import json
 import os
+import re
 import subprocess
+import sys
 from datetime import datetime, timezone
 from functools import lru_cache
 from pathlib import Path
@@ -89,3 +91,81 @@ def publish_frame(name: str, extension: str, content: bytes, root: Path = ROOT) 
         "sha8": digest[:12],
         "path": path.relative_to(root).as_posix(),
     }
+
+
+# In a list, a line at the level of its entries that opens nothing ends a row: an agent, a stack or a field.
+ROW_ENDS = re.compile(r"^ {0,4}(?! |.*[\[{]$).*\n", re.M)
+
+
+def take_apart(text: str) -> tuple[list, dict]:
+    """A list as fingerprints: every row under its own, and groups of them under theirs, until 32 or fewer are left.
+    A group ends where a fingerprint ends in 0, so a changed row changes its own group and no other."""
+    parts = {}
+
+    def keep(part):
+        name = hashlib.sha256((part if isinstance(part, str) else " ".join(part)).encode("utf-8")).hexdigest()[:12]
+        parts[name] = part
+        return name
+
+    cuts = [0, *(end.end() for end in ROW_ENDS.finditer(text)), len(text)]
+    names = [keep(text[a:b]) for a, b in zip(cuts, cuts[1:]) if a < b]
+    while len(names) > 32:
+        groups = [[]]
+        for name in names:
+            groups[-1].append(name)
+            if name.endswith("0"):
+                groups.append([])
+        names = [keep(group) for group in groups if group]
+    return names, parts
+
+
+def read_rows(shelf: Path) -> tuple[dict, dict]:
+    """Every row and every list on a shelf. A changed file, or a row that a list names and nobody has, is an error."""
+    parts, lists = {}, {}
+    for path in sorted(shelf.glob("*.json")):
+        content = path.read_bytes()
+        if hashlib.sha256(content).hexdigest()[:12] != path.stem:
+            raise ValueError(f"a kept list was changed: {path}")
+        kept = json.loads(content)
+        parts.update(kept["new"])
+        lists[path] = kept
+    named = {n for kept in lists.values() for n in kept["rows"]}
+    named.update(n for part in parts.values() if isinstance(part, list) for n in part)
+    if named - parts.keys():
+        raise ValueError(f"{len(named - parts.keys())} kept rows are gone from {shelf}: bring back the file deleted there, git has it")
+    return parts, lists
+
+
+def whole_list(path: Path) -> bytes:
+    """The list that a file in versions/.../rows/ stands for, put together again to the letter."""
+    parts, lists = read_rows(path.parent)
+
+    def text(names):
+        return "".join(parts[n] if isinstance(parts[n], str) else text(parts[n]) for n in names)
+
+    content = text(lists[path]["rows"]).encode("utf-8")
+    if hashlib.sha256(content).hexdigest() != lists[path]["sha256"]:
+        raise ValueError(f"the list can't be put together again: {path}")
+    return content
+
+
+def publish_list(name: str, extension: str, content: bytes, root: Path = ROOT) -> dict:
+    """Keep a list row by row: a new copy holds the rows that nobody kept before, and fingerprints for all the others.
+    What is small, or one long line such as a picture, is kept whole."""
+    if len(content) < 50_000 or content.count(b"\n") < 100:
+        return publish_frame(name, extension, content, root)
+    digest = hashlib.sha256(content).hexdigest()
+    parts, lists = read_rows(root / "versions" / name / "rows")
+    path = next((p for p, kept in lists.items() if kept["sha256"] == digest), None)
+    if path is None:
+        names, mine = take_apart(content.decode("utf-8"))
+        path = root / publish_frame(f"{name}/rows", ".json", json_bytes({
+            "schema": "rar-kept-list/1.0", "list": f"{name}{extension}", "sha256": digest, "rows": names,
+            "new": {n: part for n, part in mine.items() if n not in parts},
+        }, rows=True), root)["path"]
+        whole_list(path)
+    return {"sha256": digest, "sha8": digest[:12], "path": path.relative_to(root).as_posix()}
+
+
+if __name__ == "__main__":   # python3 scripts/static_api.py versions/registry/rows/NAME.json > registry.json
+    sys.stdout.buffer.write(whole_list(Path(sys.argv[1])))
