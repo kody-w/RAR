@@ -1,5 +1,6 @@
 """What may go into RAR without a person, and what always waits (scripts/keeps_going.py)."""
 import importlib.util
+import io
 import json
 from pathlib import Path
 
@@ -97,5 +98,31 @@ def test_the_next_card_is_open_and_says_everything():
 
 
 def test_the_robots_it_starts_can_be_started():
-    for w in K.ROBOTS:
+    for w in K.ROBOTS + (K.DEPLOY,):
         assert "workflow_dispatch" in (ROOT / ".github/workflows" / w).read_text(encoding="utf-8")
+
+
+def test_the_site_goes_out_after_the_robots(monkeypatch):
+    begun = []
+    monkeypatch.setattr(K, "start", lambda which, since: begun.append(which) or [])
+    K.robots("2026-12-28T00:00:00Z")
+    assert begun == [K.ROBOTS, (K.DEPLOY,)]
+
+
+@pytest.mark.parametrize("shown, bad", [("<p>new</p>\n", 0), ("<p>old</p>\n", 1)])
+def test_a_page_the_site_still_shows_as_it_was_is_noticed(monkeypatch, shown, bad):
+    asked = []
+    monkeypatch.setattr(K, "run", lambda *a, **k: "<p>new</p>\n" if a[1] == "show" else "")
+    monkeypatch.setattr(K.urllib.request, "urlopen", lambda url, timeout: asked.append(url) or io.BytesIO(shown.encode("utf-8")))
+    assert len(K.stale([("M", "store.html"), ("A", "tests/test_x.py"), ("D", "gone.html")])) == bad
+    assert len(asked) == 1 and "/store.html?" in asked[0]
+
+
+def test_when_it_went_well_the_issue_it_answers_is_closed(calls, monkeypatch):
+    real, said = K.gh, '{"mergeCommit": {"oid": "def"}, "closingIssuesReferences": [{"number": 5}]}'
+    monkeypatch.setattr(K, "gh", lambda *a, ok=True: said if a[:2] == ("pr", "view") else real(*a, ok=ok))
+    monkeypatch.setattr(K, "robots", lambda since: [])
+    monkeypatch.setattr(K, "stale", lambda files: [])
+    monkeypatch.setattr(K.time, "sleep", lambda s: None)
+    K.tick(True)
+    assert [a[2] for a in calls if a[:2] == ("issue", "close")] == [5]
