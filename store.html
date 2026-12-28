@@ -4856,7 +4856,7 @@ function openAgent(name) {
         <div id="modal-install">${isLocalDevice
           ? '<div style="color:var(--green);font-size:.88rem"><span class="local-badge" style="font-size:.75rem;padding:3px 10px">LOCAL AGENT</span> Loaded from your device. Not published to any registry.</div>'
           : buildInstallBlock(a, rawUrl, sourceRepo)}</div>
-        <div class="found"><span id="modal-other-ai"></span><p class="done" role="status" style="overflow-wrap:anywhere;user-select:all"></p></div>
+        <div class="found" style="margin-top:10px;font-size:.88rem"><span id="modal-other-ai"></span><p class="done" role="status" style="overflow-wrap:anywhere;user-select:all"></p></div>
       </div>
       <div class="modal-section"><h3>Environment Variables</h3><div>${env}</div></div>
       <div class="modal-section"><h3>Tags</h3><div class="card-tags">${(a.tags || []).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div></div>

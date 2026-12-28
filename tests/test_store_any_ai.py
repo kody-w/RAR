@@ -1,12 +1,9 @@
 """The store offers exactly the same other-AI choice as an agent's own page."""
 import json
 import re
-import shutil
 import subprocess
 from html.parser import HTMLParser
 from pathlib import Path
-
-import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -32,7 +29,6 @@ class Buttons(HTMLParser):
             self.current = None
 
 
-@pytest.mark.skipif(not shutil.which("node"), reason="node runs store JavaScript")
 def test_store_uses_the_agent_pages_button():
     store = (ROOT / "store.html").read_text(encoding="utf-8")
     match = re.search(r"async function addOtherAiButton\(name, target\) \{.*?\n\}", store, re.S)
