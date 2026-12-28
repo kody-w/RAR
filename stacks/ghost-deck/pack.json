@@ -2,7 +2,7 @@
   "schema": "rapp-rar-stack/1.2",
   "name": "ghost-deck",
   "display_name": "Ghost Deck",
-  "version": "0.18.1",
+  "version": "0.18.2",
   "maturity": "staging",
   "purpose": "Turn 'make it better' into cards with a place, a fix and a test, have a second AI doubt every one, then build one card at a time with proof. The deck is a file, so any AI can pick the work up again.",
   "files": {
@@ -244,7 +244,7 @@
     "decks/index.json": {
       "purpose": "Every deck of RAR in one list, made by ghostdeck.py list. The game, product.html and RAR's page of decks read it.",
       "size": 14553,
-      "sha256": "bf7c0066a38ccf1ff01e14630719a19df369e9296ab314faf84779d94fa78673"
+      "sha256": "311c8df0c8a638a8b3fef3bf7cbecea4c7053aaf8b9f8c671557e0d4c941936d"
     },
     "decks/lemonade-stand/deck.json": {
       "purpose": "An invented starter deck.",
@@ -429,7 +429,7 @@
     "decks/rapp-trinity/match.json": {
       "purpose": "A match with the product deck of the RAPP Trinity, to watch.",
       "size": 58001,
-      "sha256": "855ac77945c98d3c49e3269d95758c6bdebd1fc24c8a52eda3e5445312b4b4cc"
+      "sha256": "25394dc4ccb91a256e8eddd247ae94cfb0c0b28a3f62cce9f55b8e406c007786"
     },
     "decks/rapp-trinity/table.json": {
       "purpose": "This deck, dealt for play.html by ghostdeck.py table.",
