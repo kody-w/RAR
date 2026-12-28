@@ -1,11 +1,11 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-27T01:04:31Z",
+  "generated": "2026-12-28T06:35:00Z",
   "counts": {
-    "native": 401,
+    "native": 402,
     "aggregated": 0,
     "with_source_provenance": 262,
-    "ranked": 401,
+    "ranked": 402,
     "sources": 2
   },
   "policy": "index-only for aggregated entries: catalog metadata and a link home, never a copy of the content",
@@ -81,7 +81,7 @@
       "source": null,
       "score": 65.1,
       "origin_rank": 1,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -138,7 +138,7 @@
       "source": null,
       "score": 64.8,
       "origin_rank": 2,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -196,7 +196,7 @@
       "source": null,
       "score": 64.7,
       "origin_rank": 3,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -258,7 +258,7 @@
       "source": null,
       "score": 64.1,
       "origin_rank": 4,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -314,7 +314,7 @@
       "source": null,
       "score": 63.5,
       "origin_rank": 5,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -372,7 +372,7 @@
       "source": null,
       "score": 63.5,
       "origin_rank": 6,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -429,7 +429,7 @@
       "source": null,
       "score": 62.6,
       "origin_rank": 7,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -489,7 +489,7 @@
       "source": null,
       "score": 61.4,
       "origin_rank": 8,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8979,
@@ -551,7 +551,7 @@
       "source": null,
       "score": 60.9,
       "origin_rank": 9,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -609,7 +609,7 @@
       "source": null,
       "score": 60.7,
       "origin_rank": 10,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -669,7 +669,7 @@
       "source": null,
       "score": 60.5,
       "origin_rank": 11,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -727,7 +727,7 @@
       "source": null,
       "score": 60.2,
       "origin_rank": 12,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -789,7 +789,7 @@
       "source": null,
       "score": 60.2,
       "origin_rank": 13,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -848,7 +848,7 @@
       "source": null,
       "score": 59.8,
       "origin_rank": 14,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.9804,
@@ -905,7 +905,7 @@
       "source": null,
       "score": 59.7,
       "origin_rank": 15,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -963,7 +963,7 @@
       "source": null,
       "score": 59.6,
       "origin_rank": 16,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1019,7 +1019,7 @@
       "source": null,
       "score": 59.6,
       "origin_rank": 17,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1076,7 +1076,7 @@
       "source": null,
       "score": 59.6,
       "origin_rank": 18,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1134,7 +1134,7 @@
       "source": null,
       "score": 59.6,
       "origin_rank": 19,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1193,7 +1193,7 @@
       "source": null,
       "score": 59.6,
       "origin_rank": 20,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1252,7 +1252,7 @@
       "source": null,
       "score": 59.6,
       "origin_rank": 21,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1310,7 +1310,7 @@
       "source": null,
       "score": 59.4,
       "origin_rank": 22,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.9895,
@@ -1370,7 +1370,7 @@
       "source": null,
       "score": 59.2,
       "origin_rank": 23,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1430,7 +1430,7 @@
       "source": null,
       "score": 59.1,
       "origin_rank": 24,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7879,
@@ -1488,7 +1488,7 @@
       "source": null,
       "score": 59.0,
       "origin_rank": 25,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8704,
@@ -1545,7 +1545,7 @@
       "source": null,
       "score": 58.9,
       "origin_rank": 26,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8415,
@@ -1605,7 +1605,7 @@
       "source": null,
       "score": 58.9,
       "origin_rank": 27,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.979,
@@ -1660,7 +1660,7 @@
       "source": null,
       "score": 58.7,
       "origin_rank": 28,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1717,7 +1717,7 @@
       "source": null,
       "score": 58.7,
       "origin_rank": 29,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1775,7 +1775,7 @@
       "source": null,
       "score": 58.7,
       "origin_rank": 30,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1833,7 +1833,7 @@
       "source": null,
       "score": 58.7,
       "origin_rank": 31,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1890,7 +1890,7 @@
       "source": null,
       "score": 58.7,
       "origin_rank": 32,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -1945,7 +1945,7 @@
       "source": null,
       "score": 58.7,
       "origin_rank": 33,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2003,7 +2003,7 @@
       "source": null,
       "score": 58.5,
       "origin_rank": 34,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2062,7 +2062,7 @@
       "source": null,
       "score": 58.5,
       "origin_rank": 35,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2119,7 +2119,7 @@
       "source": null,
       "score": 58.5,
       "origin_rank": 36,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2178,7 +2178,7 @@
       "source": null,
       "score": 58.2,
       "origin_rank": 37,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7473,
@@ -2239,7 +2239,7 @@
       "source": null,
       "score": 58.2,
       "origin_rank": 38,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.9057,
@@ -2299,7 +2299,7 @@
       "source": null,
       "score": 57.8,
       "origin_rank": 39,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7054,
@@ -2357,7 +2357,7 @@
       "source": null,
       "score": 57.1,
       "origin_rank": 40,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6975,
@@ -2415,7 +2415,7 @@
       "source": null,
       "score": 57.1,
       "origin_rank": 41,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.9044,
@@ -2472,7 +2472,7 @@
       "source": null,
       "score": 56.9,
       "origin_rank": 42,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.9136,
@@ -2532,7 +2532,7 @@
       "source": null,
       "score": 56.6,
       "origin_rank": 43,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.801,
@@ -2590,7 +2590,7 @@
       "source": null,
       "score": 55.9,
       "origin_rank": 44,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2649,7 +2649,7 @@
       "source": null,
       "score": 55.9,
       "origin_rank": 45,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2706,7 +2706,7 @@
       "source": null,
       "score": 55.5,
       "origin_rank": 46,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -2768,7 +2768,7 @@
       "source": null,
       "score": 55.2,
       "origin_rank": 47,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2825,7 +2825,7 @@
       "source": null,
       "score": 54.8,
       "origin_rank": 48,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2881,7 +2881,7 @@
       "source": null,
       "score": 54.8,
       "origin_rank": 49,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2938,7 +2938,7 @@
       "source": null,
       "score": 54.7,
       "origin_rank": 50,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -2995,7 +2995,7 @@
       "source": null,
       "score": 53.9,
       "origin_rank": 51,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -3053,7 +3053,7 @@
       "source": null,
       "score": 53.6,
       "origin_rank": 52,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8939,
@@ -3112,7 +3112,7 @@
       "source": null,
       "score": 53.6,
       "origin_rank": 53,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7315,
@@ -3175,7 +3175,7 @@
       },
       "score": 53.5,
       "origin_rank": 54,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3251,7 +3251,7 @@
       },
       "score": 53.5,
       "origin_rank": 55,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3323,7 +3323,7 @@
       },
       "score": 53.5,
       "origin_rank": 56,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3395,7 +3395,7 @@
       },
       "score": 53.5,
       "origin_rank": 57,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3466,7 +3466,7 @@
       },
       "score": 53.5,
       "origin_rank": 58,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3542,7 +3542,7 @@
       },
       "score": 53.5,
       "origin_rank": 59,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3615,7 +3615,7 @@
       },
       "score": 53.5,
       "origin_rank": 60,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3689,7 +3689,7 @@
       },
       "score": 53.5,
       "origin_rank": 61,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3764,7 +3764,7 @@
       },
       "score": 53.5,
       "origin_rank": 62,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3836,7 +3836,7 @@
       },
       "score": 53.5,
       "origin_rank": 63,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -3903,7 +3903,7 @@
       "source": null,
       "score": 53.5,
       "origin_rank": 64,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -3960,7 +3960,7 @@
       "source": null,
       "score": 53.5,
       "origin_rank": 65,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -4020,7 +4020,7 @@
       "source": null,
       "score": 53.5,
       "origin_rank": 66,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -4079,7 +4079,7 @@
       "source": null,
       "score": 53.4,
       "origin_rank": 67,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.78,
@@ -4137,7 +4137,7 @@
       "source": null,
       "score": 53.3,
       "origin_rank": 68,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.9712,
@@ -4196,7 +4196,7 @@
       "source": null,
       "score": 53.3,
       "origin_rank": 69,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.649,
@@ -4254,7 +4254,7 @@
       "source": null,
       "score": 53.2,
       "origin_rank": 70,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7433,
@@ -4311,7 +4311,7 @@
       "source": null,
       "score": 53.1,
       "origin_rank": 71,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -4367,7 +4367,7 @@
       "source": null,
       "score": 53.1,
       "origin_rank": 72,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5679,
@@ -4423,7 +4423,7 @@
       "source": null,
       "score": 53.0,
       "origin_rank": 73,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6923,
@@ -4479,7 +4479,7 @@
       "source": null,
       "score": 52.8,
       "origin_rank": 74,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6504,
@@ -4539,7 +4539,7 @@
       "source": null,
       "score": 52.7,
       "origin_rank": 75,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6792,
@@ -4598,7 +4598,7 @@
       "source": null,
       "score": 52.6,
       "origin_rank": 76,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -4656,7 +4656,7 @@
       "source": null,
       "score": 52.5,
       "origin_rank": 77,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8402,
@@ -4718,7 +4718,7 @@
       "source": null,
       "score": 52.5,
       "origin_rank": 78,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -4776,7 +4776,7 @@
       "source": null,
       "score": 52.5,
       "origin_rank": 79,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -4833,7 +4833,7 @@
       "source": null,
       "score": 52.4,
       "origin_rank": 80,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.708,
@@ -4890,7 +4890,7 @@
       "source": null,
       "score": 52.2,
       "origin_rank": 81,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6962,
@@ -4947,7 +4947,7 @@
       "source": null,
       "score": 52.1,
       "origin_rank": 82,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6687,
@@ -5007,7 +5007,7 @@
       "source": null,
       "score": 51.7,
       "origin_rank": 83,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -5068,7 +5068,7 @@
       "source": null,
       "score": 51.5,
       "origin_rank": 84,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -5129,7 +5129,7 @@
       "source": null,
       "score": 51.3,
       "origin_rank": 85,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -5185,7 +5185,7 @@
       "source": null,
       "score": 51.0,
       "origin_rank": 86,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.598,
@@ -5245,7 +5245,7 @@
       "source": null,
       "score": 50.8,
       "origin_rank": 87,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5875,
@@ -5310,7 +5310,7 @@
       },
       "score": 50.7,
       "origin_rank": 88,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -5385,7 +5385,7 @@
       },
       "score": 50.7,
       "origin_rank": 89,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -5460,7 +5460,7 @@
       },
       "score": 50.7,
       "origin_rank": 90,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -5536,7 +5536,7 @@
       },
       "score": 50.7,
       "origin_rank": 91,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -5611,7 +5611,7 @@
       },
       "score": 50.7,
       "origin_rank": 92,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -5677,7 +5677,7 @@
       "source": null,
       "score": 50.6,
       "origin_rank": 93,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8442,
@@ -5734,7 +5734,7 @@
       "source": null,
       "score": 50.6,
       "origin_rank": 94,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5063,
@@ -5797,7 +5797,7 @@
       },
       "score": 50.5,
       "origin_rank": 95,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -5870,7 +5870,7 @@
       },
       "score": 50.5,
       "origin_rank": 96,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -5943,7 +5943,7 @@
       },
       "score": 50.5,
       "origin_rank": 97,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6016,7 +6016,7 @@
       },
       "score": 50.5,
       "origin_rank": 98,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6089,7 +6089,7 @@
       },
       "score": 50.5,
       "origin_rank": 99,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6162,7 +6162,7 @@
       },
       "score": 50.5,
       "origin_rank": 100,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6235,7 +6235,7 @@
       },
       "score": 50.5,
       "origin_rank": 101,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6308,7 +6308,7 @@
       },
       "score": 50.5,
       "origin_rank": 102,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6383,7 +6383,7 @@
       },
       "score": 50.5,
       "origin_rank": 103,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6456,7 +6456,7 @@
       },
       "score": 50.5,
       "origin_rank": 104,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6529,7 +6529,7 @@
       },
       "score": 50.5,
       "origin_rank": 105,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6603,7 +6603,7 @@
       },
       "score": 50.5,
       "origin_rank": 106,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6677,7 +6677,7 @@
       },
       "score": 50.5,
       "origin_rank": 107,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6750,7 +6750,7 @@
       },
       "score": 50.5,
       "origin_rank": 108,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6823,7 +6823,7 @@
       },
       "score": 50.5,
       "origin_rank": 109,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6897,7 +6897,7 @@
       },
       "score": 50.5,
       "origin_rank": 110,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -6971,7 +6971,7 @@
       },
       "score": 50.5,
       "origin_rank": 111,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7044,7 +7044,7 @@
       },
       "score": 50.5,
       "origin_rank": 112,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7117,7 +7117,7 @@
       },
       "score": 50.5,
       "origin_rank": 113,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7190,7 +7190,7 @@
       },
       "score": 50.5,
       "origin_rank": 114,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7263,7 +7263,7 @@
       },
       "score": 50.5,
       "origin_rank": 115,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7336,7 +7336,7 @@
       },
       "score": 50.5,
       "origin_rank": 116,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7407,7 +7407,7 @@
       },
       "score": 50.5,
       "origin_rank": 117,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7480,7 +7480,7 @@
       },
       "score": 50.5,
       "origin_rank": 118,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7556,7 +7556,7 @@
       },
       "score": 50.5,
       "origin_rank": 119,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7630,7 +7630,7 @@
       },
       "score": 50.5,
       "origin_rank": 120,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7703,7 +7703,7 @@
       },
       "score": 50.5,
       "origin_rank": 121,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7776,7 +7776,7 @@
       },
       "score": 50.5,
       "origin_rank": 122,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7849,7 +7849,7 @@
       },
       "score": 50.5,
       "origin_rank": 123,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7922,7 +7922,7 @@
       },
       "score": 50.5,
       "origin_rank": 124,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -7995,7 +7995,7 @@
       },
       "score": 50.5,
       "origin_rank": 125,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8068,7 +8068,7 @@
       },
       "score": 50.5,
       "origin_rank": 126,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8142,7 +8142,7 @@
       },
       "score": 50.5,
       "origin_rank": 127,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8217,7 +8217,7 @@
       },
       "score": 50.5,
       "origin_rank": 128,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8291,7 +8291,7 @@
       },
       "score": 50.5,
       "origin_rank": 129,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8365,7 +8365,7 @@
       },
       "score": 50.5,
       "origin_rank": 130,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8439,7 +8439,7 @@
       },
       "score": 50.5,
       "origin_rank": 131,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8512,7 +8512,7 @@
       },
       "score": 50.5,
       "origin_rank": 132,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8585,7 +8585,7 @@
       },
       "score": 50.5,
       "origin_rank": 133,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8659,7 +8659,7 @@
       },
       "score": 50.5,
       "origin_rank": 134,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8732,7 +8732,7 @@
       },
       "score": 50.5,
       "origin_rank": 135,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8807,7 +8807,7 @@
       },
       "score": 50.5,
       "origin_rank": 136,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8881,7 +8881,7 @@
       },
       "score": 50.5,
       "origin_rank": 137,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -8956,7 +8956,7 @@
       },
       "score": 50.5,
       "origin_rank": 138,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9029,7 +9029,7 @@
       },
       "score": 50.5,
       "origin_rank": 139,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9102,7 +9102,7 @@
       },
       "score": 50.5,
       "origin_rank": 140,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9175,7 +9175,7 @@
       },
       "score": 50.5,
       "origin_rank": 141,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9249,7 +9249,7 @@
       },
       "score": 50.5,
       "origin_rank": 142,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9322,7 +9322,7 @@
       },
       "score": 50.5,
       "origin_rank": 143,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9396,7 +9396,7 @@
       },
       "score": 50.5,
       "origin_rank": 144,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9469,7 +9469,7 @@
       },
       "score": 50.5,
       "origin_rank": 145,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9542,7 +9542,7 @@
       },
       "score": 50.5,
       "origin_rank": 146,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9615,7 +9615,7 @@
       },
       "score": 50.5,
       "origin_rank": 147,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9688,7 +9688,7 @@
       },
       "score": 50.5,
       "origin_rank": 148,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9762,7 +9762,7 @@
       },
       "score": 50.5,
       "origin_rank": 149,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9836,7 +9836,7 @@
       },
       "score": 50.5,
       "origin_rank": 150,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9909,7 +9909,7 @@
       },
       "score": 50.5,
       "origin_rank": 151,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -9983,7 +9983,7 @@
       },
       "score": 50.5,
       "origin_rank": 152,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10056,7 +10056,7 @@
       },
       "score": 50.5,
       "origin_rank": 153,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10130,7 +10130,7 @@
       },
       "score": 50.5,
       "origin_rank": 154,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10203,7 +10203,7 @@
       },
       "score": 50.5,
       "origin_rank": 155,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10277,7 +10277,7 @@
       },
       "score": 50.5,
       "origin_rank": 156,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10350,7 +10350,7 @@
       },
       "score": 50.5,
       "origin_rank": 157,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10424,7 +10424,7 @@
       },
       "score": 50.5,
       "origin_rank": 158,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10497,7 +10497,7 @@
       },
       "score": 50.5,
       "origin_rank": 159,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10570,7 +10570,7 @@
       },
       "score": 50.5,
       "origin_rank": 160,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10645,7 +10645,7 @@
       },
       "score": 50.5,
       "origin_rank": 161,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10718,7 +10718,7 @@
       },
       "score": 50.5,
       "origin_rank": 162,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10792,7 +10792,7 @@
       },
       "score": 50.5,
       "origin_rank": 163,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10865,7 +10865,7 @@
       },
       "score": 50.5,
       "origin_rank": 164,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -10939,7 +10939,7 @@
       },
       "score": 50.5,
       "origin_rank": 165,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11013,7 +11013,7 @@
       },
       "score": 50.5,
       "origin_rank": 166,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11084,7 +11084,7 @@
       },
       "score": 50.5,
       "origin_rank": 167,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11157,7 +11157,7 @@
       },
       "score": 50.5,
       "origin_rank": 168,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11230,7 +11230,7 @@
       },
       "score": 50.5,
       "origin_rank": 169,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11303,7 +11303,7 @@
       },
       "score": 50.5,
       "origin_rank": 170,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11376,7 +11376,7 @@
       },
       "score": 50.5,
       "origin_rank": 171,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11450,7 +11450,7 @@
       },
       "score": 50.5,
       "origin_rank": 172,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11523,7 +11523,7 @@
       },
       "score": 50.5,
       "origin_rank": 173,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11596,7 +11596,7 @@
       },
       "score": 50.5,
       "origin_rank": 174,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11669,7 +11669,7 @@
       },
       "score": 50.5,
       "origin_rank": 175,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11742,7 +11742,7 @@
       },
       "score": 50.5,
       "origin_rank": 176,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11815,7 +11815,7 @@
       },
       "score": 50.5,
       "origin_rank": 177,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11889,7 +11889,7 @@
       },
       "score": 50.5,
       "origin_rank": 178,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -11962,7 +11962,7 @@
       },
       "score": 50.5,
       "origin_rank": 179,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12035,7 +12035,7 @@
       },
       "score": 50.5,
       "origin_rank": 180,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12108,7 +12108,7 @@
       },
       "score": 50.5,
       "origin_rank": 181,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12181,7 +12181,7 @@
       },
       "score": 50.5,
       "origin_rank": 182,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12255,7 +12255,7 @@
       },
       "score": 50.5,
       "origin_rank": 183,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12329,7 +12329,7 @@
       },
       "score": 50.5,
       "origin_rank": 184,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12402,7 +12402,7 @@
       },
       "score": 50.5,
       "origin_rank": 185,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12476,7 +12476,7 @@
       },
       "score": 50.5,
       "origin_rank": 186,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12549,7 +12549,7 @@
       },
       "score": 50.5,
       "origin_rank": 187,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12622,7 +12622,7 @@
       },
       "score": 50.5,
       "origin_rank": 188,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12695,7 +12695,7 @@
       },
       "score": 50.5,
       "origin_rank": 189,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.704,
@@ -12773,7 +12773,7 @@
       "source": null,
       "score": 50.5,
       "origin_rank": 190,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -12833,7 +12833,7 @@
       "source": null,
       "score": 50.5,
       "origin_rank": 191,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -12894,7 +12894,7 @@
       },
       "score": 50.4,
       "origin_rank": 192,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -12967,7 +12967,7 @@
       },
       "score": 50.4,
       "origin_rank": 193,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13039,7 +13039,7 @@
       },
       "score": 50.4,
       "origin_rank": 194,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13113,7 +13113,7 @@
       },
       "score": 50.4,
       "origin_rank": 195,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13187,7 +13187,7 @@
       },
       "score": 50.4,
       "origin_rank": 196,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13263,7 +13263,7 @@
       },
       "score": 50.4,
       "origin_rank": 197,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13338,7 +13338,7 @@
       },
       "score": 50.4,
       "origin_rank": 198,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13414,7 +13414,7 @@
       },
       "score": 50.4,
       "origin_rank": 199,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13490,7 +13490,7 @@
       },
       "score": 50.4,
       "origin_rank": 200,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13564,7 +13564,7 @@
       },
       "score": 50.4,
       "origin_rank": 201,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13638,7 +13638,7 @@
       },
       "score": 50.4,
       "origin_rank": 202,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13712,7 +13712,7 @@
       },
       "score": 50.4,
       "origin_rank": 203,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13786,7 +13786,7 @@
       },
       "score": 50.4,
       "origin_rank": 204,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13860,7 +13860,7 @@
       },
       "score": 50.4,
       "origin_rank": 205,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -13931,7 +13931,7 @@
       },
       "score": 50.4,
       "origin_rank": 206,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14005,7 +14005,7 @@
       },
       "score": 50.4,
       "origin_rank": 207,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14079,7 +14079,7 @@
       },
       "score": 50.4,
       "origin_rank": 208,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14153,7 +14153,7 @@
       },
       "score": 50.4,
       "origin_rank": 209,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14224,7 +14224,7 @@
       },
       "score": 50.4,
       "origin_rank": 210,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14300,7 +14300,7 @@
       },
       "score": 50.4,
       "origin_rank": 211,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14373,7 +14373,7 @@
       },
       "score": 50.4,
       "origin_rank": 212,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14446,7 +14446,7 @@
       },
       "score": 50.4,
       "origin_rank": 213,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14519,7 +14519,7 @@
       },
       "score": 50.4,
       "origin_rank": 214,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14593,7 +14593,7 @@
       },
       "score": 50.4,
       "origin_rank": 215,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14669,7 +14669,7 @@
       },
       "score": 50.4,
       "origin_rank": 216,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14740,7 +14740,7 @@
       },
       "score": 50.4,
       "origin_rank": 217,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14814,7 +14814,7 @@
       },
       "score": 50.4,
       "origin_rank": 218,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14888,7 +14888,7 @@
       },
       "score": 50.4,
       "origin_rank": 219,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -14963,7 +14963,7 @@
       },
       "score": 50.4,
       "origin_rank": 220,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15038,7 +15038,7 @@
       },
       "score": 50.4,
       "origin_rank": 221,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15113,7 +15113,7 @@
       },
       "score": 50.4,
       "origin_rank": 222,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15187,7 +15187,7 @@
       },
       "score": 50.4,
       "origin_rank": 223,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15260,7 +15260,7 @@
       },
       "score": 50.4,
       "origin_rank": 224,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15335,7 +15335,7 @@
       },
       "score": 50.4,
       "origin_rank": 225,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15407,7 +15407,7 @@
       },
       "score": 50.4,
       "origin_rank": 226,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15481,7 +15481,7 @@
       },
       "score": 50.4,
       "origin_rank": 227,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15555,7 +15555,7 @@
       },
       "score": 50.4,
       "origin_rank": 228,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15631,7 +15631,7 @@
       },
       "score": 50.4,
       "origin_rank": 229,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15705,7 +15705,7 @@
       },
       "score": 50.4,
       "origin_rank": 230,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15778,7 +15778,7 @@
       },
       "score": 50.4,
       "origin_rank": 231,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15851,7 +15851,7 @@
       },
       "score": 50.4,
       "origin_rank": 232,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15923,7 +15923,7 @@
       },
       "score": 50.4,
       "origin_rank": 233,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -15999,7 +15999,7 @@
       },
       "score": 50.4,
       "origin_rank": 234,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16072,7 +16072,7 @@
       },
       "score": 50.4,
       "origin_rank": 235,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16143,7 +16143,7 @@
       },
       "score": 50.4,
       "origin_rank": 236,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16215,7 +16215,7 @@
       },
       "score": 50.4,
       "origin_rank": 237,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16289,7 +16289,7 @@
       },
       "score": 50.4,
       "origin_rank": 238,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16363,7 +16363,7 @@
       },
       "score": 50.4,
       "origin_rank": 239,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16435,7 +16435,7 @@
       },
       "score": 50.4,
       "origin_rank": 240,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16509,7 +16509,7 @@
       },
       "score": 50.4,
       "origin_rank": 241,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16583,7 +16583,7 @@
       },
       "score": 50.4,
       "origin_rank": 242,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16657,7 +16657,7 @@
       },
       "score": 50.4,
       "origin_rank": 243,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16730,7 +16730,7 @@
       },
       "score": 50.4,
       "origin_rank": 244,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16804,7 +16804,7 @@
       },
       "score": 50.4,
       "origin_rank": 245,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -16872,7 +16872,7 @@
       "source": null,
       "score": 50.4,
       "origin_rank": 246,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5679,
@@ -16929,7 +16929,7 @@
       "source": null,
       "score": 50.4,
       "origin_rank": 247,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5914,
@@ -16988,7 +16988,7 @@
       "source": null,
       "score": 50.0,
       "origin_rank": 248,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17048,7 +17048,7 @@
       "source": null,
       "score": 50.0,
       "origin_rank": 249,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17106,7 +17106,7 @@
       "source": null,
       "score": 50.0,
       "origin_rank": 250,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17166,7 +17166,7 @@
       "source": null,
       "score": 50.0,
       "origin_rank": 251,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17227,7 +17227,7 @@
       "source": null,
       "score": 50.0,
       "origin_rank": 252,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17284,7 +17284,7 @@
       "source": null,
       "score": 50.0,
       "origin_rank": 253,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17343,7 +17343,7 @@
       "source": null,
       "score": 50.0,
       "origin_rank": 254,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17402,7 +17402,7 @@
       "source": null,
       "score": 49.7,
       "origin_rank": 255,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17460,7 +17460,7 @@
       "source": null,
       "score": 49.7,
       "origin_rank": 256,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17517,7 +17517,7 @@
       "source": null,
       "score": 49.7,
       "origin_rank": 257,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5351,
@@ -17576,7 +17576,7 @@
       "source": null,
       "score": 49.3,
       "origin_rank": 258,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17635,7 +17635,7 @@
       "source": null,
       "score": 49.1,
       "origin_rank": 259,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17692,7 +17692,7 @@
       "source": null,
       "score": 48.9,
       "origin_rank": 260,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8992,
@@ -17749,7 +17749,7 @@
       "source": null,
       "score": 48.9,
       "origin_rank": 261,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.4985,
@@ -17806,7 +17806,7 @@
       "source": null,
       "score": 48.8,
       "origin_rank": 262,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17863,7 +17863,7 @@
       "source": null,
       "score": 48.8,
       "origin_rank": 263,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17919,7 +17919,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 264,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -17976,7 +17976,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 265,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18033,7 +18033,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 266,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18090,7 +18090,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 267,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18147,7 +18147,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 268,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18204,7 +18204,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 269,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18259,7 +18259,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 270,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18316,7 +18316,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 271,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18372,7 +18372,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 272,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18429,7 +18429,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 273,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18486,7 +18486,7 @@
       "source": null,
       "score": 48.5,
       "origin_rank": 274,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 1.0,
@@ -18541,7 +18541,7 @@
       "source": null,
       "score": 48.3,
       "origin_rank": 275,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5089,
@@ -18599,7 +18599,7 @@
       "source": null,
       "score": 47.7,
       "origin_rank": 276,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7499,
@@ -18658,7 +18658,7 @@
       "source": null,
       "score": 47.7,
       "origin_rank": 277,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.835,
@@ -18715,7 +18715,7 @@
       "source": null,
       "score": 47.5,
       "origin_rank": 278,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7198,
@@ -18773,7 +18773,7 @@
       "source": null,
       "score": 47.1,
       "origin_rank": 279,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.653,
@@ -18832,7 +18832,7 @@
       "source": null,
       "score": 47.0,
       "origin_rank": 280,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8939,
@@ -18889,7 +18889,7 @@
       "source": null,
       "score": 46.9,
       "origin_rank": 281,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8062,
@@ -18944,7 +18944,7 @@
       "source": null,
       "score": 46.9,
       "origin_rank": 282,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.45,
@@ -18999,7 +18999,7 @@
       "source": null,
       "score": 46.8,
       "origin_rank": 283,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.471,
@@ -19060,7 +19060,7 @@
       "source": null,
       "score": 46.6,
       "origin_rank": 284,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8612,
@@ -19124,7 +19124,7 @@
       },
       "score": 46.5,
       "origin_rank": 285,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.1867,
         "depth": 0.7014,
@@ -19189,7 +19189,7 @@
       "source": null,
       "score": 46.4,
       "origin_rank": 286,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.9057,
@@ -19246,7 +19246,7 @@
       "source": null,
       "score": 46.3,
       "origin_rank": 287,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7787,
@@ -19301,7 +19301,7 @@
       "source": null,
       "score": 46.3,
       "origin_rank": 288,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.45,
@@ -19356,7 +19356,7 @@
       "source": null,
       "score": 45.5,
       "origin_rank": 289,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.8232,
@@ -19413,7 +19413,7 @@
       "source": null,
       "score": 45.1,
       "origin_rank": 290,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7748,
@@ -19470,7 +19470,7 @@
       "source": null,
       "score": 45.0,
       "origin_rank": 291,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7185,
@@ -19526,7 +19526,7 @@
       "source": null,
       "score": 44.5,
       "origin_rank": 292,
-      "origin_size": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5613,
@@ -19565,6 +19565,63 @@
     },
     {
       "rank": 293,
+      "ref": "@kody-w/this_computer_agent",
+      "title": "This computer",
+      "description": "Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.",
+      "origin": "native",
+      "category": "devtools",
+      "tags": [
+        "computer",
+        "hardware",
+        "pack",
+        "look-only"
+      ],
+      "audience": "both",
+      "url": "https://kody-w.github.io/RAR/#agent/%40kody-w%2Fthis_computer_agent",
+      "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/this_computer_agent.py",
+      "source": null,
+      "score": 44.4,
+      "origin_rank": 293,
+      "origin_size": 402,
+      "components": {
+        "community": 0.2958,
+        "depth": 0.5548,
+        "freshness": 0.4747,
+        "tier": 0.55
+      },
+      "scores_on": [
+        "community",
+        "depth",
+        "freshness",
+        "tier"
+      ],
+      "scored_at_median": [
+        "community",
+        "freshness"
+      ],
+      "signals": {
+        "rar": {
+          "upvotes": 0,
+          "comments": 0,
+          "engagement": 0,
+          "channels": {},
+          "tier": "community",
+          "age_days": null,
+          "lines": 160,
+          "has_card": true
+        },
+        "source": null
+      },
+      "why": [
+        "no community feedback yet - scored at the population median",
+        "community tier",
+        "no recorded add date - scored at the population median",
+        "160 lines",
+        "has a rendered card"
+      ]
+    },
+    {
+      "rank": 294,
       "ref": "@kody-w/arena_compete_agent",
       "title": "Arena Compete",
       "description": "Runs a learning competition of player-agents where the bottom performer adopts the leader's strategy each round; defaults to a deterministic simulation.",
@@ -19582,8 +19639,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/arena_compete_agent.py",
       "source": null,
       "score": 43.6,
-      "origin_rank": 293,
-      "origin_size": 401,
+      "origin_rank": 294,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6556,
@@ -19621,7 +19678,7 @@
       ]
     },
     {
-      "rank": 294,
+      "rank": 295,
       "ref": "@cat-agent-skills/breathing_room",
       "title": "Breathing Room",
       "description": "Shows where your own week has room to breathe and where it does not, from your calendar and what you send: meeting density, back-to-back runs, deep-work blocks, evenings and weekends, and the load already building three to ten days out. When a day or a coming week is overloaded it points to the most movable meetings, and it recognises time off rather than reading it as a quiet week. Reports on yo…",
@@ -19647,8 +19704,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/breathing-room/"
       },
       "score": 43.5,
-      "origin_rank": 294,
-      "origin_size": 401,
+      "origin_rank": 295,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -19696,7 +19753,7 @@
       ]
     },
     {
-      "rank": 295,
+      "rank": 296,
       "ref": "@cat-agent-skills/holiday_recap",
       "title": "Holiday Recap",
       "description": "Catch up after annual leave in one pass — a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions.",
@@ -19723,8 +19780,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/holiday-recap/"
       },
       "score": 43.5,
-      "origin_rank": 295,
-      "origin_size": 401,
+      "origin_rank": 296,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -19772,7 +19829,7 @@
       ]
     },
     {
-      "rank": 296,
+      "rank": 297,
       "ref": "@kody-w/double_jump_agent",
       "title": "Double Jump",
       "description": "Improves any draft by competing it against the local brainstem's /chat output round over round, keeping each round's winner; defaults to offline demo.",
@@ -19790,8 +19847,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/double_jump_agent.py",
       "source": null,
       "score": 43.2,
-      "origin_rank": 296,
-      "origin_size": 401,
+      "origin_rank": 297,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6373,
@@ -19829,7 +19886,7 @@
       ]
     },
     {
-      "rank": 297,
+      "rank": 298,
       "ref": "@kody-w/git_warehouse_agent",
       "title": "Git Warehouse",
       "description": "Builds a queryable git-tracked warehouse from any repo's data by running a shaper script, committing on change, and emitting the Datasette command.",
@@ -19847,8 +19904,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/git_warehouse_agent.py",
       "source": null,
       "score": 43.0,
-      "origin_rank": 297,
-      "origin_size": 401,
+      "origin_rank": 298,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6268,
@@ -19886,7 +19943,7 @@
       ]
     },
     {
-      "rank": 298,
+      "rank": 299,
       "ref": "@cat-agent-skills/agent_performance_triage",
       "title": "Agent Performance Triage",
       "description": "Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.",
@@ -19913,8 +19970,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-performance-triage/"
       },
       "score": 42.8,
-      "origin_rank": 298,
-      "origin_size": 401,
+      "origin_rank": 299,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -19962,7 +20019,7 @@
       ]
     },
     {
-      "rank": 299,
+      "rank": 300,
       "ref": "@cat-agent-skills/agent_red_team",
       "title": "Agent Red Team",
       "description": "Adversarial assurance review for agents you own: prompt injection, oversharing, leakage and tool misuse, mapped to fixes.",
@@ -19989,8 +20046,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-red-team/"
       },
       "score": 42.8,
-      "origin_rank": 299,
-      "origin_size": 401,
+      "origin_rank": 300,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20038,7 +20095,7 @@
       ]
     },
     {
-      "rank": 300,
+      "rank": 301,
       "ref": "@howardh/markdown_to_slides_agent",
       "title": "MarkdownToSlides",
       "description": "Converts markdown documents into structured JSON slide decks for presentations or video rendering.",
@@ -20057,8 +20114,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@howardh/markdown_to_slides_agent.py",
       "source": null,
       "score": 42.8,
-      "origin_rank": 300,
-      "origin_size": 401,
+      "origin_rank": 301,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.6674,
@@ -20096,7 +20153,7 @@
       ]
     },
     {
-      "rank": 301,
+      "rank": 302,
       "ref": "@cat-agent-skills/action_items_todo",
       "title": "Action Items to To Do",
       "description": "Watches your Teams chats, meeting transcripts, and Outlook mail for things people actually asked you to do, and files each one as a Microsoft To Do task with a due date, priority, and source link.",
@@ -20123,8 +20180,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/action-items-todo/"
       },
       "score": 42.5,
-      "origin_rank": 301,
-      "origin_size": 401,
+      "origin_rank": 302,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20172,7 +20229,7 @@
       ]
     },
     {
-      "rank": 302,
+      "rank": 303,
       "ref": "@cat-agent-skills/clipchamp_video",
       "title": "Clipchamp Narrated Demo Video",
       "description": "Produce a polished, narrated demo video of a live web app or Copilot Studio agent — real screen-flow footage under an AI (Ava neural) voiceover — either fully headless (ffmpeg + edge-tts) or assembled in the Clipchamp web UI as an editable project.",
@@ -20199,8 +20256,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/clipchamp-video/"
       },
       "score": 42.5,
-      "origin_rank": 302,
-      "origin_size": 401,
+      "origin_rank": 303,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20248,7 +20305,7 @@
       ]
     },
     {
-      "rank": 303,
+      "rank": 304,
       "ref": "@cat-agent-skills/explainer_video",
       "title": "Explainer Video",
       "description": "Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.",
@@ -20271,8 +20328,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/explainer-video/"
       },
       "score": 42.5,
-      "origin_rank": 303,
-      "origin_size": 401,
+      "origin_rank": 304,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20320,7 +20377,7 @@
       ]
     },
     {
-      "rank": 304,
+      "rank": 305,
       "ref": "@kody-w/copilot_studio_probe_agent",
       "title": "CopilotStudioProbe",
       "description": "Sends a message to a deployed Copilot Studio agent over Direct Line and returns the bot's reply for runtime verification.",
@@ -20339,8 +20396,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/copilot_studio_probe_agent.py",
       "source": null,
       "score": 42.3,
-      "origin_rank": 304,
-      "origin_size": 401,
+      "origin_rank": 305,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5587,
@@ -20378,7 +20435,7 @@
       ]
     },
     {
-      "rank": 305,
+      "rank": 306,
       "ref": "@cat-agent-skills/copilot_agent_advisor",
       "title": "Copilot Agent Advisor",
       "description": "Tells you which Microsoft 365 / Copilot Studio agent option fits your scenario — use M365 Copilot as-is, build a standard (declarative) agent, or build a custom (custom engine) agent — and which Copilot Studio harness (GitHub Copilot, standard, or Copilot chat) to build on.",
@@ -20402,8 +20459,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-agent-advisor/"
       },
       "score": 42.2,
-      "origin_rank": 305,
-      "origin_size": 401,
+      "origin_rank": 306,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20451,7 +20508,7 @@
       ]
     },
     {
-      "rank": 306,
+      "rank": 307,
       "ref": "@cat-agent-skills/cowork_use_case_one_pager",
       "title": "Cowork Use Case One-Pager",
       "description": "Turn a Cowork conversation, into a one-page HTML use case write-up — narrative, impact figures, workflow steps, and outputs.",
@@ -20476,8 +20533,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/cowork-use-case-one-pager/"
       },
       "score": 42.1,
-      "origin_rank": 306,
-      "origin_size": 401,
+      "origin_rank": 307,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20525,7 +20582,7 @@
       ]
     },
     {
-      "rank": 307,
+      "rank": 308,
       "ref": "@cat-agent-skills/route_map_visualizer",
       "title": "Route Map Visualizer",
       "description": "Visualize routes and locations on a map. Accepts pre-ordered stops with coordinates from upstream connectors (Azure Maps, Bing Maps, Dataverse, CRM) plus optional road geometry, leg distances, and durations. Produces PNG, interactive HTML (Leaflet/OSM), GeoJSON, KML, deep links, and QR codes. Fully offline Python engine — road geometry rendered directly when provided, or OSRM used browser-side as…",
@@ -20552,8 +20609,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/route-map-visualizer/"
       },
       "score": 42.1,
-      "origin_rank": 307,
-      "origin_size": 401,
+      "origin_rank": 308,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20601,7 +20658,7 @@
       ]
     },
     {
-      "rank": 308,
+      "rank": 309,
       "ref": "@cat-agent-skills/wcag_power_platform",
       "title": "WCAG 2.1 for Web Apps & Power Platform",
       "description": "Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.",
@@ -20628,8 +20685,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/wcag-power-platform/"
       },
       "score": 42.1,
-      "origin_rank": 308,
-      "origin_size": 401,
+      "origin_rank": 309,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20677,7 +20734,7 @@
       ]
     },
     {
-      "rank": 309,
+      "rank": 310,
       "ref": "@cat-agent-skills/work_iq_signalboard",
       "title": "Work IQ Signalboard",
       "description": "Turn four weeks of Calendar, Mail, and Teams chat activity into a colorful dashboard of reconciled Work IQ counts.",
@@ -20702,8 +20759,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/work-iq-signalboard/"
       },
       "score": 42.1,
-      "origin_rank": 309,
-      "origin_size": 401,
+      "origin_rank": 310,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20751,7 +20808,7 @@
       ]
     },
     {
-      "rank": 310,
+      "rank": 311,
       "ref": "@cat-agent-skills/booth_loop_video",
       "title": "Booth Loop Video",
       "description": "Generate a silent, looping 1920x1080 MP4 for a conference booth, kiosk, or lobby screen — rendered frame-by-frame in Python (Pillow + ffmpeg), with previews before the full render.",
@@ -20777,8 +20834,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/booth-loop-video/"
       },
       "score": 41.8,
-      "origin_rank": 310,
-      "origin_size": 401,
+      "origin_rank": 311,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20826,7 +20883,7 @@
       ]
     },
     {
-      "rank": 311,
+      "rank": 312,
       "ref": "@cat-agent-skills/browser_uat_analyst",
       "title": "Browser UAT Analyst",
       "description": "Run evidence-driven UAT on any browser-based app — Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app — with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config.",
@@ -20852,8 +20909,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/browser-uat-analyst/"
       },
       "score": 41.8,
-      "origin_rank": 311,
-      "origin_size": 401,
+      "origin_rank": 312,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20901,7 +20958,7 @@
       ]
     },
     {
-      "rank": 312,
+      "rank": 313,
       "ref": "@cat-agent-skills/copilot_studio_agent_test",
       "title": "Copilot Studio Agent Test",
       "description": "Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.",
@@ -20926,8 +20983,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-test/"
       },
       "score": 41.8,
-      "origin_rank": 312,
-      "origin_size": 401,
+      "origin_rank": 313,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -20975,7 +21032,7 @@
       ]
     },
     {
-      "rank": 313,
+      "rank": 314,
       "ref": "@cat-agent-skills/copilot_studio_harness_picker",
       "title": "Copilot Studio Harness Picker",
       "description": "Choose the right Copilot Studio harness and build shape; in Cowork, use GPT-5.6 with High effort for Detailed mode, Claude Opus 5 as fallback, or Auto for Quick mode.",
@@ -21000,8 +21057,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-harness-picker/"
       },
       "score": 41.8,
-      "origin_rank": 313,
-      "origin_size": 401,
+      "origin_rank": 314,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21049,7 +21106,7 @@
       ]
     },
     {
-      "rank": 314,
+      "rank": 315,
       "ref": "@cat-agent-skills/copilot_studio_knowledge_readiness",
       "title": "Copilot Studio Knowledge Readiness",
       "description": "Assess whether an uploaded or exported document set is ready to power a Copilot Studio agent. Produces a corpus-based readiness score, prioritized cleanup backlog, chunking and metadata guidance, and a test-prompt suite, while calling out any evidence gaps that require live system review.",
@@ -21076,8 +21133,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-knowledge-readiness/"
       },
       "score": 41.8,
-      "origin_rank": 314,
-      "origin_size": 401,
+      "origin_rank": 315,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21125,7 +21182,7 @@
       ]
     },
     {
-      "rank": 315,
+      "rank": 316,
       "ref": "@cat-agent-skills/monte_carlo_analysis",
       "title": "Monte Carlo Analysis",
       "description": "Run Monte Carlo simulations from natural-language risk inputs — triangular, normal, uniform, or log-normal — and return percentiles, a histogram PNG, optional interactive HTML, and a downloadable results spreadsheet.",
@@ -21152,8 +21209,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/monte-carlo-analysis/"
       },
       "score": 41.8,
-      "origin_rank": 315,
-      "origin_size": 401,
+      "origin_rank": 316,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21201,7 +21258,7 @@
       ]
     },
     {
-      "rank": 316,
+      "rank": 317,
       "ref": "@cat-agent-skills/stoic_negotiator",
       "title": "Stoic Negotiator",
       "description": "A principled negotiation intelligence skill that combines Stoic decision disciplines with evidence-backed research to help individuals, executives, and analyst agents prepare, analyze, and execute high-quality negotiations. Supports interactive scoping workflows, Deep Research sourcing (citations and source URLs), and audit-ready outputs.",
@@ -21228,8 +21285,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/stoic-negotiator/"
       },
       "score": 41.8,
-      "origin_rank": 316,
-      "origin_size": 401,
+      "origin_rank": 317,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21277,7 +21334,7 @@
       ]
     },
     {
-      "rank": 317,
+      "rank": 318,
       "ref": "@cat-agent-skills/travel_cost_estimator",
       "title": "Travel Cost Estimator",
       "description": "Price a business trip from live fares in your corporate booking tool, benchmark the non-bookable lines against your own approved expense reports, and produce an estimate a manager can approve — with a hard guardrail that never enters the booking funnel.",
@@ -21302,8 +21359,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/travel-cost-estimator/"
       },
       "score": 41.8,
-      "origin_rank": 317,
-      "origin_size": 401,
+      "origin_rank": 318,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21351,7 +21408,7 @@
       ]
     },
     {
-      "rank": 318,
+      "rank": 319,
       "ref": "@cat-agent-skills/what_to_use_when",
       "title": "What to Use When",
       "description": "Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work.",
@@ -21374,8 +21431,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/what-to-use-when/"
       },
       "score": 41.8,
-      "origin_rank": 318,
-      "origin_size": 401,
+      "origin_rank": 319,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21423,7 +21480,7 @@
       ]
     },
     {
-      "rank": 319,
+      "rank": 320,
       "ref": "@cat-agent-skills/accessibility_pass",
       "title": "Accessibility Pass",
       "description": "Check a PowerPoint deck, Word document, HTML page, or Markdown file against Microsoft's Accessibility Checker rules (missing alt text, untitled slides, headerless tables, low contrast, illogical reading order) and fix what it finds.",
@@ -21448,8 +21505,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/accessibility-pass/"
       },
       "score": 41.2,
-      "origin_rank": 319,
-      "origin_size": 401,
+      "origin_rank": 320,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21497,7 +21554,7 @@
       ]
     },
     {
-      "rank": 320,
+      "rank": 321,
       "ref": "@cat-agent-skills/acroform_writer",
       "title": "AcroForm Writer",
       "description": "Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF",
@@ -21521,8 +21578,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/acroform-writer/"
       },
       "score": 41.2,
-      "origin_rank": 320,
-      "origin_size": 401,
+      "origin_rank": 321,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21570,7 +21627,7 @@
       ]
     },
     {
-      "rank": 321,
+      "rank": 322,
       "ref": "@cat-agent-skills/agent_evaluation_designer",
       "title": "Agent Evaluation Designer",
       "description": "Design a rigorous, platform-aware evaluation for an AI agent - define what good looks like, pick the right grading method, build a test set, and turn results into a defensible go/no-go decision.",
@@ -21594,8 +21651,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-evaluation-designer/"
       },
       "score": 41.2,
-      "origin_rank": 321,
-      "origin_size": 401,
+      "origin_rank": 322,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21643,7 +21700,7 @@
       ]
     },
     {
-      "rank": 322,
+      "rank": 323,
       "ref": "@cat-agent-skills/agent_harness_explorer",
       "title": "Agent Harness Explorer",
       "description": "Discover, document, and monitor what the agent harness can do — Python libraries, tools, MCP servers, and runtime capabilities — with repeatable, comparable snapshots.",
@@ -21668,8 +21725,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/agent-harness-explorer/"
       },
       "score": 41.2,
-      "origin_rank": 322,
-      "origin_size": 401,
+      "origin_rank": 323,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21717,7 +21774,7 @@
       ]
     },
     {
-      "rank": 323,
+      "rank": 324,
       "ref": "@cat-agent-skills/ai_demo_assistant",
       "title": "AI Demo Assistant",
       "description": "Turns a customer name, line of business, and personas into a ready-to-seed Microsoft 365 Copilot demo — fictional Word/PowerPoint/Excel example files plus a full delivery and provisioning plan, with optional one-click seeding to OneDrive and Teams.",
@@ -21742,8 +21799,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-demo-assistant/"
       },
       "score": 41.2,
-      "origin_rank": 323,
-      "origin_size": 401,
+      "origin_rank": 324,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21791,7 +21848,7 @@
       ]
     },
     {
-      "rank": 324,
+      "rank": 325,
       "ref": "@cat-agent-skills/ai_first_process_redesign",
       "title": "AI-First Process Redesign",
       "description": "Redesign your existing processes with AI-first thinking",
@@ -21813,8 +21870,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-first-process-redesign/"
       },
       "score": 41.2,
-      "origin_rank": 324,
-      "origin_size": 401,
+      "origin_rank": 325,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21862,7 +21919,7 @@
       ]
     },
     {
-      "rank": 325,
+      "rank": 326,
       "ref": "@cat-agent-skills/ai_usecase_assessment",
       "title": "AI Use Case Assessment",
       "description": "Turn any AI/agentic use case idea (chat, uploaded doc, or attached file) into an evidence-grounded, rubric-scored assessment with a customer-branded HTML report. Guides the user question-by-question through intake, categorisation, strengthening, scoring, and reporting — grounded in the Agentic Use Case Assessment Rubric v2. Runs in Microsoft Scout and Microsoft 365 Copilot Cowork.",
@@ -21889,8 +21946,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/ai-usecase-assessment/"
       },
       "score": 41.2,
-      "origin_rank": 325,
-      "origin_size": 401,
+      "origin_rank": 326,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -21938,7 +21995,7 @@
       ]
     },
     {
-      "rank": 326,
+      "rank": 327,
       "ref": "@cat-agent-skills/anonymised_case_study_writer",
       "title": "Anonymised Case Study Writer",
       "description": "Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.",
@@ -21963,8 +22020,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/anonymised-case-study-writer/"
       },
       "score": 41.2,
-      "origin_rank": 326,
-      "origin_size": 401,
+      "origin_rank": 327,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22012,7 +22069,7 @@
       ]
     },
     {
-      "rank": 327,
+      "rank": 328,
       "ref": "@cat-agent-skills/awaiting_reply",
       "title": "Awaiting Reply",
       "description": "A weekday-morning Scout automation that finds emails you sent that asked for something and never got an answer, reports how many are waiting, and prepares follow-up drafts in each thread's own language that it never sends.",
@@ -22038,8 +22095,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/awaiting-reply/"
       },
       "score": 41.2,
-      "origin_rank": 327,
-      "origin_size": 401,
+      "origin_rank": 328,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22087,7 +22144,7 @@
       ]
     },
     {
-      "rank": 328,
+      "rank": 329,
       "ref": "@cat-agent-skills/b2b_outreach_suite",
       "title": "B2B Outreach Suite",
       "description": "A six-playbook toolkit for agentic B2B sales outreach: prospect research briefings, cold emails, LinkedIn/social DMs, follow-up cadences, ad copywriting, and objection handling. Configurable via a company profile template, works for any industry, market, and language.",
@@ -22112,8 +22169,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/b2b-outreach-suite/"
       },
       "score": 41.2,
-      "origin_rank": 328,
-      "origin_size": 401,
+      "origin_rank": 329,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22161,7 +22218,7 @@
       ]
     },
     {
-      "rank": 329,
+      "rank": 330,
       "ref": "@cat-agent-skills/blog_content_auditor",
       "title": "Blog Content Auditor",
       "description": "Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.",
@@ -22186,8 +22243,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/blog-content-auditor/"
       },
       "score": 41.2,
-      "origin_rank": 329,
-      "origin_size": 401,
+      "origin_rank": 330,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22235,7 +22292,7 @@
       ]
     },
     {
-      "rank": 330,
+      "rank": 331,
       "ref": "@cat-agent-skills/blog_post_structure_pass",
       "title": "Blog Post Structure Pass",
       "description": "Restructure draft or existing blog posts into a stronger narrative without inventing new claims.",
@@ -22260,8 +22317,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/blog-post-structure-pass/"
       },
       "score": 41.2,
-      "origin_rank": 330,
-      "origin_size": 401,
+      "origin_rank": 331,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22309,7 +22366,7 @@
       ]
     },
     {
-      "rank": 331,
+      "rank": 332,
       "ref": "@cat-agent-skills/brand_template_enforcer",
       "title": "Brand Template Enforcer",
       "description": "Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.",
@@ -22334,8 +22391,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/brand-template-enforcer/"
       },
       "score": 41.2,
-      "origin_rank": 331,
-      "origin_size": 401,
+      "origin_rank": 332,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22383,7 +22440,7 @@
       ]
     },
     {
-      "rank": 332,
+      "rank": 333,
       "ref": "@cat-agent-skills/brand_voice_pass",
       "title": "Brand Voice Pass",
       "description": "Rewrite drafts into a configurable house style, preserving meaning while removing generic AI phrasing.",
@@ -22407,8 +22464,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/brand-voice-pass/"
       },
       "score": 41.2,
-      "origin_rank": 332,
-      "origin_size": 401,
+      "origin_rank": 333,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22456,7 +22513,7 @@
       ]
     },
     {
-      "rank": 333,
+      "rank": 334,
       "ref": "@cat-agent-skills/business_os",
       "title": "Business OS",
       "description": "A practical operating system for Copilot Studio that gives agents a consistent way to clarify outcomes, choose the right approach, solve problems, make decisions, plan projects, improve processes, handle incidents, and turn repeatable work into reusable skills. Unlike a standard Copilot experience that relies mainly on the prompt and available context, Business OS adds a structured way of working…",
@@ -22482,8 +22539,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/business-os/"
       },
       "score": 41.2,
-      "origin_rank": 333,
-      "origin_size": 401,
+      "origin_rank": 334,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22531,7 +22588,7 @@
       ]
     },
     {
-      "rank": 334,
+      "rank": 335,
       "ref": "@cat-agent-skills/call_for_speakers_digest",
       "title": "Call for Speakers Digest",
       "description": "Weekly HTML email digest of open conference Call for Speakers (CFP) opportunities matching your topics of interest. Pulls from confs.tech, Papercall, AdatoSystems' CFP tracker, CFP Radar, Sessionize's public user-groups directory, community-specific hubs (like communitydays.org for the Microsoft ecosystem), targeted search of standalone Sessionize conferences and run.events, and general web searc…",
@@ -22554,8 +22611,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/call-for-speakers-digest/"
       },
       "score": 41.2,
-      "origin_rank": 334,
-      "origin_size": 401,
+      "origin_rank": 335,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22603,7 +22660,7 @@
       ]
     },
     {
-      "rank": 335,
+      "rank": 336,
       "ref": "@cat-agent-skills/campaign_deck_builder",
       "title": "Campaign Deck Builder",
       "description": "Turn a short interview into a charming, vibrant 3-slide marketing-campaign deck by filling a bundled PowerPoint template.",
@@ -22627,8 +22684,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/campaign-deck-builder/"
       },
       "score": 41.2,
-      "origin_rank": 335,
-      "origin_size": 401,
+      "origin_rank": 336,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22676,7 +22733,7 @@
       ]
     },
     {
-      "rank": 336,
+      "rank": 337,
       "ref": "@cat-agent-skills/chart_builder",
       "title": "Chart Builder",
       "description": "Generate clean, consistently-styled matplotlib charts (bar, line, scatter, histogram, pie) from a DataFrame or CSV with one call.",
@@ -22699,8 +22756,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/chart-builder/"
       },
       "score": 41.2,
-      "origin_rank": 336,
-      "origin_size": 401,
+      "origin_rank": 337,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22748,7 +22805,7 @@
       ]
     },
     {
-      "rank": 337,
+      "rank": 338,
       "ref": "@cat-agent-skills/classic_text_adventure",
       "title": "Classic Text Adventure",
       "description": "Play a deterministic, resumable Colossal Cave adventure with exact game output and built-in diagnostics.",
@@ -22770,8 +22827,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/classic-text-adventure/"
       },
       "score": 41.2,
-      "origin_rank": 337,
-      "origin_size": 401,
+      "origin_rank": 338,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22819,7 +22876,7 @@
       ]
     },
     {
-      "rank": 338,
+      "rank": 339,
       "ref": "@cat-agent-skills/clt_hr_assistant",
       "title": "Assistente CLT para RH",
       "description": "Assistente de legislação trabalhista brasileira (CLT) para equipes de RH e Departamento Pessoal. Responde dúvidas sobre férias, 13º salário, aviso prévio, jornada e tipos de rescisão, e calcula verbas rescisórias com memória de cálculo completa usando as tabelas oficiais vigentes de 2026 (salário mínimo, INSS e IRRF, incluindo a Lei 15.270/2025).",
@@ -22846,8 +22903,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/clt-hr-assistant/"
       },
       "score": 41.2,
-      "origin_rank": 338,
-      "origin_size": 401,
+      "origin_rank": 339,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22895,7 +22952,7 @@
       ]
     },
     {
-      "rank": 339,
+      "rank": 340,
       "ref": "@cat-agent-skills/commenting_content",
       "title": "Commenting Content",
       "description": "Comments Word or PowerPoint files with Comments.",
@@ -22916,8 +22973,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/commenting-content/"
       },
       "score": 41.2,
-      "origin_rank": 339,
-      "origin_size": 401,
+      "origin_rank": 340,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -22965,7 +23022,7 @@
       ]
     },
     {
-      "rank": 340,
+      "rank": 341,
       "ref": "@cat-agent-skills/competitive_battlecard_builder",
       "title": "Competitive Battlecard Builder",
       "description": "Build an interactive comparison app, either a sales battlecard advocating for your product against named competitors, or a neutral, unbiased comparison across two or more peer items with no side taken. Filterable by item and category, with live search, a compact scorecard, and copy-to-clipboard talking points. Every claim is tagged verified or unverified so nothing invented ends up in front of a…",
@@ -22987,8 +23044,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/competitive-battlecard-builder/"
       },
       "score": 41.2,
-      "origin_rank": 340,
-      "origin_size": 401,
+      "origin_rank": 341,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23036,7 +23093,7 @@
       ]
     },
     {
-      "rank": 341,
+      "rank": 342,
       "ref": "@cat-agent-skills/conditional_chat_reminder",
       "title": "Conditional Chat Reminder",
       "description": "Schedule a Teams reminder that sends only when the expected person has not already posted a relevant update.",
@@ -23060,8 +23117,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/conditional-chat-reminder/"
       },
       "score": 41.2,
-      "origin_rank": 341,
-      "origin_size": 401,
+      "origin_rank": 342,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23109,7 +23166,7 @@
       ]
     },
     {
-      "rank": 342,
+      "rank": 343,
       "ref": "@cat-agent-skills/conference_session_abstract_pack",
       "title": "Conference Session Abstract Pack",
       "description": "Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.",
@@ -23134,8 +23191,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/conference-session-abstract-pack/"
       },
       "score": 41.2,
-      "origin_rank": 342,
-      "origin_size": 401,
+      "origin_rank": 343,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23183,7 +23240,7 @@
       ]
     },
     {
-      "rank": 343,
+      "rank": 344,
       "ref": "@cat-agent-skills/content_quality_auditor",
       "title": "Content Quality Auditor",
       "description": "Score documents, pages, posts, or artefact libraries against a configurable quality rubric and recommend fixes.",
@@ -23208,8 +23265,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/content-quality-auditor/"
       },
       "score": 41.2,
-      "origin_rank": 343,
-      "origin_size": 401,
+      "origin_rank": 344,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23257,7 +23314,7 @@
       ]
     },
     {
-      "rank": 344,
+      "rank": 345,
       "ref": "@cat-agent-skills/copilot_agents_news_scout",
       "title": "Copilot & Agents News Scout",
       "description": "A Monday-morning Scout automation that scans authoritative Microsoft sources for the past week's Copilot, Copilot Studio, and agent news and posts a concise, linked digest to Teams.",
@@ -23283,8 +23340,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-agents-news-scout/"
       },
       "score": 41.2,
-      "origin_rank": 344,
-      "origin_size": 401,
+      "origin_rank": 345,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23332,7 +23389,7 @@
       ]
     },
     {
-      "rank": 345,
+      "rank": 346,
       "ref": "@cat-agent-skills/copilot_studio_test_planner",
       "title": "Copilot Studio Test Planner",
       "description": "Reads an exported Copilot Studio agent and generates a graded, runnable test suite (happy-path, paraphrase, disambiguation, negative, knowledge-grounding, multilingual, and safety cases) plus a regression set, ready to run in the free Copilot Studio test panel.",
@@ -23355,8 +23412,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-test-planner/"
       },
       "score": 41.2,
-      "origin_rank": 345,
-      "origin_size": 401,
+      "origin_rank": 346,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23404,7 +23461,7 @@
       ]
     },
     {
-      "rank": 346,
+      "rank": 347,
       "ref": "@cat-agent-skills/copilot_studio_topic_blueprint",
       "title": "Copilot Studio Topic Blueprint",
       "description": "Turn a one-line use case into a build-ready Microsoft Copilot Studio agent blueprint: recommended agent type and orchestration, topics, tools, knowledge, variables, a welcome Adaptive Card, security and Copilot Credits notes, and a first test plan.",
@@ -23430,8 +23487,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-topic-blueprint/"
       },
       "score": 41.2,
-      "origin_rank": 346,
-      "origin_size": 401,
+      "origin_rank": 347,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23479,7 +23536,7 @@
       ]
     },
     {
-      "rank": 347,
+      "rank": 348,
       "ref": "@cat-agent-skills/doc_format_converter",
       "title": "Universal Document Converter",
       "description": "Convert documents between Markdown, HTML, PDF, Word, PowerPoint, Excel/CSV and text — fully offline, using only the libraries already in the agent sandbox.",
@@ -23504,8 +23561,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/doc-format-converter/"
       },
       "score": 41.2,
-      "origin_rank": 347,
-      "origin_size": 401,
+      "origin_rank": 348,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23553,7 +23610,7 @@
       ]
     },
     {
-      "rank": 348,
+      "rank": 349,
       "ref": "@cat-agent-skills/enterprise_agent_design_authority",
       "title": "Enterprise Agent Design Authority (EADA)",
       "description": "An enterprise design review framework that helps architects build secure, scalable, governable, and production-ready Microsoft Copilot Studio agents.",
@@ -23578,8 +23635,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/enterprise-agent-design-authority/"
       },
       "score": 41.2,
-      "origin_rank": 348,
-      "origin_size": 401,
+      "origin_rank": 349,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23627,7 +23684,7 @@
       ]
     },
     {
-      "rank": 349,
+      "rank": 350,
       "ref": "@cat-agent-skills/eu_greenwashing_analysis",
       "title": "EU Greenwashing Analysis",
       "description": "Detect greenwashing in product descriptions, marketing copy, and catalog entries against EU Directive 2024/825 and the Green Claims Directive. Returns a structured per-claim findings report with risk levels, regulation references, and recommended corrections.",
@@ -23652,8 +23709,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/eu-greenwashing-analysis/"
       },
       "score": 41.2,
-      "origin_rank": 349,
-      "origin_size": 401,
+      "origin_rank": 350,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23701,7 +23758,7 @@
       ]
     },
     {
-      "rank": 350,
+      "rank": 351,
       "ref": "@cat-agent-skills/exam_prep_learning_plan_builder",
       "title": "Exam Prep Learning Plan Builder",
       "description": "Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time.",
@@ -23723,8 +23780,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/exam-prep-learning-plan-builder/"
       },
       "score": 41.2,
-      "origin_rank": 350,
-      "origin_size": 401,
+      "origin_rank": 351,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23772,7 +23829,7 @@
       ]
     },
     {
-      "rank": 351,
+      "rank": 352,
       "ref": "@cat-agent-skills/gantt_chart_generator",
       "title": "Gantt Chart Builder",
       "description": "Generate clean, consistently-styled matplotlib Gantt charts from a schedule CSV or DataFrame — with group colours, completion overlays, and a today line.",
@@ -23797,8 +23854,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/gantt-chart-generator/"
       },
       "score": 41.2,
-      "origin_rank": 351,
-      "origin_size": 401,
+      "origin_rank": 352,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23846,7 +23903,7 @@
       ]
     },
     {
-      "rank": 352,
+      "rank": 353,
       "ref": "@cat-agent-skills/generating_podcast_script",
       "title": "Podcast Script Generator",
       "description": "Turn a topic or a pile of source material — a newsletter, news digest, or set of articles — into a two-host, NotebookLM-style podcast episode, with multi-voice SSML and optional Azure Text-to-Speech audio.",
@@ -23871,8 +23928,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/generating-podcast-script/"
       },
       "score": 41.2,
-      "origin_rank": 352,
-      "origin_size": 401,
+      "origin_rank": 353,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23920,7 +23977,7 @@
       ]
     },
     {
-      "rank": 353,
+      "rank": 354,
       "ref": "@cat-agent-skills/global_greenwashing_claim_auditor",
       "title": "Global Greenwashing Claim Auditor",
       "description": "Audit environmental claims in CSV, XLSX, DOCX, PPTX, conversational text, and public websites with separate ANY, CA, EU, and UK findings.",
@@ -23947,8 +24004,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/global-greenwashing-claim-auditor/"
       },
       "score": 41.2,
-      "origin_rank": 353,
-      "origin_size": 401,
+      "origin_rank": 354,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -23996,7 +24053,7 @@
       ]
     },
     {
-      "rank": 354,
+      "rank": 355,
       "ref": "@cat-agent-skills/grab_my_files",
       "title": "Grab My Files",
       "description": "One-tap way to bundle every file your Copilot Studio agent produced in a session into a single timestamped .zip and hand it back as a download.",
@@ -24020,8 +24077,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/grab-my-files/"
       },
       "score": 41.2,
-      "origin_rank": 354,
-      "origin_size": 401,
+      "origin_rank": 355,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24069,7 +24126,7 @@
       ]
     },
     {
-      "rank": 355,
+      "rank": 356,
       "ref": "@cat-agent-skills/idea_refiner",
       "title": "Idea Refiner",
       "description": "Refines an existing plan, decision, or draft through relentless, branch-by-branch questioning. Grouped in batches of 2-5 with recommended answers, pulling facts from Work IQ where possible, until every part has been fully thought through.",
@@ -24093,8 +24150,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/idea-refiner/"
       },
       "score": 41.2,
-      "origin_rank": 355,
-      "origin_size": 401,
+      "origin_rank": 356,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24142,7 +24199,7 @@
       ]
     },
     {
-      "rank": 356,
+      "rank": 357,
       "ref": "@cat-agent-skills/institutional_knowledge",
       "title": "Institutional Knowledge Archivist",
       "description": "Preserve a departing senior leader's institutional knowledge — decisions, rationale, relationships, and tribal knowledge — by mining their M365 signals into a structured, multi-phase archive a successor can ground on.",
@@ -24168,8 +24225,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/institutional-knowledge/"
       },
       "score": 41.2,
-      "origin_rank": 356,
-      "origin_size": 401,
+      "origin_rank": 357,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24217,7 +24274,7 @@
       ]
     },
     {
-      "rank": 357,
+      "rank": 358,
       "ref": "@cat-agent-skills/iterative_file_editing",
       "title": "Iterative File Editing",
       "description": "In Copilot Studio, re-sending an edited file under the same name fails to deliver it — the change is made but never reaches the user. This skill gives each iteration a new version-numbered filename (report_v1.docx, report_v2.docx…) so every update actually lands in the chat as its own attachment.",
@@ -24241,8 +24298,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/iterative-file-editing/"
       },
       "score": 41.2,
-      "origin_rank": 357,
-      "origin_size": 401,
+      "origin_rank": 358,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24290,7 +24347,7 @@
       ]
     },
     {
-      "rank": 358,
+      "rank": 359,
       "ref": "@cat-agent-skills/knowledge_corpus_curator",
       "title": "Knowledge Corpus Curator",
       "description": "Review uploaded knowledge-source files for duplication, redundancy, staleness, overlap, and potentially conflicting guidance, then produce an evidence-based curation backlog.",
@@ -24316,8 +24373,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/knowledge-corpus-curator/"
       },
       "score": 41.2,
-      "origin_rank": 358,
-      "origin_size": 401,
+      "origin_rank": 359,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24365,7 +24422,7 @@
       ]
     },
     {
-      "rank": 359,
+      "rank": 360,
       "ref": "@cat-agent-skills/knowledge_source_router",
       "title": "Knowledge Source Router",
       "description": "Route country-specific SharePoint questions through Country metadata first, then search only the complete set of matching documents.",
@@ -24389,8 +24446,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/knowledge-source-router/"
       },
       "score": 41.2,
-      "origin_rank": 359,
-      "origin_size": 401,
+      "origin_rank": 360,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24438,7 +24495,7 @@
       ]
     },
     {
-      "rank": 360,
+      "rank": 361,
       "ref": "@cat-agent-skills/lab_column_mapper",
       "title": "Lab Column Mapper",
       "description": "When a health system's lab results ingestion pipeline hits an unknown column header, this skill semantically matches the source column against the canonical clinical schema (LOINC-anchored), scoped by lab and clinical domain, and writes a suggested mapping to a Dataverse review queue for a clinical informatics steward to approve.",
@@ -24465,8 +24522,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/lab-column-mapper/"
       },
       "score": 41.2,
-      "origin_rank": 360,
-      "origin_size": 401,
+      "origin_rank": 361,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24514,7 +24571,7 @@
       ]
     },
     {
-      "rank": 361,
+      "rank": 362,
       "ref": "@cat-agent-skills/linkedin_content_system",
       "title": "LinkedIn Content System",
       "description": "Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts.",
@@ -24538,8 +24595,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-system/"
       },
       "score": 41.2,
-      "origin_rank": 361,
-      "origin_size": 401,
+      "origin_rank": 362,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24587,7 +24644,7 @@
       ]
     },
     {
-      "rank": 362,
+      "rank": 363,
       "ref": "@cat-agent-skills/linkedin_content_writer",
       "title": "LinkedIn Content Writer",
       "description": "Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence.",
@@ -24610,8 +24667,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-writer/"
       },
       "score": 41.2,
-      "origin_rank": 362,
-      "origin_size": 401,
+      "origin_rank": 363,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24659,7 +24716,7 @@
       ]
     },
     {
-      "rank": 363,
+      "rank": 364,
       "ref": "@cat-agent-skills/lookup_dataverse_table",
       "title": "Dataverse Table Lookup",
       "description": "Search any Microsoft Dataverse table, browse matching records, and drill into full record details — sourced live via the Dataverse MCP Server.",
@@ -24683,8 +24740,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/lookup-dataverse-table/"
       },
       "score": 41.2,
-      "origin_rank": 363,
-      "origin_size": 401,
+      "origin_rank": 364,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24732,7 +24789,7 @@
       ]
     },
     {
-      "rank": 364,
+      "rank": 365,
       "ref": "@cat-agent-skills/mct_excellence_iq",
       "title": "MCT Excellence IQ",
       "description": "An AI-powered Instructional Intelligence Skill that helps Microsoft Certified Trainers design, deliver, assess, localize, and continuously improve world-class Microsoft learning experiences across Azure, Business Applications, Data & AI, Modern Work, and Security.",
@@ -24759,8 +24816,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/mct-excellence-iq/"
       },
       "score": 41.2,
-      "origin_rank": 364,
-      "origin_size": 401,
+      "origin_rank": 365,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24808,7 +24865,7 @@
       ]
     },
     {
-      "rank": 365,
+      "rank": 366,
       "ref": "@cat-agent-skills/meeting_analyzer",
       "title": "Meeting Analyzer",
       "description": "Analyzes meeting content pasted as text or provided as audio/video transcripts. Delivers a structured intelligence report: explicit decisions and action items, participant persona profiles, and — most importantly — hidden insights: unspoken tensions, implicit risks, unresolved topics, and signals that were not made explicit during the meeting but are critical to the context.",
@@ -24834,8 +24891,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/meeting-analyzer/"
       },
       "score": 41.2,
-      "origin_rank": 365,
-      "origin_size": 401,
+      "origin_rank": 366,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24883,7 +24940,7 @@
       ]
     },
     {
-      "rank": 366,
+      "rank": 367,
       "ref": "@cat-agent-skills/microsoft_ai_platform_advisor",
       "title": "Microsoft AI Platform Advisor",
       "description": "Guides a customer through a discovery interview, recommends the right Microsoft AI platform (M365 Copilot, Agent Builder, Copilot Studio, Foundry, Foundry Agent Service, Windows AI Foundry, or Agent 365 as the governance layer), scores technical complexity and risk, and plots them on a 2x2 quadrant chart with planning guidance.",
@@ -24910,8 +24967,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/microsoft-ai-platform-advisor/"
       },
       "score": 41.2,
-      "origin_rank": 366,
-      "origin_size": 401,
+      "origin_rank": 367,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -24959,7 +25016,7 @@
       ]
     },
     {
-      "rank": 367,
+      "rank": 368,
       "ref": "@cat-agent-skills/own_voice_builder",
       "title": "Own Voice Builder",
       "description": "Mines your sent emails to extract your real writing voice — languages, tone modes, structure, vocabulary, taboo phrases — and generates a personal voice skill that makes every email and Teams draft sound like you.",
@@ -24984,8 +25041,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/own-voice-builder/"
       },
       "score": 41.2,
-      "origin_rank": 367,
-      "origin_size": 401,
+      "origin_rank": 368,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25033,7 +25090,7 @@
       ]
     },
     {
-      "rank": 368,
+      "rank": 369,
       "ref": "@cat-agent-skills/pattern_radar",
       "title": "Pattern Radar",
       "description": "Scans your recent Microsoft 365 signals to surface recurring patterns worth productizing — things you keep explaining (blog candidates) or multi-step tasks you keep doing by hand (automation candidates).",
@@ -25058,8 +25115,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/pattern-radar/"
       },
       "score": 41.2,
-      "origin_rank": 368,
-      "origin_size": 401,
+      "origin_rank": 369,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25107,7 +25164,7 @@
       ]
     },
     {
-      "rank": 369,
+      "rank": 370,
       "ref": "@cat-agent-skills/pattern_radar_automation",
       "title": "Pattern Radar (Scheduled)",
       "description": "Twice a week, scans your recent Microsoft 365 signals and posts a Teams summary of recurring patterns worth productizing — things you keep explaining (blog candidates) and multi-step tasks you keep doing by hand (automation candidates). Read-only and privacy-aware.",
@@ -25132,8 +25189,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/pattern-radar-automation/"
       },
       "score": 41.2,
-      "origin_rank": 369,
-      "origin_size": 401,
+      "origin_rank": 370,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25181,7 +25238,7 @@
       ]
     },
     {
-      "rank": 370,
+      "rank": 371,
       "ref": "@cat-agent-skills/pdf_table_data_conversion",
       "title": "PDF Table Data Conversion",
       "description": "Extract tables from a PDF document (e.g. contract rebate or pricing schedules) and convert them into a clean, workable Excel spreadsheet or CSV.",
@@ -25207,8 +25264,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/pdf-table-data-conversion/"
       },
       "score": 41.2,
-      "origin_rank": 370,
-      "origin_size": 401,
+      "origin_rank": 371,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25256,7 +25313,7 @@
       ]
     },
     {
-      "rank": 371,
+      "rank": 372,
       "ref": "@cat-agent-skills/persona_reaction_panel",
       "title": "Persona Reaction Panel",
       "description": "Pre-test an internal launch, comms, or enablement artefact against your own role-based personas before it ships — surfaces blackspots, domain gaps, credible-detractor risks, and concrete edits. Bring your own personas file.",
@@ -25280,8 +25337,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/persona-reaction-panel/"
       },
       "score": 41.2,
-      "origin_rank": 371,
-      "origin_size": 401,
+      "origin_rank": 372,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25329,7 +25386,7 @@
       ]
     },
     {
-      "rank": 372,
+      "rank": 373,
       "ref": "@cat-agent-skills/phi_deidentifier",
       "title": "PHI De-identifier",
       "description": "Redact the 18 HIPAA Safe Harbor identifiers from clinical text (or produce a Limited Data Set) with consistent pseudonym tokens and an audit manifest of what was removed.",
@@ -25356,8 +25413,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/phi-deidentifier/"
       },
       "score": 41.2,
-      "origin_rank": 372,
-      "origin_size": 401,
+      "origin_rank": 373,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25405,7 +25462,7 @@
       ]
     },
     {
-      "rank": 373,
+      "rank": 374,
       "ref": "@cat-agent-skills/pov_line_generator",
       "title": "POV Line Generator",
       "description": "Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.",
@@ -25429,8 +25486,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/pov-line-generator/"
       },
       "score": 41.2,
-      "origin_rank": 373,
-      "origin_size": 401,
+      "origin_rank": 374,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25478,7 +25535,7 @@
       ]
     },
     {
-      "rank": 374,
+      "rank": 375,
       "ref": "@cat-agent-skills/power_automate_desktop_assessment",
       "title": "Power Automate Desktop Assessment",
       "description": "Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance.",
@@ -25502,8 +25559,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/power-automate-desktop-assessment/"
       },
       "score": 41.2,
-      "origin_rank": 374,
-      "origin_size": 401,
+      "origin_rank": 375,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25551,7 +25608,7 @@
       ]
     },
     {
-      "rank": 375,
+      "rank": 376,
       "ref": "@cat-agent-skills/power_automate_documentation",
       "title": "Power Automate Documentation",
       "description": "Turns a Power Automate solution .zip into a clean markdown reference for every flow inside it: trigger, plain-English process, connection references, and a read/write/delete table for everything it touches. Maps which flows call each other and unresolved connections automatically.",
@@ -25574,8 +25631,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/power-automate-documentation/"
       },
       "score": 41.2,
-      "origin_rank": 375,
-      "origin_size": 401,
+      "origin_rank": 376,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25623,7 +25680,7 @@
       ]
     },
     {
-      "rank": 376,
+      "rank": 377,
       "ref": "@cat-agent-skills/power_bi_model_review",
       "title": "Power BI Model Review",
       "description": "Review a Power BI or Analysis Services semantic model (TMDL, BIM/JSON, or a pasted table/measure list) for relationship, DAX, date-handling, and naming issues, with corrected DAX for anything flagged.",
@@ -25648,8 +25705,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/power-bi-model-review/"
       },
       "score": 41.2,
-      "origin_rank": 376,
-      "origin_size": 401,
+      "origin_rank": 377,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25697,7 +25754,7 @@
       ]
     },
     {
-      "rank": 377,
+      "rank": 378,
       "ref": "@cat-agent-skills/powerpoint_deck_designer",
       "title": "PowerPoint Deck Designer",
       "description": "Creates polished PowerPoint decks from a JSON specification using python-pptx. Designed as a Copilot Studio Skill that runs natively inside the agent's Python container (no Azure Function or custom connector required). Supports 8 layouts plus native charts (bar, column, line, pie, donut with stacked / 100% stacked variants).",
@@ -25720,8 +25777,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/powerpoint-deck-designer/"
       },
       "score": 41.2,
-      "origin_rank": 377,
-      "origin_size": 401,
+      "origin_rank": 378,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25769,7 +25826,7 @@
       ]
     },
     {
-      "rank": 378,
+      "rank": 379,
       "ref": "@cat-agent-skills/presentation_talk_track_builder",
       "title": "Presentation Talk Track Builder",
       "description": "Writes natural, first-person spoken presenter scripts for the slides in a deck. Treats existing speaker notes as authoritative when they contradict slide text. Calibrates length to a target duration and speaking pace and returns a timing table. Never modifies visible slide content.",
@@ -25793,8 +25850,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/presentation-talk-track-builder/"
       },
       "score": 41.2,
-      "origin_rank": 378,
-      "origin_size": 401,
+      "origin_rank": 379,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25842,7 +25899,7 @@
       ]
     },
     {
-      "rank": 379,
+      "rank": 380,
       "ref": "@cat-agent-skills/process_sop_architect",
       "title": "Process & SOP Architect",
       "description": "Turn process notes and transcripts into an editable SOP, process map, RACI, control register, improvement backlog, and polished PowerPoint briefing.",
@@ -25866,8 +25923,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/process-sop-architect/"
       },
       "score": 41.2,
-      "origin_rank": 379,
-      "origin_size": 401,
+      "origin_rank": 380,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25915,7 +25972,7 @@
       ]
     },
     {
-      "rank": 380,
+      "rank": 381,
       "ref": "@cat-agent-skills/redlining_content",
       "title": "Redlining Content",
       "description": "Redlines a document based on changes from a template with Track Changes.",
@@ -25936,8 +25993,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/redlining-content/"
       },
       "score": 41.2,
-      "origin_rank": 380,
-      "origin_size": 401,
+      "origin_rank": 381,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -25985,7 +26042,7 @@
       ]
     },
     {
-      "rank": 381,
+      "rank": 382,
       "ref": "@cat-agent-skills/regulation_monitor",
       "title": "Regulation Monitor",
       "description": "Configure once, then on a schedule sweeps a locked list of authoritative sources (auto-discovered at setup, confirmed by the user) plus any user-supplied seeds. Classifies each item, flags items relevant to the user's team using a light WorkIQ-derived profile, and renders a self-contained HTML dashboard. A tightly-bounded fallback web search is used only when a locked source is silent in the wind…",
@@ -26009,8 +26066,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/regulation-monitor/"
       },
       "score": 41.2,
-      "origin_rank": 381,
-      "origin_size": 401,
+      "origin_rank": 382,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26058,7 +26115,7 @@
       ]
     },
     {
-      "rank": 382,
+      "rank": 383,
       "ref": "@cat-agent-skills/rich_html_presentation",
       "title": "Rich HTML Presentation",
       "description": "Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components.",
@@ -26082,8 +26139,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/rich-html-presentation/"
       },
       "score": 41.2,
-      "origin_rank": 382,
-      "origin_size": 401,
+      "origin_rank": 383,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26131,7 +26188,7 @@
       ]
     },
     {
-      "rank": 383,
+      "rank": 384,
       "ref": "@cat-agent-skills/scrollytelling_data",
       "title": "Scrollytelling Data",
       "description": "Turns data into a scroll-driven HTML story.",
@@ -26154,8 +26211,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/scrollytelling-data/"
       },
       "score": 41.2,
-      "origin_rank": 383,
-      "origin_size": 401,
+      "origin_rank": 384,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26203,7 +26260,7 @@
       ]
     },
     {
-      "rank": 384,
+      "rank": 385,
       "ref": "@cat-agent-skills/sharepoint_list_formatter",
       "title": "SharePoint List Formatter",
       "description": "Turns any SharePoint list data into a clean, consistent markdown table. Dynamic columns based on list type and query, plus a one-click Open link for every row.",
@@ -26227,8 +26284,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-formatter/"
       },
       "score": 41.2,
-      "origin_rank": 384,
-      "origin_size": 401,
+      "origin_rank": 385,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26276,7 +26333,7 @@
       ]
     },
     {
-      "rank": 385,
+      "rank": 386,
       "ref": "@cat-agent-skills/sharepoint_list_insight_report_generator",
       "title": "SharePoint List Insight Report Generator",
       "description": "Automatically discovers and validates a SharePoint list within a connected knowledge source, analyzes its structure and data, identifies key business insights, and generates a downloadable interactive HTML report. The report includes dynamic filters, interactive charts, sortable and searchable tables with pagination, detailed record drill-down through modal popups, and direct links to open items…",
@@ -26300,8 +26357,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/sharepoint-list-insight-report-generator/"
       },
       "score": 41.2,
-      "origin_rank": 385,
-      "origin_size": 401,
+      "origin_rank": 386,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26349,7 +26406,7 @@
       ]
     },
     {
-      "rank": 386,
+      "rank": 387,
       "ref": "@cat-agent-skills/skill_authoring_coach",
       "title": "Skill Authoring Coach",
       "description": "Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.",
@@ -26373,8 +26430,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/skill-authoring-coach/"
       },
       "score": 41.2,
-      "origin_rank": 386,
-      "origin_size": 401,
+      "origin_rank": 387,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26422,7 +26479,7 @@
       ]
     },
     {
-      "rank": 387,
+      "rank": 388,
       "ref": "@cat-agent-skills/spend_more_time_with_friends_and_family",
       "title": "Spend More Time With Friends & Family",
       "description": "While you're out of office, watches a group chat and answers questions from your local knowledge docs (clearly marked AI-generated), logs anything it can't answer for later, and pings you on Teams if its setup is incomplete.",
@@ -26445,8 +26502,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/spend-more-time-with-friends-and-family/"
       },
       "score": 41.2,
-      "origin_rank": 387,
-      "origin_size": 401,
+      "origin_rank": 388,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26494,7 +26551,7 @@
       ]
     },
     {
-      "rank": 388,
+      "rank": 389,
       "ref": "@cat-agent-skills/style_analyzer",
       "title": "Communication Style Analyzer",
       "description": "Analyzes your Teams chats and emails to build a reusable profile of your writing voice — greetings, tone, length, punctuation, sign-offs, common phrases, and quirks — and saves it to memory for other assistants to use.",
@@ -26519,8 +26576,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/style-analyzer/"
       },
       "score": 41.2,
-      "origin_rank": 388,
-      "origin_size": 401,
+      "origin_rank": 389,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26568,7 +26625,7 @@
       ]
     },
     {
-      "rank": 389,
+      "rank": 390,
       "ref": "@cat-agent-skills/tool_tracer",
       "title": "Tool Tracer",
       "description": "On-demand tool/action trace for Copilot Studio runs (`/special-debug tool-trace` → `tool_trace.json`).",
@@ -26594,8 +26651,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/tool-tracer/"
       },
       "score": 41.2,
-      "origin_rank": 389,
-      "origin_size": 401,
+      "origin_rank": 390,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26643,7 +26700,7 @@
       ]
     },
     {
-      "rank": 390,
+      "rank": 391,
       "ref": "@cat-agent-skills/vacation_urgent_forwarder",
       "title": "Vacation Urgent Forwarder",
       "description": "A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.",
@@ -26666,8 +26723,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/vacation-urgent-forwarder/"
       },
       "score": 41.2,
-      "origin_rank": 390,
-      "origin_size": 401,
+      "origin_rank": 391,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26715,7 +26772,7 @@
       ]
     },
     {
-      "rank": 391,
+      "rank": 392,
       "ref": "@cat-agent-skills/vendor_contract_risk_review",
       "title": "Vendor Contract Risk Review",
       "description": "First-pass review of a vendor contract or SOW for the clauses that commonly cause problems (auto-renewal, liability caps, termination, IP ownership), flagged by risk level to prepare for legal review, not replace it.",
@@ -26740,8 +26797,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/vendor-contract-risk-review/"
       },
       "score": 41.2,
-      "origin_rank": 391,
-      "origin_size": 401,
+      "origin_rank": 392,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26789,7 +26846,7 @@
       ]
     },
     {
-      "rank": 392,
+      "rank": 393,
       "ref": "@cat-agent-skills/whiteboard_to_infographic",
       "title": "Whiteboard to Infographic",
       "description": "Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container.",
@@ -26815,8 +26872,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/whiteboard-to-infographic/"
       },
       "score": 41.2,
-      "origin_rank": 392,
-      "origin_size": 401,
+      "origin_rank": 393,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26864,7 +26921,7 @@
       ]
     },
     {
-      "rank": 393,
+      "rank": 394,
       "ref": "@cat-agent-skills/wikipedia_human_style_writing",
       "title": "Wikipedia Human Style Writing",
       "description": "Rewrite or draft prose so it avoids the tell-tale signs of AI writing, using Wikipedia's 'Signs of AI writing' field guide.",
@@ -26890,8 +26947,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/wikipedia-human-style-writing/"
       },
       "score": 41.2,
-      "origin_rank": 393,
-      "origin_size": 401,
+      "origin_rank": 394,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -26939,7 +26996,7 @@
       ]
     },
     {
-      "rank": 394,
+      "rank": 395,
       "ref": "@cat-agent-skills/work_brief",
       "title": "Work Brief",
       "description": "A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.",
@@ -26965,8 +27022,8 @@
         "url": "https://microsoft.github.io/cat-agent-skills/skills/work-brief/"
       },
       "score": 41.2,
-      "origin_rank": 394,
-      "origin_size": 401,
+      "origin_rank": 395,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.7014,
@@ -27014,7 +27071,7 @@
       ]
     },
     {
-      "rank": 395,
+      "rank": 396,
       "ref": "@kody-w/second_life_agent",
       "title": "Second Life",
       "description": "Drives a headless Playwright browser tab into the live RAPP Commons to join as an avatar, post signed messages, read the stream, and screenshot.",
@@ -27032,8 +27089,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/second_life_agent.py",
       "source": null,
       "score": 40.6,
-      "origin_rank": 395,
-      "origin_size": 401,
+      "origin_rank": 396,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5142,
@@ -27071,7 +27128,7 @@
       ]
     },
     {
-      "rank": 396,
+      "rank": 397,
       "ref": "@kody-w/rapp_x_notary_canary_agent",
       "title": "RAPP X Notary Canary",
       "description": "Validates the Issues-backed RAR notarization lifecycle.",
@@ -27087,8 +27144,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rapp_x_notary_canary_agent.py",
       "source": null,
       "score": 40.5,
-      "origin_rank": 396,
-      "origin_size": 401,
+      "origin_rank": 397,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.45,
@@ -27126,7 +27183,7 @@
       ]
     },
     {
-      "rank": 397,
+      "rank": 398,
       "ref": "@discreetRappers/email_drafting_agent",
       "title": "EmailDrafting",
       "description": "Drafts professional emails and sends via Microsoft Power Automate flow endpoint.",
@@ -27143,8 +27200,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@discreetRappers/email_drafting_agent.py",
       "source": null,
       "score": 38.9,
-      "origin_rank": 397,
-      "origin_size": 401,
+      "origin_rank": 398,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.5535,
@@ -27182,7 +27239,7 @@
       ]
     },
     {
-      "rank": 398,
+      "rank": 399,
       "ref": "@kody-w/rapp_leviathan_factory",
       "title": "RappLeviathanFactory",
       "description": "Retired compatibility adapter. Use @kody-w/full_rapp_leviathan for the clean-room Full RAPP Leviathan protocol.",
@@ -27198,8 +27255,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/rapp_leviathan_factory_agent.py",
       "source": null,
       "score": 38.1,
-      "origin_rank": 398,
-      "origin_size": 401,
+      "origin_rank": 399,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.4592,
@@ -27237,7 +27294,7 @@
       ]
     },
     {
-      "rank": 399,
+      "rank": 400,
       "ref": "@kody-w/hello_world_agent",
       "title": "Hello World",
       "description": "Greets the user by name with a canned hello message; a starter example touching no external systems.",
@@ -27253,8 +27310,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/hello_world_agent.py",
       "source": null,
       "score": 36.7,
-      "origin_rank": 399,
-      "origin_size": 401,
+      "origin_rank": 400,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.45,
@@ -27292,7 +27349,7 @@
       ]
     },
     {
-      "rank": 400,
+      "rank": 401,
       "ref": "@kody-w/example_private",
       "title": "ExamplePrivate",
       "description": "Demonstrates the RAR private-agent stub layer — metadata only, with source resolved from a private GitHub repo at install time.",
@@ -27308,8 +27365,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/private/example_private_agent.py.stub",
       "source": null,
       "score": 32.8,
-      "origin_rank": 400,
-      "origin_size": 401,
+      "origin_rank": 401,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.45,
@@ -27347,7 +27404,7 @@
       ]
     },
     {
-      "rank": 401,
+      "rank": 402,
       "ref": "@kody-w/legal_helper",
       "title": "LegalHelper",
       "description": "Organizes an operator's own notes and open questions to raise with a qualified attorney, never legal advice; gated stub for a private agent.",
@@ -27364,8 +27421,8 @@
       "install": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/legal_helper_agent.py.stub",
       "source": null,
       "score": 32.8,
-      "origin_rank": 401,
-      "origin_size": 401,
+      "origin_rank": 402,
+      "origin_size": 402,
       "components": {
         "community": 0.2958,
         "depth": 0.45,

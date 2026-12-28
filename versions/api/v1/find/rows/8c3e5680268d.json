@@ -1,0 +1,17 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/find.json",
+"sha256": "82a40cb89c21d060259917d4f647c41384e1ae9ef9562b5d43e60ceedce7445c",
+"rows": ["9e1b424a86e8", "6534b569afd6", "8608492025a3", "6b19a8567536", "18b811dd9e5b", "1296cf7978b7", "8cdda0d12aff", "f90cb60cd4e9", "6d9a41805cad", "3dd04b2dcc16", "55427a58ea91", "25e646789ef1", "5f53e164d279", "e6f43f1c8dfd", "6d5359b40d22"],
+"new": {
+"ff2878540385": "\"generated\": \"2026-12-28T06:35:00Z\",\n",
+"888504dbba08": "{\"name\": \"@kody-w/this_computer_agent\", \"kind\": \"agent\", \"title\": \"This computer\", \"what\": \"Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.\", \"page\": \"a/@kody-w/this_computer_agent/\"},\n",
+"10e70cfebc2b": "\"@kody-w/this_computer_agent\": {\"does\": \"Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.\", \"tags\": [\"computer\", \"hardware\", \"pack\", \"look-only\"]},\n",
+"b2a64037dbb6": ["8b39b0791c59", "e4522301f722", "ff2878540385", "9a665dbe0800"],
+"5567d4d783f2": ["f6172c3dc64b", "9d028c5f2d12", "232a2a7c23b8", "3d9a55f08535", "8b136cc5afc3", "ee60304424e5", "ab96e23156be", "888504dbba08", "402eb7c619d6", "a4f166be679d", "b41f838fb3f0"],
+"ad650455f7ab": ["b199febdd52a", "022b24e46a67", "babd453bbbd7", "63ff6d12ee8d", "e59d0ebd0c5f", "33a69efe7ec9", "3cfef4742675", "e89b728eb73c", "10e70cfebc2b", "84f7977b18b2", "d2e288f8cf88", "65ccea35c2ec", "22769403a5ad", "90e8e5464977", "1b963358f024", "7e47f4de5e02", "0e3d6ba9bb24", "302a164b127d", "8228a79b6bb9", "52c0a1b8a2a1", "ae9ea0a3e201", "fb33a3154f57", "fe9ad67a0c9d", "f757e11f8128", "bd1e9f646e31", "7af5a7e177d9", "5b81efdd6414", "b026bf062f6c", "653d95276014", "09c181e4f806", "72d03864ff60"],
+"9e1b424a86e8": ["b2a64037dbb6", "3618298a0208", "4b51723ec554", "f98d1a295ad6", "e6aafc730e25", "62a6ca7b8534", "1d47156c6abe", "42411fc603fe", "d550f6fa7140"],
+"8608492025a3": ["5567d4d783f2", "4713311be1a6", "36bf9b1f17ac", "1e0d7a7256ee", "e65cf93460a5", "5873552e23a3", "aac9cc380d84", "2839dafdcc1e", "f57c0706dcbb", "48d9536cff85", "21def5040302", "f9881bca6bd0"],
+"8cdda0d12aff": ["4a1f1bfda90d", "7aec142c8922", "6888ed6a67d4", "ad650455f7ab", "ade427eb228a", "0053bd84e4d7", "6681a04b565c", "691cbb351837", "c9a1f8f5a6ed", "7d3edf27fb8c", "570d30974bda", "1912f70aa418", "3faa14a6fec5", "28673f2186be", "0f0014cd2c03", "5b59b45ad07f", "5b8c5e828d60"]
+}
+}

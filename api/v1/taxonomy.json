@@ -1,6 +1,6 @@
 {
   "schema": "rar-taxonomy/1.0",
-  "generated": "2026-12-26T00:13:39Z",
+  "generated": "2026-12-28T06:35:00Z",
   "categories": [
     {
       "name": "general",
@@ -16,7 +16,7 @@
     },
     {
       "name": "devtools",
-      "count": 33
+      "count": 34
     },
     {
       "name": "integrations",
@@ -70,7 +70,7 @@
     },
     {
       "name": "@kody-w",
-      "count": 84
+      "count": 85
     },
     {
       "name": "@rapp",
@@ -112,7 +112,7 @@
     },
     {
       "name": "community",
-      "count": 83
+      "count": 84
     },
     {
       "name": "official",

@@ -22131,8 +22131,19 @@
       "status": "active",
       "updated_at": "2026-11-04T19:45:01.364575+00:00",
       "version": "1.0.2"
+    },
+    "@kody-w/this_computer_agent": {
+      "status": "active",
+      "version": "1.0.0",
+      "quality_tier": "community",
+      "owner_github_id": 1735900,
+      "owner_github_login": "kody-w",
+      "canonical_path": "agents/@kody-w/this_computer_agent.py",
+      "sha256": "f7924e3d532ea4872a0ef8da8ee73cda0b6fda6791d67018db1c35c2f977e81b",
+      "latest_receipt": "rar_dfd38de6a9ab286919d8f569b475350edc673f3196ff981523559a058c8f4724",
+      "updated_at": "2026-12-28T06:36:05.483649+00:00"
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-27T02:02:30.726712+00:00"
+  "updated_at": "2026-12-28T06:36:05.483649+00:00"
 }

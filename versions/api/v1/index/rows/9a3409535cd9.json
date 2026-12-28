@@ -1,0 +1,10 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/index.json",
+"sha256": "55905d0a8f9643a555094e76bee4ffd789b5f42c9f1a83fb1fe661b37e9838e6",
+"rows": ["ede70eabd198", "602a9072a09e", "cc3b59b7b171", "3e096bf9ee10", "73516856bbe6", "bfeec75419d4", "b24de62947f4", "bbf91b162016", "4260c90ada8b", "e8ed5e337209", "04b17e4f0445", "cfc5550ad481", "f36567056016", "f44a9a5bf89c", "fb1d46402a95", "dfc7d55b3fd8", "ee86c22928d5", "a040c0318d2b", "520b87f609bf", "8d2d1ec6b9c3", "9de09fcf7638", "6940b3c908d0", "942e022d7f73", "c460ae24dba5"],
+"new": {
+"85eeb95e543b": "    {\n      \"id\": \"kody-w__this_computer_agent\",\n      \"name\": \"This computer\",\n      \"rar_name\": \"@kody-w/this_computer_agent\",\n      \"publisher\": \"@kody-w\",\n      \"category\": \"devtools\",\n      \"version\": \"1.0.0\",\n      \"has_card\": true,\n      \"url\": \"https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__this_computer_agent.json\",\n      \"sprite\": \"https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/kody-w__this_computer_agent.svg\",\n      \"py\": \"https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/kody-w__this_computer_agent.py\",\n      \"card\": null\n    },\n",
+"9de09fcf7638": ["282f024db595", "3058c39a9448", "435fb63a8ecd", "087f6dc3d2bf", "85eeb95e543b", "9e5e32d85091", "648a44f6ee1c", "19f1596019a0"]
+}
+}

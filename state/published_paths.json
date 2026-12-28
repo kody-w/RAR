@@ -4,8 +4,8 @@
   "policy": "Append-only. Every path listed here has been published on main and must resolve forever. Add freely. Edit in place. Deprecate with a label. Never move, never rename, never delete.",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
-  "generated": "2026-12-28T03:03:27Z",
-  "count": 2030,
+  "generated": "2026-12-28T06:36:56Z",
+  "count": 2031,
   "paths": {
     "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py": {
       "name": "@aibast-agents-library/account_intelligence",
@@ -8126,6 +8126,10 @@
     "agents/@cat-agent-skills/wild_fonts_showcase_agent.py": {
       "name": "@cat-agent-skills/wild_fonts_showcase",
       "first_seen": "2026-12-26T00:15:42Z"
+    },
+    "agents/@kody-w/this_computer_agent.py": {
+      "name": "@kody-w/this_computer_agent",
+      "first_seen": "2026-12-28T06:36:56Z"
     }
   },
   "pages": [
@@ -9627,6 +9631,8 @@
     "stacks/rapp-trinity/decks/five-strangers/table.json",
     "stacks/rapp-trinity/decks/works-first-time/deck.json",
     "stacks/rapp-trinity/decks/works-first-time/match.json",
-    "stacks/rapp-trinity/decks/works-first-time/table.json"
+    "stacks/rapp-trinity/decks/works-first-time/table.json",
+    "a/@kody-w/this_computer_agent/agent.md",
+    "a/@kody-w/this_computer_agent/index.html"
   ]
 }

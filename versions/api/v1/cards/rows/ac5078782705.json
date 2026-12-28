@@ -1,0 +1,12 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/cards.json",
+"sha256": "4d032e489722d385a7f14ba18414a6dadc8b53bdb1326ae76c869c4a19318609",
+"rows": ["78357a4736b2", "005123001ad3", "1a044bef5d8d", "be81689a2ab5", "e7764835ca40", "3bcd4b9ede0c", "19f97f16efc8", "30f974b1f172", "a1cd1f204f94", "50d87b776aad", "d5d2ede41947", "ae205744ef4f", "3bcc89f6950c", "782186f00ac7", "237a6c72a49d", "cab08d9c639f", "5f73dc5f2081", "4e8c43d7db8c", "8d9ffba80ae7", "5f735789c497", "5f75e88de639", "2f4cf059f5fc", "263446965a24", "ec441616ae8e", "d4843952feef", "dfc9efcdcac2", "3d3518d04fea", "5afcf57f07ea", "d5b670ea1f44", "ef0a896af2c3"],
+"new": {
+"8ca803024d46": "  \"count\": 473,\n",
+"b0f4c58408b2": "    {\n      \"card\": \"rar/2\",\n      \"kind\": \"agent\",\n      \"seed\": \"1041520192223520072531\",\n      \"chant\": \"COMPOUND MATCH GLANCE GLANCE PALADIN MARE PROCLAIM\",\n      \"name\": \"@kody-w/this_computer_agent\",\n      \"title\": \"This computer\",\n      \"what\": \"Says what this computer is and has: system, chip, memory, graphics, free space, clock, how long it is up, known programs and tools.\",\n      \"by\": \"kody-w\",\n      \"version\": \"1.0.0\",\n      \"files\": {\n        \"agents/@kody-w/this_computer_agent.py\": \"f7924e3d532ea4872a0ef8da8ee73cda0b6fda6791d67018db1c35c2f977e81b\"\n      },\n      \"seed_aliases\": [\n        \"17896264188721377286\"\n      ],\n      \"verified\": true\n    },\n",
+"78357a4736b2": ["45dbcb7ea73c", "b814f4752669", "892d58a7962a", "8ca803024d46", "5e4c97668853", "19c79110406f", "2884055739b4", "b3acbf7fe60e", "d57c358848a6", "02de6b62258e", "b8038c744dca", "9645d1f6145e", "d0296a76f616", "4bbe6e0b69aa", "a1f37cc49eed", "977588caae8f", "7e404201a366", "510b0140bf5f", "bced600260c1", "31047bc4364e", "a129862e64e9", "496f0ff1269a", "fc271c8883e0"],
+"5f75e88de639": ["e1e4ec2d937d", "05a28a8532d4", "80cf4d5c9ddf", "3197a52dd7fd", "c9fcea97afa3", "b933cae123e1", "215d57ad3bd8", "9aa24805ca16", "769afd430679", "9b0c21e1a1ed", "4dc057d971a3", "3b38a9e93b38", "1084365c2f88", "2df22b581c7d", "ea5e2be976d2", "aa1c061c180f", "eed82786c738", "21e2767a5c6a", "f72fb3c960dc", "083fbc8e2f3d", "b0f4c58408b2", "1660fa0ff28b", "0c2ce795b3ab", "6acd0afae815", "ba6b9f0656dc", "638b2374160d", "85a016ef7424", "c3820d3cc593", "5a6e95382447", "5cfeaf01cdc0"]
+}
+}
