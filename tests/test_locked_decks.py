@@ -1,4 +1,5 @@
 """A locked card of a deck says what a product is. It changes only with a reason that stays in the deck (ghostdeck.py lock)."""
+import hashlib
 import json
 import shutil
 import subprocess
@@ -54,3 +55,14 @@ def test_what_is_promised_is_held_and_how_far_it_is_true_is_not(tmp_path, change
         assert tool("lock", mine, "The owner decided it.").returncode == 0
         assert tool("check", mine).returncode == 0
         assert json.loads((mine / "deck.json").read_text(encoding="utf-8"))["lock"][-1]["why"] == "The owner decided it."
+
+
+def test_the_page_of_a_deck_offers_the_card_of_todays_deck():
+    """The card's name holds the deck's fingerprint. On 26 December 2026 a deck was changed and its page wasn't made again: the page
+    offered a file that nobody could make, and the robot stopped there, before the decks that came after it."""
+    old = []
+    for page in sorted(KIT.parent.glob("*/decks/*/match.json")):
+        offers, deck = json.loads(page.read_text(encoding="utf-8")).get("card"), page.parent / "deck.json"
+        if offers and offers != f"{page.parent.name}-{hashlib.sha256(deck.read_bytes()).hexdigest()[:8]}.card.html":
+            old.append(f"{page.parent.name}: run ghostdeck.py page {page.parent.relative_to(KIT.parent.parent)}")
+    assert not old, "; ".join(old)

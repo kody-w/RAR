@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-27T03:52:32Z",
+  "generated": "2026-12-28T01:06:57Z",
   "count": 401,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -19509,7 +19509,7 @@
     {
       "name": "ghost-deck",
       "display_name": "Ghost Deck",
-      "version": "0.18.1",
+      "version": "0.18.2",
       "schema": "rapp-rar-stack/1.2",
       "status": "current",
       "path": "stacks/ghost-deck",
@@ -19704,7 +19704,7 @@
           "verified": true
         },
         "decks/index.json": {
-          "sha256": "bf7c0066a38ccf1ff01e14630719a19df369e9296ab314faf84779d94fa78673",
+          "sha256": "311c8df0c8a638a8b3fef3bf7cbecea4c7053aaf8b9f8c671557e0d4c941936d",
           "verified": true
         },
         "decks/lemonade-stand/deck.json": {
@@ -19852,7 +19852,7 @@
           "verified": true
         },
         "decks/rapp-trinity/match.json": {
-          "sha256": "855ac77945c98d3c49e3269d95758c6bdebd1fc24c8a52eda3e5445312b4b4cc",
+          "sha256": "25394dc4ccb91a256e8eddd247ae94cfb0c0b28a3f62cce9f55b8e406c007786",
           "verified": true
         },
         "decks/rapp-trinity/table.json": {
