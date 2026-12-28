@@ -1,0 +1,48 @@
+name: RAR Keeps Going
+
+# Finished work with the label "keep-going" goes in by itself when every rule in
+# scripts/keeps_going.py holds. The program that decides always comes from main,
+# and it reads a pull request without running anything out of it.
+#
+# Off until the owner sets the repository variable KEEPS_GOING to "on". While it
+# is off, a run only says what it would do.
+
+on:
+  workflow_run:
+    workflows: ['Test Suite']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+  checks: read
+  statuses: read
+
+concurrency:
+  group: keeps-going
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    # A run for main itself has nothing to let in, and would only follow its own robots.
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Let one in, if every rule holds
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEEPS_GOING: ${{ vars.KEEPS_GOING }}
+        run: |
+          set -o pipefail
+          python scripts/keeps_going.py tick 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
