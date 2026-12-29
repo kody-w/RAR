@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-28T14:32:39Z",
+ "generated_at": "2026-12-29T13:42:17Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -10,26 +10,26 @@
   "forks": 1,
   "watchers": 0,
   "open_issues": 18,
-  "size_kb": 217578,
+  "size_kb": 218477,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-28T09:09:51Z",
+  "pushed_at": "2026-12-29T04:06:06Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 32042,
-  "clones": 29493,
-  "cdn_hits": 1370,
+  "downloads": 38355,
+  "clones": 30552,
+  "cdn_hits": 6624,
   "release_downloads": 1179,
-  "agent_file_downloads": 32,
-  "clones_excluding_ci_estimate": 23377,
-  "ci_clone_estimate": 6116,
-  "page_views": 469,
-  "clone_uniques_14d": 667,
-  "view_uniques_14d": 37,
-  "clone_uniques_daily_sum": 4928,
-  "view_uniques_daily_sum": 248,
-  "days_tracked": 139,
+  "agent_file_downloads": 47,
+  "clones_excluding_ci_estimate": 24392,
+  "ci_clone_estimate": 6160,
+  "page_views": 474,
+  "clone_uniques_14d": 747,
+  "view_uniques_14d": 40,
+  "clone_uniques_daily_sum": 5093,
+  "view_uniques_daily_sum": 252,
+  "days_tracked": 140,
   "tracking_since": "2026-07-14",
   "agents": 402,
   "swarms": 2,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-09-29",
-   "clones": 61,
-   "clone_uniques": 7,
-   "views": 0,
-   "cdn": 0
-  },
   {
    "date": "2026-09-30",
    "clones": 93,
@@ -676,6 +669,13 @@
    "clones": 1312,
    "clone_uniques": 186,
    "views": 8,
+   "cdn": 5254
+  },
+  {
+   "date": "2026-12-28",
+   "clones": 1059,
+   "clone_uniques": 165,
+   "views": 5,
    "cdn": 0
   }
  ],
@@ -718,6 +718,12 @@
     "uniques": 1
    },
    {
+    "path": "/kody-w/RAR/commit/d4baed173ffcccce10de821286792ccf3120825f",
+    "title": "/commit/d4baed173ffcccce10de821286792ccf3120825f",
+    "count": 1,
+    "uniques": 1
+   },
+   {
     "path": "/kody-w/RAR/discussions/451",
     "title": "/discussions/451",
     "count": 1,
@@ -734,19 +740,13 @@
     "title": "/issues/132",
     "count": 1,
     "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/issues/14",
-    "title": "/issues/14",
-    "count": 1,
-    "uniques": 1
    }
   ],
   "referrers": [
    {
     "referrer": "github.com",
-    "count": 10,
-    "uniques": 9
+    "count": 11,
+    "uniques": 10
    },
    {
     "referrer": "Bing",
@@ -764,28 +764,34 @@
     "uniques": 1
    }
   ],
-  "clones_14d": 7537,
-  "views_14d": 46,
+  "clones_14d": 8500,
+  "views_14d": 50,
   "live": true,
-  "as_of": "2026-12-28T14:32:39Z"
+  "as_of": "2026-12-29T13:42:17Z"
  },
  "cdn": {
-  "total_hits": 1370,
-  "bandwidth": 41069094,
-  "rank": 529912,
-  "agent_hits": 32,
+  "total_hits": 6624,
+  "bandwidth": 79701633,
+  "rank": 178985,
+  "agent_hits": 47,
   "files": [
    {
     "file": "/registry.json",
-    "hits": 53,
+    "hits": 56,
     "agent": null,
     "kind": "registry"
    },
    {
     "file": "/agents/@cat-agent-skills/browser_uat_analyst_agent.py",
-    "hits": 17,
+    "hits": 20,
     "agent": "@cat-agent-skills/browser_uat_analyst",
     "kind": "agent"
+   },
+   {
+    "file": "/agents/@aibast-agents-library/healthcare_stacks/staff_credentialing_stack/staff_credentialing_agent.py",
+    "hits": 8,
+    "agent": null,
+    "kind": "asset"
    },
    {
     "file": "/agents/@rapp/learn_new_agent.py",
@@ -794,16 +800,196 @@
     "kind": "agent"
    },
    {
-    "file": "/agents/@aibast-agents-library/healthcare_stacks/staff_credentialing_stack/staff_credentialing_agent.py",
+    "file": "/agents/@kody-w/agent_team_agent.py",
+    "hits": 7,
+    "agent": "@kody-w/agent_team_agent",
+    "kind": "agent"
+   },
+   {
+    "file": "/api.json",
+    "hits": 7,
+    "agent": null,
+    "kind": "registry"
+   },
+   {
+    "file": "/api/v1/agent/rapp__hacker_news.py",
+    "hits": 7,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/build_registry.py",
+    "hits": 7,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/CLAUDE.md",
+    "hits": 7,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/manifest.json",
+    "hits": 7,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/peers.json",
+    "hits": 7,
+    "agent": null,
+    "kind": "registry"
+   },
+   {
+    "file": "/.github/workflows/approve-agent-batch.yml",
+    "hits": 6,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/.github/workflows/rappterpedia-heartbeat.yml",
+    "hits": 6,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/agents/@aibast-agents-library/b2c_sales_stacks/customer_360_speech_stack/customer_360_speech_agent.py",
+    "hits": 6,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/agents/@aibast-agents-library/b2c_sales_stacks/customer_loyalty_rewards_stack/customer_loyalty_rewards_agent.py",
+    "hits": 6,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/agents/@aibast-agents-library/energy_stacks/asset_maintenance_forecast_stack/asset_maintenance_forecast_agent.py",
+    "hits": 6,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/agents/@aibast-agents-library/manufacturing_stacks/maintenance_scheduling_stack/maintenance_scheduling_agent.py",
+    "hits": 6,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/agents/@aibast-agents-library/professional_services_stacks/client_health_score_stack/client_health_score_agent.py",
+    "hits": 6,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/agents/@cat-agent-skills/lab_column_mapper_agent.py",
+    "hits": 6,
+    "agent": "@cat-agent-skills/lab_column_mapper",
+    "kind": "agent"
+   },
+   {
+    "file": "/agents/@discreetRappers/rapp_pipeline_agent.py",
+    "hits": 6,
+    "agent": "@discreetRappers/rapp_pipeline_agent",
+    "kind": "agent"
+   },
+   {
+    "file": "/.github/workflows/approve-agent.yml",
     "hits": 5,
     "agent": null,
     "kind": "asset"
    },
    {
-    "file": "/agents/@kody-w/agent_team_agent.py",
-    "hits": 4,
-    "agent": "@kody-w/agent_team_agent",
-    "kind": "agent"
+    "file": "/CONSTITUTION.md",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/CONTRIBUTING.md",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/HELLO.md",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/NEIGHBORHOOD_PROTOCOL.md",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/pyproject.toml",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/rapp_sdk.py",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/rar.config.json",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/README.md",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/robots.txt",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/security_scan.py",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/seed-index.json",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/sitemap.xml",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/sources.json",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/template_agent.py",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
+   },
+   {
+    "file": "/TRADEMARKS.md",
+    "hits": 5,
+    "agent": null,
+    "kind": "asset"
    },
    {
     "file": "/aliases.json",
@@ -812,37 +998,7 @@
     "kind": "asset"
    },
    {
-    "file": "/api.json",
-    "hits": 4,
-    "agent": null,
-    "kind": "registry"
-   },
-   {
-    "file": "/api/v1/agent/rapp__hacker_news.py",
-    "hits": 4,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/build_registry.py",
-    "hits": 4,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/CLAUDE.md",
-    "hits": 4,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
     "file": "/llms.txt",
-    "hits": 4,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/manifest.json",
     "hits": 4,
     "agent": null,
     "kind": "asset"
@@ -856,162 +1012,6 @@
    {
     "file": "/nav.js",
     "hits": 4,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/peers.json",
-    "hits": 4,
-    "agent": null,
-    "kind": "registry"
-   },
-   {
-    "file": "/.github/ISSUE_TEMPLATE/config.yml",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/.github/workflows/approve-agent-batch.yml",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/.github/workflows/rappterpedia-heartbeat.yml",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@aibast-agents-library/b2c_sales_stacks/customer_360_speech_stack/customer_360_speech_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@aibast-agents-library/b2c_sales_stacks/customer_loyalty_rewards_stack/customer_loyalty_rewards_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@aibast-agents-library/energy_stacks/asset_maintenance_forecast_stack/asset_maintenance_forecast_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@aibast-agents-library/manufacturing_stacks/maintenance_scheduling_stack/maintenance_scheduling_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@aibast-agents-library/professional_services_stacks/client_health_score_stack/client_health_score_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@borg/hacker_news_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cat-agent-skills/lab_column_mapper_agent.py",
-    "hits": 3,
-    "agent": "@cat-agent-skills/lab_column_mapper",
-    "kind": "agent"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/adaptive_card_configure_and_manage_geofencing_and_geolocation_settings_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/adaptive_card_configure_and_manage_store_devices_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/adaptive_card_configure_and_manage_surveys_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/audit_configure_and_administer_workflows_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/audit_configure_and_manage_copilot_capabilities_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/audit_configure_and_manage_file_storage_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/audit_configure_and_manage_reporting_and_analytics_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/bulk_update_configure_and_maintain_electronically_generated_documents_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/bulk_update_configure_and_manage_agents_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/bulk_update_configure_and_management_office_apps_and_add_ins_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/bulk_update_enable_and_configure_audit_logs_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_adjust_notifications_and_alerts_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_allocate_or_assign_software_licenses_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_analyze_account_payable_agent.py",
-    "hits": 3,
-    "agent": null,
-    "kind": "asset"
-   },
-   {
-    "file": "/agents/@cowork-cookbook/configure_analyze_and_segment_goods_and_services_agent.py",
-    "hits": 3,
     "agent": null,
     "kind": "asset"
    }
@@ -3911,6 +3911,11 @@
       "name": "kody-w-the_lantern_agent__eaa7e2212c4d.card.html",
       "downloads": 1,
       "size": 444265
+     },
+     {
+      "name": "kody-w-this_computer_agent__c7eaa7aaf679.card.html",
+      "downloads": 0,
+      "size": 275480
      },
      {
       "name": "kody-w-thread_tracker_agent__54bf1f4aadd9.card.html",
@@ -7151,6 +7156,11 @@
       "size": 56290
      },
      {
+      "name": "rar_kody_w_this_computer__6437184b3ab6_agent.py",
+      "downloads": 0,
+      "size": 9780
+     },
+     {
       "name": "rar_kody_w_thread_tracker__c6768a7a25c2_agent.py",
       "downloads": 1,
       "size": 10424
@@ -8844,7 +8854,7 @@
     "publisher": "@cat-agent-skills",
     "category": "general",
     "tier": "frontier",
-    "downloads": 17,
+    "downloads": 20,
     "up": 0,
     "score": 0,
     "reviews": 0,
@@ -8878,7 +8888,7 @@
     "publisher": "@kody-w",
     "category": "productivity",
     "tier": "community",
-    "downloads": 4,
+    "downloads": 7,
     "up": 0,
     "score": 0,
     "reviews": 0,
@@ -8895,7 +8905,7 @@
     "publisher": "@cat-agent-skills",
     "category": "general",
     "tier": "frontier",
-    "downloads": 3,
+    "downloads": 6,
     "up": 0,
     "score": 0,
     "reviews": 0,
@@ -8905,6 +8915,23 @@
     "added_at": "2026-07-31T22:43:16-04:00",
     "file": "agents/@cat-agent-skills/lab_column_mapper_agent.py",
     "description": "When a health system's lab results ingestion pipeline hits an unknown column header, this skill semantically matches the source column against the canonical clinical schema (LOINC-anchored), scoped by lab and clinical domain, and writes a suggested mapping to a Dataverse review queue for a clinical informatics steward to approve."
+   },
+   {
+    "name": "@discreetRappers/rapp_pipeline_agent",
+    "display_name": "RAPP",
+    "publisher": "@discreetRappers",
+    "category": "pipeline",
+    "tier": "community",
+    "downloads": 6,
+    "up": 0,
+    "score": 0,
+    "reviews": 0,
+    "rating": 0.0,
+    "lines": 3009,
+    "size_kb": 122.7,
+    "added_at": "2026-04-06T16:39:03-04:00",
+    "file": "agents/@discreetRappers/rapp_pipeline_agent.py",
+    "description": "Runs the full RAPP pipeline \u2014 discovery, MVP, code gen, quality gates QG1-QG6, PDF reports \u2014 using Azure OpenAI and Azure File Storage."
    }
   ],
   "most_upvoted": [
@@ -9072,7 +9099,7 @@
     "publisher": "@discreetRappers",
     "category": "pipeline",
     "tier": "community",
-    "downloads": 0,
+    "downloads": 6,
     "up": 0,
     "score": 0,
     "reviews": 0,
@@ -9464,7 +9491,7 @@
    {
     "name": "@cat-agent-skills",
     "agents": 167,
-    "downloads": 20,
+    "downloads": 26,
     "score": 0,
     "reviews": 0,
     "lines": 45424,
@@ -9482,7 +9509,7 @@
    {
     "name": "@kody-w",
     "agents": 85,
-    "downloads": 4,
+    "downloads": 7,
     "score": 1,
     "reviews": 1,
     "lines": 75133,
@@ -9500,7 +9527,7 @@
    {
     "name": "@discreetRappers",
     "agents": 13,
-    "downloads": 0,
+    "downloads": 6,
     "score": 0,
     "reviews": 0,
     "lines": 17186,
@@ -9565,14 +9592,14 @@
    {
     "name": "general",
     "agents": 181,
-    "downloads": 20,
+    "downloads": 26,
     "score": 0,
     "reviews": 0
    },
    {
     "name": "productivity",
     "agents": 61,
-    "downloads": 4,
+    "downloads": 7,
     "score": 0,
     "reviews": 0
    },
@@ -9600,7 +9627,7 @@
    {
     "name": "pipeline",
     "agents": 19,
-    "downloads": 0,
+    "downloads": 6,
     "score": 0,
     "reviews": 0
    },
@@ -9671,21 +9698,28 @@
  },
  "agent_metrics": {
   "@cat-agent-skills/browser_uat_analyst": {
-   "d": 17,
+   "d": 20,
    "u": 0,
    "s": 0,
    "r": 0,
    "rt": 0.0
   },
   "@cat-agent-skills/lab_column_mapper": {
-   "d": 3,
+   "d": 6,
+   "u": 0,
+   "s": 0,
+   "r": 0,
+   "rt": 0.0
+  },
+  "@discreetRappers/rapp_pipeline_agent": {
+   "d": 6,
    "u": 0,
    "s": 0,
    "r": 0,
    "rt": 0.0
   },
   "@kody-w/agent_team_agent": {
-   "d": 4,
+   "d": 7,
    "u": 0,
    "s": 0,
    "r": 0,
