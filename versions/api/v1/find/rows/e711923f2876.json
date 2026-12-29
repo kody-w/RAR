@@ -1,0 +1,17 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/find.json",
+"sha256": "e3bf1cee045ff085c4820f82c6497ee861ddcd3989a8e804746b57143c312a02",
+"rows": ["2798d2e12e43", "6534b569afd6", "c04464898045", "6b19a8567536", "18b811dd9e5b", "d13c7fa61786", "f90cb60cd4e9", "6d9a41805cad", "3dd04b2dcc16", "55427a58ea91", "25e646789ef1", "5f53e164d279", "e6f43f1c8dfd", "6d5359b40d22"],
+"new": {
+"6afa547bf7d2": "\"generated\": \"2026-12-29T19:02:11Z\",\n",
+"670ce867b364": "{\"name\": \"articulation-trainer\", \"kind\": \"stack\", \"title\": \"Articulation Trainer\", \"what\": \"A 3 minute speech game on one card you can hand to anyone.\", \"adds\": 1, \"page\": \"a/articulation-trainer/\"},\n",
+"8ae268bf61b6": "\"articulation-trainer\": {\"does\": \"A 3 minute speech game on one card you can hand to anyone. Tap the mouth, say the word, tap when it is clear. The card file holds the game and the agent, and works with no internet.\", \"tags\": []},\n",
+"b8f4beb35e39": ["8b39b0791c59", "e4522301f722", "6afa547bf7d2", "9a665dbe0800"],
+"f49654847df4": ["96bd13d844dc", "eff77899dcb6", "1909d8268c32", "670ce867b364", "7ea6bb4a8ae2", "f049107ae792", "6b426bc1b272", "083320ec6853", "b5caf1c9a5d1", "f4695809477d", "1e30e6465977", "044f5df8a41f", "cfeeabca3eb6", "b9453aad18f1", "ba9f11bec469", "e67ed74f8023", "c2e91f619304", "1704a47b40fc", "9f063f650378", "cd2435775eb4", "01f2ce7bfd0f", "16e74423a4f9", "fce98ae61558", "e69ac6c6d477", "b595052cc034", "c5fe7ea8d608", "911fe8ee0018", "bb917e7e63c7", "957ff62267e6", "95174240821f", "eaf5d027f634", "e8d30084d073", "7e809feb32da", "6b867f59e264", "d5f9d25e912b", "5e4dfb176202", "5bbf7032f7d8", "fc7236a65afd", "b0f23615ef84", "e92c32b3eddc", "6518d64a82e9", "faba7d8a86d1", "13b766e9cf98", "5c2e892f9e4a", "cee83151f565", "3f49be8d6216", "94c68028575e", "670ea39ff91f", "7e35707b87e8", "35e32bf0857e", "375ba791772e", "b9797cf66abf", "464f28d1ef10"],
+"0ea141eaa46a": ["db9a10da36a4", "a94bd334e7f8", "16e1c9aeaf6f", "f0c020938bbc", "80a1dbf6d1c1", "65ebed6758e8", "2399b1bf7acd", "dafd57f17419", "ed8f9a9b50a8", "0e4422d7f911", "bf5b8f0ccb74", "40dccbde013c", "e1855adbb10f", "d9ddba72b5fe", "c7789435441c", "1c68bb40faf4", "8ae268bf61b6", "814cb665f2d9", "58853a1391be", "53ceab486dc8", "03d54ed19ae4", "40460372f702", "01e5451bd3fe", "6e416968d328", "f6219f74e0d2", "d6afc6436383", "1f1728c56e0d", "ed5e1523c8db", "c592e4612551", "8779055751c3", "a2cf8e1db646", "b2801b86d322", "5770420c9e25", "b896ca859f76", "4b23097c27d8", "66f7026da001", "7dcfd40ddaf0"],
+"2798d2e12e43": ["b8f4beb35e39", "3618298a0208", "4b51723ec554", "f98d1a295ad6", "e6aafc730e25", "543719eefd02", "1d47156c6abe", "42411fc603fe", "d550f6fa7140"],
+"c04464898045": ["5567d4d783f2", "4713311be1a6", "36bf9b1f17ac", "f49654847df4", "e65cf93460a5", "5873552e23a3", "aac9cc380d84", "2839dafdcc1e", "f57c0706dcbb", "48d9536cff85", "21def5040302", "f9881bca6bd0"],
+"d13c7fa61786": ["5a73776902ff", "cb9bcdcee867", "333e89defbe4", "4a1f1bfda90d", "7aec142c8922", "6888ed6a67d4", "ad650455f7ab", "ade427eb228a", "0ea141eaa46a", "6681a04b565c", "691cbb351837", "c9a1f8f5a6ed", "7d3edf27fb8c", "570d30974bda", "1912f70aa418", "3faa14a6fec5", "28673f2186be", "0f0014cd2c03", "5b59b45ad07f", "5b8c5e828d60"]
+}
+}

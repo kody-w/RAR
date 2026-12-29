@@ -1,0 +1,19 @@
+{
+  "name": "articulation-trainer",
+  "version": "1.2.0",
+  "description": "A 3 minute speech game on one card you can hand to anyone. Tap the mouth, say the word, tap when it is clear. The card file holds the game and the agent, and works with no internet.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "mcpServers": {
+    "rar-articulation-trainer": {
+      "command": "python3",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server.py"
+      ]
+    }
+  }
+}

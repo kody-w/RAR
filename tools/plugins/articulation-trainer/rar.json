@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "articulation-trainer",
+  "version": "1.2.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/articulation-trainer",
+  "agents": {
+    "articulation_trainer_agent.py": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3"
+  },
+  "also": {}
+}

@@ -4,7 +4,7 @@
   "policy": "Append-only. Every path listed here has been published on main and must resolve forever. Add freely. Edit in place. Deprecate with a label. Never move, never rename, never delete.",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
-  "generated": "2026-12-29T18:38:55Z",
+  "generated": "2026-12-29T19:03:25Z",
   "count": 2031,
   "paths": {
     "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py": {
@@ -8224,7 +8224,8 @@
     "whitepaper.html",
     "docs/pitch.html",
     "docs/stats.html",
-    "blog/posts/016-deck-first-design.html"
+    "blog/posts/016-deck-first-design.html",
+    "stacks/articulation-trainer/play-articulation-trainer.html"
   ],
   "files": [
     "stacks/agent-team/.from-rapp-store",
@@ -9633,6 +9634,11 @@
     "stacks/rapp-trinity/decks/works-first-time/match.json",
     "stacks/rapp-trinity/decks/works-first-time/table.json",
     "a/@kody-w/this_computer_agent/agent.md",
-    "a/@kody-w/this_computer_agent/index.html"
+    "a/@kody-w/this_computer_agent/index.html",
+    "a/articulation-trainer/index.html",
+    "stacks/articulation-trainer/README.md",
+    "stacks/articulation-trainer/articulation_trainer_agent.py",
+    "stacks/articulation-trainer/pack.json",
+    "stacks/articulation-trainer/play-articulation-trainer.html"
   ]
 }

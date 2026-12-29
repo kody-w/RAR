@@ -1,8 +1,9 @@
 {
   "schema": "rar-plugins/1.0",
-  "count": 43,
+  "count": 44,
   "plugins": {
     "agent-team": "0.1.1",
+    "articulation-trainer": "1.2.0",
     "blackbox": "0.2.0",
     "bookfactory": "0.3.2",
     "brain": "0.1.1",
@@ -53,6 +54,13 @@
       "about": "The persona-routing brain of Bill Whalen's Agent Team Starter Kit, ported to a single rapplication. Given a project goal, returns the outcome frame, persona route, paste-ready GitHub issue body, and the needs-you questions the team would surface.",
       "version": "0.1.1",
       "sha256": "b67873d50511311c5d4b91c700327f4f59d767ce8fffee969db101e87224e12f"
+    },
+    "articulation-trainer": {
+      "folder": "articulation-trainer",
+      "title": "Articulation Trainer",
+      "about": "A 3 minute speech game on one card you can hand to anyone. Tap the mouth, say the word, tap when it is clear. The card file holds the game and the agent, and works with no internet.",
+      "version": "1.2.0",
+      "sha256": "e86bf2b904947c55c31fe3f94426cca4bc72b453d28f9e533d75d80cd95b0435"
     },
     "blackbox": {
       "folder": "blackbox",

@@ -69,6 +69,19 @@
       ]
     },
     {
+      "name": "articulation-trainer",
+      "description": "A 3 minute speech game on one card you can hand to anyone. Tap the mouth, say the word, tap when it is clear. The card file holds the game and the agent, and works with no internet.",
+      "source": "./tools/plugins/articulation-trainer",
+      "version": "1.2.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
       "name": "blackbox",
       "description": "Ask your Brainstem what your computer did while you were not looking: what is using the most memory, why it restarted, what is frozen, what the guard did overnight, and let a frozen job carry on or stop it. A recorder that runs beside the Brainstem and one agent file that speaks for it; the kernel is untouched. STAGING: one install, one day of use; it moves down a layer only after real users...",
       "source": "./tools/plugins/blackbox",

@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-29T18:44:20Z",
+  "generated_at": "2026-12-29T19:02:11Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -27931,6 +27931,36 @@
       "say": "Offers reminders, forgets a note when you ask, and reads back what you talked about today.",
       "needs": "the AI Raptr app, which shows the reminder button and keeps today's talk",
       "_seed_text": "14977229484770492416"
+    },
+    {
+      "name": "articulation-trainer",
+      "display_name": "Articulation Trainer",
+      "version": "1.2.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/articulation-trainer",
+      "purpose": "A 3 minute speech game on one card you can hand to anyone. Tap the mouth, say the word, tap when it is clear. The card file holds the game and the agent, and works with no internet.",
+      "files": {
+        "README.md": {
+          "sha256": "a989a185023ddd33a83a20b4a48bb7ec4299c096bef3d5c05f3823ed0cec8cbc",
+          "verified": true
+        },
+        "articulation_trainer_agent.py": {
+          "sha256": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3",
+          "verified": true
+        },
+        "play-articulation-trainer.html": {
+          "sha256": "a4fbdb7bcd58056511d656a97cf2f7c476597c3d48079c447f518d8da3b6d365",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "app",
+      "_seed": 13858724686977835008,
+      "_incantation": "FORGE CHISEL PANTHER SCHEME CLASP THORN STAMP",
+      "adds": 1,
+      "_seed_text": "13858724686977835008"
     },
     {
       "name": "blackbox",
