@@ -1,0 +1,35 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "articulation-trainer",
+  "display_name": "Articulation Trainer",
+  "version": "1.2.0",
+  "maturity": "staging",
+  "purpose": "A 3 minute speech game on one card you can hand to anyone. Tap the mouth, say the word, tap when it is clear. The card file holds the game and the agent, and works with no internet.",
+  "kind_label": "rapplication",
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "articulation_trainer_agent.py"
+    ],
+    "pages": [
+      "play-articulation-trainer.html"
+    ],
+    "destination": "agents/",
+    "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- articulation-trainer"
+  },
+  "files": {
+    "README.md": {
+      "size": 1311,
+      "sha256": "a989a185023ddd33a83a20b4a48bb7ec4299c096bef3d5c05f3823ed0cec8cbc"
+    },
+    "articulation_trainer_agent.py": {
+      "source": "agents/@kody-w/articulation_trainer_agent.py",
+      "size": 48229,
+      "sha256": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3"
+    },
+    "play-articulation-trainer.html": {
+      "size": 24783,
+      "sha256": "a4fbdb7bcd58056511d656a97cf2f7c476597c3d48079c447f518d8da3b6d365"
+    }
+  }
+}

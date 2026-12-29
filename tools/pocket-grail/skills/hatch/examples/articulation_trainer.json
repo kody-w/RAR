@@ -5,7 +5,7 @@
    {
     "say": "People keep telling me I mumble. Got five minutes?",
     "agent": "ArticulationTrainer",
-    "log": "5 minute session"
+    "log": "Trainer page ready|5 minute session"
    }
   ]
  },
@@ -191,6 +191,26 @@
     "say": "show me the speech trainer app",
     "agent": "ArticulationTrainer",
     "log": "Trainer page ready"
+   }
+  ]
+ },
+ {
+  "name": "a short break",
+  "turns": [
+   {
+    "say": "I have a break",
+    "agent": "ArticulationTrainer",
+    "log": "Trainer page ready|3 minute session"
+   }
+  ]
+ },
+ {
+  "name": "three minutes to practice speaking",
+  "turns": [
+   {
+    "say": "I've got 3 minutes, let me practice my speech",
+    "agent": "ArticulationTrainer",
+    "log": "Trainer page ready|3 minute session"
    }
   ]
  }
