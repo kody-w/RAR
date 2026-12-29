@@ -477,7 +477,7 @@
       ]
     },
     {
-      "bytes": 923951,
+      "bytes": 925325,
       "channel": "native",
       "files": 40,
       "id": "native-29",
@@ -23585,7 +23585,7 @@
     {
       "bundle": "native-29",
       "channel": "native",
-      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your progress inside its own file, and opens a one-tap, 3 minute practice game.",
       "example_args": {
         "action": "session",
         "minutes": 5,
@@ -23594,22 +23594,22 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "8d064e03f2947298eed8feb14a6d82abb0d1fba2155d4cc415af6025f3237062",
+          "sha256": "072b06a47662621b476d4dd93935025fef1e2290e310d16aa01850509cf17fd3",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/SKILL.md"
         },
         {
           "path": "articulation_trainer_agent.py",
-          "sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
+          "sha256": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/articulation_trainer_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "06c96253857c08d4dea68096d8a2061bcb496a589b06ef733644302dca9191c2",
+          "sha256": "92bb51dd4a699a6175287f7e8ecc5eef38215f8e903bf740706176fd13322c5f",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/rapp/agent.lock.json"
         },
         {
           "path": "rapp/toasted.md",
-          "sha256": "c16e4e70bc88a97aed60de314bf6322446a1dacecb7b20742a8d2dbf421d8e05",
+          "sha256": "b665ddcf3d1ef4a6ae3c0f1bc7da05e40a2ebd3e3e2ffe10dce157ed85da6c90",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/rapp/toasted.md"
         },
         {
@@ -23656,7 +23656,7 @@
             "type": "string"
           },
           "level": {
-            "description": "Default: the next level from the log.",
+            "description": "Set it when the person names one. Default: the next level.",
             "enum": [
               "syllables",
               "words",
@@ -23667,7 +23667,7 @@
             "type": "string"
           },
           "minutes": {
-            "description": "Session length, 3 to 30. Default 5.",
+            "description": "Session length, 3 to 30. Default 3.",
             "type": "integer"
           },
           "position": {
@@ -23680,7 +23680,6 @@
             "type": "string"
           },
           "sound": {
-            "description": "One of: . th is think, dh is this. Use endings for mumbling or general clarity. log: the sound just practiced in this chat.",
             "type": "string"
           },
           "target": {
@@ -23697,11 +23696,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-articulation-trainer",
-      "skill_sha256": "8d064e03f2947298eed8feb14a6d82abb0d1fba2155d4cc415af6025f3237062",
-      "source_commit": "bd9eba12772a5bb98267993e781f07f726fe668e",
+      "skill_sha256": "072b06a47662621b476d4dd93935025fef1e2290e310d16aa01850509cf17fd3",
+      "source_commit": "55cbfeb03a528ca06ac6e28b695560961e39842f",
       "source_kind": "rar-agent",
-      "source_sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
-      "version": "1.1.0"
+      "source_sha256": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3",
+      "version": "1.2.0"
     },
     {
       "bundle": "native-04",

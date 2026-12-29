@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "11023768de9f992b167fd5aed6c1ec91f2d9b4c8e1af3bb02b341791c3bc2947",
+    "scout_catalog": "6bf5178a3fe9ccb710f1c08abce61e3e039298caa4b492a20c1786f20050c708",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -34097,7 +34097,7 @@
       "catalog_origin": "generated-projection",
       "category": "projection",
       "compatibility": {},
-      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your progress inside its own file, and opens a one-tap, 3 minute practice game.",
       "display_name": "rar-kody-w-articulation-trainer",
       "install": {
         "bundle": "native-29",
@@ -34142,42 +34142,42 @@
         "twisters",
         "carries",
         "your",
-        "scores",
-        "next",
-        "level",
+        "progress",
         "inside",
         "own",
         "file",
         "opens",
-        "record",
-        "compare",
-        "page",
+        "one",
+        "tap",
+        "minute",
+        "practice",
+        "game",
         "native"
       ],
       "slug": "rar-kody-w-articulation-trainer",
       "source": {
-        "artifact_sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
+        "artifact_sha256": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3",
         "entrypoint": "scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/SKILL.md",
         "entrypoint_url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/SKILL.md",
         "files": [
           {
             "path": "scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/SKILL.md",
-            "sha256": "8d064e03f2947298eed8feb14a6d82abb0d1fba2155d4cc415af6025f3237062",
+            "sha256": "072b06a47662621b476d4dd93935025fef1e2290e310d16aa01850509cf17fd3",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/SKILL.md"
           },
           {
             "path": "scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/articulation_trainer_agent.py",
-            "sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
+            "sha256": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/articulation_trainer_agent.py"
           },
           {
             "path": "scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/rapp/agent.lock.json",
-            "sha256": "06c96253857c08d4dea68096d8a2061bcb496a589b06ef733644302dca9191c2",
+            "sha256": "92bb51dd4a699a6175287f7e8ecc5eef38215f8e903bf740706176fd13322c5f",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/rapp/agent.lock.json"
           },
           {
             "path": "scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/rapp/toasted.md",
-            "sha256": "c16e4e70bc88a97aed60de314bf6322446a1dacecb7b20742a8d2dbf421d8e05",
+            "sha256": "b665ddcf3d1ef4a6ae3c0f1bc7da05e40a2ebd3e3e2ffe10dce157ed85da6c90",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-29/skills/rar-kody-w-articulation-trainer/rapp/toasted.md"
           },
           {
@@ -34187,7 +34187,7 @@
           }
         ],
         "hash_algorithm": "sha256",
-        "input_revision": "bd9eba12772a5bb98267993e781f07f726fe668e",
+        "input_revision": "55cbfeb03a528ca06ac6e28b695560961e39842f",
         "projection_generator": {
           "schema": "rar-scout/1.0",
           "toaster_commit": "d54ba8484b5c5dae6406d2090c03115d12985446"
@@ -34201,7 +34201,7 @@
         "projection",
         "scout"
       ],
-      "version": "1.1.0"
+      "version": "1.2.0"
     },
     {
       "artifact_type": "skill",

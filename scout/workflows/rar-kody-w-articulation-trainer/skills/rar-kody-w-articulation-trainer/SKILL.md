@@ -1,7 +1,7 @@
 ---
 name: "rar-kody-w-articulation-trainer"
-description: "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@kody-w/articulation_trainer_agent", "rar_sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd", "source_kind": "rar-agent", "source_commit": "bd9eba12772a5bb98267993e781f07f726fe668e", "version": "1.1.0", "author": "Kody Wildfeuer", "tags": ["articulation", "speech", "pronunciation", "diction", "public-speaking", "rapplication"]}
+description: "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your progress inside its own file, and opens a one-tap, 3 minute practice game."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@kody-w/articulation_trainer_agent", "rar_sha256": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3", "source_kind": "rar-agent", "source_commit": "55cbfeb03a528ca06ac6e28b695560961e39842f", "version": "1.2.0", "author": "Kody Wildfeuer", "tags": ["articulation", "speech", "pronunciation", "diction", "public-speaking", "rapplication"]}
 ---
 
 # Articulation Trainer
@@ -69,7 +69,7 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
       "type": "string"
     },
     "level": {
-      "description": "Default: the next level from the log.",
+      "description": "Set it when the person names one. Default: the next level.",
       "enum": [
         "syllables",
         "words",
@@ -80,7 +80,7 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
       "type": "string"
     },
     "minutes": {
-      "description": "Session length, 3 to 30. Default 5.",
+      "description": "Session length, 3 to 30. Default 3.",
       "type": "integer"
     },
     "position": {
@@ -93,7 +93,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
       "type": "string"
     },
     "sound": {
-      "description": "One of: . th is think, dh is this. Use endings for mumbling or general clarity. log: the sound just practiced in this chat.",
       "type": "string"
     },
     "target": {
@@ -115,34 +114,28 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 Articulation Trainer: practice saying English speech sounds clearly.
 
 Ask things like:
-  "Give me a five minute articulation warm-up"
+  "I have a break"
   "I want to work on my R sound"
   "Here is what dictation heard when I read that line. What did I miss?"
   "I got 8 out of 10 on S words" / "How is my practice going?"
   "Open the articulation trainer"
 
-One file, standard library only, no network, no keys. It holds:
-  * a drill bank: 20 targets, each with a placement cue, syllables, words by
-    position, phrases, a sentence, a tongue twister and sound-alike pairs;
-  * a practice log (JSON) that decides when to move up a level;
-  * a trainer page (action="app"): one offline HTML file with a model voice,
-    record-and-compare, scoring, and a copyable result the agent can import.
+One file, standard library only, no network, no keys. The "app" is a 3 minute game: tap
+the mouth, say the word, tap when it is clear. It picks the sound, levels you up and
+stops by itself. The agent coaches 20 sounds in chat and reads the same log.
 
-This file carries your practice. After every logged round the agent writes your
-rounds into the SAVED line below, in the installed copy of this file. Hot-load that
-copy in any other chat or Brainstem and your levels, history and trainer page come
-with it. So the file is personal once used: share the catalog's copy, not yours.
+This file carries your practice: each logged round is written into the SAVED line
+below, in the installed copy. Hot-load that copy anywhere and your progress and game
+come with it. So a used file is personal: share the catalog's copy, not yours.
 
-A second copy of the log and the trainer page live in
-$BRAINSTEM_DATA_DIR/articulation_trainer when that is set, else
-~/.brainstem/articulation_trainer. Updating the agent keeps your practice, because
-the two copies are always joined, by round.
+A second copy of the log, and the page, live in $BRAINSTEM_DATA_DIR/articulation_trainer,
+else ~/.brainstem/articulation_trainer. The two are always joined, by round.
 
 Limits: this is practice, not assessment or therapy. `check` compares words in a
 transcript; it cannot hear you, and dictation both fixes and invents mistakes.
 
 ## In this folder
 
-`articulation_trainer_agent.py` is `@kody-w/articulation_trainer_agent` 1.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`articulation_trainer_agent.py` is `@kody-w/articulation_trainer_agent` 1.2.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.
