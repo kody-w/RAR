@@ -1,0 +1,17 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/find.json",
+"sha256": "5d1e68fe54f19788c6a5f2243ed969a20d8af5cf725695c64186b14db54f57ab",
+"rows": ["717dcd07a40d", "32bad91b7628", "6534b569afd6", "8608492025a3", "6b19a8567536", "18b811dd9e5b", "f3f4988a5828", "f90cb60cd4e9", "6d9a41805cad", "3dd04b2dcc16", "55427a58ea91", "25e646789ef1", "5f53e164d279", "e6f43f1c8dfd", "6d5359b40d22"],
+"new": {
+"0fbc41f9ed63": "\"generated\": \"2026-12-29T18:36:55Z\",\n",
+"dd16afcfef64": "{\"name\": \"@kody-w/articulation_trainer_agent\", \"kind\": \"agent\", \"title\": \"Articulation Trainer\", \"what\": \"Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your progress inside its own file, and opens a one-tap, 3…\", \"page\": \"a/@kody-w/articulation_trainer_agent/\", \"say\": \"Trains clearer English pronunciation with drills and tongue twisters, which you score yourself.\"},\n",
+"1a8c245f29ca": "\"@kody-w/articulation_trainer_agent\": {\"does\": \"Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your progress inside its own file, and opens a one-tap, 3 minute practice game.\", \"tags\": [\"articulation\", \"speech\", \"pronunciation\", \"diction\", \"public-speaking\", \"rapplication\"], \"asks\": [\"practice my R sound\", \"I mumble and people keep asking me to repeat myself\", \"tongue twisters for S\", \"Dictation on my phone keeps writing different words than I say\", \"voice warm-up before a talk\", \"better English pronunciation\", \"Let me record myself and compare it with how it should sound\", \"am I getting better at TH\", \"help me speak more clearly\"]},\n",
+"70a9fc8926e0": ["8b39b0791c59", "e4522301f722", "0fbc41f9ed63", "9a665dbe0800"],
+"543719eefd02": ["9817aff65996", "a69f8413a9ef", "c5e5319f77cd", "2f2b8cba96f5", "b1f9311f9561", "51c63ebcfc2f", "dd16afcfef64", "10a741bc106b", "477fa627f3cb", "5532529d9ae1", "e7ee6c5bce64", "b7d6a4532b5f", "d6ab7b8c77f3", "d4dd1f316f56", "e149b8823e60"],
+"333e89defbe4": ["a5a04182b767", "217c1c142565", "e573d380f102", "6226a0720678", "ab7fb7db51ce", "e86625c3df88", "b6372b59cdef", "463fb856d2d6", "dc10d61ac9db", "91f5ec0f3128", "d45cd51743d4", "d00917c60907", "dd3026289f7c", "7120216c4ccc", "1a8c245f29ca", "83bf2ed3bc7f", "9bf3ecea2875", "668f14ee22a1", "c545f86189c8", "2854e3dd2401", "e16a7baeefce", "5dae7dbd3273", "ea1ea813dbca", "4717b4d1ef84", "440c2f7cd621", "f2917b75da06", "b347fbfd8c8f", "12f43e87ba9b", "f336ec18f029", "51553f4aab69", "0a7d74bb6e02", "be5d47b05019", "2419731d16b6", "123ea0bfff39", "f9ce6fe61cbd", "7910131796e6", "2318c9690ff1", "cfc2c0c019e5", "139524bbc74d", "020a48d10e59", "786c2b756cf2", "793fe3ad0c08", "76b6ddd806ef", "7ddde09ebc62", "bf01367aebf0"],
+"717dcd07a40d": ["70a9fc8926e0"],
+"32bad91b7628": ["3618298a0208", "4b51723ec554", "f98d1a295ad6", "e6aafc730e25", "543719eefd02", "1d47156c6abe", "42411fc603fe", "d550f6fa7140"],
+"f3f4988a5828": ["5a73776902ff", "cb9bcdcee867", "333e89defbe4", "4a1f1bfda90d", "7aec142c8922", "6888ed6a67d4", "ad650455f7ab", "ade427eb228a", "0053bd84e4d7", "6681a04b565c", "691cbb351837", "c9a1f8f5a6ed", "7d3edf27fb8c", "570d30974bda", "1912f70aa418", "3faa14a6fec5", "28673f2186be", "0f0014cd2c03", "5b59b45ad07f", "5b8c5e828d60"]
+}
+}

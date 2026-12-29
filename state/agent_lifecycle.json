@@ -20648,15 +20648,15 @@
       "version": "1.0.0"
     },
     "@kody-w/articulation_trainer_agent": {
-      "canonical_path": "agents/@kody-w/articulation_trainer_agent.py",
-      "latest_receipt": "rar_d30fa3d8cc3a5dd8748f73a698d4f67af6317d905aed6f9afb0efe63b7ab6b10",
+      "status": "active",
+      "version": "1.2.0",
+      "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "community",
-      "sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
-      "status": "active",
-      "updated_at": "2026-12-22T14:51:16.242424+00:00",
-      "version": "1.1.0"
+      "canonical_path": "agents/@kody-w/articulation_trainer_agent.py",
+      "sha256": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3",
+      "latest_receipt": "rar_ecd43220143f3b4f55e2bdafc85c9398c79463aa3047607ea10ad9f13c218899",
+      "updated_at": "2026-12-29T18:37:49.464920+00:00"
     },
     "@kody-w/bakeoff_factory": {
       "status": "active",
@@ -22145,5 +22145,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-28T06:54:47.490734+00:00"
+  "updated_at": "2026-12-29T18:37:49.464920+00:00"
 }

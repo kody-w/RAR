@@ -1,6 +1,6 @@
 {
   "schema": "rar-front-page/1.0",
-  "generated": "2026-12-28T06:51:40Z",
+  "generated": "2026-12-29T18:36:55Z",
   "counts": {
     "native": 402,
     "aggregated": 0,
@@ -122,7 +122,7 @@
       "rank": 2,
       "ref": "@kody-w/articulation_trainer_agent",
       "title": "Articulation Trainer",
-      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
+      "description": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your progress inside its own file, and opens a one-tap, 3 minute practice game.",
       "origin": "native",
       "category": "productivity",
       "tags": [
@@ -163,7 +163,7 @@
           "channels": {},
           "tier": "community",
           "age_days": 6,
-          "lines": 752,
+          "lines": 899,
           "has_card": true
         },
         "source": null
@@ -172,7 +172,7 @@
         "no community feedback yet - scored at the population median",
         "community tier",
         "added 6 days ago",
-        "752 lines",
+        "899 lines",
         "has a rendered card"
       ]
     },

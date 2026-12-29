@@ -1,0 +1,10 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/cards.json",
+"sha256": "f1afc32e8aa005b51a16605884ddd1e64542dde8ee47ce79461da1257a1c36a1",
+"rows": ["78357a4736b2", "005123001ad3", "1a044bef5d8d", "be81689a2ab5", "e7764835ca40", "3bcd4b9ede0c", "19f97f16efc8", "30f974b1f172", "a1cd1f204f94", "50d87b776aad", "d5d2ede41947", "ae205744ef4f", "3bcc89f6950c", "14d895046158", "237a6c72a49d", "cab08d9c639f", "5f73dc5f2081", "4e8c43d7db8c", "8d9ffba80ae7", "5f735789c497", "0cb4c9b2c4d1", "2f4cf059f5fc", "263446965a24", "ec441616ae8e", "d4843952feef", "dfc9efcdcac2", "3d3518d04fea", "5afcf57f07ea", "d5b670ea1f44", "ef0a896af2c3"],
+"new": {
+"c0f6959b7b11": "    {\n      \"card\": \"rar/2\",\n      \"kind\": \"agent\",\n      \"seed\": \"359421490978795510507\",\n      \"chant\": \"ICECAP DUNGEON MARK ARBITER POWER ARBITER SACRED\",\n      \"name\": \"@kody-w/articulation_trainer_agent\",\n      \"title\": \"Articulation Trainer\",\n      \"what\": \"Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your progress inside its own file, and opens a one-tap, 3 minute practice game.\",\n      \"by\": \"Kody Wildfeuer\",\n      \"version\": \"1.2.0\",\n      \"files\": {\n        \"agents/@kody-w/articulation_trainer_agent.py\": \"5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3\"\n      },\n      \"seed_aliases\": [\n        \"3048063150177657154\"\n      ],\n      \"verified\": true\n    },\n",
+"14d895046158": ["60c4bd61305f", "c0f6959b7b11", "90127cd33f56", "537b5ecb3405", "a4c90cd9e1d8", "1aed4314d3e4", "519baa54366d", "9211ee70e0f5", "9ff2626c8812", "28f66e2adeb9", "e697c1bb5fdb", "4d1cae17cb3d", "8a7a192e21b5", "9916d5c10c73", "582eb4d30b20"]
+}
+}

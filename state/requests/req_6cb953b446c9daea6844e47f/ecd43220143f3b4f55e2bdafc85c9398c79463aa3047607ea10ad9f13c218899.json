@@ -3,6 +3,11 @@
   "actor_id": 1735900,
   "actor_login": "kody-w",
   "agent": "@kody-w/articulation_trainer_agent",
+  "applied_at": "2026-12-29T18:37:49.464920+00:00",
+  "approved_by": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
   "base_lifecycle_receipt": "rar_d30fa3d8cc3a5dd8748f73a698d4f67af6317d905aed6f9afb0efe63b7ab6b10",
   "base_lifecycle_sha256": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd",
   "base_lifecycle_version": "1.1.0",
@@ -22,6 +27,7 @@
   "issue_updated_at": "2026-12-29T18:36:10Z",
   "publisher": "@kody-w",
   "reason": "",
+  "receipt": "rar_ecd43220143f3b4f55e2bdafc85c9398c79463aa3047607ea10ad9f13c218899",
   "repository_id": 1200565697,
   "request_id": "req_6cb953b446c9daea6844e47f",
   "revision_id": "ecd43220143f3b4f55e2bdafc85c9398c79463aa3047607ea10ad9f13c218899",
@@ -29,5 +35,5 @@
   "slug": "articulation_trainer_agent",
   "source_body_sha256": "d56eb7bf2e98702e367c5c1ee2086a2ec27454c7badd6db2a8da82a85326fe90",
   "source_url": "",
-  "status": "pending_review"
+  "status": "applied"
 }

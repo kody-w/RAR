@@ -1,7 +1,7 @@
 {
   "schema": "rar-match/1.0",
   "description": "Precomputed use-case matching. A host application asks the user to describe a use case, tokenizes it, sums the term weights from `index`, and returns the top agents — entirely client-side, with no backend and no GitHub access.",
-  "generated": "2026-12-28T06:35:00Z",
+  "generated": "2026-12-29T18:36:55Z",
   "how_to_query": {
     "canonical": "Look up a use_cases[].id for a curated, ranked list.",
     "free_text": "Lowercase the query, split on non-alphanumerics, drop tokens of 2 characters or fewer, then for each token read index[token] (entries are 'agent_id:weight'). Sum weights per agent_id and sort descending."
@@ -1053,7 +1053,7 @@
           "name": "@cat-agent-skills/lookup_dataverse_table",
           "display_name": "Dataverse Table Lookup",
           "audience": "business",
-          "score": 33.42
+          "score": 33.82
         },
         {
           "id": "kody-w__connected_solution_agent",
@@ -5978,7 +5978,6 @@
       "aibast-library__deal_health_score:1",
       "aibast-library__stakeholder_intelligence:1",
       "cat-agent-skills__microsoft_ai_platform_advisor:1",
-      "kody-w__articulation_trainer_agent:1",
       "kody-w__bakeoff_factory:1",
       "kody-w__deal_desk_agent:1"
     ],
@@ -6505,7 +6504,6 @@
       "cat-agent-skills__engagement_closeout_knowledge_harvest:1",
       "cat-agent-skills__lookup_dataverse_table:1",
       "cat-agent-skills__sharepoint_list_insight_report_generator:1",
-      "kody-w__articulation_trainer_agent:1",
       "kody-w__parallel_dimensions_agent:1"
     ],
     "control": [
@@ -7399,7 +7397,8 @@
     ],
     "game": [
       "cat-agent-skills__classic_text_adventure:4",
-      "aibast-library__live_event_launch_planner:1"
+      "aibast-library__live_event_launch_planner:1",
+      "kody-w__articulation_trainer_agent:1"
     ],
     "built": [
       "aibast-library__live_event_launch_planner:1",
@@ -7717,7 +7716,6 @@
       "cat-agent-skills__prompt_to_set_agenda:1",
       "cat-agent-skills__reschedule_declined_1_1:1",
       "cat-agent-skills__work_order_assist:1",
-      "kody-w__articulation_trainer_agent:1",
       "kody-w__rar_installer_troubleshooter_agent:1"
     ],
     "recommends": [
@@ -8758,7 +8756,6 @@
       "cat-agent-skills__cowork_use_case_one_pager:1",
       "cat-agent-skills__financial_statement_spreading:1",
       "cat-agent-skills__wild_fonts_showcase:1",
-      "kody-w__articulation_trainer_agent:1",
       "kody-w__pdf_reader_agent:1"
     ],
     "finance": [
@@ -12813,8 +12810,7 @@
     ],
     "level": [
       "cat-agent-skills__denials_appeals_response:1",
-      "cat-agent-skills__vendor_contract_risk_review:1",
-      "kody-w__articulation_trainer_agent:1"
+      "cat-agent-skills__vendor_contract_risk_review:1"
     ],
     "discharge": [
       "cat-agent-skills__discharge_care_transition:8"
@@ -12940,7 +12936,8 @@
     ],
     "practice": [
       "cat-agent-skills__engagement_closeout_knowledge_harvest:1",
-      "cat-agent-skills__study_flashcards:1"
+      "cat-agent-skills__study_flashcards:1",
+      "kody-w__articulation_trainer_agent:1"
     ],
     "mobilization": [
       "cat-agent-skills__engagement_mobilization_onboarding_pack:6"
@@ -13417,7 +13414,8 @@
       "kody-w__twin_egg_hatcher:1"
     ],
     "tap": [
-      "cat-agent-skills__grab_my_files:1"
+      "cat-agent-skills__grab_my_files:1",
+      "kody-w__articulation_trainer_agent:1"
     ],
     "bundle": [
       "cat-agent-skills__grab_my_files:1",
@@ -14391,8 +14389,7 @@
     "compare": [
       "cat-agent-skills__power_platform_solution_compare:4",
       "cat-agent-skills__store_associate_assist:3",
-      "cat-agent-skills__quality_inspection:1",
-      "kody-w__articulation_trainer_agent:1"
+      "cat-agent-skills__quality_inspection:1"
     ],
     "alm": [
       "kody-w__power_apps_code_app_agent:4",
@@ -15908,7 +15905,8 @@
       "howardh__training_quest_agent:1"
     ],
     "progress": [
-      "howardh__training_quest_agent:1"
+      "howardh__training_quest_agent:1",
+      "kody-w__articulation_trainer_agent:1"
     ],
     "copyable": [
       "howardh__training_quest_agent:1"
@@ -16104,7 +16102,7 @@
       "kody-w__articulation_trainer_agent:6"
     ],
     "trainer": [
-      "kody-w__articulation_trainer_agent:4"
+      "kody-w__articulation_trainer_agent:3"
     ],
     "pronunciation": [
       "kody-w__articulation_trainer_agent:3"
@@ -16131,6 +16129,9 @@
       "kody-w__articulation_trainer_agent:1"
     ],
     "carries": [
+      "kody-w__articulation_trainer_agent:1"
+    ],
+    "minute": [
       "kody-w__articulation_trainer_agent:1"
     ],
     "bakeofffactory": [

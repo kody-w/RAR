@@ -1,7 +1,7 @@
 {
   "schema": "rar-audience-map/1.0",
   "description": "Compact audience verdict per agent, for clients that already have the registry and only need to filter it. b=business, c=consumer, x=both. Absent means both.",
-  "generated": "2026-12-28T06:35:00Z",
+  "generated": "2026-12-29T18:36:55Z",
   "legend": {
     "b": "business",
     "c": "consumer",
@@ -1582,7 +1582,7 @@
     },
     "@kody-w/articulation_trainer_agent": {
       "b": 1.5,
-      "c": 1.5
+      "c": 2.3
     },
     "@kody-w/bakeoff_factory": {
       "b": 0.0,

@@ -5231,11 +5231,11 @@
       "chant": "ICECAP DUNGEON MARK ARBITER POWER ARBITER SACRED",
       "name": "@kody-w/articulation_trainer_agent",
       "title": "Articulation Trainer",
-      "what": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your scores and next level inside its own file, and opens a record-and-compare trainer page.",
+      "what": "Coaches clear English speech: drills 20 sounds from syllables to tongue twisters, carries your progress inside its own file, and opens a one-tap, 3 minute practice game.",
       "by": "Kody Wildfeuer",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "files": {
-        "agents/@kody-w/articulation_trainer_agent.py": "e34b58b6286a13da990611273c335db1c7cac25e810d8458c7dc5393e0a98ebd"
+        "agents/@kody-w/articulation_trainer_agent.py": "5c311d248e7c4e51809663552dd188e69972e881e454744164111c71ab25dbf3"
       },
       "seed_aliases": [
         "3048063150177657154"
