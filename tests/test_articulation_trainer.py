@@ -83,3 +83,28 @@ def test_says_so_when_the_file_cannot_carry_it(chat):
     file.write_text(file.read_text().replace("SAVED = []", "SAVED = [\n]"))
     assert "folder only" in hot_load(file)(action="log", sound="k", correct=1, total=10)
     assert "Rounds logged: 1" in hot_load(file)(action="progress")
+
+
+def test_three_sounds_take_turns_and_a_finished_one_makes_room(chat):
+    perform = hot_load(chat("one"))
+    module = perform.__func__.__globals__
+    choose, levels = module["choose_sound"], module["LEVELS"]
+    rows = []
+    for day, expected in enumerate(["endings", "s", "r", "endings"], 1):
+        assert choose(rows) == expected
+        rows.append({"sound": expected, "level": "syllables", "correct": 5, "total": 10, "at": f"2026-01-0{day}"})
+    rows += [{"sound": "s", "level": lv, "correct": 10, "total": 10, "at": "2026-01-05"} for lv in levels for _ in "ab"]
+    assert choose(rows) == "th"
+
+
+def test_the_card_carries_the_game_this_agent_writes_with_nobodys_practice(chat):
+    stack = SOURCE.parents[2] / "stacks/articulation-trainer"
+    version = json.loads((stack / "pack.json").read_text())["version"]
+    if f'"version": "{version}"' not in SOURCE.read_text():
+        pytest.skip("the agent has moved on; the card still carries the earlier game")
+    file = chat("one")
+    hot_load(file)(action="app")
+    game = (stack / "play-articulation-trainer.html").read_text()
+    assert game == (file.parent / "data/articulation_trainer/trainer.html").read_text()
+    assert '"rows": []' in game
+    assert "SAVED = []" in (stack / "articulation_trainer_agent.py").read_text().splitlines()
