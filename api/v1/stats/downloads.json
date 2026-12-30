@@ -1290,7 +1290,7 @@
     },
     "@kody-w/articulation_trainer_agent": {
       "downloads": 1,
-      "file": "agent-downloads/rar_kody_w_articulation_trainer__e34b58b6286a_agent.py"
+      "file": "agent-downloads/rar_kody_w_articulation_trainer__5c311d248e7c_agent.py"
     },
     "@kody-w/bakeoff_factory": {
       "downloads": 1,
@@ -2989,7 +2989,7 @@
     },
     "@kody-w/articulation_trainer_agent": {
       "downloads": 1,
-      "file": "card-downloads/kody-w-articulation_trainer_agent__ecebeddbacf0.card.html"
+      "file": "card-downloads/kody-w-articulation_trainer_agent__6d807ae7fc37.card.html"
     },
     "@kody-w/bakeoff_factory": {
       "downloads": 1,
@@ -3439,6 +3439,10 @@
       "downloads": 1,
       "file": "card-downloads/ai-raptr-companion__f63d49a4d6f1.card.html"
     },
+    "articulation-trainer": {
+      "downloads": 0,
+      "file": "card-downloads/articulation-trainer__dbfb660f2741.card.html"
+    },
     "blackbox": {
       "downloads": 1,
       "file": "card-downloads/blackbox__aa998c1262cf.card.html"
@@ -3708,7 +3712,7 @@
     "stack_downloads": 3,
     "attributed_downloads": 456,
     "unattributed_downloads": 34,
-    "assets_published": 1531,
+    "assets_published": 1534,
     "agents_with_downloads": 399
   }
 }
