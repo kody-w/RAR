@@ -3571,6 +3571,10 @@
       "downloads": 1,
       "file": "card-downloads/paperwork-desk__08aa67312809.card.html"
     },
+    "petri-dish": {
+      "downloads": 0,
+      "file": "card-downloads/petri-dish__9794df8e521d.card.html"
+    },
     "pii-scout": {
       "downloads": 1,
       "file": "card-downloads/pii-scout__4212a1a56917.card.html"
@@ -3712,7 +3716,7 @@
     "stack_downloads": 3,
     "attributed_downloads": 456,
     "unattributed_downloads": 34,
-    "assets_published": 1534,
+    "assets_published": 1535,
     "agents_with_downloads": 399
   }
 }
