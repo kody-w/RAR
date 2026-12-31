@@ -1,0 +1,44 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__discharge_care_transition",
+  "name": "Discharge Transition Packet",
+  "rar_name": "@cat-agent-skills/discharge_care_transition",
+  "rappid": "rappid:@cat-agent-skills/discharge_care_transition:3fedcbaa407993e2542dab80fc209a9b6d2381ccf0b67fad27fc0af473bb6034",
+  "_migrated_from": "rappid:@cat-agent-skills/discharge_care_transition:ef583f80ecb2b4f52b1a91ce4ab9d09dd0947d3ea50df3dfdba7223c18c2bbc5",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/discharge_care_transition:33b5ed3678c21366924915afc0a871edaf8822cb2353a27d4bb9b551fa2a8f6f",
+    "rappid:@cat-agent-skills/discharge_care_transition:ef583f80ecb2b4f52b1a91ce4ab9d09dd0947d3ea50df3dfdba7223c18c2bbc5"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.5",
+  "publisher": "@cat-agent-skills",
+  "category": "general",
+  "tags": [
+    "healthcare",
+    "discharge",
+    "care_transition",
+    "medication_reconciliation",
+    "patient_instructions",
+    "follow_up"
+  ],
+  "description": "Points to \"Discharge Transition Packet\" in \"CAT Agent Skills\" and doesn't do it itself: The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
+  "author": "Microsoft",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 283,
+  "size_kb": 14.5,
+  "sha256": "0ffc8f9311c56adc0a6b9d4901dc0f51ba0fc084096c20e4276f864870de65ee",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__discharge_care_transition.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/discharge_care_transition_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__discharge_care_transition.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__discharge_care_transition.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/discharge_care_transition_agent.py"
+}

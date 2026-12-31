@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-store-task-promotion-execution"
-description: "Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/store_task_promotion_execution", "rar_sha256": "03bce191acb234aa39d215bf002f59aefeb80d62f3bff630a3fdd1c85e1727bb", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.6", "author": "Microsoft", "tags": ["retailer", "store_operations", "promotion", "campaign", "execution", "readiness"]}
+description: "Points to \"Store Task & Promotion Execution\" in \"CAT Agent Skills\" and doesn't do it itself: Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/store_task_promotion_execution", "rar_sha256": "cf9725025f33c71660fc2228ce835893ffc8b9309c8381d97eb79b391e09b7d3", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.7", "author": "Microsoft", "tags": ["retailer", "store_operations", "promotion", "campaign", "execution", "readiness"]}
 ---
 
 # Store Task & Promotion Execution
 
-Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief.
+Points to "Store Task & Promotion Execution" in "CAT Agent Skills" and doesn't do it itself: Turn the HQ campaign pack into a store-specific, verifiable execution plan before launch day: map requirements to the store's format and cluster, flag pricing and signage conflicts deterministically, rank exceptions by revenue impact, and draft the readiness checklist and shift brief.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/store-task-promotion-execution/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`store_task_promotion_execution_agent.py` is `@cat-agent-skills/store_task_promotion_execution` 3.0.6 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`store_task_promotion_execution_agent.py` is `@cat-agent-skills/store_task_promotion_execution` 3.0.7 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

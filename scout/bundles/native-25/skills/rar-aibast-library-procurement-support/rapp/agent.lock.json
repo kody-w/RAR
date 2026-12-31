@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/procurement_support",
   "agent_file": "procurement_support_agent.py",
-  "agent_sha256": "c0a15062752261a5e6f6e3ed148ff841c7c4b11e1cf0c384e251836c6c183ca6",
+  "agent_sha256": "470a520725aec516d7e97bfdf18e1740f775c6e846d1fbe6808d0cfd308cbc63",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ProcurementSupport",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Identify and optimize savings opportunities across vendors, contracts, and purchasing cycles to reduce costs and increase procurement efficiency.",
+    "description": "Points to \"Discount Finder Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Identify and optimize savings opportunities across vendors, contracts, and purchasing cycles to reduce costs and increase procurement efficiency.",
     "display_name": "Discount Finder Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/general_stacks/procurement_support_stack/procurement_support_agent.py"
@@ -45,7 +45,7 @@
       "licenses",
       "purchase_orders"
     ],
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.0"
+  "version": "3.2.1"
 }

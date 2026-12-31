@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__legal_for_cowork",
   "name": "Legal",
   "rar_name": "@cat-agent-skills/legal_for_cowork",
-  "rappid": "rappid:@cat-agent-skills/legal_for_cowork:9cfb08e253c84eeab2498bc5800f30a9e06d8a0d05e5cbe920d6f53a4a4d4a91",
-  "_migrated_from": "rappid:@cat-agent-skills/legal_for_cowork:9b3651d062b0bbd44a462ee0d48b936238ec21eefc6ef36bf29867e74605b82d",
+  "rappid": "rappid:@cat-agent-skills/legal_for_cowork:a7ad12b45ac7e4947ea17343aa48f4b682bf855abea39aebf505a189b286abf6",
+  "_migrated_from": "rappid:@cat-agent-skills/legal_for_cowork:9cfb08e253c84eeab2498bc5800f30a9e06d8a0d05e5cbe920d6f53a4a4d4a91",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/legal_for_cowork:9b3651d062b0bbd44a462ee0d48b936238ec21eefc6ef36bf29867e74605b82d"
+    "rappid:@cat-agent-skills/legal_for_cowork:9b3651d062b0bbd44a462ee0d48b936238ec21eefc6ef36bf29867e74605b82d",
+    "rappid:@cat-agent-skills/legal_for_cowork:9cfb08e253c84eeab2498bc5800f30a9e06d8a0d05e5cbe920d6f53a4a4d4a91"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.11",
+  "version": "3.0.12",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -17,16 +18,16 @@
     "contracts",
     "document_review"
   ],
-  "description": "Understand, organize, review, and prepare legal documents.",
+  "description": "Points to \"Legal\" in \"CAT Agent Skills\" and doesn't do it itself: Understand, organize, review, and prepare legal documents.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.4,
-  "sha256": "55fe8728e3e7d0cd344b024adcda31de89a431642dceb65e1e6c47267f5f36e6",
+  "lines": 283,
+  "size_kb": 14.1,
+  "sha256": "59edf10cabaf5b3d6655f355cfe39db6e4e75266e4c328381e8aa80e6a17dfae",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

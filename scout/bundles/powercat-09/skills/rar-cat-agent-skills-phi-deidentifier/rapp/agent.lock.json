@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/phi_deidentifier",
   "agent_file": "phi_deidentifier_agent.py",
-  "agent_sha256": "ef5b3fe4eec01a06d52c029ceeccf96da077ce0534f163599d00f0fb79dd75df",
+  "agent_sha256": "71776ab7cc07ab34dcc1d74227066a6c2815c0da0d6192df9adc64e9e82420e4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PhiDeidentifier",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Redact the 18 HIPAA Safe Harbor identifiers from clinical text (or produce a Limited Data Set) with consistent pseudonym tokens and an audit manifest of what was removed.",
+    "description": "Points to \"PHI De-identifier\" in \"CAT Agent Skills\" and doesn't do it itself: Redact the 18 HIPAA Safe Harbor identifiers from clinical text (or produce a Limited Data Set) with consistent pseudonym tokens and an audit manifest of what was removed.",
     "display_name": "PHI De-identifier",
     "name": "@cat-agent-skills/phi_deidentifier",
     "platforms": [
@@ -44,7 +44,7 @@
       "compliance",
       "scripts"
     ],
-    "version": "3.1.1"
+    "version": "3.1.2"
   },
   "model_settings": [],
   "programs": [],
@@ -77,5 +77,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.1"
+  "version": "3.1.2"
 }

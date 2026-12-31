@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-financial-advisor-copilot"
-description: "Automate branch banking and advisory workflows to streamline customer interactions, strengthen compliance, and improve financial guidance."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/financial_advisor_copilot", "rar_sha256": "de45f86869c8355e5c9b29414a14d6c4bae8b9755c740126849ed0381d4f1745", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["advisor", "portfolio", "investment", "compliance", "financial_services"]}
+description: "Points to \"Financial Advisor Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate branch banking and advisory workflows to streamline customer interactions, strengthen compliance, and improve financial guidance."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/financial_advisor_copilot", "rar_sha256": "c6c578ca57166675cc1e8cd9ae236247cdb41cd9837273dc97a91b97ce438867", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["advisor", "portfolio", "investment", "compliance", "financial_services"]}
 ---
 
 # Financial Advisor Agent
 
-Automate branch banking and advisory workflows to streamline customer interactions, strengthen compliance, and improve financial guidance.
+Points to "Financial Advisor Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate branch banking and advisory workflows to streamline customer interactions, strengthen compliance, and improve financial guidance.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/financial_advisor_copilot_stack/financial_advisor_copilot_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`financial_advisor_copilot_agent.py` is `@aibast-library/financial_advisor_copilot` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`financial_advisor_copilot_agent.py` is `@aibast-library/financial_advisor_copilot` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

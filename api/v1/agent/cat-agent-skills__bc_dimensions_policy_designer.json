@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__bc_dimensions_policy_designer",
   "name": "BC Dimensions Policy Designer",
   "rar_name": "@cat-agent-skills/bc_dimensions_policy_designer",
-  "rappid": "rappid:@cat-agent-skills/bc_dimensions_policy_designer:fd88234a78c22daafc44f040225158195fae869fc0274521624057f8d670e474",
-  "_migrated_from": "rappid:@cat-agent-skills/bc_dimensions_policy_designer:1a04ac41b34399bc18b64e163cd6213aa079ffc59f419398023da7601571aa21",
+  "rappid": "rappid:@cat-agent-skills/bc_dimensions_policy_designer:ff0ba659bfa8d42846db98afb4a832d02b2d89dfa8b16aed975d3628e690190d",
+  "_migrated_from": "rappid:@cat-agent-skills/bc_dimensions_policy_designer:fd88234a78c22daafc44f040225158195fae869fc0274521624057f8d670e474",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/bc_dimensions_policy_designer:1a04ac41b34399bc18b64e163cd6213aa079ffc59f419398023da7601571aa21"
+    "rappid:@cat-agent-skills/bc_dimensions_policy_designer:1a04ac41b34399bc18b64e163cd6213aa079ffc59f419398023da7601571aa21",
+    "rappid:@cat-agent-skills/bc_dimensions_policy_designer:fd88234a78c22daafc44f040225158195fae869fc0274521624057f8d670e474"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -18,16 +19,16 @@
     "dimensions",
     "configuration"
   ],
-  "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+  "description": "Points to \"BC Dimensions Policy Designer\" in \"CAT Agent Skills\" and doesn't do it itself: Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
   "author": "Fernando Artigas",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "007ed9f32b5a08c1ab4fea879b4e3e9a54417216b37858eebfc5ebba6cdeeacf",
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "5ce2e7299f08a60fb6a5c52c05602030b5160b6b63d4604298cc7beaa1428179",
   "has_card": true,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

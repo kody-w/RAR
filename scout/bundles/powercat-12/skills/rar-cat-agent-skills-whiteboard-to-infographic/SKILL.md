@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-whiteboard-to-infographic"
-description: "Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/whiteboard_to_infographic", "rar_sha256": "1a876911c9a3f8b332dc9ec34aa40986dd658671e183162f80ff4e7d2d2de13a", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "Andy Zehr", "tags": ["infographic", "whiteboard", "powerpoint", "presentations", "diagrams", "design", "consulting"]}
+description: "Points to \"Whiteboard to Infographic\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/whiteboard_to_infographic", "rar_sha256": "f3cd4c382487786c16c06fd5a91c0662bf0a2c5925f4d8eed698f28ca6728da1", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "Andy Zehr", "tags": ["infographic", "whiteboard", "powerpoint", "presentations", "diagrams", "design", "consulting"]}
 ---
 
 # Whiteboard to Infographic
 
-Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container.
+Points to "Whiteboard to Infographic" in "CAT Agent Skills" and doesn't do it itself: Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/whiteboard-to-infographic/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`whiteboard_to_infographic_agent.py` is `@cat-agent-skills/whiteboard_to_infographic` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`whiteboard_to_infographic_agent.py` is `@cat-agent-skills/whiteboard_to_infographic` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

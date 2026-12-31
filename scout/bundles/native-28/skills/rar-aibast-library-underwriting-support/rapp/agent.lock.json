@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/underwriting_support",
   "agent_file": "underwriting_support_agent.py",
-  "agent_sha256": "a9bfda2e9b660ef4a97ebcbc2be38db931e58ace50afb341482bd1d2f00e7b1f",
+  "agent_sha256": "ef5a0b3ba3bee84a74c2583d4ad4a2b771a4a44d0857579f913871156f006c87",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "UnderwritingSupport",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate commercial underwriting analysis to accelerate evaluations, improve pricing accuracy, and maintain full compliance.",
+    "description": "Points to \"Underwriting Support Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate commercial underwriting analysis to accelerate evaluations, improve pricing accuracy, and maintain full compliance.",
     "display_name": "Underwriting Support Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/underwriting_support_stack/underwriting_support_agent.py"
@@ -46,7 +46,7 @@
       "guidelines",
       "financial_services"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

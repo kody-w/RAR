@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/prompt_to_set_agenda",
   "agent_file": "prompt_to_set_agenda_agent.py",
-  "agent_sha256": "716fbe10c0d2fa32c1aea069fae09f7cee58884a07b9550605038fdc0bff09e2",
+  "agent_sha256": "272c4eb5a4723899a4fc72afd18e307e35448680d472bb47eb70638c5868cc5d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PromptToSetAgenda",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.",
+    "description": "Points to \"Prompt to Set Agenda\" in \"CAT Agent Skills\" and doesn't do it itself: Every weekday at 9:00 AM, flags newly set up meetings in the next 3 days that have no agenda, saves one draft email per meeting asking the organizer for an agenda and pre-read, and sends a run summary to Teams and email.",
     "display_name": "Prompt to Set Agenda",
     "name": "@cat-agent-skills/prompt_to_set_agenda",
     "platforms": [
@@ -41,7 +41,7 @@
       "teams",
       "productivity"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

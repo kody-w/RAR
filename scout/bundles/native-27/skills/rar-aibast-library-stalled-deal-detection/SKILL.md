@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-stalled-deal-detection"
-description: "Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/stalled_deal_detection", "rar_sha256": "af45e1e00705c3dc7da480d9dd22217bc05468c4137f6637c28afe866b56d92b", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "stalled_deals", "deal_progression", "pipeline"]}
+description: "Points to \"Stalled Deal Detection\" in \"AIBAST Agents Library\" and doesn't do it itself: Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/stalled_deal_detection", "rar_sha256": "06fc026f5722d09c1d0b6a85e767343bce1a02f6b1ac2caaec57a99957b4f1a6", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "stalled_deals", "deal_progression", "pipeline"]}
 ---
 
 # Stalled Deal Detection
 
-Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention.
+Points to "Stalled Deal Detection" in "AIBAST Agents Library" and doesn't do it itself: Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/stalled_deal_detection_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`stalled_deal_detection_agent.py` is `@aibast-library/stalled_deal_detection` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`stalled_deal_detection_agent.py` is `@aibast-library/stalled_deal_detection` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

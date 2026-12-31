@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-live-event-launch-planner"
-description: "Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ\u2026"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/live_event_launch_planner", "rar_sha256": "e4d45ba5bcb863a74756ba221ce6fca08c865110b666b7cc5f35192a3fb8190d", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["gaming", "live_operations", "community", "event_launch", "readiness"]}
+description: "Points to \"Live Event Launch Planner Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ\u2026"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/live_event_launch_planner", "rar_sha256": "015c739ce04444da768ad75d1358820c1acc4165ed34eda2cbd69693b534bcc7", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["gaming", "live_operations", "community", "event_launch", "readiness"]}
 ---
 
 # Live Event Launch Planner Agent
 
-Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ…
+Points to "Live Event Launch Planner Agent" in "AIBAST Agents Library" and doesn't do it itself: Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ…
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/live_event_launch_planner_stack/live_event_launch_planner_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`live_event_launch_planner_agent.py` is `@aibast-library/live_event_launch_planner` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`live_event_launch_planner_agent.py` is `@aibast-library/live_event_launch_planner` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

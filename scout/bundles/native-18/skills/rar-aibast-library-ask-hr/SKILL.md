@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-ask-hr"
-description: "Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/ask_hr", "rar_sha256": "50cbf58c92cfb74156df9cac3ea91281173ea2d0c1ed7084b9d6d86e8bb04403", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["hr", "human_resources", "benefits", "time_off", "employee_self_service"]}
+description: "Points to \"Ask HR Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/ask_hr", "rar_sha256": "bbe78a7552e829a24071e48aed3924d4d4a1f1640037e253811b08fc3866b38e", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["hr", "human_resources", "benefits", "time_off", "employee_self_service"]}
 ---
 
 # Ask HR Agent
 
-Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.
+Points to "Ask HR Agent" in "AIBAST Agents Library" and doesn't do it itself: Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/human_resources_stacks/ask_hr_stack/ask_hr_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`ask_hr_agent.py` is `@aibast-library/ask_hr` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`ask_hr_agent.py` is `@aibast-library/ask_hr` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

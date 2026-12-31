@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-grid-outage-response"
-description: "Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/grid_outage_response", "rar_sha256": "a51b3fd526875daa1138a2e5e288bb75a09dfbbf54c795acbc16cbe3b34fd70e", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["energy", "utilities", "outage", "saidi", "saifi", "field_service", "reliability"]}
+description: "Points to \"Grid Outage Response Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/grid_outage_response", "rar_sha256": "c414c1dfcb5d465a5251046694580179091eb9e2082766995e328dd87c16c863", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["energy", "utilities", "outage", "saidi", "saifi", "field_service", "reliability"]}
 ---
 
 # Grid Outage Response Agent
 
-Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance.
+Points to "Grid Outage Response Agent" in "AIBAST Agents Library" and doesn't do it itself: Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/grid_outage_response_stack/grid_outage_response_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`grid_outage_response_agent.py` is `@aibast-library/grid_outage_response` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`grid_outage_response_agent.py` is `@aibast-library/grid_outage_response` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

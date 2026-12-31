@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-supplier-claim-engagement"
-description: "Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/supplier_claim_engagement", "rar_sha256": "93bca25dcd8f0f7a2f79ba30cea2d1234b2753f3b1d4cfad7fe633b8c357be4b", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["retail", "supplier", "claims", "returns", "service_levels", "retail_cpg"]}
+description: "Points to \"Supplier Claim Engagement Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/supplier_claim_engagement", "rar_sha256": "229e19e027b2c41ad7462145b3e592636ae5d2e50e41ccfaed46f87535a95f1a", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["retail", "supplier", "claims", "returns", "service_levels", "retail_cpg"]}
 ---
 
 # Supplier Claim Engagement Agent
 
-Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator.
+Points to "Supplier Claim Engagement Agent" in "AIBAST Agents Library" and doesn't do it itself: Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/retail_cpg_stacks/supplier_claim_engagement_stack/supplier_claim_engagement_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`supplier_claim_engagement_agent.py` is `@aibast-library/supplier_claim_engagement` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`supplier_claim_engagement_agent.py` is `@aibast-library/supplier_claim_engagement` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

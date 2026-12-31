@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/time_entry_billing",
   "agent_file": "time_entry_billing_agent.py",
-  "agent_sha256": "e001d049f4598ac017fbc099ade83dae7e3ad4505196e1d3615855c0522cfa33",
+  "agent_sha256": "d570c56ea7df779a0e987a9c14086128f8ddc9526af64fe8bed620d42b016d0b",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "TimeEntryBilling",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance.",
+    "description": "Points to \"Time and Entry Billing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance.",
     "display_name": "Time and Entry Billing Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/professional_services_stacks/time_entry_billing_stack/time_entry_billing_agent.py"
@@ -45,7 +45,7 @@
       "audit",
       "professional_services"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

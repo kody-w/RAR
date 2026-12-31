@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-time-entry-billing"
-description: "Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/time_entry_billing", "rar_sha256": "e001d049f4598ac017fbc099ade83dae7e3ad4505196e1d3615855c0522cfa33", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["billing", "time_entry", "invoicing", "audit", "professional_services"]}
+description: "Points to \"Time and Entry Billing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/time_entry_billing", "rar_sha256": "d570c56ea7df779a0e987a9c14086128f8ddc9526af64fe8bed620d42b016d0b", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["billing", "time_entry", "invoicing", "audit", "professional_services"]}
 ---
 
 # Time and Entry Billing Agent
 
-Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance.
+Points to "Time and Entry Billing Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/professional_services_stacks/time_entry_billing_stack/time_entry_billing_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`time_entry_billing_agent.py` is `@aibast-library/time_entry_billing` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`time_entry_billing_agent.py` is `@aibast-library/time_entry_billing` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/bc_posting_setup_troubleshooter",
   "agent_file": "bc_posting_setup_troubleshooter_agent.py",
-  "agent_sha256": "0952d3ff1d74cfe94d21b9716f18b3d146b47eaa458d5e7390077a002a4af3a7",
+  "agent_sha256": "475b856459b616b434a354ae5e175536b2e313ee98b6af156b29e9ce1d01e0b1",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BcPostingSetupTroubleshooter",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+    "description": "Points to \"BC Posting Setup Troubleshooter\" in \"CAT Agent Skills\" and doesn't do it itself: Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
     "display_name": "BC Posting Setup Troubleshooter",
     "name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
     "platforms": [
@@ -38,7 +38,7 @@
       "posting_groups",
       "troubleshooting"
     ],
-    "version": "2.1.1"
+    "version": "2.1.2"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.1"
+  "version": "2.1.2"
 }

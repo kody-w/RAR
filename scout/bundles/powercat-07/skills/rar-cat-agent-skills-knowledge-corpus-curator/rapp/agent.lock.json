@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/knowledge_corpus_curator",
   "agent_file": "knowledge_corpus_curator_agent.py",
-  "agent_sha256": "9cd40dd4196e7747c1e08f1bc3fcae8a65f0e62d27d02e2012de238e30599e22",
+  "agent_sha256": "3e99537753a38a870c7f352c1190d4702ff6eb51a9f727be22027322d99ac50e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "KnowledgeCorpusCurator",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Review uploaded knowledge-source files for duplication, redundancy, staleness, overlap, and potentially conflicting guidance, then produce an evidence-based curation backlog.",
+    "description": "Points to \"Knowledge Corpus Curator\" in \"CAT Agent Skills\" and doesn't do it itself: Review uploaded knowledge-source files for duplication, redundancy, staleness, overlap, and potentially conflicting guidance, then produce an evidence-based curation backlog.",
     "display_name": "Knowledge Corpus Curator",
     "name": "@cat-agent-skills/knowledge_corpus_curator",
     "platforms": [
@@ -41,7 +41,7 @@
       "uploads",
       "excel"
     ],
-    "version": "2.8.3"
+    "version": "2.8.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "2.8.3"
+  "version": "2.8.4"
 }

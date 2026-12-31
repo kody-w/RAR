@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agentic_company_verification",
   "agent_file": "agentic_company_verification_agent.py",
-  "agent_sha256": "96d60a975a3c8666abe1925d28a64925806f96968e9d76b69aabf2cd7d59101d",
+  "agent_sha256": "2303effa7817e6535beb248a1a36670f22fc4382f5508b4c6777816d14395ab4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgenticCompanyVerification",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
+    "description": "Points to \"agentic-company-verification\" in \"CAT Agent Skills\" and doesn't do it itself: Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table.",
     "display_name": "agentic-company-verification",
     "name": "@cat-agent-skills/agentic_company_verification",
     "platforms": [
@@ -42,7 +42,7 @@
       "dataverse",
       "dynamics_365"
     ],
-    "version": "3.1.1"
+    "version": "3.1.2"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.1"
+  "version": "3.1.2"
 }

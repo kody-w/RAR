@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/fsi_commercial_banking",
   "agent_file": "fsi_commercial_banking_agent.py",
-  "agent_sha256": "fdd4f4be4929a87432ef5c5e32a6bb15972a4af32c5bd22818b56a3ccc12c91c",
+  "agent_sha256": "2647d9b34640a3cb79746d015602b85d90f481ff8695880696aca33954546a9e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FsiCommercialBanking",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
+    "description": "Points to \"Commercial Banking\" in \"CAT Agent Skills\" and doesn't do it itself: Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
     "display_name": "Commercial Banking",
     "name": "@cat-agent-skills/fsi_commercial_banking",
     "platforms": [
@@ -39,7 +39,7 @@
       "covenants",
       "spreading"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

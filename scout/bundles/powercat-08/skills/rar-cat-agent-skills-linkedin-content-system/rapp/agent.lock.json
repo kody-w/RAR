@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/linkedin_content_system",
   "agent_file": "linkedin_content_system_agent.py",
-  "agent_sha256": "4e44f9e7632bf4d517cc5039fffb186d21d87c45d9639c914a79bb779276efb5",
+  "agent_sha256": "e89c508e9f7fd5e5764900f3ce386b3e0429c1445f6040eb2d03c3f8435785ed",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LinkedinContentSystem",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts.",
+    "description": "Points to \"LinkedIn Content System\" in \"CAT Agent Skills\" and doesn't do it itself: Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts.",
     "display_name": "LinkedIn Content System",
     "name": "@cat-agent-skills/linkedin_content_system",
     "platforms": [
@@ -41,7 +41,7 @@
       "marketing",
       "content"
     ],
-    "version": "2.1.3"
+    "version": "2.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.3"
+  "version": "2.1.4"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/inbox_triage",
   "agent_file": "inbox_triage_agent.py",
-  "agent_sha256": "048367890d4997ec717b36aa213b02aa6736ee205f8be3d8f7394739a1c5edcc",
+  "agent_sha256": "e1353fae8e5e8d74392a664b64169a21db57d77eccfdd02d2c54ef1e905ec10a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "InboxTriage",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from.",
+    "description": "Points to \"Inbox Triage\" in \"CAT Agent Skills\" and doesn't do it itself: Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from.",
     "display_name": "Inbox Triage",
     "name": "@cat-agent-skills/inbox_triage",
     "platforms": [
@@ -41,7 +41,7 @@
       "cleanup",
       "triage"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

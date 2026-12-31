@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/license_renewal_expansion",
   "agent_file": "license_renewal_expansion_agent.py",
-  "agent_sha256": "86e73d6d7c46ed3b2a16c356013cbb49af56b8a0b249c6774378916f4e407449",
+  "agent_sha256": "45a9dbbcac28d2cc6b4d552d3ddad04e44af565e53a1a7e17da72c42dfb85262",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LicenseRenewalExpansion",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.",
+    "description": "Points to \"License Renewal and Expansion Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.",
     "display_name": "License Renewal and Expansion Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/software_dp_stacks/license_renewal_expansion_stack/license_renewal_expansion_agent.py"
@@ -46,7 +46,7 @@
       "revenue",
       "saas"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

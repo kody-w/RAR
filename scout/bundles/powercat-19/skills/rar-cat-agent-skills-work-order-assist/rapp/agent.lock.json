@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/work_order_assist",
   "agent_file": "work_order_assist_agent.py",
-  "agent_sha256": "1b547105680577d5e67c7219b9c0024fdc63737fce58f32baae64805950c7e38",
+  "agent_sha256": "42f1e5a651bd6e3f7d03f42913b2c65e8085ba3635558e07cf9427a95145236c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WorkOrderAssist",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Everything a technician or planner needs for a work order in one place: asset context, the relevant SOPs and OEM manuals, the most similar past jobs ranked, a parts-readiness check against the storeroom and supersession table, and clean drafted notes with the next best action.",
+    "description": "Points to \"Work Order Assistant\" in \"CAT Agent Skills\" and doesn't do it itself: Everything a technician or planner needs for a work order in one place: asset context, the relevant SOPs and OEM manuals, the most similar past jobs ranked, a parts-readiness check against the storeroom and supersession table, and clean drafted notes with the next best action.",
     "display_name": "Work Order Assistant",
     "name": "@cat-agent-skills/work_order_assist",
     "platforms": [
@@ -40,7 +40,7 @@
       "parts",
       "storeroom"
     ],
-    "version": "6.0.2"
+    "version": "6.0.3"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "6.0.2"
+  "version": "6.0.3"
 }

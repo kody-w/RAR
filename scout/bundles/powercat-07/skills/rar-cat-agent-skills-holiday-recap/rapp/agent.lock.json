@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/holiday_recap",
   "agent_file": "holiday_recap_agent.py",
-  "agent_sha256": "a4c2175843265e5b8f24be54fe1129e35d10f097991646a39a99b0dcc31d16cf",
+  "agent_sha256": "d31a72fe2c8ab0f32c8e9da5e4d62e85a945aedf85b430ef9a1478932496e770",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "HolidayRecap",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Catch up after annual leave in one pass — a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions.",
+    "description": "Points to \"Holiday Recap\" in \"CAT Agent Skills\" and doesn't do it itself: Catch up after annual leave in one pass — a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions.",
     "display_name": "Holiday Recap",
     "name": "@cat-agent-skills/holiday_recap",
     "platforms": [
@@ -42,7 +42,7 @@
       "summarization",
       "catch_up"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

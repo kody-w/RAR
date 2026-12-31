@@ -1,6 +1,6 @@
 # Engagement Mobilization Pack (@cat-agent-skills/engagement_mobilization_onboarding_pack)
 
-A cited onboarding pack for a new engagement joiner: digest the SOW scope, separate confirmed from proposed staff, match only released prior knowledge, apply the ethical-wall register and draft least-privilege access requests and a first-week plan.
+Points to "Engagement Mobilization Pack" in "CAT Agent Skills" and doesn't do it itself: A cited onboarding pack for a new engagement joiner: digest the SOW scope, separate confirmed from proposed staff, match only released prior knowledge, apply the ethical-wall register and draft least-privilege access requests and a first-week plan.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/engagement-mobilization-onboarding-pack/

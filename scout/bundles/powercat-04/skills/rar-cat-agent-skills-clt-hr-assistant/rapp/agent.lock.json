@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/clt_hr_assistant",
   "agent_file": "clt_hr_assistant_agent.py",
-  "agent_sha256": "c3ab2caac937bf3d929e977dc562a4bda5c524f310e19089585994b3cf4adc66",
+  "agent_sha256": "6880a7c645b99b952b4bb4fa33615a84683315e1ddd87698016b1b318a36da9c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CltHrAssistant",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Assistente de legislação trabalhista brasileira (CLT) para equipes de RH e Departamento Pessoal. Responde dúvidas sobre férias, 13º salário, aviso prévio, jornada e tipos de rescisão, e calcula verbas rescisórias com memória de cálculo completa usando as tabelas oficiais vigentes de 2026 (salário mínimo, INSS e IRRF, incluindo a Lei 15.270/2025).",
+    "description": "Points to \"Assistente CLT para RH\" in \"CAT Agent Skills\" and doesn't do it itself: Assistente de legislação trabalhista brasileira (CLT) para equipes de RH e Departamento Pessoal. Responde dúvidas sobre férias, 13º salário, aviso prévio, jornada e tipos de rescisão, e calcula verbas rescisórias com memória de cálculo completa usando as tabelas oficiais vigentes de 2026 (salário mínimo, INSS e IRRF, incluindo a Lei 15.270/2025).",
     "display_name": "Assistente CLT para RH",
     "name": "@cat-agent-skills/clt_hr_assistant",
     "platforms": [
@@ -44,7 +44,7 @@
       "inss",
       "irrf"
     ],
-    "version": "2.1.3"
+    "version": "2.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.3"
+  "version": "2.1.4"
 }

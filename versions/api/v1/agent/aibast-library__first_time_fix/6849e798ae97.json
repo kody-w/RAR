@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__first_time_fix",
+  "name": "First-Time Fix Agent",
+  "rar_name": "@aibast-library/first_time_fix",
+  "rappid": "rappid:@aibast-library/first_time_fix:020bef0ed86aba6c7c4017457b70e7998b410fe72370342cec1857356aac366b",
+  "_migrated_from": "rappid:@aibast-library/first_time_fix:c3356a25d52596de1dbd39f6b86aeeec47996f73584ee3e0937cde310f51d731",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/first_time_fix:c3356a25d52596de1dbd39f6b86aeeec47996f73584ee3e0937cde310f51d731"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "telecommunications",
+    "broadband",
+    "contact_center",
+    "field_service",
+    "first_call_resolution"
+  ],
+  "description": "Points to \"First-Time Fix Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help contact center and field service agents resolve a customer's connection issue on the first call from a synthetic broadband snapshot: the service status with the guided connection fix, local network work that could be affecting the service, previous visit outcomes with technician notes, and the recommended technician with the job preparation when a visit is needed. The agent never books, chan\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 15.2,
+  "sha256": "f52949de194db0abff388e34cb14a7de6d65624dd33fa0e4e5a99acb9df286b0",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__first_time_fix.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/first_time_fix_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__first_time_fix.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__first_time_fix.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/first_time_fix_agent.py"
+}

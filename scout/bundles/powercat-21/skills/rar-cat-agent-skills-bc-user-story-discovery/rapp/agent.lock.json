@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/bc_user_story_discovery",
   "agent_file": "bc_user_story_discovery_agent.py",
-  "agent_sha256": "9f31cfdde9b97e22b27f0d596941ee05ea30230d5ba9ef86913fc595264e675a",
+  "agent_sha256": "4d364fb30a8ce610d91b854b9eb3861b71c3020eeaf44ece1bf8ced3191d005f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BcUserStoryDiscovery",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
+    "description": "Points to \"Business Central User Story Discovery\" in \"CAT Agent Skills\" and doesn't do it itself: Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.",
     "display_name": "Business Central User Story Discovery",
     "name": "@cat-agent-skills/bc_user_story_discovery",
     "platforms": [
@@ -37,7 +37,7 @@
       "requirements",
       "productivity"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

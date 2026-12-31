@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-blog-post-structure-pass"
-description: "Restructure draft or existing blog posts into a stronger narrative without inventing new claims."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/blog_post_structure_pass", "rar_sha256": "e17d06ea18c57d64abbb52e374c783619952cc47ec9d6a857b1c6cd763bbaec6", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.3", "author": "Simon Owen", "tags": ["blog", "writing", "authoring", "content", "structure", "productivity"]}
+description: "Points to \"Blog Post Structure Pass\" in \"CAT Agent Skills\" and doesn't do it itself: Restructure draft or existing blog posts into a stronger narrative without inventing new claims."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/blog_post_structure_pass", "rar_sha256": "d373b058e852439e4ad6c6b61082576cdd258f81d8ee9406dbbd3d6d34b38876", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.4", "author": "Simon Owen", "tags": ["blog", "writing", "authoring", "content", "structure", "productivity"]}
 ---
 
 # Blog Post Structure Pass
 
-Restructure draft or existing blog posts into a stronger narrative without inventing new claims.
+Points to "Blog Post Structure Pass" in "CAT Agent Skills" and doesn't do it itself: Restructure draft or existing blog posts into a stronger narrative without inventing new claims.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/blog-post-structure-pass/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`blog_post_structure_pass_agent.py` is `@cat-agent-skills/blog_post_structure_pass` 2.1.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`blog_post_structure_pass_agent.py` is `@cat-agent-skills/blog_post_structure_pass` 2.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

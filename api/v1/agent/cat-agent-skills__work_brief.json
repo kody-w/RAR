@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__work_brief",
   "name": "Work Brief",
   "rar_name": "@cat-agent-skills/work_brief",
-  "rappid": "rappid:@cat-agent-skills/work_brief:cccf734a1328ed0414074d90dbc1b5969ad3691dcbca0f973728cc6372ebf916",
-  "_migrated_from": "rappid:@cat-agent-skills/work_brief:f79f8f10b68bdf4522d17a858ee5d9400ec17aabc335443f7b7f3d20685fc50d",
+  "rappid": "rappid:@cat-agent-skills/work_brief:42c809a2a278bfdd7fb3c32e0b898a0722f177848c3e6716619e413dd0e032f4",
+  "_migrated_from": "rappid:@cat-agent-skills/work_brief:cccf734a1328ed0414074d90dbc1b5969ad3691dcbca0f973728cc6372ebf916",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/work_brief:2eaab823b71059d3d237c73e8f2c176919bccf5673c662adfa01f7078a9a187a",
     "rappid:@cat-agent-skills/work_brief:3ab6c294814943cd30c58ada306be8e2dba352cf4a6a424010a30060a1168cfa",
-    "rappid:@cat-agent-skills/work_brief:f79f8f10b68bdf4522d17a858ee5d9400ec17aabc335443f7b7f3d20685fc50d"
+    "rappid:@cat-agent-skills/work_brief:f79f8f10b68bdf4522d17a858ee5d9400ec17aabc335443f7b7f3d20685fc50d",
+    "rappid:@cat-agent-skills/work_brief:cccf734a1328ed0414074d90dbc1b5969ad3691dcbca0f973728cc6372ebf916"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.4.3",
+  "version": "2.4.4",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -23,16 +24,16 @@
     "briefing",
     "multilingual"
   ],
-  "description": "A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.",
+  "description": "Points to \"Work Brief\" in \"CAT Agent Skills\" and doesn't do it itself: A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.",
   "author": "Allan De Castro",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.3,
-  "sha256": "a9152652d050b5930383b1bc7f219ebde4ba3d08fcb8aa9b6ca23466e8ba0f1b",
+  "lines": 283,
+  "size_kb": 14.0,
+  "sha256": "15055dc60208527147f9d1777f13925a303d3c9e3c3f7853840075c1ad462c13",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

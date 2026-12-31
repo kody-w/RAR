@@ -1,6 +1,6 @@
 # Education (@cat-agent-skills/education_for_cowork)
 
-Helps education teams with teaching, governance, and institution workflows.
+Points to "Education" in "CAT Agent Skills" and doesn't do it itself: Helps education teams with teaching, governance, and institution workflows.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/education-for-cowork/

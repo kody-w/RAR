@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__agent_consolidation_planner",
   "name": "Agent Consolidation Planner",
   "rar_name": "@cat-agent-skills/agent_consolidation_planner",
-  "rappid": "rappid:@cat-agent-skills/agent_consolidation_planner:3515566ebf5205b5b3cafc3f7ae65fff39ffaa24e0ffaf24c172255619ff9002",
-  "_migrated_from": "rappid:@cat-agent-skills/agent_consolidation_planner:f6e5cf964ac933d9bcb00aa6587de31c83d110255bda1a487f14dbe200bbf4da",
+  "rappid": "rappid:@cat-agent-skills/agent_consolidation_planner:bc79103238bce207c742d9d9a6bfdbc5062cee6a4984581af2d81b0fadcfa91f",
+  "_migrated_from": "rappid:@cat-agent-skills/agent_consolidation_planner:3515566ebf5205b5b3cafc3f7ae65fff39ffaa24e0ffaf24c172255619ff9002",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/agent_consolidation_planner:f6e5cf964ac933d9bcb00aa6587de31c83d110255bda1a487f14dbe200bbf4da"
+    "rappid:@cat-agent-skills/agent_consolidation_planner:f6e5cf964ac933d9bcb00aa6587de31c83d110255bda1a487f14dbe200bbf4da",
+    "rappid:@cat-agent-skills/agent_consolidation_planner:3515566ebf5205b5b3cafc3f7ae65fff39ffaa24e0ffaf24c172255619ff9002"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.5.6",
+  "version": "3.5.7",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -19,16 +20,16 @@
     "agent_discovery",
     "csv"
   ],
-  "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+  "description": "Points to \"Agent Consolidation Planner\" in \"CAT Agent Skills\" and doesn't do it itself: Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
   "author": "Alex Clark",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.8,
-  "sha256": "cf563f9850727a8fd5a3b8504b224b3cfd15ef83dafe730c79a6ca6b22eedcef",
+  "lines": 283,
+  "size_kb": 14.5,
+  "sha256": "ec93b1fd86998be15673f3c8ac611d7b2b6130e8f6bcd6ef141925682444544e",
   "has_card": true,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

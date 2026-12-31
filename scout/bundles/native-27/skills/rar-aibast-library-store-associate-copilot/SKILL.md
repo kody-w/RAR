@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-store-associate-copilot"
-description: "Provide synthetic product intelligence, customer-assistance drafts, task planning, and aggregate coaching insights for associate review."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/store_associate_copilot", "rar_sha256": "4958cc6efeeb9516031422f44fc269c58ab6003386c697c7aac4600037249cfa", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["store_operations", "associate", "copilot", "product_lookup", "retail"]}
+description: "Points to \"Retail Store Associate Copilot\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide synthetic product intelligence, customer-assistance drafts, task planning, and aggregate coaching insights for associate review."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/store_associate_copilot", "rar_sha256": "2945185f8631630b546328ec06514e361f552bea243c965bfc493b476e19b370", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["store_operations", "associate", "copilot", "product_lookup", "retail"]}
 ---
 
 # Retail Store Associate Copilot
 
-Provide synthetic product intelligence, customer-assistance drafts, task planning, and aggregate coaching insights for associate review.
+Points to "Retail Store Associate Copilot" in "AIBAST Agents Library" and doesn't do it itself: Provide synthetic product intelligence, customer-assistance drafts, task planning, and aggregate coaching insights for associate review.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/retail_cpg_stacks/store_associate_copilot_stack/store_associate_copilot_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`store_associate_copilot_agent.py` is `@aibast-library/store_associate_copilot` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`store_associate_copilot_agent.py` is `@aibast-library/store_associate_copilot` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,6 +1,6 @@
 # Knowledge Corpus Curator (@cat-agent-skills/knowledge_corpus_curator)
 
-Review uploaded knowledge-source files for duplication, redundancy, staleness, overlap, and potentially conflicting guidance, then produce an evidence-based curation backlog.
+Points to "Knowledge Corpus Curator" in "CAT Agent Skills" and doesn't do it itself: Review uploaded knowledge-source files for duplication, redundancy, staleness, overlap, and potentially conflicting guidance, then produce an evidence-based curation backlog.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/knowledge-corpus-curator/

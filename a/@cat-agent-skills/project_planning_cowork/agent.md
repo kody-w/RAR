@@ -1,6 +1,6 @@
 # Project Planning (@cat-agent-skills/project_planning_cowork)
 
-Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.
+Points to "Project Planning" in "CAT Agent Skills" and doesn't do it itself: Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/project-planning-cowork/

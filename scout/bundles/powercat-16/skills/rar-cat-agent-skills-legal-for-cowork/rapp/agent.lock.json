@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/legal_for_cowork",
   "agent_file": "legal_for_cowork_agent.py",
-  "agent_sha256": "55fe8728e3e7d0cd344b024adcda31de89a431642dceb65e1e6c47267f5f36e6",
+  "agent_sha256": "59edf10cabaf5b3d6655f355cfe39db6e4e75266e4c328381e8aa80e6a17dfae",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LegalForCowork",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Understand, organize, review, and prepare legal documents.",
+    "description": "Points to \"Legal\" in \"CAT Agent Skills\" and doesn't do it itself: Understand, organize, review, and prepare legal documents.",
     "display_name": "Legal",
     "name": "@cat-agent-skills/legal_for_cowork",
     "platforms": [
@@ -37,7 +37,7 @@
       "contracts",
       "document_review"
     ],
-    "version": "3.0.11"
+    "version": "3.0.12"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.11"
+  "version": "3.0.12"
 }

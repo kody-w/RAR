@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/exam_prep_learning_plan_builder",
   "agent_file": "exam_prep_learning_plan_builder_agent.py",
-  "agent_sha256": "f8eb6a903f23e4573ab5540262b731e4355c05df45980fc01dee4f5b3196a9d5",
+  "agent_sha256": "3b24cf53678e3dcafd3ca16f3731f6355889bfc9d108446c76bc331397e74995",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ExamPrepLearningPlanBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time.",
+    "description": "Points to \"Exam Prep Learning Plan Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time.",
     "display_name": "Exam Prep Learning Plan Builder",
     "name": "@cat-agent-skills/exam_prep_learning_plan_builder",
     "platforms": [
@@ -37,7 +37,7 @@
       "productivity",
       "learning"
     ],
-    "version": "4.0.4"
+    "version": "4.0.5"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "4.0.4"
+  "version": "4.0.5"
 }

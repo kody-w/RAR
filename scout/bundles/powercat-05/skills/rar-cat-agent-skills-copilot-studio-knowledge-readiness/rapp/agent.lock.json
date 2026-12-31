@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_knowledge_readiness",
   "agent_file": "copilot_studio_knowledge_readiness_agent.py",
-  "agent_sha256": "5b4bf11d00899b78a229f77b994cf65ad7c3038faeb8bcbc8687ee9bafe9603b",
+  "agent_sha256": "dd44acabcb8ad42f12463713f6040bf64394e0e67c486413643322b9236145d3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioKnowledgeReadiness",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Assess whether an uploaded or exported document set is ready to power a Copilot Studio agent. Produces a corpus-based readiness score, prioritized cleanup backlog, chunking and metadata guidance, and a test-prompt suite, while calling out any evidence gaps that require live system review.",
+    "description": "Points to \"Copilot Studio Knowledge Readiness\" in \"CAT Agent Skills\" and doesn't do it itself: Assess whether an uploaded or exported document set is ready to power a Copilot Studio agent. Produces a corpus-based readiness score, prioritized cleanup backlog, chunking and metadata guidance, and a test-prompt suite, while calling out any evidence gaps that require live system review.",
     "display_name": "Copilot Studio Knowledge Readiness",
     "name": "@cat-agent-skills/copilot_studio_knowledge_readiness",
     "platforms": [
@@ -42,7 +42,7 @@
       "readiness",
       "assessment"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

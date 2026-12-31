@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/competitive_battlecard_builder",
   "agent_file": "competitive_battlecard_builder_agent.py",
-  "agent_sha256": "80dd6bf4f9226e1a2bac8a30a1377e8d2d76b3bb913ac92132f7bb9ff458c5b9",
+  "agent_sha256": "2624fe2d0fcccea1ef50409e45b1665ee2e2a13d7a61c71ec8ca48ee1e429c08",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CompetitiveBattlecardBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Build an interactive comparison app, either a sales battlecard advocating for your product against named competitors, or a neutral, unbiased comparison across two or more peer items with no side taken. Filterable by item and category, with live search, a compact scorecard, and copy-to-clipboard talking points. Every claim is tagged verified or unverified so nothing invented ends up in front of a…",
+    "description": "Points to \"Competitive Battlecard Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Build an interactive comparison app, either a sales battlecard advocating for your product against named competitors, or a neutral, unbiased comparison across two or more peer items with no side taken. Filterable by item and category, with live search, a compact scorecard, and copy-to-clipboard talking points. Every claim is tagged verified or unverified so nothing invented ends up in front of a…",
     "display_name": "Competitive Battlecard Builder",
     "name": "@cat-agent-skills/competitive_battlecard_builder",
     "platforms": [
@@ -37,7 +37,7 @@
       "productivity",
       "comparison"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

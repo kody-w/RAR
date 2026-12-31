@@ -3,11 +3,13 @@
   "id": "aibast-library__customer_loyalty_rewards",
   "name": "Customer Loyalty and Rewards Agent",
   "rar_name": "@aibast-library/customer_loyalty_rewards",
-  "rappid": "rappid:@aibast-library/customer_loyalty_rewards:f95cab0ba347c959df1305b8129218417b776577b96603010d032a2c8fd7e09d",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.1.0",
+  "rappid": "rappid:@aibast-library/customer_loyalty_rewards:10ed88070d54472282a7169319c330f32f4bfca546fc2c64535d50f209c1567b",
+  "_migrated_from": "rappid:@aibast-library/customer_loyalty_rewards:f95cab0ba347c959df1305b8129218417b776577b96603010d032a2c8fd7e09d",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/customer_loyalty_rewards:f95cab0ba347c959df1305b8129218417b776577b96603010d032a2c8fd7e09d"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -20,16 +22,16 @@
     "tier",
     "b2c"
   ],
-  "description": "Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.",
+  "description": "Points to \"Customer Loyalty and Rewards Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 13.8,
-  "sha256": "283d7e14c54ac926e1b84f396f32b64bb6be150d74ee5303c4de9371521981bd",
+  "lines": 285,
+  "size_kb": 14.5,
+  "sha256": "4502592d393dc2f5b69419218c6c9bb253faa7c0ef2805227689aedf410c7e6c",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

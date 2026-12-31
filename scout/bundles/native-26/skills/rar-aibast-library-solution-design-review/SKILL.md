@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-solution-design-review"
-description: "Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The\u2026"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/solution_design_review", "rar_sha256": "3e0c2b01dd3f95a2700d5d9982042004a5f220a5745643761986751e26b37573", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["architecture", "solution_design", "design_review", "non_functional_requirements", "professional_services"]}
+description: "Points to \"Solution Design Review Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The\u2026"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/solution_design_review", "rar_sha256": "cf45040c6f27e01da61269f11261bb060f4ab942cccf2a88f9d5ba5c2325345a", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["architecture", "solution_design", "design_review", "non_functional_requirements", "professional_services"]}
 ---
 
 # Solution Design Review Agent
 
-Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The…
+Points to "Solution Design Review Agent" in "AIBAST Agents Library" and doesn't do it itself: Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The…
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/professional_services_stacks/solution_design_review_stack/solution_design_review_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`solution_design_review_agent.py` is `@aibast-library/solution_design_review` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`solution_design_review_agent.py` is `@aibast-library/solution_design_review` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

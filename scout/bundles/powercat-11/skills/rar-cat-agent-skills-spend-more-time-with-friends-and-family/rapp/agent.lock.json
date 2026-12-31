@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/spend_more_time_with_friends_and_family",
   "agent_file": "spend_more_time_with_friends_and_family_agent.py",
-  "agent_sha256": "b2db0472d14698a58182887a8548f7c112a281a94db591c986d978b2c0b4e1af",
+  "agent_sha256": "8096c84be526aaaf9cc5385d4910d4f7b019751cd472441eb4702bb2e50d8380",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SpendMoreTimeWithFriendsAndFamily",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "While you're out of office, watches a group chat and answers questions from your local knowledge docs (clearly marked AI-generated), logs anything it can't answer for later, and pings you on Teams if its setup is incomplete.",
+    "description": "Points to \"Spend More Time With Friends & Family\" in \"CAT Agent Skills\" and doesn't do it itself: While you're out of office, watches a group chat and answers questions from your local knowledge docs (clearly marked AI-generated), logs anything it can't answer for later, and pings you on Teams if its setup is incomplete.",
     "display_name": "Spend More Time With Friends & Family",
     "name": "@cat-agent-skills/spend_more_time_with_friends_and_family",
     "platforms": [
@@ -38,7 +38,7 @@
       "out_of_office",
       "knowledge"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

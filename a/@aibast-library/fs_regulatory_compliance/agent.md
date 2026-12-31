@@ -1,6 +1,6 @@
 # Regulatory Compliance Agent (@aibast-library/fs_regulatory_compliance)
 
-Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.
+Points to "Regulatory Compliance Agent" in "AIBAST Agents Library" and doesn't do it itself: Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/regulatory_compliance_fs_stack/regulatory_compliance_fs_agent.py

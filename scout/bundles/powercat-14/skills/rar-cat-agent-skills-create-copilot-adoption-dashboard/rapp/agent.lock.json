@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/create_copilot_adoption_dashboard",
   "agent_file": "create_copilot_adoption_dashboard_agent.py",
-  "agent_sha256": "c607e7c191339efe1d16f8a8f9d6cb70942aabc3489634e064e0516f3ba416da",
+  "agent_sha256": "6648d387fcfa23dc82d3e979d50e30265f7703520fcf603e35eeba326ac49ef9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CreateCopilotAdoptionDashboard",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Using exported files from MAC usage reports, build html Copilot Adoption Dashboard with integrated framework that suggest next steps",
+    "description": "Points to \"Copilot Adoption Dashboard\" in \"CAT Agent Skills\" and doesn't do it itself: Using exported files from MAC usage reports, build html Copilot Adoption Dashboard with integrated framework that suggest next steps",
     "display_name": "Copilot Adoption Dashboard",
     "name": "@cat-agent-skills/create_copilot_adoption_dashboard",
     "platforms": [
@@ -40,7 +40,7 @@
       "kpis",
       "measure"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

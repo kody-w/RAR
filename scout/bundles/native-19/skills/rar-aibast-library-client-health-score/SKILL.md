@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-client-health-score"
-description: "Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/client_health_score", "rar_sha256": "055214fc57f397a7300883cf31153e1cd8782ab4b6c0e2e5da2980e1609a913c", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.1", "author": "AIBAST", "tags": ["client_health", "nps", "retention", "professional_services", "churn"]}
+description: "Points to \"Client Health Score Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/client_health_score", "rar_sha256": "5cd0f7b152ee10d433f1d6d9874e2c3325aa624afb6350a736271a6688763a38", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.2", "author": "AIBAST", "tags": ["client_health", "nps", "retention", "professional_services", "churn"]}
 ---
 
 # Client Health Score Agent
 
-Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.
+Points to "Client Health Score Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/professional_services_stacks/client_health_score_stack/client_health_score_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`client_health_score_agent.py` is `@aibast-library/client_health_score` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`client_health_score_agent.py` is `@aibast-library/client_health_score` 3.1.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-agent-performance-triage"
-description: "Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/agent_performance_triage", "rar_sha256": "3c576e2c8b675310500718c5f909bbc67116ea75f1eb3f8c6594c44f306fa07f", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "Marco Zama", "tags": ["copilot_studio", "analytics", "optimization", "operations", "post_launch", "backlog", "assessment", "monitoring"]}
+description: "Points to \"Agent Performance Triage\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/agent_performance_triage", "rar_sha256": "461c4274d38f840205837a250b2d8fa05be81df8f2b2764c263dba13a6b73c56", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "Marco Zama", "tags": ["copilot_studio", "analytics", "optimization", "operations", "post_launch", "backlog", "assessment", "monitoring"]}
 ---
 
 # Agent Performance Triage
 
-Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.
+Points to "Agent Performance Triage" in "CAT Agent Skills" and doesn't do it itself: Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/agent-performance-triage/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`agent_performance_triage_agent.py` is `@cat-agent-skills/agent_performance_triage` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`agent_performance_triage_agent.py` is `@cat-agent-skills/agent_performance_triage` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

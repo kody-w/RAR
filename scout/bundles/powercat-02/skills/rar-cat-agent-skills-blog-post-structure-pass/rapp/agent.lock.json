@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/blog_post_structure_pass",
   "agent_file": "blog_post_structure_pass_agent.py",
-  "agent_sha256": "e17d06ea18c57d64abbb52e374c783619952cc47ec9d6a857b1c6cd763bbaec6",
+  "agent_sha256": "d373b058e852439e4ad6c6b61082576cdd258f81d8ee9406dbbd3d6d34b38876",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BlogPostStructurePass",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Restructure draft or existing blog posts into a stronger narrative without inventing new claims.",
+    "description": "Points to \"Blog Post Structure Pass\" in \"CAT Agent Skills\" and doesn't do it itself: Restructure draft or existing blog posts into a stronger narrative without inventing new claims.",
     "display_name": "Blog Post Structure Pass",
     "name": "@cat-agent-skills/blog_post_structure_pass",
     "platforms": [
@@ -42,7 +42,7 @@
       "structure",
       "productivity"
     ],
-    "version": "2.1.3"
+    "version": "2.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.3"
+  "version": "2.1.4"
 }

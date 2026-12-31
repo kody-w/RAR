@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/fs_customer_onboarding",
   "agent_file": "fs_customer_onboarding_agent.py",
-  "agent_sha256": "53130186aafcb078937f3d6f7f922ee9db7c42628e7fdb74e523a6adc2df9d19",
+  "agent_sha256": "c2a2856ccf45a4cd96e4c0e88e684bd28333979b4830ae911e7f191bda7b7487",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FsCustomerOnboarding",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk.",
+    "description": "Points to \"Customer Onboarding Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk.",
     "display_name": "Customer Onboarding Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/customer_onboarding_fs_stack/customer_onboarding_fs_agent.py"
@@ -45,7 +45,7 @@
       "compliance",
       "financial_services"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

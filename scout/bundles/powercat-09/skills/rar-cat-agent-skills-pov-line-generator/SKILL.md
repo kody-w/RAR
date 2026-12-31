@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-pov-line-generator"
-description: "Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/pov_line_generator", "rar_sha256": "8ea95f0160c6c084b113da7b1c893c09332c2b5479e8b63edc63bac461c60965", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.3", "author": "Simon Owen", "tags": ["writing", "positioning", "marketing", "content", "social_media"]}
+description: "Points to \"POV Line Generator\" in \"CAT Agent Skills\" and doesn't do it itself: Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/pov_line_generator", "rar_sha256": "4c468c4e6fd31d14a930479cd0846d63bf90b071f80949e57eaebaba7fb439f9", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.4", "author": "Simon Owen", "tags": ["writing", "positioning", "marketing", "content", "social_media"]}
 ---
 
 # POV Line Generator
 
-Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.
+Points to "POV Line Generator" in "CAT Agent Skills" and doesn't do it itself: Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/pov-line-generator/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`pov_line_generator_agent.py` is `@cat-agent-skills/pov_line_generator` 2.1.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`pov_line_generator_agent.py` is `@cat-agent-skills/pov_line_generator` 2.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

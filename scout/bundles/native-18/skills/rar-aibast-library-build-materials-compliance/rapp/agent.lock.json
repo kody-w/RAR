@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/build_materials_compliance",
   "agent_file": "build_materials_compliance_agent.py",
-  "agent_sha256": "4de09c39fca3786dc1f18da1588c5fefeeb4db96b978c1ef1b7e7d4cfb6ec915",
+  "agent_sha256": "8c2a1d6b9b24ced89c199581ca22db7599cb3545c5bb414400f4bc29dbd0c0f1",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BuildMaterialsCompliance",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready.",
+    "description": "Points to \"Build Materials Compliance Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready.",
     "display_name": "Build Materials Compliance Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/build_materials_compliance_stack/build_materials_compliance_agent.py"
@@ -46,7 +46,7 @@
       "procurement",
       "bill_of_materials"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

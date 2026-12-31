@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/recorded_demo",
   "agent_file": "recorded_demo_agent.py",
-  "agent_sha256": "9136da18cf038f82532ba455e3cfb467d31ab4620c1cee9a5d723caa0acb105d",
+  "agent_sha256": "728b8ac48df019f4e03cb62e467d2d967aa0827c9c2c1ff9d52ec7b6db9c8a45",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RecordedDemo",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in.",
+    "description": "Points to \"Recorded demo\" in \"AIBAST Agents Library\" and doesn't do it itself: Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in.",
     "display_name": "Recorded demo",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/templates/recorded_demo_agent.py"
@@ -43,7 +43,7 @@
       "recorded",
       "walkthrough"
     ],
-    "version": "2.1.0"
+    "version": "2.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.0"
+  "version": "2.1.1"
 }

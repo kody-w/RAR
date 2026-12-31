@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-workshop"
-description: "Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/workshop", "rar_sha256": "15b4728a6b729dbd5fe1dedcb4736729f638d7218b6323983d606663b0ee1126", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["workshop", "personless_harness", "brainstem", "copilot_studio", "generic"]}
+description: "Points to \"AIBAST Workshop Engine\" in \"AIBAST Agents Library\" and doesn't do it itself: Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/workshop", "rar_sha256": "7a434ef45c27ed988a65d03608a55ed567b69936991f40c8c15942497d823a88", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["workshop", "personless_harness", "brainstem", "copilot_studio", "generic"]}
 ---
 
 # AIBAST Workshop Engine
 
-Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence.
+Points to "AIBAST Workshop Engine" in "AIBAST Agents Library" and doesn't do it itself: Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/templates/workshop_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`workshop_agent.py` is `@aibast-library/workshop` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`workshop_agent.py` is `@aibast-library/workshop` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/scrollytelling_data",
   "agent_file": "scrollytelling_data_agent.py",
-  "agent_sha256": "cf30fd1c44a02e706b070376c24615dd437407f7c6b35f7288aa1e04e1be9184",
+  "agent_sha256": "3b5b678419bb4da8e989f63f9cedb44c6dadefda2c0036275d58a4861516f68d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ScrollytellingData",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turns data into a scroll-driven HTML story.",
+    "description": "Points to \"Scrollytelling Data\" in \"CAT Agent Skills\" and doesn't do it itself: Turns data into a scroll-driven HTML story.",
     "display_name": "Scrollytelling Data",
     "name": "@cat-agent-skills/scrollytelling_data",
     "platforms": [
@@ -38,7 +38,7 @@
       "storytelling",
       "reporting"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

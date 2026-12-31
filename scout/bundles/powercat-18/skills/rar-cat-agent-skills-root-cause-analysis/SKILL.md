@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-root-cause-analysis"
-description: "Diagnose the true cause of a problem \u2014 not just its symptoms \u2014 using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/root_cause_analysis", "rar_sha256": "3dcddc303b368398a31313b59fed372ca3e5e681e7f738d75ba360f6b49ddb6e", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "Nayananshu Garai", "tags": ["problem_solving", "analysis", "decision_making", "investigation", "debugging"]}
+description: "Points to \"Root Cause Analysis\" in \"CAT Agent Skills\" and doesn't do it itself: Diagnose the true cause of a problem \u2014 not just its symptoms \u2014 using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/root_cause_analysis", "rar_sha256": "9595ee8c8c0741a0a89d495b555028f07869fc6429f31ca1968736f86f806f77", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "Nayananshu Garai", "tags": ["problem_solving", "analysis", "decision_making", "investigation", "debugging"]}
 ---
 
 # Root Cause Analysis
 
-Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.
+Points to "Root Cause Analysis" in "CAT Agent Skills" and doesn't do it itself: Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/root-cause-analysis/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`root_cause_analysis_agent.py` is `@cat-agent-skills/root_cause_analysis` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`root_cause_analysis_agent.py` is `@cat-agent-skills/root_cause_analysis` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

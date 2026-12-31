@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/wcag_power_platform",
   "agent_file": "wcag_power_platform_agent.py",
-  "agent_sha256": "c6c2c92475beaef178b06e340275f83b608adf86da9ea48812e8d98bd9773d2d",
+  "agent_sha256": "cf954b122dacbd6c08d58bb8db86d9caa7d13b5976d1d8393f84907470fe8b08",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WcagPowerPlatform",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.",
+    "description": "Points to \"WCAG 2.1 for Web Apps & Power Platform\" in \"CAT Agent Skills\" and doesn't do it itself: Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.",
     "display_name": "WCAG 2.1 for Web Apps & Power Platform",
     "name": "@cat-agent-skills/wcag_power_platform",
     "platforms": [
@@ -42,7 +42,7 @@
       "power_pages",
       "web"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

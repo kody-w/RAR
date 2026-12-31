@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/bc_dimensions_policy_designer",
   "agent_file": "bc_dimensions_policy_designer_agent.py",
-  "agent_sha256": "007ed9f32b5a08c1ab4fea879b4e3e9a54417216b37858eebfc5ebba6cdeeacf",
+  "agent_sha256": "5ce2e7299f08a60fb6a5c52c05602030b5160b6b63d4604298cc7beaa1428179",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BcDimensionsPolicyDesigner",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
+    "description": "Points to \"BC Dimensions Policy Designer\" in \"CAT Agent Skills\" and doesn't do it itself: Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.",
     "display_name": "BC Dimensions Policy Designer",
     "name": "@cat-agent-skills/bc_dimensions_policy_designer",
     "platforms": [
@@ -38,7 +38,7 @@
       "dimensions",
       "configuration"
     ],
-    "version": "2.1.1"
+    "version": "2.1.2"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.1"
+  "version": "2.1.2"
 }

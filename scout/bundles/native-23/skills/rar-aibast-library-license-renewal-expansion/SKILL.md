@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-license-renewal-expansion"
-description: "Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/license_renewal_expansion", "rar_sha256": "86e73d6d7c46ed3b2a16c356013cbb49af56b8a0b249c6774378916f4e407449", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["license", "renewal", "expansion", "churn", "revenue", "saas"]}
+description: "Points to \"License Renewal and Expansion Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/license_renewal_expansion", "rar_sha256": "45a9dbbcac28d2cc6b4d552d3ddad04e44af565e53a1a7e17da72c42dfb85262", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["license", "renewal", "expansion", "churn", "revenue", "saas"]}
 ---
 
 # License Renewal and Expansion Agent
 
-Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.
+Points to "License Renewal and Expansion Agent" in "AIBAST Agents Library" and doesn't do it itself: Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/software_dp_stacks/license_renewal_expansion_stack/license_renewal_expansion_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`license_renewal_expansion_agent.py` is `@aibast-library/license_renewal_expansion` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`license_renewal_expansion_agent.py` is `@aibast-library/license_renewal_expansion` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

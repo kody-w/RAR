@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/hebrew_english_bidi",
   "agent_file": "hebrew_english_bidi_agent.py",
-  "agent_sha256": "cde15c88920c4c27ce1b9cee6d0e3f6769901a3c794f84d6ae4afcb0ce17c0df",
+  "agent_sha256": "b9bc98aa54d8b1c5e75083283dcf73de4959194203a6e3c2ac061fc9bdf87d32",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "HebrewEnglishBidi",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
+    "description": "Points to \"Hebrew-English Bidi\" in \"CAT Agent Skills\" and doesn't do it itself: Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability.",
     "display_name": "Hebrew-English Bidi",
     "name": "@cat-agent-skills/hebrew_english_bidi",
     "platforms": [
@@ -41,7 +41,7 @@
       "documents",
       "productivity"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

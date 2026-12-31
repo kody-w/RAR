@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__anonymised_case_study_writer",
   "name": "Anonymised Case Study Writer",
   "rar_name": "@cat-agent-skills/anonymised_case_study_writer",
-  "rappid": "rappid:@cat-agent-skills/anonymised_case_study_writer:118705da5b24580d1b1e094f5ce46c5d09da672a1b02a283eee06120313e3aa6",
-  "_migrated_from": "rappid:@cat-agent-skills/anonymised_case_study_writer:eba5de9674596cac8f6b4af473718686d1b2792bd6ea1ed8074715008ace86bd",
+  "rappid": "rappid:@cat-agent-skills/anonymised_case_study_writer:02bbd3dda247a51692287fb8780cb97a575b96f71fc8423042091e4e367b073e",
+  "_migrated_from": "rappid:@cat-agent-skills/anonymised_case_study_writer:118705da5b24580d1b1e094f5ce46c5d09da672a1b02a283eee06120313e3aa6",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/anonymised_case_study_writer:0a2f1ed24aef2423c3330ad5b72548fcdbd1c904651065a662ba8ca241268c9f",
     "rappid:@cat-agent-skills/anonymised_case_study_writer:2c5abfe05e11ef3770deb6c15d4d5bea1bf62c34276d105c1a0c385bd40b045e",
-    "rappid:@cat-agent-skills/anonymised_case_study_writer:eba5de9674596cac8f6b4af473718686d1b2792bd6ea1ed8074715008ace86bd"
+    "rappid:@cat-agent-skills/anonymised_case_study_writer:eba5de9674596cac8f6b4af473718686d1b2792bd6ea1ed8074715008ace86bd",
+    "rappid:@cat-agent-skills/anonymised_case_study_writer:118705da5b24580d1b1e094f5ce46c5d09da672a1b02a283eee06120313e3aa6"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -22,16 +23,16 @@
     "content",
     "privacy"
   ],
-  "description": "Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.",
+  "description": "Points to \"Anonymised Case Study Writer\" in \"CAT Agent Skills\" and doesn't do it itself: Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.",
   "author": "Simon Owen",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.5,
-  "sha256": "294857d10ab34972c11417e3978a79ad5d0d47f4fa8d7ac41bcb6781c87cd175",
+  "lines": 283,
+  "size_kb": 14.2,
+  "sha256": "a6843761824fe1fc5f688f68e6570e25f58a7eb763532b05527672bbf9364d4d",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

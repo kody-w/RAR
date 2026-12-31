@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-account-messaging"
-description: "Generates personalized outreach, follow-ups, and campaign sequences for enterprise accounts."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/account_messaging", "rar_sha256": "bd2491aea4b0bf402104cc2c7b6fa0e0192c0065e6759f206523c4966d4a4f17", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "messaging", "outreach", "email_sequences"]}
+description: "Points to \"Account Messaging\" in \"AIBAST Agents Library\" and doesn't do it itself: Generates personalized outreach, follow-ups, and campaign sequences for enterprise accounts."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/account_messaging", "rar_sha256": "5782551ccf7901a8172401fce5d63f3887718a05f9781d217058635dd7e8dace", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "messaging", "outreach", "email_sequences"]}
 ---
 
 # Account Messaging
 
-Generates personalized outreach, follow-ups, and campaign sequences for enterprise accounts.
+Points to "Account Messaging" in "AIBAST Agents Library" and doesn't do it itself: Generates personalized outreach, follow-ups, and campaign sequences for enterprise accounts.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/messaging_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`account_messaging_agent.py` is `@aibast-library/account_messaging` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`account_messaging_agent.py` is `@aibast-library/account_messaging` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-time-expense-narrative-compliance"
-description: "Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/time_expense_narrative_compliance", "rar_sha256": "23c97310ed9988dd0d0c08c0ae660531fc7b8a6282546755adbf7793ca875178", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.14", "author": "Microsoft", "tags": ["professional_services", "time_entry", "billing", "pre_bill", "billing_guidelines", "wip"]}
+description: "Points to \"Time & Expense Narrative Check\" in \"CAT Agent Skills\" and doesn't do it itself: Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/time_expense_narrative_compliance", "rar_sha256": "4be01c0fe569aa9a6b086d05930ef292eca4e4883285409f2144b229db22f589", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.15", "author": "Microsoft", "tags": ["professional_services", "time_entry", "billing", "pre_bill", "billing_guidelines", "wip"]}
 ---
 
 # Time & Expense Narrative Check
 
-Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only.
+Points to "Time & Expense Narrative Check" in "CAT Agent Skills" and doesn't do it itself: Pre-bill-ready time narratives: gather cited calendar and document activity, draft grounded narratives, recommend phase and task codes, check entries against client billing guidelines and missing time, and build the pre-bill exception packet. Time entries only.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/time-expense-narrative-compliance/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`time_expense_narrative_compliance_agent.py` is `@cat-agent-skills/time_expense_narrative_compliance` 3.0.14 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`time_expense_narrative_compliance_agent.py` is `@cat-agent-skills/time_expense_narrative_compliance` 3.0.15 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

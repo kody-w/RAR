@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__sharepoint_list_formatter",
   "name": "SharePoint List Formatter",
   "rar_name": "@cat-agent-skills/sharepoint_list_formatter",
-  "rappid": "rappid:@cat-agent-skills/sharepoint_list_formatter:c1a940b81fceb19dcdb547ceed556ceacc43e9e87519080a9dd85770ba3f8c27",
-  "_migrated_from": "rappid:@cat-agent-skills/sharepoint_list_formatter:0702f35b608a8d24f29e364dce423f7d1c9137c85e69c700c65497b34584a586",
+  "rappid": "rappid:@cat-agent-skills/sharepoint_list_formatter:95f6e3c8fdff54bb46df2156636f364632ce67a3c58221b38943a55b2cd0b811",
+  "_migrated_from": "rappid:@cat-agent-skills/sharepoint_list_formatter:c1a940b81fceb19dcdb547ceed556ceacc43e9e87519080a9dd85770ba3f8c27",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/sharepoint_list_formatter:1639c8d4c26f7d6ad5381d471b045c23e72b84dc24ff60a193b233099b584064",
     "rappid:@cat-agent-skills/sharepoint_list_formatter:529de51ad8c33e968f714fe76bcc0e1f21f58f007d8c0c7652e601a005865afe",
-    "rappid:@cat-agent-skills/sharepoint_list_formatter:0702f35b608a8d24f29e364dce423f7d1c9137c85e69c700c65497b34584a586"
+    "rappid:@cat-agent-skills/sharepoint_list_formatter:0702f35b608a8d24f29e364dce423f7d1c9137c85e69c700c65497b34584a586",
+    "rappid:@cat-agent-skills/sharepoint_list_formatter:c1a940b81fceb19dcdb547ceed556ceacc43e9e87519080a9dd85770ba3f8c27"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "pipeline",
   "tags": [
@@ -21,16 +22,16 @@
     "tables",
     "data"
   ],
-  "description": "Turns any SharePoint list data into a clean, consistent markdown table. Dynamic columns based on list type and query, plus a one-click Open link for every row.",
+  "description": "Points to \"SharePoint List Formatter\" in \"CAT Agent Skills\" and doesn't do it itself: Turns any SharePoint list data into a clean, consistent markdown table. Dynamic columns based on list type and query, plus a one-click Open link for every row.",
   "author": "Mathias Salomonsen",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.6,
-  "sha256": "a0bf73f409e4d9c379fe230bda3829e23a769c452b840a9fd750a926a7204b50",
+  "lines": 283,
+  "size_kb": 14.3,
+  "sha256": "b2f4112e8598cef5c2ab957b3f91c58518e0073ce2053053e2900849e4cb2342",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

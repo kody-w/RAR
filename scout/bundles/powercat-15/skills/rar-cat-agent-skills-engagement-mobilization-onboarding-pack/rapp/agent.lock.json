@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
   "agent_file": "engagement_mobilization_onboarding_pack_agent.py",
-  "agent_sha256": "c1f516c7424eb72d4060621f0c1ef47711475ff927bfb9a27598b98d030ea975",
+  "agent_sha256": "03bd46b3cfcef18579ff6dbf49967dc57000c979da3fa70b58a88655f2c743c6",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EngagementMobilizationOnboardingPack",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "A cited onboarding pack for a new engagement joiner: digest the SOW scope, separate confirmed from proposed staff, match only released prior knowledge, apply the ethical-wall register and draft least-privilege access requests and a first-week plan.",
+    "description": "Points to \"Engagement Mobilization Pack\" in \"CAT Agent Skills\" and doesn't do it itself: A cited onboarding pack for a new engagement joiner: digest the SOW scope, separate confirmed from proposed staff, match only released prior knowledge, apply the ethical-wall register and draft least-privilege access requests and a first-week plan.",
     "display_name": "Engagement Mobilization Pack",
     "name": "@cat-agent-skills/engagement_mobilization_onboarding_pack",
     "platforms": [
@@ -40,7 +40,7 @@
       "access",
       "knowledge_reuse"
     ],
-    "version": "3.0.8"
+    "version": "3.0.9"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.8"
+  "version": "3.0.9"
 }

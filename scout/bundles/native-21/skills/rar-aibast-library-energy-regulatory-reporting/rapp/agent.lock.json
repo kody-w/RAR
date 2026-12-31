@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/energy_regulatory_reporting",
   "agent_file": "energy_regulatory_reporting_agent.py",
-  "agent_sha256": "799c192ea31156c2b3a63c401e791e63b012005781b54ebaeadbc249c6abe2fa",
+  "agent_sha256": "612b7105a31b765a42b2c8427712b6ae79a860e9fbe7759232085b3ff6883b72",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EnergyRegulatoryReporting",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.",
+    "description": "Points to \"Regulatory Reporting Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.",
     "display_name": "Regulatory Reporting Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/energy_stacks/regulatory_reporting_stack/regulatory_reporting_agent.py"
@@ -47,7 +47,7 @@
       "compliance",
       "energy"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -80,5 +80,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

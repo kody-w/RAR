@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/engagement_closeout_knowledge_harvest",
   "agent_file": "engagement_closeout_knowledge_harvest_agent.py",
-  "agent_sha256": "f01d0cff72f477db065bf82d7d2bda53e4a47c1582272b60a47674483ddf5038",
+  "agent_sha256": "123c088b97cfdc38d8cdf3b14d7a0350b71e1dd649890be361dab2a7b437af58",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EngagementCloseoutKnowledgeHarvest",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice review.",
+    "description": "Points to \"Closeout Knowledge Harvest\" in \"CAT Agent Skills\" and doesn't do it itself: Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice review.",
     "display_name": "Closeout Knowledge Harvest",
     "name": "@cat-agent-skills/engagement_closeout_knowledge_harvest",
     "platforms": [
@@ -40,7 +40,7 @@
       "reuse",
       "confidentiality"
     ],
-    "version": "3.0.6"
+    "version": "3.0.7"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.6"
+  "version": "3.0.7"
 }

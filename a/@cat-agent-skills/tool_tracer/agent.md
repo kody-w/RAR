@@ -1,6 +1,6 @@
 # Tool Tracer (@cat-agent-skills/tool_tracer)
 
-On-demand tool/action trace for Copilot Studio runs (`/special-debug tool-trace` → `tool_trace.json`).
+Points to "Tool Tracer" in "CAT Agent Skills" and doesn't do it itself: On-demand tool/action trace for Copilot Studio runs (`/special-debug tool-trace` → `tool_trace.json`).
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/tool-tracer/

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/knowledge_source_router",
   "agent_file": "knowledge_source_router_agent.py",
-  "agent_sha256": "db7a12215fc7ed6b13914f1f00b453d9d99b5e5097b23aaa6f89c1b8faecdbc0",
+  "agent_sha256": "79ef4fa1cdd5e812c856a6bb294e744cb4e150868730812957f9d64e08bf327b",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "KnowledgeSourceRouter",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Route country-specific SharePoint questions through Country metadata first, then search only the complete set of matching documents.",
+    "description": "Points to \"Knowledge Source Router\" in \"CAT Agent Skills\" and doesn't do it itself: Route country-specific SharePoint questions through Country metadata first, then search only the complete set of matching documents.",
     "display_name": "Knowledge Source Router",
     "name": "@cat-agent-skills/knowledge_source_router",
     "platforms": [
@@ -39,7 +39,7 @@
       "metadata",
       "grounding"
     ],
-    "version": "4.0.3"
+    "version": "4.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -68,5 +68,5 @@
     ],
     "type": "object"
   },
-  "version": "4.0.3"
+  "version": "4.0.4"
 }

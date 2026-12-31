@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-deal-risk-assessment"
-description: "Multi-factor risk scoring, risk matrices, mitigation planning, and risk trend tracking for pipeline deals."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/deal_risk_assessment", "rar_sha256": "b0222cc952033bee9bffb14dd609442ce0475b95cc2c452902e21dd7552c6b6a", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "risk_assessment", "deal_progression", "pipeline"]}
+description: "Points to \"Deal Risk Assessment\" in \"AIBAST Agents Library\" and doesn't do it itself: Multi-factor risk scoring, risk matrices, mitigation planning, and risk trend tracking for pipeline deals."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/deal_risk_assessment", "rar_sha256": "a9854ae05a2d165b1d9a670bf43c1373fa8708cd05c99a797bc94bbd5943aa7f", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "risk_assessment", "deal_progression", "pipeline"]}
 ---
 
 # Deal Risk Assessment
 
-Multi-factor risk scoring, risk matrices, mitigation planning, and risk trend tracking for pipeline deals.
+Points to "Deal Risk Assessment" in "AIBAST Agents Library" and doesn't do it itself: Multi-factor risk scoring, risk matrices, mitigation planning, and risk trend tracking for pipeline deals.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/deal_risk_assessment_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`deal_risk_assessment_agent.py` is `@aibast-library/deal_risk_assessment` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`deal_risk_assessment_agent.py` is `@aibast-library/deal_risk_assessment` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,6 +1,6 @@
 # Content Quality Auditor (@cat-agent-skills/content_quality_auditor)
 
-Score documents, pages, posts, or artefact libraries against a configurable quality rubric and recommend fixes.
+Points to "Content Quality Auditor" in "CAT Agent Skills" and doesn't do it itself: Score documents, pages, posts, or artefact libraries against a configurable quality rubric and recommend fixes.
 
 It was made for Microsoft Cowork, Copilot Studio and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/content-quality-auditor/

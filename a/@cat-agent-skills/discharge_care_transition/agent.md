@@ -1,6 +1,6 @@
 # Discharge Transition Packet (@cat-agent-skills/discharge_care_transition)
 
-The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.
+Points to "Discharge Transition Packet" in "CAT Agent Skills" and doesn't do it itself: The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/discharge-care-transition/

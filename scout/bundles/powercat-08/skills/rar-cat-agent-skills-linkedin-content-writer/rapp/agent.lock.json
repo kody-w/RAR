@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/linkedin_content_writer",
   "agent_file": "linkedin_content_writer_agent.py",
-  "agent_sha256": "5bb8b8019d027b5455a9524045a675cf0208d4088654d3788fa00573e682312f",
+  "agent_sha256": "b9e7f47856cf238de9ad6ff1172751fc16a27fec26a6ebf07d8f3bd65a3be318",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LinkedinContentWriter",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence.",
+    "description": "Points to \"LinkedIn Content Writer\" in \"CAT Agent Skills\" and doesn't do it itself: Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence.",
     "display_name": "LinkedIn Content Writer",
     "name": "@cat-agent-skills/linkedin_content_writer",
     "platforms": [
@@ -38,7 +38,7 @@
       "writing",
       "content"
     ],
-    "version": "3.0.4"
+    "version": "3.0.5"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.4"
+  "version": "3.0.5"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/dataverse_schema_reviewer",
   "agent_file": "dataverse_schema_reviewer_agent.py",
-  "agent_sha256": "8107a6bcfac8ca11220d207f0df5aed8c8715b2efa9eb9df0dec6f662285ff71",
+  "agent_sha256": "4acaebeeca31cd0c5e0aac78a46e151c2f8cadc79871abee44dd7687320068b5",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DataverseSchemaReviewer",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
+    "description": "Points to \"Dataverse Schema Reviewer\" in \"CAT Agent Skills\" and doesn't do it itself: Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.",
     "display_name": "Dataverse Schema Reviewer",
     "name": "@cat-agent-skills/dataverse_schema_reviewer",
     "platforms": [
@@ -40,7 +40,7 @@
       "data_modeling",
       "architecture"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

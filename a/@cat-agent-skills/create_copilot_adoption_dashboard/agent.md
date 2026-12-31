@@ -1,6 +1,6 @@
 # Copilot Adoption Dashboard (@cat-agent-skills/create_copilot_adoption_dashboard)
 
-Using exported files from MAC usage reports, build html Copilot Adoption Dashboard with integrated framework that suggest next steps
+Points to "Copilot Adoption Dashboard" in "CAT Agent Skills" and doesn't do it itself: Using exported files from MAC usage reports, build html Copilot Adoption Dashboard with integrated framework that suggest next steps
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/create-copilot-adoption-dashboard/

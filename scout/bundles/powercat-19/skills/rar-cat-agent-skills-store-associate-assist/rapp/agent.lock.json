@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/store_associate_assist",
   "agent_file": "store_associate_assist_agent.py",
-  "agent_sha256": "0342fe0b14c32fdd74d9930b509437dab6515016f6cc6c2f37e0c4e3d401db5c",
+  "agent_sha256": "1553adbc2573769919a48e0c6d4983d1f89b8354ad5ad7db1be48be21c6bff6d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StoreAssociateAssist",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
+    "description": "Points to \"Store Associate Assist\" in \"CAT Agent Skills\" and doesn't do it itself: The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
     "display_name": "Store Associate Assist",
     "name": "@cat-agent-skills/store_associate_assist",
     "platforms": [
@@ -40,7 +40,7 @@
       "promotion",
       "product_compare"
     ],
-    "version": "3.0.10"
+    "version": "3.0.11"
   },
   "model_settings": [],
   "programs": [],
@@ -69,5 +69,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.10"
+  "version": "3.0.11"
 }

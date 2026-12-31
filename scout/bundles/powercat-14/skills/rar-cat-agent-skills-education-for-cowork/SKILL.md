@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-education-for-cowork"
-description: "Helps education teams with teaching, governance, and institution workflows."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/education_for_cowork", "rar_sha256": "c421d72cc3f68fed8b7ca7574fc1d0ad3122f2a5fa5d69720b308df97937b892", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "Microsoft", "tags": ["education", "teaching", "governance"]}
+description: "Points to \"Education\" in \"CAT Agent Skills\" and doesn't do it itself: Helps education teams with teaching, governance, and institution workflows."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/education_for_cowork", "rar_sha256": "304c3d8c07f8f5cdb7119673dbf9a4d6978da86c6422ceb4e20424db5799e140", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "Microsoft", "tags": ["education", "teaching", "governance"]}
 ---
 
 # Education
 
-Helps education teams with teaching, governance, and institution workflows.
+Points to "Education" in "CAT Agent Skills" and doesn't do it itself: Helps education teams with teaching, governance, and institution workflows.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/education-for-cowork/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`education_for_cowork_agent.py` is `@cat-agent-skills/education_for_cowork` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`education_for_cowork_agent.py` is `@cat-agent-skills/education_for_cowork` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

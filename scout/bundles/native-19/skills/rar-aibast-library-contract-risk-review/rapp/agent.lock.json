@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/contract_risk_review",
   "agent_file": "contract_risk_review_agent.py",
-  "agent_sha256": "5acb3eefbf84a597fe43c89c0d4bc51b56ffed83b27dbcc527151d43a00faf3a",
+  "agent_sha256": "5590f69f9f83705e42e33bc6e4682412436193f850970d7b89788d13fe8098fd",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ContractRiskReview",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate contract review processes to enable faster, lower-risk, and more successful negotiations.",
+    "description": "Points to \"Contract Risk Review Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate contract review processes to enable faster, lower-risk, and more successful negotiations.",
     "display_name": "Contract Risk Review Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/professional_services_stacks/contract_risk_review_stack/contract_risk_review_agent.py"
@@ -45,7 +45,7 @@
       "compliance",
       "professional_services"
     ],
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.0"
+  "version": "3.2.1"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/loan_origination_assistant",
   "agent_file": "loan_origination_assistant_agent.py",
-  "agent_sha256": "d3bed3e15a3d5c838b29f98ffa19ad141720006ef871501a4dc245509a306468",
+  "agent_sha256": "c999bd09908381ab88a4cea3a1cb931325e7e0f5049f9d90f54bbdc6d93bb519",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LoanOriginationAssistant",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions.",
+    "description": "Points to \"Loan Origination Assistant\" in \"AIBAST Agents Library\" and doesn't do it itself: Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions.",
     "display_name": "Loan Origination Assistant",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/loan_origination_assistant_stack/loan_origination_assistant_agent.py"
@@ -46,7 +46,7 @@
       "mortgage",
       "financial_services"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

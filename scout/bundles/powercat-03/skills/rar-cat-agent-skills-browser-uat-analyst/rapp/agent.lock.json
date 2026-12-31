@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/browser_uat_analyst",
   "agent_file": "browser_uat_analyst_agent.py",
-  "agent_sha256": "96f6f700499b0a034a5fbc6082eaa896881be010b0dc0c5b4446181ce7b21984",
+  "agent_sha256": "700a6ff594a17f94c45771f030bc97ab1e5dcb673b165b19258f7c8fe51fa3cd",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BrowserUatAnalyst",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Run evidence-driven UAT on any browser-based app — Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app — with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config.",
+    "description": "Points to \"Browser UAT Analyst\" in \"CAT Agent Skills\" and doesn't do it itself: Run evidence-driven UAT on any browser-based app — Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app — with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config.",
     "display_name": "Browser UAT Analyst",
     "name": "@cat-agent-skills/browser_uat_analyst",
     "platforms": [
@@ -41,7 +41,7 @@
       "power_platform",
       "automation"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

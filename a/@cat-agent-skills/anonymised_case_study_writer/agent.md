@@ -1,6 +1,6 @@
 # Anonymised Case Study Writer (@cat-agent-skills/anonymised_case_study_writer)
 
-Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.
+Points to "Anonymised Case Study Writer" in "CAT Agent Skills" and doesn't do it itself: Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.
 
 It was made for Microsoft Cowork, Copilot Studio and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/anonymised-case-study-writer/

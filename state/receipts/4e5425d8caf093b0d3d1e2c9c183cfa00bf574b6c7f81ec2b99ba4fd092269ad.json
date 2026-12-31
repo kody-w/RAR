@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-31"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/spend_more_time_with_friends_and_family",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "8096c84be526aaaf9cc5385d4910d4f7b019751cd472441eb4702bb2e50d8380"
+ },
+ "canonical_path": "agents/@cat-agent-skills/spend_more_time_with_friends_and_family_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-31T21:31:06.036661+00:00",
+ "id": "rar_4e5425d8caf093b0d3d1e2c9c183cfa00bf574b6c7f81ec2b99ba4fd092269ad",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "b2db0472d14698a58182887a8548f7c112a281a94db591c986d978b2c0b4e1af",
+  "receipt": "rar_c7c6f5d8d6ab4132e1f572af4b003a9577df2223540323ccf08be91838c2335e",
+  "version": "3.0.3"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_4e5425d8caf093b0d3d1e2c9",
+ "revision_id": "4e5425d8caf093b0d3d1e2c9c183cfa00bf574b6c7f81ec2b99ba4fd092269ad",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

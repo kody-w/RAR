@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/engineering_standards_advisor",
   "agent_file": "engineering_standards_advisor_agent.py",
-  "agent_sha256": "168ad6aa8e94fcfd6eddce8b31ac3efdce9366aaa64f4a7890b3bc61b88c3a55",
+  "agent_sha256": "4871c9d7ed4746f557c504acea76142968b96462b6006f28b4e2b8040555e2c3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EngineeringStandardsAdvisor",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.",
+    "description": "Points to \"Engineering Standards Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.",
     "display_name": "Engineering Standards Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/energy_stacks/engineering_standards_advisor_stack/engineering_standards_advisor_agent.py"
@@ -46,7 +46,7 @@
       "knowledge_management",
       "field_operations"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

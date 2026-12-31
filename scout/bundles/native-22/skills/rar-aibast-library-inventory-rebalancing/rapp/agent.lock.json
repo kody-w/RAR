@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/inventory_rebalancing",
   "agent_file": "inventory_rebalancing_agent.py",
-  "agent_sha256": "35e04309a6cafb3e964c6e0b3cc71368ee9a3bdd2204c82eff7ef0b7fd46c8f2",
+  "agent_sha256": "e8e47c737f885d0433dd3a23c6826b2255f56a308ec87884ec15df41b287b24f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "InventoryRebalancing",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyze a fixed synthetic inventory snapshot and recommend review-ready rebalancing options. Never claim that inventory was moved, reordered, returned, or liquidated.",
+    "description": "Points to \"Inventory Rebalancing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a fixed synthetic inventory snapshot and recommend review-ready rebalancing options. Never claim that inventory was moved, reordered, returned, or liquidated.",
     "display_name": "Inventory Rebalancing Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/inventory_rebalancing_stack/inventory_rebalancing_agent.py"
@@ -45,7 +45,7 @@
       "rebalancing",
       "manufacturing"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

@@ -1,6 +1,6 @@
 # Blog Content Auditor (@cat-agent-skills/blog_content_auditor)
 
-Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.
+Points to "Blog Content Auditor" in "CAT Agent Skills" and doesn't do it itself: Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.
 
 It was made for Microsoft Cowork, Copilot Studio and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/blog-content-auditor/

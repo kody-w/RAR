@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/sharepoint_site_kit",
   "agent_file": "sharepoint_site_kit_agent.py",
-  "agent_sha256": "5a0654ef24aed3c87439ddb0da5004c27f5de95d941d05b99398de0cbb50e7e3",
+  "agent_sha256": "2d2a554e38e7887d6533251d338c0688b2c2bf85db7207afb888f04d8a0bf022",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SharepointSiteKit",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
+    "description": "Points to \"SharePoint Site Kit\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a program plan into a SharePoint team site: workstream folders, a modern branded HTML landing page styled from your PowerPoint template or a photo, filterable list views and simple upkeep.",
     "display_name": "SharePoint Site Kit",
     "name": "@cat-agent-skills/sharepoint_site_kit",
     "platforms": [
@@ -42,7 +42,7 @@
       "program_management",
       "design"
     ],
-    "version": "3.3.1"
+    "version": "3.3.2"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.3.1"
+  "version": "3.3.2"
 }

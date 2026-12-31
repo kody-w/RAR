@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-engagement-staffing-bench-match"
-description: "A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/engagement_staffing_bench_match", "rar_sha256": "251427ef9ff8794c1af47c781db7447464afae6f257c2e2b34acca31d5133587", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.1.15", "author": "Microsoft", "tags": ["professional_services", "staffing", "resource_management", "bench", "independence", "conflicts"]}
+description: "Points to \"Staffing & Bench Match\" in \"CAT Agent Skills\" and doesn't do it itself: A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/engagement_staffing_bench_match", "rar_sha256": "6b10b8864979bb6cc66d23cb709345840c720861234b88e8ffaf8660b914998e", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.16", "author": "Microsoft", "tags": ["professional_services", "staffing", "resource_management", "bench", "independence", "conflicts"]}
 ---
 
 # Staffing & Bench Match
 
-A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.
+Points to "Staffing & Bench Match" in "CAT Agent Skills" and doesn't do it itself: A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/engagement-staffing-bench-match/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`engagement_staffing_bench_match_agent.py` is `@cat-agent-skills/engagement_staffing_bench_match` 3.1.15 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`engagement_staffing_bench_match_agent.py` is `@cat-agent-skills/engagement_staffing_bench_match` 3.1.16 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

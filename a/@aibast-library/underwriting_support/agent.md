@@ -1,6 +1,6 @@
 # Underwriting Support Agent (@aibast-library/underwriting_support)
 
-Automate commercial underwriting analysis to accelerate evaluations, improve pricing accuracy, and maintain full compliance.
+Points to "Underwriting Support Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate commercial underwriting analysis to accelerate evaluations, improve pricing accuracy, and maintain full compliance.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/underwriting_support_stack/underwriting_support_agent.py

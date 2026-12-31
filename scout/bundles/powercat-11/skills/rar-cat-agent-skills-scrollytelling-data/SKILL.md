@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-scrollytelling-data"
-description: "Turns data into a scroll-driven HTML story."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/scrollytelling_data", "rar_sha256": "cf30fd1c44a02e706b070376c24615dd437407f7c6b35f7288aa1e04e1be9184", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "AndrewHessMSFT", "tags": ["data", "visualization", "storytelling", "reporting"]}
+description: "Points to \"Scrollytelling Data\" in \"CAT Agent Skills\" and doesn't do it itself: Turns data into a scroll-driven HTML story."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/scrollytelling_data", "rar_sha256": "3b5b678419bb4da8e989f63f9cedb44c6dadefda2c0036275d58a4861516f68d", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "AndrewHessMSFT", "tags": ["data", "visualization", "storytelling", "reporting"]}
 ---
 
 # Scrollytelling Data
 
-Turns data into a scroll-driven HTML story.
+Points to "Scrollytelling Data" in "CAT Agent Skills" and doesn't do it itself: Turns data into a scroll-driven HTML story.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/scrollytelling-data/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`scrollytelling_data_agent.py` is `@cat-agent-skills/scrollytelling_data` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`scrollytelling_data_agent.py` is `@cat-agent-skills/scrollytelling_data` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

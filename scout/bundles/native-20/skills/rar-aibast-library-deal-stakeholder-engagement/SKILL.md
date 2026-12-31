@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-deal-stakeholder-engagement"
-description: "Engagement scoring, relationship mapping, engagement planning, and sentiment analysis for deal stakeholders."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/deal_stakeholder_engagement", "rar_sha256": "5def8fadfac5c4e1cafa50cc434b5b65eb79af9f7b4e42c5a98a9744b5ab7885", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "stakeholder_engagement", "deal_progression", "relationships"]}
+description: "Points to \"Stakeholder Engagement\" in \"AIBAST Agents Library\" and doesn't do it itself: Engagement scoring, relationship mapping, engagement planning, and sentiment analysis for deal stakeholders."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/deal_stakeholder_engagement", "rar_sha256": "8a9632943c57fd58905af0e07619aee48e32d9303d81d5733c0bf7e37f6faf60", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "stakeholder_engagement", "deal_progression", "relationships"]}
 ---
 
 # Stakeholder Engagement
 
-Engagement scoring, relationship mapping, engagement planning, and sentiment analysis for deal stakeholders.
+Points to "Stakeholder Engagement" in "AIBAST Agents Library" and doesn't do it itself: Engagement scoring, relationship mapping, engagement planning, and sentiment analysis for deal stakeholders.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/stakeholder_engagement_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`deal_stakeholder_engagement_agent.py` is `@aibast-library/deal_stakeholder_engagement` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`deal_stakeholder_engagement_agent.py` is `@aibast-library/deal_stakeholder_engagement` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pov_line_generator",
   "agent_file": "pov_line_generator_agent.py",
-  "agent_sha256": "8ea95f0160c6c084b113da7b1c893c09332c2b5479e8b63edc63bac461c60965",
+  "agent_sha256": "4c468c4e6fd31d14a930479cd0846d63bf90b071f80949e57eaebaba7fb439f9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PovLineGenerator",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.",
+    "description": "Points to \"POV Line Generator\" in \"CAT Agent Skills\" and doesn't do it itself: Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.",
     "display_name": "POV Line Generator",
     "name": "@cat-agent-skills/pov_line_generator",
     "platforms": [
@@ -41,7 +41,7 @@
       "content",
       "social_media"
     ],
-    "version": "2.1.3"
+    "version": "2.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.3"
+  "version": "2.1.4"
 }

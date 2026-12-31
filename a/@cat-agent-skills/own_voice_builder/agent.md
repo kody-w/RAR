@@ -1,6 +1,6 @@
 # Own Voice Builder (@cat-agent-skills/own_voice_builder)
 
-Mines your sent emails to extract your real writing voice — languages, tone modes, structure, vocabulary, taboo phrases — and generates a personal voice skill that makes every email and Teams draft sound like you.
+Points to "Own Voice Builder" in "CAT Agent Skills" and doesn't do it itself: Mines your sent emails to extract your real writing voice — languages, tone modes, structure, vocabulary, taboo phrases — and generates a personal voice skill that makes every email and Teams draft sound like you.
 
 It was made for Microsoft Cowork and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/own-voice-builder/

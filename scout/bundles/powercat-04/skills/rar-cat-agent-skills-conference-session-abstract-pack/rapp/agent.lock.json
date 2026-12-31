@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/conference_session_abstract_pack",
   "agent_file": "conference_session_abstract_pack_agent.py",
-  "agent_sha256": "57398500a806fa78be1bf84b8ad0bb2210eb968ac44ef66c4a0eb841256d7526",
+  "agent_sha256": "7ee5e513d19241e8df002b9c6472d0eca9e4f9c9db518f680618506f1347a667",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ConferenceSessionAbstractPack",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.",
+    "description": "Points to \"Conference Session Abstract Pack\" in \"CAT Agent Skills\" and doesn't do it itself: Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.",
     "display_name": "Conference Session Abstract Pack",
     "name": "@cat-agent-skills/conference_session_abstract_pack",
     "platforms": [
@@ -42,7 +42,7 @@
       "content",
       "productivity"
     ],
-    "version": "2.1.3"
+    "version": "2.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.3"
+  "version": "2.1.4"
 }

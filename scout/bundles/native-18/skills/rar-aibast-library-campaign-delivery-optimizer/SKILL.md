@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-campaign-delivery-optimizer"
-description: "Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti\u2026"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/campaign_delivery_optimizer", "rar_sha256": "ab8b364d4c3f667699b10559d4ac18f666987ede8946991b8ddf2ffb980146ab", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["media", "advertising", "ad_sales", "ad_operations", "campaign_delivery"]}
+description: "Points to \"Campaign Delivery Optimizer Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti\u2026"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/campaign_delivery_optimizer", "rar_sha256": "ed4c4d6003f6e9bfa46b723eb5519a8fd9d9504846dd0f3a136767ecb351f9b9", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["media", "advertising", "ad_sales", "ad_operations", "campaign_delivery"]}
 ---
 
 # Campaign Delivery Optimizer Agent
 
-Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti…
+Points to "Campaign Delivery Optimizer Agent" in "AIBAST Agents Library" and doesn't do it itself: Help ad sales and ad operations teams keep advertiser campaigns on plan from a synthetic weekly delivery snapshot: each campaign's delivered reach against plan with the gap explained, the placements with extra reach available this week, and the drafted recommendation for the sales lead to approve. The agent never books inventory, changes a campaign or placement, or shares anything with an adverti…
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/telecom_media_gaming_stacks/campaign_delivery_optimizer_stack/campaign_delivery_optimizer_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`campaign_delivery_optimizer_agent.py` is `@aibast-library/campaign_delivery_optimizer` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`campaign_delivery_optimizer_agent.py` is `@aibast-library/campaign_delivery_optimizer` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

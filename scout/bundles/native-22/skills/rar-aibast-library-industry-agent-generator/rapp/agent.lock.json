@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/industry_agent_generator",
   "agent_file": "industry_agent_generator_agent.py",
-  "agent_sha256": "42c39fbcfe30ee75bb2d22b38aebcd038f0b11ea9b6a336e8a3ab80e1a7660e3",
+  "agent_sha256": "8b5dbd18209cbbdab35569a371d2ce73581c2a8f8bcfb89f220f8db7ff035bfe",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "IndustryAgentGenerator",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases.",
+    "description": "Points to \"Industry Agent Generator\" in \"AIBAST Agents Library\" and doesn't do it itself: Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases.",
     "display_name": "Industry Agent Generator",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/templates/industry_agent_generator_agent.py"
@@ -45,7 +45,7 @@
       "constitution",
       "agent_authoring"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

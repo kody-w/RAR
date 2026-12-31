@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/copilot_studio_deploy",
   "agent_file": "copilot_studio_deploy_agent.py",
-  "agent_sha256": "1fbbd9cacd71b99aa1cf5aed1816bf954d9f9e38cf5dccf4c5a30cb39b9faa39",
+  "agent_sha256": "3457b2a1794fb46512ca43ddf0c68248c9b9e9789106f59c30fd50600f6ef197",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioDeploy",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.",
+    "description": "Points to \"Deploy to Copilot Studio\" in \"AIBAST Agents Library\" and doesn't do it itself: Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.",
     "display_name": "Deploy to Copilot Studio",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/templates/copilot_studio_deploy_agent.py"
@@ -43,7 +43,7 @@
       "deploy",
       "power_platform"
     ],
-    "version": "2.1.0"
+    "version": "2.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -76,5 +76,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.0"
+  "version": "2.1.1"
 }

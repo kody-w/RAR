@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/sales_qualification",
   "agent_file": "sales_qualification_agent.py",
-  "agent_sha256": "fdcf810419a92390362b7b78faa890c89266864c03cc01ec0b984f77cbeab8ed",
+  "agent_sha256": "69a70b4dd47773a6b155d410b9a5aed0909824d14689e2200b86c98f0d8f404a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SalesQualification",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate lead scoring and qualification to accelerate pipeline generation, improve conversion rates, and drive proactive sales.",
+    "description": "Points to \"Sales Qualification Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate lead scoring and qualification to accelerate pipeline generation, improve conversion rates, and drive proactive sales.",
     "display_name": "Sales Qualification Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/sales_qualification_stack/sales_qualification_agent.py"
@@ -46,7 +46,7 @@
       "icp_scoring",
       "lead_routing"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

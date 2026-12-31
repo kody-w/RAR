@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_red_team",
   "agent_file": "agent_red_team_agent.py",
-  "agent_sha256": "31922ddcb7d0dd9a846a07ffa4e213b1addcf90ce991f40693ee4b0ba787c6c7",
+  "agent_sha256": "a397e64c5a67ba9c3c425d6947a2fadc2ff33391e4018533a78597e7a028cf22",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentRedTeam",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Adversarial assurance review for agents you own: prompt injection, oversharing, leakage and tool misuse, mapped to fixes.",
+    "description": "Points to \"Agent Red Team\" in \"CAT Agent Skills\" and doesn't do it itself: Adversarial assurance review for agents you own: prompt injection, oversharing, leakage and tool misuse, mapped to fixes.",
     "display_name": "Agent Red Team",
     "name": "@cat-agent-skills/agent_red_team",
     "platforms": [
@@ -43,7 +43,7 @@
       "risk",
       "assessment"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -76,5 +76,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

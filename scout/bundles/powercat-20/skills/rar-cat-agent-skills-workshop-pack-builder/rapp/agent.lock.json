@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/workshop_pack_builder",
   "agent_file": "workshop_pack_builder_agent.py",
-  "agent_sha256": "49ae27f02a0bd40028de89bfdeba8d338c217dd88baf19522b884b14def38b81",
+  "agent_sha256": "e3d73d8b9f3e8f811f1e7bd76e823dedf02fbef993c796296aee74908cbbcad6",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WorkshopPackBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
+    "description": "Points to \"Workshop Pack Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.",
     "display_name": "Workshop Pack Builder",
     "name": "@cat-agent-skills/workshop_pack_builder",
     "platforms": [
@@ -41,7 +41,7 @@
       "exercises",
       "branding"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

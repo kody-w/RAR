@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-inbox-triage"
-description: "Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/inbox_triage", "rar_sha256": "048367890d4997ec717b36aa213b02aa6736ee205f8be3d8f7394739a1c5edcc", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "Jagmeet Chabra (Microsoft)", "tags": ["productivity", "email", "inbox", "outlook", "cleanup", "triage"]}
+description: "Points to \"Inbox Triage\" in \"CAT Agent Skills\" and doesn't do it itself: Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/inbox_triage", "rar_sha256": "e1353fae8e5e8d74392a664b64169a21db57d77eccfdd02d2c54ef1e905ec10a", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "Jagmeet Chabra (Microsoft)", "tags": ["productivity", "email", "inbox", "outlook", "cleanup", "triage"]}
 ---
 
 # Inbox Triage
 
-Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from.
+Points to "Inbox Triage" in "CAT Agent Skills" and doesn't do it itself: Clean up Outlook inbox clutter with a review-first triage plan that groups newsletters, notifications, old meeting mail, resolved threads, and duplicates - approved per bucket, moved (never deleted) to folders you can restore from.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/inbox-triage/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`inbox_triage_agent.py` is `@cat-agent-skills/inbox_triage` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`inbox_triage_agent.py` is `@cat-agent-skills/inbox_triage` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

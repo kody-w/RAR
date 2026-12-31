@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/vendor_contract_risk_review",
   "agent_file": "vendor_contract_risk_review_agent.py",
-  "agent_sha256": "6ed753358caccedbfff3d12f1dd5b53ba2ec19e3b9ca6b6687fa1993a87d26ff",
+  "agent_sha256": "85441ae0d6ad2d95b8297289cca148d5970c59fd18197cae3ef1f5ef9643784e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "VendorContractRiskReview",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "First-pass review of a vendor contract or SOW for the clauses that commonly cause problems (auto-renewal, liability caps, termination, IP ownership), flagged by risk level to prepare for legal review, not replace it.",
+    "description": "Points to \"Vendor Contract Risk Review\" in \"CAT Agent Skills\" and doesn't do it itself: First-pass review of a vendor contract or SOW for the clauses that commonly cause problems (auto-renewal, liability caps, termination, IP ownership), flagged by risk level to prepare for legal review, not replace it.",
     "display_name": "Vendor Contract Risk Review",
     "name": "@cat-agent-skills/vendor_contract_risk_review",
     "platforms": [
@@ -41,7 +41,7 @@
       "vendor_management",
       "review"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

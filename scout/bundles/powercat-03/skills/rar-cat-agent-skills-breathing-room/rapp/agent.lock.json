@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/breathing_room",
   "agent_file": "breathing_room_agent.py",
-  "agent_sha256": "916bdb243e6361d219da0850b48f7d00f48184d386af027edee51ae423a634f5",
+  "agent_sha256": "d02985e893ab6b0f5c0a48c53b233c3840f3ddbbf46d50fbcc8f4abfadb83897",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BreathingRoom",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Shows where your own week has room to breathe and where it does not, from your calendar and what you send: meeting density, back-to-back runs, deep-work blocks, evenings and weekends, and the load already building three to ten days out. When a day or a coming week is overloaded it points to the most movable meetings, and it recognises time off rather than reading it as a quiet week. Reports on yo…",
+    "description": "Points to \"Breathing Room\" in \"CAT Agent Skills\" and doesn't do it itself: Shows where your own week has room to breathe and where it does not, from your calendar and what you send: meeting density, back-to-back runs, deep-work blocks, evenings and weekends, and the load already building three to ten days out. When a day or a coming week is overloaded it points to the most movable meetings, and it recognises time off rather than reading it as a quiet week. Reports on yo…",
     "display_name": "Breathing Room",
     "name": "@cat-agent-skills/breathing_room",
     "platforms": [
@@ -41,7 +41,7 @@
       "deep_work",
       "self_service"
     ],
-    "version": "3.1.4"
+    "version": "3.1.5"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.4"
+  "version": "3.1.5"
 }

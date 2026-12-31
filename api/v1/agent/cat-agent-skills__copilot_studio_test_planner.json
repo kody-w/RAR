@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__copilot_studio_test_planner",
   "name": "Copilot Studio Test Planner",
   "rar_name": "@cat-agent-skills/copilot_studio_test_planner",
-  "rappid": "rappid:@cat-agent-skills/copilot_studio_test_planner:cff10035adc31cea363bc608fee03df870b1e86b6224de8c5ffc2c667b970fe5",
-  "_migrated_from": "rappid:@cat-agent-skills/copilot_studio_test_planner:65f940ecb8b46ddf24fabde52c623dfa01297009fceeb32f5836559c1349f939",
+  "rappid": "rappid:@cat-agent-skills/copilot_studio_test_planner:82d1964e0b3ccc0dee76928f60bbdf2bd9e35c55149503e1c5ff626e9ca78646",
+  "_migrated_from": "rappid:@cat-agent-skills/copilot_studio_test_planner:cff10035adc31cea363bc608fee03df870b1e86b6224de8c5ffc2c667b970fe5",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/copilot_studio_test_planner:15d44b90b0ae64f439d29d067a6697d29380d26ce7125a717e21e48f7f9b4bd0",
     "rappid:@cat-agent-skills/copilot_studio_test_planner:a97782b9249d7b5a1c9e551f6fe916e90cf07759eb35836c58b28fb8e1adab0d",
-    "rappid:@cat-agent-skills/copilot_studio_test_planner:65f940ecb8b46ddf24fabde52c623dfa01297009fceeb32f5836559c1349f939"
+    "rappid:@cat-agent-skills/copilot_studio_test_planner:65f940ecb8b46ddf24fabde52c623dfa01297009fceeb32f5836559c1349f939",
+    "rappid:@cat-agent-skills/copilot_studio_test_planner:cff10035adc31cea363bc608fee03df870b1e86b6224de8c5ffc2c667b970fe5"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "regression",
     "agent"
   ],
-  "description": "Reads an exported Copilot Studio agent and generates a graded, runnable test suite (happy-path, paraphrase, disambiguation, negative, knowledge-grounding, multilingual, and safety cases) plus a regression set, ready to run in the free Copilot Studio test panel.",
+  "description": "Points to \"Copilot Studio Test Planner\" in \"CAT Agent Skills\" and doesn't do it itself: Reads an exported Copilot Studio agent and generates a graded, runnable test suite (happy-path, paraphrase, disambiguation, negative, knowledge-grounding, multilingual, and safety cases) plus a regression set, ready to run in the free Copilot Studio test panel.",
   "author": "Elliot Margot",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.2,
-  "sha256": "1b2316c4b9d554b1ad289bbf6b06edaa611e81c340f0a41eec62284b6661886d",
+  "lines": 283,
+  "size_kb": 13.9,
+  "sha256": "1592f1ace919c3c5dd86600aa4663c305ad5c11b33c1a347a42ba2daec8dd9fa",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

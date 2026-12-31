@@ -1,6 +1,6 @@
 # Classic Text Adventure (@cat-agent-skills/classic_text_adventure)
 
-Play a deterministic, resumable Colossal Cave adventure with exact game output and built-in diagnostics.
+Points to "Classic Text Adventure" in "CAT Agent Skills" and doesn't do it itself: Play a deterministic, resumable Colossal Cave adventure with exact game output and built-in diagnostics.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/classic-text-adventure/

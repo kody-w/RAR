@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__discharge_care_transition",
   "name": "Discharge Transition Packet",
   "rar_name": "@cat-agent-skills/discharge_care_transition",
-  "rappid": "rappid:@cat-agent-skills/discharge_care_transition:ef583f80ecb2b4f52b1a91ce4ab9d09dd0947d3ea50df3dfdba7223c18c2bbc5",
-  "_migrated_from": "rappid:@cat-agent-skills/discharge_care_transition:33b5ed3678c21366924915afc0a871edaf8822cb2353a27d4bb9b551fa2a8f6f",
+  "rappid": "rappid:@cat-agent-skills/discharge_care_transition:3fedcbaa407993e2542dab80fc209a9b6d2381ccf0b67fad27fc0af473bb6034",
+  "_migrated_from": "rappid:@cat-agent-skills/discharge_care_transition:ef583f80ecb2b4f52b1a91ce4ab9d09dd0947d3ea50df3dfdba7223c18c2bbc5",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/discharge_care_transition:33b5ed3678c21366924915afc0a871edaf8822cb2353a27d4bb9b551fa2a8f6f"
+    "rappid:@cat-agent-skills/discharge_care_transition:33b5ed3678c21366924915afc0a871edaf8822cb2353a27d4bb9b551fa2a8f6f",
+    "rappid:@cat-agent-skills/discharge_care_transition:ef583f80ecb2b4f52b1a91ce4ab9d09dd0947d3ea50df3dfdba7223c18c2bbc5"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "patient_instructions",
     "follow_up"
   ],
-  "description": "The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
+  "description": "Points to \"Discharge Transition Packet\" in \"CAT Agent Skills\" and doesn't do it itself: The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.8,
-  "sha256": "8a3f112be168d5f6dd39d06d8e0563b56dd6b9d5dcacb4b95c2316c6ea194e6a",
+  "lines": 283,
+  "size_kb": 14.5,
+  "sha256": "0ffc8f9311c56adc0a6b9d4901dc0f51ba0fc084096c20e4276f864870de65ee",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/power_platform_solution_compare",
   "agent_file": "power_platform_solution_compare_agent.py",
-  "agent_sha256": "9b09833189c2528e4f619340663ed6f7bccdb6fee36a2999de755a8a0c730558",
+  "agent_sha256": "f7a8f4e95ffe51f5fe9fbcd6a12a835437ffb3a2d86e024cd40436c259d3da8f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerPlatformSolutionCompare",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.",
+    "description": "Points to \"Power Platform Solution Compare\" in \"CAT Agent Skills\" and doesn't do it itself: Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.",
     "display_name": "Power Platform Solution Compare",
     "name": "@cat-agent-skills/power_platform_solution_compare",
     "platforms": [
@@ -42,7 +42,7 @@
       "python",
       "scripts"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-capital-markets-for-cowork"
-description: "Analyst work for banking, research and private equity."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/capital_markets_for_cowork", "rar_sha256": "be43f857e23fdbf35823943c629d18bb161b57691cbfc0ece5346b24fa87c8cc", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.8", "author": "Microsoft", "tags": ["financial_services", "capital_markets", "investment_research", "due_diligence"]}
+description: "Points to \"Capital Markets\" in \"CAT Agent Skills\" and doesn't do it itself: Analyst work for banking, research and private equity."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/capital_markets_for_cowork", "rar_sha256": "1847a61b08fd233ec9afea3b0d0e72f4fa4dfe15114b23dc9de75ace10ebf4ce", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.9", "author": "Microsoft", "tags": ["financial_services", "capital_markets", "investment_research", "due_diligence"]}
 ---
 
 # Capital Markets
 
-Analyst work for banking, research and private equity.
+Points to "Capital Markets" in "CAT Agent Skills" and doesn't do it itself: Analyst work for banking, research and private equity.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/capital-markets-for-cowork/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`capital_markets_for_cowork_agent.py` is `@cat-agent-skills/capital_markets_for_cowork` 3.0.8 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`capital_markets_for_cowork_agent.py` is `@cat-agent-skills/capital_markets_for_cowork` 3.0.9 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

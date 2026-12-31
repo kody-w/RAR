@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/fs_regulatory_compliance",
   "agent_file": "fs_regulatory_compliance_agent.py",
-  "agent_sha256": "3de566807fe08395af2bec7b311fa5c809e2050ab8c126e93af10eca0ac1447a",
+  "agent_sha256": "d164a96f696e626d89ba5393b993ab1afdcccadf2a6b907999dbfb1a9398a749",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FsRegulatoryCompliance",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.",
+    "description": "Points to \"Regulatory Compliance Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.",
     "display_name": "Regulatory Compliance Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/regulatory_compliance_fs_stack/regulatory_compliance_fs_agent.py"
@@ -47,7 +47,7 @@
       "certifications",
       "financial_services"
     ],
-    "version": "4.1.0"
+    "version": "4.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -80,5 +80,5 @@
     ],
     "type": "object"
   },
-  "version": "4.1.0"
+  "version": "4.1.1"
 }

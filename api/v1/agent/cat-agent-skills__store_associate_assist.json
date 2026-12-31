@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__store_associate_assist",
   "name": "Store Associate Assist",
   "rar_name": "@cat-agent-skills/store_associate_assist",
-  "rappid": "rappid:@cat-agent-skills/store_associate_assist:7ea082933e608dfcfd215be4ddb7f990ad891120d0a7758672e440cfce3c1240",
-  "_migrated_from": "rappid:@cat-agent-skills/store_associate_assist:27592ed3be26b7340a2790b14ecc29c4e73073115cc92147ba8d73ad530cfa99",
+  "rappid": "rappid:@cat-agent-skills/store_associate_assist:ddac36e9e7788da96b1b7636006182369f1dd7178cff28e47e53c5024daa858b",
+  "_migrated_from": "rappid:@cat-agent-skills/store_associate_assist:7ea082933e608dfcfd215be4ddb7f990ad891120d0a7758672e440cfce3c1240",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/store_associate_assist:27592ed3be26b7340a2790b14ecc29c4e73073115cc92147ba8d73ad530cfa99"
+    "rappid:@cat-agent-skills/store_associate_assist:27592ed3be26b7340a2790b14ecc29c4e73073115cc92147ba8d73ad530cfa99",
+    "rappid:@cat-agent-skills/store_associate_assist:7ea082933e608dfcfd215be4ddb7f990ad891120d0a7758672e440cfce3c1240"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.10",
+  "version": "3.0.11",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "promotion",
     "product_compare"
   ],
-  "description": "The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
+  "description": "Points to \"Store Associate Assist\" in \"CAT Agent Skills\" and doesn't do it itself: The associate's cited answer on the shop floor: takes a question with store, role and department context, retrieves the applicable policy, product attributes and current promotion, resolves the policy and compares products deterministically, and returns a cited answer or a drafted escalation.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.3,
-  "sha256": "0342fe0b14c32fdd74d9930b509437dab6515016f6cc6c2f37e0c4e3d401db5c",
+  "lines": 283,
+  "size_kb": 14.0,
+  "sha256": "1553adbc2573769919a48e0c6d4983d1f89b8354ad5ad7db1be48be21c6bff6d",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

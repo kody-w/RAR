@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/order_entry_validation",
   "agent_file": "order_entry_validation_agent.py",
-  "agent_sha256": "ea1b42679ef4da90ef45a0b0e9760b168fdeafa919a718b81f804fe4b5c7bcd6",
+  "agent_sha256": "d8f556985b908814853a4eee653d3f9189caa34c7092f3a09685f9b604cd052d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "OrderEntryValidation",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry.",
+    "description": "Points to \"Order Entry Validation Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry.",
     "display_name": "Order Entry Validation Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/order_entry_validation_stack/order_entry_validation_agent.py"
@@ -46,7 +46,7 @@
       "sales_operations",
       "erp"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

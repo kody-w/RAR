@@ -1,6 +1,6 @@
 # AcroForm Writer (@cat-agent-skills/acroform_writer)
 
-Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF
+Points to "AcroForm Writer" in "CAT Agent Skills" and doesn't do it itself: Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/acroform-writer/

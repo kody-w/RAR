@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/persona_reaction_panel",
   "agent_file": "persona_reaction_panel_agent.py",
-  "agent_sha256": "6b0c994c3fa9f4d9fcefae50e86d80f0ebdd94cbe987eca8262991f0148dab34",
+  "agent_sha256": "f1769f0b90e16b7636ff0a710d1ee9b1197d7da10d84175ea5601b40ed086ac5",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PersonaReactionPanel",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Pre-test an internal launch, comms, or enablement artefact against your own role-based personas before it ships — surfaces blackspots, domain gaps, credible-detractor risks, and concrete edits. Bring your own personas file.",
+    "description": "Points to \"Persona Reaction Panel\" in \"CAT Agent Skills\" and doesn't do it itself: Pre-test an internal launch, comms, or enablement artefact against your own role-based personas before it ships — surfaces blackspots, domain gaps, credible-detractor risks, and concrete edits. Bring your own personas file.",
     "display_name": "Persona Reaction Panel",
     "name": "@cat-agent-skills/persona_reaction_panel",
     "platforms": [
@@ -40,7 +40,7 @@
       "personas",
       "qa"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

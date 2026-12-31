@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__finance_for_cowork",
   "name": "Finance",
   "rar_name": "@cat-agent-skills/finance_for_cowork",
-  "rappid": "rappid:@cat-agent-skills/finance_for_cowork:690f82d60db6c2481ad356b011680324ccfcb3888cc4f25b02f3e86c9c8f4023",
-  "_migrated_from": "rappid:@cat-agent-skills/finance_for_cowork:ff9dee02ca14a213f29439093f93b18c0a29c3be08f21fbdbc6d0b3af97d2f64",
+  "rappid": "rappid:@cat-agent-skills/finance_for_cowork:77cda45e8b88bfb104185ca8ff0bb9e3b962f90fa4e10bcf451fe3177133d24a",
+  "_migrated_from": "rappid:@cat-agent-skills/finance_for_cowork:690f82d60db6c2481ad356b011680324ccfcb3888cc4f25b02f3e86c9c8f4023",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/finance_for_cowork:ff9dee02ca14a213f29439093f93b18c0a29c3be08f21fbdbc6d0b3af97d2f64"
+    "rappid:@cat-agent-skills/finance_for_cowork:ff9dee02ca14a213f29439093f93b18c0a29c3be08f21fbdbc6d0b3af97d2f64",
+    "rappid:@cat-agent-skills/finance_for_cowork:690f82d60db6c2481ad356b011680324ccfcb3888cc4f25b02f3e86c9c8f4023"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.8",
+  "version": "3.0.9",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -17,16 +18,16 @@
     "financial_modeling",
     "reporting"
   ],
-  "description": "Finance close, review prep, audits, and three-statement, DCF and LBO models.",
+  "description": "Points to \"Finance\" in \"CAT Agent Skills\" and doesn't do it itself: Finance close, review prep, audits, and three-statement, DCF and LBO models.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.2,
-  "sha256": "7d8bafa66211178ab4c050b5127b8d1bacf0a440864eae09210c34be1fb7bbba",
+  "lines": 283,
+  "size_kb": 13.9,
+  "sha256": "07b9f66b774863344e661b7366467c7821c5deb60b4cf656adbb86d0d355baf4",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

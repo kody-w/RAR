@@ -1,6 +1,6 @@
 # Customer Escalations Agent (@aibast-library/ai_customer_assistant)
 
-Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.
+Points to "Customer Escalations Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/general_stacks/ai_customer_assistant_stack/ai_customer_assistant_agent.py

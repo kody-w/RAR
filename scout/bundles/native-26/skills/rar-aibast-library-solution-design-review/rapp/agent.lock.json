@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/solution_design_review",
   "agent_file": "solution_design_review_agent.py",
-  "agent_sha256": "3e0c2b01dd3f95a2700d5d9982042004a5f220a5745643761986751e26b37573",
+  "agent_sha256": "cf45040c6f27e01da61269f11261bb060f4ab942cccf2a88f9d5ba5c2325345a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SolutionDesignReview",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The…",
+    "description": "Points to \"Solution Design Review Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help architects draft and self-check a solution design document before the architecture review board: intake of the template, discovery notes and initiative brief, an architecture vision, the current-state baseline, the non-functional requirements matrix with owners and gaps, the target design with its inventory changes, and a readiness check with a confidence score and severity-ranked gaps. The…",
     "display_name": "Solution Design Review Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/professional_services_stacks/solution_design_review_stack/solution_design_review_agent.py"
@@ -45,7 +45,7 @@
       "non_functional_requirements",
       "professional_services"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

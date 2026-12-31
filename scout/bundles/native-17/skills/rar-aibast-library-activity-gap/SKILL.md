@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-activity-gap"
-description: "Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/activity_gap", "rar_sha256": "4cd19126dcff50f1202d446882d983898373ad41c2c95283108872aefc330f91", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "activity_gap", "deal_progression", "pipeline"]}
+description: "Points to \"Activity Gap Analyzer\" in \"AIBAST Agents Library\" and doesn't do it itself: Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/activity_gap", "rar_sha256": "fe70b84d2b245d889ae44c3f36d1288ba0279fc113d9e4e46e073660d1abf374", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "activity_gap", "deal_progression", "pipeline"]}
 ---
 
 # Activity Gap Analyzer
 
-Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact.
+Points to "Activity Gap Analyzer" in "AIBAST Agents Library" and doesn't do it itself: Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/activity_gap_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`activity_gap_agent.py` is `@aibast-library/activity_gap` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`activity_gap_agent.py` is `@aibast-library/activity_gap` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

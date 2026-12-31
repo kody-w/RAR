@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_agent_test",
   "agent_file": "copilot_studio_agent_test_agent.py",
-  "agent_sha256": "d3e2d380f079adcfc58e4a41249e3e6b1c3cec7bc582cdb41d0b064182abd0c8",
+  "agent_sha256": "3b25ab91ea9456bbd3cde6df4689f57508e6bb2aa9da8ccd2cf1e9dc48447c6d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioAgentTest",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.",
+    "description": "Points to \"Copilot Studio Agent Test\" in \"CAT Agent Skills\" and doesn't do it itself: Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.",
     "display_name": "Copilot Studio Agent Test",
     "name": "@cat-agent-skills/copilot_studio_agent_test",
     "platforms": [
@@ -40,7 +40,7 @@
       "agents",
       "power_platform"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

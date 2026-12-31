@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/quality_inspection",
   "agent_file": "quality_inspection_agent.py",
-  "agent_sha256": "debcd68567e84bd57ada06ee1cd2478fa0ad64b09ace2640d035f1f9076de34f",
+  "agent_sha256": "b830259cab071037ea872605736e740adcd40d0bfdeb82d0be79b764531e8205",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "QualityInspection",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
+    "description": "Points to \"Quality Inspection & Nonconformance\" in \"CAT Agent Skills\" and doesn't do it itself: Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
     "display_name": "Quality Inspection & Nonconformance",
     "name": "@cat-agent-skills/quality_inspection",
     "platforms": [
@@ -40,7 +40,7 @@
       "tolerance",
       "mrb"
     ],
-    "version": "5.1.2"
+    "version": "5.1.3"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "5.1.2"
+  "version": "5.1.3"
 }

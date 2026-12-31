@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-dataverse-schema-reviewer"
-description: "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/dataverse_schema_reviewer", "rar_sha256": "8107a6bcfac8ca11220d207f0df5aed8c8715b2efa9eb9df0dec6f662285ff71", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "sapanpatel1230", "tags": ["dataverse", "power_platform", "schema", "data_modeling", "architecture"]}
+description: "Points to \"Dataverse Schema Reviewer\" in \"CAT Agent Skills\" and doesn't do it itself: Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/dataverse_schema_reviewer", "rar_sha256": "4acaebeeca31cd0c5e0aac78a46e151c2f8cadc79871abee44dd7687320068b5", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "sapanpatel1230", "tags": ["dataverse", "power_platform", "schema", "data_modeling", "architecture"]}
 ---
 
 # Dataverse Schema Reviewer
 
-Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.
+Points to "Dataverse Schema Reviewer" in "CAT Agent Skills" and doesn't do it itself: Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/dataverse-schema-reviewer/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`dataverse_schema_reviewer_agent.py` is `@cat-agent-skills/dataverse_schema_reviewer` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`dataverse_schema_reviewer_agent.py` is `@cat-agent-skills/dataverse_schema_reviewer` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

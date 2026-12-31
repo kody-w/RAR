@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/field_permit_to_work",
   "agent_file": "field_permit_to_work_agent.py",
-  "agent_sha256": "bfaf830675ac771133441d3937c71a74eff0ddb3aea2b6754c66d520eb84f76f",
+  "agent_sha256": "21de599ab19ddd1c19739b53b17a0110803f7a6d7b97d45aceeaa910e90b50a4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FieldPermitToWork",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Keep every field permit safe and on time: check the work request before a permit is raised, draft the risk assessment, check the isolation plan against the live switching state, record the control room's isolation confirmation with a crew notification draft, track sign-offs, crew briefings and permit acceptance, verify close-out, and show each permit's audit trail, so no crew starts work on an un…",
+    "description": "Points to \"Field Permit to Work Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Keep every field permit safe and on time: check the work request before a permit is raised, draft the risk assessment, check the isolation plan against the live switching state, record the control room's isolation confirmation with a crew notification draft, track sign-offs, crew briefings and permit acceptance, verify close-out, and show each permit's audit trail, so no crew starts work on an un…",
     "display_name": "Field Permit to Work Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/energy_stacks/field_permit_to_work_stack/field_permit_to_work_agent.py"
@@ -46,7 +46,7 @@
       "isolation",
       "work_management"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

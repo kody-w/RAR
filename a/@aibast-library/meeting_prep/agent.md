@@ -1,6 +1,6 @@
 # Meeting Prep (@aibast-library/meeting_prep)
 
-Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.
+Points to "Meeting Prep" in "AIBAST Agents Library" and doesn't do it itself: Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/meeting_prep_agent.py

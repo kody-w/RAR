@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__engagement_staffing_bench_match",
   "name": "Staffing & Bench Match",
   "rar_name": "@cat-agent-skills/engagement_staffing_bench_match",
-  "rappid": "rappid:@cat-agent-skills/engagement_staffing_bench_match:10e3216ae5e859e9f88047c50ebcb93ae8747ea978f3fad6ebafbcb9d077ec91",
-  "_migrated_from": "rappid:@cat-agent-skills/engagement_staffing_bench_match:a0f9d816f1c2ec6e4e19d5c3b0fa4743d1bb04e60a5ecad4e0401aef61553e51",
+  "rappid": "rappid:@cat-agent-skills/engagement_staffing_bench_match:a24c19ec4d16f104b7ab13eb539bf09fe87bfd04482a8e384f9e9fff59ea3bd2",
+  "_migrated_from": "rappid:@cat-agent-skills/engagement_staffing_bench_match:10e3216ae5e859e9f88047c50ebcb93ae8747ea978f3fad6ebafbcb9d077ec91",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/engagement_staffing_bench_match:a0f9d816f1c2ec6e4e19d5c3b0fa4743d1bb04e60a5ecad4e0401aef61553e51"
+    "rappid:@cat-agent-skills/engagement_staffing_bench_match:a0f9d816f1c2ec6e4e19d5c3b0fa4743d1bb04e60a5ecad4e0401aef61553e51",
+    "rappid:@cat-agent-skills/engagement_staffing_bench_match:10e3216ae5e859e9f88047c50ebcb93ae8747ea978f3fad6ebafbcb9d077ec91"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.1.15",
+  "version": "3.1.16",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "independence",
     "conflicts"
   ],
-  "description": "A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.",
+  "description": "Points to \"Staffing & Bench Match\" in \"CAT Agent Skills\" and doesn't do it itself: A ranked, partner-ready staffing slate for a signed engagement: extract the roles from the SOW, score bench fit against availability and rates, refuse conflicted or unavailable candidates with the rule cited and draft the recommendation.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.0,
-  "sha256": "251427ef9ff8794c1af47c781db7447464afae6f257c2e2b34acca31d5133587",
+  "lines": 283,
+  "size_kb": 14.7,
+  "sha256": "6b10b8864979bb6cc66d23cb709345840c720861234b88e8ffaf8660b914998e",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

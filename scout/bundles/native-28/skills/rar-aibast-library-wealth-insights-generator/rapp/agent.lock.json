@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/wealth_insights_generator",
   "agent_file": "wealth_insights_generator_agent.py",
-  "agent_sha256": "f9254d3006e3e57542d79e353dedb7820041e04f5a4d8323ea97b24836f1dac8",
+  "agent_sha256": "9e0060403af2c4f0e5ecd40388182dc256274c947c526e143fb4828e2ea396da",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WealthInsightsGenerator",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.",
+    "description": "Points to \"Wealth Insights Generator Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.",
     "display_name": "Wealth Insights Generator Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/wealth_insights_generator_stack/wealth_insights_generator_agent.py"
@@ -46,7 +46,7 @@
       "analytics",
       "financial_services"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

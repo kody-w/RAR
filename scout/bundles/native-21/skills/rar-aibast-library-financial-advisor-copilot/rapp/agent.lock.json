@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/financial_advisor_copilot",
   "agent_file": "financial_advisor_copilot_agent.py",
-  "agent_sha256": "de45f86869c8355e5c9b29414a14d6c4bae8b9755c740126849ed0381d4f1745",
+  "agent_sha256": "c6c578ca57166675cc1e8cd9ae236247cdb41cd9837273dc97a91b97ce438867",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FinancialAdvisorCopilot",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate branch banking and advisory workflows to streamline customer interactions, strengthen compliance, and improve financial guidance.",
+    "description": "Points to \"Financial Advisor Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate branch banking and advisory workflows to streamline customer interactions, strengthen compliance, and improve financial guidance.",
     "display_name": "Financial Advisor Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/financial_advisor_copilot_stack/financial_advisor_copilot_agent.py"
@@ -45,7 +45,7 @@
       "compliance",
       "financial_services"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

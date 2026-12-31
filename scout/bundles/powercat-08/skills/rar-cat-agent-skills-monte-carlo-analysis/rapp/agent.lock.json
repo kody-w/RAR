@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/monte_carlo_analysis",
   "agent_file": "monte_carlo_analysis_agent.py",
-  "agent_sha256": "47920a483e731d52add0a22303d86a98c3f717d31791edc54e99beb1375a80f9",
+  "agent_sha256": "64ae60d1ffd479c08a1e4601b8b5c7c7016500650abb8b10a59fdca6ceffac99",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MonteCarloAnalysis",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Run Monte Carlo simulations from natural-language risk inputs — triangular, normal, uniform, or log-normal — and return percentiles, a histogram PNG, optional interactive HTML, and a downloadable results spreadsheet.",
+    "description": "Points to \"Monte Carlo Analysis\" in \"CAT Agent Skills\" and doesn't do it itself: Run Monte Carlo simulations from natural-language risk inputs — triangular, normal, uniform, or log-normal — and return percentiles, a histogram PNG, optional interactive HTML, and a downloadable results spreadsheet.",
     "display_name": "Monte Carlo Analysis",
     "name": "@cat-agent-skills/monte_carlo_analysis",
     "platforms": [
@@ -42,7 +42,7 @@
       "csv",
       "analysis"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

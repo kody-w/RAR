@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-loan-origination-assistant"
-description: "Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/loan_origination_assistant", "rar_sha256": "d3bed3e15a3d5c838b29f98ffa19ad141720006ef871501a4dc245509a306468", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["loan", "origination", "credit", "underwriting", "mortgage", "financial_services"]}
+description: "Points to \"Loan Origination Assistant\" in \"AIBAST Agents Library\" and doesn't do it itself: Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/loan_origination_assistant", "rar_sha256": "c999bd09908381ab88a4cea3a1cb931325e7e0f5049f9d90f54bbdc6d93bb519", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["loan", "origination", "credit", "underwriting", "mortgage", "financial_services"]}
 ---
 
 # Loan Origination Assistant
 
-Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions.
+Points to "Loan Origination Assistant" in "AIBAST Agents Library" and doesn't do it itself: Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/loan_origination_assistant_stack/loan_origination_assistant_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`loan_origination_assistant_agent.py` is `@aibast-library/loan_origination_assistant` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`loan_origination_assistant_agent.py` is `@aibast-library/loan_origination_assistant` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

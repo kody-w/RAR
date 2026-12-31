@@ -1,6 +1,6 @@
 # Copilot Studio Agent Inventory Audit (@cat-agent-skills/copilot_studio_agent_inventory_audit)
 
-Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.
+Points to "Copilot Studio Agent Inventory Audit" in "CAT Agent Skills" and doesn't do it itself: Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.
 
 It was made for Microsoft Copilot Studio, Cowork and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-inventory-audit/

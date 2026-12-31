@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/accounting_for_cowork",
   "agent_file": "accounting_for_cowork_agent.py",
-  "agent_sha256": "27adcb4be82ba5847ceddb8060910a1eb8f97b1fe5e42e351bab6f158321ed8d",
+  "agent_sha256": "a8d258dad31441947242b7bfb87df13d2913e45b123ab64366ea584eda393d29",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AccountingForCowork",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Reconcile accounts, prepare journal entries, analyze variances, and report.",
+    "description": "Points to \"Accounting\" in \"CAT Agent Skills\" and doesn't do it itself: Reconcile accounts, prepare journal entries, analyze variances, and report.",
     "display_name": "Accounting",
     "name": "@cat-agent-skills/accounting_for_cowork",
     "platforms": [
@@ -37,7 +37,7 @@
       "reconciliation",
       "financial_reporting"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

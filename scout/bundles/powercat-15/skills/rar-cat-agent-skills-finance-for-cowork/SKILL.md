@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-finance-for-cowork"
-description: "Finance close, review prep, audits, and three-statement, DCF and LBO models."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/finance_for_cowork", "rar_sha256": "7d8bafa66211178ab4c050b5127b8d1bacf0a440864eae09210c34be1fb7bbba", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.8", "author": "Microsoft", "tags": ["finance", "financial_modeling", "reporting"]}
+description: "Points to \"Finance\" in \"CAT Agent Skills\" and doesn't do it itself: Finance close, review prep, audits, and three-statement, DCF and LBO models."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/finance_for_cowork", "rar_sha256": "07b9f66b774863344e661b7366467c7821c5deb60b4cf656adbb86d0d355baf4", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.9", "author": "Microsoft", "tags": ["finance", "financial_modeling", "reporting"]}
 ---
 
 # Finance
 
-Finance close, review prep, audits, and three-statement, DCF and LBO models.
+Points to "Finance" in "CAT Agent Skills" and doesn't do it itself: Finance close, review prep, audits, and three-statement, DCF and LBO models.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/finance-for-cowork/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`finance_for_cowork_agent.py` is `@cat-agent-skills/finance_for_cowork` 3.0.8 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`finance_for_cowork_agent.py` is `@cat-agent-skills/finance_for_cowork` 3.0.9 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

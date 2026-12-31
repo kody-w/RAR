@@ -3,11 +3,13 @@
   "id": "aibast-library__prior_authorization",
   "name": "Prior Authorization Agent",
   "rar_name": "@aibast-library/prior_authorization",
-  "rappid": "rappid:@aibast-library/prior_authorization:a7ff09a3a97582c4164d80feeeb717ba7bea26793c21c6de4028b7cf02f236f5",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.2.0",
+  "rappid": "rappid:@aibast-library/prior_authorization:1b3ff848ef04c82a46cab368bc5984f40990735621b059bbf899aafbc7670e37",
+  "_migrated_from": "rappid:@aibast-library/prior_authorization:a7ff09a3a97582c4164d80feeeb717ba7bea26793c21c6de4028b7cf02f236f5",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/prior_authorization:a7ff09a3a97582c4164d80feeeb717ba7bea26793c21c6de4028b7cf02f236f5"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.2.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -17,16 +19,16 @@
     "healthcare",
     "human_review"
   ],
-  "description": "Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.",
+  "description": "Points to \"Prior Authorization Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 14.6,
-  "sha256": "1c52bf6355210c692602f1a4eb913f418eb7999db23d7b4525ae2579cf5d749c",
+  "lines": 285,
+  "size_kb": 15.3,
+  "sha256": "25e96be436957a5e1d9f02909ef12a70d47851643830d7c6df7d9db426a77eab",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

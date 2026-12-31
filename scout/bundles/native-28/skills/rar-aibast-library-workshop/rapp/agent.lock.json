@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/workshop",
   "agent_file": "workshop_agent.py",
-  "agent_sha256": "15b4728a6b729dbd5fe1dedcb4736729f638d7218b6323983d606663b0ee1126",
+  "agent_sha256": "7a434ef45c27ed988a65d03608a55ed567b69936991f40c8c15942497d823a88",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "Workshop",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence.",
+    "description": "Points to \"AIBAST Workshop Engine\" in \"AIBAST Agents Library\" and doesn't do it itself: Discovers any packaged AIBAST solution, hot-loads and tests its business agent, prepares its Copilot Studio Draft, and validates the real Preview evidence.",
     "display_name": "AIBAST Workshop Engine",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/templates/workshop_agent.py"
@@ -45,7 +45,7 @@
       "copilot_studio",
       "generic"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

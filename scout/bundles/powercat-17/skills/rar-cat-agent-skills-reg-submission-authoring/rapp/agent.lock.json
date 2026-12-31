@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/reg_submission_authoring",
   "agent_file": "reg_submission_authoring_agent.py",
-  "agent_sha256": "3f1035fa4ea92afb5522cd8350e6813a05460780ef32aae8ccf4690a7393bd7b",
+  "agent_sha256": "57a206cb463e26fa402859d04c2c530c69b180c3671d36370856af38ddd17004",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RegSubmissionAuthoring",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.",
+    "description": "Points to \"Reg Submission Authoring\" in \"CAT Agent Skills\" and doesn't do it itself: A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.",
     "display_name": "Reg Submission Authoring",
     "name": "@cat-agent-skills/reg_submission_authoring",
     "platforms": [
@@ -40,7 +40,7 @@
       "510k",
       "medical_writing"
     ],
-    "version": "3.0.4"
+    "version": "3.0.5"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.4"
+  "version": "3.0.5"
 }

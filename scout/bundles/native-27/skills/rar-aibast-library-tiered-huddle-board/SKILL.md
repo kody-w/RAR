@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-tiered-huddle-board"
-description: "Run a hospital's daily tiered huddles from one live board built on a synthetic snapshot: every lane from Tier 1 through the Executive tier with each issue's clock against its tier's target, what is past target and what is waiting on the person asking, an escalation draft that restarts the clock at the next tier's target with the reason the next tier reads first and the people to page by name, the\u2026"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/tiered_huddle_board", "rar_sha256": "b44f8c034ead81bf0274d775fdfdb96375110ecb077a2dbc2cf4ef7627a0037a", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["healthcare", "tiered_huddles", "nursing_operations", "escalation", "hospital_operations"]}
+description: "Points to \"Tiered Huddle Board Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Run a hospital's daily tiered huddles from one live board built on a synthetic snapshot: every lane from Tier 1 through the Executive tier with each issue's clock against its tier's target, what is past target and what is waiting on the person asking, an escalation draft that restarts the clock at the next tier's target with the reason the next tier reads first and the people to page by name, the\u2026"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/tiered_huddle_board", "rar_sha256": "792b3ebc8c29f4cac6e30a5e3af6961edb9e72e69f315b45ae9a31364d85065b", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["healthcare", "tiered_huddles", "nursing_operations", "escalation", "hospital_operations"]}
 ---
 
 # Tiered Huddle Board Agent
 
-Run a hospital's daily tiered huddles from one live board built on a synthetic snapshot: every lane from Tier 1 through the Executive tier with each issue's clock against its tier's target, what is past target and what is waiting on the person asking, an escalation draft that restarts the clock at the next tier's target with the reason the next tier reads first and the people to page by name, the…
+Points to "Tiered Huddle Board Agent" in "AIBAST Agents Library" and doesn't do it itself: Run a hospital's daily tiered huddles from one live board built on a synthetic snapshot: every lane from Tier 1 through the Executive tier with each issue's clock against its tier's target, what is past target and what is waiting on the person asking, an escalation draft that restarts the clock at the next tier's target with the reason the next tier reads first and the people to page by name, the…
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/healthcare_stacks/tiered_huddle_board_stack/tiered_huddle_board_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`tiered_huddle_board_agent.py` is `@aibast-library/tiered_huddle_board` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`tiered_huddle_board_agent.py` is `@aibast-library/tiered_huddle_board` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

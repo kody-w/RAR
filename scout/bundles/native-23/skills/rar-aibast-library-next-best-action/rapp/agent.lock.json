@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/next_best_action",
   "agent_file": "next_best_action_agent.py",
-  "agent_sha256": "28f4c6dc1a23242454a702bcc8b2af389085c155dd7841495ae95deb84c7cf35",
+  "agent_sha256": "6beaba7776c9047d47d76f559c7785b785125d21a6476610a425666418dd8333",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "NextBestAction",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Recommends prioritized actions, sequences tasks, forecasts impact, and optimizes rep assignments.",
+    "description": "Points to \"Next Best Action\" in \"AIBAST Agents Library\" and doesn't do it itself: Recommends prioritized actions, sequences tasks, forecasts impact, and optimizes rep assignments.",
     "display_name": "Next Best Action",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/next_best_action_agent.py"
@@ -45,7 +45,7 @@
       "deal_progression",
       "recommendations"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

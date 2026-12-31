@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-copilot-studio-deploy"
-description: "Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/copilot_studio_deploy", "rar_sha256": "1fbbd9cacd71b99aa1cf5aed1816bf954d9f9e38cf5dccf4c5a30cb39b9faa39", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "2.1.0", "author": "AIBAST", "tags": ["copilot_studio", "deploy", "power_platform"]}
+description: "Points to \"Deploy to Copilot Studio\" in \"AIBAST Agents Library\" and doesn't do it itself: Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/copilot_studio_deploy", "rar_sha256": "3457b2a1794fb46512ca43ddf0c68248c9b9e9789106f59c30fd50600f6ef197", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.1", "author": "AIBAST", "tags": ["copilot_studio", "deploy", "power_platform"]}
 ---
 
 # Deploy to Copilot Studio
 
-Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.
+Points to "Deploy to Copilot Studio" in "AIBAST Agents Library" and doesn't do it itself: Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/templates/copilot_studio_deploy_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`copilot_studio_deploy_agent.py` is `@aibast-library/copilot_studio_deploy` 2.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`copilot_studio_deploy_agent.py` is `@aibast-library/copilot_studio_deploy` 2.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

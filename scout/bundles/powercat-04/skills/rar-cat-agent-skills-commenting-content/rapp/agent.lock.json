@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/commenting_content",
   "agent_file": "commenting_content_agent.py",
-  "agent_sha256": "0b1c53aa3c4572e41caa83571a1252743ae0eaf81c01404ed1b66f048b591373",
+  "agent_sha256": "60f059b56dcb74a8d72f7d8479f142e2fd13367e3e240f68f47ae79a089b4a18",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CommentingContent",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Comments Word or PowerPoint files with Comments.",
+    "description": "Points to \"Commenting Content\" in \"CAT Agent Skills\" and doesn't do it itself: Comments Word or PowerPoint files with Comments.",
     "display_name": "Commenting Content",
     "name": "@cat-agent-skills/commenting_content",
     "platforms": [
@@ -37,7 +37,7 @@
       "documents",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

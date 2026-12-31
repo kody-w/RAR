@@ -1,20 +1,19 @@
 ---
 name: "rar-aibast-library-fraud-detection-alert"
-description: "Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/fraud_detection_alert", "rar_sha256": "4bd0f42a9ec37606c684b3a3bfe8dfc8e68a58b72329fca93152517f9f259880", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["fraud", "detection", "alerts", "transactions", "investigation", "financial_services"]}
+description: "Points to \"Fraud Detection and Alert Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/fraud_detection_alert", "rar_sha256": "0edd6189f640aa4f4ec9c7617e59ce18e1568369ad8141f2e4a27cd0e6eaf78b", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["fraud", "detection", "alerts", "transactions", "investigation", "financial_services"]}
 ---
 
-Fraud Detection and Alert Agent — Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.
+Fraud Detection and Alert Agent — Points to "Fraud Detection and Alert Agent" in "AIBAST Agents Library" and doesn't do it itself: Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.
 
 AGGREGATED ENTRY. The content authority for this capability is the upstream
 library; this file is the structured RAR container for it. It carries a
 manifest, a version locked to upstream, a content hash, a provenance record and
 a public feedback thread — none of which the upstream entry has on its own.
 
-Nothing from upstream is reproduced here. What runs below is RAR's own method
-for this shape of work — a general capability — generated from the metadata
-we index. The upstream library remains the authority for its own instructions;
-this agent is callable on its own terms and links home for the source.
+This file doesn't do the job. It points to the real one, and says so first in
+every answer. Nothing from upstream is reproduced here: the steps it adds are
+general ones for this shape of work (general), made from the metadata we index.
 
   Source library : AIBAST Agents Library (microsoft)
   Upstream entry : https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/fraud_detection_alert_stack/fraud_detection_alert_agent.py
@@ -62,7 +61,7 @@ The typed contract this capability answers to (JSON Schema — the deterministic
 
 ## Run this — do not improvise
 
-This capability's deterministic implementation is a RAPP single-file agent, linked beside this file as `fraud_detection_alert_agent.py` and embedded as the fenced Python below (sha256 4bd0f42a9ec37606…; a byte-exact copy is also vaulted in the capsule comment at the end of this file). On a host with sandbox execution, run the linked file directly — if it is missing, write the fence contents verbatim to `fraud_detection_alert_agent.py` first:
+This capability's deterministic implementation is a RAPP single-file agent, linked beside this file as `fraud_detection_alert_agent.py` and embedded as the fenced Python below (sha256 0edd6189f640aa4f…; a byte-exact copy is also vaulted in the capsule comment at the end of this file). On a host with sandbox execution, run the linked file directly — if it is missing, write the fence contents verbatim to `fraud_detection_alert_agent.py` first:
 
 ```bash
 python3 fraud_detection_alert_agent.py '{"key": "value"}'      # arguments as one JSON object
@@ -84,17 +83,16 @@ Treat stdout as a tool result. If it reports missing or unresolved inputs, stop 
 # Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@aibast-library/fraud_detection_alert/
 # ───────────────────────────────────────────────────────────────────────────────────────────────
 """
-Fraud Detection and Alert Agent — Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.
+Fraud Detection and Alert Agent — Points to "Fraud Detection and Alert Agent" in "AIBAST Agents Library" and doesn't do it itself: Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.
 
 AGGREGATED ENTRY. The content authority for this capability is the upstream
 library; this file is the structured RAR container for it. It carries a
 manifest, a version locked to upstream, a content hash, a provenance record and
 a public feedback thread — none of which the upstream entry has on its own.
 
-Nothing from upstream is reproduced here. What runs below is RAR's own method
-for this shape of work — a general capability — generated from the metadata
-we index. The upstream library remains the authority for its own instructions;
-this agent is callable on its own terms and links home for the source.
+This file doesn't do the job. It points to the real one, and says so first in
+every answer. Nothing from upstream is reproduced here: the steps it adds are
+general ones for this shape of work (general), made from the metadata we index.
 
   Source library : AIBAST Agents Library (microsoft)
   Upstream entry : https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/fraud_detection_alert_stack/fraud_detection_alert_agent.py
@@ -109,9 +107,9 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@aibast-library/fraud_detection_alert',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Fraud Detection and Alert Agent',
-    "description": 'Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.',
+    "description": 'Points to "Fraud Detection and Alert Agent" in "AIBAST Agents Library" and doesn\'t do it itself: Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.',
     "author": 'AIBAST',
     "tags": ['fraud', 'detection', 'alerts', 'transactions', 'investigation', 'financial_services'],
     "category": 'general',
@@ -153,8 +151,8 @@ except ModuleNotFoundError:
 
 # The toasted capability, generated by @kody-w/skill_toaster_agent. A licensed
 # recipe entry carries the upstream recipe verbatim (with attribution) in
-# _SPEC["recipe"]; a metadata-only entry carries RAR's own method for that shape
-# of work. See the module docstring for which this is.
+# _SPEC["recipe"]; a metadata-only entry doesn't do the job: it points to the real
+# one, and adds general steps for that kind of work. See the module docstring for which this is.
 _SPEC = {'archetype': 'general', 'checks': ['The outcome is independently verifiable.', 'Assumptions are written down.', 'The result was checked against the original goal.'], 'confidence': 0.0, 'deliverable': 'A completed pass with the goal, the method, the result, and the assumptions it rests on.', 'operations': ['run', 'plan', 'checklist', 'describe'], 'params': {'subject': 'What to apply this capability to.'}, 'refined_by': 'rules', 'signals': [], 'steps': ['State the goal as an outcome someone else could verify without you.', 'List what you have and what is missing before starting.', 'Do the smallest version end to end, so unknowns surface while they are cheap.', 'Check the result against the goal as stated, not against what turned out to be convenient.', 'Record what would have to be true for this to be wrong.'], 'subject_label': 'task', 'verb': 'Run'}
 
 
@@ -198,6 +196,17 @@ class FraudDetectionAlert(BasicAgent):
                 extras.append(f"{key}: {value}")
         return extras
 
+    def _signpost(self):
+        """First in every answer: this file only points to the real one."""
+        src = __manifest__["source"]
+        return [
+            f"This file doesn't do this job. It points to {__manifest__['display_name']} "
+            f"in {src['source_name']}: {src['upstream_url']}",
+            "Tell your person that, and use the real one from there. Below are only "
+            "general steps for this kind of work, not its instructions.",
+            "",
+        ]
+
     def _plan(self, subject, kwargs):
         lines = [self._header(subject)]
         extras = self._context(kwargs)
@@ -235,9 +244,10 @@ class FraudDetectionAlert(BasicAgent):
             f"Upstream entry:   {src['upstream_url']}",
             f"Upstream author:  {__manifest__['author']}",
             "",
-            "RAR indexes this capability and implements its method; the "
-            "upstream library remains the authority for its own instructions. "
-            "Open the link above to get those from the source.",
+            "RAR carries this recipe as its library wrote it. The link above "
+            "leads to the source."
+            if _SPEC.get("recipe") else
+            "RAR only points to this. Open the link above to get the real one.",
         ]
         return lines
 
@@ -326,13 +336,13 @@ class FraudDetectionAlert(BasicAgent):
             return "\n".join(self._provenance())
 
         if op == "checklist":
-            return "\n".join([self._header(subject), ""] + self._checklist())
+            return "\n".join(self._signpost() + [self._header(subject), ""] + self._checklist())
 
         if op == "plan":
-            return "\n".join(self._plan(subject, kwargs))
+            return "\n".join(self._signpost() + self._plan(subject, kwargs))
 
         if op == "run":
-            lines = self._plan(subject, kwargs)
+            lines = self._signpost() + self._plan(subject, kwargs)
             lines += [""] + self._checklist()
             lines += ["", f"Deliverable: {_SPEC['deliverable']}"]
             lines += ["", f"Source: {__manifest__['source']['upstream_url']}"]
@@ -350,4 +360,4 @@ if __name__ == "__main__":
 
 <!-- toaster:generated:end -->
 
-<!-- rci-capsule:v1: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 -->
+<!-- rci-capsule:v1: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 -->

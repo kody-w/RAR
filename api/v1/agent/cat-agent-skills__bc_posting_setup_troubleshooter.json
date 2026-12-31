@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__bc_posting_setup_troubleshooter",
   "name": "BC Posting Setup Troubleshooter",
   "rar_name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
-  "rappid": "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:eae96386f5e935ad569d886bd6302cd7a498a717d7c76a99b1e1bd3fcdd06b55",
-  "_migrated_from": "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:c91d7bd29e26952f11a4be43a6ae30a458e5eb6d7f557f95a4818485a06599c6",
+  "rappid": "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:8b3d93e08ff55a5cc36064059a8be26b6929e9206fc5c787703e72f2f6895f2d",
+  "_migrated_from": "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:eae96386f5e935ad569d886bd6302cd7a498a717d7c76a99b1e1bd3fcdd06b55",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:c91d7bd29e26952f11a4be43a6ae30a458e5eb6d7f557f95a4818485a06599c6"
+    "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:c91d7bd29e26952f11a4be43a6ae30a458e5eb6d7f557f95a4818485a06599c6",
+    "rappid:@cat-agent-skills/bc_posting_setup_troubleshooter:eae96386f5e935ad569d886bd6302cd7a498a717d7c76a99b1e1bd3fcdd06b55"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -18,16 +19,16 @@
     "posting_groups",
     "troubleshooting"
   ],
-  "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
+  "description": "Points to \"BC Posting Setup Troubleshooter\" in \"CAT Agent Skills\" and doesn't do it itself: Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.",
   "author": "Fernando Artigas",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "0952d3ff1d74cfe94d21b9716f18b3d146b47eaa458d5e7390077a002a4af3a7",
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "475b856459b616b434a354ae5e175536b2e313ee98b6af156b29e9ce1d01e0b1",
   "has_card": true,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-linkedin-content-system"
-description: "Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/linkedin_content_system", "rar_sha256": "4e44f9e7632bf4d517cc5039fffb186d21d87c45d9639c914a79bb779276efb5", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.3", "author": "Simon Owen", "tags": ["linkedin", "social_media", "writing", "marketing", "content"]}
+description: "Points to \"LinkedIn Content System\" in \"CAT Agent Skills\" and doesn't do it itself: Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/linkedin_content_system", "rar_sha256": "e89c508e9f7fd5e5764900f3ce386b3e0429c1445f6040eb2d03c3f8435785ed", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.4", "author": "Simon Owen", "tags": ["linkedin", "social_media", "writing", "marketing", "content"]}
 ---
 
 # LinkedIn Content System
 
-Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts.
+Points to "LinkedIn Content System" in "CAT Agent Skills" and doesn't do it itself: Create evidence-led LinkedIn posts, promos, newsletter intros, and long-form copy from supplied facts or drafts.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-system/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`linkedin_content_system_agent.py` is `@cat-agent-skills/linkedin_content_system` 2.1.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`linkedin_content_system_agent.py` is `@cat-agent-skills/linkedin_content_system` 2.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

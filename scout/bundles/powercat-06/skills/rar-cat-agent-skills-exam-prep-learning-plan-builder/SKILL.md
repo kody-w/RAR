@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-exam-prep-learning-plan-builder"
-description: "Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/exam_prep_learning_plan_builder", "rar_sha256": "f8eb6a903f23e4573ab5540262b731e4355c05df45980fc01dee4f5b3196a9d5", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "4.0.4", "author": "Michael Heath", "tags": ["planning", "productivity", "learning"]}
+description: "Points to \"Exam Prep Learning Plan Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/exam_prep_learning_plan_builder", "rar_sha256": "3b24cf53678e3dcafd3ca16f3731f6355889bfc9d108446c76bc331397e74995", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "4.0.5", "author": "Michael Heath", "tags": ["planning", "productivity", "learning"]}
 ---
 
 # Exam Prep Learning Plan Builder
 
-Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time.
+Points to "Exam Prep Learning Plan Builder" in "CAT Agent Skills" and doesn't do it itself: Build a personalized study plan app for an exam or certification: overview timeline, day-by-day schedule with a calendar picker, domain breakdown, one-click .ics download, and a notes tab to track confidence over time.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/exam-prep-learning-plan-builder/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`exam_prep_learning_plan_builder_agent.py` is `@cat-agent-skills/exam_prep_learning_plan_builder` 4.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`exam_prep_learning_plan_builder_agent.py` is `@cat-agent-skills/exam_prep_learning_plan_builder` 4.0.5 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

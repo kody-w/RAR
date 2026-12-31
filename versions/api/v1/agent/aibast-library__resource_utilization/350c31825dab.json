@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__resource_utilization",
+  "name": "Resource Utilization Agent",
+  "rar_name": "@aibast-library/resource_utilization",
+  "rappid": "rappid:@aibast-library/resource_utilization:a497c68a68cd2b5dbf8324d5491552299c92acc9cdeacf4a7b9998eeb9ebe87d",
+  "_migrated_from": "rappid:@aibast-library/resource_utilization:ce1d6394d48be2c27a19edabcb06e2db1c1ca0f1104952e5e16a0fa760609b7a",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/resource_utilization:ce1d6394d48be2c27a19edabcb06e2db1c1ca0f1104952e5e16a0fa760609b7a"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "utilization",
+    "staffing",
+    "capacity",
+    "bench",
+    "professional_services"
+  ],
+  "description": "Points to \"Resource Utilization Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide intelligent resource analysis and recommendations to maximize billable utilization and reduce costs.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 14.1,
+  "sha256": "7e6b776882363762723d45f6d4511de0d1eaa0323187f54b66723bc855cc8eb8",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__resource_utilization.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/resource_utilization_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__resource_utilization.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__resource_utilization.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/resource_utilization_agent.py"
+}

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-discharge-care-transition"
-description: "The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/discharge_care_transition", "rar_sha256": "8a3f112be168d5f6dd39d06d8e0563b56dd6b9d5dcacb4b95c2316c6ea194e6a", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.4", "author": "Microsoft", "tags": ["healthcare", "discharge", "care_transition", "medication_reconciliation", "patient_instructions", "follow_up"]}
+description: "Points to \"Discharge Transition Packet\" in \"CAT Agent Skills\" and doesn't do it itself: The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/discharge_care_transition", "rar_sha256": "0ffc8f9311c56adc0a6b9d4901dc0f51ba0fc084096c20e4276f864870de65ee", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.5", "author": "Microsoft", "tags": ["healthcare", "discharge", "care_transition", "medication_reconciliation", "patient_instructions", "follow_up"]}
 ---
 
 # Discharge Transition Packet
 
-The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.
+Points to "Discharge Transition Packet" in "CAT Agent Skills" and doesn't do it itself: The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/discharge-care-transition/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`discharge_care_transition_agent.py` is `@cat-agent-skills/discharge_care_transition` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`discharge_care_transition_agent.py` is `@cat-agent-skills/discharge_care_transition` 3.0.5 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

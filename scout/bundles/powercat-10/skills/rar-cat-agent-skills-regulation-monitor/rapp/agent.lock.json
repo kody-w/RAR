@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/regulation_monitor",
   "agent_file": "regulation_monitor_agent.py",
-  "agent_sha256": "90b6858f31a2665cee3f137beae2d72a099c19a55400085857fca8a491d0dbb9",
+  "agent_sha256": "5c349fec403448bba9d19992469af9b6bafaf730edde876b424f9f7be0595bc8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RegulationMonitor",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Configure once, then on a schedule sweeps a locked list of authoritative sources (auto-discovered at setup, confirmed by the user) plus any user-supplied seeds. Classifies each item, flags items relevant to the user's team using a light WorkIQ-derived profile, and renders a self-contained HTML dashboard. A tightly-bounded fallback web search is used only when a locked source is silent in the wind…",
+    "description": "Points to \"Regulation Monitor\" in \"CAT Agent Skills\" and doesn't do it itself: Configure once, then on a schedule sweeps a locked list of authoritative sources (auto-discovered at setup, confirmed by the user) plus any user-supplied seeds. Classifies each item, flags items relevant to the user's team using a light WorkIQ-derived profile, and renders a self-contained HTML dashboard. A tightly-bounded fallback web search is used only when a locked source is silent in the wind…",
     "display_name": "Regulation Monitor",
     "name": "@cat-agent-skills/regulation_monitor",
     "platforms": [
@@ -40,7 +40,7 @@
       "dashboard",
       "research"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

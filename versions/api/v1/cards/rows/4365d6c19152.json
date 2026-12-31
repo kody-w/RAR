@@ -1,0 +1,11 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/cards.json",
+"sha256": "9a2dde538aab4fbf31db5a5797233310a9fbba9961e7fbd0f578079ee861fe23",
+"rows": ["c0d77a649f7d", "97eea9c18034", "69075d2c28c9"],
+"new": {
+"f1be91e94476": ["45dbcb7ea73c", "b814f4752669", "892d58a7962a", "c26bf373c68d", "5beac409b637", "cfa23a899d6a", "f080741c4a96", "21cfd74a98b8", "d8b5da487460"],
+"c0d77a649f7d": ["f1be91e94476", "44b90059d888", "e60e8b1de2b0"],
+"69075d2c28c9": ["5f735789c497", "0cb4c9b2c4d1", "2f4cf059f5fc", "263446965a24", "4403aefc0733", "50a5978af8b7", "dfc9efcdcac2", "3d3518d04fea", "5afcf57f07ea", "d5b670ea1f44", "ef0a896af2c3"]
+}
+}

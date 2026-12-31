@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/eu_greenwashing_analysis",
   "agent_file": "eu_greenwashing_analysis_agent.py",
-  "agent_sha256": "f3c2704b39c7ac89feb9f06ed197b4136cbe8492e1a7a8cd4aa328022eb81ef8",
+  "agent_sha256": "228d777372aa27f56b6f548fa78702f496ea28945768dc8e76fd6fdf03f183de",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EuGreenwashingAnalysis",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Detect greenwashing in product descriptions, marketing copy, and catalog entries against EU Directive 2024/825 and the Green Claims Directive. Returns a structured per-claim findings report with risk levels, regulation references, and recommended corrections.",
+    "description": "Points to \"EU Greenwashing Analysis\" in \"CAT Agent Skills\" and doesn't do it itself: Detect greenwashing in product descriptions, marketing copy, and catalog entries against EU Directive 2024/825 and the Green Claims Directive. Returns a structured per-claim findings report with risk levels, regulation references, and recommended corrections.",
     "display_name": "EU Greenwashing Analysis",
     "name": "@cat-agent-skills/eu_greenwashing_analysis",
     "platforms": [
@@ -42,7 +42,7 @@
       "marketing_review",
       "esg"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

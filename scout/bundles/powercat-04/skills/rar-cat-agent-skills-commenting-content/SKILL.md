@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-commenting-content"
-description: "Comments Word or PowerPoint files with Comments."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/commenting_content", "rar_sha256": "0b1c53aa3c4572e41caa83571a1252743ae0eaf81c01404ed1b66f048b591373", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "AndrewHessMSFT", "tags": ["documents", "productivity"]}
+description: "Points to \"Commenting Content\" in \"CAT Agent Skills\" and doesn't do it itself: Comments Word or PowerPoint files with Comments."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/commenting_content", "rar_sha256": "60f059b56dcb74a8d72f7d8479f142e2fd13367e3e240f68f47ae79a089b4a18", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "AndrewHessMSFT", "tags": ["documents", "productivity"]}
 ---
 
 # Commenting Content
 
-Comments Word or PowerPoint files with Comments.
+Points to "Commenting Content" in "CAT Agent Skills" and doesn't do it itself: Comments Word or PowerPoint files with Comments.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/commenting-content/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`commenting_content_agent.py` is `@cat-agent-skills/commenting_content` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`commenting_content_agent.py` is `@cat-agent-skills/commenting_content` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

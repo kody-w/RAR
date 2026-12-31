@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/cowork_use_case_one_pager",
   "agent_file": "cowork_use_case_one_pager_agent.py",
-  "agent_sha256": "c4a26da6954bf9500e32d8468462a3289ea0148ec72b102c29e62bd23e2597a3",
+  "agent_sha256": "7b7f9f0201e6782ce00d0db4f5f2a5349c486bbdb5379fa3117173f32f8c91a3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CoworkUseCaseOnePager",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn a Cowork conversation, into a one-page HTML use case write-up — narrative, impact figures, workflow steps, and outputs.",
+    "description": "Points to \"Cowork Use Case One-Pager\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a Cowork conversation, into a one-page HTML use case write-up — narrative, impact figures, workflow steps, and outputs.",
     "display_name": "Cowork Use Case One-Pager",
     "name": "@cat-agent-skills/cowork_use_case_one_pager",
     "platforms": [
@@ -40,7 +40,7 @@
       "writing",
       "audit"
     ],
-    "version": "3.0.4"
+    "version": "3.0.5"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.4"
+  "version": "3.0.5"
 }

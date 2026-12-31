@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__live_event_launch_planner",
+  "name": "Live Event Launch Planner Agent",
+  "rar_name": "@aibast-library/live_event_launch_planner",
+  "rappid": "rappid:@aibast-library/live_event_launch_planner:2fdc02c17e98d6876d9a91a699ade9aa2ccdb77f33e4fd0f0e22802918f11739",
+  "_migrated_from": "rappid:@aibast-library/live_event_launch_planner:6190ab57262223685dc7b5b0a84b7ce5545664b54a9ca90d595589aec19b051e",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/live_event_launch_planner:6190ab57262223685dc7b5b0a84b7ce5545664b54a9ca90d595589aec19b051e"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "gaming",
+    "live_operations",
+    "community",
+    "event_launch",
+    "readiness"
+  ],
+  "description": "Points to \"Live Event Launch Planner Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ\u2026",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 15.3,
+  "sha256": "015c739ce04444da768ad75d1358820c1acc4165ed34eda2cbd69693b534bcc7",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__live_event_launch_planner.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/live_event_launch_planner_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__live_event_launch_planner.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__live_event_launch_planner.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/live_event_launch_planner_agent.py"
+}

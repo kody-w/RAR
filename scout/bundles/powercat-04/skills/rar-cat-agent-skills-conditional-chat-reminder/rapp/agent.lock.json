@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/conditional_chat_reminder",
   "agent_file": "conditional_chat_reminder_agent.py",
-  "agent_sha256": "ea035a8fdc38d97baa3906df926e80a489089353840751871a7d6c2e44e1143d",
+  "agent_sha256": "ee9160760319252646b5ccedfeac7a38148886d408d9b877a710303354aca793",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ConditionalChatReminder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Schedule a Teams reminder that sends only when the expected person has not already posted a relevant update.",
+    "description": "Points to \"Conditional Chat Reminder\" in \"CAT Agent Skills\" and doesn't do it itself: Schedule a Teams reminder that sends only when the expected person has not already posted a relevant update.",
     "display_name": "Conditional Chat Reminder",
     "name": "@cat-agent-skills/conditional_chat_reminder",
     "platforms": [
@@ -39,7 +39,7 @@
       "follow_up",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

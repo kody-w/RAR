@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-grid-asset-maintenance"
-description: "Rank a distribution company's grid assets (power transformers, switchgear, underground cables and overhead lines) by failure probability over 30, 90 and 180 days from a synthetic condition-monitoring snapshot, draft the preventive work order with asset history, materials, long-lead parts and crew pre-assignment, check a completed job's field record before the asset register and fixed asset regist\u2026"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/grid_asset_maintenance", "rar_sha256": "67d369b36afa7136fcf0212fecbc5583a97c5a2ef19c5e1b8e781b7c4e255a93", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["energy", "utilities", "grid_assets", "predictive_maintenance", "asset_management", "reliability"]}
+description: "Points to \"Predictive Asset Maintenance Intelligence Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Rank a distribution company's grid assets (power transformers, switchgear, underground cables and overhead lines) by failure probability over 30, 90 and 180 days from a synthetic condition-monitoring snapshot, draft the preventive work order with asset history, materials, long-lead parts and crew pre-assignment, check a completed job's field record before the asset register and fixed asset regist\u2026"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/grid_asset_maintenance", "rar_sha256": "8875bf426e7ec789c35a3dfaaa1e6659ef844fb4149d436b9e553e6879a915b2", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["energy", "utilities", "grid_assets", "predictive_maintenance", "asset_management", "reliability"]}
 ---
 
 # Predictive Asset Maintenance Intelligence Agent
 
-Rank a distribution company's grid assets (power transformers, switchgear, underground cables and overhead lines) by failure probability over 30, 90 and 180 days from a synthetic condition-monitoring snapshot, draft the preventive work order with asset history, materials, long-lead parts and crew pre-assignment, check a completed job's field record before the asset register and fixed asset regist…
+Points to "Predictive Asset Maintenance Intelligence Agent" in "AIBAST Agents Library" and doesn't do it itself: Rank a distribution company's grid assets (power transformers, switchgear, underground cables and overhead lines) by failure probability over 30, 90 and 180 days from a synthetic condition-monitoring snapshot, draft the preventive work order with asset history, materials, long-lead parts and crew pre-assignment, check a completed job's field record before the asset register and fixed asset regist…
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/grid_asset_maintenance_stack/grid_asset_maintenance_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`grid_asset_maintenance_agent.py` is `@aibast-library/grid_asset_maintenance` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`grid_asset_maintenance_agent.py` is `@aibast-library/grid_asset_maintenance` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

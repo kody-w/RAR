@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-proposal-generation"
-description: "Automate proposal creation to accelerate deal cycles, improve win rates, and deliver consistent, high-quality responses."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/proposal_generation", "rar_sha256": "952a38ca2ea68dacfe92927f633976d90d752012c9837814099b3b40e64a3bbe", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "proposal", "rfp", "pricing", "competitive_positioning"]}
+description: "Points to \"Proposal Generation Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate proposal creation to accelerate deal cycles, improve win rates, and deliver consistent, high-quality responses."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/proposal_generation", "rar_sha256": "a85b3a032327e503d99f32fa534f6cc4d075377fd72b8a8dd161700476855d04", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "proposal", "rfp", "pricing", "competitive_positioning"]}
 ---
 
 # Proposal Generation Agent
 
-Automate proposal creation to accelerate deal cycles, improve win rates, and deliver consistent, high-quality responses.
+Points to "Proposal Generation Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate proposal creation to accelerate deal cycles, improve win rates, and deliver consistent, high-quality responses.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/proposal_generation_stack/proposal_generation_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`proposal_generation_agent.py` is `@aibast-library/proposal_generation` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`proposal_generation_agent.py` is `@aibast-library/proposal_generation` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

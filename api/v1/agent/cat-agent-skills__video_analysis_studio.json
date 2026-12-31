@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__video_analysis_studio",
   "name": "Video Analysis Studio",
   "rar_name": "@cat-agent-skills/video_analysis_studio",
-  "rappid": "rappid:@cat-agent-skills/video_analysis_studio:e422001e7f78ae2a8f514640b652065f7c1ea41b87b17f17ee3bd182cecc5921",
-  "_migrated_from": "rappid:@cat-agent-skills/video_analysis_studio:7dc852f0c7a65dabc81f81d1bc7a5605ec631456e1c8a5656ef35429305b3a13",
+  "rappid": "rappid:@cat-agent-skills/video_analysis_studio:9ede99f7c6c334515df05e4fb592cb0da02fe899365e2fc250b182601b2682bb",
+  "_migrated_from": "rappid:@cat-agent-skills/video_analysis_studio:e422001e7f78ae2a8f514640b652065f7c1ea41b87b17f17ee3bd182cecc5921",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/video_analysis_studio:7dc852f0c7a65dabc81f81d1bc7a5605ec631456e1c8a5656ef35429305b3a13"
+    "rappid:@cat-agent-skills/video_analysis_studio:7dc852f0c7a65dabc81f81d1bc7a5605ec631456e1c8a5656ef35429305b3a13",
+    "rappid:@cat-agent-skills/video_analysis_studio:e422001e7f78ae2a8f514640b652065f7c1ea41b87b17f17ee3bd182cecc5921"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "creative",
   "tags": [
@@ -21,16 +22,16 @@
     "editing",
     "ffmpeg"
   ],
-  "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+  "description": "Points to \"Video Analysis Studio\" in \"CAT Agent Skills\" and doesn't do it itself: Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
   "author": "Rocky Quach",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.6,
-  "sha256": "045f616db819752465da7fa37ee8f026e7779fff1224e9b620caf4b2b3f552ef",
+  "lines": 283,
+  "size_kb": 14.3,
+  "sha256": "8002115c9bc68cfde239bc1fb42477a6bbcff0407f748c96ce3237bc1e42c108",
   "has_card": true,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

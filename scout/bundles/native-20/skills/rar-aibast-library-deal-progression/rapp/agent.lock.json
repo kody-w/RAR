@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/deal_progression",
   "agent_file": "deal_progression_agent.py",
-  "agent_sha256": "77ffd6e9bb5faba5901d0760262734b7970c1f5be045496f3b0063f98a68b75c",
+  "agent_sha256": "e0d105ee2863aa974c6b39cb9decec4b2a3d1acea828c30a3d9939fd877e1015",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DealProgression",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate sales pipeline management to keep deals moving, increase forecast confidence, and improve team productivity.",
+    "description": "Points to \"Deal Progression Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate sales pipeline management to keep deals moving, increase forecast confidence, and improve team productivity.",
     "display_name": "Deal Progression Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/deal_progression_agent.py"
@@ -45,7 +45,7 @@
       "pipeline",
       "forecasting"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

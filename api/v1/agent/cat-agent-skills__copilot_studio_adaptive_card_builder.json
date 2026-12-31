@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__copilot_studio_adaptive_card_builder",
   "name": "Copilot Studio Adaptive Card Builder",
   "rar_name": "@cat-agent-skills/copilot_studio_adaptive_card_builder",
-  "rappid": "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:a2275ea32a6c18198d2deafc095bc37035272934dcd9a5de1aa68a9223f43a31",
-  "_migrated_from": "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:1e5dbfa576156f6cf7ed7e6c3e7acd0c57b1746a2ffbb4a3bccad06b9251c7de",
+  "rappid": "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:74d8e3cf80ca244f5d469f23c15e0ac9c5f4a080579ddecf009d5757fdf96c77",
+  "_migrated_from": "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:a2275ea32a6c18198d2deafc095bc37035272934dcd9a5de1aa68a9223f43a31",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:1e5dbfa576156f6cf7ed7e6c3e7acd0c57b1746a2ffbb4a3bccad06b9251c7de"
+    "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:1e5dbfa576156f6cf7ed7e6c3e7acd0c57b1746a2ffbb4a3bccad06b9251c7de",
+    "rappid:@cat-agent-skills/copilot_studio_adaptive_card_builder:a2275ea32a6c18198d2deafc095bc37035272934dcd9a5de1aa68a9223f43a31"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "validation",
     "power_fx"
   ],
-  "description": "Build a validated, paste-ready Adaptive Card package for Copilot Studio standard-harness agents, with wiring, mappings, accessibility guidance, sample data, and a text fallback.",
+  "description": "Points to \"Copilot Studio Adaptive Card Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Build a validated, paste-ready Adaptive Card package for Copilot Studio standard-harness agents, with wiring, mappings, accessibility guidance, sample data, and a text fallback.",
   "author": "Marc Pascal Solling",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.0,
-  "sha256": "bf8f45898b4c6b653ec95943b068c96b318fa8f5d40658c41392e1bbb51330e1",
+  "lines": 283,
+  "size_kb": 14.7,
+  "sha256": "b9527be31386ddb9a689f36ec9ee9a92f436d522069f9c988dde559dee414242",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

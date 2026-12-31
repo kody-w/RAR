@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-skill-authoring-coach"
-description: "Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/skill_authoring_coach", "rar_sha256": "a60a4d9f25c687360546b3838533429beb065784872cb5cc19ca4b2c5e12194e", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.3", "author": "Simon Owen", "tags": ["skills", "authoring", "documentation", "productivity", "agent"]}
+description: "Points to \"Skill Authoring Coach\" in \"CAT Agent Skills\" and doesn't do it itself: Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/skill_authoring_coach", "rar_sha256": "ce0ef31efb8e5d0c120355af5a1f0affb39222bae21b736a8ed5cab692bb4319", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.4", "author": "Simon Owen", "tags": ["skills", "authoring", "documentation", "productivity", "agent"]}
 ---
 
 # Skill Authoring Coach
 
-Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.
+Points to "Skill Authoring Coach" in "CAT Agent Skills" and doesn't do it itself: Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/skill-authoring-coach/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`skill_authoring_coach_agent.py` is `@cat-agent-skills/skill_authoring_coach` 2.1.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`skill_authoring_coach_agent.py` is `@cat-agent-skills/skill_authoring_coach` 2.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

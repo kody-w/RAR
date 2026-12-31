@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/content_launch_clearance",
   "agent_file": "content_launch_clearance_agent.py",
-  "agent_sha256": "1a5bfeb1cd0d35f87a9967e5ef82260935479e041686127547417c0b9b1d917d",
+  "agent_sha256": "444fc51113c02b81642ca259cf4930bd84122704891ee2789262696d985494e7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ContentLaunchClearance",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Help programming, distribution and rights teams confirm where, when and on which platform a title can launch from a synthetic rights snapshot: the launch clearance by territory and platform with the exact contract clause cited, the distribution window and any holdback that blocks an earlier date, and whether the request is ready for rights-team approval. The agent never schedules or publishes a t…",
+    "description": "Points to \"Content Launch Clearance Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help programming, distribution and rights teams confirm where, when and on which platform a title can launch from a synthetic rights snapshot: the launch clearance by territory and platform with the exact contract clause cited, the distribution window and any holdback that blocks an earlier date, and whether the request is ready for rights-team approval. The agent never schedules or publishes a t…",
     "display_name": "Content Launch Clearance Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/content_launch_clearance_stack/content_launch_clearance_agent.py"
@@ -45,7 +45,7 @@
       "content_distribution",
       "launch_planning"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

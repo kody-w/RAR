@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-recorded-demo"
-description: "Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/recorded_demo", "rar_sha256": "9136da18cf038f82532ba455e3cfb467d31ab4620c1cee9a5d723caa0acb105d", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "2.1.0", "author": "AIBAST", "tags": ["demo", "recorded", "walkthrough"]}
+description: "Points to \"Recorded demo\" in \"AIBAST Agents Library\" and doesn't do it itself: Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/recorded_demo", "rar_sha256": "728b8ac48df019f4e03cb62e467d2d967aa0827c9c2c1ff9d52ec7b6db9c8a45", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.1", "author": "AIBAST", "tags": ["demo", "recorded", "walkthrough"]}
 ---
 
 # Recorded demo
 
-Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in.
+Points to "Recorded demo" in "AIBAST Agents Library" and doesn't do it itself: Runs a step-by-step demo of an AIBAST library solution in the standard Brainstem chat page from its recorded answers. No AI call, no sign-in.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/templates/recorded_demo_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`recorded_demo_agent.py` is `@aibast-library/recorded_demo` 2.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`recorded_demo_agent.py` is `@aibast-library/recorded_demo` 2.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/payments_operations",
   "agent_file": "payments_operations_agent.py",
-  "agent_sha256": "b868bf894b8c14ee44b67525fb2e9fe2904a446d9020f253b3ac700136ab8d7f",
+  "agent_sha256": "6885e225fa3a78381c8b3d31943411203300668297299d6e1f3f88d0e4e4e796",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PaymentsOperations",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while…",
+    "description": "Points to \"Payments Operations Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while…",
     "display_name": "Payments Operations Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/payments_operations_stack/payments_operations_agent.py"
@@ -45,7 +45,7 @@
       "reconciliation",
       "financial_services"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

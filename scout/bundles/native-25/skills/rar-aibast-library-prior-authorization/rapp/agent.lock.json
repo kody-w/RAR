@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/prior_authorization",
   "agent_file": "prior_authorization_agent.py",
-  "agent_sha256": "1c52bf6355210c692602f1a4eb913f418eb7999db23d7b4525ae2579cf5d749c",
+  "agent_sha256": "25e96be436957a5e1d9f02909ef12a70d47851643830d7c6df7d9db426a77eab",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PriorAuthorization",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.",
+    "description": "Points to \"Prior Authorization Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.",
     "display_name": "Prior Authorization Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/healthcare_stacks/prior_authorization_stack/prior_authorization_agent.py"
@@ -45,7 +45,7 @@
       "healthcare",
       "human_review"
     ],
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.0"
+  "version": "3.2.1"
 }

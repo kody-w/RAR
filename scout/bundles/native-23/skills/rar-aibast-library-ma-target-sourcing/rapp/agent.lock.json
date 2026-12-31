@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/ma_target_sourcing",
   "agent_file": "ma_target_sourcing_agent.py",
-  "agent_sha256": "394fbca06a2bed77be5c265c12f0ed68cb3df949f0ba86d0569b8f2106c97087",
+  "agent_sha256": "01badf6ad724b47709a4a3cf7323ab68aeef0818e3c4e4c53b08465f3d50f215",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MaTargetSourcing",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment…",
+    "description": "Points to \"M&A Target Sourcing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment…",
     "display_name": "M&A Target Sourcing Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/ma_target_sourcing_stack/ma_target_sourcing_agent.py"
@@ -45,7 +45,7 @@
       "target_screening",
       "financial_services"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/lookup_dataverse_table",
   "agent_file": "lookup_dataverse_table_agent.py",
-  "agent_sha256": "36bd01137abc42f250f6ddc541941377b8fbdf8e8ef16d3d91f27c267f0d73ed",
+  "agent_sha256": "0726484e3026d794dd9b4eb59b92e037f1e01ea671ec359ce094eb2b13439e64",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LookupDataverseTable",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Search any Microsoft Dataverse table, browse matching records, and drill into full record details — sourced live via the Dataverse MCP Server.",
+    "description": "Points to \"Dataverse Table Lookup\" in \"CAT Agent Skills\" and doesn't do it itself: Search any Microsoft Dataverse table, browse matching records, and drill into full record details — sourced live via the Dataverse MCP Server.",
     "display_name": "Dataverse Table Lookup",
     "name": "@cat-agent-skills/lookup_dataverse_table",
     "platforms": [
@@ -39,7 +39,7 @@
       "power_platform",
       "crm"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

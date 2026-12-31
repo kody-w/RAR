@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-deliverable-review-quality-gate"
-description: "A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/deliverable_review_quality_gate", "rar_sha256": "b26ba40afa019a86a540ad745e55d4ec7a09f3c479a9743d70e609f8e9798aec", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.10", "author": "Microsoft", "tags": ["professional_services", "quality_review", "deliverable", "qrm", "evidence", "release_gate"]}
+description: "Points to \"Deliverable Quality Gate\" in \"CAT Agent Skills\" and doesn't do it itself: A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/deliverable_review_quality_gate", "rar_sha256": "6e85e09f51e1a811b3a7f52f956cc8c00098d8bdc85ef704aa4a182e5ecf586a", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.11", "author": "Microsoft", "tags": ["professional_services", "quality_review", "deliverable", "qrm", "evidence", "release_gate"]}
 ---
 
 # Deliverable Quality Gate
 
-A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.
+Points to "Deliverable Quality Gate" in "CAT Agent Skills" and doesn't do it itself: A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/deliverable-review-quality-gate/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`deliverable_review_quality_gate_agent.py` is `@cat-agent-skills/deliverable_review_quality_gate` 3.0.10 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`deliverable_review_quality_gate_agent.py` is `@cat-agent-skills/deliverable_review_quality_gate` 3.0.11 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

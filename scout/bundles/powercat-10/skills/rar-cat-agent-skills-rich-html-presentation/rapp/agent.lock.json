@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/rich_html_presentation",
   "agent_file": "rich_html_presentation_agent.py",
-  "agent_sha256": "746ecd6f7745ec401ec466ba77ee9bdd63a505745f4403e38ccdeff3226e9696",
+  "agent_sha256": "97bebe041b3fb80bda175b5d698b577db7cdc2a170e93941d185fa318ff964db",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RichHtmlPresentation",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components.",
+    "description": "Points to \"Rich HTML Presentation\" in \"CAT Agent Skills\" and doesn't do it itself: Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components.",
     "display_name": "Rich HTML Presentation",
     "name": "@cat-agent-skills/rich_html_presentation",
     "platforms": [
@@ -40,7 +40,7 @@
       "productivity",
       "writing"
     ],
-    "version": "3.2.3"
+    "version": "3.2.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.3"
+  "version": "3.2.4"
 }

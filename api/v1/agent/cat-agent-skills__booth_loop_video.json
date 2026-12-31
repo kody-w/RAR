@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__booth_loop_video",
   "name": "Booth Loop Video",
   "rar_name": "@cat-agent-skills/booth_loop_video",
-  "rappid": "rappid:@cat-agent-skills/booth_loop_video:09476a806931afb22e0593cdac29feb739cee571d505e695c11a181ec5da73d5",
-  "_migrated_from": "rappid:@cat-agent-skills/booth_loop_video:bf46f39517ad42b14c4b30a9ae04dc8c1693776cafda5c1630107bb68468ae9d",
+  "rappid": "rappid:@cat-agent-skills/booth_loop_video:8cfdd30d641bc69c39adb00f7fbb6617a34d48cfa2fde76ce42635822c9adbd6",
+  "_migrated_from": "rappid:@cat-agent-skills/booth_loop_video:09476a806931afb22e0593cdac29feb739cee571d505e695c11a181ec5da73d5",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/booth_loop_video:38b66f514706049af68a154513cec63b2c880cc9ad0fb86d309d60631f34277d",
     "rappid:@cat-agent-skills/booth_loop_video:0ef2def61d8ee5dcf4b977bb5932a67a1ae0889c83bf8592fb45cc1f6dfe79e8",
-    "rappid:@cat-agent-skills/booth_loop_video:bf46f39517ad42b14c4b30a9ae04dc8c1693776cafda5c1630107bb68468ae9d"
+    "rappid:@cat-agent-skills/booth_loop_video:bf46f39517ad42b14c4b30a9ae04dc8c1693776cafda5c1630107bb68468ae9d",
+    "rappid:@cat-agent-skills/booth_loop_video:09476a806931afb22e0593cdac29feb739cee571d505e695c11a181ec5da73d5"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -23,16 +24,16 @@
     "design",
     "ffmpeg"
   ],
-  "description": "Generate a silent, looping 1920x1080 MP4 for a conference booth, kiosk, or lobby screen \u2014 rendered frame-by-frame in Python (Pillow + ffmpeg), with previews before the full render.",
+  "description": "Points to \"Booth Loop Video\" in \"CAT Agent Skills\" and doesn't do it itself: Generate a silent, looping 1920x1080 MP4 for a conference booth, kiosk, or lobby screen \u2014 rendered frame-by-frame in Python (Pillow + ffmpeg), with previews before the full render.",
   "author": "Al Macey",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.6,
-  "sha256": "a19cad9644f608ec819e84bb8a1973c72eb7257c5ec81298b6133440ca431c3b",
+  "lines": 283,
+  "size_kb": 14.2,
+  "sha256": "9aef92319a4d6a06980d4acbbda40e898e048b922cd94a853eb0bfb71b5687b4",
   "has_card": true,
   "added_at": "2026-08-11T09:43:05Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

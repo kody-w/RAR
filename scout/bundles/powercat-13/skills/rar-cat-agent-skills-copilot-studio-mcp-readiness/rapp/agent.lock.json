@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_mcp_readiness",
   "agent_file": "copilot_studio_mcp_readiness_agent.py",
-  "agent_sha256": "3eb96584777cb9104584d0adb54afeb2ccaaab6a857257352f00eedfdba0eb09",
+  "agent_sha256": "20de03bb56eb9c5552260d1e3380aee8045f5267620288e893d0a776a430d701",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioMcpReadiness",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Check an MCP server against the constraints Microsoft documents for Copilot Studio before you wire it up: transport, tool schema shapes that silently drop a tool, supported authentication, orchestration fit, and connector data policy. Returns a per-check verdict with the fix on the server side.",
+    "description": "Points to \"Copilot Studio MCP Readiness\" in \"CAT Agent Skills\" and doesn't do it itself: Check an MCP server against the constraints Microsoft documents for Copilot Studio before you wire it up: transport, tool schema shapes that silently drop a tool, supported authentication, orchestration fit, and connector data policy. Returns a per-check verdict with the fix on the server side.",
     "display_name": "Copilot Studio MCP Readiness",
     "name": "@cat-agent-skills/copilot_studio_mcp_readiness",
     "platforms": [
@@ -41,7 +41,7 @@
       "authentication",
       "governance"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

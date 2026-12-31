@@ -1,6 +1,6 @@
 # Communication Style Analyzer (@cat-agent-skills/style_analyzer)
 
-Analyzes your Teams chats and emails to build a reusable profile of your writing voice — greetings, tone, length, punctuation, sign-offs, common phrases, and quirks — and saves it to memory for other assistants to use.
+Points to "Communication Style Analyzer" in "CAT Agent Skills" and doesn't do it itself: Analyzes your Teams chats and emails to build a reusable profile of your writing voice — greetings, tone, length, punctuation, sign-offs, common phrases, and quirks — and saves it to memory for other assistants to use.
 
 It was made for Microsoft Cowork and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/style-analyzer/

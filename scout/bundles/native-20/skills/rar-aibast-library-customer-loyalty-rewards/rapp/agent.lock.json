@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/customer_loyalty_rewards",
   "agent_file": "customer_loyalty_rewards_agent.py",
-  "agent_sha256": "283d7e14c54ac926e1b84f396f32b64bb6be150d74ee5303c4de9371521981bd",
+  "agent_sha256": "4502592d393dc2f5b69419218c6c9bb253faa7c0ef2805227689aedf410c7e6c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CustomerLoyaltyRewards",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.",
+    "description": "Points to \"Customer Loyalty and Rewards Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.",
     "display_name": "Customer Loyalty and Rewards Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2c_sales_stacks/customer_loyalty_rewards_stack/customer_loyalty_rewards_agent.py"
@@ -48,7 +48,7 @@
       "tier",
       "b2c"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -77,5 +77,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

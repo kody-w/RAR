@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/call_for_speakers_digest",
   "agent_file": "call_for_speakers_digest_agent.py",
-  "agent_sha256": "36f6e945e6a627293d5ebd2b6b0e277a54d20deb9738f568a0d6530a10eebe22",
+  "agent_sha256": "6f4a29b3efa9e36571ae92a1363f13b250c9a1afce4806e0b07654266dc5a259",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CallForSpeakersDigest",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Weekly HTML email digest of open conference Call for Speakers (CFP) opportunities matching your topics of interest. Pulls from confs.tech, Papercall, AdatoSystems' CFP tracker, CFP Radar, Sessionize's public user-groups directory, community-specific hubs (like communitydays.org for the Microsoft ecosystem), targeted search of standalone Sessionize conferences and run.events, and general web searc…",
+    "description": "Points to \"Call for Speakers Digest\" in \"CAT Agent Skills\" and doesn't do it itself: Weekly HTML email digest of open conference Call for Speakers (CFP) opportunities matching your topics of interest. Pulls from confs.tech, Papercall, AdatoSystems' CFP tracker, CFP Radar, Sessionize's public user-groups directory, community-specific hubs (like communitydays.org for the Microsoft ecosystem), targeted search of standalone Sessionize conferences and run.events, and general web searc…",
     "display_name": "Call for Speakers Digest",
     "name": "@cat-agent-skills/call_for_speakers_digest",
     "platforms": [
@@ -40,7 +40,7 @@
       "conference",
       "automation"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

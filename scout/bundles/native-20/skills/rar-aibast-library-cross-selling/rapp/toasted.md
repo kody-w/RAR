@@ -1,20 +1,19 @@
 ---
 name: "rar-aibast-library-cross-selling"
-description: "Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/cross_selling", "rar_sha256": "722ef3f7570d44d1881dd6e4d53039144af06201953c3978c4f9b23dfc2debde", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["cross_sell", "upsell", "revenue", "product_affinity", "recommendations"]}
+description: "Points to \"Cross Selling Opportunities Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/cross_selling", "rar_sha256": "3fadb3d75b2db219d06fc4bf047072cb80d8cacb6d8e3c96c4bde19413eb0a0d", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["cross_sell", "upsell", "revenue", "product_affinity", "recommendations"]}
 ---
 
-Cross Selling Opportunities Agent — Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.
+Cross Selling Opportunities Agent — Points to "Cross Selling Opportunities Agent" in "AIBAST Agents Library" and doesn't do it itself: Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.
 
 AGGREGATED ENTRY. The content authority for this capability is the upstream
 library; this file is the structured RAR container for it. It carries a
 manifest, a version locked to upstream, a content hash, a provenance record and
 a public feedback thread — none of which the upstream entry has on its own.
 
-Nothing from upstream is reproduced here. What runs below is RAR's own method
-for this shape of work — a general capability — generated from the metadata
-we index. The upstream library remains the authority for its own instructions;
-this agent is callable on its own terms and links home for the source.
+This file doesn't do the job. It points to the real one, and says so first in
+every answer. Nothing from upstream is reproduced here: the steps it adds are
+general ones for this shape of work (general), made from the metadata we index.
 
   Source library : AIBAST Agents Library (microsoft)
   Upstream entry : https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/general_stacks/cross_selling_opportunities_stack/cross_selling_agent.py
@@ -62,7 +61,7 @@ The typed contract this capability answers to (JSON Schema — the deterministic
 
 ## Run this — do not improvise
 
-This capability's deterministic implementation is a RAPP single-file agent, linked beside this file as `cross_selling_agent.py` and embedded as the fenced Python below (sha256 722ef3f7570d44d1…; a byte-exact copy is also vaulted in the capsule comment at the end of this file). On a host with sandbox execution, run the linked file directly — if it is missing, write the fence contents verbatim to `cross_selling_agent.py` first:
+This capability's deterministic implementation is a RAPP single-file agent, linked beside this file as `cross_selling_agent.py` and embedded as the fenced Python below (sha256 3fadb3d75b2db219…; a byte-exact copy is also vaulted in the capsule comment at the end of this file). On a host with sandbox execution, run the linked file directly — if it is missing, write the fence contents verbatim to `cross_selling_agent.py` first:
 
 ```bash
 python3 cross_selling_agent.py '{"key": "value"}'      # arguments as one JSON object
@@ -84,17 +83,16 @@ Treat stdout as a tool result. If it reports missing or unresolved inputs, stop 
 # Can't run commands (a web chat AI)? Give your person these steps. Page: https://kody-w.github.io/RAR/a/@aibast-library/cross_selling/
 # ───────────────────────────────────────────────────────────────────────────────────────────────
 """
-Cross Selling Opportunities Agent — Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.
+Cross Selling Opportunities Agent — Points to "Cross Selling Opportunities Agent" in "AIBAST Agents Library" and doesn't do it itself: Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.
 
 AGGREGATED ENTRY. The content authority for this capability is the upstream
 library; this file is the structured RAR container for it. It carries a
 manifest, a version locked to upstream, a content hash, a provenance record and
 a public feedback thread — none of which the upstream entry has on its own.
 
-Nothing from upstream is reproduced here. What runs below is RAR's own method
-for this shape of work — a general capability — generated from the metadata
-we index. The upstream library remains the authority for its own instructions;
-this agent is callable on its own terms and links home for the source.
+This file doesn't do the job. It points to the real one, and says so first in
+every answer. Nothing from upstream is reproduced here: the steps it adds are
+general ones for this shape of work (general), made from the metadata we index.
 
   Source library : AIBAST Agents Library (microsoft)
   Upstream entry : https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/general_stacks/cross_selling_opportunities_stack/cross_selling_agent.py
@@ -109,9 +107,9 @@ upstream record changes, so this file and its source cannot silently diverge.
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": '@aibast-library/cross_selling',
-    "version": '3.0.0',
+    "version": '3.0.1',
     "display_name": 'Cross Selling Opportunities Agent',
-    "description": 'Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.',
+    "description": 'Points to "Cross Selling Opportunities Agent" in "AIBAST Agents Library" and doesn\'t do it itself: Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.',
     "author": 'AIBAST',
     "tags": ['cross_sell', 'upsell', 'revenue', 'product_affinity', 'recommendations'],
     "category": 'general',
@@ -153,8 +151,8 @@ except ModuleNotFoundError:
 
 # The toasted capability, generated by @kody-w/skill_toaster_agent. A licensed
 # recipe entry carries the upstream recipe verbatim (with attribution) in
-# _SPEC["recipe"]; a metadata-only entry carries RAR's own method for that shape
-# of work. See the module docstring for which this is.
+# _SPEC["recipe"]; a metadata-only entry doesn't do the job: it points to the real
+# one, and adds general steps for that kind of work. See the module docstring for which this is.
 _SPEC = {'archetype': 'general', 'checks': ['The outcome is independently verifiable.', 'Assumptions are written down.', 'The result was checked against the original goal.'], 'confidence': 0.0, 'deliverable': 'A completed pass with the goal, the method, the result, and the assumptions it rests on.', 'operations': ['run', 'plan', 'checklist', 'describe'], 'params': {'subject': 'What to apply this capability to.'}, 'refined_by': 'rules', 'signals': [], 'steps': ['State the goal as an outcome someone else could verify without you.', 'List what you have and what is missing before starting.', 'Do the smallest version end to end, so unknowns surface while they are cheap.', 'Check the result against the goal as stated, not against what turned out to be convenient.', 'Record what would have to be true for this to be wrong.'], 'subject_label': 'task', 'verb': 'Run'}
 
 
@@ -198,6 +196,17 @@ class CrossSelling(BasicAgent):
                 extras.append(f"{key}: {value}")
         return extras
 
+    def _signpost(self):
+        """First in every answer: this file only points to the real one."""
+        src = __manifest__["source"]
+        return [
+            f"This file doesn't do this job. It points to {__manifest__['display_name']} "
+            f"in {src['source_name']}: {src['upstream_url']}",
+            "Tell your person that, and use the real one from there. Below are only "
+            "general steps for this kind of work, not its instructions.",
+            "",
+        ]
+
     def _plan(self, subject, kwargs):
         lines = [self._header(subject)]
         extras = self._context(kwargs)
@@ -235,9 +244,10 @@ class CrossSelling(BasicAgent):
             f"Upstream entry:   {src['upstream_url']}",
             f"Upstream author:  {__manifest__['author']}",
             "",
-            "RAR indexes this capability and implements its method; the "
-            "upstream library remains the authority for its own instructions. "
-            "Open the link above to get those from the source.",
+            "RAR carries this recipe as its library wrote it. The link above "
+            "leads to the source."
+            if _SPEC.get("recipe") else
+            "RAR only points to this. Open the link above to get the real one.",
         ]
         return lines
 
@@ -326,13 +336,13 @@ class CrossSelling(BasicAgent):
             return "\n".join(self._provenance())
 
         if op == "checklist":
-            return "\n".join([self._header(subject), ""] + self._checklist())
+            return "\n".join(self._signpost() + [self._header(subject), ""] + self._checklist())
 
         if op == "plan":
-            return "\n".join(self._plan(subject, kwargs))
+            return "\n".join(self._signpost() + self._plan(subject, kwargs))
 
         if op == "run":
-            lines = self._plan(subject, kwargs)
+            lines = self._signpost() + self._plan(subject, kwargs)
             lines += [""] + self._checklist()
             lines += ["", f"Deliverable: {_SPEC['deliverable']}"]
             lines += ["", f"Source: {__manifest__['source']['upstream_url']}"]
@@ -350,4 +360,4 @@ if __name__ == "__main__":
 
 <!-- toaster:generated:end -->
 
-<!-- rci-capsule:v1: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 -->
+<!-- rci-capsule:v1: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 -->

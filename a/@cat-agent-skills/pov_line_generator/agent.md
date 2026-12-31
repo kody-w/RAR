@@ -1,6 +1,6 @@
 # POV Line Generator (@cat-agent-skills/pov_line_generator)
 
-Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.
+Points to "POV Line Generator" in "CAT Agent Skills" and doesn't do it itself: Generate sharp, specific point-of-view lines for posts, slides, talks, campaigns, or positioning work.
 
 It was made for Microsoft Cowork, Copilot Studio and Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/pov-line-generator/

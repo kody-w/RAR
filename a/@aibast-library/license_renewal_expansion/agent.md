@@ -1,6 +1,6 @@
 # License Renewal and Expansion Agent (@aibast-library/license_renewal_expansion)
 
-Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.
+Points to "License Renewal and Expansion Agent" in "AIBAST Agents Library" and doesn't do it itself: Streamline subscription renewal management and expansion planning, turning risk into growth opportunities while increasing win probability.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/software_dp_stacks/license_renewal_expansion_stack/license_renewal_expansion_agent.py

@@ -1,6 +1,6 @@
 # Meeting Moments Library Builder for Cowork (@cat-agent-skills/meeting_moments_library_builder_cowork)
 
-Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.
+Points to "Meeting Moments Library Builder for Cowork" in "CAT Agent Skills" and doesn't do it itself: Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/meeting-moments-library-builder-cowork/

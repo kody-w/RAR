@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/building_permit_processing",
   "agent_file": "building_permit_processing_agent.py",
-  "agent_sha256": "0d8442f7a2046f7ea846917b9f058e25e1acaf0da3cfd8c4694491fca8a89686",
+  "agent_sha256": "8b0d7ec8a37c66d956443621ef0216817fd09c0493542eb2cff99c77a2edb397",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BuildingPermitProcessing",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction.",
+    "description": "Points to \"Building Permit Processing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction.",
     "display_name": "Building Permit Processing Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/slg_government_stacks/building_permit_processing_stack/building_permit_processing_agent.py"
@@ -46,7 +46,7 @@
       "local_government",
       "fees"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

@@ -1,6 +1,6 @@
 # Monte Carlo Analysis (@cat-agent-skills/monte_carlo_analysis)
 
-Run Monte Carlo simulations from natural-language risk inputs — triangular, normal, uniform, or log-normal — and return percentiles, a histogram PNG, optional interactive HTML, and a downloadable results spreadsheet.
+Points to "Monte Carlo Analysis" in "CAT Agent Skills" and doesn't do it itself: Run Monte Carlo simulations from natural-language risk inputs — triangular, normal, uniform, or log-normal — and return percentiles, a histogram PNG, optional interactive HTML, and a downloadable results spreadsheet.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/monte-carlo-analysis/

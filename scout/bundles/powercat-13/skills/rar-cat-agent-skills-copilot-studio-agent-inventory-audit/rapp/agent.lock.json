@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
   "agent_file": "copilot_studio_agent_inventory_audit_agent.py",
-  "agent_sha256": "74e9db358140d162fa4ba61128b3505582d1c478c97c2683cae1dce1b61be0e3",
+  "agent_sha256": "f5fba6468b64b6694190755da0e649da87c1134220a4b1d2f72ce5ff10786196",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioAgentInventoryAudit",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.",
+    "description": "Points to \"Copilot Studio Agent Inventory Audit\" in \"CAT Agent Skills\" and doesn't do it itself: Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.",
     "display_name": "Copilot Studio Agent Inventory Audit",
     "name": "@cat-agent-skills/copilot_studio_agent_inventory_audit",
     "platforms": [
@@ -44,7 +44,7 @@
       "audit",
       "python"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -77,5 +77,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

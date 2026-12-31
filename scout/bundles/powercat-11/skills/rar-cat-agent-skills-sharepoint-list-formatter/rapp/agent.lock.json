@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/sharepoint_list_formatter",
   "agent_file": "sharepoint_list_formatter_agent.py",
-  "agent_sha256": "a0bf73f409e4d9c379fe230bda3829e23a769c452b840a9fd750a926a7204b50",
+  "agent_sha256": "b2f4112e8598cef5c2ab957b3f91c58518e0073ce2053053e2900849e4cb2342",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SharepointListFormatter",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turns any SharePoint list data into a clean, consistent markdown table. Dynamic columns based on list type and query, plus a one-click Open link for every row.",
+    "description": "Points to \"SharePoint List Formatter\" in \"CAT Agent Skills\" and doesn't do it itself: Turns any SharePoint list data into a clean, consistent markdown table. Dynamic columns based on list type and query, plus a one-click Open link for every row.",
     "display_name": "SharePoint List Formatter",
     "name": "@cat-agent-skills/sharepoint_list_formatter",
     "platforms": [
@@ -41,7 +41,7 @@
       "tables",
       "data"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

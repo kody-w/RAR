@@ -1,6 +1,6 @@
 # Vacation Urgent Forwarder (@cat-agent-skills/vacation_urgent_forwarder)
 
-A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.
+Points to "Vacation Urgent Forwarder" in "CAT Agent Skills" and doesn't do it itself: A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/vacation-urgent-forwarder/

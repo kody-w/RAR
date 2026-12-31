@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-what-to-use-when"
-description: "Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/what_to_use_when", "rar_sha256": "0681bcf815474bf1535938ca3741ef9ac89d53ad47207df51108022b2f8d3f0a", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "Gaurav Mahajan", "tags": ["productivity", "automation", "copilot", "routing"]}
+description: "Points to \"What to Use When\" in \"CAT Agent Skills\" and doesn't do it itself: Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/what_to_use_when", "rar_sha256": "150857fb38c69ff823904a658ca3f7dd201e34255f68993ff766f11207860c36", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "Gaurav Mahajan", "tags": ["productivity", "automation", "copilot", "routing"]}
 ---
 
 # What to Use When
 
-Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work.
+Points to "What to Use When" in "CAT Agent Skills" and doesn't do it itself: Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/what-to-use-when/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`what_to_use_when_agent.py` is `@cat-agent-skills/what_to_use_when` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`what_to_use_when_agent.py` is `@cat-agent-skills/what_to_use_when` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

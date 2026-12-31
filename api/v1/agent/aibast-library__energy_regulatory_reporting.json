@@ -3,11 +3,13 @@
   "id": "aibast-library__energy_regulatory_reporting",
   "name": "Regulatory Reporting Agent",
   "rar_name": "@aibast-library/energy_regulatory_reporting",
-  "rappid": "rappid:@aibast-library/energy_regulatory_reporting:e6f2063e27b2ceca34abef0ebd28e259f95c6f41e61334a72b3455d0f1cca34e",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.1.0",
+  "rappid": "rappid:@aibast-library/energy_regulatory_reporting:c098e49e88d9c4317d3b67c53e79bc8b5e207a4c131fca9a5314ed953f7b47b8",
+  "_migrated_from": "rappid:@aibast-library/energy_regulatory_reporting:e6f2063e27b2ceca34abef0ebd28e259f95c6f41e61334a72b3455d0f1cca34e",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/energy_regulatory_reporting:e6f2063e27b2ceca34abef0ebd28e259f95c6f41e61334a72b3455d0f1cca34e"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -19,16 +21,16 @@
     "compliance",
     "energy"
   ],
-  "description": "Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.",
+  "description": "Points to \"Regulatory Reporting Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 14.7,
-  "sha256": "799c192ea31156c2b3a63c401e791e63b012005781b54ebaeadbc249c6abe2fa",
+  "lines": 285,
+  "size_kb": 15.4,
+  "sha256": "612b7105a31b765a42b2c8427712b6ae79a860e9fbe7759232085b3ff6883b72",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

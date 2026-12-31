@@ -3,11 +3,13 @@
   "id": "aibast-library__industry_agent_generator",
   "name": "Industry Agent Generator",
   "rar_name": "@aibast-library/industry_agent_generator",
-  "rappid": "rappid:@aibast-library/industry_agent_generator:a260270eb9f9834726b6352de7c3cffeace67eb03c91e639504e7c4a82d1f08e",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@aibast-library/industry_agent_generator:6b0ef8991386ca29a245049620e9ae0c41d5735b966f8ed51c4ef5f1de6220c9",
+  "_migrated_from": "rappid:@aibast-library/industry_agent_generator:a260270eb9f9834726b6352de7c3cffeace67eb03c91e639504e7c4a82d1f08e",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/industry_agent_generator:a260270eb9f9834726b6352de7c3cffeace67eb03c91e639504e7c4a82d1f08e"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -17,16 +19,16 @@
     "constitution",
     "agent_authoring"
   ],
-  "description": "Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases.",
+  "description": "Points to \"Industry Agent Generator\" in \"AIBAST Agents Library\" and doesn't do it itself: Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 13.3,
-  "sha256": "42c39fbcfe30ee75bb2d22b38aebcd038f0b11ea9b6a336e8a3ab80e1a7660e3",
+  "lines": 285,
+  "size_kb": 14.0,
+  "sha256": "8b5dbd18209cbbdab35569a371d2ce73581c2a8f8bcfb89f220f8db7ff035bfe",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

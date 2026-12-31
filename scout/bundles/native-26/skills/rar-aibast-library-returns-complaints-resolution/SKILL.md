@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-returns-complaints-resolution"
-description: "Draft privacy-safe return reviews, complaint classifications, resolution options, and aggregate trend analysis for authorized human decision-makers."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/returns_complaints_resolution", "rar_sha256": "f103ae7874bd7a35563ac72fb6db062facccd5ed0f626f92d7a594fc2c3074b1", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["returns", "complaints", "customer_service", "resolution", "retail"]}
+description: "Points to \"Returns and Complaints Resolution Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Draft privacy-safe return reviews, complaint classifications, resolution options, and aggregate trend analysis for authorized human decision-makers."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/returns_complaints_resolution", "rar_sha256": "e90ec46fdd6f67816c6fde4bf859f45ac079a5a883a92a2b9b849a491b528816", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["returns", "complaints", "customer_service", "resolution", "retail"]}
 ---
 
 # Returns and Complaints Resolution Agent
 
-Draft privacy-safe return reviews, complaint classifications, resolution options, and aggregate trend analysis for authorized human decision-makers.
+Points to "Returns and Complaints Resolution Agent" in "AIBAST Agents Library" and doesn't do it itself: Draft privacy-safe return reviews, complaint classifications, resolution options, and aggregate trend analysis for authorized human decision-makers.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/retail_cpg_stacks/returns_complaints_resolution_stack/returns_complaints_resolution_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`returns_complaints_resolution_agent.py` is `@aibast-library/returns_complaints_resolution` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`returns_complaints_resolution_agent.py` is `@aibast-library/returns_complaints_resolution` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

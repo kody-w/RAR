@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/ai_demo_assistant",
   "agent_file": "ai_demo_assistant_agent.py",
-  "agent_sha256": "2e8144519f9b253ce2ef5c25e3e84f8ab5225fde8cc8cfe792674070efbb4f8a",
+  "agent_sha256": "d5b13b30df2f291a908189ae84fbbfe915038647aa211a7b0d09b1f5a53fa3af",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AiDemoAssistant",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turns a customer name, line of business, and personas into a ready-to-seed Microsoft 365 Copilot demo — fictional Word/PowerPoint/Excel example files plus a full delivery and provisioning plan, with optional one-click seeding to OneDrive and Teams.",
+    "description": "Points to \"AI Demo Assistant\" in \"CAT Agent Skills\" and doesn't do it itself: Turns a customer name, line of business, and personas into a ready-to-seed Microsoft 365 Copilot demo — fictional Word/PowerPoint/Excel example files plus a full delivery and provisioning plan, with optional one-click seeding to OneDrive and Teams.",
     "display_name": "AI Demo Assistant",
     "name": "@cat-agent-skills/ai_demo_assistant",
     "platforms": [
@@ -40,7 +40,7 @@
       "content",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

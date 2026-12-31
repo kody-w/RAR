@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-work-brief"
-description: "A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/work_brief", "rar_sha256": "a9152652d050b5930383b1bc7f219ebde4ba3d08fcb8aa9b6ca23466e8ba0f1b", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.4.3", "author": "Allan De Castro", "tags": ["productivity", "automation", "teams", "email", "calendar", "briefing", "multilingual"]}
+description: "Points to \"Work Brief\" in \"CAT Agent Skills\" and doesn't do it itself: A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/work_brief", "rar_sha256": "15055dc60208527147f9d1777f13925a303d3c9e3c3f7853840075c1ad462c13", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.4.4", "author": "Allan De Castro", "tags": ["productivity", "automation", "teams", "email", "calendar", "briefing", "multilingual"]}
 ---
 
 # Work Brief
 
-A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.
+Points to "Work Brief" in "CAT Agent Skills" and doesn't do it itself: A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/work-brief/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`work_brief_agent.py` is `@cat-agent-skills/work_brief` 2.4.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`work_brief_agent.py` is `@cat-agent-skills/work_brief` 2.4.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

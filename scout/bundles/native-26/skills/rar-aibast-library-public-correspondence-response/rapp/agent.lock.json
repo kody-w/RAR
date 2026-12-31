@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/public_correspondence_response",
   "agent_file": "public_correspondence_response_agent.py",
-  "agent_sha256": "dd58cc1d3f5bf8afdb7e9f8af79ea539b35ce9a47477a1ce6d4f920d342323a0",
+  "agent_sha256": "65d0aabfabaa613609ee245df71399666df052d579b89a651295eed0ee00dc78",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PublicCorrespondenceResponse",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Answer every part of every resident enquiry from approved precedent: triage the correspondence queue, break multi-part letters into separate questions, cite approved past responses, route unanswered points to the owning team, and prepare a reviewable draft reply.",
+    "description": "Points to \"Public Correspondence Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Answer every part of every resident enquiry from approved precedent: triage the correspondence queue, break multi-part letters into separate questions, cite approved past responses, route unanswered points to the owning team, and prepare a reviewable draft reply.",
     "display_name": "Public Correspondence Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/slg_government_stacks/public_correspondence_response_stack/public_correspondence_response_agent.py"
@@ -46,7 +46,7 @@
       "drafting",
       "knowledge_reuse"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

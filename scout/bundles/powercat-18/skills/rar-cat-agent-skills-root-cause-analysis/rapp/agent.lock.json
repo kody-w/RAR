@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/root_cause_analysis",
   "agent_file": "root_cause_analysis_agent.py",
-  "agent_sha256": "3dcddc303b368398a31313b59fed372ca3e5e681e7f738d75ba360f6b49ddb6e",
+  "agent_sha256": "9595ee8c8c0741a0a89d495b555028f07869fc6429f31ca1968736f86f806f77",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RootCauseAnalysis",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.",
+    "description": "Points to \"Root Cause Analysis\" in \"CAT Agent Skills\" and doesn't do it itself: Diagnose the true cause of a problem — not just its symptoms — using structured techniques like 5 Whys, Fishbone diagrams, and contributing factor analysis.",
     "display_name": "Root Cause Analysis",
     "name": "@cat-agent-skills/root_cause_analysis",
     "platforms": [
@@ -41,7 +41,7 @@
       "investigation",
       "debugging"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

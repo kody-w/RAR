@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/enterprise_agent_design_authority",
   "agent_file": "enterprise_agent_design_authority_agent.py",
-  "agent_sha256": "981d0a7ef8a5b5887919c6d7e8d17c0f5135ad87b3e5a0fe6e0b731b07ab74c8",
+  "agent_sha256": "8775c973413dc69bcfcd1d6b00764b5bb24c3e2872379115f64f5b59b080a602",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EnterpriseAgentDesignAuthority",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "An enterprise design review framework that helps architects build secure, scalable, governable, and production-ready Microsoft Copilot Studio agents.",
+    "description": "Points to \"Enterprise Agent Design Authority (EADA)\" in \"CAT Agent Skills\" and doesn't do it itself: An enterprise design review framework that helps architects build secure, scalable, governable, and production-ready Microsoft Copilot Studio agents.",
     "display_name": "Enterprise Agent Design Authority (EADA)",
     "name": "@cat-agent-skills/enterprise_agent_design_authority",
     "platforms": [
@@ -41,7 +41,7 @@
       "design_review",
       "copilot_studio"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

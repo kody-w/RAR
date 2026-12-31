@@ -1,6 +1,6 @@
 # Booth Loop Video (@cat-agent-skills/booth_loop_video)
 
-Generate a silent, looping 1920x1080 MP4 for a conference booth, kiosk, or lobby screen — rendered frame-by-frame in Python (Pillow + ffmpeg), with previews before the full render.
+Points to "Booth Loop Video" in "CAT Agent Skills" and doesn't do it itself: Generate a silent, looping 1920x1080 MP4 for a conference booth, kiosk, or lobby screen — rendered frame-by-frame in Python (Pillow + ffmpeg), with previews before the full render.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/booth-loop-video/

@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-build-materials-compliance"
-description: "Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/build_materials_compliance", "rar_sha256": "4de09c39fca3786dc1f18da1588c5fefeeb4db96b978c1ef1b7e7d4cfb6ec915", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["manufacturing", "construction", "materials", "compliance", "procurement", "bill_of_materials"]}
+description: "Points to \"Build Materials Compliance Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/build_materials_compliance", "rar_sha256": "8c2a1d6b9b24ced89c199581ca22db7599cb3545c5bb414400f4bc29dbd0c0f1", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["manufacturing", "construction", "materials", "compliance", "procurement", "bill_of_materials"]}
 ---
 
 # Build Materials Compliance Agent
 
-Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready.
+Points to "Build Materials Compliance Agent" in "AIBAST Agents Library" and doesn't do it itself: Keep grant-funded construction bills of materials compliant every week: flag items that newly fall out of the program's materials sourcing rule with cited evidence, find same-specification compliant alternates, watch vendor certificates, and keep the audit evidence package ready.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/manufacturing_stacks/build_materials_compliance_stack/build_materials_compliance_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`build_materials_compliance_agent.py` is `@aibast-library/build_materials_compliance` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`build_materials_compliance_agent.py` is `@aibast-library/build_materials_compliance` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

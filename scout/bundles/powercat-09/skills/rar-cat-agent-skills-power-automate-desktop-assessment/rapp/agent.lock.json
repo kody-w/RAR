@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/power_automate_desktop_assessment",
   "agent_file": "power_automate_desktop_assessment_agent.py",
-  "agent_sha256": "631123141f87a01b36c47f3018934f3615a8c26d465e5417e82d6aeaaa115d38",
+  "agent_sha256": "ef47f31a238315b380c5fdbbd380ff157e6be96fde9bda80b212d390d6ccc350",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerAutomateDesktopAssessment",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance.",
+    "description": "Points to \"Power Automate Desktop Assessment\" in \"CAT Agent Skills\" and doesn't do it itself: Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance.",
     "display_name": "Power Automate Desktop Assessment",
     "name": "@cat-agent-skills/power_automate_desktop_assessment",
     "platforms": [
@@ -40,7 +40,7 @@
       "assessment",
       "governance"
     ],
-    "version": "3.1.3"
+    "version": "3.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.3"
+  "version": "3.1.4"
 }

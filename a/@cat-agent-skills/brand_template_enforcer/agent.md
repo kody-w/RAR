@@ -1,6 +1,6 @@
 # Brand Template Enforcer (@cat-agent-skills/brand_template_enforcer)
 
-Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.
+Points to "Brand Template Enforcer" in "CAT Agent Skills" and doesn't do it itself: Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/brand-template-enforcer/

@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__cross_selling",
+  "name": "Cross Selling Opportunities Agent",
+  "rar_name": "@aibast-library/cross_selling",
+  "rappid": "rappid:@aibast-library/cross_selling:4e2464a93edb42841454c3a74fb8cf3700e2a76a62dd1540abf01321816f99e9",
+  "_migrated_from": "rappid:@aibast-library/cross_selling:4ee104aa9bb74068ffb9b6368a48ca6947393a6fe64ee93a7610c53c8a9b8f49",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/cross_selling:4ee104aa9bb74068ffb9b6368a48ca6947393a6fe64ee93a7610c53c8a9b8f49"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "cross_sell",
+    "upsell",
+    "revenue",
+    "product_affinity",
+    "recommendations"
+  ],
+  "description": "Points to \"Cross Selling Opportunities Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Identify and prioritize expansion opportunities to drive revenue growth and strengthen customer relationships.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 14.0,
+  "sha256": "3fadb3d75b2db219d06fc4bf047072cb80d8cacb6d8e3c96c4bde19413eb0a0d",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__cross_selling.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/cross_selling_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__cross_selling.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__cross_selling.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/cross_selling_agent.py"
+}

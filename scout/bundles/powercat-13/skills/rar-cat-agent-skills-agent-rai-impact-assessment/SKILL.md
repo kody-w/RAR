@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-agent-rai-impact-assessment"
-description: "Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/agent_rai_impact_assessment", "rar_sha256": "91cdef0024a5140154f669ed477d2d354102a7ea1ffa624aee7bd4fcf2323387", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "Arindam Choudhury", "tags": ["responsible_ai", "agents", "architecture", "risk_assessment", "governance"]}
+description: "Points to \"Agent RAI Impact Assessment\" in \"CAT Agent Skills\" and doesn't do it itself: Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/agent_rai_impact_assessment", "rar_sha256": "53c279966e325eeb986cbc350db36e93f3006ece8e67b4a6a079ef356ea43279", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "Arindam Choudhury", "tags": ["responsible_ai", "agents", "architecture", "risk_assessment", "governance"]}
 ---
 
 # Agent RAI Impact Assessment
 
-Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.
+Points to "Agent RAI Impact Assessment" in "CAT Agent Skills" and doesn't do it itself: Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/agent-rai-impact-assessment/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`agent_rai_impact_assessment_agent.py` is `@cat-agent-skills/agent_rai_impact_assessment` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`agent_rai_impact_assessment_agent.py` is `@cat-agent-skills/agent_rai_impact_assessment` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

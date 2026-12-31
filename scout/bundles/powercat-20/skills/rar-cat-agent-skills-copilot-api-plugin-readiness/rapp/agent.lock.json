@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_api_plugin_readiness",
   "agent_file": "copilot_api_plugin_readiness_agent.py",
-  "agent_sha256": "650658a15afdef914d5797059f2aecca121060498b049f6ab3dc8b6b031beac1",
+  "agent_sha256": "3dfb9ee44e926478eddfe22e3214b89d353b75406b7a143922aa070b8b7e51dc",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotApiPluginReadiness",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
+    "description": "Points to \"Copilot API Plugin Readiness\" in \"CAT Agent Skills\" and doesn't do it itself: Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
     "display_name": "Copilot API Plugin Readiness",
     "name": "@cat-agent-skills/copilot_api_plugin_readiness",
     "platforms": [
@@ -41,7 +41,7 @@
       "authentication",
       "schema"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

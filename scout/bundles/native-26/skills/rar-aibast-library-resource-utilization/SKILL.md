@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-resource-utilization"
-description: "Provide intelligent resource analysis and recommendations to maximize billable utilization and reduce costs."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/resource_utilization", "rar_sha256": "8c63b8f0c99102ca425666d25738122e767ba59098598e666dc7225ba0b9e055", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["utilization", "staffing", "capacity", "bench", "professional_services"]}
+description: "Points to \"Resource Utilization Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide intelligent resource analysis and recommendations to maximize billable utilization and reduce costs."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/resource_utilization", "rar_sha256": "7e6b776882363762723d45f6d4511de0d1eaa0323187f54b66723bc855cc8eb8", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["utilization", "staffing", "capacity", "bench", "professional_services"]}
 ---
 
 # Resource Utilization Agent
 
-Provide intelligent resource analysis and recommendations to maximize billable utilization and reduce costs.
+Points to "Resource Utilization Agent" in "AIBAST Agents Library" and doesn't do it itself: Provide intelligent resource analysis and recommendations to maximize billable utilization and reduce costs.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/professional_services_stacks/resource_utilization_stack/resource_utilization_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`resource_utilization_agent.py` is `@aibast-library/resource_utilization` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`resource_utilization_agent.py` is `@aibast-library/resource_utilization` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

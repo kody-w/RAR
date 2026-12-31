@@ -1,6 +1,6 @@
 # Client Health Score Agent (@aibast-library/client_health_score)
 
-Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.
+Points to "Client Health Score Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/professional_services_stacks/client_health_score_stack/client_health_score_agent.py

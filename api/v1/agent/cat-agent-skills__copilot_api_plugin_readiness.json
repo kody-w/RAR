@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__copilot_api_plugin_readiness",
   "name": "Copilot API Plugin Readiness",
   "rar_name": "@cat-agent-skills/copilot_api_plugin_readiness",
-  "rappid": "rappid:@cat-agent-skills/copilot_api_plugin_readiness:9c5b46b3123d80764919e6c29ffc52a50d7d50728ae97f70cab37e2849c09f16",
-  "_migrated_from": "rappid:@cat-agent-skills/copilot_api_plugin_readiness:85b5934a9667d1e629a00f6ccb97852ebefe04bccc7cce1e507afe4c7a6b5622",
+  "rappid": "rappid:@cat-agent-skills/copilot_api_plugin_readiness:2e6aea894f01e22b3afb563ed2db128c4f73dd435fa535274ed734a9451d7ef7",
+  "_migrated_from": "rappid:@cat-agent-skills/copilot_api_plugin_readiness:9c5b46b3123d80764919e6c29ffc52a50d7d50728ae97f70cab37e2849c09f16",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/copilot_api_plugin_readiness:85b5934a9667d1e629a00f6ccb97852ebefe04bccc7cce1e507afe4c7a6b5622"
+    "rappid:@cat-agent-skills/copilot_api_plugin_readiness:85b5934a9667d1e629a00f6ccb97852ebefe04bccc7cce1e507afe4c7a6b5622",
+    "rappid:@cat-agent-skills/copilot_api_plugin_readiness:9c5b46b3123d80764919e6c29ffc52a50d7d50728ae97f70cab37e2849c09f16"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -21,16 +22,16 @@
     "authentication",
     "schema"
   ],
-  "description": "Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
+  "description": "Points to \"Copilot API Plugin Readiness\" in \"CAT Agent Skills\" and doesn't do it itself: Check an OpenAPI description and API plugin manifest against the constraints Microsoft documents for Microsoft 365 Copilot declarative agent actions: operation IDs that can never bind, unsupported schema shapes, supported authentication, confirmations and card actions. Ships a Python checker and returns a per-check verdict with the fix.",
   "author": "Elliot Margot",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.2,
-  "sha256": "650658a15afdef914d5797059f2aecca121060498b049f6ab3dc8b6b031beac1",
+  "lines": 283,
+  "size_kb": 14.9,
+  "sha256": "3dfb9ee44e926478eddfe22e3214b89d353b75406b7a143922aa070b8b7e51dc",
   "has_card": true,
   "added_at": "2026-12-02T07:18:43Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

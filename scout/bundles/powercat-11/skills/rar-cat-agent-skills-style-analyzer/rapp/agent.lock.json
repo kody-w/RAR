@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/style_analyzer",
   "agent_file": "style_analyzer_agent.py",
-  "agent_sha256": "edb65a375fcd6e60487c56eae59f685efe7bdff03675e47930a935e8a6591d32",
+  "agent_sha256": "0e5e59909984641b897e756ac4ba6302f18ac01e24a06e0858b85f16b10df89d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StyleAnalyzer",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyzes your Teams chats and emails to build a reusable profile of your writing voice — greetings, tone, length, punctuation, sign-offs, common phrases, and quirks — and saves it to memory for other assistants to use.",
+    "description": "Points to \"Communication Style Analyzer\" in \"CAT Agent Skills\" and doesn't do it itself: Analyzes your Teams chats and emails to build a reusable profile of your writing voice — greetings, tone, length, punctuation, sign-offs, common phrases, and quirks — and saves it to memory for other assistants to use.",
     "display_name": "Communication Style Analyzer",
     "name": "@cat-agent-skills/style_analyzer",
     "platforms": [
@@ -41,7 +41,7 @@
       "memory",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

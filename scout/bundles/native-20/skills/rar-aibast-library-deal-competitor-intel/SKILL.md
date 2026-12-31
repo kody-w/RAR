@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-deal-competitor-intel"
-description: "Competitive snapshots, threat scoring, counter-strategies, and win/loss pattern analysis per deal."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/deal_competitor_intel", "rar_sha256": "7f05c2326d3ef6dc63e504c868d949ad8d41266014c7b4a52945fd8329590904", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "competitive_intelligence", "deal_progression", "strategy"]}
+description: "Points to \"Deal Competitor Intelligence\" in \"AIBAST Agents Library\" and doesn't do it itself: Competitive snapshots, threat scoring, counter-strategies, and win/loss pattern analysis per deal."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/deal_competitor_intel", "rar_sha256": "3d8051a0ff9a743e6b813a0823fa94424077aedb926e427ab93ef12aa45c695b", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "competitive_intelligence", "deal_progression", "strategy"]}
 ---
 
 # Deal Competitor Intelligence
 
-Competitive snapshots, threat scoring, counter-strategies, and win/loss pattern analysis per deal.
+Points to "Deal Competitor Intelligence" in "AIBAST Agents Library" and doesn't do it itself: Competitive snapshots, threat scoring, counter-strategies, and win/loss pattern analysis per deal.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/competitor_intelligence_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`deal_competitor_intel_agent.py` is `@aibast-library/deal_competitor_intel` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`deal_competitor_intel_agent.py` is `@aibast-library/deal_competitor_intel` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/meeting_prep",
   "agent_file": "meeting_prep_agent.py",
-  "agent_sha256": "32f2165ba513061fdbf573b10cabf03091fc043961fe340700e343badd3aea68",
+  "agent_sha256": "45575baf75f6aa668cce64323f8e06fca0aa35551afca2e20d9ba99f8255f993",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MeetingPrep",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.",
+    "description": "Points to \"Meeting Prep\" in \"AIBAST Agents Library\" and doesn't do it itself: Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.",
     "display_name": "Meeting Prep",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/meeting_prep_agent.py"
@@ -45,7 +45,7 @@
       "briefing",
       "objection_handling"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

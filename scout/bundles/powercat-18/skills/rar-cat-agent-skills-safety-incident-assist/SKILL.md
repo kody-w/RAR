@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-safety-incident-assist"
-description: "Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/safety_incident_assist", "rar_sha256": "9ce6bc9815fc0408e57a36987388f8a94060a4140e85e8366bc32c47420b7601", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.1", "author": "Microsoft", "tags": ["safety", "ehs", "incident", "manufacturing", "drafting"]}
+description: "Points to \"Safety Incident Assist\" in \"CAT Agent Skills\" and doesn't do it itself: Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/safety_incident_assist", "rar_sha256": "2769c546d1f5732fd94207d5639fa00feb06772532b6177e4379f699bdc69155", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.2", "author": "Microsoft", "tags": ["safety", "ehs", "incident", "manufacturing", "drafting"]}
 ---
 
 # Safety Incident Assist
 
-Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.
+Points to "Safety Incident Assist" in "CAT Agent Skills" and doesn't do it itself: Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/safety-incident-assist/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`safety_incident_assist_agent.py` is `@cat-agent-skills/safety_incident_assist` 2.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`safety_incident_assist_agent.py` is `@cat-agent-skills/safety_incident_assist` 2.1.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

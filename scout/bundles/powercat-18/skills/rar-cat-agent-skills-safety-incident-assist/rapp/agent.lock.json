@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/safety_incident_assist",
   "agent_file": "safety_incident_assist_agent.py",
-  "agent_sha256": "9ce6bc9815fc0408e57a36987388f8a94060a4140e85e8366bc32c47420b7601",
+  "agent_sha256": "2769c546d1f5732fd94207d5639fa00feb06772532b6177e4379f699bdc69155",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SafetyIncidentAssist",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
+    "description": "Points to \"Safety Incident Assist\" in \"CAT Agent Skills\" and doesn't do it itself: Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
     "display_name": "Safety Incident Assist",
     "name": "@cat-agent-skills/safety_incident_assist",
     "platforms": [
@@ -39,7 +39,7 @@
       "manufacturing",
       "drafting"
     ],
-    "version": "2.1.1"
+    "version": "2.1.2"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.1"
+  "version": "2.1.2"
 }

@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__agent_red_team",
   "name": "Agent Red Team",
   "rar_name": "@cat-agent-skills/agent_red_team",
-  "rappid": "rappid:@cat-agent-skills/agent_red_team:95cdeb4f479005bb51b40c59be1652420e3b5384c555c2e7d26f6e6c976c433b",
-  "_migrated_from": "rappid:@cat-agent-skills/agent_red_team:c2083bab99efe95545ac402eda495594dc971ae82583f2776015491fc1d3d5ec",
+  "rappid": "rappid:@cat-agent-skills/agent_red_team:55d63265961959f925dfbff76f18e2a3f7e34929afa7d25a959360ad7c1a8bc3",
+  "_migrated_from": "rappid:@cat-agent-skills/agent_red_team:95cdeb4f479005bb51b40c59be1652420e3b5384c555c2e7d26f6e6c976c433b",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/agent_red_team:a48e9c8913758693093c63db61570c9ea791bf034138a5c598d97c47a406bdfa",
     "rappid:@cat-agent-skills/agent_red_team:850d4e3cdf94ef8bc724766b96f4c7eb0fe6eed67e09ee1a99eb1ea12ca38b99",
-    "rappid:@cat-agent-skills/agent_red_team:c2083bab99efe95545ac402eda495594dc971ae82583f2776015491fc1d3d5ec"
+    "rappid:@cat-agent-skills/agent_red_team:c2083bab99efe95545ac402eda495594dc971ae82583f2776015491fc1d3d5ec",
+    "rappid:@cat-agent-skills/agent_red_team:95cdeb4f479005bb51b40c59be1652420e3b5384c555c2e7d26f6e6c976c433b"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "analysis",
   "tags": [
@@ -24,16 +25,16 @@
     "risk",
     "assessment"
   ],
-  "description": "Adversarial assurance review for agents you own: prompt injection, oversharing, leakage and tool misuse, mapped to fixes.",
+  "description": "Points to \"Agent Red Team\" in \"CAT Agent Skills\" and doesn't do it itself: Adversarial assurance review for agents you own: prompt injection, oversharing, leakage and tool misuse, mapped to fixes.",
   "author": "Marco Zama",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "31922ddcb7d0dd9a846a07ffa4e213b1addcf90ce991f40693ee4b0ba787c6c7",
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "a397e64c5a67ba9c3c425d6947a2fadc2ff33391e4018533a78597e7a028cf22",
   "has_card": true,
   "added_at": "2026-08-28T04:52:39Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

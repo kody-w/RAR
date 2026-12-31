@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/institutional_knowledge",
   "agent_file": "institutional_knowledge_agent.py",
-  "agent_sha256": "66023058cff87f4546254a66bc069e036704cd3105566b2b22c2a59b8d6cb431",
+  "agent_sha256": "9de905e888af76d9bccfd5b0e9dce56e550048c8a095a26a8592290d71602ce1",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "InstitutionalKnowledge",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Preserve a departing senior leader's institutional knowledge — decisions, rationale, relationships, and tribal knowledge — by mining their M365 signals into a structured, multi-phase archive a successor can ground on.",
+    "description": "Points to \"Institutional Knowledge Archivist\" in \"CAT Agent Skills\" and doesn't do it itself: Preserve a departing senior leader's institutional knowledge — decisions, rationale, relationships, and tribal knowledge — by mining their M365 signals into a structured, multi-phase archive a successor can ground on.",
     "display_name": "Institutional Knowledge Archivist",
     "name": "@cat-agent-skills/institutional_knowledge",
     "platforms": [
@@ -42,7 +42,7 @@
       "documentation",
       "productivity"
     ],
-    "version": "3.0.4"
+    "version": "3.0.5"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.4"
+  "version": "3.0.5"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/service_for_cowork",
   "agent_file": "service_for_cowork_agent.py",
-  "agent_sha256": "8236b9da7cf699a7d7449e51b10a8638ca39a8f15bfc56f5d088025b261edf9d",
+  "agent_sha256": "cc467f25778fe6a12244d06fe0de7c7a54f550ff30926e66de7b303f1f312be5",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ServiceForCowork",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Investigate, respond, and resolve customer needs faster.",
+    "description": "Points to \"Service\" in \"CAT Agent Skills\" and doesn't do it itself: Investigate, respond, and resolve customer needs faster.",
     "display_name": "Service",
     "name": "@cat-agent-skills/service_for_cowork",
     "platforms": [
@@ -37,7 +37,7 @@
       "case_management",
       "knowledge"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

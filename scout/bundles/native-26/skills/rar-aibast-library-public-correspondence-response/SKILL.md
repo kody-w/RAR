@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-public-correspondence-response"
-description: "Answer every part of every resident enquiry from approved precedent: triage the correspondence queue, break multi-part letters into separate questions, cite approved past responses, route unanswered points to the owning team, and prepare a reviewable draft reply."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/public_correspondence_response", "rar_sha256": "dd58cc1d3f5bf8afdb7e9f8af79ea539b35ce9a47477a1ce6d4f920d342323a0", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["government", "correspondence", "constituent_services", "public_works", "drafting", "knowledge_reuse"]}
+description: "Points to \"Public Correspondence Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Answer every part of every resident enquiry from approved precedent: triage the correspondence queue, break multi-part letters into separate questions, cite approved past responses, route unanswered points to the owning team, and prepare a reviewable draft reply."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/public_correspondence_response", "rar_sha256": "65d0aabfabaa613609ee245df71399666df052d579b89a651295eed0ee00dc78", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["government", "correspondence", "constituent_services", "public_works", "drafting", "knowledge_reuse"]}
 ---
 
 # Public Correspondence Agent
 
-Answer every part of every resident enquiry from approved precedent: triage the correspondence queue, break multi-part letters into separate questions, cite approved past responses, route unanswered points to the owning team, and prepare a reviewable draft reply.
+Points to "Public Correspondence Agent" in "AIBAST Agents Library" and doesn't do it itself: Answer every part of every resident enquiry from approved precedent: triage the correspondence queue, break multi-part letters into separate questions, cite approved past responses, route unanswered points to the owning team, and prepare a reviewable draft reply.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/slg_government_stacks/public_correspondence_response_stack/public_correspondence_response_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`public_correspondence_response_agent.py` is `@aibast-library/public_correspondence_response` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`public_correspondence_response_agent.py` is `@aibast-library/public_correspondence_response` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

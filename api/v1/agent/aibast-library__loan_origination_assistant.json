@@ -3,11 +3,13 @@
   "id": "aibast-library__loan_origination_assistant",
   "name": "Loan Origination Assistant",
   "rar_name": "@aibast-library/loan_origination_assistant",
-  "rappid": "rappid:@aibast-library/loan_origination_assistant:a828a63f39127b14d86d4e3a6933de2c8f2e501d77c0af3e934369a597859313",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.1.0",
+  "rappid": "rappid:@aibast-library/loan_origination_assistant:fa2c6816c92c4c51e180affbcefd97fa918be4539e3c93071158b5de65ef7ad2",
+  "_migrated_from": "rappid:@aibast-library/loan_origination_assistant:a828a63f39127b14d86d4e3a6933de2c8f2e501d77c0af3e934369a597859313",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/loan_origination_assistant:a828a63f39127b14d86d4e3a6933de2c8f2e501d77c0af3e934369a597859313"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -18,16 +20,16 @@
     "mortgage",
     "financial_services"
   ],
-  "description": "Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions.",
+  "description": "Points to \"Loan Origination Assistant\" in \"AIBAST Agents Library\" and doesn't do it itself: Streamline mortgage origination with intelligent automation, enabling faster, more accurate loan decisions.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 13.5,
-  "sha256": "d3bed3e15a3d5c838b29f98ffa19ad141720006ef871501a4dc245509a306468",
+  "lines": 285,
+  "size_kb": 14.2,
+  "sha256": "c999bd09908381ab88a4cea3a1cb931325e7e0f5049f9d90f54bbdc6d93bb519",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__quality_inspection",
   "name": "Quality Inspection & Nonconformance",
   "rar_name": "@cat-agent-skills/quality_inspection",
-  "rappid": "rappid:@cat-agent-skills/quality_inspection:f3c2372f9f2cca3db4197a00e68f04162eaa40687ace143a920bcdda026f3994",
-  "_migrated_from": "rappid:@cat-agent-skills/quality_inspection:2c376f045939298317bb774e099d1a7c103ed591dd026332a7b7b268d81c28e6",
+  "rappid": "rappid:@cat-agent-skills/quality_inspection:2dd2c032e15ab33b011ab9ba2253ed94cdff289d10c0c735afc6e39726307f0b",
+  "_migrated_from": "rappid:@cat-agent-skills/quality_inspection:f3c2372f9f2cca3db4197a00e68f04162eaa40687ace143a920bcdda026f3994",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/quality_inspection:2c376f045939298317bb774e099d1a7c103ed591dd026332a7b7b268d81c28e6"
+    "rappid:@cat-agent-skills/quality_inspection:2c376f045939298317bb774e099d1a7c103ed591dd026332a7b7b268d81c28e6",
+    "rappid:@cat-agent-skills/quality_inspection:f3c2372f9f2cca3db4197a00e68f04162eaa40687ace143a920bcdda026f3994"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "5.1.2",
+  "version": "5.1.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "tolerance",
     "mrb"
   ],
-  "description": "Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
+  "description": "Points to \"Quality Inspection & Nonconformance\" in \"CAT Agent Skills\" and doesn't do it itself: Clear an inspection lot end to end: read the part spec, drawing, inspection plan, CoC and measurement export, compare every actual against tolerance, grade each defect by severity and disposition, and draft the nonconformance report with every call cited back to the spec.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.0,
-  "sha256": "debcd68567e84bd57ada06ee1cd2478fa0ad64b09ace2640d035f1f9076de34f",
+  "lines": 283,
+  "size_kb": 14.7,
+  "sha256": "b830259cab071037ea872605736e740adcd40d0bfdeb82d0be79b764531e8205",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

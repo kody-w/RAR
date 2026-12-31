@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/accessibility_pass",
   "agent_file": "accessibility_pass_agent.py",
-  "agent_sha256": "442c37619aa90a9c8cfb6967d46b57a26024e8b5b147a760b77c3456c196fdd3",
+  "agent_sha256": "ab1b86c6330bb301632bae2f251a15a1d1a41142cc5f1f78d47b7b1ef4769d12",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AccessibilityPass",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Check a PowerPoint deck, Word document, HTML page, or Markdown file against Microsoft's Accessibility Checker rules (missing alt text, untitled slides, headerless tables, low contrast, illogical reading order) and fix what it finds.",
+    "description": "Points to \"Accessibility Pass\" in \"CAT Agent Skills\" and doesn't do it itself: Check a PowerPoint deck, Word document, HTML page, or Markdown file against Microsoft's Accessibility Checker rules (missing alt text, untitled slides, headerless tables, low contrast, illogical reading order) and fix what it finds.",
     "display_name": "Accessibility Pass",
     "name": "@cat-agent-skills/accessibility_pass",
     "platforms": [
@@ -41,7 +41,7 @@
       "quality",
       "scripts"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

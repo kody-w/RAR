@@ -3,11 +3,13 @@
   "id": "aibast-library__engineering_standards_advisor",
   "name": "Engineering Standards Agent",
   "rar_name": "@aibast-library/engineering_standards_advisor",
-  "rappid": "rappid:@aibast-library/engineering_standards_advisor:61befba6fd50fe64b55e357026ade7a936b6628aa20d9cf51c7c5a06f9806f8c",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@aibast-library/engineering_standards_advisor:87bae9e5f053d2ccb20bb1c317e9c86fc5249517db6106e1bc606ce3ca5b6b88",
+  "_migrated_from": "rappid:@aibast-library/engineering_standards_advisor:61befba6fd50fe64b55e357026ade7a936b6628aa20d9cf51c7c5a06f9806f8c",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/engineering_standards_advisor:61befba6fd50fe64b55e357026ade7a936b6628aa20d9cf51c7c5a06f9806f8c"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -18,16 +20,16 @@
     "knowledge_management",
     "field_operations"
   ],
-  "description": "Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.",
+  "description": "Points to \"Engineering Standards Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 14.6,
-  "sha256": "168ad6aa8e94fcfd6eddce8b31ac3efdce9366aaa64f4a7890b3bc61b88c3a55",
+  "lines": 285,
+  "size_kb": 15.3,
+  "sha256": "4871c9d7ed4746f557c504acea76142968b96462b6006f28b4e2b8040555e2c3",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

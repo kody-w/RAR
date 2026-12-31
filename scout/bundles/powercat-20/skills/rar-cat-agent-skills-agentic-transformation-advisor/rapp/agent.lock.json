@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agentic_transformation_advisor",
   "agent_file": "agentic_transformation_advisor_agent.py",
-  "agent_sha256": "09ebe5ba2a3f51f2bb247232c08822f32de450ab72f94f59877eb9d849f9bb7f",
+  "agent_sha256": "dc88e37ee0c12ca4df43c336cd3ac7307123cae12e8b837781327dbc3a3ca65c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgenticTransformationAdvisor",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
+    "description": "Points to \"Agentic Transformation Advisor\" in \"CAT Agent Skills\" and doesn't do it itself: Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
     "display_name": "Agentic Transformation Advisor",
     "name": "@cat-agent-skills/agentic_transformation_advisor",
     "platforms": [
@@ -41,7 +41,7 @@
       "strategy",
       "microsoft_learn"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }
