@@ -1,0 +1,10 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/cards.json",
+"sha256": "1082cb4580d961f6496a7b6b137a19935c7f24bd8f0da60766b1ef74b0552dc9",
+"rows": ["cdb562e24767", "005123001ad3", "1a044bef5d8d", "be81689a2ab5", "e7764835ca40", "3bcd4b9ede0c", "19f97f16efc8", "30f974b1f172", "a1cd1f204f94", "50d87b776aad", "d5d2ede41947", "ae205744ef4f", "3bcc89f6950c", "14d895046158", "237a6c72a49d", "cab08d9c639f", "5f73dc5f2081", "4e8c43d7db8c", "ead992becab0", "5f735789c497", "0cb4c9b2c4d1", "2f4cf059f5fc", "263446965a24", "4403aefc0733", "18fd47ecacc8", "dfc9efcdcac2", "3d3518d04fea", "5afcf57f07ea", "d5b670ea1f44", "ef0a896af2c3"],
+"new": {
+"1e64fbd00c0e": "    {\n      \"card\": \"rar/2\",\n      \"kind\": \"agent\",\n      \"seed\": \"596829138744489380221\",\n      \"chant\": \"RAM CLEAVE SHOCK GAUNT MONARCH MOST MARK\",\n      \"name\": \"@kody-w/microsoft_deck_studio_agent\",\n      \"title\": \"Microsoft Deck Studio\",\n      \"what\": \"Generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx) deck from a JSON spec of slides and layouts.\",\n      \"by\": \"Kody Wildfeuer\",\n      \"version\": \"1.0.2\",\n      \"files\": {\n        \"agents/@kody-w/microsoft_deck_studio_agent.py\": \"ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8\"\n      },\n      \"seed_aliases\": [\n        \"5341232827592746981\"\n      ],\n      \"verified\": true\n    },\n",
+"ead992becab0": ["aa575d95391b", "1e64fbd00c0e", "4b760e564241", "5fd9b1895fbf", "1401b9763030"]
+}
+}

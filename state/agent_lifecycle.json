@@ -21088,15 +21088,15 @@
       "version": "1.0.1"
     },
     "@kody-w/microsoft_deck_studio_agent": {
-      "canonical_path": "agents/@kody-w/microsoft_deck_studio_agent.py",
-      "latest_receipt": "rar_5b289f6bd072eb3e360d43ac8ad54a684df7a5cc17e94ca42244207b9bd602b6",
+      "status": "active",
+      "version": "1.0.2",
+      "quality_tier": "community",
       "owner_github_id": 1735900,
       "owner_github_login": "kody-w",
-      "quality_tier": "community",
-      "sha256": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0",
-      "status": "active",
-      "updated_at": "2026-11-04T19:45:01.364575+00:00",
-      "version": "1.0.1"
+      "canonical_path": "agents/@kody-w/microsoft_deck_studio_agent.py",
+      "sha256": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8",
+      "latest_receipt": "rar_42799a8255c461d383ecf6273388cc181f8f0b8f0880c19e1233609dcbee2e75",
+      "updated_at": "2026-12-31T15:41:30.811664+00:00"
     },
     "@kody-w/neuron_swarm": {
       "status": "active",
@@ -22145,5 +22145,5 @@
     }
   },
   "schema": "rar-agent-lifecycle/1.0",
-  "updated_at": "2026-12-29T18:37:49.464920+00:00"
+  "updated_at": "2026-12-31T15:41:30.811664+00:00"
 }

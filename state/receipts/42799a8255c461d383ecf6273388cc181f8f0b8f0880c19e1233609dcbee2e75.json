@@ -1,0 +1,50 @@
+{
+  "acceptance": {
+    "checks": [
+      "manifest",
+      "namespace",
+      "content_sha256",
+      "base_precondition",
+      "security_scan",
+      "registry_build",
+      "card_forge",
+      "full_test_suite"
+    ],
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "policy": "rar-notary/1.0",
+    "workflow_run": "52992610628"
+  },
+  "action": "agent.update",
+  "agent": "@kody-w/microsoft_deck_studio_agent",
+  "artifact": {
+    "algorithm": "sha256-lf-v1",
+    "digest": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8"
+  },
+  "canonical_path": "agents/@kody-w/microsoft_deck_studio_agent.py",
+  "controller": {
+    "github_id": 1735900,
+    "github_login": "kody-w"
+  },
+  "created_at": "2026-12-31T15:41:30.811664+00:00",
+  "id": "rar_42799a8255c461d383ecf6273388cc181f8f0b8f0880c19e1233609dcbee2e75",
+  "issuer": "github:kody-w/RAR",
+  "previous": {
+    "digest": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0",
+    "receipt": "rar_5b289f6bd072eb3e360d43ac8ad54a684df7a5cc17e94ca42244207b9bd602b6",
+    "version": "1.0.1"
+  },
+  "quality_tier": "community",
+  "request_id": "req_ab280517bd43c7006cdf6f5f",
+  "revision_id": "42799a8255c461d383ecf6273388cc181f8f0b8f0880c19e1233609dcbee2e75",
+  "schema": "rar-receipt/1.0",
+  "status": "notarized",
+  "submission": {
+    "github_id": 1735900,
+    "github_login": "kody-w",
+    "issue_node_id": "I_kwDOR48twc8AAAABudxUvw",
+    "issue_number": 2015,
+    "source_body_sha256": "ecc28ded36c1a80da08f90c9adf2bef44d8768092fad85198acdf8a563aaffe0"
+  },
+  "version": "1.0.2"
+}

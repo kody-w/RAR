@@ -5931,9 +5931,9 @@
       "title": "Microsoft Deck Studio",
       "what": "Generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx) deck from a JSON spec of slides and layouts.",
       "by": "Kody Wildfeuer",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "files": {
-        "agents/@kody-w/microsoft_deck_studio_agent.py": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0"
+        "agents/@kody-w/microsoft_deck_studio_agent.py": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8"
       },
       "seed_aliases": [
         "5341232827592746981"

@@ -1,7 +1,7 @@
 {
   "schema": "rapp-registry/1.1",
   "version": "1.1.0",
-  "generated_at": "2026-12-31T13:43:17Z",
+  "generated_at": "2026-12-31T15:39:29Z",
   "static_api": "rapp-static-api/1.1",
   "pages_base": "https://kody-w.github.io/RAR",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
@@ -23220,7 +23220,7 @@
     {
       "schema": "rapp-agent/1.0",
       "name": "@kody-w/microsoft_deck_studio_agent",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "display_name": "Microsoft Deck Studio",
       "description": "Generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx) deck from a JSON spec of slides and layouts.",
       "author": "Kody Wildfeuer",
@@ -23243,27 +23243,31 @@
       ],
       "_file": "agents/@kody-w/microsoft_deck_studio_agent.py",
       "_install_filename": "rar_kody_w_microsoft_deck_studio_agent.py",
-      "_sha256": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0",
+      "_sha256": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8",
       "_lifecycle": "notarized",
-      "_receipt": "rar_5b289f6bd072eb3e360d43ac8ad54a684df7a5cc17e94ca42244207b9bd602b6",
+      "_receipt": "rar_42799a8255c461d383ecf6273388cc181f8f0b8f0880c19e1233609dcbee2e75",
       "_controller": {
         "github_id": 1735900,
         "github_login": "kody-w"
       },
       "_provenance": {
-        "issue": null,
+        "issue": 2015,
         "submitted_by": "kody-w",
         "accepted_by": "kody-w",
         "checks": [
           "manifest",
+          "namespace",
           "content_sha256",
+          "base_precondition",
+          "security_scan",
           "registry_build",
+          "card_forge",
           "full_test_suite"
         ]
       },
       "_seed": 5341232827592746981,
-      "_size_kb": 39.3,
-      "_lines": 612,
+      "_size_kb": 39.5,
+      "_lines": 616,
       "_has_card": true,
       "_added_at": "2026-07-02T19:31:47Z",
       "_first_commit_sha": "b3ae5f05851a3fbbc956a4e10667a6fa925188f0",
@@ -23271,9 +23275,9 @@
       "_card_sha256": "ac778f4171855bc710d2370ead9fc4b0389eb99da32e0f44813f423d8c492c03",
       "_seed_text": "5341232827592746981",
       "_version": {
-        "sha256": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0",
-        "sha8": "1ff2b23806ff",
-        "path": "versions/@kody-w/microsoft_deck_studio_agent/1ff2b23806ff.py"
+        "sha256": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8",
+        "sha8": "ad59b5104bdb",
+        "path": "versions/@kody-w/microsoft_deck_studio_agent/ad59b5104bdb.py"
       }
     },
     {

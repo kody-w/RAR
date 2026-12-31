@@ -10,13 +10,14 @@
 # ───────────────────────────────────────────────────────────────────────────────────────────────
 """Microsoft Deck Studio — generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx)
 from a plain JSON spec of slides. Give it a deck spec; it renders a branded 16:9 deck
-(Segoe UI, Fluent palette, Microsoft 4-square mark, brand bar + page footer) and returns
+(Segoe UI, Fluent palette, brand bar + page footer; no logo unless "logo": true) and returns
 the saved file path. python-pptx is imported lazily (auto-installed if missing).
 
 SPEC SHAPE (pass as the `spec` param, JSON string or object):
 {
   "deck": { "wordmark":"RAPP · Rapid Agent Prototype Platform",
-             "footLeft":"Microsoft · MCAPS", "pageLabel":"Business Overview" },
+             "footLeft":"Microsoft · MCAPS", "pageLabel":"Business Overview",
+             "logo": false },   (true puts Microsoft's four squares on the slides; only when the person asks for them)
   "slides": [ { "layout":"<name>", ... }, ... ]
 }
 
@@ -41,7 +42,7 @@ Colors accept hex like "#0078D4" (blue), "#8661C5" (purple), "#D83B01" (orange),
 __manifest__ = {
     "schema": "rapp-agent/1.0",
     "name": "@kody-w/microsoft_deck_studio_agent",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "display_name": "Microsoft Deck Studio",
     "description": "Generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx) deck from a JSON spec of slides and layouts.",
     "author": "Kody Wildfeuer",
@@ -70,6 +71,7 @@ except ImportError:
 FONT = "Segoe UI"; FONT_SB = "Segoe UI Semibold"
 WORDMARK = "RAPP · Rapid Agent Prototype Platform"
 FOOT_LEFT = "Microsoft · MCAPS"; FOOT_RIGHT = "Business Overview · v1"; PAGE_LABEL = "Business Overview"
+LOGO = False
 _ENGINE_READY = False
 
 
@@ -182,6 +184,7 @@ def P(runs, align=None, sa=None, sb=None, ls=None):
     return d
 
 def squares(s, x, y, size, gap=None):
+    if not LOGO: return   # Microsoft's logo, only for somebody who asks for it
     g = Emu(int(size * 0.14)); pos = [(0, 0), (1, 0), (0, 1), (1, 1)]
     for i, (cx, cy) in enumerate(pos):
         rect(s, x + cx * (size + g), y + cy * (size + g), size, size, fill=SQ[i], shape=MSO_SHAPE.RECTANGLE)
@@ -190,7 +193,7 @@ def brandbar(s, dark=False):
     x = Inches(0.55); y = Inches(0.42)
     squares(s, x, y, Inches(0.13))
     name, _, desc = WORDMARK.partition(" · ")
-    txt(s, x + Inches(0.42), y - Inches(0.04), Inches(6.5), Inches(0.4),
+    txt(s, x + (Inches(0.42) if LOGO else 0), y - Inches(0.04), Inches(6.5), Inches(0.4),
         [P([R(name + " ", 14, INK if not dark else WHITE, True),
             R(("· " + desc) if desc else "", 12, MUTED if not dark else LIGHTBLUE)])], anchor=MSO_ANCHOR.MIDDLE)
 
@@ -541,12 +544,13 @@ def _render_dict():
     }
 
 def _build_deck(spec, out_path):
-    global prs, SW, SH, BLANK, WORDMARK, FOOT_LEFT, FOOT_RIGHT, PAGE_LABEL
+    global prs, SW, SH, BLANK, WORDMARK, FOOT_LEFT, FOOT_RIGHT, PAGE_LABEL, LOGO
     deck = spec.get("deck", {}) or {}
     WORDMARK = deck.get("wordmark", "RAPP · Rapid Agent Prototype Platform")
     FOOT_LEFT = deck.get("footLeft", "Microsoft · MCAPS")
     FOOT_RIGHT = deck.get("footRight", "Business Overview · v1")
     PAGE_LABEL = deck.get("pageLabel", "Business Overview")
+    LOGO = deck.get("logo") is True
     prs = Presentation(); prs.slide_width = Inches(13.333); prs.slide_height = Inches(7.5)
     BLANK = prs.slide_layouts[6]; SW, SH = prs.slide_width, prs.slide_height
     R_ = _render_dict()
@@ -578,7 +582,7 @@ class MicrosoftDeckStudio(BasicAgent):
             "parameters": {
                 "type": "object",
                 "properties": {
-                    "spec": {"type": "string", "description": "Deck spec as a JSON object or JSON string: {deck:{wordmark,footLeft,pageLabel}, slides:[{layout, ...}]}. See the agent docstring for each layout's fields; {h}...{/h} highlights a headline span."},
+                    "spec": {"type": "string", "description": "Deck spec as a JSON object or JSON string: {deck:{wordmark,footLeft,pageLabel,logo}, slides:[{layout, ...}]}. See the agent docstring for each layout's fields; {h}...{/h} highlights a headline span."},
                     "output_path": {"type": "string", "description": "Absolute .pptx path to write. Optional; defaults to ~/Downloads/<title>.pptx (or CWD)."},
                 },
                 "required": ["spec"],

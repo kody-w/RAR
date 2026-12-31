@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-31T13:43:17Z",
+  "generated": "2026-12-31T15:39:29Z",
   "count": 402,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -15410,7 +15410,7 @@
       "name": "@kody-w/microsoft_deck_studio_agent",
       "display_name": "Microsoft Deck Studio",
       "description": "Generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx) deck from a JSON spec of slides and layouts.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "publisher": "@kody-w",
       "author": "Kody Wildfeuer",
       "category": "productivity",
@@ -15435,17 +15435,17 @@
         "path": "agents/@kody-w/microsoft_deck_studio_agent.py",
         "raw": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@kody-w/microsoft_deck_studio_agent.py",
         "cdn": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main/agents/@kody-w/microsoft_deck_studio_agent.py",
-        "sha256": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0",
+        "sha256": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8",
         "pages": "https://kody-w.github.io/RAR/agents/@kody-w/microsoft_deck_studio_agent.py",
         "version": {
-          "sha256": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0",
-          "sha8": "1ff2b23806ff",
-          "path": "versions/@kody-w/microsoft_deck_studio_agent/1ff2b23806ff.py"
+          "sha256": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8",
+          "sha8": "ad59b5104bdb",
+          "path": "versions/@kody-w/microsoft_deck_studio_agent/ad59b5104bdb.py"
         }
       },
       "stats": {
-        "lines": 612,
-        "size_kb": 39.3,
+        "lines": 616,
+        "size_kb": 39.5,
         "added_at": "2026-07-02T19:31:47Z"
       }
     },
