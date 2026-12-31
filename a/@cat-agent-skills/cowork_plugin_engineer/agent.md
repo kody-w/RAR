@@ -1,6 +1,6 @@
 # Copilot Cowork Plugin Engineer (@cat-agent-skills/cowork_plugin_engineer)
 
-Create, import, validate, authenticate, package, evaluate, and troubleshoot Microsoft Copilot Cowork plugins with repeatable engineering guardrails.
+Points to "Copilot Cowork Plugin Engineer" in "CAT Agent Skills" and doesn't do it itself: Create, import, validate, authenticate, package, evaluate, and troubleshoot Microsoft Copilot Cowork plugins with repeatable engineering guardrails.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/cowork-plugin-engineer/

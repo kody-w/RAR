@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__utility_billing_assistance",
+  "name": "Utility Billing and Assistance Agent",
+  "rar_name": "@aibast-library/utility_billing_assistance",
+  "rappid": "rappid:@aibast-library/utility_billing_assistance:e377bda521fa8af789c1a112e3b330d660eac322c175c8141db480d4182a71a8",
+  "_migrated_from": "rappid:@aibast-library/utility_billing_assistance:b19aacea6958a1f42b657ed7c29076b693a5899597c3e5db4e4de8ad0143b03e",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/utility_billing_assistance:b19aacea6958a1f42b657ed7c29076b693a5899597c3e5db4e4de8ad0143b03e"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "utility",
+    "billing",
+    "water",
+    "payment",
+    "assistance",
+    "municipal"
+  ],
+  "description": "Points to \"Utility Billing and Assistance Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 15.4,
+  "sha256": "2bb08b6aca3fccffb7e59c0f7c130b6b084c34b41cab41e497ce85c8784eb655",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__utility_billing_assistance.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/utility_billing_assistance_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__utility_billing_assistance.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__utility_billing_assistance.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/utility_billing_assistance_agent.py"
+}

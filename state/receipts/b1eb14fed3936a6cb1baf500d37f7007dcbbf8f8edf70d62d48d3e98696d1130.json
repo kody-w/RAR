@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-31"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/capital_markets_for_cowork",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "1847a61b08fd233ec9afea3b0d0e72f4fa4dfe15114b23dc9de75ace10ebf4ce"
+ },
+ "canonical_path": "agents/@cat-agent-skills/capital_markets_for_cowork_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-31T21:31:06.036661+00:00",
+ "id": "rar_b1eb14fed3936a6cb1baf500d37f7007dcbbf8f8edf70d62d48d3e98696d1130",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "be43f857e23fdbf35823943c629d18bb161b57691cbfc0ece5346b24fa87c8cc",
+  "receipt": "rar_2eb2046adc8fffee6ee9f84c8f4fabcc5b325e2f0bf71e8682743e9d10e78d42",
+  "version": "3.0.8"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_b1eb14fed3936a6cb1baf500",
+ "revision_id": "b1eb14fed3936a6cb1baf500d37f7007dcbbf8f8edf70d62d48d3e98696d1130",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.9"
+}

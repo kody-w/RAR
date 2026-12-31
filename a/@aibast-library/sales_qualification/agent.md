@@ -1,6 +1,6 @@
 # Sales Qualification Agent (@aibast-library/sales_qualification)
 
-Automate lead scoring and qualification to accelerate pipeline generation, improve conversion rates, and drive proactive sales.
+Points to "Sales Qualification Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate lead scoring and qualification to accelerate pipeline generation, improve conversion rates, and drive proactive sales.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/sales_qualification_stack/sales_qualification_agent.py

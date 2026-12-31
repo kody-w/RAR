@@ -3,11 +3,13 @@
   "id": "aibast-library__maintenance_scheduling",
   "name": "Maintenance Scheduling Agent",
   "rar_name": "@aibast-library/maintenance_scheduling",
-  "rappid": "rappid:@aibast-library/maintenance_scheduling:141c9c723af82e23ec571f35c36238cc7f7687fed12b0060dd0c1590417e36dd",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@aibast-library/maintenance_scheduling:038ecc757a6b32d5da2807f748ec85d75abe6c73a00de28bc1535a35ecc16bd3",
+  "_migrated_from": "rappid:@aibast-library/maintenance_scheduling:141c9c723af82e23ec571f35c36238cc7f7687fed12b0060dd0c1590417e36dd",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/maintenance_scheduling:141c9c723af82e23ec571f35c36238cc7f7687fed12b0060dd0c1590417e36dd"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -17,16 +19,16 @@
     "manufacturing",
     "iot"
   ],
-  "description": "Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts.",
+  "description": "Points to \"Maintenance Scheduling Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 14.5,
-  "sha256": "5d693b0dab3cfddc984425a48d6863040d4ff90d3d242125009bb8d09caa84ef",
+  "lines": 285,
+  "size_kb": 15.2,
+  "sha256": "f180c568bd6a106795550c3450e61c5d40858d9ef8567fae11226f3035691bcb",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,6 +1,6 @@
 # Warranty and Registration Agent (@aibast-library/warranty_registration)
 
-Give equipment dealers one place to check warranty coverage, pre-check claims, validate serials and prepare product registrations, so covered repairs move faster and no unit misses its registration window.
+Points to "Warranty and Registration Agent" in "AIBAST Agents Library" and doesn't do it itself: Give equipment dealers one place to check warranty coverage, pre-check claims, validate serials and prepare product registrations, so covered repairs move faster and no unit misses its registration window.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/manufacturing_stacks/warranty_registration_stack/warranty_registration_agent.py

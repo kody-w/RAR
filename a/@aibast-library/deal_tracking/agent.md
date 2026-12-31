@@ -1,6 +1,6 @@
 # Deal Tracking (@aibast-library/deal_tracking)
 
-Tracks pipeline, deal movement, stage velocity, and forecast accuracy for enterprise sales.
+Points to "Deal Tracking" in "AIBAST Agents Library" and doesn't do it itself: Tracks pipeline, deal movement, stage velocity, and forecast accuracy for enterprise sales.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/deal_tracking_agent.py

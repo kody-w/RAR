@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__qr_code_builder",
+  "name": "QR Code Builder",
+  "rar_name": "@cat-agent-skills/qr_code_builder",
+  "rappid": "rappid:@cat-agent-skills/qr_code_builder:b3adc23fcb395e15fd936c07daddb06b2e2fc40d289d8e8b82e937b45903931d",
+  "_migrated_from": "rappid:@cat-agent-skills/qr_code_builder:67e84c349bba52c709348b7709669ff864d09690eabc40be9b38c0b56de98ee4",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/qr_code_builder:bf5f99ac3e3e9ad529676ff6222a4018495b673d689c936bb78b26cc4db9d91c",
+    "rappid:@cat-agent-skills/qr_code_builder:67e84c349bba52c709348b7709669ff864d09690eabc40be9b38c0b56de98ee4"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
+  "publisher": "@cat-agent-skills",
+  "category": "creative",
+  "tags": [
+    "qr_code",
+    "design",
+    "productivity",
+    "assets"
+  ],
+  "description": "Points to \"QR Code Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Make branded, scannable QR codes (PNG, SVG, PDF, JPG, WEBP) for a link, Wi-Fi, contact card, email, SMS, phone, map, or event, with optional shapes, colors, logo, caption, and outer frame.",
+  "author": "Bobby Chang",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 283,
+  "size_kb": 14.2,
+  "sha256": "e7d9a23544d7f80635792d0904e58f22495285078223cd8e67fb90abbc09ab40",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__qr_code_builder.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/qr_code_builder_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__qr_code_builder.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__qr_code_builder.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/qr_code_builder_agent.py"
+}

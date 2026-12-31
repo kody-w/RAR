@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__wild_fonts_showcase",
+  "name": "Wild Fonts Showcase",
+  "rar_name": "@cat-agent-skills/wild_fonts_showcase",
+  "rappid": "rappid:@cat-agent-skills/wild_fonts_showcase:7e975b9f7741696c4e33c4ce133c9eead3646f7b610db0c6586e134fda3f5d32",
+  "_migrated_from": "rappid:@cat-agent-skills/wild_fonts_showcase:d3e25b2a024705e6a9b79c1e6e9834d87373e1c9dcb5a4e5b35fcee0a457c797",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/wild_fonts_showcase:3bfe46c3fce9df1c41b6896bf3815e2885628833d60b06449e6b814d85dc74fb",
+    "rappid:@cat-agent-skills/wild_fonts_showcase:d3e25b2a024705e6a9b79c1e6e9834d87373e1c9dcb5a4e5b35fcee0a457c797"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
+  "publisher": "@cat-agent-skills",
+  "category": "creative",
+  "tags": [
+    "pdf",
+    "typography",
+    "design",
+    "fonts"
+  ],
+  "description": "Points to \"Wild Fonts Showcase\" in \"CAT Agent Skills\" and doesn't do it itself: Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+  "author": "Adi Leibowitz",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 283,
+  "size_kb": 14.2,
+  "sha256": "fd6297de55c91a252fb9e4743f4e30239dc708579cb0b5f345470ded9b5bf702",
+  "has_card": true,
+  "added_at": "2026-12-26T00:19:23Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__wild_fonts_showcase.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/wild_fonts_showcase_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__wild_fonts_showcase.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__wild_fonts_showcase.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/wild_fonts_showcase_agent.py"
+}

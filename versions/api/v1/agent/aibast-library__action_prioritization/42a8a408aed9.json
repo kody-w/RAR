@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__action_prioritization",
+  "name": "Action Prioritization",
+  "rar_name": "@aibast-library/action_prioritization",
+  "rappid": "rappid:@aibast-library/action_prioritization:654e5221ede9cd339f002f5c72a0bb18d1f672df8dc2ecb96d543b4d7e0b0205",
+  "_migrated_from": "rappid:@aibast-library/action_prioritization:7e62c48d151de27e8f6f1e709ea143707d0bf6ac489cfd61cef3620872639e6f",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/action_prioritization:7e62c48d151de27e8f6f1e709ea143707d0bf6ac489cfd61cef3620872639e6f"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "b2b",
+    "sales",
+    "action_prioritization",
+    "planning",
+    "resource_allocation"
+  ],
+  "description": "Points to \"Action Prioritization\" in \"AIBAST Agents Library\" and doesn't do it itself: Prioritizes sales actions, generates daily plans, and optimizes resource allocation across deals.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 14.6,
+  "sha256": "260a9f59fbac0bef56f706616764a5e07c3d1e7a2465e7c7346a71e03119fea8",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__action_prioritization.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/action_prioritization_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__action_prioritization.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__action_prioritization.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/action_prioritization_agent.py"
+}

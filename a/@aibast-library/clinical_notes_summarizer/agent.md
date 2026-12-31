@@ -1,6 +1,6 @@
 # Clinical Notes Summarizer Agent (@aibast-library/clinical_notes_summarizer)
 
-Handles synthetic clinical-note review: summarize encounters, list source-recorded medications, extract source-coded problem lists without confirming diagnoses, and summarize referral context; for pre-op clearance it assembles a patient snapshot, cardiopulmonary findings, a perioperative medication review, protocol-matched anesthesia considerations, ASA risk factors, re-evaluation criteria and a…
+Points to "Clinical Notes Summarizer Agent" in "AIBAST Agents Library" and doesn't do it itself: Handles synthetic clinical-note review: summarize encounters, list source-recorded medications, extract source-coded problem lists without confirming diagnoses, and summarize referral context; for pre-op clearance it assembles a patient snapshot, cardiopulmonary findings, a perioperative medication review, protocol-matched anesthesia considerations, ASA risk factors, re-evaluation criteria and a…
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/healthcare_stacks/clinical_notes_summarizer_stack/clinical_notes_summarizer_agent.py

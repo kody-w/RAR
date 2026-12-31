@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__mct_excellence_iq",
   "name": "MCT Excellence IQ",
   "rar_name": "@cat-agent-skills/mct_excellence_iq",
-  "rappid": "rappid:@cat-agent-skills/mct_excellence_iq:587d9467c04a00095aadd4327acbcb7b63b721bb930e6c1f5a3d0f063c6641cf",
-  "_migrated_from": "rappid:@cat-agent-skills/mct_excellence_iq:a7866c14a3ce1647181d6eca8ce6e7a16e424cada366b190dcaf531c44565709",
+  "rappid": "rappid:@cat-agent-skills/mct_excellence_iq:95d5581a628040c783f68e070df120e6162ec340a00faad4b321c63bd6f74fb8",
+  "_migrated_from": "rappid:@cat-agent-skills/mct_excellence_iq:587d9467c04a00095aadd4327acbcb7b63b721bb930e6c1f5a3d0f063c6641cf",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/mct_excellence_iq:e2513c41b70fedc0b074b15d388a0604bf2937e6fcc0b1be804610a81d907ccb",
     "rappid:@cat-agent-skills/mct_excellence_iq:3233acdc92e83961193a338fa5e2fa32dcc8b044cb852a1a454aed8d1094d55c",
-    "rappid:@cat-agent-skills/mct_excellence_iq:a7866c14a3ce1647181d6eca8ce6e7a16e424cada366b190dcaf531c44565709"
+    "rappid:@cat-agent-skills/mct_excellence_iq:a7866c14a3ce1647181d6eca8ce6e7a16e424cada366b190dcaf531c44565709",
+    "rappid:@cat-agent-skills/mct_excellence_iq:587d9467c04a00095aadd4327acbcb7b63b721bb930e6c1f5a3d0f063c6641cf"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -24,16 +25,16 @@
     "business_applications",
     "data_ai"
   ],
-  "description": "An AI-powered Instructional Intelligence Skill that helps Microsoft Certified Trainers design, deliver, assess, localize, and continuously improve world-class Microsoft learning experiences across Azure, Business Applications, Data & AI, Modern Work, and Security.",
+  "description": "Points to \"MCT Excellence IQ\" in \"CAT Agent Skills\" and doesn't do it itself: An AI-powered Instructional Intelligence Skill that helps Microsoft Certified Trainers design, deliver, assess, localize, and continuously improve world-class Microsoft learning experiences across Azure, Business Applications, Data & AI, Modern Work, and Security.",
   "author": "Faride Ilanda",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.0,
-  "sha256": "4852bb090336712fc8acec7660fd97ffc4d9dd9451cb4f8947244af1c636d822",
+  "lines": 283,
+  "size_kb": 14.7,
+  "sha256": "ed4fc8164b86b37c87cefa0ff049757120a73293e2ff1ef93965a40a7c856f32",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

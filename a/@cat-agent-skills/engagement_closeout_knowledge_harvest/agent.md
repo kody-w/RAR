@@ -1,6 +1,6 @@
 # Closeout Knowledge Harvest (@cat-agent-skills/engagement_closeout_knowledge_harvest)
 
-Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice review.
+Points to "Closeout Knowledge Harvest" in "CAT Agent Skills" and doesn't do it itself: Reusable knowledge from a finished engagement without leaking client confidences: assemble the final deliverables, decision log and retrospective, score reusable assets, cluster lessons learned, hold anything that fails the confidentiality gate and draft a sanitised knowledge record for practice review.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/engagement-closeout-knowledge-harvest/

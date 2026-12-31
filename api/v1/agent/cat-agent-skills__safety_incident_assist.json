@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__safety_incident_assist",
   "name": "Safety Incident Assist",
   "rar_name": "@cat-agent-skills/safety_incident_assist",
-  "rappid": "rappid:@cat-agent-skills/safety_incident_assist:a5a44c6c32a7650d49a1983bcf9bfd621894ae054d3fcd2c6ac7ffe2ebf34482",
-  "_migrated_from": "rappid:@cat-agent-skills/safety_incident_assist:ecbebcb55368dfcbb4469e57744eb8b45abfeb919ae143193c4786288666724e",
+  "rappid": "rappid:@cat-agent-skills/safety_incident_assist:0186f8ab52b5bd6076f708235e0be5c6f9bfc9d0cbdcbd7a36933b7271a27986",
+  "_migrated_from": "rappid:@cat-agent-skills/safety_incident_assist:a5a44c6c32a7650d49a1983bcf9bfd621894ae054d3fcd2c6ac7ffe2ebf34482",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/safety_incident_assist:ecbebcb55368dfcbb4469e57744eb8b45abfeb919ae143193c4786288666724e"
+    "rappid:@cat-agent-skills/safety_incident_assist:ecbebcb55368dfcbb4469e57744eb8b45abfeb919ae143193c4786288666724e",
+    "rappid:@cat-agent-skills/safety_incident_assist:a5a44c6c32a7650d49a1983bcf9bfd621894ae054d3fcd2c6ac7ffe2ebf34482"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.1.1",
+  "version": "2.1.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -19,16 +20,16 @@
     "manufacturing",
     "drafting"
   ],
-  "description": "Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
+  "description": "Points to \"Safety Incident Assist\" in \"CAT Agent Skills\" and doesn't do it itself: Prepare cited incident drafts from supplied local evidence, with draft classification, proposed unsent routing, and a write-up for qualified EHS review.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.5,
-  "sha256": "9ce6bc9815fc0408e57a36987388f8a94060a4140e85e8366bc32c47420b7601",
+  "lines": 283,
+  "size_kb": 14.2,
+  "sha256": "2769c546d1f5732fd94207d5639fa00feb06772532b6177e4379f699bdc69155",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,6 +1,6 @@
 # Scrollytelling Data (@cat-agent-skills/scrollytelling_data)
 
-Turns data into a scroll-driven HTML story.
+Points to "Scrollytelling Data" in "CAT Agent Skills" and doesn't do it itself: Turns data into a scroll-driven HTML story.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/scrollytelling-data/

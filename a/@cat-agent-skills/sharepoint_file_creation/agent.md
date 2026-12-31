@@ -1,6 +1,6 @@
 # SharePoint File Creation (@cat-agent-skills/sharepoint_file_creation)
 
-Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.
+Points to "SharePoint File Creation" in "CAT Agent Skills" and doesn't do it itself: Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/sharepoint-file-creation/

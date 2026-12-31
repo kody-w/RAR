@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-31"
+ },
+ "action": "agent.update",
+ "agent": "@aibast-library/benefits_enrollment_assistant",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "cccf6e7b23b4a79ffa8e1246473857d42f54ee980acb04d76654c0b977085885"
+ },
+ "canonical_path": "agents/@aibast-library/benefits_enrollment_assistant_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-31T21:31:06.036661+00:00",
+ "id": "rar_82ea53c6762938ea69e3e6cf6967ef4988f62bf7b0b5946cdd9d4be8472e8b30",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "445d87ca6be59cdfd91fd901b53638a08ea7dd50046331cf4b438b9f769d85e8",
+  "receipt": "rar_4f276292f166d4d798ec6c1a95f589cbf1a0005a44733be2970b70ecefb72843",
+  "version": "3.0.0"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_82ea53c6762938ea69e3e6cf",
+ "revision_id": "82ea53c6762938ea69e3e6cf6967ef4988f62bf7b0b5946cdd9d4be8472e8b30",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.1"
+}

@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__wild_fonts_showcase",
   "name": "Wild Fonts Showcase",
   "rar_name": "@cat-agent-skills/wild_fonts_showcase",
-  "rappid": "rappid:@cat-agent-skills/wild_fonts_showcase:d3e25b2a024705e6a9b79c1e6e9834d87373e1c9dcb5a4e5b35fcee0a457c797",
-  "_migrated_from": "rappid:@cat-agent-skills/wild_fonts_showcase:3bfe46c3fce9df1c41b6896bf3815e2885628833d60b06449e6b814d85dc74fb",
+  "rappid": "rappid:@cat-agent-skills/wild_fonts_showcase:7e975b9f7741696c4e33c4ce133c9eead3646f7b610db0c6586e134fda3f5d32",
+  "_migrated_from": "rappid:@cat-agent-skills/wild_fonts_showcase:d3e25b2a024705e6a9b79c1e6e9834d87373e1c9dcb5a4e5b35fcee0a457c797",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/wild_fonts_showcase:3bfe46c3fce9df1c41b6896bf3815e2885628833d60b06449e6b814d85dc74fb"
+    "rappid:@cat-agent-skills/wild_fonts_showcase:3bfe46c3fce9df1c41b6896bf3815e2885628833d60b06449e6b814d85dc74fb",
+    "rappid:@cat-agent-skills/wild_fonts_showcase:d3e25b2a024705e6a9b79c1e6e9834d87373e1c9dcb5a4e5b35fcee0a457c797"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "creative",
   "tags": [
@@ -18,16 +19,16 @@
     "design",
     "fonts"
   ],
-  "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+  "description": "Points to \"Wild Fonts Showcase\" in \"CAT Agent Skills\" and doesn't do it itself: Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
   "author": "Adi Leibowitz",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.5,
-  "sha256": "8737180f5c0c696bcb4e3f31ccf440c51660d733a95aed4b7202f6b95b57d20d",
+  "lines": 283,
+  "size_kb": 14.2,
+  "sha256": "fd6297de55c91a252fb9e4743f4e30239dc708579cb0b5f345470ded9b5bf702",
   "has_card": true,
   "added_at": "2026-12-26T00:19:23Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

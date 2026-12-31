@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__reschedule_declined_1_1",
   "name": "Reschedule Declined 1:1",
   "rar_name": "@cat-agent-skills/reschedule_declined_1_1",
-  "rappid": "rappid:@cat-agent-skills/reschedule_declined_1_1:dde97b5857fe152b9220d145104473c8b03229be10b9773531ba7b0fd67b44fd",
-  "_migrated_from": "rappid:@cat-agent-skills/reschedule_declined_1_1:f7414057d1a19d9fa352351560f8114f7eae704a7d1628db1dfbc022aeca2ad8",
+  "rappid": "rappid:@cat-agent-skills/reschedule_declined_1_1:806ac90c329e519e30d1adcd6f3e93988dac8a488a2e3c97e9248a3727678fd3",
+  "_migrated_from": "rappid:@cat-agent-skills/reschedule_declined_1_1:dde97b5857fe152b9220d145104473c8b03229be10b9773531ba7b0fd67b44fd",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/reschedule_declined_1_1:f7414057d1a19d9fa352351560f8114f7eae704a7d1628db1dfbc022aeca2ad8"
+    "rappid:@cat-agent-skills/reschedule_declined_1_1:f7414057d1a19d9fa352351560f8114f7eae704a7d1628db1dfbc022aeca2ad8",
+    "rappid:@cat-agent-skills/reschedule_declined_1_1:dde97b5857fe152b9220d145104473c8b03229be10b9773531ba7b0fd67b44fd"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.1.1",
+  "version": "3.1.2",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -22,16 +23,16 @@
     "teams",
     "email"
   ],
-  "description": "When a one-on-one meeting is declined \u2014 by you or by the other person \u2014 finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
+  "description": "Points to \"Reschedule Declined 1:1\" in \"CAT Agent Skills\" and doesn't do it itself: When a one-on-one meeting is declined \u2014 by you or by the other person \u2014 finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
   "author": "Payal Awasthi",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.9,
-  "sha256": "a25b2bf15e512c8dd01d1b38d2d411cb3ac91867b9530a1c377a4ea4be1a1474",
+  "lines": 283,
+  "size_kb": 14.6,
+  "sha256": "45c7b0299535c9c2b1c40a6928e4e91210cf6043e40c18e6ac98e1f0fa9ecdf7",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

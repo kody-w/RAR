@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__stoic_negotiator",
   "name": "Stoic Negotiator",
   "rar_name": "@cat-agent-skills/stoic_negotiator",
-  "rappid": "rappid:@cat-agent-skills/stoic_negotiator:8e222c45df72af65b18465c20fe2d3a230fc11357313a2e7b499da0950f77ffb",
-  "_migrated_from": "rappid:@cat-agent-skills/stoic_negotiator:fa11742ca9f3b99d9b8c4fea2ae69b2eb54472686c59f5cc8ed88b8077d69618",
+  "rappid": "rappid:@cat-agent-skills/stoic_negotiator:ff35c6395ab5046ef6648c42cc424ca1d702b80664df5df2f231e6e777f0fc73",
+  "_migrated_from": "rappid:@cat-agent-skills/stoic_negotiator:8e222c45df72af65b18465c20fe2d3a230fc11357313a2e7b499da0950f77ffb",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/stoic_negotiator:5cb90f51923da0c6c70248a39409f054cee8df6837ca2273feee062e866c3f62",
     "rappid:@cat-agent-skills/stoic_negotiator:3dd6a61f539a8c4ed294510d0c5299de17f6479f362ad453bcdfd7d0037b6cbf",
-    "rappid:@cat-agent-skills/stoic_negotiator:fa11742ca9f3b99d9b8c4fea2ae69b2eb54472686c59f5cc8ed88b8077d69618"
+    "rappid:@cat-agent-skills/stoic_negotiator:fa11742ca9f3b99d9b8c4fea2ae69b2eb54472686c59f5cc8ed88b8077d69618",
+    "rappid:@cat-agent-skills/stoic_negotiator:8e222c45df72af65b18465c20fe2d3a230fc11357313a2e7b499da0950f77ffb"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -24,16 +25,16 @@
     "batna",
     "zopa"
   ],
-  "description": "A principled negotiation intelligence skill that combines Stoic decision disciplines with evidence-backed research to help individuals, executives, and analyst agents prepare, analyze, and execute high-quality negotiations. Supports interactive scoping workflows, Deep Research sourcing (citations and source URLs), and audit-ready outputs.",
+  "description": "Points to \"Stoic Negotiator\" in \"CAT Agent Skills\" and doesn't do it itself: A principled negotiation intelligence skill that combines Stoic decision disciplines with evidence-backed research to help individuals, executives, and analyst agents prepare, analyze, and execute high-quality negotiations. Supports interactive scoping workflows, Deep Research sourcing (citations and source URLs), and audit-ready outputs.",
   "author": "Faride Ilanda",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.9,
-  "sha256": "a44533d48aa105091ed908d568a4ed31501917f50092f2fa62b27639f5d5f610",
+  "lines": 283,
+  "size_kb": 14.5,
+  "sha256": "72bd74566a04979977704b5444cc985e7f2cde40e18def8d9690159b7cd135ce",
   "has_card": true,
   "added_at": "2026-08-11T09:43:05Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

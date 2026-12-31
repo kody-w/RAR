@@ -1,6 +1,6 @@
 # Universal Document Converter (@cat-agent-skills/doc_format_converter)
 
-Convert documents between Markdown, HTML, PDF, Word, PowerPoint, Excel/CSV and text — fully offline, using only the libraries already in the agent sandbox.
+Points to "Universal Document Converter" in "CAT Agent Skills" and doesn't do it itself: Convert documents between Markdown, HTML, PDF, Word, PowerPoint, Excel/CSV and text — fully offline, using only the libraries already in the agent sandbox.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/doc-format-converter/

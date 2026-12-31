@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__project_planning_cowork",
   "name": "Project Planning",
   "rar_name": "@cat-agent-skills/project_planning_cowork",
-  "rappid": "rappid:@cat-agent-skills/project_planning_cowork:5a3b80834b00360d4c387a5fc770fa52db1cebe6598ed0cc512fcd2450438100",
-  "_migrated_from": "rappid:@cat-agent-skills/project_planning_cowork:f11d9add72e2665c75a5bc376755b0a9ad7e9ab5c3c67ce07668cd77ed2734e7",
+  "rappid": "rappid:@cat-agent-skills/project_planning_cowork:9d204124b653b30a6c01907cc0f00109a5d9cfb84e8d00a52383d99957493fe4",
+  "_migrated_from": "rappid:@cat-agent-skills/project_planning_cowork:5a3b80834b00360d4c387a5fc770fa52db1cebe6598ed0cc512fcd2450438100",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/project_planning_cowork:f11d9add72e2665c75a5bc376755b0a9ad7e9ab5c3c67ce07668cd77ed2734e7"
+    "rappid:@cat-agent-skills/project_planning_cowork:f11d9add72e2665c75a5bc376755b0a9ad7e9ab5c3c67ce07668cd77ed2734e7",
+    "rappid:@cat-agent-skills/project_planning_cowork:5a3b80834b00360d4c387a5fc770fa52db1cebe6598ed0cc512fcd2450438100"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -19,16 +20,16 @@
     "risk",
     "productivity"
   ],
-  "description": "Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.",
+  "description": "Points to \"Project Planning\" in \"CAT Agent Skills\" and doesn't do it itself: Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.",
   "author": "Andrew Hess",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "5b5506988fb38b5e88e875636c5426f75a4cb19c864c1ef912041028bee74e10",
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "6cb5e9178364cc28beaa9c6e4285b6801d35c8230339acf4183ec1c34db0d645",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

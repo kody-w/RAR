@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__clipchamp_video",
   "name": "Clipchamp Narrated Demo Video",
   "rar_name": "@cat-agent-skills/clipchamp_video",
-  "rappid": "rappid:@cat-agent-skills/clipchamp_video:5024ec6ae4995ef2dd5e62b9053caf44b78da7a324ab6f207e0bd986ae74c50a",
-  "_migrated_from": "rappid:@cat-agent-skills/clipchamp_video:579bd79dd150977b932d31f813dfce5e2352af00cb51c7dbb6cc34961fc77413",
+  "rappid": "rappid:@cat-agent-skills/clipchamp_video:32aa325dcd9236add4f484ae55bd490417b905ab82fc293233da0b16726b8655",
+  "_migrated_from": "rappid:@cat-agent-skills/clipchamp_video:5024ec6ae4995ef2dd5e62b9053caf44b78da7a324ab6f207e0bd986ae74c50a",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/clipchamp_video:81b4c35388e8b689eedabaa91c5c32d2186a886e29dbca3b1cb081556bb70727",
     "rappid:@cat-agent-skills/clipchamp_video:937a0539eb50088657fbea71a23575b0ff9e7d733517fcf6b55947040043a143",
-    "rappid:@cat-agent-skills/clipchamp_video:579bd79dd150977b932d31f813dfce5e2352af00cb51c7dbb6cc34961fc77413"
+    "rappid:@cat-agent-skills/clipchamp_video:579bd79dd150977b932d31f813dfce5e2352af00cb51c7dbb6cc34961fc77413",
+    "rappid:@cat-agent-skills/clipchamp_video:5024ec6ae4995ef2dd5e62b9053caf44b78da7a324ab6f207e0bd986ae74c50a"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "creative",
   "tags": [
@@ -24,16 +25,16 @@
     "clipchamp",
     "tts"
   ],
-  "description": "Produce a polished, narrated demo video of a live web app or Copilot Studio agent \u2014 real screen-flow footage under an AI (Ava neural) voiceover \u2014 either fully headless (ffmpeg + edge-tts) or assembled in the Clipchamp web UI as an editable project.",
+  "description": "Points to \"Clipchamp Narrated Demo Video\" in \"CAT Agent Skills\" and doesn't do it itself: Produce a polished, narrated demo video of a live web app or Copilot Studio agent \u2014 real screen-flow footage under an AI (Ava neural) voiceover \u2014 either fully headless (ffmpeg + edge-tts) or assembled in the Clipchamp web UI as an editable project.",
   "author": "Phi-Lay Nguyen",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "ba2cb966dadee600d07f8bcd463c5a3895b990429b084e4f8f92e979e8a2c315",
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "6c7d3c76c56fde485e68b649b2cdfc98b7e648d1ad811bc83e355281a8e7da14",
   "has_card": true,
   "added_at": "2026-08-23T19:15:32-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

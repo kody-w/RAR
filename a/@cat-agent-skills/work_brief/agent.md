@@ -1,6 +1,6 @@
 # Work Brief (@cat-agent-skills/work_brief)
 
-A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.
+Points to "Work Brief" in "CAT Agent Skills" and doesn't do it itself: A morning brief that reads your mail, calendar, and Teams, then tells you what you owe people before the week starts.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/work-brief/

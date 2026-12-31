@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__sap_power_platform_integration_architect",
   "name": "SAP\u2013Power Platform Integration Architect",
   "rar_name": "@cat-agent-skills/sap_power_platform_integration_architect",
-  "rappid": "rappid:@cat-agent-skills/sap_power_platform_integration_architect:1d23b4ce9f7c831da4ca6456f82ccc2632e487c226b9110a7d3be1d58e555467",
-  "_migrated_from": "rappid:@cat-agent-skills/sap_power_platform_integration_architect:a56f06d3fc98428ade8079fe66d2a2459b6af21d8033a08b838f86970ac5812d",
+  "rappid": "rappid:@cat-agent-skills/sap_power_platform_integration_architect:44a911df35c87e83ceebfdfa9b604856cd0ff08ddb0937ccf073b2624a8fabe9",
+  "_migrated_from": "rappid:@cat-agent-skills/sap_power_platform_integration_architect:1d23b4ce9f7c831da4ca6456f82ccc2632e487c226b9110a7d3be1d58e555467",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/sap_power_platform_integration_architect:a56f06d3fc98428ade8079fe66d2a2459b6af21d8033a08b838f86970ac5812d"
+    "rappid:@cat-agent-skills/sap_power_platform_integration_architect:a56f06d3fc98428ade8079fe66d2a2459b6af21d8033a08b838f86970ac5812d",
+    "rappid:@cat-agent-skills/sap_power_platform_integration_architect:1d23b4ce9f7c831da4ca6456f82ccc2632e487c226b9110a7d3be1d58e555467"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.3.2",
+  "version": "2.3.3",
   "publisher": "@cat-agent-skills",
   "category": "integrations",
   "tags": [
@@ -22,16 +23,16 @@
     "advisor",
     "extensibility"
   ],
-  "description": "Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform \u2014 connector, gateway, API layer, single sign-on \u2014 with a shareable HTML architecture report.",
+  "description": "Points to \"SAP\u2013Power Platform Integration Architect\" in \"CAT Agent Skills\" and doesn't do it itself: Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform \u2014 connector, gateway, API layer, single sign-on \u2014 with a shareable HTML architecture report.",
   "author": "C\u00e9sar Calvo Cobo",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.2,
-  "sha256": "d860fa39b60431a65a605ae7bd7c8f3fd5906e6585fb4a8bacc9f913aa3ebb48",
+  "lines": 283,
+  "size_kb": 15.0,
+  "sha256": "78ab1cbebc9007428ecc1eab0f764b95a4fe1aa8231bab5c7dbec0da29cdd447",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

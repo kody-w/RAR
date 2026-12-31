@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__accounting_for_cowork",
   "name": "Accounting",
   "rar_name": "@cat-agent-skills/accounting_for_cowork",
-  "rappid": "rappid:@cat-agent-skills/accounting_for_cowork:6fb8fb46b8bbfc258a82bb30f2e84a940c8b60746343ff9ff775db4b87c291d9",
-  "_migrated_from": "rappid:@cat-agent-skills/accounting_for_cowork:abc6e292e4b2a072b837d0712db0b157ab6d13b64e4dec682bae6c0157cb96df",
+  "rappid": "rappid:@cat-agent-skills/accounting_for_cowork:fb94a2b3f461467d01a99432108b693b10c276596b2e018a301117a8f36634da",
+  "_migrated_from": "rappid:@cat-agent-skills/accounting_for_cowork:6fb8fb46b8bbfc258a82bb30f2e84a940c8b60746343ff9ff775db4b87c291d9",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/accounting_for_cowork:abc6e292e4b2a072b837d0712db0b157ab6d13b64e4dec682bae6c0157cb96df"
+    "rappid:@cat-agent-skills/accounting_for_cowork:abc6e292e4b2a072b837d0712db0b157ab6d13b64e4dec682bae6c0157cb96df",
+    "rappid:@cat-agent-skills/accounting_for_cowork:6fb8fb46b8bbfc258a82bb30f2e84a940c8b60746343ff9ff775db4b87c291d9"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -17,16 +18,16 @@
     "reconciliation",
     "financial_reporting"
   ],
-  "description": "Reconcile accounts, prepare journal entries, analyze variances, and report.",
+  "description": "Points to \"Accounting\" in \"CAT Agent Skills\" and doesn't do it itself: Reconcile accounts, prepare journal entries, analyze variances, and report.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.3,
-  "sha256": "27adcb4be82ba5847ceddb8060910a1eb8f97b1fe5e42e351bab6f158321ed8d",
+  "lines": 283,
+  "size_kb": 13.9,
+  "sha256": "a8d258dad31441947242b7bfb87df13d2913e45b123ab64366ea584eda393d29",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

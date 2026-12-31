@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-31"
+ },
+ "action": "agent.update",
+ "agent": "@aibast-library/energy_regulatory_reporting",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "612b7105a31b765a42b2c8427712b6ae79a860e9fbe7759232085b3ff6883b72"
+ },
+ "canonical_path": "agents/@aibast-library/energy_regulatory_reporting_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-31T21:31:06.036661+00:00",
+ "id": "rar_4bc5ef6026cbc01c53e420a7ee66f6cdb2f3d91be9447a517aaf49139bbaf20b",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "799c192ea31156c2b3a63c401e791e63b012005781b54ebaeadbc249c6abe2fa",
+  "receipt": "rar_5b39590bc3588bd4a7b39e7557263cfa38dba6705e97531d35b05a8a9ba5ccee",
+  "version": "3.1.0"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_4bc5ef6026cbc01c53e420a7",
+ "revision_id": "4bc5ef6026cbc01c53e420a7ee66f6cdb2f3d91be9447a517aaf49139bbaf20b",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.1.1"
+}

@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-31"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/microsoft_ai_platform_advisor",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "35cedc79e37624b070e2762f093372f15acb1363c1398d5a53c8bf34b552c377"
+ },
+ "canonical_path": "agents/@cat-agent-skills/microsoft_ai_platform_advisor_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-31T21:31:06.036661+00:00",
+ "id": "rar_8f1878a5e9c458a45a3b8637f078ef26e2b994aba83803ca5c1a1abf41fe51f8",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "1aec873ffd9736c33607685e81cfa55c6787e85c09aacf038396de5d72e9e507",
+  "receipt": "rar_f366a705fe09883efe7299b8d8127b0a3f505b4c4bf748f095d37d9d0de0e852",
+  "version": "3.0.3"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_8f1878a5e9c458a45a3b8637",
+ "revision_id": "8f1878a5e9c458a45a3b8637f078ef26e2b994aba83803ca5c1a1abf41fe51f8",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.4"
+}

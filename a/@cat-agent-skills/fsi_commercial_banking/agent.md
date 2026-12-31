@@ -1,6 +1,6 @@
 # Commercial Banking (@cat-agent-skills/fsi_commercial_banking)
 
-Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.
+Points to "Commercial Banking" in "CAT Agent Skills" and doesn't do it itself: Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/fsi-commercial-banking/

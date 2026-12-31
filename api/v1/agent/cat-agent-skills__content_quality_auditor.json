@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__content_quality_auditor",
   "name": "Content Quality Auditor",
   "rar_name": "@cat-agent-skills/content_quality_auditor",
-  "rappid": "rappid:@cat-agent-skills/content_quality_auditor:ee98dee3e8f9ed4184c098d8c2ebb1a96f64794dda6a813c7002b6f579d25d72",
-  "_migrated_from": "rappid:@cat-agent-skills/content_quality_auditor:9cf3a09f416f5701a7b74e24d217d4b3bd90a9643102a6d004afc3a1316ff957",
+  "rappid": "rappid:@cat-agent-skills/content_quality_auditor:b0b2b014af2b1c2a6ebc762e930f0ac015ebb95a95580ca81bf23546c4dd5d1e",
+  "_migrated_from": "rappid:@cat-agent-skills/content_quality_auditor:ee98dee3e8f9ed4184c098d8c2ebb1a96f64794dda6a813c7002b6f579d25d72",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/content_quality_auditor:090554ecc3aefc499b4b981ac2af3d5324c6822e8c0d2b68e6fa5bc74a06bfb4",
     "rappid:@cat-agent-skills/content_quality_auditor:1c7ec82e6faafd15ab780d27f4e24b215ff416ff944ad3130501ab3315b9ed97",
-    "rappid:@cat-agent-skills/content_quality_auditor:9cf3a09f416f5701a7b74e24d217d4b3bd90a9643102a6d004afc3a1316ff957"
+    "rappid:@cat-agent-skills/content_quality_auditor:9cf3a09f416f5701a7b74e24d217d4b3bd90a9643102a6d004afc3a1316ff957",
+    "rappid:@cat-agent-skills/content_quality_auditor:ee98dee3e8f9ed4184c098d8c2ebb1a96f64794dda6a813c7002b6f579d25d72"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -22,16 +23,16 @@
     "productivity",
     "governance"
   ],
-  "description": "Score documents, pages, posts, or artefact libraries against a configurable quality rubric and recommend fixes.",
+  "description": "Points to \"Content Quality Auditor\" in \"CAT Agent Skills\" and doesn't do it itself: Score documents, pages, posts, or artefact libraries against a configurable quality rubric and recommend fixes.",
   "author": "Simon Owen",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.8,
-  "sha256": "e03b0973d638df32c05c54815694273cf2399345fcb12b60f3cd92434f33fe8a",
+  "lines": 283,
+  "size_kb": 14.5,
+  "sha256": "fc0d707f2268729a12a7b1a7d0832130e8507c4ce1021021a45d88e29a11d757",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

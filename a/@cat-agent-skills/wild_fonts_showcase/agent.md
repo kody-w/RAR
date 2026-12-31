@@ -1,6 +1,6 @@
 # Wild Fonts Showcase (@cat-agent-skills/wild_fonts_showcase)
 
-Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.
+Points to "Wild Fonts Showcase" in "CAT Agent Skills" and doesn't do it itself: Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/wild-fonts-showcase/

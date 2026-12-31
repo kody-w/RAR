@@ -1,6 +1,6 @@
 # Ask HR Agent (@aibast-library/ask_hr)
 
-Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.
+Points to "Ask HR Agent" in "AIBAST Agents Library" and doesn't do it itself: Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/human_resources_stacks/ask_hr_stack/ask_hr_agent.py

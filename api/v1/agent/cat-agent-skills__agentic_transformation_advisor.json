@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__agentic_transformation_advisor",
   "name": "Agentic Transformation Advisor",
   "rar_name": "@cat-agent-skills/agentic_transformation_advisor",
-  "rappid": "rappid:@cat-agent-skills/agentic_transformation_advisor:1d380e79d0d4031052358c211b955d7f6bf2faf3e724386a6c78e48be8f90872",
-  "_migrated_from": "rappid:@cat-agent-skills/agentic_transformation_advisor:661bc7df9fcdf58a729033eaae591cf0f8f7ab9767da5b542b0a33b6e607cd55",
+  "rappid": "rappid:@cat-agent-skills/agentic_transformation_advisor:c26d400861be9ecf85104739acaa2a7befc46776d18f26ad2fd6d23c225493a1",
+  "_migrated_from": "rappid:@cat-agent-skills/agentic_transformation_advisor:1d380e79d0d4031052358c211b955d7f6bf2faf3e724386a6c78e48be8f90872",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/agentic_transformation_advisor:661bc7df9fcdf58a729033eaae591cf0f8f7ab9767da5b542b0a33b6e607cd55"
+    "rappid:@cat-agent-skills/agentic_transformation_advisor:661bc7df9fcdf58a729033eaae591cf0f8f7ab9767da5b542b0a33b6e607cd55",
+    "rappid:@cat-agent-skills/agentic_transformation_advisor:1d380e79d0d4031052358c211b955d7f6bf2faf3e724386a6c78e48be8f90872"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -21,16 +22,16 @@
     "strategy",
     "microsoft_learn"
   ],
-  "description": "Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
+  "description": "Points to \"Agentic Transformation Advisor\" in \"CAT Agent Skills\" and doesn't do it itself: Build a leader-ready agent adoption pack from Microsoft Learn's transformation patterns, maturity model and agentic Center of Excellence guidance.",
   "author": "Manuela Pichler",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "09ebe5ba2a3f51f2bb247232c08822f32de450ab72f94f59877eb9d849f9bb7f",
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "dc88e37ee0c12ca4df43c336cd3ac7307123cae12e8b837781327dbc3a3ca65c",
   "has_card": true,
   "added_at": "2026-12-02T07:18:43Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

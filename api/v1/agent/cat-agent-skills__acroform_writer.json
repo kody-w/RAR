@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__acroform_writer",
   "name": "AcroForm Writer",
   "rar_name": "@cat-agent-skills/acroform_writer",
-  "rappid": "rappid:@cat-agent-skills/acroform_writer:0309c8bd925505a51ca79b141aea7b2e1d43dacaa2a1a46f649c173497d6b44f",
-  "_migrated_from": "rappid:@cat-agent-skills/acroform_writer:08688ca24d10ce4aa7ba01d7c803798b06b29bcf888eafd979e88272760d0296",
+  "rappid": "rappid:@cat-agent-skills/acroform_writer:6ba3bf018d380c1b5881a0f042a15e1fb991994b38b4e50ed76538ebac7b087f",
+  "_migrated_from": "rappid:@cat-agent-skills/acroform_writer:0309c8bd925505a51ca79b141aea7b2e1d43dacaa2a1a46f649c173497d6b44f",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/acroform_writer:e5524562f85b474bb7d8b3ace6413afd94486269ffa8ad033497c5ab623b6a96",
     "rappid:@cat-agent-skills/acroform_writer:8e78a99667724ba08c2700b115684b75548971b6a5b76b9019467d7f661948fe",
-    "rappid:@cat-agent-skills/acroform_writer:08688ca24d10ce4aa7ba01d7c803798b06b29bcf888eafd979e88272760d0296"
+    "rappid:@cat-agent-skills/acroform_writer:08688ca24d10ce4aa7ba01d7c803798b06b29bcf888eafd979e88272760d0296",
+    "rappid:@cat-agent-skills/acroform_writer:0309c8bd925505a51ca79b141aea7b2e1d43dacaa2a1a46f649c173497d6b44f"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -21,16 +22,16 @@
     "python",
     "documents"
   ],
-  "description": "Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF",
+  "description": "Points to \"AcroForm Writer\" in \"CAT Agent Skills\" and doesn't do it itself: Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF",
   "author": "Sandeep Angara",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.4,
-  "sha256": "0c3e422a12fd7c24d55ba41fe5014df696810093609dac0384f10ba54317d762",
+  "lines": 283,
+  "size_kb": 14.0,
+  "sha256": "124a2d644d3c61f6c3b1b21193f1ab8b5b886f979db45f58ab46219dd88476af",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

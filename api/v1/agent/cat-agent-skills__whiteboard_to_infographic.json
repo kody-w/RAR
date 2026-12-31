@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__whiteboard_to_infographic",
   "name": "Whiteboard to Infographic",
   "rar_name": "@cat-agent-skills/whiteboard_to_infographic",
-  "rappid": "rappid:@cat-agent-skills/whiteboard_to_infographic:395e2a6273b0f6158cb2142c1b747971cd9c0ee006fee388f91717fe3ae8d710",
-  "_migrated_from": "rappid:@cat-agent-skills/whiteboard_to_infographic:f63e634bce339cb94ebe663cc1825f98e047899d538e3a039a576c2d1425048c",
+  "rappid": "rappid:@cat-agent-skills/whiteboard_to_infographic:bee5c76237394b9e5cdc61b51df5ead15552e7916673d1472e44ee69cd00aa73",
+  "_migrated_from": "rappid:@cat-agent-skills/whiteboard_to_infographic:395e2a6273b0f6158cb2142c1b747971cd9c0ee006fee388f91717fe3ae8d710",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/whiteboard_to_infographic:5873ca4b1e67c09b11bb7a03c83766161d72aa89d73184b6f300e2fc59b6978c",
     "rappid:@cat-agent-skills/whiteboard_to_infographic:f75121f6167cdd9c14747f4756be339194e7e86182dd4e1169aaca10ac6f12b0",
-    "rappid:@cat-agent-skills/whiteboard_to_infographic:f63e634bce339cb94ebe663cc1825f98e047899d538e3a039a576c2d1425048c"
+    "rappid:@cat-agent-skills/whiteboard_to_infographic:f63e634bce339cb94ebe663cc1825f98e047899d538e3a039a576c2d1425048c",
+    "rappid:@cat-agent-skills/whiteboard_to_infographic:395e2a6273b0f6158cb2142c1b747971cd9c0ee006fee388f91717fe3ae8d710"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -23,16 +24,16 @@
     "design",
     "consulting"
   ],
-  "description": "Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container.",
+  "description": "Points to \"Whiteboard to Infographic\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a photo of a hand-drawn whiteboard or process sketch into a polished, client-ready infographic slide (.pptx), generated natively in the agent's Python container.",
   "author": "Andy Zehr",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.6,
-  "sha256": "1a876911c9a3f8b332dc9ec34aa40986dd658671e183162f80ff4e7d2d2de13a",
+  "lines": 283,
+  "size_kb": 14.3,
+  "sha256": "f3cd4c382487786c16c06fd5a91c0662bf0a2c5925f4d8eed698f28ca6728da1",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

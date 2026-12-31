@@ -1,6 +1,6 @@
 # Denials & Appeals Response (@cat-agent-skills/denials_appeals_response)
 
-A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.
+Points to "Denials & Appeals Response" in "CAT Agent Skills" and doesn't do it itself: A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/denials-appeals-response/

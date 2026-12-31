@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__power_platform_solution_compare",
   "name": "Power Platform Solution Compare",
   "rar_name": "@cat-agent-skills/power_platform_solution_compare",
-  "rappid": "rappid:@cat-agent-skills/power_platform_solution_compare:9b42b5f731d7a8f3ba3b4c73ada592c46af48b4a795b7da82e1c2881efdd54fa",
-  "_migrated_from": "rappid:@cat-agent-skills/power_platform_solution_compare:2189d89a914562f9f6fe2a9e1de1dcbf45780084b659fd56c115bac5578d6d6d",
+  "rappid": "rappid:@cat-agent-skills/power_platform_solution_compare:3beb2c1ccac78d9b205419d6dc5de6f03be95cc9b645975e64a88535fc945250",
+  "_migrated_from": "rappid:@cat-agent-skills/power_platform_solution_compare:9b42b5f731d7a8f3ba3b4c73ada592c46af48b4a795b7da82e1c2881efdd54fa",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/power_platform_solution_compare:2189d89a914562f9f6fe2a9e1de1dcbf45780084b659fd56c115bac5578d6d6d"
+    "rappid:@cat-agent-skills/power_platform_solution_compare:2189d89a914562f9f6fe2a9e1de1dcbf45780084b659fd56c115bac5578d6d6d",
+    "rappid:@cat-agent-skills/power_platform_solution_compare:9b42b5f731d7a8f3ba3b4c73ada592c46af48b4a795b7da82e1c2881efdd54fa"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -21,16 +22,16 @@
     "python",
     "scripts"
   ],
-  "description": "Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.",
+  "description": "Points to \"Power Platform Solution Compare\" in \"CAT Agent Skills\" and doesn't do it itself: Compare two Power Platform solution exports and get a release-style change report across all component collections, with breaking-change flags and a deployment checklist.",
   "author": "Arindam Choudhury",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.8,
-  "sha256": "9b09833189c2528e4f619340663ed6f7bccdb6fee36a2999de755a8a0c730558",
+  "lines": 283,
+  "size_kb": 14.5,
+  "sha256": "f7a8f4e95ffe51f5fe9fbcd6a12a835437ffb3a2d86e024cd40436c259d3da8f",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

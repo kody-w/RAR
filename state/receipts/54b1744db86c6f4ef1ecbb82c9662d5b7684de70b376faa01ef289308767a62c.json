@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-31"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/sap_power_platform_integration_architect",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "78ab1cbebc9007428ecc1eab0f764b95a4fe1aa8231bab5c7dbec0da29cdd447"
+ },
+ "canonical_path": "agents/@cat-agent-skills/sap_power_platform_integration_architect_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-31T21:31:06.036661+00:00",
+ "id": "rar_54b1744db86c6f4ef1ecbb82c9662d5b7684de70b376faa01ef289308767a62c",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "d860fa39b60431a65a605ae7bd7c8f3fd5906e6585fb4a8bacc9f913aa3ebb48",
+  "receipt": "rar_a61f2c3e18a99c4673d0f01eab831fe1061e6b1bb17406756aaee16d3fcd2728",
+  "version": "2.3.2"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_54b1744db86c6f4ef1ecbb82",
+ "revision_id": "54b1744db86c6f4ef1ecbb82c9662d5b7684de70b376faa01ef289308767a62c",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "2.3.3"
+}

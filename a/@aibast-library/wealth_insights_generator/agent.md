@@ -1,6 +1,6 @@
 # Wealth Insights Generator Agent (@aibast-library/wealth_insights_generator)
 
-Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.
+Points to "Wealth Insights Generator Agent" in "AIBAST Agents Library" and doesn't do it itself: Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/wealth_insights_generator_stack/wealth_insights_generator_agent.py

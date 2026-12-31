@@ -1,6 +1,6 @@
 # Conditional Chat Reminder (@cat-agent-skills/conditional_chat_reminder)
 
-Schedule a Teams reminder that sends only when the expected person has not already posted a relevant update.
+Points to "Conditional Chat Reminder" in "CAT Agent Skills" and doesn't do it itself: Schedule a Teams reminder that sends only when the expected person has not already posted a relevant update.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/conditional-chat-reminder/

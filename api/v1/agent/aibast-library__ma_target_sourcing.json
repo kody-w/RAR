@@ -3,11 +3,13 @@
   "id": "aibast-library__ma_target_sourcing",
   "name": "M&A Target Sourcing Agent",
   "rar_name": "@aibast-library/ma_target_sourcing",
-  "rappid": "rappid:@aibast-library/ma_target_sourcing:83f03e3136d67de48477db18497e66aae753642510ec6778e48f918571679c04",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@aibast-library/ma_target_sourcing:b04fee4ad7fb29e7ab837b351a874cb3e2402525b7b282dc80d1314ce8e7c322",
+  "_migrated_from": "rappid:@aibast-library/ma_target_sourcing:83f03e3136d67de48477db18497e66aae753642510ec6778e48f918571679c04",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/ma_target_sourcing:83f03e3136d67de48477db18497e66aae753642510ec6778e48f918571679c04"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -17,16 +19,16 @@
     "target_screening",
     "financial_services"
   ],
-  "description": "Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment\u2026",
+  "description": "Points to \"M&A Target Sourcing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment\u2026",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 14.4,
-  "sha256": "394fbca06a2bed77be5c265c12f0ed68cb3df949f0ba86d0569b8f2106c97087",
+  "lines": 285,
+  "size_kb": 15.2,
+  "sha256": "01badf6ad724b47709a4a3cf7323ab68aeef0818e3c4e4c53b08465f3d50f215",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

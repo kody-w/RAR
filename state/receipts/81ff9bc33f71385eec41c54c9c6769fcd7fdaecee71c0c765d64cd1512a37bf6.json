@@ -1,0 +1,44 @@
+{
+ "acceptance": {
+  "checks": [
+   "manifest",
+   "content_sha256",
+   "registry_build",
+   "full_test_suite"
+  ],
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "policy": "rar-maintainer-migration/1.0",
+  "workflow_run": "local-maintainer-migration-2026-12-31"
+ },
+ "action": "agent.update",
+ "agent": "@cat-agent-skills/workshop_pack_builder",
+ "artifact": {
+  "algorithm": "sha256-lf-v1",
+  "digest": "e3d73d8b9f3e8f811f1e7bd76e823dedf02fbef993c796296aee74908cbbcad6"
+ },
+ "canonical_path": "agents/@cat-agent-skills/workshop_pack_builder_agent.py",
+ "controller": {
+  "github_id": 1735900,
+  "github_login": "kody-w"
+ },
+ "created_at": "2026-12-31T21:31:06.036661+00:00",
+ "id": "rar_81ff9bc33f71385eec41c54c9c6769fcd7fdaecee71c0c765d64cd1512a37bf6",
+ "issuer": "github:kody-w/RAR",
+ "previous": {
+  "digest": "49ae27f02a0bd40028de89bfdeba8d338c217dd88baf19522b884b14def38b81",
+  "receipt": "rar_7d42468d83591a6bf84ef9a5cecae2c3871324da864d018dfd232919c2d35381",
+  "version": "3.0.1"
+ },
+ "quality_tier": "frontier",
+ "request_id": "req_81ff9bc33f71385eec41c54c",
+ "revision_id": "81ff9bc33f71385eec41c54c9c6769fcd7fdaecee71c0c765d64cd1512a37bf6",
+ "schema": "rar-receipt/1.0",
+ "status": "notarized",
+ "submission": {
+  "github_id": 1735900,
+  "github_login": "kody-w",
+  "note": "reconcile pinned legacy and aggregated source containers"
+ },
+ "version": "3.0.2"
+}

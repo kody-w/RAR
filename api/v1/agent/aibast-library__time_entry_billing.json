@@ -3,11 +3,13 @@
   "id": "aibast-library__time_entry_billing",
   "name": "Time and Entry Billing Agent",
   "rar_name": "@aibast-library/time_entry_billing",
-  "rappid": "rappid:@aibast-library/time_entry_billing:85fee16265d8614a6524d625b73aac6c2165b8ed562f2965dc91d5fef67a3c72",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.1.0",
+  "rappid": "rappid:@aibast-library/time_entry_billing:5269c1903196070200cc223a81ec037880b81a8c0749fff6c63ec69ded46de78",
+  "_migrated_from": "rappid:@aibast-library/time_entry_billing:85fee16265d8614a6524d625b73aac6c2165b8ed562f2965dc91d5fef67a3c72",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/time_entry_billing:85fee16265d8614a6524d625b73aac6c2165b8ed562f2965dc91d5fef67a3c72"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.1.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -17,16 +19,16 @@
     "audit",
     "professional_services"
   ],
-  "description": "Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance.",
+  "description": "Points to \"Time and Entry Billing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate month-end billing cycles to accelerate invoicing, reduce risk, and ensure audit-ready compliance.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 14.1,
-  "sha256": "e001d049f4598ac017fbc099ade83dae7e3ad4505196e1d3615855c0522cfa33",
+  "lines": 285,
+  "size_kb": 14.8,
+  "sha256": "d570c56ea7df779a0e987a9c14086128f8ddc9526af64fe8bed620d42b016d0b",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

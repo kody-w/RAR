@@ -1,0 +1,44 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__vacation_urgent_forwarder",
+  "name": "Vacation Urgent Forwarder",
+  "rar_name": "@cat-agent-skills/vacation_urgent_forwarder",
+  "rappid": "rappid:@cat-agent-skills/vacation_urgent_forwarder:a6082a5c063d7c178da9be9563b4fd53b9b4bae14472bd6a953f69fa0b44dc3e",
+  "_migrated_from": "rappid:@cat-agent-skills/vacation_urgent_forwarder:d04a8a98636c72a7bdfe021efb4ad07fc113a2ea18898f36b2bb6b272bf43c86",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/vacation_urgent_forwarder:7689803fba95ea766059f29e4e49aa892e790b7c9ff7d6553438b70e93bd2691",
+    "rappid:@cat-agent-skills/vacation_urgent_forwarder:df69f0b98f73daaf90a5da36015cf38fa7bce0a99320d3cb2d6de30c8bcc9d06",
+    "rappid:@cat-agent-skills/vacation_urgent_forwarder:cf0282f741a03d6e815c3d1b5992e5a124dc23be61d3199b0a7caf10172916e3",
+    "rappid:@cat-agent-skills/vacation_urgent_forwarder:d04a8a98636c72a7bdfe021efb4ad07fc113a2ea18898f36b2bb6b272bf43c86"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.4",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "automation",
+    "email",
+    "teams",
+    "out_of_office"
+  ],
+  "description": "Points to \"Vacation Urgent Forwarder\" in \"CAT Agent Skills\" and doesn't do it itself: A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.",
+  "author": "Giorgio Ughini",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "e6460a4169e2bfd586ece9ee0363a43386aaccd8e016bbd613c9648699c06250",
+  "has_card": true,
+  "added_at": "2026-07-31T22:43:16-04:00",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__vacation_urgent_forwarder.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/vacation_urgent_forwarder_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__vacation_urgent_forwarder.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__vacation_urgent_forwarder.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/vacation_urgent_forwarder_agent.py"
+}

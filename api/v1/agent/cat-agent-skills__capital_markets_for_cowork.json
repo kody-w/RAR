@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__capital_markets_for_cowork",
   "name": "Capital Markets",
   "rar_name": "@cat-agent-skills/capital_markets_for_cowork",
-  "rappid": "rappid:@cat-agent-skills/capital_markets_for_cowork:3841698105fa3525532fdd6411c56a00315de1e29466823c2f83b8a87b33e934",
-  "_migrated_from": "rappid:@cat-agent-skills/capital_markets_for_cowork:909e88df388e2cbf4d5cc32cc659dd3d45e41991a3edde5451a8977bf123ad37",
+  "rappid": "rappid:@cat-agent-skills/capital_markets_for_cowork:9e690a021682930b2b366b8c632fb51b2d0319bae4133aa500acd3ea2b27d6ed",
+  "_migrated_from": "rappid:@cat-agent-skills/capital_markets_for_cowork:3841698105fa3525532fdd6411c56a00315de1e29466823c2f83b8a87b33e934",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/capital_markets_for_cowork:909e88df388e2cbf4d5cc32cc659dd3d45e41991a3edde5451a8977bf123ad37"
+    "rappid:@cat-agent-skills/capital_markets_for_cowork:909e88df388e2cbf4d5cc32cc659dd3d45e41991a3edde5451a8977bf123ad37",
+    "rappid:@cat-agent-skills/capital_markets_for_cowork:3841698105fa3525532fdd6411c56a00315de1e29466823c2f83b8a87b33e934"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.8",
+  "version": "3.0.9",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -18,16 +19,16 @@
     "investment_research",
     "due_diligence"
   ],
-  "description": "Analyst work for banking, research and private equity.",
+  "description": "Points to \"Capital Markets\" in \"CAT Agent Skills\" and doesn't do it itself: Analyst work for banking, research and private equity.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.3,
-  "sha256": "be43f857e23fdbf35823943c629d18bb161b57691cbfc0ece5346b24fa87c8cc",
+  "lines": 283,
+  "size_kb": 14.0,
+  "sha256": "1847a61b08fd233ec9afea3b0d0e72f4fa4dfe15114b23dc9de75ace10ebf4ce",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

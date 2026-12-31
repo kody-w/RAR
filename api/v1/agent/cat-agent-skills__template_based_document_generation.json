@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__template_based_document_generation",
   "name": "Template-Based Document Generation",
   "rar_name": "@cat-agent-skills/template_based_document_generation",
-  "rappid": "rappid:@cat-agent-skills/template_based_document_generation:c0b6d4892fb5a56135937a2dd045c8d4e04929b6b51917abebfe8260f25eef45",
-  "_migrated_from": "rappid:@cat-agent-skills/template_based_document_generation:3bff0a1dc572637d608549fcd9b225afa3f9071f625f1562660d4105e40d1149",
+  "rappid": "rappid:@cat-agent-skills/template_based_document_generation:7ff00b33ded3257c3487ac0ab4c68d699ec9a69f704202f67a4e48d86c907952",
+  "_migrated_from": "rappid:@cat-agent-skills/template_based_document_generation:c0b6d4892fb5a56135937a2dd045c8d4e04929b6b51917abebfe8260f25eef45",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/template_based_document_generation:3bff0a1dc572637d608549fcd9b225afa3f9071f625f1562660d4105e40d1149"
+    "rappid:@cat-agent-skills/template_based_document_generation:3bff0a1dc572637d608549fcd9b225afa3f9071f625f1562660d4105e40d1149",
+    "rappid:@cat-agent-skills/template_based_document_generation:c0b6d4892fb5a56135937a2dd045c8d4e04929b6b51917abebfe8260f25eef45"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "5.8.1",
+  "version": "5.8.2",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -20,16 +21,16 @@
     "automation",
     "python"
   ],
-  "description": "Populate an existing Word template from supplied data while preserving branding, repeating table rows, and reporting missing values and changes for review.",
+  "description": "Points to \"Template-Based Document Generation\" in \"CAT Agent Skills\" and doesn't do it itself: Populate an existing Word template from supplied data while preserving branding, repeating table rows, and reporting missing values and changes for review.",
   "author": "sgshaji",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "f30c4c31c0fcff620c787b2b154aed9a0490182d48520c6c31a462e02ea3ebf5",
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "03883a3b5745f1b49e5799b20a0b9225d9456df54f770cd3f589b61fad070b46",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

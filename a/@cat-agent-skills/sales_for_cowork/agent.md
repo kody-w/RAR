@@ -1,6 +1,6 @@
 # Sales (@cat-agent-skills/sales_for_cowork)
 
-Delegate sales work and turn customer context into action with Copilot Cowork.
+Points to "Sales" in "CAT Agent Skills" and doesn't do it itself: Delegate sales work and turn customer context into action with Copilot Cowork.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/sales-for-cowork/

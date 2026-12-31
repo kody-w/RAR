@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__classic_text_adventure",
   "name": "Classic Text Adventure",
   "rar_name": "@cat-agent-skills/classic_text_adventure",
-  "rappid": "rappid:@cat-agent-skills/classic_text_adventure:4d0687401d43d375fac380efaf6be204bf2082d062ebe50167eaf6e89da6e353",
-  "_migrated_from": "rappid:@cat-agent-skills/classic_text_adventure:6fa8f7a599d7192362b8b7b3ca7b0bf5666f0aca8ac4632e8e4a36d269c0ac96",
+  "rappid": "rappid:@cat-agent-skills/classic_text_adventure:9b05f9c29a2d69c7b476ef8b57230d3c494dd208d3debf5f981aac7758d5edb2",
+  "_migrated_from": "rappid:@cat-agent-skills/classic_text_adventure:4d0687401d43d375fac380efaf6be204bf2082d062ebe50167eaf6e89da6e353",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/classic_text_adventure:456bfbe09351a9d85e145446c355ed06882e917ca42abab106380333c86c8361",
     "rappid:@cat-agent-skills/classic_text_adventure:11f3fd875e9443e1738d8861aa80f2aa828aa10572a71cef8c9f237e81ef4c8a",
-    "rappid:@cat-agent-skills/classic_text_adventure:6fa8f7a599d7192362b8b7b3ca7b0bf5666f0aca8ac4632e8e4a36d269c0ac96"
+    "rappid:@cat-agent-skills/classic_text_adventure:6fa8f7a599d7192362b8b7b3ca7b0bf5666f0aca8ac4632e8e4a36d269c0ac96",
+    "rappid:@cat-agent-skills/classic_text_adventure:4d0687401d43d375fac380efaf6be204bf2082d062ebe50167eaf6e89da6e353"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "publisher": "@cat-agent-skills",
   "category": "devtools",
   "tags": [
@@ -19,16 +20,16 @@
     "game",
     "python"
   ],
-  "description": "Play a deterministic, resumable Colossal Cave adventure with exact game output and built-in diagnostics.",
+  "description": "Points to \"Classic Text Adventure\" in \"CAT Agent Skills\" and doesn't do it itself: Play a deterministic, resumable Colossal Cave adventure with exact game output and built-in diagnostics.",
   "author": "Andreas Adner",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 12.9,
-  "sha256": "9e8792b3313d99ee79212b7b14212b5a54b3718ae70dfbbf33662f6ac3bf1fc1",
+  "lines": 283,
+  "size_kb": 13.6,
+  "sha256": "467cc8beafb963dcb2d7d3d4c715401ce0bde4e06dc474eb98f5b883ccf30b6e",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

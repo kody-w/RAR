@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__deliverable_review_quality_gate",
   "name": "Deliverable Quality Gate",
   "rar_name": "@cat-agent-skills/deliverable_review_quality_gate",
-  "rappid": "rappid:@cat-agent-skills/deliverable_review_quality_gate:21c526390714b9fb68c47c94cc4f9417fc25343d0cdf143ce680f067c89b71cd",
-  "_migrated_from": "rappid:@cat-agent-skills/deliverable_review_quality_gate:d9ffb41e8cf28acd0938ca3fa796de7f82737307ed692329a92ae2bfe4066bdf",
+  "rappid": "rappid:@cat-agent-skills/deliverable_review_quality_gate:84322d2b79ce5ee850b581fcd0b21f6c94b808a3ff9a0a1586a5658f028c8009",
+  "_migrated_from": "rappid:@cat-agent-skills/deliverable_review_quality_gate:21c526390714b9fb68c47c94cc4f9417fc25343d0cdf143ce680f067c89b71cd",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/deliverable_review_quality_gate:d9ffb41e8cf28acd0938ca3fa796de7f82737307ed692329a92ae2bfe4066bdf"
+    "rappid:@cat-agent-skills/deliverable_review_quality_gate:d9ffb41e8cf28acd0938ca3fa796de7f82737307ed692329a92ae2bfe4066bdf",
+    "rappid:@cat-agent-skills/deliverable_review_quality_gate:21c526390714b9fb68c47c94cc4f9417fc25343d0cdf143ce680f067c89b71cd"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.10",
+  "version": "3.0.11",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "evidence",
     "release_gate"
   ],
-  "description": "A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.",
+  "description": "Points to \"Deliverable Quality Gate\" in \"CAT Agent Skills\" and doesn't do it itself: A cited partner review packet before a deliverable goes to the client: map each assertion to the support pack, run the firm's quality-gate criteria and required-language checks, rank the findings by severity and list every release blocker.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.0,
-  "sha256": "b26ba40afa019a86a540ad745e55d4ec7a09f3c479a9743d70e609f8e9798aec",
+  "lines": 283,
+  "size_kb": 14.7,
+  "sha256": "6e85e09f51e1a811b3a7f52f956cc8c00098d8bdc85ef704aa4a182e5ecf586a",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

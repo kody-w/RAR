@@ -1,6 +1,6 @@
 # AI-First Process Redesign (@cat-agent-skills/ai_first_process_redesign)
 
-Redesign your existing processes with AI-first thinking
+Points to "AI-First Process Redesign" in "CAT Agent Skills" and doesn't do it itself: Redesign your existing processes with AI-first thinking
 
 It was made for Microsoft Cowork and Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/ai-first-process-redesign/

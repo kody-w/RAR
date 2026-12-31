@@ -1,6 +1,6 @@
 # WCAG 2.1 for Web Apps & Power Platform (@cat-agent-skills/wcag_power_platform)
 
-Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.
+Points to "WCAG 2.1 for Web Apps & Power Platform" in "CAT Agent Skills" and doesn't do it itself: Makes everything the agent builds or reviews conform to WCAG 2.1 AA — HTML pages, SPAs, theming, PCF controls, model-driven and canvas apps, and Power Pages.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/wcag-power-platform/

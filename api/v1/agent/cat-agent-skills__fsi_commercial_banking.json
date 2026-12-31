@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__fsi_commercial_banking",
   "name": "Commercial Banking",
   "rar_name": "@cat-agent-skills/fsi_commercial_banking",
-  "rappid": "rappid:@cat-agent-skills/fsi_commercial_banking:a499fdba724922d9a0a5142b123495ed430fd9ccf75722b9c9b426ecd9e966a5",
-  "_migrated_from": "rappid:@cat-agent-skills/fsi_commercial_banking:ecb108bc4f0638191cc6608100d103338bf0ef254d984ff9caca6070020e4bf6",
+  "rappid": "rappid:@cat-agent-skills/fsi_commercial_banking:27e07240a9784e78d2ac97b0a3dfbb555acca2293f8368099658870388e897ee",
+  "_migrated_from": "rappid:@cat-agent-skills/fsi_commercial_banking:a499fdba724922d9a0a5142b123495ed430fd9ccf75722b9c9b426ecd9e966a5",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/fsi_commercial_banking:ecb108bc4f0638191cc6608100d103338bf0ef254d984ff9caca6070020e4bf6"
+    "rappid:@cat-agent-skills/fsi_commercial_banking:ecb108bc4f0638191cc6608100d103338bf0ef254d984ff9caca6070020e4bf6",
+    "rappid:@cat-agent-skills/fsi_commercial_banking:a499fdba724922d9a0a5142b123495ed430fd9ccf75722b9c9b426ecd9e966a5"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -19,16 +20,16 @@
     "covenants",
     "spreading"
   ],
-  "description": "Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
+  "description": "Points to \"Commercial Banking\" in \"CAT Agent Skills\" and doesn't do it itself: Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.7,
-  "sha256": "fdd4f4be4929a87432ef5c5e32a6bb15972a4af32c5bd22818b56a3ccc12c91c",
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "2647d9b34640a3cb79746d015602b85d90f481ff8695880696aca33954546a9e",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

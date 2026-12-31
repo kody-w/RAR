@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__reg_submission_authoring",
   "name": "Reg Submission Authoring",
   "rar_name": "@cat-agent-skills/reg_submission_authoring",
-  "rappid": "rappid:@cat-agent-skills/reg_submission_authoring:4439505b0d2423c0693757d71fb4d60156d696f4b14c946eb4c9964519abfe99",
-  "_migrated_from": "rappid:@cat-agent-skills/reg_submission_authoring:802d9ad5de3ab77395fcc136577a54c07be3b49acfe905bcc93cf3d55039ef9b",
+  "rappid": "rappid:@cat-agent-skills/reg_submission_authoring:20a0ce9600498d1ba419fb93a26ab9f87d4ae79a393c3a0d76e47f5eb0e8d78b",
+  "_migrated_from": "rappid:@cat-agent-skills/reg_submission_authoring:4439505b0d2423c0693757d71fb4d60156d696f4b14c946eb4c9964519abfe99",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/reg_submission_authoring:802d9ad5de3ab77395fcc136577a54c07be3b49acfe905bcc93cf3d55039ef9b"
+    "rappid:@cat-agent-skills/reg_submission_authoring:802d9ad5de3ab77395fcc136577a54c07be3b49acfe905bcc93cf3d55039ef9b",
+    "rappid:@cat-agent-skills/reg_submission_authoring:4439505b0d2423c0693757d71fb4d60156d696f4b14c946eb4c9964519abfe99"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "510k",
     "medical_writing"
   ],
-  "description": "A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.",
+  "description": "Points to \"Reg Submission Authoring\" in \"CAT Agent Skills\" and doesn't do it itself: A cited first draft of a clinical study report or 510(k) section set: plan the sections from the locked protocol, SAP and TLFs, draft each one from source facts, check every number and population against the sources and assemble the draft with its open items.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.0,
-  "sha256": "3f1035fa4ea92afb5522cd8350e6813a05460780ef32aae8ccf4690a7393bd7b",
+  "lines": 283,
+  "size_kb": 14.7,
+  "sha256": "57a206cb463e26fa402859d04c2c530c69b180c3671d36370856af38ddd17004",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

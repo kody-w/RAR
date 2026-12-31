@@ -1,0 +1,46 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__agent_harness_explorer",
+  "name": "Agent Harness Explorer",
+  "rar_name": "@cat-agent-skills/agent_harness_explorer",
+  "rappid": "rappid:@cat-agent-skills/agent_harness_explorer:d32b6b981f99010f4bedc9b0c719cadf4fdc3263e24aeae8483e81b18a0def7f",
+  "_migrated_from": "rappid:@cat-agent-skills/agent_harness_explorer:8b64c2e614fb020f058c6815f4c09043b3ae172c24c9cd2838274fc70f0a8e91",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/agent_harness_explorer:aafe91adec5acfb932289e056c9f324e524ed0778cf22eba465f7997500dbf90",
+    "rappid:@cat-agent-skills/agent_harness_explorer:4f328d0b851defd1dd21dcb5bce21e824acdde05b0fb10c6c638ed87b8d939bc",
+    "rappid:@cat-agent-skills/agent_harness_explorer:5685a9594810aa1800de5b0ae808d4390fc45b044b07c6c670190d74a55c62f8",
+    "rappid:@cat-agent-skills/agent_harness_explorer:8b64c2e614fb020f058c6815f4c09043b3ae172c24c9cd2838274fc70f0a8e91"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "2.1.4",
+  "publisher": "@cat-agent-skills",
+  "category": "devtools",
+  "tags": [
+    "diagnostics",
+    "runtime",
+    "python",
+    "capabilities",
+    "snapshots",
+    "scripts"
+  ],
+  "description": "Points to \"Agent Harness Explorer\" in \"CAT Agent Skills\" and doesn't do it itself: Discover, document, and monitor what the agent harness can do \u2014 Python libraries, tools, MCP servers, and runtime capabilities \u2014 with repeatable, comparable snapshots.",
+  "author": "Chris Garty and Andrew Hess",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 283,
+  "size_kb": 14.4,
+  "sha256": "612d5feff93d9a2696069852d8ae00b1197a1626407a0a4a35021e826cbf4a40",
+  "has_card": true,
+  "added_at": "2026-07-31T22:43:16-04:00",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__agent_harness_explorer.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/agent_harness_explorer_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_harness_explorer.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__agent_harness_explorer.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/agent_harness_explorer_agent.py"
+}

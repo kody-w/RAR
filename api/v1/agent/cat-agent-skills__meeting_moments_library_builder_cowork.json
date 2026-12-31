@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__meeting_moments_library_builder_cowork",
   "name": "Meeting Moments Library Builder for Cowork",
   "rar_name": "@cat-agent-skills/meeting_moments_library_builder_cowork",
-  "rappid": "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:f4f7099085e0f251387e4ab2716f1956d56babf04f86a81a502ec4ef80d146ef",
-  "_migrated_from": "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:e67db386d886f3b21641c099cf03a27dde142a65e84a6d37002130d6492bc13b",
+  "rappid": "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:03979a802f9798d12fb65c7a71c50d6f11e10eb940628d857a45dd8925c91c58",
+  "_migrated_from": "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:f4f7099085e0f251387e4ab2716f1956d56babf04f86a81a502ec4ef80d146ef",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:e67db386d886f3b21641c099cf03a27dde142a65e84a6d37002130d6492bc13b"
+    "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:e67db386d886f3b21641c099cf03a27dde142a65e84a6d37002130d6492bc13b",
+    "rappid:@cat-agent-skills/meeting_moments_library_builder_cowork:f4f7099085e0f251387e4ab2716f1956d56babf04f86a81a502ec4ef80d146ef"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.2.1",
+  "version": "3.2.2",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "deep_links",
     "productivity"
   ],
-  "description": "Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
+  "description": "Points to \"Meeting Moments Library Builder for Cowork\" in \"CAT Agent Skills\" and doesn't do it itself: Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
   "author": "Sandra Boucenna",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.9,
-  "sha256": "707905b7527e5dbc981c5dbe67ec1719b854500cc90099b92e7f7695d16e755e",
+  "lines": 283,
+  "size_kb": 14.6,
+  "sha256": "f8febbfe67bb841033e778ebbb206c8f2b226f095c7b3a0886b070d24b673e8a",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

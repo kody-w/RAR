@@ -1,6 +1,6 @@
 # Asset Management (@cat-agent-skills/fsi_asset_management)
 
-RFP and DDQ drafting, investment commentary, research briefs, peer product comparisons, client review prep, and consultant database refreshes for institutional asset managers.
+Points to "Asset Management" in "CAT Agent Skills" and doesn't do it itself: RFP and DDQ drafting, investment commentary, research briefs, peer product comparisons, client review prep, and consultant database refreshes for institutional asset managers.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/fsi-asset-management/

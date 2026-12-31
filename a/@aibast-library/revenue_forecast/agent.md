@@ -1,6 +1,6 @@
 # Revenue Forecast (@aibast-library/revenue_forecast)
 
-Quarterly forecasting, scenario analysis, commit vs best-case modeling, and forecast accuracy tracking.
+Points to "Revenue Forecast" in "AIBAST Agents Library" and doesn't do it itself: Quarterly forecasting, scenario analysis, commit vs best-case modeling, and forecast accuracy tracking.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/revenue_forecast_agent.py

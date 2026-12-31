@@ -3,11 +3,13 @@
   "id": "aibast-library__production_line_optimization",
   "name": "Product Line Optimization Agent",
   "rar_name": "@aibast-library/production_line_optimization",
-  "rappid": "rappid:@aibast-library/production_line_optimization:eaffc924e0a6489b1701d0b1787795bc928c25d32eb49bd21c4d57794dfbb252",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.2.0",
+  "rappid": "rappid:@aibast-library/production_line_optimization:8775915d197e0e6470c9c627964479d1a7191396239db5ffcf8bf5c206aee19b",
+  "_migrated_from": "rappid:@aibast-library/production_line_optimization:eaffc924e0a6489b1701d0b1787795bc928c25d32eb49bd21c4d57794dfbb252",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/production_line_optimization:eaffc924e0a6489b1701d0b1787795bc928c25d32eb49bd21c4d57794dfbb252"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.2.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -17,16 +19,16 @@
     "throughput",
     "manufacturing"
   ],
-  "description": "Provide intelligent production capacity analysis and optimization planning to boost throughput and efficiency while maintaining quality.",
+  "description": "Points to \"Product Line Optimization Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide intelligent production capacity analysis and optimization planning to boost throughput and efficiency while maintaining quality.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 13.5,
-  "sha256": "d3071847fb9018b8afd3539759e65348c3b69dd3fe4b8859eb90df980507de9d",
+  "lines": 285,
+  "size_kb": 14.2,
+  "sha256": "a3b05101afd0f9f3b8229a8ce1acf66d7fecdd6f460c7ddb5663eecb581c508c",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__study_flashcards",
+  "name": "Study Flashcards",
+  "rar_name": "@cat-agent-skills/study_flashcards",
+  "rappid": "rappid:@cat-agent-skills/study_flashcards:a3c117595db19cf145b0dcf30e56af93036434d4be4bda93ef0743083afc2d1b",
+  "_migrated_from": "rappid:@cat-agent-skills/study_flashcards:bdb56742b380c0b98b120062ed3b107c616c6360a5ae8ed68b50649f7f5f13bd",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/study_flashcards:9133f3ae6750a9a36b9940a226f31b6ad147ebf6f51d1d0965450eae33cd0383",
+    "rappid:@cat-agent-skills/study_flashcards:bdb56742b380c0b98b120062ed3b107c616c6360a5ae8ed68b50649f7f5f13bd"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
+  "publisher": "@cat-agent-skills",
+  "category": "productivity",
+  "tags": [
+    "learning",
+    "productivity",
+    "documents",
+    "html"
+  ],
+  "description": "Points to \"Study Flashcards\" in \"CAT Agent Skills\" and doesn't do it itself: Turn your notes, slides, PDFs, or pasted text into source-grounded flashcards and a practice quiz \u2014 delivered as a self-contained interactive HTML study app with spaced repetition.",
+  "author": "Bobby Chang",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 283,
+  "size_kb": 14.2,
+  "sha256": "318f9c7269d76cb865ef51cb3aaeaa250849958783fea8cce1841128ac8bfe7e",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__study_flashcards.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/study_flashcards_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__study_flashcards.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__study_flashcards.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/study_flashcards_agent.py"
+}

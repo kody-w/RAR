@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__service_for_cowork",
   "name": "Service",
   "rar_name": "@cat-agent-skills/service_for_cowork",
-  "rappid": "rappid:@cat-agent-skills/service_for_cowork:676d2ef8c716c90f7815313fa5359eb9c60b37d2b177103ff20d66fc6b7c502e",
-  "_migrated_from": "rappid:@cat-agent-skills/service_for_cowork:12c06f9999ee65bc9b9c2802276bf47961c4b798e5ffc20af31468ad1d41f31e",
+  "rappid": "rappid:@cat-agent-skills/service_for_cowork:6680a76cfa6eef643af6e43e83c50723e49357d8285b2667675cbc248664609f",
+  "_migrated_from": "rappid:@cat-agent-skills/service_for_cowork:676d2ef8c716c90f7815313fa5359eb9c60b37d2b177103ff20d66fc6b7c502e",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/service_for_cowork:12c06f9999ee65bc9b9c2802276bf47961c4b798e5ffc20af31468ad1d41f31e"
+    "rappid:@cat-agent-skills/service_for_cowork:12c06f9999ee65bc9b9c2802276bf47961c4b798e5ffc20af31468ad1d41f31e",
+    "rappid:@cat-agent-skills/service_for_cowork:676d2ef8c716c90f7815313fa5359eb9c60b37d2b177103ff20d66fc6b7c502e"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -17,16 +18,16 @@
     "case_management",
     "knowledge"
   ],
-  "description": "Investigate, respond, and resolve customer needs faster.",
+  "description": "Points to \"Service\" in \"CAT Agent Skills\" and doesn't do it itself: Investigate, respond, and resolve customer needs faster.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.2,
-  "sha256": "8236b9da7cf699a7d7449e51b10a8638ca39a8f15bfc56f5d088025b261edf9d",
+  "lines": 283,
+  "size_kb": 13.9,
+  "sha256": "cc467f25778fe6a12244d06fe0de7c7a54f550ff30926e66de7b303f1f312be5",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

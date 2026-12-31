@@ -1,6 +1,6 @@
 # Prior Authorization Packet (@cat-agent-skills/prior_auth_assist)
 
-A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.
+Points to "Prior Authorization Packet" in "CAT Agent Skills" and doesn't do it itself: A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/prior-auth-assist/

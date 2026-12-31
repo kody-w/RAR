@@ -3,31 +3,32 @@
   "id": "cat-agent-skills__commenting_content",
   "name": "Commenting Content",
   "rar_name": "@cat-agent-skills/commenting_content",
-  "rappid": "rappid:@cat-agent-skills/commenting_content:1c802b1875dfbce37dde117c567024f7b063b3186bbe1bf9c23b7ad082569da5",
-  "_migrated_from": "rappid:@cat-agent-skills/commenting_content:7e7d60f45c97d5ead3d3d6dbbe479d737290e3b64c0abf7179c8728dc0a6a440",
+  "rappid": "rappid:@cat-agent-skills/commenting_content:ba18a64f3ed5ad25c580fa53707eca797617b029f9fb5f21d1386857f02eb9a3",
+  "_migrated_from": "rappid:@cat-agent-skills/commenting_content:1c802b1875dfbce37dde117c567024f7b063b3186bbe1bf9c23b7ad082569da5",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/commenting_content:44c08bbc4dcfd57c44121841b31e52f93f5e693cff56ab272b7b1df95b3af568",
     "rappid:@cat-agent-skills/commenting_content:8b7da36565f7a72732c5e330fd117f5371f362822c883c5c5bef87568d8fece9",
-    "rappid:@cat-agent-skills/commenting_content:7e7d60f45c97d5ead3d3d6dbbe479d737290e3b64c0abf7179c8728dc0a6a440"
+    "rappid:@cat-agent-skills/commenting_content:7e7d60f45c97d5ead3d3d6dbbe479d737290e3b64c0abf7179c8728dc0a6a440",
+    "rappid:@cat-agent-skills/commenting_content:1c802b1875dfbce37dde117c567024f7b063b3186bbe1bf9c23b7ad082569da5"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
     "documents",
     "productivity"
   ],
-  "description": "Comments Word or PowerPoint files with Comments.",
+  "description": "Points to \"Commenting Content\" in \"CAT Agent Skills\" and doesn't do it itself: Comments Word or PowerPoint files with Comments.",
   "author": "AndrewHessMSFT",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.2,
-  "sha256": "0b1c53aa3c4572e41caa83571a1252743ae0eaf81c01404ed1b66f048b591373",
+  "lines": 283,
+  "size_kb": 13.9,
+  "sha256": "60f059b56dcb74a8d72f7d8479f142e2fd13367e3e240f68f47ae79a089b4a18",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

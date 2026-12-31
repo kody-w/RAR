@@ -1,0 +1,40 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__copilot_studio_deploy",
+  "name": "Deploy to Copilot Studio",
+  "rar_name": "@aibast-library/copilot_studio_deploy",
+  "rappid": "rappid:@aibast-library/copilot_studio_deploy:c72b2cfb4b47a503c8d74a446c65a8c12d596c00a608930fe5f18d82527d9578",
+  "_migrated_from": "rappid:@aibast-library/copilot_studio_deploy:9402be24c20fc609fc9c42ddaaac5cd264f23451916845002557d641d12f2a05",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/copilot_studio_deploy:9402be24c20fc609fc9c42ddaaac5cd264f23451916845002557d641d12f2a05"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "2.1.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "copilot_studio",
+    "deploy",
+    "power_platform"
+  ],
+  "description": "Points to \"Deploy to Copilot Studio\" in \"AIBAST Agents Library\" and doesn't do it itself: Deploys an AIBAST library solution into the user's own Copilot Studio environment with their own sign-in: checks first, imports, publishes, and can undo.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 14.7,
+  "sha256": "3457b2a1794fb46512ca43ddf0c68248c9b9e9789106f59c30fd50600f6ef197",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__copilot_studio_deploy.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/copilot_studio_deploy_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__copilot_studio_deploy.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__copilot_studio_deploy.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/copilot_studio_deploy_agent.py"
+}

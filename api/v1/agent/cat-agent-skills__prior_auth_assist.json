@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__prior_auth_assist",
   "name": "Prior Authorization Packet",
   "rar_name": "@cat-agent-skills/prior_auth_assist",
-  "rappid": "rappid:@cat-agent-skills/prior_auth_assist:d38bc19155132b7fc2168e7d15f251babc74aa2cb4f020db9a67817845b68e69",
-  "_migrated_from": "rappid:@cat-agent-skills/prior_auth_assist:32a0a764d063ee8abea0dbdd919a56ba3921150d7494525c197aa462553b7521",
+  "rappid": "rappid:@cat-agent-skills/prior_auth_assist:5aaa5b2819004c5a3d7d1fb4eb203f45ed13dbdfa02288652317fb40b91219b5",
+  "_migrated_from": "rappid:@cat-agent-skills/prior_auth_assist:d38bc19155132b7fc2168e7d15f251babc74aa2cb4f020db9a67817845b68e69",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/prior_auth_assist:32a0a764d063ee8abea0dbdd919a56ba3921150d7494525c197aa462553b7521"
+    "rappid:@cat-agent-skills/prior_auth_assist:32a0a764d063ee8abea0dbdd919a56ba3921150d7494525c197aa462553b7521",
+    "rappid:@cat-agent-skills/prior_auth_assist:d38bc19155132b7fc2168e7d15f251babc74aa2cb4f020db9a67817845b68e69"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "medical_necessity",
     "revenue_cycle"
   ],
-  "description": "A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.",
+  "description": "Points to \"Prior Authorization Packet\" in \"CAT Agent Skills\" and doesn't do it itself: A cited prior authorization packet before the request goes to the payer: find the governing coverage policy, check the chart against each criterion, cite the notes that satisfy it, draft the medical necessity narrative and list what is still missing.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.0,
-  "sha256": "6a5dd0d3737360e3fd62ab81564412ad92f29add9ecc2786903d51df52863a18",
+  "lines": 283,
+  "size_kb": 14.7,
+  "sha256": "437c72ecaa892189ac19f49baba35493797d441ec1600766d8b7b0a721f2f756",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

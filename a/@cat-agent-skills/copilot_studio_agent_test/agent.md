@@ -1,6 +1,6 @@
 # Copilot Studio Agent Test (@cat-agent-skills/copilot_studio_agent_test)
 
-Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.
+Points to "Copilot Studio Agent Test" in "CAT Agent Skills" and doesn't do it itself: Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.
 
 It was made for Microsoft Scout, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-test/

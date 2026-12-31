@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__product_content_catalog_enrichment",
   "name": "Product Content & Catalog Enrichment",
   "rar_name": "@cat-agent-skills/product_content_catalog_enrichment",
-  "rappid": "rappid:@cat-agent-skills/product_content_catalog_enrichment:49e67d2b2939c056ab64fe3e35d1ef748e3d53296081b7b7e63075c16e92c63a",
-  "_migrated_from": "rappid:@cat-agent-skills/product_content_catalog_enrichment:11dad01623a15fc99f6ac9d114e00876af9d84d9e61c7643ac52c40061ea52da",
+  "rappid": "rappid:@cat-agent-skills/product_content_catalog_enrichment:7580473196888f90620ed846f3dde30211dd6204413d4e4db597e093720ac3f0",
+  "_migrated_from": "rappid:@cat-agent-skills/product_content_catalog_enrichment:49e67d2b2939c056ab64fe3e35d1ef748e3d53296081b7b7e63075c16e92c63a",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/product_content_catalog_enrichment:11dad01623a15fc99f6ac9d114e00876af9d84d9e61c7643ac52c40061ea52da"
+    "rappid:@cat-agent-skills/product_content_catalog_enrichment:11dad01623a15fc99f6ac9d114e00876af9d84d9e61c7643ac52c40061ea52da",
+    "rappid:@cat-agent-skills/product_content_catalog_enrichment:49e67d2b2939c056ab64fe3e35d1ef748e3d53296081b7b7e63075c16e92c63a"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.6",
+  "version": "3.0.7",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -20,16 +21,16 @@
     "gtin",
     "catalog"
   ],
-  "description": "Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
+  "description": "Points to \"Product Content & Catalog Enrichment\" in \"CAT Agent Skills\" and doesn't do it itself: Turn incomplete supplier data into channel-ready, claim-safe product records: normalise attributes against the taxonomy with GTIN validation, score completeness per channel, validate claims and regulated terms against the approved claim library, and draft the descriptions and review packet.",
   "author": "Microsoft",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.2,
-  "sha256": "d2ba04e6ad2c9a8264b4725a4b79744a4378be01f3db515581a2a30a65218a2b",
+  "lines": 283,
+  "size_kb": 14.9,
+  "sha256": "981d442733b2a506b1bd7839c2f4c8bb433d2d057746a1cb052ba88dd59785d0",
   "has_card": true,
   "added_at": "2026-11-29T16:42:59Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

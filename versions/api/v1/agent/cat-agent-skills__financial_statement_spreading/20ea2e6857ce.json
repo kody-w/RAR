@@ -1,0 +1,46 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "cat-agent-skills__financial_statement_spreading",
+  "name": "Financial Statement Spreading & Analysis",
+  "rar_name": "@cat-agent-skills/financial_statement_spreading",
+  "rappid": "rappid:@cat-agent-skills/financial_statement_spreading:6ec7160ffbc2a7365def2a0cfe062b043f09e80c356031624fe800303a10fab0",
+  "_migrated_from": "rappid:@cat-agent-skills/financial_statement_spreading:bcbe0dd37199e659ca11f38f002a73febf1e2c0f12bfbd84fb314213ea34a471",
+  "_migrated_from_all": [
+    "rappid:@cat-agent-skills/financial_statement_spreading:38ce43fb11919d5fc960a73f93fe9ae0a86030c3960422b27d9246357af52ecd",
+    "rappid:@cat-agent-skills/financial_statement_spreading:bcbe0dd37199e659ca11f38f002a73febf1e2c0f12bfbd84fb314213ea34a471"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.2",
+  "publisher": "@cat-agent-skills",
+  "category": "devtools",
+  "tags": [
+    "finance",
+    "financial_statements",
+    "spreading",
+    "credit_analysis",
+    "annual_report",
+    "ratios",
+    "excel",
+    "xlsx"
+  ],
+  "description": "Points to \"Financial Statement Spreading & Analysis\" in \"CAT Agent Skills\" and doesn't do it itself: Spread and analyse published annual or interim financial statements (PDF, OCR text, XLSX or CSV) for any entity type, including banks and insurers: map the three statements into a standard spread, run accounting tie-outs, compute auditable ratios and trends, and deliver a formula-driven Excel workbook and HTML report with source page citations.",
+  "author": "sgshaji",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 283,
+  "size_kb": 14.7,
+  "sha256": "31f6b97e36dd27c528aaf48e7b4e448ce634a54cf9534040c4ef7ecf8f6a0586",
+  "has_card": true,
+  "added_at": "2026-11-29T16:42:59Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/cat-agent-skills__financial_statement_spreading.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@cat-agent-skills/financial_statement_spreading_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__financial_statement_spreading.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/cat-agent-skills__financial_statement_spreading.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@cat-agent-skills/financial_statement_spreading_agent.py"
+}

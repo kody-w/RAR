@@ -1,6 +1,6 @@
 # Customer Sentiment and Churn Prediction Agent (@aibast-library/customer_sentiment_churn)
 
-Deliver AI-powered sentiment intelligence that detects churn risk early and enables proactive retention strategies.
+Points to "Customer Sentiment and Churn Prediction Agent" in "AIBAST Agents Library" and doesn't do it itself: Deliver AI-powered sentiment intelligence that detects churn risk early and enables proactive retention strategies.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/customer_sentiment_churn_stack/customer_sentiment_churn_agent.py

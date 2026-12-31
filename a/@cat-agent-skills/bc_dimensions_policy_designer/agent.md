@@ -1,6 +1,6 @@
 # BC Dimensions Policy Designer (@cat-agent-skills/bc_dimensions_policy_designer)
 
-Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.
+Points to "BC Dimensions Policy Designer" in "CAT Agent Skills" and doesn't do it itself: Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/bc-dimensions-policy-designer/

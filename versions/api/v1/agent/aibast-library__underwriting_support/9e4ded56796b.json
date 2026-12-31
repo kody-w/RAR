@@ -1,0 +1,43 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__underwriting_support",
+  "name": "Underwriting Support Agent",
+  "rar_name": "@aibast-library/underwriting_support",
+  "rappid": "rappid:@aibast-library/underwriting_support:b3160df73bd3be2c50909c0dc4dcf5af3ba25eefb693644e7d36e2f82e6eb688",
+  "_migrated_from": "rappid:@aibast-library/underwriting_support:ac529efd9f9799cf33a4e785c9f3f0f0f45bff63a09474ff2e8530c64f4576e2",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/underwriting_support:ac529efd9f9799cf33a4e785c9f3f0f0f45bff63a09474ff2e8530c64f4576e2"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "underwriting",
+    "insurance",
+    "risk",
+    "pricing",
+    "guidelines",
+    "financial_services"
+  ],
+  "description": "Points to \"Underwriting Support Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate commercial underwriting analysis to accelerate evaluations, improve pricing accuracy, and maintain full compliance.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 14.9,
+  "sha256": "ef5a0b3ba3bee84a74c2583d4ad4a2b771a4a44d0857579f913871156f006c87",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__underwriting_support.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/underwriting_support_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__underwriting_support.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__underwriting_support.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/underwriting_support_agent.py"
+}

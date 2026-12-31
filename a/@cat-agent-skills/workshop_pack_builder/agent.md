@@ -1,6 +1,6 @@
 # Workshop Pack Builder (@cat-agent-skills/workshop_pack_builder)
 
-Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.
+Points to "Workshop Pack Builder" in "CAT Agent Skills" and doesn't do it itself: Turn your decks, documents and URLs into a ready-to-run workshop on any topic: agenda, slide deck, facilitator guide and participant workbook, all grounded in your sources.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/workshop-pack-builder/

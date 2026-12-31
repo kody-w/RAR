@@ -1,6 +1,6 @@
 # Inventory Visibility Agent (@aibast-library/inventory_visibility)
 
-Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.
+Points to "Inventory Visibility Agent" in "AIBAST Agents Library" and doesn't do it itself: Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.
 
 It shows the idea on made-up data and lives in the AIBAST Agents Library. RAR only shows the way.
 The real one: https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/retail_cpg_stacks/inventory_visibility_stack/inventory_visibility_agent.py

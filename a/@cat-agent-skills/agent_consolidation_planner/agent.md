@@ -1,6 +1,6 @@
 # Agent Consolidation Planner (@cat-agent-skills/agent_consolidation_planner)
 
-Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.
+Points to "Agent Consolidation Planner" in "CAT Agent Skills" and doesn't do it itself: Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/agent-consolidation-planner/

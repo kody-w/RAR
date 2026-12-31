@@ -1,6 +1,6 @@
 # Agent Performance Triage (@cat-agent-skills/agent_performance_triage)
 
-Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.
+Points to "Agent Performance Triage" in "CAT Agent Skills" and doesn't do it itself: Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.
 
 It was made for Microsoft Copilot Studio and Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/agent-performance-triage/

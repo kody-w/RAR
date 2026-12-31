@@ -1,0 +1,42 @@
+{
+  "schema": "rar-pokedex-agent/1.0",
+  "id": "aibast-library__ask_hr",
+  "name": "Ask HR Agent",
+  "rar_name": "@aibast-library/ask_hr",
+  "rappid": "rappid:@aibast-library/ask_hr:3f3c07b47d8a44b54b0f1daeb75f901ae8b55321a3d975f2865f24dd69623664",
+  "_migrated_from": "rappid:@aibast-library/ask_hr:a3b1b56861d9c2a4fd401bf68079c646a38f129932afde9936595c9038fc20ab",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/ask_hr:a3b1b56861d9c2a4fd401bf68079c646a38f129932afde9936595c9038fc20ab"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
+  "publisher": "@aibast-library",
+  "category": "general",
+  "tags": [
+    "hr",
+    "human_resources",
+    "benefits",
+    "time_off",
+    "employee_self_service"
+  ],
+  "description": "Points to \"Ask HR Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.",
+  "author": "AIBAST",
+  "quality_tier": "frontier",
+  "requires_env": [],
+  "dependencies": [
+    "@rapp/basic_agent"
+  ],
+  "lines": 285,
+  "size_kb": 13.9,
+  "sha256": "bbe78a7552e829a24071e48aed3924d4d4a1f1640037e253811b08fc3866b38e",
+  "has_card": true,
+  "added_at": "2026-11-29T17:15:08Z",
+  "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",
+  "sprite_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/sprite/aibast-library__ask_hr.svg",
+  "py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/agents/@aibast-library/ask_hr_agent.py",
+  "card_url": null,
+  "api_py_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__ask_hr.py",
+  "api_card_url": null,
+  "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/agent/aibast-library__ask_hr.json",
+  "github_url": "https://github.com/kody-w/RAR/blob/main/agents/@aibast-library/ask_hr_agent.py"
+}

@@ -1,6 +1,6 @@
 # Knowledge Source Router (@cat-agent-skills/knowledge_source_router)
 
-Route country-specific SharePoint questions through Country metadata first, then search only the complete set of matching documents.
+Points to "Knowledge Source Router" in "CAT Agent Skills" and doesn't do it itself: Route country-specific SharePoint questions through Country metadata first, then search only the complete set of matching documents.
 
 It was made for Microsoft Copilot Studio, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/knowledge-source-router/

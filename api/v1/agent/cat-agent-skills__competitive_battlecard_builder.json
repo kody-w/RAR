@@ -3,15 +3,16 @@
   "id": "cat-agent-skills__competitive_battlecard_builder",
   "name": "Competitive Battlecard Builder",
   "rar_name": "@cat-agent-skills/competitive_battlecard_builder",
-  "rappid": "rappid:@cat-agent-skills/competitive_battlecard_builder:9ecfd877a9f0bfcf0ffaa0add0217d8f103506c31cdd2d5cd39095f1c8a0e6de",
-  "_migrated_from": "rappid:@cat-agent-skills/competitive_battlecard_builder:f5e0445eff779ea6daf15655cde588aea23ecb2ea89071f969924147821f4333",
+  "rappid": "rappid:@cat-agent-skills/competitive_battlecard_builder:6cac9ab0b56954628e3d59295a8e3be8fdfe905b1215e5b20f672f2944f02c53",
+  "_migrated_from": "rappid:@cat-agent-skills/competitive_battlecard_builder:9ecfd877a9f0bfcf0ffaa0add0217d8f103506c31cdd2d5cd39095f1c8a0e6de",
   "_migrated_from_all": [
     "rappid:@cat-agent-skills/competitive_battlecard_builder:bcf7b1584e879d861bd8e625f051d565b9f2e68612924dd6803158e903a9a2a6",
     "rappid:@cat-agent-skills/competitive_battlecard_builder:c3cce0bb200b7d1d6c994cfa97ee16c825cdbb63db55bb7e73d33f715e510e3d",
-    "rappid:@cat-agent-skills/competitive_battlecard_builder:f5e0445eff779ea6daf15655cde588aea23ecb2ea89071f969924147821f4333"
+    "rappid:@cat-agent-skills/competitive_battlecard_builder:f5e0445eff779ea6daf15655cde588aea23ecb2ea89071f969924147821f4333",
+    "rappid:@cat-agent-skills/competitive_battlecard_builder:9ecfd877a9f0bfcf0ffaa0add0217d8f103506c31cdd2d5cd39095f1c8a0e6de"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "publisher": "@cat-agent-skills",
   "category": "general",
   "tags": [
@@ -19,16 +20,16 @@
     "productivity",
     "comparison"
   ],
-  "description": "Build an interactive comparison app, either a sales battlecard advocating for your product against named competitors, or a neutral, unbiased comparison across two or more peer items with no side taken. Filterable by item and category, with live search, a compact scorecard, and copy-to-clipboard talking points. Every claim is tagged verified or unverified so nothing invented ends up in front of a\u2026",
+  "description": "Points to \"Competitive Battlecard Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Build an interactive comparison app, either a sales battlecard advocating for your product against named competitors, or a neutral, unbiased comparison across two or more peer items with no side taken. Filterable by item and category, with live search, a compact scorecard, and copy-to-clipboard talking points. Every claim is tagged verified or unverified so nothing invented ends up in front of a\u2026",
   "author": "Michael Heath",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 14.1,
-  "sha256": "80dd6bf4f9226e1a2bac8a30a1377e8d2d76b3bb913ac92132f7bb9ff458c5b9",
+  "lines": 283,
+  "size_kb": 14.8,
+  "sha256": "2624fe2d0fcccea1ef50409e45b1665ee2e2a13d7a61c71ec8ca48ee1e429c08",
   "has_card": true,
   "added_at": "2026-07-31T22:43:16-04:00",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

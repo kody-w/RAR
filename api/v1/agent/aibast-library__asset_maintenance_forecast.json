@@ -3,11 +3,13 @@
   "id": "aibast-library__asset_maintenance_forecast",
   "name": "Asset Maintenance Forecast Agent",
   "rar_name": "@aibast-library/asset_maintenance_forecast",
-  "rappid": "rappid:@aibast-library/asset_maintenance_forecast:5ab9de1d629cc0e4c7fae68f8287de0bfa818e67a4036ae98b3f0207da984ea0",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.2.0",
+  "rappid": "rappid:@aibast-library/asset_maintenance_forecast:aeca787e132dcfa46757b6f68da78859555e0f9c90784a713cbc9d325cc3092b",
+  "_migrated_from": "rappid:@aibast-library/asset_maintenance_forecast:5ab9de1d629cc0e4c7fae68f8287de0bfa818e67a4036ae98b3f0207da984ea0",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/asset_maintenance_forecast:5ab9de1d629cc0e4c7fae68f8287de0bfa818e67a4036ae98b3f0207da984ea0"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.2.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -19,16 +21,16 @@
     "budget",
     "wind"
   ],
-  "description": "Analyze a synthetic wind-farm telemetry snapshot for turbine risk, failure forecasting, maintenance budgets, and a draft bundled maintenance plan. Use for reliability and maintenance-planning questions only. The agent never creates work orders, schedules crews, or directs field work; a qualified asset owner must approve any action through future authenticated tools.",
+  "description": "Points to \"Asset Maintenance Forecast Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a synthetic wind-farm telemetry snapshot for turbine risk, failure forecasting, maintenance budgets, and a draft bundled maintenance plan. Use for reliability and maintenance-planning questions only. The agent never creates work orders, schedules crews, or directs field work; a qualified asset owner must approve any action through future authenticated tools.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 14.4,
-  "sha256": "f1130f4f61d282a6e36cebe0d27cbb6fbe8d1f01f86fdf9e86f82aed42dab355",
+  "lines": 285,
+  "size_kb": 15.2,
+  "sha256": "e2ff480cf241b8d978699be79bcf22fa1ea0ba147d8ee91357f15ec628fdf1ee",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

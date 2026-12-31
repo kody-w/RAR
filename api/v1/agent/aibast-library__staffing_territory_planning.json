@@ -3,11 +3,13 @@
   "id": "aibast-library__staffing_territory_planning",
   "name": "Staffing Territory Planning Agent",
   "rar_name": "@aibast-library/staffing_territory_planning",
-  "rappid": "rappid:@aibast-library/staffing_territory_planning:6c645251464dd443c725cb3ab161e272e7235346b30cb6424e83acd9c0d73e18",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@aibast-library/staffing_territory_planning:70e153e36df524a120a120d8ec87be1a1b605ccd340d7cece5b9376daf26ba68",
+  "_migrated_from": "rappid:@aibast-library/staffing_territory_planning:6c645251464dd443c725cb3ab161e272e7235346b30cb6424e83acd9c0d73e18",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/staffing_territory_planning:6c645251464dd443c725cb3ab161e272e7235346b30cb6424e83acd9c0d73e18"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -17,16 +19,16 @@
     "market_sizing",
     "sales_planning"
   ],
-  "description": "Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.",
+  "description": "Points to \"Staffing Territory Planning Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 14.2,
-  "sha256": "d03cd9f8007706116bf6b04235c3fa1be4d7744c2f2779925332415502c34e78",
+  "lines": 285,
+  "size_kb": 14.9,
+  "sha256": "6849222e12527df4ff6ce7c0061c2f41a4c6ddcc90add24f613e8e3cc3c39665",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -1,6 +1,6 @@
 # Holiday Recap (@cat-agent-skills/holiday_recap)
 
-Catch up after annual leave in one pass — a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions.
+Points to "Holiday Recap" in "CAT Agent Skills" and doesn't do it itself: Catch up after annual leave in one pass — a single prioritised briefing of the mail, meetings, and Teams conversations you missed, with deep links and one-click follow-up actions.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/holiday-recap/

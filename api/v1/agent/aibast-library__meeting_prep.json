@@ -3,11 +3,13 @@
   "id": "aibast-library__meeting_prep",
   "name": "Meeting Prep",
   "rar_name": "@aibast-library/meeting_prep",
-  "rappid": "rappid:@aibast-library/meeting_prep:e826a519ef7f7e0169d6121bc9b10a9851b00ad141b60b04519d896651e9a2a2",
-  "_migrated_from": null,
-  "_migrated_from_all": [],
-  "_migrated_from_note": null,
-  "version": "3.0.0",
+  "rappid": "rappid:@aibast-library/meeting_prep:f5b8f31c4b34b7fb2dc1e76dbd63031799fca67dde43f45a2d1c335ebb7621e9",
+  "_migrated_from": "rappid:@aibast-library/meeting_prep:e826a519ef7f7e0169d6121bc9b10a9851b00ad141b60b04519d896651e9a2a2",
+  "_migrated_from_all": [
+    "rappid:@aibast-library/meeting_prep:e826a519ef7f7e0169d6121bc9b10a9851b00ad141b60b04519d896651e9a2a2"
+  ],
+  "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
+  "version": "3.0.1",
   "publisher": "@aibast-library",
   "category": "general",
   "tags": [
@@ -17,16 +19,16 @@
     "briefing",
     "objection_handling"
   ],
-  "description": "Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.",
+  "description": "Points to \"Meeting Prep\" in \"AIBAST Agents Library\" and doesn't do it itself: Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.",
   "author": "AIBAST",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 274,
-  "size_kb": 13.2,
-  "sha256": "32f2165ba513061fdbf573b10cabf03091fc043961fe340700e343badd3aea68",
+  "lines": 285,
+  "size_kb": 13.9,
+  "sha256": "45575baf75f6aa668cce64323f8e06fca0aa35551afca2e20d9ba99f8255f993",
   "has_card": true,
   "added_at": "2026-11-29T17:15:08Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

@@ -3,13 +3,14 @@
   "id": "cat-agent-skills__pptx_template_applier",
   "name": "PowerPoint Template Applier",
   "rar_name": "@cat-agent-skills/pptx_template_applier",
-  "rappid": "rappid:@cat-agent-skills/pptx_template_applier:d3f3e8979e19fe346b5b7987e49d1e7964cf1d7e9937cfbc53ff0f628f09e3d6",
-  "_migrated_from": "rappid:@cat-agent-skills/pptx_template_applier:be684b2f7fc81c077c7c38789d2398a49a678d269ed7597a18602057a98c5185",
+  "rappid": "rappid:@cat-agent-skills/pptx_template_applier:fd472b12ec7fa2fc2ecb2622ee75a079015047e82c187ceeee0713728f7feca5",
+  "_migrated_from": "rappid:@cat-agent-skills/pptx_template_applier:d3f3e8979e19fe346b5b7987e49d1e7964cf1d7e9937cfbc53ff0f628f09e3d6",
   "_migrated_from_all": [
-    "rappid:@cat-agent-skills/pptx_template_applier:be684b2f7fc81c077c7c38789d2398a49a678d269ed7597a18602057a98c5185"
+    "rappid:@cat-agent-skills/pptx_template_applier:be684b2f7fc81c077c7c38789d2398a49a678d269ed7597a18602057a98c5185",
+    "rappid:@cat-agent-skills/pptx_template_applier:d3f3e8979e19fe346b5b7987e49d1e7964cf1d7e9937cfbc53ff0f628f09e3d6"
   ],
   "_migrated_from_note": "legacy identity string, read-forever; the canonical rappid above is authoritative",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "publisher": "@cat-agent-skills",
   "category": "productivity",
   "tags": [
@@ -21,16 +22,16 @@
     "rebrand",
     "visual_qa"
   ],
-  "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
+  "description": "Points to \"PowerPoint Template Applier\" in \"CAT Agent Skills\" and doesn't do it itself: Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
   "author": "Manuela Pichler",
   "quality_tier": "frontier",
   "requires_env": [],
   "dependencies": [
     "@rapp/basic_agent"
   ],
-  "lines": 272,
-  "size_kb": 13.6,
-  "sha256": "7c3697f19cb1a3197874df266cfacb437ded5fcb66d9806abb69c9ff19f98ff2",
+  "lines": 283,
+  "size_kb": 14.3,
+  "sha256": "aa28dab7a6a8dc908defcd7c448f78271de8d5306dd45802b7c47725a4240cc7",
   "has_card": true,
   "added_at": "2026-12-02T07:18:43Z",
   "parent_rappid": "rappid:@kody-w/rapp:9a8f0a4b5a710e20f4d819a0f37d2a4c9f113b5e78fb3c29e70b54fff48a38f9",

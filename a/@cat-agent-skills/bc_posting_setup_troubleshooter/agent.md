@@ -1,6 +1,6 @@
 # BC Posting Setup Troubleshooter (@cat-agent-skills/bc_posting_setup_troubleshooter)
 
-Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.
+Points to "BC Posting Setup Troubleshooter" in "CAT Agent Skills" and doesn't do it itself: Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.
 
 It was made for Microsoft Cowork, not for a Brainstem, and lives in CAT Agent Skills. RAR only shows the way.
 The real one: https://microsoft.github.io/cat-agent-skills/skills/bc-posting-setup-troubleshooter/
