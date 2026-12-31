@@ -29,5 +29,6 @@
   "slug": "comfyui_agent",
   "source_body_sha256": "8ec06e0ca87828ef8e09aaebcbedca66a1fcb77ba2a1f6a21e7d9aafa6474ec9",
   "source_url": "",
-  "status": "pending_review"
+  "status": "cancelled",
+  "cancelled_at": "2026-12-31T04:17:35.838595+00:00"
 }
