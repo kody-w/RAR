@@ -4,7 +4,7 @@
   "policy": "Append-only. Every path listed here has been published on main and must resolve forever. Add freely. Edit in place. Deprecate with a label. Never move, never rename, never delete.",
   "raw_base": "https://raw.githubusercontent.com/kody-w/RAR/main",
   "cdn_base": "https://cdn.jsdelivr.net/gh/kody-w/RAR@main",
-  "generated": "2026-12-31T21:31:35Z",
+  "generated": "2026-12-31T23:03:29Z",
   "count": 2031,
   "paths": {
     "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py": {
@@ -8226,7 +8226,8 @@
     "docs/stats.html",
     "blog/posts/016-deck-first-design.html",
     "stacks/articulation-trainer/play-articulation-trainer.html",
-    "stacks/petri-dish/petri-dish.card.html"
+    "stacks/petri-dish/petri-dish.card.html",
+    "stacks/rapp-1/rapp-1.card.html"
   ],
   "files": [
     "stacks/agent-team/.from-rapp-store",
@@ -9645,6 +9646,11 @@
     "stacks/petri-dish/README.md",
     "stacks/petri-dish/pack.json",
     "stacks/petri-dish/petri-dish.card.html",
-    "stacks/petri-dish/petri_dish_agent.py"
+    "stacks/petri-dish/petri_dish_agent.py",
+    "a/rapp-1/index.html",
+    "stacks/rapp-1/README.md",
+    "stacks/rapp-1/pack.json",
+    "stacks/rapp-1/petri_dish_agent.py",
+    "stacks/rapp-1/rapp-1.card.html"
   ]
 }
