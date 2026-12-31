@@ -137,7 +137,7 @@
       ]
     },
     {
-      "bytes": 676519,
+      "bytes": 677612,
       "channel": "native",
       "files": 40,
       "id": "native-09",
@@ -27055,22 +27055,22 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "592271e7e8897398fa26d637b9d33d2cf1a221fa0656d130a69594e02487762e",
+          "sha256": "d25517115f431ba421966b4cd5fcbf372a32fbc4b349339bc332b2cd46cff2c7",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-microsoft-deck-studio/SKILL.md"
         },
         {
           "path": "microsoft_deck_studio_agent.py",
-          "sha256": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0",
+          "sha256": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-microsoft-deck-studio/microsoft_deck_studio_agent.py"
         },
         {
           "path": "rapp/agent.lock.json",
-          "sha256": "cee53ae746b78db6bffe3ce6f0509306b114905949fc000534730cee6319dac6",
+          "sha256": "2ce4bcd92e7aae8fe6624032b64e469edefca1ceb92c4d8dd5db6c06bb59c96c",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-microsoft-deck-studio/rapp/agent.lock.json"
         },
         {
           "path": "rapp/toasted.md",
-          "sha256": "35b1fde8b39a92410b2d67a0ba42d4e041111fc0f894aef394f382ae97b637bc",
+          "sha256": "da6129caa746ac81f5f18ba7770a941ceb321463291e51d41d4ddab6ebb9be24",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-microsoft-deck-studio/rapp/toasted.md"
         },
         {
@@ -27089,7 +27089,7 @@
             "type": "string"
           },
           "spec": {
-            "description": "Deck spec as a JSON object or JSON string: {deck:{wordmark,footLeft,pageLabel}, slides:[{layout, ...}]}. See the agent docstring for each layout's fields; {h}...{/h} highlights a headline span.",
+            "description": "Deck spec as a JSON object or JSON string: {deck:{wordmark,footLeft,pageLabel,logo}, slides:[{layout, ...}]}. See the agent docstring for each layout's fields; {h}...{/h} highlights a headline span.",
             "type": "string"
           }
         },
@@ -27100,11 +27100,11 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-microsoft-deck-studio",
-      "skill_sha256": "592271e7e8897398fa26d637b9d33d2cf1a221fa0656d130a69594e02487762e",
-      "source_commit": "bc0f16918fee9b223608e0f3967fa6e32ed8000b",
+      "skill_sha256": "d25517115f431ba421966b4cd5fcbf372a32fbc4b349339bc332b2cd46cff2c7",
+      "source_commit": "553b546312fb7b4d6d80e31a5b71ef76c66c524c",
       "source_kind": "rar-agent",
-      "source_sha256": "1ff2b23806ff4a7ce64b9b4d21f249ac53e9a6efd5b57b839e95a9077e2e68f0",
-      "version": "1.0.1"
+      "source_sha256": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8",
+      "version": "1.0.2"
     },
     {
       "bundle": "native-09",
