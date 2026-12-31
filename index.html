@@ -406,6 +406,7 @@ header {
 <script src="nav.js" defer></script>
 <script src="scripts/find.js" defer></script>
 <script src="scripts/get.js" defer></script>
+<script src="scripts/open_card.js" defer></script>
 </head>
 <body>
 <nav id="rar-nav" aria-label="Primary">
@@ -784,7 +785,7 @@ function renderRecentlyAdded() {
           const t = addedTs(a);
           const ago = t ? timeAgo(t) : '';
           return `<div class="ra-card">
-            <div class="ra-title"><a href="a/${esc(a.name)}/">${esc(a.display_name)}</a></div>
+            <div class="ra-title"><a href="a/${esc(a.name)}/" data-card="${esc(a.name)}">${esc(a.display_name)}</a></div>
             <div class="ra-desc">${esc(a.say || a.description)}</div>
             <div class="ra-meta">
               <span class="cat-badge">${(a.category || '').replace(/_/g,' ')}</span>
@@ -907,7 +908,7 @@ function card(a) {
     : `<button class="add-cart-btn ${inCart ? 'in-cart' : ''}" onclick="toggleCartItem('${esc(a.name)}')" data-pick="${esc(a.name)}" title="${inCart ? 'Picked' : 'Pick it'}" aria-label="${inCart ? 'Take out' : 'Pick'} ${esc(a.display_name)}">${inCart ? '&#10003;' : '+'}</button>`;
   return `
     <div class="agent-card">
-      <div class="card-name">${lockBadge}<a href="a/${esc(a.name)}/">${esc(a.display_name)}</a></div>
+      <div class="card-name">${lockBadge}<a href="a/${esc(a.name)}/" data-card="${esc(a.name)}">${esc(a.display_name)}</a></div>
       <div class="card-desc">${esc(a.say || a.description)}</div>
       ${metricBadges(a)}
       <div class="card-footer">
@@ -1173,17 +1174,18 @@ function answerFor(r, said) {
   const ifNot = r.named ? '' : `<p class="note">Not what you meant? Ask your AI, it may know how. ${mine(true)}</p>`;
   if (r.kind === 'does') {
     const c = r.cards[0].card, also = list(r.cards.slice(1), 'Also close');
-    if (c.built_in) return box(esc(c.title), `${esc(c.say || c.what)} Every <a href="install.html">Brainstem</a>, the AI on your own computer, already has this. Just ask it.`, mine()) + also;
+    const its = ` <a class="plain" href="${esc(c.page || `a/${c.name}/`)}" data-card="${esc(c.name)}">Open the card</a>`;   // scripts/open_card.js shows it right here
+    if (c.built_in) return box(esc(c.title), `${esc(c.say || c.what)} Every <a href="install.html">Brainstem</a>, the AI on your own computer, already has this. Just ask it.`, mine() + its) + also;
     if (c.elsewhere) {
-      return box(esc(c.title), esc(c.say || c.what), `<a class="get" href="${esc(c.elsewhere.url)}">Open it there</a>`, `<p class="note">${esc(c.elsewhere.say)}</p>${ifNot}`) + also;
+      return box(esc(c.title), esc(c.say || c.what), `<a class="get" href="${esc(c.elsewhere.url)}">Open it there</a>${its}`, `<p class="note">${esc(c.elsewhere.say)}</p>${ifNot}`) + also;
     }
     const needs = c.needs ? ` <span class="needs">You'll need ${esc(c.needs)}.</span>` : '';
     // A few stacks put nothing into a Brainstem. Their button says what it does instead.
-    if (c.opens) return box(esc(c.title), esc(c.say || c.what) + needs, `<a class="get" href="${esc(c.opens[1])}">${esc(c.opens[0])}</a>${c.opens[1] === c.page ? '' : ` <a class="plain" href="${esc(c.page)}">Read it first</a>`}`, ifNot) + also;
+    if (c.opens) return box(esc(c.title), esc(c.say || c.what) + needs, `<a class="get" href="${esc(c.opens[1])}">${esc(c.opens[0])}</a>${its}${c.opens[1] === c.page ? '' : ` <a class="plain" href="${esc(c.page)}">Read it first</a>`}`, ifNot) + also;
     // What was asked goes along, so that one paste is enough. Somebody who typed only its name has asked for nothing yet.
     const asked = r.named ? '' : ` Then use it for this: ${said}`;
     const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}${asked ? ', tries it out, and then tries what you asked' : ' and tries it out'}.`, false, true);
-    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get)} <a class="plain" href="${esc(c.page)}">Read it first</a>`, ifNot) + also;
+    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get)}${its} <a class="plain" href="${esc(c.page)}">Read it first</a>`, ifNot) + also;
   }
   if (r.kind === 'rar') {
     const c = r.card;

@@ -2,7 +2,7 @@
   "card": "rar/2",
   "catalog": "kody-w/RAR",
   "wordlist_sha256": "b0c95bc1a1264ab2e3173c38a0c2c21815523009e609d4274c5fe28c94989fed",
-  "count": 474,
+  "count": 475,
   "cards": [
     {
       "card": "rar/2",
@@ -8130,6 +8130,26 @@
       },
       "seed_aliases": [
         "1139286654574403584"
+      ],
+      "verified": true
+    },
+    {
+      "card": "rar/2",
+      "kind": "stack",
+      "seed": "313944496090280198711",
+      "chant": "JAUNT LARCH CREED SUNDER INFERNO ROYAL DIRE",
+      "name": "petri-dish",
+      "title": "Petri Dish",
+      "what": "The eight RAPP papers on one card, as cells within cells, linked to each other. Hand the one file to a person or an AI: it can be read with no internet, and an answer is the next frame in the chain.",
+      "by": "RAR",
+      "version": "1.0.0",
+      "files": {
+        "stacks/petri-dish/README.md": "d5f3d49bb4ddd74d34fb15d519b1c2d9e9c0e46e0728fc2e9f3164d0d8952466",
+        "stacks/petri-dish/petri-dish.card.html": "4c040bf2da71815f79279b59b36a8174731e2888489e71b92a87080db75cd2d8",
+        "stacks/petri-dish/petri_dish_agent.py": "f1fd42cbdb82a77ae8ae06b35c3abfefeadeab96886ab4caaba608f327e613e0"
+      },
+      "seed_aliases": [
+        "3232426562414452736"
       ],
       "verified": true
     },

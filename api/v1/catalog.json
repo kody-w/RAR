@@ -1,7 +1,7 @@
 {
   "schema": "rar-catalog/1.0",
   "description": "Every agent in RAR as a lean record. Fetch this one file to render a complete browsable catalog with no further requests, no backend, no authentication and no GitHub account. stack_packs lists every installable pack, including retired packs with status and retirement metadata.",
-  "generated": "2026-12-29T19:02:11Z",
+  "generated": "2026-12-31T13:43:17Z",
   "count": 402,
   "self_url": "https://raw.githubusercontent.com/kody-w/RAR/main/api/v1/catalog.json",
   "agents": [
@@ -18976,6 +18976,7 @@
       "_seed": 13858724686977835008,
       "_incantation": "FORGE CHISEL PANTHER SCHEME CLASP THORN STAMP",
       "adds": 1,
+      "say": "A 3 minute speech game on one card you can hand over. It works with no internet, and you score yourself.",
       "_seed_text": "13858724686977835008"
     },
     {
@@ -20675,6 +20676,38 @@
       "say": "Files leases, policies and warranties, and reminds you in chat the week before a due date it found.",
       "needs": "a Mac or Linux computer, the PDF reader pypdf installed, and a text copy of any scans",
       "_seed_text": "1139286654574403584"
+    },
+    {
+      "name": "petri-dish",
+      "display_name": "Petri Dish",
+      "version": "1.0.0",
+      "schema": "rapp-rar-stack/1.2",
+      "status": "current",
+      "path": "stacks/petri-dish",
+      "purpose": "The eight RAPP papers on one card, as cells within cells, linked to each other. Hand the one file to a person or an AI: it can be read with no internet, and an answer is the next frame in the chain.",
+      "files": {
+        "README.md": {
+          "sha256": "d5f3d49bb4ddd74d34fb15d519b1c2d9e9c0e46e0728fc2e9f3164d0d8952466",
+          "verified": true
+        },
+        "petri-dish.card.html": {
+          "sha256": "4c040bf2da71815f79279b59b36a8174731e2888489e71b92a87080db75cd2d8",
+          "verified": true
+        },
+        "petri_dish_agent.py": {
+          "sha256": "f1fd42cbdb82a77ae8ae06b35c3abfefeadeab96886ab4caaba608f327e613e0",
+          "verified": true
+        }
+      },
+      "_verified": true,
+      "maturity": "staging",
+      "shelf": "pack",
+      "_seed": 3232426562414452736,
+      "_incantation": "FORGE CHISEL PANTHER TINCTURE LODESTONE EPIPHANY BLADE",
+      "adds": 1,
+      "say": "Reads the card that holds all eight RAPP papers, checks it, and writes your answer as the next turn.",
+      "needs": "the card petri-dish.card.html, or a dish somebody handed you",
+      "_seed_text": "3232426562414452736"
     },
     {
       "name": "pii-scout",

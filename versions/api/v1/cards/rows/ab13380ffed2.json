@@ -1,0 +1,12 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/cards.json",
+"sha256": "3eb370c2f3cf0cec2aae6496c3533f24fecac5067d3a7136d51759a827b7c1d2",
+"rows": ["cdb562e24767", "005123001ad3", "1a044bef5d8d", "be81689a2ab5", "e7764835ca40", "3bcd4b9ede0c", "19f97f16efc8", "30f974b1f172", "a1cd1f204f94", "50d87b776aad", "d5d2ede41947", "ae205744ef4f", "3bcc89f6950c", "14d895046158", "237a6c72a49d", "cab08d9c639f", "5f73dc5f2081", "4e8c43d7db8c", "8d9ffba80ae7", "5f735789c497", "0cb4c9b2c4d1", "2f4cf059f5fc", "263446965a24", "4403aefc0733", "18fd47ecacc8", "dfc9efcdcac2", "3d3518d04fea", "5afcf57f07ea", "d5b670ea1f44", "ef0a896af2c3"],
+"new": {
+"66c7e249370d": "  \"count\": 475,\n",
+"edbdd064622b": "    {\n      \"card\": \"rar/2\",\n      \"kind\": \"stack\",\n      \"seed\": \"313944496090280198711\",\n      \"chant\": \"JAUNT LARCH CREED SUNDER INFERNO ROYAL DIRE\",\n      \"name\": \"petri-dish\",\n      \"title\": \"Petri Dish\",\n      \"what\": \"The eight RAPP papers on one card, as cells within cells, linked to each other. Hand the one file to a person or an AI: it can be read with no internet, and an answer is the next frame in the chain.\",\n      \"by\": \"RAR\",\n      \"version\": \"1.0.0\",\n      \"files\": {\n        \"stacks/petri-dish/README.md\": \"d5f3d49bb4ddd74d34fb15d519b1c2d9e9c0e46e0728fc2e9f3164d0d8952466\",\n        \"stacks/petri-dish/petri-dish.card.html\": \"4c040bf2da71815f79279b59b36a8174731e2888489e71b92a87080db75cd2d8\",\n        \"stacks/petri-dish/petri_dish_agent.py\": \"f1fd42cbdb82a77ae8ae06b35c3abfefeadeab96886ab4caaba608f327e613e0\"\n      },\n      \"seed_aliases\": [\n        \"3232426562414452736\"\n      ],\n      \"verified\": true\n    },\n",
+"cdb562e24767": ["45dbcb7ea73c", "b814f4752669", "892d58a7962a", "66c7e249370d", "5e4c97668853", "19c79110406f", "2884055739b4", "b3acbf7fe60e", "d57c358848a6", "02de6b62258e", "b8038c744dca", "9645d1f6145e", "d0296a76f616", "4bbe6e0b69aa", "a1f37cc49eed", "977588caae8f", "7e404201a366", "510b0140bf5f", "bced600260c1", "31047bc4364e", "a129862e64e9", "496f0ff1269a", "fc271c8883e0"],
+"18fd47ecacc8": ["d8cfa7c55c6c", "3fa73c1c6e0a", "410b2526e6b7", "e0ae6a03faf9", "dc210cfdfc1d", "fa6176e51bfd", "c92bc378ec5e", "97528da967f7", "52a5333d8736", "edbdd064622b", "cef83d07a754", "837d974cffe7", "80e9e10e88d6", "e2068f25eba1", "cadd365698b6", "33cd9c03b54e", "8c865e17fa03", "91a2f75f3c18", "a5be1b746060"]
+}
+}
