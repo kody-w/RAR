@@ -18,6 +18,9 @@ from tools.stamp_ticket import ROOT, SITE, agent_path, page_url, ticket_text
 SKILL_URL = "https://kody-w.github.io/grail-layers/skills/rar-easy-mode/SKILL.md"
 COPIED = ("Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. "
           "It adds {} and tries it out.")
+# Seen on clean machines on 26 December 2026: the first Brainstem took five to six minutes.
+SLOW = " If you have no Brainstem yet, it installs one first. That takes about six minutes, and asks you to sign in with GitHub."
+ADDED = "Copied. Paste it into an AI that can run commands on your computer, like Claude Code or Codex. It needs no Brainstem."
 ASKS = ROOT / "state" / "asks.json"
 WORDS = json.loads(ASKS.read_text(encoding="utf-8")) if ASKS.exists() else {}
 SAID, BUILT_IN = WORDS.get("cards", {}), WORDS.get("built_in", [])
@@ -25,6 +28,14 @@ SAID, BUILT_IN = WORDS.get("cards", {}), WORDS.get("built_in", [])
 COPIES = ROOT / "scout" / "catalog" / "catalog.json"
 FOLDERS = {s["identity"]: f"scout/bundles/{s['bundle']}/skills/{s['skill_name']}"
            for s in (json.loads(COPIES.read_text(encoding="utf-8"))["skills"] if COPIES.exists() else []) if s.get("source_kind") == "rar-agent"}
+
+
+def alone(name: str) -> str:
+    """The folder of a skill that any AI can use by itself, or nothing: some only make sense inside a Brainstem."""
+    works = name in FOLDERS and name not in BUILT_IN and not SAID.get(name, {}).get("stuck")
+    return FOLDERS[name] if works and "rainstem" not in WORDS.get("skills", {}).get(name, {}).get("needs", "") else ""
+
+
 # The front page's own colours: "Read it first" leads here, and it has to feel like the same place.
 PAGE_STYLE = """
 :root{color-scheme:dark;--bg:#0d1117;--ink:#e6edf3;--muted:#8b949e;--line:#30363d;--accent:#58a6ff}
@@ -86,6 +97,12 @@ def elsewhere(agent: dict) -> bool:
 def get_line(name: str) -> str:
     """What "Get it" copies: the same line as on the front page."""
     return f"Follow {SKILL_URL} and give me {name}. Test it for me."
+
+
+def add_line(folder: str) -> str:
+    """The line for any AI, with no Brainstem. It says yes to a free package: without that, an AI stops and asks (tried on 31 December 2026)."""
+    return (f"Add this one skill to yourself: https://github.com/kody-w/RAR/tree/main/{folder} (the whole folder, and nothing else from there; "
+            "its SKILL.md says how to run it). If it needs a free Python package, install it. Then use it once and show me what it does.")
 
 
 def agent_markdown(agent: dict) -> str:
@@ -153,10 +170,12 @@ def page(name: str, title: str, say: str, needs: str, body: str, files: list[str
         body += (f'<p><button type="button" class="plain" data-copy="{escape(ask, quote=True)}" '
                  'data-after="Copied. Paste it into any AI that can open a web address.">Have your AI explain it first</button>')
         if name in FOLDERS and name not in BUILT_IN and "RAR doesn't have" not in SAID.get(name, {}).get("stuck", ""):
-            add = (f"Add this one skill to yourself: https://github.com/kody-w/RAR/tree/main/{FOLDERS[name]} (the whole folder, and nothing else "
-                   "from there; its SKILL.md says how to run it). Then use it once and show me what it does.")
-            body += (f' &middot; <button type="button" class="plain" data-copy="{escape(add, quote=True)}" data-after="Copied. Paste it into an AI that '
-                     'can run commands on your computer, like Claude Code or Codex. It needs no Brainstem.">Use it without a Brainstem</button>')
+            if alone(name):   # the big button does that already
+                body += (f' &middot; <button type="button" class="plain" data-copy="{escape(get_line(name), quote=True)}" '
+                         f'data-after="{escape(COPIED.format(title) + SLOW, quote=True)}">Add it to a Brainstem</button>')
+            else:
+                body += (f' &middot; <button type="button" class="plain" data-any-ai data-copy="{escape(add_line(FOLDERS[name]), quote=True)}" '
+                         f'data-after="{ADDED}">Use it without a Brainstem</button>')
         body += '</p>\n'
     if "data-copy=" in body:
         body += '<p class="done" role="status"></p>\n'
@@ -189,12 +208,14 @@ def page(name: str, title: str, say: str, needs: str, body: str, files: list[str
 
 def take(name: str, title: str) -> str:
     """The button, and the same line in words for somebody without JavaScript."""
-    line = escape(get_line(name), quote=True)
+    folder = alone(name)
+    line, after = (add_line(folder), ADDED) if folder else (get_line(name), COPIED.format(title) + SLOW)
+    line = escape(line, quote=True)
     said = SAID.get(name, {}).get("asks") or []
     return (
-        f'<p><button type="button" class="get" data-copy="{line}" data-after="{escape(COPIED.format(title), quote=True)}" data-start>Get it</button></p>\n'
+        f'<p><button type="button" class="get"{" data-any-ai" if folder else ""} data-copy="{line}" data-after="{escape(after, quote=True)}" data-start>Get it</button></p>\n'
         f'<noscript><p>Paste this into your AI: <span class="words">{line}</span></p></noscript>\n'
-        + (f"<p>Then say to your Brainstem: \u201c{escape(said[0])}\u201d</p>\n" if said else "")
+        + (f"<p>Then say to your {'AI' if folder else 'Brainstem'}: \u201c{escape(said[0])}\u201d</p>\n" if said else "")
     )
 
 

@@ -452,7 +452,7 @@ header {
       <input type="text" id="ask-words" aria-labelledby="ask-title" placeholder="In your own words" autocomplete="off" enterkeyhint="search">
       <button type="submit">Find it</button>
     </form>
-    <p class="try" id="try" aria-label="Examples"><button type="button">read me a PDF</button> <button type="button">did they charge me twice?</button> <button type="button">what is this?</button></p>
+    <p class="try" id="try" aria-label="Examples"><button type="button">make me slides</button> <button type="button">check my website</button> <button type="button">what is this?</button></p>
     <div id="answer" aria-live="polite"></div>
     <noscript><p class="try">This page needs JavaScript to answer. Without it, <a href="https://github.com/kody-w/RAR/tree/main/agents">look through the agents on GitHub</a>.</p></noscript>
   </section>
@@ -1184,8 +1184,10 @@ function answerFor(r, said) {
     if (c.opens) return box(esc(c.title), esc(c.say || c.what) + needs, `<a class="get" href="${esc(c.opens[1])}">${esc(c.opens[0])}</a>${its}${c.opens[1] === c.page ? '' : ` <a class="plain" href="${esc(c.page)}">Read it first</a>`}`, ifNot) + also;
     // What was asked goes along, so that one paste is enough. Somebody who typed only its name has asked for nothing yet.
     const asked = r.named ? '' : ` Then use it for this: ${said}`;
-    const get = copies('Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}${asked ? ', tries it out, and then tries what you asked' : ' and tries it out'}.`, false, true);
-    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get)}${its} <a class="plain" href="${esc(c.page)}">Read it first</a>`, ifNot) + also;
+    // Most skills need no Brainstem, so nobody has to install one first. The line says yes to a free package, or the AI would stop and ask.
+    const brainstem = plain => copies(plain ? 'Add it to a Brainstem' : 'Get it', `Follow ${EASY} and give me ${c.name}. Test it for me.${asked}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}${asked ? ', tries it out, and then tries what you asked' : ' and tries it out'}. If you have no Brainstem yet, it installs one first. That takes about six minutes, and asks you to sign in with GitHub.`, plain, !plain);
+    const get = c.alone ? copies('Get it', `Add this one skill to yourself: https://github.com/kody-w/RAR/tree/main/${c.alone} (the whole folder, and nothing else from there; its SKILL.md says how to run it). If it needs a free Python package, install it.${asked || ' Then use it once and show me what it does.'}`, `Copied. Paste it into an AI that can run commands on your computer: Copilot in VS Code, Claude Code or Codex. It adds ${c.title}${asked ? ' and does what you asked' : ' and tries it out'}.`, false, true) : brainstem(false);
+    return box(esc(c.title), esc(c.say || c.what) + (c.made_up && !c.say ? ' It works on made-up data.' : '') + needs, `${onComputer(get)}${its} <a class="plain" href="${esc(c.page)}">Read it first</a>${c.alone && !onPhone ? ' ' + brainstem(true) : ''}`, ifNot) + also;
   }
   if (r.kind === 'rar') {
     const c = r.card;

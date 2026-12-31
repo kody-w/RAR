@@ -197,7 +197,12 @@
     return h.score >= P.firm && h.near >= P.like && h.missed <= P.missed && parts(index, text).length > 1;
   }
 
+  /* Where the thing is says nothing about what to do with it: an address, or "in my Documents folder". */
+  var WHERE = /https?:\/\/\S+|\b(that is |thats |that's )?(in|from|on|inside) (my|the) (documents|downloads|desktop)( folder)?\b/gi;
+
   function ask(index, text) {
+    var whole = String(text || ""), bare = whole.replace(WHERE, " ").trim();
+    if (words(bare).length > 1) text = bare;   // "find something in my documents" is about the documents
     var own = named(index, text), able = own.filter(function (c) { return c.kind === "does"; });
     if (able.length) return { kind: "does", named: true, cards: able.slice(0, 3).map(function (c) { return { kind: "does", card: c.card, near: 1, score: 1 }; }) };
     if (own.length) return { kind: "stuck", named: true, card: own[0].card, cards: [] };
