@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-procurement-support"
-description: "Identify and optimize savings opportunities across vendors, contracts, and purchasing cycles to reduce costs and increase procurement efficiency."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/procurement_support", "rar_sha256": "c0a15062752261a5e6f6e3ed148ff841c7c4b11e1cf0c384e251836c6c183ca6", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.2.0", "author": "AIBAST", "tags": ["procurement", "discounts", "contracts", "licenses", "purchase_orders"]}
+description: "Points to \"Discount Finder Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Identify and optimize savings opportunities across vendors, contracts, and purchasing cycles to reduce costs and increase procurement efficiency."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/procurement_support", "rar_sha256": "470a520725aec516d7e97bfdf18e1740f775c6e846d1fbe6808d0cfd308cbc63", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.2.1", "author": "AIBAST", "tags": ["procurement", "discounts", "contracts", "licenses", "purchase_orders"]}
 ---
 
 # Discount Finder Agent
 
-Identify and optimize savings opportunities across vendors, contracts, and purchasing cycles to reduce costs and increase procurement efficiency.
+Points to "Discount Finder Agent" in "AIBAST Agents Library" and doesn't do it itself: Identify and optimize savings opportunities across vendors, contracts, and purchasing cycles to reduce costs and increase procurement efficiency.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/general_stacks/procurement_support_stack/procurement_support_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`procurement_support_agent.py` is `@aibast-library/procurement_support` 3.2.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`procurement_support_agent.py` is `@aibast-library/procurement_support` 3.2.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

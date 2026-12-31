@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-fsi-commercial-banking"
-description: "Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/fsi_commercial_banking", "rar_sha256": "fdd4f4be4929a87432ef5c5e32a6bb15972a4af32c5bd22818b56a3ccc12c91c", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.2", "author": "Microsoft", "tags": ["financial_services", "commercial_banking", "credit", "covenants", "spreading"]}
+description: "Points to \"Commercial Banking\" in \"CAT Agent Skills\" and doesn't do it itself: Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/fsi_commercial_banking", "rar_sha256": "2647d9b34640a3cb79746d015602b85d90f481ff8695880696aca33954546a9e", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.3", "author": "Microsoft", "tags": ["financial_services", "commercial_banking", "credit", "covenants", "spreading"]}
 ---
 
 # Commercial Banking
 
-Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.
+Points to "Commercial Banking" in "CAT Agent Skills" and doesn't do it itself: Spreads, credit memos, annual review packets, covenant checks, borrower research, and RM call prep for commercial banking credit and coverage teams.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/fsi-commercial-banking/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`fsi_commercial_banking_agent.py` is `@cat-agent-skills/fsi_commercial_banking` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`fsi_commercial_banking_agent.py` is `@cat-agent-skills/fsi_commercial_banking` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

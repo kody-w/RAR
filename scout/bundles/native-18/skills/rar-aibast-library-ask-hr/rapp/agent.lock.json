@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/ask_hr",
   "agent_file": "ask_hr_agent.py",
-  "agent_sha256": "50cbf58c92cfb74156df9cac3ea91281173ea2d0c1ed7084b9d6d86e8bb04403",
+  "agent_sha256": "bbe78a7552e829a24071e48aed3924d4d4a1f1640037e253811b08fc3866b38e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AskHr",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.",
+    "description": "Points to \"Ask HR Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide self-service HR inquiry handling that transforms the process from a manual ticket-based system to intelligent, automated resolutions.",
     "display_name": "Ask HR Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/human_resources_stacks/ask_hr_stack/ask_hr_agent.py"
@@ -45,7 +45,7 @@
       "time_off",
       "employee_self_service"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

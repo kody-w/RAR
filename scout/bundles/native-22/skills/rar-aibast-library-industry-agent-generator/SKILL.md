@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-industry-agent-generator"
-description: "Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/industry_agent_generator", "rar_sha256": "42c39fbcfe30ee75bb2d22b38aebcd038f0b11ea9b6a336e8a3ab80e1a7660e3", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["meta", "generator", "scaffolding", "constitution", "agent_authoring"]}
+description: "Points to \"Industry Agent Generator\" in \"AIBAST Agents Library\" and doesn't do it itself: Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/industry_agent_generator", "rar_sha256": "8b5dbd18209cbbdab35569a371d2ce73581c2a8f8bcfb89f220f8db7ff035bfe", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["meta", "generator", "scaffolding", "constitution", "agent_authoring"]}
 ---
 
 # Industry Agent Generator
 
-Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases.
+Points to "Industry Agent Generator" in "AIBAST Agents Library" and doesn't do it itself: Generates a complete, constitution-compliant AIBAST industry solution agent from a one-pager brief, with its locked demo cases.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/templates/industry_agent_generator_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`industry_agent_generator_agent.py` is `@aibast-library/industry_agent_generator` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`industry_agent_generator_agent.py` is `@aibast-library/industry_agent_generator` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

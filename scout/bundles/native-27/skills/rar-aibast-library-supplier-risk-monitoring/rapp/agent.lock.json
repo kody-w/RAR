@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/supplier_risk_monitoring",
   "agent_file": "supplier_risk_monitoring_agent.py",
-  "agent_sha256": "516ab85b61fd849637fe919c15bbbf2bd081df982707efb472be1dcbdd56febc",
+  "agent_sha256": "cea780de257e530eb5653bc6d8f6df0d0c6891bf9df2ddacbf974dddd48f60a6",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SupplierRiskMonitoring",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyze a fixed synthetic supplier-risk snapshot and recommend review-ready mitigation options. Never contact suppliers, change sourcing, place orders, or approve procurement action.",
+    "description": "Points to \"Supply Risk Monitoring Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a fixed synthetic supplier-risk snapshot and recommend review-ready mitigation options. Never contact suppliers, change sourcing, place orders, or approve procurement action.",
     "display_name": "Supply Risk Monitoring Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/supplier_risk_monitoring_stack/supplier_risk_monitoring_agent.py"
@@ -45,7 +45,7 @@
       "supply_chain",
       "manufacturing"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

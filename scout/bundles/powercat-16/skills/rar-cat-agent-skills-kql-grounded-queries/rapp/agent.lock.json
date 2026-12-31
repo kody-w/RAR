@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/kql_grounded_queries",
   "agent_file": "kql_grounded_queries_agent.py",
-  "agent_sha256": "7daf485d3c33b538d95d4729ff6740ef000e421ca7157dc83ab530de115ab03a",
+  "agent_sha256": "929035cdfc24258b9e5ffaf0333b3ac7e0023ebedca2fc8ccebf3068ed215407",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "KqlGroundedQueries",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Writes KQL for Sentinel, Log Analytics and Defender XDR without inventing table or column names — checks every identifier against its real source, Microsoft documentation or your own tenant's schema, and stops instead of guessing.",
+    "description": "Points to \"KQL Grounded Queries\" in \"CAT Agent Skills\" and doesn't do it itself: Writes KQL for Sentinel, Log Analytics and Defender XDR without inventing table or column names — checks every identifier against its real source, Microsoft documentation or your own tenant's schema, and stops instead of guessing.",
     "display_name": "KQL Grounded Queries",
     "name": "@cat-agent-skills/kql_grounded_queries",
     "platforms": [
@@ -43,7 +43,7 @@
       "detection_engineering",
       "grounding"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -76,5 +76,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

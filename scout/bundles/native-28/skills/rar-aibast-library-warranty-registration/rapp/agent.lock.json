@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/warranty_registration",
   "agent_file": "warranty_registration_agent.py",
-  "agent_sha256": "69862ebeb7541ba96c111153f2d6704d5e06d2055583bff20a5d2c7469ef3097",
+  "agent_sha256": "a6eb1165d21230840e8c5a1d61343d1a21976348ce50e3fb1820b78d99beae73",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WarrantyRegistration",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Give equipment dealers one place to check warranty coverage, pre-check claims, validate serials and prepare product registrations, so covered repairs move faster and no unit misses its registration window.",
+    "description": "Points to \"Warranty and Registration Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Give equipment dealers one place to check warranty coverage, pre-check claims, validate serials and prepare product registrations, so covered repairs move faster and no unit misses its registration window.",
     "display_name": "Warranty and Registration Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/warranty_registration_stack/warranty_registration_agent.py"
@@ -45,7 +45,7 @@
       "dealer_service",
       "aftermarket"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

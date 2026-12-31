@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/pipeline_velocity",
   "agent_file": "pipeline_velocity_agent.py",
-  "agent_sha256": "a7769219dbeafadbaf2aebe683e16551eb2fb563b3974d592911889952b71f7e",
+  "agent_sha256": "80926d52bb7e96b495c8dbdf07d6649880e39dd0bbb24b4063c72c00ae3af085",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PipelineVelocity",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline.",
+    "description": "Points to \"Pipeline Velocity\" in \"AIBAST Agents Library\" and doesn't do it itself: Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline.",
     "display_name": "Pipeline Velocity",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/pipeline_velocity_agent.py"
@@ -45,7 +45,7 @@
       "deal_progression",
       "analytics"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-prior-authorization"
-description: "Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/prior_authorization", "rar_sha256": "1c52bf6355210c692602f1a4eb913f418eb7999db23d7b4525ae2579cf5d749c", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.2.0", "author": "AIBAST", "tags": ["prior_auth", "evidence_packet", "payer_criteria", "healthcare", "human_review"]}
+description: "Points to \"Prior Authorization Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/prior_authorization", "rar_sha256": "25e96be436957a5e1d9f02909ef12a70d47851643830d7c6df7d9db426a77eab", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.2.1", "author": "AIBAST", "tags": ["prior_auth", "evidence_packet", "payer_criteria", "healthcare", "human_review"]}
 ---
 
 # Prior Authorization Agent
 
-Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.
+Points to "Prior Authorization Agent" in "AIBAST Agents Library" and doesn't do it itself: Assembles synthetic payer and clinical evidence for human utilization review: the patient request, payer-criteria match, a ready-to-submit packet, documentation strengths and appeal strategy, a proposed tracking plan, the authorization portfolio and denial reviews; it never predicts, grants, denies, submits, or changes an authorization and never sends a notification.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/healthcare_stacks/prior_authorization_stack/prior_authorization_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`prior_authorization_agent.py` is `@aibast-library/prior_authorization` 3.2.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`prior_authorization_agent.py` is `@aibast-library/prior_authorization` 3.2.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

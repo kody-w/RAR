@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-ai-customer-assistant"
-description: "Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/ai_customer_assistant", "rar_sha256": "20044a481c2d0aa5a644d574a23bb01666a54f4cf547b947f5253710ab585d67", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["customer_service", "support", "knowledge_base", "escalation", "satisfaction"]}
+description: "Points to \"Customer Escalations Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/ai_customer_assistant", "rar_sha256": "87aaf2b45644831837f978896346159d05688107de8b1373bf72420b3a62a380", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["customer_service", "support", "knowledge_base", "escalation", "satisfaction"]}
 ---
 
 # Customer Escalations Agent
 
-Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.
+Points to "Customer Escalations Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/general_stacks/ai_customer_assistant_stack/ai_customer_assistant_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`ai_customer_assistant_agent.py` is `@aibast-library/ai_customer_assistant` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`ai_customer_assistant_agent.py` is `@aibast-library/ai_customer_assistant` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

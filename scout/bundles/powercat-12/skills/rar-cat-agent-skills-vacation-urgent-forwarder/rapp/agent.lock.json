@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/vacation_urgent_forwarder",
   "agent_file": "vacation_urgent_forwarder_agent.py",
-  "agent_sha256": "ba1ce24cd4c2a8a9a44e1afb578b1816d389bb987b676a8131537c43a9d33f74",
+  "agent_sha256": "e6460a4169e2bfd586ece9ee0363a43386aaccd8e016bbd613c9648699c06250",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "VacationUrgentForwarder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.",
+    "description": "Points to \"Vacation Urgent Forwarder\" in \"CAT Agent Skills\" and doesn't do it itself: A Scout automation installer that, only during a configured vacation window, scans work email and Teams and forwards genuinely urgent items to your personal email.",
     "display_name": "Vacation Urgent Forwarder",
     "name": "@cat-agent-skills/vacation_urgent_forwarder",
     "platforms": [
@@ -38,7 +38,7 @@
       "teams",
       "out_of_office"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

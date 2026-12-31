@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/finance_for_cowork",
   "agent_file": "finance_for_cowork_agent.py",
-  "agent_sha256": "7d8bafa66211178ab4c050b5127b8d1bacf0a440864eae09210c34be1fb7bbba",
+  "agent_sha256": "07b9f66b774863344e661b7366467c7821c5deb60b4cf656adbb86d0d355baf4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FinanceForCowork",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Finance close, review prep, audits, and three-statement, DCF and LBO models.",
+    "description": "Points to \"Finance\" in \"CAT Agent Skills\" and doesn't do it itself: Finance close, review prep, audits, and three-statement, DCF and LBO models.",
     "display_name": "Finance",
     "name": "@cat-agent-skills/finance_for_cowork",
     "platforms": [
@@ -37,7 +37,7 @@
       "financial_modeling",
       "reporting"
     ],
-    "version": "3.0.8"
+    "version": "3.0.9"
   },
   "model_settings": [],
   "programs": [],
@@ -70,5 +70,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.8"
+  "version": "3.0.9"
 }

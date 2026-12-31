@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/supplier_claim_engagement",
   "agent_file": "supplier_claim_engagement_agent.py",
-  "agent_sha256": "93bca25dcd8f0f7a2f79ba30cea2d1234b2753f3b1d4cfad7fe633b8c357be4b",
+  "agent_sha256": "229e19e027b2c41ad7462145b3e592636ae5d2e50e41ccfaed46f87535a95f1a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SupplierClaimEngagement",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator.",
+    "description": "Points to \"Supplier Claim Engagement Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help retail claims teams recover more from suppliers by triaging damage, shortage, quality, and pricing claims, assembling evidence packs, drafting supplier claim notices, tracking response deadlines, and evaluating supplier responses, while every send, credit acceptance, and escalation stays with an authorized coordinator.",
     "display_name": "Supplier Claim Engagement Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/retail_cpg_stacks/supplier_claim_engagement_stack/supplier_claim_engagement_agent.py"
@@ -46,7 +46,7 @@
       "service_levels",
       "retail_cpg"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

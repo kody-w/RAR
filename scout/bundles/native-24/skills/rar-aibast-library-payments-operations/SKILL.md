@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-payments-operations"
-description: "Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while\u2026"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/payments_operations", "rar_sha256": "b868bf894b8c14ee44b67525fb2e9fe2904a446d9020f253b3ac700136ab8d7f", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["payments", "operations", "exceptions", "reconciliation", "financial_services"]}
+description: "Points to \"Payments Operations Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while\u2026"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/payments_operations", "rar_sha256": "6885e225fa3a78381c8b3d31943411203300668297299d6e1f3f88d0e4e4e796", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["payments", "operations", "exceptions", "reconciliation", "financial_services"]}
 ---
 
 # Payments Operations Agent
 
-Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while…
+Points to "Payments Operations Agent" in "AIBAST Agents Library" and doesn't do it itself: Help payments operations teams clear the daily release queue faster by validating payments against scheme rules, planning exception repairs, reviewing pre-release risk, reconciling settlement accounts, ordering the sanctions-alert review queue, watching correspondent limits and nostro funding, drafting customer verification for flagged payments, and answering status questions with evidence, while…
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/payments_operations_stack/payments_operations_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`payments_operations_agent.py` is `@aibast-library/payments_operations` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`payments_operations_agent.py` is `@aibast-library/payments_operations` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

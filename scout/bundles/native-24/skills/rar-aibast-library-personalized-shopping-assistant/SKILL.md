@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-personalized-shopping-assistant"
-description: "Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/personalized_shopping_assistant", "rar_sha256": "506bddac2afdcea0d4f179e33323351b60f6803f94501e92f97515c8411a2e6e", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["shopping", "personalization", "recommendations", "style", "inventory", "b2c"]}
+description: "Points to \"Personalized Shopping Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/personalized_shopping_assistant", "rar_sha256": "688e9f08bb2f9c9a9b43cadad303c9f365591e1f9d6aca75ab081613e56a8bb8", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["shopping", "personalization", "recommendations", "style", "inventory", "b2c"]}
 ---
 
 # Personalized Shopping Agent
 
-Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review.
+Points to "Personalized Shopping Agent" in "AIBAST Agents Library" and doesn't do it itself: Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2c_sales_stacks/personalized_shopping_assistant_stack/personalized_shopping_assistant_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`personalized_shopping_assistant_agent.py` is `@aibast-library/personalized_shopping_assistant` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`personalized_shopping_assistant_agent.py` is `@aibast-library/personalized_shopping_assistant` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

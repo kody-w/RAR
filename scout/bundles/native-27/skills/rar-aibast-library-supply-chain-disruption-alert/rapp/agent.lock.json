@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/supply_chain_disruption_alert",
   "agent_file": "supply_chain_disruption_alert_agent.py",
-  "agent_sha256": "f54c6dce05ecb7158ca4d8d4eeeadd248a1969ea01f948169253923ce3ad2bea",
+  "agent_sha256": "b140dda7c30a5e7a345219db638e3e14c83b78a9294e3bb5f7b9108460a12012",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SupplyChainDisruptionAlert",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyze a synthetic supply-chain snapshot for disruptions, route risk, mitigation scenarios, and alternative-supplier due diligence. Use for planning and continuity questions. The agent never changes a purchase order, activates a supplier, reroutes a shipment, or moves inventory; procurement and operations owners must approve actions through future authenticated tools.",
+    "description": "Points to \"Supply Chain Disruption Alert Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a synthetic supply-chain snapshot for disruptions, route risk, mitigation scenarios, and alternative-supplier due diligence. Use for planning and continuity questions. The agent never changes a purchase order, activates a supplier, reroutes a shipment, or moves inventory; procurement and operations owners must approve actions through future authenticated tools.",
     "display_name": "Supply Chain Disruption Alert Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/retail_cpg_stacks/supply_chain_disruption_alert_stack/supply_chain_disruption_alert_agent.py"
@@ -45,7 +45,7 @@
       "logistics",
       "retail"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

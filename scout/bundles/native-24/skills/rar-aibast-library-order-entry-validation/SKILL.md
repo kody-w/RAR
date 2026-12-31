@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-order-entry-validation"
-description: "Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/order_entry_validation", "rar_sha256": "ea1b42679ef4da90ef45a0b0e9760b168fdeafa919a718b81f804fe4b5c7bcd6", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["manufacturing", "order_entry", "purchase_order", "quote_validation", "sales_operations", "erp"]}
+description: "Points to \"Order Entry Validation Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/order_entry_validation", "rar_sha256": "d8f556985b908814853a4eee653d3f9189caa34c7092f3a09685f9b604cd052d", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["manufacturing", "order_entry", "purchase_order", "quote_validation", "sales_operations", "erp"]}
 ---
 
 # Order Entry Validation Agent
 
-Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry.
+Points to "Order Entry Validation Agent" in "AIBAST Agents Library" and doesn't do it itself: Turn inbound customer purchase orders into validated draft sales orders: extract every PO field, check prices and terms against the accepted quote, catch invalid product configurations, classify the order, and hand a specialist a draft with each exception called out before entry.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/manufacturing_stacks/order_entry_validation_stack/order_entry_validation_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`order_entry_validation_agent.py` is `@aibast-library/order_entry_validation` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`order_entry_validation_agent.py` is `@aibast-library/order_entry_validation` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

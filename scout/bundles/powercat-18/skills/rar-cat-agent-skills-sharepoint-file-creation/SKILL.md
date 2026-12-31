@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-sharepoint-file-creation"
-description: "Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/sharepoint_file_creation", "rar_sha256": "4884885dcf1128cc24ea5a2ad2abcf796496dce0b4d3b2bb98012c6efb0229c6", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.2", "author": "Lewis Baybutt", "tags": ["sharepoint", "files", "upload", "microsoft_365"]}
+description: "Points to \"SharePoint File Creation\" in \"CAT Agent Skills\" and doesn't do it itself: Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/sharepoint_file_creation", "rar_sha256": "575731809ac65132dbcacb46d0911f4fec9b78e92e28e2758262b5d6d92a7cb8", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.3", "author": "Lewis Baybutt", "tags": ["sharepoint", "files", "upload", "microsoft_365"]}
 ---
 
 # SharePoint File Creation
 
-Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.
+Points to "SharePoint File Creation" in "CAT Agent Skills" and doesn't do it itself: Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/sharepoint-file-creation/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`sharepoint_file_creation_agent.py` is `@cat-agent-skills/sharepoint_file_creation` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`sharepoint_file_creation_agent.py` is `@cat-agent-skills/sharepoint_file_creation` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

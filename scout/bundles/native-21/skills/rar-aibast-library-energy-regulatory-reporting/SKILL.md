@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-energy-regulatory-reporting"
-description: "Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/energy_regulatory_reporting", "rar_sha256": "799c192ea31156c2b3a63c401e791e63b012005781b54ebaeadbc249c6abe2fa", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["regulatory", "reporting", "epa", "ferc", "audit", "compliance", "energy"]}
+description: "Points to \"Regulatory Reporting Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/energy_regulatory_reporting", "rar_sha256": "612b7105a31b765a42b2c8427712b6ae79a860e9fbe7759232085b3ff6883b72", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["regulatory", "reporting", "epa", "ferc", "audit", "compliance", "energy"]}
 ---
 
 # Regulatory Reporting Agent
 
-Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.
+Points to "Regulatory Reporting Agent" in "AIBAST Agents Library" and doesn't do it itself: Review synthetic energy regulatory-report status, data-validation exceptions, submission tracking, and audit-readiness findings. Use for EPA, FERC, PHMSA, or state reporting preparation. The agent never files, certifies, signs, or transmits a report; an authorized regulatory owner must approve a source-backed package through future authenticated tools.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/regulatory_reporting_stack/regulatory_reporting_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`energy_regulatory_reporting_agent.py` is `@aibast-library/energy_regulatory_reporting` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`energy_regulatory_reporting_agent.py` is `@aibast-library/energy_regulatory_reporting` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

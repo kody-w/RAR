@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/video_analysis_studio",
   "agent_file": "video_analysis_studio_agent.py",
-  "agent_sha256": "045f616db819752465da7fa37ee8f026e7779fff1224e9b620caf4b2b3f552ef",
+  "agent_sha256": "8002115c9bc68cfde239bc1fb42477a6bbcff0407f748c96ce3237bc1e42c108",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "VideoAnalysisStudio",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
+    "description": "Points to \"Video Analysis Studio\" in \"CAT Agent Skills\" and doesn't do it itself: Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen.",
     "display_name": "Video Analysis Studio",
     "name": "@cat-agent-skills/video_analysis_studio",
     "platforms": [
@@ -41,7 +41,7 @@
       "editing",
       "ffmpeg"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

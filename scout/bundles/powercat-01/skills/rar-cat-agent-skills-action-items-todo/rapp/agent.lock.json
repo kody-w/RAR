@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/action_items_todo",
   "agent_file": "action_items_todo_agent.py",
-  "agent_sha256": "ad543970d4bf66e9e2f357b49a73f3e8431b4215a8148c2f6d494044d95f9698",
+  "agent_sha256": "dc813b5df959579487709562c7cf1b72d2b39521af21d5fb2f1082e075afc6b2",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ActionItemsTodo",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Watches your Teams chats, meeting transcripts, and Outlook mail for things people actually asked you to do, and files each one as a Microsoft To Do task with a due date, priority, and source link.",
+    "description": "Points to \"Action Items to To Do\" in \"CAT Agent Skills\" and doesn't do it itself: Watches your Teams chats, meeting transcripts, and Outlook mail for things people actually asked you to do, and files each one as a Microsoft To Do task with a due date, priority, and source link.",
     "display_name": "Action Items to To Do",
     "name": "@cat-agent-skills/action_items_todo",
     "platforms": [
@@ -42,7 +42,7 @@
       "microsoft_365",
       "action_items"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

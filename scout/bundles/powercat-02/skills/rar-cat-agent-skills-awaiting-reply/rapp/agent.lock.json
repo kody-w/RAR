@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/awaiting_reply",
   "agent_file": "awaiting_reply_agent.py",
-  "agent_sha256": "11c0fc3ba05490b33f76a4e7ae9067891a205e01f972d321c142e60116f0f220",
+  "agent_sha256": "c6e17cfb57864148d9e0521213526b277a86fdbb1fd2d3f993227843f1dc93ed",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AwaitingReply",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "A weekday-morning Scout automation that finds emails you sent that asked for something and never got an answer, reports how many are waiting, and prepares follow-up drafts in each thread's own language that it never sends.",
+    "description": "Points to \"Awaiting Reply\" in \"CAT Agent Skills\" and doesn't do it itself: A weekday-morning Scout automation that finds emails you sent that asked for something and never got an answer, reports how many are waiting, and prepares follow-up drafts in each thread's own language that it never sends.",
     "display_name": "Awaiting Reply",
     "name": "@cat-agent-skills/awaiting_reply",
     "platforms": [
@@ -41,7 +41,7 @@
       "reminder",
       "multilingual"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-wild-fonts-showcase"
-description: "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/wild_fonts_showcase", "rar_sha256": "8737180f5c0c696bcb4e3f31ccf440c51660d733a95aed4b7202f6b95b57d20d", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "Adi Leibowitz", "tags": ["pdf", "typography", "design", "fonts"]}
+description: "Points to \"Wild Fonts Showcase\" in \"CAT Agent Skills\" and doesn't do it itself: Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/wild_fonts_showcase", "rar_sha256": "fd6297de55c91a252fb9e4743f4e30239dc708579cb0b5f345470ded9b5bf702", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "Adi Leibowitz", "tags": ["pdf", "typography", "design", "fonts"]}
 ---
 
 # Wild Fonts Showcase
 
-Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.
+Points to "Wild Fonts Showcase" in "CAT Agent Skills" and doesn't do it itself: Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/wild-fonts-showcase/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`wild_fonts_showcase_agent.py` is `@cat-agent-skills/wild_fonts_showcase` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`wild_fonts_showcase_agent.py` is `@cat-agent-skills/wild_fonts_showcase` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-ai-first-process-redesign"
-description: "Redesign your existing processes with AI-first thinking"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/ai_first_process_redesign", "rar_sha256": "f6803abe77da2f745ce2c346acc40250b9a6ea6fb09afcc62c3f89c20fe8d218", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "4.1.4", "author": "Tim Sparks", "tags": ["productivity", "process_improvement", "agentic_workflow"]}
+description: "Points to \"AI-First Process Redesign\" in \"CAT Agent Skills\" and doesn't do it itself: Redesign your existing processes with AI-first thinking"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/ai_first_process_redesign", "rar_sha256": "2fc67bb2e7e00ba255465be5053097a6a92a9c79c85e9f46178c9c2c22ddba77", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "4.1.5", "author": "Tim Sparks", "tags": ["productivity", "process_improvement", "agentic_workflow"]}
 ---
 
 # AI-First Process Redesign
 
-Redesign your existing processes with AI-first thinking
+Points to "AI-First Process Redesign" in "CAT Agent Skills" and doesn't do it itself: Redesign your existing processes with AI-first thinking
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/ai-first-process-redesign/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`ai_first_process_redesign_agent.py` is `@cat-agent-skills/ai_first_process_redesign` 4.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`ai_first_process_redesign_agent.py` is `@cat-agent-skills/ai_first_process_redesign` 4.1.5 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

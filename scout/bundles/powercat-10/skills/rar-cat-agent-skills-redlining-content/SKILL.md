@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-redlining-content"
-description: "Redlines a document based on changes from a template with Track Changes."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/redlining_content", "rar_sha256": "05a9a2ab6afdabadc3fe3c8893251d47c0eabeaf0e3095e4318ec49416612b9e", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "AndrewHessMSFT", "tags": ["documents", "productivity"]}
+description: "Points to \"Redlining Content\" in \"CAT Agent Skills\" and doesn't do it itself: Redlines a document based on changes from a template with Track Changes."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/redlining_content", "rar_sha256": "81320b098d863eebc7ba36430ba3544a30310d0b9d7c697fe3ecc67d54921bca", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "AndrewHessMSFT", "tags": ["documents", "productivity"]}
 ---
 
 # Redlining Content
 
-Redlines a document based on changes from a template with Track Changes.
+Points to "Redlining Content" in "CAT Agent Skills" and doesn't do it itself: Redlines a document based on changes from a template with Track Changes.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/redlining-content/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`redlining_content_agent.py` is `@cat-agent-skills/redlining_content` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`redlining_content_agent.py` is `@cat-agent-skills/redlining_content` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_rai_impact_assessment",
   "agent_file": "agent_rai_impact_assessment_agent.py",
-  "agent_sha256": "91cdef0024a5140154f669ed477d2d354102a7ea1ffa624aee7bd4fcf2323387",
+  "agent_sha256": "53c279966e325eeb986cbc350db36e93f3006ece8e67b4a6a079ef356ea43279",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentRaiImpactAssessment",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.",
+    "description": "Points to \"Agent RAI Impact Assessment\" in \"CAT Agent Skills\" and doesn't do it itself: Draft a Responsible AI impact assessment for an AI agent, covering affected people, action authority, harm scenarios, controls, and residual risk.",
     "display_name": "Agent RAI Impact Assessment",
     "name": "@cat-agent-skills/agent_rai_impact_assessment",
     "platforms": [
@@ -39,7 +39,7 @@
       "risk_assessment",
       "governance"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

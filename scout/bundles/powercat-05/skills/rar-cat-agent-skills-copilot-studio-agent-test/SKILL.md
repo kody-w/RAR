@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-copilot-studio-agent-test"
-description: "Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report \u2014 no browser automation."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/copilot_studio_agent_test", "rar_sha256": "d3e2d380f079adcfc58e4a41249e3e6b1c3cec7bc582cdb41d0b064182abd0c8", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "Matteo Pagani", "tags": ["copilot_studio", "testing", "evaluation", "quality", "agents", "power_platform"]}
+description: "Points to \"Copilot Studio Agent Test\" in \"CAT Agent Skills\" and doesn't do it itself: Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report \u2014 no browser automation."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/copilot_studio_agent_test", "rar_sha256": "3b25ab91ea9456bbd3cde6df4689f57508e6bb2aa9da8ccd2cf1e9dc48447c6d", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "Matteo Pagani", "tags": ["copilot_studio", "testing", "evaluation", "quality", "agents", "power_platform"]}
 ---
 
 # Copilot Studio Agent Test
 
-Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.
+Points to "Copilot Studio Agent Test" in "CAT Agent Skills" and doesn't do it itself: Test a Copilot Studio agent against your own Q&A set and get a graded pass/fail report — no browser automation.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-test/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`copilot_studio_agent_test_agent.py` is `@cat-agent-skills/copilot_studio_agent_test` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`copilot_studio_agent_test_agent.py` is `@cat-agent-skills/copilot_studio_agent_test` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/staffing_territory_planning",
   "agent_file": "staffing_territory_planning_agent.py",
-  "agent_sha256": "d03cd9f8007706116bf6b04235c3fa1be4d7744c2f2779925332415502c34e78",
+  "agent_sha256": "6849222e12527df4ff6ce7c0061c2f41a4c6ddcc90add24f613e8e3cc3c39665",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StaffingTerritoryPlanning",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.",
+    "description": "Points to \"Staffing Territory Planning Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.",
     "display_name": "Staffing Territory Planning Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/professional_services_stacks/staffing_territory_planning_stack/staffing_territory_planning_agent.py"
@@ -45,7 +45,7 @@
       "market_sizing",
       "sales_planning"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

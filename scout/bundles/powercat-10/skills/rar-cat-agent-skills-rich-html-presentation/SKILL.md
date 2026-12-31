@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-rich-html-presentation"
-description: "Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/rich_html_presentation", "rar_sha256": "746ecd6f7745ec401ec466ba77ee9bdd63a505745f4403e38ccdeff3226e9696", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.2.3", "author": "Henry Jammes", "tags": ["presentations", "html", "design", "productivity", "writing"]}
+description: "Points to \"Rich HTML Presentation\" in \"CAT Agent Skills\" and doesn't do it itself: Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/rich_html_presentation", "rar_sha256": "97bebe041b3fb80bda175b5d698b577db7cdc2a170e93941d185fa318ff964db", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.2.4", "author": "Henry Jammes", "tags": ["presentations", "html", "design", "productivity", "writing"]}
 ---
 
 # Rich HTML Presentation
 
-Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components.
+Points to "Rich HTML Presentation" in "CAT Agent Skills" and doesn't do it itself: Create polished, self-contained HTML slide decks with keynote-style visuals, keyboard navigation, themes, animations, and reusable presentation components.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/rich-html-presentation/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`rich_html_presentation_agent.py` is `@cat-agent-skills/rich_html_presentation` 3.2.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`rich_html_presentation_agent.py` is `@cat-agent-skills/rich_html_presentation` 3.2.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

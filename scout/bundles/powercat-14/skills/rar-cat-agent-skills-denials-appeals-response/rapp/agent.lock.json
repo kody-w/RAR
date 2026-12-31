@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/denials_appeals_response",
   "agent_file": "denials_appeals_response_agent.py",
-  "agent_sha256": "102c2ee82b2993d36f329f7855224862949858f24323d3e1e1d003ba86c246f4",
+  "agent_sha256": "2d7bf346daec28c8ac5e4b556b55a959f7693ef06625898a2e9b8d37b3019fd9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DenialsAppealsResponse",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.",
+    "description": "Points to \"Denials & Appeals Response\" in \"CAT Agent Skills\" and doesn't do it itself: A denied claim from the remittance to a draft appeal: classify the denial and its reason codes, attach the governing payer policy and chart evidence, rank the queue by deadline then recoverable value and draft the appeal at the right level.",
     "display_name": "Denials & Appeals Response",
     "name": "@cat-agent-skills/denials_appeals_response",
     "platforms": [
@@ -40,7 +40,7 @@
       "payer",
       "claims"
     ],
-    "version": "3.0.4"
+    "version": "3.0.5"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.4"
+  "version": "3.0.5"
 }

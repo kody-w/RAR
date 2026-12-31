@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/patient_intake",
   "agent_file": "patient_intake_agent.py",
-  "agent_sha256": "3d70154a36cf9bbf7fa3dca0faf7828baff66dce778bd29b258f7a22939d9cd8",
+  "agent_sha256": "405b625c6bfd424787f70618117a0a39d77f6954cfa8038cf474ff56098739df",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PatientIntake",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records.",
+    "description": "Points to \"Patient Intake and Scheduling Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records.",
     "display_name": "Patient Intake and Scheduling Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/healthcare_stacks/patient_intake_stack/patient_intake_agent.py"
@@ -46,7 +46,7 @@
       "healthcare",
       "human_review"
     ],
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.0"
+  "version": "3.2.1"
 }

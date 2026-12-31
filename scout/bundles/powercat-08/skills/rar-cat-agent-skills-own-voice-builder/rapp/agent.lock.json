@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/own_voice_builder",
   "agent_file": "own_voice_builder_agent.py",
-  "agent_sha256": "c2e8654e6ce1d06494448be2ef3a1e6552ca3951577c7b4b28220f5a51796065",
+  "agent_sha256": "c92ad4194a89c0cb899595873c4cccebc79e3eb3bc69d70ffd82d211fee431f7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "OwnVoiceBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Mines your sent emails to extract your real writing voice — languages, tone modes, structure, vocabulary, taboo phrases — and generates a personal voice skill that makes every email and Teams draft sound like you.",
+    "description": "Points to \"Own Voice Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Mines your sent emails to extract your real writing voice — languages, tone modes, structure, vocabulary, taboo phrases — and generates a personal voice skill that makes every email and Teams draft sound like you.",
     "display_name": "Own Voice Builder",
     "name": "@cat-agent-skills/own_voice_builder",
     "platforms": [
@@ -41,7 +41,7 @@
       "productivity",
       "microsoft_365"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

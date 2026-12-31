@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/permit_license_management",
   "agent_file": "permit_license_management_agent.py",
-  "agent_sha256": "ebd029e9bb53144719df01f62ec15f7b431125872f38b21ad228e96a05042e7d",
+  "agent_sha256": "218f4b9a2aab6c9caef68c85105799f03504d11ac8313e3929dcaba8512fb86c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PermitLicenseManagement",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Review a synthetic renewables permit portfolio: status, permits expiring soon, renewal calendar, the emergency renewal package, compliance gaps, and application status. Use for permit and license tracking or audit-readiness questions. The agent never submits, renews, amends, or represents approval of a permit, and never sends notices; authorized staff must review and use future authenticated fili…",
+    "description": "Points to \"Permit Management Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Review a synthetic renewables permit portfolio: status, permits expiring soon, renewal calendar, the emergency renewal package, compliance gaps, and application status. Use for permit and license tracking or audit-readiness questions. The agent never submits, renews, amends, or represents approval of a permit, and never sends notices; authorized staff must review and use future authenticated fili…",
     "display_name": "Permit Management Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/energy_stacks/permit_license_management_stack/permit_license_management_agent.py"
@@ -46,7 +46,7 @@
       "energy",
       "renewals"
     ],
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.0"
+  "version": "3.2.1"
 }

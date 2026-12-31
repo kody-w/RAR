@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/claims_processing",
   "agent_file": "claims_processing_agent.py",
-  "agent_sha256": "5dc490df07719ed502f8772bb8b48b4baabacf7b3935747fd673dae48da19efe",
+  "agent_sha256": "c9cdcf0960642fa78fd408300ad81a7134e0e550f685ae5a8bde7144d2dd47b3",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ClaimsProcessing",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate claims processing workflows to deliver faster, consistent, and more compliant claim outcomes.",
+    "description": "Points to \"Claims Processing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate claims processing workflows to deliver faster, consistent, and more compliant claim outcomes.",
     "display_name": "Claims Processing Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/claims_processing_stack/claims_processing_agent.py"
@@ -46,7 +46,7 @@
       "settlement",
       "financial_services"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

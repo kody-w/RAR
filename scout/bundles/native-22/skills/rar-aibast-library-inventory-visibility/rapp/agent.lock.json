@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/inventory_visibility",
   "agent_file": "inventory_visibility_agent.py",
-  "agent_sha256": "6947a99b6f2194b1cf5a5f8481d9337a478f8f5343ddcdeca058fb91ef5c6a4c",
+  "agent_sha256": "7a0c573da4205e615415ff7c6e94a41610454e15302cc414f612e33494009977",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "InventoryVisibility",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.",
+    "description": "Points to \"Inventory Visibility Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.",
     "display_name": "Inventory Visibility Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/retail_cpg_stacks/inventory_visibility_stack/inventory_visibility_agent.py"
@@ -45,7 +45,7 @@
       "omni_channel",
       "retail"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

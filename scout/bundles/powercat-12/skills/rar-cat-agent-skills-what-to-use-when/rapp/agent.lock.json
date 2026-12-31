@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/what_to_use_when",
   "agent_file": "what_to_use_when_agent.py",
-  "agent_sha256": "0681bcf815474bf1535938ca3741ef9ac89d53ad47207df51108022b2f8d3f0a",
+  "agent_sha256": "150857fb38c69ff823904a658ca3f7dd201e34255f68993ff766f11207860c36",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WhatToUseWhen",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work.",
+    "description": "Points to \"What to Use When\" in \"CAT Agent Skills\" and doesn't do it itself: Routes single-output requests to the best-fit included Microsoft 365 Copilot 1p agents and reserves Cowork for long-running or multi-output work.",
     "display_name": "What to Use When",
     "name": "@cat-agent-skills/what_to_use_when",
     "platforms": [
@@ -38,7 +38,7 @@
       "copilot",
       "routing"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

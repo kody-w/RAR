@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/capital_markets_for_cowork",
   "agent_file": "capital_markets_for_cowork_agent.py",
-  "agent_sha256": "be43f857e23fdbf35823943c629d18bb161b57691cbfc0ece5346b24fa87c8cc",
+  "agent_sha256": "1847a61b08fd233ec9afea3b0d0e72f4fa4dfe15114b23dc9de75ace10ebf4ce",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CapitalMarketsForCowork",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyst work for banking, research and private equity.",
+    "description": "Points to \"Capital Markets\" in \"CAT Agent Skills\" and doesn't do it itself: Analyst work for banking, research and private equity.",
     "display_name": "Capital Markets",
     "name": "@cat-agent-skills/capital_markets_for_cowork",
     "platforms": [
@@ -38,7 +38,7 @@
       "investment_research",
       "due_diligence"
     ],
-    "version": "3.0.8"
+    "version": "3.0.9"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.8"
+  "version": "3.0.9"
 }

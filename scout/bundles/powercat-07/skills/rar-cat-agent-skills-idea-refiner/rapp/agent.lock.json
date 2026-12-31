@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/idea_refiner",
   "agent_file": "idea_refiner_agent.py",
-  "agent_sha256": "4301439aca611c354eae7d355090de66f64b635e834e87e33b822a909cb937e9",
+  "agent_sha256": "41919b74f37a0bd0841bba6bb693bb33795beb2b418be1bf8cbd21d67c052b28",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "IdeaRefiner",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Refines an existing plan, decision, or draft through relentless, branch-by-branch questioning. Grouped in batches of 2-5 with recommended answers, pulling facts from Work IQ where possible, until every part has been fully thought through.",
+    "description": "Points to \"Idea Refiner\" in \"CAT Agent Skills\" and doesn't do it itself: Refines an existing plan, decision, or draft through relentless, branch-by-branch questioning. Grouped in batches of 2-5 with recommended answers, pulling facts from Work IQ where possible, until every part has been fully thought through.",
     "display_name": "Idea Refiner",
     "name": "@cat-agent-skills/idea_refiner",
     "platforms": [
@@ -39,7 +39,7 @@
       "refinement",
       "brainstorming"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

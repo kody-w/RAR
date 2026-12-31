@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pattern_radar",
   "agent_file": "pattern_radar_agent.py",
-  "agent_sha256": "24ee0eca80e51b2ffdec5e9e13eb119ab6c333a6c496d2c37f8d56968d441c87",
+  "agent_sha256": "141182565be64bac15665126593d4f3e95c7a5f602110d68de296176b4385952",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PatternRadar",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Scans your recent Microsoft 365 signals to surface recurring patterns worth productizing — things you keep explaining (blog candidates) or multi-step tasks you keep doing by hand (automation candidates).",
+    "description": "Points to \"Pattern Radar\" in \"CAT Agent Skills\" and doesn't do it itself: Scans your recent Microsoft 365 signals to surface recurring patterns worth productizing — things you keep explaining (blog candidates) or multi-step tasks you keep doing by hand (automation candidates).",
     "display_name": "Pattern Radar",
     "name": "@cat-agent-skills/pattern_radar",
     "platforms": [
@@ -41,7 +41,7 @@
       "teams",
       "insights"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

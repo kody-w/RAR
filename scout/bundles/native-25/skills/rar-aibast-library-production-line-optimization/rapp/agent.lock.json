@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/production_line_optimization",
   "agent_file": "production_line_optimization_agent.py",
-  "agent_sha256": "d3071847fb9018b8afd3539759e65348c3b69dd3fe4b8859eb90df980507de9d",
+  "agent_sha256": "a3b05101afd0f9f3b8229a8ce1acf66d7fecdd6f460c7ddb5663eecb581c508c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ProductionLineOptimization",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Provide intelligent production capacity analysis and optimization planning to boost throughput and efficiency while maintaining quality.",
+    "description": "Points to \"Product Line Optimization Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide intelligent production capacity analysis and optimization planning to boost throughput and efficiency while maintaining quality.",
     "display_name": "Product Line Optimization Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/production_line_optimization_stack/production_line_optimization_agent.py"
@@ -45,7 +45,7 @@
       "throughput",
       "manufacturing"
     ],
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.0"
+  "version": "3.2.1"
 }

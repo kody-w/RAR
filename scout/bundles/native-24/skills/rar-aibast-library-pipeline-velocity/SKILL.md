@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-pipeline-velocity"
-description: "Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/pipeline_velocity", "rar_sha256": "a7769219dbeafadbaf2aebe683e16551eb2fb563b3974d592911889952b71f7e", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "pipeline_velocity", "deal_progression", "analytics"]}
+description: "Points to \"Pipeline Velocity\" in \"AIBAST Agents Library\" and doesn't do it itself: Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/pipeline_velocity", "rar_sha256": "80926d52bb7e96b495c8dbdf07d6649880e39dd0bbb24b4063c72c00ae3af085", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "pipeline_velocity", "deal_progression", "analytics"]}
 ---
 
 # Pipeline Velocity
 
-Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline.
+Points to "Pipeline Velocity" in "AIBAST Agents Library" and doesn't do it itself: Velocity dashboard, stage analysis, bottleneck detection, and acceleration planning for the sales pipeline.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/pipeline_velocity_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`pipeline_velocity_agent.py` is `@aibast-library/pipeline_velocity` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`pipeline_velocity_agent.py` is `@aibast-library/pipeline_velocity` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

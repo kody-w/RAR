@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_agents_news_scout",
   "agent_file": "copilot_agents_news_scout_agent.py",
-  "agent_sha256": "385dabdb91c1d566cbd2555cce90955b5d031dccf8c14d4b437b0733b247eb87",
+  "agent_sha256": "5e8e2ba308f9596d8a1bf68021a5585f7551640ff9d9219d03c24526a15e97d7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotAgentsNewsScout",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "A Monday-morning Scout automation that scans authoritative Microsoft sources for the past week's Copilot, Copilot Studio, and agent news and posts a concise, linked digest to Teams.",
+    "description": "Points to \"Copilot & Agents News Scout\" in \"CAT Agent Skills\" and doesn't do it itself: A Monday-morning Scout automation that scans authoritative Microsoft sources for the past week's Copilot, Copilot Studio, and agent news and posts a concise, linked digest to Teams.",
     "display_name": "Copilot & Agents News Scout",
     "name": "@cat-agent-skills/copilot_agents_news_scout",
     "platforms": [
@@ -41,7 +41,7 @@
       "weekly",
       "teams"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

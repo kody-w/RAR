@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/wild_fonts_showcase",
   "agent_file": "wild_fonts_showcase_agent.py",
-  "agent_sha256": "8737180f5c0c696bcb4e3f31ccf440c51660d733a95aed4b7202f6b95b57d20d",
+  "agent_sha256": "fd6297de55c91a252fb9e4743f4e30239dc708579cb0b5f345470ded9b5bf702",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WildFontsShowcase",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
+    "description": "Points to \"Wild Fonts Showcase\" in \"CAT Agent Skills\" and doesn't do it itself: Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase.",
     "display_name": "Wild Fonts Showcase",
     "name": "@cat-agent-skills/wild_fonts_showcase",
     "platforms": [
@@ -38,7 +38,7 @@
       "design",
       "fonts"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

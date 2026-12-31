@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/clinical_documentation_companion",
   "agent_file": "clinical_documentation_companion_agent.py",
-  "agent_sha256": "0dd7b10c4d479dcc5350c0804a8c67b10753791f372d94f2ee3e6fc7eb509016",
+  "agent_sha256": "c5d13f7fb3749415f1024a63f306905db5db4d3d1a9d4b69c0f509605bd21cf9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ClinicalDocumentationCompanion",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "The documents that follow a signed visit note: draft the referral letter, after-visit summary and clinician handoff, build the coding rationale for codes already on the claim and check quality measures, each cited to a line of the note.",
+    "description": "Points to \"Clinical Docs Companion\" in \"CAT Agent Skills\" and doesn't do it itself: The documents that follow a signed visit note: draft the referral letter, after-visit summary and clinician handoff, build the coding rationale for codes already on the claim and check quality measures, each cited to a line of the note.",
     "display_name": "Clinical Docs Companion",
     "name": "@cat-agent-skills/clinical_documentation_companion",
     "platforms": [
@@ -40,7 +40,7 @@
       "quality_measures",
       "coding"
     ],
-    "version": "3.0.4"
+    "version": "3.0.5"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.4"
+  "version": "3.0.5"
 }

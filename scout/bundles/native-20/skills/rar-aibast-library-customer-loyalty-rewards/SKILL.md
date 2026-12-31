@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-customer-loyalty-rewards"
-description: "Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/customer_loyalty_rewards", "rar_sha256": "283d7e14c54ac926e1b84f396f32b64bb6be150d74ee5303c4de9371521981bd", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["loyalty", "rewards", "points", "retention", "churn", "win_back", "tier", "b2c"]}
+description: "Points to \"Customer Loyalty and Rewards Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/customer_loyalty_rewards", "rar_sha256": "4502592d393dc2f5b69419218c6c9bb253faa7c0ef2805227689aedf410c7e6c", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["loyalty", "rewards", "points", "retention", "churn", "win_back", "tier", "b2c"]}
 ---
 
 # Customer Loyalty and Rewards Agent
 
-Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.
+Points to "Customer Loyalty and Rewards Agent" in "AIBAST Agents Library" and doesn't do it itself: Provide synthetic loyalty insights: churn-risk segments, top at-risk members, win-back offer drafts, launch-ready campaign plans with projected results, program improvements, points summaries, reward options, and tier analysis, without contacting members or issuing or redeeming benefits.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2c_sales_stacks/customer_loyalty_rewards_stack/customer_loyalty_rewards_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`customer_loyalty_rewards_agent.py` is `@aibast-library/customer_loyalty_rewards` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`customer_loyalty_rewards_agent.py` is `@aibast-library/customer_loyalty_rewards` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

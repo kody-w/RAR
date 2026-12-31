@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-meeting-moments-library-builder-cowork"
-description: "Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/meeting_moments_library_builder_cowork", "rar_sha256": "707905b7527e5dbc981c5dbe67ec1719b854500cc90099b92e7f7695d16e755e", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.2.1", "author": "Sandra Boucenna", "tags": ["meetings", "transcripts", "knowledge", "library", "deep_links", "productivity"]}
+description: "Points to \"Meeting Moments Library Builder for Cowork\" in \"CAT Agent Skills\" and doesn't do it itself: Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/meeting_moments_library_builder_cowork", "rar_sha256": "f8febbfe67bb841033e778ebbb206c8f2b226f095c7b3a0886b070d24b673e8a", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.2.2", "author": "Sandra Boucenna", "tags": ["meetings", "transcripts", "knowledge", "library", "deep_links", "productivity"]}
 ---
 
 # Meeting Moments Library Builder for Cowork
 
-Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.
+Points to "Meeting Moments Library Builder for Cowork" in "CAT Agent Skills" and doesn't do it itself: Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/meeting-moments-library-builder-cowork/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`meeting_moments_library_builder_cowork_agent.py` is `@cat-agent-skills/meeting_moments_library_builder_cowork` 3.2.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`meeting_moments_library_builder_cowork_agent.py` is `@cat-agent-skills/meeting_moments_library_builder_cowork` 3.2.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

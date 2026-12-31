@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-bc-user-story-discovery"
-description: "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/bc_user_story_discovery", "rar_sha256": "9f31cfdde9b97e22b27f0d596941ee05ea30230d5ba9ef86913fc595264e675a", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "Fernando Artigas Alfonso", "tags": ["business_central", "requirements", "productivity"]}
+description: "Points to \"Business Central User Story Discovery\" in \"CAT Agent Skills\" and doesn't do it itself: Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/bc_user_story_discovery", "rar_sha256": "4d364fb30a8ce610d91b854b9eb3861b71c3020eeaf44ece1bf8ced3191d005f", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "Fernando Artigas Alfonso", "tags": ["business_central", "requirements", "productivity"]}
 ---
 
 # Business Central User Story Discovery
 
-Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.
+Points to "Business Central User Story Discovery" in "CAT Agent Skills" and doesn't do it itself: Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/bc-user-story-discovery/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`bc_user_story_discovery_agent.py` is `@cat-agent-skills/bc_user_story_discovery` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`bc_user_story_discovery_agent.py` is `@cat-agent-skills/bc_user_story_discovery` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

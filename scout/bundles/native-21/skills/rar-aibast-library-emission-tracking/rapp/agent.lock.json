@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/emission_tracking",
   "agent_file": "emission_tracking_agent.py",
-  "agent_sha256": "e13765942ae7f11ce6ec1ceb4bec37d6790cb629f2d9b0522757c0d77e43458e",
+  "agent_sha256": "ae76fd738e6d654824c203d8bc114c36f542605ce9e7b422723d8860c0779f92",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "EmissionTracking",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyze a synthetic facility emissions inventory for scope dashboards, threshold screening, reduction scenarios, and carbon-offset due diligence. Use for sustainability and emissions-planning questions. The agent never verifies an emissions claim, declares legal compliance, purchases credits, or files disclosures; qualified reviewers must approve source-backed conclusions through future authentic…",
+    "description": "Points to \"Emissions Tracking Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a synthetic facility emissions inventory for scope dashboards, threshold screening, reduction scenarios, and carbon-offset due diligence. Use for sustainability and emissions-planning questions. The agent never verifies an emissions claim, declares legal compliance, purchases credits, or files disclosures; qualified reviewers must approve source-backed conclusions through future authentic…",
     "display_name": "Emissions Tracking Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/energy_stacks/emission_tracking_stack/emission_tracking_agent.py"
@@ -46,7 +46,7 @@
       "sustainability",
       "energy"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

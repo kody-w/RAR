@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-field-service-dispatch"
-description: "Provide read-only field-service decision support from a synthetic metro-utility snapshot: tomorrow's job dashboard, schedule optimization with travel savings, skill-matched crew routes, an emergency outage response draft, live outage status with customer impact, the post-incident review, and prevention work orders with the monthly operations report. The agent never dispatches or reroutes a crew,\u2026"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/field_service_dispatch", "rar_sha256": "1feab4b29e5847490c557846095bb0ac107ee64c3058cd089090992a0c81b1cd", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.2.0", "author": "AIBAST", "tags": ["field_service", "dispatch", "routing", "technicians", "emergency", "energy"]}
+description: "Points to \"Field Service Dispatch Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide read-only field-service decision support from a synthetic metro-utility snapshot: tomorrow's job dashboard, schedule optimization with travel savings, skill-matched crew routes, an emergency outage response draft, live outage status with customer impact, the post-incident review, and prevention work orders with the monthly operations report. The agent never dispatches or reroutes a crew,\u2026"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/field_service_dispatch", "rar_sha256": "5d0693d48a902bbf3ab949538209ffecf79f8b8837e3f32a2b7974d8b9e2c8bd", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.2.1", "author": "AIBAST", "tags": ["field_service", "dispatch", "routing", "technicians", "emergency", "energy"]}
 ---
 
 # Field Service Dispatch Agent
 
-Provide read-only field-service decision support from a synthetic metro-utility snapshot: tomorrow's job dashboard, schedule optimization with travel savings, skill-matched crew routes, an emergency outage response draft, live outage status with customer impact, the post-incident review, and prevention work orders with the monthly operations report. The agent never dispatches or reroutes a crew,…
+Points to "Field Service Dispatch Agent" in "AIBAST Agents Library" and doesn't do it itself: Provide read-only field-service decision support from a synthetic metro-utility snapshot: tomorrow's job dashboard, schedule optimization with travel savings, skill-matched crew routes, an emergency outage response draft, live outage status with customer impact, the post-incident review, and prevention work orders with the monthly operations report. The agent never dispatches or reroutes a crew,…
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/field_service_dispatch_stack/field_service_dispatch_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`field_service_dispatch_agent.py` is `@aibast-library/field_service_dispatch` 3.2.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`field_service_dispatch_agent.py` is `@aibast-library/field_service_dispatch` 3.2.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

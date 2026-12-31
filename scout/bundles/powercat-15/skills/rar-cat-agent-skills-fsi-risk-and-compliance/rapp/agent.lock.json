@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/fsi_risk_and_compliance",
   "agent_file": "fsi_risk_and_compliance_agent.py",
-  "agent_sha256": "f58d082fe3a38b6b3a821fd490448ce7aafbf9482efa8c61bd75b1c0acd17d03",
+  "agent_sha256": "51fc77e125016fedff1a523fc1b5d631a0f9a4a3570c2857460c62b9f0d7e49c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FsiRiskAndCompliance",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Cited working papers for compliance, risk, and audit teams: regulatory change triage, policy gap tables, exam request trackers, enforcement read-across, vendor SOC 2 reviews, and KYC research records.",
+    "description": "Points to \"Risk and Compliance\" in \"CAT Agent Skills\" and doesn't do it itself: Cited working papers for compliance, risk, and audit teams: regulatory change triage, policy gap tables, exam request trackers, enforcement read-across, vendor SOC 2 reviews, and KYC research records.",
     "display_name": "Risk and Compliance",
     "name": "@cat-agent-skills/fsi_risk_and_compliance",
     "platforms": [
@@ -39,7 +39,7 @@
       "kyc",
       "vendor_risk"
     ],
-    "version": "3.0.30"
+    "version": "3.0.31"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.30"
+  "version": "3.0.31"
 }

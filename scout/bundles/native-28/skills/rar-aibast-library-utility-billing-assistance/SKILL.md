@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-utility-billing-assistance"
-description: "Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/utility_billing_assistance", "rar_sha256": "13cd1695411260e2b01d8d95472ea273111895eaf753f3547e6b159314d49820", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["utility", "billing", "water", "payment", "assistance", "municipal"]}
+description: "Points to \"Utility Billing and Assistance Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/utility_billing_assistance", "rar_sha256": "2bb08b6aca3fccffb7e59c0f7c130b6b084c34b41cab41e497ce85c8784eb655", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["utility", "billing", "water", "payment", "assistance", "municipal"]}
 ---
 
 # Utility Billing and Assistance Agent
 
-Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools.
+Points to "Utility Billing and Assistance Agent" in "AIBAST Agents Library" and doesn't do it itself: Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/slg_government_stacks/utility_billing_assistance_stack/utility_billing_assistance_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`utility_billing_assistance_agent.py` is `@aibast-library/utility_billing_assistance` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`utility_billing_assistance_agent.py` is `@aibast-library/utility_billing_assistance` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

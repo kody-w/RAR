@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/iterative_file_editing",
   "agent_file": "iterative_file_editing_agent.py",
-  "agent_sha256": "f0b771bcadeb96d662a962faa1864b9b076f0d326ee5b7fe1bcab97bc730c29b",
+  "agent_sha256": "876610dd12ac600eef249403c547a7a404a366d7d3f2a1fa5e0c97f50ae45115",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "IterativeFileEditing",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "In Copilot Studio, re-sending an edited file under the same name fails to deliver it — the change is made but never reaches the user. This skill gives each iteration a new version-numbered filename (report_v1.docx, report_v2.docx…) so every update actually lands in the chat as its own attachment.",
+    "description": "Points to \"Iterative File Editing\" in \"CAT Agent Skills\" and doesn't do it itself: In Copilot Studio, re-sending an edited file under the same name fails to deliver it — the change is made but never reaches the user. This skill gives each iteration a new version-numbered filename (report_v1.docx, report_v2.docx…) so every update actually lands in the chat as its own attachment.",
     "display_name": "Iterative File Editing",
     "name": "@cat-agent-skills/iterative_file_editing",
     "platforms": [
@@ -39,7 +39,7 @@
       "collaboration",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

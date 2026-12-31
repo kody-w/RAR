@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-ma-target-sourcing"
-description: "Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment\u2026"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/ma_target_sourcing", "rar_sha256": "394fbca06a2bed77be5c265c12f0ed68cb3df949f0ba86d0569b8f2106c97087", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["m_and_a", "corporate_development", "deal_sourcing", "target_screening", "financial_services"]}
+description: "Points to \"M&A Target Sourcing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment\u2026"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/ma_target_sourcing", "rar_sha256": "01badf6ad724b47709a4a3cf7323ab68aeef0818e3c4e4c53b08465f3d50f215", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["m_and_a", "corporate_development", "deal_sourcing", "target_screening", "financial_services"]}
 ---
 
 # M&A Target Sourcing Agent
 
-Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment…
+Points to "M&A Target Sourcing Agent" in "AIBAST Agents Library" and doesn't do it itself: Turn an acquisition thesis into a transparent, cited target shortlist: screening criteria, a weighted ranking of a synthetic market universe, target dossiers with sources and diligence questions, a weighting challenge, evidence-gap review, and an investment committee screening memo draft. The agent is read-only; it never contacts a target, updates a CRM, shares a document, or makes an investment…
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/ma_target_sourcing_stack/ma_target_sourcing_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`ma_target_sourcing_agent.py` is `@aibast-library/ma_target_sourcing` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`ma_target_sourcing_agent.py` is `@aibast-library/ma_target_sourcing` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

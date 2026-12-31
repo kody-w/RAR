@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/meeting_moments_library_builder_cowork",
   "agent_file": "meeting_moments_library_builder_cowork_agent.py",
-  "agent_sha256": "707905b7527e5dbc981c5dbe67ec1719b854500cc90099b92e7f7695d16e755e",
+  "agent_sha256": "f8febbfe67bb841033e778ebbb206c8f2b226f095c7b3a0886b070d24b673e8a",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MeetingMomentsLibraryBuilderCowork",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
+    "description": "Points to \"Meeting Moments Library Builder for Cowork\" in \"CAT Agent Skills\" and doesn't do it itself: Discover authorized Microsoft 365 meeting transcripts and turn them into a reviewed, searchable library of verified timestamped moments, delivered as portable HTML, CSV, and JSON files.",
     "display_name": "Meeting Moments Library Builder for Cowork",
     "name": "@cat-agent-skills/meeting_moments_library_builder_cowork",
     "platforms": [
@@ -40,7 +40,7 @@
       "deep_links",
       "productivity"
     ],
-    "version": "3.2.1"
+    "version": "3.2.2"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.1"
+  "version": "3.2.2"
 }

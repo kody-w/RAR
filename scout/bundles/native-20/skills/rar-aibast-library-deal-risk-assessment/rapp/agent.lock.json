@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/deal_risk_assessment",
   "agent_file": "deal_risk_assessment_agent.py",
-  "agent_sha256": "b0222cc952033bee9bffb14dd609442ce0475b95cc2c452902e21dd7552c6b6a",
+  "agent_sha256": "a9854ae05a2d165b1d9a670bf43c1373fa8708cd05c99a797bc94bbd5943aa7f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DealRiskAssessment",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Multi-factor risk scoring, risk matrices, mitigation planning, and risk trend tracking for pipeline deals.",
+    "description": "Points to \"Deal Risk Assessment\" in \"AIBAST Agents Library\" and doesn't do it itself: Multi-factor risk scoring, risk matrices, mitigation planning, and risk trend tracking for pipeline deals.",
     "display_name": "Deal Risk Assessment",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/deal_risk_assessment_agent.py"
@@ -45,7 +45,7 @@
       "deal_progression",
       "pipeline"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

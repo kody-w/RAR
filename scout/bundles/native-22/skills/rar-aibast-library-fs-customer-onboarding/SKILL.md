@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-fs-customer-onboarding"
-description: "Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/fs_customer_onboarding", "rar_sha256": "53130186aafcb078937f3d6f7f922ee9db7c42628e7fdb74e523a6adc2df9d19", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["kyc", "onboarding", "account_setup", "compliance", "financial_services"]}
+description: "Points to \"Customer Onboarding Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/fs_customer_onboarding", "rar_sha256": "c2a2856ccf45a4cd96e4c0e88e684bd28333979b4830ae911e7f191bda7b7487", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["kyc", "onboarding", "account_setup", "compliance", "financial_services"]}
 ---
 
 # Customer Onboarding Agent
 
-Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk.
+Points to "Customer Onboarding Agent" in "AIBAST Agents Library" and doesn't do it itself: Orchestrate client onboarding journeys with unified workflows to accelerate revenue and mitigate compliance risk.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/customer_onboarding_fs_stack/customer_onboarding_fs_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`fs_customer_onboarding_agent.py` is `@aibast-library/fs_customer_onboarding` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`fs_customer_onboarding_agent.py` is `@aibast-library/fs_customer_onboarding` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

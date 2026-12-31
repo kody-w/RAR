@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-account-risk-assessment"
-description: "Assesses deal risk, churn probability, and financial health with mitigation recommendations."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/account_risk_assessment", "rar_sha256": "09bebf1436e78bf990ace173cdb52c52d88a17504e69965881490d9989f76ed4", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "risk_assessment", "churn_prediction", "deal_risk"]}
+description: "Points to \"Account Risk Assessment\" in \"AIBAST Agents Library\" and doesn't do it itself: Assesses deal risk, churn probability, and financial health with mitigation recommendations."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/account_risk_assessment", "rar_sha256": "731e1d4aaee56858444c93d14c2c69d432da0d0230a4193857e5962f4cf580bb", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "risk_assessment", "churn_prediction", "deal_risk"]}
 ---
 
 # Account Risk Assessment
 
-Assesses deal risk, churn probability, and financial health with mitigation recommendations.
+Points to "Account Risk Assessment" in "AIBAST Agents Library" and doesn't do it itself: Assesses deal risk, churn probability, and financial health with mitigation recommendations.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/risk_assessment_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`account_risk_assessment_agent.py` is `@aibast-library/account_risk_assessment` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`account_risk_assessment_agent.py` is `@aibast-library/account_risk_assessment` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

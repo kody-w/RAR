@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/fsi_asset_management",
   "agent_file": "fsi_asset_management_agent.py",
-  "agent_sha256": "6fa476c6b94ad76ea5039be8d7b45080feaf0c97ba8bae71fa421872523e815a",
+  "agent_sha256": "3645237bb4bb11921707d20488fc752c8e6e22d5b8ce967b199a0f54081d4a6e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FsiAssetManagement",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "RFP and DDQ drafting, investment commentary, research briefs, peer product comparisons, client review prep, and consultant database refreshes for institutional asset managers.",
+    "description": "Points to \"Asset Management\" in \"CAT Agent Skills\" and doesn't do it itself: RFP and DDQ drafting, investment commentary, research briefs, peer product comparisons, client review prep, and consultant database refreshes for institutional asset managers.",
     "display_name": "Asset Management",
     "name": "@cat-agent-skills/fsi_asset_management",
     "platforms": [
@@ -39,7 +39,7 @@
       "ddq",
       "investment_commentary"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

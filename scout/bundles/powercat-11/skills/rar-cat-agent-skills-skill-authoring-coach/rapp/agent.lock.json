@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/skill_authoring_coach",
   "agent_file": "skill_authoring_coach_agent.py",
-  "agent_sha256": "a60a4d9f25c687360546b3838533429beb065784872cb5cc19ca4b2c5e12194e",
+  "agent_sha256": "ce0ef31efb8e5d0c120355af5a1f0affb39222bae21b736a8ed5cab692bb4319",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SkillAuthoringCoach",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.",
+    "description": "Points to \"Skill Authoring Coach\" in \"CAT Agent Skills\" and doesn't do it itself: Help makers design concise, reusable Agent Skills with clear triggers, instructions, resources, and packaging.",
     "display_name": "Skill Authoring Coach",
     "name": "@cat-agent-skills/skill_authoring_coach",
     "platforms": [
@@ -41,7 +41,7 @@
       "productivity",
       "agent"
     ],
-    "version": "2.1.3"
+    "version": "2.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.3"
+  "version": "2.1.4"
 }

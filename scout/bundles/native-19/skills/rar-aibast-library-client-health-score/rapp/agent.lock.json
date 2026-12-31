@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/client_health_score",
   "agent_file": "client_health_score_agent.py",
-  "agent_sha256": "055214fc57f397a7300883cf31153e1cd8782ab4b6c0e2e5da2980e1609a913c",
+  "agent_sha256": "5cd0f7b152ee10d433f1d6d9874e2c3325aa624afb6350a736271a6688763a38",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ClientHealthScore",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.",
+    "description": "Points to \"Client Health Score Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate client portfolio health monitoring and planning to improve client relationships, protect revenue, and optimize financial performance.",
     "display_name": "Client Health Score Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/professional_services_stacks/client_health_score_stack/client_health_score_agent.py"
@@ -45,7 +45,7 @@
       "professional_services",
       "churn"
     ],
-    "version": "3.1.1"
+    "version": "3.1.2"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.1"
+  "version": "3.1.2"
 }

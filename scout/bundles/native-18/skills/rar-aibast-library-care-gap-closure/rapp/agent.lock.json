@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/care_gap_closure",
   "agent_file": "care_gap_closure_agent.py",
-  "agent_sha256": "d42368077529d810412b4d87844a0f057456266e74dc79ebd4819ee03cff591f",
+  "agent_sha256": "f9fe1fea3851427bdea8b230db33319cee75ba0d060bbee0f10d1b86458df1ab",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CareGapClosure",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Prioritizes synthetic Medicare Advantage care gaps before the HEDIS deadline: panel status, top gaps by revenue and reachability, diabetes risk tiers and barriers, a barrier-specific outreach strategy, campaign projection, and monitoring alerts, plus source-evidence views (gap_analysis, cohort_review, outreach_draft, quality_dashboard). Human clinical and quality review is required; it never dete…",
+    "description": "Points to \"Care Gap Closure Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Prioritizes synthetic Medicare Advantage care gaps before the HEDIS deadline: panel status, top gaps by revenue and reachability, diabetes risk tiers and barriers, a barrier-specific outreach strategy, campaign projection, and monitoring alerts, plus source-evidence views (gap_analysis, cohort_review, outreach_draft, quality_dashboard). Human clinical and quality review is required; it never dete…",
     "display_name": "Care Gap Closure Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/healthcare_stacks/care_gap_closure_stack/care_gap_closure_agent.py"
@@ -45,7 +45,7 @@
       "healthcare",
       "human_review"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-acroform-writer"
-description: "Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF"
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/acroform_writer", "rar_sha256": "0c3e422a12fd7c24d55ba41fe5014df696810093609dac0384f10ba54317d762", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "Sandeep Angara", "tags": ["acroform", "pdf", "forms", "python", "documents"]}
+description: "Points to \"AcroForm Writer\" in \"CAT Agent Skills\" and doesn't do it itself: Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF"
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/acroform_writer", "rar_sha256": "124a2d644d3c61f6c3b1b21193f1ab8b5b886f979db45f58ab46219dd88476af", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "Sandeep Angara", "tags": ["acroform", "pdf", "forms", "python", "documents"]}
 ---
 
 # AcroForm Writer
 
-Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF
+Points to "AcroForm Writer" in "CAT Agent Skills" and doesn't do it itself: Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/acroform-writer/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`acroform_writer_agent.py` is `@cat-agent-skills/acroform_writer` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`acroform_writer_agent.py` is `@cat-agent-skills/acroform_writer` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

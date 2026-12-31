@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/route_map_visualizer",
   "agent_file": "route_map_visualizer_agent.py",
-  "agent_sha256": "5e06441d2e84b0c3fe3091c34dd3ad2537bf66c95f482d586430516104951663",
+  "agent_sha256": "d4495dca5ea5cc98fefb4bca879e4c37b1be6f382594e932772d361dddee2416",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RouteMapVisualizer",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Visualize routes and locations on a map. Accepts pre-ordered stops with coordinates from upstream connectors (Azure Maps, Bing Maps, Dataverse, CRM) plus optional road geometry, leg distances, and durations. Produces PNG, interactive HTML (Leaflet/OSM), GeoJSON, KML, deep links, and QR codes. Fully offline Python engine — road geometry rendered directly when provided, or OSRM used browser-side as…",
+    "description": "Points to \"Route Map Visualizer\" in \"CAT Agent Skills\" and doesn't do it itself: Visualize routes and locations on a map. Accepts pre-ordered stops with coordinates from upstream connectors (Azure Maps, Bing Maps, Dataverse, CRM) plus optional road geometry, leg distances, and durations. Produces PNG, interactive HTML (Leaflet/OSM), GeoJSON, KML, deep links, and QR codes. Fully offline Python engine — road geometry rendered directly when provided, or OSRM used browser-side as…",
     "display_name": "Route Map Visualizer",
     "name": "@cat-agent-skills/route_map_visualizer",
     "platforms": [
@@ -42,7 +42,7 @@
       "geojson",
       "kml"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

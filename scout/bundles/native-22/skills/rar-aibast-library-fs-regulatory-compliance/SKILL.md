@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-fs-regulatory-compliance"
-description: "Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/fs_regulatory_compliance", "rar_sha256": "3de566807fe08395af2bec7b311fa5c809e2050ab8c126e93af10eca0ac1447a", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "4.1.0", "author": "AIBAST", "tags": ["compliance", "mifid_ii", "trade_surveillance", "best_execution", "transaction_reporting", "certifications", "financial_services"]}
+description: "Points to \"Regulatory Compliance Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/fs_regulatory_compliance", "rar_sha256": "d164a96f696e626d89ba5393b993ab1afdcccadf2a6b907999dbfb1a9398a749", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "4.1.1", "author": "AIBAST", "tags": ["compliance", "mifid_ii", "trade_surveillance", "best_execution", "transaction_reporting", "certifications", "financial_services"]}
 ---
 
 # Regulatory Compliance Agent
 
-Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.
+Points to "Regulatory Compliance Agent" in "AIBAST Agents Library" and doesn't do it itself: Automates compliance monitoring and regulatory reporting to achieve proactive risk management with real-time surveillance.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/regulatory_compliance_fs_stack/regulatory_compliance_fs_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`fs_regulatory_compliance_agent.py` is `@aibast-library/fs_regulatory_compliance` 4.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`fs_regulatory_compliance_agent.py` is `@aibast-library/fs_regulatory_compliance` 4.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

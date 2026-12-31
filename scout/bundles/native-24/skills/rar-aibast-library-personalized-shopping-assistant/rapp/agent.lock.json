@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/personalized_shopping_assistant",
   "agent_file": "personalized_shopping_assistant_agent.py",
-  "agent_sha256": "506bddac2afdcea0d4f179e33323351b60f6803f94501e92f97515c8411a2e6e",
+  "agent_sha256": "688e9f08bb2f9c9a9b43cadad303c9f365591e1f9d6aca75ab081613e56a8bb8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PersonalizedShoppingAssistant",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review.",
+    "description": "Points to \"Personalized Shopping Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Draft opt-in product, style, availability, and outfit recommendations using synthetic non-sensitive preferences for human review.",
     "display_name": "Personalized Shopping Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2c_sales_stacks/personalized_shopping_assistant_stack/personalized_shopping_assistant_agent.py"
@@ -46,7 +46,7 @@
       "inventory",
       "b2c"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

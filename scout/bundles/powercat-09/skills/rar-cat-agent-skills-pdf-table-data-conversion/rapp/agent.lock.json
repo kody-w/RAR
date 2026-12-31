@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pdf_table_data_conversion",
   "agent_file": "pdf_table_data_conversion_agent.py",
-  "agent_sha256": "b40c530e10e5d1bb8c2fe73319b664cfac933d81d0e19a10cc741a5be02f4a43",
+  "agent_sha256": "177a02cf0b7bd28d2d715ff1feddf5712f72569e686a1868b010dec8bb6787cc",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PdfTableDataConversion",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Extract tables from a PDF document (e.g. contract rebate or pricing schedules) and convert them into a clean, workable Excel spreadsheet or CSV.",
+    "description": "Points to \"PDF Table Data Conversion\" in \"CAT Agent Skills\" and doesn't do it itself: Extract tables from a PDF document (e.g. contract rebate or pricing schedules) and convert them into a clean, workable Excel spreadsheet or CSV.",
     "display_name": "PDF Table Data Conversion",
     "name": "@cat-agent-skills/pdf_table_data_conversion",
     "platforms": [
@@ -41,7 +41,7 @@
       "tables",
       "sharepoint"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

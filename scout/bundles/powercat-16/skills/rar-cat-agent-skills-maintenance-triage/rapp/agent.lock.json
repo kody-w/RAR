@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/maintenance_triage",
   "agent_file": "maintenance_triage_agent.py",
-  "agent_sha256": "4b6313c5d9be6efce6fbd9b06aa83049c651ab48141bab8a464b45c767831bf6",
+  "agent_sha256": "f94752239405fd6324d238285c19dc1336133d6685774bcce7478ca70438f53f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MaintenanceTriage",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Move a fault forward: read the fault note, alarm codes and asset history, rank the likely failure modes against OEM manuals and past work orders, prioritise by asset criticality and downtime cost, and draft the work-order update with a recommended action.",
+    "description": "Points to \"Maintenance Triage\" in \"CAT Agent Skills\" and doesn't do it itself: Move a fault forward: read the fault note, alarm codes and asset history, rank the likely failure modes against OEM manuals and past work orders, prioritise by asset criticality and downtime cost, and draft the work-order update with a recommended action.",
     "display_name": "Maintenance Triage",
     "name": "@cat-agent-skills/maintenance_triage",
     "platforms": [
@@ -40,7 +40,7 @@
       "failure_mode",
       "work_order"
     ],
-    "version": "3.3.2"
+    "version": "3.3.3"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.3.2"
+  "version": "3.3.3"
 }

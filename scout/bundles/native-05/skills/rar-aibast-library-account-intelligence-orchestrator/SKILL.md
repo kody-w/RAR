@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-account-intelligence-orchestrator"
-description: "Coordinates multi-agent pipelines for 360-degree account intelligence briefings."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/account_intelligence_orchestrator", "rar_sha256": "6ecdbb2adb65206e83059ed1e21b6cf1a815d40d0d5cb0c736d2cc18b67e4370", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "orchestration", "pipeline", "account_intelligence"]}
+description: "Points to \"Account Intelligence Orchestrator\" in \"AIBAST Agents Library\" and doesn't do it itself: Coordinates multi-agent pipelines for 360-degree account intelligence briefings."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/account_intelligence_orchestrator", "rar_sha256": "ec4dbe52493593e91a3060d283c36f2a0c5c4a163d610a55acb76a35233ac00c", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "orchestration", "pipeline", "account_intelligence"]}
 ---
 
 # Account Intelligence Orchestrator
 
-Coordinates multi-agent pipelines for 360-degree account intelligence briefings.
+Points to "Account Intelligence Orchestrator" in "AIBAST Agents Library" and doesn't do it itself: Coordinates multi-agent pipelines for 360-degree account intelligence briefings.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_orchestrator.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`account_intelligence_orchestrator_agent.py` is `@aibast-library/account_intelligence_orchestrator` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`account_intelligence_orchestrator_agent.py` is `@aibast-library/account_intelligence_orchestrator` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

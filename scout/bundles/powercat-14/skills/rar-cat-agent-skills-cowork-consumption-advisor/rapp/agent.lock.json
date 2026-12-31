@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/cowork_consumption_advisor",
   "agent_file": "cowork_consumption_advisor_agent.py",
-  "agent_sha256": "e882e573d2c06bd2ac6bfb3de79463fd4916079832e8a1bd33ebc3a1c249b556",
+  "agent_sha256": "e870719a388ac6b2e24f76757df13d5d1ac2588f3c0e5527d3bd0bfc3b3a74ef",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CoworkConsumptionAdvisor",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn Microsoft 365 Cost Management exports into an interactive Cowork and Work IQ consumption report, with service breakdowns, spending-limit analysis, forecasts, and evidence-backed recommendations.",
+    "description": "Points to \"Cowork & Work IQ Consumption Advisor\" in \"CAT Agent Skills\" and doesn't do it itself: Turn Microsoft 365 Cost Management exports into an interactive Cowork and Work IQ consumption report, with service breakdowns, spending-limit analysis, forecasts, and evidence-backed recommendations.",
     "display_name": "Cowork & Work IQ Consumption Advisor",
     "name": "@cat-agent-skills/cowork_consumption_advisor",
     "platforms": [
@@ -42,7 +42,7 @@
       "dashboard",
       "analysis"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

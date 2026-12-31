@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-account-intelligence"
-description: "Automate account research and strategy planning to help sellers prepare faster, win more, and elevate deal quality."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/account_intelligence", "rar_sha256": "c955403b6e7db4244ea087941f0c18fce3926fc637c144206d35479f932c373d", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "account_intelligence", "stakeholder_mapping", "competitive_intel"]}
+description: "Points to \"Account Intelligence Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate account research and strategy planning to help sellers prepare faster, win more, and elevate deal quality."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/account_intelligence", "rar_sha256": "5ab3d784399224cc405199c76e9a0d7abbb57617235fb1fa526aed6c73367996", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "account_intelligence", "stakeholder_mapping", "competitive_intel"]}
 ---
 
 # Account Intelligence Agent
 
-Automate account research and strategy planning to help sellers prepare faster, win more, and elevate deal quality.
+Points to "Account Intelligence Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate account research and strategy planning to help sellers prepare faster, win more, and elevate deal quality.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`account_intelligence_agent.py` is `@aibast-library/account_intelligence` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`account_intelligence_agent.py` is `@aibast-library/account_intelligence` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

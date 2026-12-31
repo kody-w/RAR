@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/proposal_generation",
   "agent_file": "proposal_generation_agent.py",
-  "agent_sha256": "952a38ca2ea68dacfe92927f633976d90d752012c9837814099b3b40e64a3bbe",
+  "agent_sha256": "a85b3a032327e503d99f32fa534f6cc4d075377fd72b8a8dd161700476855d04",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ProposalGeneration",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate proposal creation to accelerate deal cycles, improve win rates, and deliver consistent, high-quality responses.",
+    "description": "Points to \"Proposal Generation Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate proposal creation to accelerate deal cycles, improve win rates, and deliver consistent, high-quality responses.",
     "display_name": "Proposal Generation Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/proposal_generation_stack/proposal_generation_agent.py"
@@ -46,7 +46,7 @@
       "pricing",
       "competitive_positioning"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

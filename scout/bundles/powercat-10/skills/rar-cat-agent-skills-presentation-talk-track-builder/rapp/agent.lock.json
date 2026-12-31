@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/presentation_talk_track_builder",
   "agent_file": "presentation_talk_track_builder_agent.py",
-  "agent_sha256": "00a450ded03c4c5c7030b5bcdc3cf6f3985eed874a10ea77e5b146f851e6584a",
+  "agent_sha256": "b1b4fac1387180d55d8031a10b5062af4846637e844260dd03aadda5fdeee140",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PresentationTalkTrackBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Writes natural, first-person spoken presenter scripts for the slides in a deck. Treats existing speaker notes as authoritative when they contradict slide text. Calibrates length to a target duration and speaking pace and returns a timing table. Never modifies visible slide content.",
+    "description": "Points to \"Presentation Talk Track Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Writes natural, first-person spoken presenter scripts for the slides in a deck. Treats existing speaker notes as authoritative when they contradict slide text. Calibrates length to a target duration and speaking pace and returns a timing table. Never modifies visible slide content.",
     "display_name": "Presentation Talk Track Builder",
     "name": "@cat-agent-skills/presentation_talk_track_builder",
     "platforms": [
@@ -41,7 +41,7 @@
       "writing",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

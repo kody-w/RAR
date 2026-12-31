@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/grid_outage_response",
   "agent_file": "grid_outage_response_agent.py",
-  "agent_sha256": "a51b3fd526875daa1138a2e5e288bb75a09dfbbf54c795acbc16cbe3b34fd70e",
+  "agent_sha256": "c414c1dfcb5d465a5251046694580179091eb9e2082766995e328dd87c16c863",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GridOutageResponse",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance.",
+    "description": "Points to \"Grid Outage Response Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Coordinate outage detection, crew dispatch and customer communication to restore power faster, protect vulnerable customers, and defend regulatory reliability performance.",
     "display_name": "Grid Outage Response Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/energy_stacks/grid_outage_response_stack/grid_outage_response_agent.py"
@@ -47,7 +47,7 @@
       "field_service",
       "reliability"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -76,5 +76,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

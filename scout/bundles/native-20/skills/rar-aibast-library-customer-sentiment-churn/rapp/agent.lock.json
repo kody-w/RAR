@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/customer_sentiment_churn",
   "agent_file": "customer_sentiment_churn_agent.py",
-  "agent_sha256": "4c9a853db97311e7245621b083f3de884a306a7b6d31ca2d20d64addacb27008",
+  "agent_sha256": "fff9d3b3250a22fb9c2711bbe1f262d0e92ecd9bd3c6bf94c3e00908be328343",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CustomerSentimentChurn",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Deliver AI-powered sentiment intelligence that detects churn risk early and enables proactive retention strategies.",
+    "description": "Points to \"Customer Sentiment and Churn Prediction Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Deliver AI-powered sentiment intelligence that detects churn risk early and enables proactive retention strategies.",
     "display_name": "Customer Sentiment and Churn Prediction Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/customer_sentiment_churn_stack/customer_sentiment_churn_agent.py"
@@ -46,7 +46,7 @@
       "analytics",
       "financial_services"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

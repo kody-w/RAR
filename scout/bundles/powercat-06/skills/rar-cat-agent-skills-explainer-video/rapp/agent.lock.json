@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/explainer_video",
   "agent_file": "explainer_video_agent.py",
-  "agent_sha256": "00a0778f37716a4dee788bcb27312bc57bba061d5a55466b754f17aaee35d76c",
+  "agent_sha256": "39cc0a37d93699eb081a6b357c4d5c16321ec37a71981c55f703c5ebb8b75e87",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ExplainerVideo",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.",
+    "description": "Points to \"Explainer Video\" in \"CAT Agent Skills\" and doesn't do it itself: Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.",
     "display_name": "Explainer Video",
     "name": "@cat-agent-skills/explainer_video",
     "platforms": [
@@ -38,7 +38,7 @@
       "training",
       "communication"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

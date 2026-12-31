@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-explainer-video"
-description: "Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/explainer_video", "rar_sha256": "00a0778f37716a4dee788bcb27312bc57bba061d5a55466b754f17aaee35d76c", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.3", "author": "Damien Bird", "tags": ["video", "education", "training", "communication"]}
+description: "Points to \"Explainer Video\" in \"CAT Agent Skills\" and doesn't do it itself: Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/explainer_video", "rar_sha256": "39cc0a37d93699eb081a6b357c4d5c16321ec37a71981c55f703c5ebb8b75e87", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.4", "author": "Damien Bird", "tags": ["video", "education", "training", "communication"]}
 ---
 
 # Explainer Video
 
-Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.
+Points to "Explainer Video" in "CAT Agent Skills" and doesn't do it itself: Create narrated, captioned 1080p explainer videos with researched scripts, generated b-roll, and supplied screenshots.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/explainer-video/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`explainer_video_agent.py` is `@cat-agent-skills/explainer_video` 3.0.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`explainer_video_agent.py` is `@cat-agent-skills/explainer_video` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

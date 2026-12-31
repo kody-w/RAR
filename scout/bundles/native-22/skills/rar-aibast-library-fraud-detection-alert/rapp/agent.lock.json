@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/fraud_detection_alert",
   "agent_file": "fraud_detection_alert_agent.py",
-  "agent_sha256": "4bd0f42a9ec37606c684b3a3bfe8dfc8e68a58b72329fca93152517f9f259880",
+  "agent_sha256": "0edd6189f640aa4f4ec9c7617e59ce18e1568369ad8141f2e4a27cd0e6eaf78b",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "FraudDetectionAlert",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.",
+    "description": "Points to \"Fraud Detection and Alert Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Deploy AI-driven fraud monitoring and identification to accelerate investigations, enhance detection rates, and improve prevention.",
     "display_name": "Fraud Detection and Alert Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/fraud_detection_alert_stack/fraud_detection_alert_agent.py"
@@ -46,7 +46,7 @@
       "investigation",
       "financial_services"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

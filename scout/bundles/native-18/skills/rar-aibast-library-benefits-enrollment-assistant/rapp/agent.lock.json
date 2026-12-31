@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/benefits_enrollment_assistant",
   "agent_file": "benefits_enrollment_assistant_agent.py",
-  "agent_sha256": "445d87ca6be59cdfd91fd901b53638a08ea7dd50046331cf4b438b9f769d85e8",
+  "agent_sha256": "cccf6e7b23b4a79ffa8e1246473857d42f54ee980acb04d76654c0b977085885",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BenefitsEnrollmentAssistant",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Guide employees through open enrollment and life-event benefit changes by explaining the enrollment window and change rules, comparing plan costs for their coverage tier, checking whether their providers are in network, tracking required documents, and preparing a draft election, while eligibility decisions and submissions stay with the employee and benefits staff.",
+    "description": "Points to \"Benefits Enrollment Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Guide employees through open enrollment and life-event benefit changes by explaining the enrollment window and change rules, comparing plan costs for their coverage tier, checking whether their providers are in network, tracking required documents, and preparing a draft election, while eligibility decisions and submissions stay with the employee and benefits staff.",
     "display_name": "Benefits Enrollment Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/human_resources_stacks/benefits_enrollment_assistant_stack/benefits_enrollment_assistant_agent.py"
@@ -45,7 +45,7 @@
       "life_events",
       "human_resources"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

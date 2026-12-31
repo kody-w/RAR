@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/portfolio_rebalancing",
   "agent_file": "portfolio_rebalancing_agent.py",
-  "agent_sha256": "525f0cd469c731cf1741ee3f5c846597a16a9a3a7de5ef7349874a4bb914f5e3",
+  "agent_sha256": "c91f47693b9c5217f52b3af9446c3962393a80e747cbc7916fa4b6e6e2f308ce",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PortfolioRebalancing",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Provide intelligent, automated portfolio rebalancing that streamlines manual reviews and improves wealth management outcomes.",
+    "description": "Points to \"Portfolio Rebalancing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide intelligent, automated portfolio rebalancing that streamlines manual reviews and improves wealth management outcomes.",
     "display_name": "Portfolio Rebalancing Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/financial_services_stacks/portfolio_rebalancing_stack/portfolio_rebalancing_agent.py"
@@ -46,7 +46,7 @@
       "trading",
       "financial_services"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

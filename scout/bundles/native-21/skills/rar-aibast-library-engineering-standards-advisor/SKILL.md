@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-engineering-standards-advisor"
-description: "Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/engineering_standards_advisor", "rar_sha256": "168ad6aa8e94fcfd6eddce8b31ac3efdce9366aaa64f4a7890b3bc61b88c3a55", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["energy", "utilities", "engineering_standards", "distribution_design", "knowledge_management", "field_operations"]}
+description: "Points to \"Engineering Standards Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/engineering_standards_advisor", "rar_sha256": "4871c9d7ed4746f557c504acea76142968b96462b6006f28b4e2b8040555e2c3", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["energy", "utilities", "engineering_standards", "distribution_design", "knowledge_management", "field_operations"]}
 ---
 
 # Engineering Standards Agent
 
-Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.
+Points to "Engineering Standards Agent" in "AIBAST Agents Library" and doesn't do it itself: Give designers and field crews cited answers from engineering standards in seconds: vetted values first, clearly labeled interpretations when no vetted value exists, an engineer review loop that turns good interpretations into vetted guidance, and standards-based job scoping.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/energy_stacks/engineering_standards_advisor_stack/engineering_standards_advisor_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`engineering_standards_advisor_agent.py` is `@aibast-library/engineering_standards_advisor` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`engineering_standards_advisor_agent.py` is `@aibast-library/engineering_standards_advisor` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

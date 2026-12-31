@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/sap_power_platform_integration_architect",
   "agent_file": "sap_power_platform_integration_architect_agent.py",
-  "agent_sha256": "d860fa39b60431a65a605ae7bd7c8f3fd5906e6585fb4a8bacc9f913aa3ebb48",
+  "agent_sha256": "78ab1cbebc9007428ecc1eab0f764b95a4fe1aa8231bab5c7dbec0da29cdd447",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SapPowerPlatformIntegrationArchitect",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform — connector, gateway, API layer, single sign-on — with a shareable HTML architecture report.",
+    "description": "Points to \"SAP–Power Platform Integration Architect\" in \"CAT Agent Skills\" and doesn't do it itself: Your SAP + Microsoft architect: when to use SAP Joule, Microsoft 365 Copilot or Copilot Studio and how they work together; whether to extend in SAP (Fiori, SAP Build) or with Power Platform; and exactly how to connect SAP to Power Platform — connector, gateway, API layer, single sign-on — with a shareable HTML architecture report.",
     "display_name": "SAP–Power Platform Integration Architect",
     "name": "@cat-agent-skills/sap_power_platform_integration_architect",
     "platforms": [
@@ -42,7 +42,7 @@
       "advisor",
       "extensibility"
     ],
-    "version": "2.3.2"
+    "version": "2.3.3"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "2.3.2"
+  "version": "2.3.3"
 }

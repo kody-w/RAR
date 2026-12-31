@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/account_intelligence_orchestrator",
   "agent_file": "account_intelligence_orchestrator_agent.py",
-  "agent_sha256": "6ecdbb2adb65206e83059ed1e21b6cf1a815d40d0d5cb0c736d2cc18b67e4370",
+  "agent_sha256": "ec4dbe52493593e91a3060d283c36f2a0c5c4a163d610a55acb76a35233ac00c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AccountIntelligenceOrchestrator",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Coordinates multi-agent pipelines for 360-degree account intelligence briefings.",
+    "description": "Points to \"Account Intelligence Orchestrator\" in \"AIBAST Agents Library\" and doesn't do it itself: Coordinates multi-agent pipelines for 360-degree account intelligence briefings.",
     "display_name": "Account Intelligence Orchestrator",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/account_intelligence_orchestrator.py"
@@ -45,7 +45,7 @@
       "pipeline",
       "account_intelligence"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

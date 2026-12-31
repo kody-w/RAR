@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/travel_cost_estimator",
   "agent_file": "travel_cost_estimator_agent.py",
-  "agent_sha256": "fe9a7d9a1de7f28f54cd7eb29460cee7669b548e5b2197a3b60aa92abbc30c6d",
+  "agent_sha256": "92f6605f0f758c49f029abe68caa3ed4410808635d2cbbbe6de37a6b97f19138",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "TravelCostEstimator",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Price a business trip from live fares in your corporate booking tool, benchmark the non-bookable lines against your own approved expense reports, and produce an estimate a manager can approve — with a hard guardrail that never enters the booking funnel.",
+    "description": "Points to \"Travel Cost Estimator\" in \"CAT Agent Skills\" and doesn't do it itself: Price a business trip from live fares in your corporate booking tool, benchmark the non-bookable lines against your own approved expense reports, and produce an estimate a manager can approve — with a hard guardrail that never enters the booking funnel.",
     "display_name": "Travel Cost Estimator",
     "name": "@cat-agent-skills/travel_cost_estimator",
     "platforms": [
@@ -40,7 +40,7 @@
       "finance",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

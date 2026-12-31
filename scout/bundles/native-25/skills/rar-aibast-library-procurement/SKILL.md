@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-procurement"
-description: "Automate purchase order management and vendor selection to enable faster and more cost-effective purchasing."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/procurement_agent", "rar_sha256": "89cd1e5730af4ae44e94d4d37983954b6c70ce8375eeafe201a811fa88fc6206", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["procurement", "purchasing", "vendor", "approval", "spend_analysis"]}
+description: "Points to \"Procurement Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate purchase order management and vendor selection to enable faster and more cost-effective purchasing."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/procurement_agent", "rar_sha256": "df148f18d6c0522577a2ab20c2d9ad85258260f06cf72bd3c4fcea1386f58c83", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["procurement", "purchasing", "vendor", "approval", "spend_analysis"]}
 ---
 
 # Procurement Agent
 
-Automate purchase order management and vendor selection to enable faster and more cost-effective purchasing.
+Points to "Procurement Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate purchase order management and vendor selection to enable faster and more cost-effective purchasing.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/general_stacks/procurement_agent_stack/procurement_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`procurement_agent_agent.py` is `@aibast-library/procurement_agent` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`procurement_agent_agent.py` is `@aibast-library/procurement_agent` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

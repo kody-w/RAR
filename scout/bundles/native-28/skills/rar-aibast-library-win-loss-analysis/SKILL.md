@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-win-loss-analysis"
-description: "Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/win_loss_analysis", "rar_sha256": "f17a235923544aeac87587da854652e9a3cbdc3004079e12f2b3809db530e65a", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "win_loss", "competitive_intel", "revenue_recovery"]}
+description: "Points to \"Win Loss Analysis Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/win_loss_analysis", "rar_sha256": "fa5465535438b110e4038d3c1af6f0bf3497923e80945602cd38467c0b7f016c", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "win_loss", "competitive_intel", "revenue_recovery"]}
 ---
 
 # Win Loss Analysis Agent
 
-Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement.
+Points to "Win Loss Analysis Agent" in "AIBAST Agents Library" and doesn't do it itself: Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/win_loss_analysis_stack/win_loss_analysis_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`win_loss_analysis_agent.py` is `@aibast-library/win_loss_analysis` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`win_loss_analysis_agent.py` is `@aibast-library/win_loss_analysis` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

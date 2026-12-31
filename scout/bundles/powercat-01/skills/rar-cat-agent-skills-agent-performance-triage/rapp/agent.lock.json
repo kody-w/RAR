@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_performance_triage",
   "agent_file": "agent_performance_triage_agent.py",
-  "agent_sha256": "3c576e2c8b675310500718c5f909bbc67116ea75f1eb3f8c6594c44f306fa07f",
+  "agent_sha256": "461c4274d38f840205837a250b2d8fa05be81df8f2b2764c263dba13a6b73c56",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentPerformanceTriage",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.",
+    "description": "Points to \"Agent Performance Triage\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a live agent's analytics and transcripts into a diagnosis and a prioritized improvement backlog.",
     "display_name": "Agent Performance Triage",
     "name": "@cat-agent-skills/agent_performance_triage",
     "platforms": [
@@ -43,7 +43,7 @@
       "assessment",
       "monitoring"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -76,5 +76,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-sales-for-cowork"
-description: "Delegate sales work and turn customer context into action with Copilot Cowork."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/sales_for_cowork", "rar_sha256": "53a76c145e2eb06e11f81026bd723d2621ecc9366954c391ed4b9b52f0096910", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.4", "author": "Microsoft", "tags": ["sales", "pipeline", "customer_engagement", "presentations"]}
+description: "Points to \"Sales\" in \"CAT Agent Skills\" and doesn't do it itself: Delegate sales work and turn customer context into action with Copilot Cowork."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/sales_for_cowork", "rar_sha256": "01ded5a6a784572024887ea428370bd9f20c9a03eb3ab8ff1919f71d456e88f2", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.5", "author": "Microsoft", "tags": ["sales", "pipeline", "customer_engagement", "presentations"]}
 ---
 
 # Sales
 
-Delegate sales work and turn customer context into action with Copilot Cowork.
+Points to "Sales" in "CAT Agent Skills" and doesn't do it itself: Delegate sales work and turn customer context into action with Copilot Cowork.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/sales-for-cowork/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`sales_for_cowork_agent.py` is `@cat-agent-skills/sales_for_cowork` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`sales_for_cowork_agent.py` is `@cat-agent-skills/sales_for_cowork` 3.0.5 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

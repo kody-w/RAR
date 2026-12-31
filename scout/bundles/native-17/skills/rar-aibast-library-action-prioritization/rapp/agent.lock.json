@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/action_prioritization",
   "agent_file": "action_prioritization_agent.py",
-  "agent_sha256": "03fafd53319641344c96ecbe0221fd0c6528eab7750f15f89e27c39ba724bf3b",
+  "agent_sha256": "260a9f59fbac0bef56f706616764a5e07c3d1e7a2465e7c7346a71e03119fea8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ActionPrioritization",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Prioritizes sales actions, generates daily plans, and optimizes resource allocation across deals.",
+    "description": "Points to \"Action Prioritization\" in \"AIBAST Agents Library\" and doesn't do it itself: Prioritizes sales actions, generates daily plans, and optimizes resource allocation across deals.",
     "display_name": "Action Prioritization",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/action_prioritization_agent.py"
@@ -45,7 +45,7 @@
       "planning",
       "resource_allocation"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

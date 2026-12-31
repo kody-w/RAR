@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-bc-dimensions-policy-designer"
-description: "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/bc_dimensions_policy_designer", "rar_sha256": "007ed9f32b5a08c1ab4fea879b4e3e9a54417216b37858eebfc5ebba6cdeeacf", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.1", "author": "Fernando Artigas", "tags": ["business_central", "finance", "dimensions", "configuration"]}
+description: "Points to \"BC Dimensions Policy Designer\" in \"CAT Agent Skills\" and doesn't do it itself: Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/bc_dimensions_policy_designer", "rar_sha256": "5ce2e7299f08a60fb6a5c52c05602030b5160b6b63d4604298cc7beaa1428179", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.2", "author": "Fernando Artigas", "tags": ["business_central", "finance", "dimensions", "configuration"]}
 ---
 
 # BC Dimensions Policy Designer
 
-Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.
+Points to "BC Dimensions Policy Designer" in "CAT Agent Skills" and doesn't do it itself: Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/bc-dimensions-policy-designer/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`bc_dimensions_policy_designer_agent.py` is `@cat-agent-skills/bc_dimensions_policy_designer` 2.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`bc_dimensions_policy_designer_agent.py` is `@cat-agent-skills/bc_dimensions_policy_designer` 2.1.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

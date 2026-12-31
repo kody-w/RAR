@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/stalled_deal_detection",
   "agent_file": "stalled_deal_detection_agent.py",
-  "agent_sha256": "af45e1e00705c3dc7da480d9dd22217bc05468c4137f6637c28afe866b56d92b",
+  "agent_sha256": "06fc026f5722d09c1d0b6a85e767343bce1a02f6b1ac2caaec57a99957b4f1a6",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StalledDealDetection",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention.",
+    "description": "Points to \"Stalled Deal Detection\" in \"AIBAST Agents Library\" and doesn't do it itself: Detects stalled deals, classifies root causes, generates intervention plans, and provides stall prevention.",
     "display_name": "Stalled Deal Detection",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/stalled_deal_detection_agent.py"
@@ -45,7 +45,7 @@
       "deal_progression",
       "pipeline"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

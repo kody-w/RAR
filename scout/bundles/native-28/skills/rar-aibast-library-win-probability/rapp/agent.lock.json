@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/win_probability",
   "agent_file": "win_probability_agent.py",
-  "agent_sha256": "bbef26689263e085164193917bb0c6c193392716b22a43e7f7c8531cde0087ab",
+  "agent_sha256": "2e620d6a4c60e3de0b1193aa563ee1b47a95898c482b728a5379ac167199ed72",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WinProbability",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals.",
+    "description": "Points to \"Win Probability\" in \"AIBAST Agents Library\" and doesn't do it itself: Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals.",
     "display_name": "Win Probability",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/win_probability_agent.py"
@@ -45,7 +45,7 @@
       "deal_progression",
       "forecasting"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

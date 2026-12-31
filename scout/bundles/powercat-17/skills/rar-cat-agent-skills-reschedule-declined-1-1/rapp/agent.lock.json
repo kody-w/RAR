@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/reschedule_declined_1_1",
   "agent_file": "reschedule_declined_1_1_agent.py",
-  "agent_sha256": "a25b2bf15e512c8dd01d1b38d2d411cb3ac91867b9530a1c377a4ea4be1a1474",
+  "agent_sha256": "45c7b0299535c9c2b1c40a6928e4e91210cf6043e40c18e6ac98e1f0fa9ecdf7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RescheduleDeclined11",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "When a one-on-one meeting is declined — by you or by the other person — finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
+    "description": "Points to \"Reschedule Declined 1:1\" in \"CAT Agent Skills\" and doesn't do it itself: When a one-on-one meeting is declined — by you or by the other person — finds the three best replacement slots in the next 7 business days, creates a real Outlook draft proposing them, and sends you a Teams and email summary. Never sends the draft automatically.",
     "display_name": "Reschedule Declined 1:1",
     "name": "@cat-agent-skills/reschedule_declined_1_1",
     "platforms": [
@@ -42,7 +42,7 @@
       "teams",
       "email"
     ],
-    "version": "3.1.1"
+    "version": "3.1.2"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.1"
+  "version": "3.1.2"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/work_iq_sphere",
   "agent_file": "work_iq_sphere_agent.py",
-  "agent_sha256": "261d50ca70ad33a78976bfeb6ebeef3c1e85ca5a5ba8649df5dde9491474d31f",
+  "agent_sha256": "86333646851bb1c460fe3161ccb1903ec8e0b98ee6d29f0813a8f37d7c467412",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WorkIqSphere",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn your Microsoft 365 work into an interactive 3D Work IQ sphere, a customer-safe view, and a matching PowerPoint slide.",
+    "description": "Points to \"Work IQ Sphere\" in \"CAT Agent Skills\" and doesn't do it itself: Turn your Microsoft 365 work into an interactive 3D Work IQ sphere, a customer-safe view, and a matching PowerPoint slide.",
     "display_name": "Work IQ Sphere",
     "name": "@cat-agent-skills/work_iq_sphere",
     "platforms": [
@@ -41,7 +41,7 @@
       "data_visualization",
       "powerpoint"
     ],
-    "version": "4.0.1"
+    "version": "4.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "4.0.1"
+  "version": "4.0.2"
 }

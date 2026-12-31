@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-win-probability"
-description: "Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/win_probability", "rar_sha256": "bbef26689263e085164193917bb0c6c193392716b22a43e7f7c8531cde0087ab", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "win_probability", "deal_progression", "forecasting"]}
+description: "Points to \"Win Probability\" in \"AIBAST Agents Library\" and doesn't do it itself: Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/win_probability", "rar_sha256": "2e620d6a4c60e3de0b1193aa563ee1b47a95898c482b728a5379ac167199ed72", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "win_probability", "deal_progression", "forecasting"]}
 ---
 
 # Win Probability
 
-Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals.
+Points to "Win Probability" in "AIBAST Agents Library" and doesn't do it itself: Calculates win probabilities, analyzes contributing factors, tracks trends, and compares deals.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/win_probability_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`win_probability_agent.py` is `@aibast-library/win_probability` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`win_probability_agent.py` is `@aibast-library/win_probability` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

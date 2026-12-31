@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/campaign_deck_builder",
   "agent_file": "campaign_deck_builder_agent.py",
-  "agent_sha256": "9163a98ec24c748d0ad78638c1bb00e58bf3d32d5a50a56ed2159edde43b2d8d",
+  "agent_sha256": "405e427ae829136ea2c5c33d4fe906671994d07449c0c15f7b42eb6bb85d3467",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CampaignDeckBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn a short interview into a charming, vibrant 3-slide marketing-campaign deck by filling a bundled PowerPoint template.",
+    "description": "Points to \"Campaign Deck Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a short interview into a charming, vibrant 3-slide marketing-campaign deck by filling a bundled PowerPoint template.",
     "display_name": "Campaign Deck Builder",
     "name": "@cat-agent-skills/campaign_deck_builder",
     "platforms": [
@@ -39,7 +39,7 @@
       "automation",
       "scripts"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-building-permit-processing"
-description: "Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/building_permit_processing", "rar_sha256": "0d8442f7a2046f7ea846917b9f058e25e1acaf0da3cfd8c4694491fca8a89686", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["permits", "building", "zoning", "inspection", "local_government", "fees"]}
+description: "Points to \"Building Permit Processing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/building_permit_processing", "rar_sha256": "8b0d7ec8a37c66d956443621ef0216817fd09c0493542eb2cff99c77a2edb397", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["permits", "building", "zoning", "inspection", "local_government", "fees"]}
 ---
 
 # Building Permit Processing Agent
 
-Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction.
+Points to "Building Permit Processing Agent" in "AIBAST Agents Library" and doesn't do it itself: Automate building permit review processes to enable faster service, lower operational costs, and higher citizen satisfaction.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/slg_government_stacks/building_permit_processing_stack/building_permit_processing_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`building_permit_processing_agent.py` is `@aibast-library/building_permit_processing` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`building_permit_processing_agent.py` is `@aibast-library/building_permit_processing` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

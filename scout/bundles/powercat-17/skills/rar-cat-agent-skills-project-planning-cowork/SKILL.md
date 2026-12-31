@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-project-planning-cowork"
-description: "Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/project_planning_cowork", "rar_sha256": "5b5506988fb38b5e88e875636c5426f75a4cb19c864c1ef912041028bee74e10", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "Andrew Hess", "tags": ["project_planning", "project_management", "gantt", "risk", "productivity"]}
+description: "Points to \"Project Planning\" in \"CAT Agent Skills\" and doesn't do it itself: Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/project_planning_cowork", "rar_sha256": "6cb5e9178364cc28beaa9c6e4285b6801d35c8230339acf4183ec1c34db0d645", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "Andrew Hess", "tags": ["project_planning", "project_management", "gantt", "risk", "productivity"]}
 ---
 
 # Project Planning
 
-Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.
+Points to "Project Planning" in "CAT Agent Skills" and doesn't do it itself: Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/project-planning-cowork/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`project_planning_cowork_agent.py` is `@cat-agent-skills/project_planning_cowork` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`project_planning_cowork_agent.py` is `@cat-agent-skills/project_planning_cowork` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

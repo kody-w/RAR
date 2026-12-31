@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-personalized-marketing"
-description: "Draft privacy-safe customer segment insights, multi-wave campaign plans, personalized content with A/B variants, automation workflows, revenue projections, and executive briefs for human review."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/personalized_marketing", "rar_sha256": "67b317ba448465845fae96c91a244c37f3c1937bf5f8622526317720b179f20d", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["marketing", "personalization", "segmentation", "campaigns", "retail"]}
+description: "Points to \"Personalized Marketing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Draft privacy-safe customer segment insights, multi-wave campaign plans, personalized content with A/B variants, automation workflows, revenue projections, and executive briefs for human review."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/personalized_marketing", "rar_sha256": "96c02db0f68b34122ea45e6c15538137ae823636ebb6b2d1e4c7b6bf39fd0a62", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["marketing", "personalization", "segmentation", "campaigns", "retail"]}
 ---
 
 # Personalized Marketing Agent
 
-Draft privacy-safe customer segment insights, multi-wave campaign plans, personalized content with A/B variants, automation workflows, revenue projections, and executive briefs for human review.
+Points to "Personalized Marketing Agent" in "AIBAST Agents Library" and doesn't do it itself: Draft privacy-safe customer segment insights, multi-wave campaign plans, personalized content with A/B variants, automation workflows, revenue projections, and executive briefs for human review.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/retail_cpg_stacks/personalized_marketing_stack/personalized_marketing_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`personalized_marketing_agent.py` is `@aibast-library/personalized_marketing` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`personalized_marketing_agent.py` is `@aibast-library/personalized_marketing` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

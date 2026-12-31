@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/briefing_pack_builder",
   "agent_file": "briefing_pack_builder_agent.py",
-  "agent_sha256": "4b5a0b1747a9c0e5a094edb3f6a31017a5085f293faac0ed87c23c622aad6617",
+  "agent_sha256": "f29fd278b1182caa295ddc9d5c4e63b6fed9c9dc784ef6c054dfe4fda189db94",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BriefingPackBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn a government team's source documents into cited, template-ready briefs in minutes, with conflicting figures flagged and missing content named, so specialists verify instead of rebuild.",
+    "description": "Points to \"Briefing Pack Builder Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Turn a government team's source documents into cited, template-ready briefs in minutes, with conflicting figures flagged and missing content named, so specialists verify instead of rebuild.",
     "display_name": "Briefing Pack Builder Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/slg_government_stacks/briefing_pack_builder_stack/briefing_pack_builder_agent.py"
@@ -45,7 +45,7 @@
       "budget_hearing",
       "document_drafting"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/semantic_pdf_image_extractor",
   "agent_file": "semantic_pdf_image_extractor_agent.py",
-  "agent_sha256": "1ac123c0eabe36f330224b9de62efd443d4301683b66c0abf5fb62db01cdaea5",
+  "agent_sha256": "c0096ba488780f53e5e941e9ad283f0792391d2d1a53b8e58cb4fec817609415",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SemanticPdfImageExtractor",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.",
+    "description": "Points to \"Semantic PDF Image Extractor\" in \"CAT Agent Skills\" and doesn't do it itself: Extract meaningful photos, diagrams, charts, maps, screenshots, and other visual evidence from PDFs with context, provenance, quality checks, and duplicate detection.",
     "display_name": "Semantic PDF Image Extractor",
     "name": "@cat-agent-skills/semantic_pdf_image_extractor",
     "platforms": [
@@ -39,7 +39,7 @@
       "computer_vision",
       "knowledge_retrieval"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

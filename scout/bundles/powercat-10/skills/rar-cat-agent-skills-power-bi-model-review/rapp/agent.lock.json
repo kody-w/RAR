@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/power_bi_model_review",
   "agent_file": "power_bi_model_review_agent.py",
-  "agent_sha256": "1d595d7c646f207b30bd882acf67c918b793dd6b4a13e3cf059ff8489796c400",
+  "agent_sha256": "577a6d83bdcf783f52265791168a55c685b27a289bcc3b98175ec7c9b646736e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerBiModelReview",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Review a Power BI or Analysis Services semantic model (TMDL, BIM/JSON, or a pasted table/measure list) for relationship, DAX, date-handling, and naming issues, with corrected DAX for anything flagged.",
+    "description": "Points to \"Power BI Model Review\" in \"CAT Agent Skills\" and doesn't do it itself: Review a Power BI or Analysis Services semantic model (TMDL, BIM/JSON, or a pasted table/measure list) for relationship, DAX, date-handling, and naming issues, with corrected DAX for anything flagged.",
     "display_name": "Power BI Model Review",
     "name": "@cat-agent-skills/power_bi_model_review",
     "platforms": [
@@ -42,7 +42,7 @@
       "review",
       "fabric"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

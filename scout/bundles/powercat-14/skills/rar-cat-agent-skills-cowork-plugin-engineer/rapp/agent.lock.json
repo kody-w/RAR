@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/cowork_plugin_engineer",
   "agent_file": "cowork_plugin_engineer_agent.py",
-  "agent_sha256": "5de6abc7e24a624db6d46580f6df8f1b43ba11bd65cd5b8511d1f53216cee979",
+  "agent_sha256": "ad64cab8e2b32945b6b5a320f2649064f587add6e96304dc0b910e142a27cb0d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CoworkPluginEngineer",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Create, import, validate, authenticate, package, evaluate, and troubleshoot Microsoft Copilot Cowork plugins with repeatable engineering guardrails.",
+    "description": "Points to \"Copilot Cowork Plugin Engineer\" in \"CAT Agent Skills\" and doesn't do it itself: Create, import, validate, authenticate, package, evaluate, and troubleshoot Microsoft Copilot Cowork plugins with repeatable engineering guardrails.",
     "display_name": "Copilot Cowork Plugin Engineer",
     "name": "@cat-agent-skills/cowork_plugin_engineer",
     "platforms": [
@@ -42,7 +42,7 @@
       "evaluations",
       "developer_tools"
     ],
-    "version": "3.1.1"
+    "version": "3.1.2"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.1"
+  "version": "3.1.2"
 }

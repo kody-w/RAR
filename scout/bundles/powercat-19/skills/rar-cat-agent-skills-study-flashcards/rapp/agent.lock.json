@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/study_flashcards",
   "agent_file": "study_flashcards_agent.py",
-  "agent_sha256": "fbab90e3fa311f56374a243db181437209818dfaa287d0a702f28cd3c13029fe",
+  "agent_sha256": "318f9c7269d76cb865ef51cb3aaeaa250849958783fea8cce1841128ac8bfe7e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StudyFlashcards",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn your notes, slides, PDFs, or pasted text into source-grounded flashcards and a practice quiz — delivered as a self-contained interactive HTML study app with spaced repetition.",
+    "description": "Points to \"Study Flashcards\" in \"CAT Agent Skills\" and doesn't do it itself: Turn your notes, slides, PDFs, or pasted text into source-grounded flashcards and a practice quiz — delivered as a self-contained interactive HTML study app with spaced repetition.",
     "display_name": "Study Flashcards",
     "name": "@cat-agent-skills/study_flashcards",
     "platforms": [
@@ -40,7 +40,7 @@
       "documents",
       "html"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

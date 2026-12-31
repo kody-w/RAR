@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_consolidation_planner",
   "agent_file": "agent_consolidation_planner_agent.py",
-  "agent_sha256": "cf563f9850727a8fd5a3b8504b224b3cfd15ef83dafe730c79a6ca6b22eedcef",
+  "agent_sha256": "ec93b1fd86998be15673f3c8ac611d7b2b6130e8f6bcd6ef141925682444544e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentConsolidationPlanner",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
+    "description": "Points to \"Agent Consolidation Planner\" in \"CAT Agent Skills\" and doesn't do it itself: Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.",
     "display_name": "Agent Consolidation Planner",
     "name": "@cat-agent-skills/agent_consolidation_planner",
     "platforms": [
@@ -39,7 +39,7 @@
       "agent_discovery",
       "csv"
     ],
-    "version": "3.5.6"
+    "version": "3.5.7"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.5.6"
+  "version": "3.5.7"
 }

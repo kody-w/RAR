@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-bc-posting-setup-troubleshooter"
-description: "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/bc_posting_setup_troubleshooter", "rar_sha256": "0952d3ff1d74cfe94d21b9716f18b3d146b47eaa458d5e7390077a002a4af3a7", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.1", "author": "Fernando Artigas", "tags": ["business_central", "finance", "posting_groups", "troubleshooting"]}
+description: "Points to \"BC Posting Setup Troubleshooter\" in \"CAT Agent Skills\" and doesn't do it itself: Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/bc_posting_setup_troubleshooter", "rar_sha256": "475b856459b616b434a354ae5e175536b2e313ee98b6af156b29e9ce1d01e0b1", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.2", "author": "Fernando Artigas", "tags": ["business_central", "finance", "posting_groups", "troubleshooting"]}
 ---
 
 # BC Posting Setup Troubleshooter
 
-Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.
+Points to "BC Posting Setup Troubleshooter" in "CAT Agent Skills" and doesn't do it itself: Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/bc-posting-setup-troubleshooter/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`bc_posting_setup_troubleshooter_agent.py` is `@cat-agent-skills/bc_posting_setup_troubleshooter` 2.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`bc_posting_setup_troubleshooter_agent.py` is `@cat-agent-skills/bc_posting_setup_troubleshooter` 2.1.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-anonymised-case-study-writer"
-description: "Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/anonymised_case_study_writer", "rar_sha256": "294857d10ab34972c11417e3978a79ad5d0d47f4fa8d7ac41bcb6781c87cd175", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.3", "author": "Simon Owen", "tags": ["writing", "case_study", "marketing", "documents", "content", "privacy"]}
+description: "Points to \"Anonymised Case Study Writer\" in \"CAT Agent Skills\" and doesn't do it itself: Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/anonymised_case_study_writer", "rar_sha256": "a6843761824fe1fc5f688f68e6570e25f58a7eb763532b05527672bbf9364d4d", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.4", "author": "Simon Owen", "tags": ["writing", "case_study", "marketing", "documents", "content", "privacy"]}
 ---
 
 # Anonymised Case Study Writer
 
-Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.
+Points to "Anonymised Case Study Writer" in "CAT Agent Skills" and doesn't do it itself: Turn engagement notes into anonymised, publishable case studies without exposing client-confidential details.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/anonymised-case-study-writer/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`anonymised_case_study_writer_agent.py` is `@cat-agent-skills/anonymised_case_study_writer` 2.1.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`anonymised_case_study_writer_agent.py` is `@cat-agent-skills/anonymised_case_study_writer` 2.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

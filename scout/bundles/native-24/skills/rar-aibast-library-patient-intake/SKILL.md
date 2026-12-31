@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-patient-intake"
-description: "Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/patient_intake", "rar_sha256": "3d70154a36cf9bbf7fa3dca0faf7828baff66dce778bd29b258f7a22939d9cd8", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.2.0", "author": "AIBAST", "tags": ["intake", "scheduling", "coverage_evidence", "reminders", "healthcare", "human_review"]}
+description: "Points to \"Patient Intake and Scheduling Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/patient_intake", "rar_sha256": "405b625c6bfd424787f70618117a0a39d77f6954cfa8038cf474ff56098739df", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.2.1", "author": "AIBAST", "tags": ["intake", "scheduling", "coverage_evidence", "reminders", "healthcare", "human_review"]}
 ---
 
 # Patient Intake and Scheduling Agent
 
-Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records.
+Points to "Patient Intake and Scheduling Agent" in "AIBAST Agents Library" and doesn't do it itself: Prepares synthetic new-patient intake, coverage evidence, provider availability, appointment request drafts, specialty intake packets, and reminder plans for patient-access staff; it never determines eligibility, books appointments, sends messages, or changes records.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/healthcare_stacks/patient_intake_stack/patient_intake_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`patient_intake_agent.py` is `@aibast-library/patient_intake` 3.2.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`patient_intake_agent.py` is `@aibast-library/patient_intake` 3.2.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

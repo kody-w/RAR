@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/maintenance_scheduling",
   "agent_file": "maintenance_scheduling_agent.py",
-  "agent_sha256": "5d693b0dab3cfddc984425a48d6863040d4ff90d3d242125009bb8d09caa84ef",
+  "agent_sha256": "f180c568bd6a106795550c3450e61c5d40858d9ef8567fae11226f3035691bcb",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MaintenanceScheduling",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts.",
+    "description": "Points to \"Maintenance Scheduling Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts.",
     "display_name": "Maintenance Scheduling Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/maintenance_scheduling_stack/maintenance_scheduling_agent.py"
@@ -45,7 +45,7 @@
       "manufacturing",
       "iot"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

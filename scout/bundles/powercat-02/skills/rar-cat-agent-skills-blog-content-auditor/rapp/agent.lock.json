@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/blog_content_auditor",
   "agent_file": "blog_content_auditor_agent.py",
-  "agent_sha256": "281734313fa07e0b505bb2af46119e6b30668442c131e7cbf3bd172255cfcbb0",
+  "agent_sha256": "437cef0da566fae66d8e388238a9d9ee94f284b60b4fec56d6ad388e3cd61cb4",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BlogContentAuditor",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.",
+    "description": "Points to \"Blog Content Auditor\" in \"CAT Agent Skills\" and doesn't do it itself: Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.",
     "display_name": "Blog Content Auditor",
     "name": "@cat-agent-skills/blog_content_auditor",
     "platforms": [
@@ -42,7 +42,7 @@
       "seo",
       "productivity"
     ],
-    "version": "2.1.3"
+    "version": "2.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "2.1.3"
+  "version": "2.1.4"
 }

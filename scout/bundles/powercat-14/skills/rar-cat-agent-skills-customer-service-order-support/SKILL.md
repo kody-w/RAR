@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-customer-service-order-support"
-description: "A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/customer_service_order_support", "rar_sha256": "06fd9eabe0b4b9432fbe66a8cec05b1467a328353dd568d61478a3c8e67babf0", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.5", "author": "Microsoft", "tags": ["retailer", "customer_service", "contact_centre", "wismo", "intent", "escalation"]}
+description: "Points to \"Customer Service & Order Support\" in \"CAT Agent Skills\" and doesn't do it itself: A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/customer_service_order_support", "rar_sha256": "a5073d5e5b68d800a9b674825a7c444ca905ad9befa78b73cd0b7764a5051a5d", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.6", "author": "Microsoft", "tags": ["retailer", "customer_service", "contact_centre", "wismo", "intent", "escalation"]}
 ---
 
 # Customer Service & Order Support
 
-A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone.
+Points to "Customer Service & Order Support" in "CAT Agent Skills" and doesn't do it itself: A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/customer-service-order-support/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`customer_service_order_support_agent.py` is `@cat-agent-skills/customer_service_order_support` 3.0.5 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`customer_service_order_support_agent.py` is `@cat-agent-skills/customer_service_order_support` 3.0.6 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

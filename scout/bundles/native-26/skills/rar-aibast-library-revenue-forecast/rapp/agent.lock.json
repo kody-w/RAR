@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/revenue_forecast",
   "agent_file": "revenue_forecast_agent.py",
-  "agent_sha256": "606a5da8eb12a946ebf212bccb555d9b1f5c1fdc75c3a596ff6dcf2224e04896",
+  "agent_sha256": "8af3ee11fc3340f2e7ded0ee600cdc79257599c850deec3e6fe9af76d55cdfea",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "RevenueForecast",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Quarterly forecasting, scenario analysis, commit vs best-case modeling, and forecast accuracy tracking.",
+    "description": "Points to \"Revenue Forecast\" in \"AIBAST Agents Library\" and doesn't do it itself: Quarterly forecasting, scenario analysis, commit vs best-case modeling, and forecast accuracy tracking.",
     "display_name": "Revenue Forecast",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/revenue_forecast_agent.py"
@@ -45,7 +45,7 @@
       "deal_progression",
       "analytics"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

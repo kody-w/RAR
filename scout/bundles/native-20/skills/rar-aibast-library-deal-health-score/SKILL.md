@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-deal-health-score"
-description: "Calculates deal health scores, trend analysis, benchmark comparison, and health alerts."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/deal_health_score", "rar_sha256": "0647c1d23be8f0583dac2cfb06d4184b52a6f990f23da104e0d5f739169807cf", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "deal_health", "scoring", "pipeline"]}
+description: "Points to \"Deal Health Score\" in \"AIBAST Agents Library\" and doesn't do it itself: Calculates deal health scores, trend analysis, benchmark comparison, and health alerts."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/deal_health_score", "rar_sha256": "008fe8c44b74b336e202967fcb2564fe6d850097294af9efbb205824c58b5fdf", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "deal_health", "scoring", "pipeline"]}
 ---
 
 # Deal Health Score
 
-Calculates deal health scores, trend analysis, benchmark comparison, and health alerts.
+Points to "Deal Health Score" in "AIBAST Agents Library" and doesn't do it itself: Calculates deal health scores, trend analysis, benchmark comparison, and health alerts.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/deal_health_score_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`deal_health_score_agent.py` is `@aibast-library/deal_health_score` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`deal_health_score_agent.py` is `@aibast-library/deal_health_score` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

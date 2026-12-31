@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-meeting-prep"
-description: "Generates pre-meeting briefs, talking points, objection prep, and follow-up templates."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/meeting_prep", "rar_sha256": "32f2165ba513061fdbf573b10cabf03091fc043961fe340700e343badd3aea68", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "meeting_prep", "briefing", "objection_handling"]}
+description: "Points to \"Meeting Prep\" in \"AIBAST Agents Library\" and doesn't do it itself: Generates pre-meeting briefs, talking points, objection prep, and follow-up templates."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/meeting_prep", "rar_sha256": "45575baf75f6aa668cce64323f8e06fca0aa35551afca2e20d9ba99f8255f993", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "meeting_prep", "briefing", "objection_handling"]}
 ---
 
 # Meeting Prep
 
-Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.
+Points to "Meeting Prep" in "AIBAST Agents Library" and doesn't do it itself: Generates pre-meeting briefs, talking points, objection prep, and follow-up templates.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/meeting_prep_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`meeting_prep_agent.py` is `@aibast-library/meeting_prep` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`meeting_prep_agent.py` is `@aibast-library/meeting_prep` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

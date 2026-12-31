@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/returns_refund_case",
   "agent_file": "returns_refund_case_agent.py",
-  "agent_sha256": "78afbcd94aea44309ee8937787dc4b8a8b4f6cdaa163fde7203d6cce292e839c",
+  "agent_sha256": "a8c36a7224009c41f4694092f54698805d7c2502b83b9d8eb2b3d2db6fdf7ad9",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ReturnsRefundCase",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
+    "description": "Points to \"Returns & Refund Case\" in \"CAT Agent Skills\" and doesn't do it itself: Consistent, policy-cited return decisions with a complete case packet on first touch: classify the return reason, validate eligibility deterministically with the policy clause cited, surface fraud signals without adjudicating them, and draft the recommendation and case packet.",
     "display_name": "Returns & Refund Case",
     "name": "@cat-agent-skills/returns_refund_case",
     "platforms": [
@@ -40,7 +40,7 @@
       "eligibility",
       "fraud_signals"
     ],
-    "version": "3.0.5"
+    "version": "3.0.6"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.5"
+  "version": "3.0.6"
 }

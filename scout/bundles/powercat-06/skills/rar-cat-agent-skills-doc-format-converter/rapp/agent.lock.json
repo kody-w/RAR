@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/doc_format_converter",
   "agent_file": "doc_format_converter_agent.py",
-  "agent_sha256": "2c8a6d97ae769cfbef6da58c1016e5cade28009ce8b4287d6f44cbd28de37bda",
+  "agent_sha256": "15f99e3f9da58fbdce5ed1b626316ddeaca4fc8a4889fed6de64e7455e9a9230",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DocFormatConverter",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Convert documents between Markdown, HTML, PDF, Word, PowerPoint, Excel/CSV and text — fully offline, using only the libraries already in the agent sandbox.",
+    "description": "Points to \"Universal Document Converter\" in \"CAT Agent Skills\" and doesn't do it itself: Convert documents between Markdown, HTML, PDF, Word, PowerPoint, Excel/CSV and text — fully offline, using only the libraries already in the agent sandbox.",
     "display_name": "Universal Document Converter",
     "name": "@cat-agent-skills/doc_format_converter",
     "platforms": [
@@ -40,7 +40,7 @@
       "office",
       "scripts"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

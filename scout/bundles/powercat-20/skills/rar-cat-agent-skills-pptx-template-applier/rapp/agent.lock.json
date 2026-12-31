@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/pptx_template_applier",
   "agent_file": "pptx_template_applier_agent.py",
-  "agent_sha256": "7c3697f19cb1a3197874df266cfacb437ded5fcb66d9806abb69c9ff19f98ff2",
+  "agent_sha256": "aa28dab7a6a8dc908defcd7c448f78271de8d5306dd45802b7c47725a4240cc7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PptxTemplateApplier",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
+    "description": "Points to \"PowerPoint Template Applier\" in \"CAT Agent Skills\" and doesn't do it itself: Move an existing deck onto your brand template: every slide mapped to the right layout, theme colors and fonts applied, content and notes kept intact, and a visual check before you get the file.",
     "display_name": "PowerPoint Template Applier",
     "name": "@cat-agent-skills/pptx_template_applier",
     "platforms": [
@@ -41,7 +41,7 @@
       "rebrand",
       "visual_qa"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

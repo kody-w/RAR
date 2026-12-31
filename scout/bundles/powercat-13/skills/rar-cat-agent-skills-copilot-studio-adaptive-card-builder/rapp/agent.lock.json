@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_adaptive_card_builder",
   "agent_file": "copilot_studio_adaptive_card_builder_agent.py",
-  "agent_sha256": "bf8f45898b4c6b653ec95943b068c96b318fa8f5d40658c41392e1bbb51330e1",
+  "agent_sha256": "b9527be31386ddb9a689f36ec9ee9a92f436d522069f9c988dde559dee414242",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioAdaptiveCardBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Build a validated, paste-ready Adaptive Card package for Copilot Studio standard-harness agents, with wiring, mappings, accessibility guidance, sample data, and a text fallback.",
+    "description": "Points to \"Copilot Studio Adaptive Card Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Build a validated, paste-ready Adaptive Card package for Copilot Studio standard-harness agents, with wiring, mappings, accessibility guidance, sample data, and a text fallback.",
     "display_name": "Copilot Studio Adaptive Card Builder",
     "name": "@cat-agent-skills/copilot_studio_adaptive_card_builder",
     "platforms": [
@@ -40,7 +40,7 @@
       "validation",
       "power_fx"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

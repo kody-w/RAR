@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-portfolio-rebalancing"
-description: "Provide intelligent, automated portfolio rebalancing that streamlines manual reviews and improves wealth management outcomes."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/portfolio_rebalancing", "rar_sha256": "525f0cd469c731cf1741ee3f5c846597a16a9a3a7de5ef7349874a4bb914f5e3", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["portfolio", "rebalancing", "allocation", "tax", "trading", "financial_services"]}
+description: "Points to \"Portfolio Rebalancing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide intelligent, automated portfolio rebalancing that streamlines manual reviews and improves wealth management outcomes."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/portfolio_rebalancing", "rar_sha256": "c91f47693b9c5217f52b3af9446c3962393a80e747cbc7916fa4b6e6e2f308ce", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["portfolio", "rebalancing", "allocation", "tax", "trading", "financial_services"]}
 ---
 
 # Portfolio Rebalancing Agent
 
-Provide intelligent, automated portfolio rebalancing that streamlines manual reviews and improves wealth management outcomes.
+Points to "Portfolio Rebalancing Agent" in "AIBAST Agents Library" and doesn't do it itself: Provide intelligent, automated portfolio rebalancing that streamlines manual reviews and improves wealth management outcomes.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/portfolio_rebalancing_stack/portfolio_rebalancing_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`portfolio_rebalancing_agent.py` is `@aibast-library/portfolio_rebalancing` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`portfolio_rebalancing_agent.py` is `@aibast-library/portfolio_rebalancing` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

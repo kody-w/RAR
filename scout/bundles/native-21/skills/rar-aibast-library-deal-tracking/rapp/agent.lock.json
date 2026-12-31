@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/deal_tracking",
   "agent_file": "deal_tracking_agent.py",
-  "agent_sha256": "611ea305e02428024a7df722afe0f9bf543c34b680b8d6cdc136c4ecb97ca147",
+  "agent_sha256": "7b4053d83ac7ede85beb90bb88d5032c4c0eb1a260d621227ef3292c24214c9f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DealTracking",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Tracks pipeline, deal movement, stage velocity, and forecast accuracy for enterprise sales.",
+    "description": "Points to \"Deal Tracking\" in \"AIBAST Agents Library\" and doesn't do it itself: Tracks pipeline, deal movement, stage velocity, and forecast accuracy for enterprise sales.",
     "display_name": "Deal Tracking",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/deal_tracking_agent.py"
@@ -45,7 +45,7 @@
       "pipeline",
       "forecasting"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

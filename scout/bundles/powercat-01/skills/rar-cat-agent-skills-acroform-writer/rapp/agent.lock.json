@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/acroform_writer",
   "agent_file": "acroform_writer_agent.py",
-  "agent_sha256": "0c3e422a12fd7c24d55ba41fe5014df696810093609dac0384f10ba54317d762",
+  "agent_sha256": "124a2d644d3c61f6c3b1b21193f1ab8b5b886f979db45f58ab46219dd88476af",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AcroformWriter",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF",
+    "description": "Points to \"AcroForm Writer\" in \"CAT Agent Skills\" and doesn't do it itself: Fill an existing AcroForm PDF's real form fields from supplied data and flatten the result into a finished, non-editable PDF",
     "display_name": "AcroForm Writer",
     "name": "@cat-agent-skills/acroform_writer",
     "platforms": [
@@ -39,7 +39,7 @@
       "python",
       "documents"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/grab_my_files",
   "agent_file": "grab_my_files_agent.py",
-  "agent_sha256": "83d29451ff0f007faa3e21f90eef0c9cff5e5ae6e2f81a9b867519510f626719",
+  "agent_sha256": "69b8973489c1407ae6fa95e658d2c3bcd7a1a34fe005c687de4eed946fa2b9bc",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GrabMyFiles",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "One-tap way to bundle every file your Copilot Studio agent produced in a session into a single timestamped .zip and hand it back as a download.",
+    "description": "Points to \"Grab My Files\" in \"CAT Agent Skills\" and doesn't do it itself: One-tap way to bundle every file your Copilot Studio agent produced in a session into a single timestamped .zip and hand it back as a download.",
     "display_name": "Grab My Files",
     "name": "@cat-agent-skills/grab_my_files",
     "platforms": [
@@ -39,7 +39,7 @@
       "download",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

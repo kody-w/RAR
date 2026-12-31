@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-brand-template-enforcer"
-description: "Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/brand_template_enforcer", "rar_sha256": "72355cd9bc44d3f4177bd1cb8523a8b129e9f6330140a2bf102b3791a20b70bc", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.2.3", "author": "Doug Bellingeri", "tags": ["branding", "powerpoint", "word", "templates", "documents", "presentations"]}
+description: "Points to \"Brand Template Enforcer\" in \"CAT Agent Skills\" and doesn't do it itself: Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/brand_template_enforcer", "rar_sha256": "314af61aa7bc910510dcc272dac9edc2404fcbd33cad9a80a039560ded500136", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.2.4", "author": "Doug Bellingeri", "tags": ["branding", "powerpoint", "word", "templates", "documents", "presentations"]}
 ---
 
 # Brand Template Enforcer
 
-Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.
+Points to "Brand Template Enforcer" in "CAT Agent Skills" and doesn't do it itself: Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/brand-template-enforcer/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`brand_template_enforcer_agent.py` is `@cat-agent-skills/brand_template_enforcer` 3.2.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`brand_template_enforcer_agent.py` is `@cat-agent-skills/brand_template_enforcer` 3.2.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

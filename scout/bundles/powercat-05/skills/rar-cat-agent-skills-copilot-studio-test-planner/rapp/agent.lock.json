@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_studio_test_planner",
   "agent_file": "copilot_studio_test_planner_agent.py",
-  "agent_sha256": "1b2316c4b9d554b1ad289bbf6b06edaa611e81c340f0a41eec62284b6661886d",
+  "agent_sha256": "1592f1ace919c3c5dd86600aa4663c305ad5c11b33c1a347a42ba2daec8dd9fa",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotStudioTestPlanner",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Reads an exported Copilot Studio agent and generates a graded, runnable test suite (happy-path, paraphrase, disambiguation, negative, knowledge-grounding, multilingual, and safety cases) plus a regression set, ready to run in the free Copilot Studio test panel.",
+    "description": "Points to \"Copilot Studio Test Planner\" in \"CAT Agent Skills\" and doesn't do it itself: Reads an exported Copilot Studio agent and generates a graded, runnable test suite (happy-path, paraphrase, disambiguation, negative, knowledge-grounding, multilingual, and safety cases) plus a regression set, ready to run in the free Copilot Studio test panel.",
     "display_name": "Copilot Studio Test Planner",
     "name": "@cat-agent-skills/copilot_studio_test_planner",
     "platforms": [
@@ -38,7 +38,7 @@
       "regression",
       "agent"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -67,5 +67,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

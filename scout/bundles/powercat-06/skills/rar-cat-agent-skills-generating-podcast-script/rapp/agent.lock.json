@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/generating_podcast_script",
   "agent_file": "generating_podcast_script_agent.py",
-  "agent_sha256": "cff2750f901c300399a635eded262076a53d362e5158e3b205d386850349e558",
+  "agent_sha256": "a7a4130e3750b58d30d1a296defa50c387046c5e81d797d8a7f617e7827e5395",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GeneratingPodcastScript",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn a topic or a pile of source material — a newsletter, news digest, or set of articles — into a two-host, NotebookLM-style podcast episode, with multi-voice SSML and optional Azure Text-to-Speech audio.",
+    "description": "Points to \"Podcast Script Generator\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a topic or a pile of source material — a newsletter, news digest, or set of articles — into a two-host, NotebookLM-style podcast episode, with multi-voice SSML and optional Azure Text-to-Speech audio.",
     "display_name": "Podcast Script Generator",
     "name": "@cat-agent-skills/generating_podcast_script",
     "platforms": [
@@ -40,7 +40,7 @@
       "ssml",
       "news"
     ],
-    "version": "3.1.3"
+    "version": "3.1.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.3"
+  "version": "3.1.4"
 }

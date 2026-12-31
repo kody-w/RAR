@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/clinical_notes_summarizer",
   "agent_file": "clinical_notes_summarizer_agent.py",
-  "agent_sha256": "105732c05ae67e258e8c3550543c471cbb729f3345ebbb0fa2686fb0d0b8a03f",
+  "agent_sha256": "163d81ec46f549a09f6987562135d9c346894dc2e73862d2f883954339778a2d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ClinicalNotesSummarizer",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Handles synthetic clinical-note review: summarize encounters, list source-recorded medications, extract source-coded problem lists without confirming diagnoses, and summarize referral context; for pre-op clearance it assembles a patient snapshot, cardiopulmonary findings, a perioperative medication review, protocol-matched anesthesia considerations, ASA risk factors, re-evaluation criteria and a…",
+    "description": "Points to \"Clinical Notes Summarizer Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Handles synthetic clinical-note review: summarize encounters, list source-recorded medications, extract source-coded problem lists without confirming diagnoses, and summarize referral context; for pre-op clearance it assembles a patient snapshot, cardiopulmonary findings, a perioperative medication review, protocol-matched anesthesia considerations, ASA risk factors, re-evaluation criteria and a…",
     "display_name": "Clinical Notes Summarizer Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/healthcare_stacks/clinical_notes_summarizer_stack/clinical_notes_summarizer_agent.py"
@@ -45,7 +45,7 @@
       "healthcare",
       "clinician_review"
     ],
-    "version": "3.2.0"
+    "version": "3.2.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.0"
+  "version": "3.2.1"
 }

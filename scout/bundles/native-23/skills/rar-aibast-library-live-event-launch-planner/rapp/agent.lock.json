@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/live_event_launch_planner",
   "agent_file": "live_event_launch_planner_agent.py",
-  "agent_sha256": "e4d45ba5bcb863a74756ba221ce6fca08c865110b666b7cc5f35192a3fb8190d",
+  "agent_sha256": "015c739ce04444da768ad75d1358820c1acc4165ed34eda2cbd69693b534bcc7",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "LiveEventLaunchPlanner",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ…",
+    "description": "Points to \"Live Event Launch Planner Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help live operations, community and marketing teams launch a seasonal in-game event from one plan built on a synthetic snapshot: the launch timeline with every milestone to launch day, the readiness checklist across teams with owners and status, the player announcement with its approval and publishing permission, and a summary of late, missing and blocked work. The agent never publishes an announ…",
     "display_name": "Live Event Launch Planner Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/telecom_media_gaming_stacks/live_event_launch_planner_stack/live_event_launch_planner_agent.py"
@@ -45,7 +45,7 @@
       "event_launch",
       "readiness"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

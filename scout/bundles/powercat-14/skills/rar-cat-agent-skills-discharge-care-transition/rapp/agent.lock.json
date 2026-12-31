@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/discharge_care_transition",
   "agent_file": "discharge_care_transition_agent.py",
-  "agent_sha256": "8a3f112be168d5f6dd39d06d8e0563b56dd6b9d5dcacb4b95c2316c6ea194e6a",
+  "agent_sha256": "0ffc8f9311c56adc0a6b9d4901dc0f51ba0fc084096c20e4276f864870de65ee",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "DischargeCareTransition",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
+    "description": "Points to \"Discharge Transition Packet\" in \"CAT Agent Skills\" and doesn't do it itself: The packet for a patient going home from hospital: reconcile admission, inpatient and discharge medications, draft the discharge summary and plain language patient instructions, and build a dated follow-up checklist with owners, each cited to the record.",
     "display_name": "Discharge Transition Packet",
     "name": "@cat-agent-skills/discharge_care_transition",
     "platforms": [
@@ -40,7 +40,7 @@
       "patient_instructions",
       "follow_up"
     ],
-    "version": "3.0.4"
+    "version": "3.0.5"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.4"
+  "version": "3.0.5"
 }

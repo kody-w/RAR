@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/business_os",
   "agent_file": "business_os_agent.py",
-  "agent_sha256": "84c2cd7e4ac773d29a488e65adca2881ea38843e869956dc0fc428dd1e312687",
+  "agent_sha256": "c6a7e170a8ccdd93793599701fc3795ef0d70645475ac9b83421cc090888622f",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BusinessOs",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "A practical operating system for Copilot Studio that gives agents a consistent way to clarify outcomes, choose the right approach, solve problems, make decisions, plan projects, improve processes, handle incidents, and turn repeatable work into reusable skills. Unlike a standard Copilot experience that relies mainly on the prompt and available context, Business OS adds a structured way of working…",
+    "description": "Points to \"Business OS\" in \"CAT Agent Skills\" and doesn't do it itself: A practical operating system for Copilot Studio that gives agents a consistent way to clarify outcomes, choose the right approach, solve problems, make decisions, plan projects, improve processes, handle incidents, and turn repeatable work into reusable skills. Unlike a standard Copilot experience that relies mainly on the prompt and available context, Business OS adds a structured way of working…",
     "display_name": "Business OS",
     "name": "@cat-agent-skills/business_os",
     "platforms": [
@@ -41,7 +41,7 @@
       "governance",
       "skill_generation"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

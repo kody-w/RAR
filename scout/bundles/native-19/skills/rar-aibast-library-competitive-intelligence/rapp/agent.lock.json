@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/competitive_intelligence",
   "agent_file": "competitive_intelligence_agent.py",
-  "agent_sha256": "a6848a4151ab3d83233cc0141189729dff2c2f0822386c17ce70d18e0dacb0ab",
+  "agent_sha256": "ec71503113b48e3847449b7e94cafd09fd501f22a150f49d2eb1caf09521ecc8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CompetitiveIntelligence",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyzes competitive landscapes, win/loss patterns, and generates battlecards for enterprise deals.",
+    "description": "Points to \"Competitive Intelligence\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyzes competitive landscapes, win/loss patterns, and generates battlecards for enterprise deals.",
     "display_name": "Competitive Intelligence",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/competitive_intelligence_agent.py"
@@ -45,7 +45,7 @@
       "battlecards",
       "win_loss"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

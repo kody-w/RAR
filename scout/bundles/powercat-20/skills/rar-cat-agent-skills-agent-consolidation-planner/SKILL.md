@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-agent-consolidation-planner"
-description: "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/agent_consolidation_planner", "rar_sha256": "cf563f9850727a8fd5a3b8504b224b3cfd15ef83dafe730c79a6ca6b22eedcef", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.5.6", "author": "Alex Clark", "tags": ["agent_inventory", "governance", "consolidation", "agent_discovery", "csv"]}
+description: "Points to \"Agent Consolidation Planner\" in \"CAT Agent Skills\" and doesn't do it itself: Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/agent_consolidation_planner", "rar_sha256": "ec93b1fd86998be15673f3c8ac611d7b2b6130e8f6bcd6ef141925682444544e", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.5.7", "author": "Alex Clark", "tags": ["agent_inventory", "governance", "consolidation", "agent_discovery", "csv"]}
 ---
 
 # Agent Consolidation Planner
 
-Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.
+Points to "Agent Consolidation Planner" in "CAT Agent Skills" and doesn't do it itself: Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/agent-consolidation-planner/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`agent_consolidation_planner_agent.py` is `@cat-agent-skills/agent_consolidation_planner` 3.5.6 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`agent_consolidation_planner_agent.py` is `@cat-agent-skills/agent_consolidation_planner` 3.5.7 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

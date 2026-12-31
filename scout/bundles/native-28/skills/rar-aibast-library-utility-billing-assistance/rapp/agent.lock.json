@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/utility_billing_assistance",
   "agent_file": "utility_billing_assistance_agent.py",
-  "agent_sha256": "13cd1695411260e2b01d8d95472ea273111895eaf753f3547e6b159314d49820",
+  "agent_sha256": "2bb08b6aca3fccffb7e59c0f7c130b6b084c34b41cab41e497ce85c8784eb655",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "UtilityBillingAssistance",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools.",
+    "description": "Points to \"Utility Billing and Assistance Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Review synthetic municipal utility accounts for billing questions, smart-meter usage anomalies, draft payment-plan options, and preliminary assistance-program screening. The agent never adjusts a bill, enrolls a resident, starts a payment plan, schedules a repair, or changes an account; authorized utility staff must approve actions through future authenticated tools.",
     "display_name": "Utility Billing and Assistance Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/slg_government_stacks/utility_billing_assistance_stack/utility_billing_assistance_agent.py"
@@ -46,7 +46,7 @@
       "assistance",
       "municipal"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -79,5 +79,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

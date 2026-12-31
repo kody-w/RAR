@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/work_iq_signalboard",
   "agent_file": "work_iq_signalboard_agent.py",
-  "agent_sha256": "67add967cdead50b73d9ff01e2346b7fee335d4f44a0c1aeeb0f8ec5f399e6f8",
+  "agent_sha256": "e9be7c0326f238bf2d3ceea55d85c8cb26d8bb6020039517bb495c8813cc9b3e",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WorkIqSignalboard",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn four weeks of Calendar, Mail, and Teams chat activity into a colorful dashboard of reconciled Work IQ counts.",
+    "description": "Points to \"Work IQ Signalboard\" in \"CAT Agent Skills\" and doesn't do it itself: Turn four weeks of Calendar, Mail, and Teams chat activity into a colorful dashboard of reconciled Work IQ counts.",
     "display_name": "Work IQ Signalboard",
     "name": "@cat-agent-skills/work_iq_signalboard",
     "platforms": [
@@ -40,7 +40,7 @@
       "work_patterns",
       "analytics"
     ],
-    "version": "4.0.3"
+    "version": "4.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "4.0.3"
+  "version": "4.0.4"
 }

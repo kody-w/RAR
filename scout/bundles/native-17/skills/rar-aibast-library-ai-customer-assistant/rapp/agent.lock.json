@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/ai_customer_assistant",
   "agent_file": "ai_customer_assistant_agent.py",
-  "agent_sha256": "20044a481c2d0aa5a644d574a23bb01666a54f4cf547b947f5253710ab585d67",
+  "agent_sha256": "87aaf2b45644831837f978896346159d05688107de8b1373bf72420b3a62a380",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AiCustomerAssistant",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.",
+    "description": "Points to \"Customer Escalations Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automate back-office contact center escalation workflows to deliver better service outcomes and retention rates.",
     "display_name": "Customer Escalations Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/general_stacks/ai_customer_assistant_stack/ai_customer_assistant_agent.py"
@@ -45,7 +45,7 @@
       "escalation",
       "satisfaction"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/copilot_agent_advisor",
   "agent_file": "copilot_agent_advisor_agent.py",
-  "agent_sha256": "bd4be284158b4a084334a3b41a72822cd3ab1eb4498b9b90575f9de5b74347c5",
+  "agent_sha256": "aeeaff74836e160cb01e937e8b47b4adbfc2c51a25dc090874a725c155a52694",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CopilotAgentAdvisor",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Tells you which Microsoft 365 / Copilot Studio agent option fits your scenario — use M365 Copilot as-is, build a standard (declarative) agent, or build a custom (custom engine) agent — and which Copilot Studio harness (GitHub Copilot, standard, or Copilot chat) to build on.",
+    "description": "Points to \"Copilot Agent Advisor\" in \"CAT Agent Skills\" and doesn't do it itself: Tells you which Microsoft 365 / Copilot Studio agent option fits your scenario — use M365 Copilot as-is, build a standard (declarative) agent, or build a custom (custom engine) agent — and which Copilot Studio harness (GitHub Copilot, standard, or Copilot chat) to build on.",
     "display_name": "Copilot Agent Advisor",
     "name": "@cat-agent-skills/copilot_agent_advisor",
     "platforms": [
@@ -41,7 +41,7 @@
       "architecture",
       "advisor"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

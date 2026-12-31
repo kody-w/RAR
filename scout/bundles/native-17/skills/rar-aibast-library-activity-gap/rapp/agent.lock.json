@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/activity_gap",
   "agent_file": "activity_gap_agent.py",
-  "agent_sha256": "4cd19126dcff50f1202d446882d983898373ad41c2c95283108872aefc330f91",
+  "agent_sha256": "fe70b84d2b245d889ae44c3f36d1288ba0279fc113d9e4e46e073660d1abf374",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ActivityGap",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact.",
+    "description": "Points to \"Activity Gap Analyzer\" in \"AIBAST Agents Library\" and doesn't do it itself: Identifies missing sales activities per stage, evaluates completion, generates roadmaps, and analyzes gap impact.",
     "display_name": "Activity Gap Analyzer",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/deal_progression_stack/activity_gap_agent.py"
@@ -45,7 +45,7 @@
       "deal_progression",
       "pipeline"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

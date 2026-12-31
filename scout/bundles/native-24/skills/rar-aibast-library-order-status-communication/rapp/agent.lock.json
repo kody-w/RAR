@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/order_status_communication",
   "agent_file": "order_status_communication_agent.py",
-  "agent_sha256": "75babeb58e390d516efaa0eb9fb583edf77cb07e3c9a3d08d21a1e89c47ef767",
+  "agent_sha256": "3dbafc1527d6f9527edbeb56da917380c9a3857929af228d81e35c123f55a4d6",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "OrderStatusCommunication",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Analyze a fixed synthetic order snapshot and prepare review-ready status, delay, recovery, and customer-message drafts. Never send a customer update or change an order, shipment, or production schedule.",
+    "description": "Points to \"Order Status Communications Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a fixed synthetic order snapshot and prepare review-ready status, delay, recovery, and customer-message drafts. Never send a customer update or change an order, shipment, or production schedule.",
     "display_name": "Order Status Communications Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/manufacturing_stacks/order_status_communication_stack/order_status_communication_agent.py"
@@ -45,7 +45,7 @@
       "customer_service",
       "manufacturing"
     ],
-    "version": "3.1.0"
+    "version": "3.1.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.1.0"
+  "version": "3.1.1"
 }

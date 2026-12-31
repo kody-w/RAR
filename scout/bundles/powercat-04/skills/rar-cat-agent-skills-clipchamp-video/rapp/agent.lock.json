@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/clipchamp_video",
   "agent_file": "clipchamp_video_agent.py",
-  "agent_sha256": "ba2cb966dadee600d07f8bcd463c5a3895b990429b084e4f8f92e979e8a2c315",
+  "agent_sha256": "6c7d3c76c56fde485e68b649b2cdfc98b7e648d1ad811bc83e355281a8e7da14",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ClipchampVideo",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Produce a polished, narrated demo video of a live web app or Copilot Studio agent — real screen-flow footage under an AI (Ava neural) voiceover — either fully headless (ffmpeg + edge-tts) or assembled in the Clipchamp web UI as an editable project.",
+    "description": "Points to \"Clipchamp Narrated Demo Video\" in \"CAT Agent Skills\" and doesn't do it itself: Produce a polished, narrated demo video of a live web app or Copilot Studio agent — real screen-flow footage under an AI (Ava neural) voiceover — either fully headless (ffmpeg + edge-tts) or assembled in the Clipchamp web UI as an editable project.",
     "display_name": "Clipchamp Narrated Demo Video",
     "name": "@cat-agent-skills/clipchamp_video",
     "platforms": [
@@ -42,7 +42,7 @@
       "clipchamp",
       "tts"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -75,5 +75,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

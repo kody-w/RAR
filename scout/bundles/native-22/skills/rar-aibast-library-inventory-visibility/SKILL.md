@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-inventory-visibility"
-description: "Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/inventory_visibility", "rar_sha256": "6947a99b6f2194b1cf5a5f8481d9337a478f8f5343ddcdeca058fb91ef5c6a4c", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.1.0", "author": "AIBAST", "tags": ["inventory", "stock_management", "replenishment", "omni_channel", "retail"]}
+description: "Points to \"Inventory Visibility Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/inventory_visibility", "rar_sha256": "7a0c573da4205e615415ff7c6e94a41610454e15302cc414f612e33494009977", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.1", "author": "AIBAST", "tags": ["inventory", "stock_management", "replenishment", "omni_channel", "retail"]}
 ---
 
 # Inventory Visibility Agent
 
-Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.
+Points to "Inventory Visibility Agent" in "AIBAST Agents Library" and doesn't do it itself: Provide synthetic cross-channel inventory visibility and draft replenishment, transfer, and allocation recommendations for authorized review.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/retail_cpg_stacks/inventory_visibility_stack/inventory_visibility_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`inventory_visibility_agent.py` is `@aibast-library/inventory_visibility` 3.1.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`inventory_visibility_agent.py` is `@aibast-library/inventory_visibility` 3.1.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

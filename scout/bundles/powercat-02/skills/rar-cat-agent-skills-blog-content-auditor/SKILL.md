@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-blog-content-auditor"
-description: "Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/blog_content_auditor", "rar_sha256": "281734313fa07e0b505bb2af46119e6b30668442c131e7cbf3bd172255cfcbb0", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.3", "author": "Simon Owen", "tags": ["blog", "content", "audit", "writing", "seo", "productivity"]}
+description: "Points to \"Blog Content Auditor\" in \"CAT Agent Skills\" and doesn't do it itself: Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/blog_content_auditor", "rar_sha256": "437cef0da566fae66d8e388238a9d9ee94f284b60b4fec56d6ad388e3cd61cb4", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.4", "author": "Simon Owen", "tags": ["blog", "content", "audit", "writing", "seo", "productivity"]}
 ---
 
 # Blog Content Auditor
 
-Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.
+Points to "Blog Content Auditor" in "CAT Agent Skills" and doesn't do it itself: Audit blog posts or a blog library for clarity, structure, evidence, audience fit, and improvement priority.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/blog-content-auditor/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`blog_content_auditor_agent.py` is `@cat-agent-skills/blog_content_auditor` 2.1.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`blog_content_auditor_agent.py` is `@cat-agent-skills/blog_content_auditor` 2.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/global_greenwashing_claim_auditor",
   "agent_file": "global_greenwashing_claim_auditor_agent.py",
-  "agent_sha256": "1478e29d985a4c020a992e226c3897a298c5b591c0a2477f12532308d43ab58a",
+  "agent_sha256": "8b970131806fe9b5e1fef1739f6aabbeeef46f5c4fb59d0bd78a71d3eea83c8d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "GlobalGreenwashingClaimAuditor",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Audit environmental claims in CSV, XLSX, DOCX, PPTX, conversational text, and public websites with separate ANY, CA, EU, and UK findings.",
+    "description": "Points to \"Global Greenwashing Claim Auditor\" in \"CAT Agent Skills\" and doesn't do it itself: Audit environmental claims in CSV, XLSX, DOCX, PPTX, conversational text, and public websites with separate ANY, CA, EU, and UK findings.",
     "display_name": "Global Greenwashing Claim Auditor",
     "name": "@cat-agent-skills/global_greenwashing_claim_auditor",
     "platforms": [
@@ -44,7 +44,7 @@
       "united_kingdom",
       "documents"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -77,5 +77,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

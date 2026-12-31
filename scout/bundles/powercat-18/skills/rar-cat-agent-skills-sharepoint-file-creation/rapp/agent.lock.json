@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/sharepoint_file_creation",
   "agent_file": "sharepoint_file_creation_agent.py",
-  "agent_sha256": "4884885dcf1128cc24ea5a2ad2abcf796496dce0b4d3b2bb98012c6efb0229c6",
+  "agent_sha256": "575731809ac65132dbcacb46d0911f4fec9b78e92e28e2758262b5d6d92a7cb8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "SharepointFileCreation",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.",
+    "description": "Points to \"SharePoint File Creation\" in \"CAT Agent Skills\" and doesn't do it itself: Generate a requested file, enforce a safe pre-upload size gate, and upload it to SharePoint without streaming bytes through the model.",
     "display_name": "SharePoint File Creation",
     "name": "@cat-agent-skills/sharepoint_file_creation",
     "platforms": [
@@ -38,7 +38,7 @@
       "upload",
       "microsoft_365"
     ],
-    "version": "3.0.2"
+    "version": "3.0.3"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.2"
+  "version": "3.0.3"
 }

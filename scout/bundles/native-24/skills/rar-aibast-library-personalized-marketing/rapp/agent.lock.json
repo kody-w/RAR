@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/personalized_marketing",
   "agent_file": "personalized_marketing_agent.py",
-  "agent_sha256": "67b317ba448465845fae96c91a244c37f3c1937bf5f8622526317720b179f20d",
+  "agent_sha256": "96c02db0f68b34122ea45e6c15538137ae823636ebb6b2d1e4c7b6bf39fd0a62",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PersonalizedMarketing",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Draft privacy-safe customer segment insights, multi-wave campaign plans, personalized content with A/B variants, automation workflows, revenue projections, and executive briefs for human review.",
+    "description": "Points to \"Personalized Marketing Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Draft privacy-safe customer segment insights, multi-wave campaign plans, personalized content with A/B variants, automation workflows, revenue projections, and executive briefs for human review.",
     "display_name": "Personalized Marketing Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/retail_cpg_stacks/personalized_marketing_stack/personalized_marketing_agent.py"
@@ -45,7 +45,7 @@
       "campaigns",
       "retail"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

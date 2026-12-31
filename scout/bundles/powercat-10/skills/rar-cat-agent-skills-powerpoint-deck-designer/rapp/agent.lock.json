@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/powerpoint_deck_designer",
   "agent_file": "powerpoint_deck_designer_agent.py",
-  "agent_sha256": "c2a8088fcfd36aea6f1e0bbb02fba7eb41e6462d7307e00043e1b32ee1aa033e",
+  "agent_sha256": "746babd18e7e0a31e66eb6c4f9ceba09743fe94550ca476d2a122e6e3b1b5dbb",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerpointDeckDesigner",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Creates polished PowerPoint decks from a JSON specification using python-pptx. Designed as a Copilot Studio Skill that runs natively inside the agent's Python container (no Azure Function or custom connector required). Supports 8 layouts plus native charts (bar, column, line, pie, donut with stacked / 100% stacked variants).",
+    "description": "Points to \"PowerPoint Deck Designer\" in \"CAT Agent Skills\" and doesn't do it itself: Creates polished PowerPoint decks from a JSON specification using python-pptx. Designed as a Copilot Studio Skill that runs natively inside the agent's Python container (no Azure Function or custom connector required). Supports 8 layouts plus native charts (bar, column, line, pie, donut with stacked / 100% stacked variants).",
     "display_name": "PowerPoint Deck Designer",
     "name": "@cat-agent-skills/powerpoint_deck_designer",
     "platforms": [
@@ -38,7 +38,7 @@
       "python",
       "charts"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -71,5 +71,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

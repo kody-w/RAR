@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/mct_excellence_iq",
   "agent_file": "mct_excellence_iq_agent.py",
-  "agent_sha256": "4852bb090336712fc8acec7660fd97ffc4d9dd9451cb4f8947244af1c636d822",
+  "agent_sha256": "ed4fc8164b86b37c87cefa0ff049757120a73293e2ff1ef93965a40a7c856f32",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "MctExcellenceIq",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "An AI-powered Instructional Intelligence Skill that helps Microsoft Certified Trainers design, deliver, assess, localize, and continuously improve world-class Microsoft learning experiences across Azure, Business Applications, Data & AI, Modern Work, and Security.",
+    "description": "Points to \"MCT Excellence IQ\" in \"CAT Agent Skills\" and doesn't do it itself: An AI-powered Instructional Intelligence Skill that helps Microsoft Certified Trainers design, deliver, assess, localize, and continuously improve world-class Microsoft learning experiences across Azure, Business Applications, Data & AI, Modern Work, and Security.",
     "display_name": "MCT Excellence IQ",
     "name": "@cat-agent-skills/mct_excellence_iq",
     "platforms": [
@@ -43,7 +43,7 @@
       "business_applications",
       "data_ai"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -76,5 +76,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

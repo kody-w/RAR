@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-copilot-studio-agent-inventory-audit"
-description: "Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/copilot_studio_agent_inventory_audit", "rar_sha256": "74e9db358140d162fa4ba61128b3505582d1c478c97c2683cae1dce1b61be0e3", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.1", "author": "Arindam Choudhury", "tags": ["copilot_studio", "governance", "security", "agent", "power_platform", "admin", "audit", "python"]}
+description: "Points to \"Copilot Studio Agent Inventory Audit\" in \"CAT Agent Skills\" and doesn't do it itself: Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/copilot_studio_agent_inventory_audit", "rar_sha256": "f5fba6468b64b6694190755da0e649da87c1134220a4b1d2f72ce5ff10786196", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.2", "author": "Arindam Choudhury", "tags": ["copilot_studio", "governance", "security", "agent", "power_platform", "admin", "audit", "python"]}
 ---
 
 # Copilot Studio Agent Inventory Audit
 
-Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.
+Points to "Copilot Studio Agent Inventory Audit" in "CAT Agent Skills" and doesn't do it itself: Audit every Copilot Studio agent in a tenant from one inventory export: who needs attention and who owns it, identity coverage, exposure, maker-connection credentials, lifecycle, and ownership, with a remediation plan mapped to the control that fixes each finding.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/copilot-studio-agent-inventory-audit/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`copilot_studio_agent_inventory_audit_agent.py` is `@cat-agent-skills/copilot_studio_agent_inventory_audit` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`copilot_studio_agent_inventory_audit_agent.py` is `@cat-agent-skills/copilot_studio_agent_inventory_audit` 3.0.2 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

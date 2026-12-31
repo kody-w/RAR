@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/chart_builder",
   "agent_file": "chart_builder_agent.py",
-  "agent_sha256": "b4172ea4de369d6a2828f6b17970e641ca7e7518202e277c67df51e1579ce42e",
+  "agent_sha256": "36ab3f50a23535d795f94a98e03e5ec69b8942cb572bad3b5bc91b7e1dca4c98",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ChartBuilder",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Generate clean, consistently-styled matplotlib charts (bar, line, scatter, histogram, pie) from a DataFrame or CSV with one call.",
+    "description": "Points to \"Chart Builder\" in \"CAT Agent Skills\" and doesn't do it itself: Generate clean, consistently-styled matplotlib charts (bar, line, scatter, histogram, pie) from a DataFrame or CSV with one call.",
     "display_name": "Chart Builder",
     "name": "@cat-agent-skills/chart_builder",
     "platforms": [
@@ -40,7 +40,7 @@
       "matplotlib",
       "scripts"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

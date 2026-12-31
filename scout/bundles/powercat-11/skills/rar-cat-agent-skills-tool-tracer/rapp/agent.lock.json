@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/tool_tracer",
   "agent_file": "tool_tracer_agent.py",
-  "agent_sha256": "548ad93d258aa179bccb7d7b5e2f702c058ffdcecbdc6e569ebb11da8daf2107",
+  "agent_sha256": "7f4aee1da143e949f42261afa7448fa92ac16102a0cb3b3486c10ef149601ea8",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ToolTracer",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "On-demand tool/action trace for Copilot Studio runs (`/special-debug tool-trace` → `tool_trace.json`).",
+    "description": "Points to \"Tool Tracer\" in \"CAT Agent Skills\" and doesn't do it itself: On-demand tool/action trace for Copilot Studio runs (`/special-debug tool-trace` → `tool_trace.json`).",
     "display_name": "Tool Tracer",
     "name": "@cat-agent-skills/tool_tracer",
     "platforms": [
@@ -41,7 +41,7 @@
       "json",
       "productivity"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

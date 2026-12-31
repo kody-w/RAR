@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-maintenance-scheduling"
-description: "Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/maintenance_scheduling", "rar_sha256": "5d693b0dab3cfddc984425a48d6863040d4ff90d3d242125009bb8d09caa84ef", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["maintenance", "predictive", "scheduling", "manufacturing", "iot"]}
+description: "Points to \"Maintenance Scheduling Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/maintenance_scheduling", "rar_sha256": "f180c568bd6a106795550c3450e61c5d40858d9ef8567fae11226f3035691bcb", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["maintenance", "predictive", "scheduling", "manufacturing", "iot"]}
 ---
 
 # Maintenance Scheduling Agent
 
-Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts.
+Points to "Maintenance Scheduling Agent" in "AIBAST Agents Library" and doesn't do it itself: Analyze a fixed synthetic maintenance snapshot and prepare review-ready alerts, schedule options, cost cases, draft work orders, calendars and optimization plans. Never control equipment, create or dispatch work orders, assign technicians, send notifications, or reserve parts.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/manufacturing_stacks/maintenance_scheduling_stack/maintenance_scheduling_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`maintenance_scheduling_agent.py` is `@aibast-library/maintenance_scheduling` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`maintenance_scheduling_agent.py` is `@aibast-library/maintenance_scheduling` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

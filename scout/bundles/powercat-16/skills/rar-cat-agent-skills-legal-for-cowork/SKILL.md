@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-legal-for-cowork"
-description: "Understand, organize, review, and prepare legal documents."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/legal_for_cowork", "rar_sha256": "55fe8728e3e7d0cd344b024adcda31de89a431642dceb65e1e6c47267f5f36e6", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.11", "author": "Microsoft", "tags": ["legal", "contracts", "document_review"]}
+description: "Points to \"Legal\" in \"CAT Agent Skills\" and doesn't do it itself: Understand, organize, review, and prepare legal documents."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/legal_for_cowork", "rar_sha256": "59edf10cabaf5b3d6655f355cfe39db6e4e75266e4c328381e8aa80e6a17dfae", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.12", "author": "Microsoft", "tags": ["legal", "contracts", "document_review"]}
 ---
 
 # Legal
 
-Understand, organize, review, and prepare legal documents.
+Points to "Legal" in "CAT Agent Skills" and doesn't do it itself: Understand, organize, review, and prepare legal documents.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/legal-for-cowork/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`legal_for_cowork_agent.py` is `@cat-agent-skills/legal_for_cowork` 3.0.11 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`legal_for_cowork_agent.py` is `@cat-agent-skills/legal_for_cowork` 3.0.12 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

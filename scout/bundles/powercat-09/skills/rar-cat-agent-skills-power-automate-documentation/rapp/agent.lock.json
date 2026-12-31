@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/power_automate_documentation",
   "agent_file": "power_automate_documentation_agent.py",
-  "agent_sha256": "0ebd4585afc321f16c2b575616611f89f309ca9c326f6c57621b0058de42b3e4",
+  "agent_sha256": "bc26367692d4348deda356a303f567c0a4e3c1bbf1787e264f89e05dea19908c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "PowerAutomateDocumentation",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turns a Power Automate solution .zip into a clean markdown reference for every flow inside it: trigger, plain-English process, connection references, and a read/write/delete table for everything it touches. Maps which flows call each other and unresolved connections automatically.",
+    "description": "Points to \"Power Automate Documentation\" in \"CAT Agent Skills\" and doesn't do it itself: Turns a Power Automate solution .zip into a clean markdown reference for every flow inside it: trigger, plain-English process, connection references, and a read/write/delete table for everything it touches. Maps which flows call each other and unresolved connections automatically.",
     "display_name": "Power Automate Documentation",
     "name": "@cat-agent-skills/power_automate_documentation",
     "platforms": [
@@ -40,7 +40,7 @@
       "audit",
       "governance"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-linkedin-content-writer"
-description: "Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/linkedin_content_writer", "rar_sha256": "5bb8b8019d027b5455a9524045a675cf0208d4088654d3788fa00573e682312f", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.0.4", "author": "Becky Still, Digital Boop Ltd", "tags": ["linkedin", "social_media", "writing", "content"]}
+description: "Points to \"LinkedIn Content Writer\" in \"CAT Agent Skills\" and doesn't do it itself: Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/linkedin_content_writer", "rar_sha256": "b9e7f47856cf238de9ad6ff1172751fc16a27fec26a6ebf07d8f3bd65a3be318", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.5", "author": "Becky Still, Digital Boop Ltd", "tags": ["linkedin", "social_media", "writing", "content"]}
 ---
 
 # LinkedIn Content Writer
 
-Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence.
+Points to "LinkedIn Content Writer" in "CAT Agent Skills" and doesn't do it itself: Create credible LinkedIn content from facts, notes or drafts, with configurable voice and no invented evidence.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/linkedin-content-writer/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`linkedin_content_writer_agent.py` is `@cat-agent-skills/linkedin_content_writer` 3.0.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`linkedin_content_writer_agent.py` is `@cat-agent-skills/linkedin_content_writer` 3.0.5 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

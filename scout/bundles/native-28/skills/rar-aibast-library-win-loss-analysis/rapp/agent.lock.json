@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/win_loss_analysis",
   "agent_file": "win_loss_analysis_agent.py",
-  "agent_sha256": "f17a235923544aeac87587da854652e9a3cbdc3004079e12f2b3809db530e65a",
+  "agent_sha256": "fa5465535438b110e4038d3c1af6f0bf3497923e80945602cd38467c0b7f016c",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "WinLossAnalysis",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement.",
+    "description": "Points to \"Win Loss Analysis Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Automates competitive deal analysis to uncover root causes, improve win rates, and guide strategic sales enablement.",
     "display_name": "Win Loss Analysis Agent",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/b2b_sales_stacks/win_loss_analysis_stack/win_loss_analysis_agent.py"
@@ -45,7 +45,7 @@
       "competitive_intel",
       "revenue_recovery"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -74,5 +74,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

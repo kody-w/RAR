@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/brand_template_enforcer",
   "agent_file": "brand_template_enforcer_agent.py",
-  "agent_sha256": "72355cd9bc44d3f4177bd1cb8523a8b129e9f6330140a2bf102b3791a20b70bc",
+  "agent_sha256": "314af61aa7bc910510dcc272dac9edc2404fcbd33cad9a80a039560ded500136",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "BrandTemplateEnforcer",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.",
+    "description": "Points to \"Brand Template Enforcer\" in \"CAT Agent Skills\" and doesn't do it itself: Ensure every generated PowerPoint deck or Word document starts from the correct bundled or SharePoint-hosted brand template.",
     "display_name": "Brand Template Enforcer",
     "name": "@cat-agent-skills/brand_template_enforcer",
     "platforms": [
@@ -40,7 +40,7 @@
       "documents",
       "presentations"
     ],
-    "version": "3.2.3"
+    "version": "3.2.4"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.2.3"
+  "version": "3.2.4"
 }

@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/project_planning_cowork",
   "agent_file": "project_planning_cowork_agent.py",
-  "agent_sha256": "5b5506988fb38b5e88e875636c5426f75a4cb19c864c1ef912041028bee74e10",
+  "agent_sha256": "6cb5e9178364cc28beaa9c6e4285b6801d35c8230339acf4183ec1c34db0d645",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "ProjectPlanningCowork",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.",
+    "description": "Points to \"Project Planning\" in \"CAT Agent Skills\" and doesn't do it itself: Turn project data into Gantt charts, risk matrices, PERT dependency networks, and RAID registers with a four-skill Cowork plugin.",
     "display_name": "Project Planning",
     "name": "@cat-agent-skills/project_planning_cowork",
     "platforms": [
@@ -39,7 +39,7 @@
       "risk",
       "productivity"
     ],
-    "version": "3.0.1"
+    "version": "3.0.2"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.1"
+  "version": "3.0.2"
 }

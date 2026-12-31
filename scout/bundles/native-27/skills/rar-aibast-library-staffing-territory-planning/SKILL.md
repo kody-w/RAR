@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-staffing-territory-planning"
-description: "Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/staffing_territory_planning", "rar_sha256": "d03cd9f8007706116bf6b04235c3fa1be4d7744c2f2779925332415502c34e78", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["professional_services", "staffing", "territory_planning", "market_sizing", "sales_planning"]}
+description: "Points to \"Staffing Territory Planning Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/staffing_territory_planning", "rar_sha256": "6849222e12527df4ff6ce7c0061c2f41a4c6ddcc90add24f613e8e3cc3c39665", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["professional_services", "staffing", "territory_planning", "market_sizing", "sales_planning"]}
 ---
 
 # Staffing Territory Planning Agent
 
-Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.
+Points to "Staffing Territory Planning Agent" in "AIBAST Agents Library" and doesn't do it itself: Help staffing sales leaders size their territory, find where demand outruns recruiter coverage, read the competition and labor trends, and walk into the quarter with a draft plan grounded in the numbers.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/professional_services_stacks/staffing_territory_planning_stack/staffing_territory_planning_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`staffing_territory_planning_agent.py` is `@aibast-library/staffing_territory_planning` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`staffing_territory_planning_agent.py` is `@aibast-library/staffing_territory_planning` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

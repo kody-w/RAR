@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-power-automate-desktop-assessment"
-description: "Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/power_automate_desktop_assessment", "rar_sha256": "631123141f87a01b36c47f3018934f3615a8c26d465e5417e82d6aeaaa115d38", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "3.1.3", "author": "Ricardo Calejo", "tags": ["power_automate", "desktop_flows", "automation", "assessment", "governance"]}
+description: "Points to \"Power Automate Desktop Assessment\" in \"CAT Agent Skills\" and doesn't do it itself: Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/power_automate_desktop_assessment", "rar_sha256": "ef47f31a238315b380c5fdbbd380ff157e6be96fde9bda80b212d390d6ccc350", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.1.4", "author": "Ricardo Calejo", "tags": ["power_automate", "desktop_flows", "automation", "assessment", "governance"]}
 ---
 
 # Power Automate Desktop Assessment
 
-Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance.
+Points to "Power Automate Desktop Assessment" in "CAT Agent Skills" and doesn't do it itself: Assess Power Automate Desktop and hybrid automation projects with evidence-based findings and prioritized remediation guidance.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/power-automate-desktop-assessment/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`power_automate_desktop_assessment_agent.py` is `@cat-agent-skills/power_automate_desktop_assessment` 3.1.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`power_automate_desktop_assessment_agent.py` is `@cat-agent-skills/power_automate_desktop_assessment` 3.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

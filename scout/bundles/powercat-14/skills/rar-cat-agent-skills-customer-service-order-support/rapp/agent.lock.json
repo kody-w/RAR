@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/customer_service_order_support",
   "agent_file": "customer_service_order_support_agent.py",
-  "agent_sha256": "06fd9eabe0b4b9432fbe66a8cec05b1467a328353dd568d61478a3c8e67babf0",
+  "agent_sha256": "a5073d5e5b68d800a9b674825a7c444ca905ad9befa78b73cd0b7764a5051a5d",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "CustomerServiceOrderSupport",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone.",
+    "description": "Points to \"Customer Service & Order Support\" in \"CAT Agent Skills\" and doesn't do it itself: A grounded first response, and a clean escalation packet when it cannot resolve: classify intent against the taxonomy, assemble customer, order, loyalty and delivery context while detecting contradictions, retrieve the approved answer, and draft the resolution in channel and tone.",
     "display_name": "Customer Service & Order Support",
     "name": "@cat-agent-skills/customer_service_order_support",
     "platforms": [
@@ -40,7 +40,7 @@
       "intent",
       "escalation"
     ],
-    "version": "3.0.5"
+    "version": "3.0.6"
   },
   "model_settings": [],
   "programs": [],
@@ -73,5 +73,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.5"
+  "version": "3.0.6"
 }

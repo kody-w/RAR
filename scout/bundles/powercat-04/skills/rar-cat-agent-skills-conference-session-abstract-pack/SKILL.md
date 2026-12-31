@@ -1,12 +1,12 @@
 ---
 name: "rar-cat-agent-skills-conference-session-abstract-pack"
-description: "Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/conference_session_abstract_pack", "rar_sha256": "57398500a806fa78be1bf84b8ad0bb2210eb968ac44ef66c4a0eb841256d7526", "source_kind": "rar-agent", "source_commit": "2d458792d1fec6b8800d07b30d16c9032bad2bec", "version": "2.1.3", "author": "Simon Owen", "tags": ["writing", "conference", "abstract", "speaking", "content", "productivity"]}
+description: "Points to \"Conference Session Abstract Pack\" in \"CAT Agent Skills\" and doesn't do it itself: Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@cat-agent-skills/conference_session_abstract_pack", "rar_sha256": "7ee5e513d19241e8df002b9c6472d0eca9e4f9c9db518f680618506f1347a667", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "2.1.4", "author": "Simon Owen", "tags": ["writing", "conference", "abstract", "speaking", "content", "productivity"]}
 ---
 
 # Conference Session Abstract Pack
 
-Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.
+Points to "Conference Session Abstract Pack" in "CAT Agent Skills" and doesn't do it itself: Create CFP-ready talk titles, abstracts, takeaways, speaker notes, and submission copy from a topic.
 
 **This skill lives in CAT Agent Skills: <https://microsoft.github.io/cat-agent-skills/skills/conference-session-abstract-pack/>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`conference_session_abstract_pack_agent.py` is `@cat-agent-skills/conference_session_abstract_pack` 2.1.3 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`conference_session_abstract_pack_agent.py` is `@cat-agent-skills/conference_session_abstract_pack` 2.1.4 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

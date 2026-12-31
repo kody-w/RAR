@@ -1,7 +1,7 @@
 {
   "agent": "@aibast-library/store_associate_copilot",
   "agent_file": "store_associate_copilot_agent.py",
-  "agent_sha256": "4958cc6efeeb9516031422f44fc269c58ab6003386c697c7aac4600037249cfa",
+  "agent_sha256": "2945185f8631630b546328ec06514e361f552bea243c965bfc493b476e19b370",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "StoreAssociateCopilot",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Provide synthetic product intelligence, customer-assistance drafts, task planning, and aggregate coaching insights for associate review.",
+    "description": "Points to \"Retail Store Associate Copilot\" in \"AIBAST Agents Library\" and doesn't do it itself: Provide synthetic product intelligence, customer-assistance drafts, task planning, and aggregate coaching insights for associate review.",
     "display_name": "Retail Store Associate Copilot",
     "industry_context": {
       "upstream_path": "agents/@aibast-agents-library/retail_cpg_stacks/store_associate_copilot_stack/store_associate_copilot_agent.py"
@@ -45,7 +45,7 @@
       "product_lookup",
       "retail"
     ],
-    "version": "3.0.0"
+    "version": "3.0.1"
   },
   "model_settings": [],
   "programs": [],
@@ -78,5 +78,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.0"
+  "version": "3.0.1"
 }

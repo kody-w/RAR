@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-wealth-insights-generator"
-description: "Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/wealth_insights_generator", "rar_sha256": "f9254d3006e3e57542d79e353dedb7820041e04f5a4d8323ea97b24836f1dac8", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["wealth", "insights", "market", "performance", "analytics", "financial_services"]}
+description: "Points to \"Wealth Insights Generator Agent\" in \"AIBAST Agents Library\" and doesn't do it itself: Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/wealth_insights_generator", "rar_sha256": "9e0060403af2c4f0e5ecd40388182dc256274c947c526e143fb4828e2ea396da", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["wealth", "insights", "market", "performance", "analytics", "financial_services"]}
 ---
 
 # Wealth Insights Generator Agent
 
-Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.
+Points to "Wealth Insights Generator Agent" in "AIBAST Agents Library" and doesn't do it itself: Deliver AI-powered portfolio intelligence to uncover hidden asset opportunities, strengthen client relationships, and drive advisory growth at scale.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/financial_services_stacks/wealth_insights_generator_stack/wealth_insights_generator_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -63,6 +63,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`wealth_insights_generator_agent.py` is `@aibast-library/wealth_insights_generator` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`wealth_insights_generator_agent.py` is `@aibast-library/wealth_insights_generator` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.

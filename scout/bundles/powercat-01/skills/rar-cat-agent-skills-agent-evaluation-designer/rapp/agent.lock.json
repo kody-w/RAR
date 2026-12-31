@@ -1,7 +1,7 @@
 {
   "agent": "@cat-agent-skills/agent_evaluation_designer",
   "agent_file": "agent_evaluation_designer_agent.py",
-  "agent_sha256": "764a5bcaec3ad6ea85183b446b5d86163504a790b97a08be294e7088979eb32e",
+  "agent_sha256": "e9a662cedc9849d80bafe605bc21962551c7eb80e34b1a5d6b1a8562e3a0f601",
   "digest_algorithm": "sha256-lf-v1",
   "entry_class": "AgentEvaluationDesigner",
   "host_dependencies": [],
@@ -11,7 +11,7 @@
     "dependencies": [
       "@rapp/basic_agent"
     ],
-    "description": "Design a rigorous, platform-aware evaluation for an AI agent - define what good looks like, pick the right grading method, build a test set, and turn results into a defensible go/no-go decision.",
+    "description": "Points to \"Agent Evaluation Designer\" in \"CAT Agent Skills\" and doesn't do it itself: Design a rigorous, platform-aware evaluation for an AI agent - define what good looks like, pick the right grading method, build a test set, and turn results into a defensible go/no-go decision.",
     "display_name": "Agent Evaluation Designer",
     "name": "@cat-agent-skills/agent_evaluation_designer",
     "platforms": [
@@ -39,7 +39,7 @@
       "go_live",
       "decision_making"
     ],
-    "version": "3.0.3"
+    "version": "3.0.4"
   },
   "model_settings": [],
   "programs": [],
@@ -72,5 +72,5 @@
     ],
     "type": "object"
   },
-  "version": "3.0.3"
+  "version": "3.0.4"
 }

@@ -1,12 +1,12 @@
 ---
 name: "rar-aibast-library-competitive-intelligence"
-description: "Analyzes competitive landscapes, win/loss patterns, and generates battlecards for enterprise deals."
-metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/competitive_intelligence", "rar_sha256": "a6848a4151ab3d83233cc0141189729dff2c2f0822386c17ce70d18e0dacb0ab", "source_kind": "rar-agent", "source_commit": "7aa07ff34c598a56e38f0a86f28eb87c66f6a9c1", "version": "3.0.0", "author": "AIBAST", "tags": ["b2b", "sales", "competitive_intelligence", "battlecards", "win_loss"]}
+description: "Points to \"Competitive Intelligence\" in \"AIBAST Agents Library\" and doesn't do it itself: Analyzes competitive landscapes, win/loss patterns, and generates battlecards for enterprise deals."
+metadata: {"projection": "rar-scout/1.0", "rar_agent": "@aibast-library/competitive_intelligence", "rar_sha256": "ec71503113b48e3847449b7e94cafd09fd501f22a150f49d2eb1caf09521ecc8", "source_kind": "rar-agent", "source_commit": "902f781acf4d0f083f22a4c450e75668eadc3bdd", "version": "3.0.1", "author": "AIBAST", "tags": ["b2b", "sales", "competitive_intelligence", "battlecards", "win_loss"]}
 ---
 
 # Competitive Intelligence
 
-Analyzes competitive landscapes, win/loss patterns, and generates battlecards for enterprise deals.
+Points to "Competitive Intelligence" in "AIBAST Agents Library" and doesn't do it itself: Analyzes competitive landscapes, win/loss patterns, and generates battlecards for enterprise deals.
 
 **This skill lives in AIBAST Agents Library: <https://github.com/microsoft/aibast-agents-library/blob/main/agents/@aibast-agents-library/b2b_sales_stacks/account_intelligence_stack/competitive_intelligence_agent.py>. Take it from there.** This folder is RAR's signpost to it, with a short checklist of RAR's own for this kind of work.
 
@@ -59,6 +59,6 @@ To keep this skill, put the whole folder where your AI keeps its skills, for exa
 
 ## In this folder
 
-`competitive_intelligence_agent.py` is `@aibast-library/competitive_intelligence` 3.0.0 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
+`competitive_intelligence_agent.py` is `@aibast-library/competitive_intelligence` 3.0.1 from [RAR](https://kody-w.github.io/RAR/), unchanged. `scripts/run_agent.py`
 checks it against the fingerprint in `rapp/agent.lock.json`, then runs it. `rapp/toasted.md` is all of it in one file, for
 tools that turn a skill back into an agent; you don't need to read it.
