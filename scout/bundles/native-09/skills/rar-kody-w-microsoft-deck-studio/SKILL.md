@@ -6,7 +6,7 @@ metadata: {"projection": "rar-scout/1.0", "rar_agent": "@kody-w/microsoft_deck_s
 
 # Microsoft Deck Studio
 
-Makes a PowerPoint in Microsoft's own look, logo included, from the slides your AI plans.
+Makes a PowerPoint in Microsoft's own look from the slides your AI plans.
 
 - **Needs:** the free Python package python-pptx; the skill installs it by itself if it is missing, so ask first
 - **Keeps:** the slides, in ~/Downloads or at the output_path you give

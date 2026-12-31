@@ -12,7 +12,7 @@
   },
   "inputs": {
     "canonical_manifests": "b3db907d4b20894ca52b84988590e7b577d561477cf6b48167b04f15c5e08e63",
-    "scout_catalog": "bf5583271ee1ada761136b16a30e82e1e75bd0411d58822368d766256a2b3932",
+    "scout_catalog": "03a902923b8aea6298ccf00f57a178d6df3751a67957fe7a8e86a664c6ad489f",
     "scout_toaster": {
       "commit": "d54ba8484b5c5dae6406d2090c03115d12985446",
       "sha256": "d340043178aa4160f76a179b8b1086971e09207b212aff2ab2c0752b69173e17"
@@ -38270,7 +38270,7 @@
         "files": [
           {
             "path": "scout/bundles/native-09/skills/rar-kody-w-microsoft-deck-studio/SKILL.md",
-            "sha256": "d25517115f431ba421966b4cd5fcbf372a32fbc4b349339bc332b2cd46cff2c7",
+            "sha256": "a99d653133fdebc5dd2c420635ef8d39d2e78cda672742cee39694ba1d3f11a5",
             "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-microsoft-deck-studio/SKILL.md"
           },
           {

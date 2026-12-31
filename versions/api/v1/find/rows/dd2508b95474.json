@@ -1,0 +1,13 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/find.json",
+"sha256": "42a5fb66408d2646bc796721907fb0a8ed19721912c95f0ec3b8787a3c3a62b8",
+"rows": ["bc497fbb71d2", "c63c4811bd52", "6b19a8567536", "18b811dd9e5b", "d5004fb5d7a0", "f90cb60cd4e9", "6d9a41805cad", "3dd04b2dcc16", "55427a58ea91", "25e646789ef1", "5f53e164d279", "e6f43f1c8dfd", "6d5359b40d22"],
+"new": {
+"d2dac37d6519": "\"generated\": \"2026-12-31T15:46:09Z\",\n",
+"b64e268d8878": "{\"name\": \"@kody-w/microsoft_deck_studio_agent\", \"kind\": \"agent\", \"title\": \"Microsoft Deck Studio\", \"what\": \"Generate a polished, Microsoft-Fluent-styled PowerPoint (.pptx) deck from a JSON spec of slides and layouts.\", \"page\": \"a/@kody-w/microsoft_deck_studio_agent/\", \"say\": \"Makes a PowerPoint in Microsoft's own look from the slides your AI plans.\"},\n",
+"f565780e6426": ["8b39b0791c59", "e4522301f722", "d2dac37d6519", "9a665dbe0800"],
+"6e083c9b2a71": ["ff8fb376ef25", "637011ad0086", "4729f129e36e", "b09ac7104fea", "48bf6a81b7b3", "54aab70bbf03", "4abfc34ca971", "b64e268d8878", "c5aebf4ba25b", "2975fce3c0f7", "7823ed67b3a0"],
+"bc497fbb71d2": ["f565780e6426", "3618298a0208", "4b51723ec554", "f98d1a295ad6", "e6aafc730e25", "543719eefd02", "1d47156c6abe", "42411fc603fe", "6e083c9b2a71", "d05e286e6319", "3de1b834d630"]
+}
+}
