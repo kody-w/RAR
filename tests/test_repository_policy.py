@@ -16,7 +16,7 @@ def test_repository_policy_files_are_published_and_linked():
         "CONTRIBUTING.md",
         "CODE_OF_CONDUCT.md",
         "SECURITY.md",
-        "SUPPORT.md",
+        ".github/SUPPORT.md",  # GitHub shows it from there too
     }
     for filename in required:
         path = ROOT / filename

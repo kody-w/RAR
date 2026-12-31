@@ -137,7 +137,7 @@
       ]
     },
     {
-      "bytes": 677612,
+      "bytes": 677596,
       "channel": "native",
       "files": 40,
       "id": "native-09",
@@ -27055,7 +27055,7 @@
       "files": [
         {
           "path": "SKILL.md",
-          "sha256": "d25517115f431ba421966b4cd5fcbf372a32fbc4b349339bc332b2cd46cff2c7",
+          "sha256": "a99d653133fdebc5dd2c420635ef8d39d2e78cda672742cee39694ba1d3f11a5",
           "url": "https://raw.githubusercontent.com/kody-w/RAR/main/scout/bundles/native-09/skills/rar-kody-w-microsoft-deck-studio/SKILL.md"
         },
         {
@@ -27100,7 +27100,7 @@
       },
       "requires_env": [],
       "skill_name": "rar-kody-w-microsoft-deck-studio",
-      "skill_sha256": "d25517115f431ba421966b4cd5fcbf372a32fbc4b349339bc332b2cd46cff2c7",
+      "skill_sha256": "a99d653133fdebc5dd2c420635ef8d39d2e78cda672742cee39694ba1d3f11a5",
       "source_commit": "553b546312fb7b4d6d80e31a5b71ef76c66c524c",
       "source_kind": "rar-agent",
       "source_sha256": "ad59b5104bdb9c996c55e3c8b50616e9138d1a69a397af08a7b65598bd84d5a8",

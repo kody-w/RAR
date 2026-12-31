@@ -32,9 +32,9 @@ PAGES = ("", "store.html", "distros.html", "install.html", "skills.html", "cards
 # These wait for the owner, whatever the checks say.
 WAITS = (
     (r"^(agents|swarms|staging)/", "agents go in one at a time, by their maker"),
-    (r"^(CONSTITUTION|CLAUDE|LICENSE|SECURITY|GOVERNANCE|CODE_OF_CONDUCT)", "RAR's rules"),
+    (r"^(CONSTITUTION|AGENTS|CLAUDE|LICENSE|SECURITY|GOVERNANCE|CODE_OF_CONDUCT)", "RAR's rules"),
     (r"^\.github/", "what runs by itself on GitHub"),
-    (r"^(security_scan\.py|build_registry\.py|scripts/(check_|ratchet|keeps_going|mint_|apply_)|tests/(conftest|test_keeps_going))", "a check that others are judged by"),
+    (r"^(security_scan\.py|build_registry\.py|scripts/(check_|locked_|ratchet|keeps_going|mint_|apply_)|tests/(conftest|test_keeps_going))", "a check that others are judged by"),
     (r"^stacks/ghost-deck/decks/full-stack/", "the locked cards of the full stack"),
     (r"^(state/|rar\.config)", "what people said, and who may do what"),
     (r"^(a|scout|\.claude-plugin|tools/plugins)/", "RAR's robots write these files themselves"),
@@ -171,6 +171,11 @@ def utc():
     return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def held_back():
+    """A locked part changed on main without the owner's yes: the site waits, and a new merge would get the blame."""
+    return subprocess.run([sys.executable, "scripts/check_locked_parts.py", "--site"], cwd=ROOT).returncode != 0
+
+
 def tick(on):
     waiting = sorted(x["number"] for x in json.loads(gh("pr", "list", "--state", "open", "--label", LABEL, "--limit", "50", "--json", "number")))
     ready = None
@@ -190,6 +195,8 @@ def tick(on):
         return print(f"{A_DAY} a day is enough.")
     if bad := site():
         return print("The site isn't well already, so nothing goes in:", "; ".join(bad))
+    if held_back():
+        return print("The site is held back by a locked part, so nothing goes in.")
     n, sha, files = ready
     gh("pr", "merge", n, "--squash", "--match-head-commit", sha)
     merged = json.loads(gh("pr", "view", n, "--json", "mergeCommit"))["mergeCommit"]["oid"]

@@ -56,6 +56,7 @@ def calls(monkeypatch):
     monkeypatch.setattr(K, "gh", gh)
     monkeypatch.setattr(K, "look", lambda n: (None, "abc", [("M", "faq.html")]))
     monkeypatch.setattr(K, "site", lambda: [])
+    monkeypatch.setattr(K, "held_back", lambda: False)
     return seen
 
 
@@ -73,6 +74,12 @@ def test_with_the_switch_off_nothing_goes_in(calls, monkeypatch):
 
 def test_a_site_that_is_not_well_lets_nothing_in(calls, monkeypatch):
     monkeypatch.setattr(K, "site", lambda: ["store.html: 404"])
+    K.tick(True)
+    assert not merges(calls)
+
+
+def test_while_a_locked_part_holds_the_site_back_nothing_goes_in(calls, monkeypatch):
+    monkeypatch.setattr(K, "held_back", lambda: True)
     K.tick(True)
     assert not merges(calls)
 

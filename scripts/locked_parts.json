@@ -1,0 +1,124 @@
+{
+ "schema": "locked-parts/1",
+ "about": "Parts of RAR that only its owner changes. See scripts/check_locked_parts.py and AGENTS.md.",
+ "parts": [
+  {
+   "what": "What the front page says and offers",
+   "file": "index.html",
+   "words": true,
+   "owner_wants": "RAR is the registry for every agent. No single agent is put forward here.",
+   "on": "2026-12-31",
+   "sha256": "8fc903f96b1b22c5651876421b5c7a6c5bd1707643466dbb1537ffd0fdfce17b"
+  },
+  {
+   "what": "What the answer's buttons do on the front page",
+   "file": "index.html",
+   "from": "function copies(label, text, after",
+   "to": "\n// Piece by piece",
+   "owner_wants": "\"Get it\" puts the agent into a Brainstem. Using it without one is the small link beside it.",
+   "on": "2026-12-31",
+   "sha256": "f1e4f17b01a32a5d238b18a1288833596e8cdac325487a7fb6fe50860a146fe1"
+  },
+  {
+   "what": "What the script puts into the front page's title, examples and list",
+   "file": "index.html",
+   "lines": "'(try|ask-title|everything)'",
+   "owner_wants": "RAR is the registry for every agent. No single agent is put forward here.",
+   "on": "2026-12-31",
+   "sha256": "46168bac41fd2750b60761150bc723408677ad226a181f056c2e3cc4596f817c"
+  },
+  {
+   "what": "Where \"Get it\" leads on the front page",
+   "file": "index.html",
+   "from": "const EASY = '",
+   "to": "\n",
+   "owner_wants": "\"Get it\" puts the agent into a Brainstem. Using it without one is the small link beside it.",
+   "on": "2026-12-31",
+   "sha256": "8178b247e0e84e9cb048897a5cb4a437951c8f91311594cb3f9e22c313c1ca65"
+  },
+  {
+   "what": "\"Get it\" for several agents at once",
+   "file": "index.html",
+   "from": "async function getCart() {",
+   "to": "\nasync function downloadCart(",
+   "owner_wants": "\"Get it\" puts the agent into a Brainstem. Using it without one is the small link beside it.",
+   "on": "2026-12-31",
+   "sha256": "2556c24de671dfc22c27c01aee17066910c333f542371b300792390920f5354c"
+  },
+  {
+   "what": "The menu on every page",
+   "file": "nav.js",
+   "from": "const destinations = [",
+   "to": "  // Move the existing cart",
+   "owner_wants": "Ask the owner before changing the menu.",
+   "on": "2026-12-31",
+   "sha256": "cd15b55399c46ec8625ba5cc035ab2d90c289e149b118408f501ae08e4e389df"
+  },
+  {
+   "what": "What \"Get it\" says to an AI",
+   "file": "tools/build_agent_pages.py",
+   "from": "def get_line(",
+   "to": "\ndef agent_markdown(",
+   "owner_wants": "\"Get it\" puts the agent into a Brainstem. Using it without one is the small link beside it.",
+   "on": "2026-12-31",
+   "sha256": "c31ef12b4cbbf3154d02fd2e8180dd5501b3432f7b610612e405bbdb8aba3aaa"
+  },
+  {
+   "what": "The \"Get it\" button on every agent's page",
+   "file": "tools/build_agent_pages.py",
+   "from": "def take(",
+   "to": "\ndef ",
+   "owner_wants": "\"Get it\" puts the agent into a Brainstem. Using it without one is the small link beside it.",
+   "on": "2026-12-31",
+   "sha256": "3faf640f6b88b316f3f1572c93121b623d560bc06cf292b4a95f1b3de8d9f1de"
+  },
+  {
+   "what": "Where \"Get it\" leads on every agent's page",
+   "file": "tools/build_agent_pages.py",
+   "from": "SKILL_URL = \"",
+   "to": "\nASKS = ",
+   "owner_wants": "\"Get it\" puts the agent into a Brainstem. Using it without one is the small link beside it.",
+   "on": "2026-12-31",
+   "sha256": "5f838e983f86b7e4846bd81a8ed460786fac1164259d9b7f70d34f067cfc4fa1"
+  },
+  {
+   "what": "The small links beside \"Get it\"",
+   "file": "tools/build_agent_pages.py",
+   "from": "        if name in FOLDERS and name not in BUILT_IN",
+   "to": "        body += '</p>",
+   "owner_wants": "\"Get it\" puts the agent into a Brainstem. Using it without one is the small link beside it.",
+   "on": "2026-12-31",
+   "sha256": "ec88b1082cd4cb843ee7a795ebbd0d23553db13db7aa7987da617861019bd8f0"
+  },
+  {
+   "what": "The rule for every AI",
+   "file": "AGENTS.md",
+   "owner_wants": "No AI can change the front of RAR without the owner knowing.",
+   "on": "2026-12-31",
+   "sha256": "ea8e1e0c71ce477bbda0f0a4c58463fb5451628c30363f8a39255dd51af12c03"
+  },
+  {
+   "what": "The check itself",
+   "file": "scripts/check_locked_parts.py",
+   "owner_wants": "No AI can change the front of RAR without the owner knowing.",
+   "on": "2026-12-31",
+   "sha256": "d5a58d60e2ae3e3ff13a24f5387efcdfa991597bb00f4727fef6ea01d782f0f1"
+  },
+  {
+   "what": "The check on every pull request",
+   "file": ".github/workflows/locked-parts.yml",
+   "owner_wants": "No AI can change the front of RAR without the owner knowing.",
+   "on": "2026-12-31",
+   "sha256": "75d39b6c5b7ab3b4a1819e4b80a9f03d59fe612787f910e6ffb128b20756ed83"
+  },
+  {
+   "what": "The check before the site is published",
+   "file": ".github/workflows/pages.yml",
+   "from": "- name: Only what the owner said yes to",
+   "to": "\n\n",
+   "owner_wants": "No AI can change the front of RAR without the owner knowing.",
+   "on": "2026-12-31",
+   "sha256": "f12c5de925f35ed46826c6776ff94cdd42a3c54fdef29a543f8e34ea85f6a234"
+  }
+ ]
+}

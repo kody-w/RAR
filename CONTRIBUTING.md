@@ -20,7 +20,7 @@ affiliation or endorsement.
 | Usage question | [GitHub Discussions](https://github.com/kody-w/RAR/discussions) |
 
 Before contributing, read [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md),
-[SECURITY.md](SECURITY.md), and [SUPPORT.md](SUPPORT.md).
+[SECURITY.md](SECURITY.md), and [SUPPORT.md](.github/SUPPORT.md).
 
 ## Scout and Copilot Plugin Marketplace
 

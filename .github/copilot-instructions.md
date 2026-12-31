@@ -1,5 +1,7 @@
 # Copilot Instructions — RAPP Agent Repo
 
+**Read [AGENTS.md](../AGENTS.md) first.** Do what the owner asked and stop. RAR is for every agent, never one. Never change the front page, the main buttons, the menu or the Brainstem's place in RAR without the owner's yes.
+
 ## Architecture
 
 This is the **open agent registry** for the [CommunityRAPP](https://github.com/kody-w/CommunityRAPP) ecosystem. It stores single-file Python agents under publisher namespaces and auto-generates a machine-readable `registry.json` index.

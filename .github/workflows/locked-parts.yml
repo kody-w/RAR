@@ -1,0 +1,25 @@
+name: Locked parts
+
+# Whichever AI or person made the change: the front of RAR changes only with its owner's yes.
+# See AGENTS.md and scripts/check_locked_parts.py.
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  locked-parts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Only what the owner said yes to
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: python3 scripts/check_locked_parts.py --pull-request "$NUMBER"
