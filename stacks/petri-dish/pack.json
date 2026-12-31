@@ -1,0 +1,33 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "petri-dish",
+  "display_name": "Petri Dish",
+  "version": "1.0.0",
+  "maturity": "staging",
+  "purpose": "The eight RAPP papers on one card, as cells within cells, linked to each other. Hand the one file to a person or an AI: it can be read with no internet, and an answer is the next frame in the chain.",
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "petri_dish_agent.py"
+    ],
+    "pages": [
+      "petri-dish.card.html"
+    ],
+    "destination": "agents/",
+    "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- petri-dish"
+  },
+  "files": {
+    "README.md": {
+      "size": 1160,
+      "sha256": "d5f3d49bb4ddd74d34fb15d519b1c2d9e9c0e46e0728fc2e9f3164d0d8952466"
+    },
+    "petri-dish.card.html": {
+      "size": 1388928,
+      "sha256": "4c040bf2da71815f79279b59b36a8174731e2888489e71b92a87080db75cd2d8"
+    },
+    "petri_dish_agent.py": {
+      "size": 19324,
+      "sha256": "f1fd42cbdb82a77ae8ae06b35c3abfefeadeab96886ab4caaba608f327e613e0"
+    }
+  }
+}
