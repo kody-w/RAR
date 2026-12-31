@@ -81,7 +81,8 @@ def main():
     rid = rapp.mint_rappid("rar", "sample-face", spki)
     cat = {c["name"]: c for c in json.loads((CARDS.parent / "api" / "v1" / "cards.json").read_text())["cards"]}
     models = {"shard.glb": full, "shard.lite.glb": lite}
-    out = {"card": SAMPLE_CARD, "about": "RAR's sample card eggs: unsigned, under a rappid whose key is public. A real card's egg is "
+    # record: the card as it was when the eggs were laid. The agent moves on; an egg holds the bytes of its own version.
+    out = {"card": SAMPLE_CARD, "record": cat[SAMPLE_CARD], "about": "RAR's sample card eggs: unsigned, under a rappid whose key is public. A real card's egg is "
                                          "pinned in its signed face. 'egg' is a live face (an aurora); 'egg3d' draws the card's model offline."}
     for key, name, ui, extra in (("egg", "sample.egg", "ui.html", None), ("egg3d", "sample-3d.egg", "ui3d.html", rc.three_files())):
         blob = rc.card_egg(cat[SAMPLE_CARD], (HERE / "sample" / ui).read_bytes(), rid, CREATED, models, extra=extra)

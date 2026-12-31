@@ -277,6 +277,10 @@ def _cards(*names):
 
 
 def _files(card):
+    sample = json.loads((ROOT / "cards" / "eggs" / "sample.json").read_text())["record"]
+    if card == sample:                           # the sample's agent, in the version that its egg holds
+        rapp, _ = rc._reference()
+        return {p: rapp.read_egg((ROOT / "cards" / "eggs" / "sample.egg").read_bytes())[1]["agent.py"] for p in card["files"]}
     return {p: (ROOT / p).read_bytes() for p in card["files"]}
 
 
@@ -938,8 +942,8 @@ SAMPLE = ROOT / "cards" / "eggs"
 
 def _sample():
     d = json.loads((SAMPLE / "sample.json").read_text())
-    cat = {c["name"]: c for c in json.loads((ROOT / "api" / "v1" / "cards.json").read_text())["cards"]}
-    return cat[d["card"]], d["egg"], (SAMPLE / "sample.egg").read_bytes()
+    assert d["record"]["name"] == d["card"]      # the card as it was when the eggs were laid: its agent moves on
+    return d["record"], d["egg"], (SAMPLE / "sample.egg").read_bytes()
 
 
 def _b64u(b):
@@ -947,7 +951,7 @@ def _b64u(b):
     return base64.urlsafe_b64encode(b).decode().rstrip("=")
 
 
-def test_a_cards_egg_is_a_rapp1_rapplication_holding_its_own_agent_its_face_and_its_models():
+def test_a_cards_egg_is_a_rapp1_rapplication_holding_its_own_agent_its_face_and_its_models(tmp_path):
     rapp, _ = rc._reference()
     card, ref, blob = _sample()
     assert rapp.verify_egg_static(blob)[0]
@@ -955,8 +959,11 @@ def test_a_cards_egg_is_a_rapp1_rapplication_holding_its_own_agent_its_face_and_
     assert man["variant"] == "rapplication" and rapp.egg_address(man) == ref["egg_hash"]
     assert set(files) == {"agent.py", "rappid.json", "ui.html", "models/shard.glb", "models/shard.lite.glb"}
     assert json.loads(files["rappid.json"])["rappid"] == man["rappid"] and rapp.rappid_valid(man["rappid"])
+    for p, b in _files(card).items():
+        (tmp_path / p).parent.mkdir(parents=True)
+        (tmp_path / p).write_bytes(b)
     again = rc.card_egg(card, files["ui.html"], man["rappid"], man["created_utc"],
-                        {"shard.glb": files["models/shard.glb"], "shard.lite.glb": files["models/shard.lite.glb"]})
+                        {"shard.glb": files["models/shard.glb"], "shard.lite.glb": files["models/shard.lite.glb"]}, root=tmp_path)
     assert again == blob, "the same card, face and models lay the same egg, byte for byte"
     face = json.loads(sorted((ROOT / "api" / "v1" / "faces" / "holo").glob("*.json"))[0].read_text())
     rc.check_face(dict(face, egg=ref))                                   # a face pins it; an edition signs the face
