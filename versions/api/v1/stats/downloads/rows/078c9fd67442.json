@@ -1,0 +1,19 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/stats/downloads.json",
+"sha256": "70a0d675c151cd264cccfb0f045f2b9acff05e30c47685d7528db3e1286e7a4f",
+"rows": ["709291e0447b", "bb6465f931d3", "8148030e5296", "531596e96414"],
+"new": {
+"3dc2dea1ca3a": "    \"@kody-w/articulation_trainer_agent\": {\n      \"downloads\": 1,\n      \"file\": \"agent-downloads/rar_kody_w_articulation_trainer__5c311d248e7c_agent.py\"\n    },\n",
+"970f7b7be944": "    \"@kody-w/articulation_trainer_agent\": {\n      \"downloads\": 1,\n      \"file\": \"card-downloads/kody-w-articulation_trainer_agent__6d807ae7fc37.card.html\"\n    },\n",
+"19aaa37a76ab": "    \"articulation-trainer\": {\n      \"downloads\": 0,\n      \"file\": \"card-downloads/articulation-trainer__dbfb660f2741.card.html\"\n    },\n",
+"d0d98590de21": "    \"assets_published\": 1534,\n",
+"c712d35575ff": ["70505d286369", "3dc2dea1ca3a", "a08134da1150"],
+"bd776e17f281": ["16c131fa9c56", "2f9dc84aead1", "9f01497ed959", "05e1553b6885", "df726494236b", "6af7e1ae5736", "1e73cdf714ab", "970f7b7be944", "6de41a388a98", "737bde7fe7e6", "56ce4c052261", "81ff26a360f9", "82c7b5a8ecf6", "c827195cab97", "43231846fbe3", "98c1a415868b", "4a93478a4e54", "9447e057c614", "7e97044c2246", "56738b3f1100"],
+"1c2366c6bc40": ["5b4a26bb46be", "602646f941a9", "123c2b42950e", "b3ee9d077e21", "a69ce1cb883d", "19aaa37a76ab", "f3a0e178cc37", "cbc709b616a8", "525a26272921", "656165fef6b1", "9a36bb1e62b1", "f44cceea4729", "234d0704c240"],
+"fb4cfd1fa18f": ["fa5cf57f6679", "018d8ba12169", "3f157731199c", "a861615fbf63", "9b6e78eca064", "d2e072fb5b4b", "4f1dc207a3ad", "bba4a25d3f2a", "e15640eff212", "506b647f69c5", "2c95a3eb1b3b", "e2333b7e531b", "e42f142cac39", "77d63dfba1fe", "31878db779ef", "366436548cbe", "e01a4b64d158", "4a02f5932e02", "4d5cd2fb4f3d", "864319629714", "4d5cd2fb4f3d", "fea63b890b6a", "63b1aa6a1075", "6af91e3ad494", "b420a94dabfa", "90d4e58d4551", "d0d98590de21", "398478787758", "27e5788d5d9d", "412ca345ccf7"],
+"709291e0447b": ["8e2be6c08d04", "0aceb72178bf", "9b88180e1cc9", "cc57b1249c39", "6db1520c39bf", "dea140069623", "efe47f680fcf", "2ea444a8fdf4", "3a7c3db6c359", "c4c72912f58a", "7ce233d4adc2", "dbf48947076a", "086c4e8c12ad", "35b7d24a1fdc", "ae599489d669", "0464d0d6246a", "a2e96c01dc7f", "0f8e2e297376", "c712d35575ff", "dc1f89d93541", "30de085e9277", "b5ff2d747c8f", "72de46aa762f", "9025d2d27851", "77b3c9283767", "a54905f5a7ea", "1913e3b6bd5b", "ec6051fd26d0"],
+"8148030e5296": ["538ab02c36e5", "bd776e17f281", "7c299abdf3c8", "46eb85e884f1", "2ed42b578524", "2240f302edaa", "8916b5a163a8", "9759e3a09891", "1c2366c6bc40"],
+"531596e96414": ["83ada2a82411", "fb4cfd1fa18f"]
+}
+}

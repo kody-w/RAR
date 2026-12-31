@@ -1,6 +1,6 @@
 {
   "schema": "rar-plugins/1.0",
-  "count": 44,
+  "count": 45,
   "plugins": {
     "agent-team": "0.1.1",
     "articulation-trainer": "1.2.0",
@@ -26,6 +26,7 @@
     "novell": "1.0.0",
     "organism-lifecycle": "1.0.0",
     "paperwork-desk": "1.0.0",
+    "petri-dish": "1.0.0",
     "pii-scout": "1.0.1",
     "pocket-herd": "1.1.0",
     "private-mode": "1.0.3",
@@ -215,6 +216,13 @@
       "about": "Drop in a lease, a policy or a warranty; it files the paper on this computer, finds every deadline (renewal, claim by, expiry) and tells you once before each one. Ask it anything about your papers later.",
       "version": "1.0.0",
       "sha256": "b2c1d042d6295a0218c5877713f852132c41ed4beb0017ee48b1ea4a73305768"
+    },
+    "petri-dish": {
+      "folder": "petri-dish",
+      "title": "Petri Dish",
+      "about": "The eight RAPP papers on one card, as cells within cells, linked to each other. Hand the one file to a person or an AI: it can be read with no internet, and an answer is the next frame in the chain.",
+      "version": "1.0.0",
+      "sha256": "78f54c5ad53033fe41329eecfb4a678259c1210defe3e7290937741dcd24f7a7"
     },
     "pii-scout": {
       "folder": "pii-scout",

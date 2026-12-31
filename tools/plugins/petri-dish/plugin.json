@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "petri-dish",
+  "version": "1.0.0",
+  "description": "The eight RAPP papers on one card, as cells within cells, linked to each other. Hand the one file to a person or an AI: it can be read with no internet, and an answer is the next frame in the chain.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": [
+    "rapp",
+    "rar"
+  ]
+}
