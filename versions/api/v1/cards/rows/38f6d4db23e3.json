@@ -1,0 +1,12 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/cards.json",
+"sha256": "84276384143845232e9e76defcb123e3178d1e4d6c13c468267fb1b0e0351c35",
+"rows": ["79a03bf8b1af", "005123001ad3", "1a044bef5d8d", "be81689a2ab5", "e7764835ca40", "3bcd4b9ede0c", "19f97f16efc8", "30f974b1f172", "a1cd1f204f94", "50d87b776aad", "d5d2ede41947", "ae205744ef4f", "3bcc89f6950c", "14d895046158", "237a6c72a49d", "cab08d9c639f", "5f73dc5f2081", "4e8c43d7db8c", "ead992becab0", "5f735789c497", "0cb4c9b2c4d1", "2f4cf059f5fc", "263446965a24", "4403aefc0733", "50a5978af8b7", "dfc9efcdcac2", "3d3518d04fea", "5afcf57f07ea", "d5b670ea1f44", "ef0a896af2c3"],
+"new": {
+"c26bf373c68d": "  \"count\": 476,\n",
+"46ac79e011f8": "    {\n      \"card\": \"rar/2\",\n      \"kind\": \"stack\",\n      \"seed\": \"899463651768787872637\",\n      \"chant\": \"EVOLVE OAK PHASE CRUCIBLE TOWER AURA SOVEREIGN\",\n      \"name\": \"rapp-1\",\n      \"title\": \"rapp/1\",\n      \"what\": \"All of rapp/1 on one card, as cells within cells, linked to each other: the rules, the constitution, the program, the known answers and the check. Hand the one file to a person or an AI: it can be read with no internet.\",\n      \"by\": \"RAR\",\n      \"version\": \"1.0.0\",\n      \"files\": {\n        \"stacks/rapp-1/README.md\": \"b6c8c7d2210eb5734153a4827c034c85816920d0131148ed7ce42d8905edb54a\",\n        \"stacks/rapp-1/petri_dish_agent.py\": \"f1fd42cbdb82a77ae8ae06b35c3abfefeadeab96886ab4caaba608f327e613e0\",\n        \"stacks/rapp-1/rapp-1.card.html\": \"8f36cbe14087ef951d8aea64cccf635e305204f87c739071732f830bdf6fc0a2\"\n      },\n      \"seed_aliases\": [\n        \"2086888149539102720\"\n      ],\n      \"verified\": true\n    },\n",
+"79a03bf8b1af": ["45dbcb7ea73c", "b814f4752669", "892d58a7962a", "c26bf373c68d", "5e4c97668853", "19c79110406f", "2884055739b4", "b3acbf7fe60e", "d57c358848a6", "02de6b62258e", "b8038c744dca", "9645d1f6145e", "d0296a76f616", "4bbe6e0b69aa", "a1f37cc49eed", "977588caae8f", "7e404201a366", "510b0140bf5f", "bced600260c1", "31047bc4364e", "a129862e64e9", "496f0ff1269a", "fc271c8883e0"],
+"50a5978af8b7": ["d8cfa7c55c6c", "3fa73c1c6e0a", "410b2526e6b7", "e0ae6a03faf9", "dc210cfdfc1d", "fa6176e51bfd", "c92bc378ec5e", "97528da967f7", "52a5333d8736", "edbdd064622b", "cef83d07a754", "837d974cffe7", "80e9e10e88d6", "e2068f25eba1", "46ac79e011f8", "cadd365698b6", "33cd9c03b54e", "8c865e17fa03", "91a2f75f3c18", "a5be1b746060"]
+}
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "rar-plugin/1.0",
+  "name": "rapp-1",
+  "version": "1.0.0",
+  "source": "https://github.com/kody-w/RAR/tree/main/stacks/rapp-1",
+  "agents": {
+    "petri_dish_agent.py": "f1fd42cbdb82a77ae8ae06b35c3abfefeadeab96886ab4caaba608f327e613e0"
+  },
+  "also": {}
+}

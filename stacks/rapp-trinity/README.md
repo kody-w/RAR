@@ -5,7 +5,7 @@ somebody else already does well, so the promise has to answer to it.
 
 | | In one sentence | Its deck | Its rival |
 |---|---|---|---|
-| **rapp/1** | What one AI writes, any other can read. Change a letter, and it shows. | [rapp-1](decks/rapp-1/deck.json) | [MCP](decks/mcp-rival/rival.json) |
+| **rapp/1** | What one AI writes, any other can read. Change a letter, and it shows. | [rapp-1](decks/rapp-1/deck.json), and [all of it on one card](../rapp-1/README.md) | [MCP](decks/mcp-rival/rival.json) |
 | **The Brainstem** | Your own AI, kept in files on your own computer. | [brainstem](../ghost-deck/decks/brainstem/deck.json) | [Pi](decks/pi-rival/rival.json) |
 | **RAR** | A library of skills for your AI. Each one is a single file that you can read before you take it. | [public-rar](../ghost-deck/decks/public-rar/deck.json) | [skills.sh](decks/skills-rival/rival.json) |
 | **The three together** | Two strangers' AIs can work together, and nobody is in charge. | [rapp-trinity](../ghost-deck/decks/rapp-trinity/deck.json) | |

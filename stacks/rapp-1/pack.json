@@ -1,0 +1,33 @@
+{
+  "schema": "rapp-rar-stack/1.2",
+  "name": "rapp-1",
+  "display_name": "rapp/1",
+  "version": "1.0.0",
+  "maturity": "staging",
+  "purpose": "All of rapp/1 on one card, as cells within cells, linked to each other: the rules, the constitution, the program, the known answers and the check. Hand the one file to a person or an AI: it can be read with no internet.",
+  "install": {
+    "type": "agent_pack",
+    "agents": [
+      "petri_dish_agent.py"
+    ],
+    "pages": [
+      "rapp-1.card.html"
+    ],
+    "destination": "agents/",
+    "one_liner": "curl -fsSL https://kody-w.github.io/grail-layers/add.sh | bash -s -- rapp-1"
+  },
+  "files": {
+    "README.md": {
+      "size": 1427,
+      "sha256": "b6c8c7d2210eb5734153a4827c034c85816920d0131148ed7ce42d8905edb54a"
+    },
+    "petri_dish_agent.py": {
+      "size": 19324,
+      "sha256": "f1fd42cbdb82a77ae8ae06b35c3abfefeadeab96886ab4caaba608f327e613e0"
+    },
+    "rapp-1.card.html": {
+      "size": 1653256,
+      "sha256": "8f36cbe14087ef951d8aea64cccf635e305204f87c739071732f830bdf6fc0a2"
+    }
+  }
+}

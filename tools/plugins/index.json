@@ -1,6 +1,6 @@
 {
   "schema": "rar-plugins/1.0",
-  "count": 45,
+  "count": 46,
   "plugins": {
     "agent-team": "0.1.1",
     "articulation-trainer": "1.2.0",
@@ -30,6 +30,7 @@
     "pii-scout": "1.0.1",
     "pocket-herd": "1.1.0",
     "private-mode": "1.0.3",
+    "rapp-1": "1.0.0",
     "rapp-commons": "1.0.0",
     "rapp-crispy": "1.5.1",
     "rapp-god-forum": "1.0.0",
@@ -244,6 +245,13 @@
       "about": "Edit private topic substrings. Requires the active providers layer to route matching chats locally or refuse; unreadable or invalid policies refuse chat. The editor cannot verify host enforcement.",
       "version": "1.0.3",
       "sha256": "ae9d80c4c0ebcfe597ebf0695f60ddb721fb03d0b1147e0cfc6e3d4bda519484"
+    },
+    "rapp-1": {
+      "folder": "rapp-1",
+      "title": "rapp/1",
+      "about": "All of rapp/1 on one card, as cells within cells, linked to each other: the rules, the constitution, the program, the known answers and the check. Hand the one file to a person or an AI: it can be read with no internet.",
+      "version": "1.0.0",
+      "sha256": "b6e28b51ce0924542a313bdd35d99bf63a56ec97c370a344776f07a22112a361"
     },
     "rapp-commons": {
       "folder": "rapp-commons",

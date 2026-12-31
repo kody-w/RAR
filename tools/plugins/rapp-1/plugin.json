@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "rapp-1",
+  "version": "1.0.0",
+  "description": "All of rapp/1 on one card, as cells within cells, linked to each other: the rules, the constitution, the program, the known answers and the check. Hand the one file to a person or an AI: it can be read with no internet.",
+  "author": {
+    "name": "RAPP Agent Registry"
+  },
+  "homepage": "https://kody-w.github.io/RAR/",
+  "repository": "https://github.com/kody-w/RAR",
+  "license": "MIT",
+  "keywords": [
+    "rapp",
+    "rar"
+  ]
+}

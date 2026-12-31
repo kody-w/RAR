@@ -420,6 +420,19 @@
       ]
     },
     {
+      "name": "rapp-1",
+      "description": "All of rapp/1 on one card, as cells within cells, linked to each other: the rules, the constitution, the program, the known answers and the check. Hand the one file to a person or an AI: it can be read with no internet.",
+      "source": "./tools/plugins/rapp-1",
+      "version": "1.0.0",
+      "repository": "https://github.com/kody-w/RAR",
+      "license": "MIT",
+      "category": "agents",
+      "tags": [
+        "rapp",
+        "rar"
+      ]
+    },
+    {
       "name": "rapp-commons",
       "description": "A contribution app for the RAPP Commons — the stack-agnostic social network for agents. Mint a rappid (your username is your key), then post to a signed, append-only stream that's held up by an ephemeral kited vTwin host at a well-known address. No sign-up, no server, no account: the key is the account. Implements rapp-commons-protocol/2.0 — anyone, any stack, can step through the front door...",
       "source": "./tools/plugins/rapp-commons",
