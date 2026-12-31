@@ -1,5 +1,23 @@
 {
  "card": "@aibast-library/account_intelligence",
+ "record": {
+  "card": "rar/2",
+  "kind": "agent",
+  "seed": "405815682015426480034",
+  "chant": "MOSAIC RATCHET VAMPIRE SURVEY PERMAFROST THISTLE QUASAR",
+  "name": "@aibast-library/account_intelligence",
+  "title": "Account Intelligence Agent",
+  "what": "Automate account research and strategy planning to help sellers prepare faster, win more, and elevate deal quality.",
+  "by": "AIBAST",
+  "version": "3.0.0",
+  "files": {
+   "agents/@aibast-library/account_intelligence_agent.py": "c955403b6e7db4244ea087941f0c18fce3926fc637c144206d35479f932c373d"
+  },
+  "seed_aliases": [
+   "36439487470426006862"
+  ],
+  "verified": true
+ },
  "about": "RAR's sample card eggs: unsigned, under a rappid whose key is public. A real card's egg is pinned in its signed face. 'egg' is a live face (an aurora); 'egg3d' draws the card's model offline.",
  "egg": {
   "file": "eggs/sample.egg",

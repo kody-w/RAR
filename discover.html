@@ -254,6 +254,7 @@
 </style>
 <link rel="stylesheet" href="nav.css">
 <script src="nav.js" defer></script>
+<script src="scripts/open_card.js" defer></script>
 </head>
 <body>
 <nav id="rar-nav" aria-label="Primary">
@@ -546,7 +547,7 @@ function card(group, best) {
       <div>
         <h3>${esc(a.display_name || a.name)}</h3>
         <p>${esc(row?.say || a.description)}${row?.made_up && !row.say ? ' It shows the idea on made-up data.' : ''}${row?.stuck ? ` It can't run yet: ${esc(row.stuck)}.` : row?.needs ? ` You'll need ${esc(row.needs)}.` : ''}</p>
-        <p class="take"><a href="${row?.elsewhere ? esc(row.elsewhere.url) : `a/${esc(a.name)}/`}">${row?.elsewhere ? 'Lives in ' + esc(row.elsewhere.at) + ': see it' : row?.stuck ? 'Read about it' : 'Get it'}</a></p>
+        <p class="take"><a href="${row?.elsewhere ? esc(row.elsewhere.url) : `a/${esc(a.name)}/`}">${row?.elsewhere ? 'Lives in ' + esc(row.elsewhere.at) + ': see it' : row?.stuck ? 'Read about it' : 'Get it'}</a> <a href="a/${esc(a.name)}/" data-card="${esc(a.name)}">Open the card</a></p>
       </div>
       ${hit.sure === null ? '' : `<div class="fit">
         <div class="fit-bar"><i style="width:${pct}%"></i></div>

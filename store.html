@@ -2462,6 +2462,7 @@
 <link rel="stylesheet" href="nav.css">
 <script src="nav.js" defer></script>
 <script src="scripts/get.js" defer></script>
+<script src="scripts/open_card.js" defer></script>
 </head>
 <body class="rar-store">
 <nav id="rar-nav" aria-label="Primary">
@@ -4946,6 +4947,7 @@ function openAgent(name) {
              <a href="#" onclick="event.preventDefault();shareAgent('${esc(a.name)}')" style="color:var(--accent);font-size:.9rem">${svgIcon('link','#58a6ff',32)} Copy Link</a>`}
         <a href="#" onclick="event.preventDefault();toggleCartItem('${esc(a.name)}');openAgent('${esc(a.name)}')" style="color:${cart.has(a.name)?'var(--green)':'var(--accent)'};font-size:.9rem">${cart.has(a.name)?svgIcon('cart','#39d353',32)+' In Cart':svgIcon('cart','#58a6ff',32)+' Add to Cart'}</a>
         <a href="#" onclick="event.preventDefault();shareAgent('${esc(a.name)}')" style="color:var(--accent);font-size:.9rem">${svgIcon('link','#58a6ff',32)} Share</a>
+        ${!isLocalDevice ? `<a href="a/${esc(a.name)}/" data-card="${esc(a.name)}" style="color:var(--accent);font-size:.9rem">${svgIcon('link','#58a6ff',32)} RAR card</a>` : ''}
         ${!isLocalDevice ? `<a href="#" onclick="event.preventDefault();streamAgent('${esc(a.name)}')" style="color:var(--purple);font-size:.9rem">${svgIcon('lightning','#d2a8ff',32)} Stream into Memory</a>` : ''}
       </div>
     </div>`;

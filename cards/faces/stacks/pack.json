@@ -1,0 +1,281 @@
+{
+ "pack": "rar-face-pack/1",
+ "id": "stacks",
+ "title": "Stacks",
+ "artist": "RAR",
+ "license": "MIT",
+ "about": "Fronts for the stacks that the press has not printed yet, in the words of their own record.",
+ "frame": "gilt",
+ "foil": "none",
+ "palette": {
+  "ink": "#efe6cf",
+  "paper": "#1b1813",
+  "accent": "#e3c15a",
+  "frame": "#b8975a"
+ },
+ "cards": {
+  "articulation-trainer": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "1 agent",
+    "type_line": "Stack — App",
+    "text": [
+     {
+      "keyword": "",
+      "text": "A 3 minute speech game on one card you can hand over. It works with no internet, and you score yourself."
+     }
+    ]
+   }
+  },
+  "brainstem-buddy": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "1 agent",
+    "type_line": "Stack — Pack",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Gives your AI chat a small pet that chimes in, and that can search your old Claude Code chats."
+     },
+     {
+      "keyword": "Needs",
+      "text": "A copy of the RAR project in ~/src/RAR, and Claude Code on this computer for old chats."
+     }
+    ]
+   }
+  },
+  "card-table": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "1 agent",
+    "type_line": "Stack — Pack",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Runs the AI helper inside a RAR card once you say yes, without adding it to your Brainstem."
+     },
+     {
+      "keyword": "Needs",
+      "text": "A card from RAR's store in the folder .rar/table, for a helper that needs no internet."
+     }
+    ]
+   }
+  },
+  "claude-to-cowork": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "3 agents",
+    "type_line": "Stack — Pack",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Turns the text of your Claude projects and chats into skills for Microsoft 365 Copilot Cowork."
+     },
+     {
+      "keyword": "Needs",
+      "text": "Google Chrome or your Claude data export, and Microsoft 365 Copilot Cowork."
+     }
+    ]
+   }
+  },
+  "deck-builder": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "1 agent",
+    "type_line": "Stack — Pack",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Asks what you want to improve, turns your answers into small steps, and gives you one at a time."
+     }
+    ]
+   }
+  },
+  "ghost-deck": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "Nothing to install",
+    "type_line": "Stack — Pack",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Guides your AI to split a big vague job into small tasks, each one doubted by a second AI."
+     },
+     {
+      "keyword": "Needs",
+      "text": "An AI tool that can run programs, Python, and a second AI or a fresh chat for the doubting."
+     }
+    ]
+   }
+  },
+  "inheritance": {
+   "front": {
+    "badges": [
+     "RETIRED"
+    ],
+    "subtitle": "Retired",
+    "type_line": "Stack — Retired",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Say who gets your Brainstem if something happens to you. After a silence window it hands over, signed with keys you hold; only public keys are recorded."
+     }
+    ]
+   }
+  },
+  "petri-dish": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "Cells within cells within cells, interlinked",
+    "type_line": "Stack — Pack",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Reads the card that holds all eight RAPP papers, checks it, and writes your answer as the next turn."
+     },
+     {
+      "keyword": "Needs",
+      "text": "The card petri-dish.card.html, or a dish somebody handed you."
+     }
+    ],
+    "flavor": "This card is the dish. The medium is the message.",
+    "art": "petri-dish.svg"
+   }
+  },
+  "pocket-herd": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "1 agent",
+    "type_line": "Stack — App",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Hatches a little ghost pet with its own name and memory, which answers you with set phrases."
+     }
+    ]
+   }
+  },
+  "project-tracker": {
+   "front": {
+    "badges": [
+     "RETIRED"
+    ],
+    "subtitle": "Retired",
+    "type_line": "Stack — Retired",
+    "text": [
+     {
+      "keyword": "",
+      "text": "A local-first tracker for a portfolio of AI-agent projects and their MVP statements."
+     },
+     {
+      "keyword": "Instead",
+      "text": "Use @kody-w/project_tracker_agent."
+     }
+    ]
+   }
+  },
+  "vibe-coding-loop": {
+   "front": {
+    "badges": [
+     "RETIRED"
+    ],
+    "subtitle": "Retired",
+    "type_line": "Stack — Retired",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Ship batches of 10 single-file HTML demos to a Jekyll site via parallel sub-agents. The orchestrator never writes demo code; it dispatches workers, wraps results, ships."
+     },
+     {
+      "keyword": "Instead",
+      "text": "Use @kody-w/vibe_coding_loop."
+     }
+    ]
+   }
+  },
+  "wildhaven-hearth": {
+   "front": {
+    "badges": [
+     "RETIRED"
+    ],
+    "subtitle": "Retired",
+    "type_line": "Stack — Retired",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Your own AI at home on your computer that looks after itself: it never drops the conversation, every pack installs and uninstalls cleanly, and the Brainstem engine stays exactly as published. By Wildhaven Homes."
+     },
+     {
+      "keyword": "Instead",
+      "text": "Use starter-personal."
+     }
+    ]
+   }
+  },
+  "wish-baking-unit-converter": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "1 agent",
+    "type_line": "Stack — App",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Converts baking amounts between cups, grams and ounces, plus oven temperatures and pan sizes."
+     }
+    ]
+   }
+  },
+  "wish-tip-splitter": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "1 agent",
+    "type_line": "Stack — App",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Works out the tip and what each person pays, split evenly or by what each one ordered."
+     }
+    ]
+   }
+  },
+  "wish-well": {
+   "front": {
+    "badges": [
+     "STACK"
+    ],
+    "subtitle": "Nothing to install",
+    "type_line": "Stack — App",
+    "text": [
+     {
+      "keyword": "",
+      "text": "Builds a new AI helper for what you asked for on your iPhone, tests it and adds it to RAR."
+     },
+     {
+      "keyword": "Needs",
+      "text": "The right to change RAR itself, and a Mac with Claude Code, gh, OpenRappter and AI Raptr."
+     }
+    ]
+   }
+  }
+ }
+}
