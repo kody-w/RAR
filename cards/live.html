@@ -29,12 +29,12 @@
   "use strict";
   var R = window.RarCard;
   function get(u, k) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ": " + r.status); return k === "text" ? r.text() : r.json(); }); }
-  Promise.all([get("../rapp_sdk.py", "text"), get("../api/v1/cards.json"), get("eggs/sample.json")]).then(function (r) {
+  Promise.all([get("../rapp_sdk.py", "text"), get("eggs/sample.json")]).then(function (r) {
     R.setWords(r[0]);
-    var c = r[1].cards.filter(function (x) { return x.name === r[2].card; })[0];
+    var c = r[1].record;   // the card as it was when the eggs were laid
     return get("../api/v1/faces/holo/" + R.cardId(c) + ".json").then(function (f) {   // a real face, plus the sample egg (unsigned)
-      R.drawFace(document.getElementById("liveCard"), c, Object.assign({}, f, { egg: r[2].egg }), R.publicLink(c.seed, undefined, "holo"), { grid: true });
-      R.drawFace(document.getElementById("card3d"), c, Object.assign({}, f, { egg: r[2].egg3d }), R.publicLink(c.seed, undefined, "holo"), { grid: true });
+      R.drawFace(document.getElementById("liveCard"), c, Object.assign({}, f, { egg: r[1].egg }), R.publicLink(c.seed, undefined, "holo"), { grid: true });
+      R.drawFace(document.getElementById("card3d"), c, Object.assign({}, f, { egg: r[1].egg3d }), R.publicLink(c.seed, undefined, "holo"), { grid: true });
     });
   }).catch(function (e) { document.getElementById("liveCard").textContent = e.message; });
 })();

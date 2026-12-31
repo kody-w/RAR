@@ -49,7 +49,7 @@
                           "demo" in q || !q.c ? null : get("../api/v1/faces/" + encodeURIComponent(q.p) + "/" + encodeURIComponent(q.c) + ".json")])
     .then(function (r) {
       var cards = r[0].cards, demo = r[1], face = r[2];
-      var c = cards.filter(function (x) { return demo ? x.name === demo.card : R.cardId(x) === q.c; })[0];
+      var c = demo ? demo.record : cards.filter(function (x) { return R.cardId(x) === q.c; })[0];   // the sample: the card as it was when its egg was laid
       var ref = demo ? demo.egg : face && face.egg;
       if (!c || !ref) throw new Error("this card has no egg");
       var signed = demo ? Promise.resolve(null) : R.checkEdition(c.seed, face);

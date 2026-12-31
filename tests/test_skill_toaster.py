@@ -255,6 +255,25 @@ def test_toaster_runs_standalone():
     assert proc.stdout.strip()
 
 
+def test_a_file_that_only_points_says_so_first(generator, tmp_path):
+    """An AI picks a skill by its description. 262 of them promised a job that the file couldn't do."""
+    data = json.loads(AGGREGATED_JSON.read_text(encoding="utf-8"))
+    sources = {s["id"]: s for s in data["sources"]}
+    pointers = [i for i in data["items"] if not i.get("recipe")]
+    assert pointers
+    for n, item in enumerate(pointers):
+        path = tmp_path / f"pointer_{n}_agent.py"
+        path.write_text(generator.render(item, sources[item["source_id"]]), encoding="utf-8")
+        mod = load_module(path)
+        agent = agent_of(mod)
+        said = agent.metadata["description"]
+        assert said == mod.__manifest__["description"] and said.startswith("Points to ") and "doesn't do it itself" in said
+        for op in ("run", "plan", "checklist"):
+            first = agent.perform(operation=op).splitlines()[0]
+            assert first.startswith("This file doesn't do this job.") and item["url"] in first, item["ref"]
+        assert "implements its method" not in agent.perform(operation="describe")
+
+
 # ── the toasted agents ──────────────────────────────────────────────────────
 
 def test_aggregated_agents_exist():
@@ -395,9 +414,12 @@ def test_generator_reports_no_drift():
         / f"{item['ref'].split('/', 1)[1]}_agent.py"
         for item in items
     }
-    missing = [path for path in expected_paths if not path.is_file()]
-    if missing:
+    # A pull request can't bring agent files; the aggregate job on main writes them. Until it has run, exactly the
+    # files it still has to write may differ: the missing ones, and pointers from before they said that they point.
+    waiting = [path for path in expected_paths
+               if not path.is_file() or "def _signpost(self)" not in path.read_text(encoding="utf-8")]
+    if waiting:
         assert proc.returncode == 1
-        assert "DRIFT" in proc.stderr
+        assert f"DRIFT: {len(waiting)} aggregated agent(s)" in proc.stderr
     else:
         assert proc.returncode == 0, proc.stdout + proc.stderr

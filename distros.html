@@ -122,6 +122,7 @@
 </style>
 <link rel="stylesheet" href="nav.css">
 <script src="nav.js" defer></script>
+<script src="scripts/open_card.js" defer></script>
 </head>
 <body class="rar-distros">
 <nav id="rar-nav" aria-label="Primary">
@@ -306,7 +307,7 @@
   function cardFor(p) {
     var link = p._verified === true && p._seed ? PAGE + p._seed : null, gone = p.status === "retired";
     var el = document.createElement("div"); el.className = "tile" + (chosen[p.name] ? " chosen" : "");
-    el.innerHTML = "<div class='icon'>" + logo(p.name, p.display_name) + "</div><h3>" + (gone ? esc(p.display_name) : "<a href='a/" + esc(p.name) + "/'>" + esc(p.display_name) + "</a>") + "</h3><div>" +
+    el.innerHTML = "<div class='icon'>" + logo(p.name, p.display_name) + "</div><h3>" + (gone ? esc(p.display_name) : "<a href='a/" + esc(p.name) + "/' data-card='" + esc(p.name) + "'>" + esc(p.display_name) + "</a>") + "</h3><div>" +
       (gone ? "<p class='retirement'>Retired " + esc(p.retired.since) + ": " + esc(p.retired.reason) +
         (p.retired.replacement ? " Use " + esc(p.retired.replacement) + " instead." : "") + "</p>" : "<p>" + esc(p.say || p.purpose) + "</p>" +
           (p.stuck ? "<p class='needs'>It can&#39;t run yet. In today&#39;s Brainstem it can&#39;t work: " + esc(p.stuck) + ".</p>" : p.needs ? "<p class='needs'>You&#39;ll need " + esc(p.needs) + ".</p>" : "")) +
