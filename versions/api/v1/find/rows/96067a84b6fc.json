@@ -1,0 +1,13 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "api/v1/find.json",
+"sha256": "bf08df76d6169e0aa28e858169ed76e6ae8f787994daeaf3d09a15b52e4c4d37",
+"rows": ["0ff539e5a65d", "bfdb988ed9e4", "d353bd8376d3", "18b811dd9e5b", "321ae339e2d7", "3dd04b2dcc16", "55427a58ea91", "25e646789ef1", "5f53e164d279", "e6f43f1c8dfd", "6d5359b40d22"],
+"new": {
+"dec87b4b7fd6": "\"generated\": \"2026-12-31T21:15:23Z\",\n",
+"aa94c242aa6f": ["8b39b0791c59", "e4522301f722", "dec87b4b7fd6", "9a665dbe0800"],
+"0ff539e5a65d": ["aa94c242aa6f", "3618298a0208", "4b51723ec554", "f98d1a295ad6", "e6aafc730e25", "543719eefd02", "1d47156c6abe", "42411fc603fe", "6e083c9b2a71", "d05e286e6319", "3de1b834d630"],
+"bfdb988ed9e4": ["5567d4d783f2", "4713311be1a6", "36bf9b1f17ac", "9725a8e46168", "e65cf93460a5", "0621e8e856dd", "d77289455d5a", "c2308a035f3a", "34a584f26bc6", "29ad6a6d6b45", "c4e8361062a5", "c07fad4f722e", "b984c9e6ce7c", "3e8a61156293", "3789bedba20b", "f1b26e0d27fa", "aa978ebd79f0"],
+"321ae339e2d7": ["5a73776902ff", "cb9bcdcee867", "333e89defbe4", "4a1f1bfda90d", "7aec142c8922", "6888ed6a67d4", "ad650455f7ab", "ade427eb228a", "83454ff53a2c", "ed7b844a69ac", "691cbb351837", "de3c30b8f668", "92830b67bd0a", "77dd353187b7", "23874c8a3f04", "ed1b1f8fbb32", "60b246337148", "254d2d07256d", "e601d3fbe166", "65f5422ad60e", "8b88120a7dc8", "e7f5cbe5084d", "8449dab366c7", "9d83b19152bc", "b5117dfc259d", "b27f6404afcf", "aca38e861b1b", "5a545f4bda6d", "1dfda1728a9e", "c6f91a673be3", "97ec9822af38", "d2449f1ae8c1", "5a91053cb9fa", "db99289a1583", "03e3728b7bc3", "da05f67538d6", "23db04e66180"]
+}
+}

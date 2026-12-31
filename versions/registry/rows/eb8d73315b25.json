@@ -1,0 +1,10 @@
+{
+"schema": "rar-kept-list/1.0",
+"list": "registry.json",
+"sha256": "5f95f5d1076525bae7775e9650d807a242c559e7fe593bbada4f322ced20ac96",
+"rows": ["d24929e4027b", "78feb1e0351b", "f6f6a1a71f4b", "b8c3321c50ab", "d093f6979627", "04def353d595", "952509d5ec8e", "27cf40d9793f", "7086494c8148", "868c64a121f4", "775489cfa4cc", "c28fbe978ca9", "9f089c1a4f20", "d015cf20326d", "aea8e44f365a", "2f8af5359927", "0ec50a7af13d", "afb8775b42de", "26ba89e3492a", "0df1f98a6f54", "8b3437dcc11d", "1eaa3b6ee80c", "36a3622fa0f2", "a05087c4565f", "565021bc03f3", "fdaf612ec1dd", "365a1c37a538", "97c889f265b5"],
+"new": {
+"6dcba82cd84d": "  \"generated_at\": \"2026-12-31T21:15:23Z\",\n",
+"d24929e4027b": ["4ea6700df23b", "f27f98b0f95e", "6dcba82cd84d", "1e7b482fb409", "1b0847eaa307", "6a0a9cf62dc5", "a05406c3216c", "ffede5654cbd", "47bc7885b728", "28abfea996a3", "8a9a23273c7e", "1040b20596c7", "84822ac712c9", "4d5cd2fb4f3d", "a707e971a86d", "870be65f284e", "3d6bad8f20e0"]
+}
+}
