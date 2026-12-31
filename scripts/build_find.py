@@ -4,18 +4,17 @@
 One row per agent and stack that can still be added, from registry.json. From state/asks.json come one plain sentence for
 a person (say), what they'll need (needs), and the words people use for it (asks), and for the catalog's own words (say). find.js reads the file in the browser: there is no server, and nothing typed leaves the page.
 
-Six facts travel with a row, because an answer without them would mislead:
+Five facts travel with a row, because an answer without them would mislead:
   stuck       it can't run in today's Brainstem, and why. It is never the answer.
   elsewhere   RAR only points to it. The real one lives in another library, for the programs named there.
   made_up     it shows the idea on made-up data, not on yours.
   built_in    every Brainstem already has it.
-  alone       any AI can use it with no Brainstem: the folder it takes.
   opens       a stack that puts nothing into a Brainstem: what its button does instead, and where it leads."""
 import json
 import re
 from pathlib import Path
 
-from tools.build_agent_pages import ALL_MADE_UP, alone, first_sentence, needs_of, where
+from tools.build_agent_pages import ALL_MADE_UP, first_sentence, needs_of, where
 
 ROOT = Path(__file__).resolve().parent.parent
 ASKS = ROOT / "state" / "asks.json"
@@ -43,8 +42,6 @@ def rows(registry, asks):
             row["made_up"] = True
         if a["name"] in asks["built_in"]:
             row["built_in"] = True
-        if alone(a["name"]) and "elsewhere" not in row:
-            row["alone"] = alone(a["name"])
         yield row
     for p in sorted(registry.get("stack_packs", []), key=lambda p: p["name"]):
         if p.get("status") != "retired" and p.get("_verified"):

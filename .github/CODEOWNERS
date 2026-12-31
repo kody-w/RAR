@@ -7,12 +7,12 @@ CONSTITUTION.md                @kody-w
 CONTRIBUTING.md                @kody-w
 CODE_OF_CONDUCT.md             @kody-w
 SECURITY.md                    @kody-w
-SUPPORT.md                     @kody-w
 rar.config.json                @kody-w
 skill.md                       @kody-w
 skills.html                    @kody-w
 skills/                        @kody-w
 CLAUDE.md                      @kody-w
+AGENTS.md                      @kody-w
 .claude-plugin/                @kody-w
 .github/                       @kody-w
 .rapp/bootstrap.py             @kody-w

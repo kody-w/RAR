@@ -78,10 +78,7 @@ jobs:
         run: |
           git config user.name "RAPP Scout Export Bot"
           git config user.email "rapp-bot@users.noreply.github.com"
-          # "Get it" names a skill's folder on the front page and on its own page. A new folder has to be known there at once.
-          python -c "import json; from tools.build_agent_pages import build_agent_pages as b; r = json.load(open('registry.json')); print(b(r['agents'], stacks=[p for p in r['stack_packs'] if p.get('_verified')]), 'pages changed')"
-          python scripts/build_static_api.py
-          git add rapp_skill.md rapp_skills.md scout/ a api versions
+          git add rapp_skill.md rapp_skills.md scout/ api/v1/skills.json
           git diff --cached --quiet || git commit -m "Build Scout skills and workflows [skip ci]"
           git pull --rebase origin main
           git push

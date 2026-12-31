@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+@AGENTS.md
+
+That file comes first: the rules for every AI that works here.
+
 ## What This Is
 
 RAR (RAPP Agent Registry) is the open agent registry for the [CommunityRAPP](https://github.com/kody-w/CommunityRAPP) ecosystem. It stores single-file Python agents under publisher namespaces and auto-generates a machine-readable `registry.json` index. It also ships a zero-dependency web store (`index.html`) that works offline from `file://`.

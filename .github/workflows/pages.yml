@@ -37,6 +37,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
   pages: write
   id-token: write
 
@@ -72,6 +73,12 @@ jobs:
             /*
             !/versions/api/
             !/versions/registry/
+
+      - name: Only what the owner said yes to
+        if: steps.source.outputs.kind == 'workflow' && github.repository == 'kody-w/RAR'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/check_locked_parts.py --site
 
       - name: Lay out the site
         if: steps.source.outputs.kind == 'workflow'

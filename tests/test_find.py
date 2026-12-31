@@ -248,33 +248,3 @@ def test_rars_own_questions_can_be_picked_by_hand():
     assert "Is it about RAR itself?" in page and "index.about.cards.map(" in page
     firsts = [r["asks"][0] for r in FIND["rar"]]
     assert all(kind == "rar" for kind, _ in ask(*firsts))
-
-
-def test_get_it_installs_no_brainstem_where_none_is_needed():
-    """On 31 December 2026 a new home had to install a Brainstem first, for six minutes, to use a skill that runs without one."""
-    alone = [c for c in FIND["cards"] if c.get("alone")]
-    assert len(alone) > 60 and all((ROOT / c["alone"] / "SKILL.md").is_file() for c in alone)
-    for card in alone:
-        assert not card.get("built_in") and not card.get("stuck") and "rainstem" not in ASKS["skills"].get(card["name"], {}).get("needs", ""), card["name"]
-        page = (ROOT / card["page"] / "index.html").read_text(encoding="utf-8")
-        button = re.search(r'<button[^>]*class="get"[^>]*>Get it</button>', page)[0]
-        assert f"tree/main/{card['alone']} " in button and "free Python package, install it" in button, card["name"]
-    front = (ROOT / "index.html").read_text(encoding="utf-8")
-    assert "c.alone ? copies('Get it', `Add this one skill to yourself" in front
-
-
-@needs_node
-def test_the_examples_lead_straight_to_one_skill_that_any_ai_can_use():
-    front = (ROOT / "index.html").read_text(encoding="utf-8")
-    examples = re.findall(r"<button type=\"button\">([^<]+)</button>", re.search(r'id="try".*?</p>', front)[0])
-    by = {c["name"]: c for c in FIND["cards"]}
-    for said, (kind, names) in zip(examples, ask(*examples)):
-        assert kind == "rar" or kind == "does" and by[names[0]].get("alone"), (said, kind, names)
-
-
-@needs_node
-def test_where_the_file_is_does_not_hide_what_to_do_with_it():
-    for said, name in (("make slides from the notes in my Documents folder", "@kody-w/microsoft_deck_studio_agent"),
-                       ("check this website: https://example.com/a/page", "@howardh/recon_agent")):
-        (kind, names), = ask(said)
-        assert kind == "does" and names[0] == name, (said, kind, names)

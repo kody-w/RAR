@@ -17,7 +17,7 @@ class Buttons(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "button" and "data-copy" in attrs:
-            self.current = {"copy": attrs["data-copy"], "after": attrs["data-after"], "any": "data-any-ai" in attrs, "text": ""}
+            self.current = {"copy": attrs["data-copy"], "after": attrs["data-after"], "text": ""}
 
     def handle_data(self, data):
         if self.current is not None:
@@ -42,9 +42,9 @@ def test_store_uses_the_agent_pages_button():
         parser.feed(path.read_text(encoding="utf-8"))
         pages["/".join(path.parts[-3:-1])] = parser.buttons
     eligible = next(name for name, buttons in pages.items()
-                    if any(b["any"] for b in buttons))
+                    if any(b["text"] == "Use it without a Brainstem" for b in buttons))
     ineligible = next(name for name, buttons in pages.items()
-                      if buttons and not any(b["any"] for b in buttons))
+                      if buttons and all(b["text"] != "Use it without a Brainstem" for b in buttons))
     program = r"""
 const pages = JSON.parse(process.argv[1]);
 let listener, copied, fail = false, calls = 0;
@@ -66,10 +66,9 @@ const fetch = async url => {
 };
 class DOMParser {
   parseFromString(text) {
-    return {querySelector: selector => {
-      if (selector !== 'button[data-any-ai]') throw Error('unexpected selector');
-      const b = JSON.parse(text).find(b => b.any);
-      return b && {dataset: {copy: b.copy, after: b.after}, textContent: b.text};
+    return {querySelectorAll: selector => {
+      if (selector !== 'button.plain[data-copy]') throw Error('unexpected selector');
+      return JSON.parse(text).map(b => ({dataset: {copy: b.copy, after: b.after}, textContent: b.text}));
     }};
   }
 }
@@ -83,8 +82,8 @@ class DOMParser {
   const t = target();
   await addOtherAiButton(yes, t);
   if (!t.button) throw Error('missing eligible button');
-  const original = pages[yes].find(b => b.any);
-  if (t.button.textContent !== 'Use it without a Brainstem' || t.button.dataset.copy !== original.copy || t.button.dataset.after !== original.after)
+  const original = pages[yes].find(b => b.text === 'Use it without a Brainstem');
+  if (t.button.textContent !== original.text || t.button.dataset.copy !== original.copy || t.button.dataset.after !== original.after)
     throw Error('button differs from its page');
   await listener({target: {closest: s => s === '[data-copy]' ? t.button : null}});
   if (copied !== original.copy || !t.done.innerHTML.includes(original.after)) throw Error('copy failed');
