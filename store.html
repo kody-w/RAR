@@ -4722,13 +4722,12 @@ async function addOtherAiButton(name, target) {
     const response = await fetch(`a/${name}/`);
     if (!response.ok) return;
     const page = new DOMParser().parseFromString(await response.text(), 'text/html');
-    const original = [...page.querySelectorAll('button.plain[data-copy]')]
-      .find(button => button.textContent === 'Use it without a Brainstem');
+    const original = page.querySelector('button[data-any-ai]');
     if (!original || !target.isConnected) return;
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'copy-btn';
-    button.textContent = original.textContent;
+    button.textContent = 'Use it without a Brainstem';
     button.dataset.copy = original.dataset.copy;
     button.dataset.after = original.dataset.after;
     target.appendChild(button);
