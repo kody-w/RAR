@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2026-12-31T13:15:46Z",
+ "generated_at": "2027-01-01T13:47:12Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -9,34 +9,34 @@
   "stars": 5,
   "forks": 1,
   "watchers": 0,
-  "open_issues": 20,
-  "size_kb": 216716,
+  "open_issues": 19,
+  "size_kb": 223490,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2026-12-31T08:52:34Z",
+  "pushed_at": "2027-01-01T04:54:02Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 39633,
-  "clones": 31825,
-  "cdn_hits": 6629,
+  "downloads": 40449,
+  "clones": 32637,
+  "cdn_hits": 6633,
   "release_downloads": 1179,
   "agent_file_downloads": 47,
-  "clones_excluding_ci_estimate": 25577,
-  "ci_clone_estimate": 6248,
-  "page_views": 518,
-  "clone_uniques_14d": 782,
-  "view_uniques_14d": 55,
-  "clone_uniques_daily_sum": 5221,
-  "view_uniques_daily_sum": 271,
-  "days_tracked": 142,
+  "clones_excluding_ci_estimate": 26345,
+  "ci_clone_estimate": 6292,
+  "page_views": 521,
+  "clone_uniques_14d": 792,
+  "view_uniques_14d": 57,
+  "clone_uniques_daily_sum": 5255,
+  "view_uniques_daily_sum": 274,
+  "days_tracked": 143,
   "tracking_since": "2026-07-14",
   "agents": 402,
   "swarms": 2,
   "publishers": 11,
   "categories": 14,
-  "total_lines": 193793,
-  "total_kb": 9387.4,
+  "total_lines": 196679,
+  "total_kb": 9570.5,
   "votes": 1,
   "upvotes": 1,
   "voters": 1,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-10-02",
-   "clones": 104,
-   "clone_uniques": 29,
-   "views": 6,
-   "cdn": 0
-  },
   {
    "date": "2026-10-03",
    "clones": 87,
@@ -676,6 +669,13 @@
    "clones": 688,
    "clone_uniques": 58,
    "views": 2,
+   "cdn": 4
+  },
+  {
+   "date": "2026-12-31",
+   "clones": 812,
+   "clone_uniques": 34,
+   "views": 3,
    "cdn": 0
   }
  ],
@@ -769,15 +769,15 @@
     "uniques": 2
    }
   ],
-  "clones_14d": 9616,
-  "views_14d": 90,
+  "clones_14d": 10091,
+  "views_14d": 92,
   "live": true,
-  "as_of": "2026-12-31T13:15:46Z"
+  "as_of": "2027-01-01T13:47:12Z"
  },
  "cdn": {
-  "total_hits": 6629,
-  "bandwidth": 79948421,
-  "rank": 180149,
+  "total_hits": 6633,
+  "bandwidth": 80145352,
+  "rank": 180642,
   "agent_hits": 47,
   "files": [
    {
@@ -1053,14 +1053,29 @@
       "size": 265097
      },
      {
+      "name": "aibast-library-account_intelligence_orchestrator__3a6b60ef06d3.card.html",
+      "downloads": 0,
+      "size": 295759
+     },
+     {
       "name": "aibast-library-account_intelligence_orchestrator__c8bb774354bb.card.html",
       "downloads": 1,
       "size": 290918
      },
      {
+      "name": "aibast-library-account_intelligence__03170a6359f1.card.html",
+      "downloads": 0,
+      "size": 294719
+     },
+     {
       "name": "aibast-library-account_intelligence__ba8fc6b14af6.card.html",
       "downloads": 1,
       "size": 289986
+     },
+     {
+      "name": "aibast-library-account_messaging__02d9e4d3d1cb.card.html",
+      "downloads": 0,
+      "size": 292110
      },
      {
       "name": "aibast-library-account_messaging__678da1b24396.card.html",
@@ -1073,9 +1088,19 @@
       "size": 287838
      },
      {
+      "name": "aibast-library-account_risk_assessment__ef370f944894.card.html",
+      "downloads": 0,
+      "size": 292546
+     },
+     {
       "name": "aibast-library-action_prioritization__606626f6b0d5.card.html",
       "downloads": 1,
       "size": 290075
+     },
+     {
+      "name": "aibast-library-action_prioritization__74546f65cc17.card.html",
+      "downloads": 0,
+      "size": 294769
      },
      {
       "name": "aibast-library-activity_gap__56b413c544b4.card.html",
@@ -1083,9 +1108,24 @@
       "size": 290016
      },
      {
+      "name": "aibast-library-activity_gap__b4826fa4f219.card.html",
+      "downloads": 0,
+      "size": 294702
+     },
+     {
       "name": "aibast-library-ai_customer_assistant__61f46b26ed1f.card.html",
       "downloads": 1,
       "size": 290324
+     },
+     {
+      "name": "aibast-library-ai_customer_assistant__e29b6e1f37cb.card.html",
+      "downloads": 0,
+      "size": 295104
+     },
+     {
+      "name": "aibast-library-ask_hr__ce2870de7df0.card.html",
+      "downloads": 0,
+      "size": 292024
      },
      {
       "name": "aibast-library-ask_hr__fd0397a5537c.card.html",
@@ -1098,6 +1138,16 @@
       "size": 292679
      },
      {
+      "name": "aibast-library-asset_maintenance_forecast__cc1fb74f3b7d.card.html",
+      "downloads": 0,
+      "size": 297270
+     },
+     {
+      "name": "aibast-library-benefits_enrollment_assistant__1203c712ad5a.card.html",
+      "downloads": 0,
+      "size": 297278
+     },
+     {
       "name": "aibast-library-benefits_enrollment_assistant__6977a3bd0a5a.card.html",
       "downloads": 1,
       "size": 292780
@@ -1108,9 +1158,24 @@
       "size": 291792
      },
      {
+      "name": "aibast-library-briefing_pack_builder__c54925597754.card.html",
+      "downloads": 0,
+      "size": 296537
+     },
+     {
+      "name": "aibast-library-building_permit_processing__00bbbc80c0d0.card.html",
+      "downloads": 0,
+      "size": 296319
+     },
+     {
       "name": "aibast-library-building_permit_processing__bc4f99c12f05.card.html",
       "downloads": 1,
       "size": 291489
+     },
+     {
+      "name": "aibast-library-build_materials_compliance__08976ab5b4a5.card.html",
+      "downloads": 0,
+      "size": 297822
      },
      {
       "name": "aibast-library-build_materials_compliance__af10ad258aff.card.html",
@@ -1118,9 +1183,19 @@
       "size": 293202
      },
      {
+      "name": "aibast-library-campaign_delivery_optimizer__1f83d59ce474.card.html",
+      "downloads": 0,
+      "size": 298663
+     },
+     {
       "name": "aibast-library-campaign_delivery_optimizer__5a9537e7a5f6.card.html",
       "downloads": 1,
       "size": 294061
+     },
+     {
+      "name": "aibast-library-care_gap_closure__82315fd37576.card.html",
+      "downloads": 0,
+      "size": 297707
      },
      {
       "name": "aibast-library-care_gap_closure__aeb205d32d05.card.html",
@@ -1133,9 +1208,24 @@
       "size": 290557
      },
      {
+      "name": "aibast-library-cart_abandonment_recovery__fd683ec20364.card.html",
+      "downloads": 0,
+      "size": 295376
+     },
+     {
       "name": "aibast-library-claims_processing__9f59f1d0d63a.card.html",
       "downloads": 1,
       "size": 290324
+     },
+     {
+      "name": "aibast-library-claims_processing__cc7bfbb61df6.card.html",
+      "downloads": 0,
+      "size": 295079
+     },
+     {
+      "name": "aibast-library-client_health_score__49c670fa64d7.card.html",
+      "downloads": 0,
+      "size": 295595
      },
      {
       "name": "aibast-library-client_health_score__ea3752e7fa36.card.html",
@@ -1148,9 +1238,19 @@
       "size": 293903
      },
      {
+      "name": "aibast-library-clinical_notes_summarizer__dc1626ccfa85.card.html",
+      "downloads": 0,
+      "size": 298484
+     },
+     {
       "name": "aibast-library-competitive_intelligence__11c5a9c39329.card.html",
       "downloads": 1,
       "size": 288068
+     },
+     {
+      "name": "aibast-library-competitive_intelligence__242fadac1f39.card.html",
+      "downloads": 0,
+      "size": 292826
      },
      {
       "name": "aibast-library-content_launch_clearance__3951738963ab.card.html",
@@ -1158,9 +1258,19 @@
       "size": 291071
      },
      {
+      "name": "aibast-library-content_launch_clearance__46534065e25a.card.html",
+      "downloads": 0,
+      "size": 295650
+     },
+     {
       "name": "aibast-library-contract_risk_review__62ae5069b8f3.card.html",
       "downloads": 1,
       "size": 290946
+     },
+     {
+      "name": "aibast-library-contract_risk_review__d0dd4d1f1dfd.card.html",
+      "downloads": 0,
+      "size": 295726
      },
      {
       "name": "aibast-library-copilot_studio_deploy__2f44bc09557d.card.html",
@@ -1168,9 +1278,24 @@
       "size": 290384
      },
      {
+      "name": "aibast-library-copilot_studio_deploy__7e353fae8ee4.card.html",
+      "downloads": 0,
+      "size": 295104
+     },
+     {
       "name": "aibast-library-cross_selling__104fae83c3fd.card.html",
       "downloads": 1,
       "size": 287827
+     },
+     {
+      "name": "aibast-library-cross_selling__fd00fa644b89.card.html",
+      "downloads": 0,
+      "size": 292660
+     },
+     {
+      "name": "aibast-library-customer_loyalty_rewards__e8dc4e59c7f0.card.html",
+      "downloads": 0,
+      "size": 294745
      },
      {
       "name": "aibast-library-customer_loyalty_rewards__fc0dd277e88a.card.html",
@@ -1183,6 +1308,16 @@
       "size": 288686
      },
      {
+      "name": "aibast-library-customer_sentiment_churn__7148f6083a85.card.html",
+      "downloads": 0,
+      "size": 293627
+     },
+     {
+      "name": "aibast-library-deal_competitor_intel__4d01789464c1.card.html",
+      "downloads": 0,
+      "size": 294947
+     },
+     {
       "name": "aibast-library-deal_competitor_intel__690df6f733c6.card.html",
       "downloads": 1,
       "size": 290145
@@ -1193,9 +1328,19 @@
       "size": 289880
      },
      {
+      "name": "aibast-library-deal_health_score__e4f0e3b54cfa.card.html",
+      "downloads": 0,
+      "size": 294538
+     },
+     {
       "name": "aibast-library-deal_progression__156746cffaf4.card.html",
       "downloads": 1,
       "size": 290379
+     },
+     {
+      "name": "aibast-library-deal_progression__f081cce998a1.card.html",
+      "downloads": 0,
+      "size": 295076
      },
      {
       "name": "aibast-library-deal_risk_assessment__60b5bc8057c6.card.html",
@@ -1203,9 +1348,24 @@
       "size": 290380
      },
      {
+      "name": "aibast-library-deal_risk_assessment__a7b85703d881.card.html",
+      "downloads": 0,
+      "size": 295063
+     },
+     {
+      "name": "aibast-library-deal_stakeholder_engagement__78ca805eec4d.card.html",
+      "downloads": 0,
+      "size": 292924
+     },
+     {
       "name": "aibast-library-deal_stakeholder_engagement__8c09249c6b6c.card.html",
       "downloads": 1,
       "size": 288227
+     },
+     {
+      "name": "aibast-library-deal_tracking__82801daf16f3.card.html",
+      "downloads": 0,
+      "size": 294437
      },
      {
       "name": "aibast-library-deal_tracking__e814ee864e25.card.html",
@@ -1218,14 +1378,34 @@
       "size": 293309
      },
      {
+      "name": "aibast-library-emission_tracking__7d37d9b17624.card.html",
+      "downloads": 0,
+      "size": 297844
+     },
+     {
       "name": "aibast-library-energy_regulatory_reporting__089fa6ce15ff.card.html",
       "downloads": 1,
       "size": 293476
      },
      {
+      "name": "aibast-library-energy_regulatory_reporting__e24421f4a2f6.card.html",
+      "downloads": 0,
+      "size": 298023
+     },
+     {
       "name": "aibast-library-engineering_standards_advisor__28d32a242168.card.html",
       "downloads": 1,
       "size": 293125
+     },
+     {
+      "name": "aibast-library-engineering_standards_advisor__8c768677756a.card.html",
+      "downloads": 0,
+      "size": 297745
+     },
+     {
+      "name": "aibast-library-field_permit_to_work__916300ecaef1.card.html",
+      "downloads": 0,
+      "size": 298170
      },
      {
       "name": "aibast-library-field_permit_to_work__e3393ddb42b9.card.html",
@@ -1236,6 +1416,11 @@
       "name": "aibast-library-field_service_dispatch__64b89310ac4f.card.html",
       "downloads": 1,
       "size": 293560
+     },
+     {
+      "name": "aibast-library-field_service_dispatch__c2451cb12453.card.html",
+      "downloads": 0,
+      "size": 298128
      },
      {
       "name": "aibast-library-financial_advisor_copilot__fcb73b2378c7.card.html",
@@ -4068,6 +4253,11 @@
       "size": 272957
      },
      {
+      "name": "petri-dish__9794df8e521d.card.html",
+      "downloads": 0,
+      "size": 2140035
+     },
+     {
       "name": "pii-scout__4212a1a56917.card.html",
       "downloads": 0,
       "size": 267995
@@ -4491,9 +4681,24 @@
       "size": 14433
      },
      {
+      "name": "rar_aibast_library_account_intelligence_orchestrator__ec4dbe524935_agent.py",
+      "downloads": 0,
+      "size": 15173
+     },
+     {
+      "name": "rar_aibast_library_account_intelligence__5ab3d7843992_agent.py",
+      "downloads": 0,
+      "size": 14912
+     },
+     {
       "name": "rar_aibast_library_account_intelligence__c955403b6e7d_agent.py",
       "downloads": 2,
       "size": 14186
+     },
+     {
+      "name": "rar_aibast_library_account_messaging__5782551ccf79_agent.py",
+      "downloads": 0,
+      "size": 14252
      },
      {
       "name": "rar_aibast_library_account_messaging__bd2491aea4b0_agent.py",
@@ -4506,9 +4711,19 @@
       "size": 13627
      },
      {
+      "name": "rar_aibast_library_account_risk_assessment__731e1d4aaee5_agent.py",
+      "downloads": 0,
+      "size": 14347
+     },
+     {
       "name": "rar_aibast_library_action_prioritization__03fafd533196_agent.py",
       "downloads": 1,
       "size": 14243
+     },
+     {
+      "name": "rar_aibast_library_action_prioritization__260a9f59fbac_agent.py",
+      "downloads": 0,
+      "size": 14959
      },
      {
       "name": "rar_aibast_library_activity_gap__4cd19126dcff_agent.py",
@@ -4516,14 +4731,34 @@
       "size": 14227
      },
      {
+      "name": "rar_aibast_library_activity_gap__fe70b84d2b24_agent.py",
+      "downloads": 0,
+      "size": 14943
+     },
+     {
       "name": "rar_aibast_library_ai_customer_assistant__20044a481c2d_agent.py",
       "downloads": 1,
       "size": 14300
      },
      {
+      "name": "rar_aibast_library_ai_customer_assistant__87aaf2b45644_agent.py",
+      "downloads": 0,
+      "size": 15026
+     },
+     {
       "name": "rar_aibast_library_ask_hr__50cbf58c92cf_agent.py",
       "downloads": 1,
       "size": 13525
+     },
+     {
+      "name": "rar_aibast_library_ask_hr__bbe78a7552e8_agent.py",
+      "downloads": 0,
+      "size": 14223
+     },
+     {
+      "name": "rar_aibast_library_asset_maintenance_forecast__e2ff480cf241_agent.py",
+      "downloads": 0,
+      "size": 15532
      },
      {
       "name": "rar_aibast_library_asset_maintenance_forecast__f1130f4f61d2_agent.py",
@@ -4536,9 +4771,19 @@
       "size": 14829
      },
      {
+      "name": "rar_aibast_library_benefits_enrollment_assistant__cccf6e7b23b4_agent.py",
+      "downloads": 0,
+      "size": 15553
+     },
+     {
       "name": "rar_aibast_library_briefing_pack_builder__4b5a0b1747a9_agent.py",
       "downloads": 1,
       "size": 14636
+     },
+     {
+      "name": "rar_aibast_library_briefing_pack_builder__f29fd278b118_agent.py",
+      "downloads": 0,
+      "size": 15365
      },
      {
       "name": "rar_aibast_library_building_permit_processing__0d8442f7a204_agent.py",
@@ -4546,9 +4791,19 @@
       "size": 14579
      },
      {
+      "name": "rar_aibast_library_building_permit_processing__8b0d7ec8a37c_agent.py",
+      "downloads": 0,
+      "size": 15317
+     },
+     {
       "name": "rar_aibast_library_build_materials_compliance__4de09c39fca3_agent.py",
       "downloads": 1,
       "size": 14943
+     },
+     {
+      "name": "rar_aibast_library_build_materials_compliance__8c2a1d6b9b24_agent.py",
+      "downloads": 0,
+      "size": 15682
      },
      {
       "name": "rar_aibast_library_campaign_delivery_optimizer__ab8b364d4c3f_agent.py",
@@ -4556,9 +4811,19 @@
       "size": 15167
      },
      {
+      "name": "rar_aibast_library_campaign_delivery_optimizer__ed4c4d6003f6_agent.py",
+      "downloads": 0,
+      "size": 15908
+     },
+     {
       "name": "rar_aibast_library_care_gap_closure__d42368077529_agent.py",
       "downloads": 1,
       "size": 14967
+     },
+     {
+      "name": "rar_aibast_library_care_gap_closure__f9fe1fea3851_agent.py",
+      "downloads": 0,
+      "size": 15685
      },
      {
       "name": "rar_aibast_library_cart_abandonment_recovery__b6b8ae620918_agent.py",
@@ -4566,9 +4831,19 @@
       "size": 14327
      },
      {
+      "name": "rar_aibast_library_cart_abandonment_recovery__c3bbc1adcd3b_agent.py",
+      "downloads": 0,
+      "size": 15063
+     },
+     {
       "name": "rar_aibast_library_claims_processing__5dc490df0771_agent.py",
       "downloads": 1,
       "size": 14315
+     },
+     {
+      "name": "rar_aibast_library_claims_processing__c9cdcf096064_agent.py",
+      "downloads": 0,
+      "size": 15035
      },
      {
       "name": "rar_aibast_library_client_health_score__055214fc57f3_agent.py",
@@ -4576,9 +4851,19 @@
       "size": 14420
      },
      {
+      "name": "rar_aibast_library_client_health_score__5cd0f7b152ee_agent.py",
+      "downloads": 0,
+      "size": 15144
+     },
+     {
       "name": "rar_aibast_library_clinical_notes_summarizer__105732c05ae6_agent.py",
       "downloads": 1,
       "size": 15124
+     },
+     {
+      "name": "rar_aibast_library_clinical_notes_summarizer__163d81ec46f5_agent.py",
+      "downloads": 0,
+      "size": 15860
      },
      {
       "name": "rar_aibast_library_competitive_intelligence__a6848a4151ab_agent.py",
@@ -4586,9 +4871,24 @@
       "size": 13684
      },
      {
+      "name": "rar_aibast_library_competitive_intelligence__ec71503113b4_agent.py",
+      "downloads": 0,
+      "size": 14406
+     },
+     {
       "name": "rar_aibast_library_content_launch_clearance__1a5bfeb1cd0d_agent.py",
       "downloads": 1,
       "size": 14363
+     },
+     {
+      "name": "rar_aibast_library_content_launch_clearance__444fc51113c0_agent.py",
+      "downloads": 0,
+      "size": 15097
+     },
+     {
+      "name": "rar_aibast_library_contract_risk_review__5590f69f9f83_agent.py",
+      "downloads": 0,
+      "size": 15201
      },
      {
       "name": "rar_aibast_library_contract_risk_review__5acb3eefbf84_agent.py",
@@ -4601,6 +4901,16 @@
       "size": 14283
      },
      {
+      "name": "rar_aibast_library_copilot_studio_deploy__3457b2a1794f_agent.py",
+      "downloads": 0,
+      "size": 15006
+     },
+     {
+      "name": "rar_aibast_library_cross_selling__3fadb3d75b2d_agent.py",
+      "downloads": 0,
+      "size": 14361
+     },
+     {
       "name": "rar_aibast_library_cross_selling__722ef3f7570d_agent.py",
       "downloads": 1,
       "size": 13621
@@ -4611,14 +4921,34 @@
       "size": 14101
      },
      {
+      "name": "rar_aibast_library_customer_loyalty_rewards__4502592d393d_agent.py",
+      "downloads": 0,
+      "size": 14843
+     },
+     {
       "name": "rar_aibast_library_customer_sentiment_churn__4c9a853db973_agent.py",
       "downloads": 1,
       "size": 13800
      },
      {
+      "name": "rar_aibast_library_customer_sentiment_churn__fff9d3b3250a_agent.py",
+      "downloads": 0,
+      "size": 14564
+     },
+     {
+      "name": "rar_aibast_library_deal_competitor_intel__3d8051a0ff9a_agent.py",
+      "downloads": 0,
+      "size": 14980
+     },
+     {
       "name": "rar_aibast_library_deal_competitor_intel__7f05c2326d3e_agent.py",
       "downloads": 1,
       "size": 14250
+     },
+     {
+      "name": "rar_aibast_library_deal_health_score__008fe8c44b74_agent.py",
+      "downloads": 0,
+      "size": 14917
      },
      {
       "name": "rar_aibast_library_deal_health_score__0647c1d23be8_agent.py",
@@ -4631,6 +4961,16 @@
       "size": 14314
      },
      {
+      "name": "rar_aibast_library_deal_progression__e0d105ee2863_agent.py",
+      "downloads": 0,
+      "size": 15032
+     },
+     {
+      "name": "rar_aibast_library_deal_risk_assessment__a9854ae05a2d_agent.py",
+      "downloads": 0,
+      "size": 15030
+     },
+     {
       "name": "rar_aibast_library_deal_risk_assessment__b0222cc95203_agent.py",
       "downloads": 1,
       "size": 14316
@@ -4641,14 +4981,34 @@
       "size": 13709
      },
      {
+      "name": "rar_aibast_library_deal_stakeholder_engagement__8a9632943c57_agent.py",
+      "downloads": 0,
+      "size": 14427
+     },
+     {
       "name": "rar_aibast_library_deal_tracking__611ea305e024_agent.py",
       "downloads": 1,
       "size": 14203
      },
      {
+      "name": "rar_aibast_library_deal_tracking__7b4053d83ac7_agent.py",
+      "downloads": 0,
+      "size": 14903
+     },
+     {
+      "name": "rar_aibast_library_emission_tracking__ae76fd738e6d_agent.py",
+      "downloads": 0,
+      "size": 15712
+     },
+     {
       "name": "rar_aibast_library_emission_tracking__e13765942ae7_agent.py",
       "downloads": 1,
       "size": 14990
+     },
+     {
+      "name": "rar_aibast_library_energy_regulatory_reporting__612b7105a31b_agent.py",
+      "downloads": 0,
+      "size": 15745
      },
      {
       "name": "rar_aibast_library_energy_regulatory_reporting__799c192ea311_agent.py",
@@ -4661,6 +5021,16 @@
       "size": 14929
      },
      {
+      "name": "rar_aibast_library_engineering_standards_advisor__4871c9d7ed47_agent.py",
+      "downloads": 0,
+      "size": 15657
+     },
+     {
+      "name": "rar_aibast_library_field_permit_to_work__21de599ab19d_agent.py",
+      "downloads": 0,
+      "size": 15798
+     },
+     {
       "name": "rar_aibast_library_field_permit_to_work__bfaf830675ac_agent.py",
       "downloads": 2,
       "size": 15070
@@ -4669,6 +5039,16 @@
       "name": "rar_aibast_library_field_service_dispatch__1feab4b29e58_agent.py",
       "downloads": 1,
       "size": 15048
+     },
+     {
+      "name": "rar_aibast_library_field_service_dispatch__5d0693d48a90_agent.py",
+      "downloads": 0,
+      "size": 15779
+     },
+     {
+      "name": "rar_aibast_library_financial_advisor_copilot__c6c578ca5716_agent.py",
+      "downloads": 0,
+      "size": 15327
      },
      {
       "name": "rar_aibast_library_financial_advisor_copilot__de45f86869c8_agent.py",
@@ -4681,6 +5061,16 @@
       "size": 14820
      },
      {
+      "name": "rar_aibast_library_first_time_fix__f52949de194d_agent.py",
+      "downloads": 0,
+      "size": 15535
+     },
+     {
+      "name": "rar_aibast_library_fraud_detection_alert__0edd6189f640_agent.py",
+      "downloads": 0,
+      "size": 14508
+     },
+     {
       "name": "rar_aibast_library_fraud_detection_alert__4bd0f42a9ec3_agent.py",
       "downloads": 1,
       "size": 13772
@@ -4691,9 +5081,19 @@
       "size": 14519
      },
      {
+      "name": "rar_aibast_library_fs_customer_onboarding__c2a2856ccf45_agent.py",
+      "downloads": 0,
+      "size": 15243
+     },
+     {
       "name": "rar_aibast_library_fs_regulatory_compliance__3de566807fe0_agent.py",
       "downloads": 1,
       "size": 14625
+     },
+     {
+      "name": "rar_aibast_library_fs_regulatory_compliance__d164a96f696e_agent.py",
+      "downloads": 0,
+      "size": 15353
      },
      {
       "name": "rar_aibast_library_grid_asset_maintenance__67d369b36afa_agent.py",
@@ -4701,9 +5101,19 @@
       "size": 15108
      },
      {
+      "name": "rar_aibast_library_grid_asset_maintenance__8875bf426e7e_agent.py",
+      "downloads": 0,
+      "size": 15878
+     },
+     {
       "name": "rar_aibast_library_grid_outage_response__a51b3fd52687_agent.py",
       "downloads": 1,
       "size": 13788
+     },
+     {
+      "name": "rar_aibast_library_grid_outage_response__c414c1dfcb5d_agent.py",
+      "downloads": 0,
+      "size": 14514
      },
      {
       "name": "rar_aibast_library_industry_agent_generator__42c39fbcfe30_agent.py",
@@ -4711,9 +5121,19 @@
       "size": 13635
      },
      {
+      "name": "rar_aibast_library_industry_agent_generator__8b5dbd18209c_agent.py",
+      "downloads": 0,
+      "size": 14357
+     },
+     {
       "name": "rar_aibast_library_inventory_rebalancing__35e04309a6ca_agent.py",
       "downloads": 1,
       "size": 14580
+     },
+     {
+      "name": "rar_aibast_library_inventory_rebalancing__e8e47c737f88_agent.py",
+      "downloads": 0,
+      "size": 15308
      },
      {
       "name": "rar_aibast_library_inventory_visibility__6947a99b6f21_agent.py",
@@ -4721,14 +5141,34 @@
       "size": 14507
      },
      {
+      "name": "rar_aibast_library_inventory_visibility__7a0c573da420_agent.py",
+      "downloads": 0,
+      "size": 15233
+     },
+     {
+      "name": "rar_aibast_library_license_renewal_expansion__45a9dbbcac28_agent.py",
+      "downloads": 0,
+      "size": 15205
+     },
+     {
       "name": "rar_aibast_library_license_renewal_expansion__86e73d6d7c46_agent.py",
       "downloads": 1,
       "size": 14461
      },
      {
+      "name": "rar_aibast_library_live_event_launch_planner__015c739ce044_agent.py",
+      "downloads": 0,
+      "size": 15687
+     },
+     {
       "name": "rar_aibast_library_live_event_launch_planner__e4d45ba5bcb8_agent.py",
       "downloads": 1,
       "size": 14951
+     },
+     {
+      "name": "rar_aibast_library_loan_origination_assistant__c999bd099083_agent.py",
+      "downloads": 0,
+      "size": 14506
      },
      {
       "name": "rar_aibast_library_loan_origination_assistant__d3bed3e15a3d_agent.py",
@@ -4741,6 +5181,16 @@
       "size": 14812
      },
      {
+      "name": "rar_aibast_library_maintenance_scheduling__f180c568bd6a_agent.py",
+      "downloads": 0,
+      "size": 15542
+     },
+     {
+      "name": "rar_aibast_library_ma_target_sourcing__01badf6ad724_agent.py",
+      "downloads": 0,
+      "size": 15517
+     },
+     {
       "name": "rar_aibast_library_ma_target_sourcing__394fbca06a2b_agent.py",
       "downloads": 1,
       "size": 14793
@@ -4751,9 +5201,19 @@
       "size": 13497
      },
      {
+      "name": "rar_aibast_library_meeting_prep__45575baf75f6_agent.py",
+      "downloads": 0,
+      "size": 14195
+     },
+     {
       "name": "rar_aibast_library_next_best_action__28f4c6dc1a23_agent.py",
       "downloads": 1,
       "size": 13565
+     },
+     {
+      "name": "rar_aibast_library_next_best_action__6beaba7776c9_agent.py",
+      "downloads": 0,
+      "size": 14271
      },
      {
       "name": "rar_aibast_library_omnichannel_engagement__12145e42b58d_agent.py",
@@ -4761,9 +5221,24 @@
       "size": 13987
      },
      {
+      "name": "rar_aibast_library_omnichannel_engagement__a3b5c2a886c1_agent.py",
+      "downloads": 0,
+      "size": 14718
+     },
+     {
+      "name": "rar_aibast_library_order_entry_validation__d8f556985b90_agent.py",
+      "downloads": 0,
+      "size": 15589
+     },
+     {
       "name": "rar_aibast_library_order_entry_validation__ea1b42679ef4_agent.py",
       "downloads": 1,
       "size": 14859
+     },
+     {
+      "name": "rar_aibast_library_order_status_communication__3dbafc1527d6_agent.py",
+      "downloads": 0,
+      "size": 15219
      },
      {
       "name": "rar_aibast_library_order_status_communication__75babeb58e39_agent.py",
@@ -4776,9 +5251,24 @@
       "size": 13936
      },
      {
+      "name": "rar_aibast_library_patient_intake__405b625c6bfd_agent.py",
+      "downloads": 0,
+      "size": 14680
+     },
+     {
+      "name": "rar_aibast_library_payments_operations__6885e225fa3a_agent.py",
+      "downloads": 0,
+      "size": 15781
+     },
+     {
       "name": "rar_aibast_library_payments_operations__b868bf894b8c_agent.py",
       "downloads": 2,
       "size": 15057
+     },
+     {
+      "name": "rar_aibast_library_permit_license_management__218f4b9a2aab_agent.py",
+      "downloads": 0,
+      "size": 15846
      },
      {
       "name": "rar_aibast_library_permit_license_management__ebd029e9bb53_agent.py",
@@ -4791,9 +5281,24 @@
       "size": 14640
      },
      {
+      "name": "rar_aibast_library_personalized_marketing__96c02db0f68b_agent.py",
+      "downloads": 0,
+      "size": 15370
+     },
+     {
       "name": "rar_aibast_library_personalized_shopping_assistant__506bddac2afd_agent.py",
       "downloads": 2,
       "size": 14636
+     },
+     {
+      "name": "rar_aibast_library_personalized_shopping_assistant__688e9f08bb2f_agent.py",
+      "downloads": 0,
+      "size": 15364
+     },
+     {
+      "name": "rar_aibast_library_pipeline_velocity__80926d52bb7e_agent.py",
+      "downloads": 0,
+      "size": 14977
      },
      {
       "name": "rar_aibast_library_pipeline_velocity__a7769219dbea_agent.py",
@@ -4806,14 +5311,34 @@
       "size": 13750
      },
      {
+      "name": "rar_aibast_library_portfolio_rebalancing__c91f47693b9c_agent.py",
+      "downloads": 0,
+      "size": 14478
+     },
+     {
       "name": "rar_aibast_library_prior_authorization__1c52bf635521_agent.py",
       "downloads": 1,
       "size": 14952
      },
      {
+      "name": "rar_aibast_library_prior_authorization__25e96be43695_agent.py",
+      "downloads": 0,
+      "size": 15676
+     },
+     {
       "name": "rar_aibast_library_procurement_supplier_collaboration__4b16129225f9_agent.py",
       "downloads": 1,
       "size": 15106
+     },
+     {
+      "name": "rar_aibast_library_procurement_supplier_collaboration__b7964435d74f_agent.py",
+      "downloads": 0,
+      "size": 15869
+     },
+     {
+      "name": "rar_aibast_library_procurement_support__470a520725ae_agent.py",
+      "downloads": 0,
+      "size": 14423
      },
      {
       "name": "rar_aibast_library_procurement_support__c0a150627522_agent.py",
@@ -4826,9 +5351,24 @@
       "size": 14249
      },
      {
+      "name": "rar_aibast_library_procurement__df148f18d6c0_agent.py",
+      "downloads": 0,
+      "size": 14957
+     },
+     {
+      "name": "rar_aibast_library_production_line_optimization__a3b05101afd0_agent.py",
+      "downloads": 0,
+      "size": 14580
+     },
+     {
       "name": "rar_aibast_library_production_line_optimization__d3071847fb90_agent.py",
       "downloads": 1,
       "size": 13844
+     },
+     {
+      "name": "rar_aibast_library_product_feedback_synthesizer__4650686dcf9c_agent.py",
+      "downloads": 0,
+      "size": 15198
      },
      {
       "name": "rar_aibast_library_product_feedback_synthesizer__f7740184c76b_agent.py",
@@ -4841,9 +5381,24 @@
       "size": 14345
      },
      {
+      "name": "rar_aibast_library_proposal_generation__a85b3a032327_agent.py",
+      "downloads": 0,
+      "size": 15069
+     },
+     {
+      "name": "rar_aibast_library_public_correspondence_response__65d0aabfabaa_agent.py",
+      "downloads": 0,
+      "size": 15396
+     },
+     {
       "name": "rar_aibast_library_public_correspondence_response__dd58cc1d3f5b_agent.py",
       "downloads": 1,
       "size": 14668
+     },
+     {
+      "name": "rar_aibast_library_recorded_demo__728b8ac48df0_agent.py",
+      "downloads": 0,
+      "size": 14187
      },
      {
       "name": "rar_aibast_library_recorded_demo__9136da18cf03_agent.py",
@@ -4856,9 +5411,24 @@
       "size": 15209
      },
      {
+      "name": "rar_aibast_library_reporting_package_validation__f7041441e493_agent.py",
+      "downloads": 0,
+      "size": 15951
+     },
+     {
+      "name": "rar_aibast_library_resource_utilization__7e6b77688236_agent.py",
+      "downloads": 0,
+      "size": 14426
+     },
+     {
       "name": "rar_aibast_library_resource_utilization__8c63b8f0c991_agent.py",
       "downloads": 1,
       "size": 13700
+     },
+     {
+      "name": "rar_aibast_library_returns_complaints_resolution__e90ec46fdd6f_agent.py",
+      "downloads": 0,
+      "size": 15154
      },
      {
       "name": "rar_aibast_library_returns_complaints_resolution__f103ae7874bd_agent.py",
@@ -4871,6 +5441,16 @@
       "size": 13574
      },
      {
+      "name": "rar_aibast_library_revenue_forecast__8af3ee11fc33_agent.py",
+      "downloads": 0,
+      "size": 14280
+     },
+     {
+      "name": "rar_aibast_library_sales_qualification__69a70b4dd477_agent.py",
+      "downloads": 0,
+      "size": 15104
+     },
+     {
       "name": "rar_aibast_library_sales_qualification__fdcf810419a9_agent.py",
       "downloads": 1,
       "size": 14380
@@ -4881,9 +5461,24 @@
       "size": 14968
      },
      {
+      "name": "rar_aibast_library_solution_design_review__cf45040c6f27_agent.py",
+      "downloads": 0,
+      "size": 15698
+     },
+     {
+      "name": "rar_aibast_library_staffing_territory_planning__6849222e1252_agent.py",
+      "downloads": 0,
+      "size": 15272
+     },
+     {
       "name": "rar_aibast_library_staffing_territory_planning__d03cd9f80077_agent.py",
       "downloads": 1,
       "size": 14532
+     },
+     {
+      "name": "rar_aibast_library_stakeholder_intelligence__74753bfe0b60_agent.py",
+      "downloads": 0,
+      "size": 14413
      },
      {
       "name": "rar_aibast_library_stakeholder_intelligence__89cab2787ed9_agent.py",
@@ -4891,14 +5486,29 @@
       "size": 13691
      },
      {
+      "name": "rar_aibast_library_stalled_deal_detection__06fc026f5722_agent.py",
+      "downloads": 0,
+      "size": 15043
+     },
+     {
       "name": "rar_aibast_library_stalled_deal_detection__af45e1e00705_agent.py",
       "downloads": 1,
       "size": 14325
      },
      {
+      "name": "rar_aibast_library_store_associate_copilot__2945185f8631_agent.py",
+      "downloads": 0,
+      "size": 15274
+     },
+     {
       "name": "rar_aibast_library_store_associate_copilot__4958cc6efeeb_agent.py",
       "downloads": 1,
       "size": 14540
+     },
+     {
+      "name": "rar_aibast_library_supplier_claim_engagement__229e19e027b2_agent.py",
+      "downloads": 0,
+      "size": 14916
      },
      {
       "name": "rar_aibast_library_supplier_claim_engagement__93bca25dcd8f_agent.py",
@@ -4911,14 +5521,34 @@
       "size": 14660
      },
      {
+      "name": "rar_aibast_library_supplier_risk_monitoring__cea780de257e_agent.py",
+      "downloads": 0,
+      "size": 15390
+     },
+     {
+      "name": "rar_aibast_library_supply_chain_disruption_alert__b140dda7c30a_agent.py",
+      "downloads": 0,
+      "size": 15570
+     },
+     {
       "name": "rar_aibast_library_supply_chain_disruption_alert__f54c6dce05ec_agent.py",
       "downloads": 1,
       "size": 14826
      },
      {
+      "name": "rar_aibast_library_tiered_huddle_board__792b3ebc8c29_agent.py",
+      "downloads": 0,
+      "size": 15754
+     },
+     {
       "name": "rar_aibast_library_tiered_huddle_board__b44f8c034ead_agent.py",
       "downloads": 1,
       "size": 15026
+     },
+     {
+      "name": "rar_aibast_library_time_entry_billing__d570c56ea7df_agent.py",
+      "downloads": 0,
+      "size": 15200
      },
      {
       "name": "rar_aibast_library_time_entry_billing__e001d049f459_agent.py",
@@ -4931,14 +5561,34 @@
       "size": 14522
      },
      {
+      "name": "rar_aibast_library_underwriting_support__ef5a0b3ba3be_agent.py",
+      "downloads": 0,
+      "size": 15248
+     },
+     {
       "name": "rar_aibast_library_utility_billing_assistance__13cd16954112_agent.py",
       "downloads": 1,
       "size": 15071
      },
      {
+      "name": "rar_aibast_library_utility_billing_assistance__2bb08b6aca3f_agent.py",
+      "downloads": 0,
+      "size": 15817
+     },
+     {
       "name": "rar_aibast_library_warranty_registration__69862ebeb754_agent.py",
       "downloads": 1,
       "size": 14694
+     },
+     {
+      "name": "rar_aibast_library_warranty_registration__a6eb1165d212_agent.py",
+      "downloads": 0,
+      "size": 15430
+     },
+     {
+      "name": "rar_aibast_library_wealth_insights_generator__9e0060403af2_agent.py",
+      "downloads": 0,
+      "size": 15092
      },
      {
       "name": "rar_aibast_library_wealth_insights_generator__f9254d3006e3_agent.py",
@@ -4951,6 +5601,16 @@
       "size": 13625
      },
      {
+      "name": "rar_aibast_library_win_loss_analysis__fa5465535438_agent.py",
+      "downloads": 0,
+      "size": 14345
+     },
+     {
+      "name": "rar_aibast_library_win_probability__2e620d6a4c60_agent.py",
+      "downloads": 0,
+      "size": 14250
+     },
+     {
       "name": "rar_aibast_library_win_probability__bbef26689263_agent.py",
       "downloads": 1,
       "size": 13546
@@ -4959,6 +5619,11 @@
       "name": "rar_aibast_library_workshop__15b4728a6b72_agent.py",
       "downloads": 1,
       "size": 14032
+     },
+     {
+      "name": "rar_aibast_library_workshop__7a434ef45c27_agent.py",
+      "downloads": 0,
+      "size": 14750
      },
      {
       "name": "rar_bill_neuron__e0af759764d7_agent.py",
@@ -4981,6 +5646,11 @@
       "size": 14030
      },
      {
+      "name": "rar_cat_agent_skills_accessibility_pass__ab1b86c6330b_agent.py",
+      "downloads": 0,
+      "size": 14745
+     },
+     {
       "name": "rar_cat_agent_skills_accounting_for_cowork__27adcb4be82b_agent.py",
       "downloads": 0,
       "size": 13600
@@ -4991,9 +5661,19 @@
       "size": 13586
      },
      {
+      "name": "rar_cat_agent_skills_accounting_for_cowork__a8d258dad314_agent.py",
+      "downloads": 0,
+      "size": 14284
+     },
+     {
       "name": "rar_cat_agent_skills_acroform_writer__0c3e422a12fd_agent.py",
       "downloads": 0,
       "size": 13685
+     },
+     {
+      "name": "rar_cat_agent_skills_acroform_writer__124a2d644d3c_agent.py",
+      "downloads": 0,
+      "size": 14380
      },
      {
       "name": "rar_cat_agent_skills_acroform_writer__d9cb428f86f9_agent.py",
@@ -5006,6 +5686,11 @@
       "size": 13896
      },
      {
+      "name": "rar_cat_agent_skills_action_items_todo__dc813b5df959_agent.py",
+      "downloads": 0,
+      "size": 14602
+     },
+     {
       "name": "rar_cat_agent_skills_action_items_todo__e25f86131c9f_agent.py",
       "downloads": 1,
       "size": 13882
@@ -5014,6 +5699,11 @@
       "name": "rar_cat_agent_skills_agentic_company_verification__1e76aa339014_agent.py",
       "downloads": 1,
       "size": 14208
+     },
+     {
+      "name": "rar_cat_agent_skills_agentic_company_verification__2303effa7817_agent.py",
+      "downloads": 0,
+      "size": 14942
      },
      {
       "name": "rar_cat_agent_skills_agentic_company_verification__96d60a975a3c_agent.py",
@@ -5031,6 +5721,11 @@
       "size": 14029
      },
      {
+      "name": "rar_cat_agent_skills_agentic_transformation_advisor__dc88e37ee0c1_agent.py",
+      "downloads": 0,
+      "size": 14768
+     },
+     {
       "name": "rar_cat_agent_skills_agent_consolidation_planner__6495e4966188_agent.py",
       "downloads": 1,
       "size": 14163
@@ -5039,6 +5734,11 @@
       "name": "rar_cat_agent_skills_agent_consolidation_planner__cf563f985072_agent.py",
       "downloads": 0,
       "size": 14177
+     },
+     {
+      "name": "rar_cat_agent_skills_agent_consolidation_planner__ec93b1fd8699_agent.py",
+      "downloads": 0,
+      "size": 14895
      },
      {
       "name": "rar_cat_agent_skills_agent_evaluation_designer__3eb41727a555_agent.py",
@@ -5051,9 +5751,19 @@
       "size": 14259
      },
      {
+      "name": "rar_cat_agent_skills_agent_evaluation_designer__e9a662cedc98_agent.py",
+      "downloads": 0,
+      "size": 14973
+     },
+     {
       "name": "rar_cat_agent_skills_agent_harness_explorer__4e86bceb09a0_agent.py",
       "downloads": 1,
       "size": 14037
+     },
+     {
+      "name": "rar_cat_agent_skills_agent_harness_explorer__612d5feff93d_agent.py",
+      "downloads": 0,
+      "size": 14759
      },
      {
       "name": "rar_cat_agent_skills_agent_harness_explorer__70159f6ee5b1_agent.py",
@@ -5066,6 +5776,11 @@
       "size": 13793
      },
      {
+      "name": "rar_cat_agent_skills_agent_performance_triage__461c4274d38f_agent.py",
+      "downloads": 0,
+      "size": 14506
+     },
+     {
       "name": "rar_cat_agent_skills_agent_performance_triage__c733f72d68b4_agent.py",
       "downloads": 1,
       "size": 13779
@@ -5074,6 +5789,11 @@
       "name": "rar_cat_agent_skills_agent_rai_impact_assessment__46e8272a4507_agent.py",
       "downloads": 1,
       "size": 14145
+     },
+     {
+      "name": "rar_cat_agent_skills_agent_rai_impact_assessment__53c279966e32_agent.py",
+      "downloads": 0,
+      "size": 14877
      },
      {
       "name": "rar_cat_agent_skills_agent_rai_impact_assessment__91cdef0024a5_agent.py",
@@ -5091,6 +5811,11 @@
       "size": 14035
      },
      {
+      "name": "rar_cat_agent_skills_agent_red_team__a397e64c5a67_agent.py",
+      "downloads": 0,
+      "size": 14741
+     },
+     {
       "name": "rar_cat_agent_skills_ai_demo_assistant__2e8144519f9b_agent.py",
       "downloads": 0,
       "size": 13969
@@ -5101,6 +5826,16 @@
       "size": 13955
      },
      {
+      "name": "rar_cat_agent_skills_ai_demo_assistant__d5b13b30df2f_agent.py",
+      "downloads": 0,
+      "size": 14667
+     },
+     {
+      "name": "rar_cat_agent_skills_ai_first_process_redesign__2fc67bb2e7e0_agent.py",
+      "downloads": 0,
+      "size": 13869
+     },
+     {
       "name": "rar_cat_agent_skills_ai_first_process_redesign__e3d9ccd12cc2_agent.py",
       "downloads": 1,
       "size": 13141
@@ -5109,6 +5844,11 @@
       "name": "rar_cat_agent_skills_ai_first_process_redesign__f6803abe77da_agent.py",
       "downloads": 0,
       "size": 13155
+     },
+     {
+      "name": "rar_cat_agent_skills_ai_usecase_assessment__281ddb9f2398_agent.py",
+      "downloads": 0,
+      "size": 15017
      },
      {
       "name": "rar_cat_agent_skills_ai_usecase_assessment__734981b46016_agent.py",
@@ -5131,6 +5871,11 @@
       "size": 13858
      },
      {
+      "name": "rar_cat_agent_skills_anonymised_case_study_writer__a6843761824f_agent.py",
+      "downloads": 0,
+      "size": 14592
+     },
+     {
       "name": "rar_cat_agent_skills_awaiting_reply__11c0fc3ba054_agent.py",
       "downloads": 0,
       "size": 14084
@@ -5139,6 +5884,16 @@
       "name": "rar_cat_agent_skills_awaiting_reply__b7aa264d0020_agent.py",
       "downloads": 2,
       "size": 14070
+     },
+     {
+      "name": "rar_cat_agent_skills_awaiting_reply__c6e17cfb5786_agent.py",
+      "downloads": 0,
+      "size": 14777
+     },
+     {
+      "name": "rar_cat_agent_skills_b2b_outreach_suite__41e3a3d0cc4f_agent.py",
+      "downloads": 0,
+      "size": 14764
      },
      {
       "name": "rar_cat_agent_skills_b2b_outreach_suite__8cc4246e1e79_agent.py",
@@ -5156,6 +5911,11 @@
       "size": 14014
      },
      {
+      "name": "rar_cat_agent_skills_bc_dimensions_policy_designer__5ce2e7299f08_agent.py",
+      "downloads": 0,
+      "size": 14736
+     },
+     {
       "name": "rar_cat_agent_skills_bc_dimensions_policy_designer__f965846fba1c_agent.py",
       "downloads": 1,
       "size": 14000
@@ -5166,9 +5926,19 @@
       "size": 13993
      },
      {
+      "name": "rar_cat_agent_skills_bc_posting_setup_troubleshooter__475b856459b6_agent.py",
+      "downloads": 0,
+      "size": 14719
+     },
+     {
       "name": "rar_cat_agent_skills_bc_posting_setup_troubleshooter__537bb3a34eec_agent.py",
       "downloads": 1,
       "size": 13979
+     },
+     {
+      "name": "rar_cat_agent_skills_bc_user_story_discovery__4d364fb30a8c_agent.py",
+      "downloads": 0,
+      "size": 14652
      },
      {
       "name": "rar_cat_agent_skills_bc_user_story_discovery__80efd9c837e4_agent.py",
@@ -5186,6 +5956,11 @@
       "size": 13742
      },
      {
+      "name": "rar_cat_agent_skills_blog_content_auditor__437cef0da566_agent.py",
+      "downloads": 0,
+      "size": 14446
+     },
+     {
       "name": "rar_cat_agent_skills_blog_content_auditor__902a99388561_agent.py",
       "downloads": 1,
       "size": 13728
@@ -5194,6 +5969,11 @@
       "name": "rar_cat_agent_skills_blog_post_structure_pass__43bbdec88cbd_agent.py",
       "downloads": 1,
       "size": 13775
+     },
+     {
+      "name": "rar_cat_agent_skills_blog_post_structure_pass__d373b058e852_agent.py",
+      "downloads": 0,
+      "size": 14501
      },
      {
       "name": "rar_cat_agent_skills_blog_post_structure_pass__e17d06ea18c5_agent.py",
@@ -5206,9 +5986,19 @@
       "size": 13881
      },
      {
+      "name": "rar_cat_agent_skills_booth_loop_video__9aef92319a4d_agent.py",
+      "downloads": 0,
+      "size": 14591
+     },
+     {
       "name": "rar_cat_agent_skills_booth_loop_video__a19cad9644f6_agent.py",
       "downloads": 0,
       "size": 13895
+     },
+     {
+      "name": "rar_cat_agent_skills_brand_template_enforcer__314af61aa7bc_agent.py",
+      "downloads": 0,
+      "size": 14599
      },
      {
       "name": "rar_cat_agent_skills_brand_template_enforcer__72355cd9bc44_agent.py",
@@ -5219,6 +6009,11 @@
       "name": "rar_cat_agent_skills_brand_template_enforcer__9b55307c395f_agent.py",
       "downloads": 1,
       "size": 13875
+     },
+     {
+      "name": "rar_cat_agent_skills_brand_voice_pass__725b2ef9a952_agent.py",
+      "downloads": 0,
+      "size": 14376
      },
      {
       "name": "rar_cat_agent_skills_brand_voice_pass__7a31be6b854d_agent.py",
@@ -5241,9 +6036,19 @@
       "size": 13736
      },
      {
+      "name": "rar_cat_agent_skills_breathing_room__d02985e893ab_agent.py",
+      "downloads": 0,
+      "size": 14442
+     },
+     {
       "name": "rar_cat_agent_skills_browser_uat_analyst__1c9fbb8d48aa_agent.py",
       "downloads": 1,
       "size": 14327
+     },
+     {
+      "name": "rar_cat_agent_skills_browser_uat_analyst__700a6ff594a1_agent.py",
+      "downloads": 0,
+      "size": 15043
      },
      {
       "name": "rar_cat_agent_skills_browser_uat_analyst__96f6f700499b_agent.py",
@@ -5261,6 +6066,11 @@
       "size": 14539
      },
      {
+      "name": "rar_cat_agent_skills_business_os__c6a7e170a8cc_agent.py",
+      "downloads": 0,
+      "size": 15225
+     },
+     {
       "name": "rar_cat_agent_skills_call_for_speakers_digest__36f6e945e6a6_agent.py",
       "downloads": 0,
       "size": 14523
@@ -5269,6 +6079,16 @@
       "name": "rar_cat_agent_skills_call_for_speakers_digest__5ea0d443f429_agent.py",
       "downloads": 1,
       "size": 14509
+     },
+     {
+      "name": "rar_cat_agent_skills_call_for_speakers_digest__6f4a29b3efa9_agent.py",
+      "downloads": 0,
+      "size": 15237
+     },
+     {
+      "name": "rar_cat_agent_skills_campaign_deck_builder__405e427ae829_agent.py",
+      "downloads": 0,
+      "size": 14503
      },
      {
       "name": "rar_cat_agent_skills_campaign_deck_builder__9163a98ec24c_agent.py",
@@ -5281,6 +6101,11 @@
       "size": 13783
      },
      {
+      "name": "rar_cat_agent_skills_capital_markets_for_cowork__1847a61b08fd_agent.py",
+      "downloads": 0,
+      "size": 14336
+     },
+     {
       "name": "rar_cat_agent_skills_capital_markets_for_cowork__74cfd0ce1966_agent.py",
       "downloads": 1,
       "size": 13628
@@ -5291,6 +6116,11 @@
       "size": 13642
      },
      {
+      "name": "rar_cat_agent_skills_chart_builder__36ab3f50a235_agent.py",
+      "downloads": 0,
+      "size": 14347
+     },
+     {
       "name": "rar_cat_agent_skills_chart_builder__b4172ea4de36_agent.py",
       "downloads": 0,
       "size": 13657
@@ -5299,6 +6129,11 @@
       "name": "rar_cat_agent_skills_chart_builder__f4ed638b1919_agent.py",
       "downloads": 1,
       "size": 13643
+     },
+     {
+      "name": "rar_cat_agent_skills_classic_text_adventure__467cc8beafb9_agent.py",
+      "downloads": 0,
+      "size": 13897
      },
      {
       "name": "rar_cat_agent_skills_classic_text_adventure__4c4a86cbf7ae_agent.py",
@@ -5316,9 +6151,19 @@
       "size": 14382
      },
      {
+      "name": "rar_cat_agent_skills_clinical_documentation_companion__c5d13f7fb374_agent.py",
+      "downloads": 0,
+      "size": 15092
+     },
+     {
       "name": "rar_cat_agent_skills_clinical_documentation_companion__e205f7550bed_agent.py",
       "downloads": 1,
       "size": 14368
+     },
+     {
+      "name": "rar_cat_agent_skills_clipchamp_video__6c7d3c76c56f_agent.py",
+      "downloads": 0,
+      "size": 14720
      },
      {
       "name": "rar_cat_agent_skills_clipchamp_video__ba2cb966dade_agent.py",
@@ -5329,6 +6174,11 @@
       "name": "rar_cat_agent_skills_clipchamp_video__d2cfd098c26b_agent.py",
       "downloads": 1,
       "size": 13984
+     },
+     {
+      "name": "rar_cat_agent_skills_clt_hr_assistant__6880a7c645b9_agent.py",
+      "downloads": 0,
+      "size": 14429
      },
      {
       "name": "rar_cat_agent_skills_clt_hr_assistant__c3ab2caac937_agent.py",
@@ -5346,9 +6196,19 @@
       "size": 13559
      },
      {
+      "name": "rar_cat_agent_skills_commenting_content__60f059b56dcb_agent.py",
+      "downloads": 0,
+      "size": 14259
+     },
+     {
       "name": "rar_cat_agent_skills_commenting_content__9c7b154df5c1_agent.py",
       "downloads": 1,
       "size": 13545
+     },
+     {
+      "name": "rar_cat_agent_skills_competitive_battlecard_builder__2624fe2d0fcc_agent.py",
+      "downloads": 0,
+      "size": 15121
      },
      {
       "name": "rar_cat_agent_skills_competitive_battlecard_builder__80dd6bf4f922_agent.py",
@@ -5371,9 +6231,19 @@
       "size": 13955
      },
      {
+      "name": "rar_cat_agent_skills_conditional_chat_reminder__ee9160760319_agent.py",
+      "downloads": 0,
+      "size": 14669
+     },
+     {
       "name": "rar_cat_agent_skills_conference_session_abstract_pack__57398500a806_agent.py",
       "downloads": 0,
       "size": 13881
+     },
+     {
+      "name": "rar_cat_agent_skills_conference_session_abstract_pack__7ee5e513d192_agent.py",
+      "downloads": 0,
+      "size": 14609
      },
      {
       "name": "rar_cat_agent_skills_conference_session_abstract_pack__84d484037868_agent.py",
@@ -5391,6 +6261,11 @@
       "size": 14095
      },
      {
+      "name": "rar_cat_agent_skills_content_quality_auditor__fc0d707f2268_agent.py",
+      "downloads": 0,
+      "size": 14805
+     },
+     {
       "name": "rar_cat_agent_skills_copilot_agents_news_scout__0121f58ca019_agent.py",
       "downloads": 1,
       "size": 14094
@@ -5401,6 +6276,16 @@
       "size": 14108
      },
      {
+      "name": "rar_cat_agent_skills_copilot_agents_news_scout__5e8e2ba308f9_agent.py",
+      "downloads": 0,
+      "size": 14827
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_agent_advisor__aeeaff74836e_agent.py",
+      "downloads": 0,
+      "size": 14898
+     },
+     {
       "name": "rar_cat_agent_skills_copilot_agent_advisor__bd4be284158b_agent.py",
       "downloads": 0,
       "size": 14192
@@ -5409,6 +6294,11 @@
       "name": "rar_cat_agent_skills_copilot_agent_advisor__cf82b12d57ab_agent.py",
       "downloads": 1,
       "size": 14178
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_api_plugin_readiness__3dfb9ee44e92_agent.py",
+      "downloads": 0,
+      "size": 15304
      },
      {
       "name": "rar_cat_agent_skills_copilot_api_plugin_readiness__650658a15afd_agent.py",
@@ -5426,6 +6316,11 @@
       "size": 14346
      },
      {
+      "name": "rar_cat_agent_skills_copilot_studio_adaptive_card_builder__b9527be31386_agent.py",
+      "downloads": 0,
+      "size": 15096
+     },
+     {
       "name": "rar_cat_agent_skills_copilot_studio_adaptive_card_builder__bf8f45898b4c_agent.py",
       "downloads": 0,
       "size": 14360
@@ -5441,9 +6336,19 @@
       "size": 14585
      },
      {
+      "name": "rar_cat_agent_skills_copilot_studio_agent_inventory_audit__f5fba6468b64_agent.py",
+      "downloads": 0,
+      "size": 15321
+     },
+     {
       "name": "rar_cat_agent_skills_copilot_studio_agent_test__1075b0924639_agent.py",
       "downloads": 1,
       "size": 14071
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_agent_test__3b25ab91ea94_agent.py",
+      "downloads": 0,
+      "size": 14799
      },
      {
       "name": "rar_cat_agent_skills_copilot_studio_agent_test__d3e2d380f079_agent.py",
@@ -5454,6 +6359,11 @@
       "name": "rar_cat_agent_skills_copilot_studio_harness_picker__1260a59deabc_agent.py",
       "downloads": 1,
       "size": 14058
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_harness_picker__2e9aa23ed225_agent.py",
+      "downloads": 0,
+      "size": 14794
      },
      {
       "name": "rar_cat_agent_skills_copilot_studio_harness_picker__e5a70b7dc1b0_agent.py",
@@ -5471,6 +6381,16 @@
       "size": 14567
      },
      {
+      "name": "rar_cat_agent_skills_copilot_studio_knowledge_readiness__dd44acabcb8a_agent.py",
+      "downloads": 0,
+      "size": 15313
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_mcp_readiness__20de03bb56eb_agent.py",
+      "downloads": 0,
+      "size": 15230
+     },
+     {
       "name": "rar_cat_agent_skills_copilot_studio_mcp_readiness__3eb96584777c_agent.py",
       "downloads": 0,
       "size": 14510
@@ -5479,6 +6399,11 @@
       "name": "rar_cat_agent_skills_copilot_studio_mcp_readiness__c0b148c3e874_agent.py",
       "downloads": 1,
       "size": 14496
+     },
+     {
+      "name": "rar_cat_agent_skills_copilot_studio_test_planner__1592f1ace919_agent.py",
+      "downloads": 0,
+      "size": 14275
      },
      {
       "name": "rar_cat_agent_skills_copilot_studio_test_planner__1b2316c4b9d5_agent.py",
@@ -5496,6 +6421,11 @@
       "size": 14278
      },
      {
+      "name": "rar_cat_agent_skills_copilot_studio_topic_blueprint__5c94b9bac9ee_agent.py",
+      "downloads": 0,
+      "size": 15002
+     },
+     {
       "name": "rar_cat_agent_skills_copilot_studio_topic_blueprint__e2024d790e12_agent.py",
       "downloads": 1,
       "size": 14264
@@ -5504,6 +6434,11 @@
       "name": "rar_cat_agent_skills_cowork_consumption_advisor__178d4c27e759_agent.py",
       "downloads": 1,
       "size": 13997
+     },
+     {
+      "name": "rar_cat_agent_skills_cowork_consumption_advisor__e870719a388a_agent.py",
+      "downloads": 0,
+      "size": 14747
      },
      {
       "name": "rar_cat_agent_skills_cowork_consumption_advisor__e882e573d2c0_agent.py",
@@ -5521,6 +6456,16 @@
       "size": 14154
      },
      {
+      "name": "rar_cat_agent_skills_cowork_plugin_engineer__ad64cab8e2b3_agent.py",
+      "downloads": 0,
+      "size": 14878
+     },
+     {
+      "name": "rar_cat_agent_skills_cowork_use_case_one_pager__7b7f9f0201e6_agent.py",
+      "downloads": 0,
+      "size": 14549
+     },
+     {
       "name": "rar_cat_agent_skills_cowork_use_case_one_pager__c4a26da6954b_agent.py",
       "downloads": 0,
       "size": 13835
@@ -5536,6 +6481,11 @@
       "size": 13862
      },
      {
+      "name": "rar_cat_agent_skills_create_copilot_adoption_dashboard__6648d387fcfa_agent.py",
+      "downloads": 0,
+      "size": 14592
+     },
+     {
       "name": "rar_cat_agent_skills_create_copilot_adoption_dashboard__c607e7c19133_agent.py",
       "downloads": 0,
       "size": 13876
@@ -5546,9 +6496,19 @@
       "size": 14447
      },
      {
+      "name": "rar_cat_agent_skills_customer_service_order_support__a5073d5e5b68_agent.py",
+      "downloads": 0,
+      "size": 15175
+     },
+     {
       "name": "rar_cat_agent_skills_customer_service_order_support__eced82c56cae_agent.py",
       "downloads": 1,
       "size": 14433
+     },
+     {
+      "name": "rar_cat_agent_skills_d365_fo_batch_job_health__b9f8c79297a7_agent.py",
+      "downloads": 0,
+      "size": 15007
      },
      {
       "name": "rar_cat_agent_skills_d365_fo_batch_job_health__bb79cc6f4829_agent.py",
@@ -5561,6 +6521,11 @@
       "size": 14279
      },
      {
+      "name": "rar_cat_agent_skills_dataverse_schema_reviewer__4acaebeeca31_agent.py",
+      "downloads": 0,
+      "size": 14833
+     },
+     {
       "name": "rar_cat_agent_skills_dataverse_schema_reviewer__8107a6bcfac8_agent.py",
       "downloads": 0,
       "size": 14119
@@ -5569,6 +6534,11 @@
       "name": "rar_cat_agent_skills_dataverse_schema_reviewer__8b0fca3cb829_agent.py",
       "downloads": 1,
       "size": 14105
+     },
+     {
+      "name": "rar_cat_agent_skills_deliverable_review_quality_gate__6e85e09f51e1_agent.py",
+      "downloads": 0,
+      "size": 15080
      },
      {
       "name": "rar_cat_agent_skills_deliverable_review_quality_gate__86c63d347336_agent.py",
@@ -5586,9 +6556,19 @@
       "size": 14023
      },
      {
+      "name": "rar_cat_agent_skills_denials_appeals_response__2d7bf346daec_agent.py",
+      "downloads": 0,
+      "size": 14739
+     },
+     {
       "name": "rar_cat_agent_skills_denials_appeals_response__e7108ef26bc6_agent.py",
       "downloads": 1,
       "size": 14009
+     },
+     {
+      "name": "rar_cat_agent_skills_discharge_care_transition__0ffc8f9311c5_agent.py",
+      "downloads": 0,
+      "size": 14821
      },
      {
       "name": "rar_cat_agent_skills_discharge_care_transition__6a26a600eacb_agent.py",
@@ -5599,6 +6579,11 @@
       "name": "rar_cat_agent_skills_discharge_care_transition__8a3f112be168_agent.py",
       "downloads": 0,
       "size": 14103
+     },
+     {
+      "name": "rar_cat_agent_skills_doc_format_converter__15f99e3f9da5_agent.py",
+      "downloads": 0,
+      "size": 14575
      },
      {
       "name": "rar_cat_agent_skills_doc_format_converter__2c8a6d97ae76_agent.py",
@@ -5616,9 +6601,19 @@
       "size": 13836
      },
      {
+      "name": "rar_cat_agent_skills_education_for_cowork__304c3d8c07f8_agent.py",
+      "downloads": 0,
+      "size": 14532
+     },
+     {
       "name": "rar_cat_agent_skills_education_for_cowork__c421d72cc3f6_agent.py",
       "downloads": 0,
       "size": 13850
+     },
+     {
+      "name": "rar_cat_agent_skills_engagement_closeout_knowledge_harvest__123c088b97cf_agent.py",
+      "downloads": 0,
+      "size": 15291
      },
      {
       "name": "rar_cat_agent_skills_engagement_closeout_knowledge_harvest__7672d9f5d72f_agent.py",
@@ -5629,6 +6624,11 @@
       "name": "rar_cat_agent_skills_engagement_closeout_knowledge_harvest__f01d0cff72f4_agent.py",
       "downloads": 0,
       "size": 14575
+     },
+     {
+      "name": "rar_cat_agent_skills_engagement_mobilization_onboarding_pack__03bd46b3cfce_agent.py",
+      "downloads": 0,
+      "size": 14939
      },
      {
       "name": "rar_cat_agent_skills_engagement_mobilization_onboarding_pack__4d8a8cdcaff4_agent.py",
@@ -5646,6 +6646,11 @@
       "size": 14369
      },
      {
+      "name": "rar_cat_agent_skills_engagement_staffing_bench_match__6b10b8864979_agent.py",
+      "downloads": 0,
+      "size": 15077
+     },
+     {
       "name": "rar_cat_agent_skills_engagement_staffing_bench_match__afdd2e1acc2f_agent.py",
       "downloads": 1,
       "size": 14355
@@ -5656,9 +6661,19 @@
       "size": 14263
      },
      {
+      "name": "rar_cat_agent_skills_enterprise_agent_design_authority__8775c973413d_agent.py",
+      "downloads": 0,
+      "size": 15021
+     },
+     {
       "name": "rar_cat_agent_skills_enterprise_agent_design_authority__981d0a7ef8a5_agent.py",
       "downloads": 0,
       "size": 14277
+     },
+     {
+      "name": "rar_cat_agent_skills_eu_greenwashing_analysis__228d777372aa_agent.py",
+      "downloads": 0,
+      "size": 15096
      },
      {
       "name": "rar_cat_agent_skills_eu_greenwashing_analysis__6200a163f12c_agent.py",
@@ -5669,6 +6684,11 @@
       "name": "rar_cat_agent_skills_eu_greenwashing_analysis__f3c2704b39c7_agent.py",
       "downloads": 0,
       "size": 14384
+     },
+     {
+      "name": "rar_cat_agent_skills_exam_prep_learning_plan_builder__3b24cf53678e_agent.py",
+      "downloads": 0,
+      "size": 14864
      },
      {
       "name": "rar_cat_agent_skills_exam_prep_learning_plan_builder__bd985899fe98_agent.py",
@@ -5686,9 +6706,19 @@
       "size": 13661
      },
      {
+      "name": "rar_cat_agent_skills_explainer_video__39cc0a37d936_agent.py",
+      "downloads": 0,
+      "size": 14355
+     },
+     {
       "name": "rar_cat_agent_skills_explainer_video__9686a832209e_agent.py",
       "downloads": 1,
       "size": 13647
+     },
+     {
+      "name": "rar_cat_agent_skills_finance_for_cowork__07b9f66b7748_agent.py",
+      "downloads": 0,
+      "size": 14238
      },
      {
       "name": "rar_cat_agent_skills_finance_for_cowork__7d8bafa66211_agent.py",
@@ -5706,9 +6736,19 @@
       "size": 14355
      },
      {
+      "name": "rar_cat_agent_skills_financial_statement_spreading__31f6b97e36dd_agent.py",
+      "downloads": 0,
+      "size": 15099
+     },
+     {
       "name": "rar_cat_agent_skills_financial_statement_spreading__effdfc7dfa22_agent.py",
       "downloads": 1,
       "size": 14341
+     },
+     {
+      "name": "rar_cat_agent_skills_fsi_asset_management__3645237bb4bb_agent.py",
+      "downloads": 0,
+      "size": 14799
      },
      {
       "name": "rar_cat_agent_skills_fsi_asset_management__6fa476c6b94a_agent.py",
@@ -5726,9 +6766,19 @@
       "size": 14058
      },
      {
+      "name": "rar_cat_agent_skills_fsi_commercial_banking__2647d9b34640_agent.py",
+      "downloads": 0,
+      "size": 14772
+     },
+     {
       "name": "rar_cat_agent_skills_fsi_commercial_banking__fdd4f4be4929_agent.py",
       "downloads": 0,
       "size": 14072
+     },
+     {
+      "name": "rar_cat_agent_skills_fsi_risk_and_compliance__51fc77e12501_agent.py",
+      "downloads": 0,
+      "size": 14925
      },
      {
       "name": "rar_cat_agent_skills_fsi_risk_and_compliance__879f3ff81edc_agent.py",
@@ -5746,6 +6796,11 @@
       "size": 13995
      },
      {
+      "name": "rar_cat_agent_skills_gantt_chart_generator__8a05e7a01d1f_agent.py",
+      "downloads": 0,
+      "size": 14711
+     },
+     {
       "name": "rar_cat_agent_skills_gantt_chart_generator__d17de576e4d1_agent.py",
       "downloads": 0,
       "size": 14009
@@ -5754,6 +6809,11 @@
       "name": "rar_cat_agent_skills_generating_podcast_script__088f3508f575_agent.py",
       "downloads": 1,
       "size": 13957
+     },
+     {
+      "name": "rar_cat_agent_skills_generating_podcast_script__a7a4130e3750_agent.py",
+      "downloads": 0,
+      "size": 14683
      },
      {
       "name": "rar_cat_agent_skills_generating_podcast_script__cff2750f901c_agent.py",
@@ -5771,14 +6831,29 @@
       "size": 14277
      },
      {
+      "name": "rar_cat_agent_skills_global_greenwashing_claim_auditor__8b970131806f_agent.py",
+      "downloads": 0,
+      "size": 15021
+     },
+     {
       "name": "rar_cat_agent_skills_grab_my_files__4e061e2a8f91_agent.py",
       "downloads": 1,
       "size": 13838
      },
      {
+      "name": "rar_cat_agent_skills_grab_my_files__69b8973489c1_agent.py",
+      "downloads": 0,
+      "size": 14542
+     },
+     {
       "name": "rar_cat_agent_skills_grab_my_files__83d29451ff0f_agent.py",
       "downloads": 0,
       "size": 13852
+     },
+     {
+      "name": "rar_cat_agent_skills_hebrew_english_bidi__b9bc98aa54d8_agent.py",
+      "downloads": 0,
+      "size": 14570
      },
      {
       "name": "rar_cat_agent_skills_hebrew_english_bidi__bd03de5af6fd_agent.py",
@@ -5801,6 +6876,16 @@
       "size": 13816
      },
      {
+      "name": "rar_cat_agent_skills_holiday_recap__d31a72fe2c8a_agent.py",
+      "downloads": 0,
+      "size": 14506
+     },
+     {
+      "name": "rar_cat_agent_skills_idea_refiner__41919b74f37a_agent.py",
+      "downloads": 0,
+      "size": 14694
+     },
+     {
       "name": "rar_cat_agent_skills_idea_refiner__4301439aca61_agent.py",
       "downloads": 0,
       "size": 14006
@@ -5821,6 +6906,11 @@
       "size": 13887
      },
      {
+      "name": "rar_cat_agent_skills_inbox_triage__e1353fae8e5e_agent.py",
+      "downloads": 0,
+      "size": 14589
+     },
+     {
       "name": "rar_cat_agent_skills_institutional_knowledge__489ff33a6d36_agent.py",
       "downloads": 1,
       "size": 14169
@@ -5831,9 +6921,19 @@
       "size": 14183
      },
      {
+      "name": "rar_cat_agent_skills_institutional_knowledge__9de905e888af_agent.py",
+      "downloads": 0,
+      "size": 14914
+     },
+     {
       "name": "rar_cat_agent_skills_iterative_file_editing__2250fc38fc33_agent.py",
       "downloads": 1,
       "size": 14276
+     },
+     {
+      "name": "rar_cat_agent_skills_iterative_file_editing__876610dd12ac_agent.py",
+      "downloads": 0,
+      "size": 14998
      },
      {
       "name": "rar_cat_agent_skills_iterative_file_editing__f0b771bcadeb_agent.py",
@@ -5846,6 +6946,11 @@
       "size": 14196
      },
      {
+      "name": "rar_cat_agent_skills_knowledge_corpus_curator__3e99537753a3_agent.py",
+      "downloads": 0,
+      "size": 14922
+     },
+     {
       "name": "rar_cat_agent_skills_knowledge_corpus_curator__9cd40dd4196e_agent.py",
       "downloads": 0,
       "size": 14210
@@ -5854,6 +6959,11 @@
       "name": "rar_cat_agent_skills_knowledge_source_router__28de060ce9e8_agent.py",
       "downloads": 1,
       "size": 13279
+     },
+     {
+      "name": "rar_cat_agent_skills_knowledge_source_router__79ef4fa1cdd5_agent.py",
+      "downloads": 0,
+      "size": 14003
      },
      {
       "name": "rar_cat_agent_skills_knowledge_source_router__db7a12215fc7_agent.py",
@@ -5871,9 +6981,19 @@
       "size": 14295
      },
      {
+      "name": "rar_cat_agent_skills_kql_grounded_queries__929035cdfc24_agent.py",
+      "downloads": 0,
+      "size": 15014
+     },
+     {
       "name": "rar_cat_agent_skills_lab_column_mapper__0287bd0110c2_agent.py",
       "downloads": 1,
       "size": 14456
+     },
+     {
+      "name": "rar_cat_agent_skills_lab_column_mapper__406b3d125aec_agent.py",
+      "downloads": 0,
+      "size": 15169
      },
      {
       "name": "rar_cat_agent_skills_lab_column_mapper__c6fa47c74b40_agent.py",
@@ -5884,6 +7004,11 @@
       "name": "rar_cat_agent_skills_legal_for_cowork__55fe8728e3e7_agent.py",
       "downloads": 0,
       "size": 13770
+     },
+     {
+      "name": "rar_cat_agent_skills_legal_for_cowork__59edf10cabaf_agent.py",
+      "downloads": 0,
+      "size": 14444
      },
      {
       "name": "rar_cat_agent_skills_legal_for_cowork__8e782bba6f4b_agent.py",
@@ -5901,6 +7026,11 @@
       "size": 13787
      },
      {
+      "name": "rar_cat_agent_skills_linkedin_content_system__e89c508e9f7f_agent.py",
+      "downloads": 0,
+      "size": 14497
+     },
+     {
       "name": "rar_cat_agent_skills_linkedin_content_writer__5bb8b8019d02_agent.py",
       "downloads": 0,
       "size": 13791
@@ -5909,6 +7039,16 @@
       "name": "rar_cat_agent_skills_linkedin_content_writer__a6d7fa21211a_agent.py",
       "downloads": 1,
       "size": 13777
+     },
+     {
+      "name": "rar_cat_agent_skills_linkedin_content_writer__b9e7f47856cf_agent.py",
+      "downloads": 0,
+      "size": 14501
+     },
+     {
+      "name": "rar_cat_agent_skills_lookup_dataverse_table__0726484e3026_agent.py",
+      "downloads": 0,
+      "size": 14675
      },
      {
       "name": "rar_cat_agent_skills_lookup_dataverse_table__36bd01137abc_agent.py",
@@ -5931,6 +7071,11 @@
       "size": 14250
      },
      {
+      "name": "rar_cat_agent_skills_maintenance_triage__f94752239405_agent.py",
+      "downloads": 0,
+      "size": 14950
+     },
+     {
       "name": "rar_cat_agent_skills_mct_excellence_iq__4852bb090336_agent.py",
       "downloads": 0,
       "size": 14351
@@ -5939,6 +7084,11 @@
       "name": "rar_cat_agent_skills_mct_excellence_iq__5e72826d7dd2_agent.py",
       "downloads": 1,
       "size": 14337
+     },
+     {
+      "name": "rar_cat_agent_skills_mct_excellence_iq__ed4fc8164b86_agent.py",
+      "downloads": 0,
+      "size": 15049
      },
      {
       "name": "rar_cat_agent_skills_meeting_analyzer__9b13ab416edb_agent.py",
@@ -5951,6 +7101,11 @@
       "size": 14281
      },
      {
+      "name": "rar_cat_agent_skills_meeting_analyzer__a4f2be89f480_agent.py",
+      "downloads": 0,
+      "size": 14977
+     },
+     {
       "name": "rar_cat_agent_skills_meeting_moments_library_builder_cowork__707905b7527e_agent.py",
       "downloads": 0,
       "size": 14244
@@ -5961,9 +7116,19 @@
       "size": 14230
      },
      {
+      "name": "rar_cat_agent_skills_meeting_moments_library_builder_cowork__f8febbfe67bb_agent.py",
+      "downloads": 0,
+      "size": 14992
+     },
+     {
       "name": "rar_cat_agent_skills_microsoft_ai_platform_advisor__1aec873ffd97_agent.py",
       "downloads": 0,
       "size": 14325
+     },
+     {
+      "name": "rar_cat_agent_skills_microsoft_ai_platform_advisor__35cedc79e376_agent.py",
+      "downloads": 0,
+      "size": 15047
      },
      {
       "name": "rar_cat_agent_skills_microsoft_ai_platform_advisor__7f2dc23f9d0e_agent.py",
@@ -5976,6 +7141,11 @@
       "size": 14191
      },
      {
+      "name": "rar_cat_agent_skills_missed_meeting_recovery__5a3a008f70bc_agent.py",
+      "downloads": 0,
+      "size": 14901
+     },
+     {
       "name": "rar_cat_agent_skills_missed_meeting_recovery__7907051e160e_agent.py",
       "downloads": 1,
       "size": 14177
@@ -5986,9 +7156,19 @@
       "size": 13961
      },
      {
+      "name": "rar_cat_agent_skills_monte_carlo_analysis__64ae60d1ffd4_agent.py",
+      "downloads": 0,
+      "size": 14665
+     },
+     {
       "name": "rar_cat_agent_skills_monte_carlo_analysis__f49b373bef4d_agent.py",
       "downloads": 1,
       "size": 13947
+     },
+     {
+      "name": "rar_cat_agent_skills_nudge_for_response__1d1a53f0d071_agent.py",
+      "downloads": 0,
+      "size": 14791
      },
      {
       "name": "rar_cat_agent_skills_nudge_for_response__e427b4b346de_agent.py",
@@ -6011,14 +7191,29 @@
       "size": 13926
      },
      {
+      "name": "rar_cat_agent_skills_own_voice_builder__c92ad4194a89_agent.py",
+      "downloads": 0,
+      "size": 14624
+     },
+     {
       "name": "rar_cat_agent_skills_pattern_radar_automation__319cb185009c_agent.py",
       "downloads": 1,
       "size": 14096
      },
      {
+      "name": "rar_cat_agent_skills_pattern_radar_automation__ded42e2001f6_agent.py",
+      "downloads": 0,
+      "size": 14824
+     },
+     {
       "name": "rar_cat_agent_skills_pattern_radar_automation__ebf98f34af39_agent.py",
       "downloads": 0,
       "size": 14110
+     },
+     {
+      "name": "rar_cat_agent_skills_pattern_radar__141182565be6_agent.py",
+      "downloads": 0,
+      "size": 14553
      },
      {
       "name": "rar_cat_agent_skills_pattern_radar__24ee0eca80e5_agent.py",
@@ -6029,6 +7224,11 @@
       "name": "rar_cat_agent_skills_pattern_radar__90a634b339d0_agent.py",
       "downloads": 1,
       "size": 13849
+     },
+     {
+      "name": "rar_cat_agent_skills_pdf_table_data_conversion__177a02cf0b7b_agent.py",
+      "downloads": 0,
+      "size": 14768
      },
      {
       "name": "rar_cat_agent_skills_pdf_table_data_conversion__b40c530e10e5_agent.py",
@@ -6051,6 +7251,16 @@
       "size": 14242
      },
      {
+      "name": "rar_cat_agent_skills_persona_reaction_panel__f1769f0b90e1_agent.py",
+      "downloads": 0,
+      "size": 14964
+     },
+     {
+      "name": "rar_cat_agent_skills_phi_deidentifier__71776ab7cc07_agent.py",
+      "downloads": 0,
+      "size": 14828
+     },
+     {
       "name": "rar_cat_agent_skills_phi_deidentifier__77b48fe098a6_agent.py",
       "downloads": 1,
       "size": 14116
@@ -6061,6 +7271,11 @@
       "size": 14130
      },
      {
+      "name": "rar_cat_agent_skills_pov_line_generator__4c468c4e6fd3_agent.py",
+      "downloads": 0,
+      "size": 14427
+     },
+     {
       "name": "rar_cat_agent_skills_pov_line_generator__8ea95f0160c6_agent.py",
       "downloads": 0,
       "size": 13727
@@ -6069,6 +7284,11 @@
       "name": "rar_cat_agent_skills_pov_line_generator__a44620f4c73e_agent.py",
       "downloads": 1,
       "size": 13713
+     },
+     {
+      "name": "rar_cat_agent_skills_powerpoint_deck_designer__746babd18e7e_agent.py",
+      "downloads": 0,
+      "size": 14936
      },
      {
       "name": "rar_cat_agent_skills_powerpoint_deck_designer__b9c8aa7b2f30_agent.py",
@@ -6091,6 +7311,11 @@
       "size": 14199
      },
      {
+      "name": "rar_cat_agent_skills_power_automate_desktop_assessment__ef47f31a2383_agent.py",
+      "downloads": 0,
+      "size": 14943
+     },
+     {
       "name": "rar_cat_agent_skills_power_automate_documentation__0ebd4585afc3_agent.py",
       "downloads": 0,
       "size": 14457
@@ -6101,9 +7326,19 @@
       "size": 14443
      },
      {
+      "name": "rar_cat_agent_skills_power_automate_documentation__bc26367692d4_agent.py",
+      "downloads": 0,
+      "size": 15177
+     },
+     {
       "name": "rar_cat_agent_skills_power_bi_model_review__1d595d7c646f_agent.py",
       "downloads": 0,
       "size": 14202
+     },
+     {
+      "name": "rar_cat_agent_skills_power_bi_model_review__577a6d83bdcf_agent.py",
+      "downloads": 0,
+      "size": 14908
      },
      {
       "name": "rar_cat_agent_skills_power_bi_model_review__d2a0cd620bbd_agent.py",
@@ -6121,6 +7356,11 @@
       "size": 14166
      },
      {
+      "name": "rar_cat_agent_skills_power_platform_solution_compare__f7a8f4e95ffe_agent.py",
+      "downloads": 0,
+      "size": 14892
+     },
+     {
       "name": "rar_cat_agent_skills_pptx_template_applier__63c997896342_agent.py",
       "downloads": 1,
       "size": 13949
@@ -6131,14 +7371,29 @@
       "size": 13963
      },
      {
+      "name": "rar_cat_agent_skills_pptx_template_applier__aa28dab7a6a8_agent.py",
+      "downloads": 0,
+      "size": 14681
+     },
+     {
       "name": "rar_cat_agent_skills_presentation_talk_track_builder__00a450ded03c_agent.py",
       "downloads": 0,
       "size": 14282
      },
      {
+      "name": "rar_cat_agent_skills_presentation_talk_track_builder__b1b4fac13871_agent.py",
+      "downloads": 0,
+      "size": 15008
+     },
+     {
       "name": "rar_cat_agent_skills_presentation_talk_track_builder__f164a6beb6d9_agent.py",
       "downloads": 1,
       "size": 14268
+     },
+     {
+      "name": "rar_cat_agent_skills_prior_auth_assist__437c72ecaa89_agent.py",
+      "downloads": 0,
+      "size": 15005
      },
      {
       "name": "rar_cat_agent_skills_prior_auth_assist__6a5dd0d37373_agent.py",
@@ -6149,6 +7404,11 @@
       "name": "rar_cat_agent_skills_prior_auth_assist__ed4d636aba1d_agent.py",
       "downloads": 1,
       "size": 14275
+     },
+     {
+      "name": "rar_cat_agent_skills_process_sop_architect__03695cde11e9_agent.py",
+      "downloads": 0,
+      "size": 14538
      },
      {
       "name": "rar_cat_agent_skills_process_sop_architect__0b72c45158c8_agent.py",
@@ -6166,6 +7426,11 @@
       "size": 14513
      },
      {
+      "name": "rar_cat_agent_skills_product_content_catalog_enrichment__981d442733b2_agent.py",
+      "downloads": 0,
+      "size": 15263
+     },
+     {
       "name": "rar_cat_agent_skills_product_content_catalog_enrichment__d2ba04e6ad2c_agent.py",
       "downloads": 0,
       "size": 14527
@@ -6176,9 +7441,19 @@
       "size": 14038
      },
      {
+      "name": "rar_cat_agent_skills_project_planning_cowork__6cb5e9178364_agent.py",
+      "downloads": 0,
+      "size": 14734
+     },
+     {
       "name": "rar_cat_agent_skills_project_planning_cowork__fda97432aa0e_agent.py",
       "downloads": 1,
       "size": 14024
+     },
+     {
+      "name": "rar_cat_agent_skills_prompt_to_set_agenda__272c4eb5a472_agent.py",
+      "downloads": 0,
+      "size": 14841
      },
      {
       "name": "rar_cat_agent_skills_prompt_to_set_agenda__716fbe10c0d2_agent.py",
@@ -6201,9 +7476,19 @@
       "size": 13876
      },
      {
+      "name": "rar_cat_agent_skills_qr_code_builder__e7d9a23544d7_agent.py",
+      "downloads": 0,
+      "size": 14584
+     },
+     {
       "name": "rar_cat_agent_skills_quality_inspection__03fc93e8ddb4_agent.py",
       "downloads": 1,
       "size": 14311
+     },
+     {
+      "name": "rar_cat_agent_skills_quality_inspection__b830259cab07_agent.py",
+      "downloads": 0,
+      "size": 15059
      },
      {
       "name": "rar_cat_agent_skills_quality_inspection__debcd68567e8_agent.py",
@@ -6221,6 +7506,16 @@
       "size": 13598
      },
      {
+      "name": "rar_cat_agent_skills_redlining_content__81320b098d86_agent.py",
+      "downloads": 0,
+      "size": 14310
+     },
+     {
+      "name": "rar_cat_agent_skills_regulation_monitor__5c349fec4034_agent.py",
+      "downloads": 0,
+      "size": 15256
+     },
+     {
       "name": "rar_cat_agent_skills_regulation_monitor__90b6858f31a2_agent.py",
       "downloads": 0,
       "size": 14555
@@ -6236,9 +7531,19 @@
       "size": 14358
      },
      {
+      "name": "rar_cat_agent_skills_reg_submission_authoring__57a206cb463e_agent.py",
+      "downloads": 0,
+      "size": 15070
+     },
+     {
       "name": "rar_cat_agent_skills_reg_submission_authoring__eadd7e534e5d_agent.py",
       "downloads": 1,
       "size": 14344
+     },
+     {
+      "name": "rar_cat_agent_skills_reschedule_declined_1_1__45c7b0299535_agent.py",
+      "downloads": 0,
+      "size": 14986
      },
      {
       "name": "rar_cat_agent_skills_reschedule_declined_1_1__a25b2bf15e51_agent.py",
@@ -6256,6 +7561,11 @@
       "size": 14313
      },
      {
+      "name": "rar_cat_agent_skills_returns_refund_case__a8c36a722400_agent.py",
+      "downloads": 0,
+      "size": 15019
+     },
+     {
       "name": "rar_cat_agent_skills_returns_refund_case__fee378020df3_agent.py",
       "downloads": 1,
       "size": 14299
@@ -6271,6 +7581,11 @@
       "size": 13854
      },
      {
+      "name": "rar_cat_agent_skills_rich_html_presentation__97bebe041b3f_agent.py",
+      "downloads": 0,
+      "size": 14576
+     },
+     {
       "name": "rar_cat_agent_skills_root_cause_analysis__3dcddc303b36_agent.py",
       "downloads": 0,
       "size": 13858
@@ -6279,6 +7594,11 @@
       "name": "rar_cat_agent_skills_root_cause_analysis__83fd58afdc1f_agent.py",
       "downloads": 1,
       "size": 13844
+     },
+     {
+      "name": "rar_cat_agent_skills_root_cause_analysis__9595ee8c8c07_agent.py",
+      "downloads": 0,
+      "size": 14560
      },
      {
       "name": "rar_cat_agent_skills_route_map_visualizer__2f00ce5f28aa_agent.py",
@@ -6291,6 +7611,16 @@
       "size": 13824
      },
      {
+      "name": "rar_cat_agent_skills_route_map_visualizer__d4495dca5ea5_agent.py",
+      "downloads": 0,
+      "size": 14528
+     },
+     {
+      "name": "rar_cat_agent_skills_safety_incident_assist__2769c546d1f5_agent.py",
+      "downloads": 0,
+      "size": 14527
+     },
+     {
       "name": "rar_cat_agent_skills_safety_incident_assist__9ce6bc9815fc_agent.py",
       "downloads": 0,
       "size": 13819
@@ -6299,6 +7629,11 @@
       "name": "rar_cat_agent_skills_safety_incident_assist__d8e565af6fbc_agent.py",
       "downloads": 1,
       "size": 13805
+     },
+     {
+      "name": "rar_cat_agent_skills_sales_for_cowork__01ded5a6a784_agent.py",
+      "downloads": 0,
+      "size": 14252
      },
      {
       "name": "rar_cat_agent_skills_sales_for_cowork__53a76c145e2e_agent.py",
@@ -6316,9 +7651,19 @@
       "size": 14564
      },
      {
+      "name": "rar_cat_agent_skills_sap_power_platform_integration_architect__78ab1cbebc90_agent.py",
+      "downloads": 0,
+      "size": 15326
+     },
+     {
       "name": "rar_cat_agent_skills_sap_power_platform_integration_architect__d860fa39b604_agent.py",
       "downloads": 0,
       "size": 14578
+     },
+     {
+      "name": "rar_cat_agent_skills_scrollytelling_data__3b5b678419bb_agent.py",
+      "downloads": 0,
+      "size": 14270
      },
      {
       "name": "rar_cat_agent_skills_scrollytelling_data__6f807e260a52_agent.py",
@@ -6341,6 +7686,11 @@
       "size": 14055
      },
      {
+      "name": "rar_cat_agent_skills_semantic_pdf_image_extractor__c0096ba48878_agent.py",
+      "downloads": 0,
+      "size": 14789
+     },
+     {
       "name": "rar_cat_agent_skills_service_for_cowork__7df81f600fed_agent.py",
       "downloads": 1,
       "size": 13513
@@ -6351,9 +7701,19 @@
       "size": 13527
      },
      {
+      "name": "rar_cat_agent_skills_service_for_cowork__cc467f25778f_agent.py",
+      "downloads": 0,
+      "size": 14205
+     },
+     {
       "name": "rar_cat_agent_skills_sharepoint_file_creation__4884885dcf11_agent.py",
       "downloads": 0,
       "size": 13809
+     },
+     {
+      "name": "rar_cat_agent_skills_sharepoint_file_creation__575731809ac6_agent.py",
+      "downloads": 0,
+      "size": 14521
      },
      {
       "name": "rar_cat_agent_skills_sharepoint_file_creation__7b1b57ea4ab7_agent.py",
@@ -6371,9 +7731,19 @@
       "size": 13892
      },
      {
+      "name": "rar_cat_agent_skills_sharepoint_list_formatter__b2f4112e8598_agent.py",
+      "downloads": 0,
+      "size": 14606
+     },
+     {
       "name": "rar_cat_agent_skills_sharepoint_list_insight_report_generator__29a7c49ea3bc_agent.py",
       "downloads": 1,
       "size": 14516
+     },
+     {
+      "name": "rar_cat_agent_skills_sharepoint_list_insight_report_generator__dac1e7395e47_agent.py",
+      "downloads": 0,
+      "size": 15274
      },
      {
       "name": "rar_cat_agent_skills_sharepoint_list_insight_report_generator__e95243b27ef1_agent.py",
@@ -6386,6 +7756,11 @@
       "size": 14004
      },
      {
+      "name": "rar_cat_agent_skills_sharepoint_site_kit__2d2a554e38e7_agent.py",
+      "downloads": 0,
+      "size": 14720
+     },
+     {
       "name": "rar_cat_agent_skills_sharepoint_site_kit__5a0654ef24ae_agent.py",
       "downloads": 0,
       "size": 14018
@@ -6394,6 +7769,11 @@
       "name": "rar_cat_agent_skills_skill_authoring_coach__a60a4d9f25c6_agent.py",
       "downloads": 0,
       "size": 13831
+     },
+     {
+      "name": "rar_cat_agent_skills_skill_authoring_coach__ce0ef31efb8e_agent.py",
+      "downloads": 0,
+      "size": 14537
      },
      {
       "name": "rar_cat_agent_skills_skill_authoring_coach__d87d562cb6ff_agent.py",
@@ -6406,9 +7786,19 @@
       "size": 14313
      },
      {
+      "name": "rar_cat_agent_skills_spend_more_time_with_friends_and_family__8096c84be526_agent.py",
+      "downloads": 0,
+      "size": 15067
+     },
+     {
       "name": "rar_cat_agent_skills_spend_more_time_with_friends_and_family__b2db0472d146_agent.py",
       "downloads": 0,
       "size": 14327
+     },
+     {
+      "name": "rar_cat_agent_skills_stoic_negotiator__72bd74566a04_agent.py",
+      "downloads": 0,
+      "size": 14894
      },
      {
       "name": "rar_cat_agent_skills_stoic_negotiator__a44533d48aa1_agent.py",
@@ -6426,6 +7816,11 @@
       "size": 13607
      },
      {
+      "name": "rar_cat_agent_skills_store_associate_assist__1553adbc2573_agent.py",
+      "downloads": 0,
+      "size": 14316
+     },
+     {
       "name": "rar_cat_agent_skills_store_associate_assist__9060e24fd8cc_agent.py",
       "downloads": 1,
       "size": 13592
@@ -6441,6 +7836,16 @@
       "size": 14181
      },
      {
+      "name": "rar_cat_agent_skills_store_task_promotion_execution__cf9725025f33_agent.py",
+      "downloads": 0,
+      "size": 14924
+     },
+     {
+      "name": "rar_cat_agent_skills_study_flashcards__318f9c7269d7_agent.py",
+      "downloads": 0,
+      "size": 14524
+     },
+     {
       "name": "rar_cat_agent_skills_study_flashcards__6329ae44d614_agent.py",
       "downloads": 1,
       "size": 13814
@@ -6449,6 +7854,11 @@
       "name": "rar_cat_agent_skills_study_flashcards__fbab90e3fa31_agent.py",
       "downloads": 0,
       "size": 13828
+     },
+     {
+      "name": "rar_cat_agent_skills_style_analyzer__0e5e59909984_agent.py",
+      "downloads": 0,
+      "size": 14650
      },
      {
       "name": "rar_cat_agent_skills_style_analyzer__1363ed8c4602_agent.py",
@@ -6466,9 +7876,19 @@
       "size": 14095
      },
      {
+      "name": "rar_cat_agent_skills_supplier_disruption__cd830d80fe1b_agent.py",
+      "downloads": 0,
+      "size": 14811
+     },
+     {
       "name": "rar_cat_agent_skills_supplier_disruption__ce1a0c957ba5_agent.py",
       "downloads": 1,
       "size": 14081
+     },
+     {
+      "name": "rar_cat_agent_skills_template_based_document_generation__03883a3b5745_agent.py",
+      "downloads": 0,
+      "size": 14731
      },
      {
       "name": "rar_cat_agent_skills_template_based_document_generation__9b59a07ed740_agent.py",
@@ -6491,6 +7911,11 @@
       "size": 14444
      },
      {
+      "name": "rar_cat_agent_skills_time_expense_narrative_compliance__4be01c0fe569_agent.py",
+      "downloads": 0,
+      "size": 15182
+     },
+     {
       "name": "rar_cat_agent_skills_tool_tracer__548ad93d258a_agent.py",
       "downloads": 0,
       "size": 13770
@@ -6501,9 +7926,19 @@
       "size": 13756
      },
      {
+      "name": "rar_cat_agent_skills_tool_tracer__7f4aee1da143_agent.py",
+      "downloads": 0,
+      "size": 14456
+     },
+     {
       "name": "rar_cat_agent_skills_travel_cost_estimator__183b5866237d_agent.py",
       "downloads": 1,
       "size": 14271
+     },
+     {
+      "name": "rar_cat_agent_skills_travel_cost_estimator__92f6605f0f75_agent.py",
+      "downloads": 0,
+      "size": 14991
      },
      {
       "name": "rar_cat_agent_skills_travel_cost_estimator__fe9a7d9a1de7_agent.py",
@@ -6521,6 +7956,11 @@
       "size": 14039
      },
      {
+      "name": "rar_cat_agent_skills_vacation_urgent_forwarder__e6460a4169e2_agent.py",
+      "downloads": 0,
+      "size": 14767
+     },
+     {
       "name": "rar_cat_agent_skills_vendor_contract_risk_review__5da2d82c0186_agent.py",
       "downloads": 1,
       "size": 14305
@@ -6531,9 +7971,19 @@
       "size": 14319
      },
      {
+      "name": "rar_cat_agent_skills_vendor_contract_risk_review__85441ae0d6ad_agent.py",
+      "downloads": 0,
+      "size": 15037
+     },
+     {
       "name": "rar_cat_agent_skills_video_analysis_studio__045f616db819_agent.py",
       "downloads": 0,
       "size": 13972
+     },
+     {
+      "name": "rar_cat_agent_skills_video_analysis_studio__8002115c9bc6_agent.py",
+      "downloads": 0,
+      "size": 14679
      },
      {
       "name": "rar_cat_agent_skills_video_analysis_studio__a72d0c787461_agent.py",
@@ -6546,6 +7996,11 @@
       "size": 14132
      },
      {
+      "name": "rar_cat_agent_skills_wcag_power_platform__cf954b122dac_agent.py",
+      "downloads": 0,
+      "size": 14872
+     },
+     {
       "name": "rar_cat_agent_skills_wcag_power_platform__fcd22c913fc8_agent.py",
       "downloads": 1,
       "size": 14118
@@ -6554,6 +8009,11 @@
       "name": "rar_cat_agent_skills_what_to_use_when__0681bcf81547_agent.py",
       "downloads": 0,
       "size": 13884
+     },
+     {
+      "name": "rar_cat_agent_skills_what_to_use_when__150857fb38c6_agent.py",
+      "downloads": 0,
+      "size": 14580
      },
      {
       "name": "rar_cat_agent_skills_what_to_use_when__de37690c1408_agent.py",
@@ -6571,9 +8031,19 @@
       "size": 13947
      },
      {
+      "name": "rar_cat_agent_skills_whiteboard_to_infographic__f3cd4c382487_agent.py",
+      "downloads": 0,
+      "size": 14662
+     },
+     {
       "name": "rar_cat_agent_skills_wikipedia_human_style_writing__0c3a304fcdf1_agent.py",
       "downloads": 0,
       "size": 13914
+     },
+     {
+      "name": "rar_cat_agent_skills_wikipedia_human_style_writing__1b18f7b75120_agent.py",
+      "downloads": 0,
+      "size": 14639
      },
      {
       "name": "rar_cat_agent_skills_wikipedia_human_style_writing__ec40d454b5af_agent.py",
@@ -6591,6 +8061,11 @@
       "size": 13803
      },
      {
+      "name": "rar_cat_agent_skills_wild_fonts_showcase__fd6297de55c9_agent.py",
+      "downloads": 0,
+      "size": 14505
+     },
+     {
       "name": "rar_cat_agent_skills_workshop_pack_builder__49ae27f02a0b_agent.py",
       "downloads": 0,
       "size": 13884
@@ -6599,6 +8074,16 @@
       "name": "rar_cat_agent_skills_workshop_pack_builder__a6c782717cf4_agent.py",
       "downloads": 1,
       "size": 13870
+     },
+     {
+      "name": "rar_cat_agent_skills_workshop_pack_builder__e3d73d8b9f3e_agent.py",
+      "downloads": 0,
+      "size": 14590
+     },
+     {
+      "name": "rar_cat_agent_skills_work_brief__15055dc60208_agent.py",
+      "downloads": 0,
+      "size": 14323
      },
      {
       "name": "rar_cat_agent_skills_work_brief__3b957309d4ac_agent.py",
@@ -6621,6 +8106,11 @@
       "size": 13883
      },
      {
+      "name": "rar_cat_agent_skills_work_iq_signalboard__e9be7c0326f2_agent.py",
+      "downloads": 0,
+      "size": 14585
+     },
+     {
       "name": "rar_cat_agent_skills_work_iq_sphere__261d50ca70ad_agent.py",
       "downloads": 0,
       "size": 13705
@@ -6631,6 +8121,11 @@
       "size": 13691
      },
      {
+      "name": "rar_cat_agent_skills_work_iq_sphere__86333646851b_agent.py",
+      "downloads": 0,
+      "size": 14397
+     },
+     {
       "name": "rar_cat_agent_skills_work_order_assist__1b5471056805_agent.py",
       "downloads": 0,
       "size": 14285
@@ -6639,6 +8134,11 @@
       "name": "rar_cat_agent_skills_work_order_assist__2958936c1579_agent.py",
       "downloads": 1,
       "size": 14271
+     },
+     {
+      "name": "rar_cat_agent_skills_work_order_assist__42f1e5a651bd_agent.py",
+      "downloads": 0,
+      "size": 14989
      },
      {
       "name": "rar_discreetrappers_agent_generator__396da3af57b2_agent.py",
@@ -6994,6 +8494,11 @@
       "name": "rar_kody_w_microsoft_deck_studio__1ff2b23806ff_agent.py",
       "downloads": 1,
       "size": 40205
+     },
+     {
+      "name": "rar_kody_w_microsoft_deck_studio__ad59b5104bdb_agent.py",
+      "downloads": 0,
+      "size": 40483
      },
      {
       "name": "rar_kody_w_neuron_swarm__005dd703acae_agent.py",
@@ -8879,11 +10384,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 14.0,
+    "lines": 283,
+    "size_kb": 14.7,
     "added_at": "2026-08-11T09:43:05Z",
     "file": "agents/@cat-agent-skills/browser_uat_analyst_agent.py",
-    "description": "Run evidence-driven UAT on any browser-based app \u2014 Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app \u2014 with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config."
+    "description": "Points to \"Browser UAT Analyst\" in \"CAT Agent Skills\" and doesn't do it itself: Run evidence-driven UAT on any browser-based app \u2014 Copilot Studio, Power Platform, Dataverse, Dynamics 365, admin centres, or a custom web app \u2014 with Playwright execution, a screenshot evidence ledger, and failure classification that separates product defects from tenant config."
    },
    {
     "name": "@rapp/learn_new",
@@ -8930,11 +10435,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 14.1,
+    "lines": 283,
+    "size_kb": 14.8,
     "added_at": "2026-07-31T22:43:16-04:00",
     "file": "agents/@cat-agent-skills/lab_column_mapper_agent.py",
-    "description": "When a health system's lab results ingestion pipeline hits an unknown column header, this skill semantically matches the source column against the canonical clinical schema (LOINC-anchored), scoped by lab and clinical domain, and writes a suggested mapping to a Dataverse review queue for a clinical informatics steward to approve."
+    "description": "Points to \"Lab Column Mapper\" in \"CAT Agent Skills\" and doesn't do it itself: When a health system's lab results ingestion pipeline hits an unknown column header, this skill semantically matches the source column against the canonical clinical schema (LOINC-anchored), scoped by lab and clinical domain, and writes a suggested mapping to a Dataverse review queue for a clinical informatics steward to approve."
    },
    {
     "name": "@discreetRappers/rapp_pipeline_agent",
@@ -9279,11 +10784,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.8,
+    "lines": 283,
+    "size_kb": 14.5,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/agent_consolidation_planner_agent.py",
-    "description": "Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports."
+    "description": "Points to \"Agent Consolidation Planner\" in \"CAT Agent Skills\" and doesn't do it itself: Explore your agent inventory, review governance gaps, assess functional overlap, and discover line-of-business opportunities from supplied CSV exports."
    },
    {
     "name": "@cat-agent-skills/agentic_company_verification",
@@ -9296,11 +10801,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.9,
+    "lines": 283,
+    "size_kb": 14.6,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/agentic_company_verification_agent.py",
-    "description": "Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table."
+    "description": "Points to \"agentic-company-verification\" in \"CAT Agent Skills\" and doesn't do it itself: Verify UK companies via the Companies House API (status, number, incorporation date, SIC codes, officers, PSCs) and save them to the Dataverse account table."
    },
    {
     "name": "@cat-agent-skills/bc_dimensions_policy_designer",
@@ -9313,11 +10818,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.7,
+    "lines": 283,
+    "size_kb": 14.4,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/bc_dimensions_policy_designer_agent.py",
-    "description": "Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios."
+    "description": "Points to \"BC Dimensions Policy Designer\" in \"CAT Agent Skills\" and doesn't do it itself: Turn Business Central reporting needs into a dimension policy with defaults, restrictions, tradeoffs, and sandbox validation scenarios."
    },
    {
     "name": "@cat-agent-skills/bc_posting_setup_troubleshooter",
@@ -9330,11 +10835,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.7,
+    "lines": 283,
+    "size_kb": 14.4,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/bc_posting_setup_troubleshooter_agent.py",
-    "description": "Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps."
+    "description": "Points to \"BC Posting Setup Troubleshooter\" in \"CAT Agent Skills\" and doesn't do it itself: Trace Business Central posting errors to configuration evidence and produce a correction proposal with sandbox retest steps."
    },
    {
     "name": "@cat-agent-skills/bc_user_story_discovery",
@@ -9347,11 +10852,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.6,
+    "lines": 283,
+    "size_kb": 14.3,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/bc_user_story_discovery_agent.py",
-    "description": "Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria."
+    "description": "Points to \"Business Central User Story Discovery\" in \"CAT Agent Skills\" and doesn't do it itself: Turn workshop notes into a reviewable Business Central user story with testable acceptance criteria."
    },
    {
     "name": "@cat-agent-skills/d365_fo_batch_job_health",
@@ -9364,11 +10869,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 14.0,
+    "lines": 283,
+    "size_kb": 14.7,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/d365_fo_batch_job_health_agent.py",
-    "description": "Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers."
+    "description": "Points to \"D365 F&O Batch Job Health\" in \"CAT Agent Skills\" and doesn't do it itself: Turn a Dynamics 365 Finance & Operations batch job history export into a prioritized health report: busiest hours, overloaded and long-running jobs, failure hot spots, error bursts, colliding jobs and schedule fixes, with every finding backed by the numbers."
    },
    {
     "name": "@cat-agent-skills/dataverse_schema_reviewer",
@@ -9381,11 +10886,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.8,
+    "lines": 283,
+    "size_kb": 14.5,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/dataverse_schema_reviewer_agent.py",
-    "description": "Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices."
+    "description": "Points to \"Dataverse Schema Reviewer\" in \"CAT Agent Skills\" and doesn't do it itself: Audit Microsoft Dataverse table schemas, relationships, choice sets, and security boundaries against Power Platform best practices."
    },
    {
     "name": "@cat-agent-skills/hebrew_english_bidi",
@@ -9398,11 +10903,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.5,
+    "lines": 283,
+    "size_kb": 14.2,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/hebrew_english_bidi_agent.py",
-    "description": "Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability."
+    "description": "Points to \"Hebrew-English Bidi\" in \"CAT Agent Skills\" and doesn't do it itself: Create and repair mixed Hebrew-English text with format-aware RTL/LTR guidance for Office, Markdown, HTML, spreadsheets, email, and PDF while preserving logical order and editability."
    },
    {
     "name": "@cat-agent-skills/video_analysis_studio",
@@ -9415,11 +10920,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.6,
+    "lines": 283,
+    "size_kb": 14.3,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/video_analysis_studio_agent.py",
-    "description": "Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen."
+    "description": "Points to \"Video Analysis Studio\" in \"CAT Agent Skills\" and doesn't do it itself: Turn an existing demo recording into an evidence-backed talk track, a tightened edit, and a narrated or dubbed MP4, all grounded in what's actually on screen."
    },
    {
     "name": "@cat-agent-skills/wild_fonts_showcase",
@@ -9432,11 +10937,11 @@
     "score": 0,
     "reviews": 0,
     "rating": 0.0,
-    "lines": 272,
-    "size_kb": 13.5,
+    "lines": 283,
+    "size_kb": 14.2,
     "added_at": "2026-12-26T00:19:23Z",
     "file": "agents/@cat-agent-skills/wild_fonts_showcase_agent.py",
-    "description": "Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase."
+    "description": "Points to \"Wild Fonts Showcase\" in \"CAT Agent Skills\" and doesn't do it itself: Generate an electric five-page PDF specimen with four bundled Rubik Filtered fonts, or download the included default showcase."
    },
    {
     "name": "@kody-w/the_lantern_agent",
@@ -9514,7 +11019,7 @@
     "downloads": 26,
     "score": 0,
     "reviews": 0,
-    "lines": 45424,
+    "lines": 47261,
     "rating": 0.0
    },
    {
@@ -9523,7 +11028,7 @@
     "downloads": 0,
     "score": 0,
     "reviews": 0,
-    "lines": 26030,
+    "lines": 27075,
     "rating": 0.0
    },
    {
@@ -9532,7 +11037,7 @@
     "downloads": 7,
     "score": 1,
     "reviews": 1,
-    "lines": 75280,
+    "lines": 75284,
     "rating": 5.0
    },
    {
