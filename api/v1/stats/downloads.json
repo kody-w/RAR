@@ -6,383 +6,383 @@
   "agents": {
     "@aibast-library/account_intelligence": {
       "downloads": 2,
-      "file": "agent-downloads/rar_aibast_library_account_intelligence__c955403b6e7d_agent.py"
+      "file": "agent-downloads/rar_aibast_library_account_intelligence__5ab3d7843992_agent.py"
     },
     "@aibast-library/account_intelligence_orchestrator": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_account_intelligence_orchestrator__6ecdbb2adb65_agent.py"
+      "file": "agent-downloads/rar_aibast_library_account_intelligence_orchestrator__ec4dbe524935_agent.py"
     },
     "@aibast-library/account_messaging": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_account_messaging__bd2491aea4b0_agent.py"
+      "file": "agent-downloads/rar_aibast_library_account_messaging__5782551ccf79_agent.py"
     },
     "@aibast-library/account_risk_assessment": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_account_risk_assessment__09bebf1436e7_agent.py"
+      "file": "agent-downloads/rar_aibast_library_account_risk_assessment__731e1d4aaee5_agent.py"
     },
     "@aibast-library/action_prioritization": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_action_prioritization__03fafd533196_agent.py"
+      "file": "agent-downloads/rar_aibast_library_action_prioritization__260a9f59fbac_agent.py"
     },
     "@aibast-library/activity_gap": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_activity_gap__4cd19126dcff_agent.py"
+      "file": "agent-downloads/rar_aibast_library_activity_gap__fe70b84d2b24_agent.py"
     },
     "@aibast-library/ai_customer_assistant": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_ai_customer_assistant__20044a481c2d_agent.py"
+      "file": "agent-downloads/rar_aibast_library_ai_customer_assistant__87aaf2b45644_agent.py"
     },
     "@aibast-library/ask_hr": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_ask_hr__50cbf58c92cf_agent.py"
+      "file": "agent-downloads/rar_aibast_library_ask_hr__bbe78a7552e8_agent.py"
     },
     "@aibast-library/asset_maintenance_forecast": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_asset_maintenance_forecast__f1130f4f61d2_agent.py"
+      "file": "agent-downloads/rar_aibast_library_asset_maintenance_forecast__e2ff480cf241_agent.py"
     },
     "@aibast-library/benefits_enrollment_assistant": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_benefits_enrollment_assistant__445d87ca6be5_agent.py"
+      "file": "agent-downloads/rar_aibast_library_benefits_enrollment_assistant__cccf6e7b23b4_agent.py"
     },
     "@aibast-library/briefing_pack_builder": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_briefing_pack_builder__4b5a0b1747a9_agent.py"
+      "file": "agent-downloads/rar_aibast_library_briefing_pack_builder__f29fd278b118_agent.py"
     },
     "@aibast-library/build_materials_compliance": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_build_materials_compliance__4de09c39fca3_agent.py"
+      "file": "agent-downloads/rar_aibast_library_build_materials_compliance__8c2a1d6b9b24_agent.py"
     },
     "@aibast-library/building_permit_processing": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_building_permit_processing__0d8442f7a204_agent.py"
+      "file": "agent-downloads/rar_aibast_library_building_permit_processing__8b0d7ec8a37c_agent.py"
     },
     "@aibast-library/campaign_delivery_optimizer": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_campaign_delivery_optimizer__ab8b364d4c3f_agent.py"
+      "file": "agent-downloads/rar_aibast_library_campaign_delivery_optimizer__ed4c4d6003f6_agent.py"
     },
     "@aibast-library/care_gap_closure": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_care_gap_closure__d42368077529_agent.py"
+      "file": "agent-downloads/rar_aibast_library_care_gap_closure__f9fe1fea3851_agent.py"
     },
     "@aibast-library/cart_abandonment_recovery": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_cart_abandonment_recovery__b6b8ae620918_agent.py"
+      "file": "agent-downloads/rar_aibast_library_cart_abandonment_recovery__c3bbc1adcd3b_agent.py"
     },
     "@aibast-library/claims_processing": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_claims_processing__5dc490df0771_agent.py"
+      "file": "agent-downloads/rar_aibast_library_claims_processing__c9cdcf096064_agent.py"
     },
     "@aibast-library/client_health_score": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_client_health_score__055214fc57f3_agent.py"
+      "file": "agent-downloads/rar_aibast_library_client_health_score__5cd0f7b152ee_agent.py"
     },
     "@aibast-library/clinical_notes_summarizer": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_clinical_notes_summarizer__105732c05ae6_agent.py"
+      "file": "agent-downloads/rar_aibast_library_clinical_notes_summarizer__163d81ec46f5_agent.py"
     },
     "@aibast-library/competitive_intelligence": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_competitive_intelligence__a6848a4151ab_agent.py"
+      "file": "agent-downloads/rar_aibast_library_competitive_intelligence__ec71503113b4_agent.py"
     },
     "@aibast-library/content_launch_clearance": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_content_launch_clearance__1a5bfeb1cd0d_agent.py"
+      "file": "agent-downloads/rar_aibast_library_content_launch_clearance__444fc51113c0_agent.py"
     },
     "@aibast-library/contract_risk_review": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_contract_risk_review__5acb3eefbf84_agent.py"
+      "file": "agent-downloads/rar_aibast_library_contract_risk_review__5590f69f9f83_agent.py"
     },
     "@aibast-library/copilot_studio_deploy": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_copilot_studio_deploy__1fbbd9cacd71_agent.py"
+      "file": "agent-downloads/rar_aibast_library_copilot_studio_deploy__3457b2a1794f_agent.py"
     },
     "@aibast-library/cross_selling": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_cross_selling__722ef3f7570d_agent.py"
+      "file": "agent-downloads/rar_aibast_library_cross_selling__3fadb3d75b2d_agent.py"
     },
     "@aibast-library/customer_loyalty_rewards": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_customer_loyalty_rewards__283d7e14c54a_agent.py"
+      "file": "agent-downloads/rar_aibast_library_customer_loyalty_rewards__4502592d393d_agent.py"
     },
     "@aibast-library/customer_sentiment_churn": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_customer_sentiment_churn__4c9a853db973_agent.py"
+      "file": "agent-downloads/rar_aibast_library_customer_sentiment_churn__fff9d3b3250a_agent.py"
     },
     "@aibast-library/deal_competitor_intel": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_deal_competitor_intel__7f05c2326d3e_agent.py"
+      "file": "agent-downloads/rar_aibast_library_deal_competitor_intel__3d8051a0ff9a_agent.py"
     },
     "@aibast-library/deal_health_score": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_deal_health_score__0647c1d23be8_agent.py"
+      "file": "agent-downloads/rar_aibast_library_deal_health_score__008fe8c44b74_agent.py"
     },
     "@aibast-library/deal_progression": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_deal_progression__77ffd6e9bb5f_agent.py"
+      "file": "agent-downloads/rar_aibast_library_deal_progression__e0d105ee2863_agent.py"
     },
     "@aibast-library/deal_risk_assessment": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_deal_risk_assessment__b0222cc95203_agent.py"
+      "file": "agent-downloads/rar_aibast_library_deal_risk_assessment__a9854ae05a2d_agent.py"
     },
     "@aibast-library/deal_stakeholder_engagement": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_deal_stakeholder_engagement__5def8fadfac5_agent.py"
+      "file": "agent-downloads/rar_aibast_library_deal_stakeholder_engagement__8a9632943c57_agent.py"
     },
     "@aibast-library/deal_tracking": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_deal_tracking__611ea305e024_agent.py"
+      "file": "agent-downloads/rar_aibast_library_deal_tracking__7b4053d83ac7_agent.py"
     },
     "@aibast-library/emission_tracking": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_emission_tracking__e13765942ae7_agent.py"
+      "file": "agent-downloads/rar_aibast_library_emission_tracking__ae76fd738e6d_agent.py"
     },
     "@aibast-library/energy_regulatory_reporting": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_energy_regulatory_reporting__799c192ea311_agent.py"
+      "file": "agent-downloads/rar_aibast_library_energy_regulatory_reporting__612b7105a31b_agent.py"
     },
     "@aibast-library/engineering_standards_advisor": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_engineering_standards_advisor__168ad6aa8e94_agent.py"
+      "file": "agent-downloads/rar_aibast_library_engineering_standards_advisor__4871c9d7ed47_agent.py"
     },
     "@aibast-library/field_permit_to_work": {
       "downloads": 2,
-      "file": "agent-downloads/rar_aibast_library_field_permit_to_work__bfaf830675ac_agent.py"
+      "file": "agent-downloads/rar_aibast_library_field_permit_to_work__21de599ab19d_agent.py"
     },
     "@aibast-library/field_service_dispatch": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_field_service_dispatch__1feab4b29e58_agent.py"
+      "file": "agent-downloads/rar_aibast_library_field_service_dispatch__5d0693d48a90_agent.py"
     },
     "@aibast-library/financial_advisor_copilot": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_financial_advisor_copilot__de45f86869c8_agent.py"
+      "file": "agent-downloads/rar_aibast_library_financial_advisor_copilot__c6c578ca5716_agent.py"
     },
     "@aibast-library/first_time_fix": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_first_time_fix__4a0cff1f5cc2_agent.py"
+      "file": "agent-downloads/rar_aibast_library_first_time_fix__f52949de194d_agent.py"
     },
     "@aibast-library/fraud_detection_alert": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_fraud_detection_alert__4bd0f42a9ec3_agent.py"
+      "file": "agent-downloads/rar_aibast_library_fraud_detection_alert__0edd6189f640_agent.py"
     },
     "@aibast-library/fs_customer_onboarding": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_fs_customer_onboarding__53130186aafc_agent.py"
+      "file": "agent-downloads/rar_aibast_library_fs_customer_onboarding__c2a2856ccf45_agent.py"
     },
     "@aibast-library/fs_regulatory_compliance": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_fs_regulatory_compliance__3de566807fe0_agent.py"
+      "file": "agent-downloads/rar_aibast_library_fs_regulatory_compliance__d164a96f696e_agent.py"
     },
     "@aibast-library/grid_asset_maintenance": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_grid_asset_maintenance__67d369b36afa_agent.py"
+      "file": "agent-downloads/rar_aibast_library_grid_asset_maintenance__8875bf426e7e_agent.py"
     },
     "@aibast-library/grid_outage_response": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_grid_outage_response__a51b3fd52687_agent.py"
+      "file": "agent-downloads/rar_aibast_library_grid_outage_response__c414c1dfcb5d_agent.py"
     },
     "@aibast-library/industry_agent_generator": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_industry_agent_generator__42c39fbcfe30_agent.py"
+      "file": "agent-downloads/rar_aibast_library_industry_agent_generator__8b5dbd18209c_agent.py"
     },
     "@aibast-library/inventory_rebalancing": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_inventory_rebalancing__35e04309a6ca_agent.py"
+      "file": "agent-downloads/rar_aibast_library_inventory_rebalancing__e8e47c737f88_agent.py"
     },
     "@aibast-library/inventory_visibility": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_inventory_visibility__6947a99b6f21_agent.py"
+      "file": "agent-downloads/rar_aibast_library_inventory_visibility__7a0c573da420_agent.py"
     },
     "@aibast-library/license_renewal_expansion": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_license_renewal_expansion__86e73d6d7c46_agent.py"
+      "file": "agent-downloads/rar_aibast_library_license_renewal_expansion__45a9dbbcac28_agent.py"
     },
     "@aibast-library/live_event_launch_planner": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_live_event_launch_planner__e4d45ba5bcb8_agent.py"
+      "file": "agent-downloads/rar_aibast_library_live_event_launch_planner__015c739ce044_agent.py"
     },
     "@aibast-library/loan_origination_assistant": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_loan_origination_assistant__d3bed3e15a3d_agent.py"
+      "file": "agent-downloads/rar_aibast_library_loan_origination_assistant__c999bd099083_agent.py"
     },
     "@aibast-library/ma_target_sourcing": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_ma_target_sourcing__394fbca06a2b_agent.py"
+      "file": "agent-downloads/rar_aibast_library_ma_target_sourcing__01badf6ad724_agent.py"
     },
     "@aibast-library/maintenance_scheduling": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_maintenance_scheduling__5d693b0dab3c_agent.py"
+      "file": "agent-downloads/rar_aibast_library_maintenance_scheduling__f180c568bd6a_agent.py"
     },
     "@aibast-library/meeting_prep": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_meeting_prep__32f2165ba513_agent.py"
+      "file": "agent-downloads/rar_aibast_library_meeting_prep__45575baf75f6_agent.py"
     },
     "@aibast-library/next_best_action": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_next_best_action__28f4c6dc1a23_agent.py"
+      "file": "agent-downloads/rar_aibast_library_next_best_action__6beaba7776c9_agent.py"
     },
     "@aibast-library/omnichannel_engagement": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_omnichannel_engagement__12145e42b58d_agent.py"
+      "file": "agent-downloads/rar_aibast_library_omnichannel_engagement__a3b5c2a886c1_agent.py"
     },
     "@aibast-library/order_entry_validation": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_order_entry_validation__ea1b42679ef4_agent.py"
+      "file": "agent-downloads/rar_aibast_library_order_entry_validation__d8f556985b90_agent.py"
     },
     "@aibast-library/order_status_communication": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_order_status_communication__75babeb58e39_agent.py"
+      "file": "agent-downloads/rar_aibast_library_order_status_communication__3dbafc1527d6_agent.py"
     },
     "@aibast-library/patient_intake": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_patient_intake__3d70154a36cf_agent.py"
+      "file": "agent-downloads/rar_aibast_library_patient_intake__405b625c6bfd_agent.py"
     },
     "@aibast-library/payments_operations": {
       "downloads": 2,
-      "file": "agent-downloads/rar_aibast_library_payments_operations__b868bf894b8c_agent.py"
+      "file": "agent-downloads/rar_aibast_library_payments_operations__6885e225fa3a_agent.py"
     },
     "@aibast-library/permit_license_management": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_permit_license_management__ebd029e9bb53_agent.py"
+      "file": "agent-downloads/rar_aibast_library_permit_license_management__218f4b9a2aab_agent.py"
     },
     "@aibast-library/personalized_marketing": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_personalized_marketing__67b317ba4484_agent.py"
+      "file": "agent-downloads/rar_aibast_library_personalized_marketing__96c02db0f68b_agent.py"
     },
     "@aibast-library/personalized_shopping_assistant": {
       "downloads": 2,
-      "file": "agent-downloads/rar_aibast_library_personalized_shopping_assistant__506bddac2afd_agent.py"
+      "file": "agent-downloads/rar_aibast_library_personalized_shopping_assistant__688e9f08bb2f_agent.py"
     },
     "@aibast-library/pipeline_velocity": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_pipeline_velocity__a7769219dbea_agent.py"
+      "file": "agent-downloads/rar_aibast_library_pipeline_velocity__80926d52bb7e_agent.py"
     },
     "@aibast-library/portfolio_rebalancing": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_portfolio_rebalancing__525f0cd469c7_agent.py"
+      "file": "agent-downloads/rar_aibast_library_portfolio_rebalancing__c91f47693b9c_agent.py"
     },
     "@aibast-library/prior_authorization": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_prior_authorization__1c52bf635521_agent.py"
+      "file": "agent-downloads/rar_aibast_library_prior_authorization__25e96be43695_agent.py"
     },
     "@aibast-library/procurement_agent": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_procurement__89cd1e5730af_agent.py"
+      "file": "agent-downloads/rar_aibast_library_procurement__df148f18d6c0_agent.py"
     },
     "@aibast-library/procurement_supplier_collaboration": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_procurement_supplier_collaboration__4b16129225f9_agent.py"
+      "file": "agent-downloads/rar_aibast_library_procurement_supplier_collaboration__b7964435d74f_agent.py"
     },
     "@aibast-library/procurement_support": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_procurement_support__c0a150627522_agent.py"
+      "file": "agent-downloads/rar_aibast_library_procurement_support__470a520725ae_agent.py"
     },
     "@aibast-library/product_feedback_synthesizer": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_product_feedback_synthesizer__f7740184c76b_agent.py"
+      "file": "agent-downloads/rar_aibast_library_product_feedback_synthesizer__4650686dcf9c_agent.py"
     },
     "@aibast-library/production_line_optimization": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_production_line_optimization__d3071847fb90_agent.py"
+      "file": "agent-downloads/rar_aibast_library_production_line_optimization__a3b05101afd0_agent.py"
     },
     "@aibast-library/proposal_generation": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_proposal_generation__952a38ca2ea6_agent.py"
+      "file": "agent-downloads/rar_aibast_library_proposal_generation__a85b3a032327_agent.py"
     },
     "@aibast-library/public_correspondence_response": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_public_correspondence_response__dd58cc1d3f5b_agent.py"
+      "file": "agent-downloads/rar_aibast_library_public_correspondence_response__65d0aabfabaa_agent.py"
     },
     "@aibast-library/recorded_demo": {
       "downloads": 2,
-      "file": "agent-downloads/rar_aibast_library_recorded_demo__9136da18cf03_agent.py"
+      "file": "agent-downloads/rar_aibast_library_recorded_demo__728b8ac48df0_agent.py"
     },
     "@aibast-library/reporting_package_validation": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_reporting_package_validation__a44deb6554e1_agent.py"
+      "file": "agent-downloads/rar_aibast_library_reporting_package_validation__f7041441e493_agent.py"
     },
     "@aibast-library/resource_utilization": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_resource_utilization__8c63b8f0c991_agent.py"
+      "file": "agent-downloads/rar_aibast_library_resource_utilization__7e6b77688236_agent.py"
     },
     "@aibast-library/returns_complaints_resolution": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_returns_complaints_resolution__f103ae7874bd_agent.py"
+      "file": "agent-downloads/rar_aibast_library_returns_complaints_resolution__e90ec46fdd6f_agent.py"
     },
     "@aibast-library/revenue_forecast": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_revenue_forecast__606a5da8eb12_agent.py"
+      "file": "agent-downloads/rar_aibast_library_revenue_forecast__8af3ee11fc33_agent.py"
     },
     "@aibast-library/sales_qualification": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_sales_qualification__fdcf810419a9_agent.py"
+      "file": "agent-downloads/rar_aibast_library_sales_qualification__69a70b4dd477_agent.py"
     },
     "@aibast-library/solution_design_review": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_solution_design_review__3e0c2b01dd3f_agent.py"
+      "file": "agent-downloads/rar_aibast_library_solution_design_review__cf45040c6f27_agent.py"
     },
     "@aibast-library/staffing_territory_planning": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_staffing_territory_planning__d03cd9f80077_agent.py"
+      "file": "agent-downloads/rar_aibast_library_staffing_territory_planning__6849222e1252_agent.py"
     },
     "@aibast-library/stakeholder_intelligence": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_stakeholder_intelligence__89cab2787ed9_agent.py"
+      "file": "agent-downloads/rar_aibast_library_stakeholder_intelligence__74753bfe0b60_agent.py"
     },
     "@aibast-library/stalled_deal_detection": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_stalled_deal_detection__af45e1e00705_agent.py"
+      "file": "agent-downloads/rar_aibast_library_stalled_deal_detection__06fc026f5722_agent.py"
     },
     "@aibast-library/store_associate_copilot": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_store_associate_copilot__4958cc6efeeb_agent.py"
+      "file": "agent-downloads/rar_aibast_library_store_associate_copilot__2945185f8631_agent.py"
     },
     "@aibast-library/supplier_claim_engagement": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_supplier_claim_engagement__93bca25dcd8f_agent.py"
+      "file": "agent-downloads/rar_aibast_library_supplier_claim_engagement__229e19e027b2_agent.py"
     },
     "@aibast-library/supplier_risk_monitoring": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_supplier_risk_monitoring__516ab85b61fd_agent.py"
+      "file": "agent-downloads/rar_aibast_library_supplier_risk_monitoring__cea780de257e_agent.py"
     },
     "@aibast-library/supply_chain_disruption_alert": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_supply_chain_disruption_alert__f54c6dce05ec_agent.py"
+      "file": "agent-downloads/rar_aibast_library_supply_chain_disruption_alert__b140dda7c30a_agent.py"
     },
     "@aibast-library/tiered_huddle_board": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_tiered_huddle_board__b44f8c034ead_agent.py"
+      "file": "agent-downloads/rar_aibast_library_tiered_huddle_board__792b3ebc8c29_agent.py"
     },
     "@aibast-library/time_entry_billing": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_time_entry_billing__e001d049f459_agent.py"
+      "file": "agent-downloads/rar_aibast_library_time_entry_billing__d570c56ea7df_agent.py"
     },
     "@aibast-library/underwriting_support": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_underwriting_support__a9bfda2e9b66_agent.py"
+      "file": "agent-downloads/rar_aibast_library_underwriting_support__ef5a0b3ba3be_agent.py"
     },
     "@aibast-library/utility_billing_assistance": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_utility_billing_assistance__13cd16954112_agent.py"
+      "file": "agent-downloads/rar_aibast_library_utility_billing_assistance__2bb08b6aca3f_agent.py"
     },
     "@aibast-library/warranty_registration": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_warranty_registration__69862ebeb754_agent.py"
+      "file": "agent-downloads/rar_aibast_library_warranty_registration__a6eb1165d212_agent.py"
     },
     "@aibast-library/wealth_insights_generator": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_wealth_insights_generator__f9254d3006e3_agent.py"
+      "file": "agent-downloads/rar_aibast_library_wealth_insights_generator__9e0060403af2_agent.py"
     },
     "@aibast-library/win_loss_analysis": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_win_loss_analysis__f17a23592354_agent.py"
+      "file": "agent-downloads/rar_aibast_library_win_loss_analysis__fa5465535438_agent.py"
     },
     "@aibast-library/win_probability": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_win_probability__bbef26689263_agent.py"
+      "file": "agent-downloads/rar_aibast_library_win_probability__2e620d6a4c60_agent.py"
     },
     "@aibast-library/workshop": {
       "downloads": 1,
-      "file": "agent-downloads/rar_aibast_library_workshop__15b4728a6b72_agent.py"
+      "file": "agent-downloads/rar_aibast_library_workshop__7a434ef45c27_agent.py"
     },
     "@bill/neuron_agent": {
       "downloads": 2,
@@ -397,767 +397,767 @@
     "@cat-agent-skills/accessibility_pass": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_accessibility_pass_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_accessibility_pass__442c37619aa9_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_accessibility_pass__ab1b86c6330b_agent.py"
     },
     "@cat-agent-skills/accounting_for_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_accounting_for_cowork__27adcb4be82b_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_accounting_for_cowork__a8d258dad314_agent.py"
     },
     "@cat-agent-skills/acroform_writer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_acroform_writer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_acroform_writer__0c3e422a12fd_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_acroform_writer__124a2d644d3c_agent.py"
     },
     "@cat-agent-skills/action_items_todo": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_action_items_todo_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_action_items_todo__ad543970d4bf_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_action_items_todo__dc813b5df959_agent.py"
     },
     "@cat-agent-skills/agent_consolidation_planner": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_agent_consolidation_planner__cf563f985072_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_agent_consolidation_planner__ec93b1fd8699_agent.py"
     },
     "@cat-agent-skills/agent_evaluation_designer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_agent_evaluation_designer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_agent_evaluation_designer__764a5bcaec3a_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_agent_evaluation_designer__e9a662cedc98_agent.py"
     },
     "@cat-agent-skills/agent_harness_explorer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_agent_harness_explorer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_agent_harness_explorer__70159f6ee5b1_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_agent_harness_explorer__612d5feff93d_agent.py"
     },
     "@cat-agent-skills/agent_performance_triage": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_agent_performance_triage_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_agent_performance_triage__3c576e2c8b67_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_agent_performance_triage__461c4274d38f_agent.py"
     },
     "@cat-agent-skills/agent_rai_impact_assessment": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_agent_rai_impact_assessment__91cdef0024a5_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_agent_rai_impact_assessment__53c279966e32_agent.py"
     },
     "@cat-agent-skills/agent_red_team": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_agent_red_team_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_agent_red_team__31922ddcb7d0_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_agent_red_team__a397e64c5a67_agent.py"
     },
     "@cat-agent-skills/agentic_company_verification": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_agentic_company_verification__96d60a975a3c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_agentic_company_verification__2303effa7817_agent.py"
     },
     "@cat-agent-skills/agentic_transformation_advisor": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_agentic_transformation_advisor__09ebe5ba2a3f_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_agentic_transformation_advisor__dc88e37ee0c1_agent.py"
     },
     "@cat-agent-skills/ai_demo_assistant": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_ai_demo_assistant_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_ai_demo_assistant__2e8144519f9b_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_ai_demo_assistant__d5b13b30df2f_agent.py"
     },
     "@cat-agent-skills/ai_first_process_redesign": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_ai_first_process_redesign_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_ai_first_process_redesign__f6803abe77da_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_ai_first_process_redesign__2fc67bb2e7e0_agent.py"
     },
     "@cat-agent-skills/ai_usecase_assessment": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_ai_usecase_assessment_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_ai_usecase_assessment__734981b46016_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_ai_usecase_assessment__281ddb9f2398_agent.py"
     },
     "@cat-agent-skills/anonymised_case_study_writer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_anonymised_case_study_writer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_anonymised_case_study_writer__294857d10ab3_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_anonymised_case_study_writer__a6843761824f_agent.py"
     },
     "@cat-agent-skills/awaiting_reply": {
       "downloads": 2,
       "asset": "rar_cat_agent_skills_awaiting_reply_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_awaiting_reply__11c0fc3ba054_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_awaiting_reply__c6e17cfb5786_agent.py"
     },
     "@cat-agent-skills/b2b_outreach_suite": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_b2b_outreach_suite_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_b2b_outreach_suite__f26cb266230c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_b2b_outreach_suite__41e3a3d0cc4f_agent.py"
     },
     "@cat-agent-skills/bc_dimensions_policy_designer": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_bc_dimensions_policy_designer__007ed9f32b5a_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_bc_dimensions_policy_designer__5ce2e7299f08_agent.py"
     },
     "@cat-agent-skills/bc_posting_setup_troubleshooter": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_bc_posting_setup_troubleshooter__0952d3ff1d74_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_bc_posting_setup_troubleshooter__475b856459b6_agent.py"
     },
     "@cat-agent-skills/bc_user_story_discovery": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_bc_user_story_discovery__9f31cfdde9b9_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_bc_user_story_discovery__4d364fb30a8c_agent.py"
     },
     "@cat-agent-skills/blog_content_auditor": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_blog_content_auditor_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_blog_content_auditor__281734313fa0_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_blog_content_auditor__437cef0da566_agent.py"
     },
     "@cat-agent-skills/blog_post_structure_pass": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_blog_post_structure_pass_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_blog_post_structure_pass__e17d06ea18c5_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_blog_post_structure_pass__d373b058e852_agent.py"
     },
     "@cat-agent-skills/booth_loop_video": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_booth_loop_video_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_booth_loop_video__a19cad9644f6_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_booth_loop_video__9aef92319a4d_agent.py"
     },
     "@cat-agent-skills/brand_template_enforcer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_brand_template_enforcer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_brand_template_enforcer__72355cd9bc44_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_brand_template_enforcer__314af61aa7bc_agent.py"
     },
     "@cat-agent-skills/brand_voice_pass": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_brand_voice_pass_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_brand_voice_pass__7a31be6b854d_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_brand_voice_pass__725b2ef9a952_agent.py"
     },
     "@cat-agent-skills/breathing_room": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_breathing_room_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_breathing_room__916bdb243e63_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_breathing_room__d02985e893ab_agent.py"
     },
     "@cat-agent-skills/browser_uat_analyst": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_browser_uat_analyst_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_browser_uat_analyst__96f6f700499b_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_browser_uat_analyst__700a6ff594a1_agent.py"
     },
     "@cat-agent-skills/business_os": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_business_os_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_business_os__84c2cd7e4ac7_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_business_os__c6a7e170a8cc_agent.py"
     },
     "@cat-agent-skills/call_for_speakers_digest": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_call_for_speakers_digest_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_call_for_speakers_digest__36f6e945e6a6_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_call_for_speakers_digest__6f4a29b3efa9_agent.py"
     },
     "@cat-agent-skills/campaign_deck_builder": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_campaign_deck_builder_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_campaign_deck_builder__9163a98ec24c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_campaign_deck_builder__405e427ae829_agent.py"
     },
     "@cat-agent-skills/capital_markets_for_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_capital_markets_for_cowork__be43f857e23f_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_capital_markets_for_cowork__1847a61b08fd_agent.py"
     },
     "@cat-agent-skills/chart_builder": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_chart_builder_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_chart_builder__b4172ea4de36_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_chart_builder__36ab3f50a235_agent.py"
     },
     "@cat-agent-skills/classic_text_adventure": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_classic_text_adventure_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_classic_text_adventure__9e8792b3313d_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_classic_text_adventure__467cc8beafb9_agent.py"
     },
     "@cat-agent-skills/clinical_documentation_companion": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_clinical_documentation_companion__0dd7b10c4d47_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_clinical_documentation_companion__c5d13f7fb374_agent.py"
     },
     "@cat-agent-skills/clipchamp_video": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_clipchamp_video_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_clipchamp_video__ba2cb966dade_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_clipchamp_video__6c7d3c76c56f_agent.py"
     },
     "@cat-agent-skills/clt_hr_assistant": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_clt_hr_assistant_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_clt_hr_assistant__c3ab2caac937_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_clt_hr_assistant__6880a7c645b9_agent.py"
     },
     "@cat-agent-skills/commenting_content": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_commenting_content_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_commenting_content__0b1c53aa3c45_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_commenting_content__60f059b56dcb_agent.py"
     },
     "@cat-agent-skills/competitive_battlecard_builder": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_competitive_battlecard_builder_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_competitive_battlecard_builder__80dd6bf4f922_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_competitive_battlecard_builder__2624fe2d0fcc_agent.py"
     },
     "@cat-agent-skills/conditional_chat_reminder": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_conditional_chat_reminder_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_conditional_chat_reminder__ea035a8fdc38_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_conditional_chat_reminder__ee9160760319_agent.py"
     },
     "@cat-agent-skills/conference_session_abstract_pack": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_conference_session_abstract_pack_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_conference_session_abstract_pack__57398500a806_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_conference_session_abstract_pack__7ee5e513d192_agent.py"
     },
     "@cat-agent-skills/content_quality_auditor": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_content_quality_auditor_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_content_quality_auditor__e03b0973d638_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_content_quality_auditor__fc0d707f2268_agent.py"
     },
     "@cat-agent-skills/copilot_agent_advisor": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_copilot_agent_advisor_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_agent_advisor__bd4be284158b_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_agent_advisor__aeeaff74836e_agent.py"
     },
     "@cat-agent-skills/copilot_agents_news_scout": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_copilot_agents_news_scout_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_agents_news_scout__385dabdb91c1_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_agents_news_scout__5e8e2ba308f9_agent.py"
     },
     "@cat-agent-skills/copilot_api_plugin_readiness": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_api_plugin_readiness__650658a15afd_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_api_plugin_readiness__3dfb9ee44e92_agent.py"
     },
     "@cat-agent-skills/copilot_studio_adaptive_card_builder": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_adaptive_card_builder__bf8f45898b4c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_adaptive_card_builder__b9527be31386_agent.py"
     },
     "@cat-agent-skills/copilot_studio_agent_inventory_audit": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_agent_inventory_audit__74e9db358140_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_agent_inventory_audit__f5fba6468b64_agent.py"
     },
     "@cat-agent-skills/copilot_studio_agent_test": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_copilot_studio_agent_test_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_agent_test__d3e2d380f079_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_agent_test__3b25ab91ea94_agent.py"
     },
     "@cat-agent-skills/copilot_studio_harness_picker": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_copilot_studio_harness_picker_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_harness_picker__e5a70b7dc1b0_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_harness_picker__2e9aa23ed225_agent.py"
     },
     "@cat-agent-skills/copilot_studio_knowledge_readiness": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_copilot_studio_knowledge_readiness_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_knowledge_readiness__5b4bf11d0089_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_knowledge_readiness__dd44acabcb8a_agent.py"
     },
     "@cat-agent-skills/copilot_studio_mcp_readiness": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_mcp_readiness__3eb96584777c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_mcp_readiness__20de03bb56eb_agent.py"
     },
     "@cat-agent-skills/copilot_studio_test_planner": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_copilot_studio_test_planner_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_test_planner__1b2316c4b9d5_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_test_planner__1592f1ace919_agent.py"
     },
     "@cat-agent-skills/copilot_studio_topic_blueprint": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_copilot_studio_topic_blueprint_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_topic_blueprint__06ac8f30679c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_copilot_studio_topic_blueprint__5c94b9bac9ee_agent.py"
     },
     "@cat-agent-skills/cowork_consumption_advisor": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_cowork_consumption_advisor__e882e573d2c0_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_cowork_consumption_advisor__e870719a388a_agent.py"
     },
     "@cat-agent-skills/cowork_plugin_engineer": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_cowork_plugin_engineer__5de6abc7e24a_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_cowork_plugin_engineer__ad64cab8e2b3_agent.py"
     },
     "@cat-agent-skills/cowork_use_case_one_pager": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_cowork_use_case_one_pager_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_cowork_use_case_one_pager__c4a26da6954b_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_cowork_use_case_one_pager__7b7f9f0201e6_agent.py"
     },
     "@cat-agent-skills/create_copilot_adoption_dashboard": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_create_copilot_adoption_dashboard__c607e7c19133_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_create_copilot_adoption_dashboard__6648d387fcfa_agent.py"
     },
     "@cat-agent-skills/customer_service_order_support": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_customer_service_order_support__06fd9eabe0b4_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_customer_service_order_support__a5073d5e5b68_agent.py"
     },
     "@cat-agent-skills/d365_fo_batch_job_health": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_d365_fo_batch_job_health__bb79cc6f4829_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_d365_fo_batch_job_health__b9f8c79297a7_agent.py"
     },
     "@cat-agent-skills/dataverse_schema_reviewer": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_dataverse_schema_reviewer__8107a6bcfac8_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_dataverse_schema_reviewer__4acaebeeca31_agent.py"
     },
     "@cat-agent-skills/deliverable_review_quality_gate": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_deliverable_review_quality_gate__b26ba40afa01_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_deliverable_review_quality_gate__6e85e09f51e1_agent.py"
     },
     "@cat-agent-skills/denials_appeals_response": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_denials_appeals_response__102c2ee82b29_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_denials_appeals_response__2d7bf346daec_agent.py"
     },
     "@cat-agent-skills/discharge_care_transition": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_discharge_care_transition__8a3f112be168_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_discharge_care_transition__0ffc8f9311c5_agent.py"
     },
     "@cat-agent-skills/doc_format_converter": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_doc_format_converter_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_doc_format_converter__2c8a6d97ae76_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_doc_format_converter__15f99e3f9da5_agent.py"
     },
     "@cat-agent-skills/education_for_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_education_for_cowork__c421d72cc3f6_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_education_for_cowork__304c3d8c07f8_agent.py"
     },
     "@cat-agent-skills/engagement_closeout_knowledge_harvest": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_engagement_closeout_knowledge_harvest__f01d0cff72f4_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_engagement_closeout_knowledge_harvest__123c088b97cf_agent.py"
     },
     "@cat-agent-skills/engagement_mobilization_onboarding_pack": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_engagement_mobilization_onboarding_pack__c1f516c7424e_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_engagement_mobilization_onboarding_pack__03bd46b3cfce_agent.py"
     },
     "@cat-agent-skills/engagement_staffing_bench_match": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_engagement_staffing_bench_match__251427ef9ff8_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_engagement_staffing_bench_match__6b10b8864979_agent.py"
     },
     "@cat-agent-skills/enterprise_agent_design_authority": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_enterprise_agent_design_authority_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_enterprise_agent_design_authority__981d0a7ef8a5_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_enterprise_agent_design_authority__8775c973413d_agent.py"
     },
     "@cat-agent-skills/eu_greenwashing_analysis": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_eu_greenwashing_analysis_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_eu_greenwashing_analysis__f3c2704b39c7_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_eu_greenwashing_analysis__228d777372aa_agent.py"
     },
     "@cat-agent-skills/exam_prep_learning_plan_builder": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_exam_prep_learning_plan_builder_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_exam_prep_learning_plan_builder__f8eb6a903f23_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_exam_prep_learning_plan_builder__3b24cf53678e_agent.py"
     },
     "@cat-agent-skills/explainer_video": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_explainer_video_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_explainer_video__00a0778f3771_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_explainer_video__39cc0a37d936_agent.py"
     },
     "@cat-agent-skills/finance_for_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_finance_for_cowork__7d8bafa66211_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_finance_for_cowork__07b9f66b7748_agent.py"
     },
     "@cat-agent-skills/financial_statement_spreading": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_financial_statement_spreading__018b375b2e68_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_financial_statement_spreading__31f6b97e36dd_agent.py"
     },
     "@cat-agent-skills/fsi_asset_management": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_fsi_asset_management__6fa476c6b94a_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_fsi_asset_management__3645237bb4bb_agent.py"
     },
     "@cat-agent-skills/fsi_commercial_banking": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_fsi_commercial_banking__fdd4f4be4929_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_fsi_commercial_banking__2647d9b34640_agent.py"
     },
     "@cat-agent-skills/fsi_risk_and_compliance": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_fsi_risk_and_compliance__f58d082fe3a3_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_fsi_risk_and_compliance__51fc77e12501_agent.py"
     },
     "@cat-agent-skills/gantt_chart_generator": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_gantt_chart_generator_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_gantt_chart_generator__d17de576e4d1_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_gantt_chart_generator__8a05e7a01d1f_agent.py"
     },
     "@cat-agent-skills/generating_podcast_script": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_generating_podcast_script_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_generating_podcast_script__cff2750f901c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_generating_podcast_script__a7a4130e3750_agent.py"
     },
     "@cat-agent-skills/global_greenwashing_claim_auditor": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_global_greenwashing_claim_auditor_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_global_greenwashing_claim_auditor__1478e29d985a_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_global_greenwashing_claim_auditor__8b970131806f_agent.py"
     },
     "@cat-agent-skills/grab_my_files": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_grab_my_files_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_grab_my_files__83d29451ff0f_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_grab_my_files__69b8973489c1_agent.py"
     },
     "@cat-agent-skills/hebrew_english_bidi": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_hebrew_english_bidi__cde15c88920c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_hebrew_english_bidi__b9bc98aa54d8_agent.py"
     },
     "@cat-agent-skills/holiday_recap": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_holiday_recap_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_holiday_recap__a4c217584326_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_holiday_recap__d31a72fe2c8a_agent.py"
     },
     "@cat-agent-skills/idea_refiner": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_idea_refiner_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_idea_refiner__4301439aca61_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_idea_refiner__41919b74f37a_agent.py"
     },
     "@cat-agent-skills/inbox_triage": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_inbox_triage__048367890d49_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_inbox_triage__e1353fae8e5e_agent.py"
     },
     "@cat-agent-skills/institutional_knowledge": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_institutional_knowledge_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_institutional_knowledge__66023058cff8_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_institutional_knowledge__9de905e888af_agent.py"
     },
     "@cat-agent-skills/iterative_file_editing": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_iterative_file_editing_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_iterative_file_editing__f0b771bcadeb_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_iterative_file_editing__876610dd12ac_agent.py"
     },
     "@cat-agent-skills/knowledge_corpus_curator": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_knowledge_corpus_curator_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_knowledge_corpus_curator__9cd40dd4196e_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_knowledge_corpus_curator__3e99537753a3_agent.py"
     },
     "@cat-agent-skills/knowledge_source_router": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_knowledge_source_router_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_knowledge_source_router__db7a12215fc7_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_knowledge_source_router__79ef4fa1cdd5_agent.py"
     },
     "@cat-agent-skills/kql_grounded_queries": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_kql_grounded_queries__7daf485d3c33_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_kql_grounded_queries__929035cdfc24_agent.py"
     },
     "@cat-agent-skills/lab_column_mapper": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_lab_column_mapper_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_lab_column_mapper__c6fa47c74b40_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_lab_column_mapper__406b3d125aec_agent.py"
     },
     "@cat-agent-skills/legal_for_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_legal_for_cowork__55fe8728e3e7_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_legal_for_cowork__59edf10cabaf_agent.py"
     },
     "@cat-agent-skills/linkedin_content_system": {
       "downloads": 2,
       "asset": "rar_cat_agent_skills_linkedin_content_system_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_linkedin_content_system__4e44f9e7632b_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_linkedin_content_system__e89c508e9f7f_agent.py"
     },
     "@cat-agent-skills/linkedin_content_writer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_linkedin_content_writer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_linkedin_content_writer__5bb8b8019d02_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_linkedin_content_writer__b9e7f47856cf_agent.py"
     },
     "@cat-agent-skills/lookup_dataverse_table": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_lookup_dataverse_table_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_lookup_dataverse_table__36bd01137abc_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_lookup_dataverse_table__0726484e3026_agent.py"
     },
     "@cat-agent-skills/maintenance_triage": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_maintenance_triage__4b6313c5d9be_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_maintenance_triage__f94752239405_agent.py"
     },
     "@cat-agent-skills/mct_excellence_iq": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_mct_excellence_iq_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_mct_excellence_iq__4852bb090336_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_mct_excellence_iq__ed4fc8164b86_agent.py"
     },
     "@cat-agent-skills/meeting_analyzer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_meeting_analyzer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_meeting_analyzer__9c35426fc8f9_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_meeting_analyzer__a4f2be89f480_agent.py"
     },
     "@cat-agent-skills/meeting_moments_library_builder_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_meeting_moments_library_builder_cowork__707905b7527e_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_meeting_moments_library_builder_cowork__f8febbfe67bb_agent.py"
     },
     "@cat-agent-skills/microsoft_ai_platform_advisor": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_microsoft_ai_platform_advisor_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_microsoft_ai_platform_advisor__1aec873ffd97_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_microsoft_ai_platform_advisor__35cedc79e376_agent.py"
     },
     "@cat-agent-skills/missed_meeting_recovery": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_missed_meeting_recovery__409dbc8d3c52_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_missed_meeting_recovery__5a3a008f70bc_agent.py"
     },
     "@cat-agent-skills/monte_carlo_analysis": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_monte_carlo_analysis_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_monte_carlo_analysis__47920a483e73_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_monte_carlo_analysis__64ae60d1ffd4_agent.py"
     },
     "@cat-agent-skills/nudge_for_response": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_nudge_for_response__e427b4b346de_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_nudge_for_response__1d1a53f0d071_agent.py"
     },
     "@cat-agent-skills/own_voice_builder": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_own_voice_builder_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_own_voice_builder__c2e8654e6ce1_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_own_voice_builder__c92ad4194a89_agent.py"
     },
     "@cat-agent-skills/pattern_radar": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_pattern_radar_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_pattern_radar__24ee0eca80e5_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_pattern_radar__141182565be6_agent.py"
     },
     "@cat-agent-skills/pattern_radar_automation": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_pattern_radar_automation_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_pattern_radar_automation__ebf98f34af39_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_pattern_radar_automation__ded42e2001f6_agent.py"
     },
     "@cat-agent-skills/pdf_table_data_conversion": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_pdf_table_data_conversion_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_pdf_table_data_conversion__b40c530e10e5_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_pdf_table_data_conversion__177a02cf0b7b_agent.py"
     },
     "@cat-agent-skills/persona_reaction_panel": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_persona_reaction_panel_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_persona_reaction_panel__6b0c994c3fa9_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_persona_reaction_panel__f1769f0b90e1_agent.py"
     },
     "@cat-agent-skills/phi_deidentifier": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_phi_deidentifier_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_phi_deidentifier__ef5b3fe4eec0_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_phi_deidentifier__71776ab7cc07_agent.py"
     },
     "@cat-agent-skills/pov_line_generator": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_pov_line_generator_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_pov_line_generator__8ea95f0160c6_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_pov_line_generator__4c468c4e6fd3_agent.py"
     },
     "@cat-agent-skills/power_automate_desktop_assessment": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_power_automate_desktop_assessment_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_power_automate_desktop_assessment__631123141f87_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_power_automate_desktop_assessment__ef47f31a2383_agent.py"
     },
     "@cat-agent-skills/power_automate_documentation": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_power_automate_documentation_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_power_automate_documentation__0ebd4585afc3_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_power_automate_documentation__bc26367692d4_agent.py"
     },
     "@cat-agent-skills/power_bi_model_review": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_power_bi_model_review_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_power_bi_model_review__1d595d7c646f_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_power_bi_model_review__577a6d83bdcf_agent.py"
     },
     "@cat-agent-skills/power_platform_solution_compare": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_power_platform_solution_compare__9b09833189c2_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_power_platform_solution_compare__f7a8f4e95ffe_agent.py"
     },
     "@cat-agent-skills/powerpoint_deck_designer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_powerpoint_deck_designer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_powerpoint_deck_designer__c2a8088fcfd3_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_powerpoint_deck_designer__746babd18e7e_agent.py"
     },
     "@cat-agent-skills/pptx_template_applier": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_pptx_template_applier__7c3697f19cb1_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_pptx_template_applier__aa28dab7a6a8_agent.py"
     },
     "@cat-agent-skills/presentation_talk_track_builder": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_presentation_talk_track_builder_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_presentation_talk_track_builder__00a450ded03c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_presentation_talk_track_builder__b1b4fac13871_agent.py"
     },
     "@cat-agent-skills/prior_auth_assist": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_prior_auth_assist__6a5dd0d37373_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_prior_auth_assist__437c72ecaa89_agent.py"
     },
     "@cat-agent-skills/process_sop_architect": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_process_sop_architect_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_process_sop_architect__0b72c45158c8_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_process_sop_architect__03695cde11e9_agent.py"
     },
     "@cat-agent-skills/product_content_catalog_enrichment": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_product_content_catalog_enrichment__d2ba04e6ad2c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_product_content_catalog_enrichment__981d442733b2_agent.py"
     },
     "@cat-agent-skills/project_planning_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_project_planning_cowork__5b5506988fb3_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_project_planning_cowork__6cb5e9178364_agent.py"
     },
     "@cat-agent-skills/prompt_to_set_agenda": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_prompt_to_set_agenda__716fbe10c0d2_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_prompt_to_set_agenda__272c4eb5a472_agent.py"
     },
     "@cat-agent-skills/qr_code_builder": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_qr_code_builder__4ec83cb370d4_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_qr_code_builder__e7d9a23544d7_agent.py"
     },
     "@cat-agent-skills/quality_inspection": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_quality_inspection__debcd68567e8_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_quality_inspection__b830259cab07_agent.py"
     },
     "@cat-agent-skills/redlining_content": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_redlining_content_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_redlining_content__05a9a2ab6afd_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_redlining_content__81320b098d86_agent.py"
     },
     "@cat-agent-skills/reg_submission_authoring": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_reg_submission_authoring__3f1035fa4ea9_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_reg_submission_authoring__57a206cb463e_agent.py"
     },
     "@cat-agent-skills/regulation_monitor": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_regulation_monitor_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_regulation_monitor__90b6858f31a2_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_regulation_monitor__5c349fec4034_agent.py"
     },
     "@cat-agent-skills/reschedule_declined_1_1": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_reschedule_declined_1_1__a25b2bf15e51_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_reschedule_declined_1_1__45c7b0299535_agent.py"
     },
     "@cat-agent-skills/returns_refund_case": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_returns_refund_case__78afbcd94aea_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_returns_refund_case__a8c36a722400_agent.py"
     },
     "@cat-agent-skills/rich_html_presentation": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_rich_html_presentation_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_rich_html_presentation__746ecd6f7745_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_rich_html_presentation__97bebe041b3f_agent.py"
     },
     "@cat-agent-skills/root_cause_analysis": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_root_cause_analysis__3dcddc303b36_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_root_cause_analysis__9595ee8c8c07_agent.py"
     },
     "@cat-agent-skills/route_map_visualizer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_route_map_visualizer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_route_map_visualizer__5e06441d2e84_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_route_map_visualizer__d4495dca5ea5_agent.py"
     },
     "@cat-agent-skills/safety_incident_assist": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_safety_incident_assist__9ce6bc9815fc_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_safety_incident_assist__2769c546d1f5_agent.py"
     },
     "@cat-agent-skills/sales_for_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_sales_for_cowork__53a76c145e2e_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_sales_for_cowork__01ded5a6a784_agent.py"
     },
     "@cat-agent-skills/sap_power_platform_integration_architect": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_sap_power_platform_integration_architect__d860fa39b604_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_sap_power_platform_integration_architect__78ab1cbebc90_agent.py"
     },
     "@cat-agent-skills/scrollytelling_data": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_scrollytelling_data_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_scrollytelling_data__cf30fd1c44a0_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_scrollytelling_data__3b5b678419bb_agent.py"
     },
     "@cat-agent-skills/semantic_pdf_image_extractor": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_semantic_pdf_image_extractor__1ac123c0eabe_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_semantic_pdf_image_extractor__c0096ba48878_agent.py"
     },
     "@cat-agent-skills/service_for_cowork": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_service_for_cowork__8236b9da7cf6_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_service_for_cowork__cc467f25778f_agent.py"
     },
     "@cat-agent-skills/sharepoint_file_creation": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_sharepoint_file_creation__4884885dcf11_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_sharepoint_file_creation__575731809ac6_agent.py"
     },
     "@cat-agent-skills/sharepoint_list_formatter": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_sharepoint_list_formatter_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_sharepoint_list_formatter__a0bf73f409e4_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_sharepoint_list_formatter__b2f4112e8598_agent.py"
     },
     "@cat-agent-skills/sharepoint_list_insight_report_generator": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_sharepoint_list_insight_report_generator_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_sharepoint_list_insight_report_generator__e95243b27ef1_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_sharepoint_list_insight_report_generator__dac1e7395e47_agent.py"
     },
     "@cat-agent-skills/sharepoint_site_kit": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_sharepoint_site_kit__5a0654ef24ae_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_sharepoint_site_kit__2d2a554e38e7_agent.py"
     },
     "@cat-agent-skills/skill_authoring_coach": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_skill_authoring_coach_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_skill_authoring_coach__a60a4d9f25c6_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_skill_authoring_coach__ce0ef31efb8e_agent.py"
     },
     "@cat-agent-skills/spend_more_time_with_friends_and_family": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_spend_more_time_with_friends_and_family_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_spend_more_time_with_friends_and_family__b2db0472d146_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_spend_more_time_with_friends_and_family__8096c84be526_agent.py"
     },
     "@cat-agent-skills/stoic_negotiator": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_stoic_negotiator_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_stoic_negotiator__a44533d48aa1_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_stoic_negotiator__72bd74566a04_agent.py"
     },
     "@cat-agent-skills/store_associate_assist": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_store_associate_assist__0342fe0b14c3_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_store_associate_assist__1553adbc2573_agent.py"
     },
     "@cat-agent-skills/store_task_promotion_execution": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_store_task_promotion_execution__03bce191acb2_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_store_task_promotion_execution__cf9725025f33_agent.py"
     },
     "@cat-agent-skills/study_flashcards": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_study_flashcards__fbab90e3fa31_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_study_flashcards__318f9c7269d7_agent.py"
     },
     "@cat-agent-skills/style_analyzer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_style_analyzer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_style_analyzer__edb65a375fcd_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_style_analyzer__0e5e59909984_agent.py"
     },
     "@cat-agent-skills/supplier_disruption": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_supplier_disruption__ba3e333ec62c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_supplier_disruption__cd830d80fe1b_agent.py"
     },
     "@cat-agent-skills/template_based_document_generation": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_template_based_document_generation__f30c4c31c0fc_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_template_based_document_generation__03883a3b5745_agent.py"
     },
     "@cat-agent-skills/time_expense_narrative_compliance": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_time_expense_narrative_compliance__23c97310ed99_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_time_expense_narrative_compliance__4be01c0fe569_agent.py"
     },
     "@cat-agent-skills/tool_tracer": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_tool_tracer_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_tool_tracer__548ad93d258a_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_tool_tracer__7f4aee1da143_agent.py"
     },
     "@cat-agent-skills/travel_cost_estimator": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_travel_cost_estimator_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_travel_cost_estimator__fe9a7d9a1de7_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_travel_cost_estimator__92f6605f0f75_agent.py"
     },
     "@cat-agent-skills/vacation_urgent_forwarder": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_vacation_urgent_forwarder_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_vacation_urgent_forwarder__ba1ce24cd4c2_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_vacation_urgent_forwarder__e6460a4169e2_agent.py"
     },
     "@cat-agent-skills/vendor_contract_risk_review": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_vendor_contract_risk_review_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_vendor_contract_risk_review__6ed753358cac_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_vendor_contract_risk_review__85441ae0d6ad_agent.py"
     },
     "@cat-agent-skills/video_analysis_studio": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_video_analysis_studio__045f616db819_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_video_analysis_studio__8002115c9bc6_agent.py"
     },
     "@cat-agent-skills/wcag_power_platform": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_wcag_power_platform_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_wcag_power_platform__c6c2c92475be_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_wcag_power_platform__cf954b122dac_agent.py"
     },
     "@cat-agent-skills/what_to_use_when": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_what_to_use_when_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_what_to_use_when__0681bcf81547_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_what_to_use_when__150857fb38c6_agent.py"
     },
     "@cat-agent-skills/whiteboard_to_infographic": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_whiteboard_to_infographic_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_whiteboard_to_infographic__1a876911c9a3_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_whiteboard_to_infographic__f3cd4c382487_agent.py"
     },
     "@cat-agent-skills/wikipedia_human_style_writing": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_wikipedia_human_style_writing_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_wikipedia_human_style_writing__0c3a304fcdf1_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_wikipedia_human_style_writing__1b18f7b75120_agent.py"
     },
     "@cat-agent-skills/wild_fonts_showcase": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_wild_fonts_showcase__8737180f5c0c_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_wild_fonts_showcase__fd6297de55c9_agent.py"
     },
     "@cat-agent-skills/work_brief": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_work_brief_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_work_brief__a9152652d050_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_work_brief__15055dc60208_agent.py"
     },
     "@cat-agent-skills/work_iq_signalboard": {
       "downloads": 1,
       "asset": "rar_cat_agent_skills_work_iq_signalboard_agent.py",
-      "file": "agent-downloads/rar_cat_agent_skills_work_iq_signalboard__67add967cdea_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_work_iq_signalboard__e9be7c0326f2_agent.py"
     },
     "@cat-agent-skills/work_iq_sphere": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_work_iq_sphere__261d50ca70ad_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_work_iq_sphere__86333646851b_agent.py"
     },
     "@cat-agent-skills/work_order_assist": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_work_order_assist__1b5471056805_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_work_order_assist__42f1e5a651bd_agent.py"
     },
     "@cat-agent-skills/workshop_pack_builder": {
       "downloads": 1,
-      "file": "agent-downloads/rar_cat_agent_skills_workshop_pack_builder__49ae27f02a0b_agent.py"
+      "file": "agent-downloads/rar_cat_agent_skills_workshop_pack_builder__e3d73d8b9f3e_agent.py"
     },
     "@discreetRappers/agent_generator_agent": {
       "downloads": 1,
@@ -1471,7 +1471,7 @@
     "@kody-w/microsoft_deck_studio_agent": {
       "downloads": 1,
       "asset": "rar_kody_w_microsoft_deck_studio_agent.py",
-      "file": "agent-downloads/rar_kody_w_microsoft_deck_studio__1ff2b23806ff_agent.py"
+      "file": "agent-downloads/rar_kody_w_microsoft_deck_studio__ad59b5104bdb_agent.py"
     },
     "@kody-w/neuron_swarm": {
       "downloads": 1,
@@ -1829,383 +1829,383 @@
   "cards": {
     "@aibast-library/account_intelligence": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-account_intelligence__ba8fc6b14af6.card.html"
+      "file": "card-downloads/aibast-library-account_intelligence__03170a6359f1.card.html"
     },
     "@aibast-library/account_intelligence_orchestrator": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-account_intelligence_orchestrator__c8bb774354bb.card.html"
+      "file": "card-downloads/aibast-library-account_intelligence_orchestrator__3a6b60ef06d3.card.html"
     },
     "@aibast-library/account_messaging": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-account_messaging__678da1b24396.card.html"
+      "file": "card-downloads/aibast-library-account_messaging__02d9e4d3d1cb.card.html"
     },
     "@aibast-library/account_risk_assessment": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-account_risk_assessment__e2dd23b0c673.card.html"
+      "file": "card-downloads/aibast-library-account_risk_assessment__ef370f944894.card.html"
     },
     "@aibast-library/action_prioritization": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-action_prioritization__606626f6b0d5.card.html"
+      "file": "card-downloads/aibast-library-action_prioritization__74546f65cc17.card.html"
     },
     "@aibast-library/activity_gap": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-activity_gap__56b413c544b4.card.html"
+      "file": "card-downloads/aibast-library-activity_gap__b4826fa4f219.card.html"
     },
     "@aibast-library/ai_customer_assistant": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-ai_customer_assistant__61f46b26ed1f.card.html"
+      "file": "card-downloads/aibast-library-ai_customer_assistant__e29b6e1f37cb.card.html"
     },
     "@aibast-library/ask_hr": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-ask_hr__fd0397a5537c.card.html"
+      "file": "card-downloads/aibast-library-ask_hr__ce2870de7df0.card.html"
     },
     "@aibast-library/asset_maintenance_forecast": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-asset_maintenance_forecast__33be3bf9889b.card.html"
+      "file": "card-downloads/aibast-library-asset_maintenance_forecast__cc1fb74f3b7d.card.html"
     },
     "@aibast-library/benefits_enrollment_assistant": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-benefits_enrollment_assistant__6977a3bd0a5a.card.html"
+      "file": "card-downloads/aibast-library-benefits_enrollment_assistant__1203c712ad5a.card.html"
     },
     "@aibast-library/briefing_pack_builder": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-briefing_pack_builder__516992ba5827.card.html"
+      "file": "card-downloads/aibast-library-briefing_pack_builder__c54925597754.card.html"
     },
     "@aibast-library/build_materials_compliance": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-build_materials_compliance__af10ad258aff.card.html"
+      "file": "card-downloads/aibast-library-build_materials_compliance__08976ab5b4a5.card.html"
     },
     "@aibast-library/building_permit_processing": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-building_permit_processing__bc4f99c12f05.card.html"
+      "file": "card-downloads/aibast-library-building_permit_processing__00bbbc80c0d0.card.html"
     },
     "@aibast-library/campaign_delivery_optimizer": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-campaign_delivery_optimizer__5a9537e7a5f6.card.html"
+      "file": "card-downloads/aibast-library-campaign_delivery_optimizer__1f83d59ce474.card.html"
     },
     "@aibast-library/care_gap_closure": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-care_gap_closure__aeb205d32d05.card.html"
+      "file": "card-downloads/aibast-library-care_gap_closure__82315fd37576.card.html"
     },
     "@aibast-library/cart_abandonment_recovery": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-cart_abandonment_recovery__7a138ec655ee.card.html"
+      "file": "card-downloads/aibast-library-cart_abandonment_recovery__fd683ec20364.card.html"
     },
     "@aibast-library/claims_processing": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-claims_processing__9f59f1d0d63a.card.html"
+      "file": "card-downloads/aibast-library-claims_processing__cc7bfbb61df6.card.html"
     },
     "@aibast-library/client_health_score": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-client_health_score__ea3752e7fa36.card.html"
+      "file": "card-downloads/aibast-library-client_health_score__49c670fa64d7.card.html"
     },
     "@aibast-library/clinical_notes_summarizer": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-clinical_notes_summarizer__45dda73edaaf.card.html"
+      "file": "card-downloads/aibast-library-clinical_notes_summarizer__dc1626ccfa85.card.html"
     },
     "@aibast-library/competitive_intelligence": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-competitive_intelligence__11c5a9c39329.card.html"
+      "file": "card-downloads/aibast-library-competitive_intelligence__242fadac1f39.card.html"
     },
     "@aibast-library/content_launch_clearance": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-content_launch_clearance__3951738963ab.card.html"
+      "file": "card-downloads/aibast-library-content_launch_clearance__46534065e25a.card.html"
     },
     "@aibast-library/contract_risk_review": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-contract_risk_review__62ae5069b8f3.card.html"
+      "file": "card-downloads/aibast-library-contract_risk_review__d0dd4d1f1dfd.card.html"
     },
     "@aibast-library/copilot_studio_deploy": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-copilot_studio_deploy__2f44bc09557d.card.html"
+      "file": "card-downloads/aibast-library-copilot_studio_deploy__7e353fae8ee4.card.html"
     },
     "@aibast-library/cross_selling": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-cross_selling__104fae83c3fd.card.html"
+      "file": "card-downloads/aibast-library-cross_selling__fd00fa644b89.card.html"
     },
     "@aibast-library/customer_loyalty_rewards": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-customer_loyalty_rewards__fc0dd277e88a.card.html"
+      "file": "card-downloads/aibast-library-customer_loyalty_rewards__e8dc4e59c7f0.card.html"
     },
     "@aibast-library/customer_sentiment_churn": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-customer_sentiment_churn__6c0096caf09e.card.html"
+      "file": "card-downloads/aibast-library-customer_sentiment_churn__7148f6083a85.card.html"
     },
     "@aibast-library/deal_competitor_intel": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-deal_competitor_intel__690df6f733c6.card.html"
+      "file": "card-downloads/aibast-library-deal_competitor_intel__4d01789464c1.card.html"
     },
     "@aibast-library/deal_health_score": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-deal_health_score__abf1d11b4338.card.html"
+      "file": "card-downloads/aibast-library-deal_health_score__e4f0e3b54cfa.card.html"
     },
     "@aibast-library/deal_progression": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-deal_progression__156746cffaf4.card.html"
+      "file": "card-downloads/aibast-library-deal_progression__f081cce998a1.card.html"
     },
     "@aibast-library/deal_risk_assessment": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-deal_risk_assessment__60b5bc8057c6.card.html"
+      "file": "card-downloads/aibast-library-deal_risk_assessment__a7b85703d881.card.html"
     },
     "@aibast-library/deal_stakeholder_engagement": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-deal_stakeholder_engagement__8c09249c6b6c.card.html"
+      "file": "card-downloads/aibast-library-deal_stakeholder_engagement__78ca805eec4d.card.html"
     },
     "@aibast-library/deal_tracking": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-deal_tracking__e814ee864e25.card.html"
+      "file": "card-downloads/aibast-library-deal_tracking__82801daf16f3.card.html"
     },
     "@aibast-library/emission_tracking": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-emission_tracking__4331ece9ca7f.card.html"
+      "file": "card-downloads/aibast-library-emission_tracking__7d37d9b17624.card.html"
     },
     "@aibast-library/energy_regulatory_reporting": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-energy_regulatory_reporting__089fa6ce15ff.card.html"
+      "file": "card-downloads/aibast-library-energy_regulatory_reporting__e24421f4a2f6.card.html"
     },
     "@aibast-library/engineering_standards_advisor": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-engineering_standards_advisor__28d32a242168.card.html"
+      "file": "card-downloads/aibast-library-engineering_standards_advisor__8c768677756a.card.html"
     },
     "@aibast-library/field_permit_to_work": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-field_permit_to_work__e3393ddb42b9.card.html"
+      "file": "card-downloads/aibast-library-field_permit_to_work__916300ecaef1.card.html"
     },
     "@aibast-library/field_service_dispatch": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-field_service_dispatch__64b89310ac4f.card.html"
+      "file": "card-downloads/aibast-library-field_service_dispatch__c2451cb12453.card.html"
     },
     "@aibast-library/financial_advisor_copilot": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-financial_advisor_copilot__fcb73b2378c7.card.html"
+      "file": "card-downloads/aibast-library-financial_advisor_copilot__96b8f74aaa3e.card.html"
     },
     "@aibast-library/first_time_fix": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-first_time_fix__b045a3d2c50d.card.html"
+      "file": "card-downloads/aibast-library-first_time_fix__7be57c696234.card.html"
     },
     "@aibast-library/fraud_detection_alert": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-fraud_detection_alert__0fe2baea9849.card.html"
+      "file": "card-downloads/aibast-library-fraud_detection_alert__41e6e21f6a7c.card.html"
     },
     "@aibast-library/fs_customer_onboarding": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-fs_customer_onboarding__6429a47a91de.card.html"
+      "file": "card-downloads/aibast-library-fs_customer_onboarding__bb1e7e9b030e.card.html"
     },
     "@aibast-library/fs_regulatory_compliance": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-fs_regulatory_compliance__f09225e22fee.card.html"
+      "file": "card-downloads/aibast-library-fs_regulatory_compliance__0cd2229d163d.card.html"
     },
     "@aibast-library/grid_asset_maintenance": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-grid_asset_maintenance__cd8c4f9a6506.card.html"
+      "file": "card-downloads/aibast-library-grid_asset_maintenance__b5be3dfda26f.card.html"
     },
     "@aibast-library/grid_outage_response": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-grid_outage_response__14770084acb1.card.html"
+      "file": "card-downloads/aibast-library-grid_outage_response__36477d9b1dfa.card.html"
     },
     "@aibast-library/industry_agent_generator": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-industry_agent_generator__a932012257a0.card.html"
+      "file": "card-downloads/aibast-library-industry_agent_generator__253636a88551.card.html"
     },
     "@aibast-library/inventory_rebalancing": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-inventory_rebalancing__7a4d74c7f3b3.card.html"
+      "file": "card-downloads/aibast-library-inventory_rebalancing__988c613b471e.card.html"
     },
     "@aibast-library/inventory_visibility": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-inventory_visibility__1b10401fbbe7.card.html"
+      "file": "card-downloads/aibast-library-inventory_visibility__53d9eed3cac7.card.html"
     },
     "@aibast-library/license_renewal_expansion": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-license_renewal_expansion__a3758bc44923.card.html"
+      "file": "card-downloads/aibast-library-license_renewal_expansion__a2657053bf48.card.html"
     },
     "@aibast-library/live_event_launch_planner": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-live_event_launch_planner__e096912bfc80.card.html"
+      "file": "card-downloads/aibast-library-live_event_launch_planner__7a3013f04684.card.html"
     },
     "@aibast-library/loan_origination_assistant": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-loan_origination_assistant__158a08209ab9.card.html"
+      "file": "card-downloads/aibast-library-loan_origination_assistant__4a552a004239.card.html"
     },
     "@aibast-library/ma_target_sourcing": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-ma_target_sourcing__54eb87e72319.card.html"
+      "file": "card-downloads/aibast-library-ma_target_sourcing__3bfca615f338.card.html"
     },
     "@aibast-library/maintenance_scheduling": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-maintenance_scheduling__e2f7041bcfa7.card.html"
+      "file": "card-downloads/aibast-library-maintenance_scheduling__049c7bfde20e.card.html"
     },
     "@aibast-library/meeting_prep": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-meeting_prep__eabd854e592b.card.html"
+      "file": "card-downloads/aibast-library-meeting_prep__4237e5471988.card.html"
     },
     "@aibast-library/next_best_action": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-next_best_action__95a39fc7d119.card.html"
+      "file": "card-downloads/aibast-library-next_best_action__7b8338cb29fb.card.html"
     },
     "@aibast-library/omnichannel_engagement": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-omnichannel_engagement__5248f205638b.card.html"
+      "file": "card-downloads/aibast-library-omnichannel_engagement__5969b2108233.card.html"
     },
     "@aibast-library/order_entry_validation": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-order_entry_validation__ceb9b8afa898.card.html"
+      "file": "card-downloads/aibast-library-order_entry_validation__d5f73821b684.card.html"
     },
     "@aibast-library/order_status_communication": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-order_status_communication__102eac862494.card.html"
+      "file": "card-downloads/aibast-library-order_status_communication__cb090d774dbc.card.html"
     },
     "@aibast-library/patient_intake": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-patient_intake__7bcded52e24c.card.html"
+      "file": "card-downloads/aibast-library-patient_intake__5dc658f91ef1.card.html"
     },
     "@aibast-library/payments_operations": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-payments_operations__6c1f01290ab9.card.html"
+      "file": "card-downloads/aibast-library-payments_operations__27cd65d59f56.card.html"
     },
     "@aibast-library/permit_license_management": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-permit_license_management__d0a4f112f200.card.html"
+      "file": "card-downloads/aibast-library-permit_license_management__c5ac443f3634.card.html"
     },
     "@aibast-library/personalized_marketing": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-personalized_marketing__161b3ffeaba4.card.html"
+      "file": "card-downloads/aibast-library-personalized_marketing__7acaf5b84b58.card.html"
     },
     "@aibast-library/personalized_shopping_assistant": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-personalized_shopping_assistant__9fc1988c97e1.card.html"
+      "file": "card-downloads/aibast-library-personalized_shopping_assistant__baf0874af8e5.card.html"
     },
     "@aibast-library/pipeline_velocity": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-pipeline_velocity__460b32f25dc6.card.html"
+      "file": "card-downloads/aibast-library-pipeline_velocity__2c031520a081.card.html"
     },
     "@aibast-library/portfolio_rebalancing": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-portfolio_rebalancing__4634908aec10.card.html"
+      "file": "card-downloads/aibast-library-portfolio_rebalancing__a869e066b5ea.card.html"
     },
     "@aibast-library/prior_authorization": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-prior_authorization__4c9a00de6a94.card.html"
+      "file": "card-downloads/aibast-library-prior_authorization__5c69cda76447.card.html"
     },
     "@aibast-library/procurement_agent": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-procurement_agent__f14d2d223cd8.card.html"
+      "file": "card-downloads/aibast-library-procurement_agent__ae55781a57f5.card.html"
     },
     "@aibast-library/procurement_supplier_collaboration": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-procurement_supplier_collaboration__9b73dc7b5d0a.card.html"
+      "file": "card-downloads/aibast-library-procurement_supplier_collaboration__715852f4ce42.card.html"
     },
     "@aibast-library/procurement_support": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-procurement_support__8aac02ecbc37.card.html"
+      "file": "card-downloads/aibast-library-procurement_support__3fc08be84a78.card.html"
     },
     "@aibast-library/product_feedback_synthesizer": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-product_feedback_synthesizer__2622c707298c.card.html"
+      "file": "card-downloads/aibast-library-product_feedback_synthesizer__a9d29b975be2.card.html"
     },
     "@aibast-library/production_line_optimization": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-production_line_optimization__1851235c46b5.card.html"
+      "file": "card-downloads/aibast-library-production_line_optimization__48b31a67cd47.card.html"
     },
     "@aibast-library/proposal_generation": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-proposal_generation__a78509308c80.card.html"
+      "file": "card-downloads/aibast-library-proposal_generation__d4942566d47e.card.html"
     },
     "@aibast-library/public_correspondence_response": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-public_correspondence_response__8114ede35bf0.card.html"
+      "file": "card-downloads/aibast-library-public_correspondence_response__371bd3f6e303.card.html"
     },
     "@aibast-library/recorded_demo": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-recorded_demo__4fd33fbadfa7.card.html"
+      "file": "card-downloads/aibast-library-recorded_demo__49696270bbce.card.html"
     },
     "@aibast-library/reporting_package_validation": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-reporting_package_validation__0dffb23d9d82.card.html"
+      "file": "card-downloads/aibast-library-reporting_package_validation__651293bba8a6.card.html"
     },
     "@aibast-library/resource_utilization": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-resource_utilization__4cea39883b0d.card.html"
+      "file": "card-downloads/aibast-library-resource_utilization__cbfe5f775483.card.html"
     },
     "@aibast-library/returns_complaints_resolution": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-returns_complaints_resolution__8acc7c0b84dc.card.html"
+      "file": "card-downloads/aibast-library-returns_complaints_resolution__d2840a847b17.card.html"
     },
     "@aibast-library/revenue_forecast": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-revenue_forecast__3fcdff7c625f.card.html"
+      "file": "card-downloads/aibast-library-revenue_forecast__9141eb64a913.card.html"
     },
     "@aibast-library/sales_qualification": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-sales_qualification__7f75fb87887c.card.html"
+      "file": "card-downloads/aibast-library-sales_qualification__8d79b42cfe94.card.html"
     },
     "@aibast-library/solution_design_review": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-solution_design_review__ec019957b9f7.card.html"
+      "file": "card-downloads/aibast-library-solution_design_review__a1913e4316d7.card.html"
     },
     "@aibast-library/staffing_territory_planning": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-staffing_territory_planning__3a016c9e7e45.card.html"
+      "file": "card-downloads/aibast-library-staffing_territory_planning__8ab63b152eb6.card.html"
     },
     "@aibast-library/stakeholder_intelligence": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-stakeholder_intelligence__44d6219930f3.card.html"
+      "file": "card-downloads/aibast-library-stakeholder_intelligence__adb50c03935b.card.html"
     },
     "@aibast-library/stalled_deal_detection": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-stalled_deal_detection__92b592859756.card.html"
+      "file": "card-downloads/aibast-library-stalled_deal_detection__d48337b162bb.card.html"
     },
     "@aibast-library/store_associate_copilot": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-store_associate_copilot__c42a20f07b2a.card.html"
+      "file": "card-downloads/aibast-library-store_associate_copilot__48055502a514.card.html"
     },
     "@aibast-library/supplier_claim_engagement": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-supplier_claim_engagement__68a5b5fb1ba6.card.html"
+      "file": "card-downloads/aibast-library-supplier_claim_engagement__a6d848e215f5.card.html"
     },
     "@aibast-library/supplier_risk_monitoring": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-supplier_risk_monitoring__de1daef96c2b.card.html"
+      "file": "card-downloads/aibast-library-supplier_risk_monitoring__6580c16c3e52.card.html"
     },
     "@aibast-library/supply_chain_disruption_alert": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-supply_chain_disruption_alert__92aef0ea395d.card.html"
+      "file": "card-downloads/aibast-library-supply_chain_disruption_alert__36e73eac1107.card.html"
     },
     "@aibast-library/tiered_huddle_board": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-tiered_huddle_board__01715b8f2d1b.card.html"
+      "file": "card-downloads/aibast-library-tiered_huddle_board__b9da18071564.card.html"
     },
     "@aibast-library/time_entry_billing": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-time_entry_billing__1fd052b349c0.card.html"
+      "file": "card-downloads/aibast-library-time_entry_billing__a7a5b1367f4a.card.html"
     },
     "@aibast-library/underwriting_support": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-underwriting_support__68c37eb5f00c.card.html"
+      "file": "card-downloads/aibast-library-underwriting_support__f7b9a28bf18d.card.html"
     },
     "@aibast-library/utility_billing_assistance": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-utility_billing_assistance__a8b7fb668e69.card.html"
+      "file": "card-downloads/aibast-library-utility_billing_assistance__9eb322d3729c.card.html"
     },
     "@aibast-library/warranty_registration": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-warranty_registration__21839c3a7407.card.html"
+      "file": "card-downloads/aibast-library-warranty_registration__3033acf29920.card.html"
     },
     "@aibast-library/wealth_insights_generator": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-wealth_insights_generator__7ab1ed31bf2c.card.html"
+      "file": "card-downloads/aibast-library-wealth_insights_generator__31845a4c67f7.card.html"
     },
     "@aibast-library/win_loss_analysis": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-win_loss_analysis__233f5d36b7a4.card.html"
+      "file": "card-downloads/aibast-library-win_loss_analysis__a9b17533c87a.card.html"
     },
     "@aibast-library/win_probability": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-win_probability__c2ddaddff508.card.html"
+      "file": "card-downloads/aibast-library-win_probability__935fee4ab2e2.card.html"
     },
     "@aibast-library/workshop": {
       "downloads": 1,
-      "file": "card-downloads/aibast-library-workshop__90da8d5e66c3.card.html"
+      "file": "card-downloads/aibast-library-workshop__cb5e12854b80.card.html"
     },
     "@bill/neuron_agent": {
       "downloads": 1,
@@ -2217,671 +2217,671 @@
     },
     "@cat-agent-skills/accessibility_pass": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-accessibility_pass__b549106d8645.card.html"
+      "file": "card-downloads/cat-agent-skills-accessibility_pass__83befb455d9b.card.html"
     },
     "@cat-agent-skills/accounting_for_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-accounting_for_cowork__7cf7e9cdd134.card.html"
+      "file": "card-downloads/cat-agent-skills-accounting_for_cowork__15c36004543c.card.html"
     },
     "@cat-agent-skills/acroform_writer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-acroform_writer__75ea5e914741.card.html"
+      "file": "card-downloads/cat-agent-skills-acroform_writer__ed4d21531813.card.html"
     },
     "@cat-agent-skills/action_items_todo": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-action_items_todo__f611b7c09011.card.html"
+      "file": "card-downloads/cat-agent-skills-action_items_todo__3a686c594be7.card.html"
     },
     "@cat-agent-skills/agent_consolidation_planner": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-agent_consolidation_planner__785b68a70eeb.card.html"
+      "file": "card-downloads/cat-agent-skills-agent_consolidation_planner__04f08ed2cc6c.card.html"
     },
     "@cat-agent-skills/agent_evaluation_designer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-agent_evaluation_designer__feeef0c10cdb.card.html"
+      "file": "card-downloads/cat-agent-skills-agent_evaluation_designer__a9bff15b0d39.card.html"
     },
     "@cat-agent-skills/agent_harness_explorer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-agent_harness_explorer__709ef77c655d.card.html"
+      "file": "card-downloads/cat-agent-skills-agent_harness_explorer__1412f0a17033.card.html"
     },
     "@cat-agent-skills/agent_performance_triage": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-agent_performance_triage__2f58ae5171bf.card.html"
+      "file": "card-downloads/cat-agent-skills-agent_performance_triage__c0807228fd8a.card.html"
     },
     "@cat-agent-skills/agent_rai_impact_assessment": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-agent_rai_impact_assessment__34facedb9122.card.html"
+      "file": "card-downloads/cat-agent-skills-agent_rai_impact_assessment__9eaad6d32807.card.html"
     },
     "@cat-agent-skills/agent_red_team": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-agent_red_team__4ccd4af7a585.card.html"
+      "file": "card-downloads/cat-agent-skills-agent_red_team__6ae0d24781ec.card.html"
     },
     "@cat-agent-skills/agentic_company_verification": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-agentic_company_verification__1501cc7b029b.card.html"
+      "file": "card-downloads/cat-agent-skills-agentic_company_verification__cc277b7a2bdb.card.html"
     },
     "@cat-agent-skills/agentic_transformation_advisor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-agentic_transformation_advisor__ccedb42b106a.card.html"
+      "file": "card-downloads/cat-agent-skills-agentic_transformation_advisor__e25091bb11e3.card.html"
     },
     "@cat-agent-skills/ai_demo_assistant": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-ai_demo_assistant__405bbbb50f73.card.html"
+      "file": "card-downloads/cat-agent-skills-ai_demo_assistant__06e92c52746e.card.html"
     },
     "@cat-agent-skills/ai_first_process_redesign": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-ai_first_process_redesign__06043650eb35.card.html"
+      "file": "card-downloads/cat-agent-skills-ai_first_process_redesign__312e1bd67b78.card.html"
     },
     "@cat-agent-skills/ai_usecase_assessment": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-ai_usecase_assessment__0d4cadfeda18.card.html"
+      "file": "card-downloads/cat-agent-skills-ai_usecase_assessment__b1ad978330cf.card.html"
     },
     "@cat-agent-skills/anonymised_case_study_writer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-anonymised_case_study_writer__8445cf6e7c02.card.html"
+      "file": "card-downloads/cat-agent-skills-anonymised_case_study_writer__411523437a47.card.html"
     },
     "@cat-agent-skills/awaiting_reply": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-awaiting_reply__c96271eb5eab.card.html"
+      "file": "card-downloads/cat-agent-skills-awaiting_reply__c788b825a5e2.card.html"
     },
     "@cat-agent-skills/b2b_outreach_suite": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-b2b_outreach_suite__bc4bf3bdbe65.card.html"
+      "file": "card-downloads/cat-agent-skills-b2b_outreach_suite__0a741c7ff8b3.card.html"
     },
     "@cat-agent-skills/bc_dimensions_policy_designer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-bc_dimensions_policy_designer__e1c3395081c1.card.html"
+      "file": "card-downloads/cat-agent-skills-bc_dimensions_policy_designer__00b5747caf3d.card.html"
     },
     "@cat-agent-skills/bc_posting_setup_troubleshooter": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-bc_posting_setup_troubleshooter__4bb2b0d3d8f1.card.html"
+      "file": "card-downloads/cat-agent-skills-bc_posting_setup_troubleshooter__0a412438350e.card.html"
     },
     "@cat-agent-skills/bc_user_story_discovery": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-bc_user_story_discovery__fa5820d80ae0.card.html"
+      "file": "card-downloads/cat-agent-skills-bc_user_story_discovery__bc5b4120dfc2.card.html"
     },
     "@cat-agent-skills/blog_content_auditor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-blog_content_auditor__47696046c490.card.html"
+      "file": "card-downloads/cat-agent-skills-blog_content_auditor__cd2a55e9af65.card.html"
     },
     "@cat-agent-skills/blog_post_structure_pass": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-blog_post_structure_pass__bdae53c11ce5.card.html"
+      "file": "card-downloads/cat-agent-skills-blog_post_structure_pass__f4bf57acf341.card.html"
     },
     "@cat-agent-skills/booth_loop_video": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-booth_loop_video__bd09aa139a3b.card.html"
+      "file": "card-downloads/cat-agent-skills-booth_loop_video__77e6e33e974c.card.html"
     },
     "@cat-agent-skills/brand_template_enforcer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-brand_template_enforcer__26769a0be860.card.html"
+      "file": "card-downloads/cat-agent-skills-brand_template_enforcer__7fa6a3d310c7.card.html"
     },
     "@cat-agent-skills/brand_voice_pass": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-brand_voice_pass__0c72b1da3481.card.html"
+      "file": "card-downloads/cat-agent-skills-brand_voice_pass__a805441ee302.card.html"
     },
     "@cat-agent-skills/breathing_room": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-breathing_room__2e4584d8d83c.card.html"
+      "file": "card-downloads/cat-agent-skills-breathing_room__c18890f0dc4d.card.html"
     },
     "@cat-agent-skills/browser_uat_analyst": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-browser_uat_analyst__fc4a6b7b4d27.card.html"
+      "file": "card-downloads/cat-agent-skills-browser_uat_analyst__be45b89e9076.card.html"
     },
     "@cat-agent-skills/business_os": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-business_os__ccfc3c32693c.card.html"
+      "file": "card-downloads/cat-agent-skills-business_os__a79125ba4d72.card.html"
     },
     "@cat-agent-skills/call_for_speakers_digest": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-call_for_speakers_digest__0463789ba0d7.card.html"
+      "file": "card-downloads/cat-agent-skills-call_for_speakers_digest__7980fcd9a329.card.html"
     },
     "@cat-agent-skills/campaign_deck_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-campaign_deck_builder__9e52588e2336.card.html"
+      "file": "card-downloads/cat-agent-skills-campaign_deck_builder__b8610e6f8abf.card.html"
     },
     "@cat-agent-skills/capital_markets_for_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-capital_markets_for_cowork__6d5a72545b06.card.html"
+      "file": "card-downloads/cat-agent-skills-capital_markets_for_cowork__6ba76fc9d260.card.html"
     },
     "@cat-agent-skills/chart_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-chart_builder__ff47b81ee201.card.html"
+      "file": "card-downloads/cat-agent-skills-chart_builder__5727bc166caf.card.html"
     },
     "@cat-agent-skills/classic_text_adventure": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-classic_text_adventure__fff10122eec3.card.html"
+      "file": "card-downloads/cat-agent-skills-classic_text_adventure__dc95bc9b09f8.card.html"
     },
     "@cat-agent-skills/clinical_documentation_companion": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-clinical_documentation_companion__1ae6c39e6b6c.card.html"
+      "file": "card-downloads/cat-agent-skills-clinical_documentation_companion__e1a49f335678.card.html"
     },
     "@cat-agent-skills/clipchamp_video": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-clipchamp_video__8f178a2d2f6f.card.html"
+      "file": "card-downloads/cat-agent-skills-clipchamp_video__c020ee4b4605.card.html"
     },
     "@cat-agent-skills/clt_hr_assistant": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-clt_hr_assistant__f57190fe63fb.card.html"
+      "file": "card-downloads/cat-agent-skills-clt_hr_assistant__3d2b911dbeb1.card.html"
     },
     "@cat-agent-skills/commenting_content": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-commenting_content__cd0b4682cf41.card.html"
+      "file": "card-downloads/cat-agent-skills-commenting_content__69929d1bd7e8.card.html"
     },
     "@cat-agent-skills/competitive_battlecard_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-competitive_battlecard_builder__88ef463c7100.card.html"
+      "file": "card-downloads/cat-agent-skills-competitive_battlecard_builder__9a00f3f0baa9.card.html"
     },
     "@cat-agent-skills/conditional_chat_reminder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-conditional_chat_reminder__7cf2a366ad6b.card.html"
+      "file": "card-downloads/cat-agent-skills-conditional_chat_reminder__3f27cac78171.card.html"
     },
     "@cat-agent-skills/conference_session_abstract_pack": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-conference_session_abstract_pack__f9e9435f1551.card.html"
+      "file": "card-downloads/cat-agent-skills-conference_session_abstract_pack__2fd38b7ff4b6.card.html"
     },
     "@cat-agent-skills/content_quality_auditor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-content_quality_auditor__388270460430.card.html"
+      "file": "card-downloads/cat-agent-skills-content_quality_auditor__61bd042fdde7.card.html"
     },
     "@cat-agent-skills/copilot_agent_advisor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_agent_advisor__74780280216c.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_agent_advisor__58191e821c27.card.html"
     },
     "@cat-agent-skills/copilot_agents_news_scout": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_agents_news_scout__d52fb3b91c16.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_agents_news_scout__4c83c70591ca.card.html"
     },
     "@cat-agent-skills/copilot_api_plugin_readiness": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_api_plugin_readiness__4a82041f14b5.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_api_plugin_readiness__327942774d02.card.html"
     },
     "@cat-agent-skills/copilot_studio_adaptive_card_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_studio_adaptive_card_builder__ef70e7822b36.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_studio_adaptive_card_builder__be7cd5764a51.card.html"
     },
     "@cat-agent-skills/copilot_studio_agent_inventory_audit": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_studio_agent_inventory_audit__35ced65552a1.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_studio_agent_inventory_audit__79f09f54cc7f.card.html"
     },
     "@cat-agent-skills/copilot_studio_agent_test": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_studio_agent_test__8a6c887e28a1.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_studio_agent_test__23b458dba979.card.html"
     },
     "@cat-agent-skills/copilot_studio_harness_picker": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_studio_harness_picker__adf40433ced4.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_studio_harness_picker__0d25e218b362.card.html"
     },
     "@cat-agent-skills/copilot_studio_knowledge_readiness": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_studio_knowledge_readiness__d012a075bb68.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_studio_knowledge_readiness__e34e3e554909.card.html"
     },
     "@cat-agent-skills/copilot_studio_mcp_readiness": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_studio_mcp_readiness__a50fded82d71.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_studio_mcp_readiness__647ea1f58cd2.card.html"
     },
     "@cat-agent-skills/copilot_studio_test_planner": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_studio_test_planner__ece5fe93fce6.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_studio_test_planner__3ce666decf54.card.html"
     },
     "@cat-agent-skills/copilot_studio_topic_blueprint": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-copilot_studio_topic_blueprint__f6228a6c0524.card.html"
+      "file": "card-downloads/cat-agent-skills-copilot_studio_topic_blueprint__f38c041bd730.card.html"
     },
     "@cat-agent-skills/cowork_consumption_advisor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-cowork_consumption_advisor__b957c8f22b09.card.html"
+      "file": "card-downloads/cat-agent-skills-cowork_consumption_advisor__05d6a446676b.card.html"
     },
     "@cat-agent-skills/cowork_plugin_engineer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-cowork_plugin_engineer__5e0fd428a4ec.card.html"
+      "file": "card-downloads/cat-agent-skills-cowork_plugin_engineer__3b4ba932141c.card.html"
     },
     "@cat-agent-skills/cowork_use_case_one_pager": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-cowork_use_case_one_pager__149eed8d59e1.card.html"
+      "file": "card-downloads/cat-agent-skills-cowork_use_case_one_pager__0c61e766fa9c.card.html"
     },
     "@cat-agent-skills/create_copilot_adoption_dashboard": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-create_copilot_adoption_dashboard__7c6c0595260a.card.html"
+      "file": "card-downloads/cat-agent-skills-create_copilot_adoption_dashboard__22bd304ac304.card.html"
     },
     "@cat-agent-skills/customer_service_order_support": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-customer_service_order_support__8dd722a6f5ec.card.html"
+      "file": "card-downloads/cat-agent-skills-customer_service_order_support__dadda818e80d.card.html"
     },
     "@cat-agent-skills/d365_fo_batch_job_health": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-d365_fo_batch_job_health__b5fc47401945.card.html"
+      "file": "card-downloads/cat-agent-skills-d365_fo_batch_job_health__bd46c16156d0.card.html"
     },
     "@cat-agent-skills/dataverse_schema_reviewer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-dataverse_schema_reviewer__af3ec06cf4ea.card.html"
+      "file": "card-downloads/cat-agent-skills-dataverse_schema_reviewer__6c9e3ca2d966.card.html"
     },
     "@cat-agent-skills/deliverable_review_quality_gate": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-deliverable_review_quality_gate__47e5742bdf50.card.html"
+      "file": "card-downloads/cat-agent-skills-deliverable_review_quality_gate__7323b4edc8f4.card.html"
     },
     "@cat-agent-skills/denials_appeals_response": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-denials_appeals_response__fb3fe63731b8.card.html"
+      "file": "card-downloads/cat-agent-skills-denials_appeals_response__ae03bb822404.card.html"
     },
     "@cat-agent-skills/discharge_care_transition": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-discharge_care_transition__b355a6a7403b.card.html"
+      "file": "card-downloads/cat-agent-skills-discharge_care_transition__c59897f6f9d0.card.html"
     },
     "@cat-agent-skills/doc_format_converter": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-doc_format_converter__55807efb5c3e.card.html"
+      "file": "card-downloads/cat-agent-skills-doc_format_converter__bfcc4b58c469.card.html"
     },
     "@cat-agent-skills/education_for_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-education_for_cowork__2a9d4b8620ff.card.html"
+      "file": "card-downloads/cat-agent-skills-education_for_cowork__e13a8acd9919.card.html"
     },
     "@cat-agent-skills/engagement_closeout_knowledge_harvest": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-engagement_closeout_knowledge_harvest__e16ad318b789.card.html"
+      "file": "card-downloads/cat-agent-skills-engagement_closeout_knowledge_harvest__94799d1b41eb.card.html"
     },
     "@cat-agent-skills/engagement_mobilization_onboarding_pack": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-engagement_mobilization_onboarding_pack__3adb7744f4ab.card.html"
+      "file": "card-downloads/cat-agent-skills-engagement_mobilization_onboarding_pack__96eb804bdd84.card.html"
     },
     "@cat-agent-skills/engagement_staffing_bench_match": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-engagement_staffing_bench_match__01203e087b04.card.html"
+      "file": "card-downloads/cat-agent-skills-engagement_staffing_bench_match__415d8da981a1.card.html"
     },
     "@cat-agent-skills/enterprise_agent_design_authority": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-enterprise_agent_design_authority__b96545cfb83d.card.html"
+      "file": "card-downloads/cat-agent-skills-enterprise_agent_design_authority__a662c620f4c1.card.html"
     },
     "@cat-agent-skills/eu_greenwashing_analysis": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-eu_greenwashing_analysis__d89edf003cb8.card.html"
+      "file": "card-downloads/cat-agent-skills-eu_greenwashing_analysis__bed25783b692.card.html"
     },
     "@cat-agent-skills/exam_prep_learning_plan_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-exam_prep_learning_plan_builder__d2ea3f720c3b.card.html"
+      "file": "card-downloads/cat-agent-skills-exam_prep_learning_plan_builder__44b255f28cc8.card.html"
     },
     "@cat-agent-skills/explainer_video": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-explainer_video__d1911a470bdd.card.html"
+      "file": "card-downloads/cat-agent-skills-explainer_video__f60819b34128.card.html"
     },
     "@cat-agent-skills/finance_for_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-finance_for_cowork__24d710d8d480.card.html"
+      "file": "card-downloads/cat-agent-skills-finance_for_cowork__c1cb168b4e53.card.html"
     },
     "@cat-agent-skills/financial_statement_spreading": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-financial_statement_spreading__684f614d7343.card.html"
+      "file": "card-downloads/cat-agent-skills-financial_statement_spreading__4a10353f597d.card.html"
     },
     "@cat-agent-skills/fsi_asset_management": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-fsi_asset_management__3c654e6d845b.card.html"
+      "file": "card-downloads/cat-agent-skills-fsi_asset_management__371973dddc36.card.html"
     },
     "@cat-agent-skills/fsi_commercial_banking": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-fsi_commercial_banking__3dc0aad8a538.card.html"
+      "file": "card-downloads/cat-agent-skills-fsi_commercial_banking__a176ebd57fe9.card.html"
     },
     "@cat-agent-skills/fsi_risk_and_compliance": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-fsi_risk_and_compliance__0bdbf9517236.card.html"
+      "file": "card-downloads/cat-agent-skills-fsi_risk_and_compliance__d48389456cf0.card.html"
     },
     "@cat-agent-skills/gantt_chart_generator": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-gantt_chart_generator__efdc34935759.card.html"
+      "file": "card-downloads/cat-agent-skills-gantt_chart_generator__2cb04ccd513b.card.html"
     },
     "@cat-agent-skills/generating_podcast_script": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-generating_podcast_script__ee8381a9a522.card.html"
+      "file": "card-downloads/cat-agent-skills-generating_podcast_script__0ee85344b16e.card.html"
     },
     "@cat-agent-skills/global_greenwashing_claim_auditor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-global_greenwashing_claim_auditor__4a40558f8dcf.card.html"
+      "file": "card-downloads/cat-agent-skills-global_greenwashing_claim_auditor__0f4a2d936874.card.html"
     },
     "@cat-agent-skills/grab_my_files": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-grab_my_files__83e3f8ec7c04.card.html"
+      "file": "card-downloads/cat-agent-skills-grab_my_files__bac57ac461f8.card.html"
     },
     "@cat-agent-skills/hebrew_english_bidi": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-hebrew_english_bidi__f135c63aa147.card.html"
+      "file": "card-downloads/cat-agent-skills-hebrew_english_bidi__62d6584d58f1.card.html"
     },
     "@cat-agent-skills/holiday_recap": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-holiday_recap__8683586904aa.card.html"
+      "file": "card-downloads/cat-agent-skills-holiday_recap__411837077ff7.card.html"
     },
     "@cat-agent-skills/idea_refiner": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-idea_refiner__21c4b43251c4.card.html"
+      "file": "card-downloads/cat-agent-skills-idea_refiner__686e2c5ed7c4.card.html"
     },
     "@cat-agent-skills/inbox_triage": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-inbox_triage__f7fb7b0b5b16.card.html"
+      "file": "card-downloads/cat-agent-skills-inbox_triage__37abe8342694.card.html"
     },
     "@cat-agent-skills/institutional_knowledge": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-institutional_knowledge__a3564fca4462.card.html"
+      "file": "card-downloads/cat-agent-skills-institutional_knowledge__0fa59b24a9d8.card.html"
     },
     "@cat-agent-skills/iterative_file_editing": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-iterative_file_editing__2cba4ae6b008.card.html"
+      "file": "card-downloads/cat-agent-skills-iterative_file_editing__8066337e56d4.card.html"
     },
     "@cat-agent-skills/knowledge_corpus_curator": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-knowledge_corpus_curator__f899ea0b8f56.card.html"
+      "file": "card-downloads/cat-agent-skills-knowledge_corpus_curator__6bf671517123.card.html"
     },
     "@cat-agent-skills/knowledge_source_router": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-knowledge_source_router__886a5729824b.card.html"
+      "file": "card-downloads/cat-agent-skills-knowledge_source_router__88f2ace787d5.card.html"
     },
     "@cat-agent-skills/kql_grounded_queries": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-kql_grounded_queries__031274fdba8f.card.html"
+      "file": "card-downloads/cat-agent-skills-kql_grounded_queries__381744cebbb4.card.html"
     },
     "@cat-agent-skills/lab_column_mapper": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-lab_column_mapper__e7ba2120cdc0.card.html"
+      "file": "card-downloads/cat-agent-skills-lab_column_mapper__10794939e99c.card.html"
     },
     "@cat-agent-skills/legal_for_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-legal_for_cowork__0a0615aa1296.card.html"
+      "file": "card-downloads/cat-agent-skills-legal_for_cowork__e2ba1f5b205c.card.html"
     },
     "@cat-agent-skills/linkedin_content_system": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-linkedin_content_system__b784f28398a7.card.html"
+      "file": "card-downloads/cat-agent-skills-linkedin_content_system__e3ab16dc97fa.card.html"
     },
     "@cat-agent-skills/linkedin_content_writer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-linkedin_content_writer__18958ca4c1fe.card.html"
+      "file": "card-downloads/cat-agent-skills-linkedin_content_writer__5f4b6233fe9a.card.html"
     },
     "@cat-agent-skills/lookup_dataverse_table": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-lookup_dataverse_table__e0e02a858209.card.html"
+      "file": "card-downloads/cat-agent-skills-lookup_dataverse_table__aa99d82fc994.card.html"
     },
     "@cat-agent-skills/maintenance_triage": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-maintenance_triage__a7156a8a342d.card.html"
+      "file": "card-downloads/cat-agent-skills-maintenance_triage__3a21e81078e9.card.html"
     },
     "@cat-agent-skills/mct_excellence_iq": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-mct_excellence_iq__8fb4d923857b.card.html"
+      "file": "card-downloads/cat-agent-skills-mct_excellence_iq__a595cd7d7d18.card.html"
     },
     "@cat-agent-skills/meeting_analyzer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-meeting_analyzer__614609e48e23.card.html"
+      "file": "card-downloads/cat-agent-skills-meeting_analyzer__75f18b29447a.card.html"
     },
     "@cat-agent-skills/meeting_moments_library_builder_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-meeting_moments_library_builder_cowork__0b5d634f844e.card.html"
+      "file": "card-downloads/cat-agent-skills-meeting_moments_library_builder_cowork__b5a18325d51a.card.html"
     },
     "@cat-agent-skills/microsoft_ai_platform_advisor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-microsoft_ai_platform_advisor__0d991ce0e1b1.card.html"
+      "file": "card-downloads/cat-agent-skills-microsoft_ai_platform_advisor__da17332fa2cc.card.html"
     },
     "@cat-agent-skills/missed_meeting_recovery": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-missed_meeting_recovery__de6547c6c1bb.card.html"
+      "file": "card-downloads/cat-agent-skills-missed_meeting_recovery__dd4cbcb98d3e.card.html"
     },
     "@cat-agent-skills/monte_carlo_analysis": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-monte_carlo_analysis__02f3009fa404.card.html"
+      "file": "card-downloads/cat-agent-skills-monte_carlo_analysis__b4188d430470.card.html"
     },
     "@cat-agent-skills/nudge_for_response": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-nudge_for_response__bb87312ab8cc.card.html"
+      "file": "card-downloads/cat-agent-skills-nudge_for_response__1e338bb975c4.card.html"
     },
     "@cat-agent-skills/own_voice_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-own_voice_builder__d037aebac667.card.html"
+      "file": "card-downloads/cat-agent-skills-own_voice_builder__ae3949bb992c.card.html"
     },
     "@cat-agent-skills/pattern_radar": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-pattern_radar__aefa94895e26.card.html"
+      "file": "card-downloads/cat-agent-skills-pattern_radar__c6cf91802149.card.html"
     },
     "@cat-agent-skills/pattern_radar_automation": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-pattern_radar_automation__64d3cd6308f1.card.html"
+      "file": "card-downloads/cat-agent-skills-pattern_radar_automation__9d43134b85eb.card.html"
     },
     "@cat-agent-skills/pdf_table_data_conversion": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-pdf_table_data_conversion__58135b872152.card.html"
+      "file": "card-downloads/cat-agent-skills-pdf_table_data_conversion__0870414a2fd7.card.html"
     },
     "@cat-agent-skills/persona_reaction_panel": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-persona_reaction_panel__6c4ea7ac71c0.card.html"
+      "file": "card-downloads/cat-agent-skills-persona_reaction_panel__df6aebeadbf8.card.html"
     },
     "@cat-agent-skills/phi_deidentifier": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-phi_deidentifier__d640f9269cfb.card.html"
+      "file": "card-downloads/cat-agent-skills-phi_deidentifier__506bf91a82ca.card.html"
     },
     "@cat-agent-skills/pov_line_generator": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-pov_line_generator__3b066652f5ae.card.html"
+      "file": "card-downloads/cat-agent-skills-pov_line_generator__193c713785bd.card.html"
     },
     "@cat-agent-skills/power_automate_desktop_assessment": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-power_automate_desktop_assessment__992ddee1a9c8.card.html"
+      "file": "card-downloads/cat-agent-skills-power_automate_desktop_assessment__bae2e9ddd8c0.card.html"
     },
     "@cat-agent-skills/power_automate_documentation": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-power_automate_documentation__528863f07e17.card.html"
+      "file": "card-downloads/cat-agent-skills-power_automate_documentation__bd632eb1caa1.card.html"
     },
     "@cat-agent-skills/power_bi_model_review": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-power_bi_model_review__323ee2bd9b5a.card.html"
+      "file": "card-downloads/cat-agent-skills-power_bi_model_review__fae45f27f1c0.card.html"
     },
     "@cat-agent-skills/power_platform_solution_compare": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-power_platform_solution_compare__d2f21af6a10c.card.html"
+      "file": "card-downloads/cat-agent-skills-power_platform_solution_compare__4bff6c44d3d5.card.html"
     },
     "@cat-agent-skills/powerpoint_deck_designer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-powerpoint_deck_designer__625da35a0db8.card.html"
+      "file": "card-downloads/cat-agent-skills-powerpoint_deck_designer__a276c486e04a.card.html"
     },
     "@cat-agent-skills/pptx_template_applier": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-pptx_template_applier__1de24e98262b.card.html"
+      "file": "card-downloads/cat-agent-skills-pptx_template_applier__19ccae4ee410.card.html"
     },
     "@cat-agent-skills/presentation_talk_track_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-presentation_talk_track_builder__eaee5ed63092.card.html"
+      "file": "card-downloads/cat-agent-skills-presentation_talk_track_builder__b53562e85726.card.html"
     },
     "@cat-agent-skills/prior_auth_assist": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-prior_auth_assist__361463249f49.card.html"
+      "file": "card-downloads/cat-agent-skills-prior_auth_assist__f4c98f653dc7.card.html"
     },
     "@cat-agent-skills/process_sop_architect": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-process_sop_architect__1f446c91a3b0.card.html"
+      "file": "card-downloads/cat-agent-skills-process_sop_architect__e010db4fddf1.card.html"
     },
     "@cat-agent-skills/product_content_catalog_enrichment": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-product_content_catalog_enrichment__4766cd21edad.card.html"
+      "file": "card-downloads/cat-agent-skills-product_content_catalog_enrichment__a92972875ceb.card.html"
     },
     "@cat-agent-skills/project_planning_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-project_planning_cowork__d38521aed169.card.html"
+      "file": "card-downloads/cat-agent-skills-project_planning_cowork__155ef2dc365c.card.html"
     },
     "@cat-agent-skills/prompt_to_set_agenda": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-prompt_to_set_agenda__c17d8c530c85.card.html"
+      "file": "card-downloads/cat-agent-skills-prompt_to_set_agenda__8eaf99d49696.card.html"
     },
     "@cat-agent-skills/qr_code_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-qr_code_builder__ff97ba3b213f.card.html"
+      "file": "card-downloads/cat-agent-skills-qr_code_builder__ba774a55de04.card.html"
     },
     "@cat-agent-skills/quality_inspection": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-quality_inspection__100e6f520f3e.card.html"
+      "file": "card-downloads/cat-agent-skills-quality_inspection__9fb9869fc8a8.card.html"
     },
     "@cat-agent-skills/redlining_content": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-redlining_content__93a533a76eab.card.html"
+      "file": "card-downloads/cat-agent-skills-redlining_content__de5ada4075d4.card.html"
     },
     "@cat-agent-skills/reg_submission_authoring": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-reg_submission_authoring__e56b88ff7411.card.html"
+      "file": "card-downloads/cat-agent-skills-reg_submission_authoring__7f7cc022e953.card.html"
     },
     "@cat-agent-skills/regulation_monitor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-regulation_monitor__329b1110d26c.card.html"
+      "file": "card-downloads/cat-agent-skills-regulation_monitor__2947777c0a13.card.html"
     },
     "@cat-agent-skills/reschedule_declined_1_1": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-reschedule_declined_1_1__24dfdeb9e2a9.card.html"
+      "file": "card-downloads/cat-agent-skills-reschedule_declined_1_1__0b254eb1ae47.card.html"
     },
     "@cat-agent-skills/returns_refund_case": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-returns_refund_case__8045bcdb84b3.card.html"
+      "file": "card-downloads/cat-agent-skills-returns_refund_case__b5138a3aafdb.card.html"
     },
     "@cat-agent-skills/rich_html_presentation": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-rich_html_presentation__19ca6c0a09fc.card.html"
+      "file": "card-downloads/cat-agent-skills-rich_html_presentation__31a99a307976.card.html"
     },
     "@cat-agent-skills/root_cause_analysis": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-root_cause_analysis__fc20c8eeb9a9.card.html"
+      "file": "card-downloads/cat-agent-skills-root_cause_analysis__fbbc7faa61e7.card.html"
     },
     "@cat-agent-skills/route_map_visualizer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-route_map_visualizer__31866b63f97e.card.html"
+      "file": "card-downloads/cat-agent-skills-route_map_visualizer__76a8297328d6.card.html"
     },
     "@cat-agent-skills/safety_incident_assist": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-safety_incident_assist__9a450fce598d.card.html"
+      "file": "card-downloads/cat-agent-skills-safety_incident_assist__c22bce394c06.card.html"
     },
     "@cat-agent-skills/sales_for_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-sales_for_cowork__c930e78cf65d.card.html"
+      "file": "card-downloads/cat-agent-skills-sales_for_cowork__d72666a18536.card.html"
     },
     "@cat-agent-skills/sap_power_platform_integration_architect": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-sap_power_platform_integration_architect__c0e40137f491.card.html"
+      "file": "card-downloads/cat-agent-skills-sap_power_platform_integration_architect__8e976497ffff.card.html"
     },
     "@cat-agent-skills/scrollytelling_data": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-scrollytelling_data__da2dcfc1e255.card.html"
+      "file": "card-downloads/cat-agent-skills-scrollytelling_data__0851603bf351.card.html"
     },
     "@cat-agent-skills/semantic_pdf_image_extractor": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-semantic_pdf_image_extractor__b52145008d6f.card.html"
+      "file": "card-downloads/cat-agent-skills-semantic_pdf_image_extractor__cd068b7b368c.card.html"
     },
     "@cat-agent-skills/service_for_cowork": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-service_for_cowork__09d7c2ea41ca.card.html"
+      "file": "card-downloads/cat-agent-skills-service_for_cowork__c35addc80578.card.html"
     },
     "@cat-agent-skills/sharepoint_file_creation": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-sharepoint_file_creation__884afb1afe86.card.html"
+      "file": "card-downloads/cat-agent-skills-sharepoint_file_creation__ae8ead403834.card.html"
     },
     "@cat-agent-skills/sharepoint_list_formatter": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-sharepoint_list_formatter__15d187b0e68c.card.html"
+      "file": "card-downloads/cat-agent-skills-sharepoint_list_formatter__ddeef1f3cf91.card.html"
     },
     "@cat-agent-skills/sharepoint_list_insight_report_generator": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-sharepoint_list_insight_report_generator__592ae61af1a9.card.html"
+      "file": "card-downloads/cat-agent-skills-sharepoint_list_insight_report_generator__48fcd7716c89.card.html"
     },
     "@cat-agent-skills/sharepoint_site_kit": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-sharepoint_site_kit__5ca69fb09773.card.html"
+      "file": "card-downloads/cat-agent-skills-sharepoint_site_kit__6e81a2a07b4c.card.html"
     },
     "@cat-agent-skills/skill_authoring_coach": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-skill_authoring_coach__34e2012787bb.card.html"
+      "file": "card-downloads/cat-agent-skills-skill_authoring_coach__809b7569dc27.card.html"
     },
     "@cat-agent-skills/spend_more_time_with_friends_and_family": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-spend_more_time_with_friends_and_family__9c8ccb886197.card.html"
+      "file": "card-downloads/cat-agent-skills-spend_more_time_with_friends_and_family__9d57dfd73c4a.card.html"
     },
     "@cat-agent-skills/stoic_negotiator": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-stoic_negotiator__8bef2d1acba7.card.html"
+      "file": "card-downloads/cat-agent-skills-stoic_negotiator__232fc33bd205.card.html"
     },
     "@cat-agent-skills/store_associate_assist": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-store_associate_assist__f73d369bd308.card.html"
+      "file": "card-downloads/cat-agent-skills-store_associate_assist__6d857de177ea.card.html"
     },
     "@cat-agent-skills/store_task_promotion_execution": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-store_task_promotion_execution__95b97aed5dfe.card.html"
+      "file": "card-downloads/cat-agent-skills-store_task_promotion_execution__8abc157eadd2.card.html"
     },
     "@cat-agent-skills/study_flashcards": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-study_flashcards__7f587540be5d.card.html"
+      "file": "card-downloads/cat-agent-skills-study_flashcards__f1beeeae77af.card.html"
     },
     "@cat-agent-skills/style_analyzer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-style_analyzer__b6c60ef0a8b4.card.html"
+      "file": "card-downloads/cat-agent-skills-style_analyzer__6e72d98f7512.card.html"
     },
     "@cat-agent-skills/supplier_disruption": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-supplier_disruption__aa530a979a50.card.html"
+      "file": "card-downloads/cat-agent-skills-supplier_disruption__899d08ac8434.card.html"
     },
     "@cat-agent-skills/template_based_document_generation": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-template_based_document_generation__65018a369d92.card.html"
+      "file": "card-downloads/cat-agent-skills-template_based_document_generation__22f5d87e8de3.card.html"
     },
     "@cat-agent-skills/time_expense_narrative_compliance": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-time_expense_narrative_compliance__7ffd81a1683f.card.html"
+      "file": "card-downloads/cat-agent-skills-time_expense_narrative_compliance__dc4a58ae93eb.card.html"
     },
     "@cat-agent-skills/tool_tracer": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-tool_tracer__533a37e6eaa2.card.html"
+      "file": "card-downloads/cat-agent-skills-tool_tracer__debca011efaa.card.html"
     },
     "@cat-agent-skills/travel_cost_estimator": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-travel_cost_estimator__bb32c13fc0a8.card.html"
+      "file": "card-downloads/cat-agent-skills-travel_cost_estimator__52ad144b222a.card.html"
     },
     "@cat-agent-skills/vacation_urgent_forwarder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-vacation_urgent_forwarder__f90305050b3e.card.html"
+      "file": "card-downloads/cat-agent-skills-vacation_urgent_forwarder__f52544a62879.card.html"
     },
     "@cat-agent-skills/vendor_contract_risk_review": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-vendor_contract_risk_review__621a51991e91.card.html"
+      "file": "card-downloads/cat-agent-skills-vendor_contract_risk_review__a475a3e9fa7b.card.html"
     },
     "@cat-agent-skills/video_analysis_studio": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-video_analysis_studio__299006d20c05.card.html"
+      "file": "card-downloads/cat-agent-skills-video_analysis_studio__264e09d54363.card.html"
     },
     "@cat-agent-skills/wcag_power_platform": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-wcag_power_platform__7ffc252b32ec.card.html"
+      "file": "card-downloads/cat-agent-skills-wcag_power_platform__530e6520afd9.card.html"
     },
     "@cat-agent-skills/what_to_use_when": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-what_to_use_when__db2b5b08948b.card.html"
+      "file": "card-downloads/cat-agent-skills-what_to_use_when__7e80f2d831c3.card.html"
     },
     "@cat-agent-skills/whiteboard_to_infographic": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-whiteboard_to_infographic__a271d5fd35a4.card.html"
+      "file": "card-downloads/cat-agent-skills-whiteboard_to_infographic__c60b99707ca9.card.html"
     },
     "@cat-agent-skills/wikipedia_human_style_writing": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-wikipedia_human_style_writing__9d2d2ec06fd1.card.html"
+      "file": "card-downloads/cat-agent-skills-wikipedia_human_style_writing__35396877b4ed.card.html"
     },
     "@cat-agent-skills/wild_fonts_showcase": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-wild_fonts_showcase__aca996201ac2.card.html"
+      "file": "card-downloads/cat-agent-skills-wild_fonts_showcase__17d3b60fcd6b.card.html"
     },
     "@cat-agent-skills/work_brief": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-work_brief__a2a21ec13f61.card.html"
+      "file": "card-downloads/cat-agent-skills-work_brief__019d64a81eb3.card.html"
     },
     "@cat-agent-skills/work_iq_signalboard": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-work_iq_signalboard__b3f0ab62a505.card.html"
+      "file": "card-downloads/cat-agent-skills-work_iq_signalboard__dbc77cd9f64b.card.html"
     },
     "@cat-agent-skills/work_iq_sphere": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-work_iq_sphere__151794cf7cbf.card.html"
+      "file": "card-downloads/cat-agent-skills-work_iq_sphere__d7a87aad133d.card.html"
     },
     "@cat-agent-skills/work_order_assist": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-work_order_assist__ed8334b85798.card.html"
+      "file": "card-downloads/cat-agent-skills-work_order_assist__aa71132f99ec.card.html"
     },
     "@cat-agent-skills/workshop_pack_builder": {
       "downloads": 1,
-      "file": "card-downloads/cat-agent-skills-workshop_pack_builder__b0315b04e217.card.html"
+      "file": "card-downloads/cat-agent-skills-workshop_pack_builder__8d327bc83a25.card.html"
     },
     "@discreetRappers/agent_generator_agent": {
       "downloads": 1,
@@ -3137,7 +3137,7 @@
     },
     "@kody-w/microsoft_deck_studio_agent": {
       "downloads": 1,
-      "file": "card-downloads/kody-w-microsoft_deck_studio_agent__3563157ddd8a.card.html"
+      "file": "card-downloads/kody-w-microsoft_deck_studio_agent__22beb4c2b4f5.card.html"
     },
     "@kody-w/neuron_swarm": {
       "downloads": 1,
@@ -3587,6 +3587,10 @@
       "downloads": 1,
       "file": "card-downloads/private-mode__266e19e4f6d0.card.html"
     },
+    "rapp-1": {
+      "downloads": 0,
+      "file": "card-downloads/rapp-1__7a28dff1dac2.card.html"
+    },
     "rapp-commons": {
       "downloads": 1,
       "file": "card-downloads/rapp-commons__20701ef8a2f3.card.html"
@@ -3716,7 +3720,7 @@
     "stack_downloads": 3,
     "attributed_downloads": 456,
     "unattributed_downloads": 34,
-    "assets_published": 1535,
+    "assets_published": 2062,
     "agents_with_downloads": 399
   }
 }
