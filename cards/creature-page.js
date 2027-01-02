@@ -1,4 +1,4 @@
-// The page creatures.html: camera or photo in, the creature on top of it, the chant, and sheets to print. Nothing here is stored or sent.
+// The page cards/creatures.html: camera or photo in, the creature on top of it, the chant, and sheets to print. Nothing here is stored or sent.
 (function () {
   "use strict";
   var $ = function (id) { return document.getElementById(id); }, canvas = $("picture"), g = canvas.getContext("2d", { willReadFrequently: true });
@@ -91,7 +91,7 @@
   $("print").onclick = function () { window.print(); };
   $("makePublic").onsubmit = function (e) {
     e.preventDefault(); var l = Creature.cardLink($("words").value); if (!l) { say("Those aren't seven card words."); return; }
-    show([Creature.sheet(RarCard.qr, l, "Fold me and I wake", ["A public creature. Show it to anybody.", "Scan the folded sheet, or open kody-w.github.io/RAR/creatures.html"], $("twoPublic").checked ? 2 : 1)]); say("Your sheet is ready to print.");
+    show([Creature.sheet(RarCard.qr, l, "Fold me and I wake", ["A public creature. Show it to anybody.", "Scan the folded sheet, or open kody-w.github.io/RAR/cards/creatures.html"], $("twoPublic").checked ? 2 : 1)]); say("Your sheet is ready to print.");
   };
   $("makePrivate").onsubmit = function (e) {
     e.preventDefault(); var k = $("secret").value.trim().toUpperCase(), chant = Creature.newChant(); if (!Creature.whole(k)) { say("That is no whole age key."); return; }
@@ -99,7 +99,7 @@
     Creature.keyCodes(k, chant).then(function (codes) {
       return Creature.unlock([Creature.understand(codes[0])], chant).then(function (back) { if (back !== k) throw new Error("no"); return codes; });
     }).then(function (codes) {
-      show(codes.map(function (c, i) { return Creature.sheet(RarCard.qr, c, "Private creature, sheet " + (i + 1) + " of 3", ["It wakes with its chant. Keep each sheet in a different place, and the chant only in your head.", "To open: kody-w.github.io/RAR/creatures.html. Chant forgotten: any two sheets open it without."], 2); }));
+      show(codes.map(function (c, i) { return Creature.sheet(RarCard.qr, c, "Private creature, sheet " + (i + 1) + " of 3", ["It wakes with its chant. Keep each sheet in a different place, and the chant only in your head.", "To open: kody-w.github.io/RAR/cards/creatures.html. Chant forgotten: any two sheets open it without."], 2); }));
       $("newChant").textContent = chant; $("made").hidden = false; say("Three sheets are ready to print.");
     }).catch(function () { say("This browser can't do that. Open the page over https."); });
   };

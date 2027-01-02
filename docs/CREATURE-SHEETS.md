@@ -1,7 +1,7 @@
 # Creature sheets
 
 A creature sheet is a printed page with a QR code and a paper creature, both pulled apart. Fold line A onto line B and both are whole.
-Then [creatures.html](https://kody-w.github.io/RAR/creatures.html), the decoder, wakes the creature on top of the camera picture.
+Then [creatures.html](https://kody-w.github.io/RAR/cards/creatures.html), the decoder, wakes the creature on top of the camera picture.
 
 ## Two kinds, never mixed
 
@@ -28,8 +28,8 @@ shown once and is kept nowhere.
 - **The chant**: seven words of 1,024, drawn by chance, are 70 bits. Each guess takes 2,000,000 rounds of PBKDF2.
 - **The places**: one sheet without its chant says nothing useful. Two sheets are the key.
 - **Not the fold**: it keeps a passing camera out and makes the sheet a thing to keep. Somebody who holds the paper can fold it too.
-- **The page has no connection**: its content security policy forbids every request, and it stores nothing. Saved to a disk with `cards/card.js`,
-  `cards/creature.js` and `cards/creature-page.js`, it can be served from your own machine when this site is gone.
+- **The page has no connection**: its content security policy forbids every request, and it stores nothing. Saved together with `card.js`, `creature.js`
+  and `creature-page.js` from the same folder, it can be served from your own machine when this site is gone.
 
 Anybody who changes this page could read a key typed into it. For a key that matters, use your own saved copy.
 

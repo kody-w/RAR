@@ -10,7 +10,7 @@ import pytest
 import rapp_sdk
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGE = (ROOT / "creatures.html").read_text()
+PAGE = (ROOT / "cards/creatures.html").read_text()
 CODE = {n: (ROOT / "cards" / n).read_text() for n in ("creature.js", "creature-page.js")}
 
 
@@ -57,6 +57,6 @@ def test_a_sheet_has_its_creature_and_its_fold_lines(seen):
 def test_the_page_can_not_send_or_keep_anything():
     policy = re.search(r'Content-Security-Policy" content="([^"]+)"', PAGE)[1]
     assert "default-src 'none'" in policy and "connect-src 'none'" in policy and "form-action 'none'" in policy and "script-src 'self';" in policy
-    assert re.findall(r'<script src="([^"]+)"', PAGE) == ["cards/card.js", "cards/creature.js", "cards/creature-page.js"] and "<script>" not in PAGE
+    assert re.findall(r'<script src="([^"]+)"', PAGE) == ["card.js", "creature.js", "creature-page.js"] and "<script>" not in PAGE
     for name, code in CODE.items():
         assert not re.search(r"\bfetch\(|XMLHttpRequest|sendBeacon|WebSocket|localStorage|sessionStorage|indexedDB|document\.cookie|innerHTML|console\.", code), name
