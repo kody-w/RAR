@@ -37,7 +37,7 @@
     if (held.mark !== it.mark) { held = { mark: it.mark, sheets: {} }; lock(); }
     held.sheets[it.sheet] = it; var n = Object.keys(held.sheets).length;
     $("private").hidden = awake; $("which").textContent = "Sheet " + Object.keys(held.sheets).join(" and ") + " of 3.";
-    if (!awake) say(n > 1 ? "Two sheets: they open it without the chant." : "A creature is asleep in there."); if (n > 1 && !awake) tryOpen("");
+    say(awake ? "It is awake." : n > 1 ? "Two sheets: they open it without the chant." : "A creature is asleep in there."); if (n > 1 && !awake) tryOpen("");
     return true;
   }
   function lock() { key = null; awake = false; $("open").hidden = true; $("key").hidden = true; $("key").textContent = ""; $("chant").value = ""; $("reveal").textContent = "Show the key"; }
@@ -53,7 +53,7 @@
     }, function () { button.disabled = false; say("This browser can't do that. Open the page over https."); });
   }
 
-  var last = 0, asking = false, away = false;
+  var last = 0, turn = 0;   // turn: a camera that comes after something else began is closed again
   function frame(now) {
     if (!stream) return; requestAnimationFrame(frame); if (!video.videoWidth) return;
     if (canvas.width !== video.videoWidth) { canvas.width = video.videoWidth; canvas.height = video.videoHeight; }
@@ -65,14 +65,14 @@
     if (stream || !still) return; var begun = performance.now();
     (function step(now) { if (stream || !still) return; g.drawImage(still, 0, 0, canvas.width, canvas.height); draw(now); if (now - begun < 6000) requestAnimationFrame(step); })(begun);
   }
-  function stop() { if (stream) stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; $("camera").textContent = "Open the camera"; }
+  function stop() { turn++; if (stream) stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; $("camera").textContent = "Open the camera"; }
   $("camera").onclick = function () {
-    if (stream) { stop(); return; } if (asking) return;
+    if (stream) { stop(); return; }
     if (!navigator.mediaDevices) { say("This browser has no camera here. Use a photo."); return; }
-    asking = true; navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: "environment", width: { ideal: 1280 } } }).then(function (s) {
-      asking = false; if (away) { s.getTracks().forEach(function (t) { t.stop(); }); return; }
-      stream = s; still = null; video = document.createElement("video"); video.playsInline = true; video.muted = true; video.srcObject = s; return video.play().then(function () { $("camera").textContent = "Close the camera"; say("Hold the folded sheet flat."); requestAnimationFrame(frame); });
-    }).catch(function () { asking = false; stop(); say("The camera stayed closed. Use a photo instead."); });
+    var mine = ++turn; navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: "environment", width: { ideal: 1280 } } }).then(function (s) {
+      if (turn !== mine) { s.getTracks().forEach(function (t) { t.stop(); }); return; }
+      stream = s; still = null; video = document.createElement("video"); video.playsInline = true; video.muted = true; video.srcObject = s; return video.play().then(function () { if (turn !== mine) return; $("camera").textContent = "Close the camera"; say("Hold the folded sheet flat."); requestAnimationFrame(frame); });
+    }).catch(function () { if (turn !== mine) return; stop(); say("The camera stayed closed. Use a photo instead."); });
   };
   $("photo").onchange = function () {
     var files = Array.from(this.files), none = 0; this.value = ""; stop();
@@ -109,6 +109,5 @@
       $("newChant").textContent = chant; $("made").hidden = false; say("Three sheets are ready to print.");
     }).catch(function () { say("This browser can't do that. Open the page over https."); });
   };
-  addEventListener("pagehide", function () { away = true; stop(); forget(); say(""); });
-  addEventListener("pageshow", function () { away = false; });
+  addEventListener("pagehide", function () { stop(); forget(); say(""); });
 })();
