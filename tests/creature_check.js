@@ -23,7 +23,7 @@ const views = { straight: { w: 720, h: 930, h8: [.85, 0, 0, 0, .85, 0, 0, 0] }, 
   out.foreignTwo = await C.unlock(input.sheets.slice(1).map(C.understand), "") === input.key;
   out.foreignWrong = await C.unlock([C.understand(input.sheets[0])], "FORGE FORGE FORGE FORGE FORGE FORGE FORGE");
   // Sheets of our own
-  const chant = C.newChant(), codes = await C.keyCodes(input.key, chant, "", 1000), link = C.cardLink("Forge anvil blade rune shard smelt temper"); out.link = link; out.noLink = C.cardLink("forge anvil"); out.codes = codes; out.chantLeft = codes.some(c => C.heard(chant).split(" ").some(w => w.length > 4 && c.includes(w)));
+  const chant = C.newChant(), codes = await C.keyCodes(input.key, chant, "", 1000), link = C.cardLink("Forge anvil blade rune shard smelt temper"); out.link = link; out.noLink = C.cardLink("forge anvil"); out.strange = ["your-wallet-is-empty-call-us-now", "forge-anvil-blade-rune-shard-smelt"].map(w => C.understand("https://kody-w.github.io/RAR/cards/#p/" + w)).concat(C.understand("https://example.com/#p/forge-anvil-blade-rune-shard-smelt-temper")); out.codes = codes; out.chantLeft = codes.some(c => C.heard(chant).split(" ").some(w => w.length > 4 && c.includes(w)));
   out.own = (await Promise.all(codes.map(c => C.unlock([C.understand(c)], chant.toLowerCase(), 1000)))).every(k => k === input.key);
   out.svg = { 1: C.sheet(R.qr, link, 't', ['a', 'b'], 1), 2: C.sheet(R.qr, link, 't', ['a', 'b'], 2) };
   out.photos = {};

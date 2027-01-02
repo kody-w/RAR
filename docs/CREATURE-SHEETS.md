@@ -19,19 +19,21 @@ shown once and is kept nowhere.
 
 1. Fold A onto B from the left, then from the top. Press it flat.
 2. Open the decoder and show it the sheet, or pick a photo. Use the decoder, not the phone's own camera app, which may keep what it scans.
-3. Say the chant. Capitals, commas and small slips don't matter.
+3. Type the chant. Capitals and commas don't matter, and most one-letter slips are mended.
 
-**Chant forgotten?** Any two of the three sheets open it without. So keep the three in different places, and never photograph two together.
+**Chant forgotten?** Any two of the three sheets open it without. So keep the three in different places, and keep no photos of them, folded or flat.
 
 ## What protects it
 
 - **The chant**: seven words of 1,024, drawn by chance, are 70 bits. Each guess takes 2,000,000 rounds of PBKDF2.
 - **The places**: one sheet without its chant says nothing useful. Two sheets are the key.
-- **Not the fold**: it keeps a passing camera out and makes the sheet a thing to keep. Somebody who holds the paper can fold it too.
-- **The page has no connection**: its content security policy forbids every request, and it stores nothing. Saved together with `card.js`, `creature.js`
+- **Not the fold**: it hides the code from a passing glance and makes the sheet a thing to keep. Who has the paper, or a good photo of it lying
+  flat, can put it together. Photos of two sheets are as good as the two sheets.
+- **The page sends nothing and stores nothing**: its content security policy refuses requests in the background, and the code makes none. Saved together with `card.js`, `creature.js`
   and `creature-page.js` from the same folder, it can be served from your own machine when this site is gone.
 
-Anybody who changes this page could read a key typed into it. For a key that matters, use your own saved copy.
+Two limits. Whoever can change any page at this address could read a key typed in here, so for a key that matters use your own saved copy. And the
+key's checksum notices a wrong chant, not a forged sheet: after opening, compare the key's public half (`age-keygen -y`) with the one you know.
 
 ## The format
 

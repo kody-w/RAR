@@ -41,6 +41,7 @@ def test_sheets_another_program_printed_open_here(seen):
 
 def test_our_own_sheets_open_and_never_carry_their_chant(seen):
     assert seen["own"] is True and seen["chantLeft"] is False and seen["link"].endswith("/RAR/cards/#p/forge-anvil-blade-rune-shard-smelt-temper") and seen["noLink"] is None
+    assert seen["strange"] == [None, None, None]                          # only a real card's words, only at RAR
 
 
 def test_every_folded_sheet_reads_and_no_flat_one_does(seen):

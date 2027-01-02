@@ -78,7 +78,7 @@ var Creature = (function () {
   function understand(text) {
     var m = /^RAPPKEY 2 ([0-9A-F]{8}) ([123]) ([A-Z2-7]{132})$/.exec(text);
     if (m) { var b = from32(m[3]); return { kind: "private", mark: m[1], sheet: +m[2], share: b.slice(0, LONG), salt: b.slice(LONG, LONG + SALT), body: b.slice(LONG + SALT, 2 * LONG + SALT) }; }
-    m = CARD.exec(text); return m ? { kind: "public", words: m[1].toUpperCase().replace(/-/g, " "), link: text } : null;
+    m = CARD.exec(text); return m && m[1].toUpperCase().split("-").every(function (w) { return WORDS.indexOf(w) >= 0; }) ? { kind: "public", words: m[1].toUpperCase().replace(/-/g, " "), link: text } : null;
   }
   // One private sheet and its chant, or two sheets without. -> the key, or null
   function unlock(sheets, chant, rounds) {

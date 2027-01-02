@@ -5,6 +5,8 @@
   var video = null, stream = null, seen = null, seenAt = 0, woke = 0, held = {}, link = null, key = null, still = null, awake = false;
   var small = document.createElement("canvas"), sg = small.getContext("2d", { willReadFrequently: true });
 
+  if (window.top !== window) { document.body.textContent = "Open this page by itself."; return; }   // another page around it could read along
+
   function say(t) { $("say").textContent = t; }
   function look(source, w, h, most) {   // -> what Creature.read says, in the source's own points
     var f = Math.min(1, (most || 1000) / Math.max(w, h)); small.width = Math.round(w * f); small.height = Math.round(h * f); sg.drawImage(source, 0, 0, small.width, small.height);
@@ -31,14 +33,17 @@
     if (!again) { woke = performance.now(); if (navigator.vibrate) navigator.vibrate(30); }
     seen = got; seenAt = performance.now(); if (again) return true;
     $("public").hidden = it.kind !== "public"; $("private").hidden = it.kind !== "private" || awake;
-    if (it.kind === "public") { held = {}; link = it.link; $("publicWords").textContent = it.words; $("openCard").href = it.link; say("A creature wakes."); return true; }
+    if (it.kind === "public") { held = {}; lock(); link = it.link; $("publicWords").textContent = it.words; $("openCard").href = it.link; say("A creature wakes."); return true; }
     if (held.mark !== it.mark) { held = { mark: it.mark, sheets: {} }; lock(); }
     held.sheets[it.sheet] = it; var n = Object.keys(held.sheets).length;
     $("private").hidden = awake; $("which").textContent = "Sheet " + Object.keys(held.sheets).join(" and ") + " of 3.";
     if (!awake) say(n > 1 ? "Two sheets: they open it without the chant." : "A creature is asleep in there."); if (n > 1 && !awake) tryOpen("");
     return true;
   }
-  function lock() { key = null; awake = false; $("open").hidden = true; $("key").hidden = true; $("key").textContent = ""; $("chant").value = ""; }
+  function lock() { key = null; awake = false; $("open").hidden = true; $("key").hidden = true; $("key").textContent = ""; $("chant").value = ""; $("reveal").textContent = "Show the key"; }
+  // Everything this page knows, also what it just made.
+  function forget() { lock(); held = {}; seen = null; still = null; link = null; $("public").hidden = true; $("private").hidden = true; $("openCard").removeAttribute("href"); forgetSheets(); g.clearRect(0, 0, canvas.width, canvas.height); }
+  function forgetSheets() { $("sheets").textContent = ""; $("newChant").textContent = ""; $("made").hidden = true; $("print").hidden = true; $("secret").value = ""; }
   function tryOpen(chant) {
     var mark = held.mark, button = $("unlock").querySelector("button"); button.disabled = true; if (chant) say("It listens…");
     return Creature.unlock(Object.keys(held.sheets).map(function (k) { return held.sheets[k]; }), chant).then(function (found) {
@@ -48,7 +53,7 @@
     }, function () { button.disabled = false; say("This browser can't do that. Open the page over https."); });
   }
 
-  var last = 0;
+  var last = 0, asking = false, away = false;
   function frame(now) {
     if (!stream) return; requestAnimationFrame(frame); if (!video.videoWidth) return;
     if (canvas.width !== video.videoWidth) { canvas.width = video.videoWidth; canvas.height = video.videoHeight; }
@@ -62,11 +67,12 @@
   }
   function stop() { if (stream) stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; $("camera").textContent = "Open the camera"; }
   $("camera").onclick = function () {
-    if (stream) { stop(); return; }
+    if (stream) { stop(); return; } if (asking) return;
     if (!navigator.mediaDevices) { say("This browser has no camera here. Use a photo."); return; }
-    navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: "environment", width: { ideal: 1280 } } }).then(function (s) {
+    asking = true; navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: "environment", width: { ideal: 1280 } } }).then(function (s) {
+      asking = false; if (away) { s.getTracks().forEach(function (t) { t.stop(); }); return; }
       stream = s; still = null; video = document.createElement("video"); video.playsInline = true; video.muted = true; video.srcObject = s; return video.play().then(function () { $("camera").textContent = "Close the camera"; say("Hold the folded sheet flat."); requestAnimationFrame(frame); });
-    }).catch(function () { stop(); say("The camera stayed closed. Use a photo instead."); });
+    }).catch(function () { asking = false; stop(); say("The camera stayed closed. Use a photo instead."); });
   };
   $("photo").onchange = function () {
     var files = Array.from(this.files), none = 0; this.value = ""; stop();
@@ -74,14 +80,14 @@
       return p.then(function () { return createImageBitmap(file); }).then(function (bmp) {
         var f = Math.min(1, 1400 / Math.max(bmp.width, bmp.height)), got = look(bmp, bmp.width, bmp.height);
         still = bmp; canvas.width = Math.round(bmp.width * f); canvas.height = Math.round(bmp.height * f); g.drawImage(bmp, 0, 0, canvas.width, canvas.height);
-        if (got) met({ text: got.text, size: got.size, at: function (x, y) { var q = got.at(x, y); return [q[0] * f, q[1] * f]; } }); else { none++; seen = null; }
+        seen = null; if (!got || !met({ text: got.text, size: got.size, at: function (x, y) { var q = got.at(x, y); return [q[0] * f, q[1] * f]; } })) { none++; $("public").hidden = true; }
       }).catch(function () { none++; });
     }, Promise.resolve()).then(function () { if (none) say(none === files.length ? "I see no creature. Fold so that line A lies exactly on line B, and photograph it flat." : none + " of " + files.length + " photos show no creature."); repaint(); });
   };
   $("unlock").onsubmit = function (e) { e.preventDefault(); if ($("chant").value.trim()) tryOpen($("chant").value); };
   $("showChant").onchange = function () { $("chant").type = this.checked ? "text" : "password"; };
   $("reveal").onclick = function () { $("key").hidden = !$("key").hidden; $("key").textContent = $("key").hidden ? "" : key; this.textContent = $("key").hidden ? "Show the key" : "Hide the key"; };
-  $("forget").onclick = function () { lock(); held = {}; seen = null; still = null; $("reveal").textContent = "Show the key"; g.clearRect(0, 0, canvas.width, canvas.height); say("Forgotten."); };
+  $("forget").onclick = function () { stop(); forget(); say("Forgotten."); };
 
   // ── sheets to print ──
   function show(list) {   // as SVG, parsed and not written into the page as text
@@ -91,7 +97,7 @@
   $("print").onclick = function () { window.print(); };
   $("makePublic").onsubmit = function (e) {
     e.preventDefault(); var l = Creature.cardLink($("words").value); if (!l) { say("Those aren't seven card words."); return; }
-    show([Creature.sheet(RarCard.qr, l, "Fold me and I wake", ["A public creature. Show it to anybody.", "Scan the folded sheet, or open kody-w.github.io/RAR/cards/creatures.html"], $("twoPublic").checked ? 2 : 1)]); say("Your sheet is ready to print.");
+    forgetSheets(); show([Creature.sheet(RarCard.qr, l, "Fold me and I wake", ["A public creature. Show it to anybody.", "Scan the folded sheet, or open kody-w.github.io/RAR/cards/creatures.html"], $("twoPublic").checked ? 2 : 1)]); say("Your sheet is ready to print.");
   };
   $("makePrivate").onsubmit = function (e) {
     e.preventDefault(); var k = $("secret").value.trim().toUpperCase(), chant = Creature.newChant(); if (!Creature.whole(k)) { say("That is no whole age key."); return; }
@@ -103,5 +109,6 @@
       $("newChant").textContent = chant; $("made").hidden = false; say("Three sheets are ready to print.");
     }).catch(function () { say("This browser can't do that. Open the page over https."); });
   };
-  addEventListener("pagehide", function () { stop(); lock(); });
+  addEventListener("pagehide", function () { away = true; stop(); forget(); say(""); });
+  addEventListener("pageshow", function () { away = false; });
 })();
