@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src blob: data:; media-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Wake a folded creature — RAR</title>
+<meta name="description" content="Fold the sheet, scan it, and its creature wakes. Public sheets open a card. Private ones need their chant. Everything stays on your device.">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; background: #0d1117; color: #e6edf3; margin: 0; padding: 24px 16px 48px; }
+  main { max-width: 520px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 4px; } h2 { font-size: 19px; margin: 0 0 8px; } p { line-height: 1.5; } .sub, small { color: #8b949e; }
+  .c { background: #161b22; border: 1px solid #30363d; border-radius: 16px; padding: 18px; margin: 14px 0; }
+  #view { position: relative; background: #010409; border-radius: 16px; overflow: hidden; min-height: 260px; } #view canvas { width: 100%; display: block; }
+  button, .file { box-sizing: border-box; display: block; width: 100%; padding: 15px; margin-top: 10px; font: inherit; font-size: 17px; border: 0; border-radius: 12px; background: #6cc3a8; color: #0d1117; cursor: pointer; text-align: center; }
+  button.quiet, .file { background: #30363d; color: #e6edf3; } button[disabled] { opacity: .5; } .file:focus-within, button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #b8ebdb; outline-offset: 2px; }
+  .file input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  input[type=text], input[type=password] { box-sizing: border-box; width: 100%; padding: 13px; margin-top: 6px; font: inherit; font-size: 17px; color: inherit; background: #0d1117; border: 1px solid #30363d; border-radius: 10px; }
+  label { display: block; margin-top: 12px; } output { display: block; overflow-wrap: anywhere; } .chant { font-size: 20px; letter-spacing: .04em; color: #b8ebdb; } a { color: #58a6ff; } [hidden] { display: none !important; }
+  #sheets { display: none; }
+  @media print { @page { size: letter; margin: 0; } body { padding: 0; background: #fff; } main { display: none; } #sheets { display: block; } #sheets svg { display: block; width: 8.5in; height: 11in; break-after: page; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Wake a folded creature</h1>
+  <p class="sub">Fold line A onto line B. Then show the sheet to your camera.</p>
+  <div id="view"><canvas id="picture" width="640" height="420" role="img" aria-label="Camera picture"></canvas></div>
+  <button id="camera">Open the camera</button>
+  <label class="file">Use a photo instead<input id="photo" type="file" accept="image/*" multiple></label>
+  <p id="say" role="status" aria-live="polite"></p>
+
+  <section class="c" id="public" hidden>
+    <h2>A public creature</h2>
+    <p>Its chant: <output class="chant" id="publicWords"></output></p>
+    <p><a id="openCard" rel="noopener">Open its card</a></p>
+  </section>
+
+  <section class="c" id="private" hidden>
+    <h2>This creature is locked</h2>
+    <p id="which"></p>
+    <form id="unlock"><label>Its private chant, seven words<input id="chant" type="password" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
+      <label><input id="showChant" type="checkbox"> Show what I type</label><button>Wake it</button></form>
+    <p><small>Chant forgotten? Scan a second sheet of the same three. Two open it without.</small></p>
+  </section>
+
+  <section class="c" id="open" hidden>
+    <h2>It is awake</h2>
+    <p>The sheet and your chant are right.</p>
+    <button class="quiet" id="reveal">Show the key</button><output id="key" hidden></output>
+    <button class="quiet" id="forget">Forget it here</button>
+  </section>
+
+  <details class="c"><summary>Make a public sheet, to show around</summary>
+    <form id="makePublic"><label>The card's seven words, or its link<input id="words" type="text" autocomplete="off" spellcheck="false"></label>
+      <label><input type="checkbox" id="twoPublic"> Two folds, a little harder</label><button>Make the sheet</button></form>
+    <p><small>Anybody who scans it sees the card. That is what it is for.</small></p>
+  </details>
+
+  <details class="c"><summary>Make private sheets, for a key</summary>
+    <form id="makePrivate"><label>An age key (it starts with AGE-SECRET-KEY-1)<input id="secret" type="password" autocomplete="off" spellcheck="false"></label><button>Make three sheets and a chant</button></form>
+    <div id="made" hidden><p>Your private chant:</p><output class="chant" id="newChant"></output><p>Learn it now. It is shown this once and kept nowhere. Never write it on a sheet.</p></div>
+    <p><small>Any one sheet and the chant open the key. Any two sheets open it without the chant, so keep them in different places.</small></p>
+  </details>
+  <button id="print" hidden>Print the sheets, at 100 %</button>
+
+  <p><small>This page has no connection: it can't send what it sees or what you type. The fold only keeps a passing camera out. What protects a private sheet is its chant.
+    <a href="docs/CREATURE-SHEETS.md">How it works</a></small></p>
+</main>
+<div id="sheets" aria-hidden="true"></div>
+<script src="cards/card.js"></script>
+<script src="cards/creature.js"></script>
+<script src="cards/creature-page.js"></script>
+</body>
+</html>
