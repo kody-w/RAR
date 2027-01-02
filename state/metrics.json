@@ -1,6 +1,6 @@
 {
  "schema": "rar-metrics/1.0",
- "generated_at": "2027-01-01T13:47:12Z",
+ "generated_at": "2027-01-02T12:24:07Z",
  "repo": {
   "owner": "kody-w",
   "name": "RAR",
@@ -10,26 +10,26 @@
   "forks": 1,
   "watchers": 0,
   "open_issues": 19,
-  "size_kb": 223490,
+  "size_kb": 222737,
   "created_at": "2026-04-03T15:06:54Z",
-  "pushed_at": "2027-01-01T04:54:02Z",
+  "pushed_at": "2027-01-02T11:01:05Z",
   "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
   "homepage": "https://kody-w.github.io/RAR/"
  },
  "totals": {
-  "downloads": 40449,
-  "clones": 32637,
-  "cdn_hits": 6633,
+  "downloads": 41846,
+  "clones": 34033,
+  "cdn_hits": 6634,
   "release_downloads": 1179,
   "agent_file_downloads": 47,
-  "clones_excluding_ci_estimate": 26345,
-  "ci_clone_estimate": 6292,
-  "page_views": 521,
-  "clone_uniques_14d": 792,
-  "view_uniques_14d": 57,
-  "clone_uniques_daily_sum": 5255,
-  "view_uniques_daily_sum": 274,
-  "days_tracked": 143,
+  "clones_excluding_ci_estimate": 27697,
+  "ci_clone_estimate": 6336,
+  "page_views": 528,
+  "clone_uniques_14d": 795,
+  "view_uniques_14d": 63,
+  "clone_uniques_daily_sum": 5292,
+  "view_uniques_daily_sum": 281,
+  "days_tracked": 144,
   "tracking_since": "2026-07-14",
   "agents": 402,
   "swarms": 2,
@@ -48,13 +48,6 @@
   "agents_voted": 1
  },
  "daily": [
-  {
-   "date": "2026-10-03",
-   "clones": 87,
-   "clone_uniques": 15,
-   "views": 0,
-   "cdn": 0
-  },
   {
    "date": "2026-10-04",
    "clones": 118,
@@ -676,6 +669,13 @@
    "clones": 812,
    "clone_uniques": 34,
    "views": 3,
+   "cdn": 1
+  },
+  {
+   "date": "2027-01-01",
+   "clones": 1396,
+   "clone_uniques": 37,
+   "views": 7,
    "cdn": 0
   }
  ],
@@ -684,8 +684,8 @@
    {
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "count": 23,
-    "uniques": 4
+    "count": 20,
+    "uniques": 3
    },
    {
     "path": "/kody-w/RAR/tree/main/stacks/fleet-management",
@@ -706,8 +706,20 @@
     "uniques": 2
    },
    {
+    "path": "/kody-w/RAR/blob/main/tools/plugins/rapp-rewind/skills/rapp-rewind/SKILL.md",
+    "title": "/blob/main/tools/plugins/rapp-rewind/skills/rapp-rewind/SKILL.md",
+    "count": 2,
+    "uniques": 2
+   },
+   {
     "path": "/kody-w/RAR/issues/1910",
     "title": "/issues/1910",
+    "count": 2,
+    "uniques": 2
+   },
+   {
+    "path": "/kody-w/RAR/tree/main",
+    "title": "/tree/main",
     "count": 2,
     "uniques": 2
    },
@@ -728,18 +740,6 @@
     "title": "/blob/main/front.html",
     "count": 1,
     "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/main/rapp-backlog.md",
-    "title": "/blob/main/rapp-backlog.md",
-    "count": 1,
-    "uniques": 1
-   },
-   {
-    "path": "/kody-w/RAR/blob/main/skill.md",
-    "title": "/blob/main/skill.md",
-    "count": 1,
-    "uniques": 1
    }
   ],
   "referrers": [
@@ -747,11 +747,6 @@
     "referrer": "github.com",
     "count": 13,
     "uniques": 12
-   },
-   {
-    "referrer": "Bing",
-    "count": 3,
-    "uniques": 2
    },
    {
     "referrer": "kodyw.com",
@@ -767,17 +762,22 @@
     "referrer": "kody-w.github.io",
     "count": 2,
     "uniques": 2
+   },
+   {
+    "referrer": "Bing",
+    "count": 2,
+    "uniques": 1
    }
   ],
-  "clones_14d": 10091,
-  "views_14d": 92,
+  "clones_14d": 11400,
+  "views_14d": 96,
   "live": true,
-  "as_of": "2027-01-01T13:47:12Z"
+  "as_of": "2027-01-02T12:24:07Z"
  },
  "cdn": {
-  "total_hits": 6633,
-  "bandwidth": 80145352,
-  "rank": 180642,
+  "total_hits": 6634,
+  "bandwidth": 80193973,
+  "rank": 181201,
   "agent_hits": 47,
   "files": [
    {
@@ -1423,9 +1423,19 @@
       "size": 298128
      },
      {
+      "name": "aibast-library-financial_advisor_copilot__96b8f74aaa3e.card.html",
+      "downloads": 0,
+      "size": 296299
+     },
+     {
       "name": "aibast-library-financial_advisor_copilot__fcb73b2378c7.card.html",
       "downloads": 1,
       "size": 291544
+     },
+     {
+      "name": "aibast-library-first_time_fix__7be57c696234.card.html",
+      "downloads": 0,
+      "size": 297124
      },
      {
       "name": "aibast-library-first_time_fix__b045a3d2c50d.card.html",
@@ -1438,14 +1448,34 @@
       "size": 288516
      },
      {
+      "name": "aibast-library-fraud_detection_alert__41e6e21f6a7c.card.html",
+      "downloads": 0,
+      "size": 293335
+     },
+     {
       "name": "aibast-library-fs_customer_onboarding__6429a47a91de.card.html",
       "downloads": 1,
       "size": 291142
      },
      {
+      "name": "aibast-library-fs_customer_onboarding__bb1e7e9b030e.card.html",
+      "downloads": 0,
+      "size": 295911
+     },
+     {
+      "name": "aibast-library-fs_regulatory_compliance__0cd2229d163d.card.html",
+      "downloads": 0,
+      "size": 296391
+     },
+     {
       "name": "aibast-library-fs_regulatory_compliance__f09225e22fee.card.html",
       "downloads": 1,
       "size": 291600
+     },
+     {
+      "name": "aibast-library-grid_asset_maintenance__b5be3dfda26f.card.html",
+      "downloads": 0,
+      "size": 298617
      },
      {
       "name": "aibast-library-grid_asset_maintenance__cd8c4f9a6506.card.html",
@@ -1458,6 +1488,16 @@
       "size": 288588
      },
      {
+      "name": "aibast-library-grid_outage_response__36477d9b1dfa.card.html",
+      "downloads": 0,
+      "size": 293368
+     },
+     {
+      "name": "aibast-library-industry_agent_generator__253636a88551.card.html",
+      "downloads": 0,
+      "size": 292686
+     },
+     {
       "name": "aibast-library-industry_agent_generator__a932012257a0.card.html",
       "downloads": 1,
       "size": 287967
@@ -1468,14 +1508,34 @@
       "size": 291526
      },
      {
+      "name": "aibast-library-inventory_rebalancing__988c613b471e.card.html",
+      "downloads": 0,
+      "size": 296317
+     },
+     {
       "name": "aibast-library-inventory_visibility__1b10401fbbe7.card.html",
       "downloads": 1,
       "size": 291210
      },
      {
+      "name": "aibast-library-inventory_visibility__53d9eed3cac7.card.html",
+      "downloads": 0,
+      "size": 295943
+     },
+     {
+      "name": "aibast-library-license_renewal_expansion__a2657053bf48.card.html",
+      "downloads": 0,
+      "size": 295939
+     },
+     {
       "name": "aibast-library-license_renewal_expansion__a3758bc44923.card.html",
       "downloads": 1,
       "size": 291084
+     },
+     {
+      "name": "aibast-library-live_event_launch_planner__7a3013f04684.card.html",
+      "downloads": 0,
+      "size": 297837
      },
      {
       "name": "aibast-library-live_event_launch_planner__e096912bfc80.card.html",
@@ -1488,9 +1548,24 @@
       "size": 288454
      },
      {
+      "name": "aibast-library-loan_origination_assistant__4a552a004239.card.html",
+      "downloads": 0,
+      "size": 293234
+     },
+     {
+      "name": "aibast-library-maintenance_scheduling__049c7bfde20e.card.html",
+      "downloads": 0,
+      "size": 297260
+     },
+     {
       "name": "aibast-library-maintenance_scheduling__e2f7041bcfa7.card.html",
       "downloads": 1,
       "size": 292631
+     },
+     {
+      "name": "aibast-library-ma_target_sourcing__3bfca615f338.card.html",
+      "downloads": 0,
+      "size": 297146
      },
      {
       "name": "aibast-library-ma_target_sourcing__54eb87e72319.card.html",
@@ -1498,9 +1573,19 @@
       "size": 292589
      },
      {
+      "name": "aibast-library-meeting_prep__4237e5471988.card.html",
+      "downloads": 0,
+      "size": 291826
+     },
+     {
       "name": "aibast-library-meeting_prep__eabd854e592b.card.html",
       "downloads": 1,
       "size": 287207
+     },
+     {
+      "name": "aibast-library-next_best_action__7b8338cb29fb.card.html",
+      "downloads": 0,
+      "size": 292167
      },
      {
       "name": "aibast-library-next_best_action__95a39fc7d119.card.html",
@@ -1513,9 +1598,19 @@
       "size": 289586
      },
      {
+      "name": "aibast-library-omnichannel_engagement__5969b2108233.card.html",
+      "downloads": 0,
+      "size": 294240
+     },
+     {
       "name": "aibast-library-order_entry_validation__ceb9b8afa898.card.html",
       "downloads": 1,
       "size": 292791
+     },
+     {
+      "name": "aibast-library-order_entry_validation__d5f73821b684.card.html",
+      "downloads": 0,
+      "size": 297425
      },
      {
       "name": "aibast-library-order_status_communication__102eac862494.card.html",
@@ -1523,14 +1618,34 @@
       "size": 291305
      },
      {
+      "name": "aibast-library-order_status_communication__cb090d774dbc.card.html",
+      "downloads": 0,
+      "size": 296137
+     },
+     {
+      "name": "aibast-library-patient_intake__5dc658f91ef1.card.html",
+      "downloads": 0,
+      "size": 294085
+     },
+     {
       "name": "aibast-library-patient_intake__7bcded52e24c.card.html",
       "downloads": 1,
       "size": 289393
      },
      {
+      "name": "aibast-library-payments_operations__27cd65d59f56.card.html",
+      "downloads": 0,
+      "size": 298097
+     },
+     {
       "name": "aibast-library-payments_operations__6c1f01290ab9.card.html",
       "downloads": 1,
       "size": 293552
+     },
+     {
+      "name": "aibast-library-permit_license_management__c5ac443f3634.card.html",
+      "downloads": 0,
+      "size": 298370
      },
      {
       "name": "aibast-library-permit_license_management__d0a4f112f200.card.html",
@@ -1543,9 +1658,24 @@
       "size": 291809
      },
      {
+      "name": "aibast-library-personalized_marketing__7acaf5b84b58.card.html",
+      "downloads": 0,
+      "size": 296611
+     },
+     {
       "name": "aibast-library-personalized_shopping_assistant__9fc1988c97e1.card.html",
       "downloads": 1,
       "size": 291756
+     },
+     {
+      "name": "aibast-library-personalized_shopping_assistant__baf0874af8e5.card.html",
+      "downloads": 0,
+      "size": 296500
+     },
+     {
+      "name": "aibast-library-pipeline_velocity__2c031520a081.card.html",
+      "downloads": 0,
+      "size": 294836
      },
      {
       "name": "aibast-library-pipeline_velocity__460b32f25dc6.card.html",
@@ -1558,9 +1688,24 @@
       "size": 288408
      },
      {
+      "name": "aibast-library-portfolio_rebalancing__a869e066b5ea.card.html",
+      "downloads": 0,
+      "size": 293191
+     },
+     {
       "name": "aibast-library-prior_authorization__4c9a00de6a94.card.html",
       "downloads": 1,
       "size": 293178
+     },
+     {
+      "name": "aibast-library-prior_authorization__5c69cda76447.card.html",
+      "downloads": 0,
+      "size": 297723
+     },
+     {
+      "name": "aibast-library-procurement_agent__ae55781a57f5.card.html",
+      "downloads": 0,
+      "size": 294770
      },
      {
       "name": "aibast-library-procurement_agent__f14d2d223cd8.card.html",
@@ -1568,9 +1713,19 @@
       "size": 290065
      },
      {
+      "name": "aibast-library-procurement_supplier_collaboration__715852f4ce42.card.html",
+      "downloads": 0,
+      "size": 298654
+     },
+     {
       "name": "aibast-library-procurement_supplier_collaboration__9b73dc7b5d0a.card.html",
       "downloads": 1,
       "size": 293974
+     },
+     {
+      "name": "aibast-library-procurement_support__3fc08be84a78.card.html",
+      "downloads": 0,
+      "size": 292927
      },
      {
       "name": "aibast-library-procurement_support__8aac02ecbc37.card.html",
@@ -1583,9 +1738,19 @@
       "size": 288817
      },
      {
+      "name": "aibast-library-production_line_optimization__48b31a67cd47.card.html",
+      "downloads": 0,
+      "size": 293636
+     },
+     {
       "name": "aibast-library-product_feedback_synthesizer__2622c707298c.card.html",
       "downloads": 1,
       "size": 291074
+     },
+     {
+      "name": "aibast-library-product_feedback_synthesizer__a9d29b975be2.card.html",
+      "downloads": 0,
+      "size": 295918
      },
      {
       "name": "aibast-library-proposal_generation__a78509308c80.card.html",
@@ -1593,9 +1758,24 @@
       "size": 290521
      },
      {
+      "name": "aibast-library-proposal_generation__d4942566d47e.card.html",
+      "downloads": 0,
+      "size": 295243
+     },
+     {
+      "name": "aibast-library-public_correspondence_response__371bd3f6e303.card.html",
+      "downloads": 0,
+      "size": 296780
+     },
+     {
       "name": "aibast-library-public_correspondence_response__8114ede35bf0.card.html",
       "downloads": 1,
       "size": 292147
+     },
+     {
+      "name": "aibast-library-recorded_demo__49696270bbce.card.html",
+      "downloads": 0,
+      "size": 291953
      },
      {
       "name": "aibast-library-recorded_demo__4fd33fbadfa7.card.html",
@@ -1608,9 +1788,19 @@
       "size": 294230
      },
      {
+      "name": "aibast-library-reporting_package_validation__651293bba8a6.card.html",
+      "downloads": 0,
+      "size": 298833
+     },
+     {
       "name": "aibast-library-resource_utilization__4cea39883b0d.card.html",
       "downloads": 1,
       "size": 288131
+     },
+     {
+      "name": "aibast-library-resource_utilization__cbfe5f775483.card.html",
+      "downloads": 0,
+      "size": 292911
      },
      {
       "name": "aibast-library-returns_complaints_resolution__8acc7c0b84dc.card.html",
@@ -1618,14 +1808,34 @@
       "size": 290950
      },
      {
+      "name": "aibast-library-returns_complaints_resolution__d2840a847b17.card.html",
+      "downloads": 0,
+      "size": 295841
+     },
+     {
       "name": "aibast-library-revenue_forecast__3fcdff7c625f.card.html",
       "downloads": 1,
       "size": 287604
      },
      {
+      "name": "aibast-library-revenue_forecast__9141eb64a913.card.html",
+      "downloads": 0,
+      "size": 292251
+     },
+     {
       "name": "aibast-library-sales_qualification__7f75fb87887c.card.html",
       "downloads": 1,
       "size": 290684
+     },
+     {
+      "name": "aibast-library-sales_qualification__8d79b42cfe94.card.html",
+      "downloads": 0,
+      "size": 295453
+     },
+     {
+      "name": "aibast-library-solution_design_review__a1913e4316d7.card.html",
+      "downloads": 0,
+      "size": 297823
      },
      {
       "name": "aibast-library-solution_design_review__ec019957b9f7.card.html",
@@ -1638,14 +1848,34 @@
       "size": 291506
      },
      {
+      "name": "aibast-library-staffing_territory_planning__8ab63b152eb6.card.html",
+      "downloads": 0,
+      "size": 296345
+     },
+     {
       "name": "aibast-library-stakeholder_intelligence__44d6219930f3.card.html",
       "downloads": 1,
       "size": 288096
      },
      {
+      "name": "aibast-library-stakeholder_intelligence__adb50c03935b.card.html",
+      "downloads": 0,
+      "size": 292862
+     },
+     {
       "name": "aibast-library-stalled_deal_detection__92b592859756.card.html",
       "downloads": 1,
       "size": 290406
+     },
+     {
+      "name": "aibast-library-stalled_deal_detection__d48337b162bb.card.html",
+      "downloads": 0,
+      "size": 295158
+     },
+     {
+      "name": "aibast-library-store_associate_copilot__48055502a514.card.html",
+      "downloads": 0,
+      "size": 296135
      },
      {
       "name": "aibast-library-store_associate_copilot__c42a20f07b2a.card.html",
@@ -1658,9 +1888,24 @@
       "size": 290410
      },
      {
+      "name": "aibast-library-supplier_claim_engagement__a6d848e215f5.card.html",
+      "downloads": 0,
+      "size": 294991
+     },
+     {
+      "name": "aibast-library-supplier_risk_monitoring__6580c16c3e52.card.html",
+      "downloads": 0,
+      "size": 296660
+     },
+     {
       "name": "aibast-library-supplier_risk_monitoring__de1daef96c2b.card.html",
       "downloads": 1,
       "size": 291913
+     },
+     {
+      "name": "aibast-library-supply_chain_disruption_alert__36e73eac1107.card.html",
+      "downloads": 0,
+      "size": 297468
      },
      {
       "name": "aibast-library-supply_chain_disruption_alert__92aef0ea395d.card.html",
@@ -1673,14 +1918,34 @@
       "size": 293439
      },
      {
+      "name": "aibast-library-tiered_huddle_board__b9da18071564.card.html",
+      "downloads": 0,
+      "size": 297949
+     },
+     {
       "name": "aibast-library-time_entry_billing__1fd052b349c0.card.html",
       "downloads": 1,
       "size": 290947
      },
      {
+      "name": "aibast-library-time_entry_billing__a7a5b1367f4a.card.html",
+      "downloads": 0,
+      "size": 295741
+     },
+     {
       "name": "aibast-library-underwriting_support__68c37eb5f00c.card.html",
       "downloads": 1,
       "size": 291206
+     },
+     {
+      "name": "aibast-library-underwriting_support__f7b9a28bf18d.card.html",
+      "downloads": 0,
+      "size": 295939
+     },
+     {
+      "name": "aibast-library-utility_billing_assistance__9eb322d3729c.card.html",
+      "downloads": 0,
+      "size": 298344
      },
      {
       "name": "aibast-library-utility_billing_assistance__a8b7fb668e69.card.html",
@@ -1693,6 +1958,16 @@
       "size": 292041
      },
      {
+      "name": "aibast-library-warranty_registration__3033acf29920.card.html",
+      "downloads": 0,
+      "size": 296866
+     },
+     {
+      "name": "aibast-library-wealth_insights_generator__31845a4c67f7.card.html",
+      "downloads": 0,
+      "size": 295506
+     },
+     {
       "name": "aibast-library-wealth_insights_generator__7ab1ed31bf2c.card.html",
       "downloads": 1,
       "size": 290734
@@ -1703,6 +1978,16 @@
       "size": 287851
      },
      {
+      "name": "aibast-library-win_loss_analysis__a9b17533c87a.card.html",
+      "downloads": 0,
+      "size": 292559
+     },
+     {
+      "name": "aibast-library-win_probability__935fee4ab2e2.card.html",
+      "downloads": 0,
+      "size": 292072
+     },
+     {
       "name": "aibast-library-win_probability__c2ddaddff508.card.html",
       "downloads": 1,
       "size": 287436
@@ -1711,6 +1996,11 @@
       "name": "aibast-library-workshop__90da8d5e66c3.card.html",
       "downloads": 1,
       "size": 289368
+     },
+     {
+      "name": "aibast-library-workshop__cb5e12854b80.card.html",
+      "downloads": 0,
+      "size": 294065
      },
      {
       "name": "articulation-trainer__dbfb660f2741.card.html",
@@ -1778,6 +2068,11 @@
       "size": 289575
      },
      {
+      "name": "cat-agent-skills-accessibility_pass__83befb455d9b.card.html",
+      "downloads": 0,
+      "size": 294241
+     },
+     {
       "name": "cat-agent-skills-accessibility_pass__b549106d8645.card.html",
       "downloads": 0,
       "size": 291510
@@ -1786,6 +2081,11 @@
       "name": "cat-agent-skills-accounting_for_cowork__14bd1cf64e30.card.html",
       "downloads": 1,
       "size": 287572
+     },
+     {
+      "name": "cat-agent-skills-accounting_for_cowork__15c36004543c.card.html",
+      "downloads": 0,
+      "size": 292184
      },
      {
       "name": "cat-agent-skills-accounting_for_cowork__7cf7e9cdd134.card.html",
@@ -1801,6 +2101,16 @@
       "name": "cat-agent-skills-acroform_writer__75ea5e914741.card.html",
       "downloads": 0,
       "size": 289910
+     },
+     {
+      "name": "cat-agent-skills-acroform_writer__ed4d21531813.card.html",
+      "downloads": 0,
+      "size": 292635
+     },
+     {
+      "name": "cat-agent-skills-action_items_todo__3a686c594be7.card.html",
+      "downloads": 0,
+      "size": 293662
      },
      {
       "name": "cat-agent-skills-action_items_todo__aeb85755a02e.card.html",
@@ -1823,6 +2133,11 @@
       "size": 290201
      },
      {
+      "name": "cat-agent-skills-agentic_company_verification__cc277b7a2bdb.card.html",
+      "downloads": 0,
+      "size": 295010
+     },
+     {
       "name": "cat-agent-skills-agentic_transformation_advisor__bd5dd3dc4094.card.html",
       "downloads": 1,
       "size": 289555
@@ -1831,6 +2146,16 @@
       "name": "cat-agent-skills-agentic_transformation_advisor__ccedb42b106a.card.html",
       "downloads": 0,
       "size": 291482
+     },
+     {
+      "name": "cat-agent-skills-agentic_transformation_advisor__e25091bb11e3.card.html",
+      "downloads": 0,
+      "size": 294332
+     },
+     {
+      "name": "cat-agent-skills-agent_consolidation_planner__04f08ed2cc6c.card.html",
+      "downloads": 0,
+      "size": 294803
      },
      {
       "name": "cat-agent-skills-agent_consolidation_planner__755274a5f457.card.html",
@@ -1848,9 +2173,19 @@
       "size": 290390
      },
      {
+      "name": "cat-agent-skills-agent_evaluation_designer__a9bff15b0d39.card.html",
+      "downloads": 0,
+      "size": 295119
+     },
+     {
       "name": "cat-agent-skills-agent_evaluation_designer__feeef0c10cdb.card.html",
       "downloads": 0,
       "size": 292317
+     },
+     {
+      "name": "cat-agent-skills-agent_harness_explorer__1412f0a17033.card.html",
+      "downloads": 0,
+      "size": 294230
      },
      {
       "name": "cat-agent-skills-agent_harness_explorer__709ef77c655d.card.html",
@@ -1873,9 +2208,19 @@
       "size": 290347
      },
      {
+      "name": "cat-agent-skills-agent_performance_triage__c0807228fd8a.card.html",
+      "downloads": 0,
+      "size": 293194
+     },
+     {
       "name": "cat-agent-skills-agent_rai_impact_assessment__34facedb9122.card.html",
       "downloads": 0,
       "size": 291890
+     },
+     {
+      "name": "cat-agent-skills-agent_rai_impact_assessment__9eaad6d32807.card.html",
+      "downloads": 0,
+      "size": 294706
      },
      {
       "name": "cat-agent-skills-agent_rai_impact_assessment__ca6087a3d921.card.html",
@@ -1888,9 +2233,19 @@
       "size": 291223
      },
      {
+      "name": "cat-agent-skills-agent_red_team__6ae0d24781ec.card.html",
+      "downloads": 0,
+      "size": 293936
+     },
+     {
       "name": "cat-agent-skills-agent_red_team__81c2ebfe04a9.card.html",
       "downloads": 1,
       "size": 289296
+     },
+     {
+      "name": "cat-agent-skills-ai_demo_assistant__06e92c52746e.card.html",
+      "downloads": 0,
+      "size": 293953
      },
      {
       "name": "cat-agent-skills-ai_demo_assistant__405bbbb50f73.card.html",
@@ -1908,6 +2263,11 @@
       "size": 287925
      },
      {
+      "name": "cat-agent-skills-ai_first_process_redesign__312e1bd67b78.card.html",
+      "downloads": 0,
+      "size": 290727
+     },
+     {
       "name": "cat-agent-skills-ai_first_process_redesign__5ffb29aaf196.card.html",
       "downloads": 1,
       "size": 285998
@@ -1921,6 +2281,16 @@
       "name": "cat-agent-skills-ai_usecase_assessment__5785908121e1.card.html",
       "downloads": 1,
       "size": 290760
+     },
+     {
+      "name": "cat-agent-skills-ai_usecase_assessment__b1ad978330cf.card.html",
+      "downloads": 0,
+      "size": 295291
+     },
+     {
+      "name": "cat-agent-skills-anonymised_case_study_writer__411523437a47.card.html",
+      "downloads": 0,
+      "size": 293563
      },
      {
       "name": "cat-agent-skills-anonymised_case_study_writer__8445cf6e7c02.card.html",
@@ -1938,6 +2308,11 @@
       "size": 289664
      },
      {
+      "name": "cat-agent-skills-awaiting_reply__c788b825a5e2.card.html",
+      "downloads": 0,
+      "size": 294313
+     },
+     {
       "name": "cat-agent-skills-awaiting_reply__c96271eb5eab.card.html",
       "downloads": 0,
       "size": 291599
@@ -1948,9 +2323,19 @@
       "size": 289728
      },
      {
+      "name": "cat-agent-skills-b2b_outreach_suite__0a741c7ff8b3.card.html",
+      "downloads": 0,
+      "size": 294310
+     },
+     {
       "name": "cat-agent-skills-b2b_outreach_suite__bc4bf3bdbe65.card.html",
       "downloads": 0,
       "size": 291655
+     },
+     {
+      "name": "cat-agent-skills-bc_dimensions_policy_designer__00b5747caf3d.card.html",
+      "downloads": 0,
+      "size": 294211
      },
      {
       "name": "cat-agent-skills-bc_dimensions_policy_designer__40d6345cfa9d.card.html",
@@ -1961,6 +2346,11 @@
       "name": "cat-agent-skills-bc_dimensions_policy_designer__e1c3395081c1.card.html",
       "downloads": 0,
       "size": 291334
+     },
+     {
+      "name": "cat-agent-skills-bc_posting_setup_troubleshooter__0a412438350e.card.html",
+      "downloads": 0,
+      "size": 294146
      },
      {
       "name": "cat-agent-skills-bc_posting_setup_troubleshooter__4bb2b0d3d8f1.card.html",
@@ -1978,6 +2368,11 @@
       "size": 288974
      },
      {
+      "name": "cat-agent-skills-bc_user_story_discovery__bc5b4120dfc2.card.html",
+      "downloads": 0,
+      "size": 293850
+     },
+     {
       "name": "cat-agent-skills-bc_user_story_discovery__fa5820d80ae0.card.html",
       "downloads": 0,
       "size": 290901
@@ -1986,6 +2381,11 @@
       "name": "cat-agent-skills-blog_content_auditor__47696046c490.card.html",
       "downloads": 0,
       "size": 290107
+     },
+     {
+      "name": "cat-agent-skills-blog_content_auditor__cd2a55e9af65.card.html",
+      "downloads": 0,
+      "size": 292917
      },
      {
       "name": "cat-agent-skills-blog_content_auditor__dcb5991251b5.card.html",
@@ -2003,9 +2403,19 @@
       "size": 290334
      },
      {
+      "name": "cat-agent-skills-blog_post_structure_pass__f4bf57acf341.card.html",
+      "downloads": 0,
+      "size": 293172
+     },
+     {
       "name": "cat-agent-skills-booth_loop_video__16f3fdf7b0a2.card.html",
       "downloads": 1,
       "size": 288845
+     },
+     {
+      "name": "cat-agent-skills-booth_loop_video__77e6e33e974c.card.html",
+      "downloads": 0,
+      "size": 293554
      },
      {
       "name": "cat-agent-skills-booth_loop_video__bd09aa139a3b.card.html",
@@ -2023,6 +2433,11 @@
       "size": 290752
      },
      {
+      "name": "cat-agent-skills-brand_template_enforcer__7fa6a3d310c7.card.html",
+      "downloads": 0,
+      "size": 293540
+     },
+     {
       "name": "cat-agent-skills-brand_voice_pass__0c72b1da3481.card.html",
       "downloads": 0,
       "size": 289819
@@ -2033,6 +2448,11 @@
       "size": 287892
      },
      {
+      "name": "cat-agent-skills-brand_voice_pass__a805441ee302.card.html",
+      "downloads": 0,
+      "size": 292593
+     },
+     {
       "name": "cat-agent-skills-breathing_room__06959d102ddc.card.html",
       "downloads": 1,
       "size": 288630
@@ -2041,6 +2461,16 @@
       "name": "cat-agent-skills-breathing_room__2e4584d8d83c.card.html",
       "downloads": 0,
       "size": 290565
+     },
+     {
+      "name": "cat-agent-skills-breathing_room__c18890f0dc4d.card.html",
+      "downloads": 0,
+      "size": 293101
+     },
+     {
+      "name": "cat-agent-skills-browser_uat_analyst__be45b89e9076.card.html",
+      "downloads": 0,
+      "size": 295377
      },
      {
       "name": "cat-agent-skills-browser_uat_analyst__f21c40b9f9b0.card.html",
@@ -2058,6 +2488,11 @@
       "size": 291473
      },
      {
+      "name": "cat-agent-skills-business_os__a79125ba4d72.card.html",
+      "downloads": 0,
+      "size": 295922
+     },
+     {
       "name": "cat-agent-skills-business_os__ccfc3c32693c.card.html",
       "downloads": 0,
       "size": 293408
@@ -2073,6 +2508,11 @@
       "size": 291652
      },
      {
+      "name": "cat-agent-skills-call_for_speakers_digest__7980fcd9a329.card.html",
+      "downloads": 0,
+      "size": 296154
+     },
+     {
       "name": "cat-agent-skills-campaign_deck_builder__9e52588e2336.card.html",
       "downloads": 0,
       "size": 290391
@@ -2083,14 +2523,29 @@
       "size": 288464
      },
      {
+      "name": "cat-agent-skills-campaign_deck_builder__b8610e6f8abf.card.html",
+      "downloads": 0,
+      "size": 293165
+     },
+     {
       "name": "cat-agent-skills-capital_markets_for_cowork__0958c1345778.card.html",
       "downloads": 1,
       "size": 287718
      },
      {
+      "name": "cat-agent-skills-capital_markets_for_cowork__6ba76fc9d260.card.html",
+      "downloads": 0,
+      "size": 292369
+     },
+     {
       "name": "cat-agent-skills-capital_markets_for_cowork__6d5a72545b06.card.html",
       "downloads": 0,
       "size": 289653
+     },
+     {
+      "name": "cat-agent-skills-chart_builder__5727bc166caf.card.html",
+      "downloads": 0,
+      "size": 292470
      },
      {
       "name": "cat-agent-skills-chart_builder__fec844e2dc52.card.html",
@@ -2108,6 +2563,11 @@
       "size": 286184
      },
      {
+      "name": "cat-agent-skills-classic_text_adventure__dc95bc9b09f8.card.html",
+      "downloads": 0,
+      "size": 290943
+     },
+     {
       "name": "cat-agent-skills-classic_text_adventure__fff10122eec3.card.html",
       "downloads": 0,
       "size": 288119
@@ -2123,6 +2583,11 @@
       "size": 292871
      },
      {
+      "name": "cat-agent-skills-clinical_documentation_companion__e1a49f335678.card.html",
+      "downloads": 0,
+      "size": 295639
+     },
+     {
       "name": "cat-agent-skills-clipchamp_video__8f178a2d2f6f.card.html",
       "downloads": 0,
       "size": 291471
@@ -2133,9 +2598,19 @@
       "size": 289544
      },
      {
+      "name": "cat-agent-skills-clipchamp_video__c020ee4b4605.card.html",
+      "downloads": 0,
+      "size": 294224
+     },
+     {
       "name": "cat-agent-skills-clt_hr_assistant__1271574924e4.card.html",
       "downloads": 1,
       "size": 288559
+     },
+     {
+      "name": "cat-agent-skills-clt_hr_assistant__3d2b911dbeb1.card.html",
+      "downloads": 0,
+      "size": 293133
      },
      {
       "name": "cat-agent-skills-clt_hr_assistant__f57190fe63fb.card.html",
@@ -2146,6 +2621,11 @@
       "name": "cat-agent-skills-commenting_content__4949609d6e8d.card.html",
       "downloads": 1,
       "size": 287391
+     },
+     {
+      "name": "cat-agent-skills-commenting_content__69929d1bd7e8.card.html",
+      "downloads": 0,
+      "size": 292067
      },
      {
       "name": "cat-agent-skills-commenting_content__cd0b4682cf41.card.html",
@@ -2163,6 +2643,16 @@
       "size": 293145
      },
      {
+      "name": "cat-agent-skills-competitive_battlecard_builder__9a00f3f0baa9.card.html",
+      "downloads": 0,
+      "size": 295809
+     },
+     {
+      "name": "cat-agent-skills-conditional_chat_reminder__3f27cac78171.card.html",
+      "downloads": 0,
+      "size": 293839
+     },
+     {
       "name": "cat-agent-skills-conditional_chat_reminder__7cf2a366ad6b.card.html",
       "downloads": 0,
       "size": 290990
@@ -2171,6 +2661,11 @@
       "name": "cat-agent-skills-conditional_chat_reminder__92ec391ed734.card.html",
       "downloads": 1,
       "size": 289055
+     },
+     {
+      "name": "cat-agent-skills-conference_session_abstract_pack__2fd38b7ff4b6.card.html",
+      "downloads": 0,
+      "size": 293679
      },
      {
       "name": "cat-agent-skills-conference_session_abstract_pack__aca8f2d1bb8d.card.html",
@@ -2188,6 +2683,11 @@
       "size": 291526
      },
      {
+      "name": "cat-agent-skills-content_quality_auditor__61bd042fdde7.card.html",
+      "downloads": 0,
+      "size": 294306
+     },
+     {
       "name": "cat-agent-skills-content_quality_auditor__97198cf53847.card.html",
       "downloads": 1,
       "size": 289591
@@ -2198,9 +2698,19 @@
       "size": 289810
      },
      {
+      "name": "cat-agent-skills-copilot_agents_news_scout__4c83c70591ca.card.html",
+      "downloads": 0,
+      "size": 294629
+     },
+     {
       "name": "cat-agent-skills-copilot_agents_news_scout__d52fb3b91c16.card.html",
       "downloads": 0,
       "size": 291745
+     },
+     {
+      "name": "cat-agent-skills-copilot_agent_advisor__58191e821c27.card.html",
+      "downloads": 0,
+      "size": 294851
      },
      {
       "name": "cat-agent-skills-copilot_agent_advisor__74780280216c.card.html",
@@ -2211,6 +2721,11 @@
       "name": "cat-agent-skills-copilot_agent_advisor__866a570ae060.card.html",
       "downloads": 1,
       "size": 290253
+     },
+     {
+      "name": "cat-agent-skills-copilot_api_plugin_readiness__327942774d02.card.html",
+      "downloads": 0,
+      "size": 296429
      },
      {
       "name": "cat-agent-skills-copilot_api_plugin_readiness__4a82041f14b5.card.html",
@@ -2228,6 +2743,11 @@
       "size": 290887
      },
      {
+      "name": "cat-agent-skills-copilot_studio_adaptive_card_builder__be7cd5764a51.card.html",
+      "downloads": 0,
+      "size": 295713
+     },
+     {
       "name": "cat-agent-skills-copilot_studio_adaptive_card_builder__ef70e7822b36.card.html",
       "downloads": 0,
       "size": 292822
@@ -2243,14 +2763,29 @@
       "size": 293838
      },
      {
+      "name": "cat-agent-skills-copilot_studio_agent_inventory_audit__79f09f54cc7f.card.html",
+      "downloads": 0,
+      "size": 296621
+     },
+     {
       "name": "cat-agent-skills-copilot_studio_agent_test__1b81774378e6.card.html",
       "downloads": 1,
       "size": 289573
      },
      {
+      "name": "cat-agent-skills-copilot_studio_agent_test__23b458dba979.card.html",
+      "downloads": 0,
+      "size": 294302
+     },
+     {
       "name": "cat-agent-skills-copilot_studio_agent_test__8a6c887e28a1.card.html",
       "downloads": 0,
       "size": 291500
+     },
+     {
+      "name": "cat-agent-skills-copilot_studio_harness_picker__0d25e218b362.card.html",
+      "downloads": 0,
+      "size": 294484
      },
      {
       "name": "cat-agent-skills-copilot_studio_harness_picker__902631efc565.card.html",
@@ -2268,9 +2803,19 @@
       "size": 293853
      },
      {
+      "name": "cat-agent-skills-copilot_studio_knowledge_readiness__e34e3e554909.card.html",
+      "downloads": 0,
+      "size": 296552
+     },
+     {
       "name": "cat-agent-skills-copilot_studio_knowledge_readiness__f37e4defa3ce.card.html",
       "downloads": 1,
       "size": 291918
+     },
+     {
+      "name": "cat-agent-skills-copilot_studio_mcp_readiness__647ea1f58cd2.card.html",
+      "downloads": 0,
+      "size": 296166
      },
      {
       "name": "cat-agent-skills-copilot_studio_mcp_readiness__a50fded82d71.card.html",
@@ -2281,6 +2826,11 @@
       "name": "cat-agent-skills-copilot_studio_mcp_readiness__eda295401810.card.html",
       "downloads": 1,
       "size": 291582
+     },
+     {
+      "name": "cat-agent-skills-copilot_studio_test_planner__3ce666decf54.card.html",
+      "downloads": 0,
+      "size": 292692
      },
      {
       "name": "cat-agent-skills-copilot_studio_test_planner__899a40a757f3.card.html",
@@ -2298,9 +2848,19 @@
       "size": 290623
      },
      {
+      "name": "cat-agent-skills-copilot_studio_topic_blueprint__f38c041bd730.card.html",
+      "downloads": 0,
+      "size": 295360
+     },
+     {
       "name": "cat-agent-skills-copilot_studio_topic_blueprint__f6228a6c0524.card.html",
       "downloads": 0,
       "size": 292558
+     },
+     {
+      "name": "cat-agent-skills-cowork_consumption_advisor__05d6a446676b.card.html",
+      "downloads": 0,
+      "size": 294447
      },
      {
       "name": "cat-agent-skills-cowork_consumption_advisor__b957c8f22b09.card.html",
@@ -2318,9 +2878,19 @@
       "size": 289910
      },
      {
+      "name": "cat-agent-skills-cowork_plugin_engineer__3b4ba932141c.card.html",
+      "downloads": 0,
+      "size": 294686
+     },
+     {
       "name": "cat-agent-skills-cowork_plugin_engineer__5e0fd428a4ec.card.html",
       "downloads": 0,
       "size": 291837
+     },
+     {
+      "name": "cat-agent-skills-cowork_use_case_one_pager__0c61e766fa9c.card.html",
+      "downloads": 0,
+      "size": 293391
      },
      {
       "name": "cat-agent-skills-cowork_use_case_one_pager__149eed8d59e1.card.html",
@@ -2331,6 +2901,11 @@
       "name": "cat-agent-skills-cowork_use_case_one_pager__4e28f8aa9449.card.html",
       "downloads": 1,
       "size": 288654
+     },
+     {
+      "name": "cat-agent-skills-create_copilot_adoption_dashboard__22bd304ac304.card.html",
+      "downloads": 0,
+      "size": 293626
      },
      {
       "name": "cat-agent-skills-create_copilot_adoption_dashboard__7c6c0595260a.card.html",
@@ -2353,6 +2928,11 @@
       "size": 291330
      },
      {
+      "name": "cat-agent-skills-customer_service_order_support__dadda818e80d.card.html",
+      "downloads": 0,
+      "size": 296019
+     },
+     {
       "name": "cat-agent-skills-d365_fo_batch_job_health__7b7b40291a56.card.html",
       "downloads": 1,
       "size": 290702
@@ -2361,6 +2941,16 @@
       "name": "cat-agent-skills-d365_fo_batch_job_health__b5fc47401945.card.html",
       "downloads": 0,
       "size": 292637
+     },
+     {
+      "name": "cat-agent-skills-d365_fo_batch_job_health__bd46c16156d0.card.html",
+      "downloads": 0,
+      "size": 295360
+     },
+     {
+      "name": "cat-agent-skills-dataverse_schema_reviewer__6c9e3ca2d966.card.html",
+      "downloads": 0,
+      "size": 294439
      },
      {
       "name": "cat-agent-skills-dataverse_schema_reviewer__af3ec06cf4ea.card.html",
@@ -2378,6 +2968,11 @@
       "size": 292823
      },
      {
+      "name": "cat-agent-skills-deliverable_review_quality_gate__7323b4edc8f4.card.html",
+      "downloads": 0,
+      "size": 295599
+     },
+     {
       "name": "cat-agent-skills-deliverable_review_quality_gate__8075044d7584.card.html",
       "downloads": 1,
       "size": 290886
@@ -2386,6 +2981,11 @@
       "name": "cat-agent-skills-denials_appeals_response__6a8f8a42cdd0.card.html",
       "downloads": 1,
       "size": 289628
+     },
+     {
+      "name": "cat-agent-skills-denials_appeals_response__ae03bb822404.card.html",
+      "downloads": 0,
+      "size": 294353
      },
      {
       "name": "cat-agent-skills-denials_appeals_response__fb3fe63731b8.card.html",
@@ -2403,6 +3003,11 @@
       "size": 291845
      },
      {
+      "name": "cat-agent-skills-discharge_care_transition__c59897f6f9d0.card.html",
+      "downloads": 0,
+      "size": 294627
+     },
+     {
       "name": "cat-agent-skills-doc_format_converter__13f5c7339aed.card.html",
       "downloads": 1,
       "size": 288788
@@ -2413,6 +3018,11 @@
       "size": 290723
      },
      {
+      "name": "cat-agent-skills-doc_format_converter__bfcc4b58c469.card.html",
+      "downloads": 0,
+      "size": 293597
+     },
+     {
       "name": "cat-agent-skills-education_for_cowork__0a3ba2ecb43b.card.html",
       "downloads": 1,
       "size": 288417
@@ -2421,6 +3031,16 @@
       "name": "cat-agent-skills-education_for_cowork__2a9d4b8620ff.card.html",
       "downloads": 0,
       "size": 290352
+     },
+     {
+      "name": "cat-agent-skills-education_for_cowork__e13a8acd9919.card.html",
+      "downloads": 0,
+      "size": 293018
+     },
+     {
+      "name": "cat-agent-skills-engagement_closeout_knowledge_harvest__94799d1b41eb.card.html",
+      "downloads": 0,
+      "size": 296430
      },
      {
       "name": "cat-agent-skills-engagement_closeout_knowledge_harvest__b8b5c35c2f4a.card.html",
@@ -2443,14 +3063,29 @@
       "size": 290492
      },
      {
+      "name": "cat-agent-skills-engagement_mobilization_onboarding_pack__96eb804bdd84.card.html",
+      "downloads": 0,
+      "size": 295170
+     },
+     {
       "name": "cat-agent-skills-engagement_staffing_bench_match__01203e087b04.card.html",
       "downloads": 0,
       "size": 292839
      },
      {
+      "name": "cat-agent-skills-engagement_staffing_bench_match__415d8da981a1.card.html",
+      "downloads": 0,
+      "size": 295608
+     },
+     {
       "name": "cat-agent-skills-engagement_staffing_bench_match__d106a16a4ffb.card.html",
       "downloads": 1,
       "size": 290904
+     },
+     {
+      "name": "cat-agent-skills-enterprise_agent_design_authority__a662c620f4c1.card.html",
+      "downloads": 0,
+      "size": 295403
      },
      {
       "name": "cat-agent-skills-enterprise_agent_design_authority__b96545cfb83d.card.html",
@@ -2468,6 +3103,11 @@
       "size": 290978
      },
      {
+      "name": "cat-agent-skills-eu_greenwashing_analysis__bed25783b692.card.html",
+      "downloads": 0,
+      "size": 295613
+     },
+     {
       "name": "cat-agent-skills-eu_greenwashing_analysis__d89edf003cb8.card.html",
       "downloads": 0,
       "size": 292913
@@ -2476,6 +3116,11 @@
       "name": "cat-agent-skills-exam_prep_learning_plan_builder__26e79e38a039.card.html",
       "downloads": 1,
       "size": 290055
+     },
+     {
+      "name": "cat-agent-skills-exam_prep_learning_plan_builder__44b255f28cc8.card.html",
+      "downloads": 0,
+      "size": 294879
      },
      {
       "name": "cat-agent-skills-exam_prep_learning_plan_builder__d2ea3f720c3b.card.html",
@@ -2493,6 +3138,11 @@
       "size": 289805
      },
      {
+      "name": "cat-agent-skills-explainer_video__f60819b34128.card.html",
+      "downloads": 0,
+      "size": 292521
+     },
+     {
       "name": "cat-agent-skills-finance_for_cowork__24d710d8d480.card.html",
       "downloads": 0,
       "size": 289335
@@ -2503,6 +3153,16 @@
       "size": 287408
      },
      {
+      "name": "cat-agent-skills-finance_for_cowork__c1cb168b4e53.card.html",
+      "downloads": 0,
+      "size": 291987
+     },
+     {
+      "name": "cat-agent-skills-financial_statement_spreading__4a10353f597d.card.html",
+      "downloads": 0,
+      "size": 295796
+     },
+     {
       "name": "cat-agent-skills-financial_statement_spreading__684f614d7343.card.html",
       "downloads": 0,
       "size": 293052
@@ -2511,6 +3171,11 @@
       "name": "cat-agent-skills-financial_statement_spreading__c8ee4e4f57bf.card.html",
       "downloads": 1,
       "size": 291125
+     },
+     {
+      "name": "cat-agent-skills-fsi_asset_management__371973dddc36.card.html",
+      "downloads": 0,
+      "size": 294352
      },
      {
       "name": "cat-agent-skills-fsi_asset_management__3c654e6d845b.card.html",
@@ -2533,6 +3198,11 @@
       "size": 289552
      },
      {
+      "name": "cat-agent-skills-fsi_commercial_banking__a176ebd57fe9.card.html",
+      "downloads": 0,
+      "size": 294228
+     },
+     {
       "name": "cat-agent-skills-fsi_risk_and_compliance__0bdbf9517236.card.html",
       "downloads": 0,
       "size": 292147
@@ -2541,6 +3211,16 @@
       "name": "cat-agent-skills-fsi_risk_and_compliance__3adb3a5e438e.card.html",
       "downloads": 1,
       "size": 290220
+     },
+     {
+      "name": "cat-agent-skills-fsi_risk_and_compliance__d48389456cf0.card.html",
+      "downloads": 0,
+      "size": 294899
+     },
+     {
+      "name": "cat-agent-skills-gantt_chart_generator__2cb04ccd513b.card.html",
+      "downloads": 0,
+      "size": 293982
      },
      {
       "name": "cat-agent-skills-gantt_chart_generator__b57332ba6903.card.html",
@@ -2553,6 +3233,11 @@
       "size": 291230
      },
      {
+      "name": "cat-agent-skills-generating_podcast_script__0ee85344b16e.card.html",
+      "downloads": 0,
+      "size": 294060
+     },
+     {
       "name": "cat-agent-skills-generating_podcast_script__5aeded76ae14.card.html",
       "downloads": 1,
       "size": 289334
@@ -2561,6 +3246,11 @@
       "name": "cat-agent-skills-generating_podcast_script__ee8381a9a522.card.html",
       "downloads": 0,
       "size": 291261
+     },
+     {
+      "name": "cat-agent-skills-global_greenwashing_claim_auditor__0f4a2d936874.card.html",
+      "downloads": 0,
+      "size": 295303
      },
      {
       "name": "cat-agent-skills-global_greenwashing_claim_auditor__43f112281b45.card.html",
@@ -2578,9 +3268,19 @@
       "size": 290509
      },
      {
+      "name": "cat-agent-skills-grab_my_files__bac57ac461f8.card.html",
+      "downloads": 0,
+      "size": 293258
+     },
+     {
       "name": "cat-agent-skills-grab_my_files__d228183b31a7.card.html",
       "downloads": 1,
       "size": 288574
+     },
+     {
+      "name": "cat-agent-skills-hebrew_english_bidi__62d6584d58f1.card.html",
+      "downloads": 0,
+      "size": 293538
      },
      {
       "name": "cat-agent-skills-hebrew_english_bidi__9d678e7ce212.card.html",
@@ -2591,6 +3291,11 @@
       "name": "cat-agent-skills-hebrew_english_bidi__f135c63aa147.card.html",
       "downloads": 0,
       "size": 290786
+     },
+     {
+      "name": "cat-agent-skills-holiday_recap__411837077ff7.card.html",
+      "downloads": 0,
+      "size": 293235
      },
      {
       "name": "cat-agent-skills-holiday_recap__8683586904aa.card.html",
@@ -2613,14 +3318,29 @@
       "size": 289374
      },
      {
+      "name": "cat-agent-skills-idea_refiner__686e2c5ed7c4.card.html",
+      "downloads": 0,
+      "size": 293989
+     },
+     {
       "name": "cat-agent-skills-inbox_triage__1b53e60aeb23.card.html",
       "downloads": 1,
       "size": 288976
      },
      {
+      "name": "cat-agent-skills-inbox_triage__37abe8342694.card.html",
+      "downloads": 0,
+      "size": 293598
+     },
+     {
       "name": "cat-agent-skills-inbox_triage__f7fb7b0b5b16.card.html",
       "downloads": 0,
       "size": 290911
+     },
+     {
+      "name": "cat-agent-skills-institutional_knowledge__0fa59b24a9d8.card.html",
+      "downloads": 0,
+      "size": 295003
      },
      {
       "name": "cat-agent-skills-institutional_knowledge__7f94657f5f70.card.html",
@@ -2643,9 +3363,19 @@
       "size": 290699
      },
      {
+      "name": "cat-agent-skills-iterative_file_editing__8066337e56d4.card.html",
+      "downloads": 0,
+      "size": 295233
+     },
+     {
       "name": "cat-agent-skills-knowledge_corpus_curator__5240986c135a.card.html",
       "downloads": 1,
       "size": 290138
+     },
+     {
+      "name": "cat-agent-skills-knowledge_corpus_curator__6bf671517123.card.html",
+      "downloads": 0,
+      "size": 294911
      },
      {
       "name": "cat-agent-skills-knowledge_corpus_curator__f899ea0b8f56.card.html",
@@ -2656,6 +3386,11 @@
       "name": "cat-agent-skills-knowledge_source_router__886a5729824b.card.html",
       "downloads": 0,
       "size": 288595
+     },
+     {
+      "name": "cat-agent-skills-knowledge_source_router__88f2ace787d5.card.html",
+      "downloads": 0,
+      "size": 291383
      },
      {
       "name": "cat-agent-skills-knowledge_source_router__b72ec4fe5ec1.card.html",
@@ -2671,6 +3406,16 @@
       "name": "cat-agent-skills-kql_grounded_queries__054068cc5caa.card.html",
       "downloads": 1,
       "size": 290582
+     },
+     {
+      "name": "cat-agent-skills-kql_grounded_queries__381744cebbb4.card.html",
+      "downloads": 0,
+      "size": 295270
+     },
+     {
+      "name": "cat-agent-skills-lab_column_mapper__10794939e99c.card.html",
+      "downloads": 0,
+      "size": 295815
      },
      {
       "name": "cat-agent-skills-lab_column_mapper__ab668dcb8419.card.html",
@@ -2693,9 +3438,19 @@
       "size": 289995
      },
      {
+      "name": "cat-agent-skills-legal_for_cowork__e2ba1f5b205c.card.html",
+      "downloads": 0,
+      "size": 292633
+     },
+     {
       "name": "cat-agent-skills-linkedin_content_system__b784f28398a7.card.html",
       "downloads": 0,
       "size": 290373
+     },
+     {
+      "name": "cat-agent-skills-linkedin_content_system__e3ab16dc97fa.card.html",
+      "downloads": 0,
+      "size": 293161
      },
      {
       "name": "cat-agent-skills-linkedin_content_system__ece01cd090f7.card.html",
@@ -2708,6 +3463,11 @@
       "size": 290397
      },
      {
+      "name": "cat-agent-skills-linkedin_content_writer__5f4b6233fe9a.card.html",
+      "downloads": 0,
+      "size": 293185
+     },
+     {
       "name": "cat-agent-skills-linkedin_content_writer__a2bd78ec1da1.card.html",
       "downloads": 1,
       "size": 288470
@@ -2718,9 +3478,19 @@
       "size": 289117
      },
      {
+      "name": "cat-agent-skills-lookup_dataverse_table__aa99d82fc994.card.html",
+      "downloads": 0,
+      "size": 293876
+     },
+     {
       "name": "cat-agent-skills-lookup_dataverse_table__e0e02a858209.card.html",
       "downloads": 0,
       "size": 291052
+     },
+     {
+      "name": "cat-agent-skills-maintenance_triage__3a21e81078e9.card.html",
+      "downloads": 0,
+      "size": 295002
      },
      {
       "name": "cat-agent-skills-maintenance_triage__a7156a8a342d.card.html",
@@ -2743,6 +3513,11 @@
       "size": 290772
      },
      {
+      "name": "cat-agent-skills-mct_excellence_iq__a595cd7d7d18.card.html",
+      "downloads": 0,
+      "size": 295352
+     },
+     {
       "name": "cat-agent-skills-meeting_analyzer__5183242f1f0c.card.html",
       "downloads": 1,
       "size": 290592
@@ -2753,9 +3528,19 @@
       "size": 292527
      },
      {
+      "name": "cat-agent-skills-meeting_analyzer__75f18b29447a.card.html",
+      "downloads": 0,
+      "size": 295083
+     },
+     {
       "name": "cat-agent-skills-meeting_moments_library_builder_cowork__0b5d634f844e.card.html",
       "downloads": 0,
       "size": 292440
+     },
+     {
+      "name": "cat-agent-skills-meeting_moments_library_builder_cowork__b5a18325d51a.card.html",
+      "downloads": 0,
+      "size": 295436
      },
      {
       "name": "cat-agent-skills-meeting_moments_library_builder_cowork__eadd94775e21.card.html",
@@ -2768,6 +3553,11 @@
       "size": 292844
      },
      {
+      "name": "cat-agent-skills-microsoft_ai_platform_advisor__da17332fa2cc.card.html",
+      "downloads": 0,
+      "size": 295545
+     },
+     {
       "name": "cat-agent-skills-microsoft_ai_platform_advisor__ecca782cd30a.card.html",
       "downloads": 1,
       "size": 290917
@@ -2776,6 +3566,11 @@
       "name": "cat-agent-skills-missed_meeting_recovery__717bb791441e.card.html",
       "downloads": 1,
       "size": 290176
+     },
+     {
+      "name": "cat-agent-skills-missed_meeting_recovery__dd4cbcb98d3e.card.html",
+      "downloads": 0,
+      "size": 294881
      },
      {
       "name": "cat-agent-skills-missed_meeting_recovery__de6547c6c1bb.card.html",
@@ -2793,6 +3588,16 @@
       "size": 289292
      },
      {
+      "name": "cat-agent-skills-monte_carlo_analysis__b4188d430470.card.html",
+      "downloads": 0,
+      "size": 293990
+     },
+     {
+      "name": "cat-agent-skills-nudge_for_response__1e338bb975c4.card.html",
+      "downloads": 0,
+      "size": 294355
+     },
+     {
       "name": "cat-agent-skills-nudge_for_response__a3f868636794.card.html",
       "downloads": 1,
       "size": 289679
@@ -2801,6 +3606,11 @@
       "name": "cat-agent-skills-nudge_for_response__bb87312ab8cc.card.html",
       "downloads": 0,
       "size": 291606
+     },
+     {
+      "name": "cat-agent-skills-own_voice_builder__ae3949bb992c.card.html",
+      "downloads": 0,
+      "size": 293783
      },
      {
       "name": "cat-agent-skills-own_voice_builder__d037aebac667.card.html",
@@ -2823,6 +3633,11 @@
       "size": 289988
      },
      {
+      "name": "cat-agent-skills-pattern_radar_automation__9d43134b85eb.card.html",
+      "downloads": 0,
+      "size": 294627
+     },
+     {
       "name": "cat-agent-skills-pattern_radar__0413f4de50f8.card.html",
       "downloads": 1,
       "size": 288784
@@ -2831,6 +3646,16 @@
       "name": "cat-agent-skills-pattern_radar__aefa94895e26.card.html",
       "downloads": 0,
       "size": 290711
+     },
+     {
+      "name": "cat-agent-skills-pattern_radar__c6cf91802149.card.html",
+      "downloads": 0,
+      "size": 293413
+     },
+     {
+      "name": "cat-agent-skills-pdf_table_data_conversion__0870414a2fd7.card.html",
+      "downloads": 0,
+      "size": 294260
      },
      {
       "name": "cat-agent-skills-pdf_table_data_conversion__58135b872152.card.html",
@@ -2853,6 +3678,16 @@
       "size": 290358
      },
      {
+      "name": "cat-agent-skills-persona_reaction_panel__df6aebeadbf8.card.html",
+      "downloads": 0,
+      "size": 295103
+     },
+     {
+      "name": "cat-agent-skills-phi_deidentifier__506bf91a82ca.card.html",
+      "downloads": 0,
+      "size": 294402
+     },
+     {
       "name": "cat-agent-skills-phi_deidentifier__b73365c06904.card.html",
       "downloads": 1,
       "size": 289737
@@ -2861,6 +3696,11 @@
       "name": "cat-agent-skills-phi_deidentifier__d640f9269cfb.card.html",
       "downloads": 0,
       "size": 291664
+     },
+     {
+      "name": "cat-agent-skills-pov_line_generator__193c713785bd.card.html",
+      "downloads": 0,
+      "size": 292792
      },
      {
       "name": "cat-agent-skills-pov_line_generator__3b066652f5ae.card.html",
@@ -2883,6 +3723,11 @@
       "size": 292408
      },
      {
+      "name": "cat-agent-skills-powerpoint_deck_designer__a276c486e04a.card.html",
+      "downloads": 0,
+      "size": 294982
+     },
+     {
       "name": "cat-agent-skills-power_automate_desktop_assessment__992ddee1a9c8.card.html",
       "downloads": 0,
       "size": 292092
@@ -2891,6 +3736,11 @@
       "name": "cat-agent-skills-power_automate_desktop_assessment__b8a424dc4e85.card.html",
       "downloads": 1,
       "size": 290157
+     },
+     {
+      "name": "cat-agent-skills-power_automate_desktop_assessment__bae2e9ddd8c0.card.html",
+      "downloads": 0,
+      "size": 294958
      },
      {
       "name": "cat-agent-skills-power_automate_documentation__1c839233ec40.card.html",
@@ -2903,6 +3753,11 @@
       "size": 293257
      },
      {
+      "name": "cat-agent-skills-power_automate_documentation__bd632eb1caa1.card.html",
+      "downloads": 0,
+      "size": 295967
+     },
+     {
       "name": "cat-agent-skills-power_bi_model_review__323ee2bd9b5a.card.html",
       "downloads": 0,
       "size": 292067
@@ -2913,6 +3768,16 @@
       "size": 290140
      },
      {
+      "name": "cat-agent-skills-power_bi_model_review__fae45f27f1c0.card.html",
+      "downloads": 0,
+      "size": 294841
+     },
+     {
+      "name": "cat-agent-skills-power_platform_solution_compare__4bff6c44d3d5.card.html",
+      "downloads": 0,
+      "size": 294883
+     },
+     {
       "name": "cat-agent-skills-power_platform_solution_compare__d2f21af6a10c.card.html",
       "downloads": 0,
       "size": 291984
@@ -2921,6 +3786,11 @@
       "name": "cat-agent-skills-power_platform_solution_compare__f1d53c71260f.card.html",
       "downloads": 1,
       "size": 290057
+     },
+     {
+      "name": "cat-agent-skills-pptx_template_applier__19ccae4ee410.card.html",
+      "downloads": 0,
+      "size": 294024
      },
      {
       "name": "cat-agent-skills-pptx_template_applier__1de24e98262b.card.html",
@@ -2938,6 +3808,11 @@
       "size": 290735
      },
      {
+      "name": "cat-agent-skills-presentation_talk_track_builder__b53562e85726.card.html",
+      "downloads": 0,
+      "size": 295401
+     },
+     {
       "name": "cat-agent-skills-presentation_talk_track_builder__eaee5ed63092.card.html",
       "downloads": 0,
       "size": 292670
@@ -2953,6 +3828,11 @@
       "size": 290582
      },
      {
+      "name": "cat-agent-skills-prior_auth_assist__f4c98f653dc7.card.html",
+      "downloads": 0,
+      "size": 295191
+     },
+     {
       "name": "cat-agent-skills-process_sop_architect__1f446c91a3b0.card.html",
       "downloads": 0,
       "size": 290605
@@ -2963,14 +3843,29 @@
       "size": 288670
      },
      {
+      "name": "cat-agent-skills-process_sop_architect__e010db4fddf1.card.html",
+      "downloads": 0,
+      "size": 293397
+     },
+     {
       "name": "cat-agent-skills-product_content_catalog_enrichment__4766cd21edad.card.html",
       "downloads": 0,
       "size": 293691
      },
      {
+      "name": "cat-agent-skills-product_content_catalog_enrichment__a92972875ceb.card.html",
+      "downloads": 0,
+      "size": 296412
+     },
+     {
       "name": "cat-agent-skills-product_content_catalog_enrichment__bc4c74eaaa7b.card.html",
       "downloads": 1,
       "size": 291756
+     },
+     {
+      "name": "cat-agent-skills-project_planning_cowork__155ef2dc365c.card.html",
+      "downloads": 0,
+      "size": 293996
      },
      {
       "name": "cat-agent-skills-project_planning_cowork__830bbfcbb749.card.html",
@@ -2988,9 +3883,19 @@
       "size": 289886
      },
      {
+      "name": "cat-agent-skills-prompt_to_set_agenda__8eaf99d49696.card.html",
+      "downloads": 0,
+      "size": 294622
+     },
+     {
       "name": "cat-agent-skills-prompt_to_set_agenda__c17d8c530c85.card.html",
       "downloads": 0,
       "size": 291821
+     },
+     {
+      "name": "cat-agent-skills-qr_code_builder__ba774a55de04.card.html",
+      "downloads": 0,
+      "size": 293536
      },
      {
       "name": "cat-agent-skills-qr_code_builder__c86e25b1955e.card.html",
@@ -3013,6 +3918,11 @@
       "size": 290815
      },
      {
+      "name": "cat-agent-skills-quality_inspection__9fb9869fc8a8.card.html",
+      "downloads": 0,
+      "size": 295527
+     },
+     {
       "name": "cat-agent-skills-redlining_content__14a211299e85.card.html",
       "downloads": 1,
       "size": 287581
@@ -3021,6 +3931,16 @@
       "name": "cat-agent-skills-redlining_content__93a533a76eab.card.html",
       "downloads": 0,
       "size": 289516
+     },
+     {
+      "name": "cat-agent-skills-redlining_content__de5ada4075d4.card.html",
+      "downloads": 0,
+      "size": 292293
+     },
+     {
+      "name": "cat-agent-skills-regulation_monitor__2947777c0a13.card.html",
+      "downloads": 0,
+      "size": 296133
      },
      {
       "name": "cat-agent-skills-regulation_monitor__329b1110d26c.card.html",
@@ -3038,9 +3958,19 @@
       "size": 290877
      },
      {
+      "name": "cat-agent-skills-reg_submission_authoring__7f7cc022e953.card.html",
+      "downloads": 0,
+      "size": 295512
+     },
+     {
       "name": "cat-agent-skills-reg_submission_authoring__e56b88ff7411.card.html",
       "downloads": 0,
       "size": 292804
+     },
+     {
+      "name": "cat-agent-skills-reschedule_declined_1_1__0b254eb1ae47.card.html",
+      "downloads": 0,
+      "size": 295209
      },
      {
       "name": "cat-agent-skills-reschedule_declined_1_1__24dfdeb9e2a9.card.html",
@@ -3063,9 +3993,19 @@
       "size": 292619
      },
      {
+      "name": "cat-agent-skills-returns_refund_case__b5138a3aafdb.card.html",
+      "downloads": 0,
+      "size": 295299
+     },
+     {
       "name": "cat-agent-skills-rich_html_presentation__19ca6c0a09fc.card.html",
       "downloads": 0,
       "size": 290737
+     },
+     {
+      "name": "cat-agent-skills-rich_html_presentation__31a99a307976.card.html",
+      "downloads": 0,
+      "size": 293514
      },
      {
       "name": "cat-agent-skills-rich_html_presentation__c89f9cfcdbee.card.html",
@@ -3078,6 +4018,11 @@
       "size": 288746
      },
      {
+      "name": "cat-agent-skills-root_cause_analysis__fbbc7faa61e7.card.html",
+      "downloads": 0,
+      "size": 293433
+     },
+     {
       "name": "cat-agent-skills-root_cause_analysis__fc20c8eeb9a9.card.html",
       "downloads": 0,
       "size": 290681
@@ -3086,6 +4031,11 @@
       "name": "cat-agent-skills-route_map_visualizer__31866b63f97e.card.html",
       "downloads": 0,
       "size": 290898
+     },
+     {
+      "name": "cat-agent-skills-route_map_visualizer__76a8297328d6.card.html",
+      "downloads": 0,
+      "size": 293486
      },
      {
       "name": "cat-agent-skills-route_map_visualizer__aa8bdf3c117f.card.html",
@@ -3103,6 +4053,11 @@
       "size": 290560
      },
      {
+      "name": "cat-agent-skills-safety_incident_assist__c22bce394c06.card.html",
+      "downloads": 0,
+      "size": 293337
+     },
+     {
       "name": "cat-agent-skills-sales_for_cowork__594dda1a3828.card.html",
       "downloads": 1,
       "size": 287426
@@ -3113,14 +4068,29 @@
       "size": 289353
      },
      {
+      "name": "cat-agent-skills-sales_for_cowork__d72666a18536.card.html",
+      "downloads": 0,
+      "size": 291991
+     },
+     {
       "name": "cat-agent-skills-sap_power_platform_integration_architect__2dee67301471.card.html",
       "downloads": 1,
       "size": 292026
      },
      {
+      "name": "cat-agent-skills-sap_power_platform_integration_architect__8e976497ffff.card.html",
+      "downloads": 0,
+      "size": 296701
+     },
+     {
       "name": "cat-agent-skills-sap_power_platform_integration_architect__c0e40137f491.card.html",
       "downloads": 0,
       "size": 293961
+     },
+     {
+      "name": "cat-agent-skills-scrollytelling_data__0851603bf351.card.html",
+      "downloads": 0,
+      "size": 292104
      },
      {
       "name": "cat-agent-skills-scrollytelling_data__6651f2d3d395.card.html",
@@ -3143,6 +4113,11 @@
       "size": 291572
      },
      {
+      "name": "cat-agent-skills-semantic_pdf_image_extractor__cd068b7b368c.card.html",
+      "downloads": 0,
+      "size": 294446
+     },
+     {
       "name": "cat-agent-skills-service_for_cowork__09d7c2ea41ca.card.html",
       "downloads": 0,
       "size": 289128
@@ -3151,6 +4126,11 @@
       "name": "cat-agent-skills-service_for_cowork__55553881a04f.card.html",
       "downloads": 1,
       "size": 287201
+     },
+     {
+      "name": "cat-agent-skills-service_for_cowork__c35addc80578.card.html",
+      "downloads": 0,
+      "size": 291780
      },
      {
       "name": "cat-agent-skills-sharepoint_file_creation__884afb1afe86.card.html",
@@ -3163,6 +4143,11 @@
       "size": 288576
      },
      {
+      "name": "cat-agent-skills-sharepoint_file_creation__ae8ead403834.card.html",
+      "downloads": 0,
+      "size": 293302
+     },
+     {
       "name": "cat-agent-skills-sharepoint_list_formatter__15d187b0e68c.card.html",
       "downloads": 0,
       "size": 290885
@@ -3171,6 +4156,16 @@
       "name": "cat-agent-skills-sharepoint_list_formatter__1a174b9d6c11.card.html",
       "downloads": 1,
       "size": 288950
+     },
+     {
+      "name": "cat-agent-skills-sharepoint_list_formatter__ddeef1f3cf91.card.html",
+      "downloads": 0,
+      "size": 293687
+     },
+     {
+      "name": "cat-agent-skills-sharepoint_list_insight_report_generator__48fcd7716c89.card.html",
+      "downloads": 0,
+      "size": 296485
      },
      {
       "name": "cat-agent-skills-sharepoint_list_insight_report_generator__592ae61af1a9.card.html",
@@ -3193,9 +4188,19 @@
       "size": 291340
      },
      {
+      "name": "cat-agent-skills-sharepoint_site_kit__6e81a2a07b4c.card.html",
+      "downloads": 0,
+      "size": 294092
+     },
+     {
       "name": "cat-agent-skills-skill_authoring_coach__34e2012787bb.card.html",
       "downloads": 0,
       "size": 290511
+     },
+     {
+      "name": "cat-agent-skills-skill_authoring_coach__809b7569dc27.card.html",
+      "downloads": 0,
+      "size": 293277
      },
      {
       "name": "cat-agent-skills-skill_authoring_coach__c187a5c168fc.card.html",
@@ -3213,14 +4218,29 @@
       "size": 292775
      },
      {
+      "name": "cat-agent-skills-spend_more_time_with_friends_and_family__9d57dfd73c4a.card.html",
+      "downloads": 0,
+      "size": 295724
+     },
+     {
       "name": "cat-agent-skills-stoic_negotiator__0097b2b73d11.card.html",
       "downloads": 1,
       "size": 290265
      },
      {
+      "name": "cat-agent-skills-stoic_negotiator__232fc33bd205.card.html",
+      "downloads": 0,
+      "size": 294756
+     },
+     {
       "name": "cat-agent-skills-stoic_negotiator__8bef2d1acba7.card.html",
       "downloads": 0,
       "size": 292200
+     },
+     {
+      "name": "cat-agent-skills-store_associate_assist__6d857de177ea.card.html",
+      "downloads": 0,
+      "size": 292721
      },
      {
       "name": "cat-agent-skills-store_associate_assist__cb417aee09ea.card.html",
@@ -3238,6 +4258,11 @@
       "size": 290486
      },
      {
+      "name": "cat-agent-skills-store_task_promotion_execution__8abc157eadd2.card.html",
+      "downloads": 0,
+      "size": 295125
+     },
+     {
       "name": "cat-agent-skills-store_task_promotion_execution__95b97aed5dfe.card.html",
       "downloads": 0,
       "size": 292421
@@ -3253,9 +4278,19 @@
       "size": 288655
      },
      {
+      "name": "cat-agent-skills-study_flashcards__f1beeeae77af.card.html",
+      "downloads": 0,
+      "size": 293317
+     },
+     {
       "name": "cat-agent-skills-style_analyzer__130763487f79.card.html",
       "downloads": 1,
       "size": 289147
+     },
+     {
+      "name": "cat-agent-skills-style_analyzer__6e72d98f7512.card.html",
+      "downloads": 0,
+      "size": 293949
      },
      {
       "name": "cat-agent-skills-style_analyzer__b6c60ef0a8b4.card.html",
@@ -3268,6 +4303,11 @@
       "size": 289972
      },
      {
+      "name": "cat-agent-skills-supplier_disruption__899d08ac8434.card.html",
+      "downloads": 0,
+      "size": 294531
+     },
+     {
       "name": "cat-agent-skills-supplier_disruption__aa530a979a50.card.html",
       "downloads": 0,
       "size": 291907
@@ -3276,6 +4316,11 @@
       "name": "cat-agent-skills-template_based_document_generation__17e251f41fbd.card.html",
       "downloads": 1,
       "size": 289444
+     },
+     {
+      "name": "cat-agent-skills-template_based_document_generation__22f5d87e8de3.card.html",
+      "downloads": 0,
+      "size": 294256
      },
      {
       "name": "cat-agent-skills-template_based_document_generation__65018a369d92.card.html",
@@ -3293,6 +4338,11 @@
       "size": 293271
      },
      {
+      "name": "cat-agent-skills-time_expense_narrative_compliance__dc4a58ae93eb.card.html",
+      "downloads": 0,
+      "size": 296072
+     },
+     {
       "name": "cat-agent-skills-tool_tracer__533a37e6eaa2.card.html",
       "downloads": 0,
       "size": 290119
@@ -3301,6 +4351,16 @@
       "name": "cat-agent-skills-tool_tracer__bcc339ce723a.card.html",
       "downloads": 1,
       "size": 288192
+     },
+     {
+      "name": "cat-agent-skills-tool_tracer__debca011efaa.card.html",
+      "downloads": 0,
+      "size": 292807
+     },
+     {
+      "name": "cat-agent-skills-travel_cost_estimator__52ad144b222a.card.html",
+      "downloads": 0,
+      "size": 295181
      },
      {
       "name": "cat-agent-skills-travel_cost_estimator__71984f614945.card.html",
@@ -3318,6 +4378,11 @@
       "size": 289535
      },
      {
+      "name": "cat-agent-skills-vacation_urgent_forwarder__f52544a62879.card.html",
+      "downloads": 0,
+      "size": 294272
+     },
+     {
       "name": "cat-agent-skills-vacation_urgent_forwarder__f90305050b3e.card.html",
       "downloads": 0,
       "size": 291470
@@ -3328,9 +4393,19 @@
       "size": 292613
      },
      {
+      "name": "cat-agent-skills-vendor_contract_risk_review__a475a3e9fa7b.card.html",
+      "downloads": 0,
+      "size": 295433
+     },
+     {
       "name": "cat-agent-skills-vendor_contract_risk_review__fbafc209cd0f.card.html",
       "downloads": 1,
       "size": 290686
+     },
+     {
+      "name": "cat-agent-skills-video_analysis_studio__264e09d54363.card.html",
+      "downloads": 0,
+      "size": 293892
      },
      {
       "name": "cat-agent-skills-video_analysis_studio__299006d20c05.card.html",
@@ -3343,6 +4418,11 @@
       "size": 289190
      },
      {
+      "name": "cat-agent-skills-wcag_power_platform__530e6520afd9.card.html",
+      "downloads": 0,
+      "size": 294790
+     },
+     {
       "name": "cat-agent-skills-wcag_power_platform__7ffc252b32ec.card.html",
       "downloads": 0,
       "size": 291818
@@ -3351,6 +4431,11 @@
       "name": "cat-agent-skills-wcag_power_platform__fdf0fdf784ec.card.html",
       "downloads": 1,
       "size": 289883
+     },
+     {
+      "name": "cat-agent-skills-what_to_use_when__7e80f2d831c3.card.html",
+      "downloads": 0,
+      "size": 293394
      },
      {
       "name": "cat-agent-skills-what_to_use_when__db2b5b08948b.card.html",
@@ -3373,6 +4458,16 @@
       "size": 289174
      },
      {
+      "name": "cat-agent-skills-whiteboard_to_infographic__c60b99707ca9.card.html",
+      "downloads": 0,
+      "size": 293959
+     },
+     {
+      "name": "cat-agent-skills-wikipedia_human_style_writing__35396877b4ed.card.html",
+      "downloads": 0,
+      "size": 293795
+     },
+     {
       "name": "cat-agent-skills-wikipedia_human_style_writing__9d2d2ec06fd1.card.html",
       "downloads": 0,
       "size": 290946
@@ -3381,6 +4476,11 @@
       "name": "cat-agent-skills-wikipedia_human_style_writing__cae33f74c380.card.html",
       "downloads": 1,
       "size": 289019
+     },
+     {
+      "name": "cat-agent-skills-wild_fonts_showcase__17d3b60fcd6b.card.html",
+      "downloads": 0,
+      "size": 293139
      },
      {
       "name": "cat-agent-skills-wild_fonts_showcase__aca996201ac2.card.html",
@@ -3398,9 +4498,19 @@
       "size": 288879
      },
      {
+      "name": "cat-agent-skills-workshop_pack_builder__8d327bc83a25.card.html",
+      "downloads": 0,
+      "size": 293627
+     },
+     {
       "name": "cat-agent-skills-workshop_pack_builder__b0315b04e217.card.html",
       "downloads": 0,
       "size": 290806
+     },
+     {
+      "name": "cat-agent-skills-work_brief__019d64a81eb3.card.html",
+      "downloads": 0,
+      "size": 292365
      },
      {
       "name": "cat-agent-skills-work_brief__a2a21ec13f61.card.html",
@@ -3423,6 +4533,11 @@
       "size": 290665
      },
      {
+      "name": "cat-agent-skills-work_iq_signalboard__dbc77cd9f64b.card.html",
+      "downloads": 0,
+      "size": 293417
+     },
+     {
       "name": "cat-agent-skills-work_iq_sphere__151794cf7cbf.card.html",
       "downloads": 0,
       "size": 289954
@@ -3433,9 +4548,19 @@
       "size": 288019
      },
      {
+      "name": "cat-agent-skills-work_iq_sphere__d7a87aad133d.card.html",
+      "downloads": 0,
+      "size": 292659
+     },
+     {
       "name": "cat-agent-skills-work_order_assist__a1544fbaa09d.card.html",
       "downloads": 1,
       "size": 290551
+     },
+     {
+      "name": "cat-agent-skills-work_order_assist__aa71132f99ec.card.html",
+      "downloads": 0,
+      "size": 295144
      },
      {
       "name": "cat-agent-skills-work_order_assist__ed8334b85798.card.html",
@@ -3928,6 +5053,11 @@
       "size": 294854
      },
      {
+      "name": "kody-w-microsoft_deck_studio_agent__22beb4c2b4f5.card.html",
+      "downloads": 0,
+      "size": 388181
+     },
+     {
       "name": "kody-w-microsoft_deck_studio_agent__3563157ddd8a.card.html",
       "downloads": 1,
       "size": 385278
@@ -4276,6 +5406,11 @@
       "name": "private-mode__266e19e4f6d0.card.html",
       "downloads": 1,
       "size": 254660
+     },
+     {
+      "name": "rapp-1__7a28dff1dac2.card.html",
+      "downloads": 0,
+      "size": 2493107
      },
      {
       "name": "rapp-basic_agent__41d37fa1c9f9.card.html",

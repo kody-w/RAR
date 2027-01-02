@@ -28,7 +28,8 @@
   "2026-12-27": 5254,
   "2026-12-28": 1,
   "2026-12-29": 4,
-  "2026-12-30": 4
+  "2026-12-30": 4,
+  "2026-12-31": 1
  },
  "clones": {
   "2026-07-14": {
@@ -602,18 +603,22 @@
   "2026-12-31": {
    "count": 812,
    "uniques": 34
+  },
+  "2027-01-01": {
+   "count": 1396,
+   "uniques": 37
   }
  },
  "last_known": {
-  "at": "2027-01-01T13:47:12Z",
-  "clone_uniques_14d": 792,
-  "clones_14d": 10091,
+  "at": "2027-01-02T12:24:07Z",
+  "clone_uniques_14d": 795,
+  "clones_14d": 11400,
   "paths": [
    {
-    "count": 23,
+    "count": 20,
     "path": "/kody-w/RAR",
     "title": "Overview",
-    "uniques": 4
+    "uniques": 3
    },
    {
     "count": 4,
@@ -635,8 +640,20 @@
    },
    {
     "count": 2,
+    "path": "/kody-w/RAR/blob/main/tools/plugins/rapp-rewind/skills/rapp-rewind/SKILL.md",
+    "title": "/blob/main/tools/plugins/rapp-rewind/skills/rapp-rewind/SKILL.md",
+    "uniques": 2
+   },
+   {
+    "count": 2,
     "path": "/kody-w/RAR/issues/1910",
     "title": "/issues/1910",
+    "uniques": 2
+   },
+   {
+    "count": 2,
+    "path": "/kody-w/RAR/tree/main",
+    "title": "/tree/main",
     "uniques": 2
    },
    {
@@ -656,18 +673,6 @@
     "path": "/kody-w/RAR/blob/main/front.html",
     "title": "/blob/main/front.html",
     "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/blob/main/rapp-backlog.md",
-    "title": "/blob/main/rapp-backlog.md",
-    "uniques": 1
-   },
-   {
-    "count": 1,
-    "path": "/kody-w/RAR/blob/main/skill.md",
-    "title": "/blob/main/skill.md",
-    "uniques": 1
    }
   ],
   "referrers": [
@@ -675,11 +680,6 @@
     "count": 13,
     "referrer": "github.com",
     "uniques": 12
-   },
-   {
-    "count": 3,
-    "referrer": "Bing",
-    "uniques": 2
    },
    {
     "count": 3,
@@ -695,10 +695,15 @@
     "count": 2,
     "referrer": "kody-w.github.io",
     "uniques": 2
+   },
+   {
+    "count": 2,
+    "referrer": "Bing",
+    "uniques": 1
    }
   ],
-  "view_uniques_14d": 57,
-  "views_14d": 92
+  "view_uniques_14d": 63,
+  "views_14d": 96
  },
  "snapshots": [
   {
@@ -2890,6 +2895,16 @@
    "first_day": "2026-07-14",
    "view_uniques_all_time": 274,
    "views_all_time": 521
+  },
+  {
+   "at": "2027-01-02T12:24:07Z",
+   "cdn_all_time": 6634,
+   "clone_uniques_all_time": 5292,
+   "clones_all_time": 34033,
+   "days_tracked": 144,
+   "first_day": "2026-07-14",
+   "view_uniques_all_time": 281,
+   "views_all_time": 528
   }
  ],
  "views": {
@@ -3464,6 +3479,10 @@
   "2026-12-31": {
    "count": 3,
    "uniques": 3
+  },
+  "2027-01-01": {
+   "count": 7,
+   "uniques": 7
   }
  }
 }
